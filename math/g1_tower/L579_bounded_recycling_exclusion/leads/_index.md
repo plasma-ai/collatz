@@ -33,3 +33,10 @@ residual — correlated chains of Pillai equations — provably needs
 new mathematics.
 
 ***
+
+Two leads live here: the non-increasing-bank exclusion prices the
+supply side's length face — no divergent orbit's bank can stop
+rising, and deep non-increasing runs are bank-length-priced — while
+the Pillai source pass maps the claim's assembly onto the published
+Pillai line leg by leg, locating the novelty in the orbit assembly
+and the residual in correlated chains of Pillai equations.

@@ -3,31 +3,39 @@ name: g0_cycles/L574_corner_unit_interval_certificate/evidence/verify
 desc: |
   Pool #3 steward's independent verification instruments for L574:
   main.py (the adversarial harness; frozen-pin author re-run + planted
-  controls; run from the repo root with --repo-root .) and statement_surface_attack.py (the statement-strength leg). report.md is the pooled four-claim report of
-  record (pre-adjudication verdicts; adjudicated by the owning front,
-  repairs recorded on the Roadmap). The pin grades the pool #3 freeze,
-  not the working tree -- post-repair verification is pool #4's fresh
+  controls) and statement_surface_attack.py (the statement-strength
+  leg). report.md is the pooled four-claim report of record
+  (pre-adjudication verdicts; adjudicated by the owning front, repairs
+  recorded on the Roadmap). The pin grades the pool #3 freeze, not the
+  working tree -- post-repair verification is pool #4's fresh
   instrument.
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-08-05T01:38:48Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L574_corner_unit_interval_certificate/evidence/verify
 
 [[g0_cycles/L574_corner_unit_interval_certificate/evidence/_index|..]]
 
-[[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/README|README]]: ...
+[[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/README|README]]: Rerun instructions for the independent L574 verifier -- the harness audits a frozen commit, imports no author module in its independent legs, runs the real legs plus every planted negative control, exhibits the statement-surface attack, and re-runs the frozen author evidence from committed bytes.
 
-[[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/_index|corner_rescope/]]: ...
+[[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/_index|corner_rescope/]]: Independent harness preserved for L574 -- verify.py re-derives the repaired displayed-rational floor, the 2,015,538-word inventory, all 2,014,585 positive-Delta words, the exact 139 threshold and the staircases, the depth-two partition, and the off-integer bases in exact Fraction arithmetic with verdict-flipping controls; dependency_attack.py, staircase_attack.py, and surface_attack.py probe the claim's dependency, staircase, and proof surfaces.
 
 [[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope_report|corner_rescope_report]]: Pool-4 pooled corner re-verification report; lot 3 carries the L574 verdict (refuted-as-stated; exact-tail theorem survived).
 
 [[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/main.py|main.py]]: ...
 
-[[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/report|report]]: ...
+[[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/report|report]]: Pooled fresh-context verification report of record covering L573, L574, L575, and L618 -- pre-adjudication refuted-as-stated verdicts recording exactly which legs survived attack and which frozen assertions failed; adjudication belongs to the owning front; no tier motion is asserted.
 
 [[g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/statement_surface_attack.py|statement_surface_attack.py]]: ...
 
 ***
+
+Independent verification record for L574. main.py is the adversarial
+harness (frozen-pin author re-run plus planted controls) and
+statement_surface_attack.py the statement-strength leg; report is the
+pooled four-claim report of record. corner_rescope/ preserves the later
+independent harness, with corner_rescope_report carrying its verdict —
+refuted-as-stated, the exact-tail theorem surviving.

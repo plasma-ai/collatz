@@ -1,29 +1,20 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence
 desc: |
-  Designated rung-scale reads do not accumulate with depth, and the
-  reason is a size inequality, not a coincidence: at conductors with
-  (2^{v+1} - 1) D >= 2^A no height-A state can read at its own lowest
-  set bit -- a dip there needs an even quotient j >= 2 in the carry
-  B = j D - x' and a carry below D/2^v, forcing x' above
-  (2^{v+1} - 1) D / 2^v, while the readability clip caps x' below
-  2^{A-v}.  On the posed 12-bit-head family this makes read-freeness
-  generic -- 1968 of 2048 parameters are read-free at EVERY such rung,
-  characterised exactly by "no set-bit gap of 7 or more above the
-  lowest set bit" -- so the depth census's 100 -> 37 -> 4 -> 2 collapse
-  is the principal-sheet filter (-98 of 100) and not read extinction
-  (+5 reading threads of 2048).  The hypothesis is sharp: an exact
-  height-84 witness at the near-critical rung (84,53) reads at its own
-  lowest set bit with carry 1.  The family converse is a theorem
-  (clauses 2a/2b): sub-top gap->=7 parameters read at every rung with
-  D > 2^11, the 31 top-bit parameters read iff floor(Dg/2^w) is odd,
-  and the four-conductor pooling is an artifact of the audit rungs.
-  Tier-0 author-recorded.
+  Designated rung-scale reads do not accumulate with depth, by a
+  size inequality: at conductors with (2^{v+1} - 1) D >= 2^A no
+  height-A state can read at its own lowest set bit.  On the
+  12-bit-head family read-freeness is generic (1968 of 2048
+  parameters read-free at EVERY such rung), so the depth
+  census's collapse is the principal-sheet filter, not read
+  extinction.  The hypothesis is sharp (a height-84 witness at
+  (84,53) reads), and the family converse is a theorem (clauses
+  2a/2b).  Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T22:34:59Z
-updated: 2026-08-01T02:07:15Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence
@@ -31,19 +22,14 @@ updated: 2026-08-01T02:07:15Z
 [[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/evidence/_index|evidence/]]: Two independent implementations of every advertised number, plus
-mutation controls.  The primary battery (four legs: the exhaustive
-depth census with the ambient column, the boundary-ray rows, the
-mandatory-visit family tie with the all-visits recount, the
-exhaustive (19,12) scope scan tied to the corpus clause-10 census,
-and the gap classification with the set equality, measured converse,
-minimal rung covers, and a hostile rectangle); three independent
-probes (own factorisation, own Pohlig-Hellman, own CRT merge; the
-eligibility identity over all 12,288 cells; the lowest-endpoint lemma
-with the (84,53) counter-witness); the clause-2a/2b converse drivers
-(the forced-endpoint identity with the exhaustive family accounting;
-the top-endpoint parity criterion with the capstone); and seven named
-mutation controls, each of which must die.  main.py dispatches all
-seven drivers.
+mutation controls, dispatched by main.py: the primary four-leg
+battery (exhaustive depth census, boundary-ray rows,
+mandatory-visit family tie, the (19,12) scope scan, gap
+classification); three independent probes (own factorisation,
+Pohlig-Hellman, CRT merge; the eligibility identity; the
+lowest-endpoint lemma with the (84,53) counter-witness); the
+clause-2a/2b converse drivers; and seven named mutation controls,
+each must die.
 
 ***
 

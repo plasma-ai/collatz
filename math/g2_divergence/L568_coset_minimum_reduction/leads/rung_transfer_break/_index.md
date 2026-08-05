@@ -5,7 +5,7 @@ desc: |
   rung-to-rung transfer of the windowed coset minima can and cannot
   be -- the exact quantity that fails to transfer (the integer lift
   of the transported carry), a proof that the natural repairs are
-  circular as exact identities, and the measured binding structure
+  circular, and the measured binding structure
   (membership dead at two pairs, lift alone binding at the
   anchor-perfect pairs). Kills the cocycle-repulsion opener; the
   windowed-minimum door itself stays open. Tier-0 lead material.

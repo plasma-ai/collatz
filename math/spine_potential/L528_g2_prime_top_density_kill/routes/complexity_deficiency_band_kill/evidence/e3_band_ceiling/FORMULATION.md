@@ -1,7 +1,13 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling/FORMULATION
 title: Greedy-band cubic-complexity leg
-desc: ...
+desc: |
+  Formulation of the owed lane A lemma — for every fixed c > 0 the
+  gap-one greedy word has parity-factor complexity O_c(N^3) — with
+  the proof outline (ceiling normal form, circular-order cell count,
+  phase words) and the exact driver's calibration scope: the c = 2
+  member through 24,000 blocks, pinned factor counts, six rational
+  targets, and a firing reverse-greedy mutation.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z

@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence
 desc: |
-  Exact probes for the carry-spectrum order-gap route. probe.py:
-  exhaustive spectrum census at A <= 11 with L371(ii) bottom controls.
-  deep_probe.py: K <= 20 rigidity and valuation-decoder target scans.
-  falsifier_probe.py: the kill-condition battery — 78 cells with
-  3 <= K < A <= 15, A-independence / phase-blindness / rank-locality
-  tests, (7,11) twin control. falsifier_audit.py: the anchor
-  decomposition (run falsifier_probe.py first). primitive_probe.py +
-  window_and_rigidity.py: the affine family's separating data (R1
-  rigidity, R2 window-admissible controls; run the probe first).
-  rederive_154_1_witnesses.py: dynamics-first re-derivation of every
-  154.1 witness. All exit 0 from this location; logs end PROBE_OK /
-  AUDIT_OK / CONVERGE_*_OK.
+  Exact probes for the carry-spectrum order-gap route. probe.py: the
+  exhaustive A <= 11 spectrum census with bottom controls.
+  deep_probe.py: K <= 20 rigidity and valuation-decoder scans.
+  falsifier_probe.py: the kill-condition battery with twin control.
+  falsifier_audit.py: the anchor decomposition. primitive_probe.py +
+  window_and_rigidity.py: the affine family's separating data.
+  rederive_154_1_witnesses.py: dynamics-first witness re-derivation.
+  All exit 0 from this location.
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z

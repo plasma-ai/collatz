@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-08-01T05:59:05Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles
@@ -408,27 +408,22 @@ s_2 <= 114 when s_1 <= 26, s_2 <= 186 in general, and h <= 138
 for the sparse-comb candidate range. Map: shortcut T.
 
 [[g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a
-candidate proof awaiting adversarial audit): for every convergent
-level j >= 4, no word obtained from a rotation of the standard
-necklace by two distinct signed unit height defects has
-D_j | rho — letter-valid or not; letter-valid at j = 3. The
-predecessor dossier was refuted as stated by its commissioned
-audit (Lemma SZ underived; 3.47/2.47 margins short by an exact
-0.003433); the repaired dossier derives the bridge from the same
-declared imports with exact integer predicates 49 q_{j+1} and
-16 q_{j+1} (the deficit was decimal rounding, not missing
-arithmetic). Independent audit of the repaired whole is the open
-act. Map: exact (3x+c)/2^e steps.
+candidate proof awaiting audit): for every convergent level j >= 4,
+no rotation of the standard necklace with two distinct signed unit
+defects has D_j | rho — letter-valid or not. The predecessor dossier
+was refuted as stated by audit (Lemma SZ underived); the repair
+derives the bridge from the same imports with exact integer predicates
+49 q_{j+1} / 16 q_{j+1}. Independent audit of the repaired whole is
+the open act.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: Open claim (candidate proof awaiting adversarial audit): at every
-convergent level j of log_2 3 satisfying L372's master condition Cond+(j), no
-formal word obtained from any rotation of the standard necklace s_j by a
-SINGLE signed height defect of ANY magnitude mu below an explicit linear
-bound has D_j dividing rho. The magnitude-1 case is L372's area-1 shell
-theorem, reproved here without its Regime W; magnitude 2 is the metric
-area-2 shell's single-seam component. Every word with mu >= 2 is
-letter-invalid, so the statement is formal-shell content with no
-cycle-exclusion consequence.
+convergent level satisfying L372's master condition Cond+(j), no
+rotation of the standard necklace with a SINGLE signed defect of ANY
+magnitude below an explicit linear bound has D_j dividing rho.
+Magnitude 1 is L372's area-1 shell theorem, reproved without its
+Regime W; magnitude 2 is the metric area-2 shell's single-seam
+component. Every mu >= 2 word is letter-invalid: formal-shell
+content, no cycle-exclusion consequence.
 
 [[g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof awaiting adversarial audit): below the
 convergent horizon 137528045312, word descent and integer descent agree at
@@ -455,46 +450,32 @@ size bounds cannot be uniform in k: uniform exclusion must consume integrality,
 orbit-realizability, or the positional structure of rho. Proved; map: shortcut
 T.
 
-[[g0_cycles/L618_depth_m_collapse_identity/_index|L618_depth_m_collapse_identity/]]: L618 (depth-m collapse identity package): the exact transfer
-determinant rho_j D_r - rho_r D_j = (-1)^{r+1} 2^{p_{r+1}+p_r-2}
-K_{r,j} at every depth m = j - r, K the (2,3)-deformed continuant
-with initial data (0,1) on the shared recurrence proved in the
-dossier — the depth-m generalization of the adjacent Wronskian
-proved there (prior occurrences: L337(N1)/(N2)), with W2S the
-m = 2 instance; the matching-sum S-unit form of K; the gcd law
-gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
-EXACTLY cross-conductor coprimality, never new information); the
-depth-3 closed form, odd and prime to 3. No Archimedean bound on
-K is claimed BY THIS CLAIM; the candidate size-law addendum
-(size_law_addendum, tier 0, audit pending) carries the two-sided
-growth law separately. Proved; map: exact (3x+1)/2^e steps.
+[[g0_cycles/L618_depth_m_collapse_identity/_index|L618_depth_m_collapse_identity/]]: L618 (depth-m collapse identity package, proved): the exact transfer
+determinant identity at every depth m = j - r, with the
+(2,3)-deformed continuant cofactor K_{r,j} — the depth-m
+generalization of the adjacent Wronskian, W2S the m = 2 instance;
+the matching-sum S-unit form; the gcd law (EXACTLY cross-conductor
+coprimality, never new information); the depth-3 closed form. No
+Archimedean bound on K is claimed here; the size-law addendum
+(candidate, tier 0) carries the growth law separately.
 
-[[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619_corner_prefix_budget_exclusion/]]: L619 (corner-prefix budget exclusion): at the m = 92 corner cell, the
-exact prefix carry budget B_k = b/3^f of any orbit that closes at the
-cell from the window (T, X*] is capped by (D+1)/t_0, so the strict
-integer class predicate b t_0 > (D+1) 3^f kills a whole shared-prefix
-class of candidate cycle minima at once -- the census route's
-class-level death certificate, unconditional at the cell, consuming
-only L371(i), the L370(3)/L230 constants, and integer arithmetic.
-The load-bearing step is the adjacent-swap exact tail minimum
-R_min = (2^A - 2^{k+K-f})/3^K, which converts the archimedean corner
-threshold into a per-parity-word predicate. Proved; map: shortcut T.
+[[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619_corner_prefix_budget_exclusion/]]: L619 (corner-prefix budget exclusion, proved): at the m = 92 corner
+cell, the prefix carry budget of any orbit closing at the cell from
+the window (T, X*] is capped by (D+1)/t_0, so the strict integer
+predicate b t_0 > (D+1) 3^f kills a shared-prefix class of cycle
+minima whole -- the census route's class-level death certificate,
+unconditional at the cell, consuming only L371(i), the
+L370(3)/L230 constants, and integer arithmetic. The load-bearing
+step is the adjacent-swap exact tail minimum.
 
-[[g0_cycles/L620_corner_crossing_survival_density/_index|L620_corner_crossing_survival_density/]]: L620 (corner-cell crossing-survival density): at the m = 92 corner cell,
-a depth-nu crossing certificate excludes a band's first-order
-candidates with Haar firing mass exactly 1 - tau_nu, where tau_nu =
-Pr[alpha_nu <= 1 or the threshold event H_nu fails] and the alpha-test
-survival probability sigma_nu = Pr[alpha_nu <= 1] gives the upper
-bound 1 - sigma_nu for that mass; sigma_1 = 4/7 + 2.180895...e-6 and
-sigma_2 = 0.157216648326405... are certified brackets of widths
-2^-91 - 2^-93 and 2^-91 + 2^-140 - 2^-95 (finite partial sums plus
-geometric tails, not exact rationals),
-sigma_3 = 0.06622041718068... is bracketed one-sidedly with exact
-tail allowance 5/2^51 (displayed width 3e-15) by the direct six-fold
-sum, and the first-order band population is
-F/(2*3^(r+1)) + O(1) so the census grows as H^(log_(3/2) 3) with exact
-per-4x-rung constant 3^(log_(3/2) 4). The exponential decay rate of
-sigma_nu is measured, not claimed here. Tier 0, author-recorded.
+[[g0_cycles/L620_corner_crossing_survival_density/_index|L620_corner_crossing_survival_density/]]: L620 (corner-cell crossing-survival density, tier 0,
+author-recorded): at the m = 92 corner cell a depth-nu crossing
+certificate excludes first-order band candidates with Haar firing
+mass exactly 1 - tau_nu, bounded by 1 - sigma_nu; sigma_1, sigma_2
+carry certified brackets and sigma_3 a one-sided bracket with exact
+tail allowance; the band population law gives census growth
+H^(log_(3/2) 3) with an exact per-4x-rung constant. The decay rate
+of sigma_nu is measured, not claimed here.
 
 [[g0_cycles/L6_cycle_algebra_package/_index|L6_cycle_algebra_package/]]: L6
 (cycle algebra package): the parity-vector algebra of the generalized-sign

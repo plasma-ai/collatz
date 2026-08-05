@@ -4,8 +4,8 @@ desc: |
   Machine evidence for L647: A1, cylinder nesting, the
   nondecreasing n_min ladder, and strict Phi monotonicity
   exhaustively on 28,602 block-word prefixes; the CA/CB corner
-  grammar (256 codes, 4,096 prefixes, NT + H2_2, Thue-Morse ledger
-  calibration); ladder stabilization on 12 realized words (206
+  grammar (256 codes, 4,096 prefixes, Thue-Morse calibration);
+  ladder stabilization on 12 realized words (206
   blocks) with the stabilized integer in every prefix cylinder; the
   B1 converse display on all 147/140 transient blocks; two mutation
   controls, all counts pinned. Exact int/Fraction arithmetic; stdlib

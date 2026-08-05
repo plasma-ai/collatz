@@ -2,8 +2,8 @@
 name: g0_cycles/L618_depth_m_collapse_identity/evidence
 desc: |
   Exact-integer checks for the L618 depth-m collapse identity package.
-  main.py certifies the CF digits of log2 3 (alternation + mediant
-  crossing), builds the ladder, and checks all four clauses: the
+  main.py certifies the CF digits of log2 3, builds the ladder, and
+  checks all four clauses: the
   determinant at all 91 pairs r < j <= 13 with K recovered
   independently by exact rational elimination, the matching-sum form
   by explicit matching enumeration at m <= 6, the gcd law with the
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:15:00Z
-updated: 2026-07-30T17:46:02Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L618_depth_m_collapse_identity/evidence
@@ -28,11 +28,11 @@ j = 11 slack fixtures, CF ladder certified through index 17.
 
 [[g0_cycles/L618_depth_m_collapse_identity/evidence/verify/_index|verify/]]: Pool #3 steward's independent verification instruments for L618:
 main.py (the adversarial harness; frozen-pin author re-run + planted
-controls; run from the repo root with --repo-root .) (the harness carries its statement-surface attack in main.py). report.md is the pooled four-claim report of
-record (pre-adjudication verdicts; adjudicated by the owning front,
-repairs recorded on the Roadmap). The pin grades the pool #3 freeze,
-not the working tree -- post-repair verification is pool #4's fresh
-instrument.
+controls; carries its own statement-surface attack). report.md is
+the pooled four-claim report of record (pre-adjudication verdicts;
+adjudicated by the owning front, repairs recorded on the Roadmap).
+The pin grades the pool #3 freeze, not the working tree --
+post-repair verification is pool #4's fresh instrument.
 
 ***
 

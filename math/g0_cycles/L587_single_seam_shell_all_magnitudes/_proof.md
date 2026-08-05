@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L587_single_seam_shell_all_magnitudes/_proof
 title: 'Proof: the single-seam shell at every magnitude'
-desc: ...
+desc: Proof dossier for L587, the single-seam shell at every magnitude (candidate proof awaiting adversarial audit) -- consumes L372's (4)/(S)/(V)/theta facts and L328 at their ledger strength, takes no L576 input, and assigns itself no tier.
 tags: []
 sources: []
 created: 2026-07-29T19:48:53Z

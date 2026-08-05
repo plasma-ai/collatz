@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-01T02:23:50Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -16,56 +16,23 @@ updated: 2026-08-01T02:23:50Z
 [[spine_potential/L527_g1_tower_kill/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate/]]: Open door (rank 1): the divergent-side demand rate law, with its
-fixed bar on the clearance currency. Clause 1 REPAIRED, and its
-bar as a finite-window additive local-currency inequality is DEAD
-by three theorem walls (the corrected 3-adic dictionary, the
-cheap-window disproof, extended post-tape universality): surviving
-shapes are the per-orbit ineffective quantifier or an instrument
-consuming the infinite tail; the pinch re-aims at integrality
-itself (the tape_infinitude_form lead). The exit question is
-measured (two census blocks); the saturated flat family walls
-exit bars that must price the saturated coset (the universal CGN
-prohibition is withdrawn — disjoint-coset counting can force
-novelty, per L597's repaired card); the height column carries the
-threshold law's
-spacing-not-payment verdict; the menu-resolution law walls the
-rational-shift menu class and classifies every fixed polynomial
-2-adic observable as mu*depth + O(1); the J/over-depth column is
-closed by the auto-funding wall extension. The operative bar is the
-Psi-form missing object — a functional Psi(w, K) with (i) an
-arithmetic obstruction at finite scale (every realizer
-M >= Psi(w, K)) and (ii) sup_K Psi = infinity on the residual cell —
-with its four-supplier ledger (collision, description, LOCK,
-per-fiber measure) all failing (ii), the height-arrival diagnosis
-(bind at scale K before the height reaches 2^K), the lift-bit tail
-as the one irreducible target (laws of record on the
-lift_bit_law_of_record lead), and lane pricing against spawning
-one-family linear-forms kills. A fragment ledger, price displays, and obstruction records
-carry the rest.
+fixed bar on the clearance currency. Clause 1 REPAIRED; the bar as
+a finite-window additive local-currency inequality is DEAD by
+three theorem walls — surviving shapes are the per-orbit
+ineffective quantifier or a tail-consuming instrument, and the
+pinch re-aims at integrality (the tape_infinitude_form lead). The
+operative bar is the Psi-form missing object; the lift-bit tail is
+the one irreducible target.
 
-[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/_index|digit_forcing/]]: Open door (sponsor-armed program): the 2-adic digit-forcing branch —
-the ledger-level successor the reanchor pinch isolates. Fixed bar,
-stated before pricing: prove that H1's cofinal alignment windows force
-unbounded nu(w) digit support on a stated sub-class, or establish the
-exact obstruction. Full-strength reading pinned: the stated sub-class
-must meet the SUB-critical region (limsup -delta < infinity), because
-the super-critical sub-class is banked ground — the bridge lead's
-THEOREM R2 already forces linear-rate digit support there, and its
-partition ruling proves every archimedean instrument is empty on the
-sub-critical rest. BAR MET AT CLAIM RUNG (L696-L699, own chain,
-tier 0, pending independent fresh-context verification): the
-doubled-pair Mahler family W_{D,g} — H1(TENDING), DIV*, strictly
-sub-critical — has irrational seed by an explicit one-variable
-Mahler collapse and the optimal degree-1 pinch (ratio 2 = ceiling,
-certificate 4 > 3); and L699 records that the Mahler genre has NO
-escape strip, relocating the exact obstruction from margin to the
-schedule-decidable COLLAPSE question — whether a schedule's
-zero-exponent grammar closes under a finite integer Mahler grammar.
-The concentrated open instance: beta(N) -> infinity on THEOREM T's
-tower word w* — its raw zero-exponent series provably escapes every
-finite fixed-base Mahler grammar (candidate proof), so the L699 route
-now demands a genuinely non-termwise repackaging; not a margin
-question; nothing archimedean reaches it.
+[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/_index|digit_forcing/]]: Open door (sponsor-armed program): the 2-adic digit-forcing
+branch, the reanchor pinch's ledger-level successor. Fixed bar:
+prove H1's alignment windows force unbounded nu(w) digit support
+on a stated SUB-critical sub-class, or establish the exact
+obstruction. BAR MET AT CLAIM RUNG (L696-L699, tier 0, pending
+independent audit): the doubled-pair Mahler family meets the
+forcing horn; L699 relocates the obstruction to the
+schedule-decidable collapse question, concentrated on the tower
+word w*.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the

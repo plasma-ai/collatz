@@ -4,15 +4,11 @@ title: The finite tie datum is level-free; (H4) can be deleted
 desc: |
   Candidate proof (tier 0): the selector's valuation obligation is
   level-free — if m >= 3, or m = 2 with a_j >= 2, TieOK(r,j,A) holds
-  for every threshold A >= 2 with the two block valuations exactly p_r
-  and 2p_r and the last-term floor strictly larger; in the one
-  uncovered pattern (m = 2, a_j = 1) the printed (H4) is proved FALSE
-  whenever the size leg gives 3A <= q_j − 2, and the selector's
-  conclusion survives anyway (E_tau < b makes the u_1 = b branch
-  vacuous; the u_1 = u_2 tie is letter-invalid), so the selector
-  theorem is valid with (H4) deleted, its hypotheses reduced to
-  (W)/(G)/coprimality. Never asserts H4 holds. Checker:
-  evidence/depth_free/h4_level_free_check.py.
+  for every threshold A >= 2; in the one uncovered pattern (m = 2,
+  a_j = 1) the printed (H4) is proved FALSE whenever the size leg
+  gives 3A <= q_j − 2, yet the selector's conclusion survives anyway —
+  so the selector theorem is valid with (H4) deleted, its hypotheses
+  reduced to (W)/(G)/coprimality. Never asserts H4 holds.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z

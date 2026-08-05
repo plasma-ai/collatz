@@ -1,18 +1,14 @@
 ---
 name: g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/census_horizon
 desc: |
-  Runnable evidence for the graved-leg section: main.py checks
-  the census-horizon findings (the financing horizon below the
-  class threshold at seven levels for both count shapes, census
-  growth at the first two steps above the threshold plus one
-  2*Theta endpoint, the (DECAY) tail margin at L341(v)'s exponent
-  via a truncated tail estimate, and exit-cap saturation at four
-  levels) with 46 checks, 0 failures, three red controls rejected,
-  exit 0 — the fourteen per-level (A) self-validation checks
-  compare with floating point, the rest are exact
-  integers/Fraction; exit_side_survival.py measures
-  the confined-excursion survival rate (sampled, deterministic
-  seeds, prints its own scope note).
+  Runnable evidence for the graved-leg section: main.py checks the
+  census-horizon findings (financing horizon below the class
+  threshold at seven levels, census growth just above the
+  threshold, the (DECAY) tail margin at L341(v)'s exponent,
+  exit-cap saturation) — 46 checks, three red controls rejected,
+  exit 0; the (A) self-validation checks use floats, the rest
+  exact integers/Fraction. exit_side_survival.py measures the
+  confined-excursion survival rate (sampled, deterministic seeds).
 tags: []
 sources: []
 created: 2026-07-31T15:45:00Z

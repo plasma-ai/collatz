@@ -29,3 +29,11 @@ pairs), TEST3 the designed-schedule scan to d = 12,629. Run:
 zero fails/violations and exit 0.
 
 ***
+
+Exact-integer legs for the pair-rigidity lead, standard-library python3
+throughout. `pair_rigidity_probe.py` carries the two-gap forced
+factorization on real toll residues, the full-period pure-form census
+with the 3-power rigidity of close pairs, and the designed-schedule
+scan; `design_freedom_stats.py` measures the saturation demand's slack
+on the two rigid schedules. Each driver prints its green line and exits
+0 exactly when every check passes.

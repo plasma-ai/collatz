@@ -11,16 +11,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-07-29T23:44:48Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L579_bounded_recycling_exclusion/evidence/verify
 
 [[g1_tower/L579_bounded_recycling_exclusion/evidence/_index|..]]
 
-[[g1_tower/L579_bounded_recycling_exclusion/evidence/verify/README|README]]: The exact re-run command, the structural-disjointness rationale,
-the mutation failing inputs, and the integer-certified refutation of
-the literal ~0.42 asymptotic consequences.
+[[g1_tower/L579_bounded_recycling_exclusion/evidence/verify/README|README]]: Run sheet for the independent L579 attack harness: the exact rerun
+command, structural disjointness from the author route (Cartesian
+(a,b) carry grid covering both signs, exact-fraction telescope
+product), the per-leg mutation failing inputs, and the
+integer-power certificate refuting the statement's literal 0.42P
+asymptotic.
 
 [[g1_tower/L579_bounded_recycling_exclusion/evidence/verify/main.py|main.py]]: The structurally disjoint checker: jumps anchor-to-anchor, generates
 signed-carry recurrence solutions from a Cartesian (a, b) grid

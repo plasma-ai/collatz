@@ -1,28 +1,26 @@
 ---
 name: g0_cycles/L119_hercher_ladder_stall/leads/unconditional_corner_m_floor
 desc: |
-  Open lead: a candidate derivation of the corner-cell m-floor
-  m >= 92 consuming only L2's cycle equation, the +1 run law, and
-  Theta computed at the cell -- no verification floor, no Hercher
-  Theorem 21/21', no printed SdW Theorem 3(d), no X* (whose
-  consumption would be circular). The same instrument provably
-  saturates at exactly m = 92: it cannot output m >= 93 at any
-  admissible floor. Candidate proof awaiting adversarial audit;
-  the conclusion itself is published (Hercher) and in-tree (L119,
-  L4) -- the contribution is the hypothesis list at the one cell
-  the corner map needs. Tier 0.
+  Open lead: candidate derivation of the corner-cell m-floor m >= 92
+  from only L2's cycle equation, the +1 run law, and Theta at the cell
+  -- no verification floor, no Hercher Thm 21/21', no printed SdW 3(d),
+  no X* (circular). The instrument saturates at m = 92: it cannot
+  output m >= 93 at any admissible floor. Awaiting adversarial audit;
+  the conclusion is published (Hercher) and in-tree (L119, L4) -- the
+  contribution is the hypothesis list at the one cell the corner map
+  needs. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T03:21:17Z
-updated: 2026-07-31T03:39:09Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L119_hercher_ladder_stall/leads/unconditional_corner_m_floor
 
 [[g0_cycles/L119_hercher_ladder_stall/leads/_index|..]]
 
-[[g0_cycles/L119_hercher_ladder_stall/leads/unconditional_corner_m_floor/evidence/_index|evidence/]]: ...
+[[g0_cycles/L119_hercher_ladder_stall/leads/unconditional_corner_m_floor/evidence/_index|evidence/]]: Deterministic stdlib checker for the unconditional corner m-floor lead -- verifies ingredient (R2) on seeded orbit segments and both product identities exactly in rationals, recomputes the cell constants and the (R0) floor chain, runs the scan at Y = 2^84 - 1 by closed form and exact DP in required agreement, and prints the m = 92 saturation table.
 
 ***
 

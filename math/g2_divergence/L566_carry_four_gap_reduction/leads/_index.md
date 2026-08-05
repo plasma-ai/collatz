@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-30T04:09:57Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/leads
@@ -30,14 +30,12 @@ target model, not a proof. Tier-0 context.
 
 [[g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledger/_index|complexity_transfer_ledger/]]: Open lead: the undecidability compass -- Conway's
 generalized-Collatz undecidability and the tag-system simulation
-place the +1 as the affine defect that every computational
-costume must carry (auxiliary register, extra production, +D
-carry); a reformulation that removes the carry from the
-transition rule has moved it into the section, never killed it.
-The costume table is filed with the complexity statement,
-direction versus a named fragment, and bridge price per row; the
-certificate-class strictness record and the shape barrier (with
-its executed kill) sit beside it. Tier-0 compass; the shape-kill
+place the +1 as the affine defect every computational costume
+must carry; removing the carry from the transition rule only
+moves it into the section. The costume table files per-row
+complexity statement, direction versus a named fragment, and
+bridge price; the certificate-class strictness record and the
+shape barrier sit beside it. Tier-0 compass; the shape-kill
 probe is run.
 
 [[g2_divergence/L566_carry_four_gap_reduction/leads/efw_archimedean_seat_fence/_index|efw_archimedean_seat_fence/]]:

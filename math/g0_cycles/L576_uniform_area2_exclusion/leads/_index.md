@@ -15,3 +15,8 @@ updated: 2026-07-29T22:36:29Z
 [[g0_cycles/L576_uniform_area2_exclusion/_index|..]]
 
 ***
+
+Leads of L576 ride the claim's staircase machinery. None are currently
+filed: the area_r_staircase_cover lead is promoted into L372's
+area_r_usable_depth_collapse door, which keeps its research record
+whole.

@@ -21,3 +21,8 @@ updated: 2026-07-30T15:22:08Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/evidence/main.py|main.py]]: ...
 
 ***
+
+main.py runs the four legs — the band probe, the h_0/c_* rational
+enclosure, the block parser, and the greedy floor normal form — each
+carrying a firing mutation. Committed outputs carry zero evidentiary
+weight; re-run `python3 main.py` and require exit 0.

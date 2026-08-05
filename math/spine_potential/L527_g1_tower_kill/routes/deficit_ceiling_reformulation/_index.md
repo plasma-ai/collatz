@@ -1,22 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation
 desc: |
-  Route: the entropy-side integrality law in its correct currency. TARGET
-  Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
-  H1 word -- implies TIF* on the whole class, hence L527 whole via L601,
-  every stratum at once. Two jaws fix the currency: the H1-guard class is
-  exponentially small in its one true form -- the pd-terminated witnessed
-  window count G_V, sharp at 3/5 (candidate lemma E3'(ii)-R; the
-  extendable-prefix and fixed-V readings are refuted with machine
-  certificates and kept as fences) -- while factor entropy is FULL on the
-  class (the de Bruijn-gap staircase
-  W_dB certifies entropy 1 inside DIV* AND H1), so no
-  subword-complexity instrument can carry the law -- and the counting instruments
-  saturate exactly at the break-even h(1+c) = 1 (occupancy closure E2).
-  The published prototype is Rozier's lower bound hypothesis (LBH), which
-  implies Q at rho = 0.951; its proved zone is disjoint from the
-  divergence window. The residue-richness form (RICH) is the same missing
-  object in dual coordinates. Tier 0 throughout.
+  The entropy-side integrality law in its correct currency: TARGET Q
+  -- a deficit ceiling Delta_N <= rho N, rho < 1, on every DIV* AND H1
+  word -- implies TIF* on the whole class, hence L527 via L601. Two
+  jaws: the H1-guard class is exponentially small only in
+  pd-terminated G_V form; factor entropy is FULL, so no complexity or
+  counting instrument carries the law. Rozier's LBH is the prototype
+  (Q at rho = 0.951; proved zone missing the divergence window); RICH
+  is the dual form. Tier 0 throughout.
 tags: []
 sources:
   - "O. Rozier, The 3x+1 problem: a lower bound hypothesis, Funct. Approx. Comment. Math. 56 (2017), 7-23 = arXiv:1510.01610; Hypothesis 2.2/2.3, Theorem 2.6, Lemma 6.1, display (36)"

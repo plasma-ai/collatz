@@ -7,9 +7,9 @@ desc: |
   mantissa is exactly the least representative of 3^(−d) mod 2^g —
   deep tame gaps ARE small-representative events at 2-power
   conductors. Fence: the fitted polylog zero-run coefficient 2 is
-  FALSE beyond 64 bits (exact witness at d = 5); Bugeaud-Laurent
-  Theorem 3 gives a certified per-prefix cap but retains log(m),
-  hence no offset-uniform polylog law.
+  FALSE beyond 64 bits; Bugeaud-Laurent gives a certified
+  per-prefix cap but retains log(m) -- no offset-uniform polylog
+  law.
 tags: []
 sources: []
 status: open

@@ -1,7 +1,13 @@
 ---
 name: g1_tower/L600_post_tape_universality/evidence/verify/README
 title: L600 independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L600 attack harness: the exact
+  bounded rerun commands, structural disjointness (backward cylinder
+  residues by the closed carry formula, bitwise Hensel lifting of q,
+  forward T only as the final check), what each leg establishes — the
+  surviving THEOREM 1 reproduction and the CLEARANCE FENCE's
+  unbounded-clearance refutation — and both negative controls.
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z

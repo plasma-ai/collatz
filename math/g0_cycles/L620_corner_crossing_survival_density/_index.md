@@ -1,21 +1,14 @@
 ---
 name: g0_cycles/L620_corner_crossing_survival_density
 desc: |
-  L620 (corner-cell crossing-survival density): at the m = 92 corner cell,
-  a depth-nu crossing certificate excludes a band's first-order
-  candidates with Haar firing mass exactly 1 - tau_nu, where tau_nu =
-  Pr[alpha_nu <= 1 or the threshold event H_nu fails] and the alpha-test
-  survival probability sigma_nu = Pr[alpha_nu <= 1] gives the upper
-  bound 1 - sigma_nu for that mass; sigma_1 = 4/7 + 2.180895...e-6 and
-  sigma_2 = 0.157216648326405... are certified brackets of widths
-  2^-91 - 2^-93 and 2^-91 + 2^-140 - 2^-95 (finite partial sums plus
-  geometric tails, not exact rationals),
-  sigma_3 = 0.06622041718068... is bracketed one-sidedly with exact
-  tail allowance 5/2^51 (displayed width 3e-15) by the direct six-fold
-  sum, and the first-order band population is
-  F/(2*3^(r+1)) + O(1) so the census grows as H^(log_(3/2) 3) with exact
-  per-4x-rung constant 3^(log_(3/2) 4). The exponential decay rate of
-  sigma_nu is measured, not claimed here. Tier 0, author-recorded.
+  L620 (corner-cell crossing-survival density, tier 0,
+  author-recorded): at the m = 92 corner cell a depth-nu crossing
+  certificate excludes first-order band candidates with Haar firing
+  mass exactly 1 - tau_nu, bounded by 1 - sigma_nu; sigma_1, sigma_2
+  carry certified brackets and sigma_3 a one-sided bracket with exact
+  tail allowance; the band population law gives census growth
+  H^(log_(3/2) 3) with an exact per-4x-rung constant. The decay rate
+  of sigma_nu is measured, not claimed here.
 tags: []
 sources: []
 id: L620
@@ -76,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-08-04T23:14:27Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L620_corner_crossing_survival_density
@@ -90,28 +83,14 @@ census growth constant -- plus Lemma E, the monotone bucketing that yields
 rigorous lower bounds on sigma_nu at depths the exact sums do not
 reach. Candidate proofs awaiting adversarial audit; tier 0.
 
-[[g0_cycles/L620_corner_crossing_survival_density/evidence/_index|evidence/]]: L620's engines (stdlib, exact integers/Fraction): main.py -- part (A)
-exhaustively on 19,530 crossing profiles, part (B)'s identity and kill
-threshold at 37 real (cell, band, x) instances against brute-force cell
-arithmetic, the partial sums shat_1/shat_2 (certified-bracket data for
-sigma_1/sigma_2) checked against the door's recorded constants and the dmax(g)
-divergence at g = 11, the band population law against L369's certified
-r = 20 count (6.4e-13 relative) and the growth constant against the
-certified census ladder; expected terminal line ALL CHECKS PASSED.
-sigma3_exact.py -- an independent implementation (no shared code):
-the shat_1/shat_2 partial sums recomputed by its own accumulation
-(printed rationals must agree with main.py's), sigma_3 bracketed
-one-sidedly with exact tail allowance 5/2^51 (displayed width 3e-15)
-by the direct six-fold sum with exact dyadic accumulators,
-Lemma E's depth-3 DP bound validated (deficit 5.141e-6 > 0), the
-depth-3 pricing rows, two planted controls, and a --mutate mode that
-must exit 1; expected terminal line RESULT: ALL CHECKS PASSED (~2 min).
-bracket_check.py -- the certified-bracket enumeration: shat_1/shat_2
-re-derived from part (C)'s law by direct enumeration, the surviving
-cylinders (91,1) and (91,1,1,1) with masses 2^-93/2^-95, the exact
-tails 2^-91/2^-140, finer truncations landing inside the brackets, the
-depth-3 tail identity, and the display-law checks; two planted
-controls must exit 1; expected terminal RESULT: PASS (20/20 checks).
+[[g0_cycles/L620_corner_crossing_survival_density/evidence/_index|evidence/]]: L620's engines (stdlib, exact integers/Fraction). main.py checks
+part (A) exhaustively, part (B) on real cell instances, the
+shat_1/shat_2 partial sums, and the population law and growth
+constant against certified counts. sigma3_exact.py, independent
+with no shared code, re-derives the partial sums, brackets sigma_3
+one-sidedly, and validates Lemma E's depth-3 DP bound, plus planted
+controls. bracket_check.py re-derives the certified brackets from
+part (C)'s law by direct enumeration.
 
 [[g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620 — refuted-as-stated on the
 narrow universal bounded-depth survival clause with the stated core

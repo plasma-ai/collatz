@@ -30,3 +30,8 @@ strata are letter-invalid at the tested points; mixed strata
 retain letter-valid content).
 
 ***
+
+The straddle lead's two evidence legs under one aggregator: the window
+census and the seam-count law, each a self-contained subdirectory with
+its own driver. main.py runs both deterministically in exact integer
+arithmetic; exit 0 is green.

@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/README
 title: L588 independent verification harness
-desc: ...
+desc: Rerun instructions for the four independent L588 verifier legs -- frame_scope.py (exhibits the exact consequence-surface counterexample at x = 1), theta_star.py, corner_window.py, and envelope_iv.py (reproducing the surviving certificate surfaces); verifier-written, stdlib-only, exact integer/Fraction comparisons, no candidate code executed, each leg with a planted mathematical control.
 tags: []
 sources: []
 created: 2026-07-30T09:47:37Z

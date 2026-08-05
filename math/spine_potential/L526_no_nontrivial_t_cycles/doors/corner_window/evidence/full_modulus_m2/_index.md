@@ -1,17 +1,29 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2
-desc: ...
+desc: |
+  The two-block (m = 2) kill engine for the
+  full_modulus_exponential_congruence lead: two_block_kill.py exhausts
+  small-cell two-block compositions and checks the corner's exact
+  exponent inequalities without constructing Delta,
+  independent_audit.py re-derives the reduction by affine
+  concatenation, twin_certificate.py is the exact twin-spend
+  certificate for the (11,7) 3n-1 cycle, and run_all.py aggregates
+  the suite with planted controls and a deterministic rerun.
 tags: []
 sources: []
 created: 2026-07-31T03:39:09Z
-updated: 2026-07-31T03:39:09Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/README|README]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/README|README]]: Run instructions for the m = 2 kill engine of the
+full_modulus_exponential_congruence lead: the run_all.py command
+with its scratch output-directory argument, and the expected
+AGGREGATE RESULT PASS terminal line with its row counts, planted
+controls, compile leg, and deterministic-rerun check.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/independent_audit.py|independent_audit.py]]: ...
 
@@ -22,3 +34,9 @@ updated: 2026-07-31T03:39:09Z
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/two_block_kill.py|two_block_kill.py]]: ...
 
 ***
+
+The 2.12 two-block candidate's evidence suite: a primary engine, a
+structurally independent audit, and the twin-spend certificate, run
+whole by run_all.py toward its AGGREGATE RESULT PASS line. The corner
+Delta is never constructed — the corner leg checks only the exact
+exponent inequalities of the proof.

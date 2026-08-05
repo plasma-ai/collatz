@@ -20,3 +20,9 @@ updated: 2026-07-29T13:53:10Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/evidence/main.py|main.py]]: ...
 
 ***
+
+The single driver walks the dictionary's 20 exact-integer checks —
+the (x+1)-clock and pd horizon, the center frame's four laws, and the
+realizability fence's geometric-tower realizer. Committed outputs
+carry zero evidentiary weight; re-run `python3 main.py` and require
+exit 0.

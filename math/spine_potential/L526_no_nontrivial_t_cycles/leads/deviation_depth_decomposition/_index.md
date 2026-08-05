@@ -6,9 +6,9 @@ desc: |
   the decoder tautology quarantined in the single FA term and the
   deviation obligations D_p living at explicit orbit functionals OFF
   the multiple lattice. Verified 608/608 on the exhaustive A <= 11
-  battery including all 23 twin hits. A crude depth-2 closure
-  forecast is falsified; the refined pose is a barrier argument on
-  the bounded-depth obligation family that needs no closure.
+  battery. A crude depth-2 closure forecast is falsified; the refined
+  pose is a barrier argument on the bounded-depth obligation family
+  that needs no closure.
 tags: []
 sources: []
 status: open

@@ -22,3 +22,9 @@ exactly their named check: route-side script + log, audit script,
 baseline and mutation JSON, run log.
 
 ***
+
+One pack lives here: absorption_brackets, the certified-bracket run
+behind the route's working constants and the absorption lemma's two
+decisive margins. Its audit is genuinely independent — a
+directed-rounding Decimal recomputation with planted violations that
+must each fail exactly their named check.

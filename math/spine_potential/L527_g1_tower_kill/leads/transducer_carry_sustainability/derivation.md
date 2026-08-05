@@ -1,7 +1,7 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/derivation
 title: 'Carry sustainability on the AFS halving machine: candidate derivation'
-desc: ...
+desc: Candidate proofs D1-D6 and N1-N8 -- the exact growth and scale laws, the L527 restatement in L577 block coordinates, the sound freed-carry top-window NFA and its exact k=4 forbidden-factor theorem, the k=3..8 refinement census, the length-class/offset laws and height-indexed window relation, the pinned realized mean and mean-band wall, the Sturmian rotation identification, the computed convergence through length 12, and the bounded-discrepancy ceiling. Author-recorded throughout.
 tags: []
 sources: []
 created: 2026-07-31T19:21:34Z

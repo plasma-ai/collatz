@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/valuation_axis_ceiling
 desc: |
-  The abc ceiling of the valuation axis: the full abc conjecture
-  applied to THEOREM U's triple yields only a per-hop source-bank-level
-  floor at constant one — the conjectural endpoint of the whole
-  Baker/Yu/linear-forms/S-unit/subspace/gcd axis, landing in the rank-1
-  door's one open column where level floors are H1-compatible. Import
-  policy: the axis lawfully yields fragments and calibrations, never
-  the kill; the missing foreign object is a single-orbit recurrence
-  statement, which no published field prices. Carries the graded
-  foreign-sweep record and the designed import targets.
+  The abc ceiling of the valuation axis: full abc applied to THEOREM U's
+  triple yields only a per-hop source-bank-level floor at constant one —
+  the conjectural endpoint of the Baker/Yu/S-unit/subspace/gcd axis,
+  landing in the rank-1 door's open column where level floors are
+  H1-compatible. Import policy: the axis yields fragments and
+  calibrations, never the kill; the missing foreign object is a
+  single-orbit recurrence statement no published field prices. Carries
+  the graded foreign-sweep record.
 tags: []
 sources: []
 status: open

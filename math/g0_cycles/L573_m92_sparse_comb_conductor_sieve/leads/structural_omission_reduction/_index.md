@@ -1,24 +1,19 @@
 ---
 name: g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction
 desc: |
-  Lead (fence-grade): the structural omission lemma the walled
-  fixed-conductor lead posed as its reopening condition 1 is closed
-  in both frames. Word frame: refuted by witness -- a 2^28-word
-  family passing every certified word-grade predicate surjects onto
-  Z/p with exactly 16 demanded-residue completions. Point frame: on
-  candidate-realizable corner-window orbits the demand p | b_A is
-  EQUIVALENT to exact closure (defect congruence S == 3^K nu mod p,
-  floor nu >= -1, L240(3)'s |nu| <= 1), so the posed lemma is the
-  corner kill itself, not a weaker integrality layer. The conductor
-  sits 28.31 bits below the door bar's depth-20 population; the
-  missing bits are the 2nd/3rd p-adic digits of closure -- pair
-  conditions, not class predicates. No further prime divisor of
-  Delta below 1e11 (sieve extended 500x).
+  Lead (fence-grade): the structural omission lemma posed as reopening
+  condition 1 is closed in both frames. Word frame: refuted by witness
+  -- a 2^28-word family passing every word-grade predicate surjects
+  onto Z/p. Point frame: on candidate-realizable corner-window orbits
+  the demand p | b_A is EQUIVALENT to exact closure, so the lemma is
+  the corner kill itself, not a weaker integrality layer. The missing
+  bits are closure's 2nd/3rd p-adic digits -- pair conditions, not
+  class predicates.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:16:56Z
-updated: 2026-07-30T15:28:03Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction
@@ -27,13 +22,12 @@ updated: 2026-07-30T15:28:03Z
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/_index|evidence/]]: One aggregated entry point (main.py) running five legs -- the
 defect-frame algebra and twin controls (14), the candidate-legal
-2^28-word family construction with every word-grade certificate
-(22), its no-import normalized-q verifier (16), the planted-control
-mutation audit (6), and the demand-exactness / margin-deficit /
-sieve-control checks (20) -- plus the extended conductor sieve
-(C source, in-run controls, recorded logs). All python legs are
-stdlib-only exact integers; printed verdict lines decide, never
-exit codes alone.
+2^28-word family construction (22), its no-import normalized-q
+verifier (16), the planted-control mutation audit (6), and the
+demand-exactness / margin-deficit / sieve-control checks (20) --
+plus the extended conductor sieve (C source, in-run controls).
+Python legs are stdlib-only exact integers; printed verdict lines
+decide, never exit codes alone.
 
 ***
 

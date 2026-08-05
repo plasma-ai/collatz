@@ -2,43 +2,34 @@
 name: spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability
 desc: |
   Candidate exact carry-sustainability restatement of L527 on the
-  base-3/2 halving machine: tape length equals initial length plus
-  printed odd writes minus terminal-carry offsets, and explicit scale
-  bounds identify divergence with that deficit tending to infinity.
-  The offset law has an exact length-class form (threshold test on the
-  ceil(3x/2) recursion), making an exact height-indexed window relation
-  computable; a sound freed-carry top-window NFA gives unconditional
-  necessary structure on realized offset tails at height (11 forbidden
-  from k=4 once outputs reach length four; the consecutive-halving
-  exception set over all orbits is exactly {4}). The divergent-orbit
-  mean offset is pinned to log_(3/2)(2), which kills mean-band poses at
-  every window scale; the offset word is identified as the Sturmian coding of
-  the rotation by 2 - log_(3/2)(2), with the window hierarchy computed
-  to converge to that coding's factor structure through length 12 by
-  scale k=13. The abstractions are ghost-admitting and leave the
-  coherent-bottom/integrality (intercept/theta-jitter) channel open.
+  base-3/2 halving machine: divergence iff the write-minus-carry deficit
+  tends to infinity. The offset law has an exact height-indexed window
+  form; a sound freed-carry top-window NFA forbids 11 from k=4 (exception
+  set {4}); the divergent mean offset pins to log_(3/2)(2), killing
+  mean-band poses; the offset word is the Sturmian coding of one explicit
+  rotation. Ghost-admitting; the coherent-bottom/integrality channel
+  stays open.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T18:15:00Z
-updated: 2026-07-31T19:21:34Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/derivation|derivation]]: Candidate proofs D1–D6 and N1–N8: exact growth and scale laws; the L527 restatement in L577 block coordinates; the sound freed-arrival/freed-refill top-window NFA; the exact k=4 forbidden-factor theorem with exact exception set; the k=3..8 refinement census; the exact length-class/offset laws and the exact height-indexed window relation; the pinned realized mean and the mean-band wall; the Sturmian rotation identification with its deviation channel; the computed window-to-Sturmian convergence through length 12; the bounded-discrepancy ceiling. Author-recorded throughout.
+[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/derivation|derivation]]: Candidate proofs D1-D6 and N1-N8 -- the exact growth and scale laws, the L527 restatement in L577 block coordinates, the sound freed-carry top-window NFA and its exact k=4 forbidden-factor theorem, the k=3..8 refinement census, the length-class/offset laws and height-indexed window relation, the pinned realized mean and mean-band wall, the Sturmian rotation identification, the computed convergence through length 12, and the bounded-discrepancy ceiling. Author-recorded throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence/_index|evidence/]]: Exact standard-library checker for the carry-growth identity, scale
-bounds, sound canonical top-window NFAs at k=3..8, their exact
+bounds, sound canonical top-window NFAs at k=3..8 with their exact
 determinized/minimized languages and simple-cycle means, realized
 transition replay, schedule-conditioned calibration, and four
-subprocess-isolated named mutation controls; plus six stdout-only
-independent verifier legs (length classes, exact offset criterion,
-exact height-indexed relation, through-12 forbidden factors,
-boundary-certified Sturmian comparison, realized gap census,
-k=9..14 probe).
+subprocess-isolated mutation controls; plus six stdout-only independent
+verifier legs (length classes, offset criterion, height-indexed
+relation, forbidden factors, Sturmian comparison, gap census, k=9..14
+probe).
 
 ***
 

@@ -1,30 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/evidence
 desc: |
-  Exact stdlib-only drivers for the steady-drift return system, the
-  zero-run laws, the instrument walls, the two-shell weld and Theorem W,
-  each (except offset_window.py) taking its output-report path as an
-  argument; main.py is the exit-determining green gate. It runs all
-  twelve drivers with pinned arguments, sends every JSON report to a
-  fresh temporary directory outside evidence/ (nothing writes into
-  evidence/ at run time), and exits 0 iff every driver exits 0 and
-  prints its verdict line. p5_steady_drift_return.py: the 18-block
-  cylinder tree, seeds through 2^20, residue tables, two mutations.
-  p5_zero_run_counterfamily.py: the steering counterfamily r <= 64, full
-  integers through r = 6, finite-horizon universality, one mutation.
-  nw_zero_run_law.py: the zero-run law, the steering family J = 1..399,
-  the level-K census through 18. nw_run_calculus.py: the unified run and
-  run-exit laws, periodic fixed points. nw_switch_renewal.py: the switch
-  renewal law R23/R32, the continuation gates, and the renewal census. r10_triadic_memory.py: the
-  3-adic finite-memory lemma with 400/400 mutation control.
-  q1_crt_wall.py: the fifth wall's CRT grid, two mutations.
-  q2_adaptive_dichotomy.py: the decoder and sixth wall, two mutations.
-  q3_weld_check.py: the weld's tau = H packets, Lemma E0, run endpoints,
-  three mutations. independent_bruteforce.py: a shared-nothing brute
-  audit of the cylinder/decoder claims. offset_window.py: Theorem W's
-  window on seven germ families. resolve_check.py: the independent
-  Theorem W implementation that located the endpoint defect, plus the
-  collapse/conversion/constants sections.
+  Exact stdlib-only drivers for the return system, zero-run laws,
+  instrument walls, two-shell weld and Theorem W. main.py is the
+  green gate: it runs the twelve drivers with pinned args, reports
+  to a temp directory outside evidence/, and exits 0 iff every
+  driver does, verdict lines printed. Legs span the cylinder tree,
+  steering counterfamily, zero-run census, run calculus, switch
+  renewal, 3-adic memory, CRT and adaptive walls, weld packets, a
+  shared-nothing brute audit, and Theorem W legs.
 tags: []
 sources: []
 created: 2026-08-01T01:50:00Z

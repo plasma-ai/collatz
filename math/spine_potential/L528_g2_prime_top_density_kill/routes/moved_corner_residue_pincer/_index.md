@@ -2,47 +2,32 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer
 desc: |
   The bi-adic pincer on the moved corner: the word-computable carry
-  residue at power-of-three conductors is pinned two-sidedly -- hop
-  integrality below, FLOOR's finite bank at the 2^rho scale above --
-  making the corner kill EQUIVALENT to a computable word law. The
-  anchored T=0 repulsion form collapses to the face statement by an
-  exact storage identity; the windowed forms carry no residue
-  information beyond the endpoint (dead by sigma-algebra equality);
-  the deposit-flow stratum frame is walled as framed (the deviation
-  is prefix-local and its hugging stratum is empty off the
-  near-critical face); the surviving levers are the mantissa RATE
-  statement -- with explicit unrealized members by macro-series
-  transcendence -- and the adelic sign-rigidity target, whose
-  bounded-depth subface carries the DICT dictionary (the exact
-  augmented-minimum shift t_j, welding the Phi- and Z-laws into one
-  lever at bounded depth) with its digit-wise seed-window reading
-  and the periodic-class t-certificate.
+  residue at power-of-three conductors is pinned below by hop
+  integrality, above by FLOOR's bank — the corner kill EQUIVALENT
+  to a computable word law. The anchored T=0 repulsion
+  form collapses to the face statement; windowed forms die by
+  sigma-algebra equality; the deposit-flow frame is walled. Levers:
+  the mantissa RATE statement and the adelic sign-rigidity target,
+  whose bounded-depth subface carries DICT (Phi/Z in one lever).
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-07-31T00:26:36Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic, the pooled identity
-audit, and the lane-B probe: (MASTER), the deposit recursion, the
-anchor factorisation and the pinch on all 147/140 transient blocks;
-A1 with the Gamma law and strict Phi-monotonicity on 323,847
-prefixes; the projected mantissa display (U) with its exact-cylinder
-counterexample; CLOSURE, the B1 display, the jaw; the wrap-proximity
-pin; the cylinder bridge; defect localization; the coherence-enemy
-chain; the 3x-1 twin break-site exhibit; the g-parity separation
-criterion (930 pairs) with 1,296 alternating dodgers; the height
-ceiling h_j <= D_j and the exact hugging-domain verdict; the counting
-kill on both macro families; the constructed separator enemy
-exhaustive to 20,480 prefixes (max deviation 4); the middle band
-(h unbounded, ratio decaying); the unified display (U+) with the weld
-on 199,287 words; the locality identities (RUN)/(SWITCH). Exit 0 =
-green; every check count-pinned and mutation-audited.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic, identity audit
+and lane-B probe: (MASTER), the deposit recursion, anchor
+factorisation and pinch; A1 with the Gamma law and
+Phi-monotonicity; CLOSURE, the B1 display, the jaw; cylinder
+bridge, defect localization; the twin break-site and g-parity
+separation; the counting kill on the macro families; the unified
+display (U+) on 199,287 words; the (RUN)/(SWITCH) locality
+identities. Exit 0; every check count-pinned and mutation-audited.
 
 ***
 

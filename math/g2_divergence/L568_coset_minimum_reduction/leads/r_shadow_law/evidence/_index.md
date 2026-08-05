@@ -28,3 +28,10 @@ residue representatives with its unit multiplier.  util/ carries the
 driver (driver.py) and the independent 11-check verifier (verify.py).
 
 ***
+
+The shadow-law battery: one exact driver and one independent
+verifier, run together by main.py into a temporary directory and
+exiting 0 only when the shadow identity, the rotation orbit with its
+fiber-rigid zero-section, the exact witness minima, and the
+coherence identity all reproduce. No outputs are committed; the
+figures regenerate on demand.

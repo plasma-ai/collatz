@@ -55,7 +55,7 @@ depends_on:
   - L17
   - L18
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-30T04:37:22Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # models_computation/L19_immortal_tag_configurations
@@ -84,14 +84,12 @@ armed-tripwire control, and mutation falsifiability (48 single-letter mutants,
 three production mutations).
 
 [[models_computation/L19_immortal_tag_configurations/leads/_index|leads/]]: Leads of L19: the immortality-tradition citation pin -- Hooper
-1966 (Turing-machine immortality undecidable, the founding
-result), Kari-Ollinger 2008 (immortality undecidable even in
-reversible computing), Wang 1963 (the tag/lag-system frame) --
-the three lineages the novelty door names, pinned as the
-attribution baseline and candidate census techniques for its
-charged, still-unexecuted search; and the minimal-gap object --
-the first pass at the minimal_programmable_extension door's bar,
-with the compiler probe, three fences, and the priced bridge.
+1966, Kari-Ollinger 2008, and Wang 1963, the three lineages the
+novelty door names, pinned as the attribution baseline and
+candidate census techniques for its charged, still-unexecuted
+search -- and the minimal-gap object, the first pass at the
+minimal_programmable_extension door's bar, with the compiler probe,
+three fences, and the priced bridge.
 
 ***
 

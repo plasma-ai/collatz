@@ -3,13 +3,12 @@ name: g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/heigh
 desc: |
   The route's engine page: a cross-window height recursion, elementary
   from L578(a)-(d), caps the maximum window exit height by the minimum
-  one.  It supplies the coefficient input the route originally recorded
-  as missing, and turns the W-uniform endpoint law into an EFFECTIVE
-  moving threshold in two currencies: no bounded-bank endpoint return
-  within K_M(t_-) hops (linear in the stretch-minimum height), nor
-  within H_0^M(Q) hops of a late pd anchor of clearance Q (logarithmic,
-  via the geometric tail floor).  The surviving gaps are a rate (the
-  onset index) and the supply side, both named on the route page.
+  one, supplying the missing coefficient input and making the W-uniform
+  endpoint law an EFFECTIVE moving threshold in two currencies — no
+  bounded-bank endpoint return within K_M(t_-) hops (linear in the
+  stretch-minimum height) nor within H_0^M(Q) hops of a late pd anchor
+  of clearance Q (logarithmic). Surviving gaps: a rate (the onset
+  index) and the supply side.
 tags: []
 sources: []
 status: open

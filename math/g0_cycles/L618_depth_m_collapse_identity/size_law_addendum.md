@@ -4,17 +4,12 @@ title: 'The size-law addendum: the two-sided growth law for the depth-m cofactor
 desc: |
   Candidate addendum to the L618 dossier (tier 0, non-author audit
   pending): a one-page Dirichlet-only derivation of the two-sided
-  growth law for the normalized depth-m cofactor K_{r,j} -- T-form
-  statement of record (3^(q_j - q_{r+1}) 2^(-c) <= K_{r,j} <=
-  N_{r,j} 2^c 3^(q_j - q_{r+1}), c <= 4), the F-cap/two-column ledger
-  form as the equivalent dual with the conversion stated, the exact
-  valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier fixtures
-  (the m = 8 j = 11 four-bit margin, the (14,11) wall). Independent
-  135-pair exact re-derivation GREEN: 135/135 factor-two bracket by
-  integer cross-multiplication, zero valuation or sandwich exceptions,
-  fixtures exact; receipts under evidence/size_law_135/. A separate
-  candidate surface: the identity itself claims no Archimedean bound
-  on K -- this addendum carries the growth law separately.
+  growth law for the normalized depth-m cofactor K_{r,j} -- the T-form
+  statement of record (factor-two bracket, c <= 4), the F-cap ledger
+  form as its equivalent dual, the exact valuation law (v_2 = 0,
+  v_3 = q_r [m even]), and falsifier fixtures (the m = 8 j = 11
+  four-bit margin, the (14,11) wall). Independent 135-pair exact
+  re-derivation GREEN, zero exceptions.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z

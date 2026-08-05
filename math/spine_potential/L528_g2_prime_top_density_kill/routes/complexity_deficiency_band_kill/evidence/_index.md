@@ -51,3 +51,10 @@ threshold is the ceiling's artifact, not the phenomenon's.
 [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/main.py|main.py]]: ...
 
 ***
+
+main.py gates the route's measured legs; the e2-e5 subdirectories
+carry the recovered sawtooth schedule package, the cubic band
+ceiling, the composition verdict, and the generalized band ceiling,
+each with its own driver and controls. Committed outputs carry zero
+evidentiary weight; re-run `python3 main.py` and the subdirectory
+drivers and require exit 0.

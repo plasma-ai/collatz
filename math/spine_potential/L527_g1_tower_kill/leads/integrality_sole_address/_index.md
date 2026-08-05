@@ -3,12 +3,12 @@ name: spine_potential/L527_g1_tower_kill/leads/integrality_sole_address
 desc: |
   The integrality ceiling is the sole surviving supply-side address:
   L614's saturation word closes the infinite-tail branch of L600's
-  trichotomy for bank-level conclusions, and the finite-window exchange
-  rate (every raw-length-L depth word is realized below 2^L) proves the
-  mandatory integrality currency is uncashable at any finite window — so
-  the surviving supply-side instrument must be a genuinely infinitary,
-  tail-coherent integrality theorem. Explains the forest pincer's
-  recorded stall; re-points it at the weighted transfer-operator form.
+  trichotomy for bank-level conclusions, and the finite-window
+  exchange rate proves the mandatory integrality currency is
+  uncashable at any finite window — so the surviving supply-side
+  instrument must be a genuinely infinitary, tail-coherent
+  integrality theorem. Explains the forest pincer's recorded stall;
+  re-points it at the weighted transfer-operator form.
 tags: []
 sources: []
 status: open

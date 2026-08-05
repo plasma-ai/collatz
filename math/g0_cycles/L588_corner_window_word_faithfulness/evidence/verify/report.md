@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/report
 title: 'Independent verification report: area-2 shell docket'
-desc: ...
+desc: Independent verification report for L588 within the area-2 shell docket, judged from a pinned commit by four verifier-owned legs -- refuted-as-stated pre-adjudication on an exact consequence-surface counterexample, with the surviving certificate surfaces reproduced; no tier change is made.
 tags: []
 sources: []
 created: 2026-07-30T09:47:37Z

@@ -2,16 +2,12 @@
 name: spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/evidence
 desc: |
   One exact-arithmetic leg. main.py rebuilds the pd predicate from
-  L527's definition by backward recursion with cycle relaxation, then
-  checks the per-step D3 recurrence, Lemma R (backward pd propagation
-  inside a run), the case split, Lemma S and Lemma P with their
-  sharpness witnesses, Lemma C's three closure properties
-  (predecessor in A_{V+1}, consecutive there, interval within M) at
-  V = 0..4, and Lemma H's exact length law for odd-free consecutive
-  A_V pairs with the excursion depth and length bounds on the
-  odd-carrying ones -- over 20,012 orbits, 1,351,813 preperiod times
-  and 799,368 consecutive pd pairs. It also prints the (BRR) quantity
-  the route avoids. Exits 0 iff RESULT GREEN.
+  L527's definition, then checks the per-step D3 recurrence, Lemma R,
+  the case split, Lemmas S and P with sharpness witnesses, Lemma C's
+  three closure properties at V = 0..4, and Lemma H's exact length
+  law -- over 20,012 orbits, 1,351,813 preperiod times and 799,368
+  consecutive pd pairs. It also prints the (BRR) quantity the route
+  avoids. Exits 0 iff RESULT GREEN.
 tags: []
 sources: []
 created: 2026-07-31T11:29:20Z

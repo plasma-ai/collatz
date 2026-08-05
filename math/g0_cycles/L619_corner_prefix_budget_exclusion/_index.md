@@ -1,16 +1,14 @@
 ---
 name: g0_cycles/L619_corner_prefix_budget_exclusion
 desc: |
-  L619 (corner-prefix budget exclusion): at the m = 92 corner cell, the
-  exact prefix carry budget B_k = b/3^f of any orbit that closes at the
-  cell from the window (T, X*] is capped by (D+1)/t_0, so the strict
-  integer class predicate b t_0 > (D+1) 3^f kills a whole shared-prefix
-  class of candidate cycle minima at once -- the census route's
-  class-level death certificate, unconditional at the cell, consuming
-  only L371(i), the L370(3)/L230 constants, and integer arithmetic.
-  The load-bearing step is the adjacent-swap exact tail minimum
-  R_min = (2^A - 2^{k+K-f})/3^K, which converts the archimedean corner
-  threshold into a per-parity-word predicate. Proved; map: shortcut T.
+  L619 (corner-prefix budget exclusion, proved): at the m = 92 corner
+  cell, the prefix carry budget of any orbit closing at the cell from
+  the window (T, X*] is capped by (D+1)/t_0, so the strict integer
+  predicate b t_0 > (D+1) 3^f kills a shared-prefix class of cycle
+  minima whole -- the census route's class-level death certificate,
+  unconditional at the cell, consuming only L371(i), the
+  L370(3)/L230 constants, and integer arithmetic. The load-bearing
+  step is the adjacent-swap exact tail minimum.
 tags: []
 sources: []
 id: L619

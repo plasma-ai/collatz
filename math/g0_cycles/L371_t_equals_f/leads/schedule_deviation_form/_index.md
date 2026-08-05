@@ -1,15 +1,14 @@
 ---
 name: g0_cycles/L371_t_equals_f/leads/schedule_deviation_form
 desc: |
-  Lead (exact reformulation + a sharp vacuity): in schedule-deviation
+  Lead (exact reformulation + sharp vacuity): in schedule-deviation
   coordinates d_j = i_j - c(j-1), c = log_{3/2} 3, the corner budget
-  functional is B_k = sum (2/3)^{d_j} identically, the no-descent
-  condition is the ballot floor d_j > c - 1, and (3/2)^{c-1} = 2
-  EXACTLY -- so the T = F window pinch can never bound a terminal
-  even-step run: the weight decay and the maximal deviation-descent
-  rate cancel identically. One deduction forbidden, stated exactly;
-  the mechanism behind the census route's residue-decidable-inventory
-  observation. Tier 0; lead language, no claim row.
+  functional is B_k = sum (2/3)^{d_j} identically, no-descent is the
+  ballot floor d_j > c - 1, and (3/2)^{c-1} = 2 EXACTLY -- the T = F
+  window pinch can never bound a terminal even-step run (weight decay
+  and maximal deviation descent cancel identically). The mechanism
+  behind the census route's residue-decidable inventory. Tier 0; lead
+  language, no claim row.
 tags: []
 sources: []
 status: open

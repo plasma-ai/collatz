@@ -3,15 +3,13 @@ name: g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledg
 title: 'Why the corpus certificate classes do not presently yield an equivalence'
 desc: |
   Scoped obstruction record, not an impossibility theorem: per
-  certificate class, the direction actually held and the exact
-  obstruction to equivalence with a named fragment -- the global
-  tag-termination target is theoremically empty (L19), the small P1
-  automatic class is killed at every threshold (L347), validity
-  decides no semantics (L91), L48/L91-only grammars are sign-blind
-  against the L146/L147 sign datum, and fixed-r slices are
-  nonuniform (L274/L275). The common unpaid bridge: a sign-reading,
-  relative, uniform proof-system completeness theorem. Tier-0
-  composition of named in-tree rows; cited rows retain their tiers.
+  certificate class, the held direction and the exact obstruction
+  to equivalence -- tag-termination theoremically empty (L19), the
+  small P1 automatic class killed at every threshold (L347),
+  validity decides no semantics (L91), L48/L91-only grammars
+  sign-blind (L146/L147), fixed-r slices nonuniform (L274/L275).
+  The common unpaid bridge: a sign-reading, relative, uniform
+  proof-system completeness theorem. Tier-0 composition.
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z

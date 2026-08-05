@@ -9,15 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T09:45:00Z
-updated: 2026-07-30T09:47:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L588_corner_window_word_faithfulness/evidence/verify
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/_index|..]]
 
-[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/README|README]]: Run commands from the repository root; each leg prints VERDICT=PASS
-and its planted control exits nonzero.
+[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/README|README]]: Rerun instructions for the four independent L588 verifier legs -- frame_scope.py (exhibits the exact consequence-surface counterexample at x = 1), theta_star.py, corner_window.py, and envelope_iv.py (reproducing the surviving certificate surfaces); verifier-written, stdlib-only, exact integer/Fraction comparisons, no candidate code executed, each leg with a planted mathematical control.
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/corner_window.py|corner_window.py]]: The corner-window endpoints and the 1.35 X_w clearance re-checked.
 
@@ -26,9 +25,7 @@ re-verified independently.
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/frame_scope.py|frame_scope.py]]: The frame's scope re-checked, including the x = 1 boundary witness.
 
-[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/report|report]]: The graded report (header, independence, and the L588 parts a-e of
-the batched area-2 shell docket): verdict refuted-as-stated on the
-unqualified first-descent sentence, framed theorem surviving.
+[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/report|report]]: Independent verification report for L588 within the area-2 shell docket, judged from a pinned commit by four verifier-owned legs -- refuted-as-stated pre-adjudication on an exact consequence-surface counterexample, with the surviving certificate surfaces reproduced; no tier change is made.
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/run_all.sh|run_all.sh]]: Driver: all four legs plus the four flipping controls in one pass.
 

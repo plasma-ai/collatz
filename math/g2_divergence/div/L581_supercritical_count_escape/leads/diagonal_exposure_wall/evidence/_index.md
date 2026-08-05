@@ -28,3 +28,9 @@ lines; exit 0 = green.
 [[g2_divergence/div/L581_supercritical_count_escape/leads/diagonal_exposure_wall/evidence/pinch_scope_check.py|pinch_scope_check.py]]: the scope check with hand-derivable witnesses.
 
 ***
+
+Two legs run by main.py with pinned arguments: the repaired
+constant-memory exposure/Z-floor battery, and the pinch scope check
+whose exact shallow late cells refute the unqualified
+simultaneous-positivity sentence while the deep control holds. Both
+verdict lines are required; exit 0 = green.

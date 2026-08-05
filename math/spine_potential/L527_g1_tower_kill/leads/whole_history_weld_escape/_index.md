@@ -3,27 +3,24 @@ name: spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape
 desc: |
   The finite escape from the clearance-conditioned wall: whole-history
   and positive-density grammar conditioning evade the block-support
-  restriction, and the escape is REAL on integers — seed 1853211
-  carries 13 post-tape compliant pd anchors at V=1, seed 655961 k=2 at
-  V=10, seed 7429887 k=2 at V=12, found where the measured ≈1.5–1.6
-  bits/V cost law predicted. The staircase route to it is dead
-  (deficit Δ = 0–3 on all 28+9 staircase words vs requirements 6–540);
-  PROPOSITION Δ makes the deficit law exact (P(Δ ≥ K) = 2^{−K} on the
-  w_0 = 1 family, candidate proof), so only the Δ-vs-grammar
-  correlation stays open; the claim-sized repair target is named
-  spawn material.
+  restriction, and the escape is REAL on integers — three named seeds
+  carry post-tape compliant pd anchors at V up to 12, where the measured
+  ~1.5-1.6 bits/V cost law predicted. The staircase route is dead;
+  PROPOSITION Delta makes the deficit law exact (candidate proof) — only
+  the Delta-vs-grammar correlation stays open, the named claim-sized
+  spawn target.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-07-30T19:05:28Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/evidence/_index|evidence/]]: Three exact-integer legs behind the escape -- the bounded whole-history compliant-prefix sweep over all odd seeds below 20000 reproducing the recorded census, direct full-orbit verification of the three named witnesses, and Proposition Delta's exact deficit law (a bijection onto odd residues, checked at N = 12 and 14) with the value-enumeration deviation reconciled as last-letter conditioning; main.py exits 0 iff every check is green.
 
 ***
 

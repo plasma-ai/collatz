@@ -2,17 +2,13 @@
 name: g0_cycles/L576_uniform_area2_exclusion
 desc: |
   L576 (the uniform area-2 exclusion, open; repaired dossier is a
-  candidate proof awaiting adversarial audit): for every convergent
-  level j >= 4, no word obtained from a rotation of the standard
-  necklace by two distinct signed unit height defects has
-  D_j | rho — letter-valid or not; letter-valid at j = 3. The
-  predecessor dossier was refuted as stated by its commissioned
-  audit (Lemma SZ underived; 3.47/2.47 margins short by an exact
-  0.003433); the repaired dossier derives the bridge from the same
-  declared imports with exact integer predicates 49 q_{j+1} and
-  16 q_{j+1} (the deficit was decimal rounding, not missing
-  arithmetic). Independent audit of the repaired whole is the open
-  act. Map: exact (3x+c)/2^e steps.
+  candidate proof awaiting audit): for every convergent level j >= 4,
+  no rotation of the standard necklace with two distinct signed unit
+  defects has D_j | rho — letter-valid or not. The predecessor dossier
+  was refuted as stated by audit (Lemma SZ underived); the repair
+  derives the bridge from the same imports with exact integer predicates
+  49 q_{j+1} / 16 q_{j+1}. Independent audit of the repaired whole is
+  the open act.
 tags: []
 sources: []
 id: L576
@@ -44,7 +40,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T16:45:00Z
-updated: 2026-07-29T22:35:39Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L576_uniform_area2_exclusion
@@ -56,21 +52,18 @@ audit; the repaired successor of the audited dossier): the exact
 two-defect collapse, the normalization lemma, the two-step
 Wronskian lemma W2S, absolute seam coordinates and the staircase
 cover, the witness lemmas, the repaired size lemma with exact
-integer predicates (49 q_{j+1} / 16 q_{j+1}) and its term-by-term
-derivation, the cover lemma under Cond2/Cond2'' with exact
-interlocks, and the level closure with the exact-display
-four-application EIM tail.
+integer predicates (49 q_{j+1} / 16 q_{j+1}), the cover lemma under
+Cond2/Cond2'' with exact interlocks, and the level closure with the
+exact-display four-application EIM tail.
 
 [[g0_cycles/L576_uniform_area2_exclusion/evidence/_index|evidence/]]: Machine evidence for L576, exact integer arithmetic: exhaustive
-two-defect census with per-configuration soundness at j = 5, 6
-(j = 6 through the D''-collapse), full staircase closure with the
-analytic cover tree at j = 7, 8, the one-step and two-step
-Wronskian identities exact per level, the Cond2/Cond2'' integer
-table at j = 4..13 with its expected-pattern verdict threaded
-into the driver, the branch-analysis closures at j = 14, 15, 16,
-the corrected four-application EIM tail boundary instance at
-q_14, and the definition-first exhaustive finite base scan at
-j = 3, 4, 5.
+two-defect census with per-configuration soundness at j = 5, 6,
+full staircase closure with the analytic cover tree at j = 7, 8,
+the one-step and two-step Wronskian identities exact per level,
+the Cond2/Cond2'' integer table at j = 4..13, the branch-analysis
+closures at j = 14, 15, 16, the corrected four-application EIM
+tail boundary instance at q_14, and the definition-first
+exhaustive finite base scan at j = 3, 4, 5.
 
 [[g0_cycles/L576_uniform_area2_exclusion/leads/_index|leads/]]: Leads of L576, the uniform area-2 exclusion: observations and
 generalization candidates riding the claim's staircase machinery,

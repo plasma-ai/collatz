@@ -17,3 +17,9 @@ updated: 2026-07-31T15:26:17Z
 [[spine_potential/L527_g1_tower_kill/routes/separator_program/evidence/window_normal_form_probe.py|window_normal_form_probe.py]]: ...
 
 ***
+
+Single-driver directory for the route's window-local normal form.
+`window_normal_form_probe.py` runs the NF1/NF2 checks and the L577(E)
+consistency comparison over certified shortcut orbits on disjoint seed
+ranges, asserting zero exceptions. Standard library only; every verdict
+is an assert, so exit 0 is green.

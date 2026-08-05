@@ -1,17 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/evidence
 desc: |
-  Five drivers behind the near-critical supply dichotomy, dispatched by
-  main.py with bound exits and required verdict lines: the CV1-clean
-  cofinality enumerator (exact convergent certificates, the fifteen
-  coprime K <= 1000 cells), the lowest-endpoint class-theorem battery
-  (biconditional, converse, multiplicity, the exact counts at
-  (84,53)/(233,147), witnesses, exponent-window fractions), the
-  two-quantifier thread census with the boundary-ray rows and the
-  quantifier-splitting pins, an independent no-import boundary replay,
-  and five planted mutation controls, each measured to move content and
-  die.  Stdlib only; exact integers decide every verdict; outputs are
-  regenerate-on-demand under output/.
+  The driver battery behind the near-critical supply dichotomy,
+  dispatched by main.py with bound exits and required verdict
+  lines: the CV1-clean cofinality enumerator, the lowest-endpoint
+  class-theorem battery, the two-quantifier thread census with
+  boundary-ray rows and quantifier-splitting pins, independent
+  no-import replays, and planted mutation controls, each measured
+  to move content and die.  Stdlib only; exact integers decide
+  every verdict; outputs are regenerate-on-demand under output/.
 tags: []
 sources: []
 created: 2026-08-01T01:52:47Z
@@ -69,3 +66,10 @@ and count, the ZU witness grid, the (84,53) pins, the exhaustive (19,12)
 census.
 
 ***
+
+The near-critical supply battery: cofinality, class-theorem, census,
+gate-sieve, cap, and density legs dispatched by main.py with bound
+exits and required VERDICT lines, three shared-nothing replays that
+import nothing from the battery, and planted mutation controls that
+must die. Stdlib only; exact integers decide every verdict; outputs
+regenerate on demand.

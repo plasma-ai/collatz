@@ -21,3 +21,10 @@ updated: 2026-07-30T15:22:08Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package/evidence/main.py|main.py]]: ...
 
 ***
+
+The single driver certifies the affine bridge on every
+boundary-compatible periodic word of period <= 4, both two-prime
+ladder congruences, and the periodization-semantics audit, with
+firing bridge-constant and denominator mutations. Committed outputs
+carry zero evidentiary weight; re-run `python3 main.py` and require
+exit 0.

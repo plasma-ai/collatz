@@ -1,21 +1,14 @@
 ---
 name: g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing
 desc: |
-  Open route: finance the ST-free charge route honestly. The
+  Open route: finance the ST-free charge honestly. The
   "chain factor ~0.66j" has no carrying clause in any filed row;
-  the charged class hides a sliver between three threshold
-  constants; the repair is now the ST-priority / low-chain /
-  high-chain three-way split forced by a gap-weighted census. The
-  exhaustive census (j = 10/12/14 first probe + the 16-30
-  extension, two agreeing instruments, one byte-equal to probe.py)
-  fails the 0.66j display at j = 10 and at EVERY level 16-30
-  (violation share 25-40%, max chain 92 vs bound 20.8 at j = 30);
-  the corridor dip-filter excludes nothing at any enumerable level,
-  so the corridor restriction is census-undecidable; leg (i)
-  (weighted summation of L341(iii)) is GRAVED by theorem-grade
-  horizon/saturation bricks; (DECAY) is the recorded sufficient
-  target (sufficiency only, not equivalent to the residue) — the
-  exit-side confinement estimate.
+  the repair is the ST-priority / low-chain / high-chain three-way
+  split forced by a gap-weighted census, which fails the 0.66j
+  display at j = 10 and every level 16-30; the corridor dip-filter
+  excludes nothing at any enumerable level (census-undecidable);
+  leg (i) is GRAVED by theorem-grade horizon/saturation bricks;
+  (DECAY) is the recorded sufficient target (sufficiency only).
 tags: []
 sources: []
 status: open

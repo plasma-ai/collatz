@@ -29,3 +29,10 @@ carries the driver (driver.py, numpy for the FFT and chunked top-factor
 sums) and the independent verifier (verify.py).
 
 ***
+
+The split-scale battery at the 46075 row: one driver and one
+independent verifier, run together by main.py into a temporary
+directory and exiting 0 only when the exact unit and dlog
+identities, Lemma W's bijection premise, the factorization identity,
+and every measured figure reproduce within stated tolerance. No
+outputs are committed; the figures regenerate on demand.

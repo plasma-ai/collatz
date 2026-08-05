@@ -2,18 +2,14 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/block_compression
 title: Block compression and the cover-pricing wall
 desc: |
-  Two elementary lemmas and one pricing verdict on the mod-Delta
-  collider's certificate mechanism: the exact m-block compression of
-  the corner residual (the 92-variable reduction, obtained), and the
-  lattice-resolution floor on any interval-closure certificate --
-  N_occ >= 2^70.02 as the IFS interval's cell count, CONDITIONAL on
-  the open finite-net transfer from the finite family to the
-  attractor (the absorbing-tail bound was refuted as stated; the
-  named open act is the finite-net lemma), so >= 2^67.09 leaves
-  against the door's 2^64.44 census ceiling under mode 5a once the
-  transfer lands. The parity-cylinder mode's P(n) floor is demoted
-  to a measurement (necessary-condition reversal). Tier 0, rungs
-  per result.
+  Two lemmas and a pricing verdict on the mod-Delta collider's
+  certificate mechanism: the exact m-block compression of the corner
+  residual (the 92-variable reduction), and the lattice-resolution
+  floor on any interval-closure certificate — N_occ >= 2^70.02,
+  CONDITIONAL on the open finite-net transfer, so >= 2^67.09 leaves
+  against the door's 2^64.44 census ceiling once the transfer lands.
+  The parity-cylinder P(n) floor is demoted to a measurement. Tier 0,
+  rungs per result.
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z

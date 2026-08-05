@@ -1,22 +1,19 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap
 desc: |
-  Lead: the even bank is ledger-decided. Its total is capped above by
-  (2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
-  instrument's clause (f) -- a pure (d,g) quantity -- and its
-  divergence is EQUIVALENT to sum 2^{-R_j} = infinity: the word
-  decides the bank, both directions. On any stream with linear slope
-  excess the series converges geometrically, so the bank is bounded;
-  this holds on the face-freeze route's own fence-witness stream.
-  Closes the ceiling's injection 2 in both directions at the ledger
-  level, and identifies the surviving corner as L393's kill(FD)
-  cell. Mechanism kin: L325(c)'s five-way dichotomy (tier 1).
-  Machine-checked exact-integer.
+  Lead: the even bank is ledger-decided. Its total is capped by a
+  pure (d,g) quantity in the slope excess R of reset-toll clause (f);
+  divergence is EQUIVALENT to sum 2^{-R_j} = infinity -- the word
+  decides the bank both ways. Linear slope excess gives
+  geometric convergence, so the bank is bounded -- including on the
+  face-freeze fence-witness stream. Closes the ceiling's injection 2
+  both ways at the ledger level and pins the surviving corner as
+  L393's kill(FD) cell. Machine-checked exact-integer.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T21:08:55Z
-updated: 2026-07-30T08:30:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap
@@ -24,15 +21,13 @@ updated: 2026-07-30T08:30:00Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence/_index|evidence/]]: Machine evidence for the even-bank ledger cap (word-decided form):
-the exact anchor factorisation, the cap in its exact rational
-form, the fence-witness stream's whole-series bound below 31,
-L379's filed two-sided f-bracket against the reset-toll floor
-term, clause (f)'s cone with the bank retained, the exact
-stage-doubled convergence refutation, the adaptive-greedy all-step
-band certificate, the word-decided dichotomy's finite skeleton with
-the anchor/odd-point run comparison, and the constant-1 tightness
-family. Exact int/Fraction; 8 legs, 8 firing mutations, exit 0 =
-green.
+the exact anchor factorisation, the rational cap, the fence-witness
+stream's whole-series bound below 31, L379's f-bracket against the
+reset-toll floor term, clause (f)'s cone with the bank retained,
+the stage-doubled convergence refutation, the adaptive-greedy band
+certificate, the word-decided dichotomy's finite skeleton, and the
+constant-1 tightness family. Exact int/Fraction; 8 legs, 8 firing
+mutations, exit 0 = green.
 
 ***
 

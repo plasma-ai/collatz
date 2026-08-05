@@ -3,14 +3,12 @@ name: g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign
 desc: |
   Lead (sign audit): at finite-depth late anchors the anchored cost
   Z asks the same 2-adic question on both lanes with opposite
-  targets — Z+ = 0 iff 3^{O_a} = -1 mod 2^{d_a} (impossible at depth
-  >= 3, since -1 is not in <3>), while the mirror's Z- = 0 iff
-  3^{O_a} = +1 (the group identity, generic). So the Z-FLOOR is
-  plus-only by a proved group fact, and the diagonal exposure
-  statement is sign-blind (holds verbatim on 3n-1) — it can wall
-  routes but cannot by itself supply the sign distinction a kill
-  consuming L321's plus-only obstruction needs. Repaired at 4.11
-  (see the verification record).
+  targets — Z+ = 0 iff 3^{O_a} = -1 mod 2^{d_a} (impossible at
+  depth >= 3: -1 is not in <3>), while the mirror's Z- = 0 iff
+  3^{O_a} = +1 (the group identity, generic). The Z-FLOOR is
+  plus-only by a proved group fact; the diagonal exposure statement
+  is sign-blind — it walls routes but cannot supply the sign
+  distinction a kill consuming L321's plus-only obstruction needs.
 tags: []
 sources: []
 status: open

@@ -1,17 +1,15 @@
 ---
 name: g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
 desc: |
-  L647 (anchor-coordinate boundedness equivalence): the moved-corner
-  kill {Div and NT and H2 and convergent ledger} = empty is
-  EQUIVALENT to the computable word law "no corner word keeps the
-  anchor coordinate Phi_j bounded along a subsequence" -- Phi_j <= B
-  infinitely often stabilizes the cylinder-minimum ladder n_min(j)
-  to one positive realizer of the whole word, which NT drives
-  divergent; conversely B1 pins Phi_j <= (n+1) P_inf on every
-  realized divergent orbit. Free of the coherence lemma; Phi_j
-  strictly increasing, so the criterion carries no i.o./all slack.
-  Independently survived; tier 1. Map: T, anchor-block coordinates;
-  plus lane only.
+  L647 (anchor-coordinate boundedness equivalence): the
+  moved-corner kill {Div and NT and H2 and convergent ledger} =
+  empty is EQUIVALENT to the computable word law "no corner word
+  keeps the anchor coordinate Phi_j bounded along a subsequence" --
+  Phi_j <= B infinitely often stabilizes the cylinder-minimum
+  ladder to one positive realizer, which NT drives divergent;
+  conversely B1 pins Phi_j on every realized divergent orbit.
+  Coherence-lemma-free; no i.o./all slack. Independently survived;
+  tier 1.
 tags: []
 sources: []
 id: L647
@@ -86,7 +84,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-08-01T05:42:25Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -103,8 +101,8 @@ moved_corner_residue_pincer route page.
 [[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/_index|evidence/]]: Machine evidence for L647: A1, cylinder nesting, the
 nondecreasing n_min ladder, and strict Phi monotonicity
 exhaustively on 28,602 block-word prefixes; the CA/CB corner
-grammar (256 codes, 4,096 prefixes, NT + H2_2, Thue-Morse ledger
-calibration); ladder stabilization on 12 realized words (206
+grammar (256 codes, 4,096 prefixes, Thue-Morse calibration);
+ladder stabilization on 12 realized words (206
 blocks) with the stabilized integer in every prefix cylinder; the
 B1 converse display on all 147/140 transient blocks; two mutation
 controls, all counts pinned. Exact int/Fraction arithmetic; stdlib

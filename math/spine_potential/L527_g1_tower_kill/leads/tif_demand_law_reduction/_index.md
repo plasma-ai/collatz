@@ -13,25 +13,20 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-31T04:31:42Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence/_index|evidence/]]: Three independent legs for the identification and the L614
-obstruction, every verdict-determining comparison exact integer
-(cross-multiplied counts, no float verdicts): the primary cylinder driver (unique lift at every
-hop of three word families to 4,096 hops, closed cylinder formula,
-affine iterate identity, both signs of the affine-square bridge,
-two-zero factor families at K = 261/300/512, the R_512 witness,
-seven firing mutation classes); a direct 2-adic series audit with
-raw T replay and no lift/carry code; and a third implementation
-from the corpus pages' own word rules, finding every representative
-by running T and reading parities. Exit 0 = green. Beside them, the
-standalone c4_cutoff.py certifies the sharpened K >= 193
-complexity-x-height line in exact integers.
+[[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence/_index|evidence/]]: Three independent exact-integer legs for the identification and the
+L614 obstruction: the primary cylinder driver (three word families to
+4,096 hops, unique lift at every hop, the R_512 witness, seven firing
+mutation classes); a direct 2-adic series audit with raw T replay; and
+a third implementation from the corpus pages' own word rules. Exit 0 =
+green. Standalone c4_cutoff.py certifies the sharpened K >= 193
+complexity-x-height cutoff in exact integers.
 
 ***
 

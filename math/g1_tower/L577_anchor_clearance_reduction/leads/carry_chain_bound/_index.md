@@ -3,13 +3,11 @@ name: g1_tower/L577_anchor_clearance_reduction/leads/carry_chain_bound
 desc: |
   The carry-chain length bound (candidate proof, census-silent): a
   maximal chain of consecutive carrying anchor transitions from r_0
-  obeys Q_{r_0} + (5 − 3L3)·ΔO + (8 − 3L3)·Δeven ≤
-  3·log2(x_{e(r_0)} + 1), both coefficients positive, so M ≤
-  1.5·log2(x_{e(r_0)}+1) — carry raises the clearance by exactly 2
-  per elapsed step and outruns its own value ceiling. Corollary:
-  along any clearance > V stretch the reset branch recurs with
-  logarithmic gap and every reset lands a fresh block deeper than
-  (V+2)/3. Kills nothing; the value is the recurrence structure.
+  has length M ≤ 1.5·log2(x_{e(r_0)}+1) — carry raises the clearance
+  by exactly 2 per elapsed step and outruns its own value ceiling.
+  Corollary: along any clearance > V stretch the reset branch recurs
+  with logarithmic gap and every reset lands a fresh block deeper
+  than (V+2)/3. Kills nothing; the value is the recurrence structure.
 tags: []
 sources: []
 status: open

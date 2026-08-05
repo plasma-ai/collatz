@@ -10,16 +10,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-07-29T23:44:48Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L578_clearance_financing_cap/evidence/verify
 
 [[g1_tower/L578_clearance_financing_cap/evidence/_index|..]]
 
-[[g1_tower/L578_clearance_financing_cap/evidence/verify/README|README]]: The exact re-run command, the structural-disjointness rationale,
-the concrete mutation failing inputs, and the O = 0 boundary
-discussion.
+[[g1_tower/L578_clearance_financing_cap/evidence/verify/README|README]]: Run sheet for the independent L578 attack harness: the exact rerun
+command, structural disjointness from the frozen author evidence
+(anchor-to-anchor batch map, window values from 3^t 2^(d-t) m - 1,
+direct all-later-anchor clearances), the per-leg mutation failing
+inputs, and the realized O = 0 positive-clearance boundary window.
 
 [[g1_tower/L578_clearance_financing_cap/evidence/verify/main.py|main.py]]: The structurally disjoint checker: jumps anchor-to-anchor by the
 closed batch map, reconstructs odd window values from 3^t 2^{d-t} m - 1,

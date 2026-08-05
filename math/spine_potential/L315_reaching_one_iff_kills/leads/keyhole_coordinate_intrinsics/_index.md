@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/keyhole_coordinate_intrinsics
 desc: |
-  Tier-0 lead: what the tight keyhole coordinate is, intrinsically. The set of
-  valid tight coordinate sequences is cut out of the raw product of residue
-  rings by conditions each mentioning at most two rungs and each decidable in
-  O(1) arithmetic, so a keyhole-side statement need not quantify over the
-  image of the seed map. A single rung (A,0) attains the ladder optimum
-  among raw-window rungs, but the rung definition of record carries K >= 1
-  and excludes it -- the (A,0) family is the bookkeeping exhibit behind
-  that ruling, never an admissible ladder. And the whole near-injectivity
-  regime is exactly the
-  regime Q = 1, where the window discards at most one bit -- the pinned
-  transport spine has Q from 6 to 478, so no decoder of this kind exists
-  there. Exhaustive stdlib certificates are executable beside the page.
+  Tier-0 lead: what the tight keyhole coordinate is, intrinsically.
+  Valid tight coordinate sequences are cut out of the raw product of
+  residue rings by O(1)-decidable conditions mentioning at most two
+  rungs, so a keyhole-side statement need not quantify over the seed
+  map's image. The rung (A,0) attains the raw-window ladder optimum
+  but the K >= 1 definition excludes it. Near-injectivity is exactly
+  Q = 1; the pinned transport spine has Q from 6 to 478, so no such
+  decoder exists there.
 tags: []
 sources: []
 status: open

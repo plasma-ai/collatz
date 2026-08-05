@@ -1,17 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/qlane_fold_program
 desc: |
-  The q-lane widening route: of the 2-adic q-Pade machine's three
-  pillars (denominator clearing, unique-minimum nonvanishing, the
-  fold), the first two are schedule-free on every H1 staircase and
-  only the fold is grammar-bound — the coefficient-absorption identity
-  rewrites every o(i)-increment perturbation of a linear schedule as
-  an exact Tschakaloff ladder with S-unit coefficients of height
-  o(n^2). Two increments: the Amou-Katsurada retrieval (the printed
-  fold-tolerance literature) and the moving-comb fold lemma (the named
-  missing object: a quality multiplier >= L3 uniform on the H1
-  envelope, ceiling phi, 2.09% of room). Carries the transport no-go
-  and the mechanism census as walls. Lead language throughout.
+  Q-lane widening route: of the 2-adic q-Pade machine's three
+  pillars only the fold is grammar-bound (denominator clearing and
+  unique-minimum nonvanishing are schedule-free on H1 staircases);
+  the coefficient-absorption identity rewrites near-linear
+  schedules as exact Tschakaloff ladders with S-unit coefficients.
+  Increments: the Amou-Katsurada retrieval and the moving-comb
+  fold lemma, the named missing object. Carries the transport
+  no-go and mechanism census walls. Lead language.
 tags: []
 sources: []
 status: open

@@ -20,3 +20,8 @@ updated: 2026-07-31T05:38:35Z
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/evidence/main.py|main.py]]: ...
 
 ***
+
+One deterministic exact engine carrying the lead's measured witnesses:
+the census legs, the gap-sweep identity audited by brute force, and the
+twin control. Its four planted controls must flip its verdicts;
+--quick gives the short pass.

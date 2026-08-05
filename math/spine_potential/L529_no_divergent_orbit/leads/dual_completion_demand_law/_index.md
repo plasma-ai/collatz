@@ -2,18 +2,13 @@
 name: spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law
 desc: |
   Lead: four lanes' integrality demands are one normal form
-  (one-sided small-representative avoidance on a 3^D-vs-2^H affine
-  lattice) bridged by the affine-square identity -- G0 corner, CARRY
-  seed, port centre gate, and the G1 tape lane (TIF* on DIV*+H1 is
-  the epsilon=2 instance, an equivalent formulation). Reductions
-  exact, but the shared object is a coordinate system, not an
-  instrument (one self-contained refuting witness and two further
-  conditional fence reports). On the CARRY corner
-  (C-Delta) is proved exactly equivalent to non-realization: no
-  further coordinate change is progress; height/Liouville pinches
-  have zero margin. The exact digit/branch coordinates and a diagonal
-  subclass are now filed; the remaining adaptive anchored-floor demand is
-  equivalent to the original corner kill, not yet an instrument. Tier 0.
+  (small-representative avoidance on a 3^D-vs-2^H lattice) bridged by
+  the affine-square identity — G0 corner, CARRY seed, port gate, G1
+  tape lane. Reductions exact; the shared object is a coordinate
+  system, not an instrument. On the CARRY corner (C-Delta) is
+  equivalent to non-realization — no further coordinate change is
+  progress. The remaining anchored-floor demand equals the original
+  corner kill, not yet an instrument. Tier 0.
 tags: []
 sources: []
 status: open

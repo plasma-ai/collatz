@@ -2,41 +2,31 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps
 desc: |
   Open route: one-sided order-statistic gaps of the carry spectrum at
-  the actual multiples x·Delta — the oriented full-modulus comparison
-  the p-adic depth wall leaves as sole survivor. Kill condition
-  answered negatively at toys: near-target windows are nowhere
-  A-independent, x-blind, or rank-determined — an (A, |Delta|)-
-  addressed anchor-free shape plus the target's displacement in its
-  rank gap. The universal-prefix lemma (tier 1 -- survived
-  independent fresh-context verification whole; lead evidence, no
-  ledger row) resolves the shape layer at the demand: below cap
-  pressure the normalized ladder is universal, so the route's live
-  content is the displacement layer against a universal ruler.
-  Posed: a one-sided near-target gap bound that never evaluates
-  membership.
+  the multiples x·Delta — the p-adic depth wall's sole survivor. At
+  toys near-target windows are nowhere A-independent, x-blind, or
+  rank-determined. The universal-prefix lemma (tier 1; lead evidence,
+  no ledger row) resolves the shape layer, leaving the displacement
+  layer against a universal ruler as the live content. Posed: a
+  one-sided near-target gap bound that never evaluates membership.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T16:20:00Z
-updated: 2026-08-01T08:59:47Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/_index|evidence/]]: Exact probes for the carry-spectrum order-gap route. probe.py:
-exhaustive spectrum census at A <= 11 with L371(ii) bottom controls.
-deep_probe.py: K <= 20 rigidity and valuation-decoder target scans.
-falsifier_probe.py: the kill-condition battery — 78 cells with
-3 <= K < A <= 15, A-independence / phase-blindness / rank-locality
-tests, (7,11) twin control. falsifier_audit.py: the anchor
-decomposition (run falsifier_probe.py first). primitive_probe.py +
-window_and_rigidity.py: the affine family's separating data (R1
-rigidity, R2 window-admissible controls; run the probe first).
-rederive_154_1_witnesses.py: dynamics-first re-derivation of every
-154.1 witness. All exit 0 from this location; logs end PROBE_OK /
-AUDIT_OK / CONVERGE_*_OK.
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/_index|evidence/]]: Exact probes for the carry-spectrum order-gap route. probe.py: the
+exhaustive A <= 11 spectrum census with bottom controls.
+deep_probe.py: K <= 20 rigidity and valuation-decoder scans.
+falsifier_probe.py: the kill-condition battery with twin control.
+falsifier_audit.py: the anchor decomposition. primitive_probe.py +
+window_and_rigidity.py: the affine family's separating data.
+rederive_154_1_witnesses.py: dynamics-first witness re-derivation.
+All exit 0 from this location.
 
 ***
 

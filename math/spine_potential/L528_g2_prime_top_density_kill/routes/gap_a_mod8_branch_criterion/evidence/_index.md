@@ -1,51 +1,15 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence
 desc: |
-  Twenty-nine independent exact-arithmetic drivers for the route's candidate
-  theorems: the valuation/renewal identities, forced-letter law, series
-  identity and all-period census legs (main.py); the corner valuation
-  laws with the exhaustive confinement census (corner_law.py); the
-  depth-2 return system, the exact (TRI-ret) readout with its modulo-27
-  spent-side shadow, in-domain F4
-  witnesses, divergence price, DICT readings and bounded-reset
-  cylinders (return_system.py); the mod-8 return
-  criterion with its eight-cell exit table and the unconditional
-  descent/price/rate corollaries (mod8_return_criterion.py); the two
-  dead-route probes (dead_route_probes.py); the two-completion seed
-  legs — W′'s valuation law, H's ledger/series term identity, B″'s
-  periodic sign law, E′'s sharp display (two_completion_seed.py); the
-  COVER window-partition census (digit_cover.py); RATE-OCC's weld and
-  occupancy transport with the sharp-cap crossing certificate
-  (window_rate_floor.py); the occupancy floor, BLOCK-MEET, profile
-  dictionary and reach ladder (occ_reach.py); the (RUN2) depth-2 run
-  law and mod-3 confinement invariant (y_coordinate.py); the
-  general-r paired demand (probe_paired_demand.py); and the
-  reset-event system's five — the event census with (E-map)/(E-domain),
-  the sibling comparison and the creature certificates
-  (event_system.py); EVENT-FLOOR's elementary cap, effective charge,
-  clock inequality and the (E-F2) tables and pins
-  (event_floor_effective.py); the (E-F2c) rotation table
-  (reset_readout.py); the third implementation from the ADM/LET
-  primitives alone with (E-READOUT) and the B=1 telescope
-  (resolve_event_system.py); and the code-independent census
-  cross-check (independent_checks.py); and the event-clock thirteen —
-  the cylinder-minimum carrier with exhaustive residue census
-  (event_cylinder_minimum.py); the readout laws (TAU-LIMIT)/
-  (NJ-UNIQUE)/(DIGIT)/(SEED-T)/(MIN-FLOOR)/(TRI)/(BIJ)
-  (event_clock_readout.py); the raw-orbit grounding of the carrier
-  (event_raw_grounding.py); the cylinder-DFS depth census
-  (b1_cylinder_depth.py) with its complete anchor-scan cross-check
-  (b1_depth_census.py) and the uniform-window census with the
-  stability sweep (b1_census_uniform_window.py); jump-stream
-  profiles (jump_stream_profile.py); the periodic-seed closed form
-  (periodic_seed_closed_form.py); the coordinate weld
-  (event_weld_check.py); the zero-jump run laws, steering family,
-  universality and 3-adic gate (event_zero_run_transport.py); the
-  independent third-implementation audit with raw-orbit teeth
-  (event_clock_independent_audit.py); and two measurement
-  appendices without teeth (frontier_entropy.py,
-  covering_probe.py).  Deterministic, stdlib only, byte-identical
-  JSON across runs.
+  Twenty-nine exact-arithmetic drivers for the route's candidate
+  theorems: the valuation/renewal, corner-law and return-system
+  legs; the mod-8 return criterion and exit table; the dead-route
+  probes; the two-completion seed legs; the
+  COVER/RATE-OCC/occupancy censuses; the (RUN2) and paired-demand
+  probes; the reset-event five (EVENT-FLOOR, plus a third
+  implementation); the event-clock thirteen on the cylinder-minimum
+  carrier; two appendices. Deterministic, stdlib only,
+  byte-identical JSON.
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z

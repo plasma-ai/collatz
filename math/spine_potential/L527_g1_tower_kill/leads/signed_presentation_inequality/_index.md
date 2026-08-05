@@ -1,57 +1,32 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality
 desc: |
-  Dead lead: the Signed Presentation Inequality (charge factor complexity
-  to K^A times log positional height at the appearance horizon times
-  2^{plus-lift weight}). Dead on two grounds. (1) False as stated: for
-  every K >= 4 a presentation-delay plateau word w_K in DIV* cap H1 --
-  (10)^q hiding an arbitrarily long appearance horizon behind two
-  plus-lift bits, then a rich low-height 3^q+1 block, then L614's tail --
-  has p = 2^K against a poly(K) right side (candidate proof; exact
-  drivers). (2) Inert for L527 even where true: on an enemy word SPI can
-  contradict a positive-entropy bar only together with an independently
-  proved ceiling on log2 H* at the appearance horizon, which DIV* cap H1
-  does not supply; with only the universal ceiling, SPI's consequence is
-  weaker than p <= R for every K >= K_0 (eventual form, corrected cap law
-  honoured). The pincer closes the whole price shape f(H*), and the
-  witness is efficiently presented at 2 <= K <= 8, defeating the
-  efficient-presentation and log R repairs there ((Q), the initial-segment
-  equidistribution obligation, recorded open). H1-blind, so unrepaired
-  survivors belong to the L529/TIF* lane. Reopens on one condition: a
-  theorem bounding log2 H* at the appearance horizon by p_w(K)/poly(K) on
-  DIV* cap H1 words -- equivalently a window-excess cap, L261's F1 face
-  under another name (prose judgment). That condition is now priced from
-  both sides (h1_appearance_floor): unmeetable as a universal theorem in
-  every usable reading (every denominator with liminf > 4.27, Proved-rung
-  carriers; superlinear independently, conditional; denominator-1 failing
-  at every probe), satisfiable class-locally at forced superpolynomial
-  complexity (equal_composition_debruijn_class, candidate proof) -- the
-  universal reopening condition is retired as unmeetable. Tier 0.
+  Dead lead: the Signed Presentation Inequality (factor complexity vs.
+  K^A x log positional height at the appearance horizon x plus-lift
+  storage) is false as stated (presentation-delay plateau; candidate
+  proof) and inert for L527 even where true (no height ceiling from DIV*
+  cap H1; eventual form); a pincer closes every shape f(H*). H1-blind;
+  survivors go to L529/TIF*. Universal reopening retired as unmeetable;
+  class-local satisfaction costs superpolynomial complexity. Tier 0.
 tags: []
 sources: []
 status: dead
 created: 2026-07-31T04:29:40Z
-updated: 2026-07-31T04:31:42Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/evidence/_index|evidence/]]: Exact evidence for the SPI dead lead. main.py (stdlib only, no
-arguments, exit 0 = green, CHECKS=90): an independent from-scratch
-re-derivation of the witness data at K = 8 from L260(T1)/L601's
-definitions (parity word, cylinder carry, r+, appearance horizon,
-factor census, both height routes agreeing exactly as Fractions), the
-3^q+1 slice cardinality enumerated exhaustively at L in {6,8,10,12},
-the sparse-seed bridge at ten q, the plateau's exact height pattern to
-q = 140, the Lemma-1/Lemma-2 counting constants as exact integer
-comparisons for 2 <= K <= 12, and the K = 6 key collision at starts
-406/476 under BOTH readings of the capped run-length convention (the
-key is defined by the driver; the definitional authority is the code).
-The least-good-q table of clause 4 is produced by the companion
-fhi_main.py on positional_height_complexity_fence's evidence card --
-cross-linked, not duplicated.
+[[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/evidence/_index|evidence/]]: Exact evidence for the SPI dead lead. main.py (stdlib, exit 0 = green,
+CHECKS=90) independently re-derives the K = 8 witness data from
+L260(T1)/L601's definitions, enumerates the 3^q+1 slice exhaustively
+at L in {6,8,10,12}, and checks the sparse-seed bridge, the plateau
+height pattern, the Lemma-1/Lemma-2 constants (2 <= K <= 12), and the
+K = 6 key collision under both run-length readings. Clause 4's
+least-good-q table lives on positional_height_complexity_fence's
+evidence.
 
 ***
 

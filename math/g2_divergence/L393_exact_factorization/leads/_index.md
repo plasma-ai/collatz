@@ -39,3 +39,9 @@ aggregation injection. Weaker-but-informative for L528 and the
 count-shape programs; no longer a FLOOR route after L683.
 
 ***
+
+Durable graded observations orbiting the factorization claim, one
+directory per idea: the two-line clause-(b) derivation from L325, the
+band sub-family unrealizability fence, and the conditional S-unit
+checkpoint mechanism. Each lead records its warrant chain and what it
+would cheapen or exclude; none grants tier on its own.

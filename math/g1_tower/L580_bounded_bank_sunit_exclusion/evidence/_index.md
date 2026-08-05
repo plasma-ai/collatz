@@ -32,3 +32,9 @@ nondegeneracy, place sets, and exponent-word recovery survived; the
 repaired statement on the card consumed those findings.
 
 ***
+
+The author checker and the adversarial keeper live side by side:
+main.py re-derives every finitely-checkable leg with exact integers,
+while verify/ holds the independent harness whose pass adjudicated
+the pre-repair statement refuted-as-stated on the missing frozen
+Evertse-1984 carrier — findings the repaired card consumed.

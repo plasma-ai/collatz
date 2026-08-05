@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:34:59Z
-updated: 2026-08-01T09:32:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence
@@ -32,13 +32,12 @@ pinned verdict reproduces (including the planted mutation legs dying).
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/verify/_index|verify/]]: The independent blind-steward refutation harness for the
 supply-persistence docket (this card whole, and clauses 1-4 of
-zero_read_depth_persistence), preserved runnable: four exit-bound legs
-recompute the lowest-endpoint pinch and its sharp witnesses with the
-(233,147) extension, the 1968-head tape family and depth rows, the
-100/92/83 two-quantifier split with both terminating witnesses, and
-the parity-cylinder/nonlocal-selection inference with live ledger
-rows.  Exact integer arithmetic throughout; exit 0 = all four legs
-pass.
+zero_read_depth_persistence), preserved runnable: four exit-bound
+legs recompute the lowest-endpoint pinch and its sharp witnesses,
+the 1968-head tape family and depth rows, the 100/92/83
+two-quantifier split with both terminating witnesses, and the
+parity-cylinder/nonlocal-selection inference.  Exact integer
+arithmetic throughout; exit 0 = all four legs pass.
 
 ***
 

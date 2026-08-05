@@ -2,56 +2,31 @@
 name: spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
 desc: |
   Open door (rank 1): the divergent-side demand rate law, with its
-  fixed bar on the clearance currency. Clause 1 REPAIRED, and its
-  bar as a finite-window additive local-currency inequality is DEAD
-  by three theorem walls (the corrected 3-adic dictionary, the
-  cheap-window disproof, extended post-tape universality): surviving
-  shapes are the per-orbit ineffective quantifier or an instrument
-  consuming the infinite tail; the pinch re-aims at integrality
-  itself (the tape_infinitude_form lead). The exit question is
-  measured (two census blocks); the saturated flat family walls
-  exit bars that must price the saturated coset (the universal CGN
-  prohibition is withdrawn — disjoint-coset counting can force
-  novelty, per L597's repaired card); the height column carries the
-  threshold law's
-  spacing-not-payment verdict; the menu-resolution law walls the
-  rational-shift menu class and classifies every fixed polynomial
-  2-adic observable as mu*depth + O(1); the J/over-depth column is
-  closed by the auto-funding wall extension. The operative bar is the
-  Psi-form missing object — a functional Psi(w, K) with (i) an
-  arithmetic obstruction at finite scale (every realizer
-  M >= Psi(w, K)) and (ii) sup_K Psi = infinity on the residual cell —
-  with its four-supplier ledger (collision, description, LOCK,
-  per-fiber measure) all failing (ii), the height-arrival diagnosis
-  (bind at scale K before the height reaches 2^K), the lift-bit tail
-  as the one irreducible target (laws of record on the
-  lift_bit_law_of_record lead), and lane pricing against spawning
-  one-family linear-forms kills. A fragment ledger, price displays, and obstruction records
-  carry the rest.
+  fixed bar on the clearance currency. Clause 1 REPAIRED; the bar as
+  a finite-window additive local-currency inequality is DEAD by
+  three theorem walls — surviving shapes are the per-orbit
+  ineffective quantifier or a tail-consuming instrument, and the
+  pinch re-aims at integrality (the tape_infinitude_form lead). The
+  operative bar is the Psi-form missing object; the lift-bit tail is
+  the one irreducible target.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-01T05:59:33Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
 
 [[spine_potential/L527_g1_tower_kill/doors/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index|evidence/]]: Executed witnesses for the door's repaired clause 1, the exit
-census driver with its independent re-implementation, the
-saturated flat family driver with its orbit-replaying control,
-the block-level census (generator of record, four independent
-checks, the dip analysis), the cheap-window run-cap disproof
-witnesses, the menu-resolution and polynomial-classification
-machine faces, the radical-currency slack checks (the slackness
-arithmetic, the tight-face pinch, the fresh-prime calibration
-probe), the Psi-form bar calibrations (Psi_lock on real
-orbits, the cell words' lift-bit baseline), and the pd-stream
-census recount (full pd-time stream vs the depth >= 1 sub-stream:
-boundary totals, the Z-identity, the score telescope with the
-recovered binding semantics) — exact integers,
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/_index|evidence/]]: Executed witnesses for the door's repaired clause 1 and its walls:
+the exit and block-level censuses with independent
+re-implementations and the dip analysis, the saturated flat family
+driver with its orbit-replaying control, the cheap-window run-cap
+disproof, the menu-resolution and polynomial-classification
+machine faces, the radical-currency slack checks, the Psi-form bar
+calibrations, and the pd-stream census recount — exact integers,
 mutation-controlled.
 
 ***

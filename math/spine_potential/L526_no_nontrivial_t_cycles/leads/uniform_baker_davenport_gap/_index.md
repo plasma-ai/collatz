@@ -2,14 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/uniform_baker_davenport_gap
 desc: |
   Dead lead: a uniform Baker–Davenport reduction over the admissible
-  exponential phase family as the missing containment tool. The
-  reduction is circular at the decisive step: with q coprime to N and
-  a sufficiently good convergent, every NONZERO rational phase clears
-  the positivity test automatically, while the zero phase fails at
-  every q — so the common-epsilon premise decides exactly whether the
-  zero phase is in the family, which is the containment question
-  itself. Reopening requires a family-level inequality proving
-  zero-phase absence before reduction — the demand verbatim.
+  exponential phase family as the missing containment tool. Circular
+  at the decisive step: every NONZERO rational phase clears the
+  positivity test automatically while the zero phase fails at every
+  q, so the common-epsilon premise decides exactly whether the zero
+  phase is in the family — the containment question itself. Reopening
+  requires a family-level inequality proving zero-phase absence
+  before reduction — the demand verbatim.
 tags: []
 sources: []
 status: dead

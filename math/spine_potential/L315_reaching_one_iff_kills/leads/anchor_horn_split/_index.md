@@ -2,18 +2,13 @@
 name: spine_potential/L315_reaching_one_iff_kills/leads/anchor_horn_split
 desc: |
   The anchor block profile IS the checkpoint-depth sequence
-  (d_{j+1} = v_2(x_{r_j}+1)), so D3, pdVal, IsPd and every checkpoint
-  depth are functions of the block word alone, with an explicit
-  block-coordinate D3 formula.  Consequences: the anchor card's retired
-  H2_V clause is exactly the one-step present-domination inequality with
-  the varying depth capped by a uniform V (its coverage gap is thereby
-  explained: the gap word (j,1) is H1-shaped, and no V repairs it —
-  though the cofinal H2_V word class is NOT contained in the H2/L528
-  horn, by an explicit eligible counterexample word); and K_A splits per
-  shell: K_C <=> L526, K_A^{H1} <=> L527, K_A^{H2} <=> L528, each at the
-  parent card's candidate standing, giving a shell-by-shell orbit-free
-  rendering in the anchor coordinate without the tape bridge.  Tier-0
-  author-recorded; candidate proofs awaiting adversarial audit.
+  (d_{j+1} = v_2(x_{r_j}+1)), so D3, pdVal and IsPd are functions of
+  the block word alone. The retired H2_V clause is the one-step
+  present-domination inequality with depth capped by a uniform V: its
+  gap word (j,1) is H1-shaped, no V repairs it, and the cofinal H2_V
+  class is NOT inside the H2/L528 horn. K_A splits per shell
+  (K_A^{H1} <=> L527, K_A^{H2} <=> L528) at the parent card's
+  candidate standing. Tier-0 author-recorded.
 tags: []
 sources: []
 status: open

@@ -5,11 +5,9 @@ desc: |
   system — C(A,K) = 2C(A−1,K) ⊎ (3^(K−1) + 2C(A−1,K−1)) — with the
   merge signature (stratum/level addresses of a near-target window)
   as the candidate address coordinate. The signature reproduces the
-  committed two-layer aggregates (identical within cell at same rank,
-  distinct across A, twin closure ranks as exact rung-boundary hits).
-  The continued-fraction addressing hypothesis is unprobed and
-  ill-posed as stated: the needed CF-convergent-to-merge-comparison
-  map is the refinement obligation.
+  committed two-layer aggregates. The continued-fraction addressing
+  hypothesis is unprobed and ill-posed as stated: the needed
+  CF-convergent-to-merge-comparison map is the refinement obligation.
 tags: []
 sources: []
 status: open

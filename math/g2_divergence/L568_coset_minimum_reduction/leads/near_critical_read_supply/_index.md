@@ -3,35 +3,31 @@ name: g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply
 desc: |
   At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A — the local
   supply law fails: a universal boundary ray reads nowhere, so a supply
-  law needs an orbit-global gate.  That gate is now sieved: R1-R3 are
-  jointly satisfiable (the first-upcross component) yet carry zero R4
-  mass; every natural globalization collapses onto divergence; the
-  surviving obligation R4-U is capped — lowest-endpoint read density
-  below 2^-13 uniformly, so near-criticality buys no mass.  Beside
-  these, the exact (h, B, j) lowest-endpoint read classification.
-  Tier-0 author-recorded.
+  law needs an orbit-global gate, now sieved: R1-R3 are jointly
+  satisfiable yet carry zero R4 mass; every natural globalization
+  collapses onto divergence; the surviving obligation R4-U is
+  capped — lowest-endpoint read density below 2^-13, so
+  near-criticality buys no mass.  Beside these, the exact (h, B, j)
+  lowest-endpoint read classification.  Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T01:52:47Z
-updated: 2026-08-01T02:07:15Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/evidence/_index|evidence/]]: Five drivers behind the near-critical supply dichotomy, dispatched by
-main.py with bound exits and required verdict lines: the CV1-clean
-cofinality enumerator (exact convergent certificates, the fifteen
-coprime K <= 1000 cells), the lowest-endpoint class-theorem battery
-(biconditional, converse, multiplicity, the exact counts at
-(84,53)/(233,147), witnesses, exponent-window fractions), the
-two-quantifier thread census with the boundary-ray rows and the
-quantifier-splitting pins, an independent no-import boundary replay,
-and five planted mutation controls, each measured to move content and
-die.  Stdlib only; exact integers decide every verdict; outputs are
-regenerate-on-demand under output/.
+[[g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/evidence/_index|evidence/]]: The driver battery behind the near-critical supply dichotomy,
+dispatched by main.py with bound exits and required verdict
+lines: the CV1-clean cofinality enumerator, the lowest-endpoint
+class-theorem battery, the two-quantifier thread census with
+boundary-ray rows and quantifier-splitting pins, independent
+no-import replays, and planted mutation controls, each measured
+to move content and die.  Stdlib only; exact integers decide
+every verdict; outputs are regenerate-on-demand under output/.
 
 ***
 

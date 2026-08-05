@@ -3,14 +3,13 @@ name: g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledg
 title: 'The shape barrier: instance-side complexity typings of Pi-1 fragments transfer nothing'
 desc: |
   The shape barrier for the complexity costume: every Pi-1 fragment
-  with a coNP matrix is equivalent, by a one-line shape-determined
-  construction, to emptiness of an NP language -- so an
-  instance-side complexity equivalent of such a fragment transfers
-  nothing. Closes the emptiness slot, prices the two that survive
-  (TFNP typing pays a polynomial stopping-time bound; proof-side
-  typing owes proof-system completeness), and supplies the shape
-  kill that screens future candidates before a probe is written.
-  Author-recorded, elementary; the normal form itself is folklore.
+  with a coNP matrix is equivalent to emptiness of an NP language
+  -- so an instance-side complexity equivalent of such a fragment
+  transfers nothing. Closes the emptiness slot, prices the two
+  that survive (TFNP typing pays a polynomial stopping-time bound;
+  proof-side typing owes proof-system completeness), and supplies
+  the shape kill that screens candidates before a probe is
+  written. Author-recorded; the normal form is folklore.
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z

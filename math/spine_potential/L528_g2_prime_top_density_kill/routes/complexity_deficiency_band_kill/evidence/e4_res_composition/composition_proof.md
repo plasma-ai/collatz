@@ -1,7 +1,13 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/composition_proof
 title: Exact composition obstruction
-desc: ...
+desc: |
+  Candidate proof, awaiting adversarial audit: the recovered (RES)
+  sawtooth generator's rho profile grows on the order of sqrt(N), so
+  it never satisfies Lane A's log-bounded-rho hypothesis — the
+  proposed composition with the band kill is dead by profile
+  mismatch, independently of the schedule's measured factor
+  complexity.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z

@@ -1,15 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/evidence
 desc: |
-  Five exact-integer drivers, stdlib only, no arguments needed, exit 0
-  = green: main.py (52 checks) membership and firing on the sub-half
-  rows; family_kill.py (118 checks) THEOREM M+'s position bound and
-  firing at K up to 200 on four schedules through theta = 1;
-  entropy_wall.py (15 checks) the free-filler wall with K_0 = 65 on
-  the sqrt witness; n_tail.py (25 checks) LEMMAS T1/T2 closing the
-  K > 90 tail; carrier_weld_check.py (26 checks) the two-level
-  carrier weld with a live re-run of family_kill.py as its source
-  audit.
+  Five exact-integer drivers, stdlib only, exit 0 = green: main.py (52
+  checks) membership and firing on the sub-half rows; family_kill.py
+  (118 checks) THEOREM M+'s position bound and firing at K up to 200 on
+  four schedules through theta = 1; entropy_wall.py (15 checks) the
+  free-filler wall, K_0 = 65 on the sqrt witness; n_tail.py (25 checks)
+  LEMMAS T1/T2 closing the K > 90 tail; carrier_weld_check.py (26
+  checks) the carrier weld, family_kill.py re-run as source audit.
 tags: []
 sources: []
 created: 2026-07-30T22:30:52Z

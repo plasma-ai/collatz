@@ -1,14 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence
 desc: |
-  Five independent checkers: the dichotomy's surviving lemmas and
-  exact densities (the seed-1 kill, the 249,944-prefix exact count),
-  the band-run kill at all seven computable bands with the corrected
-  sheet attribution, the lane-closure relation with the exhaustive
-  A=19 injectivity sweep, the repaired omitted-rule and finite-prefix
-  identities, and the lift-freedom/zero-run-sign/band-vacuity leg
-  (escaping census, per-orbit sign law, -1-in-<2> rung table,
-  pre-period margins), with a seven-mutation scratch-copy audit.
+  Five independent checkers: the dichotomy's surviving lemmas and exact
+  densities (the seed-1 kill, the 249,944-prefix exact count), the
+  band-run kill at all seven computable bands with the corrected sheet
+  attribution, the lane-closure relation with the exhaustive A=19
+  injectivity sweep, the repaired omitted-rule and finite-prefix
+  identities, and the lift-freedom/zero-run-sign/band-vacuity leg, with
+  a seven-mutation scratch-copy audit.
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z

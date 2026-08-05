@@ -1,7 +1,13 @@
 ---
 name: g1_tower/L579_bounded_recycling_exclusion/evidence/verify/README
 title: L579 independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L579 attack harness: the exact rerun
+  command, structural disjointness from the author route (Cartesian
+  (a,b) carry grid covering both signs, exact-fraction telescope
+  product), the per-leg mutation failing inputs, and the
+  integer-power certificate refuting the statement's literal 0.42P
+  asymptotic.
 tags: []
 sources: []
 created: 2026-07-29T23:41:42Z

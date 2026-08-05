@@ -1,7 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence/README
 title: Evidence for carry_nonstabilisation_principle
-desc: ...
+desc: |
+  Section map for the carry non-stabilisation battery —
+  resolve_battery.py's sections A-H (word cross-definitions, THEOREM
+  U's three-route seed identity, the injectivity valuation, the U2
+  peel, THEOREM W invariants, LEMMA M's pullback, the T_pf functional
+  equation and truncation table, the TM-square kill) — with the run
+  command and the byte-reproducibility provenance record for the
+  attack and convergence drivers.
 tags: []
 sources: []
 created: 2026-08-01T03:22:09Z

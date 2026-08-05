@@ -1,15 +1,14 @@
 ---
 name: g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/evidence
 desc: |
-  Four exact-arithmetic legs: smooth_prime_price.py checks the
-  four-term reduction, all 14 subsums, reconstruction, injection seam
-  and pd/J bookkeeping on 1,807 dedup hops; staircase_completion.py
-  certifies the near-critical staircase completions and lifts;
-  independent_audit.py adversarially audits both result files (a
-  dependent leg); independent_check.py re-derives everything on a
-  disjoint battery including the full 2,177-event psi_O audit, the
-  large-J staircase witnesses, and the O = 13 even-tail completion.
-  main.py runs all four and exits 0 iff every RESULT GREEN prints.
+  Four exact legs: smooth_prime_price.py checks the four-term
+  reduction, subsums, reconstruction, and injection/pd bookkeeping on
+  1,807 dedup hops; staircase_completion.py certifies staircase
+  completions and lifts; independent_audit.py audits both result
+  files (a dependent leg); independent_check.py re-derives everything
+  on a disjoint battery (2,177-event psi_O audit, large-J staircase
+  witnesses, O = 13 even-tail completion). main.py runs all four,
+  exiting 0 iff every RESULT GREEN prints.
 tags: []
 sources: []
 created: 2026-07-30T15:57:22Z

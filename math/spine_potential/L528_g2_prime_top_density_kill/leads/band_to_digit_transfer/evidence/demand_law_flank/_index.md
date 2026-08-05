@@ -2,18 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/demand_law_flank
 desc: |
   Exact-integer evidence for the demand-law flank (the root front's
-  independent construction, folded into this lead). main.py
-  (no arguments, exits 0 = green): the greedy word from its threshold
-  rule, formula (11) agreement, band/strip/carry, the cylinder tower
-  walked on T itself, factor counts against the O(q^4) bound, four
-  c = 2 collision certificates, three c-family certificates, the
-  firing condition on real orbit data, and the positive-entropy
-  boundary word. middle_row_checks.py (writes its report to the
-  output directory named by its first argument; run with a scratch
-  path) and mutation_controls.py: the theta = 1/4 bracket word
-  generated exactly, strip, corner membership, four collision
-  certificates, six mutation controls. Stdlib only; every verdict an
-  integer or Fraction comparison.
+  construction folded into this lead): main.py (greedy word, formula
+  (11), band/strip/carry, the cylinder tower on T, factor counts vs
+  O(q^4), collision/c-family certificates, the firing condition on
+  orbit data, the positive-entropy boundary word);
+  middle_row_checks.py and mutation_controls.py (the theta = 1/4
+  bracket word, corner membership, collision certificates, six
+  mutation controls). Stdlib only; integer/Fraction verdicts.
 tags: []
 sources: []
 created: 2026-07-30T16:20:00Z

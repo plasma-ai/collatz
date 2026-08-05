@@ -2,18 +2,13 @@
 name: g0_cycles/L372_area1_shell/doors/two_defect_frontier
 desc: |
   Open door (bar stated): extend the shell exclusion to the metric
-  area-2 shell. The two-distinct-unit-defect leg's dossier (L576)
-  is CANDIDATE-REPAIRED, audit pending: Lemma SZ re-derived at the
-  exact integer predicates 49 q_{j+1} / 16 q_{j+1} after the
-  commissioned audit refuted the old 3.47/2.47 margins (exact
-  0.003433 deficit). The magnitude-2 single-defect leg is LANDED at
-  every magnitude as L587 (candidate proof, tier-1 inputs only,
-  letter-invalid hence cycle-vacuous above magnitude 1). The live
-  frontier is the independent audit of the repaired dossier; the
+  area-2 shell. The two-distinct-unit-defect leg's dossier (L576) is
+  CANDIDATE-REPAIRED, audit pending (Lemma SZ re-derived at exact
+  integer predicates); the magnitude-2 single-defect leg is LANDED as
+  L587. Live frontier: independent audit of the repaired dossier; the
   r >= 3 family is re-classified by the area_r_usable_depth_collapse
-  door (promoted from the area_r_staircase_cover lead). The recorded
-  4-term S-unit premise and the 92.8/76.0 percent split are repaired
-  as unsupported.
+  door. The 4-term S-unit premise and 92.8/76.0 split are repaired as
+  unsupported.
 tags: []
 sources: []
 statement: |

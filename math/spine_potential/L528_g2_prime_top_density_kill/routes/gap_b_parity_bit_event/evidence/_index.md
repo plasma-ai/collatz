@@ -6,9 +6,9 @@ desc: >
   drivers with five mutation teeth, beside the corner-reduction bank's
   14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is
   the shared-nothing exact cylinder/carry/forecast and reduced-value audit
-  with five further discriminating witnesses. Every driver takes an
-  explicit scratch output destination; committed outputs carry no
-  evidentiary weight.
+  with five discriminating witnesses. Every driver takes an explicit
+  scratch output destination; committed outputs carry no evidentiary
+  weight.
 tags: []
 sources: []
 created: 2026-07-31T15:21:56Z
@@ -26,3 +26,8 @@ package rebuilds the cylinder, tape carry, Phi, raw carry, forecast, and
 reduced value ledger without importing the primary probe.
 
 ***
+
+util/ holds the primary probes and verify/ the shared-nothing
+rebuilds; main.py gates the lot. Point every driver at a scratch
+output destination and require exit 0 — committed outputs carry zero
+evidentiary weight.

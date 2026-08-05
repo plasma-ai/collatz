@@ -1,15 +1,15 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/sunit_alignment_bridge
 desc: |
-  The carry run-compresses into pure 2-3-S-units: the cofinal alignment
-  family is a family of S-unit forms with one fixed integer coefficient
-  and O(log^2 t) terms on tower geometry. The bridge now carries ONE open
-  obligation, a growing-term-count p-adic finiteness theorem; the former
-  non-degeneracy obligation is discharged for both tower words at every
-  block and every fixed coefficient, and the injectivity clause is
-  refuted as stated and replaced by an immediate class-count clause.
-  Ineffective conclusions suffice, but the route kills only the stated
-  few-run subspace jaw, not L527 whole.
+  The carry run-compresses into pure 2-3-S-units: the cofinal
+  alignment family becomes S-unit forms with one fixed integer
+  coefficient and O(log^2 t) terms on tower geometry. One open
+  obligation remains, a growing-term-count p-adic finiteness
+  theorem; the non-degeneracy obligation is discharged for both
+  tower words, and the injectivity clause is refuted as stated
+  and replaced by a class-count clause. Ineffective conclusions
+  suffice; the route kills only the few-run subspace jaw, not
+  L527 whole.
 tags: []
 sources: []
 status: open

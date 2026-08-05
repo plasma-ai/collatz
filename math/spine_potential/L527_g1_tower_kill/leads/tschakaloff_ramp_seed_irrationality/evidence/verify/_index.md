@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify
 desc: |
-  Second-cycle survival record: an isolated fresh-context adversarial
-  pass, graded accepted, at which the R1/R2 core survived a second
-  independent hostile cycle — the two-point regrouping identity, the
-  VW threshold algebra with theta* bracketed by exact rationals, cell
-  membership, and R2's q -> q^(k^2) scaling with gamma invariant all
+  Second-cycle survival record: a fresh-context adversarial pass, graded
+  accepted, in which the R1/R2 core survived a second independent cycle —
+  the two-point regrouping identity, the VW threshold algebra with theta*
+  bracketed by exact rationals, cell membership, and R2's scaling all
   verified by a structurally disjoint exact-Fraction route; the SATZ
-  hypotheses checked at the printed source (pages 200-201, pinned scan
-  SHA-256 matching). The import stays conditional exactly as fenced;
-  the strip 1 <= h, h/c <= theta* remains open. No tier move.
+  hypotheses checked at the pinned printed source. The import stays
+  conditional exactly as fenced; the escape strip remains open. No tier
+  move.
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z

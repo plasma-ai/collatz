@@ -4,11 +4,10 @@ desc: |
   The residual lane's first inhabitant record: the lane's kill is a
   BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
   coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
-  the L614 schedule's integer slice; with the exact-law kit (forced
-  3-adic residue, the per-hop 3-adic reset at the Mersenne carry, the
-  two-hop composed congruence with exact defect), the obstruction
-  perimeter proving the lane is exactly one theorem deep, and the
-  priced print gap (slowly-moving versus fully-coupled subspace
+  the L614 schedule's integer slice; carries the exact-law kit (3-adic
+  residue forcing, Mersenne-carry reset, two-hop congruence), the
+  obstruction perimeter proving the lane exactly one theorem deep, and
+  the priced print gap (slowly-moving vs fully-coupled subspace
   technology).
 tags: []
 sources: []

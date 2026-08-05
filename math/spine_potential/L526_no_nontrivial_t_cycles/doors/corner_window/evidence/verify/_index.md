@@ -2,25 +2,30 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify
 desc: |
   Adopted keeper legs from non-author verification cycles of this
-  door's pages -- durable copies of verification evidence that
-  otherwise rides only node scratch. relative_phase_wall_epsilon_
-  keeper.py: the avoid-side epsilon certificate of relative_phase_wall
-  re-derived by the root countersign's disjoint route (stdlib decimal,
-  120 digits cross-checked at 150: g = A ln2 - K ln3 > eps/(1-eps)
-  with eps = 2^-74 + 2^-100, ratio 1.681305), covering the leg the
-  steward harness's hit-side control never exercised; discriminating
-  control --control eps73 (one bit stronger, must fail) exits 1.
+  door's pages — durable copies of verification evidence that
+  otherwise rides only node scratch: the pool9 steward's five-lot
+  report of record, the steward's disjoint Lot-2 audit legs, and
+  relative_phase_wall_epsilon_keeper.py, which re-derives the
+  avoid-side epsilon certificate by the root countersign's disjoint
+  route (eps = 2^-74 + 2^-100), with its discriminating eps73 control
+  that must exit 1.
 tags: []
 sources: []
 created: 2026-08-01T09:15:00Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/relative_phase_wall/_index|relative_phase_wall/]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/relative_phase_wall/_index|relative_phase_wall/]]: The pool9 Lot-2 steward's disjoint verifier legs for the
+relative-phase wall, adopted whole: audit.py re-attacks the wall
+with Smith invariants at composite moduli, definition-level closure
+tests, a fourth exact logarithm decomposition, integer
+autocorrelation tables, and a state-first (7,5) exemplar census —
+every leg passing means the attempted refutations failed; --control
+plants named bad inputs that must be detected.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/relative_phase_wall_epsilon_keeper.py|relative_phase_wall_epsilon_keeper.py]]: ...
 

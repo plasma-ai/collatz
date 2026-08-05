@@ -1,41 +1,34 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional
 desc: |
-  A canonical non-lift completion-reading relation for L568 anchored
-  events, and its exact boundary.  A word seed's inverse-cylinder
-  tape is compared with the periodic L568 digit completion at the
-  carriage/dlog phase; the resulting nonnegative score vanishes
-  exactly on local completion-reading, and the score uses the
-  carriage lift only to recover event identity, never as a
-  threshold.  At (19,12) one positive word selects exactly the four
-  recorded Zone-II v=6 closers, and that zero set is disjoint from
-  the anchor lattice, from cyclic Zone I, and from the forward
-  budget collar at radius rho -- so a sublevel set of a non-lift
-  selector need not be budget-reachable.  The same word reaches 1,
-  and current-rung sheet scores fail cross-rung coherence, so local
-  completion-reading is not residual-orbit reading: a global
-  admissibility gate remains necessary.  Tier-0 author-recorded.
+  A canonical non-lift completion-reading relation for L568
+  anchored events: the score vanishes exactly on local
+  completion-reading.  At (19,12) one positive word selects the
+  four recorded Zone-II v=6 closers, disjoint from the anchor
+  lattice, cyclic Zone I, and the budget collar -- so a sublevel
+  set of a non-lift selector need not be budget-reachable.  The
+  same word reaches 1: local completion-reading is not
+  residual-orbit reading, and a global admissibility gate remains
+  necessary.  Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:48:33Z
-updated: 2026-07-31T16:59:34Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional/evidence/_index|evidence/]]: Four exact stdlib drivers: the main certificate at the recorded
-rungs (the completion-reading relation and its non-lift score, the
-exact (19,12) zero sublevel and its disjointness rows, the (8,5)
-collision, the 13/7153 sign-site, three rung-pair transport rows,
-the 6646-step terminating trajectory of the witness); a separately
-implemented recurrence/carriage replay; a small-modulus sweep of
-the phase and completion identities over every odd conductor up to
-63; and a mutation battery whose seven content controls each exit
-nonzero, including the truncated-constant F7 control.  main.py
-dispatches all four.
+[[g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional/evidence/_index|evidence/]]: Four exact stdlib drivers, dispatched by main.py: the main
+certificate at the recorded rungs (the completion-reading
+relation and its non-lift score, the exact (19,12) zero sublevel
+with its disjointness rows, the (8,5) collision, transport rows,
+the terminating witness trajectory); a separately implemented
+recurrence/carriage replay; a small-modulus sweep of the phase
+and completion identities; and a mutation battery whose seven
+content controls each exit nonzero.
 
 ***
 

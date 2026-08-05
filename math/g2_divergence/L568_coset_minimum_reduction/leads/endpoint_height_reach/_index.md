@@ -1,53 +1,34 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach
 desc: |
-  The non-lift selection hatch is priced, not opened: within the
-  completion-reading semantics, reading a v-zero-run closer at
-  inverse endpoint h forces the reading word's 2-adic seed to carry
-  a one bit at position h, so a word of height l reads only inside
-  ONE one-sided interval anchored at the word's own dlog phase -- a
-  forward collar with |Lambda| = 1 and radius the orbit's archimedean
-  height.  The height and lift budgets are provably incomparable
-  (exact witnesses both ways); the reading splits into a
-  residue-FORCED band inside the rung block and a surgically FREE
-  band above it; and the readable catalog equals the v-bad states of
-  the initial completion window, with nonemptiness decided by the
-  ODD-restricted window minimum (boundary counterexamples pinned).
-  Window continuity of the T-map makes dyadic-scale visits MANDATORY
-  for every divergent orbit at every rung at or above its minimum
-  height, and at those visits the whole read set is determined by
-  the rung residue alone -- no functional, no selection freedom --
-  with an exhaustive residue census at the base rung.  The read
-  coordinate is carried at EVERY endpoint, dlog-free: one division
-  gives the whole carry orbit, an exact head formula with defect
-  eps in {0,1,2}, the endpoint-uniform parity law, and an exact
-  interval decomposition of the per-endpoint count.  Tier-0
-  author-recorded.
+  The non-lift selection hatch is priced, not opened: reading a
+  v-zero-run closer at inverse endpoint h forces a one bit at
+  position h, so each word reads only inside ONE one-sided collar
+  at its own dlog phase.  Height and lift budgets are provably
+  incomparable; the reading splits into forced and free bands;
+  dyadic-scale visits are MANDATORY for divergent orbits, the read
+  set fixed by the rung residue alone; and the read coordinate is
+  carried at every endpoint, dlog-free.  Tier-0 author-recorded.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:48:33Z
-updated: 2026-08-01T02:07:15Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence/_index|evidence/]]: Three exact stdlib batteries: the rung battery (endpoint forcing, the
-height collar, reach, incomparability, the forced/free dichotomy, the
-zone census, and the read-set/windowed-minimum identity in its correct
-boundary form with both counterexample cells and a tight-threshold
-cell pinned); the rung-scale census (window continuity of the T-map,
-mandatory dyadic visits on whole trajectories, and the residue read
-law -- exhaustive over all 2^19 residues at (19,12), documented
-stride at (27,17), witness end-to-end); the clause-12 coordinate
-drivers (the one-division carry orbit, the general-endpoint head
-formula with its eps bound, the endpoint-uniform parity law, the
-interval decomposition and gap table; the eps=0 threshold extension
-with the eps>=1 escape; the strip form's measured vacuity on the
-audit family); and five named mutation controls, each of which must
-die.  main.py dispatches all six.
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence/_index|evidence/]]: Three exact stdlib batteries, dispatched by main.py: the rung
+battery (endpoint forcing, height collar, reach, incomparability,
+forced/free dichotomy, zone census, and the
+read-set/windowed-minimum identity in its correct boundary form);
+the rung-scale census (window continuity, mandatory dyadic
+visits, the residue read law -- exhaustive at (19,12)); and the
+clause-12 coordinate drivers (carry orbit, head formula, parity
+law, interval decomposition).  Five named mutation controls must
+die.
 
 ***
 

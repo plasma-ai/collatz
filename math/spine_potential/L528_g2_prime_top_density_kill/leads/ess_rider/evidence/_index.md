@@ -19,3 +19,9 @@ updated: 2026-07-30T10:37:49Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/evidence/main.py|main.py]]: ...
 
 ***
+
+The single driver probes the ESS rider's vanishing-subsum obligation:
+it enumerates the four-term boxes exhaustively, recombines the
+five/six-term cases, and records the crude "degeneracy implies
+planted" rule's failure with its witness. Committed outputs carry
+zero evidentiary weight; re-run `python3 main.py` and require exit 0.

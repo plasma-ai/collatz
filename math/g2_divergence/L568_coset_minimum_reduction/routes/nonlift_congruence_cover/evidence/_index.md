@@ -30,3 +30,10 @@ engine (engine.py), the orchestrating driver (driver.py), and the
 14-check certificate verifier (verify.py with verify_cover.py).
 
 ***
+
+The congruence-cover battery: one exact driver and one separate
+certificate verifier, run together by main.py into a temporary
+directory and exiting 0 only when the full-period partition, the
+Zone-II license census with its deletion mutation, and the
+five-class witness battery all reproduce. No outputs are committed;
+the figures regenerate on demand.

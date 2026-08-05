@@ -2,26 +2,14 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms
 title: The degree-two carry-form decision
 desc: |
-  The complete decision of the S-degree-<=2 carry-form class as an
-  instrument class for the closure congruence: (1) the universal
-  quadratic collapse -- every quadratic vanishing on the closure
-  hyperplane mod Delta is closure x linear, so the universal proof
-  route is a re-encoding; (2) the fixed-partition trichotomy --
-  re-encoding, pivot realizability, or frozen degeneration, with
-  pivot realizability a small-residue condition on the LINEAR
-  closure form; (3) the vacuity trap -- searching for
-  nonzero-remainder witnesses at the corner is unfalsifiable;
-  (4) locally adaptive cut rules change nothing; (5) word-measurable
-  conditioning (adaptive coefficients or global cut rules at full
-  granularity) is predicate-complete: the class degenerates, no wall
-  or mechanism exists there, and all content is the conditioning
-  predicate, which the class cannot prove; (6) residue factorization
-  -- at every conditioning granularity, all mod-Delta content of any
-  carry-form congruence factors through the single linear pivot
-  congruence; closure is consumable exactly once, and linearly. No
-  branch contains new arithmetic of Delta. The class's surviving
-  Delta-consumption is the linear form's small-residue containment
-  (the linear_form_kernel lead's object). Tier 0, rungs per result.
+  Complete decision of the S-degree-<=2 carry-form class: quadratics
+  vanishing on the closure hyperplane mod Delta are closure x linear;
+  fixed partitions give re-encoding, pivot realizability, or freeze;
+  locally adaptive cuts change nothing; word-measurable conditioning
+  is predicate-complete; all mod-Delta content factors through the
+  linear pivot — closure is consumed once, linearly. The surviving
+  Delta-consumption is the linear form's small-residue containment.
+  Tier 0, rungs per result.
 tags: []
 sources: []
 created: 2026-07-31T08:52:22Z

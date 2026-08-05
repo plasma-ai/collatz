@@ -11,16 +11,27 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-08-05T00:54:49Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/E_V_proof|E_V_proof]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/E_V_proof|E_V_proof]]: Candidate proof, awaiting adversarial audit: for a globally
+depth-bounded plus-lane word with convergent ledger, a
+positive-integer realizer is equivalent to bounded returns of the
+normalized quantity G_j 2^{-rho_j} at infinitely many prefixes —
+the E(V) equivalence grounding the SIGN-RIG leg's separator
+frontier.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/FORMULATION|FORMULATION]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/FORMULATION|FORMULATION]]: The bounded-depth SIGN-RIG leg's formulation, fixed before
+execution: the gate falsifier separating A1's exact top-boundary
+event from the inherited bare-existential reading, the normalized
+bounded-depth event E_V(B) whose bounded returns are equivalent to
+a positive-integer realizer (per E_V_proof.md), and the exhaustive
+CA/CB separator search through all binary codes of length <= 18.
+Exact integer/Fraction arithmetic.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/gate_separator.py|gate_separator.py]]: ...
 

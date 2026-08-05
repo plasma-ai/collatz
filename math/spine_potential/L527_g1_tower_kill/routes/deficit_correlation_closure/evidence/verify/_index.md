@@ -4,14 +4,11 @@ desc: |
   The verdict of record of an isolated fresh-context adversarial pass
   over the pd-horizon package, graded accepted: refuted-as-stated on
   two filed surfaces — the pinned decimal equality 12.2394... is FALSE
-  (exact integer certificates bracket the constant in
-  (12.2392, 12.2393)) and the 5,250,639 site count was not
-  content-gated — while the exact violating-offset certificate, the
-  strict < 12.24 horizon, the pure-tower corollary, the monotone K*(H)
-  decision procedure, the finite word-window consequence, the Z2-FALSE
-  fence, and the kernel-composability calculation all survived. The
-  live route page and evidence carry the adjudicated repairs. No tier
-  move.
+  (exact certificates bracket it in (12.2392, 12.2393)) and the
+  5,250,639 site count was not content-gated — while the
+  violating-offset certificate, the < 12.24 horizon, and the remaining
+  exact legs all survived. The live route page and evidence carry the
+  adjudicated repairs. No tier move.
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z

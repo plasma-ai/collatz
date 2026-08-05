@@ -2,23 +2,15 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall
 title: The relative-phase wall at the corner's full modulus
 desc: |
-  The corner's closure demand is a membership question for a single
-  residue, and the whole translation-invariant instrument family cannot
-  answer it. The corner carry set S(A,K) has at most C(A,K) residues
-  modulo Delta and C(A,K) < 2^(A-74) < Delta, so both a hit phase and an
-  avoiding phase exist with every phase-blind summary held fixed. Walls
-  the phase-blind CVP / covering-radius / transference class at the full
-  modulus (strictly upgrading the recorded (7,5) covering-radius
-  vacuity), and -- by the same token -- the absolute-value circle
-  method, for which the exact constant is sum_{xi != 0} |f(xi)| >=
-  Delta - |S|, so the triangle-inequality count bound is never below 1.
-  Survives the all-block-profiles union (Vandermonde) and the
-  non-wrapping restriction (an m = 2 split closes that crack; the
-  canonical 92-block partition does not). Carries a one-sided
-  translation-invariance pre-filter. Tier 1: survived independent
-  fresh-context adversarial verification whole (isolated verify
-  steward, refutation-failed); the tier-1 standing rests on the
-  parent countersign; rungs per result.
+  The closure demand is one residue's membership; the
+  translation-invariant family cannot answer it: the carry set
+  occupies < 2^(A-74) < Delta residues, so hit and avoiding phases
+  coexist with any phase-blind summary fixed. Walls the
+  CVP/covering-radius/transference class and the absolute-value
+  circle method; survives the all-block-profiles union and the
+  non-wrapping restriction. Tier 1: survived independent
+  fresh-context adversarial verification whole; standing on the
+  parent countersign.
 tags: []
 sources: []
 created: 2026-07-31T10:40:54Z

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:37:49Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence
@@ -23,14 +23,23 @@ updated: 2026-08-04T23:34:06Z
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/main.py|main.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verify/]]: Second-cycle survival record: an isolated fresh-context adversarial
-pass, graded accepted, at which the R1/R2 core survived a second
-independent hostile cycle — the two-point regrouping identity, the
-VW threshold algebra with theta* bracketed by exact rationals, cell
-membership, and R2's q -> q^(k^2) scaling with gamma invariant all
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verify/]]: Second-cycle survival record: a fresh-context adversarial pass, graded
+accepted, in which the R1/R2 core survived a second independent cycle —
+the two-point regrouping identity, the VW threshold algebra with theta*
+bracketed by exact rationals, cell membership, and R2's scaling all
 verified by a structurally disjoint exact-Fraction route; the SATZ
-hypotheses checked at the printed source (pages 200-201, pinned scan
-SHA-256 matching). The import stays conditional exactly as fenced;
-the strip 1 <= h, h/c <= theta* remains open. No tier move.
+hypotheses checked at the pinned printed source. The import stays
+conditional exactly as fenced; the escape strip remains open. No tier
+move.
 
 ***
+
+main.py aggregates the five legs behind the AP-ramp candidate proof and
+its growing-gap extension (exit 0 = green): the collapse/q-difference/
+tail-transport battery, the collapse grid with its integer-form
+valuations, the direct-I_n seam check, the AMV window instance check,
+and the growing-gap two-value theta battery carried by
+growing_gap_theta_check.py. The independently coded legs live under
+util/, the fetched Zudilin and Vaananen sources under assets/, and the
+verify/ lane keeps the second independent cycle's survival record with
+its adopted steward instrument.

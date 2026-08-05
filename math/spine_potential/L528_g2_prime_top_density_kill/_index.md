@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-31T22:32:12Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -37,22 +37,15 @@ sign-repelled supercritical centers, the pd horizon, the
 realizability fence), orientation for the direct kill's deciding
 functional.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf, ranked by the owning front. 1:
-div_face_direct_kill, the map of record (entry 3 = SC_HIRC,
-mechanism space priced). 2: face_freeze_anchor_form, ADOPTED.
-3: board_composition_path, ADOPTED. 4: reset_chain_transience,
-ADOPTED (entry 3's canonical coordinates). 5:
-omega_core_reformulation and 6: pd_word_class_dictionary, live,
-unadopted. 7: occupancy_capacity_squeeze, survey-filed, held.
-8: forced_window_reduction, dead with certificates.
-window_floor_strip_kill: GRADED+ADOPTED (135.1) as a census
-instrument — below the H2 pinch, board_composition_path, F3,
-DIV-CLOSE; above D2; closes the c in (1, 139/138) slice of the
-band map's cells B and D grammar-universally (see
-ledger_census_power_saving on the leads shelf).
-event_stream_reload_floor: open, UNADOPTED, below the census
-instrument until an inter-event cluster charge law is posed
-theoremically; above D2.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf, ranked by the owning front: 1
+div_face_direct_kill, the map of record; 2
+face_freeze_anchor_form, 3 board_composition_path, 4
+reset_chain_transience (each ADOPTED); 5 omega_core_reformulation
+and 6 pd_word_class_dictionary, live, unadopted; 7
+occupancy_capacity_squeeze, survey-filed; 8
+forced_window_reduction, dead. Off-rank: window_floor_strip_kill,
+graded+adopted census instrument closing the (1, 139/138) band
+slice; event_stream_reload_floor, open, below it.
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z
-updated: 2026-08-01T01:47:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/consecutive_chain_conductor_recycling/evidence
@@ -21,7 +21,13 @@ updated: 2026-08-01T01:47:30Z
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/consecutive_chain_conductor_recycling/evidence/chain_probe.py|chain_probe.py]]: ...
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/consecutive_chain_conductor_recycling/evidence/moment_bridge_audit|moment_bridge_audit]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/consecutive_chain_conductor_recycling/evidence/moment_bridge_audit|moment_bridge_audit]]: Scope audit for the consecutive-chain reduction: it makes the
+within-prime repeat-hit component exact and one-dimensional but does
+not identify the lcm negative moment with a second moment — prime
+powers and cross-prime coupling are independent layers, each with an
+exact counterexample, so a usable bridge still needs the chain law
+at every p^e, a first-hit law, and a joint-prime assembly under the
+survivor conditioning.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/consecutive_chain_conductor_recycling/evidence/moment_bridge_audit.py|moment_bridge_audit.py]]: ...
 

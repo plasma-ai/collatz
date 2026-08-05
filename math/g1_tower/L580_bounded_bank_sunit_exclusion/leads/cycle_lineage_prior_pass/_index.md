@@ -2,17 +2,13 @@
 name: g1_tower/L580_bounded_bank_sunit_exclusion/leads/cycle_lineage_prior_pass
 desc: |
   Report of facts from the Steiner/Simons–de Weger/Hercher cycle
-  lineage, primaries fetched: the founding and current Baker-method
-  applications to 3x+1 are cycle-closed at every load-bearing step;
-  no per-hop or open-window statement, no digit/run-structure
-  anticipation of the two-run collapse, no anchor-block/stretch-exit
-  vocabulary. The lineage's reduction technology (champion tables,
-  inhomogeneous lattice reduction) is the transportable half. The
-  divergent-side sweep is complete: the Evertse/ESS reverse citation
-  graph touches 3x+1 at exactly one non-load-bearing point, and the
-  three published non-cycle linear-forms contacts (conditional,
-  measure-side, permutation-cycle-side) touch none of this claim's
-  exclusions.
+  lineage, primaries fetched: every load-bearing Baker-method step is
+  cycle-closed — no per-hop or open-window statement, no anticipation
+  of the two-run collapse, no anchor-block vocabulary — the
+  transportable half is the reduction technology. Divergent-side
+  sweep complete: the Evertse/ESS reverse citation graph touches 3x+1
+  at one non-load-bearing point; the three non-cycle linear-forms
+  contacts touch none of the claim's exclusions.
 tags: []
 sources: []
 status: open

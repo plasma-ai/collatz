@@ -1,33 +1,32 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy
 desc: |
-  Tier-0 obstruction record: the TAPE bridge's canonical numerator is
-  an equidistributed bijective image of the parity prefix. The
-  existential weld is vacuous, the canonical weld is false, and the
-  lift-freedom theorem closes the prefix-determined rule axis (every
-  predicate realizable; height budget H < D is the priced reopening).
-  The band-run obstruction survives with its sheets re-attributed via
-  the zero-run sign lemma, and the band-vacuity theorem reclassifies
-  the band route as a restatement of L527 on the integer slice.
+  Tier-0 obstruction record: the TAPE bridge's canonical numerator is an
+  equidistributed bijective image of the parity prefix. The existential
+  weld is vacuous, the canonical weld is false, and the lift-freedom
+  theorem closes the prefix-determined rule axis (every predicate
+  realizable; H < D the priced reopening). The band-run obstruction
+  survives, sheets re-attributed by the zero-run sign lemma, and band
+  vacuity reclassifies the band route as L527 restated on the integer
+  slice.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:27:09Z
-updated: 2026-07-30T22:09:24Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/_index|evidence/]]: Five independent checkers: the dichotomy's surviving lemmas and
-exact densities (the seed-1 kill, the 249,944-prefix exact count),
-the band-run kill at all seven computable bands with the corrected
-sheet attribution, the lane-closure relation with the exhaustive
-A=19 injectivity sweep, the repaired omitted-rule and finite-prefix
-identities, and the lift-freedom/zero-run-sign/band-vacuity leg
-(escaping census, per-orbit sign law, -1-in-<2> rung table,
-pre-period margins), with a seven-mutation scratch-copy audit.
+[[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/_index|evidence/]]: Five independent checkers: the dichotomy's surviving lemmas and exact
+densities (the seed-1 kill, the 249,944-prefix exact count), the
+band-run kill at all seven computable bands with the corrected sheet
+attribution, the lane-closure relation with the exhaustive A=19
+injectivity sweep, the repaired omitted-rule and finite-prefix
+identities, and the lift-freedom/zero-run-sign/band-vacuity leg, with
+a seven-mutation scratch-copy audit.
 
 ***
 

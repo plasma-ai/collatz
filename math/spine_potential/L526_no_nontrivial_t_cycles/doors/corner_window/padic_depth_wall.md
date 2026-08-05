@@ -2,20 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall
 title: The p-adic depth wall at the corner's pivot cell
 desc: |
-  The carry target's local structure is exactly the dynamics. Modulo 2^h the
-  cell's carry set has an exact support-and-multiplicity law whose decode is
-  the forward Collatz orbit (the classical Terras-Everett parity-vector
-  bijection in carry coordinates); modulo 3^m it reads only the top m
-  exponents and its decode is the branching backward orbit. Both directions
-  are therefore orbit simulation, and both are closed: the 2-adic one is
-  priced (union-bound deficit at least 9.8e19 bits at every depth), and the
-  3-adic one is empty by theorem below depth A/6 -- its reachable set is
-  exactly the residues coprime to 3 -- leaving only the depth where it is the
-  whole problem. Every invertible modulus is blind by theorem as well: for
-  gcd(M,6) = 1 up to the slack bound min(K,A-K)+1 ~ 1.2e20 the carry set
-  covers all of Z/M, so no such modulus excludes anything. With L573's fixed-prime fence, L5 and the relative-phase wall, every
-  local direction at the corner is dynamics, fenced or walled -- what survives
-  for the containment demand is a global oriented comparison at the full
+  The carry target's local structure is exactly the dynamics: mod 2^h
+  the carry set decodes to the forward orbit (Terras-Everett), mod
+  3^m to the branching backward orbit. Both are closed — the 2-adic
+  one priced (deficit >= 9.8e19 bits), the 3-adic one empty by
+  theorem below depth A/6 — and every invertible modulus up to
+  ~1.2e20 is blind. Every local direction is thus dynamics, fenced or
+  walled; the survivor is a global oriented comparison at the full
   modulus. Tier 0, rungs per result.
 tags: []
 sources: []

@@ -1,14 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/evidence/verify
 desc: |
-  The verdict of record of a pooled isolated fresh-context adversarial
+  Verdict of record of a pooled isolated fresh-context adversarial
   pass on this lead's evidence surface, graded accepted:
-  refuted-as-stated on the evidence gate alone — the exact 34,502
-  endpoint-bound/endpoint-identity instance count was ungated (an
-  isolated n_alpha += 2 printed 69,004 with the aggregator still "all
-  legs green"). No mathematical defect: the L614-informs fence and the
-  qualified C6 import-certificate scope survived, and the lead consumes
-  L379/THEOREM U and L577(E) in TENDING form, both matching the live
+  refuted-as-stated on the evidence gate alone — the 34,502
+  endpoint-instance count was ungated (a doubling mutation left the
+  aggregator green). No mathematical defect: the L614-informs fence
+  and qualified C6 import-certificate scope survived, and the
+  TENDING-form L379/THEOREM U and L577(E) consumptions match live
   cards. The regating repair is the OPEN ITEM on the lead page.
 tags: []
 sources: []

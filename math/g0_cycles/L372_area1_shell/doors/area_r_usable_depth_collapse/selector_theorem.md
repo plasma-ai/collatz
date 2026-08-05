@@ -6,13 +6,9 @@ desc: |
   (thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
   three UC_mS(j,3) clauses at every depth passing the exact ladder
   window (W), the coefficient gap (G), and cross-conductor coprimality
-  — (H4), the finite tie datum, is DELETED: h4_level_free (candidate)
-  proves its inequalities automatic at every W1-admissible depth except
-  the single adjacent pattern m = 2, a_j = 1, where the datum is false
-  on the live ladder and the conclusion survives regardless — uniform
-  as an implication over convergent levels j >= 8; existence of such a
-  depth at every level is not claimed. Checker:
-  evidence/depth_free/selector_certify.py.
+  — (H4), the finite tie datum, is DELETED (h4_level_free). Uniform as
+  an implication over convergent levels j >= 8; existence of such a
+  depth at every level is not claimed.
 tags: []
 sources: []
 created: 2026-07-30T09:16:32Z

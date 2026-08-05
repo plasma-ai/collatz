@@ -2,14 +2,13 @@
 name: g1_tower/L613_pair_uniform_census_rate/evidence/verify
 desc: |
   The keeper harness of the pooled independent docket pass whose
-  adversarial audit adjudicated the pre-repair card refuted-as-stated
-  -- clause (f)'s even-M threshold was only sufficient, not exact, and
-  the finite Eulerian word does not by rotation prove an
-  infinite-sequence onset/rarity no-go -- while the orbit-free pair
-  count, vertical-family bound, orbit census, diversity inequality,
-  window-record law, finite Eulerian sharpness construction, and
-  square-root ceiling survived; the repaired card consumed those
-  findings.
+  audit adjudicated the pre-repair card refuted-as-stated -- clause
+  (f)'s even-M threshold was only sufficient, not exact, and the
+  Eulerian word cannot by rotation prove an infinite-sequence
+  onset/rarity no-go -- while the orbit-free pair count,
+  vertical-family bound, orbit census, diversity inequality,
+  window-record law, Eulerian sharpness construction, and square-root
+  ceiling survived; the repaired card consumed those findings.
 tags: []
 sources: []
 created: 2026-07-30T19:22:50Z

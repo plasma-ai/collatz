@@ -1,17 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/defect_word_supply_classification
 desc: |
-  Dead lead (dead at creation, obstruction on its face): reading the
-  g0 staircase/W2S collapse at the coset object, the bounded-defect
-  word supply was to be the "supply classification predicting the
-  unplanted minima" the planted grave's reopening condition asks
-  for. It is not: the coverage predicate is vacuous — the pooled
-  depth-<=3 formal supply is <2>-surjective at all 27 witness
-  conductors of the A,K <= 12 grid (null control: 1097/1097
-  non-targets covered identically) and, certified by discrete logs,
-  at every rung of L568's own nine-rung ladder (depth <= 2,
-  I <= 1920). Filed so the next reader of the reopening clause does
-  not rebuild it.
+  Dead lead (dead at creation, obstruction on its face): the
+  bounded-defect word supply was to be the "supply classification
+  predicting the unplanted minima" the planted grave's reopening
+  condition asks for. It is not: the coverage predicate is vacuous
+  — the pooled depth-<=3 formal supply is <2>-surjective at all 27
+  witness conductors of the A,K <= 12 grid and at every rung of
+  L568's own nine-rung ladder. Filed so the next reader of the
+  reopening clause does not rebuild it.
 tags: []
 sources: []
 status: dead

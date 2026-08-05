@@ -2,34 +2,35 @@
 name: models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence
 desc: |
   Machine evidence for the minimal-gap object: the residue decoder;
-  the offset compiler built from its displayed formulas, step-exact
-  on two toys and five machines it was not tuned on, with
-  integrality and positivity on whole residue classes and 6Q
-  confirmed as the least semantic period; mutation falsifiability;
-  the sign-site counts plus the machine that produces a +1
-  intercept; the purely multiplicative compiler with all intercepts
-  zero; the single-completion fence on 1458 prime-power tuples; the
-  modulus-axis facts; the completed state-sharing fence's exact
-  six-phase slope table, 22400-row DEC-target grid, bisimilar
-  division-cascade control, solved re-derivation with nothing
-  hard-coded, and 75005-compiler non-vacuous sweep; the least
-  modulus attained at exactly 6 b(P) within the coupled m=6Q
-  discipline; and the grade boundary --
-  the certified orbit-only witness at m = 6 against 6 b(P) = 12,
-  the 27000-case profile grid, and the 3897-witness census.
+  the offset compiler rebuilt from displayed formulas, step-exact on
+  untuned machines, 6Q the least period; mutation falsifiability; the
+  sign-site counts; the purely multiplicative compiler; the
+  single-completion fence on 1,458 prime-power tuples; the
+  modulus-axis facts; the state-sharing fence (solved re-derivation,
+  75,005-compiler sweep, least modulus 6 b(P)); and the grade
+  boundary (orbit-only witness, profile grid, census).
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-31T06:06:58Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence
 
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/_index|..]]
 
-[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/checks/_index|checks/]]: ...
+[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/checks/_index|checks/]]: Exact-arithmetic check programs for the lead's fences and repairs:
+the repaired modulus-1 identity, totalization bridge, and
+coupled-6Q scope; the bounded-microcode masking and radical fence
+probes with the repaired T' threshold; the two-adic island probe;
+the five-class floor, screen, and decidable checks; b(U_2) from its
+table; and the leg-B orbit check — with planted-fault mutation
+audits that must exit nonzero.
 
-[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/data/_index|data/]]: ...
+[[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/data/_index|data/]]: Committed input data for the minimal-gap object's evidence: the
+transcribed instruction table of Ivanov's U_2, the one input the
+driver reads rather than derives; the checks recompute its
+270-class bisimulation quotient from this table.
 
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/main.py|main.py]]:
 entry point; exit 0 = green. Runtime a few minutes (`--quick`: a few seconds,

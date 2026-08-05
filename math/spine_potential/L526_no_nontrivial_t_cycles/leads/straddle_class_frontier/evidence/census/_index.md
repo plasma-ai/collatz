@@ -18,3 +18,7 @@ updated: 2026-07-29T19:48:53Z
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/census/main.py|main.py]]: ...
 
 ***
+
+One exhaustive engine: every r = 2 unit-defect configuration at
+j = 5, 6, 7 classified by the T/H window, with each fired certificate
+re-checked exactly and per-class residuals printed.

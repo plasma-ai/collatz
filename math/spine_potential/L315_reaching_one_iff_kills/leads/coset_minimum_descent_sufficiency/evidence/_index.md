@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:16:32Z
-updated: 2026-08-01T09:32:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/evidence
@@ -22,14 +22,14 @@ updated: 2026-08-01T09:32:13Z
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/evidence/normal_form.py|normal_form.py]]: ...
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/evidence/verify/_index|verify/]]: Fresh-parameter refutation leg from the commissioning chain's own
-detached hostile pass: an independent implementation of the card's
-displayed definitions (imports no filed evidence code) attacking the
-section-10 equivalence both directions, the two-rung decoder at a
-fresh height, the normal form, the K_B obstruction at z=3, and the
-congruence ghost.  Author-side under the tier law — one grading
-cycle at the commissioning pen, NOT an independent steward cycle;
-the card stays tier 0.  Exit 0 = all fresh-parameter checks pass.
+[[spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/evidence/verify/_index|verify/]]: Fresh-parameter refutation leg from the commissioning chain's detached
+hostile pass: an independent implementation of the card's displayed
+definitions (imports no filed evidence code) attacking the section-10
+equivalence both directions, the two-rung decoder at a fresh height,
+the normal form, the K_B obstruction at z=3, and the congruence
+ghost.  Author-side under the tier law — one grading cycle at the
+commissioning pen, not an independent steward cycle; the card stays
+tier 0.
 
 ***
 

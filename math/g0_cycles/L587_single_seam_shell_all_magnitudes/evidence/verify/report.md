@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/report
 title: 'Independent verification report: area-2 shell docket'
-desc: ...
+desc: Independent verification report for the area-2 shell docket (L587 and L576, plus the W2S implementation sweep), judged from a pinned commit by verifier-owned harness legs -- the L587 pinned artifact is refuted-as-stated pre-adjudication, with the surviving legs recorded; no tier change is made.
 tags: []
 sources: []
 created: 2026-07-30T09:47:37Z

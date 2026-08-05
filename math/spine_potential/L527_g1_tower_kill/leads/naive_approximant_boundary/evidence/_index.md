@@ -20,3 +20,13 @@ denominators, the exact error-valuation law, and the crossover sign
 pattern. Run: `python3 naive_boundary_check.py`; expect ALL PASS.
 
 ***
+
+A single exact checker, naive_boundary_check.py, backs the
+naive-approximant boundary lead: it verifies 2-adically (to at least
+900 bits) that the closed form for the ray value equals the direct
+per-'1' series, that the partial sums have denominators exactly
+3^{D_{i-1}} in lowest terms with error valuation exactly D_i + i - 1,
+and that the crossover deficit sign pattern falls out of integer power
+comparisons. Stdlib only; exit 0 is the green gate. Survived-probe
+evidence for finite identities — it proves nothing beyond what it
+checks.

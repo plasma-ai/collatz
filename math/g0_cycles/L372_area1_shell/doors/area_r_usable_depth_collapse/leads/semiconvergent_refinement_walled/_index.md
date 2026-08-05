@@ -2,20 +2,14 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled
 title: "Walled: consecutive semiconvergent refinement shrinks no demand"
 desc: |
-  Walled lead (tier 0). The precisely defined consecutive-refinement
-  variant -- insert intermediate-fraction depths inside a {1,2}-run
-  with the same activation law N(P,P') = P' - 3P - 21 -- adds no
-  W1-active depth (both refined budgets are negative symbolically,
-  from P_- < P alone), and the sign-uniform outer extension to
-  semiconvergent cells is FALSE: the (11,7) cell is Delta-negative
-  (2^11 - 3^7 = -139) and carries the realized 3n-1 seven-cycle of 17
-  (rho = 2363 = 17*139). Walling brick: prose judgment plus the exact
-  twin witness (the transportability doctrine), not a theorem
-  citation. Reopening condition: a semiconvergent program that is
-  Delta>0-scoped or exception-classifying (the filed semiconvergent
-  shell route), never a DE(b) demand shrink. Evidence: the door's
-  evidence/depth_free/demand_set_output.json, key
-  semiconvergent_variant_verdict.
+  Walled lead (tier 0). The consecutive-refinement variant — insert
+  intermediate-fraction depths inside a {1,2}-run — adds no W1-active
+  depth (both refined budgets negative symbolically), and the
+  sign-uniform outer extension to semiconvergent cells is FALSE: the
+  Delta-negative (11,7) cell carries the realized 3n-1 seven-cycle of
+  17. Walling brick: prose judgment plus the twin witness. Reopening:
+  a Delta>0-scoped or exception-classifying semiconvergent program,
+  never a DE(b) demand shrink.
 tags: []
 sources: []
 status: dead

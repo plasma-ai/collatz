@@ -4,9 +4,8 @@ desc: |
   One stdlib exact-integer gate, main.py: the display-repair
   inequality 2^(Delta*S) > M_pi^L over every primitive supercritical
   pattern of periods 2..12 (the power form is unsatisfiable); the
-  14-row calibration table re-certified from scratch (multiply-back +
-  Miller-Rabin factorizations, power-check + minimality orders,
-  indices, coarse minima + criterion flags, all-r phase flags); the
+  14-row calibration table re-certified from scratch
+  (factorizations, orders, indices, minima, phase flags); the
   min_k = 2^Delta*ceil(M/2^S) closed form on every row; the 46075
   datum |V_1| = 719, |V_2| = 10 by direct enumeration and the
   m-dual, agreeing. ~0.4 s; exit 0 = green.

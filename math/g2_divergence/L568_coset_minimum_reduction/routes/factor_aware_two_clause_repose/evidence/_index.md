@@ -29,3 +29,10 @@ updated: 2026-07-31T06:35:17Z
 [[g2_divergence/L568_coset_minimum_reduction/routes/factor_aware_two_clause_repose/evidence/verify_certificates.py|verify_certificates.py]]: ...
 
 ***
+
+The two-clause re-pose legs: the exact census generator, the
+FA-L1/FA-L2 calibration script with its recorded output, and the
+even-(11,17) tower probe whose Pocklington certificate tree is
+checked by a dependency-free verifier — the fast leg reruns
+verify_certificates.py against tower_certificates.json without
+regenerating the tower.

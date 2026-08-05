@@ -3,13 +3,13 @@ name: g2_divergence/L568_coset_minimum_reduction/leads/r_shadow_law
 desc: |
   Exact structure on the three-field transport coordinate of
   anchor_transport_inventory: the shadow residue obeys
-  r = -u * D^{-1} (mod D_prev); the offset-fixing replica shift acts
-  on it by multiplicative rotation; the q = D_prev label family is
-  the fiber-rigid zero-section and carries 3 of 4 witness minimal
-  anchors at the base rung; value windows at one rung are r-windows
+  r = -u * D^{-1} (mod D_prev); the offset-fixing replica shift
+  acts by multiplicative rotation; the q = D_prev label family is
+  the fiber-rigid zero-section, carrying 3 of 4 witness minimal
+  anchors; value windows at one rung are r-windows
   at the next through a unit multiplier.  One-line proofs each,
-  exhaustively verified over all 61,380 service cells.  Lead
-  language throughout.
+  exhaustively verified at the 61,380 service cells.  Lead language
+  throughout.
 tags: []
 sources: []
 status: open

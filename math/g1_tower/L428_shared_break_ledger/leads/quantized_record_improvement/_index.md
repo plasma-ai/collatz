@@ -6,10 +6,9 @@ desc: |
   cluster-vs-spacing pigeonhole consuming TENDING (QRI-2). The literal
   QRI-1 census object is falsified by exact enumeration — the
   unconditioned entry-coset tree has a prefix-independent geometric
-  exit law and an unbounded literal completion count — so the design's
-  open obligations are the depth-only quotient's 2-adic rigidity
-  bridge and QRI-2's consumption of the orbit-conditioned entry
-  multiset.
+  exit law and an unbounded completion count — leaving open the
+  depth-only quotient's 2-adic rigidity bridge and QRI-2's
+  consumption of the orbit-conditioned entry multiset.
 tags: []
 sources: []
 status: open

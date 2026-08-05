@@ -2,26 +2,32 @@
 name: spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem
 desc: |
   The post-tape entry theorem (candidate proof; tier 0): 2-adic
-  steering of the Mersenne exit depth (Lemma S) makes the FIRST link
-  of the whole-history chain compliant at every threshold V on the
+  steering of the Mersenne exit depth (Lemma S) makes the first
+  whole-history link compliant at every threshold V on the
   zero-prelude family n = 2^{2q}−1 — a depth-D entry anchor, every
-  later pd anchor post-tape, at log cost. Corollary C's conditional
-  m-block chain constructs a k=2 witness at V=1 (q = 1183,
-  n = 2^{2366}−1); the localization pins the open pivot to exactly
-  one consecutive-pd link past the seed horizon. Nothing controls
-  Q_{p_1}; no divergence statement; no H1 progress.
+  later pd anchor post-tape, at log cost. Corollary C constructs a
+  k=2 witness at V=1 (n = 2^{2366}−1); localization pins the open
+  pivot to one consecutive-pd link past the seed horizon. Nothing
+  controls Q_{p_1}; no divergence statement; no H1 progress.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-07-30T19:05:28Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/evidence/_index|evidence/]]: Executable face of THEOREM W: main.py Hensel-computes the steering
+constant u*, checks the family's finite content (W2)-(W4) by modular
+arithmetic at a ladder of thresholds, fully executes small members
+against (W1)-(W6), fires mutation controls, and demonstrates the
+m-block conditional chain at V=1; util/mersenne_witnesses.py
+independently verifies the constructed Mersenne k=2 witnesses and
+the hijack window bound. Exact integers throughout, no third-party
+imports.
 
 ***
 

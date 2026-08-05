@@ -27,3 +27,8 @@ visible-affine died 47/100 block tests with both exact controls
 passing.
 
 ***
+
+One probe flanked by its formulation and verdict notes: the
+channelized q-Lucas law against the scalar and visible-affine
+instantiations, with both exact controls named up front. The committed
+log is provenance only — re-run the probe; exit 0 is green.

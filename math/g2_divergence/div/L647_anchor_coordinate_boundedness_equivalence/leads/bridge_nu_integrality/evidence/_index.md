@@ -1,18 +1,14 @@
 ---
 name: g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality/evidence
 desc: |
-  Three exact legs in one driver: the bridge-identity battery on all
-  7,380 block words of length <= 4 over (d,g) in {1,2,3}^2 (carry
-  weld, odd cylinder residue, prefix realization, A1, monotonicity,
-  finite corner/WordH1 and ones-position-cap calibrations); the
-  complete 2^14 rep-clock census (32,766 nonempty tree nodes, raw
-  minimum 39,000,094,439 at code 11010011100111, exact twin floor 5);
-  and the rung-shadow cargo validator (all 376 adopted strict-deadline
-  equality anchors with appended no-jump ladders, eight abstract
-  strictness edges, the corrected carry bound c_w <= 3^p - 2^p
-  exhaustive through length 12).  Beside them, the standalone verify
-  leg for the unconditional A1 discharge (all 524,286 parity words to
-  length 18, the proof mechanism asserted cell by cell).
+  Three exact legs in one driver: the bridge-identity battery on
+  all 7,380 block words of length <= 4 (carry weld, odd cylinder
+  residue, prefix realization, A1, monotonicity, calibrations); the
+  complete 2^14 rep-clock census; and the rung-shadow cargo
+  validator (all 376 adopted strict-deadline anchors, abstract
+  strictness edges, the corrected carry bound exhaustive through
+  length 12).  Beside them, the standalone verify leg for the
+  unconditional A1 discharge (524,286 parity words).
 tags: []
 sources: []
 created: 2026-08-01T06:00:00Z
@@ -42,3 +38,11 @@ families to Gamma ~ 7303, and the B1 corollary on 60,047
 real-orbit cells.
 
 ***
+
+Three exact legs behind main.py — the bridge-identity battery, the
+rep-clock census recomputed from scratch against the adopted record,
+and the strict-deadline cargo validator — plus the standalone
+verify/ leg exhausting the unconditional A1 discharge. Courtesy
+transcripts are driver-written and never committed; the historical
+completeness enumeration is adopted asset scope, not re-enumerated
+here.

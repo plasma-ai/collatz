@@ -1,19 +1,14 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency
 desc: |
-  Tier-0 sufficiency lead.  The orbit-free condition K_cmd asks every integer
-  seed z >= 3 for a finite two-rung keyhole reading whose decoded +1 carry
-  lands, after an exact power-of-two lift, on a strictly smaller minimum of a
-  doubling coset modulo the S-unit conductor 2^N-3^k.  The integer lift turns
-  coset congruence into an actual zero segment; strong descent separately kills
-  L526, L527, and L528, and L315 gives Collatz.  The condition is equivalent to
-  Collatz: a terminating seed uses the terminal principal coset.  The descent
-  clause has a canonical normal form (coset minimum = odd part of the endpoint,
-  lift exponent forced), under which the certificate engine is the classical
-  stopping-time reduction in a new orbit-free coordinate; the natural stronger
-  predecessor K_B (non-principal witness) is refuted by the parity of coset
-  minima.  Thus this is an implication certificate and a distinct coordinate
-  vehicle, not a truth reduction or a claimed resolution.
+  Tier-0 sufficiency lead.  The orbit-free condition K_cmd asks every
+  integer seed z >= 3 for a finite two-rung keyhole reading whose
+  decoded +1 carry lands, after an exact power-of-two lift, on a
+  strictly smaller minimum of a doubling coset modulo 2^N-3^k.
+  Descent kills L526/L527/L528, L315 gives Collatz, and the condition
+  is equivalent to Collatz.  Under the canonical normal form the
+  certificate engine is the classical stopping-time reduction.  A
+  coordinate vehicle, not a truth reduction.
 tags: []
 sources: []
 status: open

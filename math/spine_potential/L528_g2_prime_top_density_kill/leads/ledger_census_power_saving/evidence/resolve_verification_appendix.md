@@ -1,7 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/evidence/resolve_verification_appendix
 title: RESOLVE verification appendix — 135.1 (for the ledger_census_power_saving lead's evidence)
-desc: ...
+desc: |
+  Verification appendix for the independent resolve_independent.py
+  pass: the 138/139 exponent audit as exact integer inequalities, the
+  KS-LEDGER absolute bound by an independent closed form, the
+  crossing table at two fresh points, the increment identity and
+  MASTER by independent code, and the corrected negative-control
+  crossover J = 5611. Warrants no tier; a re-run prints ALL PASS and
+  exits 0.
 tags: []
 sources: []
 created: 2026-07-31T22:32:12Z

@@ -1,41 +1,33 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure
 desc: |
-  The strip closure at zero entropy: would deliver that every
-  DIV*-and-H1 word with margin O(log N) and zero factor-complexity
-  entropy has no positive-integer realization, upgrading the W-star
-  single-word kill to a class statement and pinning the strip
-  residual to the entropy cell h(1+c) >= 1. GRADE OF RECORD: the
-  proof shape as displayed is REFUTED -- S_N <= N/3 needs a P-floor
-  the one-sided margin does not supply, and the defect is inhabited
-  by an explicit zero-entropy strip word with S_N > N/3 and
-  superpolynomial height; the route stays open and the would-deliver
-  is NOT withdrawn. The surviving repair restates the proof step as
-  (F) at the complexity address, where the fence's THEOREM 1 does
-  the killing; THEOREM Q proves the witness's quadratic complexity
-  p_w(K) = O(K^2) by rotation coding, so its C_fire placement is a
-  candidate proof, not a measurement. Rides the exclusion law's own
-  audit gate. Lead language throughout.
+  Strip closure at zero entropy: would deliver that no DIV*-and-H1
+  word with O(log N) margin and zero factor entropy has a
+  positive-integer realization, upgrading the W-star kill to a
+  class statement; residual: the entropy cell h(1+c) >= 1. GRADE
+  OF RECORD: the displayed proof shape is REFUTED (S_N <= N/3
+  lacks a P-floor; the defect is inhabited), but the route stays
+  open and the would-deliver is not withdrawn: the repair restates
+  the step at the complexity address. Lead language.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-07-31T02:49:32Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/_index|evidence/]]: Two exact-integer drivers, stdlib only, no arguments needed, exit 0
-= green: strip_gap_probe.py (13 checks) the inhabited defect -- the
-greedy strip word's exact endpoint band, minimal recoveries,
-decreasing anchor scores, positive clearances, finite DIV* floors,
-and the direct failure of the route inference S_N <= N/3;
-strip_complexity_quadratic.py (8 checks) THEOREM Q's finite shadow
--- the {D_j - 1, D_j} recovery law, the rotation-coding window
-count against an iid control, p(K) <= 20 K^2, the deep-region
-shape count, and the falling log2 F(K).
+[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/_index|evidence/]]: Exact-integer drivers, stdlib only, exit 0 = green:
+strip_gap_probe.py checks the inhabited defect (the greedy strip
+word's endpoint band, minimal recoveries, decreasing anchor
+scores, positive clearances, finite DIV* floors, and the direct
+failure of the route inference S_N <= N/3);
+strip_complexity_quadratic.py checks THEOREM Q's finite shadow;
+wf_skeleton_probe.py and h1_derivation carry the W_F skeleton's
+probe and its candidate H1 proof.
 
 ***
 

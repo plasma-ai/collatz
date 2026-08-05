@@ -2,30 +2,31 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism
 desc: |
   Open lead: the corner census's adverse-selection correction has a
-  mechanism -- survivors of the exact descent+budget cuts are
-  Cramer-tilted meanders at the corner's own density 1/log2(3), their
-  kill price obeys an exact Wald first-passage identity, and five
-  recorded production numbers reproduce from the two-parameter
-  fluctuation model with zero fitted constants. The (v,B)-grid half of
-  the instrument offer is adjudicated: no multiplicative bridge of
-  either sign exists (exact integer witnesses), and the census growth
-  exponent has a candidate exact determination H_2(log_3 2) with
-  certified band 1.9318130 < mu < 1.9318132 (evidence landed under
-  evidence/). The one-page optional-stopping note remains the missing
-  half for a theorem-grade census price curve. Lead language
-  throughout.
+  mechanism — descent+budget survivors are Cramer-tilted meanders,
+  kill price obeys a Wald first-passage identity, and five production
+  numbers reproduce with zero fitted constants. The (v,B)-grid half
+  is adjudicated: no multiplicative bridge exists, and the growth
+  exponent has a candidate determination H_2(log_3 2), certified
+  band. The optional-stopping note is the missing half of a
+  theorem-grade curve. Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-07-31T00:01:17Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism/evidence/_index|evidence/]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism/evidence/_index|evidence/]]: Exact evidence for the lead's (v,B)-grid adjudication, sign-neutral
+class bookkeeping throughout: main.py certifies the rate theorem
+lim h^-1 log2 N_h = H_2(log_3 2) with the corrected band and the
+production-integer reproductions; bridge_horns.py closes both horns
+of the multiplicativity question with exact integer witnesses;
+uniform_c.py prices the uniform-constant variant that would still
+deliver a finite-to-asymptotic bridge.
 
 ***
 

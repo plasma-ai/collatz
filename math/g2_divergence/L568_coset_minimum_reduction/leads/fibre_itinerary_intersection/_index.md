@@ -1,18 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/fibre_itinerary_intersection
 desc: |
-  Exact identity chain (candidate, tier 0): the digit-restricted fibre
-  count |V_k(q)| equals the count of residues rho in (0,q) whose
-  inverse-doubling parity itinerary vanishes at the k*L forced
-  positions -- the anchored problem dissolves into unanchored x2-orbit
-  conditions mod q -- and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
-  on the M_pi-part via the genesis relation 2^S == 3^Delta.  Verified
-  by four independent implementations at every enumerable decided row
-  and by complete split enumeration at all fourteen; j = Delta is
-  generic (not an outlier) at the four small rows, so the reduced ask
+  Exact identity chain (candidate, tier 0): the digit-restricted
+  fibre count |V_k(q)| equals the count of residues rho in (0,q)
+  whose inverse-doubling parity itinerary vanishes at the k*L
+  forced positions, and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
+  on the M_pi-part.  Verified by four independent implementations;
+  j = Delta is generic at the four small rows, so the reduced ask
   is a genericity statement under the folding fence.  Serves
-  fibre_lattice_repulsion_svp's zero-anchor successor.  Lead language
-  throughout.
+  fibre_lattice_repulsion_svp's zero-anchor successor.
 tags: []
 sources: []
 status: open

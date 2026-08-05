@@ -2,37 +2,25 @@
 name: spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class
 desc: |
   The equal-composition de Bruijn class W_dB: a HORN-B witness for the
-  (H)-cap. Replace the first 100 gap cell of each W* block by one of the
-  equal-composition cells {100, 010}; on each constant-depth stretch two
-  copies of a de Bruijn cycle choose the cells. Block geometry, the
-  greedy band, polynomial height, DIV*, and H1 all survive pointwise,
-  while p_w(K) >= 2^(floor(sqrt(K)/4)) and R_w(K) <= (12K+121) 2^(3K+10),
-  so K^A log2 H*_w(R_w(K)+K) / p_w(K) -> 0 for every fixed A >= 0 -- the
-  cap with arbitrary polynomial margin (H_infty), and by THEOREM D' the
-  same for maximum supercritical window excess (candidate proof, full
-  derivation in _proof.md). Baseline honesty: under a single fixed
-  polynomial the cap was already met by W* itself; the purchase here is
-  the arbitrary-polynomial margin, and h1_appearance_floor's COROLLARY C1
-  proves the complexity lift Theta(K^2) -> 2^(Theta(sqrt K)) was forced,
-  not chosen -- no polynomial-complexity word can satisfy (H_infty).
-  Positional word-class result only: no integer realizer is asserted and
-  nothing here closes L527, L529, TIF*, or Collatz. H1 on this class is
-  real but glacial (depth grows like (1/10) log2 i): no finite run
-  displays a large pd depth, and a small measured depth is not a defect.
-  Novelty owed: six primary contacts plus the nearest de Bruijn/Collatz
-  precedent recorded below, no collision found in the bounded pass.
+  (H)-cap (candidate proof; _proof.md). De Bruijn coding of
+  equal-composition gap cells pumps factor complexity past every
+  polynomial while block geometry, the greedy band, DIV* and H1
+  survive pointwise — the cap with arbitrary polynomial margin
+  (H_infty); C1 proves the lift forced. Positional word-class result
+  only: no integer realizer; closes nothing (L527, L529, TIF*,
+  Collatz). H1 real but glacial; novelty owed.
 status: open
 created: 2026-07-31T07:12:25Z
-updated: 2026-07-31T07:13:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_proof|_proof]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_proof|_proof]]: The full candidate-proof derivation (tier 0) that the de-Bruijn-coded greedy-band class W_dB satisfies the strong (H) cap (H_infty) — quantified target, class construction, preservation of the greedy band, polynomial height, DIV* and H1, the superpolynomial complexity lower bound, the appearance horizon, the concluding cap with THEOREM D' transfer to maximum window excess, and the adversarial obligations. No integer-realizer claim is made.
 
-[[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/evidence/_index|evidence/]]: Stdlib-only exact-arithmetic drivers for the W_dB Horn-B construction — candidate_check.py (the construction battery), probe_families.py (exact (H)-coordinate probes on W-star, the coded word and a plateau family), adversarial_check.py (refutation-first pd audit recomputed from raw suffix scores) and word_tools.py (the shared exact-word library; log2 3 by rigorous rational interval). Finite checks only — the asymptotic claims are carried by _proof.md.
 
 ***
 

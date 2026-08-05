@@ -29,3 +29,10 @@ the check inventory, and the SHA-256 pins of the driver and results.
 [[g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling/evidence/endpoint_window_sweep/sweep_results.json|sweep_results.json]]: the run of record's exact result fields (window counts, mutation tallies, margins).
 
 ***
+
+The pack is self-verifying: sweep.py regenerates every field of
+sweep_results.json from exact integers, coord_check.py independently
+confirms the raw-T coordinate identification on a sample of windows,
+and the MANIFEST with its SHA-256 pins states exactly which driver
+and results constitute the run of record. A reader re-runs the driver
+rather than trusting the committed results.

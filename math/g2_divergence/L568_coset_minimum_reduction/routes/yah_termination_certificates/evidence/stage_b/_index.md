@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-07-31T22:32:12Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b
@@ -97,7 +97,7 @@ criteria.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/verdict.json|verdict.json]]: ...
 
-[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/verify_lots/_index|verify_lots/]]: ...
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/verify_lots/_index|verify_lots/]]: The adopted keeper harnesses from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_lot1.py for the quota-gap certificate leg, independent_lots23.py for the bridge and encoding legs) with their recorded JSON verdicts and run logs; no float enters a verdict.
 
 ***
 

@@ -1,17 +1,15 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/routes/composed_deep_head_cap
 desc: |
-  Open route: the composed deep-regime Zone-II head cap -- a v-flat,
-  count-not-locate, four-stratum ceiling on N^II whose head-count
-  half needs exactly two mathematical hypotheses (primitive AND
-  near-critical, with boundary stones split 2+2; and a rough-far
-  tolerance in envelope form), because the budget, sidedness-consumer,
-  carriage, selection, and lift clauses all demote to the transfer
-  half.  Carries the joined two-species lattice with its conversion
-  lemma and probe record, the corrected null-compatible envelope
-  pair, the designed kill-or-calibrate test (the census battery with
-  a strata-attribution rider), and the end-to-end map with its gaps
-  owned.  Lead language throughout.
+  Open route: the composed deep-regime Zone-II head cap -- a
+  v-flat, count-not-locate, four-stratum ceiling on N^II whose
+  head-count half needs two mathematical hypotheses
+  (primitive AND near-critical; a rough-far tolerance in envelope
+  form), the remaining clauses demoting to the transfer half.
+  Carries the joined two-species lattice with its conversion
+  lemma, the corrected null-compatible envelope pair, the designed
+  kill-or-calibrate census battery, and the end-to-end map with
+  its gaps owned.
 tags: []
 sources: []
 status: open

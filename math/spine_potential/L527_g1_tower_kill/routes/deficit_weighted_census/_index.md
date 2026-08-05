@@ -3,12 +3,12 @@ name: spine_potential/L527_g1_tower_kill/routes/deficit_weighted_census
 desc: |
   The deficit-weighted census route on gap g1, aggregate form: for
   every theta in (0, 1/2) the gap-1 face of the horn is equivalent to
-  the decay W_N(theta) = sum over class words of theta^bitlen(R_N) to
-  zero — the weight is the lawful seed-bitlength currency, the state
-  evolves by the autonomous address cocycle, and the high-deficit
-  sector is branching-rigid by the window chain law with one-branch
-  pruning under the lift. The posed missing input: a theta-weighted
-  recurrent-exit law on class survivors. Lead language throughout.
+  W_N(theta) -> 0, the sum of theta^bitlen(R_N) over class words — the
+  weight is the lawful seed-bitlength currency, the state evolves by
+  the autonomous address cocycle, and the high-deficit sector is
+  branching-rigid by the window chain law. The posed missing input: a
+  theta-weighted recurrent-exit law on class survivors. Lead language
+  throughout.
 tags: []
 sources: []
 status: open

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # wall/foundations/L586_recorded_transport_pair_form/evidence/verify
@@ -22,7 +22,13 @@ fresh-context pass covering the five cyclic component claims:
 per-claim contract verdicts, the mechanical checker's rerun command
 against the committed report, and the verdict inventory.
 
-[[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/harness/_index|harness/]]: ...
+[[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/harness/_index|harness/]]: The independent verification wave's self-contained harness:
+run_all.py drives every bounded exact-arithmetic leg after a
+source-isolation check, common.py carries the local helpers, and
+the four lot legs re-check Lot A (collision kernels and finite
+sections; operator capacity) and Lot B (integer structure; the
+word-first route) by routes structurally disjoint from the author
+constructions they audit.
 
 [[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py|lot1_integer_orbits.py]]: ...
 

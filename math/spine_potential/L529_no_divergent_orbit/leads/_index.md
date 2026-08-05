@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-08-01T01:31:17Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -64,27 +64,22 @@ Reopens only for an instrument that does not factor through the
 measure algebra.
 
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|dual_completion_demand_law/]]: Lead: four lanes' integrality demands are one normal form
-(one-sided small-representative avoidance on a 3^D-vs-2^H affine
-lattice) bridged by the affine-square identity -- G0 corner, CARRY
-seed, port centre gate, and the G1 tape lane (TIF* on DIV*+H1 is
-the epsilon=2 instance, an equivalent formulation). Reductions
-exact, but the shared object is a coordinate system, not an
-instrument (one self-contained refuting witness and two further
-conditional fence reports). On the CARRY corner
-(C-Delta) is proved exactly equivalent to non-realization: no
-further coordinate change is progress; height/Liouville pinches
-have zero margin. The exact digit/branch coordinates and a diagonal
-subclass are now filed; the remaining adaptive anchored-floor demand is
-equivalent to the original corner kill, not yet an instrument. Tier 0.
+(small-representative avoidance on a 3^D-vs-2^H lattice) bridged by
+the affine-square identity — G0 corner, CARRY seed, port gate, G1
+tape lane. Reductions exact; the shared object is a coordinate
+system, not an instrument. On the CARRY corner (C-Delta) is
+equivalent to non-realization — no further coordinate change is
+progress. The remaining anchored-floor demand equals the original
+corner kill, not yet an instrument. Tier 0.
 
-[[spine_potential/L529_no_divergent_orbit/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master: every
-non-eventually-periodic anchor word with rho_N -> infinity has
-V(W) not in Z_{>0} — equivalent to the UNION of the two divergence
-shells' integrality contents (weaker-but-informative vs L529);
-published coordinates: the integer slice of Bernstein–Lagarias
-Periodicity, open half, expanding words — no published partial
-result. MI: L568's named-missing windowed coset-minimum bound; three
-window regimes = the three shells' filters. Bridges priced. Tier 0.
+[[spine_potential/L529_no_divergent_orbit/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master:
+every non-eventually-periodic anchor word with rho_N -> infinity
+has V(W) not in Z_{>0} — equivalent to the union of the two
+divergence shells' integrality contents (weaker-but-informative vs
+L529); the integer slice of Bernstein–Lagarias Periodicity on
+expanding words, no published partial. MI: L568's named-missing
+windowed coset-minimum bound, its three window regimes the three
+shells' filters. Bridges priced. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/l529_eff_family/_index|l529_eff_family/]]: Reformulation lead (stronger direction): the effective family
 L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01

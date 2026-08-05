@@ -2,15 +2,13 @@
 name: g0_cycles/L576_uniform_area2_exclusion/evidence
 desc: |
   Machine evidence for L576, exact integer arithmetic: exhaustive
-  two-defect census with per-configuration soundness at j = 5, 6
-  (j = 6 through the D''-collapse), full staircase closure with the
-  analytic cover tree at j = 7, 8, the one-step and two-step
-  Wronskian identities exact per level, the Cond2/Cond2'' integer
-  table at j = 4..13 with its expected-pattern verdict threaded
-  into the driver, the branch-analysis closures at j = 14, 15, 16,
-  the corrected four-application EIM tail boundary instance at
-  q_14, and the definition-first exhaustive finite base scan at
-  j = 3, 4, 5.
+  two-defect census with per-configuration soundness at j = 5, 6,
+  full staircase closure with the analytic cover tree at j = 7, 8,
+  the one-step and two-step Wronskian identities exact per level,
+  the Cond2/Cond2'' integer table at j = 4..13, the branch-analysis
+  closures at j = 14, 15, 16, the corrected four-application EIM
+  tail boundary instance at q_14, and the definition-first
+  exhaustive finite base scan at j = 3, 4, 5.
 tags: []
 sources: []
 created: 2026-07-29T16:45:00Z

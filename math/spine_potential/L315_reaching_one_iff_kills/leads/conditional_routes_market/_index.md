@@ -14,16 +14,18 @@ sources:
   - https://doi.org/10.4064/aa123-1-2
 status: open
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T05:32:11Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/conditional_routes_market
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/_index|..]]
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/conditional_routes_market/bridge_obligations|bridge_obligations]]:
-ABC-RAD, GRH-ARTIN, and ESS-EFFECTIVE, each with exact input, missing
-quantifiers, sign-site, first increment, kill, and implication direction.
+[[spine_potential/L315_reaching_one_iff_kills/leads/conditional_routes_market/bridge_obligations|bridge_obligations]]: Tier-0 priced obligations for the market's live rows (ABC-RAD,
+PADIC-PREFIX, GRH-ARTIN, ESS-EFFECTIVE): each names its target ladder,
+the input actually bought, the open bridges with their sign-sites, a
+first increment, and the kill condition. Future obligations only; they
+inform and support no current claim.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/conditional_routes_market/evidence/_index|evidence/]]: Exact normalized-coordinate probe for the candidate ESS
 quantitative strengthening: 149720 L580 bridge windows, widths

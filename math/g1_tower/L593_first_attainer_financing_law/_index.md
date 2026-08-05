@@ -2,14 +2,13 @@
 name: g1_tower/L593_first_attainer_financing_law
 desc: |
   L593 (the first-attainer financing law): for every anchor the
-  clearance is financed exactly by the FIRST pd anchor after it —
-  four faces of one object (first-attainer, nearest-neighbour, record
-  ledger, terminal spike), with the two repairs (reset tie priority;
-  Q > 0 on the unclipped forms) part of the statement, the scope
-  correction reading the row as a sharpening of L578(e), and the L305
-  join (a join, not a rename). Composed with L577(E), H1 becomes a
-  nearest-neighbour demand on consecutive pd anchors, TENDING
-  preserved termwise. Map: T.
+  clearance is financed by the FIRST pd anchor after it — four faces
+  of one object (first-attainer, nearest-neighbour, record ledger,
+  terminal spike), the two repairs (reset tie priority; Q > 0
+  unclipped) in the statement, the scope correction (a sharpening of
+  L578(e)), and the L305 join (a join, not a rename). Composed with
+  L577(E), H1 becomes a nearest-neighbour demand on consecutive pd
+  anchors, TENDING preserved termwise. Map: T.
 tags: []
 sources: []
 id: L593

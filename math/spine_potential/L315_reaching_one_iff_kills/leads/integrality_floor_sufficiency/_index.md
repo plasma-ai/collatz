@@ -1,16 +1,14 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency
 desc: |
-  Tier-0 conditional-sufficiency lead. The strengthened orbit-free condition
-  K^s combines a two-fifths cyclic spread floor for affine carries modulo
-  subcritical conductors 2^p-3^k with geometric persistence of the binary
-  digits of the 2-adic tape seed on the DIV* class. It weakens to the base
-  nonvanishing/infinite-support pair K. A self-contained cylinder argument
-  and L260/L315 at tier 2 give the author-recorded candidate certificate
-  K^s => K => Collatz. Exact finite evidence and mutation controls accompany
-  the page. Repetition invariance gives an explicitly attained 15/37 upper
-  bound on any universal spread-floor constant, while the universal 15/37 floor and
-  the truth of both strengthened prongs remain open and are not asserted.
+  Tier-0 conditional-sufficiency lead. K^s combines a two-fifths
+  cyclic spread floor for affine carries modulo 2^p-3^k with
+  geometric persistence of the tape seed's binary digits on DIV*. It
+  weakens to the base nonvanishing/infinite-support pair K; a
+  cylinder argument and L260/L315 at tier 2 give the candidate
+  certificate K^s => K => Collatz. Repetition invariance attains a
+  15/37 upper bound on any universal spread-floor constant; the
+  universal floor and both strengthened prongs remain open.
 tags: []
 sources: []
 status: open

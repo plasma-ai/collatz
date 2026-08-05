@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-31T09:25:49Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # wall/wallb/d4_d5
@@ -148,17 +148,14 @@ replacement spec (the open door). Carries the program charge, five-leg admission
 bar, and leg-(iii) T1/T2/T3 protocol that bind the shape rows. Proved; map:
 charter family.
 
-[[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — supply repointed onto tier-1 L571;
-whole-row re-verification owed; this row is not itself refuted.
-Adversarial audit of the repointed row: M2, M5, the partial-sum
-identity, and the multiplier-sign result survive; M3's exact
-drift equality and M4's sign-blindness entailment carry named
-gaps (the verification record). L302 (Tao-2019 mechanism
-classification): the strongest known measure-relaxed decrease has
-its mechanism reconstructed as M1-M5; the family leg inverts the
-drift fuel at q = 5. Source fence on-row: the classification
-binds to the reconstruction, not the paper. Map: Syracuse
-aggregation of shortcut T_{q,c}.
+[[wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — supply repointed onto tier-1 L571; whole-row
+re-verification owed; not itself refuted. Audit: M2, M5,
+partial-sum identity, multiplier sign survive; M3's drift equality
+and M4's sign-blindness have named gaps. L302 (Tao-2019 mechanism
+classification): the strongest known measure-relaxed decrease,
+reconstructed as M1-M5; the family leg inverts drift fuel at q = 5.
+Source fence: binds to the reconstruction, not the paper. Map:
+Syracuse aggregation of T_{q,c}.
 
 [[wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]:
 STALE VERIFICATION — the marking rule keeps this fragment-survival

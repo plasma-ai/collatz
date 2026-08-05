@@ -3,11 +3,10 @@ name: spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extensi
 desc: |
   Exact 2-adic probe (all arithmetic mod 2^2048, integers only): the
   schedule-free node identity (N) on five schedule families; three
-  resonant-comb instances (schedule R, a p=3 comb with a 3-donating gap,
-  the deep/shallow witness shape) collapsed end-to-end against the raw
-  per-one series with the q-difference merge and a coefficient-mutation
-  control; the two resistance exhibits (geometric/Fibonacci
-  ratio-of-ratios escape; Mersenne primitive-prime support escape); the
+  resonant-comb instances (schedule R, a p=3 comb, the deep/shallow
+  witness shape) collapsed end-to-end against the raw per-one series with
+  q-difference merge and a coefficient-mutation control; two resistance
+  exhibits (ratio-of-ratios escape; Mersenne prime-support escape); the
   non-resonant two-slope exact finite form. main.py exits 0 with ALL
   CHECKS PASSED.
 tags: []

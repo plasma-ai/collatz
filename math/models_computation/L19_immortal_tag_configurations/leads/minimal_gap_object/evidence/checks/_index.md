@@ -1,6 +1,13 @@
 ---
 name: models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/checks
-desc: ...
+desc: |
+  Exact-arithmetic check programs for the lead's fences and repairs:
+  the repaired modulus-1 identity, totalization bridge, and
+  coupled-6Q scope; the bounded-microcode masking and radical fence
+  probes with the repaired T' threshold; the two-adic island probe;
+  the five-class floor, screen, and decidable checks; b(U_2) from its
+  table; and the leg-B orbit check — with planted-fault mutation
+  audits that must exit nonzero.
 tags: []
 sources: []
 created: 2026-07-30T10:39:23Z
@@ -50,3 +57,8 @@ class modulo \(2^k\), forcing incompatible slopes \(1\) and \(1/3\);
 1,024 exact parameter witnesses are checked.
 
 ***
+
+The probes are exact-arithmetic programs, one file per named check,
+and each load-bearing probe is paired with a mutation audit that
+reruns it in planted-fault modes and must exit nonzero — a probe
+counts only while its detection power is demonstrated.

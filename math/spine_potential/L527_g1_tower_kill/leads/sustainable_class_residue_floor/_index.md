@@ -1,16 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor
 desc: |
-  The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
-  realizing a V-sustainable pd-interval of clock length L bounded below
-  by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
-  fixed-t rung is candidate-proved; the printed shelf holds no
-  antecedent. Obstruction (a) is CLOSED by the relaxation wall;
-  obstruction (b) closes as a question (the pin-floor transfer is an
-  identity — per-anchor pin floor = R_ell exactly); the counting face
-  must fund G_V, re-priced to the dip-survival frontier (windows inert
-  at the minimum), whose rateless form is termination-strength and
-  whose needed rigidity strictly contains the pin route's posed gap.
+  The sustainable-class residue floor: ∃G_V ↑ ∞ bounding below the least
+  odd seed realizing a V-sustainable pd-interval of clock length L — any
+  growing G_V finitises (S) with explicit F(B). The fixed-t rung is
+  candidate-proved; no printed antecedent. Obstructions: (a) CLOSED by
+  the relaxation wall; (b) closes as a question (the pin-floor transfer
+  is an identity); the counting face must fund G_V, re-priced to the
+  dip-survival frontier; its rateless form is termination-strength.
 tags: []
 sources: []
 status: open

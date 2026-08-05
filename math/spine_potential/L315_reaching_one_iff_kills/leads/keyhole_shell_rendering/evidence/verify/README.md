@@ -1,7 +1,12 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/README
 title: Independent keyhole-renderings verification harness
-desc: ...
+desc: |
+  Rerun and discipline notes for the adopted renderings verification
+  harness: the exact commands for main.py and the four component
+  verifiers, the frozen pin they attack, the exact-integer/Fraction
+  arithmetic discipline, the structurally disjoint leg designs, and the
+  negative controls that make each leg fail.
 tags: []
 sources: []
 created: 2026-07-31T18:13:22Z

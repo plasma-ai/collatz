@@ -1,58 +1,33 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach
 desc: |
-  Lead: the pd times are the suffix maxima of the score A_k = 3 v_k - 2k,
-  and along consecutive pd times the depth increment is pinned to within
-  5/3 of (2/3)(pd gap); under a polynomial height envelope the pd times
-  have density >= 2/5, measured tight on the live H1 words. The
-  near-critical greedy word FAILS H1, so the band-to-digit transfer's
-  previous kill lay outside the G1 class -- but W-star, an explicit greedy
-  word, is in DIV*+H1 with polynomial height AND quadratic subword
-  complexity (p(K) <= 13K^2, proved via an exact rotation coding of its
-  boundary band), so the transfer's exclusion law fires: W-star has no
-  nonnegative-integer realizer, and nu(W-star) has infinitely many nonzero
-  binary digits -- a proved TIF* instance on L527's own supply class,
-  at candidate-proof rung. The construction is not special to one
-  schedule: the same greedy rule on any nondecreasing, unbounded,
-  eventually unit-step, logarithmically bounded depth schedule yields a
-  DIV*+H1 word of polynomial height with the uniform bound
-  p(K) <= 256(K+1)^2 and no nonnegative-integer realizer, so W-star is
-  one member of a continuum-sized family; the residual (bounded depths,
-  L614's linear schedule, the positive-entropy CAP LAW region) is stated
-  exactly. Tier 0.
+  The pd ladder: pd times are the suffix maxima of the score
+  A_k = 3v_k - 2k; depth increments pinned and density >= 2/5 under
+  polynomial height. The near-critical greedy word fails H1; W-star —
+  an explicit greedy word in DIV*+H1 with polynomial height and
+  quadratic subword complexity — fires the band-to-digit transfer's
+  exclusion law, a proved TIF* instance on L527's own supply class at
+  candidate-proof rung; the same greedy rule yields a continuum-sized
+  family, residual stated exactly. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-31T04:31:42Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/_index|evidence/]]: Two independent drivers for the pd ladder and the W-star package,
-every verdict-determining comparison exact integer (float values
-appear only in reading-only notes): the ladder's two inequalities as
-integer comparisons at every consecutive pd pair on four words to
-30,000 letters, W-star built from its greedy rule (boundary band,
-P_k >= 1, peak envelope, S_N computed exactly at four marks by the
-carry recursion — finite scope, unboundedness is the analytic B3
-statement — exact per-block pd criterion, cylinder
-representatives by running T); and an independent implementation
-with exact q_d power tests, the peak envelope at every peak, the
-in-stretch cylinder bound, factor counts to K = 512 on a
-250,000-letter prefix, and the exclusion arithmetic at four seeds to
-2^1000. Cross-pinned on the 30k factor table. family_certificate.py:
-the schedule family -- five exact members (a = 1/2, 1, 3/2, 7/3, 3,
-two offsets) built from the greedy rule, band and pd identities
-walked, factor counts under 256(K+1)^2 on 60,000-letter prefixes,
-formula-level unboundedness witnesses at explicit far indices per
-member (the D_i -> infinity clause is exit-determining: a b+5-capped
-bounded schedule is the always-run control that must and does fail
-them), exact exclusion-law firing depths at three seed scales, W-star
-head cross-pin letter-for-letter; 107 checks, 21 mutation controls,
-exit 0. Exit 0 = green on every driver.
+[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/_index|evidence/]]: Evidence for the pd ladder and W-star package: two independent
+drivers plus family_certificate.py, every verdict-determining
+comparison exact-integer. One checks the ladder inequalities at each
+pd pair and builds W-star from its greedy rule; the other
+reimplements W-star with factor counts to K = 512 and exclusion
+arithmetic to 2^1000, cross-pinned on the 30k factor table; the
+certificate walks five exact schedule-family members with mutation
+controls. Exit 0 = green on every driver.
 
 ***
 

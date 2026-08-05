@@ -1,20 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy
 desc: |
-  The base-3/2 second-tape route: printed rational-base numeration
-  (Akiyama-Frougny-Sakarovitch) gives the orbit a second tape on which
-  every odd shortcut step appends the digit 1 — anchor runs write
-  their depth blocks verbatim — and whose length IS the orbit height,
-  so the height-arrival failure pattern is structurally void in this
-  coordinate. The route's single gate is the divide-by-two tape lemma:
-  suffix-local edits are refuted as probed, but the wall branch's
-  reopening condition is met at probe level by an explicit five-state
-  rational halving relation — the gate's open form is the proof-grade
-  lemma pair (all-of-L_{3/2} correctness; right-sequentiality), after
-  which the kill re-poses as carry-sustainability on one finite
-  machine. Carries the Z-number calibration and the state-conditioned
-  push-out as the lawful residue of Mahler's mechanism. Lead language
-  throughout.
+  The base-3/2 second-tape route (AFS): each odd step appends the
+  digit 1 and tape length IS orbit height, voiding the height-arrival
+  failure pattern. The one gate, the divide-by-two tape lemma, is open
+  in proof grade: suffix-local edits refuted as probed, the reopening
+  condition met at probe level by a five-state rational halving
+  relation, the kill re-posed as carry-sustainability on one finite
+  machine. Carries the Z-number calibration and state-conditioned
+  push-out. Lead language throughout.
 tags: []
 sources: []
 status: open

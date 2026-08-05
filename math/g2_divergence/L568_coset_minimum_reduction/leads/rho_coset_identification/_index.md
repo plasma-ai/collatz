@@ -1,18 +1,15 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification
 desc: |
-  Open lead: the claim's ladder, reconstructed from the
-  ladder_step_closure e'-sequence and its evidence's D_prev data,
-  shares with L337's convergent ladder the rungs (3,2), (8,5),
-  (19,12), (65,41), (84,53); there N5 makes the hover coset the
-  <2>-coset of the rung word's cycle numerator rho, whose rotation
-  orbit is a <2,3>-orbit -- a windowed floor at a shared rung also
-  floors cycle-equation residues, paying G2' and G0 at once. The
-  named Upgrade is DELIVERED on this entry: (UW)/(UT), proved
+  Open lead: the claim's ladder shares five rungs with L337's
+  convergent ladder; there N5 makes the hover coset the <2>-coset
+  of the rung word's cycle numerator rho -- a windowed floor at a
+  shared rung also floors cycle-equation residues, paying G2' and
+  G0 at once. The named Upgrade is DELIVERED: (UW)/(UT), proved
   (tier 0) -- the adjacent Wronskian of every unimodular
-  mechanical-word pair is +2^x 3^b exactly, and rho at every mediant
-  lies in the parent hover coset with the sign resolved by parent
-  side; runnable evidence attached. Tier-0 lead material.
+  mechanical-word pair is +2^x 3^b exactly, and rho at every
+  mediant lies in the parent hover coset. Runnable evidence
+  attached.
 tags: []
 sources: []
 status: open

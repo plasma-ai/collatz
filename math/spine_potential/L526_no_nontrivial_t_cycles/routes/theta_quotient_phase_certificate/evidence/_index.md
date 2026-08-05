@@ -52,3 +52,9 @@ census) and the named lemma that would remove it.
 planted hits and the twin's actual phase return HIT.
 
 ***
+
+Three probe generations, each with its formulation fixed before
+probing and its verdict recorded beside it: the exemplar certificate,
+the deepening reduction, and the scaling reduction that names what the
+certificate still imports. Committed logs are provenance only —
+re-run the probes; exit 0 is green.

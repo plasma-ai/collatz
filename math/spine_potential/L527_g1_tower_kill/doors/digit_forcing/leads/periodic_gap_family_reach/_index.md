@@ -1,53 +1,33 @@
 ---
 name: spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/periodic_gap_family_reach
 desc: |
-  The doubled-pair Mahler family's exact reach in the gap coordinate.
-  For every BOUNDED gap sequence g the word W_{D,g} keeps all four
-  standing hypotheses — aperiodic, H1 in the TENDING form, DIV*, and
-  strictly sub-critical (delta -> +infinity on cofinal one-windows) —
-  and the filed Mahler instrument applies to it EXACTLY when g is
-  eventually periodic. This extends L696's digit-forcing conclusion from
-  constant gaps to all eventually-periodic gap sequences and settles
-  L699's "nonconstant gaps are not covered" scope note in exact form.
-  Candidate proofs, author-recorded tier 0, own chain; THEOREM Y2 is
-  conditional on L699 at its filed tier.
+  The doubled-pair Mahler family's exact reach in the gap
+  coordinate: for every BOUNDED gap sequence g the word W_{D,g}
+  keeps all four standing hypotheses (aperiodic, H1 TENDING, DIV*,
+  sub-critical), and the filed Mahler instrument applies EXACTLY
+  when g is eventually periodic — extending L696's digit forcing to
+  all eventually-periodic gaps, settling L699's nonconstant-gaps
+  scope note. Candidate proofs, author-recorded tier 0, own chain;
+  THEOREM Y2 conditional on L699 at its filed tier.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T02:23:50Z
-updated: 2026-08-01T02:23:50Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/periodic_gap_family_reach
 
 [[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/periodic_gap_family_reach/evidence/_index|evidence/]]: Exact stdlib-only drivers for the periodic-gap family reach lead.
-periodic_gap_hypotheses.py is THEOREM Y1's battery: 691 exit-determining
-checks — the pd inventory against the predicted positional rule
-D2^m <= 2 g_(2m+1), the closed clearance form Q = 4D2^m - 2(g_2m+g_2m+1)
-at 8-11 even anchors per family, DIV*'s per-block minimum divergence,
-both deficit parities rising and turning positive, and the run start as
-the worst window, on constant-gap controls, alternating gaps (2,5) and
-(7,1), periods (1,2,4) and (7,2,6,1,4), and bounded aperiodic
-square-spike gaps; the geometric-gap mutation control rebuilds the word
-with gaps of the runs' own order and names the failing predicate (L698
-sub-criticality: delta -> -infinity). All-integer arithmetic —
-floor(log2 X) is X.bit_length()-1 and every Lambda_t = 3^{O_t}+C_t is an
-integer. independent_check.py is a shared-nothing exact-rational
-verification: the block telescope against L601's raw nu computed by two
-independent code paths on six (D,g) families including a non-periodic
-control, the specialisation to L696's own H_g coefficient-for-coefficient
-with the explicit P reproduced at a=b=g, grammar existence with exact P
-and c for alternating gaps and general periods (residual stability at two
-truncation depths certifying polynomiality), the square-spike escape at
-twelve bases with its named failing predicate, a finite-mutation control
-separating eventual from from-start periodicity, and a tower-word section
-(live construction rebuilt; telescope exact at four truncations; the
-block-start defect table with its r_i > R+1 threshold) supporting the
-door page's collapse-frontier prose. 206 checks, 0 failures. Both drivers
-state that their scope is finite exact-arithmetic support only; the
-quantified statements rest on the lead page's proofs.
+[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/periodic_gap_family_reach/evidence/_index|evidence/]]: Exact stdlib-only drivers for the periodic-gap family reach lead:
+periodic_gap_hypotheses.py, THEOREM Y1's 691-check battery (pd
+inventory, clearance form, DIV*, deficit parities) on periodic and
+bounded-aperiodic gaps with a geometric-gap mutation control; and
+independent_check.py, a shared-nothing exact-rational verification
+(206 checks, 0 failures) of the block telescope, the L696
+specialisation, grammar existence, and the tower-word section.
+Finite exact-arithmetic support only.
 
 ***
 

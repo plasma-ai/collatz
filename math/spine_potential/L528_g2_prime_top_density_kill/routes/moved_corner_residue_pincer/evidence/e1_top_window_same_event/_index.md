@@ -11,14 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-07-31T03:37:04Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e1_top_window_same_event
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e1_top_window_same_event/FORMULATION|FORMULATION]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e1_top_window_same_event/FORMULATION|FORMULATION]]: Formulation of the repaired same-event leg: the five-way
+equivalence tying A1's top-window boundary R_j = q_j - 1 to the
+exact wrap Gamma_j + 2^{-rho_j} in Z_{>0}, the lattice lemma
+making the strict tied event impossible at every prefix, and the
+one-block countermodel (d,g) = (2,1) refuting the bare-existential
+sentence. Candidate proofs, tier 0; exact integer/Fraction
+arithmetic.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e1_top_window_same_event/gamma_rigidity.out|gamma_rigidity.out]]: ...
 

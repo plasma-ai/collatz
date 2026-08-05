@@ -2,15 +2,13 @@
 name: g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch
 desc: |
   Open lead, probed: the bounded-bank hop equation is pinched between
-  the two completions -- L328's Archimedean measure bounds the hop's
-  two-log form from BELOW, and the 2-adic valuation cap (LTE, or
-  Bugeaud-Laurent Theorem 3) bounds the Mersenne gap from ABOVE.
-  Where the target bank is a 3-power multiple of the source bank the
-  form collapses to two logs and the pinch is EFFECTIVE: explicit
-  depth cutoffs, exhaustive solution sets, and -- for all sixteen
-  such cells with both banks <= 15 -- the count zero on any divergent
-  orbit. Tier-0 lead material; candidate proof awaiting adversarial
-  audit.
+  the two completions -- L328's Archimedean measure bounds the
+  two-log form from BELOW, the 2-adic valuation cap (LTE or
+  Bugeaud-Laurent) bounds the Mersenne gap from ABOVE. Where the
+  target bank is a 3-power multiple of the source, the pinch is
+  EFFECTIVE: explicit depth cutoffs, exhaustive solution sets, count
+  zero on any divergent orbit for the sixteen cells with banks
+  <= 15. Tier-0; candidate proof awaiting adversarial audit.
 tags: []
 sources: []
 status: open

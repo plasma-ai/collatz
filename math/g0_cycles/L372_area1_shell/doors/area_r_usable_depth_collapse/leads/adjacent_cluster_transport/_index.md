@@ -2,27 +2,25 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
 desc: |
   Lead (candidate, tier 0): the mixed rung's coalescence is not special
-  to 2+1 — any letter-valid defect cluster on CONSECUTIVE heights
-  coalesces to one carry monomial eta c 2^V 3^B before the Wronskian,
-  and M21-X's T/H transport closes it wherever |c'| |D_{j-1}| <
-  3^{q_{j-1}} (implied by |c'| < (5/4) q_j) and Cond+ holds. Instantiated
-  at the area-3 three-consecutive-unit stratum: all 32 coefficient
-  cases nonzero, |c'| <= 47, per-site certificate green at j = 7,8,
-  envelope closure exact at j = 7..13, uniform for j >= 14 via L328.
-  The genuinely open area-3 shape is non-adjacent support. Needs a
-  claim id from the root before promotion to a shell.
+  to 2+1 — a letter-valid defect cluster on CONSECUTIVE heights
+  coalesces to one carry monomial before the Wronskian. After
+  adversarial verification, re-scoped to the surviving area-3
+  three-consecutive-unit width (all 32 coefficient cases nonzero,
+  certificates green at j = 7,8, envelopes exact at j = 7..13, uniform
+  for j >= 14 via L328); arbitrary width is unproved, not refuted.
+  Needs a root claim id before promotion.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:12:38Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/_index|..]]
 
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/_index|evidence/]]: ...
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/_index|evidence/]]: Evidence for the adjacent-cluster transport lead -- new_adjacent_cluster.py derives the cluster coalescence identity and runs the per-site exact certificate at j = 7,8; new_cluster_envelope.py closes j = 7..13 by widened T/H envelopes; the two logs are their captured transcripts (re-run to regenerate).
 
 ***
 

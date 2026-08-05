@@ -19,3 +19,8 @@ updated: 2026-07-29T19:48:53Z
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/evidence/seam_count/main.py|main.py]]: ...
 
 ***
+
+One engine for the lead's structural half: the r + 1 monomial law
+verified at levels 5 and 7 for r = 1..4, and the uniform-magnitude
+letter-validity census separating the mu >= 2 uniform strata from the
+mixed ones.

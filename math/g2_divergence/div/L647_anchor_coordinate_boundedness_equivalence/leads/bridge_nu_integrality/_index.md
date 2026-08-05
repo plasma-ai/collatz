@@ -2,40 +2,33 @@
 name: g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality
 desc: |
   The mintable bridge (candidate, tier 0): on every block word with
-  convergent ledger, Phi_j bounded along a subsequence IFF the 2-adic
-  seed nu(w') of the letter expansion has finitely many nonzero binary
-  digits — with the carry weld C_{N_j} = c_j, the odd residue
-  identification n_min(j) = [-c_j 3^{-D_j}]_{2^{N_j}}, and
+  convergent ledger, Phi_j bounded along a subsequence IFF the
+  2-adic seed nu(w') has finitely many nonzero binary digits — with
+  the carry weld, the odd residue identification, and
   nu = lim n_min in-statement.  Composes from three filed tier-0
-  carriers plus the A1 storage identity; THEOREM D of the confinement
-  digit ledger discharges A1+B1 on unit-gap depth >= 2 words.  Exact
-  battery green on all 7,380 short block words; the full 2^14
-  rep-clock census (min 39,000,094,439 at j = 14) and the 376
-  strict-deadline anchors ride the same evidence tree.  Lead language
-  throughout.
+  carriers plus the A1 identity; THEOREM D discharges A1+B1 on
+  unit-gap depth >= 2 words.  Battery green on 7,380 short block
+  words; the rep-clock census and deadline anchors ride the same
+  tree.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T06:00:00Z
-updated: 2026-08-01T11:26:51Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality
 
 [[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/_index|..]]
 
-[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality/evidence/_index|evidence/]]: Three exact legs in one driver: the bridge-identity battery on all
-7,380 block words of length <= 4 over (d,g) in {1,2,3}^2 (carry
-weld, odd cylinder residue, prefix realization, A1, monotonicity,
-finite corner/WordH1 and ones-position-cap calibrations); the
-complete 2^14 rep-clock census (32,766 nonempty tree nodes, raw
-minimum 39,000,094,439 at code 11010011100111, exact twin floor 5);
-and the rung-shadow cargo validator (all 376 adopted strict-deadline
-equality anchors with appended no-jump ladders, eight abstract
-strictness edges, the corrected carry bound c_w <= 3^p - 2^p
-exhaustive through length 12).  Beside them, the standalone verify
-leg for the unconditional A1 discharge (all 524,286 parity words to
-length 18, the proof mechanism asserted cell by cell).
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality/evidence/_index|evidence/]]: Three exact legs in one driver: the bridge-identity battery on
+all 7,380 block words of length <= 4 (carry weld, odd cylinder
+residue, prefix realization, A1, monotonicity, calibrations); the
+complete 2^14 rep-clock census; and the rung-shadow cargo
+validator (all 376 adopted strict-deadline anchors, abstract
+strictness edges, the corrected carry bound exhaustive through
+length 12).  Beside them, the standalone verify leg for the
+unconditional A1 discharge (524,286 parity words).
 
 ***
 

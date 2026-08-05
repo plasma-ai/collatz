@@ -1,34 +1,33 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving
 desc: |
-  Lead: the per-window census upgrades the FORCED convergent ledger from
-  exponent 1 to a power saving — on every divergent positive T-orbit,
-  sum_j (2^{N_j}/3^{D_j})^s < infinity for every s > delta2, where
-  delta2 = 138/139 is the sharp Chernoff exponent at the dossier's own
-  parity threshold (the recorded 199/200 is a nats-to-bits rounding).
-  Carried by MASTER (L10(a')/L115(i), tier 1) + FLOOR (L683, tier 1) only
-  — it does not consume L647's tier-0 FORCED-PACKAGE bank. Strictly
-  stronger than the envelope/profile-sieve reading: it excludes ledger
-  words with no envelope at all. In the band coordinate: no divergent
-  positive T-orbit is band-locked at any c < 139/138, in any grammar.
-  STRONGEST CONSEQUENCE (KS-LEDGER section): runs inject into block values
-  by maximality alone, so sum_j j R_j 2^{-j} <= 3.43e8 absolutely on every
-  divergent positive T-orbit — L565's CONCLUSION, unconditionally and with
-  no L565 hypothesis, retiring its five-clause financing schema as a route
-  to its own target. Tier 0, author-recorded; c = 2 survives, no kill
-  language, no shell moves.
+  Lead: the per-window census upgrades the FORCED convergent ledger
+  from exponent 1 to a power saving — sum (2^{N_j}/3^{D_j})^s <
+  infinity for every s > 138/139 (sharp Chernoff exponent) on every
+  divergent positive T-orbit. Carried by MASTER + FLOOR (tier 1)
+  only, no L647 bank consumed; no band-lock at any c < 139/138.
+  Strongest consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely —
+  L565's CONCLUSION with no L565 hypothesis, retiring its financing
+  schema. Tier 0; c = 2 survives, no kill language.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T22:19:49Z
-updated: 2026-07-31T22:32:12Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/evidence/_index|evidence/]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/evidence/_index|evidence/]]: Exact-integer drivers for the ledger-census power saving:
+ledger_census.py (the tier-1-only replacement chain),
+exponent_sharpening.py (the optimal Chernoff tilt and the sharp
+s > 138/139 reach), ks_ledger_discharge.py (the L565 CONCLUSION
+discharge chain), reach_separation.py (the calibrated dyadic-block
+probe), and two independent verifiers (converge_independent.py,
+resolve_independent.py) re-deriving the rules shared-nothing.
+Stdlib only; every verdict printed.
 
 ***
 

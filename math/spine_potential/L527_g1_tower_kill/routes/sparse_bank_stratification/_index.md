@@ -3,13 +3,12 @@ name: spine_potential/L527_g1_tower_kill/routes/sparse_bank_stratification
 desc: |
   Digit-sparsity strata restore fixed term count to the hop equation:
   a deep hop onto a bank with at most k nonzero binary digits is a
-  (k+2)-term two-power S-unit form whose 3-part is linearly above the
+  (k+2)-term two-power S-unit form with 3-part linearly above the
   S-unit ceiling — per stratum globally finite. Along H1 this forces
   the bank's binary and ternary digit masses to infinity: the first
-  theorem-shaped motion of digit mass (the tape-infinitude currency)
-  along the demand stream. A fragment route; its composition target is
-  the reload law (digit-mass non-autarky), the door's frequency law in
-  tape coordinates.
+  theorem-shaped motion of the tape-infinitude currency along the
+  demand stream. Fragment route; composition target: the reload law
+  (digit-mass non-autarky).
 tags: []
 sources: []
 status: open

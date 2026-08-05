@@ -2,20 +2,18 @@
 name: spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure
 desc: |
   The fused-pivot route: a descent tail makes the no-hijack event a
-  theorem of the word (the ceiling kill), so the whole k >= 2
-  whole-history repair reduces to one arithmetic statement — the
-  conditional-deficit non-vanishing on designed words. The exact
-  conditional deficit law (geometric below the prefix boundary, one
-  atom per cylinder above) and the rigidity collapse make the atom
-  question bijectively short-integer orbit statistics; constructed
-  k = 2 witnesses at V = 5 and V = 7 supply the frontier; the
-  ceiling-tail modular sieve names the first concrete instance.
+  theorem of the word, reducing the k >= 2 whole-history repair to one
+  arithmetic statement — conditional-deficit non-vanishing on designed
+  words. The conditional deficit law and the rigidity collapse make
+  the atom question bijectively short-integer orbit statistics;
+  constructed k = 2 witnesses at V = 5 and V = 7 supply the frontier;
+  the ceiling-tail modular sieve names the first concrete instance.
   Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-07-31T18:53:14Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure
@@ -28,8 +26,7 @@ exclusion, the constructed k = 2 witnesses at V = 5 and V = 7, the
 no-hijack/steering census, the pd-anchor clearance census, the
 atom-flatness measurement, the one-bit-past-horizon defect decay,
 the ceiling-tail modular sieve with its reverse-tree deepening, and
-the pd-decision-horizon decision-agreement harness (5,250,639 sites,
-four firing mutation controls, including the exact coverage-count gate).
+the content-gated pd-decision-horizon agreement harness.
 
 ***
 

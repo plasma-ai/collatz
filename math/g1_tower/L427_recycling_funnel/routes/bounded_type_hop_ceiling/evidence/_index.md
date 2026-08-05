@@ -22,3 +22,9 @@ witnesses, creature not excluded; driver, coordinate check, exact
 results, manifest, and SHA-256 pins.
 
 ***
+
+One pack lives here: the box-complete endpoint-window falsifier
+sweep, the run of record behind the route's corrected certified
+constants. It checks L592 §1 as adjudicated with exact integers over
+the declared box, and its mutation controls (carry-sign, twin
+battery) must fire for a run to count.

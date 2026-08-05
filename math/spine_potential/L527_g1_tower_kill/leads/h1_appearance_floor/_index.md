@@ -1,36 +1,31 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor
 desc: |
-  The H1 appearance-horizon height floor and the (H)-cap dichotomy floor.
-  COROLLARY F'' (Proved, own chain): H1 alone -- pd depths to infinity --
-  supplies the 1^K factor for every K, so log2 H*_w(R_w(K)+K) exceeds
-  lambda K - 1 on every H1 word (carriers R'/D' on the positional fence,
-  Proved tier 0); F' with the p_w(K) = 2^K hypothesis dropped. COROLLARY C1
-  (Proved): any DIV* cap H1 word meeting the (H) cap has p_w(K) >
-  poly(K)(lambda K - 1) -- the for-all-A form forces superpolynomial
-  complexity. COROLLARY C3 (Proved, own chain; carriers F'' + W53-M +
-  W53-C): the universal cap is FALSE at every denominator with liminf >
-  2.5/lambda = 4.27 -- every unbounded denominator, every nonconstant
-  monotone polynomial, every constant >= 5 -- witnessed by the extremal
-  single-zero word W_{5/3} (in DIV* and H1 by own-chain proof; linear
-  complexity p <= 2.5K + 2 log2 K). COROLLARY C2 (Conditional on the
-  schedule-family theorem): superlinear denominators independently die on
-  the W(D) family. Denominator-1..4 readings fail at every probed K on
-  W_{5/3} (computational evidence, 17 exact probes). Together with the
-  equal-composition de Bruijn class (Horn B): the (H) instrument is dead
-  universally, alive exactly at forced superpolynomial complexity.
-  Positional only; no integer realizer asserted; nothing here closes
-  L527.
+  The H1 appearance-horizon height floor and the (H)-cap dichotomy:
+  F'' puts the floor lambda K - 1 under log2 H* from H1 alone;
+  C1: the (H) cap on DIV* cap H1 forces superpolynomial complexity;
+  C3: the universal cap is FALSE at every denominator with
+  liminf > 2.5/lambda, witness W_{5/3} (F''/C1/C3 Proved, own chain;
+  C2 conditional; denominator-1..4 probes computational). Verdict:
+  dead universally, alive exactly at forced superpolynomial
+  complexity. Positional only; nothing here closes L527.
 status: open
 created: 2026-07-31T07:12:25Z
-updated: 2026-07-31T07:13:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor/evidence/_index|evidence/]]: Two stdlib drivers for the floor and the cap kill: main.py measures
+E_w and H* at the appearance horizon on schedule-family members and
+the de-Bruijn-coded class, checking F'''s floor and the C1/C2
+complexity verdicts; w53_cap_kill.py executes the full W_{5/3}
+battery -- H1 mechanism, DIV* certificate, factor census, the
+linear-complexity bound, and the exact kill at denominators
+1, log K, sqrt K, 5, K. No float decides a verdict; mutation
+controls fire in both legs.
 
 ***
 

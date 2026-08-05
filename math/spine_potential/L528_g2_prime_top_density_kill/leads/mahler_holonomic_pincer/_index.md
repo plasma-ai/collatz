@@ -2,14 +2,14 @@
 name: spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer
 desc: |
   Statement-work lead: one rigidity jaw held (divergent orbits have
-  irrational generating functions) beside published Mahler/holonomic
-  rationality dichotomies; the missing jaw is a second 3-structured
-  functional constraint forced by BoundedDepth + Div. Cell (a) is the
-  first target; the 3-side structure is where every automaticity
-  import died. Jaw location and price now computed: the corner grammar
-  sits at CDT fuel Sum_v log R_v = tau exactly (Polya–Carlson-critical);
-  one epsilon of grammar-uniform 2-/3-adic overconvergence fires the
-  published dichotomy on the band.
+  irrational generating functions) beside the published
+  Mahler/holonomic dichotomies; the missing jaw is a second
+  3-structured functional constraint forced by BoundedDepth + Div.
+  Cell (a) is the first target; the 3-side is where every
+  automaticity import died. Jaw price: the corner grammar sits
+  exactly at CDT fuel tau (Polya–Carlson-critical); an epsilon of
+  grammar-uniform 2-/3-adic overconvergence fires the dichotomy on
+  the band.
 tags: []
 sources: []
 status: open

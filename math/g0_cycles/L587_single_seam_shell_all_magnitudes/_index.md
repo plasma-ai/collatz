@@ -2,14 +2,13 @@
 name: g0_cycles/L587_single_seam_shell_all_magnitudes
 desc: |
   Open claim (candidate proof awaiting adversarial audit): at every
-  convergent level j of log_2 3 satisfying L372's master condition Cond+(j), no
-  formal word obtained from any rotation of the standard necklace s_j by a
-  SINGLE signed height defect of ANY magnitude mu below an explicit linear
-  bound has D_j dividing rho. The magnitude-1 case is L372's area-1 shell
-  theorem, reproved here without its Regime W; magnitude 2 is the metric
-  area-2 shell's single-seam component. Every word with mu >= 2 is
-  letter-invalid, so the statement is formal-shell content with no
-  cycle-exclusion consequence.
+  convergent level satisfying L372's master condition Cond+(j), no
+  rotation of the standard necklace with a SINGLE signed defect of ANY
+  magnitude below an explicit linear bound has D_j dividing rho.
+  Magnitude 1 is L372's area-1 shell theorem, reproved without its
+  Regime W; magnitude 2 is the metric area-2 shell's single-seam
+  component. Every mu >= 2 word is letter-invalid: formal-shell
+  content, no cycle-exclusion consequence.
 tags: []
 sources: []
 id: L587
@@ -48,14 +47,14 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T19:48:53Z
-updated: 2026-07-29T19:50:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L587_single_seam_shell_all_magnitudes
 
 [[g0_cycles/_index|..]]
 
-[[g0_cycles/L587_single_seam_shell_all_magnitudes/_proof|_proof]]: ...
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/_proof|_proof]]: Proof dossier for L587, the single-seam shell at every magnitude (candidate proof awaiting adversarial audit) -- consumes L372's (4)/(S)/(V)/theta facts and L328 at their ledger strength, takes no L576 input, and assigns itself no tier.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/_index|evidence/]]: Machine evidence for L587, multi-probe shape: an aggregating
 main.py over cover/ (the all-magnitudes two-shift cover at

@@ -2,8 +2,8 @@
 name: g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go/evidence
 desc: |
   One exact driver: the six budget-law quotient rows with their
-  t*±3 mutation controls, the species riders (defect witnesses
-  and non-defect congruence proofs), the planted harness control, and
+  t*±3 mutation controls, the species riders, the planted harness
+  control, and
   a predeclared 12-cell full-cap slice of the recorded exhaustion
   grid.  main.py exits 0 only on the recorded figures.  Beside it a
   standalone regenerate-on-demand checker for the census-ceiling

@@ -2,21 +2,14 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse
 title: Carry collapse and the linear-instrument wall
 desc: |
-  One identity and the route wall it gives on the corner_window door's
-  boundary/determinant mechanism: the carry of every contiguous cyclic
-  factor of a closed word is its endpoint form S(V) = 2^A(V) z - 3^K(V) y,
-  so every Z-linear functional of factor carries reduces to a Z-linear
-  combination of {2^A z, 3^K y}. Subsumes the 2.13 boundary-determinant
-  localization theorem (all factors, not only boundary; all bilinear
-  pairings, not only complementary), and prices the terminal-cylinder
-  mechanism as a per-word decision procedure in the fixed-conductor
-  enumeration class. Carries a one-sided kill test for the door; the
-  coupling-faithfulness lemma (the congruence residue is
-  -3^{-K} S mod Delta and S is injective on the cell, so
-  inseparability witnesses do not exist and the walling form is
-  proof-route-shaped); and the size wall Delta > (X*)^{c*},
-  c* = 4404315619654350922, closing every small-expression route,
-  with the no-pigeonhole count margin. Tier 0, rungs per result.
+  One identity and its wall: the carry of every cyclic factor of a
+  closed word is the endpoint form S(V) = 2^A(V) z - 3^K(V) y, so
+  Z-linear functionals of factor carries reduce to combinations of
+  {2^A z, 3^K y}, subsuming the boundary-determinant localization and
+  pricing the terminal-cylinder mechanism. Carries a one-sided kill
+  test, the coupling-faithfulness lemma (no inseparability witnesses
+  exist), and the size wall Delta > (X*)^{c*} closing
+  small-expression routes. Tier 0, rungs per result.
 tags: []
 sources: []
 created: 2026-07-31T06:40:00Z

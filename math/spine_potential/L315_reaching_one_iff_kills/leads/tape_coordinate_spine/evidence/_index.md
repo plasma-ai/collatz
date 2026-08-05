@@ -21,3 +21,8 @@ updated: 2026-07-30T23:52:34Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/evidence/main.py|main.py]]: ...
 
 ***
+
+A single stdlib driver corroborating the tape forms' finite content — the
+period-capped cycle-equation census, the seed recurrence on its residue
+face, and the two DIV* boundary words — never their proofs, which are
+kernel declarations. Exit 0 is the pass criterion.

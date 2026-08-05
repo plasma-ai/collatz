@@ -2,16 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall
 desc: |
   The clearance-conditioned post-tape wall (candidate proof; tier 0):
-  for every clearance threshold V, DIV-gauge threshold W, block length
-  L and lateness bound A, a terminating positive seed carries L+3
-  consecutive pd anchors past A satisfying every finite CG(V) clause
-  and gauge > W with every tape digit zero across the block — so no
-  finite sub-demand of DIV* ∧ CG supported on ONE late consecutive
-  pd-anchor block forces an unread bit. The block-support restriction
-  is load-bearing: the witnesses' own preludes are depth-1 pd anchors
-  of clearance ≤ 4, violating the threshold clause. The surviving
-  non-finitary input is ONE tail — H1's (L601's card note). Fills the
-  hole L600's COROLLARY names.
+  for every threshold V, gauge W, block length L, lateness A, a
+  terminating seed carries L+3 consecutive late pd anchors meeting every
+  finite CG(V) clause, gauge > W, all tape digits zero — no finite
+  sub-demand of DIV* ∧ CG supported on ONE late consecutive pd-anchor
+  block forces an unread bit. Block support is load-bearing; the
+  surviving non-finitary input is H1's tail. Fills the hole L600's
+  COROLLARY names.
 tags: []
 sources: []
 status: open

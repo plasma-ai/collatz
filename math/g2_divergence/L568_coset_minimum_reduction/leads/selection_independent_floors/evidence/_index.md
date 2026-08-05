@@ -29,3 +29,10 @@ form against log2(3).  util/ carries the driver (driver.py) and the
 independent 10-check verifier (verify.py).
 
 ***
+
+The two-floor battery: one exact driver and one independent
+verifier, run together by main.py into a temporary directory and
+exiting 0 only when the slab census, the replica floor, the supply
+cap, and the rational cardinality floors with their two-exponent
+scales all reproduce. No outputs are committed; the figures
+regenerate on demand.

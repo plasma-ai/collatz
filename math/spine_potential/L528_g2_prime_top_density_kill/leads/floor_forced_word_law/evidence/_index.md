@@ -1,17 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence
 desc: |
-  Exact-integer evidence for the FLOOR-forced word-law lead: the
-  target-2 greedy band's certificates and 10,000-block replay, the
-  H2 score law, anchor factorisation and carry comparisons on honest
-  orbit prefixes, L325's finite odd-clock identities, an algebraic
-  model separating finite factor mass from unbounded mantissas, the
-  L325(e) tame-ledger identities and W-tame/R_p dictionary, the
-  telescope's exact product bound, and the band family on a ladder
-  of targets straddling c = 1, plus the mantissa layer: the hop
-  law and lifting cylinder by orbit walk, the twin lane, the
-  periodic-word sign dichotomy, the seed floor to N = 6000, and
-  the coset-floor identity. Every family carries a firing
+  Exact-integer evidence for the FLOOR-forced word law: the greedy
+  band's certificates and 10,000-block replay, the H2 score law,
+  anchor/carry comparisons, L325's odd-clock identities, the
+  factor-mass/mantissa separation, the L325(e) tame-ledger
+  identities, the telescope's product bound, the band ladder
+  straddling c = 1, and the mantissa layer (hop law, lifting
+  cylinder, twin lane, periodic-word sign dichotomy, seed floor to
+  N = 6000, coset-floor identity). Every family carries a firing
   mutation.
 tags: []
 sources: []

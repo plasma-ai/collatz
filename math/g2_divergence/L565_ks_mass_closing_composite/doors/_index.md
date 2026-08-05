@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-31T19:45:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/doors
@@ -25,19 +25,13 @@ adversarial pass remain open. Closing it needs the same orbit-run-decomposition
 object the source program's kernel spine identified.
 
 [[g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, re-priced): Lemma ST -- the per-window dwell
-charge the primary route spends on every beyond-threshold
-non-dipping window -- has no reachable statement ANYWHERE
-(repo, git history, published record; the import act is dead as
-posed), but every displayed constant decodes exactly into
-Terras's admissible-word count, so g*(j) is definable IN-TREE as
-the census capacity crossing of L341(iii): the door's resolution
-is now a MINT act -- state and prove the ST candidate on the
-census, with its window-class quantifier explicit -- not an
-import. L538(ii)'s quantifiers cannot be imported either
-(orthogonal basis). Until the mint lands the composite's citable
-text consumes ST only as a named hypothesis on the crossing
-class, and the ST-free fallback's financing is itself open on
-the st_free_charge_financing route.
+charge on every beyond-threshold non-dipping window -- has no
+reachable statement anywhere, but every displayed constant
+decodes into Terras's admissible-word count, so g*(j) is
+definable in-tree as the L341(iii) census capacity crossing: the
+resolution is a MINT act, not an import. Until the mint lands,
+ST is consumed only as a named hypothesis, and the ST-free
+fallback's financing stays open on st_free_charge_financing.
 
 [[g2_divergence/L565_ks_mass_closing_composite/doors/threshold_pinning/_index|threshold_pinning/]]:
 Open door (gap G4): the financing quotes one wedge-kill threshold from a family

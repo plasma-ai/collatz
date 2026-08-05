@@ -1,7 +1,12 @@
 ---
 name: g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/README
 title: L580 independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L580 attack harness: recreating the
+  frozen pre-repair root for the citation-carriage leg, the exact
+  rerun command, structural disjointness (backwards THEOREM U word
+  generation, rescaled projective recovery), the mathematical
+  Evertse-1984 audit, and the per-leg failing inputs.
 tags: []
 sources: []
 created: 2026-07-29T23:41:42Z

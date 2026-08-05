@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T16:00:43Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/evidence
@@ -23,7 +23,7 @@ log2 3 - 3/2: its sign (9 > 8) and its displayed 7-place truncation
 The quoted constants are consumed from live L540--L545 at tier 0 and
 remain named hypotheses here, not re-derived.
 
-[[g2_divergence/L566_carry_four_gap_reduction/evidence/verify/_index|verify/]]: ...
+[[g2_divergence/L566_carry_four_gap_reduction/evidence/verify/_index|verify/]]: Independent verification lane for L566: the pooled fresh-context verification report, whose recorded verdict refutes L566 as stated, kept beside harness/ -- the rerunnable warrant-audit and exact-arithmetic leg that reproduces the adverse finding.
 
 ***
 

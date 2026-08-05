@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:56:59Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/evidence
@@ -26,17 +26,14 @@ updated: 2026-08-04T23:34:06Z
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/evidence/pd_block_chain.py|pd_block_chain.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/evidence/verify/_index|verify/]]: A steward-filed, UNGRADED verdict on this lead: refuted-as-stated —
-clause (D)'s advertised tight tuple x_rt = 13, J_t = 1 is impossible
-under its own Q_t > 0 terrain (x = 13 forces D_t = v2(14) = 1,
-h_t >= 1, hence J_t <= 0), and the four advertised pd-chain
-mutation-control tallies are printed but never asserted. The seed-447
-cascade attack was expressly WITHDRAWN. The last-pd dictionary, both
-exact hop ledgers, the divergent-orbit wash, the delta_13 bound with
-the beta-too-strong SIGN TRAP, the saturation equivalence, the
-positive-demand terrain reduction, and pd-chain clauses (i)-(v) all
-survived, with source transcriptions exact. Steward-filed standing
-only; no grading iteration ran.
+[[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/evidence/verify/_index|verify/]]: Steward-filed, UNGRADED verdict: refuted-as-stated — clause (D)'s
+advertised tight tuple is impossible under its own Q_t > 0 terrain, and
+the four advertised pd-chain mutation-control tallies are printed but
+never asserted. The seed-447 cascade attack was WITHDRAWN. The last-pd
+dictionary, both hop ledgers, the divergent-orbit wash, the delta_13
+bound with its SIGN TRAP, the saturation equivalence, the terrain
+reduction, and pd-chain clauses (i)-(v) survived. No grading iteration
+ran.
 
 ***
 

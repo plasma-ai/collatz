@@ -1,129 +1,51 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
 desc: |
-  Open door (rank 1, purchase-shaped): the corner cell's
-  remaining objects are priced -- the named one-bit-slack
-  integrality residue (the G0 coordinate of the fleet's shared
-  one-bit port), the class-level budget exclusion (L619, the
-  first integer-biting instrument), the floor raise
-  (operator-owned), and the band-scale verification gaps above
-  m = 92; the bar block carries the historical bar, the
-  total-cost-to-finish restatement, the second amendment --
-  the shallow-depth bar form, conditional remainder pricing
-  (the flat mean is 3.6-4.9x optimistic on remainders), and the
-  fixed-conductor route priced out (x-free demand, counting the
-  only lever) -- and the third amendment: the interval-cover route
-  priced out (Lemma C + Lemma D on the block_compression page,
-  >= 2^67.09 intervals against the 2^64.44 ceiling), with the
-  full-modulus exponential congruence the surviving residue shape.
-  The fourth amendment measures the counting route out: the
-  run-length family is pinned at exactly m >= 92 at the cell
-  (deficit 23.85 bits to m >= 93 against the L2(c)-forced floor),
-  so the residue half's budget is entirely on the closure
-  congruence.
-  The fifth amendment decides the S-degree-<=2 carry-form class
-  (degree_two_carry_forms): no conditioning granularity yields a
-  mechanism -- universal forms are closure x linear, fixed and
-  locally-adaptive partitions reduce to pivot realizability of the
-  linear closure form or freeze, and word-measurable conditioning is
-  predicate-complete (degenerate) -- so the residue demand re-prices
-  to a proved small-residue containment for the linear closure form.
-  The sixth amendment (relative_phase_wall) walls the phase-blind
-  instrument family at the full modulus: every translation-invariant
-  lattice/box/Fourier-magnitude summary coexists with both distance
-  verdicts, so the containment demand is phase-sensitive by theorem
-  -- the surviving instrument must prove a quantity at the actual
-  phase t = 0 (Fourier basis: arg f(xi), never |f(xi)|).
-  The seventh amendment (padic_depth_wall) closes the local
-  phase-reading family: mod 2^h is the forward orbit (the classical
-  Terras-Everett parity-vector bijection in carry coordinates),
-  priced at a certified >= 9.8155e19-bit one-block deficit; mod 3^m
-  is the branching backward orbit, saturated below depth A/6; every
-  invertible modulus below ~1.2e20 is covered by theorem -- the
-  surviving object is the global oriented comparison at the full
-  modulus, no absolute values, no p-adic decode.
-  The eighth amendment (theta_phase_certificate) closes the
-  normalized-kernel aggregate family: any kernel K >= 0 on Z/Delta with
-  K(0) = 1 -- the normalization a soft indicator needs to detect a hit
-  at all -- gives A(t) = sum_{x,c} K(x-c-t) >= N(t) identically, so
-  proving A(t) < 1 is never easier than proving the cell empty, and no
-  parameter of K can soften the diagonal, whose weight is exactly 1 at
-  every parameter value.  For the discrete-Gaussian family the two
-  natural expansions both degenerate inside the certificate's valid
-  range: the primal one has N(t) as its v = 0 term by construction, and
-  the dual one has weight T(k) = 1 to parts in 10^3 there, so it is
-  exact Fourier inversion of N(t).  The exemplar's overlap docket item
-  is struck rather than discharged -- the smoothing parameter is free,
-  and at any s <= 0.4588 the trivial support bound closes the aggregate
-  with no overlap bound at all.  The surviving object is unchanged: the
-  global oriented comparison at the full modulus, now also barred from
-  being an aggregate of a normalized kernel.
-  The three-threshold blindness pattern (aiming synthesis) aligns the
-  corner's 3-adic wall, L118's parity-cylinder blindness, and the
-  2-adic row-depth ledger into one design law: any instrument whose
-  input is a read below its own completion's blindness threshold is
-  dead before it is built -- state the threshold first, then build
-  above it.
+  Open door (rank 1, purchase-shaped): the corner cell's remaining
+  objects, priced — the named integrality residue (the fleet's shared
+  one-bit port, G0 coordinate), the L619 budget exclusion, the floor
+  raise, and the band-scale gaps above m = 92 — plus the bar and its
+  amendments pricing out the interval-cover, counting, degree-<=2
+  carry-form, phase-blind, local p-adic, and normalized-kernel
+  routes. The survivor is the global oriented comparison at the full
+  modulus, phase-sensitive by theorem.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-01T08:59:47Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/block_compression|block_compression]]: Two elementary lemmas and one pricing verdict on the mod-Delta
-collider's certificate mechanism: the exact m-block compression of
-the corner residual (the 92-variable reduction, obtained), and the
-lattice-resolution floor on any interval-closure certificate --
-N_occ >= 2^70.02 as the IFS interval's cell count, CONDITIONAL on
-the open finite-net transfer from the finite family to the
-attractor (the absorbing-tail bound was refuted as stated; the
-named open act is the finite-net lemma), so >= 2^67.09 leaves
-against the door's 2^64.44 census ceiling under mode 5a once the
-transfer lands. The parity-cylinder mode's P(n) floor is demoted
-to a measurement (necessary-condition reversal). Tier 0, rungs
-per result.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/block_compression|block_compression]]: Two lemmas and a pricing verdict on the mod-Delta collider's
+certificate mechanism: the exact m-block compression of the corner
+residual (the 92-variable reduction), and the lattice-resolution
+floor on any interval-closure certificate — N_occ >= 2^70.02,
+CONDITIONAL on the open finite-net transfer, so >= 2^67.09 leaves
+against the door's 2^64.44 census ceiling once the transfer lands.
+The parity-cylinder P(n) floor is demoted to a measurement. Tier 0,
+rungs per result.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|carry_collapse]]: One identity and the route wall it gives on the corner_window door's
-boundary/determinant mechanism: the carry of every contiguous cyclic
-factor of a closed word is its endpoint form S(V) = 2^A(V) z - 3^K(V) y,
-so every Z-linear functional of factor carries reduces to a Z-linear
-combination of {2^A z, 3^K y}. Subsumes the 2.13 boundary-determinant
-localization theorem (all factors, not only boundary; all bilinear
-pairings, not only complementary), and prices the terminal-cylinder
-mechanism as a per-word decision procedure in the fixed-conductor
-enumeration class. Carries a one-sided kill test for the door; the
-coupling-faithfulness lemma (the congruence residue is
--3^{-K} S mod Delta and S is injective on the cell, so
-inseparability witnesses do not exist and the walling form is
-proof-route-shaped); and the size wall Delta > (X*)^{c*},
-c* = 4404315619654350922, closing every small-expression route,
-with the no-pigeonhole count margin. Tier 0, rungs per result.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|carry_collapse]]: One identity and its wall: the carry of every cyclic factor of a
+closed word is the endpoint form S(V) = 2^A(V) z - 3^K(V) y, so
+Z-linear functionals of factor carries reduce to combinations of
+{2^A z, 3^K y}, subsuming the boundary-determinant localization and
+pricing the terminal-cylinder mechanism. Carries a one-sided kill
+test, the coupling-faithfulness lemma (no inseparability witnesses
+exist), and the size wall Delta > (X*)^{c*} closing
+small-expression routes. Tier 0, rungs per result.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|degree_two_carry_forms]]: The complete decision of the S-degree-<=2 carry-form class as an
-instrument class for the closure congruence: (1) the universal
-quadratic collapse -- every quadratic vanishing on the closure
-hyperplane mod Delta is closure x linear, so the universal proof
-route is a re-encoding; (2) the fixed-partition trichotomy --
-re-encoding, pivot realizability, or frozen degeneration, with
-pivot realizability a small-residue condition on the LINEAR
-closure form; (3) the vacuity trap -- searching for
-nonzero-remainder witnesses at the corner is unfalsifiable;
-(4) locally adaptive cut rules change nothing; (5) word-measurable
-conditioning (adaptive coefficients or global cut rules at full
-granularity) is predicate-complete: the class degenerates, no wall
-or mechanism exists there, and all content is the conditioning
-predicate, which the class cannot prove; (6) residue factorization
--- at every conditioning granularity, all mod-Delta content of any
-carry-form congruence factors through the single linear pivot
-congruence; closure is consumable exactly once, and linearly. No
-branch contains new arithmetic of Delta. The class's surviving
-Delta-consumption is the linear form's small-residue containment
-(the linear_form_kernel lead's object). Tier 0, rungs per result.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|degree_two_carry_forms]]: Complete decision of the S-degree-<=2 carry-form class: quadratics
+vanishing on the closure hyperplane mod Delta are closure x linear;
+fixed partitions give re-encoding, pivot realizability, or freeze;
+locally adaptive cuts change nothing; word-measurable conditioning
+is predicate-complete; all mod-Delta content factors through the
+linear pivot — closure is consumed once, linearly. The surviving
+Delta-consumption is the linear form's small-residue containment.
+Tier 0, rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/_index|evidence/]]: Machine evidence for the corner_window door's pages — one
 subdirectory per page, stdlib-only exact engines, each page names
@@ -132,71 +54,41 @@ its expected printed terminal line.
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|leads/]]: Leads attached to the corner_window door — one directory per idea,
 filed at the rung its artifacts support.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]: Program page for route (ii)'s surviving obligation. The completion-side
-clause posed on the universal_crossing_collision page is false as posed:
-an occupied fibre forces C >= L/M, and the failure is not repairable by an
-order hypothesis. At the corner, under the program's own start-side moment,
-the dense regime where a relative multiplicity bound could have content has
-measure 2^-2.4e20, the j != 0 part of the character expansion exceeds the
-main term by 2^2.4e20, and the constant the door measured (max over
-mean-on-support) equals the constant it demanded (max*L/M) only on
-saturation. Wherever the exact per-prefix criterion
-L'_r(x) 2^(sum d_nu) 3^(sum s_nu) >= 2^(2A-K) holds — worst case the
-lcm scale 46^r at r_2 = ceil((2A-K)/8) — the carry map is injective
-modulo the actual lcm, so the completion count is a 0/1 indicator and
-there is no multiplicity to bound at all: the survivor condition pins the free tail's
-carry to a single explicitly computable residue and the whole obligation is
-one interval-membership count for the moving-modulus tail target
-t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x).
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]: Program page for route (ii)'s surviving obligation. The
+completion-side clause of universal_crossing_collision is false as
+posed (an occupied fibre forces C >= L/M), and the corner's dense
+regime has measure 2^-2.4e20. Wherever the exact per-prefix
+criterion holds, the carry map is injective mod the actual lcm, the
+completion count is 0/1, and the whole obligation is one
+interval-membership count for the moving-modulus tail target.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]: The first-crossing cofactor is a moving, value-sensitive modulus -- it is not
-killed by carry-collapse and it is not the tautological prefix congruence --
-and it is still blind. For odd u = 3^b M with gcd(M,6) = 1, the tail cell's
-carry set covers every residue mod u when 3 does not divide u and exactly the
-residues nonzero mod 3 otherwise, provided a >= 6b, k >= b, a - k >= 5b and
-M <= min(k-b, a-k-5b)+1; at the corner those margins hold with slack at least
-5.29e19, so for every deep first crossing (s >= 8) some formal completion
-satisfies the full moving-modulus closure target. The same argument, applied to
-a joint conductor, walls every finite collection of same-tail cofactor readings
-below the bar. Across rotations the whole vector collapses: for an actual
-prefix, 2^n D_n = 3^f D, so every moving-cofactor congruence in the crossing
-sequence is one divisibility lcm_nu c_nu | D of a single scalar defect, and
-adjacent conductors share at most 2^d - 1. What survives is one named
-obligation: growth of that actual moving lcm. Tier 0, rungs per result.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]: The first-crossing cofactor is a moving, value-sensitive modulus
+(the candidate carry-collapse does not pre-kill) — and still blind:
+at the corner the tail cell's carry set saturates every admissible
+residue, so every deep first crossing admits a formal completion; a
+joint conductor walls every finite same-tail collection. Across
+rotations the crossing vector collapses to one divisibility
+lcm_nu c_nu | D. The surviving obligation: growth of that actual
+moving lcm. Tier 0, rungs per result.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]: The carry target's local structure is exactly the dynamics. Modulo 2^h the
-cell's carry set has an exact support-and-multiplicity law whose decode is
-the forward Collatz orbit (the classical Terras-Everett parity-vector
-bijection in carry coordinates); modulo 3^m it reads only the top m
-exponents and its decode is the branching backward orbit. Both directions
-are therefore orbit simulation, and both are closed: the 2-adic one is
-priced (union-bound deficit at least 9.8e19 bits at every depth), and the
-3-adic one is empty by theorem below depth A/6 -- its reachable set is
-exactly the residues coprime to 3 -- leaving only the depth where it is the
-whole problem. Every invertible modulus is blind by theorem as well: for
-gcd(M,6) = 1 up to the slack bound min(K,A-K)+1 ~ 1.2e20 the carry set
-covers all of Z/M, so no such modulus excludes anything. With L573's fixed-prime fence, L5 and the relative-phase wall, every
-local direction at the corner is dynamics, fenced or walled -- what survives
-for the containment demand is a global oriented comparison at the full
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]: The carry target's local structure is exactly the dynamics: mod 2^h
+the carry set decodes to the forward orbit (Terras-Everett), mod
+3^m to the branching backward orbit. Both are closed — the 2-adic
+one priced (deficit >= 9.8e19 bits), the 3-adic one empty by
+theorem below depth A/6 — and every invertible modulus up to
+~1.2e20 is blind. Every local direction is thus dynamics, fenced or
+walled; the survivor is a global oriented comparison at the full
 modulus. Tier 0, rungs per result.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall|relative_phase_wall]]: The corner's closure demand is a membership question for a single
-residue, and the whole translation-invariant instrument family cannot
-answer it. The corner carry set S(A,K) has at most C(A,K) residues
-modulo Delta and C(A,K) < 2^(A-74) < Delta, so both a hit phase and an
-avoiding phase exist with every phase-blind summary held fixed. Walls
-the phase-blind CVP / covering-radius / transference class at the full
-modulus (strictly upgrading the recorded (7,5) covering-radius
-vacuity), and -- by the same token -- the absolute-value circle
-method, for which the exact constant is sum_{xi != 0} |f(xi)| >=
-Delta - |S|, so the triangle-inequality count bound is never below 1.
-Survives the all-block-profiles union (Vandermonde) and the
-non-wrapping restriction (an m = 2 split closes that crack; the
-canonical 92-block partition does not). Carries a one-sided
-translation-invariance pre-filter. Tier 1: survived independent
-fresh-context adversarial verification whole (isolated verify
-steward, refutation-failed); the tier-1 standing rests on the
-parent countersign; rungs per result.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall|relative_phase_wall]]: The closure demand is one residue's membership; the
+translation-invariant family cannot answer it: the carry set
+occupies < 2^(A-74) < Delta residues, so hit and avoiding phases
+coexist with any phase-blind summary fixed. Walls the
+CVP/covering-radius/transference class and the absolute-value
+circle method; survives the all-block-profiles union and the
+non-wrapping restriction. Tier 1: survived independent
+fresh-context adversarial verification whole; standing on the
+parent countersign.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|signed_residual_carry]]: The signed prefix residual of the mod-Delta instrument: the exact
 lift, its two-branch dynamics, the exact tail carry language with
@@ -206,21 +98,14 @@ odd-letter block event map, and the corner one-bit anchor
 audit; the injectivity sub-proof is the elementary 2-adic
 argument. Tier 0.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]: Conductor sharing between any two crossings of a hypothesised cycle is one
-exact divisibility. For odd endpoints separated by a block U of length n with f
-ones, put N(U) = S(U) + 2^n - 3^f -- the image of -1 under the block map --
-then gcd of the two crossing conductors divides the odd part of N(U); the
-adjacent case U = 1^s 0^d gives N = 2^s(2^d - 1) and recovers the recorded
-adjacent bound. N(U) vanishes exactly for all-ones blocks, so between distinct
-crossings the constraint is never vacuous, and 2^n - 2^f <= N(U) < 2^z 3^f +
-2^n bounds a shared prime by the gap that carries it. With the window floor,
-at most K/S crossings can have conductor below t_0/2^S, and lcm growth obeys
-log L >= (sum log c)/max_p |I_p| with (|I_p| - 1)(log_2 p - 1) <= 1.585 A. The
-moving-conductor decay obligation reduces to one moment bound on the actual
-conductors, and that moment has a Mertens ceiling: the instrument's yield is
-about log_2 cbar - log_2 r bits per crossing (measured), which at the corner
-leaves a margin of only ~1.5-1.9 bits per crossing over the door's 46-fold
-growth, sensitive to the measured additive constant. Tier 0, elementary.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]: Conductor sharing between any two crossings is one exact
+divisibility: the gcd divides the odd part of
+N(U) = S(U) + 2^n - 3^f — never vacuous, with a shared prime
+bounded by the gap carrying it. With the window floor and the lcm
+growth law, the moving-conductor decay obligation reduces to one
+moment bound with a Mertens ceiling: the measured yield leaves only
+~1.5-1.9 bits per crossing over the door's 46-fold growth,
+sensitive to the measured additive constant. Tier 0, elementary.
 
 ***
 

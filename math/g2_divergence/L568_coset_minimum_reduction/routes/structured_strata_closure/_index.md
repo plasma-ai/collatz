@@ -4,37 +4,30 @@ desc: |
   Open route purifying Zone II to its rough core: deep smallness
   events with 2-3-smooth Bezout cofactor reduce, after chain dedup,
   to an exact dimension-2 product inequality whose proper subspaces
-  are precisely the class = maximal-run = one-chain-head quotient
-  verified exhaustively at the base rungs.  The exponent-control leg
-  is discharged as restated by a three-line anchor-origin lemma
-  whose single hypothesis -- the origin lies on the anchor lattice --
-  is exactly the surviving obligation: measured coverage diameters
-  are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
-  anchor-empty coset; the growth-law leg is deleted by a rung-local
-  epsilon lemma whose derivation and finite record re-run from the
-  committed evidence.  Lead language throughout.
+  are the class = maximal-run = one-chain-head quotient, verified
+  exhaustively at the base rungs.  The exponent-control leg is
+  discharged by a three-line anchor-origin lemma whose single
+  hypothesis is exactly the surviving obligation; the growth-law
+  leg is deleted by a rung-local epsilon lemma.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T01:10:00Z
-updated: 2026-08-01T07:44:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/evidence/_index|evidence/]]: Exact stdlib probes: the exhaustive class/run/head quotient audit
-on all unit cosets at the three base rungs (6,836 orbit states,
-K1-K3 checked exactly), the height-threshold verification, and the
-rung-local epsilon lemma's finite record (42-cell mediant chain to
-K = 20000, minimum 561/1600, pinned spine minimum 1/3) with a
-mechanism-independent Stern-Brocot audit, all run by main.py;
-beside standalone regenerate-on-demand batteries -- the (19,12)
-anchor/lemma/no-smooth spot checks and the coverage-diameter and
-head-attribution probe pair with their byte-copied certified
-engines.  The four-line threshold derivation lives under assets/.
-main.py pins the four recorded verdicts it runs.
+[[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/evidence/_index|evidence/]]: Exact stdlib probes, run by main.py: the exhaustive
+class/run/head quotient audit on all unit cosets at the three
+base rungs, the height-threshold verification, and the rung-local
+epsilon lemma's finite record with a mechanism-independent
+Stern-Brocot audit; beside them, standalone regenerate-on-demand
+batteries -- the (19,12) anchor/lemma/no-smooth spot checks and
+the coverage-diameter and head-attribution probe pair.  The
+threshold derivation lives under assets/.
 
 ***
 

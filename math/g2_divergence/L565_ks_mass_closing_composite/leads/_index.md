@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-31T16:08:17Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/leads
@@ -27,10 +27,9 @@ adoption reads the sharpened copy on L416's ladder.
 
 [[g2_divergence/L565_ks_mass_closing_composite/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict/]]: Lead (verdict-shaped): the Lemma-ST statement import fails as posed —
 no reachable statement exists in-repo, in git history, or in the
-published literature (Terras 1976 read whole at source; the
-distinctive-string hunt logged), so the source-registry fork cannot
-be settled by lookup and the door's fallback financing is
-load-bearing. The displayed constant family decodes exactly into
+published literature, so the source-registry fork cannot be settled
+by lookup and the door's fallback financing is load-bearing. The
+displayed constant family decodes exactly into
 Terras's admissible-word count, defining g*(j) in-tree as the census
 capacity crossing — converting the import act into a mintable,
 census-testable ST candidate.

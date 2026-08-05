@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence/verify
 desc: |
-  Fresh-parameter refutation leg from the commissioning chain's own
-  detached hostile pass: an independent implementation of the card's
-  displayed definitions (imports no filed evidence code) attacking the
-  rotation identity at fresh periods, the full period-25 necklace
-  census (the first unfiled period), repetition scaling, and the exact
-  15/37 attainment, with four fail-closed mutation controls.
-  Author-side under the tier law — one grading cycle at the
-  commissioning pen, NOT an independent steward cycle; the card stays
-  tier 0.  Exit 0 = all fresh-parameter checks pass.
+  Fresh-parameter refutation leg from the commissioning chain's detached
+  hostile pass: an independent implementation of the card's displayed
+  definitions (imports no filed evidence code) attacking the rotation
+  identity at fresh periods, the full period-25 necklace census,
+  repetition scaling, and the exact 15/37 attainment, with four
+  fail-closed mutation controls.  Author-side under the tier law — one
+  grading cycle at the commissioning pen, not an independent steward
+  cycle; the card stays tier 0.
 tags: []
 sources: []
 created: 2026-08-01T09:16:57Z
@@ -35,3 +34,9 @@ one-anchored words at (p,k)=(25,6); exact repetition scaling with
 dominates; writes `report.json`; exit 0 = pass).
 
 ***
+
+The detached hostile leg beside the integrality-floor card's primary
+battery: fresh parameters and a blind reimplementation sharing no code
+with the filed evidence. Its pass is one author-side grading cycle under
+the tier law, not an independent steward cycle, so the card's tier-0
+standing is unchanged.

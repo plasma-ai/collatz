@@ -5,11 +5,10 @@ desc: |
   carry spectrum — prove small doubling |C+C| <= cA|C| from the exact
   two-branch recursion, then replace the published additive-structure
   engine by the bespoke merge analysis to get an O_K(A) gap alphabet
-  and a recursive gap-table generator: gap-at-window =
-  F_spectrum(shape address; displacement), shape computed by
-  renormalization, displacement left oriented. Three pre-registered
-  kills; the shape layer is honestly +1-free by license of the
-  anchor decomposition.
+  and a recursive gap-table generator, the shape address computed by
+  renormalization and the displacement left oriented. Three
+  pre-registered kills; the shape layer is honestly +1-free by
+  license of the anchor decomposition.
 tags: []
 sources: []
 status: open

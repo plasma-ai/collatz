@@ -1,19 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill
 desc: |
-  One step before its dyadic summation, the tier-1 L683 dossier already
+  One step before its dyadic summation, the tier-1 L683 dossier
   contains a strictly stronger per-window theorem — WINDOW-FLOOR:
-  N_J <= 8(J+1)*2^{J*delta2} orbit points per dyadic block, constants
-  map-level and orbit-uniform, J >= 29; the sharp in-tree exponent is
-  delta2 = 138/139 (the recorded 199/200 is a nats-to-bits rounding).
-  Composed with the realized height law through MASTER (L10(a')/L115(i),
-  tier 1) it empties every growth exponent in (1, 139/138) and every
-  eventual envelope under the little-o criterion from the post-FLOOR
-  corner — graded and adopted by the owning front as a census
-  instrument (a forced-law supplier), not a kill. The census also
-  discharges L565's conclusion outright (see
-  ledger_census_power_saving). The mint of WINDOW-FLOOR as its own row
-  is the root's decision.
+  N_J <= 8(J+1)*2^{J*delta2} points per dyadic block, J >= 29, with
+  sharp in-tree exponent delta2 = 138/139. Composed with the
+  realized height law through MASTER it empties every growth
+  exponent in (1, 139/138) and every eventual envelope (little-o) —
+  graded and adopted as a census instrument, not a kill; it
+  discharges L565's conclusion (ledger_census_power_saving).
 tags: []
 sources: []
 status: open

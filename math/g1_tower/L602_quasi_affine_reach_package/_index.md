@@ -1,21 +1,15 @@
 ---
 name: g1_tower/L602_quasi_affine_reach_package
 desc: |
-  L602 (the quasi-affine reach package): the named theta moves —
-  block telescope, Mersenne split, residue regrouping, q-difference
-  merge — collapse a positive block schedule onto a finite rational
-  combination of Tschakaloff values at one modulus q = 3^A/2^(A+C)
-  iff the schedule is eventually affine on each residue class of
-  some finite period (Theorem C; the negative face syntactic, never
-  a transcendence claim); on that class both cell conditions are
-  closed integer criteria in the slopes alone — DIV* iff
-  3^A > 2^(A+C), H1 iff sigma*(s) > 0 at every eventually-pd residue
-  via L577(E) — and the VW hypothesis is exactly a
-  divergence-rate ceiling: the 1-density window
-  log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0))) of width O(1/ell).
-  No irrationality claim on this card: the VW-conditional families
-  stay on the source lead. Candidate proof throughout (Lemma A and
-  the collapse identity proved, exact algebra). Map: T.
+  L602 (the quasi-affine reach package): the theta moves collapse a
+  positive block schedule onto a finite rational combination of
+  Tschakaloff values at one modulus iff eventually affine per residue
+  class of some period (Theorem C; the negative face syntactic); on
+  that class DIV* and H1 are closed integer
+  criteria in the slopes alone, and the VW hypothesis is a
+  divergence-rate ceiling. No irrationality claim: the
+  VW-conditional families stay on the source lead. Candidate proof.
+  Map: T.
 tags: []
 sources: []
 id: L602

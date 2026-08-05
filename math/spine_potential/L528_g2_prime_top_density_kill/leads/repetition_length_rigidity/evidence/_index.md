@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence
 desc: |
-  Machine evidence for the repetition-length rigidity lead: the law
-  on 97k real repetitions with a sharpness control firing on every
-  case; the enemy grammar's prefixes obeying the law with the exact
-  crossover table; the 8^j | x+5 form with saturation; the
-  member-family checks on four words; the early-square demo; the
-  scans of the four dead constructions; the density-wall windows;
-  and the candidate-member census (survivor_word.py: T-A no
-  early squares on the 100,275-letter prefix, guarded S0 = 906
-  affordability ranking on 78,401 stretches with 33 near-binding
-  exact checks, family membership, and the (F) gamma/rho closure).
-  The census uses guarded float ranking plus exact controls; every
-  driver exits 0 = green.
+  Machine evidence for repetition-length rigidity: the law on 97k
+  real repetitions with firing sharpness control; the enemy
+  grammar's prefixes with exact crossover table; the 8^j | x+5 form
+  with saturation; member-family checks; the early-square demo; the
+  four dead-construction scans; the density-wall windows; and the
+  candidate-member census (survivor_word.py: the 100,275-letter
+  prefix, guarded affordability ranking with exact controls, family
+  membership, gamma/rho closure). All drivers exit 0.
 tags: []
 sources: []
 created: 2026-07-30T00:07:18Z

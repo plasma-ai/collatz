@@ -4,12 +4,11 @@ desc: |
   Open route: annex the slope-irrational (Sturmian) stratum via
   Hecke-Mahler -- CF-driven functional systems with hyperbolic
   substitution matrices. Obligations: B1 summed-Beatty functional
-  system; B2 2-adic admissibility + P-5 check (p-adic Mahler input
-  print status verification-owed); B3 H1-cell nonemptiness via
-  L577(E) -- a candidate witness cell (alpha = sqrt(3), c = 1) with
-  an elementary eventual argument is held at tier 0, independent
-  verification owed; retarget clause corrected to the DRIFTED
-  critical class (pure balanced Sturmian is dichotomy-dead). Tier 0.
+  system; B2 2-adic admissibility + P-5 check (p-adic Mahler print
+  status verification-owed); B3 H1-cell nonemptiness via L577(E),
+  with a tier-0 candidate witness cell held, independent
+  verification owed. Retargeted to the DRIFTED critical class
+  (pure balanced Sturmian is dichotomy-dead). Tier 0.
 tags: []
 sources: []
 status: open

@@ -1,16 +1,14 @@
 ---
 name: g2_divergence/div/L651_ks_ledger_power_saving
 desc: |
-  L651 (KS-ledger power saving): on every divergent positive T-orbit
-  the level-resolved run ledger is absolutely bounded --
-  sum_{j>=2} j R_j 2^{-j} < 343000000 -- with every fixed polynomial
-  moment finite. Run injection by maximality (L329), distinct values
-  (L325(a)), and the per-window census N_j <= 8(j+1)2^{(139/140)j}
-  over L683's dossier -- the conservative source-scope exponent, the
-  pool9 ruling of record; the constant is recomputed at that
-  exponent. Only the ledger: no L528 consequence, no divergent orbit
-  asserted. Fresh whole-row verification owed before any promotion.
-  Map: T / Syracuse odd points.
+  L651 (KS-ledger power saving): on every divergent positive
+  T-orbit the level-resolved run ledger is absolutely bounded --
+  sum_{j>=2} j R_j 2^{-j} < 343000000 -- with every fixed
+  polynomial moment finite. Run injection by maximality (L329),
+  distinct values (L325(a)), and the per-window census over L683's
+  dossier at the conservative source-scope exponent. Only the
+  ledger: no L528 consequence, no divergent orbit asserted. Fresh
+  whole-row verification owed before any promotion. Map: T.
 tags: []
 sources: []
 id: L651

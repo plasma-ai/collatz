@@ -1,49 +1,33 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering
 desc: |
-  Open lead (rendering, direction EQUIVALENT): the tape predicates in exact
-  keyhole-coordinate form. On a spread rung subsequence a 2-adic seed is a
-  natural number exactly when its keyhole-visible residue family vanishes at
-  all sufficiently deep rungs; on a tight subsequence the anchor (4,3) plus
-  any single high rung (A,1) determines the seed modulo 2^A up to the one
-  universal pair {0,1}, so an unbounded tight tail decodes the parity word
-  outright and DIV*, H1 and word-periodicity each acquire an exact
-  coordinate form -- decode-then-apply, an exact re-encoding, never a
-  simplification. No fixed finite family of keyhole readings can decide
-  DIV* or H1, even on eventually periodic words: the unbounded tail is
-  proved necessary, not convenient. Substituting the renderings into the
-  kernel-checked tape bridges gives coordinate-only forms of every shell
-  and of the charter conjecture, conditional jointly on the tier-0
-  candidates involved. The coordinate is the residue family of the
-  rigidity/information-ledger leads, NOT L568's windowed coset minimum;
-  the naive identification of H1 depth with coset data is refuted by
-  explicit witnesses (the coset forgets the integer lift). An equivalence,
-  never a reduction: no sign information is spent and no shell is killed.
-  Tier-0 lead material, author-recorded; candidate proofs awaiting
-  adversarial audit.
+  Open lead (direction EQUIVALENT): the tape predicates in keyhole
+  coordinates. On a spread subsequence a 2-adic seed is natural iff
+  its residue family eventually vanishes; on a tight subsequence the
+  anchor (4,3) plus one high rung (A,1) pins the seed mod 2^A up to
+  {0,1}, giving DIV*, H1 and word-periodicity coordinate forms. No
+  fixed finite reading family decides DIV* or H1. The coordinate is
+  the rigidity leads' residue family, NOT L568's coset minimum.
+  Equivalence, never reduction; tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T05:07:58Z
-updated: 2026-07-31T07:55:46Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/_index|..]]
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/_index|evidence/]]: Exact stdlib evidence for the keyhole renderings. Integrality: the forward
-direction on every admissible pinned-spine rung, tail-zero sets computed
-rung by rung, the exhaustive 2^19 converse with no non-integral seed, the
-(S) check at every consecutive spine pair, and the spread-ladder existence
-certificate. Divergence-side predicates: exhaustive two-rung fiber
-partitions through 2^19, tight-fiber compatibility beside all eight
-non-degenerate pinned-spine rungs, the decoded-prefix exhaustion mod 2^15,
-the periodic H1/DIV* classifications on all 510 periods of length <= 8,
-the finite-reading witnesses with computed predicate splits, twin and
-ghost checks, the L568 integer-lift witnesses, an independent driver on
-fresh heights sharing no code, and two planted-mutation audits (twelve
-mutations) that must fail closed.
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/_index|evidence/]]: Exact stdlib evidence for the keyhole renderings. Integrality: the
+forward direction on every pinned-spine rung, tail-zero sets, the
+exhaustive 2^19 converse, the (S) checks, and spread-ladder
+existence. Divergence side: two-rung fiber partitions through 2^19,
+tight-fiber compatibility, decoded-prefix exhaustion mod 2^15,
+periodic H1/DIV* classifications, finite-reading witnesses,
+twin/ghost and L568 lift checks, an independent no-shared-code
+driver, and two fail-closed mutation audits.
 
 ***
 

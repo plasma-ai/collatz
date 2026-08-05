@@ -1,43 +1,33 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/anchor_free_zone
 desc: |
-  The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
-  anchor of every positive realized orbit obeys
-  2^{d_r + O_r} <= 3^{O_r}(M+1), so at every anchor with O_r >= 1,
-  d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
-  Consequences: the 14/41 depth strip, the conductor-floor firing
-  region, and every effective-irrationality-measure face for log2 3 are
-  EMPTY at late times on a realized orbit, each inside an explicit
-  O = O(log M) opening window; the clearance carries the cap
-  Q_r <= 5(log2 3 - 1)O_r + 5 log2(M+1). Its product is the executable
-  SUBSUMPTION TEST: a decision procedure that returns, for any
-  upward-closed depth-demand region, the exact O-window in which the
-  region can live at all. Scope stated loud: a fixed-orbit tail
-  instrument (L600 route-(ii)), never a word-side one.
+  The anchor free zone (tier 0; both inputs tier-1): every anchor of a
+  positive realized orbit obeys 2^{d_r+O_r} <= 3^{O_r}(M+1), so the
+  14/41 depth strip, the conductor-floor region, and every
+  effective-irrationality face for log2 3 are EMPTY late, each in an
+  O(log M) window; the clearance is capped linearly in O_r. Its product,
+  the SUBSUMPTION TEST, returns any upward-closed depth-demand region's
+  exact O-window. Fixed-orbit tail instrument (L600 route-(ii)), never
+  word-side.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:02:33Z
-updated: 2026-08-01T06:10:11Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/anchor_free_zone
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/evidence/_index|evidence/]]: One checker leg: the two ceiling forms re-verified on 600,000 orbit
-checks and the LOCK at 149,941 odd points (134,021 of them anchors;
-both counts asserted); the subsumption test's windows for the three
-ladder regions at four seed scales, plus the depth-demand window
-4818 at M = 2^2000 - 1, under a hard inventory-cap assertion; the
-closed-form window certificates with exact rational brackets; both
-filed finite-seed censuses (73 and 123 late strip hits, zero
-conductor hits) re-run as red-capable assertions; and the
-attainability probe showing the ceiling is tight (equality at the
-first anchor of the orbit of 1). Every displayed result is asserted
-against the exact vector; named firing controls, one per family,
-each exit nonzero. main.py exits 0 only on all-green printed
-output.
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/evidence/_index|evidence/]]: One checker leg: the two ceiling forms verified on 600,000 orbit
+checks and the LOCK at 149,941 odd points; the subsumption test's
+windows for three ladder regions at four seed scales plus window 4818
+at M = 2^2000 - 1 under a hard inventory-cap assertion; closed-form
+certificates with exact rational brackets; both filed censuses re-run
+red-capable; and the tightness probe. Every result asserted against
+the exact vector; firing controls each exit nonzero; exit 0 =
+all-green.
 
 ***
 

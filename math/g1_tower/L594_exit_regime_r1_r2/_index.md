@@ -3,13 +3,12 @@ name: g1_tower/L594_exit_regime_r1_r2
 desc: |
   L594 (R-1/R-2, the near-critical exit regime — one card, two
   parts): R-1, cofactor vacuity at g = 1 — consecutive mantissas
-  across a gap-1 hop are coprime, so every cofactor-conditioned local
-  law is satisfied vacuously on the near-critical regime and repairs
-  nothing there; R-2, divergent-side self-termination, stated as an
-  explicit conditional on L579(iv) — conditional on that row, the
+  across a gap-1 hop are coprime, so cofactor-conditioned local laws
+  hold vacuously there and repair nothing; R-2, divergent-side
+  self-termination, an explicit conditional on L579(iv): the
   near-critical gap-1 non-increasing-bank regime cannot persist as a
-  tail on a divergent orbit, so a divergent orbit leaves it
-  infinitely often. Exit density is not claimed. Map: T.
+  tail on a divergent orbit, which leaves it infinitely often. Exit
+  density is not claimed. Map: T.
 tags: []
 sources: []
 id: L594

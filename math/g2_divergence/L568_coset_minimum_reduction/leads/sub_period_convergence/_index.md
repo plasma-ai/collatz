@@ -1,18 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/sub_period_convergence
 desc: |
-  Open lead: g0 and g2 independently localize their residuals
-  to one object, neither citing the other -- minima/zero-fibers
-  of incomplete <2>-orbit segments below period scale. L85's
-  corner-vs-box wall and L84's P_L(c) ask are the F_p read;
-  windowed minima and L561's kernel leg the g2 read. L85's ray
-  primes are the prime factors of D = |2^A - 3^K|; pricing and
-  dead ground transport; itinerary, (d,T)-parity, d | K are the
-  conditioning, tested vacuous at the smooth-index rung (84,53)
-  where d = 1 at every ray prime, live only where d > 1. The
-  per-prime position product law itself is verified exactly
-  there (index 4). One mechanism pays both. Tier-0 lead
-  material.
+  Open lead: g0 and g2 independently localize their residuals to
+  one object -- minima/zero-fibers of incomplete <2>-orbit segments
+  below period scale. L85's corner-vs-box wall and L84's P_L(c) ask
+  are the F_p read; windowed minima and L561's kernel leg the g2
+  read. L85's ray primes are the prime factors of D = |2^A - 3^K|,
+  so pricing and dead ground transport; the conditioning is vacuous
+  at the smooth-index rung (84,53), live only where d > 1. One
+  mechanism pays both. Tier-0 lead material.
 tags: []
 sources: []
 status: open

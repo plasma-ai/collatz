@@ -2,15 +2,13 @@
 name: g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/lemma_ep_class_kill
 desc: |
   The assembled EP kill (candidate, tier 0): eventually periodic
-  corner words have no positive-integer realizer — L260's T2 sign law
-  (tier 2) applied to the supercritical tail seed — with n_min(j) and
-  Phi_j diverging at the maximal order Theta(2^{N_j}) with explicit
-  profile constants; class characterization (EP corner IFF
-  supercritical tail period) and every-V non-emptiness in-statement.
+  corner words have no positive-integer realizer — L260's T2 sign
+  law (tier 2) applied to the supercritical tail seed — with
+  n_min(j) and Phi_j diverging at the maximal order Theta(2^{N_j});
+  class characterization and every-V non-emptiness in-statement.
   After this mint the non-archimedean obligation class reads
-  "APERIODIC sub-critical corner words".  15/15 exact checks green on
-  two representative profiles plus the exact twin control.  Lead
-  language throughout.
+  "APERIODIC sub-critical corner words".  15/15 exact checks green
+  on two profiles plus the twin control.
 tags: []
 sources: []
 status: open

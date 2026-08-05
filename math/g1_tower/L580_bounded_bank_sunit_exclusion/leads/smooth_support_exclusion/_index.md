@@ -1,36 +1,34 @@
 ---
 name: g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion
 desc: |
-  Open lead: the smooth-support hop exclusion -- for every finite prime
-  set P, a divergent positive T-orbit has only finitely many
+  Open lead: the smooth-support hop exclusion -- for every finite
+  prime set P, a divergent positive T-orbit has finitely many
   consecutive-anchor hops with both endpoint mantissas P-smooth
-  (THEOREM U is a four-term S-unit equation; the injection seam makes
-  the count price hops, not tuples). Strictly implies L580(a); its
-  marginal content is the unbounded-but-smooth regime. Corollary S:
-  no smooth anchor tail, limsup Pplus = infinity, and the fresh-hop
-  clause (v). The ESS census leg is conditional on L611's row and
-  vacuous for every conceivable N. Ineffective; H1-free. Tier-0,
-  author-recorded.
+  (THEOREM U as a four-term S-unit equation; hops, not tuples).
+  Strictly implies L580(a); the marginal content is the
+  unbounded-but-smooth regime. Corollary S: no smooth anchor tail,
+  unbounded Pplus, fresh-hop clause (v). The ESS census leg
+  (conditional on L611) is vacuous for all N. Ineffective; H1-free;
+  tier-0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:57:22Z
-updated: 2026-07-30T16:13:53Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/_index|..]]
 
-[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/evidence/_index|evidence/]]: Four exact-arithmetic legs: smooth_prime_price.py checks the
-four-term reduction, all 14 subsums, reconstruction, injection seam
-and pd/J bookkeeping on 1,807 dedup hops; staircase_completion.py
-certifies the near-critical staircase completions and lifts;
-independent_audit.py adversarially audits both result files (a
-dependent leg); independent_check.py re-derives everything on a
-disjoint battery including the full 2,177-event psi_O audit, the
-large-J staircase witnesses, and the O = 13 even-tail completion.
-main.py runs all four and exits 0 iff every RESULT GREEN prints.
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/evidence/_index|evidence/]]: Four exact legs: smooth_prime_price.py checks the four-term
+reduction, subsums, reconstruction, and injection/pd bookkeeping on
+1,807 dedup hops; staircase_completion.py certifies staircase
+completions and lifts; independent_audit.py audits both result
+files (a dependent leg); independent_check.py re-derives everything
+on a disjoint battery (2,177-event psi_O audit, large-J staircase
+witnesses, O = 13 even-tail completion). main.py runs all four,
+exiting 0 iff every RESULT GREEN prints.
 
 ***
 

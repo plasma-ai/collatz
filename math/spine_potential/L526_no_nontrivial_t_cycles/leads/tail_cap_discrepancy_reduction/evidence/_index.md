@@ -1,26 +1,12 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/evidence
 desc: |
-  Exact drivers for the (TC) reduction and its adjudication -- standard
-  library only, exact int/Fraction arithmetic throughout, deterministic;
-  each writes only the JSON beside itself; drivers locate the repo root
-  by walking up from their own path, so all run from this directory.
-  Reduction drivers: tc_reduction.py (split identity on 15,302 word/split
-  pairs; the f >= 2 rational sign computation; the falsification sweep;
-  planted control `--control band` exits 1); tc_witness_check.py (both
-  filed (TC) countermodels against the band hypothesis);
-  strip_upper_edge.py (band-forced upper edge, 2,943 rows);
-  delta_dynamics.py (the exact 2^{delta_n} identity on 502 rows).
-  Adjudication drivers: block_law_dichotomy.py (the branch-(b) families,
-  39/39); excursion_bridge.py (the strict bridge, the non-converse row,
-  the finite-threshold correction, 45/45); band_strip_count.py (the
-  block-carry identity on 2,805 words, the 2301/500 budget, the <= 16
-  strip-count bound, the corner application, 23/23);
-  corner_tc_countermodel.py (the W* word at the actual corner: totals,
-  full carry band, upper edge, breach pattern, 35/35);
-  resolve_check.py (independent re-derivation: orbit-realized S(w)
-  convention, element-pin equivalence both directions on 87 splits,
-  W* window-admissibility brackets, L619 budget-test pass, 51/51).
+  Exact drivers for the (TC) reduction and its adjudication —
+  stdlib-only int/Fraction arithmetic, deterministic, each writing
+  only the JSON beside itself. Reduction: tc_reduction.py,
+  tc_witness_check.py, strip_upper_edge.py, delta_dynamics.py.
+  Adjudication: block_law_dichotomy.py, excursion_bridge.py,
+  band_strip_count.py, corner_tc_countermodel.py, resolve_check.py.
   Every clean driver exits 0 with a printed PASS line; every planted
   control exits 1.
 tags: []

@@ -3,29 +3,35 @@ name: spine_potential/L683_garcia_tal_floor/evidence/verify
 desc: |
   The corpus-local adoption bundle for L683's tier-2 verification
   record: the non-author whole-statement fidelity audit
-  (fidelity_report.md) by the fresh-context steward
-  main.collatz.verify_l683_fidelity at frozen commit 7840f2ce,
-  verdict fidelity-confirmed — the type of Collatz.L683.claim
-  renders the complete ledger statement whole (positive universal
-  domain, exact shortcut map, actual-clock divergence, both
-  reciprocal-series conclusions, quantifier order and constants),
-  with no material omission, weakening, undisclosed convention, or
-  hidden vacuity. The four author-record defects it names are
-  stale-locator/historical-rerun genre on the kernel lane's staging
-  records, not on the frozen theorem type.
+  (fidelity_report.md) by the fresh-context steward at the frozen
+  commit, verdict fidelity-confirmed — the type of Collatz.L683.claim
+  renders the complete ledger statement whole, with no material
+  omission, weakening, undisclosed convention, or hidden vacuity. The
+  four author-record defects it names are stale-locator genre on
+  staging records, not on the frozen theorem type.
 tags: []
 sources: []
 created: 2026-07-31T22:07:25Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L683_garcia_tal_floor/evidence/verify
 
 [[spine_potential/L683_garcia_tal_floor/evidence/_index|..]]
 
-[[spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: ...
+[[spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: The non-author steward's whole-statement fidelity audit closing
+L683's tier-2 gate: the pinned ledger row restated with its scope
+fences, the type of Collatz.L683.claim checked against it across
+the eight kernel modules and connector surfaces at the frozen
+commit, the staged author record audited rather than trusted, and
+the verdict fidelity-confirmed. Mathematical correctness is outside
+the commission; the sole question is statement fidelity.
 
-[[spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/_index|staged_record/]]: ...
+[[spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/_index|staged_record/]]: The kernel node's staged L683 filing package, kept beside the
+fidelity audit that cross-checked it as permitted author record:
+the landing record for the Lean triple, the staged README, the
+review probe, the statement-correspondence note, and the landed
+digests.
 
 ***
 

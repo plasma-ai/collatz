@@ -2,16 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction
 desc: |
   Primary-source transcription behind the q-difference fence: the
-  recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
-  1915) slice of Zudilin math/0506086 — the construction's own
-  optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
-  1974, re-proved by Zudilin), and its 2-adic transposition puts
-  (3,2) INSIDE the window (L3 < 144/89 < φ). The AMV primary is now
-  opened and retired NEGATIVE (window tops at 1.0725 < L3); the
-  published p-adic windows covering L3 on the theta ladder are the
-  Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
-  primary-read, measure strength) — the fence's force is now
-  entirely off-ray.
+  recorded ceiling B/A < 3/2 is only the Szász 1915 (beta = 0) slice
+  of Zudilin — the construction's optimized window is golden, and its
+  2-adic transposition puts (3,2) inside it (L3 < 144/89 < φ). The
+  AMV primary is retired NEGATIVE (window tops at 1.0725 < L3); the
+  published p-adic windows covering L3 are the Väänänen–Wallisser
+  pair (1989 imported on the ramp lead; 1991 measure strength) — the
+  fence's force is entirely off-ray.
 tags: []
 sources: []
 status: open

@@ -1,7 +1,12 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/README
 title: full_modulus_m2 — the two-block (m = 2) kill engine
-desc: ...
+desc: |
+  Run instructions for the m = 2 kill engine of the
+  full_modulus_exponential_congruence lead: the run_all.py command
+  with its scratch output-directory argument, and the expected
+  AGGREGATE RESULT PASS terminal line with its row counts, planted
+  controls, compile leg, and deterministic-rerun check.
 tags: []
 sources: []
 created: 2026-07-31T03:39:09Z

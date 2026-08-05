@@ -3,37 +3,31 @@ name: spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_i
 desc: |
   Lead: the aggregate clearance is ledger-visible. On a
   positive-clearance chain of consecutive pd anchors, retaining
-  every Archimedean and +1 term makes the financing identities
-  cancel exactly to the filed depth/position telescope: the
-  aggregate carries no non-ledger content. With the joint NT/H2
-  equality grammar family, its rational c=1 lift and its honest
-  finite completions, this records what a non-pointwise clearance
-  budget cannot be derived from -- and, per the repetition-length
-  rigidity lead, what its successor still may use.
+  every Archimedean and +1 term, the financing identities cancel
+  exactly to the depth/position telescope: the aggregate carries no
+  non-ledger content. With the NT/H2 equality grammar family, its
+  rational c=1 lift and honest finite completions, this records what
+  a non-pointwise clearance budget cannot be derived from -- and,
+  per repetition-length rigidity, what its successor may use.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:07:18Z
-updated: 2026-07-30T00:08:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/evidence/_index|evidence/]]: Machine evidence for the ledger-visible aggregate: the exact
-financing equality and the aggregate cancellation on 6,969 honest
-positive-clearance consecutive-pd windows in 2,514 chains (Q
-computed from the orbit's attained D3, never assumed; both
-mutations fail on every window); 6,335 O=0 boundary windows; 4,096
-blocks of the equality enemy grammar with exact NT stabilization
-witnesses; 4,096 rows of the positive rational c=1 branch
-relaxation (exact financing, not an integer orbit); ten honest
-power-of-two completions in five height pairs; 502 exhaustive
-short-word completions; the grammar-inapplicability and
-affine-creature controls. A second driver independently
-reconstructs all ten completion seeds by reversing the parity word.
-Exact int/Fraction, stdlib only; both drivers exit 0 = green.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/evidence/_index|evidence/]]: Machine evidence for the ledger-visible aggregate: exact financing
+equality and aggregate cancellation on 6,969 positive-clearance
+consecutive-pd windows in 2,514 chains (Q from attained D3;
+mutations fail); O=0 boundary windows; equality-enemy grammar
+blocks with NT stabilization witnesses; rational c=1 rows;
+power-of-two and short-word completions; inapplicability and
+affine-creature controls; a second driver reverse-reconstructs the
+completion seeds. Exact stdlib int/Fraction; both exit 0.
 
 ***
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T06:28:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L577_anchor_clearance_reduction/leads
@@ -18,13 +18,11 @@ updated: 2026-07-30T06:28:00Z
 
 [[g1_tower/L577_anchor_clearance_reduction/leads/carry_chain_bound/_index|carry_chain_bound/]]: The carry-chain length bound (candidate proof, census-silent): a
 maximal chain of consecutive carrying anchor transitions from r_0
-obeys Q_{r_0} + (5 − 3L3)·ΔO + (8 − 3L3)·Δeven ≤
-3·log2(x_{e(r_0)} + 1), both coefficients positive, so M ≤
-1.5·log2(x_{e(r_0)}+1) — carry raises the clearance by exactly 2
-per elapsed step and outruns its own value ceiling. Corollary:
-along any clearance > V stretch the reset branch recurs with
-logarithmic gap and every reset lands a fresh block deeper than
-(V+2)/3. Kills nothing; the value is the recurrence structure.
+has length M ≤ 1.5·log2(x_{e(r_0)}+1) — carry raises the clearance
+by exactly 2 per elapsed step and outruns its own value ceiling.
+Corollary: along any clearance > V stretch the reset branch recurs
+with logarithmic gap and every reset lands a fresh block deeper
+than (V+2)/3. Kills nothing; the value is the recurrence structure.
 
 [[g1_tower/L577_anchor_clearance_reduction/leads/novelty_pass_2603_2605/_index|novelty_pass_2603_2605/]]: Report of facts from the primary sources: arXiv 2603.25753 (Chang)
 and arXiv 2605.13886 (Niu; withdrawn May 2026) read whole against
@@ -35,3 +33,10 @@ flag's remaining exposure: Chang's companion arXiv 2603.11066
 (unread, 233 pp) and Rozier–Terracol arXiv 2502.00948 v5.
 
 ***
+
+Two leads live here, one on each face of the reduction's standing:
+the carry-chain bound supplies recurrence structure — carry outruns
+its own value ceiling, so along high-clearance stretches the reset
+branch recurs with logarithmic gap — and the novelty pass reads the
+two flagged preprints whole against the reduction as filed, finding
+both orthogonal.

@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/fidelity_report
 title: L582 whole-statement fidelity audit
-desc: ...
+desc: Non-author whole-statement fidelity audit of L582 at its pinned commit, verdict fidelity-confirmed -- Collatz.L582.claim renders the ledger statement's four clauses without a dropped quantifier, hypothesis, fence, map convention, or certificate clause, with every out-of-domain total definition fenced. The correspondence half of the tier-2 gate only; it does not audit the Lean proofs, re-prove L582, or move the tier.
 tags: []
 sources: []
 created: 2026-07-31T13:33:49Z

@@ -130,7 +130,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L600, L601, L379, L30, L34]
 created: 2026-07-30T11:04:09Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L614_supply_side_positional_saturation
@@ -152,18 +152,14 @@ arithmetic, the bank direction — recovered from the raw parity word)
 on five word/floor cases over both rays, the clause-(d) certificates
 with their exact thresholds, and six negative controls that must fire.
 
-[[g1_tower/L614_supply_side_positional_saturation/verification_record|verification_record]]: A steward-filed, UNGRADED verdict on this card: refuted-as-stated on
-consequence, 2-adic transport, evidence-gating, and dependency
-surfaces — COROLLARY 1 and COROLLARY 2 make an invalid 2-adic
-finite-prefix-to-integer transfer, the final author gate reads stale
-cached family summaries (three live false-leaf mutations stay PASS),
-and the card consumes L600 and L601 at rows that fail the dependency
-contract. Clauses (a)-(e) survived whole, including the exact
-bank-rise inequalities and arbitrarily-high finite-prefix
-realizations. Steward-filed standing only; no tier move — the row
-stands as the ledger states it. FLAG for the area owner: the
-corollaries are card content (and appear in the generated lemmas.md
-row); any statement repair is the owner's, never this record's.
+[[g1_tower/L614_supply_side_positional_saturation/verification_record|verification_record]]: A steward-filed, UNGRADED verdict on this card: refuted-as-stated —
+COROLLARY 1 and 2 make an invalid 2-adic finite-prefix-to-integer
+transfer, the final author gate reads stale cached summaries (three
+false-leaf mutations stay PASS), and the L600/L601
+consumptions fail the dependency contract. Clauses (a)-(e) survived
+whole. No tier move; steward-filed standing only. FLAG for the area
+owner: the refuted corollaries are card content; any statement
+repair is the owner's, never this record's.
 
 ***
 

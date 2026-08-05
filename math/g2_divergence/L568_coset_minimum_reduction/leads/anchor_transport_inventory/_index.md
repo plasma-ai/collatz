@@ -1,19 +1,15 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory
 desc: |
-  The anchored-event carriage layer of the missing inventory clause,
-  settled in both directions: the posed four-field record
-  (y, t, lambda, sigma) is not a sufficient statistic at the base rung
-  (exact two-label collision surviving every lift budget), while the
-  three-field coordinate (y, r, lambda) is an exact bijection with the
-  signed anchors, making the ladder transport a bijection rather than a
-  forward map.  Collisions are decidable at each rung, and the recorded
-  ladder is decided: the obstruction is base-rung only under the label
-  reading of the offset, and recurs at depth under the canonical-offset
-  reading, which is itself undecidable on admitted ground.  A reach
-  lemma then prices the lift budget: budgeted anchored inventories are
-  confined to a one-sided collar and cannot serve the generic-offset
-  zone.  Tier-0 author-recorded lead material.
+  The anchored-event carriage layer of the missing inventory
+  clause, settled both ways: the four-field record
+  (y, t, lambda, sigma) is not a sufficient statistic at the base
+  rung, while the three-field coordinate (y, r, lambda) is an
+  exact bijection with the signed anchors.  The obstruction is
+  base-rung only under the label reading and recurs at depth under
+  the canonical-offset reading; a reach lemma confines budgeted
+  anchored inventories to a one-sided collar.  Tier-0 lead
+  material.
 tags: []
 sources: []
 status: open

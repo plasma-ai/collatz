@@ -2,19 +2,13 @@
 name: g1_tower/L601_tape_infinitude_form
 desc: |
   L601 (the tape-infinitude form): L527 with the block machinery
-  removed — divergence and H1 are exactly positional
-  (x_N = P_N(n + S_N) exactly, so divergence is the word condition
-  DIV*), and L527 is equivalent to TIF*: every parity word with DIV*
-  and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
-  digits. The single non-positional input is integrality of ν(w) =
-  Bernstein's Φ(w); TIF* slices the open half of the
-  Bernstein–Lagarias Periodicity Conjecture. A card note collapses
-  the hypothesis pair outright: H1 alone forces x_N -> infinity, so
-  L527 is exactly "no T-orbit satisfies H1" and TIF*'s hypothesis
-  pair DIV* AND H1 may be read as H1 alone — both the divergent and
-  the positive qualifiers are redundant. An equivalent formulation,
-  never a reduction.
-  Map: T.
+  removed — divergence is the word condition DIV*, and L527 is
+  equivalent to TIF*: every parity word with DIV* and H1 has a 2-adic
+  seed ν(w) with infinitely many nonzero bits. The one non-positional
+  input is integrality of ν(w) = Bernstein's Φ(w); TIF* slices the
+  open half of the Bernstein–Lagarias Periodicity Conjecture. A card
+  note: H1 alone forces x_N → ∞ — DIV* is redundant. Equivalent
+  formulation, never a reduction. Map: T.
 tags: []
 sources: []
 id: L601

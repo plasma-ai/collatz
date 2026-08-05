@@ -2,18 +2,13 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/renewal_reach
 title: 'Theorem R: the low-run renewal reach, and (G) as the intrinsic ceiling'
 desc: |
-  Candidate proof (tier 0): on a low-digit run (a_i <= 2 for
-  r+2 <= i <= j) following a renewal digit a_{r+1} >= 3, (W2) holds as
-  soon as N > 4(gamma log2 q_{r+1} + (8/5)(1+gamma)(m-1) + 4m + 2) with
-  gamma = 133/10 — one application of L328 instead of m, so the reach
-  is linear in N (exponential in r) instead of the fixed-horizon
-  dossier's J_m <= 7m+15. Measured on the live ladder the reach
-  improves 65-130x and (W2) is nowhere near binding: (G)'s
-  m <~ log2 q_j ceiling is intrinsic to the selector's gap argument
-  (relaxable by at most about 0.83 in the exponent) and Theorem R
-  essentially saturates it — the next push targets the gap argument,
-  not the Diophantine input. Proves nothing about actual run lengths.
-  Checker: evidence/depth_free/renewal_reach.py.
+  Candidate proof (tier 0): on a low-digit run (a_i <= 2) following a
+  renewal digit a_{r+1} >= 3, (W2) holds via ONE application of L328
+  instead of m, so the reach is linear in N (exponential in r) instead
+  of the fixed-horizon dossier's J_m <= 7m+15; measured on the live
+  ladder the reach improves 65-130x. (G)'s m <~ log2 q_j ceiling is
+  intrinsic to the selector's gap argument and Theorem R saturates
+  it. Proves nothing about actual run lengths.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z

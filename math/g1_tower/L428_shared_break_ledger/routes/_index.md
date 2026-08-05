@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-30T15:48:08Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -27,11 +27,11 @@ and attack the word-block pigeonhole it opens at unbounded bank.
 [[g1_tower/L428_shared_break_ledger/routes/burst_energy_floor/_index|burst_energy_floor/]]: The cumulative burst-energy floor: for any N distinct block depths
 below the certified-CF horizon of log2(3), the summed per-block
 demand is at least quadratic in N over the range — the only
-instrument shape that survives adversarial, history-conditional
-depth ramps. Carrier is a published count pigeonhole; the companion
+instrument shape surviving adversarial history-conditional depth
+ramps. Carrier is a published count pigeonhole; the companion
 Legendre rigidity forces every sub-Legendre-cheap depth onto a
 convergent-denominator progression. Closes the burst gap's
-cumulative face onto one named object: the sqrt-occupancy law.
+cumulative face onto the sqrt-occupancy law.
 
 [[g1_tower/L428_shared_break_ledger/routes/collar_inertness/_index|collar_inertness/]]: Open route: split the mantissa m = 3^a m~; on the thin collar
 h(m~) <= d/(C1 (log d)^2), the effective two-log bound caps the
@@ -74,14 +74,14 @@ source statements, constants, degeneracies, and three consumption
 interfaces are pinned; the row awaits a captain-allocated claim id
 and independent source-fidelity audit.
 
-[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Route realized as claim L595 (candidate proof, conditional on the
-L591 import row): the bounded-bank consecutive-pd-pair exclusion —
-the archimedean three-log bound collides with the exponentially
-small telescope error on every low-low pd pair past an explicit
-depth δ*(M), giving under H1 the pair-max bank law
+[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Realized as claim L595 (candidate proof, conditional on the L591
+import row): the bounded-bank consecutive-pd-pair exclusion — the
+archimedean three-log bound collides with the exponentially small
+telescope error on every low-low pd pair past an explicit depth
+δ*(M), giving under H1 the pair-max bank law
 max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
 of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
-no gap hypothesis). Statement and evidence live on L595's card.
+no gap hypothesis). Statement and evidence live on L595.
 
 [[g1_tower/L428_shared_break_ledger/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): the reset/pd dictionary on L577's anchor
 stream. At positive clearance, L577(C)'s RESET branch attains
@@ -100,15 +100,14 @@ ord-divisibility persistence law and the 3-adic write/erase
 dictionary at exit gaps. Posed: the block-level census pricing
 the record-increment law's currencies before imports.
 
-[[g1_tower/L428_shared_break_ledger/routes/sunit_lattice_bank_exclusion/_index|sunit_lattice_bank_exclusion/]]: The S-unit-lattice bank exclusion: moving the endpoint mantissas from
-the coefficient/enumeration role into the S-unit variable role
-extends the bounded-bank exclusions to mantissas of any size in any
-fixed finitely generated multiplicative lattice — Evertse 1984
-qualitatively, the ESS 2002 uniform count explicitly when 3 is
-outside S — forcing recurrent prime injection into the anchor bank
-stream on every divergent orbit. An arithmetic-injection-form
-fragment; posed sub-problem: the mantissa-extraction lemma and the
-enlarged-group re-run. Lead language throughout.
+[[g1_tower/L428_shared_break_ledger/routes/sunit_lattice_bank_exclusion/_index|sunit_lattice_bank_exclusion/]]: The S-unit-lattice bank exclusion: moving the endpoint mantissas
+from the coefficient to the S-unit variable role extends the
+bounded-bank exclusions to mantissas of any size in any fixed
+finitely generated multiplicative lattice (Evertse 1984; ESS 2002
+uniform count for 3 outside S), forcing recurrent prime injection
+into the anchor bank stream on every divergent orbit. An
+arithmetic-injection-form fragment; posed: mantissa-extraction
+lemma and enlarged-group re-run. Lead language throughout.
 
 ***
 

@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/verify
 desc: |
-  The verdict of record of an isolated fresh-context adversarial pass
-  over the carry-seed recurrence package, graded accepted: the
-  pre-repair package was refuted-as-stated on evidence/scope surfaces
-  (false full-pd-stream scope, ungated boundary-pair count, an H1
-  consequence that drops the clearance inventory, and a nested-hit
-  clause false over merely-forced windows — seed-7 counterexample),
-  while LEMMA Z, the window-cylinder identity and its no-exclusion
-  fence, the transfer identities, the BOUNDARY hit and valuation
-  identities, the co-terminal nested clause, the THEOREM U one-hop
-  specialization, and the integer bitlength freeze all survived. The
-  live route page and evidence carry the adjudicated repairs. No tier
-  move: the row entered and left at tier 0.
+  Verdict of record of an isolated fresh-context adversarial pass
+  over the carry-seed recurrence package, graded accepted:
+  refuted-as-stated on four evidence/scope surfaces (pd-stream
+  scope, an ungated count, an over-strong H1 consequence, a
+  nested-hit clause false over merely-forced windows); the core
+  identities — LEMMA Z, window-cylinder, transfer, hit, valuation,
+  the bitlength freeze — survived. The live route page and
+  evidence carry the adjudicated repairs; no tier move.
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z

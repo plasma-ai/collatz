@@ -6,10 +6,9 @@ desc: |
   EVERY supercritical convergent rung (not only certified pairs),
   which raises L441's shifted window from h' - 2 to h + h' - 2 and
   makes L261 Theorem A's cell fire at every value scale with no
-  CF-growth hypothesis; the intercept quantifier is absorbed by the
-  classical Sturmian occurrence input at a cost of one bit of
-  ceiling. (R-a) and (R-b) both dissolve in the values form. Map: T,
-  q = 3.
+  CF-growth hypothesis; the intercept quantifier is absorbed by
+  classical Sturmian occurrence at one bit of ceiling. (R-a) and
+  (R-b) both dissolve in the values form. Map: T, q = 3.
 tags: []
 sources: []
 id: L584

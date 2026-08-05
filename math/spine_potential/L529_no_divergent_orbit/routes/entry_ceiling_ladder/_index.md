@@ -3,13 +3,12 @@ name: spine_potential/L529_no_divergent_orbit/routes/entry_ceiling_ladder
 desc: |
   Route candidate: kill the sub-linear score band from the bottom up
   by an occupancy-ceiling ladder. Through the occupancy dictionary
-  (L327/L343/L547, tier 1) rung A ("R_j <= j^A eventually on divergent
-  orbits") kills every profile beta < 1/(A+2), and the full ceiling
-  ("O(log X) odd points below X") is equivalent modulo the score
-  dichotomy to "the band is seedless" -- a strengthened Garcia-Tal
-  with no published partial. Fixed-modulus sieves cannot close it
-  (L327 fence): the closer must couple occupancy across scales. First
-  probe: the sub-linear ghost calibration. Tier 0.
+  (L327/L343/L547, tier 1) rung A kills every profile
+  beta < 1/(A+2), and the full ceiling ("O(log X) odd points below
+  X") is equivalent modulo the score dichotomy to "the band is
+  seedless" — a strengthened Garcia-Tal with no published partial.
+  Fixed-modulus sieves cannot close it (L327 fence): the closer must
+  couple occupancy across scales. Tier 0.
 tags: []
 sources: []
 status: open

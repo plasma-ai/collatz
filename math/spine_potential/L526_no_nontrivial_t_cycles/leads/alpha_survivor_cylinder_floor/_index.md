@@ -2,17 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/alpha_survivor_cylinder_floor
 desc: |
   An exact survivor floor for the alpha-only crossing filter: the
-  cylinder g = 5, all delta_i = 1, all h_i = 2 has
-  alpha_n = (64/81)(1 - (8/9)^n) < 1 exactly and Haar probability
-  2^(-3n-4), so sigma_n >= (1/16) 8^(-n) for every n -- no alpha-only
-  exponential kill with base below 1/8 exists, and in particular no
-  crossing-filter mechanism alone meets the corner door's
-  theta < 1/46 bar. The general form: any fixed delta = 1 periodic
-  run pattern with 2^(n+H) < 3^H survives, and the contraction
-  inequality is identically the statement that its band-census
-  multiplier outgrows its probability cost; survivor cylinders
-  approach the critical slope H/n = log_{3/2} 2, so conditioned run
-  statistics differ from the unconditional law. Tier 0.
+  cylinder g = 5, all delta_i = 1, all h_i = 2 has alpha_n < 1
+  exactly and Haar probability 2^(-3n-4), so sigma_n >= (1/16) 8^(-n)
+  — no alpha-only exponential kill with base below 1/8 exists, and no
+  crossing-filter mechanism alone meets the corner
+  door's theta < 1/46 bar. Generally any fixed delta = 1 periodic run
+  pattern with 2^(n+H) < 3^H survives; survivor cylinders approach
+  the critical slope H/n = log_{3/2} 2. Tier 0.
 tags: []
 sources: []
 status: open

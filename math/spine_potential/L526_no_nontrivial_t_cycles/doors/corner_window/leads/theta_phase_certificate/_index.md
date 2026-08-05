@@ -2,38 +2,32 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate
 desc: |
   Closed lead (graded out): the discrete-Gaussian theta phase
-  certificate at the (7,5) exemplar, and the proof that the genre has
-  no reductive power. The exemplar instrument is real -- a 57-state
-  local alphabet with certified least cyclic gap 20,073,029 > W =
-  203,490 gives both a uniform overlap bound 1,653 for every cyclic
-  translate and, by 1,653 pair-prefix interval queries, a census-free
-  proof that the literal target window is empty. But the aggregate
-  Q(t) = sum_{x in S, c in C} F_s(x-c-t) satisfies Q(t) >= N(t)
-  identically, because F_s(0) = rho_s(Lambda)/rho_s(Lambda) = 1
-  exactly, so proving Q < 1 is never easier than proving the cell
-  empty; and the certificate's smoothing parameter is free, so at any
-  s <= 0.4588 the trivial support bound alone closes Q < 1 and no
-  overlap lemma is needed. The dual (character) expansion is the
-  non-circular one -- its k = 0 mode is the density mu = 0.1476, it
-  carries e(-kt/P) and so is phase-sensitive by construction, and its
-  source factor is the closed form h_3(A_1,A_2,A_3) in exponential
-  sums over the geometric progression {beta G^z} -- but it dies on a
-  parameter squeeze: wherever the certificate is valid the dual weight
-  T(k) equals 1 to parts in 10^3, so the dual sum is exact Fourier
-  inversion of N(t) and there is nothing to truncate. Walling brick
-  for the door's normalized-kernel aggregate amendment. Tier 0.
+  certificate at the (7,5) exemplar — the genre has no reductive
+  power. The exemplar is real (a census-free empty-window proof), but
+  the aggregate satisfies Q(t) >= N(t) (F_s(0) = 1), so proving
+  Q < 1 is never easier than proving the cell empty; at s <= 0.4588
+  the trivial support bound closes Q < 1 unaided. The dual expansion,
+  wherever valid, is exact Fourier inversion of N(t). Walling brick
+  for the normalized-kernel amendment. Tier 0.
 tags: []
 sources: []
 status: dead
 created: 2026-07-31T16:02:27Z
-updated: 2026-07-31T16:47:59Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/evidence/_index|evidence/]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/evidence/_index|evidence/]]: Self-contained stdlib evidence for the theta_phase_certificate lead:
+main.py recomputes every number the page states — the 57-state
+alphabet from both presentations, the certified least cyclic gap,
+the 1,653 pair-prefix queries with zero candidates, the exact
+rational aggregate closed at s = 1/2 and s = 9/20 by the trivial
+support bound alone, and the normal-form inclusion — with
+planted-hit and inhabited-twin controls. Exits 0 only if all six
+parts pass.
 
 ***
 

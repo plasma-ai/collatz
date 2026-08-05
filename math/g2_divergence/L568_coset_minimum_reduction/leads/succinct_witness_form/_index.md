@@ -4,8 +4,8 @@ desc: |
   Dead lead (dead by shape): once an exact polynomial-time L568
   window/floor family is pinned, a violating offset is
   NP-verifiable without walking and its count is #P, while the
-  bound is exactly emptiness of that counterexample language. The
-  primary brick is the shape barrier on the L566 compass lead: the
+  bound is exactly emptiness of that counterexample language.
+  Primary brick: the shape barrier on the L566 compass lead -- the
   typing is shape-determined and transfers nothing. Secondary
   bricks: the live MISSING object pins no family/floor predicate,
   and the proposed maximal-run counting collapse is false on the

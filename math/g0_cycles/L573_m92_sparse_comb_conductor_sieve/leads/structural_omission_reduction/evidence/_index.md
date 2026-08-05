@@ -3,17 +3,16 @@ name: g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_r
 desc: |
   One aggregated entry point (main.py) running five legs -- the
   defect-frame algebra and twin controls (14), the candidate-legal
-  2^28-word family construction with every word-grade certificate
-  (22), its no-import normalized-q verifier (16), the planted-control
-  mutation audit (6), and the demand-exactness / margin-deficit /
-  sieve-control checks (20) -- plus the extended conductor sieve
-  (C source, in-run controls, recorded logs). All python legs are
-  stdlib-only exact integers; printed verdict lines decide, never
-  exit codes alone.
+  2^28-word family construction (22), its no-import normalized-q
+  verifier (16), the planted-control mutation audit (6), and the
+  demand-exactness / margin-deficit / sieve-control checks (20) --
+  plus the extended conductor sieve (C source, in-run controls).
+  Python legs are stdlib-only exact integers; printed verdict lines
+  decide, never exit codes alone.
 tags: []
 sources: []
 created: 2026-07-30T15:16:56Z
-updated: 2026-07-31T00:55:11Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence
@@ -30,13 +29,13 @@ demanded-residue completions, and publishes witness mask 0x5280d7
 with its scope guards. 22 checks.
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/conductor_sieve/_index|conductor_sieve/]]: The extended conductor sieve: segmented prime sieve plus two modexps
-per prime (2^A mod q vs 3^K mod q; __int128 modular multiplication),
-scanning [2e8, 1e11] for further prime divisors of Delta. Result:
-4,106,975,876 primes tested, 0 divisors -- p = 17218217 is the only
-prime factor of Delta below 1e11. Enumeration completeness: the
-count equals pi(1e11) - pi(2e8) exactly (cited published constants).
-Both in-run controls pass on every invocation: p itself is HIT when
-in range; the planted neighbour 17218219 is not.
+per prime (2^A mod q vs 3^K mod q), scanning [2e8, 1e11] for further
+prime divisors of Delta. Result: 4,106,975,876 primes tested, 0
+divisors -- p = 17218217 is the only prime factor of Delta below
+1e11. Enumeration completeness: the count equals pi(1e11) - pi(2e8)
+exactly (cited published constants). Both in-run controls pass on
+every invocation: p itself is HIT when in range; the planted
+neighbour 17218219 is not.
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/defect_reduction.py|defect_reduction.py]]: Section 2.1's checks: the closure-free identity b_A - S = 2^A - 3^K
 on all 32766 words through A = 14; the affine and (x+1)-carry orbit

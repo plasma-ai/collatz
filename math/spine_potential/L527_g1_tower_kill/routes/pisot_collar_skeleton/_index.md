@@ -4,12 +4,11 @@ desc: |
   Route candidate: kill the sub-L3 ray skeleton by two converging
   lanes on one finite family. The forced collar (R > sqrt(L3))
   collapses all seed freedom -- realizer mantissas are explicit
-  minimal residues -- and the Pisot-recurrence rays (root in (1, L3),
-  a finite list) all sit inside it: a Mahler-type value-theory lane
-  (hyperbolic companion substitution) and a digit-vanishing lane aim
-  at the same cells. Posed: P1 plastic-ray functional system; P2
-  admissibility + P-5 datum; P3 the p-adic value statement. Q2, the
-  forced-residue equivalence, is the reformulation face. Tier 0.
+  minimal residues -- and the finitely many Pisot-recurrence rays
+  (root in (1, L3)) all sit inside it; a Mahler-type value-theory
+  lane and a digit-vanishing lane aim at the same cells. Posed
+  sub-problems P1-P3; Q2, the forced-residue equivalence, is the
+  reformulation face. Tier 0.
 tags: []
 sources: []
 status: open

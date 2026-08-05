@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:41:06Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L619_corner_prefix_budget_exclusion/evidence
@@ -20,7 +20,7 @@ updated: 2026-08-05T01:37:13Z
 
 [[g0_cycles/L619_corner_prefix_budget_exclusion/evidence/main.py|main.py]]: ...
 
-[[g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/_index|verify/]]: ...
+[[g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/_index|verify/]]: Non-author verification record for L619 -- the corner_rescope harness (five verifier-owned legs plus planted controls under run_all.py) and the pooled re-verification report carrying the claim's verdict.
 
 ***
 

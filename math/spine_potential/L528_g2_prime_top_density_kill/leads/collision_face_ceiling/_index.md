@@ -1,32 +1,19 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling
 desc: |
-  The equal-factor collision face in one inequality: a realizer of a
-  steady-drift depth word with equal length-M factors at s < t obeys
-  N_{t+M} <= log2((n+1)e^2) + D_t log2 3 (Proposition F). The
-  escape-time complexity floor, the repetition law, and the two-sided
-  repeat-excess theorem are this one face; the two-sided form is an
-  identity with the one-sided form (no second prime channel). The
-  conversion lemma p_w(N) <= 4 p_d(ceil(N/3)+1) makes the kappa_*
-  depth-coordinate floor a formal consequence of the parity-coordinate
-  B2 at A = 3. The firing functional E(d) names the face's exact reach
-  {E = infinity}; for the (1/2,1/2)-Bernoulli reference measure
-  E(d) < infinity a.e., so the face prices out and cannot close P5 at
-  any sharpening of its constants. On the pair-balanced stratum the
-  recurrence threshold is exact (7/(2c), c = (5 log2 3 - 7)/2) and an
-  explicit aperiodic pair-balanced germ d* has E(d*) finite with both
-  ends exact in log2 3 — a proved silence witness replacing the mu-null
-  language. The weld identity RC1 collapses the whole block-power
-  repetition board (A, E, Z, Z', V) into the face — each fires only
-  where E = infinity — and the collapse is strict (the paperfolding
-  germ). The Thue-Morse optimum: excess
-  exactly ((35 - 15 log2 3)/2) R on the one-sided 2R-window at 3R.
-  All tier 0 (author-recorded); prior-art reading owed.
+  The equal-factor collision face in one inequality (Proposition F):
+  the complexity floor, the repetition law and the two-sided
+  repeat-excess theorem are one face. The conversion lemma makes the
+  kappa_* depth floor formal from B2; the firing functional E names
+  the exact reach {E = infinity}, Bernoulli-a.e. finite, so it cannot
+  close P5 at any sharpening; a pair-balanced germ proves silence;
+  RC1 collapses the block-power board (A, E, Z, Z', V) into it,
+  strictly. Tier 0; prior-art reading owed.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T06:06:58Z
-updated: 2026-08-01T09:37:19Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling
@@ -35,14 +22,12 @@ updated: 2026-08-01T09:37:19Z
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/evidence/_index|evidence/]]: Exact stdlib-only drivers for the collision face: the collapse
 identity, the firing functional E_T, the Thue-Morse optimum and
-complexity counts, an independent re-derivation of Proposition F's
-ingredients, the conversion lemma, and literal two-sided repeat
-checks; main.py is the exit-determining green gate. It runs all seven
-gate drivers with pinned arguments, sends every report to a fresh
-temporary directory outside evidence/ (nothing writes into evidence/
-at run time), and exits 0 iff every driver exits 0 and prints its
-verdict lines. explicit_witness.py (Theorem PB4's finite legs) is a
-standalone eighth driver beside the gate.
+complexity counts, an independent Proposition F re-derivation, the
+conversion lemma, and literal two-sided repeat checks. main.py is
+the green gate: it runs the seven gate drivers with pinned args,
+reports to a temp directory outside evidence/, and exits
+0 iff every driver does, verdict lines printed.
+explicit_witness.py (Theorem PB4) runs standalone beside the gate.
 
 ***
 

@@ -2,26 +2,30 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/evidence
 desc: |
   moment_probe.py: certified dyadic brackets for annealed vs quenched
-  conductor-lcm exponents over exhaustive odd-start populations
-  (--max-x 4194304 --max-r 14 reproduces the recorded rows).
+  conductor-lcm exponents over exhaustive odd-start populations.
   mixing_probe.py: exact one-point and lagged two-point conductor-hit
   counts at twelve primes, with and without crossing-survival
-  conditioning ([2^19, 2^20) exhaustive). dickman_audit.py: exact
-  controls for the two gaps between a principal-moment floor and a
-  refutation (--smooth-exponent 100). dickman_audit.md: the audit
-  prose. Integer-only decisions; all scripts exit 0 from this
-  location.
+  conditioning. dickman_audit.py: exact controls for the two gaps
+  between a principal-moment floor and a refutation.
+  dickman_audit.md: the audit prose. Integer-only decisions; all
+  scripts exit 0 from this location.
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z
-updated: 2026-08-01T01:47:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/evidence
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/evidence/dickman_audit|dickman_audit]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/evidence/dickman_audit|dickman_audit]]: Why the finite-population separation neither establishes the survey's
+corner-scale lower bound nor refutes MCLD: the smooth-event lcm cap
+needs a hard pointwise conductor bound smoothness does not give, a
+lower bound on E[1/L_r] does not lower-bound the actual signed target
+fiber, and adjacent conductor divisibility is anti-correlated — so
+the durable conclusion is an annealed/quenched warning and a
+stratification prompt, not a wall saying MCLD is false.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/evidence/dickman_audit.py|dickman_audit.py]]: ...
 

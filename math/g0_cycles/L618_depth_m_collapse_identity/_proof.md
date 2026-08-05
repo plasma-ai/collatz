@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L618_depth_m_collapse_identity/_proof
 title: 'L618 — proof dossier: the depth-\(m\) collapse identity package'
-desc: ...
+desc: Proof dossier for L618, the depth-m collapse identity package -- imports only L372(iii) Theorem CG and L375(i); the shared (2,3)-deformed continuant recurrence, the adjacent Wronskian, and the cross-conductor divisor law are proved inside the dossier; L337(N1)/(N2)/(N6) are cited as lineage only, never as warrant; every clause is verified by two preserved independent implementations.
 tags: []
 sources: []
 created: 2026-07-30T02:24:28Z

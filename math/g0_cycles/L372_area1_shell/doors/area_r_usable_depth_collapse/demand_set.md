@@ -4,18 +4,12 @@ title: The corrected demand-set theorem for DE_sel: HR, WR, CP exactly
 desc: |
   Candidate proof awaiting adversarial audit (tier 0). The full
   selector-availability question has an exact three-clause demand set:
-  HR (a dyadically normalized continuant condition -- NOT an
-  arithmetic-average condition: the exact periodic word (2,2,1,2,1,2,1)
-  averages 11/7 > 3/2 and still fails (G)), WR (active depths renew
-  before their exact (W) windows expire), and CP (a surviving depth is
-  cross-conductor coprime, decidable from the small determinant
-  d = |p_r q_j - p_j q_r| via H_d = gcd(2^d-1, 3^d-1) without ever
-  constructing a conductor). Together: DE_sel(J) iff the conjunction at
-  every Cond_3-failing level (an iff with no O(1)); the finite engine
-  certifies all three clauses at every 8 <= j <= 117 (110 levels, max
-  chosen determinant 667). The reconciliation with the 2-bar wall is
-  exact: an all-2 tail self-repairs (G) forever and dies through (W)
-  expiration. Checker: evidence/depth_free/demand_set_check.py.
+  HR (a dyadically normalized continuant condition, NOT an arithmetic
+  average), WR (active depths renew before their (W) windows expire),
+  CP (cross-conductor coprimality, decidable from the small
+  determinant). DE_sel(J) iff the conjunction at every Cond_3-failing
+  level, an iff with no O(1); the finite engine certifies all three
+  clauses at every 8 <= j <= 117.
 tags: []
 sources: []
 created: 2026-07-30T21:05:00Z

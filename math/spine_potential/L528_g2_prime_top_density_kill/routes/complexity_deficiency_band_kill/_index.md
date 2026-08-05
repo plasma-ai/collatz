@@ -1,17 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill
 desc: |
-  The complexity-deficiency kill of the band family: FLOOR's value pin
-  makes the escape clock exponential in word length on log-bounded-rho
-  corner words, and Theorem A forces factor complexity at least the
-  escape clock -- so every subexponential-complexity corner word (the
-  whole greedy band family) dies as an orbit word, fencing the corner's
-  enemies to entropy-rich words. The once-owed leg is closed: the
-  cubic ceiling O_c(N^3) is a candidate theorem (evidence
-  e3_band_ceiling), so the stated band-family kill is a complete
-  candidate-proof chain (tier 0 throughout); via L647 the killed
-  class converts to anchor-coordinate currency (Phi_j -> infinity,
-  and Z_j -> infinity at globally bounded depth).
+  Band-family kill by complexity deficiency: FLOOR's value pin makes
+  the escape clock exponential in length on log-bounded-rho words,
+  Theorem A forces complexity >= the escape clock -- so every
+  subexponential-complexity corner word (the greedy band family)
+  dies as an orbit word, fencing corner enemies to entropy-rich
+  words. The cubic ceiling O_c(N^3) is candidate-proved, completing
+  the chain (tier 0); via L647 the killed class converts to anchor
+  currency (Phi and Z divergence at bounded depth).
 tags: []
 sources: []
 status: open

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:09:21Z
-updated: 2026-07-30T17:46:02Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence
@@ -28,14 +28,12 @@ divisibility hits, every candidate killed by residues mod 2, 3, or 4
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/_index|j8_area3_kill/]]: Definition-first exact kill of the j=8 area-3 branch: all
 8*C(665,3) = 390,339,040 formal signed three-seam configurations at
-convergent level j = 8 scanned against D_8 = 2^1054 − 3^665 --
-388,578,112 non-wrap via an exact 2+1 lookup in 877,812 queries (all
-1,328 signed increments distinct mod |D_8|), 1,760,928 wrap directly
--- ZERO divisibility survivors, coverage counters summing to the
-full census, 2,003 word-rebuild comparisons mismatch-free. Includes
-the falsified-and-retracted fixed-unit wrap identity's audit driver
-(exits 1 as documented; the retraction is part of the record). Three
-planted controls (planted_hit, drop_wrap, bad_wrap_scale) exit 1.
+convergent level j = 8 scanned against D_8 = 2^1054 − 3^665 — ZERO
+divisibility survivors, coverage counters summing to the full
+census, 2,003 word-rebuild comparisons mismatch-free. Includes the
+falsified-and-retracted fixed-unit wrap identity's audit driver
+(exits 1 as documented; the retraction is part of the record) and
+three exit-1 planted controls.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/quotient_zero_rederivation/_index|quotient_zero_rederivation/]]: Independent exact enumeration reproducing the quotient-zero table:
 area-2 residuals 0 at j=5..8, area-3 residual/t-bound 3534/17 (j=5),

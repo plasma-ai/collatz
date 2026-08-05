@@ -1,17 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/evidence
 desc: |
-  Exact stdlib probes: the exhaustive class/run/head quotient audit
-  on all unit cosets at the three base rungs (6,836 orbit states,
-  K1-K3 checked exactly), the height-threshold verification, and the
-  rung-local epsilon lemma's finite record (42-cell mediant chain to
-  K = 20000, minimum 561/1600, pinned spine minimum 1/3) with a
-  mechanism-independent Stern-Brocot audit, all run by main.py;
-  beside standalone regenerate-on-demand batteries -- the (19,12)
-  anchor/lemma/no-smooth spot checks and the coverage-diameter and
-  head-attribution probe pair with their byte-copied certified
-  engines.  The four-line threshold derivation lives under assets/.
-  main.py pins the four recorded verdicts it runs.
+  Exact stdlib probes, run by main.py: the exhaustive
+  class/run/head quotient audit on all unit cosets at the three
+  base rungs, the height-threshold verification, and the rung-local
+  epsilon lemma's finite record with a mechanism-independent
+  Stern-Brocot audit; beside them, standalone regenerate-on-demand
+  batteries -- the (19,12) anchor/lemma/no-smooth spot checks and
+  the coverage-diameter and head-attribution probe pair.  The
+  threshold derivation lives under assets/.
 tags: []
 sources: []
 created: 2026-07-31T01:10:00Z

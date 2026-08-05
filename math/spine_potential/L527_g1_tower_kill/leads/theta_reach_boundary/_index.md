@@ -2,24 +2,18 @@
 name: spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary
 desc: |
   The q-ladder reach boundary (candidate proof; kills nothing): the
-  named theta moves — block telescope, Mersenne split, residue
-  regrouping, q-difference merge — reach exactly the eventually
-  quasi-affine block schedules, at one modulus q = 3^A/2^(A+C); on
-  that class BOTH cell-membership conditions are closed integer
-  criteria in the slope data alone (DIV* iff 3^A > 2^(A+C); H1 iff
-  the clearance slope sigma*(s) > 0 at every eventually-pd residue),
-  and the VW hypothesis gamma < Gamma(ell,0) is exactly a
-  DIVERGENCE-RATE CEILING rate < Gamma/(1-Gamma), i.e. a 1-density
-  window log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0))) of width
-  O(1/ell) hugging the sharp DIV* density floor. Two new
-  seed-irrational families (ell=3 and ell=4, arbitrary positive
-  intercepts) inhabit the cell, conditional on Vaananen-Wallisser
-  1989. Records the exact currency of chain link 4.
+  named theta moves reach exactly the eventually quasi-affine block
+  schedules, at one modulus, where DIV* and H1 are closed integer
+  criteria in slope data alone, and the VW hypothesis is exactly a
+  divergence-rate ceiling — a width-O(1/ell) density window hugging the
+  sharp DIV* floor. Two new seed-irrational families inhabit the cell,
+  conditional on Vaananen-Wallisser 1989. Records chain link 4's exact
+  currency.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T12:05:00Z
-updated: 2026-07-31T15:10:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary
@@ -27,27 +21,22 @@ updated: 2026-07-31T15:10:00Z
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/derivation|derivation]]: The self-contained candidate proofs behind the reach boundary: the
-collapse classification (Theorem C) with the telescope from L601's
-series, the positivity repair of the common-quadratic-coefficient
-step, the monomial-decomposition scope note, the unsplit (Bang)
-track, and the three non-collapse witnesses; the reach cell (Lemmas
-A-C, Theorem R) with both R.1 directions and the R.2 proof; the
-divergence-rate-ceiling corollary with the exact rho-window table;
-and the no-cancellation theorem (three steps, with the recorded
-fact that the 3-adic half of the cancellation equation is
-satisfiable on its own). Author-recorded; candidate proofs
-throughout; irrationality only conditional on Vaananen-Wallisser
-1989.
+collapse classification (Theorem C) with its telescope from L601's
+series, positivity repair, unsplit (Bang) track, and three
+non-collapse witnesses; the reach cell (Lemmas A-C, Theorem R) with
+both R.1 directions and R.2; the divergence-rate-ceiling corollary
+with the exact rho-window table; and the no-cancellation theorem.
+Candidate proofs throughout; irrationality conditional on
+Vaananen-Wallisser 1989.
 
 [[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/evidence/_index|evidence/]]: Seven drivers, eight runs, four independent implementations: the
-collapse/family battery at 768- and 1024-bit 2-adic precision; the
-exact VW threshold chart; Lemmas A-C and Theorem R at every anchor
-of 407 schedules; R.1's negative direction via the exact carry
-recursion; the no-cancellation sweep (2,958,876 schedules); the
-independent census implementation producing (3246, 219, 3027, 1464)
-with the lex-tie closure and the doubling probe; and the
-fourth-seat K=4 brute-force audit. main.py aggregates and asserts
-each driver's all-green closing line (exit 0 = green).
+collapse/family battery at two 2-adic precisions; the exact VW
+threshold chart; Lemmas A-C and Theorem R at every anchor of 407
+schedules; R.1's negative direction via the exact carry recursion;
+the no-cancellation sweep; the independent census with lex-tie
+closure and doubling probe; and the fourth-seat K=4 brute-force
+audit. main.py aggregates and asserts every all-green closing line
+(exit 0 = green).
 
 ***
 

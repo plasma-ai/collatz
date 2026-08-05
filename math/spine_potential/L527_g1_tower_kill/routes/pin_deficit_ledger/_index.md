@@ -1,23 +1,19 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger
 desc: |
-  The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
-  pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
-  exact drift identity gives certified per-word seed floors on the
-  gap-1 face; telescoped, the floor is par minus the deficit, and the
-  deficit dictionary (mantissa-side deficit = seed-side coset-minimum
-  deficit to O(1)) compresses the horn's gap-1 face to one scalar
-  sequence's growth. The lift recurrence is solved in closed form (the
-  affine increment law — THEOREM U at address level) and the deficit
-  dichotomy plus chain-lift pruning reduce the open sub-problem to the
-  single-branch exit problem (deficit rigidity in steering-capacity
-  form), with the sqrt(log2 3)-shell occupation law as companion. Lead
-  language throughout.
+  Pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
+  pin composed with the exact drift identity certifies per-word
+  seed floors; telescoped, the floor is par minus the deficit, and
+  the deficit dictionary compresses the horn's gap-1 face to one
+  scalar sequence's growth. The lift recurrence is solved in closed
+  form; the deficit dichotomy plus chain-lift pruning reduce the
+  open sub-problem to the single-branch exit problem (deficit
+  rigidity in steering-capacity form). Lead language.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:35:00Z
-updated: 2026-07-30T19:44:12Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger
@@ -25,13 +21,12 @@ updated: 2026-07-30T19:44:12Z
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/evidence/_index|evidence/]]: The exact-arithmetic pack behind the route: the independent
-cone-certificate dynamic program (52,407 transitions, uniform floors
-14 to 300 bits, 30 par-deflation checks in [-8,0], both mutations
-firing), the two bounded adaptive deficit hunts (901,632 transitions,
-max deficit 19 bits, no 32-bit event) with their JSON records, the
-exact cocycle form of the open obstruction, the increment-law and
-chain-lift probes with their records, the exact borrowing witness,
-and the 31.4M-state window-tree starvation exhaust.
+cone-certificate dynamic program (uniform floors, par-deflation
+checks, both mutations firing), the two bounded adaptive deficit
+hunts with their JSON records, the exact cocycle form of the open
+obstruction, the increment-law and chain-lift probes with their
+records, the exact borrowing witness, and the 31.4M-state
+window-tree starvation exhaust.
 
 ***
 

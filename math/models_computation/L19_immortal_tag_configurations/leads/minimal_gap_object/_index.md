@@ -2,30 +2,18 @@
 name: models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object
 desc: |
   Open lead: the minimal-gap object for the commissioning door. The
-  mechanism is residue-decoded prime-exponent simulation; the axis
-  card prices six extension axes with the +1's placement on each;
-  the bridge obligation states exactly what a family-to-instance
-  hardness transfer would need. Three fences: no prime-power branch
-  modulus admits a step-exact separable two-counter simulation
-  (single-completion fence, with its exact arithmetic criterion);
-  modulus 1 is decidable and every even-modulus decider would decide
-  exact-map reachability, while Kascak's partial-OLOA modulus 396 is
-  only a qualified benchmark until a totalization bridge is proved; and
-  state sharing is exactly bisimulation reduction -- the DEC case
-  closed, the least modulus within the coupled m = 6Q discipline
-  exactly 6 b(P), and the closure
-  grade-sharp (false at orbit-only correctness). The explicit published route is decided: Ivanov's U_2 quotients to
-  270 classes, so the route prices at 1620 > 396, dead by exact
-  computation; the below-side floor is b(P) >= 6 (no five-class
-  machine is weakly universal), so the residual window is b(P) in
-  [6, 65] at candidate-proof grade on both sides; and a single
-  completion is enterable at orbit grade by an explicit modulus-3
-  witness on a designated finite orbit. Tier 0.
+  mechanism is residue-decoded prime-exponent simulation, with the
+  six-axis card and the priced bridge obligation. Three fences:
+  single-completion, the modulus axis (Kascak's 396 only a qualified
+  benchmark), and state sharing as bisimulation reduction (least
+  coupled modulus 6 b(P)). Ivanov's route is dead (1620 > 396);
+  residual window b(P) in [6, 65], candidate-proof both sides; one
+  completion enterable at orbit grade. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T21:18:38Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object
@@ -33,21 +21,13 @@ updated: 2026-07-30T21:18:38Z
 [[models_computation/L19_immortal_tag_configurations/leads/_index|..]]
 
 [[models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/_index|evidence/]]: Machine evidence for the minimal-gap object: the residue decoder;
-the offset compiler built from its displayed formulas, step-exact
-on two toys and five machines it was not tuned on, with
-integrality and positivity on whole residue classes and 6Q
-confirmed as the least semantic period; mutation falsifiability;
-the sign-site counts plus the machine that produces a +1
-intercept; the purely multiplicative compiler with all intercepts
-zero; the single-completion fence on 1458 prime-power tuples; the
-modulus-axis facts; the completed state-sharing fence's exact
-six-phase slope table, 22400-row DEC-target grid, bisimilar
-division-cascade control, solved re-derivation with nothing
-hard-coded, and 75005-compiler non-vacuous sweep; the least
-modulus attained at exactly 6 b(P) within the coupled m=6Q
-discipline; and the grade boundary --
-the certified orbit-only witness at m = 6 against 6 b(P) = 12,
-the 27000-case profile grid, and the 3897-witness census.
+the offset compiler rebuilt from displayed formulas, step-exact on
+untuned machines, 6Q the least period; mutation falsifiability; the
+sign-site counts; the purely multiplicative compiler; the
+single-completion fence on 1,458 prime-power tuples; the
+modulus-axis facts; the state-sharing fence (solved re-derivation,
+75,005-compiler sweep, least modulus 6 b(P)); and the grade
+boundary (orbit-only witness, profile grid, census).
 
 ***
 

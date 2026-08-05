@@ -8,14 +8,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:35:00Z
-updated: 2026-07-30T13:34:09Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/verify
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: How to run the structurally disjoint verification leg
+(verify_lot3.py) and what it does differently from the frozen
+driver — exhaustive two-macro enumeration, global anchor ranking by
+the positional score S = 3d - 2p, terminal-dominance certification
+before any finite maximum, parameterized mutation witnesses, exact
+linear minimization — plus the named red-capable inputs that
+convict each mutation.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/verify/verify_lot3.py|verify_lot3.py]]: ...
 

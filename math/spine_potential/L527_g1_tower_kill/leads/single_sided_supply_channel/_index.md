@@ -1,14 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel
 desc: |
-  The supply side's only surviving channel is single-sided: L610's bank
-  escape eliminates the two-sided face of the rank-1 door's injection (b)
-  from divergence alone (bounded-bank pairs stop, after an explicit count),
-  and the surviving channel — a low landing from a high source — is priced
-  by the kappa = 1 share-of-bit-length floor. Not a density law; the
-  frequency question is the named open object — answered negatively for
-  the display currency by L614, whose surviving address is the
-  integrality lead.
+  Structural narrowing of the rank-1 door's injection (b): L610's bank
+  escape kills its two-sided face from divergence alone (bounded-bank
+  pairs stop, after an explicit count); the sole surviving channel — a
+  low landing from a high source — is priced by the kappa = 1
+  share-of-bit-length floor. Not a density law; the frequency question
+  is the open object — answered negatively for the display currency by
+  L614, whose surviving address is the integrality lead.
 tags: []
 sources: []
 status: open

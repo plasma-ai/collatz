@@ -1,6 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence
-desc: ...
+desc: |
+  Seven exact-integer stdlib legs: main.py (LEMMA A control
+  independence, THEOREM B free-bit density, THEOREM D's (8,3)-alphabet
+  certificate); density_dim.py (DIV* density-law and dimension-ceiling
+  ingredients); full_shift_check.py (w_FS with its mutation battery);
+  desert_check.py (desert word w_D: H1's density dichotomy);
+  h1_density.py (THEOREM E on both filed witnesses); deep_checks.py
+  (hostile w_FE checks, real mutation battery); full_entropy_tools.py
+  (shared exact toolkit).
 tags: []
 sources: []
 created: 2026-07-31T10:45:00Z
@@ -26,3 +34,10 @@ updated: 2026-07-31T10:45:00Z
 [[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence/main.py|main.py]]: ...
 
 ***
+
+The machine layer for every clause of the lead: each driver validates its
+named theorem's ingredients in exact integer or Fraction arithmetic — no
+floating-point value decides a check — and the construction drivers carry
+mutation batteries in which each broken design parameter must fail a named
+predicate. All legs are stdlib-only and exit 0 exactly when every check
+passes.

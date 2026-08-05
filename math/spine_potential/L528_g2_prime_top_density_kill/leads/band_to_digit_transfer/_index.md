@@ -1,31 +1,19 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer
 desc: |
-  Lead: the band-to-digit transfer — the named missing object of the
-  dual-completion demand law and the stabilization_bridge door —
-  constructed at the exact layer. Digit extraction with exact tail
-  valuation makes the corner seed's 2-adic digits computable from the
-  finite carry rationals; the lift-correct zero-run/coset weld runs
-  the long-division state on the +C coset with the integer lift
-  load-bearing; the transfer identity's lift dichotomy and the
-  interface identity prove the anchored-floor engine hypothesis is
-  EQUIVALENT to the kill on the class (no importable engine exists
-  below the kill's strength); the branch criterion restates the
-  door's datum at modulus <= 8 on the corner and the parity
-  criterion at modulus 2 (sufficient); an effective diagonal
-  subclass with explicit escape rate is the first theorem on the
-  datum. The demand-law flank, folded from the root front's
-  independent construction: the firing condition
-  2^K + 2 <= Phi(p_w(K)) with its exclusion law, the greedy-witness
-  kill, the O(q^4) factor bound, the theta-bracket middle row dead
-  below theta* = (sqrt(13)-3)/2, and the corrected cap law --
-  eventual finite localization only, not a post-FLOOR residual
-  fence. Tier 0.
+  Lead: the band-to-digit transfer, the stabilization_bridge door's
+  named missing object, at the exact layer: digit extraction, the
+  zero-run/coset weld, the lift dichotomy, the interface identity
+  (anchored-floor EQUIVALENT to the kill — no importable engine),
+  the branch and parity criteria (moduli 8 and 2), and the diagonal
+  subclass, first theorem on the datum. Carries the folded
+  demand-law flank (firing/exclusion law, greedy-witness kill,
+  O(q^4) bound, theta-bracket kill, cap law). Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T18:52:00Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer
@@ -33,18 +21,13 @@ updated: 2026-07-31T02:20:00Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/_index|evidence/]]: Four independent implementations of the band-to-digit transfer's
-exact layer (attack primary, two verification-seat rebuilds, one
-audit rebuild), all stdlib exact integers/Fraction, every
-load-bearing leg with a firing mutation: digit extraction with exact
-tail valuation, the lift-correct zero-run/coset weld (sign and
-lift mutations), the transfer identity with its lift dichotomy,
-the CV1 interface identity, the CV2 branch criterion, the CV4
-parity criterion, the diagonal escape class with the coordinate
-weld, the failed-approach witnesses, and the adaptive stress
-(macro and NT-guarded letter adversaries, four objectives). The
-demand-law flank's three exact-integer drivers (the root front's
-independent construction, folded into this lead) live under
-demand_law_flank/ with their own card.
+exact layer (attack primary, two verification rebuilds, one audit
+rebuild), stdlib exact int/Fraction, every load-bearing leg with a
+firing mutation: digit extraction, the zero-run/coset weld, the
+transfer identity with lift dichotomy, the CV1 interface, CV2
+branch and CV4 parity criteria, the diagonal escape class,
+failed-approach witnesses and adaptive stress. Demand-law flank
+drivers live under demand_law_flank/ (own card).
 
 ***
 

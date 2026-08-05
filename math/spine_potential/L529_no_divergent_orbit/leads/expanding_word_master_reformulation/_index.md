@@ -1,14 +1,14 @@
 ---
 name: spine_potential/L529_no_divergent_orbit/leads/expanding_word_master_reformulation
 desc: |
-  Reformulation lead, two layers. M2, the expanding-word master: every
-  non-eventually-periodic anchor word with rho_N -> infinity has
-  V(W) not in Z_{>0} — equivalent to the UNION of the two divergence
-  shells' integrality contents (weaker-but-informative vs L529);
-  published coordinates: the integer slice of Bernstein–Lagarias
-  Periodicity, open half, expanding words — no published partial
-  result. MI: L568's named-missing windowed coset-minimum bound; three
-  window regimes = the three shells' filters. Bridges priced. Tier 0.
+  Reformulation lead, two layers. M2, the expanding-word master:
+  every non-eventually-periodic anchor word with rho_N -> infinity
+  has V(W) not in Z_{>0} — equivalent to the union of the two
+  divergence shells' integrality contents (weaker-but-informative vs
+  L529); the integer slice of Bernstein–Lagarias Periodicity on
+  expanding words, no published partial. MI: L568's named-missing
+  windowed coset-minimum bound, its three window regimes the three
+  shells' filters. Bridges priced. Tier 0.
 tags: []
 sources: []
 status: open

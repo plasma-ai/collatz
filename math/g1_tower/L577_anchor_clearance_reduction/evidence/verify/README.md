@@ -1,7 +1,12 @@
 ---
 name: g1_tower/L577_anchor_clearance_reduction/evidence/verify/README
 title: L577 independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L577 attack harness: the exact rerun
+  command, the harness's structural disjointness from the author's
+  route (anchor-to-anchor batch map, direct all-pairs future maxima,
+  explicit 1 <-> 2 tail), the mandatory saturation skeletons, and the
+  per-leg mutation and quantifier controls with their failing inputs.
 tags: []
 sources: []
 created: 2026-07-29T23:41:42Z

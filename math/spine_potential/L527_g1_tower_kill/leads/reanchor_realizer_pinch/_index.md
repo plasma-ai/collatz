@@ -1,75 +1,31 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch
 desc: |
-  The quantitative re-anchor/realizer pinch: what H1 costs on the integer
-  slice, and why its two constants are already optimal. THEOREM P (Candidate
-  proof, own chain): for a positive-integer shortcut orbit satisfying strong
-  H1 with threshold K(V), after every zero n >= K(V) the tail-maximum pd
-  re-anchor t > n satisfies L = d_t > V and 3L > 2s (s = t - n); the height
-  floor x_n+1 >= 2^L(2/3)^q > mu^L with mu = sqrt(32/27); the clock bound
-  s < log2(x_n+1)/(2/3 - log2(3/2)); the L-bit carry alignment 3^{O_t}m +
-  C_t + 2^t = 0 mod 2^{t+L}; the uniform floor x_j+1 > 2^{V/15} at every
-  j >= K; the localized virtual-lock demand m >= (2^L-1)/xhat_t; and the
-  realizer-dependent linear speed limit on K(V). Composition-essential:
-  both named mutation controls (drop H1 on the integral 1<->2 orbit, drop
-  integrality on the formal desert word) fail the named predicate.
-  LEMMA L1, LEMMA L2 (Candidate proof, elementary): t is necessarily a run
-  start, and every run start in [n,t) has depth <= (3L-2)/5. THEOREM L3
-  (Candidate proof): mu is SHARP -- an explicit run cascade attains
-  q/L -> 3/2 with 3L - 2q = 2 + 2r + sigma, r = O(log L), so no argument
-  using only 3L > 2s and the window's run structure beats mu. LEMMA L4
-  (Candidate proof): c_* = (log3 2)(log2 mu) is exactly the max-min balance
-  point of the odd-state passage, so (5)'s constant is likewise not
-  improvable by rebalancing. THEOREM T (Candidate proof): the cascade
-  tower -- an explicit single infinite word w* gluing kappa-slackened
-  extremal windows -- satisfies strong H1 with explicit thresholds and
-  DIV*, THEOREM P's selection returns exactly its anchors with q/L -> 3/2
-  (the height floor asymptotically sharp on one word, cofinally), and the
-  localized lock is vacuous on it (the margin log2 xhat_t - L strictly
-  increases to infinity); a kappa-deleted mutant fails the named
-  depth-floor predicate. LEMMA R (Candidate proof, three lines): on any
-  realized word xhat_N >= (2^{d_N}-1)/m, so a uniform xhat upper estimate
-  at re-anchors over a class IS the exclusion for that class -- and by
-  THEOREM T it is FALSE class-wide on H1 AND DIV*: lock-based exclusion is
-  intrinsically family-bound, and the successor demand collapses to the
-  2-adic digit-forcing branch (or a genuinely third input).
-  Computational evidence: on the extremal
-  cascade the least integer realizer sits at nearly the full cylinder scale
-  2^{N-1}, N ~ 2.5L, against the ~0.123L bits the height floor extracts --
-  integrality charges ~20x more in the exponent, locating the one remaining
-  gap; on the tower the same full-scale phenomenon recurs at every block
-  end of a single word (beta(N)/N essentially 1 through N = 40,302).
-  Statements are about words, realizers, and explicitly computed
-  integers only; L601's equivalence is not consumed; nothing here closes
-  L527 or yields a dimension saving.
+  The quantitative re-anchor/realizer pinch: what strong H1 costs on
+  the integer slice, both constants optimal; candidate proofs, tier 0.
+  THEOREM P: a deep pd re-anchor after every zero, height floor mu^L;
+  mu sharp, c_* unimprovable. THEOREM T's cascade tower meets strong
+  H1 and DIV*, lock vacuous, so lock-based exclusion is family-bound
+  (LEMMA R) and the successor demand collapses to 2-adic digit
+  forcing. Least realizers sit at nearly full cylinder scale: the
+  remaining gap. Nothing closes L527.
 status: open
 created: 2026-07-31T13:20:00Z
-updated: 2026-07-31T13:33:49Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch/evidence/_index|evidence/]]: Exact stdlib-only drivers for the re-anchor/realizer pinch package.
-composition_driver.py is THEOREM P's seam battery (44,131 cylinder
-identities, 44,131 alignment congruences, 515,085 pointwise height/carry
-checks, 515,085 localized virtual-lock checks over seeds 1..1023, all
-sign decisions integer power comparisons) with both
-composition-essentiality mutations rebuilt and failing named predicates.
-mu_sharpness_driver.py builds the greedy cascade per L (up to 100,000),
-recomputes depths/scores/pd from the word, and certifies the exact
-telescoping identity and q/L -> 3/2 (THEOREM L3). c_star_balance.py
-certifies the 40-digit balance identity log3(mu) = c_* (LEMMA L4).
-least_realizer_driver.py computes least prefix-realizers of the cascade
-exactly and audits each by running T forward with parity-word match.
-tower_driver.py builds the 9-block cascade tower w* (word length
-40,302), verifies the pd inventory positionwise by suffix maxima from
-the word itself, the H1 depth floors, the strictly diverging lock
-margins, the block-end prefix-realizers, and the kappa-deleted mutant
-failing the named depth-floor predicate with an explicit witness
-(THEOREM T). Each driver takes its output-report path as argument and
-is exit-determining in the content sense.
+[[spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch/evidence/_index|evidence/]]: Exact stdlib-only drivers for the pinch package:
+composition_driver.py: THEOREM P's seam battery over seeds 1..1023,
+both essentiality mutations firing; mu_sharpness_driver.py: the
+greedy cascade and q/L -> 3/2 (L3); c_star_balance.py: the 40-digit
+balance identity (L4); least_realizer_driver.py forward-audits least
+prefix-realizers; tower_driver.py: the 40,302-letter tower — pd
+inventory from the word, depth floors, lock margins, kappa mutant
+(THEOREM T). Each driver is exit-determining.
 
 ***
 

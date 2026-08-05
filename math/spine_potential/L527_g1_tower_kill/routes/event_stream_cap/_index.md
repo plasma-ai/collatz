@@ -1,15 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/event_stream_cap
 desc: |
-  The event-stream RC-cap reading, closed after exact run-cluster
-  maturation. The fatal obstruction is SUPPLY-ZERO: the supply
-  coordinate k_N reaches the absorbing value zero by
+  Dead route: the event-stream RC-cap reading. Fatal obstruction
+  SUPPLY-ZERO: the supply coordinate k_N is absorbed at zero by
   bit_length(n+1)+2 on every positive seed, so every supply-side
   cap is vacuous past that clock — for any quotient or transport
-  law, not one. Both cluster quotients are kept as word-level
-  records; h_N is identified with the tracking dictionary's
-  representative stream by an exact criterion; the residue is the
-  pin/address obligation in the 2-adic coordinate, with the
+  law. Both cluster quotients kept as word-level records; h_N
+  identified with the tracking dictionary's representative
+  stream; the residue is the 2-adic pin/address obligation, the
   archimedean size count proved unable to close it.
 tags: []
 sources: []

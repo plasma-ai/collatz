@@ -3,16 +3,12 @@ name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mix
 desc: |
   Exact-integer evidence for Theorem M21-X (the mixed 2+1 rung).
   census.py: CF-certified ladder, both census conventions through
-  j = 13, divisibility by integer arithmetic, wrap-transport and
-  witness predicates, per-level H/T envelopes, four planted controls.
-  per_site_certificate.py: the per-site frame classification and exact
-  integer size bound with mod-2/mod-3 witness at all 146,008
-  letter-valid sites. independent_audit.py: direct perturbed-word
-  rebuild at j <= 8 sharing no code with census.py; records the
-  letter-invalid (3,N,3) refutation of the rejected formal
-  strengthening. kill_tests.py: bar item 7's five mechanical kill
-  tests against the recorded artifacts. All stdlib, deterministic,
-  exit 0 iff all checks pass.
+  j = 13, exact divisibility, four planted controls.
+  per_site_certificate.py: per-site frame classification and exact
+  size bound at all 146,008 letter-valid sites. independent_audit.py:
+  perturbed-word rebuild at j <= 8 sharing no code with census.py.
+  kill_tests.py: bar item 7's five mechanical kill tests. All stdlib,
+  deterministic, exit 0 iff all checks pass.
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
@@ -32,3 +28,10 @@ updated: 2026-08-05T00:54:49Z
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/per_site_certificate.py|per_site_certificate.py]]: ...
 
 ***
+
+Evidence for Theorem M21-X, the door's mixed 2+1 rung. census.py is the
+instrument of record (CF-certified ladder, both census conventions,
+planted controls); per_site_certificate.py certifies every letter-valid
+site; independent_audit.py rebuilds the j <= 8 census sharing no code
+with census.py; kill_tests.py runs bar item 7's five mechanical kill
+tests against the recorded artifacts.

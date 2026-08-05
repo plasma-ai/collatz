@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/envelope_adaptive_reach
 desc: |
-  Route: the adaptive-envelope reach predicate A4 -- for aperiodic w
-  with envelope E*_w(n) = max_{N<=n} P_N(1+S_N), the condition
-  liminf_K (log2 E*_w(p_w(K)) - K) = -infinity forces no positive
-  integer to realize w, hence nu(w) not in Z>=0: TIF*'s obligation
-  discharged on every DIV*-and-H1 member it covers. One membership
-  predicate unifying the collision mechanism's four filed kill
-  instances; residual = the {exp-or-worse envelope} x
-  {at-or-above-firing complexity} quadrant. Posed sub-problem: the
-  six-line proof (collision + necessity via the L601 sandwich) plus
-  analytic envelope/complexity bounds for the four named families.
-  Exact finite classifier validated through 200,000-letter prefixes
-  (three-versus-one split). Tier 0.
+  Route, tier 0: the adaptive-envelope reach predicate A4 -- an
+  envelope sitting liminf -infinity below 2^K at complexity index
+  p_w(K) forces non-realization of aperiodic w (nu(w) not in
+  Z>=0), discharging TIF* on every DIV*-and-H1 member covered.
+  Unifies the four filed collision kill instances; residual = the
+  {exp-or-worse envelope} x {at-or-above-firing complexity}
+  quadrant. Posed: the six-line proof and per-family analytic
+  bounds; an exact classifier validates the 3-vs-1 split.
 tags: []
 sources: []
 status: open

@@ -1,7 +1,14 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/alpha_survivor_cylinder_floor/evidence/cylinder_certificate
 title: Exact surviving-cylinder floor for the L620 perpetuity
-desc: ...
+desc: |
+  The self-contained derivation of the surviving-cylinder floor for
+  the L620 perpetuity: the g = 5, delta = 1, h = 2 cylinder's exact
+  alpha_n and Haar cost giving sigma_n >= (1/16) 8^(-n), the periodic
+  strengthening with its 2^(n+H) < 3^H criterion, and the scope notes
+  (a survival floor, not an exclusion; twin-compatible; silent on
+  MCLD's conductor divisibility). A tier-0 experiment derivation, not
+  a filed claim.
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z

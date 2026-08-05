@@ -3,13 +3,12 @@ name: spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_ba
 desc: |
   Sketch-map: the coset-minimum reduction casts the bounded-depth
   residual as two-base digit structure of one rational family at
-  S-unit conductors — the object grammar of Shmerkin–Wu–Yu slicing,
-  the two-base repulsion engine free of linear-forms input. Six
-  links: two held, one held-as-source, three gaps with owners. The
-  link-4 opening instantiation is executed and refuted (no
-  three-rung pump; a rung-8/9 residue survives, evidence inlined);
-  link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
-  the profiles' dimension sum as the effectivity regime gate.
+  S-unit conductors — the grammar of Shmerkin–Wu–Yu slicing,
+  two-base repulsion free of linear-forms input. Six links: two
+  held, one held-as-source, three gaps with owners. The link-4
+  opening instantiation is refuted (no three-rung pump; a rung-8/9
+  residue survives); link 6 is specified to Yu's Theorem 1.5
+  windowed band-count, gated by the profiles' dimension sum.
 tags: []
 sources: []
 status: open

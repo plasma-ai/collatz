@@ -1,15 +1,14 @@
 ---
 name: g0_cycles/L369_corner_slice_2e58/doors/full_window/two_crossing_band_kill
 desc: |
-  Lead (worked instance, tier 0): an explicit forty-cylinder family in
-  every corner-cell band, excluded whole by one closed-form exact-integer
-  certificate consuming the second crossing, with zero members scanned.
-  Demonstrated at r = 20 (heights strictly inside (2^60, 2^62) above the
-  cell floor, above both L369's asserted 2^58 slice and the unasserted
-  2^60 rung): forty periodic classes kill exactly
+  Lead (worked instance, tier 0): explicit forty-cylinder family in
+  every corner-cell band, excluded whole by one closed-form
+  exact-integer certificate consuming the second crossing, zero members
+  scanned. Demonstrated at r = 20 (heights inside (2^60, 2^62) above
+  the cell floor): forty periodic classes kill
   171,492,287,507 / 537,027,836,109 first-order candidates, periodic
-  density exactly 327/1024. Superseded as a law by L620 but retained as
-  the door's calibration: it is 77.09% of the exact depth-2 kill.
+  density 327/1024. Superseded as law by L620; retained as the door's
+  calibration: 77.09% of the exact depth-2 kill.
 tags: []
 sources: []
 status: open

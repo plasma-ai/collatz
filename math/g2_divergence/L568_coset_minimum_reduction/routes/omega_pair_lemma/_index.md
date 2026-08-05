@@ -6,11 +6,9 @@ desc: |
   S-unit pair equation over <2,3>, whose degenerate closure is
   two lines, whose nondegenerate solutions fall under a uniform
   finite count, and whose corollaries -- gap self-improvement past
-  v+1, translated-window coverage by lift reset, and the
-  universality split of the windowed minimum -- are the route's
-  product.  The base-event catalog is corrected to five events by
-  exact falsification of the three-event prefix.  Lead language
-  throughout.
+  v+1, translated-window coverage, and the universality split of
+  the windowed minimum -- are the route's product.  The base-event
+  catalog is corrected to five events.
 tags: []
 sources: []
 status: open

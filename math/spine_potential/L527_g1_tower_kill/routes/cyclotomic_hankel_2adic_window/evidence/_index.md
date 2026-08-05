@@ -48,3 +48,10 @@ certificates, and two content-coupled mutation controls. No
 floating-point operation participates in a decision.
 
 ***
+
+The three drivers are decision-exact — every verdict is reached by
+rational cross-multiplication or all-integer chains, with decimals for
+presentation only — and main.py gates on their printed computed
+content, never a hardcoded boolean. The independent audit shares no
+code with the other drivers and validates the Rochev import against
+the primary source's own printed specializations.

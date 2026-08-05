@@ -6,11 +6,10 @@ desc: |
   components C1-C8 over this lead (C1-C4) and
   anchor_transport_inventory (C5-C8) at the frozen pin -- C4
   refuted-as-stated (the unqualified singleton-boundary consequence;
-  Theorem 6 proper, R1, and the S-dominance addendum survived; the
-  card repair is adjudicated on the owning lane's record); C1-C3 and
-  C5-C8 refutation-failed on the mathematics, with (e) dependency
-  records on C1/C3/C8 classified in grading_record.md beside this
-  report.  Component verdicts only; no tier assertion.
+  Theorem 6 proper, R1, and the S-dominance addendum survived); C1-C3
+  and C5-C8 refutation-failed on the mathematics, with (e) dependency
+  records on C1/C3/C8 classified in grading_record.md.  Component
+  verdicts only; no tier assertion.
 tags: []
 sources: []
 created: 2026-08-01T01:52:47Z

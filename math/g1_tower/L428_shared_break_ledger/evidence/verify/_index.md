@@ -11,16 +11,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-07-29T23:44:48Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L428_shared_break_ledger/evidence/verify
 
 [[g1_tower/L428_shared_break_ledger/evidence/_index|..]]
 
-[[g1_tower/L428_shared_break_ledger/evidence/verify/README|README]]: The exact re-run command, the structural-disjointness rationale,
-the scope separation between abstract schedules and shortcut-T
-orbits, and the mutation failing inputs.
+[[g1_tower/L428_shared_break_ledger/evidence/verify/README|README]]: Run sheet for the independent L428-repair attack harness: the exact
+rerun command, the harness's structural disjointness from the frozen
+author program (block-level triples, direct clearance comparison),
+the per-leg failing-input mutations, and the saturation battery.
 
 [[g1_tower/L428_shared_break_ledger/evidence/verify/main.py|main.py]]: The structurally disjoint checker: works at block level from
 (anchor, depth, gap) triples, computes every clearance by direct

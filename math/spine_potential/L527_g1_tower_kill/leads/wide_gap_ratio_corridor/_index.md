@@ -1,24 +1,17 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/wide_gap_ratio_corridor
 desc: |
-  The geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot that
-  does not exist. The survey claimed geometric block schedules 1^{d_i}0^{g_i}
-  with d_{i+1}/d_i -> R in (5/3, ~1.767) and g_i/d_i -> beta dodge every
-  recorded instrument. DEAD (Candidate disproof, two independent derivations
-  agreeing): with the carrying card's PRIOR depth sum A_i = sum_{h<i} d_h,
-  Stolz-Cesaro gives d_i/A_i -> R-1, not (R-1)/R -- the survey conflated the
-  two normalizations. Hence log2(Phi_i)/A_i -> R + beta - log2 3, positive
-  throughout the advertised region R > 5/3, beta >= 0 because 3^3 < 2^5, so the
-  block-height instrument FIRES; and xhat_{r_i} <= 2 P_i H_i makes the virtual
-  LOCK quotient at least Phi_i/2, so LOCK fires too and no fixed m realizes one
-  of these words. The family is genuinely DIV* and H1 -- the correction does not
-  dispose of it by denying a premise -- so what dies is the claimed silence, not
-  the class. Obstruction structural and sign-distinguished: four corridor points
-  rise while a (3/2,0) control falls. Does NOT exclude irregular nongeometric
-  schedules for which d_i/A_i has no positive lower limit.
+  The geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot
+  that does not exist. DEAD (candidate disproof, two agreeing
+  derivations): the survey conflated the prior and current-plus-prior
+  depth-sum normalizations; corrected, d_i/A_i -> R-1, so both the
+  block-height instrument and the virtual LOCK fire — no fixed m realizes
+  these words. The family is genuinely DIV* and H1, so what dies is the
+  claimed silence, not the class. Does NOT exclude irregular nongeometric
+  schedules.
 status: dead
 created: 2026-07-31T11:35:00Z
-updated: 2026-07-31T14:35:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/wide_gap_ratio_corridor
@@ -26,14 +19,12 @@ updated: 2026-07-31T14:35:00Z
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/leads/wide_gap_ratio_corridor/evidence/_index|evidence/]]: Exact stdlib-only driver for the geometric wide-gap corridor kill.
-wide_gap_driver.py runs four corridor schedules (led by d0 = 100,
-d_{i+1} = floor(17d_i/10), g_i = floor(d_i/10)) and the (3/2, 0)
+wide_gap_driver.py runs four corridor schedules and the (3/2, 0)
 below-threshold sign control, computing floor-log2 of the block-height
 quotient and the virtual-lock quotient exactly at every sampled block;
-the corridor points rise (10,560 / 10,559 by block 11) while the
-control falls by 4,150 — the driver distinguishes the analytic sign of
-R + beta - log2(3). Takes its output-report path as argument;
-exit-determining in the content sense.
+the corridor points rise while the control falls — the driver
+distinguishes the analytic sign of R + beta - log2(3). Takes its
+output-report path as argument; exit-determining in the content sense.
 
 ***
 

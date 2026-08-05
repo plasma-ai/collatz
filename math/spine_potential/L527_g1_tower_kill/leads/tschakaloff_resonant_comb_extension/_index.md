@@ -1,21 +1,19 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extension
 desc: |
-  Lead: the specialized 2-adic Tschakaloff lemma of
+  The specialized 2-adic Tschakaloff lemma of
   tschakaloff_ramp_seed_irrationality applies verbatim to a strictly
-  larger non-AP DIV*-and-H1 family than the AP ramps it was minted for --
-  the resonant combs (one AP deep track, constant-depth fillers, periodic
-  gaps), whose seed collapses exactly to one Tschakaloff value; includes
-  the standard deep/shallow H1 witness shape. Companion rigidity
-  dichotomy prices the collapse boundary: one value iff eventually a
-  resonant comb; finite form iff quasi-linear depths + periodic gaps;
-  otherwise impossible along exactly two axes (exponent stationarity;
-  Mersenne prime support). Tier 0.
+  larger non-AP DIV*-and-H1 family -- the resonant combs (one AP deep
+  track, constant fillers, periodic gaps), whose seed collapses to one
+  Tschakaloff value; includes the deep/shallow witness shape. A companion
+  rigidity dichotomy prices the collapse boundary: one value iff
+  eventually a resonant comb; finite form iff quasi-linear depths +
+  periodic gaps; otherwise impossible. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T22:22:46Z
-updated: 2026-07-30T22:22:55Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extension
@@ -24,11 +22,10 @@ updated: 2026-07-30T22:22:55Z
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extension/evidence/_index|evidence/]]: Exact 2-adic probe (all arithmetic mod 2^2048, integers only): the
 schedule-free node identity (N) on five schedule families; three
-resonant-comb instances (schedule R, a p=3 comb with a 3-donating gap,
-the deep/shallow witness shape) collapsed end-to-end against the raw
-per-one series with the q-difference merge and a coefficient-mutation
-control; the two resistance exhibits (geometric/Fibonacci
-ratio-of-ratios escape; Mersenne primitive-prime support escape); the
+resonant-comb instances (schedule R, a p=3 comb, the deep/shallow
+witness shape) collapsed end-to-end against the raw per-one series with
+q-difference merge and a coefficient-mutation control; two resistance
+exhibits (ratio-of-ratios escape; Mersenne prime-support escape); the
 non-resonant two-slope exact finite form. main.py exits 0 with ALL
 CHECKS PASSED.
 

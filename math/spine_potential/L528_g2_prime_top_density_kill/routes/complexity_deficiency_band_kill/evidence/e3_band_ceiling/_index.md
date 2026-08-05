@@ -10,18 +10,27 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-08-05T00:54:49Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling/FORMULATION|FORMULATION]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling/FORMULATION|FORMULATION]]: Formulation of the owed lane A lemma — for every fixed c > 0 the
+gap-one greedy word has parity-factor complexity O_c(N^3) — with
+the proof outline (ceiling normal form, circular-order cell count,
+phase words) and the exact driver's calibration scope: the c = 2
+member through 24,000 blocks, pinned factor counts, six rational
+targets, and a firing reverse-greedy mutation.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling/band_complexity_probe.py|band_complexity_probe.py]]: ...
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling/band_complexity_proof|band_complexity_proof]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling/band_complexity_proof|band_complexity_proof]]: Candidate proof, awaiting adversarial audit: for every fixed c > 0
+the gap-one greedy band's depth and parity words have factor
+complexity O_c(n^3), via the exact ceiling normal form for the
+greedy counter, an O_c(n^2) bound on circular-order changes of the
+thresholds, and at most n+1 phase words per order cell.
 
 ***
 

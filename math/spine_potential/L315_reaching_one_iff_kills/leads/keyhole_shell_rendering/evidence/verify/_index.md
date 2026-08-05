@@ -1,28 +1,29 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify
 desc: |
-  The renderings steward's independent verification instruments, adopted
-  whole as the keeper legs: main.py runs the four structurally disjoint
-  independent verifiers (algebraic decoder/intrinsics, spread NatKR,
-  positional predicates, finite-reading impossibility -- no author code
-  imported or executed; exact integers and Fractions only, no floating
-  logs). report.md is the docket report of record (components D1-D9
-  over this lead and keyhole_coordinate_intrinsics at the frozen pin;
-  D1-D5, D8, D9 refutation-failed; D6/D7 refuted-as-stated, both
-  adjudicated and repaired by the owning lane); attack_notes.md carries
-  the full audit matrix. The pin grades the steward's freeze, not the
-  working tree.
+  The renderings steward's verification instruments, adopted whole:
+  main.py runs the four structurally disjoint verifiers (algebraic
+  decoder/intrinsics, spread NatKR, positional predicates,
+  finite-reading impossibility) — no author code, exact arithmetic
+  only. report.md is the docket report of record (D1-D9: D1-D5, D8,
+  D9 refutation-failed; D6/D7 refuted-as-stated, repaired by the
+  owning lane); attack_notes.md carries the audit matrix. The pin
+  grades the steward's freeze, not the working tree.
 tags: []
 sources: []
 created: 2026-07-31T18:05:00Z
-updated: 2026-07-31T22:39:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/_index|..]]
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/README|README]]: ...
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/README|README]]: Rerun and discipline notes for the adopted renderings verification
+harness: the exact commands for main.py and the four component
+verifiers, the frozen pin they attack, the exact-integer/Fraction
+arithmetic discipline, the structurally disjoint leg designs, and the
+negative controls that make each leg fail.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/algebraic_decoder_intrinsics.py|algebraic_decoder_intrinsics.py]]: ...
 

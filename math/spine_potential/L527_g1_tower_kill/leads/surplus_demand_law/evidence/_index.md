@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:38:18Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence
@@ -30,14 +30,19 @@ updated: 2026-08-04T23:34:06Z
 
 [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/verify/_index|verify/]]: The verdict of record of a pooled isolated fresh-context adversarial
 pass on this lead's evidence surface, graded accepted:
-refuted-as-stated on three surfaces — the three named rays' ungated
+refuted-as-stated on three surfaces — the named rays' ungated
 surplus-demand labels, a false exact-decision scope sentence (float
-log decisions in strata_and_rays.py), and virtual_lock.py's retracted
-[1/2,1] bracket refuted by its own one-block formula's exact
-witnesses. The page's corrected reported-ratio bracket
-[0.0198, 1.479] and its fences survived. The live evidence carries
-the adjudicated repairs.
+log decisions), and virtual_lock.py's retracted [1/2,1] bracket. The
+corrected reported-ratio bracket [0.0198, 1.479] and its fences
+survived; the live evidence carries the adjudicated repairs.
 
 [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/virtual_lock.py|virtual_lock.py]]: ...
 
 ***
+
+Five checker legs stand behind the block-height criterion and the surplus
+demand law; main.py is the aggregating driver and exits 0 only on all-green
+printed output. The verify/ card preserves the verdict of record of the
+adversarial pass on this surface — its adjudicated repairs (gated ray
+labels, exact integer/rational decisions, the corrected virtual-lock
+bracket) are live in these scripts.

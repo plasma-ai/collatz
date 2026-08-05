@@ -2,16 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price
 desc: |
   The one-prime certificate that closes the (7, 5) census is
-  cell-specific, and its availability has an exact price: a prime
-  ell | D_r admits a certifying phase iff the largest cyclic gap of
-  the pin support mod ell exceeds the realized window W, so
-  ell > |S|*W suffices and ell <= W forbids. Measured witnesses:
-  the Delta > 0 cells (7, 5) and (9, 5) share the conductor D_5 and
-  so share P, G, ord_P(G) and the index exactly, yet at their own
-  realized windows (7, 5) misses and (9, 5) hits with 330,805
-  in-window triples; at the Delta > 0 cell (9, 6) NO phase certifies
-  at all. Fixed-divisor orbit/order data therefore cannot force the
-  miss.
+  cell-specific, with an exact price: a prime ell | D_r admits a
+  certifying phase iff the largest cyclic gap of the pin support mod
+  ell exceeds the realized window W, so ell > |S|*W suffices and
+  ell <= W forbids. Witnesses: (7, 5) and (9, 5) share conductor, P,
+  G, order and index, yet at their realized windows one misses and
+  one hits; at (9, 6) NO phase certifies at all. Fixed-divisor
+  orbit/order data cannot force the miss.
 tags: []
 sources: []
 status: open

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:25:00Z
-updated: 2026-07-30T04:42:27Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence
@@ -25,7 +25,7 @@ updated: 2026-07-30T04:42:27Z
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/mingap_ceiling_check.py|mingap_ceiling_check.py]]: ...
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/ra_next_rung/_index|ra_next_rung/]]: ...
+[[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/ra_next_rung/_index|ra_next_rung/]]: The (R-a) next-rung battery for the mechanical-pad Z-exposure lead, structurally disjoint from both attack legs: indep_cf.py identifies the rung by running the continued fraction of an exact power-comparison interval, indep_z.py rebuilds the Theorem-Z machinery by rotation coding and Beatty brackets, ceiling_law_derived.py derives the per-rung ceiling law as a lemma, and plateau_zero_row.py proves the defect staircase's zero row for every rung; their outputs sit beside them.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/wall_squeeze_probe.py|wall_squeeze_probe.py]]: ...
 

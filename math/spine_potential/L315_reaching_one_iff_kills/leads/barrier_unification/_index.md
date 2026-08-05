@@ -1,30 +1,19 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification
 desc: |
-  Open lead: the corpus's nine no-go rows factor through one mechanism -- a
-  certificate class whose validity is a universal obligation dies once a
-  transported test is admitted that the class must pass and cannot. The
-  factoring is TYPED: the nine rows have different targets and are not
-  identified. The lead's own content is the DIRECTION LAW that measures each
-  row's reach: consequencehood is equivalent to EVERY target-falsifying
-  companion falsifying the conjecture, but is only sufficient for any one
-  recorded companion. Exactly two rows get the free upgrade; exactly five
-  Type-C entries have unavailable method shapes, while the L5/L118 candidate
-  domains are inhabited and remain component-relative. The route the direction
-  law opens then CLOSES: enriching the
-  ghost interface with the 2-adic affine integrality L34's own residual names
-  yields a Collatz-species divergence problem, dropping the nondegeneracy clause
-  leaves class A by an order-N Ax3 violation, and no FINITE-modulus approximation
-  of the exactness kills the ghost at all -- an explicit surviving ray is
-  constructed, so the collapse is discontinuous at the system's own Ax2 constant.
-  Tier-0 lead material; the portfolio is a candidate proof awaiting adversarial
-  audit, the exemption boundary a classification, the balanced-branching lemma
-  and the surviving-ray construction proved.
+  Open lead: the corpus's nine no-go rows factor, TYPED, through one
+  mechanism — a certificate class dies once a transported test it
+  must pass and cannot is admitted. Content: the DIRECTION LAW —
+  consequencehood is equivalent to EVERY target-falsifying companion
+  falsifying the conjecture, not to any one. Two rows upgrade free;
+  five are Type-C; L5/L118 stay component-relative. The route the law
+  opens then CLOSES: a ray survives every finite-modulus
+  approximation of the ghost. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T06:50:39Z
-updated: 2026-07-31T21:29:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification
@@ -32,14 +21,13 @@ updated: 2026-07-31T21:29:30Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/_index|..]]
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/_index|evidence/]]: Five exact-integer/Boolean legs: live-row fidelity for every row the
-lead cites (fifteen tier-pinned carrying rows, ten quoted
-rows); the two direction-law premises (the ghost ray's strict
-divergence from size 4, the three closed T_{-1} cycles with
-their exact tree census at the certified counting exponent);
+lead cites (fifteen tier-pinned carrying rows, ten quoted rows); the
+two direction-law premises (the ghost ray's strict divergence from
+size 4, the three closed T_{-1} cycles with their exact tree census);
 the corrected universal-companion truth table and concrete
-some-companion countermodel;
-the Type-M ceiling dichotomy over the enumerated offset range;
-and the surviving ray at each checked finite modulus.
+some-companion countermodel; the Type-M ceiling dichotomy over the
+enumerated offset range; and the surviving ray at each checked finite
+modulus.
 
 ***
 

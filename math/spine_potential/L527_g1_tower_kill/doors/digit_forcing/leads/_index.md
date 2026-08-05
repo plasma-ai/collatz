@@ -7,22 +7,26 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:23:50Z
-updated: 2026-08-01T02:23:50Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads
 
 [[spine_potential/L527_g1_tower_kill/doors/digit_forcing/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/periodic_gap_family_reach/_index|periodic_gap_family_reach/]]: The doubled-pair Mahler family's exact reach in the gap coordinate.
-For every BOUNDED gap sequence g the word W_{D,g} keeps all four
-standing hypotheses — aperiodic, H1 in the TENDING form, DIV*, and
-strictly sub-critical (delta -> +infinity on cofinal one-windows) —
-and the filed Mahler instrument applies to it EXACTLY when g is
-eventually periodic. This extends L696's digit-forcing conclusion from
-constant gaps to all eventually-periodic gap sequences and settles
-L699's "nonconstant gaps are not covered" scope note in exact form.
-Candidate proofs, author-recorded tier 0, own chain; THEOREM Y2 is
-conditional on L699 at its filed tier.
+[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/periodic_gap_family_reach/_index|periodic_gap_family_reach/]]: The doubled-pair Mahler family's exact reach in the gap
+coordinate: for every BOUNDED gap sequence g the word W_{D,g}
+keeps all four standing hypotheses (aperiodic, H1 TENDING, DIV*,
+sub-critical), and the filed Mahler instrument applies EXACTLY
+when g is eventually periodic — extending L696's digit forcing to
+all eventually-periodic gaps, settling L699's nonconstant-gaps
+scope note. Candidate proofs, author-recorded tier 0, own chain;
+THEOREM Y2 conditional on L699 at its filed tier.
 
 ***
+
+The digit-forcing door files its products lead-first: each lead carries a
+self-contained statement with its evidence directory beside it, while the
+door page keeps only the frontier prose that cites it. The live thread is
+the instrument's reach in the gap coordinate — how far the doubled-pair
+Mahler family's digit forcing extends beyond constant gaps.

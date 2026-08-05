@@ -26,3 +26,8 @@ support-checking protocol at d in {6,18,28}.
 relation space equals its polygon span; rank certified over Q.
 
 ***
+
+One probe run against a formulation fixed before probing, its verdict
+recorded beside it: the transported trichotomy skeleton holds
+exception-free on the exhausted supports. The committed log is
+provenance only — re-run the probe; exit 0 is green.

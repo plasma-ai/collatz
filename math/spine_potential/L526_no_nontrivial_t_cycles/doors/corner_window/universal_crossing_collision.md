@@ -2,21 +2,14 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision
 title: The universal crossing-collision law
 desc: |
-  Conductor sharing between any two crossings of a hypothesised cycle is one
-  exact divisibility. For odd endpoints separated by a block U of length n with f
-  ones, put N(U) = S(U) + 2^n - 3^f -- the image of -1 under the block map --
-  then gcd of the two crossing conductors divides the odd part of N(U); the
-  adjacent case U = 1^s 0^d gives N = 2^s(2^d - 1) and recovers the recorded
-  adjacent bound. N(U) vanishes exactly for all-ones blocks, so between distinct
-  crossings the constraint is never vacuous, and 2^n - 2^f <= N(U) < 2^z 3^f +
-  2^n bounds a shared prime by the gap that carries it. With the window floor,
-  at most K/S crossings can have conductor below t_0/2^S, and lcm growth obeys
-  log L >= (sum log c)/max_p |I_p| with (|I_p| - 1)(log_2 p - 1) <= 1.585 A. The
-  moving-conductor decay obligation reduces to one moment bound on the actual
-  conductors, and that moment has a Mertens ceiling: the instrument's yield is
-  about log_2 cbar - log_2 r bits per crossing (measured), which at the corner
-  leaves a margin of only ~1.5-1.9 bits per crossing over the door's 46-fold
-  growth, sensitive to the measured additive constant. Tier 0, elementary.
+  Conductor sharing between any two crossings is one exact
+  divisibility: the gcd divides the odd part of
+  N(U) = S(U) + 2^n - 3^f — never vacuous, with a shared prime
+  bounded by the gap carrying it. With the window floor and the lcm
+  growth law, the moving-conductor decay obligation reduces to one
+  moment bound with a Mertens ceiling: the measured yield leaves only
+  ~1.5-1.9 bits per crossing over the door's 46-fold growth,
+  sensitive to the measured additive constant. Tier 0, elementary.
 tags: []
 sources: []
 created: 2026-07-31T22:45:00Z

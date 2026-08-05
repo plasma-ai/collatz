@@ -1,15 +1,14 @@
 ---
 name: g2_divergence/z/L583_canonical_word_values_form_all_scale
 desc: |
-  L583 (canonical-word values-form kill, reminted surviving core, all scales and all
+  L583 (canonical-word values-form kill, all scales and all
   intercepts): the CF agreement plateau has length h + h' - 1 at
   EVERY supercritical convergent rung (not only certified pairs),
   which raises L441's shifted window from h' - 2 to h + h' - 2 and
   makes L261 Theorem A's cell fire at every value scale with no
-  CF-growth hypothesis; the intercept quantifier is absorbed by the
-  classical Sturmian occurrence input at a cost of one bit of
-  ceiling. (R-a) and (R-b) both dissolve in the values form. Map: T,
-  q = 3.
+  CF-growth hypothesis; the intercept quantifier is absorbed by
+  classical Sturmian occurrence at one bit of ceiling. (R-a) and
+  (R-b) both dissolve in the values form. Map: T, q = 3.
 tags: []
 sources: []
 id: L583
@@ -196,14 +195,14 @@ depends_on:
   - L320
   - L346
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-31T15:47:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/z/L583_canonical_word_values_form_all_scale
 
 [[g2_divergence/z/_index|..]]
 
-[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/_index|evidence/]]: Machine evidence for L583 (the remint of L584's surviving core), four exact legs: the CF ladder as a
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/_index|evidence/]]: Machine evidence for L583, four exact legs: the CF ladder as a
 certificate chain with Lemma P and both min-over-phase endpoints
 at all seven supercritical rungs, the exact ceiling points with
 the (3,2) brick and its scope condition, the intercept-uniform

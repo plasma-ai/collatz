@@ -23,3 +23,7 @@ stratifier evaluated on the corner_window door's two preserved
 184-block witness profiles; 368/368 rotations survive). Tier 0.
 
 ***
+
+The route's single executable record: the m = 3 corner-rung pin's
+case-split checker and the walk-record stratifier witness test, both
+stdlib-only exact arithmetic in the m3_corner_pin directory.

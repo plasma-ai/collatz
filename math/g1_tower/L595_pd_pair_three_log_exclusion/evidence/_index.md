@@ -22,3 +22,9 @@ updated: 2026-07-29T17:42:30Z
 [[g1_tower/L595_pd_pair_three_log_exclusion/evidence/results.json|results.json]]: ...
 
 ***
+
+The pack is a single driver: main.py replays every budget leg the
+card's proof composes with exact integers and fires its mutation
+controls; results.json is the committed record of one run and
+carries no evidentiary weight. The linear-forms import itself is
+consumed as published, never sampled.

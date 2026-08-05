@@ -2,20 +2,14 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/fixed_horizon_selector
 title: The renewal selector at adjacent, two-step, and fixed horizon
 desc: |
-  Candidate proofs (tier 0), one dossier: (adjacent, m = 2) for every
-  j >= 28 with a_{j-1} >= 3 the depth r = j−2 satisfies (W) and (G)
-  regardless of a_j, and with a_j in {1,2,3} the whole repaired package
-  fires including gcd(D_{j-2}, D_j) = 1; (two-step, m = 3) for every
-  j >= 36 with a_{j-2} >= 3 and a_{j-1}, a_j in {1,2} the depth
-  r = j−3 supplies the full repaired selector; (fixed horizon, any
-  m >= 2) effective k_m <= 4m+10 and J_m <= 7m+15 such that for
-  j >= J_m a digit a_{j-m+1} >= 3 makes r = j−m satisfy (W), (G) and
-  the repaired valuation conclusion, with conductor coprimality under
-  the explicit tail-continuant gcd test. No fixed length of low digits
-  obstructs the selector; no bound on actual run lengths is proved,
-  and the tail-gcd condition is not automatic (41 of 62 short {1,2}
-  tails pass). Checkers: evidence/depth_free/adjacent_selector_check.py,
-  two_step_selector_check.py, fixed_horizon_selector_check.py.
+  Candidate proofs (tier 0), one dossier: (adjacent, m = 2) for j >= 28
+  with a_{j-1} >= 3, r = j−2 satisfies (W) and (G), and a_j in {1,2,3}
+  fires the repaired package; (two-step, m = 3) for j >= 36 with
+  a_{j-2} >= 3 and a_{j-1}, a_j in {1,2}, r = j−3 supplies the full
+  selector; (fixed horizon, any m >= 2) k_m <= 4m+10, J_m <= 7m+15
+  with a digit a_{j-m+1} >= 3 firing r = j−m. No fixed length of low
+  digits obstructs; no bound on run lengths is proved; the tail-gcd
+  condition is not automatic.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z

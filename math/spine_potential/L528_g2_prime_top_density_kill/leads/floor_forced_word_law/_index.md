@@ -1,44 +1,33 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law
 desc: |
-  Lead: the imported reciprocal-sum FLOOR forces a finite even
-  bank, convergent anchor-ledger and carry-mass series, and L325's
-  odd-clock word laws on every divergent positive orbit, and
-  discharges L325(e): no divergent positive orbit is cofinally
-  tame, so NT is a theorem there, consuming no L393 clause. The
-  old divergent-ledger CARRY corner is orbit-dead; a greedy band
-  family with threshold at exactly c = 1 shows the surviving
-  convergent-ledger corner abuts the sieve with no margin, its
-  near-critical member witnessed at c = 2. The finite bank makes
-  the directly derived mantissa-telescope error an orbit constant. At
-  the mantissa layer the witness word's forced growth is exactly quadratic and
-  consistent, its computable seed floor puts any realization above
-  2^16297, the endpoint-coset route closes at every finite index by
-  an exact identity, and an eventually periodic corner word has no
-  divergent positive realization.
-  Tier 0.
+  The imported FLOOR forces a finite even bank, convergent
+  ledger series and L325's odd-clock word laws on divergent positive
+  orbits, discharging L325(e): none is cofinally tame, so NT is a
+  theorem there (no L393 clause consumed). The CARRY corner is
+  orbit-dead; the greedy band threshold at exactly c = 1 abuts the
+  sieve with no margin. Mantissa layer: forced growth exactly
+  quadratic, seed floor 2^16297, endpoint-coset closure at
+  every finite index, eventually periodic corner words dead. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T07:00:00Z
-updated: 2026-07-30T11:00:43Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/_index|evidence/]]: Exact-integer evidence for the FLOOR-forced word-law lead: the
-target-2 greedy band's certificates and 10,000-block replay, the
-H2 score law, anchor factorisation and carry comparisons on honest
-orbit prefixes, L325's finite odd-clock identities, an algebraic
-model separating finite factor mass from unbounded mantissas, the
-L325(e) tame-ledger identities and W-tame/R_p dictionary, the
-telescope's exact product bound, and the band family on a ladder
-of targets straddling c = 1, plus the mantissa layer: the hop
-law and lifting cylinder by orbit walk, the twin lane, the
-periodic-word sign dichotomy, the seed floor to N = 6000, and
-the coset-floor identity. Every family carries a firing
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/evidence/_index|evidence/]]: Exact-integer evidence for the FLOOR-forced word law: the greedy
+band's certificates and 10,000-block replay, the H2 score law,
+anchor/carry comparisons, L325's odd-clock identities, the
+factor-mass/mantissa separation, the L325(e) tame-ledger
+identities, the telescope's product bound, the band ladder
+straddling c = 1, and the mantissa layer (hop law, lifting
+cylinder, twin lane, periodic-word sign dichotomy, seed floor to
+N = 6000, coset-floor identity). Every family carries a firing
 mutation.
 
 ***

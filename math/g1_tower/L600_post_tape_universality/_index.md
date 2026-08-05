@@ -2,15 +2,13 @@
 name: g1_tower/L600_post_tape_universality
 desc: |
   L600 (post-tape universality, the finite-window obstruction
-  theorem): every finite odd-start parity word — with the window
-  data it determines: depths and gaps of in-window runs, bank
-  comparisons, regime/exit types, stretch lengths, 3-adic writes —
-  is realized on a positive integer orbit strictly after tape
-  exhaustion, with access payment exactly 0. No finite-window
-  positional conditioning forces a new inverse-cylinder bit; pd
-  flags and clearances are NOT window data — they read the unbounded
-  future (the clearance fence on the card). Deletes a class of
-  proofs, kills nothing. Map: T.
+  theorem): every finite odd-start parity word — with all the window
+  data it determines — is realized on a positive integer orbit
+  strictly after tape exhaustion, with access payment exactly 0. No
+  finite-window positional conditioning forces a new inverse-cylinder
+  bit; pd flags and clearances are NOT window data — they read the
+  unbounded future (the clearance fence on the card). Deletes a class
+  of proofs, kills nothing. Map: T.
 tags: []
 sources: []
 id: L600

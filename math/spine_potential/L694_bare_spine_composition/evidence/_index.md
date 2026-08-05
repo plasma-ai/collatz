@@ -19,3 +19,8 @@ and the bare-spine certificate with the composed-predicate legs in
 place, propagating real exit codes; exit 0 only if every leg passes.
 
 ***
+
+A thin dispatcher rather than a duplicate battery: the composition
+claim's evidence contract is discharged by running the source lead's
+engines in place, so the certificates stay single-sourced while this
+directory carries the claim's own runnable entry point.

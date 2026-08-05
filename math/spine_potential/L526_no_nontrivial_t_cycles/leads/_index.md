@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-08-04T23:14:27Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -29,31 +29,22 @@ identity and twin fixture; primary-source scope audit of the one
 refereed abc-to-Collatz conditional.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism/_index|adverse_selection_wald_mechanism/]]: Open lead: the corner census's adverse-selection correction has a
-mechanism -- survivors of the exact descent+budget cuts are
-Cramer-tilted meanders at the corner's own density 1/log2(3), their
-kill price obeys an exact Wald first-passage identity, and five
-recorded production numbers reproduce from the two-parameter
-fluctuation model with zero fitted constants. The (v,B)-grid half of
-the instrument offer is adjudicated: no multiplicative bridge of
-either sign exists (exact integer witnesses), and the census growth
-exponent has a candidate exact determination H_2(log_3 2) with
-certified band 1.9318130 < mu < 1.9318132 (evidence landed under
-evidence/). The one-page optional-stopping note remains the missing
-half for a theorem-grade census price curve. Lead language
-throughout.
+mechanism — descent+budget survivors are Cramer-tilted meanders,
+kill price obeys a Wald first-passage identity, and five production
+numbers reproduce with zero fitted constants. The (v,B)-grid half
+is adjudicated: no multiplicative bridge exists, and the growth
+exponent has a candidate determination H_2(log_3 2), certified
+band. The optional-stopping note is the missing half of a
+theorem-grade curve. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/alpha_survivor_cylinder_floor/_index|alpha_survivor_cylinder_floor/]]: An exact survivor floor for the alpha-only crossing filter: the
-cylinder g = 5, all delta_i = 1, all h_i = 2 has
-alpha_n = (64/81)(1 - (8/9)^n) < 1 exactly and Haar probability
-2^(-3n-4), so sigma_n >= (1/16) 8^(-n) for every n -- no alpha-only
-exponential kill with base below 1/8 exists, and in particular no
-crossing-filter mechanism alone meets the corner door's
-theta < 1/46 bar. The general form: any fixed delta = 1 periodic
-run pattern with 2^(n+H) < 3^H survives, and the contraction
-inequality is identically the statement that its band-census
-multiplier outgrows its probability cost; survivor cylinders
-approach the critical slope H/n = log_{3/2} 2, so conditioned run
-statistics differ from the unconditional law. Tier 0.
+cylinder g = 5, all delta_i = 1, all h_i = 2 has alpha_n < 1
+exactly and Haar probability 2^(-3n-4), so sigma_n >= (1/16) 8^(-n)
+— no alpha-only exponential kill with base below 1/8 exists, and no
+crossing-filter mechanism alone meets the corner
+door's theta < 1/46 bar. Generally any fixed delta = 1 periodic run
+pattern with 2^(n+H) < 3^H survives; survivor cylinders approach
+the critical slope H/n = log_{3/2} 2. Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
 Open lead: closing the parity-branching piece structure into a group lands in
@@ -90,16 +81,13 @@ integer coefficients absorb expansion. The reopening condition is priced as
 impossibility inside the valuation framework. Tier-0 context.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/_index|certificate_admission_price/]]: The one-prime certificate that closes the (7, 5) census is
-cell-specific, and its availability has an exact price: a prime
-ell | D_r admits a certifying phase iff the largest cyclic gap of
-the pin support mod ell exceeds the realized window W, so
-ell > |S|*W suffices and ell <= W forbids. Measured witnesses:
-the Delta > 0 cells (7, 5) and (9, 5) share the conductor D_5 and
-so share P, G, ord_P(G) and the index exactly, yet at their own
-realized windows (7, 5) misses and (9, 5) hits with 330,805
-in-window triples; at the Delta > 0 cell (9, 6) NO phase certifies
-at all. Fixed-divisor orbit/order data therefore cannot force the
-miss.
+cell-specific, with an exact price: a prime ell | D_r admits a
+certifying phase iff the largest cyclic gap of the pin support mod
+ell exceeds the realized window W, so ell > |S|*W suffices and
+ell <= W forbids. Witnesses: (7, 5) and (9, 5) share conductor, P,
+G, order and index, yet at their realized windows one misses and
+one hits; at (9, 6) NO phase certifies at all. Fixed-divisor
+orbit/order data cannot force the miss.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/character_one_bit_ceiling/_index|character_one_bit_ceiling/]]: Dead: character/symbol arguments cannot close primitive m >= 3
 vanishing demands at the full modulus. Characters are
@@ -111,53 +99,40 @@ reduction making the target class two-term-reducible, or an
 additive-multiplicative bridge with a named sign-site.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/_index|completion_fiber_escape_bound/]]: An elementary completion-side fiber bound via (4/3)-orbit escape,
-with its literal form refuted and its corrected form verified: the
-boundary-free estimate sum ||r_i/L||^2 >= s/(154 log2 L) is FALSE
-at (L, j, s) = (29, 1, 1) (left side 1/841 < 1/770), while the
-endpoint-corrected block form sum >= floor(s/B_L)/64 with
-B_L = 1 + min{t : 8*4^t >= L*3^t} survived 42,666,624 exact rows
-(all odd 3-free L <= 2000, all j, s <= 64). Two gaps bar any
-corner conclusion: the fixed-weight k-section decomposition is
-unfilled, and triangle summation needs 32 b(b-1) >= s, i.e.
-modulus bit-length below 1,938,807,116 at the corner's full
-dimension -- an uncovered large-modulus regime beginning near
-crossing 2.77e8 at the measured ~7 lcm bits per crossing. Tier 0.
+its literal form refuted and its corrected form verified: the
+boundary-free estimate is FALSE at (29, 1, 1), while the
+endpoint-corrected block form sum >= floor(s/B_L)/64 survived
+42,666,624 exact rows. Two gaps bar any corner conclusion: the
+fixed-weight k-section decomposition is unfilled, and triangle
+summation needs modulus bit-length below 1,938,807,116 — an
+uncovered large-modulus regime. Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/consecutive_chain_conductor_recycling/_index|consecutive_chain_conductor_recycling/]]: The consecutive-chain reduction of conductor recycling: with
-N(U) = S(U) + 2^n - 3^f the block-map image of -1, composition
-gives N(UV) = 3^{f_V} N(U) + 2^{n_U} N(V), so an odd divisor of
-N(U) and N(UV) divides N(V) -- prime recycling among crossing
-conductors is generated by consecutive hit blocks. Verified
-exhaustively at cells (5,8), (7,12), (12,20) over the finite
-2-adic signature populations (35 / 462 / 75,582 starts; 1,033,354
-crossing pairs, 1,403,254 triples; at (12,20), 71,362 recycling
-pairs compress to 64,304 consecutive edges), together with
-v_3(L) = max_nu (b_nu - f_nu)^+ and the signed carrier on the
-inhabited 3n-1 (7,11) cycle. The reduction closes exactly the
-within-prime nonconsecutive-repeat layer: prime-power maxima and
-cross-prime coupling are independent data, by exact finite
-controls. Tier 0.
+N(U) = S(U) + 2^n - 3^f, an odd divisor of N(U) and N(UV) divides
+N(V) — prime recycling among crossing conductors is generated by
+consecutive hit blocks. Verified exhaustively at three cells, with
+the v_3(L) formula and the signed carrier on the 3n-1 (7,11) cycle.
+The reduction closes exactly the within-prime nonconsecutive-repeat
+layer: prime-power maxima and cross-prime coupling stay
+independent, by exact controls. Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/deviation_depth_decomposition/_index|deviation_depth_decomposition/]]: Open lead: the exact deviation-depth decomposition of the one-sided
 near-target gap — Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) — with
 the decoder tautology quarantined in the single FA term and the
 deviation obligations D_p living at explicit orbit functionals OFF
 the multiple lattice. Verified 608/608 on the exhaustive A <= 11
-battery including all 23 twin hits. A crude depth-2 closure
-forecast is falsified; the refined pose is a barrier argument on
-the bounded-depth obligation family that needs no closure.
+battery. A crude depth-2 closure forecast is falsified; the refined
+pose is a barrier argument on the bounded-depth obligation family
+that needs no closure.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/franklin_involution_closure_fibers/_index|franklin_involution_closure_fibers/]]: Open lead (wild-card lane): a Franklin-style sign-reversing
 involution on enriched closure fibers targeting N_0 = 0 by the
-pentagonal mechanism. The necklace-local instantiation is exactly
+pentagonal mechanism. The necklace-local instantiation is
 falsified: every necklace size divides the odd corner A, so any
-necklace-preserving involution has a fixed point — at the twin AND
-at the forward corner alike. Any surviving version must mix
-necklaces or carry signed states whose orientation consumes the +1.
-The cheapest cross-necklace instantiation — dihedral reflection — is
-also falsified: through A <= 18 no closure fiber has two necklaces,
-and reflection is not a closure symmetry on the inhabited twin. Any
-surviving version must first construct an enriched state space.
+necklace-preserving involution has a fixed point. The cheapest
+cross-necklace form, dihedral reflection, falls through A <= 18.
+Any survivor must construct an enriched state space mixing
+necklaces, its signed orientation consuming the +1.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/gamma_fixed_point_quantization/_index|gamma_fixed_point_quantization/]]: Open lead: the Bezout generator's cyclic action Gamma = <g> on
 Z/N quantizes hit counts at the distinguished phase 0 — counts on
@@ -214,40 +189,29 @@ ladders are identically raw LOCK (no early pruning). Tier 0.
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index|linear_form_kernel/]]: Expanded over the state interval instead of the sites, the whole
 fixed-defect census is one integer vector plus a bounded
 perturbation pushed through a single Z-linear form
-Phi(n) = beta * SUM_z n_z G^z (mod D_r).  Its kernel is a lattice of
-determinant ell in dimension |I|; at (7, 5) that is determinant
-44,835,377,399 in dimension 46, Gaussian shortest length about 1.70,
-and all 505 census collisions are minimal-length kernel vectors
-realising the conductor identities.  Reformulation, equivalent; the
-forcing instrument it opens is geometry of numbers, not exponential
-sums.
+Phi(n) = beta * SUM_z n_z G^z (mod D_r), whose kernel is a lattice
+of determinant ell in dimension |I|; at (7, 5) all 505 census
+collisions are minimal-length kernel vectors realising the conductor
+identities.  Reformulation, equivalent; the forcing instrument it
+opens is geometry of numbers, not exponential sums.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/_index|mcld_start_moment_stratification/]]: The moving-conductor start-side moment survives only in quenched or
-stratified form: on exhaustive finite populations (odd starts to
-2^22, 14 crossings, certified dyadic brackets) the annealed and
-quenched per-crossing exponents separate exactly (~2.69 vs ~12.5
-bits in the upper-half cohort), the certified annealed mean
-E[1/L_r] exceeds 46^(-r) from r = 7 on, and survivor-conditioned
-lag-1 prime recycling is ZERO at 9 of 12 tested primes (strong
-suppression, not independence; unconditional one-point frequencies
-sit at 1/p, not 1/(p-1)). A plain-moment decay target of > 5.52
-bits per crossing therefore fails at toys as posed, while a
-smooth-stratum refutation of the decay lemma also does not follow:
-it would need a hard conductor cap (5^100 is 5-smooth and exceeds
-(2^71)^3), the survivor-conditioned smoothness probability, and a
-two-sided fiber bound at the actual signed target. The honest pose
-is stratified: P_x(log2 L_r <= y r) <= 2^(-g(y) r) plus a
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/_index|mcld_start_moment_stratification/]]: The MCLD start-side moment survives only quenched or stratified:
+annealed and quenched per-crossing exponents separate exactly on
+exhaustive populations, the annealed mean E[1/L_r] exceeds 46^(-r)
+from r = 7, and conditioned lag-1 prime recycling is ZERO at 9 of
+12 primes. A plain-moment decay target fails at toys, but a
+smooth-stratum refutation of the decay lemma also does not follow.
+Honest pose: P_x(log2 L_r <= y r) <= 2^(-g(y) r) plus a
 smooth-moduli multiplicity input. Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/merge_renorm_gap_functional/_index|merge_renorm_gap_functional/]]: Open lead, not yet probed: a Slater-form structure theorem for the
 carry spectrum — prove small doubling |C+C| <= cA|C| from the exact
 two-branch recursion, then replace the published additive-structure
 engine by the bespoke merge analysis to get an O_K(A) gap alphabet
-and a recursive gap-table generator: gap-at-window =
-F_spectrum(shape address; displacement), shape computed by
-renormalization, displacement left oriented. Three pre-registered
-kills; the shape layer is honestly +1-free by license of the
-anchor decomposition.
+and a recursive gap-table generator, the shape address computed by
+renormalization and the displacement left oriented. Three
+pre-registered kills; the shape layer is honestly +1-free by
+license of the anchor decomposition.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/mod_delta_relation_lattice/_index|mod_delta_relation_lattice/]]: Open lead (reformulation, weaker-but-informative): the relation
 lattice {(a,b): 2^a 3^b == 1 mod Delta} meets the exact size box
@@ -306,11 +270,9 @@ plus three bridge theorems.
 system — C(A,K) = 2C(A−1,K) ⊎ (3^(K−1) + 2C(A−1,K−1)) — with the
 merge signature (stratum/level addresses of a near-target window)
 as the candidate address coordinate. The signature reproduces the
-committed two-layer aggregates (identical within cell at same rank,
-distinct across A, twin closure ranks as exact rung-boundary hits).
-The continued-fraction addressing hypothesis is unprobed and
-ill-posed as stated: the needed CF-convergent-to-merge-comparison
-map is the refinement obligation.
+committed two-layer aggregates. The continued-fraction addressing
+hypothesis is unprobed and ill-posed as stated: the needed
+CF-convergent-to-merge-comparison map is the refinement obligation.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/polynomial_value_divisibility_at_two/_index|polynomial_value_divisibility_at_two/]]: Open lead (reformulation, equivalent, zero-cost bridge): with
 f(x) = x^A - (x+1)^K and F_w(x) = sum_j (x+1)^(K-j) x^(q_j), the
@@ -371,17 +333,14 @@ The unreduced monomial basis formula itself is verified and kept.
 Reopen only with a non-monomial exact form (piecewise
 continued-fraction or symbolic-Gauss) proved at toys first.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/split_support_three_frame_rung/_index|split_support_three_frame_rung/]]: Lead (tier 0): on the area-3 split-support stratum the defect is two
-carry monomials with stripped coefficients in {1,5,7}; three shift
-frames close all 979,308 interior configurations at j = 7, 8
-exactly, nonzero legs proved by unique least valuation. Candidate
-rung at author-candidate-proof strength: fixed-cut coverage under
-the corridor q_j - 2 q_{j-1} >= 3 log_3 q_{j+1} + 15 and, via a
-rotation-unit transport with a four-case seam-zero normal form,
-cyclic coverage at constant 20; through j = 20 the corridor fails
-exactly at the a_j = 1 negative-margin levels {12, 13, 15, 18, 19}.
-Independent adversarial acceptance open. The three-singleton residue
-is a dense-comparability wall, not coefficient growth.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/split_support_three_frame_rung/_index|split_support_three_frame_rung/]]: Lead (tier 0): on the area-3 split-support stratum the defect is
+two carry monomials with coefficients in {1,5,7}; three shift
+frames close all 979,308 interior configurations at j = 7, 8.
+Candidate rung: fixed-cut coverage under the corridor inequality
+and cyclic coverage at constant 20; through j = 20 the corridor
+fails only at the a_j = 1 negative-margin levels. Independent
+adversarial acceptance open. The three-singleton residue is a
+dense-comparability wall, not coefficient growth.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem/_index|staircase_descent_theorem/]]: Open lead (designed, missing mathematics): a descent theorem for
 vanishing sums of the closure lift's staircase shape; the naive form
@@ -399,42 +358,24 @@ is closed per-configuration by the repaired L576 bridge's mixed
 X2 shift, audit pending. The shell's difficulty index is the seam
 count r (r + 1 collapse monomials), not the metric area.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) -- the localization the tier-1
-universal-prefix lemma needs before it can be invoked on an MCLD
-residual cell -- reduces, via the exact split identity
-S(w) = 3^k S(P) + 2^n S(V), to the ONE-SIDED DISCREPANCY BOUND
-delta_r > -log2(1250/267) = -2.2270 inside the band-forced strip
-delta_r <= log2(767/500) = 0.6173. The block-law dichotomy is
-DECIDED, branch (b): the whole-word block law plus the upper edge
-force nothing -- explicit band-admissible families breach the lower
-edge unboundedly, including one word W* at the actual corner cell
-carrying the full carry band, window-admissible at the real level.
-Stronger, a THEOREM: the band and the strip are quantitatively
-incompatible -- the block-carry identity turns the band into the
-l^1 budget sum 2^{delta_nu} <= 2301/500, so AT MOST 16 crossings of
-any band word lie in the strip, a universal constant; composed with
-the strict excursion bridge x_n > x_0 2^{-delta} this refutes the
-uniform (1250/267)-excursion cap for every corner cycle with
-r_total >= r_2 + 24 (all lambda <= 3.6867... but a 1.5864e-18
-sliver). The surviving obligation is (TC-EXISTS) -- one usable
-strip crossing among the <= 16, a tail-local question -- and, in
-element form, the per-crossing near-integrality pin
-x_{n_r} in (H_r - mincap/3^k, H_r], a window holding at most two
-integers: g1's integrality core, not a word-balance condition.
-Tier 0.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) — the localization the tier-1
+universal-prefix lemma needs on an MCLD residual cell — reduces via
+the exact split identity to a one-sided discrepancy bound inside
+the band-forced strip. Band and strip are quantitatively
+incompatible by THEOREM (at most 16 strip crossings per band word),
+refuting the uniform excursion cap. Surviving: (TC-EXISTS), one
+usable strip crossing, in element form the near-integrality pin —
+g1's integrality core. Tier 0.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/three_gap_rotation_port/_index|three_gap_rotation_port/]]: Dead: the naive three-distance port of the displacement demand --
-"the universal ladder near the window is locally an {n alpha}
-ruler, the target progression is a rotation, zero-avoidance is
-Slater-decidable" -- fails on exact data: the ladder's rank
-increments across one window vary 233 to 1 (no single rotation
-exists), and its gap alphabet roughly doubles per octave (sizes
-9, 23, 49, 102, 192, 385, 711 at successive heights), so no finite
-interval-exchange model covers any fixed scale. Only a
-band-renormalized, infinite-alphabet S-adic version remains, and no
-published three-gap/Slater/bounded-remainder theorem covers that
-class. Reopens only on a published S-adic three-gap theorem for
-expanding alphabets. Tier 0.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/three_gap_rotation_port/_index|three_gap_rotation_port/]]: Dead: the naive three-distance port of the displacement demand
+fails on exact data — the ladder's rank increments across one
+window vary 233 to 1, and its gap alphabet roughly doubles per
+octave, so no finite interval-exchange
+model covers any fixed scale. Only a band-renormalized,
+infinite-alphabet S-adic version remains, and no published
+three-gap/Slater/bounded-remainder theorem covers that class.
+Reopens only on a published S-adic three-gap theorem for expanding
+alphabets. Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/tight_groupoid_localization/_index|tight_groupoid_localization/]]:
 Open literature lead: the GGT grave's Ore leg (d) states its reopening
@@ -454,14 +395,13 @@ obstruction every re-entry must control: the 3^l suffix-count
 channel.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/uniform_baker_davenport_gap/_index|uniform_baker_davenport_gap/]]: Dead lead: a uniform Baker–Davenport reduction over the admissible
-exponential phase family as the missing containment tool. The
-reduction is circular at the decisive step: with q coprime to N and
-a sufficiently good convergent, every NONZERO rational phase clears
-the positivity test automatically, while the zero phase fails at
-every q — so the common-epsilon premise decides exactly whether the
-zero phase is in the family, which is the containment question
-itself. Reopening requires a family-level inequality proving
-zero-phase absence before reduction — the demand verbatim.
+exponential phase family as the missing containment tool. Circular
+at the decisive step: every NONZERO rational phase clears the
+positivity test automatically while the zero phase fails at every
+q, so the common-epsilon premise decides exactly whether the zero
+phase is in the family — the containment question itself. Reopening
+requires a family-level inequality proving zero-phase absence
+before reduction — the demand verbatim.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|window_minimum_sweep/]]: Lead (pricing, measured): g1's cheapest known purchase is the
 window-restricted minimum sweep -- the 2999134612042387894158

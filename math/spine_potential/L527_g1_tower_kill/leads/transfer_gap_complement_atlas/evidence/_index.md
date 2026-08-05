@@ -20,3 +20,11 @@ updated: 2026-07-30T22:49:42Z
 [[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/evidence/probe_complement.py|probe_complement.py]]: ...
 
 ***
+
+probe_complement.py is the atlas's single machine face: 25 finite
+exact-integer checks, stdlib only, exit 0 = green. The checks span the
+arbitrary-gap display re-verification, the saturation word's direct
+Tschakaloff collapse with its wrong-argument mutation, W_E's DIV*/H1
+membership data with per-mechanism failure coordinates and exact
+subword complexity, and W_S's 420-block construction with the pd-guard
+violation mutation.

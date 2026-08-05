@@ -5,10 +5,9 @@ desc: |
   tier-1 theorem on divergent orbits, L683 + L325(e)) from H2. The
   instrument space is narrowed by theorem to one datum — Archimedean
   stabilization of the least cylinder representatives — consumed
-  through an orbit-level law; word data, local residues,
-  bounded-depth mantissa bounds, absolute-value bounds, the
-  accumulated depth-1 carry-correction product, and word-level
-  consecutive-repetition arithmetic are all fence-crossed with
+  through an orbit-level law; word data, local residues, mantissa
+  and absolute-value bounds, the depth-1 carry-correction product,
+  and consecutive-repetition arithmetic are fence-crossed with
   bricks. Bar fixed before pricing.
 tags: []
 sources: []

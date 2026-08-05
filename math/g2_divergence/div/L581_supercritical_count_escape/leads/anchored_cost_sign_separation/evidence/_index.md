@@ -27,3 +27,10 @@ zero-cost witnesses with their 3^O residues, the group-membership
 certificate, and the depth-3 parity table.
 
 ***
+
+The two-lane census and its mechanism: main.py runs
+twin_separation.py with pinned arguments and requires the verdict
+line. The plus lane shows zero zero-cost deep late cells while the
+mirror lane shows thousands — every one at the group identity — with
+the group-membership certificate and the depth-3 parity table
+checked in both directions. Standard library only; exit 0 = green.

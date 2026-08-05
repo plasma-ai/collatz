@@ -2,19 +2,14 @@
 name: g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/evidence
 desc: |
   Two independent implementations of every advertised number, plus
-  mutation controls.  The primary battery (four legs: the exhaustive
-  depth census with the ambient column, the boundary-ray rows, the
-  mandatory-visit family tie with the all-visits recount, the
-  exhaustive (19,12) scope scan tied to the corpus clause-10 census,
-  and the gap classification with the set equality, measured converse,
-  minimal rung covers, and a hostile rectangle); three independent
-  probes (own factorisation, own Pohlig-Hellman, own CRT merge; the
-  eligibility identity over all 12,288 cells; the lowest-endpoint lemma
-  with the (84,53) counter-witness); the clause-2a/2b converse drivers
-  (the forced-endpoint identity with the exhaustive family accounting;
-  the top-endpoint parity criterion with the capstone); and seven named
-  mutation controls, each of which must die.  main.py dispatches all
-  seven drivers.
+  mutation controls, dispatched by main.py: the primary four-leg
+  battery (exhaustive depth census, boundary-ray rows,
+  mandatory-visit family tie, the (19,12) scope scan, gap
+  classification); three independent probes (own factorisation,
+  Pohlig-Hellman, CRT merge; the eligibility identity; the
+  lowest-endpoint lemma with the (84,53) counter-witness); the
+  clause-2a/2b converse drivers; and seven named mutation controls,
+  each must die.
 tags: []
 sources: []
 created: 2026-07-31T22:34:59Z

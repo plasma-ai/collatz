@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L393_exact_factorization
@@ -94,15 +94,14 @@ recorded composition; its cone is stated, not re-derived.
 of the factorization claim: the two-band residual clause (d) reduces kill(FD)
 to, with the O0-O4 obstruction inventory for whoever attacks it.
 
-[[g2_divergence/L393_exact_factorization/evidence/_index|evidence/]]: Machine evidence for L393: the clause-(a) cell logic (partition,
-16-mask factorization computed from definitions, the (1,0,0,0)
-clause-(b) independence witness), the ledger transfer and
-tame-value bound behind the fake-DIV emptiness (exact, on
-reference orbits), the dip-cost chain P_p >= 2^{d-W}/x_0 at every
-scanned tame index, and the Terras-lifting realizability fence --
-the all-odd never-tame word realized by genuine integer orbits
-through nested residue classes to 2-adic depth 200. verify/ holds
-the adopted independent steward harness. Exit 0 = green.
+[[g2_divergence/L393_exact_factorization/evidence/_index|evidence/]]: Machine evidence for L393: the clause-(a) cell logic (16-mask
+factorization computed from definitions, the (1,0,0,0) clause-(b)
+independence witness), the ledger transfer and tame-value bound
+behind the fake-DIV emptiness, the dip-cost chain P_p >=
+2^{d-W}/x_0 at every scanned tame index, and the Terras-lifting
+fence realizing the all-odd never-tame word by genuine integer
+orbits to 2-adic depth 200. verify/ holds the adopted independent
+steward harness. Exit 0 = green.
 
 [[g2_divergence/L393_exact_factorization/leads/_index|leads/]]: The factorization claim's lead folder: durable graded observations
 on its ladder — the short (b) derivation (clause (b) in two lines

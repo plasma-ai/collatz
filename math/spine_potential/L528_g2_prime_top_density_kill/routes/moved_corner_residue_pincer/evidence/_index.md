@@ -1,25 +1,18 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence
 desc: |
-  Exit-determining leg for the pincer's arithmetic, the pooled identity
-  audit, and the lane-B probe: (MASTER), the deposit recursion, the
-  anchor factorisation and the pinch on all 147/140 transient blocks;
-  A1 with the Gamma law and strict Phi-monotonicity on 323,847
-  prefixes; the projected mantissa display (U) with its exact-cylinder
-  counterexample; CLOSURE, the B1 display, the jaw; the wrap-proximity
-  pin; the cylinder bridge; defect localization; the coherence-enemy
-  chain; the 3x-1 twin break-site exhibit; the g-parity separation
-  criterion (930 pairs) with 1,296 alternating dodgers; the height
-  ceiling h_j <= D_j and the exact hugging-domain verdict; the counting
-  kill on both macro families; the constructed separator enemy
-  exhaustive to 20,480 prefixes (max deviation 4); the middle band
-  (h unbounded, ratio decaying); the unified display (U+) with the weld
-  on 199,287 words; the locality identities (RUN)/(SWITCH). Exit 0 =
-  green; every check count-pinned and mutation-audited.
+  Exit-determining leg for the pincer's arithmetic, identity audit
+  and lane-B probe: (MASTER), the deposit recursion, anchor
+  factorisation and pinch; A1 with the Gamma law and
+  Phi-monotonicity; CLOSURE, the B1 display, the jaw; cylinder
+  bridge, defect localization; the twin break-site and g-parity
+  separation; the counting kill on the macro families; the unified
+  display (U+) on 199,287 words; the (RUN)/(SWITCH) locality
+  identities. Exit 0; every check count-pinned and mutation-audited.
 tags: []
 sources: []
 created: 2026-07-30T13:21:05Z
-updated: 2026-07-31T03:37:04Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence
@@ -52,14 +45,11 @@ corollary.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e4_anchor_rate_dict/_index|e4_anchor_rate_dict/]]: The DICT/anchor-rate dictionary leg: the exact augmented-minimum
 shift checked by the producer driver and two further
-implementations (7,172 separator + 179 band prefixes; a
-2,372,088-check independent sweep with orbit realization and brute
-minimality), the exact c-range certificates, the individual-code
-complexity dictionary (4,036 identities), the seed-window digit
-checks with the t = 0 censuses and N8 stress runs, and the
-Theorem P periodic-class certificates (15,812 words at per-period
-clock <= 18, 0 undecided; the three joint-period-unwalkable
-separator words decided COVERED). main.py exit 0 = green.
+implementations (including a 2,372,088-check independent sweep),
+the exact c-range certificates, the individual-code complexity
+dictionary, the seed-window digit checks with t = 0 censuses and
+N8 stress runs, and the Theorem P periodic-class certificates
+(15,812 words, 0 undecided). main.py exit 0 = green.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/main.py|main.py]]: ...
 

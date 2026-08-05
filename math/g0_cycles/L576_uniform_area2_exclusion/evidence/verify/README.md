@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L576_uniform_area2_exclusion/evidence/verify/README
 title: L576 independent verification harness
-desc: ...
+desc: Rerun instructions for the four independent L576 verifier legs -- finite_ground_truth.py, margin_splice.py, tail_interlocks.py, and w2s_surface.py, written from the frozen statement and definitions, importing neither author implementation; every verdict uses exact integers or Fractions, never floating point.
 tags: []
 sources: []
 created: 2026-07-30T09:47:37Z

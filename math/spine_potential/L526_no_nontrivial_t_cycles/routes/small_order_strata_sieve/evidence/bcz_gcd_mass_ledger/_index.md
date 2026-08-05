@@ -33,3 +33,8 @@ mass sums, digest reproduction, and the stated qualifiers.
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/run.log|run.log]]: ...
 
 ***
+
+The extended scan and its independent aggregate audit, each beside its
+prose note (formulation and deepening). Committed logs and the
+progress file are provenance only — re-run the engines; exit 0 is
+green.

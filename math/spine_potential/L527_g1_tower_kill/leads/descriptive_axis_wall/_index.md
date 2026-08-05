@@ -1,43 +1,32 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall
 desc: |
-  The wall on descriptive-axis instruments: no complexity-,
-  effective-dimension- or randomness-flavoured demand law can serve the
-  rank-1 door (candidate proof; tier 0). (W1, cited from L601, never
-  re-proved): some integer realizes w iff (R_N) is bounded iff
-  nu(w) in Z>=0, so R_N -> infinity IS the target -- a demand law phrased
-  as unbounded cylinder supply is never a reduction. (W2): a realizer M
-  gives K(w|N) <= log2(M+1) + a log2 N + a (the constant absorbs into
-  a log2 N for N >= 2), so every realizable word is computable with
-  effective dimension 0 -- the dimension criterion is VACUOUS on L527's
-  candidate set. (W3, the wall): L614's saturation word
-  w* = 1^{d_0} 0 1^{d_0+1} 0 ... is a COMPUTABLE member of the fence's
-  residual cell C_res (decreasing scores, growing clearances, DIV*,
-  quadratic complexity, log2 F(K) -> +infinity), so "K(w|N) >= f(N)" with
-  f(N)/log N -> infinity fails at a residual-cell word: no complexity-type
-  demand law follows from residual membership. Bounds nothing, kills no
-  word; L527 stays exactly as open.
+  The wall on descriptive-axis instruments (candidate proof; tier 0):
+  no complexity-, effective-dimension- or randomness-flavoured demand
+  law can serve the rank-1 door. W1 (cited from L601): R_N -> infinity
+  IS the target, never a reduction. W2: realizable words are
+  computable, so the dimension criterion is vacuous on L527's
+  candidate set. W3: L614's saturation word is a computable
+  residual-cell member, capping complexity-type demands. Bounds
+  nothing, kills no word; L527 stays open.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T02:30:00Z
-updated: 2026-07-31T02:49:32Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/evidence/_index|evidence/]]: One stdlib-only driver, no arguments needed, exit 0 = green: main.py
-(33 checks) — the residue-map brute-force confirmation for N <= 12
+[[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/evidence/_index|evidence/]]: One stdlib-only driver, no arguments, exit 0 = green: main.py (33
+checks) — brute-force residue-map confirmation for N <= 12
 (bijection plus the closed formula R_N = -C_N 3^{-O_N} mod 2^N),
-R_N = M stabilisation for every integer seed 1..256 with the
-exponential supply demand exhibited failing at integer-realised
-words, and the W3 witness certifications: L614's saturation word has
-strictly decreasing anchor scores, growing clearances, endpoint P
-growth (exact integer certificates), quadratic factor complexity and
-rising log2 F(K) (residual cell), against the greedy strip witness
-whose log2 F(K) falls (firing class).
+R_N = M stabilisation for integer seeds 1..256 with the exponential
+supply demand failing at integer-realised words, and the W3 witness
+certifications: L614's saturation word lands in the residual cell
+(rising log2 F(K)) while the greedy strip witness fires.
 
 ***
 

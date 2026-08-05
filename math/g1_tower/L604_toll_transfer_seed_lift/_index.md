@@ -55,22 +55,21 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:20:00Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L604_toll_transfer_seed_lift
 
 [[g1_tower/_index|..]]
 
-[[g1_tower/L604_toll_transfer_seed_lift/evidence/_index|evidence/]]: Two exact-integer legs: four explicit schedule words (ATS0/ATS2
-with 16 runs from d_0 = 24, a rent-style schedule w_R, a rebuilt
-tower prefix w*) with the hit recurrence, least-toll-residue
-identity, whole-prefix seed lift, and floor checked on every
-complete run pair; and a raw-orbit audit of every odd seed <= 2001
-(28-step prefixes, brute residues) — the cylinder identity at every
-step, the lift dichotomy on all four of its faces, and the
-generalized boundary-word form K0(v) on two-hop windows. Three
-mutation controls must exit nonzero.
+[[g1_tower/L604_toll_transfer_seed_lift/evidence/_index|evidence/]]: Two exact-integer legs: four explicit schedule words (ATS0/ATS2, a
+rent-style w_R, a rebuilt tower prefix w*) with the hit recurrence,
+least-toll-residue identity, whole-prefix seed lift, and floor
+checked on every complete run pair; and a raw-orbit audit of every
+odd seed <= 2001 (28-step prefixes, brute residues) — the cylinder
+identity at every step, the lift dichotomy on all four faces, and
+the generalized K0(v) form on two-hop windows. Three mutation
+controls must exit nonzero.
 
 [[g1_tower/L604_toll_transfer_seed_lift/verification_record|verification_record]]: Adopted verdict of record for the first independent adversarial cycle
 on this card, graded accepted: refuted-as-stated on the EVIDENCE

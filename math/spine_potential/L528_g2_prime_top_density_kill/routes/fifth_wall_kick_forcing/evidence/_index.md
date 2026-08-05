@@ -2,15 +2,12 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/fifth_wall_kick_forcing/evidence
 desc: |
   The exact identity suite for the fifth wall and the kicked
-  contraction (verify_core.py — identities I1–I7 plus the NO-arm
-  exhibits E3/E5/E6, 9287 exact checks), and the fourth-dead-shape
-  suite: echo_regular_class_death.py (39,147 checks — EC, the deposit
-  arm, RNEP, the battery), convergent_state_death.py (10,734 checks —
-  eigen rows derived, real pinned-tail germs, TV telescoping
-  equalities), nw_escape_ledger.py (154,477 checks — odd-part law,
-  switch relation, valuation dictionary, escape table), and
-  nw_echo_battery_settlement.py (534,488 checks — the settled battery
-  legs and a third renewal-law implementation). Stdlib
+  contraction (verify_core.py: identities I1-I7 plus the NO-arm
+  exhibits, 9,287 checks), and the fourth-dead-shape suite:
+  echo_regular_class_death.py (39,147 checks),
+  convergent_state_death.py (10,734 checks), nw_escape_ledger.py
+  (154,477 checks) and nw_echo_battery_settlement.py (534,488
+  checks, a third renewal-law implementation). Stdlib
   integers/fractions only; every leg exits 0 from this directory.
 created: 2026-08-01T06:45:00Z
 updated: 2026-08-03T17:09:37Z

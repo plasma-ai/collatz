@@ -19,3 +19,13 @@ updated: 2026-07-30T10:37:49Z
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/evidence/main.py|main.py]]: ...
 
 ***
+
+A single exit-determining leg: `main.py` runs `util/probe.py` — the
+exact bounded probe of ramp truncations against the F4 block match —
+and propagates its exit status. The probe checks that truncation
+residues reproduce parity letters, that contained F4 congruences pass
+on every guaranteed-complete hop, and that ramp truncations sustain
+zero complete post-bitlength hops (censoring stated honestly), with a
+seed-27 baseline calibrating the harness as nonvacuous and two
+mutation controls that must fire. Exact integer arithmetic
+throughout.

@@ -1,116 +1,36 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion
 desc: |
-  Open route on GAP A.  The exact regime is a valuation-rigid
-  deterministic tail in the u-coordinate, its eventually periodic
-  subclass is excluded at every period by an odd-denominator affine
-  return argument, and in value coordinates the corner obeys exact
-  2/3-adic valuation laws that kill the even-valuation subclass with
-  an exact exit time.  The depth-2 return system closes the corner
-  into one exact recurrence whose mod-8 face is the door's own
-  congruence (one admitting class of four per return) and whose
-  divergence price pins the reset mean at (1-p*)/p*; the corner
-  obligation is welded to the anchor-rate Phi/Z law.  The convergent
-  ledger and the 2-adic realizer are the two completions of one
-  rational seed series (W'/H), the coercive height-inequality shape is
-  walled at theorem grade (every single-horizon size-versus-valuation
-  coupling reduces to u_K >= 1 plus the two-sided height comparison),
-  and a nonzero DICT shift buys mantissa escape at the corner-sharp
-  rate log2 Z_j > N_j - 2.  COVER identifies the survivor dodge with
-  finite seed support (the cylinder minimum necessarily stabilizes);
-  RATE-OCC transports WINDOW-FLOOR to a per-word occupancy cap whose
-  SLOW-KILL closes the entire at-most-logarithmic Delta-band below
-  exponent 200/199 at the (TAIL-KILL) quantifier, while the
-  chronological-rate inference from occupancy is dead by explicit
-  countermodel; OCC-FLOOR/OCC-DICHOTOMY price the whole occupancy
-  instrument family to its exact frontier; and the (RUN2) x+5
-  coordinate reads the depth-2 run and a mod-3 confinement invariant
-  off one fresh valuation per return.  The adaptive aperiodic exact
-  bulk remains the gap, now posed as the paired-demand valuation
-  question and (1'): a word-uniform lower bound on the augmented
-  cylinder minimum.  The reset-event system composes the return system
-  one level up: the exact event map with its independent target-domain
-  condition (the pair-only closure reading is disproved by witness),
-  event-level exit tables whose entire fixed-modulus content is a mod-8
-  face, the joint one-rotated-class-per-event transition readout, and
-  EVENT-FLOOR — an effective, divergence-free inter-event charge law
-  forcing liminf R_K/log2 K >= 12.58... on every corner-confined chain,
-  the first kill inside the maximal-slope band R_K = o(K); the
-  instrument is proved saturated at its constant, and the surviving
-  reset band is 12.58 log2 K << R_K = o(K).  The event-cylinder
-  minimum carrier makes the B=1 face one exact transducer (pin law,
-  minimum recursion, jump criterion c_n; an exact equivalent
-  reformulation, not a reduction — the obligation is c_n != 0
-  infinitely often) with readout laws: at most one run length is
-  jump-free per state (deterministic tails), the minimum's binary
-  expansion IS the jump stream, every word has a canonical 2-adic
-  seed in closed form, and the 3-adic side is spent at theorem
-  grade.  The steady-drift weld (z+4 = X+5) transports the sibling
-  run law: the constant-letter run law is exact, steering purchases
-  every trailing zero-jump run length (uniform and o(log B) waiting
-  bounds dead by theorem), every finite word is a zero-jump
-  continuation after one steering event, and the trailing-run
-  frontier is repriced — the Z(B) upper-bound target leaves the
-  priority list ((ENTROPY) predicts Z = Theta(B)); (COVER-Q), the
-  finite covering question, is the recommended replacement.
+  Open route on GAP A: a valuation-rigid deterministic tail regime;
+  the eventually periodic subclass is excluded at every period. The
+  depth-2 return system closes the corner into one recurrence whose
+  mod-8 face is the door's congruence, welded to the Phi/Z law; the
+  reset-event system composes it up a level; EVENT-FLOOR forces
+  liminf R_K/log2 K >= 12.58 on corner chains, the first kill inside
+  R_K = o(K). The gap: the adaptive aperiodic bulk (paired-demand
+  question, (1')); (COVER-Q) recommended.
 tags: []
 sources:
   - https://doi.org/10.1080/00029890.1985.11971528
   - https://doi.org/10.4153/CJM-1996-060-x
 status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-08-01T08:31:18Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Twenty-nine independent exact-arithmetic drivers for the route's candidate
-theorems: the valuation/renewal identities, forced-letter law, series
-identity and all-period census legs (main.py); the corner valuation
-laws with the exhaustive confinement census (corner_law.py); the
-depth-2 return system, the exact (TRI-ret) readout with its modulo-27
-spent-side shadow, in-domain F4
-witnesses, divergence price, DICT readings and bounded-reset
-cylinders (return_system.py); the mod-8 return
-criterion with its eight-cell exit table and the unconditional
-descent/price/rate corollaries (mod8_return_criterion.py); the two
-dead-route probes (dead_route_probes.py); the two-completion seed
-legs — W′'s valuation law, H's ledger/series term identity, B″'s
-periodic sign law, E′'s sharp display (two_completion_seed.py); the
-COVER window-partition census (digit_cover.py); RATE-OCC's weld and
-occupancy transport with the sharp-cap crossing certificate
-(window_rate_floor.py); the occupancy floor, BLOCK-MEET, profile
-dictionary and reach ladder (occ_reach.py); the (RUN2) depth-2 run
-law and mod-3 confinement invariant (y_coordinate.py); the
-general-r paired demand (probe_paired_demand.py); and the
-reset-event system's five — the event census with (E-map)/(E-domain),
-the sibling comparison and the creature certificates
-(event_system.py); EVENT-FLOOR's elementary cap, effective charge,
-clock inequality and the (E-F2) tables and pins
-(event_floor_effective.py); the (E-F2c) rotation table
-(reset_readout.py); the third implementation from the ADM/LET
-primitives alone with (E-READOUT) and the B=1 telescope
-(resolve_event_system.py); and the code-independent census
-cross-check (independent_checks.py); and the event-clock thirteen —
-the cylinder-minimum carrier with exhaustive residue census
-(event_cylinder_minimum.py); the readout laws (TAU-LIMIT)/
-(NJ-UNIQUE)/(DIGIT)/(SEED-T)/(MIN-FLOOR)/(TRI)/(BIJ)
-(event_clock_readout.py); the raw-orbit grounding of the carrier
-(event_raw_grounding.py); the cylinder-DFS depth census
-(b1_cylinder_depth.py) with its complete anchor-scan cross-check
-(b1_depth_census.py) and the uniform-window census with the
-stability sweep (b1_census_uniform_window.py); jump-stream
-profiles (jump_stream_profile.py); the periodic-seed closed form
-(periodic_seed_closed_form.py); the coordinate weld
-(event_weld_check.py); the zero-jump run laws, steering family,
-universality and 3-adic gate (event_zero_run_transport.py); the
-independent third-implementation audit with raw-orbit teeth
-(event_clock_independent_audit.py); and two measurement
-appendices without teeth (frontier_entropy.py,
-covering_probe.py).  Deterministic, stdlib only, byte-identical
-JSON across runs.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Twenty-nine exact-arithmetic drivers for the route's candidate
+theorems: the valuation/renewal, corner-law and return-system
+legs; the mod-8 return criterion and exit table; the dead-route
+probes; the two-completion seed legs; the
+COVER/RATE-OCC/occupancy censuses; the (RUN2) and paired-demand
+probes; the reset-event five (EVENT-FLOOR, plus a third
+implementation); the event-clock thirteen on the cylinder-minimum
+carrier; two appendices. Deterministic, stdlib only,
+byte-identical JSON.
 
 ***
 

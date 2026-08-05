@@ -3,13 +3,11 @@ name: spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/verif
 desc: |
   The verdict of record of a pooled isolated fresh-context adversarial
   pass on this lead's evidence surface, graded accepted:
-  refuted-as-stated on three surfaces — the three named rays' ungated
+  refuted-as-stated on three surfaces — the named rays' ungated
   surplus-demand labels, a false exact-decision scope sentence (float
-  log decisions in strata_and_rays.py), and virtual_lock.py's retracted
-  [1/2,1] bracket refuted by its own one-block formula's exact
-  witnesses. The page's corrected reported-ratio bracket
-  [0.0198, 1.479] and its fences survived. The live evidence carries
-  the adjudicated repairs.
+  log decisions), and virtual_lock.py's retracted [1/2,1] bracket. The
+  corrected reported-ratio bracket [0.0198, 1.479] and its fences
+  survived; the live evidence carries the adjudicated repairs.
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z

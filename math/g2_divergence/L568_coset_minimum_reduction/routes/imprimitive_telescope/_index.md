@@ -3,19 +3,12 @@ name: g2_divergence/L568_coset_minimum_reduction/routes/imprimitive_telescope
 desc: |
   Open route on the composite-cell structure of the deep-regime
   census: at imprimitive S-unit conductors the diagonal subgroup
-  factors through a generalized-CRT fiber product -- membership at
-  each algebraic block plus dlog compatibility across blocks -- and
-  the census law of the finite-alphabet route fails there by exact
-  witness, with the compatibility leg mutation-verified
-  load-bearing.  The surviving statement is the fiber-product
-  identity itself; the posed sub-problem is uniform control of its
-  compatibility fiber on the doubled/multiples family, or the
-  primitive-rung law with the witnesses as boundary stones.  Also
-  carries the pairing-gcd lemma (which primes two cells can share,
-  a priori) and the across-rung genesis record: value-inheritance
-  of rough roots is refuted at recorded scope (freshness of every
-  informative root prime + a 0-of-9 membership battery at
-  predecessor conductors).  Lead language throughout.
+  factors through a generalized-CRT fiber product, and the census
+  law fails there by exact witness.  The surviving statement is the
+  fiber-product identity itself; the posed sub-problem is uniform
+  control of the compatibility fiber or the primitive-rung law.
+  Also carries the pairing-gcd lemma and the genesis record
+  refuting rough-root value-inheritance at recorded scope.
 tags: []
 sources: []
 status: open

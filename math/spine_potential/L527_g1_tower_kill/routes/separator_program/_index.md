@@ -1,16 +1,15 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/separator_program
 desc: |
-  The separator route to L527: any language S over parity words with
-  W_{DIV*&H1} inside S and S disjoint from the integer words Q(Z>=0)
-  yields L527 in two lines through L601. The walls pin S's lawful
-  classes (integer-sloped counter/cost automata in the clearance
-  currency; moving-modulus 2-adic congruence families), three candidate
-  lemmas place both sides outside omega-regularity, and the opening
-  dichotomy — omega-regular inseparability (a permanent wall subsuming
-  the finite-window and finite-V kills) versus separability (L527) —
-  is machine-testable against a stated kill harness. Lead language
-  throughout.
+  The separator route to L527: any language S over parity words
+  containing W_{DIV*&H1} and disjoint from the integer words
+  Q(Z>=0) yields L527 in two lines through L601. Walls pin S's
+  lawful classes (integer-sloped counter/cost automata;
+  moving-modulus 2-adic congruence families), three candidate
+  lemmas place both sides outside omega-regularity, and the
+  opening dichotomy — omega-regular inseparability versus
+  separability (L527) — is machine-testable against a stated
+  kill harness. Lead language.
 tags: []
 sources: []
 status: open

@@ -1,22 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter
 desc: |
-  The measured perimeter of the 2-adic cyclotomic-Hankel window
-  (candidate proofs P1-P7): Rochev (1.13) covers the corridor iff
-  s <= 2, so two Tschakaloff points are maximal (P1); a period-p
-  quasi-affine schedule needs exactly 2p points at one modulus (P2);
-  the covered sub-corridor is log_2(3)/T(2p) - 1 < H/C < log_2(3) - 1,
-  so period 1 alone is whole-corridor and the reach shrinks
-  monotonically (P3); the perimeter is encoding-robust -- Rochev's own
-  degree trick (d = p, s = 2) improves the threshold at every p >= 2
-  and still fails (P4); against the DIV*-free tape-form target the
-  instrument covers the whole positive quadrant and the uncovered set
-  is a low band that swallows the corridor as p grows (P5); the R1
-  family's H1 boundary is exactly 3c > 2h, unconditional (P6); and
-  TIF*_min holds restricted to the whole R1 family, conditional on
-  the Rochev import and frozen R1(a) (P7). The successor demand is
-  priced: period 2 costs a factor 2.2239 in the cyclotomic-dividend
-  exponent at m = 4.
+  The measured perimeter of the 2-adic cyclotomic-Hankel window,
+  candidate proofs P1-P7: the Rochev threshold covers iff s <= 2, so
+  two Tschakaloff points -- one schedule period -- are maximal, the
+  period-graded reach shrinks monotonically, and the wall survives
+  re-encoding and the DIV*-free tape-form target; the R1 family's H1
+  boundary is 3c > 2h (unconditional), completing family-restricted
+  TIF*_min conditional on the Rochev import and R1(a); the period-2
+  successor demand is priced.
 tags: []
 sources: []
 status: open

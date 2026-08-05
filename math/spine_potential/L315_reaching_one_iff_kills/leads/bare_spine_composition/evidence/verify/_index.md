@@ -4,16 +4,15 @@ desc: |
   The compositions steward's docket report of record, adopted whole
   (components C1-C8 over this lead and anchor_transport_inventory at
   the frozen pin: C4 refuted-as-stated and repaired at the owning pen;
-  C1-C3 and C5-C8 refutation-failed on the mathematics), and the
+  C1-C3 and C5-C8 refutation-failed on the mathematics), with the
   commissioning chain's grading record for the bare-spine half — the
   accepted verdicts, the C4 repair, and the (e) dependency
-  classifications on C1 and C3.  The steward's runnable harness and
-  result files are committed beside its report of origin; the pin
-  grades the steward's freeze, not the working tree.
+  classifications on C1 and C3.  The pin grades the steward's freeze,
+  not the working tree.
 tags: []
 sources: []
 created: 2026-08-01T01:52:47Z
-updated: 2026-08-01T02:07:15Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/evidence/verify
@@ -30,10 +29,16 @@ classification of the (e) dependency records on C1 and C3.
 components C1-C8 over this lead (C1-C4) and
 anchor_transport_inventory (C5-C8) at the frozen pin -- C4
 refuted-as-stated (the unqualified singleton-boundary consequence;
-Theorem 6 proper, R1, and the S-dominance addendum survived; the
-card repair is adjudicated on the owning lane's record); C1-C3 and
-C5-C8 refutation-failed on the mathematics, with (e) dependency
-records on C1/C3/C8 classified in grading_record.md beside this
-report.  Component verdicts only; no tier assertion.
+Theorem 6 proper, R1, and the S-dominance addendum survived); C1-C3
+and C5-C8 refutation-failed on the mathematics, with (e) dependency
+records on C1/C3/C8 classified in grading_record.md.  Component
+verdicts only; no tier assertion.
 
 ***
+
+The steward record adopted whole beside the primary evidence: the report
+carries the docket's component verdicts, the grading record carries the
+commissioning chain's acceptance and dependency classifications. Both
+grade the steward's frozen pin only, assert no tier, and leave the
+runnable harness and result files with the report of origin in branch
+history.

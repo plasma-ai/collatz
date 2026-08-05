@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/mahler_sparse_decoupling
 desc: |
-  The Mahler/Flatto-Lagarias-Pollington quarry: the L34 ghost's size
-  recursion is exactly Mahler's decoupled Z-number integer-part map
-  F_{3/2}, so carry-decoupling seed counting is the published
-  instrument class with ghost-killing capacity; the transplant
-  obligation is a sparse-confinement decoupling (H1 confines only pd
-  times, published decoupling needs every step), whose yield would be
-  an explicit O(x^gamma) count of H1-prefix realizers — finitisation
-  currency, an instrument ceiling, never the kill. Reformulation entry
-  with the bridge priced.
+  Mahler/Flatto-Lagarias-Pollington reformulation quarry: the L34
+  ghost's size recursion is Mahler's decoupled Z-number integer-part
+  map F_{3/2}, so carry-decoupling seed counting is the published
+  ghost-killing instrument class; the transplant obligation is a
+  sparse-confinement decoupling (H1 confines only pd times, published
+  needs every step), yielding an explicit O(x^gamma) count of
+  H1-prefix realizers — finitisation currency, an instrument ceiling,
+  never the kill; bridge priced.
 tags: []
 sources: []
 status: open

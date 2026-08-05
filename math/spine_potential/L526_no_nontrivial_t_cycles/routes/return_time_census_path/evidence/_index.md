@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:26:53Z
-updated: 2026-07-30T09:47:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence
@@ -19,10 +19,8 @@ updated: 2026-07-30T09:47:37Z
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/allodd_deep_sweep/_index|allodd_deep_sweep/]]: The deep all-odd sweep: every corner-window integer with
 v_2(n+1) >= 44 descends below itself, so no all-odd bar class of
 depth h >= 44 holds a corner-cell cycle minimum (340,978,513
-integers, zero survivors, per-stratum counts equal to the exact
-floor formula at every v). Two independent implementations --
-Python big-int with the jump identity, C odd-Syracuse with no jump
-identity, reversed iteration order, overflow-guarded -- agree
+integers, zero survivors). Two independent implementations — Python
+big-int with the jump identity, C odd-Syracuse without it — agree
 exhaustively; the reduction is a candidate proof, the exhaustion
 computational evidence.
 
@@ -57,3 +55,10 @@ mismatches; DP-state rate falls 0.2421 -> 0.1753 states/input;
 linear-depth memory. Design datum for the 2^30 sub-band port.
 
 ***
+
+The census route's machine floor, one subdirectory per instrument: the
+r2 validation battery and tiling, the two-sided price bracket, the
+deep all-odd sweep, and the two shared-prefix mini-ports (descent-only
+and path-merging) that serve as design data for the sub-band port.
+Reductions are candidate proofs; the exhaustions are computational
+evidence.

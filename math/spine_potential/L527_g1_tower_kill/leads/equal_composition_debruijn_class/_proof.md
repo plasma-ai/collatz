@@ -1,7 +1,7 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_proof
 title: A de-Bruijn-coded greedy-band class satisfying (H)
-desc: ...
+desc: The full candidate-proof derivation (tier 0) that the de-Bruijn-coded greedy-band class W_dB satisfies the strong (H) cap (H_infty) — quantified target, class construction, preservation of the greedy band, polynomial height, DIV* and H1, the superpolynomial complexity lower bound, the appearance horizon, the concluding cap with THEOREM D' transfer to maximum window excess, and the adversarial obligations. No integer-realizer claim is made.
 tags: []
 sources: []
 created: 2026-07-31T07:12:25Z

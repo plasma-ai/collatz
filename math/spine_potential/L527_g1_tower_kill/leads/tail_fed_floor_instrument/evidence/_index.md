@@ -105,3 +105,10 @@ inference.
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/wave7_repair_guard.py|wave7_repair_guard.py]]: Exact repaired-face guard for `ν=n`, the opposite-sign `B=m` class, and the L601-conditional fence; its `--flip-target-sign` mutation must fail.
 
 ***
+
+Independently authored checkers re-derive the interface, the schedule, the
+censuses, and the obstruction record along three separate routes, with
+planted mutation controls required to fail; load-bearing comparisons are
+exact throughout, floats appearing only in report strings. main.py is the
+exit-determining driver over the battery; verify/ preserves the disjoint
+verifier legs and the candidate package verdicts of record.

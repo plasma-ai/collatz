@@ -2,17 +2,13 @@
 name: wall/wallb/d2_d3/L645_drift_threshold
 desc: |
   L645 (the drift-threshold lemma, repaired T0-T6 + the event-pair
-  law T7-T9): the exact all-epoch transition law (GT) with the
-  drop-mismatch term explicit — old T1 is its equal-drop
-  specialization, valid through the first margin event and refuted
-  at every unequal-drop row; the companion margin identity; the
-  exact event criterion; the honest two-arm threshold (strict only
-  on the positive arm); the agreed-prefix envelope with its exact
-  scope; gap-0 words event-free; the carrier pair PSI/CHI, the
-  alternation theorem, the exact persistence criterion, the event
-  cost, and the corrected head-free recurrence. The Case A/B split
-  of the margin_events door obligation. Candidate proof, tier 0.
-  Map: T, q = 3.
+  law T7-T9): the all-epoch transition law (GT) with explicit
+  drop-mismatch term (old T1 its equal-drop specialization); the
+  margin identity; the exact event criterion; the honest two-arm
+  threshold; the agreed-prefix envelope; gap-0 words event-free; the
+  carrier pair PSI/CHI, alternation, persistence, event cost, and the
+  corrected head-free recurrence. The margin_events door's Case A/B
+  split. Candidate proof, tier 0. Map: T, q = 3.
 tags: []
 sources: []
 id: L645
@@ -228,7 +224,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-31T19:45:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # wall/wallb/d2_d3/L645_drift_threshold
@@ -244,18 +240,14 @@ identities, the pair structure P3-P6 with the event cost, the
 alternation theorem (M1 + P3), the exact persistence criterion,
 and the corrected head-free recurrence.
 
-[[wall/wallb/d2_d3/L645_drift_threshold/evidence/_index|evidence/]]: Machine evidence for L645, three legs: main.py (the original
-pre-event/original-horizon legs: T1-T3 on agreed rows, 243 events
-fired, gap-0 evaluation, crossing sups); event_law_driver.py (the
-repaired law: (GT) + drop ledger + repaired T4 at every checked
-transition incl. 972 post-event transitions, the
-forward-from-event-state sweep of 501 prefixes / 55 first events,
-the pool-7 counterexample and the head-free collision, with a
-registered drop-term mutation that must exit 1);
-event_pair_main.py (T7-T9, the T5 exact scope, T8'(ii) deciding
-all 963 mismatch rows, the T8'(iv) quarter-cut leg, and L644(I)'s
-exact scope). Exact int/Fraction arithmetic, standard library
-only; exit 0 = green.
+[[wall/wallb/d2_d3/L645_drift_threshold/evidence/_index|evidence/]]: Machine evidence for L645, three legs: main.py (the pre-event legs:
+T1-T3 on agreed rows, 243 events, gap-0 evaluation, crossing sups);
+event_law_driver.py (the repaired law: (GT) + drop ledger +
+repaired T4, the forward-from-event-state sweep, the pool-7
+counterexample and head-free collision, a drop-term mutation that
+must exit 1); event_pair_main.py (T7-T9, T5's exact scope, T8'(ii)
+on all 963 mismatch rows, the quarter-cut leg, L644(I)'s scope).
+Exact int/Fraction only; exit 0 = green.
 
 ***
 

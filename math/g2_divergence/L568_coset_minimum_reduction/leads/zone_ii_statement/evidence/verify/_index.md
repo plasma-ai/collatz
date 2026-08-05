@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:57:14Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify
@@ -21,7 +21,7 @@ per-component contract verdicts, the reproduced C4/C5
 evidence-gating exhibit with the repair applied on this tree, and
 both graders named.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/_index|harness/]]: ...
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/_index|harness/]]: The runnable verifier-side harness for the Zone-II statement, written from the frozen card's definitions rather than the author's probe code: seven audit legs plus an author-gate attack, driven by run_all.py under bounded_run.py's time budget, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author's exit-gating claim.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/report|report]]: Verdict-bearing independent adversarial audit of the frozen Zone-II statement card, its five-probe evidence tree, and the sibling dlog-boundary resolution paragraph.
 

@@ -34,3 +34,10 @@ updated: 2026-07-30T13:37:07Z
 [[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/evidence/absorption_brackets/run_mutation_audit.sh|run_mutation_audit.sh]]: harness running baseline + both planted violations, exit-status-audited.
 
 ***
+
+The pack pairs a route-side certified-bracket script with an
+independent directed-rounding Decimal audit: baseline.json holds the
+certified enclosures, the two mutate_*.json files plant violations
+just past each decisive margin, and run_mutation_audit.sh runs the
+baseline plus both plants and audits the exit statuses — each plant
+must fail exactly its named check.

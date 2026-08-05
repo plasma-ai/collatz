@@ -5,9 +5,7 @@ desc: |
   effective technology on the windowed object's 3-power analogue,
   L561's inverse-cube orbit. BLMV's headline triple-log density
   excludes N=3^n verbatim, but its prime-power machinery is
-  tower-native -- Lemma 3.3 puts a full congruence subgroup
-  inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates
-  -- and Gayfulin-Moshchevitin removes the coprimality exclusion
+  tower-native, and Gayfulin-Moshchevitin removes the coprimality exclusion
   outright, covering Q=3^n with explicit exponents. Fill-in lower
   bounds, the upper-bound side of repulsion, calibrating where a
   floor can live. Tier-0 lead material.

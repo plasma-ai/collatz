@@ -25,3 +25,10 @@ telescope, the drain law), with mutation controls M1–M4. Run:
 `FLAT_RUN_LENGTHS {1: 18861, 3: 1, 4: 1}`.
 
 ***
+
+One exact-integer driver, its definitions re-implemented from the live
+ledger rows rather than imported. `main.py` replays every anchor hop of
+every sampled odd orbit and holds the seven identity/price checks on
+each hop, then measures the per-run telescoped price on every maximal
+flat run. The mutation controls M1–M4 count how often each mutated
+claim fails, so a zero count would expose a vacuous check.

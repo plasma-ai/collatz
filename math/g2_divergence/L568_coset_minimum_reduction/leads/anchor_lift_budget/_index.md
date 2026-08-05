@@ -1,16 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/anchor_lift_budget
 desc: |
-  The translated-window quantifier settles negatively: the initial
-  t = 0 anchor family is not exhaustive, because a corpus-internal
-  enemy -- the N5 anchor family with offset t* = A_k + A_{k-1} - 2 --
-  produces anchors with growing lifts and a moving-coefficient
-  diagonal law no fixed-coefficient count sees.  Any composed
-  window theorem must carry an anchor-lift budget as an explicit
-  hypothesis, in the exact floor/ceil pair form of the budget law
-  B(k,t) = ceil(2^t/(D_k D_{k-1})), boundary-attained at both
-  licensed rungs.  Design input for the window-demand owner, exact
-  witnesses at both licensed rungs.  Lead language throughout.
+  The translated-window quantifier settles negatively -- the t = 0
+  anchor family is not exhaustive: a corpus-internal enemy (the N5
+  anchor family at t* = A_k + A_{k-1} - 2) produces anchors with
+  growing lifts and a moving-coefficient diagonal law no
+  fixed-coefficient count sees.  Any composed window theorem must
+  carry an anchor-lift budget as an explicit hypothesis, in the
+  exact budget-law form B(k,t) = ceil(2^t/(D_k D_{k-1})).  Design
+  input for the window-demand owner; lead language throughout.
 tags: []
 sources: []
 status: open

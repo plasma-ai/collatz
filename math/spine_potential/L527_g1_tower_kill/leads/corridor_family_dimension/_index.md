@@ -1,49 +1,31 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension
 desc: |
-  The enemy class is positive-DIMENSIONAL, not just nonempty -- and its
-  dimension is pinned on both sides. LEMMA A (Proved, own chain): the
-  balanced corridor's certificates -- boundary band, P_N >= 1 everywhere,
-  the pd whole-future calculus, the depth floor, DIV*, the
-  polynomial-height ceiling -- are INDEPENDENT of which equal-composition
-  cell each slot takes, because both cells contribute (length 3, ones 1)
-  and both keep their ones isolated; so the block geometry (d_i, m_i) is
-  control-blind and the entire Cantor family F = {w_c} lies in DIV* cap
-  H1. THEOREM B with its closure (Proved, own chain): dim_H F =
-  lambda/(2 log2 3) = 1/2 - 1/(2 log2 3) = 0.184535 EXACTLY
-  (mass-distribution floor, cylinder-count ceiling). COROLLARY C (Proved;
-  carrier L601's prefix-compatible cylinder residues): nu : {0,1}^N ->
-  Z_2 is a bijective ISOMETRY, so the 2-adic seed set L601 reduces L527
-  to has Hausdorff dimension >= 0.1845. DIV* DENSITY LAW (candidate
-  proof): DIV* forces liminf O_N/N >= 1/log2 3 = log3 2 = 0.6309297...,
-  sharp -- w_FE and w_FS sit on the floor -- and hence the DIMENSION
-  CEILING dim_H(DIV*) <= H(log3 2) = 0.9499555 < 1 (ceiling half
-  self-contained; equality remark conditional on Besicovitch--Eggleston
-  as a named classical carrier): the class is entropy-maximal yet
-  dimension-deficient. THEOREM D (candidate proof): the same scheme over
-  the wider equal-composition alphabet A(l,c) is admissible exactly when
-  c/l < rho* = (5 - 2 log2 3)/(3 log2 3) = 0.3848829 -- the binding
-  constraint is NOT the height band but H1's own gap-domination
-  inequality, gap < (3/2) x next anchor depth -- and dim_H and the
-  entropy floor approach 0.576851 and H(rho*) = 0.961418, with the
-  anchors forced to occupy exactly 2/5 of the tape. THEOREM E (Proved,
-  own chain): every H1 word must re-anchor within 3/2 of its current
-  depth, so its upper ones-density is >= 2/5 -- and the desert word w_D
-  (candidate proof) shows E is sharp in BOTH constants and that H1 alone
-  forces NO liminf density floor. Design-law consequence: the DIMENSION
-  channel closes exactly where L66(5d)'s MEASURE channel does -- an
-  obstruction, not a step. Positional only; nothing here closes L527 or
-  Collatz.
+  The enemy class is positive-DIMENSIONAL, pinned on both sides. Proved
+  (own chain): a Cantor family inside DIV* cap H1 with
+  dim_H = lambda/(2 log2 3) = 0.1845 exactly; the 2-adic seed set L601
+  reduces L527 to inherits it by isometry; H1 forces upper
+  ones-density >= 2/5, sharp, with no liminf floor. Candidate: the
+  DIV* density law with dimension ceiling H(log3 2) < 1; THEOREM D's
+  wider alphabets. Positional only — an obstruction, not a step;
+  nothing here closes L527.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T10:45:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence/_index|evidence/]]: Seven exact-integer stdlib legs: main.py (LEMMA A control
+independence, THEOREM B free-bit density, THEOREM D's (8,3)-alphabet
+certificate); density_dim.py (DIV* density-law and dimension-ceiling
+ingredients); full_shift_check.py (w_FS with its mutation battery);
+desert_check.py (desert word w_D: H1's density dichotomy);
+h1_density.py (THEOREM E on both filed witnesses); deep_checks.py
+(hostile w_FE checks, real mutation battery); full_entropy_tools.py
+(shared exact toolkit).
 
 ***
 

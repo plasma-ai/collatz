@@ -1,16 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional/evidence
 desc: |
-  Four exact stdlib drivers: the main certificate at the recorded
-  rungs (the completion-reading relation and its non-lift score, the
-  exact (19,12) zero sublevel and its disjointness rows, the (8,5)
-  collision, the 13/7153 sign-site, three rung-pair transport rows,
-  the 6646-step terminating trajectory of the witness); a separately
-  implemented recurrence/carriage replay; a small-modulus sweep of
-  the phase and completion identities over every odd conductor up to
-  63; and a mutation battery whose seven content controls each exit
-  nonzero, including the truncated-constant F7 control.  main.py
-  dispatches all four.
+  Four exact stdlib drivers, dispatched by main.py: the main
+  certificate at the recorded rungs (the completion-reading
+  relation and its non-lift score, the exact (19,12) zero sublevel
+  with its disjointness rows, the (8,5) collision, transport rows,
+  the terminating witness trajectory); a separately implemented
+  recurrence/carriage replay; a small-modulus sweep of the phase
+  and completion identities; and a mutation battery whose seven
+  content controls each exit nonzero.
 tags: []
 sources: []
 created: 2026-07-31T15:48:33Z

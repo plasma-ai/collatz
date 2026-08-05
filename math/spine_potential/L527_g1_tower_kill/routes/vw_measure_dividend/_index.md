@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend
 desc: |
-  The printed theta theorems are quantitative and the corpus imported
-  only the qualitative corollary: instantiating Vaananen-Wallisser's
-  printed exponent gives effective 2-adic irrationality measures on
-  both theta families (mu about 49 on the constant-gap ramp, mu about
-  5.71 on the growing-gap corridor flagship), and the ramp lead's own
-  exchange display converts a per-fiber measure into the deficit
-  ceiling delta_2 <= (1-1/mu)K + O(1) -- the deficit-weighted census
-  consumable, with no new mathematics between the print and the
-  ceiling.
+  The printed theta theorems are quantitative and the corpus
+  imported only the qualitative corollary: instantiating
+  Vaananen-Wallisser's printed exponent gives effective 2-adic
+  irrationality measures on both theta families, and the ramp
+  lead's own exchange display converts a per-fiber measure into
+  the deficit ceiling delta_2 <= (1-1/mu)K + O(1) -- the
+  deficit-weighted census consumable, with no new mathematics
+  between the print and the ceiling.
 tags: []
 sources: []
 status: open

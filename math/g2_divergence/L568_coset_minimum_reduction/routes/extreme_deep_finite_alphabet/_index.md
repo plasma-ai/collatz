@@ -1,16 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/routes/extreme_deep_finite_alphabet
 desc: |
-  Open route on the surviving Zone-II head-count question at extreme
-  depth: on the principal/twin cosets of the recorded spine rungs,
-  the deep-regime census below D/ord reduces to at most one nonanchor
-  root per sign after division by the least 3^s anchor chain --
-  verified exactly through 393-bit conductors -- refuted at two
-  imprimitive cells, so primitivity gcd(A,K)=1 enters the hypothesis;
-  the coset-inventory fiber is priced no-inventory by an exact
-  Poisson calibration, and an accident-budget null prices the whole
-  record as consistent with noise, naming the finite battery that
-  would decide it.  Lead language throughout.
+  Open route on the Zone-II head-count question at extreme depth:
+  on the recorded spine rungs' principal/twin cosets, the
+  deep-regime census below D/ord reduces to at most one nonanchor
+  root per sign modulo the least 3^s anchor chain -- verified
+  through 393-bit conductors, refuted at two imprimitive cells, so
+  primitivity enters the hypothesis; the coset-inventory fiber is
+  priced no-inventory, and an accident-budget null prices the
+  record as noise-consistent, naming the deciding battery.
 tags: []
 sources: []
 status: open

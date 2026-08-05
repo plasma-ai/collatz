@@ -5,11 +5,10 @@ desc: |
   gap: at frozen m, deep g-events lie on one progression mod 2^{k-2}
   (elementary LTE), with the one-step closed form
   d' = v2(oddpart(3^d m - 1) + 1). Machine-refuted neighbors recorded
-  exactly (raw-depth repulsion, per-window positivity, per-event spend
-  floors — all false). The finite excess cap E <= 1 is refuted by the
-  exact witness M=125687199 (depth pair (27,29), E=2); depth statistics
-  concentrate in the u=3 phase class, so the surviving pose is
-  anti-concentration within that class at higher moduli.
+  exactly; the finite excess cap E <= 1 is refuted by the exact
+  witness M=125687199 (E=2); depth statistics concentrate in the u=3
+  phase class, so the surviving pose is anti-concentration within
+  that class at higher moduli.
 tags: []
 sources: []
 status: open

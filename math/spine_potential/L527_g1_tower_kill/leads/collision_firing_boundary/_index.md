@@ -1,54 +1,32 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary
 desc: |
-  The collision instrument measured exactly on the G1 class, both sides,
-  every height row (candidate proofs; tier 0). KILL SIDE (THEOREM M+): for
-  EVERY nondecreasing depth schedule with D_0 >= 22, D_i -> infinity,
-  increments <= D_i/2, the rigid greedy word prod_i 1^{D_i} 0 (100)^{m_i}
-  lies in DIV* and H1's TENDING horn and satisfies p_w(K) <= r_{i_K} + 2K+3
-  (i_K = first block of depth >= K), so the envelope at the complexity
-  address never exceeds ~ (3/2)*lambda*K < K bits: the filed collision
-  fires at all large K and NO POSITIVE INTEGER realizes the word -- at
-  every height row theta in (0, 1], exponential included, with no
-  complexity-constant condition. W-star's singleton extends to an
-  uncountable all-rows family. WALL SIDE (THEOREM N, tail closed): free
-  {100,010}-filler variants with positive entropy defeat universal
-  exclusion at every row (sup_K Theta_w <= 2^64 + 1 on the sqrt witness,
-  no argued remainder). CARRIER, two levels: the fence's THEOREM 1/(F)
-  is THE carrier of the family kill -- Corollary 3 covers only the Pi
-  subfamily and fails on M+'s geometric members; M+'s own position and
-  peak estimates prove (F) directly ((3/2)lambda < 0.87745 < 1). STRATA
-  OF RECORD: the only exact partition of DIV*-and-H1 is C_fire vs C_res
-  by liminf H*(p(K))/2^K; Corollaries 3/4/5 are overlapping sufficient
-  killed cells, the exponential-height/positive-entropy cell has the
-  mechanism defeated memberwise with reach bounded numerically and NO
-  categorical fence (the every-K CAP consequence is withdrawn), the
-  critical faces stay open; C_res holds L614's computable saturation
-  word, C_fire the greedy strip witness by THEOREM Q. The residual is
-  ENTROPY-INDEXED: height decides nothing in either direction; the door
-  bar for break_ledger_rate is an entropy-side integrality law. L614's
-  saturation word and the post-tape pivot are untouched; L527 stays
-  exactly as open.
+  The collision instrument on the G1 class, every height row theta in
+  (0,1] (candidate proofs; tier 0). KILL (THEOREM M+): every admissible
+  schedule's rigid greedy word lies in DIV* and H1 yet NO positive
+  integer realizes it — an uncountable all-rows family, carrier the
+  fence's (F). WALL (THEOREM N, tail closed): positive-entropy filler
+  variants defeat universal exclusion at every row. Residual
+  ENTROPY-INDEXED (height decides nothing; every-K CAP withdrawn); L527
+  stays open.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T22:30:52Z
-updated: 2026-07-31T02:49:32Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/evidence/_index|evidence/]]: Five exact-integer drivers, stdlib only, no arguments needed, exit 0
-= green: main.py (52 checks) membership and firing on the sub-half
-rows; family_kill.py (118 checks) THEOREM M+'s position bound and
-firing at K up to 200 on four schedules through theta = 1;
-entropy_wall.py (15 checks) the free-filler wall with K_0 = 65 on
-the sqrt witness; n_tail.py (25 checks) LEMMAS T1/T2 closing the
-K > 90 tail; carrier_weld_check.py (26 checks) the two-level
-carrier weld with a live re-run of family_kill.py as its source
-audit.
+[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/evidence/_index|evidence/]]: Five exact-integer drivers, stdlib only, exit 0 = green: main.py (52
+checks) membership and firing on the sub-half rows; family_kill.py
+(118 checks) THEOREM M+'s position bound and firing at K up to 200 on
+four schedules through theta = 1; entropy_wall.py (15 checks) the
+free-filler wall, K_0 = 65 on the sqrt witness; n_tail.py (25 checks)
+LEMMAS T1/T2 closing the K > 90 tail; carrier_weld_check.py (26
+checks) the carrier weld, family_kill.py re-run as source audit.
 
 ***
 

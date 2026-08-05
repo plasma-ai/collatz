@@ -1,20 +1,15 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence
 desc: |
-  Three exact stdlib batteries: the rung battery (endpoint forcing, the
-  height collar, reach, incomparability, the forced/free dichotomy, the
-  zone census, and the read-set/windowed-minimum identity in its correct
-  boundary form with both counterexample cells and a tight-threshold
-  cell pinned); the rung-scale census (window continuity of the T-map,
-  mandatory dyadic visits on whole trajectories, and the residue read
-  law -- exhaustive over all 2^19 residues at (19,12), documented
-  stride at (27,17), witness end-to-end); the clause-12 coordinate
-  drivers (the one-division carry orbit, the general-endpoint head
-  formula with its eps bound, the endpoint-uniform parity law, the
-  interval decomposition and gap table; the eps=0 threshold extension
-  with the eps>=1 escape; the strip form's measured vacuity on the
-  audit family); and five named mutation controls, each of which must
-  die.  main.py dispatches all six.
+  Three exact stdlib batteries, dispatched by main.py: the rung
+  battery (endpoint forcing, height collar, reach, incomparability,
+  forced/free dichotomy, zone census, and the
+  read-set/windowed-minimum identity in its correct boundary form);
+  the rung-scale census (window continuity, mandatory dyadic
+  visits, the residue read law -- exhaustive at (19,12)); and the
+  clause-12 coordinate drivers (carry orbit, head formula, parity
+  law, interval decomposition).  Five named mutation controls must
+  die.
 tags: []
 sources: []
 created: 2026-07-31T15:48:33Z

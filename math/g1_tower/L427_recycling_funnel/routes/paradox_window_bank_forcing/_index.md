@@ -1,17 +1,14 @@
 ---
 name: g1_tower/L427_recycling_funnel/routes/paradox_window_bank_forcing
 desc: |
-  Compose Rozier–Terracol's unconditional published pieces (divergence
-  forces infinitely many paradoxical windows; every paradoxical window
-  caps its harmonic-mean bank) with bank technology to force bank
-  divergence along paradoxical windows on every divergent orbit —
-  L427(b)'s bounded face in peer-reviewed external coordinates. The
-  composed sentence now holds at the HARMONIC reading, elementarily and
-  import-free (the distinctness-majorization box and the divergent-orbit
-  rate h ≥ j/(2+ln j), candidate proofs); the endpoint-bank
-  cropping/transfer gate is dead as posed (value-sourced certificate;
-  force-region emptiness); the open content is the mantissa face, owned
-  by the hop-ceiling route's churn conversion.
+  Compose Rozier–Terracol's unconditional pieces with bank technology
+  to force bank divergence along paradoxical windows on every
+  divergent orbit — L427(b)'s bounded face in peer-reviewed
+  coordinates. The composed sentence holds at the HARMONIC reading,
+  import-free (the distinctness-majorization box; the divergent-orbit
+  rate h ≥ j/(2+ln j); candidate proofs); the cropping/transfer gate
+  is dead as posed; the open content is the mantissa face, owned by
+  the hop-ceiling route's churn conversion.
 tags: []
 sources: []
 status: open

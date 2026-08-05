@@ -2,42 +2,13 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free
 desc: |
   The depth-free frame's certificate search and the frame-rule proof
-  checkers. main.py wraps the three drivers in util/ and asserts
-  their printed counts — the exact base table at j = 3,4,5,6
-  (certified 0/8, 34/283, 10,738/15,424, 35,820/36,144, zero
-  self-check failures), the j = 8 samples (600 uniform + 197
-  structured, all certified, full congruence-rebuild self-check), and
-  the j = 10..13 samples (120 each, all certified, cross-depth
-  self-check); --quick runs the base table and the j = 8 sample
-  (~5 min); the full run (~15-20 min) adds j = 10..13. Beside the
-  wrapper, six standalone exact checkers certify the door's frame-rule
-  pages (run each from this directory; see each page's runnable
-  check): rule_certify_j8.py (j8_frame_rule), horizon_rule_prove.py
-  (horizon_frame_rule), s1_size_lemma_check.py (s1_size_lemma),
-  selector_reduction.py (selector_reduction, validated measurement),
-  selector_certify.py (selector_theorem), depth_reach_check.py
-  (depth_reach). The DE dossier adds nine more: de_b_certificate.py
-  (the decided DE(b) certificate on 8 <= j <= 117 plus the generalised
-  L328 obstruction data; prints JSON to stdout and ignores --output —
-  capture stdout as the artifact), s2_exact_check.py
-  (delta_adjacent_window's self-contained (S2) leg),
-  delta_bound_check.py (delta_adjacent_window),
-  h4_level_free_check.py (h4_level_free), adjacent_selector_check.py,
-  two_step_selector_check.py and fixed_horizon_selector_check.py
-  (fixed_horizon_selector), renewal_reach.py (renewal_reach; stdout),
-  residue_shape.py (the residue-shape measurement; stdout). The 2.10
-  demand-set wave adds five more: demand_set_check.py (the
-  three-clause certificate incl. conductor coprimality at all 110
-  levels; writes demand_set_output.json; run with a scratch output
-  path) with independent_audit.py (second implementation over the
-  same payload), hr_geometric_gap.py (the ladder-free HR reduction,
-  exact-Perron threshold sweep, two-regime ceilings; controls
-  n1_ratio_too_big/n2_threshold_half/n3_linear_reach),
-  norm_bound_check.py (the norm-bound theorem legs; controls
-  cert_break/k_proxy), cp_witness_periods.py (clause CP's
-  witness-period condition; control fake_period), cond3_scope.py (the
-  Cond_3 iff a_j <= 2 scope theorem; control assume_all_levels).
-  Every planted control must exit nonzero (list in the footer).
+  checkers. main.py wraps the three drivers in util/ and asserts their
+  printed counts — the exact base table at j = 3,4,5,6, the j = 8
+  samples, the j = 10..13 samples; --quick runs the base table and
+  j = 8, the full run adds j = 10..13. Beside the wrapper, twenty
+  standalone exact checkers certify the door's
+  frame-rule, DE-dossier and demand-set pages (each page names its
+  checker); every planted control must exit nonzero.
 tags: []
 sources: []
 created: 2026-07-30T02:25:00Z

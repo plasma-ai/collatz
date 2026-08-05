@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/README
 title: L587 independent verification harness
-desc: ...
+desc: Rerun instructions for the three independent L587 verifier legs -- transport.py, mag2_direct.py, and uniform_and_surface.py, verifier-written, stdlib-only, exact arithmetic, importing none of the candidate's evidence code; each leg pairs with a planted negative control that must print VERDICT=FAIL and exit nonzero.
 tags: []
 sources: []
 created: 2026-07-30T09:47:37Z

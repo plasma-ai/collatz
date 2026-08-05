@@ -1,7 +1,13 @@
 ---
 name: g1_tower/L599_record_skeleton_package/evidence/verify/README
 title: L599 independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L599 attack harness: the exact
+  bounded rerun command, structural disjointness (direct all-pairs
+  maxima against the author's suffix pass, explicit 1,2-cycle tail),
+  what the leg establishes — parts (a)-(h), the fences, and the
+  twin-cycle certificate behind PLUS-LANE ONLY — and the three
+  printed failing inputs.
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z

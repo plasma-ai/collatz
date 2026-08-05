@@ -1,51 +1,24 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor
 desc: |
-  The full-entropy balanced corridor w_FE: an explicit positional word in
-  DIV* cap H1, non-vacuous (infinitely many pd times, all late pd depths
-  divergent), with p_w(K) >= 2^(floor(K/3)) -- POSITIVE topological
-  entropy, the first on this class. Anchors 1^(6q+24), separator, and
-  equal-composition cells {100, 010}; plateau q presents all 2^q controls;
-  an exact maximal cell count holds 1 <= P < 8/3 at every block boundary,
-  so divergence is carried entirely by the +1 accumulation S_N and not by
-  multiplicative drift. The pd whole-future lemma is exact: with
-  a(n) = 3v(n) - 2n and v(n) = v2(x_n+1), anchor scores drop by
-  delta_i = 5d+2+6m-3d' > 0, every gap position lies strictly below the
-  next anchor, the pd set is exactly the anchor offsets j with
-  5j <= delta_i, and the least pd depth on plateau q exceeds (3q+4)/5.
-  Moreover H*_w(N) <= 2^16 (N+2)^(23/5) and R_w(K) < 288 K 4^K, so
-  K^A log2 H*_w(R_w(K)+K)/p_w(K) -> 0 for every fixed A: the strongest
-  arbitrary-polynomial cap (H_infty) holds at FULL exponential complexity
-  (candidate proof). The ceiling is exact: a companion word w_FS in the
-  same class has factor language equal to the FULL SHIFT -- p_w(K) = 2^K
-  for every K, a disjunctive word -- with polynomial height
-  H*_w(N) <= 2^16 (N+2)^6 and the same cap, so the corridor's entropy
-  interval closes at [floor 2^(floor(K/3)) verified, ceiling 2^K
-  attained] (candidate proof). This is the third row of the strata map --
-  polynomial: no cap possible; 2^(Theta(sqrt K)): cap holds on W_dB;
-  2^(Theta(K)): cap holds here -- and it makes
-  positional_height_complexity_fence's SUBEXPONENTIAL hypothesis
-  un-wideable. Mechanism honesty: this is the
-  equal_composition_debruijn_class construction re-parameterised, not a
-  new mechanism; the marginal content is the complexity exponent
-  sqrt(K) -> K, the closed-form pd delta-identity, and the 288 K 4^K
-  stabilization bound. Novelty owed, not asserted. Positional only: no
-  integral realizer is asserted and nothing here closes L527, L529,
-  TIF*, or Collatz. A conditional candidate corollary (final section):
-  neither named witness lies in the nonnegative-integer slice --
-  nu(w_FE), nu(w_FS) are not nonnegative integers, conditional on this
-  page's own construction assertions -- a consistency record for the
-  closed-program verdict, never an enemy-class reduction.
+  The full-entropy balanced corridor w_FE: an explicit positional word
+  in DIV* cap H1, non-vacuous, with p_w(K) >= 2^(floor(K/3)) --
+  POSITIVE topological entropy, the first on this class -- and the
+  arbitrary-polynomial cap (H_infty) at full exponential complexity
+  (candidate proof). A companion w_FS attains the full-shift 2^K
+  ceiling with the same cap, making the fence's SUBEXPONENTIAL
+  hypothesis un-wideable. A re-parameterised W_dB mechanism; novelty
+  owed. Positional only: closes nothing.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T18:32:44Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/evidence/_index|evidence/]]: Exact drivers for the full-entropy corridor — main.py (construction and pd-verification battery), full_shift_check.py (the w_FS companion's band, pd and depth-floor checks), deep_checks.py (independent hostile battery with rebuild-and-break mutations, pushed to deep plateaus), named_exclusion_driver.py (exact growth certificates for the integer-slice exclusion corollary) and full_entropy_tools.py (the shared exact-word library). No floating-point value decides a verdict.
 
 ***
 

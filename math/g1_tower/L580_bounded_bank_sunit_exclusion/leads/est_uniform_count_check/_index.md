@@ -2,16 +2,13 @@
 name: g1_tower/L580_bounded_bank_sunit_exclusion/leads/est_uniform_count_check
 desc: |
   Lead: the Erdos-Stewart-Tijdeman many-solutions check and the
-  Evertse-1984 fidelity/novelty redo, as facts about printed statements.
-  The EST/EGST lower bounds do not contact L611's uniform-count import
-  as used (fixed dimension and rank, fixed group, coefficient-uniform at
-  fixed group -- the blocked class-uniformity statement is one the corpus
-  never makes). The nine-row printed-vs-card comparison for Evertse 1984
-  meets on every row with the card under-claiming; the novelty perimeter
-  stands, with one new contact of record (the EGST Theorem-1 proof
-  pattern -- same instrument and consumption seam on non-orbit data) and
-  one version-drift correction owed upstream. Both 1988 primaries are
-  now fetched with hashes. Tier 0; facts only.
+  Evertse-1984 fidelity/novelty redo. The EST/EGST lower bounds do
+  not contact L611's uniform-count import as used (fixed dimension,
+  rank, group; coefficient-uniform). The nine-row printed-vs-card
+  comparison meets on every row, the card under-claiming; the
+  novelty perimeter stands, with a new contact (the EGST Theorem-1
+  proof pattern) and a version-drift correction owed upstream. Both
+  1988 primaries fetched, hashed. Tier 0; facts only.
 tags: []
 sources:
   - "P. Erdos, C. L. Stewart, R. Tijdeman, Some diophantine equations with many solutions, Compositio Math. 66 (1988), 37-56; fetched, SHA-256 e9a6c57e..."

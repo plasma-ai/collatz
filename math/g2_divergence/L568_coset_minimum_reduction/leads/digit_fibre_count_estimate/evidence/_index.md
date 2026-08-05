@@ -29,3 +29,10 @@ the independent verifier (fence_verify.py, recurrence and forced-bit
 recounts plus independent census re-enumeration).
 
 ***
+
+The folding-fence battery: one driver and one independent verifier,
+run together by main.py into a temporary directory and exiting 0
+only when the two fold exhibits with their factor-local grading, the
+75-pattern census with zero full-fold hits, and the fourteen-row
+fold audit with order certificates all reproduce. No outputs are
+committed; the fence figures regenerate on demand.

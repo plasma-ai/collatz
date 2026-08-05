@@ -1,21 +1,18 @@
 ---
 name: g0_cycles/L575_corner_deviation_gap_fence/evidence
 desc: |
-  Machine evidence for L575, two independently written legs: the
-  fence (letter/run laws brute-forced, the repaired cell translation
-  swept under v_2(n+1) < A, the predecessor witness checked outside
-  that fence, and the closed-form caps
-  s_2 <= 114 / 190, the s_1 >= 49 band condition, the h <= 138 comb
-  cap, and the vacuity verdicts on L573/L574 -- L573's r >= 145
-  tail threshold verified against its exact guard inequality rather
-  than asserted as a literal comparison; 15 checks), and a
+  Machine evidence for L575, two independent legs: the fence leg
+  (letter/run laws brute-forced, the repaired cell translation swept,
+  the predecessor witness checked outside the fence, the closed-form
+  caps s_2 <= 114 / 190, the s_1 >= 49 band, the h <= 138 comb cap,
+  and the vacuity verdicts on L573/L574; 15 checks), and a
   no-shared-code re-derivation of every cap in pure integer
-  arithmetic including the witness that the superseded iterated
+  arithmetic, including the witness that the superseded iterated
   bound is not an element upper bound (13 checks).
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L575_corner_deviation_gap_fence/evidence
@@ -35,10 +32,11 @@ then util/independent_caps.py.
 
 [[g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/_index|verify/]]: Pool #3 steward's independent verification instruments for L575:
 main.py (the adversarial harness; frozen-pin author re-run + planted
-controls; run from the repo root with --repo-root .) and statement_strength_attack.py (the statement-strength leg). report.md is the pooled four-claim report of
-record (pre-adjudication verdicts; adjudicated by the owning front,
-repairs recorded on the Roadmap). The pin grades the pool #3 freeze,
-not the working tree -- post-repair verification is pool #4's fresh
+controls) and statement_strength_attack.py (the statement-strength
+leg). report.md is the pooled four-claim report of record
+(pre-adjudication verdicts; adjudicated by the owning front, repairs
+recorded on the Roadmap). The pin grades the pool #3 freeze, not the
+working tree -- post-repair verification is pool #4's fresh
 instrument.
 
 ***

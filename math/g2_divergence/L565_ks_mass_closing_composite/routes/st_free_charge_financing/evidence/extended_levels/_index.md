@@ -3,8 +3,7 @@ name: g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financi
 desc: |
   Extended-level census package (j = 16-30, exhaustive, exact
   integers, two agreeing instruments): the registered non-dipping
-  filter excludes nothing at any enumerated level (min interior =
-  the peak-record floor, always above the dip floor), the 0.66j+1
+  filter excludes nothing at any enumerated level, the 0.66j+1
   chained-run display fails at every level 16-30 (violation share
   25-40%, both proxies agreeing), and neither hypothesized count
   shape shows onset of decay through j = 30. Computational

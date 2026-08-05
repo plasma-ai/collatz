@@ -27,3 +27,9 @@ Writes its JSON census to the git-excluded output/ tree; exit 0 with
 zero failures.
 
 ***
+
+One standalone leg: the exhaustive A1 discharge, checking the lemma
+in its equational form at every cell, the three-step proof mechanism
+cell by cell, sharpness, the excluded all-even degenerate case, and
+the B1 corollary on real orbits. Two independent n_min computations
+must agree; the census output stays git-excluded.

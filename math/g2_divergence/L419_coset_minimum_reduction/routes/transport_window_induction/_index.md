@@ -2,27 +2,19 @@
 name: g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
 desc: |
   Open route: the strengthened (beta-general, canonical-range)
-  transport lemma moves offset-windowed coset data between
-  consecutive rungs with exact drift and asymmetric loss -- a
-  strictly one-step mechanism (anti-telescope: the guarded
-  same-offset recursion has depth one) whose floor's ceiling
-  D_k/D_{k-1} is census-exact at the seven recorded pairs
-  (denominator rigidity, scoped); the scalar (beta-erased)
-  forms are dead by exact bricks; sign, beta, and phase transport
-  in closed form; the consumer attachment owes five separate
-  clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,
-  POSITION/COHERENCE). The drifted-family identification is exact
-  (fan modes, ladder-exponent drifts, no certificate input); its
+  transport lemma moves windowed coset data between rungs with
+  exact drift and asymmetric loss; strictly one-step
+  (anti-telescope), with the scalar (beta-erased) forms dead by
+  exact bricks and the consumer attachment owing five separate
+  clauses. The drifted-family identification is exact; its
   missing quantitative input IS L568's (MISSING) windowed coset
-  minimum at the predecessor conductor (the 3-power twist removes
-  the discrete log); four workshop scalar interfaces are dead by
-  exact witnesses.
-  Tier-0 lead material; nothing here is a claim of record.
+  minimum at the predecessor conductor. Tier-0 lead material
+  only.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-31T02:24:18Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
@@ -31,26 +23,12 @@ updated: 2026-07-31T02:24:18Z
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/_index|evidence/]]: Bounded route evidence for transport_window_induction: exact
 conductor-step, descent-carry, Bezout-walk, anchored-floor,
-anchor-zone, collapse-rung, prediction, and telescoped-loss
-checks through (149,94), both signs; sigma_itinerary.json
-carries the per-pair orientation crossings. The formerly
-untested spine steps are covered by the sibling
-ladder_step_closure evidence leg. loss_law.py carries the
-loss-law reconciliation, guarded census, anti-telescope,
-redundancy, and scanned-box rigidity/ratio checks;
-denominator_census.py carries the exhaustive seven-pair
-signed guard-admissible census (1,580,062 candidates, zero
-improvements); floor_closed_form.py carries the exact
-two-sheet window-floor closed form and brackets.
-drifted_transport.py carries the drifted-family identification,
-sign-split floors, and the four workshop kills; three_twist.py
-carries the conductor congruence and the 3-twist form;
-beta_reentry.py defines and exhausts the one-sided predecessor
-inventory, quoted cap-relative (36 cells at the declared cap
-32, sweep 8..40 checked; only the beta=0 emptiness is
-cap-robust). Exact phase orders are certified in the
-sibling ladder_step_closure phase_orders.py leg. Route
-evidence only: no claim, tier, adoption, ranking, or missing
+collapse-rung, prediction, and telescoped-loss checks through
+(149,94), both signs, plus legs for the loss law, the
+seven-pair denominator census, the two-sheet floor closed form,
+the drifted-family identification and workshop kills, the
+3-twist form, and the cap-relative beta-reentry inventory.
+Route evidence only: no claim, tier, adoption, or missing
 minimum bound.
 
 ***

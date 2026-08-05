@@ -1,131 +1,33 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge
 desc: |
-  The bridge between the digit-forcing demand and the alignment recurrence,
-  and the ruling it forces. THEOREM A (Candidate proof, own chain): on every
-  all-one window [t,t+D) the lift word F defined by R_(t+D) = R_t + 2^t F
-  satisfies F = -(y_t+1)3^(-O_t) mod 2^D, equivalently R_(t+D) =
-  -(C_t+2^t)3^(-O_t) mod 2^(t+D); F's binary digits are exactly the seed
-  digits at positions t..t+D-1, so the two coordinate systems -- digit packet
-  and carry-seed residue class -- are the SAME wound, and the alignment index
-  is exactly 2^D (the hidden O(1) is zero; with the exit zero, 2^(D+1)). The
-  forced data is NOT a function of (t,D,O_t): strict pasts 10 and 01 both sit
-  at (2,1,1) and force F = 0 and F = 1. Hence the bridge carries no forcing:
-  "the packet contains a 1" is a strictly additional demand. COROLLARY B
-  (Candidate proof): F = 0 iff R_(t+D) = R_t iff 2^D | y_t+1 iff the least
-  prefix representative already tracks the D one steps. THEOREM C (Candidate
-  proof): the block decomposition R_(N_i) = R_(B_(i-1)) + 2^(B_(i-1)) A_i +
-  2^(t_i) F_i, with beta(N_i) -> infinity iff (A_i,F_i) nonzero infinitely
-  often. Separation witness (Candidate proof): M = 1, word (10)^infinity --
-  forced classes recur at unbounded positions with every packet zero, so
-  recurrence of alignment does not imply new digits; the witness has bounded
-  depth and is not H1, and provably cannot be made H1, so the obstruction is
-  insufficient input and not a wall. THEOREM N1 (Candidate proof): with
-  Lambda_t = 3^(O_t)+C_t, deltahat = floor(O_t log2 3)-t-L and delta =
-  floor(log2 Lambda_t)-t-L, the seed obeys the unconditional bound R_(t+L) >=
-  (2^(t+L)-2^t-C_t)/3^(O_t); if L >= 2 and delta <= -2 then beta(t+L) >=
-  -delta-3 (unconditional digit forcing; the witness 0^t 1^L attains
-  beta = -delta-1, so the -3 constant is not witnessed sharp); if deltahat >= 1
-  the bound forces nothing; and the lacunary product-formula gap at the zero
-  pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (repaired
-  two-channel form; the one-scalar ruling refuted-as-stated by the first
-  independent cycle): delta and deltahat separate unboundedly with opposite
-  signs on N1(4)'s own domain (exhibit 0^{t-8} 1^7 0 | 11 | 0: delta = 1,
-  deltahat = 9-t), so channel transfer needs an explicit delta-minus-deltahat
-  bound; on w* and every schedule with delta - deltahat = O(1) the height-lock
-  and sparse-zeros lanes DO close together -- on w* the exact deficit equals
-  THEOREM T's published T5 lock margins bit for bit and deltahat grows like
-  (4 log2 3 - 5) L_i = (1.33985...) L_i. THEOREM
-  N2 (Candidate proof): in the run coordinate z = x+1 the toll is the explicit
-  congruence a_i = 3^(-d_i)(1-2^(g_i)) mod 2^(g_i+d_(i+1)) with a_(i+1) an
-  affine function of a_i -- no unknown on the right-hand side, index exactly
-  2^(g_i+d_(i+1)), and the schedule determines nu(w) to precision
-  sum(g_j+d_(j+1)), so there is no residual seed supply to price against the
-  per-window demand. THEOREM R2 (Candidate proof, own chain; scope repaired
-  after the first independent cycle): the endpoint family
-  w** (anchors L_i = ceil(5 t_i/8), single-zero gaps) is strong-H1 with a
-  LINEAR threshold K(V), DIV*, E-law-compliant, aperiodic, and provably
-  unrealized with beta(N) > (N-1)/43 - 1 (envelope + run law; certificate
-  3^104 < 2^165); in the dead wide-gap corridor's (R, beta) coordinates the
-  wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 has its kill
-  PROVED on two cells -- the corridor's R > 5/3 slice (deltahat channel) and
-  the endpoint edge (exact-delta channel) -- and CONJECTURED on the interior
-  pending the pd inventory + a delta-minus-deltahat control (w** is the
-  beta = 0 edge, R = 13/8 < 5/3, outside the
-  corridor's reach). Partition ruling (repaired): the exact-delta channel
-  kills exactly the super-critical part of the class and supplies only a
-  bounded floor on the rest (never "empty" -- N1(3)'s vacuity is
-  deltahat-scoped); the wedge-wide kill is proved on two cells and otherwise
-  conjectured pending the interior pd inventory; N1(2) is
-  NOT a bound the class never meets; the digit-forcing branch stays open on
-  exactly the sub-critical region, w* deep inside it. w_R calibration:
-  deficit <= 0 through block 9, positive increasing from block 10
-  (ratio -> 5 log2 3 - 15/2), so w_R's late nonzero packets are not
-  archimedean-accounted. Computational evidence: two independent engines,
-  the second rebuilding w* from THEOREM T's rule -- 15 checks and 32 checks,
-  zero failures, the nine w* beta values and the nine T5 margins reproduced,
-  the deficit trend walked to block 20 (word length 83,883,691); the R2
-  wedge battery (20 checks, zero failures) verifies the endpoint family's pd
-  inventory positionwise, the forcing bounds exactly per block, the
-  sign-site rejection 12/12, the sub-critical control's vacuity, and the
-  w_R trend to block 44.
+  The bridge between the digit-forcing demand and the alignment
+  recurrence, and the ruling it forces (all candidate proof, tier 0;
+  nothing closes L527). THEOREM A: digit packet and carry-seed
+  residue class are the same wound, with alignment index exactly 2^D
+  and no forcing in the bridge itself. With zero-lift B, block
+  decomposition C, a separation witness, two-channel forcing N1/N1',
+  run-coordinate toll N2 and endpoint-wedge R2, the branch stays
+  open on the sub-critical region, w* inside.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T17:21:44Z
-updated: 2026-08-01T03:42:47Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/_index|evidence/]]: Exact stdlib-only drivers for the digit-forcing/alignment bridge package,
-in two mutually independent engines. bridge_driver.py is the primary
-dictionary battery: the two-coordinate identities on all 2,044 words of
-lengths 2..10 (4,097 maximal runs), an independent brute forward-T
-recovery of all 2,046 word/seed cylinder pairs through length 10, 24
-deterministic abstract words of length 512 (2,764 runs), every positive
-seed 1..128 for 384 steps (23,739 runs) with all late finite-seed packets
-zero as proved, the nine w* anchors with the beta table reproduced, the
-first 25 anchors of the literal rent schedule w_R, and three mutation
-families (carry-bit flip, deletion of the sign-site, off-schedule shift)
-rejected 9/9 each -- 15 checks, 0 failures.
-dictionary_deficit_driver.py is the independent second engine: it rebuilds
-w* from THEOREM T's own window rule rather than from any stored word,
-cross-checks the least prefix representatives against brute-force
-enumeration over residues for every word of length <= 9, verifies (6),
-(7), the digit reading and the strict-past XOR law on all 32,766 words of
-length <= 14 (114,688 maximal runs), counts the tracking lifts to certify
-the alignment index as exactly 2^D and 2^(D+1) with the exit zero, and
-then certifies THEOREM N1 (the unconditional seed bound, the pinned
-forcing constant, the vacuity threshold, the exact lacunary-gap identity,
-and the reproduction of THEOREM T's nine published T5 lock margins) and
-THEOREM N2 (the run-coordinate toll congruence over 10,397 run triples of
-integer orbits plus the w* and w_R prefixes) -- 32 checks, 0 failures.
-deficit_trend.py walks the deficit and lacunary-gap functionals to tower
-block 20, word length 83,883,691, using word combinatorics only (its
-floor of k log2 3 is a certified-exact Decimal enclosure with an
-exact-power fallback; a previous 64-bit fixed-point constant was wrong
-from k = 790 and was replaced); it confirms the per-block gap maximum
-equals -deltahat exactly on blocks 1..19 (block 20 flagged as the range
-edge), deltahat/L -> 4 log2 3 - 5 = 1.33985... (1.33974 at block 20),
-t/L -> 4 and one-density -> 1. r2_wedge_driver.py is THEOREM R2's battery (20
-checks): the endpoint family's pd inventory audited positionwise by
-suffix maxima from the word (605 pd positions, zero symmetric difference
-against the claimed inventory), the H1 depth floor and linear K(V)
-measured, DIV* margins, the forcing bounds as exact integer inequalities
-per block with least realizers audited by brute forward T, the sign-site
-(+1 deletion) rejected at every anchor, the sub-critical c = 1/2 control
-vacuous as N1(3) requires, the corridor-cell wedge algebra in exact
-fractions, and the w_R deficit trend to block 44 (schedule-only). The
-three battery drivers take their output-report path as argument and are
-exit-determining in the content sense; deficit_trend.py is NOT -- it is
-display-only (no report path, no assertion accumulator; a corrupted floor
-routine survives it), a defect found by the first independent cycle. OPEN
-ITEM (exact repair shape, ~30 min): give deficit_trend.py an output path,
-exact expected landmarks incl. the range-edge block, assertions that
-control termination, and a mutation test firing per asserted quantity.
+[[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/_index|evidence/]]: Exact stdlib-only drivers for the digit-forcing/alignment bridge
+package. Two mutually independent engines — bridge_driver.py (the
+primary dictionary battery, 15 checks) and
+dictionary_deficit_driver.py (rebuilds w* from THEOREM T's own rule,
+32 checks) — plus r2_wedge_driver.py (THEOREM R2's battery, 20
+checks), all exit-determining, zero failures. deficit_trend.py walks
+the deficit to block 20 but is display-only (no failure gate; its
+repair is the standing OPEN ITEM).
 
 ***
 

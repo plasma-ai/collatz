@@ -2,20 +2,14 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/delta_adjacent_window
 title: 'The adjacent-depth analytic window: DE(a)'
 desc: |
-  Candidate proof (tier 0): consuming L328 at its live tier and
-  candidate Corollary D of s1_size_lemma at its recorded author
-  standing, for every j >= 28 the adjacent depth r = j−2 has
-  Delta(j−2, j) > 20000, with explicit integer seam thresholds
-  2 <= A < C <= q_j − 3 for which both raw F_0 and F_3 base
-  inequalities hold and C − A > 9996 — DE(a) closes conditionally with
-  j_0 = 28, c_sel = 20000, w_min = 9996, r(j) = j − 2. Carries the
-  self-contained (S2) conductor-size leg with exact constants
-  (p_j − log2(q_j + q_{j+1}) − 103/100 < log2|D_j| <
-  p_j − log2 q_{j+1} − 3/100, four-line proof from the classical CF
-  bracket), so the window conditions only on (S1) + L328 + the
-  displayed (S2) proof. Archimedean size leg only, sign-blind by
-  itself. Checkers: evidence/depth_free/delta_bound_check.py,
-  evidence/depth_free/s2_exact_check.py.
+  Candidate proof (tier 0): consuming L328 and candidate Corollary D
+  of s1_size_lemma, for every j >= 28 the adjacent depth r = j−2 has
+  Delta(j−2, j) > 20000, with explicit seam thresholds A < C meeting
+  both raw F_0 and F_3 base inequalities and C − A > 9996 — DE(a)
+  closes conditionally (j_0 = 28, c_sel = 20000, w_min = 9996).
+  Carries the self-contained (S2) conductor-size leg with exact
+  constants, so the window conditions only on (S1) + L328 + (S2).
+  Archimedean size leg only, sign-blind.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z

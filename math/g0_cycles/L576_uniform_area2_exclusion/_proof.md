@@ -6,10 +6,9 @@ desc: |
   two-defect collapse, the normalization lemma, the two-step
   Wronskian lemma W2S, absolute seam coordinates and the staircase
   cover, the witness lemmas, the repaired size lemma with exact
-  integer predicates (49 q_{j+1} / 16 q_{j+1}) and its term-by-term
-  derivation, the cover lemma under Cond2/Cond2'' with exact
-  interlocks, and the level closure with the exact-display
-  four-application EIM tail.
+  integer predicates (49 q_{j+1} / 16 q_{j+1}), the cover lemma under
+  Cond2/Cond2'' with exact interlocks, and the level closure with the
+  exact-display four-application EIM tail.
 tags: []
 sources: []
 created: 2026-07-29T16:45:00Z

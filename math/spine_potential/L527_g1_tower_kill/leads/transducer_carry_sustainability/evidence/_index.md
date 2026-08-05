@@ -2,14 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence
 desc: |
   Exact standard-library checker for the carry-growth identity, scale
-  bounds, sound canonical top-window NFAs at k=3..8, their exact
+  bounds, sound canonical top-window NFAs at k=3..8 with their exact
   determinized/minimized languages and simple-cycle means, realized
   transition replay, schedule-conditioned calibration, and four
-  subprocess-isolated named mutation controls; plus six stdout-only
-  independent verifier legs (length classes, exact offset criterion,
-  exact height-indexed relation, through-12 forbidden factors,
-  boundary-certified Sturmian comparison, realized gap census,
-  k=9..14 probe).
+  subprocess-isolated mutation controls; plus six stdout-only independent
+  verifier legs (length classes, offset criterion, height-indexed
+  relation, forbidden factors, Sturmian comparison, gap census, k=9..14
+  probe).
 tags: []
 sources: []
 created: 2026-07-31T18:15:00Z

@@ -1,14 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch
 desc: |
-  Route: two candidate compositions on the band-locked corner subface.
+  Two candidate compositions on the band-locked corner subface.
   (I) A gap-one depth-{1,2} word band-locked at target 1 < c < c_*
-  (3.11670 < c_* < 3.11671, exact enclosure) is the tail word of no
-  divergent positive orbit: escape-time factor floor 2^{N/c-O(1)} vs
-  the balance-forced binomial cap at rate H2(gamma)/(2+gamma). (II) The
-  greedy member has polynomial complexity at EVERY c (Matveev), so the
-  greedy family dies at every target (c <= 1 via FLOOR). Candidate
-  proofs awaiting fresh-context audit; not a closure of L528.
+  (exact c_* enclosure) tails no divergent positive orbit:
+  escape-time factor floor 2^{N/c-O(1)} vs the balance-forced
+  binomial cap at rate H2(gamma)/(2+gamma). (II) The greedy member
+  has polynomial complexity at EVERY c (Matveev), so the greedy
+  family dies at every target (c <= 1 via FLOOR). Candidate proofs
+  awaiting fresh-context audit; not a closure of L528.
 tags: []
 sources: []
 status: open

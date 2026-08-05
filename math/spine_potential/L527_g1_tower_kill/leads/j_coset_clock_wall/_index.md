@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/j_coset_clock_wall
 desc: |
-  The J>0 coset event's 2-adic price is exactly the clock: the exact
-  coset dictionary for over-depth (FORM 1/FORM 2/window form), the
-  clock duality (forced-digit count / coset thinness / pinned-prefix
-  length is a closed cost column — the 2-adic dual of the J
-  auto-funding wall), the injection walls on the even-bank lower side
-  and the clearance budget, the conductor-room display exhausting the
-  L596-to-L568 transport on the near-critical face, and the missing
-  resource named once. Negative knowledge on gap g1; door-docket
-  candidate material at the owner's pen.
+  The J>0 coset event's 2-adic price is exactly the clock: the coset
+  dictionary for over-depth, the clock duality (forced-digit count /
+  coset thinness / pinned-prefix length as one closed cost column,
+  the 2-adic dual of the J auto-funding wall), the even-bank and
+  clearance-budget injection walls, the conductor-room display
+  exhausting the L596-to-L568 transport, and the missing resource
+  named once. Negative knowledge on gap g1; door-docket candidate
+  material at the owner's pen.
 tags: []
 sources: []
 status: open

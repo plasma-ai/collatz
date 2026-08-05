@@ -2,15 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/order_carrier_omission_path
 desc: |
   Open route and candidate second end-to-end map: the whole-word
-  integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is exactly
-  divisibility by the 2-sparse element h = 3 - 2 alpha^(A-K) in the
-  monogenic order Z[alpha], alpha = 2^(1/K), with N(h) = 3^K - 2^A =
-  -Delta -- principal at the corner with clean conductor, division
-  witness the rotated orbit with an entrywise sign law that flips
-  exactly at the 3x+1/3x-1 line -- so g1's structural-omission
-  sub-problem restates as: the positive-2-power-coefficient manifold
-  misses the ideal (h), a carry-propagation statement that closes only
-  at full period. Lead language throughout.
+  integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is
+  exactly divisibility by the 2-sparse element h = 3 - 2 alpha^(A-K)
+  in the monogenic order Z[alpha], alpha = 2^(1/K), with
+  N(h) = -Delta — so g1's structural-omission sub-problem restates
+  as: the positive-2-power-coefficient manifold misses the ideal (h),
+  a carry-propagation statement that closes only at full period. Lead
+  language throughout.
 tags: []
 sources: []
 status: open

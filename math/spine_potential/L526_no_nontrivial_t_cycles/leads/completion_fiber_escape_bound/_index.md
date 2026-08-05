@@ -2,17 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound
 desc: |
   An elementary completion-side fiber bound via (4/3)-orbit escape,
-  with its literal form refuted and its corrected form verified: the
-  boundary-free estimate sum ||r_i/L||^2 >= s/(154 log2 L) is FALSE
-  at (L, j, s) = (29, 1, 1) (left side 1/841 < 1/770), while the
-  endpoint-corrected block form sum >= floor(s/B_L)/64 with
-  B_L = 1 + min{t : 8*4^t >= L*3^t} survived 42,666,624 exact rows
-  (all odd 3-free L <= 2000, all j, s <= 64). Two gaps bar any
-  corner conclusion: the fixed-weight k-section decomposition is
-  unfilled, and triangle summation needs 32 b(b-1) >= s, i.e.
-  modulus bit-length below 1,938,807,116 at the corner's full
-  dimension -- an uncovered large-modulus regime beginning near
-  crossing 2.77e8 at the measured ~7 lcm bits per crossing. Tier 0.
+  its literal form refuted and its corrected form verified: the
+  boundary-free estimate is FALSE at (29, 1, 1), while the
+  endpoint-corrected block form sum >= floor(s/B_L)/64 survived
+  42,666,624 exact rows. Two gaps bar any corner conclusion: the
+  fixed-weight k-section decomposition is unfilled, and triangle
+  summation needs modulus bit-length below 1,938,807,116 — an
+  uncovered large-modulus regime. Tier 0.
 tags: []
 sources: []
 status: open

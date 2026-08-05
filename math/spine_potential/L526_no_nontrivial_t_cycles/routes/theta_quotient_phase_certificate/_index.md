@@ -2,13 +2,12 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/theta_quotient_phase_certificate
 desc: |
   Dead route: the discrete-Gaussian theta quotient (Banaszczyk /
-  Aharonov-Regev) evaluated AT the literal avoiding phase t = 0.
-  Toy-scale rational Q < 1 certificate computed exactly at a 46-dim
-  (7,5) exemplar with planted-hit and twin controls; the posed
-  per-translate overlap lemma is proved census-free at (7,5). Killed
-  by the normalization identity: F_s(0) = 1 forces Q(t) >= N(t)
+  Aharonov-Regev) evaluated AT the literal avoiding phase t = 0. A
+  toy-scale rational Q < 1 certificate is computed exactly at a
+  46-dim (7,5) exemplar with planted-hit and twin controls. Killed by
+  the normalization identity: F_s(0) = 1 forces Q(t) >= N(t)
   identically, so a Q < 1 certificate can never beat a direct
-  emptiness proof -- the mechanism survives only as the census-free
+  emptiness proof — the mechanism survives only as the census-free
   emptiness proof, never as an independent decider.
 tags: []
 sources: []

@@ -29,3 +29,10 @@ audit, never machine-reproved.  Courtesy transcripts are
 driver-written on each run and are not committed.
 
 ***
+
+The W_TM battery: main.py reruns every weld, identity, and
+hypothesis check, exiting 0 only when the finite arithmetic passes,
+the preserved audit states the single-word tier-0 scope, and the
+pinned paper digest carries the recorded SHA-256. The transcendence
+theorem itself is consumed through the preserved audit, never
+machine-reproved.

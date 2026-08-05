@@ -18,3 +18,9 @@ updated: 2026-08-05T00:54:49Z
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/evidence/verify/main.py|main.py]]: ...
 
 ***
+
+The crosscheck is deliberately disjoint from the author leg: main.py
+walks anchor pairs on real T-orbits, never using the closed form to
+find a successor, and must land exactly the six proved 3-power-ratio
+hops with banks at most 15 while confirming the closed form on every
+walked pair.

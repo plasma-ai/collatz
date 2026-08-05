@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L577, L604]
 created: 2026-07-31T23:20:00Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L605_toll_selected_subcritical_family
@@ -71,11 +71,11 @@ updated: 2026-08-04T23:34:06Z
 [[g1_tower/L605_toll_selected_subcritical_family/evidence/_index|evidence/]]: Structural checks of the theorem's five conclusions on ATS0 and
 ATS2 (d_0 = 24, 25 run pairs each): toll activity with density one,
 strictly decreasing anchor scores, positive growing clearances, the
-carry contraction, the exact sub-critical test (first holds at pair
-20 and 23, then contiguously), growing seed floors, sampled and
-whole-prefix seed lifts; the adjacent-gap brute audit with the odd-U
-scope guard; the fixed-gap falsifier labeled finite counterexample
-search. Three mutation controls must exit nonzero.
+carry contraction, the exact sub-critical test (first at pairs 20
+and 23), growing seed floors, sampled and
+whole-prefix seed lifts; the adjacent-gap brute audit with the
+odd-U scope guard; the fixed-gap falsifier labeled finite
+counterexample search. Three mutation controls must exit nonzero.
 
 [[g1_tower/L605_toll_selected_subcritical_family/verification_record|verification_record]]: Adopted verdict of record for the first independent adversarial cycle
 on this card, graded accepted: refuted-as-stated on the evidence

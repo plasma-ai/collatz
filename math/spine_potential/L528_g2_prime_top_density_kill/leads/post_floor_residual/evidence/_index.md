@@ -2,17 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/evidence
 desc: |
   Corroborating leg for PF-H2-minus: the clock-identity + ghost-law
-  harness. On 15 convergent-fixture cells (five seeds, three tail
-  bases, widths 0-6) it checks the door tame clock equals L325(e)'s
-  W-tame set elementwise, A = R at odd points with the Syracuse
-  cross-representation, and the tame-value bound; on the L34 ghost it
-  checks the last-tame-time boundary floor(W/(log2(3)-1)) at widths
-  0-8, where the width-0 row is a sentinel 0, not a member (T_0 is
-  empty; the law holds for W >= 1 — see the lead's verification
-  record); plus the mantissa-clock leg (the two-sided bound
-  2^-(V+1) A <= m'/m <= 2^(V+1) P A at bounded-depth pairs on real
-  orbits, exact, with a dropped-factor negative control). Alignment
-  and separation only; proves nothing about divergent orbits.
+  harness. 15 convergent-fixture cells check door tame clock =
+  L325(e) W-tame set elementwise, A = R at odd points via Syracuse
+  cross-representation, and the tame-value bound; on the L34 ghost,
+  the last-tame-time boundary at widths 0-8 (width 0 sentinel; law
+  holds for W >= 1); plus the mantissa-clock two-sided bound on
+  bounded-depth pairs, dropped-factor control.
+  Alignment/separation only; proves nothing about divergent orbits.
 tags: []
 sources: []
 created: 2026-07-30T11:25:00Z
@@ -39,3 +35,10 @@ T-clock positions vs Syracuse e_p sums), I4 (tame-value bound), G
 (ghost last-tame-time law, exact boundary comparison).
 
 ***
+
+q2_clock_ghost.py aligns the door's tame clock with L325(e)'s tame
+set and separates the L34 ghost; mantissa_clock.py collapses the
+bounded-depth datum to the clock; main.py gates the harness with
+pinned arguments. Committed outputs carry zero evidentiary weight;
+re-run `python3 main.py` and `python3 mantissa_clock.py` and require
+exit 0 on both.

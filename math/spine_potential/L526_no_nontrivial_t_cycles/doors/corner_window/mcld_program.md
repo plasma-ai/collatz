@@ -2,22 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program
 title: The moving-conductor LCM decay program
 desc: |
-  Program page for route (ii)'s surviving obligation. The completion-side
-  clause posed on the universal_crossing_collision page is false as posed:
-  an occupied fibre forces C >= L/M, and the failure is not repairable by an
-  order hypothesis. At the corner, under the program's own start-side moment,
-  the dense regime where a relative multiplicity bound could have content has
-  measure 2^-2.4e20, the j != 0 part of the character expansion exceeds the
-  main term by 2^2.4e20, and the constant the door measured (max over
-  mean-on-support) equals the constant it demanded (max*L/M) only on
-  saturation. Wherever the exact per-prefix criterion
-  L'_r(x) 2^(sum d_nu) 3^(sum s_nu) >= 2^(2A-K) holds — worst case the
-  lcm scale 46^r at r_2 = ceil((2A-K)/8) — the carry map is injective
-  modulo the actual lcm, so the completion count is a 0/1 indicator and
-  there is no multiplicity to bound at all: the survivor condition pins the free tail's
-  carry to a single explicitly computable residue and the whole obligation is
-  one interval-membership count for the moving-modulus tail target
-  t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x).
+  Program page for route (ii)'s surviving obligation. The
+  completion-side clause of universal_crossing_collision is false as
+  posed (an occupied fibre forces C >= L/M), and the corner's dense
+  regime has measure 2^-2.4e20. Wherever the exact per-prefix
+  criterion holds, the carry map is injective mod the actual lcm, the
+  completion count is 0/1, and the whole obligation is one
+  interval-membership count for the moving-modulus tail target.
 tags: []
 sources: []
 status: open

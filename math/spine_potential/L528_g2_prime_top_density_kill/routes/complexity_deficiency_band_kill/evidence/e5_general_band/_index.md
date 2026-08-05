@@ -11,14 +11,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-07-31T03:41:16Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e5_general_band
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e5_general_band/general_band_ceiling|general_band_ceiling]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e5_general_band/general_band_ceiling|general_band_ceiling]]: Candidate proof, tier 0: for any strictly concave increasing
+target phi with phi' -> 0 and phi -> infinity, the gap-one greedy
+band's depth and parity words have factor complexity bounded by
+the order-cell count of phi's pairwise differences — extending the
+cubic ceiling to every polylogarithmic band and to power bands
+with theta < (sqrt(13)-3)/2.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e5_general_band/general_band_probe.out|general_band_probe.out]]: ...
 

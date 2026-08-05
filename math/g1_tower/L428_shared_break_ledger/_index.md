@@ -4,12 +4,11 @@ desc: |
   L428 (depth production is 2-adic self-tuning — the shared G0/G1
   break ledger): via THEOREM U (L379) and the reduction (L577), H1
   is equivalent to the CLEARANCE tending to infinity along PD
-  ANCHORS — never the depths (the record-margin separation
-  witnesses both non-entailments over the structural laws;
-  actual-orbit realizability open). Freshness is priced by the cofactor
-  law. Closed on cycles by the ledger identity, open on divergent
-  orbits; the first demand fragment is L579. Open composition
-  claim. Map: T.
+  ANCHORS — never the depths (record-margin separation witnesses
+  both non-entailments; actual-orbit realizability open). Freshness
+  is priced by the cofactor law. Closed on cycles by the ledger
+  identity, open on divergent orbits; the first demand fragment is
+  L579. Open composition claim. Map: T.
 tags: []
 sources: []
 id: L428

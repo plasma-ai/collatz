@@ -39,3 +39,10 @@ every tested fraction, realized 451-bit-seed prefix leg. Run:
 `python3 padding_word_check.py`; expect `0 checks failed` and exit 0.
 
 ***
+
+Four self-contained exact-integer probes carry the route's computational
+leg: the backward-toll congruence and pinch-margin battery, the
+keying-witness margin calculus with its plateau and drained-spike
+families, the depth-mass keying law on real orbits, and the
+clock-dilution padding word. Each runs stdlib-only and prints its own
+check counts; exit 0 is the only evidentiary state.

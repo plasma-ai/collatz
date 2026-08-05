@@ -2,14 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/evidence
 desc: |
   Seven drivers, eight runs, four independent implementations: the
-  collapse/family battery at 768- and 1024-bit 2-adic precision; the
-  exact VW threshold chart; Lemmas A-C and Theorem R at every anchor
-  of 407 schedules; R.1's negative direction via the exact carry
-  recursion; the no-cancellation sweep (2,958,876 schedules); the
-  independent census implementation producing (3246, 219, 3027, 1464)
-  with the lex-tie closure and the doubling probe; and the
-  fourth-seat K=4 brute-force audit. main.py aggregates and asserts
-  each driver's all-green closing line (exit 0 = green).
+  collapse/family battery at two 2-adic precisions; the exact VW
+  threshold chart; Lemmas A-C and Theorem R at every anchor of 407
+  schedules; R.1's negative direction via the exact carry recursion;
+  the no-cancellation sweep; the independent census with lex-tie
+  closure and doubling probe; and the fourth-seat K=4 brute-force
+  audit. main.py aggregates and asserts every all-green closing line
+  (exit 0 = green).
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z
@@ -66,3 +65,9 @@ and `theta_ell` (`ell = 1..12`), the four integer certificates
 3^12`, `145*133^2 > 1573^2`), and the `ell=6` wall instance.
 
 ***
+
+Every decisive check is exact — integer or rational comparisons, with
+high-precision 2-adic arithmetic confined to the collapse battery. The
+census, reach-cell, and fourth-seat K=4 legs are independent
+implementations of the same claims, so their agreement is a cross-check
+rather than a replay; main.py is the single aggregating entry point.

@@ -2,19 +2,14 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/selector_l328_obstruction
 title: The L328 selector-inference obstruction
 desc: |
-  Candidate theorem (tier 0): no argument whose Diophantine input is the
-  L328 measure together with a finite prefix of the continued fraction
-  of log2 3 can prove that every sufficiently large Cond_3-failing level
-  admits a depth satisfying (W). Walling brick: the 2-tail countermodel
-  beta_n (any given certified prefix followed by the periodic tail
-  2-bar) satisfies L328's inequality strictly more strongly than log2 3
-  does, has all its W1-admissible depths inside the prefix, and fails
-  (W) at every depth from an explicit level j*(n) on while Cond_3 also
-  fails there — L328 cannot distinguish beta_n from log2 3. Exact data
-  at prefixes n = 10..120; explicit killing level j*(10) = 950. The
-  missing input is new continued-fraction arithmetic special to log2 3:
-  a bound on the low-digit run following the last W1-admissible depth.
-  Checker: evidence/depth_free/de_b_certificate.py.
+  Candidate theorem (tier 0): no argument whose Diophantine input is
+  the L328 measure plus a finite prefix of log2 3's continued fraction
+  can prove every sufficiently large Cond_3-failing level admits a
+  depth satisfying (W). Walling brick: the 2-tail countermodel beta_n
+  satisfies L328 more strongly than log2 3 and fails (W) at every
+  depth from an explicit j*(n) — L328 cannot distinguish it from
+  log2 3. The missing input: a bound on the low-digit run after the
+  last W1-admissible depth.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z

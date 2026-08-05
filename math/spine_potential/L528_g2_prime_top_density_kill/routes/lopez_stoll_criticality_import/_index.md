@@ -1,25 +1,19 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import
 desc: |
-  Dead route (GRAVED): audit-then-import on an unpublished external
-  claim: Lopez-Stoll (arXiv 2101.12747, 2021, no journal ref)
-  Theorem 1 states a divergent trajectory of any zeta in Q_odd has
-  ones-ratio liminf EXACTLY ln2/ln3 (the source's display (14) is an
-  underlined lim — a liminf, not a limit). Infinite depth-{2,3}
-  words have ones-ratio in [2/3, 3/4] > log_3(2) and their realizers
-  grow per block — a sound Theorem 1 would kill the immune-stratum
-  family at once. The audit IS the route, and it broke the proof:
-  the R-to-2-adic bridge infers aperiodicity of Phi(v) from
-  irrationality of Phi_R(v), an implication refuted by an explicit
-  coherent countermodel of the manuscript's own shape,
-  triple-witnessed at denominator bases 3^h, 5^h, 7^h. Verdict,
-  brick, and reopening conditions in the grave section; no import
-  lands. Theorem 1 itself is NOT claimed false.
+  Dead route (GRAVED): audit-then-import on an unpublished claim —
+  Lopez-Stoll Theorem 1 (divergent trajectories have ones-ratio
+  liminf EXACTLY ln2/ln3); sound, it would kill the immune stratum
+  at once (the immune words' ratio exceeds log_3 2). The audit IS
+  the route, and it broke the proof: the R-to-2-adic bridge infers
+  aperiodicity from irrationality, refuted by an explicit
+  triple-witnessed countermodel. No import lands; Theorem 1 is NOT
+  claimed false; reopening conditions in the grave section.
 tags: []
 sources: []
 status: dead
 created: 2026-08-01T06:58:00Z
-updated: 2026-08-01T13:26:19Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import
@@ -27,17 +21,13 @@ updated: 2026-08-01T13:26:19Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/evidence/_index|evidence/]]: Exact grounding suite for the criticality-import route:
-ground_checks.py — six exact-integer legs including the steering
-family with its (110)^J parity words and least representatives
-12*8^J - 5 (check B), the criticality inequality 2/3 > log_3(2)
-via 9 > 8 (check C), the Terras bijection at j = 6 (check D), the
-band-criticality identity 1/(1+log2(3/2)) = log_3(2) (check E),
-and the exhaustive Rozier Lemma 2.4 replication j <= 14 (check F).
-Plus the Lemma-24 adjudication legs: diagonal_unit_gap.py (the
-brick's five-witness 2-adic unit gap), prescribed_accumulation.py
-(the Theorem-1 step counterexample's distinct bounded suffix
-values), and lemma24_statement_refutation.py (the cycle-grafted
-hybrid witness killing both printed conventions). Exit 0 each.
+ground_checks.py (six exact-integer legs: the steering family, the
+criticality inequality, the Terras bijection, the band-criticality
+identity, the Rozier Lemma 2.4 replication), plus the Lemma-24
+adjudication legs — diagonal_unit_gap.py (the brick's five-witness
+2-adic unit gap), prescribed_accumulation.py (distinct bounded
+suffix values) and lemma24_statement_refutation.py (the
+cycle-grafted hybrid witness). Exit 0 each.
 
 ***
 

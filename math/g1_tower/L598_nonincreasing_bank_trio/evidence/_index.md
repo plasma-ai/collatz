@@ -50,3 +50,9 @@ Run: `python3 nonincreasing_bank_exclusion_control.py --m-max 2000
 `EXCLUSION CONTROL RESULT GREEN`, `failure_count: 0`.
 
 ***
+
+Two controls under one entry point: main.py runs the tail exclusion's
+control and the quantitative form's control at their documented
+domains and is green only if both end GREEN. Every verdict is an
+exact-integer comparison, and a truncated census fails loudly rather
+than certifying silently.

@@ -56,7 +56,7 @@ status: proved
 tier: 1
 depends_on: [L328, L376]
 created: 2026-07-23T23:00:57Z
-updated: 2026-07-29T17:42:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L381_u2_collar
@@ -90,7 +90,12 @@ dictionary and K5/R/Q/LOCK legs on harvested T-orbit windows with negative
 controls, the BD amplifier battery through 10^105, the equal-delta lattice, and
 the K5 benchmark bracket. 20 checks; ~13 s default, ~6 s --quick, ~46 s --full.
 
-[[g1_tower/L381_u2_collar/leads/_index|leads/]]: ...
+[[g1_tower/L381_u2_collar/leads/_index|leads/]]: The claim's lead folder: candidate-proof leads showing the
+exceptional-fiber condition is the L579(vi) telescope error, so
+high-value anchor pairs sit on their ratio's fiber and the
+off-fiber/K5 selection route is walled — on high-value windows and,
+under H1, along the entire late witness stream. One directory per
+lead.
 
 ***
 

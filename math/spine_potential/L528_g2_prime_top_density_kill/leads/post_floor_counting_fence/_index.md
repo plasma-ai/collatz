@@ -4,23 +4,16 @@ desc: |
   Lead (fence, negative): an explicit periodic parity word satisfies
   the WHOLE post-FLOOR word conjunction — tame ratio diverging, NT,
   bounded dyadic occupancy, the forced package — while carrying
-  depth-1 pd times at positive density ~0.35. No counting/density
-  reading of H2 with FLOOR-side laws proves the residual; the
-  positive-density upgrade is dead in advance. The fence is a
-  positive-entropy family; the barrier behind it is the Terras
-  bijection — the post-FLOOR laws are word properties, PF-H2-minus
-  a property of the bijection. Local residues are word data (L265
-  RL1), the depth-1 mantissa cocycle's accumulated correction is
-  subsumed by the FLOOR ledger, and the witness set is restricted
-  by the start-anchored repetition law (an explicit infinite
-  law-affordable survivor exists; the ~0.55% figure counts
-  early-square sieve survivors, not law-affordable ones). Repaired
-  at 4.11 (see the verification record).
+  positive-density depth-1 pd times. No counting/density reading of
+  H2 with FLOOR-side laws proves the residual. The fence is a
+  positive-entropy family; the barrier is the Terras bijection —
+  post-FLOOR laws are word properties, PF-H2-minus of the
+  bijection; the depth-1 cocycle is FLOOR-ledger subsumed.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T11:30:00Z
-updated: 2026-07-30T22:03:12Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence
@@ -30,15 +23,11 @@ updated: 2026-07-30T22:03:12Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/evidence/_index|evidence/]]: The witness family at three horizons (60/120/240 periods of the
 (1,1)+m*(2,1) schedule) with the m = 2 negative control: tame-ratio
 growth per period, shallow-pd density > 0.3, per-width tame-set
-closure strictly inside the largest horizon (widths 0-8), and the
-flat dyadic-visit maximum across a quadrupling horizon (the
-driver's countermodel_exists Boolean is hard-coded to a visit-max
-<= 4 threshold the m = 3 witness rows never meet, and main.py does
-not read it — see the lead's verification record); plus the
-cocycle-collapse leg (the depth-1 mantissa cocycle, its twin sign
-reversal on genuine twin orbits, the exact telescoping identity,
-the 1/(2P) floor, two negative controls). Exact integers
-throughout; standard library only.
+closure inside the largest horizon, and the flat dyadic-visit
+maximum across a quadrupling horizon; plus the cocycle-collapse leg
+(the depth-1 mantissa cocycle, its twin sign reversal, the exact
+telescoping identity, the 1/(2P) floor, two negative controls).
+Exact integers throughout; stdlib only.
 
 ***
 

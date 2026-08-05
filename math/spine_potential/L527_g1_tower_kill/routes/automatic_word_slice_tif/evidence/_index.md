@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:26:17Z
-updated: 2026-08-01T02:07:47Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence
@@ -17,7 +17,7 @@ updated: 2026-08-01T02:07:47Z
 
 [[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence/automatic_word_probe.py|automatic_word_probe.py]]: ...
 
-[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence/automatic_word_proof|automatic_word_proof]]: ...
+[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence/automatic_word_proof|automatic_word_proof]]: The exact infinite argument that the probed five-state 2-automatic witness satisfies DIV* and H1 in the TENDING form for all N — blockwise the word is 1^{d_m} 0^{2^m - d_m} with d_m = ceil(2^{m+1}/3) (ceil, not floor, is the correct threshold count), anchor scores place the pd positions exactly at the odd-m anchors with depths tending to infinity, and the block-boundary ones count forces P_N -> infinity because 3^2 > 2^3.
 
 [[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence/nu_witness_mahler.py|nu_witness_mahler.py]]: ...
 

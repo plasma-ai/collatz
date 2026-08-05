@@ -1,17 +1,14 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/split_support_three_frame_rung
 desc: |
-  Lead (tier 0): on the area-3 split-support stratum the defect is two
-  carry monomials with stripped coefficients in {1,5,7}; three shift
-  frames close all 979,308 interior configurations at j = 7, 8
-  exactly, nonzero legs proved by unique least valuation. Candidate
-  rung at author-candidate-proof strength: fixed-cut coverage under
-  the corridor q_j - 2 q_{j-1} >= 3 log_3 q_{j+1} + 15 and, via a
-  rotation-unit transport with a four-case seam-zero normal form,
-  cyclic coverage at constant 20; through j = 20 the corridor fails
-  exactly at the a_j = 1 negative-margin levels {12, 13, 15, 18, 19}.
-  Independent adversarial acceptance open. The three-singleton residue
-  is a dense-comparability wall, not coefficient growth.
+  Lead (tier 0): on the area-3 split-support stratum the defect is
+  two carry monomials with coefficients in {1,5,7}; three shift
+  frames close all 979,308 interior configurations at j = 7, 8.
+  Candidate rung: fixed-cut coverage under the corridor inequality
+  and cyclic coverage at constant 20; through j = 20 the corridor
+  fails only at the a_j = 1 negative-margin levels. Independent
+  adversarial acceptance open. The three-singleton residue is a
+  dense-comparability wall, not coefficient growth.
 tags: []
 sources: []
 status: open

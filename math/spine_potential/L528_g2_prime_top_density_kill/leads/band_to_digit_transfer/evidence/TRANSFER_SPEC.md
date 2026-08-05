@@ -1,7 +1,15 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/TRANSFER_SPEC
 title: Band-to-digit transfer specification
-desc: ...
+desc: |
+  Specification of the band-to-digit transfer instrument — its
+  adaptive-corner domain and quantifiers, the two completions
+  (bounded Archimedean carry sum in, exact 2-adic digit extraction
+  out), the conductor form and L568 weld, the anchored-floor
+  quantitative engine interface, the sign-site and twin control, and
+  the ghost answer with single divergence consumption. A constructed
+  interface with candidate-proof components; the uniform anchored
+  floor is open, so no L528 conclusion.
 tags: []
 sources: []
 created: 2026-07-30T18:38:25Z

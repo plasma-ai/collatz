@@ -1,54 +1,16 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence
 desc: |
-  Exact stdlib-only drivers for the digit-forcing/alignment bridge package,
-  in two mutually independent engines. bridge_driver.py is the primary
-  dictionary battery: the two-coordinate identities on all 2,044 words of
-  lengths 2..10 (4,097 maximal runs), an independent brute forward-T
-  recovery of all 2,046 word/seed cylinder pairs through length 10, 24
-  deterministic abstract words of length 512 (2,764 runs), every positive
-  seed 1..128 for 384 steps (23,739 runs) with all late finite-seed packets
-  zero as proved, the nine w* anchors with the beta table reproduced, the
-  first 25 anchors of the literal rent schedule w_R, and three mutation
-  families (carry-bit flip, deletion of the sign-site, off-schedule shift)
-  rejected 9/9 each -- 15 checks, 0 failures.
-  dictionary_deficit_driver.py is the independent second engine: it rebuilds
-  w* from THEOREM T's own window rule rather than from any stored word,
-  cross-checks the least prefix representatives against brute-force
-  enumeration over residues for every word of length <= 9, verifies (6),
-  (7), the digit reading and the strict-past XOR law on all 32,766 words of
-  length <= 14 (114,688 maximal runs), counts the tracking lifts to certify
-  the alignment index as exactly 2^D and 2^(D+1) with the exit zero, and
-  then certifies THEOREM N1 (the unconditional seed bound, the pinned
-  forcing constant, the vacuity threshold, the exact lacunary-gap identity,
-  and the reproduction of THEOREM T's nine published T5 lock margins) and
-  THEOREM N2 (the run-coordinate toll congruence over 10,397 run triples of
-  integer orbits plus the w* and w_R prefixes) -- 32 checks, 0 failures.
-  deficit_trend.py walks the deficit and lacunary-gap functionals to tower
-  block 20, word length 83,883,691, using word combinatorics only (its
-  floor of k log2 3 is a certified-exact Decimal enclosure with an
-  exact-power fallback; a previous 64-bit fixed-point constant was wrong
-  from k = 790 and was replaced); it confirms the per-block gap maximum
-  equals -deltahat exactly on blocks 1..19 (block 20 flagged as the range
-  edge), deltahat/L -> 4 log2 3 - 5 = 1.33985... (1.33974 at block 20),
-  t/L -> 4 and one-density -> 1. r2_wedge_driver.py is THEOREM R2's battery (20
-  checks): the endpoint family's pd inventory audited positionwise by
-  suffix maxima from the word (605 pd positions, zero symmetric difference
-  against the claimed inventory), the H1 depth floor and linear K(V)
-  measured, DIV* margins, the forcing bounds as exact integer inequalities
-  per block with least realizers audited by brute forward T, the sign-site
-  (+1 deletion) rejected at every anchor, the sub-critical c = 1/2 control
-  vacuous as N1(3) requires, the corridor-cell wedge algebra in exact
-  fractions, and the w_R deficit trend to block 44 (schedule-only). The
-  three battery drivers take their output-report path as argument and are
-  exit-determining in the content sense; deficit_trend.py is NOT -- it is
-  display-only (no report path, no assertion accumulator; a corrupted floor
-  routine survives it), a defect found by the first independent cycle. OPEN
-  ITEM (exact repair shape, ~30 min): give deficit_trend.py an output path,
-  exact expected landmarks incl. the range-edge block, assertions that
-  control termination, and a mutation test firing per asserted quantity.
+  Exact stdlib-only drivers for the digit-forcing/alignment bridge
+  package. Two mutually independent engines — bridge_driver.py (the
+  primary dictionary battery, 15 checks) and
+  dictionary_deficit_driver.py (rebuilds w* from THEOREM T's own rule,
+  32 checks) — plus r2_wedge_driver.py (THEOREM R2's battery, 20
+  checks), all exit-determining, zero failures. deficit_trend.py walks
+  the deficit to block 20 but is display-only (no failure gate; its
+  repair is the standing OPEN ITEM).
 created: 2026-07-31T17:21:44Z
-updated: 2026-08-05T00:15:40Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence
@@ -70,21 +32,13 @@ updated: 2026-08-05T00:15:40Z
 [[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/r2_wedge_report.json|r2_wedge_report.json]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/verify/_index|verify/]]: Two records. (1) The package's first COMPLETED independent
-verification cycle, graded ASSERTED at a non-author seat: the
-sealed steward's six keeper legs adopted verbatim as
-lot1..6_reproduce.py (lots 1/2/4/6 refutation-failed on the package
-core; lots 3/5 refuted-as-stated with the two-scalar defect
-repaired on the page), each leg stdlib-only, exit-determining, with
-a named failing input; README carries verdicts, the dependency
-audit, rerun commands, and the grading-seat re-run record. (2) A
-steward-filed, UNGRADED verdict on the commissioned M-plus
-component and, as its designated plausible referent, this lead's
-N-family: refuted-as-stated, carrying the N1(5) limit correction
-(the true limit 4·log2(3) − 5, not 4/3, strictly above by
-3^12 > 2^19) that the page now displays; N1(1)-(4), the nine exact
-delta values, N2's recursion, the pure-zero-gap identity, and the
-toll rent-floor upgrade survived. Steward-filed standing only; no
-grading iteration ran.
+verification cycle, graded ASSERTED at a non-author seat: six keeper
+legs adopted verbatim as lot1..6_reproduce.py (lots 1/2/4/6
+refutation-failed; 3/5 refuted-as-stated, repaired on the page).
+(2) A steward-filed, UNGRADED verdict on the M-plus component and
+N-family: refuted-as-stated, carrying the N1(5) limit correction the
+page now displays; N1(1)-(4), N2's recursion and the toll rent-floor
+upgrade survived.
 
 ***
 

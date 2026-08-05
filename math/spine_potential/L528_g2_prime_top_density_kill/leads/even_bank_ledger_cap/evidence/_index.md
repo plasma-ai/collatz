@@ -2,15 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/evidence
 desc: |
   Machine evidence for the even-bank ledger cap (word-decided form):
-  the exact anchor factorisation, the cap in its exact rational
-  form, the fence-witness stream's whole-series bound below 31,
-  L379's filed two-sided f-bracket against the reset-toll floor
-  term, clause (f)'s cone with the bank retained, the exact
-  stage-doubled convergence refutation, the adaptive-greedy all-step
-  band certificate, the word-decided dichotomy's finite skeleton
-  with the anchor/odd-point run comparison, and the constant-1
-  tightness family. Exact int/Fraction; 8 legs, 8 firing mutations,
-  exit 0 = green.
+  the exact anchor factorisation, the rational cap, the fence-witness
+  stream's whole-series bound below 31, L379's f-bracket against the
+  reset-toll floor term, clause (f)'s cone with the bank retained,
+  the stage-doubled convergence refutation, the adaptive-greedy band
+  certificate, the word-decided dichotomy's finite skeleton, and the
+  constant-1 tightness family. Exact int/Fraction; 8 legs, 8 firing
+  mutations, exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-29T21:08:55Z

@@ -1,17 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence
 desc: |
-  Three stdlib exact-integer gates: main.py (the census leg — closed
-  forms, the reduced-denominator law and ⟨3⟩-coset clause, the
-  criterion and integer tail through period 8, exact decisions inside
-  the word fuse, three teeth; ~20 s), extension_main.py (the
-  extension leg — the float-free tail threshold, the period-11
-  residual identified from scratch, bounded MITM decisions with zero
-  survivors, four teeth, a 600-state bridge agreement; ~2 s) and
-  t7_main.py (the (T7)+boundary leg — the phase-cover census
-  re-derived at periods 15–16, Lemma P1 on three instances plus a
-  prime-S layer hypothesis check, the full period-15 boundary row
-  through the exact coset-transversal branch; <1 s); exit 0 = green.
+  Three stdlib exact-integer gates: main.py (census: closed forms,
+  reduced-denominator law, ⟨3⟩-coset clause, criterion and tail
+  through period 8, word-fuse decisions, three teeth),
+  extension_main.py (extension: float-free tail threshold, period-11
+  residual from scratch, bounded MITM with zero survivors, four
+  teeth, 600-state bridge) and t7_main.py ((T7)+boundary: phase-cover
+  census at periods 15–16, Lemma P1, the period-15 boundary row via
+  the exact coset-transversal branch); exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-31T02:20:00Z

@@ -1,19 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence
 desc: |
-  Executed witnesses for the door's repaired clause 1, the exit
-  census driver with its independent re-implementation, the
-  saturated flat family driver with its orbit-replaying control,
-  the block-level census (generator of record, four independent
-  checks, the dip analysis), the cheap-window run-cap disproof
-  witnesses, the menu-resolution and polynomial-classification
-  machine faces, the radical-currency slack checks (the slackness
-  arithmetic, the tight-face pinch, the fresh-prime calibration
-  probe), the Psi-form bar calibrations (Psi_lock on real
-  orbits, the cell words' lift-bit baseline), and the pd-stream
-  census recount (full pd-time stream vs the depth >= 1 sub-stream:
-  boundary totals, the Z-identity, the score telescope with the
-  recovered binding semantics) — exact integers,
+  Executed witnesses for the door's repaired clause 1 and its walls:
+  the exit and block-level censuses with independent
+  re-implementations and the dip analysis, the saturated flat family
+  driver with its orbit-replaying control, the cheap-window run-cap
+  disproof, the menu-resolution and polynomial-classification
+  machine faces, the radical-currency slack checks, the Psi-form bar
+  calibrations, and the pd-stream census recount — exact integers,
   mutation-controlled.
 tags: []
 sources: []
@@ -229,3 +223,10 @@ and the mean-depth corollary frontier. Run:
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/tight_face_pinch_results.json|tight_face_pinch_results.json]]: ...
 
 ***
+
+Every driver here runs in exact integer or rational arithmetic and
+carries mutation controls; each prints its own run line and a green
+verdict. Census figures the door quotes are paired with shared-nothing
+independent re-implementations, and the committed logs, JSON, and TSV
+artifacts beside the scripts carry zero evidentiary weight — re-run to
+verify.

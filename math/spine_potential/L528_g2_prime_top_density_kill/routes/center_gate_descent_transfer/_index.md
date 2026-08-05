@@ -5,9 +5,9 @@ desc: |
   per-rung arc repulsion by an exact zero-loss descent equivalence (no
   discrete log), feeding the rung-transfer induction toward (RES) on
   h2_cap_div. Two mint-ready specs stand for the owning front's pen:
-  the guarded descent law (boundary-hardened, calibration exception
-  listed) and the monomial-window floor (exhaustive twelve-rung leg
-  plus the elementary two-sign argument). The census-level
+  the guarded descent law (boundary-hardened) and the
+  monomial-window floor (twelve-rung leg plus two-sign argument).
+  The census-level
   sign-sensitive dock appendages are dead as probed; the open joints
   are the forcing side.
 tags: []

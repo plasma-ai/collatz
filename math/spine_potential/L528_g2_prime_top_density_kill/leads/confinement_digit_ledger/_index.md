@@ -1,66 +1,33 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger
 desc: |
-  L528's bounded-gap residual family read in digit form. THEOREM I: the exact
-  even-step deposit ledger nu(W_eps) = -1 - sum_j 2^{p_j} 3^{-D_{j+1}} with
-  syndetic deposit spacing d_{j+1}+1 in {3,4}, the exact seed-bit recursion and
-  block cylinder packet, seed-determines-code, and the identification of L528
-  restricted to the family with "every admissible code has a 2-adic seed of
-  infinite binary support". THEOREM G: on this family the named quasi-affine /
-  Mahler genre reaches exactly the eventually-periodic codes, which L260
-  already kills -- the aperiodic bulk escapes the named syntax (syntactic
-  scope only). THEOREM C: the exact raw-column carry-annihilation criterion.
-  THEOREM A: a first aperiodic digit-forcing class, the supercritical
-  zero-window codes, with the pattern-occurrence strengthening. THEOREM D: the
-  exact block ledger discharges L647's storage identity A1 and pinch B1 on
-  every unit-gap word of depths >= 2, so the Phi/support identification needs
-  no import. THEOREM E: the sharpened forcing excess 3r - rho_j strictly
-  enlarges THEOREM A's class and is the exact endpoint of the defect-floor
-  mechanism. All candidate/tier 0.
+  The bounded-gap residual family in digit form: THEOREM I's deposit
+  ledger, seed recursion and block packets make restricted L528
+  "every admissible code has a seed of infinite binary support";
+  THEOREM G confines quasi-affine/Mahler syntax to
+  eventually-periodic codes (L260's kill); THEOREM C raw-column
+  carry annihilation; THEOREM A a first aperiodic forcing class;
+  THEOREM D discharges L647's A1/B1 on unit-gap words, depths >= 2;
+  THEOREM E strictly enlarges A's class. All candidate/tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T23:44:52Z
-updated: 2026-08-01T00:19:28Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/evidence/_index|evidence/]]: Exact stdlib-only drivers for the confinement digit ledger.
-confinement_digit_driver.py is the package battery: 16,770 exit-determining
-checks — all prefixes of all 256 eight-block codes compared five ways
-(direct cylinder residues, the I.2 digit recursion, the I.1 deposit ledger,
-the C.1-C.4 raw carry normalisation, the I.3 block packets), a 160-anchor
-actual integer prefix realizer with 159 I.4 determinism hops, an explicit
-supercritical periodic fixture and 200 powers-code nonperiodicity
-certificates, the annihilation criterion exercised on two prefix families,
-and nine exact THEOREM A window certificates; 3/3 mutation controls rebuild
-the object and each breaks a named predicate (deposit position shifted,
-word bit deleted from the lift, even-step +1 deleted).
-independent_check.py is a shared-nothing reimplementation: brute-force
-least-residue search that knows nothing of the deposit formula, compared
-against I.1 and C.1-C.3 on all sixteen four-block codes, plus the zero-code
-and powers-code fixtures and the THEOREM A window table re-derived from its
-stated rule. l647_discharge_check.py is THEOREM D's battery: A1 verified as
-the rep identity itself by an independent modular inverse on all 1024
-ten-block codes and five beyond-corner families including unbounded depths,
-B1 on 1,168 scanned positive orbits and 256 constructed realizers, and the
-d >= 2 scope boundary exhibited at unit depth. sharpened_horn_a.py is
-THEOREM E's battery: Lemma E0's exact factorisation on 775 real orbits, the
-bank bound, the powers-code E vs E' table, and the critical-window code
-certifying Z strictly inside Z' with aperiodicity certified; lambda is
-enclosed rationally by 7/12 < lambda < 3/5 and no float enters any
-assertion. effective_floor.py is COROLLARY E.1's battery: the floor at
-6,758 zero windows across 6,248 confined orbits, with the tightness
-instance n = 507 at window (0,3) where the slack is exactly the rational
-37/5 stand-in for e^2. resolve_d_e0_check.py is a second shared-nothing
-implementation of THEOREM D and Lemma E0 from the statements alone (own
-cylinder recursion, modular inverses, orbit runner): 225 words, 5,370
-blocks, 49,467 exit-determining checks, 2/2 mutation controls. Every driver
-states that its scope is finite identity and prefix checks only, with no
-L528 conclusion.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/evidence/_index|evidence/]]: Exact stdlib-only drivers for the confinement digit ledger: the
+package battery (16,770 checks, five-way code comparison, 3/3
+mutation controls), a shared-nothing independent reimplementation,
+THEOREM D's L647-discharge battery, THEOREM E's battery (Lemma E0,
+bank bound, Z strictly inside Z'), COROLLARY E.1's effective floor,
+and a second shared-nothing THEOREM D/E0 leg (49,467 checks, 2/2
+controls). Finite identity and prefix checks only; no L528
+conclusion.
 
 ***
 

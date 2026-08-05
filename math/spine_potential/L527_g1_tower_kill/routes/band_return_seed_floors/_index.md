@@ -1,17 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors
 desc: |
-  Route: exact per-block seed floors on the greedy block-band family --
-  M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
-  from THEOREM U and the band alone -- so sup F_i = infinity excludes
-  every positive-integer realizer: an unconditional, entropy-blind
-  TIF*-shaped kill of the whole family (rigid and rich wall words alike)
-  on every schedule with limsup(D_i - log2 r_i) = infinity. The residual
-  demand concentrates onto the lingering face D_i <~ log2 r_i, where
-  the block-composed S-unit identity and the Corvaja-Zannier
-  free-integer-multiplier import are the standing instruments.
-  Candidate pending adversarial audit; audit surface named. Tier 0
-  throughout.
+  Exact per-block seed floors F_i on the greedy block-band family,
+  from THEOREM U and the band alone: sup F_i = infinity excludes every
+  positive-integer realizer -- an unconditional, entropy-blind
+  TIF*-shaped kill of the whole family on every schedule with
+  limsup(D_i - log2 r_i) = infinity. The residual demand concentrates
+  on the face D_i <~ log2 r_i, where the block-composed S-unit
+  identity and the Corvaja-Zannier import stand. Candidate pending
+  adversarial audit; tier 0 throughout.
 tags: []
 sources:
   - "R. Stephan, Superlinear complexity of the (3/2)^n steering word, arXiv:2607.11648v2 (2026); Def 1.2, Lemma 2.1, Thm 2.3, Prop 2.5, Lemma 2.7/2.8, Thm 4.1 ([CZ04] specialization, Rem 4.2), Thm 5.3 + Rem 5.4 (corrected [NKR25] 1.3(i)), Lemma 5.5, Rem 5.9"

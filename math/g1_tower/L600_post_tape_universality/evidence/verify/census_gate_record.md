@@ -4,12 +4,11 @@ title: Pooled adversarial pass, L600 surface — verdict of record
 desc: |
   The verdict of record of a pooled isolated fresh-context adversarial
   pass on L600's evidence surface, graded accepted: the evidence gate
-  was refuted-as-stated — the exact census count of 1,781,129 anchor
-  hops was ungated (a doubled accumulator printed hops=3562258 while
-  the aggregator still exited 0 with ALL CHECKS PASS). No mathematical
-  defect was named on L600's fenced statement; its cited uses of L379,
-  L577, and L326 match the live cards. The live evidence carries the
-  adjudicated repair: an exact-count hop-census gate on
+  was refuted-as-stated — the 1,781,129-hop census count was ungated
+  (a doubled accumulator still exited 0 with ALL CHECKS PASS). No
+  mathematical defect was named on L600's fenced statement; its cited
+  uses of L379, L577, and L326 match the live cards. The live evidence
+  carries the adjudicated repair: an exact-count hop-census gate on
   extended_post_tape2.py.
 tags: []
 sources: []

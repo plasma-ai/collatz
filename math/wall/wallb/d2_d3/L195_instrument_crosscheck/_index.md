@@ -1,16 +1,14 @@
 ---
 name: wall/wallb/d2_d3/L195_instrument_crosscheck
 desc: |
-  L195 (door-2 instrument): a fresh exact evaluator — shortcut map,
-  nu2, arbitrary-length window increment data with exact remainder,
-  the s1/s2/s2a schedules computed exactly, symbolic a + b log2(3)
-  arithmetic — agrees MATCH-EXACT on (o, D, h0, h1) with the
-  canonical evaluator (L167's, imported at run time, never copied)
-  on 371 seeded-random + 192 kill-family windows; the endpoint
-  identity 2^k x_k = 3^o x_0 + cp is asserted per random window.
-  The calculus is exact; seeded-random corpus membership is selected
-  reproducibly using one MT19937 binary-float comparison. Proved;
-  map: T, q = 3.
+  L195 (door-2 instrument): a fresh exact evaluator (exact window
+  increment data, the s1/s2/s2a schedules, symbolic a + b log2(3)
+  arithmetic) agrees MATCH-EXACT on (o, D, h0, h1) with the canonical
+  evaluator (L167's, imported at run time, never copied) on 371
+  seeded-random + 192 kill-family windows; the endpoint identity
+  2^k x_k = 3^o x_0 + cp is asserted per random window. Seeded-random
+  membership is reproducible via one MT19937 binary-float comparison.
+  Proved; map: T, q = 3.
 tags: []
 sources: []
 id: L195

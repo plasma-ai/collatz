@@ -2,21 +2,18 @@
 name: g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/truncation_deviation_law
 desc: |
   The letter-level digit law (candidate, tier 0): the N-th binary
-  digit of nu(w) is eps_N = omega_N XOR parity(y_N) on the truncation
-  orbit y_N = T^N(R_N), a digit teleporting the truncation value by
-  exactly +3^{O_N}; zero runs = truncation coincidence; the
-  digit-minimizing flow has exactly two attractors (positive realized
-  seeds / negative rational cores).  Designed lead: digit density
-  >= c > 0 on the bounded-run family via a deterministic run-exit
-  mechanism (beam floor 0.2305).  Exhaustive min-Phi census through
-  j = 24 (33,554,430 prefixes): +10.5 bits from j = 20 to 24, plateau
-  counter-signal false, twin bounded at 5(8/9)^j.  The compactness gap
-  (changing minimizing ancestries) is named in-statement.
+  digit of nu(w) is eps_N = omega_N XOR parity(y_N) on the
+  truncation orbit y_N = T^N(R_N); zero runs = truncation
+  coincidence; the digit-minimizing flow has exactly two
+  attractors.  Designed lead: digit density >= c > 0 on the
+  bounded-run family via a deterministic run-exit mechanism.
+  Exhaustive min-Phi census through j = 24: +10.5 bits from j = 20
+  to 24, twin bounded.  The compactness gap is named in-statement.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T06:00:00Z
-updated: 2026-08-01T05:41:52Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/truncation_deviation_law
@@ -28,9 +25,9 @@ updated: 2026-08-01T05:41:52Z
 (33,554,430 codes, exact integer arithmetic, the lift recurrence
 audited at every node by an independent carry satisfying
 3^D n_min + c = 2^N y), reproducing every adopted exact minimum
-(log2 min Phi: 47.42 at j = 20 to 57.94 at j = 24, an increase of
-10.519029523080 bits), zero codes with Phi <= 1024 at any j = 5..24,
-and the sign-flipped twin's exact bounded analogue 5(8/9)^j.
+(log2 min Phi rising 47.42 to 57.94 from j = 20 to 24), zero
+codes with Phi <= 1024 at any j = 5..24, and the sign-flipped
+twin's exact bounded analogue 5(8/9)^j.
 
 ***
 

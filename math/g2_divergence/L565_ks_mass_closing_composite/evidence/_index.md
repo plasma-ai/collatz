@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/evidence
@@ -27,7 +27,7 @@ down-window cube-bracket tail below 10^-9, the up-window geometric tail below
 10^-800 via the integer certificate 2 * 97^21 >= 100^21, and the finite
 below-threshold constant. No floats; ~0.3 s.
 
-[[g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|verify/]]: ...
+[[g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|verify/]]: Independent verification lane for L565: the pooled fresh-context verification report, whose recorded verdict refutes L565 as stated, kept beside harness/ -- the rerunnable, structurally disjoint countermodel leg that reproduces the under-support finding.
 
 ***
 

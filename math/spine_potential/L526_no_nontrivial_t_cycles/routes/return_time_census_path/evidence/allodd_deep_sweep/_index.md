@@ -4,10 +4,8 @@ desc: |
   The deep all-odd sweep: every corner-window integer with
   v_2(n+1) >= 44 descends below itself, so no all-odd bar class of
   depth h >= 44 holds a corner-cell cycle minimum (340,978,513
-  integers, zero survivors, per-stratum counts equal to the exact
-  floor formula at every v). Two independent implementations --
-  Python big-int with the jump identity, C odd-Syracuse with no jump
-  identity, reversed iteration order, overflow-guarded -- agree
+  integers, zero survivors). Two independent implementations — Python
+  big-int with the jump identity, C odd-Syracuse without it — agree
   exhaustively; the reduction is a candidate proof, the exhaustion
   computational evidence.
 tags: []

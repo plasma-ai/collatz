@@ -1,38 +1,32 @@
 ---
 name: g0_cycles/L369_corner_slice_2e58/doors/full_window
 desc: |
-  Door (open): clear the corner cell's entire habitable window and
-  close m = 92 outright. The window top sits about 2^74 above the
-  cell floor and the first-order census to that height is order
-  5.6 * 10^20 candidates, so rung-by-rung enumeration cannot reach
-  it (cost scales as the census, about 46x per 4x-height rung);
-  needs either the class-tree DP at scale with certified frontier
-  accounting, or a new bottom-slice mechanism that kills whole bands
-  without enumeration; both routes are now priced on the page —
-  route (i)'s exchange rate measured (L620), route (ii)'s
-  crossing-language sector collapsed to a single interval-avoidance
-  obligation for the moving-modulus tail target at the corner (the
-  mcld_program page's fixed bar, open).
+  Door (open): clear the corner cell's entire habitable window and close
+  m = 92 outright. The window top is ~2^74 above the cell floor, census
+  ~5.6 * 10^20 -- beyond rung-by-rung enumeration; needs the class-tree
+  DP at scale or a bottom-slice mechanism killing whole bands. Both
+  routes priced: (i)'s exchange rate measured (L620); (ii)'s crossing
+  sector collapsed to one interval-avoidance obligation for the
+  moving-modulus tail target at the corner (mcld_program bar, open).
 tags: []
 sources: []
 status: open
 created: 2026-07-23T18:05:00Z
-updated: 2026-07-31T23:24:34Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L369_corner_slice_2e58/doors/full_window
 
 [[g0_cycles/L369_corner_slice_2e58/doors/_index|..]]
 
-[[g0_cycles/L369_corner_slice_2e58/doors/full_window/two_crossing_band_kill|two_crossing_band_kill]]: Lead (worked instance, tier 0): an explicit forty-cylinder family in
-every corner-cell band, excluded whole by one closed-form exact-integer
-certificate consuming the second crossing, with zero members scanned.
-Demonstrated at r = 20 (heights strictly inside (2^60, 2^62) above the
-cell floor, above both L369's asserted 2^58 slice and the unasserted
-2^60 rung): forty periodic classes kill exactly
+[[g0_cycles/L369_corner_slice_2e58/doors/full_window/two_crossing_band_kill|two_crossing_band_kill]]: Lead (worked instance, tier 0): explicit forty-cylinder family in
+every corner-cell band, excluded whole by one closed-form
+exact-integer certificate consuming the second crossing, zero members
+scanned. Demonstrated at r = 20 (heights inside (2^60, 2^62) above
+the cell floor): forty periodic classes kill
 171,492,287,507 / 537,027,836,109 first-order candidates, periodic
-density exactly 327/1024. Superseded as a law by L620 but retained as
-the door's calibration: it is 77.09% of the exact depth-2 kill.
+density 327/1024. Superseded as law by L620; retained as the door's
+calibration: 77.09% of the exact depth-2 kill.
 
 ***
 

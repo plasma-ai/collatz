@@ -2,24 +2,18 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/fifth_wall_kick_forcing
 desc: |
   The E-steady realizer condition IS the pointwise x3-digit-window
-  statement v2(3^{D_j} m + B_j) = N_j + d_j for all j (identity I4,
-  machine-verified with converse): seed-window-reading functionals
-  "finer than positivity" are priced out at a named shape (the fifth
-  wall W5). The surviving corridor presently sighted is one object (a
-  survey judgment, not a theorem) — the kick-forcing principle on the
-  kicked contraction frac_{j+1} = (frac_j + tau_j +
-  eps_j)/2^{d_j+1}, whose only sign inlets are the switch constants
-  -/+36 and eps_j > 0. Owning-front graded: I4/W5 core adopted. The
-  normalized echo coordinates (q, S, m) are a CLOSED instrument space
-  (the fourth dead shape: RNEP/CSD — the state converges on kick-free
-  tails), the pose carries the mandatory quantitative toll clause
-  (1'), and the named live ground is the switch renewal law R23/R32
-  on the steady-drift lead.
+  statement (identity I4, verified with converse): seed-window
+  functionals finer than positivity are priced out at the fifth
+  wall W5. The sighted corridor is one object (a survey judgment):
+  the kick-forcing principle on the kicked contraction, sign inlets
+  only the switch constants and eps_j > 0. I4/W5 core adopted; the
+  echo coordinates are CLOSED; the toll clause (1') is mandatory;
+  the live ground is the switch renewal law R23/R32.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T06:45:00Z
-updated: 2026-08-03T17:09:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/fifth_wall_kick_forcing
@@ -27,15 +21,12 @@ updated: 2026-08-03T17:09:37Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/fifth_wall_kick_forcing/evidence/_index|evidence/]]: The exact identity suite for the fifth wall and the kicked
-contraction (verify_core.py — identities I1–I7 plus the NO-arm
-exhibits E3/E5/E6, 9287 exact checks), and the fourth-dead-shape
-suite: echo_regular_class_death.py (39,147 checks — EC, the deposit
-arm, RNEP, the battery), convergent_state_death.py (10,734 checks —
-eigen rows derived, real pinned-tail germs, TV telescoping
-equalities), nw_escape_ledger.py (154,477 checks — odd-part law,
-switch relation, valuation dictionary, escape table), and
-nw_echo_battery_settlement.py (534,488 checks — the settled battery
-legs and a third renewal-law implementation). Stdlib
+contraction (verify_core.py: identities I1-I7 plus the NO-arm
+exhibits, 9,287 checks), and the fourth-dead-shape suite:
+echo_regular_class_death.py (39,147 checks),
+convergent_state_death.py (10,734 checks), nw_escape_ledger.py
+(154,477 checks) and nw_echo_battery_settlement.py (534,488
+checks, a third renewal-law implementation). Stdlib
 integers/fractions only; every leg exits 0 from this directory.
 
 ***

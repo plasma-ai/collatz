@@ -1,17 +1,14 @@
 ---
 name: g2_divergence/L566_carry_four_gap_reduction/routes/rung_quantifier_lemma
 desc: |
-  Open route with its determination landed: no consumer clause
-  demands an every-rung bound. L568 (MISSING) and L567 (CONSEQUENCE)
-  are first-increment consumers one rung satisfies; L566
-  (DEEP)/(REDUCTION) fix no rung quantifier. Weakest candidate kill
-  reading: Q3U (rung and constants fixed BEFORE the orbit), owing a
-  common-rung incidence lemma. The depth-to-rung weld is now typed
-  as the interface predicate R(O;k,s), so the Q2F and Q3U
-  surcharges are well-formed conditionals; no certificate rule
-  producing an instance is constructed. Q2 splits into finite and
-  infinite readings; every reading owes the same four base debts.
-  RIDER-fenced. Tier-0 lead material.
+  Open route, determination landed: no consumer clause demands an
+  every-rung bound. L568 (MISSING) and L567 (CONSEQUENCE) are
+  first-increment consumers one rung satisfies; L566
+  (DEEP)/(REDUCTION) fix no rung quantifier. Weakest kill reading:
+  Q3U (rung and constants fixed BEFORE the orbit), owing a
+  common-rung incidence lemma. The depth-to-rung weld is typed as
+  the interface predicate R(O;k,s), so the Q2F/Q3U surcharges are
+  well-formed conditionals. RIDER-fenced. Tier-0 lead material.
 tags: []
 sources: []
 status: open

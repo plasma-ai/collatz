@@ -1,7 +1,15 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/pathmerge_miniport/DESIGN_NOTE
 title: P5 — exact classwise path-merging invariant
-desc: ...
+desc: |
+  Tier-0 implementation note for the pathmerge mini-port: why
+  Angeltveit's path-merging prune lifts exactly from a class
+  representative to its whole low-bit class — the affine class form
+  T^k(n_0 + 2^k a) = m + 3^f a with the asserted margin
+  2*3^(f-1) <= 2^k keeps the merge residue and the below-start
+  comparison uniform over the class — and how the independent direct
+  engine's bitvector agreement serves as the implementation
+  cross-check.
 tags: []
 sources: []
 created: 2026-07-30T03:12:41Z

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-08-01T09:32:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/evidence
@@ -20,14 +20,13 @@ updated: 2026-08-01T09:32:13Z
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/evidence/mutation_audit.py|mutation_audit.py]]: ...
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/evidence/verify/_index|verify/]]: Fresh-parameter refutation leg from the commissioning chain's own
-detached hostile pass: an independent implementation of the card's
-displayed definitions (imports no filed evidence code) attacking the
-forced package, the B1 non-wrap pinch, the reverse-realizer split,
-the H2_V coverage gap on (j,1), and the period-14 K_C census.
-Author-side under the tier law — one grading cycle at the
-commissioning pen, NOT an independent steward cycle; the card stays
-tier 0.  Exit 0 = all fresh-parameter checks pass.
+[[spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/evidence/verify/_index|verify/]]: Fresh-parameter refutation leg from the commissioning chain's detached
+hostile pass: an independent implementation of the card's displayed
+definitions (imports no filed evidence code) attacking the forced
+package, the B1 non-wrap pinch, the reverse-realizer split, the H2_V
+coverage gap on (j,1), and the period-14 K_C census. Author-side under
+the tier law — one grading cycle at the commissioning pen, not an
+independent steward cycle; the card stays tier 0.
 
 ***
 

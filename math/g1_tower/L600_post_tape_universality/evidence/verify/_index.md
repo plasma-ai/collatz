@@ -2,38 +2,39 @@
 name: g1_tower/L600_post_tape_universality/evidence/verify
 desc: |
   The keeper harness legs of the independent adversarial pass that
-  adjudicated the pre-repair statement refuted-as-stated -- THEOREM
-  2's part 3 claimed eventual pd/clearance constancy, and the
-  refutation leg constructs the unbounded-clearance witness family
-  behind the statement's CLEARANCE FENCE -- while THEOREM 1, LEMMA A
-  and zero post-tape access survived: the reproduction leg re-derives
-  them by a structurally disjoint route (backward closed-formula
-  cylinder residues, bitwise Hensel lifting of q). The repaired
-  statement on the card consumed those findings.
+  adjudicated the pre-repair statement refuted-as-stated -- the
+  refutation leg builds the unbounded-clearance witness family behind
+  the CLEARANCE FENCE against THEOREM 2's claimed constancy -- while
+  THEOREM 1, LEMMA A, and zero post-tape access survived: the
+  reproduction leg re-derives them by a structurally disjoint route
+  (backward cylinder residues, bitwise Hensel lifting of q). The
+  repaired card consumed those findings.
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L600_post_tape_universality/evidence/verify
 
 [[g1_tower/L600_post_tape_universality/evidence/_index|..]]
 
-[[g1_tower/L600_post_tape_universality/evidence/verify/README|README]]: The exact bounded rerun commands, the structural-disjointness
-rationale against the author route, and the named failing input of
-each leg.
+[[g1_tower/L600_post_tape_universality/evidence/verify/README|README]]: Run sheet for the independent L600 attack harness: the exact
+bounded rerun commands, structural disjointness (backward cylinder
+residues by the closed carry formula, bitwise Hensel lifting of q,
+forward T only as the final check), what each leg establishes — the
+surviving THEOREM 1 reproduction and the CLEARANCE FENCE's
+unbounded-clearance refutation — and both negative controls.
 
 [[g1_tower/L600_post_tape_universality/evidence/verify/audit_surfaces.py|audit_surfaces.py]]: The pooled aggregator-gating audit (takes --frozen-root with the pre-repair extraction): demonstrated the ungated hop census here and the ungated instance-count/ray-label defects on the pooled pass's other two surfaces; red once a gate is repaired.
 
 [[g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record|census_gate_record]]: The verdict of record of a pooled isolated fresh-context adversarial
 pass on L600's evidence surface, graded accepted: the evidence gate
-was refuted-as-stated — the exact census count of 1,781,129 anchor
-hops was ungated (a doubled accumulator printed hops=3562258 while
-the aggregator still exited 0 with ALL CHECKS PASS). No mathematical
-defect was named on L600's fenced statement; its cited uses of L379,
-L577, and L326 match the live cards. The live evidence carries the
-adjudicated repair: an exact-count hop-census gate on
+was refuted-as-stated — the 1,781,129-hop census count was ungated
+(a doubled accumulator still exited 0 with ALL CHECKS PASS). No
+mathematical defect was named on L600's fenced statement; its cited
+uses of L379, L577, and L326 match the live cards. The live evidence
+carries the adjudicated repair: an exact-count hop-census gate on
 extended_post_tape2.py.
 
 [[g1_tower/L600_post_tape_universality/evidence/verify/l600_clearance_refutation.py|l600_clearance_refutation.py]]: The CLEARANCE FENCE's witness construction: for H = 2, w = (1,0),

@@ -4,18 +4,11 @@ desc: |
   L603 (the collapse no-cancellation theorem): for every positive
   eventually quasi-affine block schedule, the aggregated coefficient
   of every q^Z orbit of the Tschakaloff collapse is nonzero — ell IS
-  the orbit count, unconditionally. Two elementary steps after the
-  orbit-span argument: inside a level the coefficient 2-adic
-  valuations are strictly ordered (the c_s = 0 pair combining to
-  X_s(1 - 2^(e_s)) with odd factor), so every one-level partial sum
-  has a unique least valuation and is nonzero; in the two-level case
-  the point coordinates force v2(z*q) = B + E, and
-  v2((z*q)Sigma_H) >= B+E+b_0 > B+E >= v2(Sigma_L) — no
-  cancellation. Both point-count levers shut
-  (with R2's regrouping direction). The 3-adic half of the
-  cancellation equation IS satisfiable on its own — the obstruction
-  is positivity of the depth intercepts, not a 3-adic coincidence.
-  No irrationality content. Candidate proof. Map: T.
+  the orbit count, unconditionally. Two elementary steps: valuation
+  ordering within a level; a forced split across two levels. Both
+  point-count levers shut. The 3-adic half IS satisfiable alone — the
+  obstruction is positivity of the depth intercepts. No irrationality
+  content. Candidate proof. Map: T.
 tags: []
 sources: []
 id: L603

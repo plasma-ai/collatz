@@ -1,26 +1,25 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence
 desc: |
-  Two exact-integer drivers, stdlib only, no arguments needed, exit 0
-  = green: strip_gap_probe.py (13 checks) the inhabited defect -- the
-  greedy strip word's exact endpoint band, minimal recoveries,
-  decreasing anchor scores, positive clearances, finite DIV* floors,
-  and the direct failure of the route inference S_N <= N/3;
-  strip_complexity_quadratic.py (8 checks) THEOREM Q's finite shadow
-  -- the {D_j - 1, D_j} recovery law, the rotation-coding window
-  count against an iid control, p(K) <= 20 K^2, the deep-region
-  shape count, and the falling log2 F(K).
+  Exact-integer drivers, stdlib only, exit 0 = green:
+  strip_gap_probe.py checks the inhabited defect (the greedy strip
+  word's endpoint band, minimal recoveries, decreasing anchor
+  scores, positive clearances, finite DIV* floors, and the direct
+  failure of the route inference S_N <= N/3);
+  strip_complexity_quadratic.py checks THEOREM Q's finite shadow;
+  wf_skeleton_probe.py and h1_derivation carry the W_F skeleton's
+  probe and its candidate H1 proof.
 tags: []
 sources: []
 created: 2026-07-31T02:39:47Z
-updated: 2026-07-31T15:26:17Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence
 
 [[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/h1_derivation|h1_derivation]]: ...
+[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/h1_derivation|h1_derivation]]: Tier-0 candidate proof that the W_F skeleton word satisfies H1 in the eventually-always TENDING form -- greedy recovery clearances Q_j grow linearly (positive slope exactly because lambda < 5/3), late recovery anchors are the pd anchors, and the minimum pd depth ceil(Q_j/5) tends to infinity -- plus the exact stage-end excess bound E(N_j) >= j-3. Discharges only the H1 and excess obligations, not DIV*, factor complexity, or integer realizability.
 
 [[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/strip_complexity_quadratic.py|strip_complexity_quadratic.py]]: THEOREM Q's finite shadow on an independent third build of the
 witness (cross-validated against strip_gap_probe.py at stage 36 and

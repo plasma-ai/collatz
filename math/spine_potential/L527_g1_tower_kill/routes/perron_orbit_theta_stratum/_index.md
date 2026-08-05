@@ -2,15 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum
 desc: |
   Several-variable Mahler carrier for a genuinely non-quasi-affine
-  stratum of the collapse complement: block schedules whose exponent
-  streams ride orbits of a primitive integer matrix (Perron
-  schedules, dimension >= 3, 1 < rho < lambda*density) collapse onto
-  regular singular T-Mahler systems whose Adamczewski-Faverjon
-  admissibility condition IS DIV*; the archimedean value theory is
-  printed, and the single missing leg for TIF* on the stratum is a
-  2-adic transposition of the analytic lemma chain. Carries the
-  strata map of the collapse complement and the exact truncation
-  boundary law. Lead language throughout.
+  stratum of the collapse complement: Perron block schedules
+  (exponent streams on primitive integer-matrix orbits, dim >= 3)
+  collapse onto regular singular T-Mahler systems whose
+  Adamczewski-Faverjon admissibility condition IS DIV*; the one
+  leg missing for TIF* on the stratum is the 2-adic transposition
+  of the analytic lemma chain. Carries the strata map and the
+  truncation boundary law. Lead language.
 tags: []
 sources: []
 status: open

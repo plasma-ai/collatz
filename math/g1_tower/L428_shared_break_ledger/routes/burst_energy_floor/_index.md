@@ -4,11 +4,11 @@ desc: |
   The cumulative burst-energy floor: for any N distinct block depths
   below the certified-CF horizon of log2(3), the summed per-block
   demand is at least quadratic in N over the range — the only
-  instrument shape that survives adversarial, history-conditional
-  depth ramps. Carrier is a published count pigeonhole; the companion
+  instrument shape surviving adversarial history-conditional depth
+  ramps. Carrier is a published count pigeonhole; the companion
   Legendre rigidity forces every sub-Legendre-cheap depth onto a
   convergent-denominator progression. Closes the burst gap's
-  cumulative face onto one named object: the sqrt-occupancy law.
+  cumulative face onto the sqrt-occupancy law.
 tags: []
 sources:
   - "C. Hercher, There are no Collatz m-cycles with m <= 91, J. Integer Seq. 26 (2023), Art. 23.3.5 = arXiv:2201.00406v3; Lemma 22 (held: math/library/collatz/cycles/hercher_2023_no_mcycles_91.pdf)"

@@ -2,17 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument
 desc: |
   Dead-with-obstruction record for the FLOOR branch of the weld
-  dichotomy's surviving shape (f). FLOOR's word law is exactly
-  Archimedean convergence of the Bernstein series whose 2-adic limit
-  IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
-  critical pair), yet the narrowed class realizes every prefix --
-  every finite-rung census stays uniform: washout, not vacuity. The
-  residual target is equivalent to L527; the natural-partial-sum
-  and levelwise-cylinder comparisons are sterile at their stated
-  scopes, while the general approximation-quality route is open
-  (sparse Liouville witness on the page); the truncate-and-periodize
-  sub-route reduces, by the compression law (IX), to one
-  sign-structure tail bound. Tier 0.
+  dichotomy's surviving shape (f): FLOOR's word law is Archimedean
+  convergence of the Bernstein series whose 2-adic limit IS nu(w);
+  nonvacuous in DIV*-and-H1 yet washout, not vacuity. The residual
+  target is L527-equivalent; the partial-sum and levelwise comparisons
+  are sterile at stated scopes; the approximation-quality route is open;
+  truncate-and-periodize reduces via (IX) to one sign-structure tail
+  bound. Tier 0.
 tags: []
 sources: []
 status: open

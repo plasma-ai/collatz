@@ -2,14 +2,13 @@
 name: g2_divergence/L568_coset_minimum_reduction/leads/import_triviality_frontier
 desc: |
   The triviality frontier for counting-shaped analytic imports at
-  S-unit conductors, term-matched to published theorems at primitive
-  conductors: per-factor Burgess is the deepest published
-  selection-shaped control and still dies strictly before the deep
-  regime at every recorded rung; the p_max^(1/4) display is refuted
-  at mixed cells and the corrected bar is lower, so the import bar
-  strengthens.  Carries the generic-demand refutation record: 330
-  distinct argmin exponents over the 475 exact Zone-II heads at
-  (27,17), one ladder-union hit.  Lead language throughout.
+  S-unit conductors, term-matched to published theorems: per-factor
+  Burgess is the deepest published selection-shaped control and
+  still dies strictly before the deep regime at every recorded
+  rung; the p_max^(1/4) display is refuted at mixed cells and the
+  corrected bar is lower, so the import bar strengthens.  Carries
+  the generic-demand refutation record (330 distinct argmin
+  exponents over the 475 exact Zone-II heads at (27,17)).
 tags: []
 sources: []
 status: open

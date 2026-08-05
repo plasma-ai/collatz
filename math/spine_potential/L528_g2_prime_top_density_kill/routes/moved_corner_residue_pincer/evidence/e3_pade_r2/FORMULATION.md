@@ -1,7 +1,15 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e3_pade_r2/FORMULATION
 title: The r=2 Padé determinant leg — formulation
-desc: ...
+desc: |
+  Formulation of the r=2 Padé determinant leg: determinant_probe.py
+  re-runs the Palojärvi–Seppälä m=2 determinant on all 4,032 regime
+  pairs (ratio exactly -1/24), the 266,240-triple rescaling sweep
+  and the v_3 wall, with two firing mutation controls;
+  independent_h1.py proves the polynomial identity
+  det = -(1/24)(alpha_1 alpha_2 (alpha_1 - alpha_2))^3 by grid, so
+  nonvanishing at r = 2 is free for every distinct pair. Exact
+  Fraction arithmetic; exit 0 each.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z

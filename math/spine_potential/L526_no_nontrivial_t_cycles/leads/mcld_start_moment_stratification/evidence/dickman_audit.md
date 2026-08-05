@@ -1,7 +1,14 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/evidence/dickman_audit
 title: Audit of the claimed Dickman floor and MCLD refutation
-desc: ...
+desc: |
+  Why the finite-population separation neither establishes the survey's
+  corner-scale lower bound nor refutes MCLD: the smooth-event lcm cap
+  needs a hard pointwise conductor bound smoothness does not give, a
+  lower bound on E[1/L_r] does not lower-bound the actual signed target
+  fiber, and adjacent conductor divisibility is anti-correlated — so
+  the durable conclusion is an annealed/quenched warning and a
+  stratification prompt, not a wall saying MCLD is false.
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z

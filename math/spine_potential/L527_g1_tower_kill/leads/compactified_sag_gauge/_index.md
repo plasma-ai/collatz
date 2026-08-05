@@ -1,22 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge
 desc: |
-  The CF-skeleton transport of the only per-orbit eventually-always
-  exclusion in print (the dimension-one singularity exclusion): its
-  mechanism decomposes into record duality (held in-corpus by the R-A
-  record ledger), bounded deferral (held by the carry-chain bound), and
-  a COMPACT gauge ceiling — missing, and provably not free. Carries the
-  two-clause compactified sag conjecture on θ_r = Q_r/(3·log2(x_e+1)+3),
-  the probe-design correction of record (the realized eight-level
-  staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
-  shelf verdict: no per-orbit variant exists in print, and the a.e.
-  statements are un-upgradeable by theorem. The least-odd gap-1
-  candidate family is excluded exhaustively through depth 512, and the
-  theorem-fed post-tape family n = 2^{2q}−1 is closed too (rigid
-  address walk + level bijection + effective linear-forms cap: one
-  seed-length doubling per depth bit, zone sag floor, finiteness law) —
-  the missing compact ceiling is sharpened to a height-uniform
-  anti-Liouville statement for the orbit's own rigid address walk.
+  CF-skeleton transport of dimension one's singularity exclusion, the
+  one per-orbit eventually-always exclusion in print (a.e. EAH is
+  un-upgradeable per-orbit): record duality and bounded deferral HELD,
+  the COMPACT gauge ceiling MISSING, provably not free. Poses the
+  compactified sag conjecture on theta_r (probe corrected); kills the
+  least-odd gap-1 family (depth 512) and the post-tape family
+  n = 2^{2q}-1; sharpens the missing ceiling to a height-uniform
+  anti-Liouville statement.
 tags: []
 sources: []
 status: open

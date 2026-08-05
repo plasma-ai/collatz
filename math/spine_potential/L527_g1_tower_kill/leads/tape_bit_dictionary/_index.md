@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary
 desc: |
-  The exact tape-bit dictionary: a new inverse-cylinder bit is
-  written exactly when the demanded parity disagrees with the read
-  prefix's own orbit parity — η_N = ω_N ⊕ (y_N mod 2) — with the
-  orbit decomposition T^N(n) = y_N + 3^{O_N}(n − R_N)/2^N and the
-  closed anchor-block form of the written word. Tape exhaustion
-  (η_N = 0 past the bitlength) kills branch (i)-via-the-tape as
-  posed. Carries the exact G/DIV decomposition, the schedule
-  ones-density record, and the coupling refutation. No novelty
-  claim: (D) is the classical parity-vector solution in substance.
+  The exact tape-bit dictionary: a new inverse-cylinder bit is written
+  exactly when the demanded parity disagrees with the read prefix's own
+  orbit parity — η_N = ω_N ⊕ (y_N mod 2) — plus the orbit decomposition
+  and closed anchor-block form. Tape exhaustion (η_N = 0 past the
+  bitlength) kills branch (i)-via-the-tape as posed. Carries the exact
+  G/DIV decomposition, schedule ones-density record, and coupling
+  refutation. No novelty claim: (D) is classical parity-vector
+  substance.
 tags: []
 sources: []
 status: open

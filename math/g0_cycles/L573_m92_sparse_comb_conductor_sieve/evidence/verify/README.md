@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/README
 title: L573 independent verifier
-desc: ...
+desc: Rerun instructions for the independent L573 verifier -- the harness audits a frozen commit, imports no author code in its independent legs, runs the real legs plus every planted negative control, exhibits the statement-surface attack, and re-runs the frozen author evidence from committed bytes.
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z

@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence
 desc: |
-  Machine evidence for L583 (the remint of L584's surviving core), four exact legs: the CF ladder as a
+  Machine evidence for L583, four exact legs: the CF ladder as a
   certificate chain with Lemma P and both min-over-phase endpoints
   at all seven supercritical rungs, the exact ceiling points with
   the (3,2) brick and its scope condition, the intercept-uniform

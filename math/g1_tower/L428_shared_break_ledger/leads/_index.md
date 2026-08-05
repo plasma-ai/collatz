@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T13:40:08Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -95,10 +95,9 @@ frequency theorem: quantized supply per CF rung (QRI-1) plus a
 cluster-vs-spacing pigeonhole consuming TENDING (QRI-2). The literal
 QRI-1 census object is falsified by exact enumeration — the
 unconditioned entry-coset tree has a prefix-independent geometric
-exit law and an unbounded literal completion count — so the design's
-open obligations are the depth-only quotient's 2-adic rigidity
-bridge and QRI-2's consumption of the orbit-conditioned entry
-multiset.
+exit law and an unbounded completion count — leaving open the
+depth-only quotient's 2-adic rigidity bridge and QRI-2's
+consumption of the orbit-conditioned entry multiset.
 
 [[g1_tower/L428_shared_break_ledger/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]:
 Open lead: the named missing object — the divergent-side

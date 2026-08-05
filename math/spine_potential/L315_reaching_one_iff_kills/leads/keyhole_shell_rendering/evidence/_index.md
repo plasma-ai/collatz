@@ -1,22 +1,18 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence
 desc: |
-  Exact stdlib evidence for the keyhole renderings. Integrality: the forward
-  direction on every admissible pinned-spine rung, tail-zero sets computed
-  rung by rung, the exhaustive 2^19 converse with no non-integral seed, the
-  (S) check at every consecutive spine pair, and the spread-ladder existence
-  certificate. Divergence-side predicates: exhaustive two-rung fiber
-  partitions through 2^19, tight-fiber compatibility beside all eight
-  non-degenerate pinned-spine rungs, the decoded-prefix exhaustion mod 2^15,
-  the periodic H1/DIV* classifications on all 510 periods of length <= 8,
-  the finite-reading witnesses with computed predicate splits, twin and
-  ghost checks, the L568 integer-lift witnesses, an independent driver on
-  fresh heights sharing no code, and two planted-mutation audits (twelve
-  mutations) that must fail closed.
+  Exact stdlib evidence for the keyhole renderings. Integrality: the
+  forward direction on every pinned-spine rung, tail-zero sets, the
+  exhaustive 2^19 converse, the (S) checks, and spread-ladder
+  existence. Divergence side: two-rung fiber partitions through 2^19,
+  tight-fiber compatibility, decoded-prefix exhaustion mod 2^15,
+  periodic H1/DIV* classifications, finite-reading witnesses,
+  twin/ghost and L568 lift checks, an independent no-shared-code
+  driver, and two fail-closed mutation audits.
 tags: []
 sources: []
 created: 2026-07-31T05:07:58Z
-updated: 2026-07-31T18:13:22Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence
@@ -35,17 +31,14 @@ updated: 2026-07-31T18:13:22Z
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/spread_ladders_exist.py|spread_ladders_exist.py]]: ...
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/_index|verify/]]: The renderings steward's independent verification instruments, adopted
-whole as the keeper legs: main.py runs the four structurally disjoint
-independent verifiers (algebraic decoder/intrinsics, spread NatKR,
-positional predicates, finite-reading impossibility -- no author code
-imported or executed; exact integers and Fractions only, no floating
-logs). report.md is the docket report of record (components D1-D9
-over this lead and keyhole_coordinate_intrinsics at the frozen pin;
-D1-D5, D8, D9 refutation-failed; D6/D7 refuted-as-stated, both
-adjudicated and repaired by the owning lane); attack_notes.md carries
-the full audit matrix. The pin grades the steward's freeze, not the
-working tree.
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/_index|verify/]]: The renderings steward's verification instruments, adopted whole:
+main.py runs the four structurally disjoint verifiers (algebraic
+decoder/intrinsics, spread NatKR, positional predicates,
+finite-reading impossibility) — no author code, exact arithmetic
+only. report.md is the docket report of record (D1-D9: D1-D5, D8,
+D9 refutation-failed; D6/D7 refuted-as-stated, repaired by the
+owning lane); attack_notes.md carries the audit matrix. The pin
+grades the steward's freeze, not the working tree.
 
 ***
 

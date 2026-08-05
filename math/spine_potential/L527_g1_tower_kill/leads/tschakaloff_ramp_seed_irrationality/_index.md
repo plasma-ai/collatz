@@ -1,16 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality
 desc: |
-  H1 depth ramps make the tape an exact q-power ladder: the seed of
-  w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
-  and a self-contained candidate proof (specialized 2-adic Tschakaloff
-  lemma, certificate 3^89 < 2^144) gives irrationality for the whole
-  even-AP family plus eventual-tail shifts -- the first explicit
-  DIV*-and-H1 family carrying TIF*'s conclusion; the collapse and the
-  proof's algebra are parity-free in the increment, extending the
-  covered family to every integer increment including the canonical
-  L614 witness word, gated behind the same audit. Candidate only: the
-  posed sub-problem is the non-author audit; novelty unresolved.
+  H1 depth ramps make the tape an exact q-power ladder: the AP-ramp seed
+  collapses to a single Tschakaloff value, and a self-contained candidate
+  proof gives irrationality for the even-AP family and eventual-tail
+  shifts -- the first explicit DIV*-and-H1 family carrying TIF*'s
+  conclusion; parity-free algebra extends coverage to every integer
+  increment, including the canonical L614 witness word, behind the same
+  audit. Candidate only, pending the posed non-author audit; novelty
+  unresolved.
 tags: []
 sources: []
 status: open

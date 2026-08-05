@@ -3,17 +3,13 @@ name: spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/derivation
 title: The q-ladder reach boundary, candidate proofs
 desc: |
   The self-contained candidate proofs behind the reach boundary: the
-  collapse classification (Theorem C) with the telescope from L601's
-  series, the positivity repair of the common-quadratic-coefficient
-  step, the monomial-decomposition scope note, the unsplit (Bang)
-  track, and the three non-collapse witnesses; the reach cell (Lemmas
-  A-C, Theorem R) with both R.1 directions and the R.2 proof; the
-  divergence-rate-ceiling corollary with the exact rho-window table;
-  and the no-cancellation theorem (three steps, with the recorded
-  fact that the 3-adic half of the cancellation equation is
-  satisfiable on its own). Author-recorded; candidate proofs
-  throughout; irrationality only conditional on Vaananen-Wallisser
-  1989.
+  collapse classification (Theorem C) with its telescope from L601's
+  series, positivity repair, unsplit (Bang) track, and three
+  non-collapse witnesses; the reach cell (Lemmas A-C, Theorem R) with
+  both R.1 directions and R.2; the divergence-rate-ceiling corollary
+  with the exact rho-window table; and the no-cancellation theorem.
+  Candidate proofs throughout; irrationality conditional on
+  Vaananen-Wallisser 1989.
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z

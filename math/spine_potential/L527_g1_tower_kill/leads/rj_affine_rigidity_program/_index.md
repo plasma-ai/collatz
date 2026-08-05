@@ -6,7 +6,7 @@ desc: |
   Bernoulli parity laws are non-Haar positive-entropy countermodels,
   while every positive-Haar finite residue cylinder recurs on positional
   H1 words -- the corridor's full-shift enemy, and the guarded corridor
-  w* whose H1 proof is four elementary inequalities. The surviving
+  w* whose H1 proof is four inequalities. The surviving
   integral-origin program owes two nonlocal theorems, AIR+ and H1
   avoidance. Weaker-but-informative.
 tags: []

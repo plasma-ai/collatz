@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-30T09:47:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -91,19 +91,14 @@ member's x lies in one of 25 unit intervals" is false — member
 exceeds n_2 + 1, the largest listed endpoint. The primary
 nonintegrality theorem is untouched.
 
-[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index|evidence/]]: Machine evidence for L573: primality and primitivity certificates
-at p = 17218217, all 337650 exception-class certificates with
-substitution checks, the generated class table's pinned SHA-256,
-row count, and header as an exit gate, the 25 base floors from a
-directed-series
-400-bit sandwich for T, the r >= 145 tail guard at its exact
-threshold, the exact family counts, the saturation control at
-(K,A) = (5,8), the twin-cell controls, and the docket coverage
-arithmetic reconciled against L370's corner count.
-The predecessor witness (h,t,r)=(2,2,16) is checked as
-nonexceptional, is shown by exact arithmetic to escape the
-exceptional-only interval enclosure, and remains nonintegral
-because its carry residue is nonzero modulo the conductor prime.
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index|evidence/]]: Machine evidence for L573: primality/primitivity certificates at
+p = 17218217, all 337650 exception-class certificates, the class
+table's pinned-hash exit gate, the 25 base floors from a 400-bit
+directed-series sandwich, the r >= 145 tail guard, the exact family
+counts, the saturation and twin-cell controls, the docket coverage
+arithmetic reconciled against L370, and the predecessor witness
+(h,t,r) = (2,2,16) checked nonexceptional, non-enclosed, and
+nonintegral mod the conductor prime.
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/_index|leads/]]: Leads of L573: the fixed-conductor class-demand fence -- the x-free
 identity b_A - S = Delta makes every fixed-divisor closure demand a

@@ -1,7 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/FORMULATION
 title: Formulation fixed before the run
-desc: ...
+desc: |
+  The bounded-depth SIGN-RIG leg's formulation, fixed before
+  execution: the gate falsifier separating A1's exact top-boundary
+  event from the inherited bare-existential reading, the normalized
+  bounded-depth event E_V(B) whose bounded returns are equivalent to
+  a positive-integer realizer (per E_V_proof.md), and the exhaustive
+  CA/CB separator search through all binary codes of length <= 18.
+  Exact integer/Fraction arithmetic.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z

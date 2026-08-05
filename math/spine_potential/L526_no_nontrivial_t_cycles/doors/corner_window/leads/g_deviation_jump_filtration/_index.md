@@ -1,106 +1,33 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration
 desc: |
-  Open lead: an exact full-modulus normal form for corner carries in
-  which the geometric progression is fixed and all word-dependence is a
-  vector of powers of two -- rho(w) = 2^(A-2) sum_(m<K) 2^(d_m) G^m mod
-  Delta, where (d_m) is the word's deviation from the standard
-  (Sturmian) word read in standard order and G^K = 2, G^A = 3.
-  Equivalently a corner closure is exactly a vanishing at X = G of a
-  degree-<K polynomial with power-of-two coefficients, and since
-  1,...,X^(K-1) is a Z-basis of Z[X]/(X^K-2) no such polynomial
-  vanishes for polynomial reasons. Grading by the jump count J(w) of
-  (d_m) collapses the K-term congruence to J+1 terms; grading instead
-  by the run count of the superlevel sets collapses it to a single
-  congruence sum_j 2^(j-1) sum_i (G^(b_ji) - G^(a_ji)) = -1 whose only
-  free data are run boundaries. The J <= 1 strata are proved
-  closure-free unconditionally, by admissibility geometry that exists
-  only because K < A < 2K, and the single-run classification leaves
-  exactly one open row: a closure with one raised run exists iff
-  G^a = 1 + G^b (mod Delta) for some 1 <= a < b <= A-K. Carries the
-  integer lift, so it sits outside the quotient-blind kernel-phase
-  class. The Archimedean half (the window mass collapse) pins every
-  corner-window closure's deviation mass sum_m 2^(d_m) into the
-  corridor (2 - 1e-22, 6.136): at most 6 sites at or above the standard word,
-  max deviation 2, a forced valley of depth >= 65, and the whole
-  two-level layer (including the open S-unit row) is corner-window
-  closure-free. Above the corridor the crown collapses: rung 9's normal
-  form and deep-arc bound give six level signatures; rung 12's exact
-  weighted coordinate M_w = sum 2^(d_m) 2^((m-beta)/K) (the term identity
-  with nothing thrown away; corridor ceiling 3X*/t0 = 4.6018) forces
-  E <= 3 and exactly FOUR surviving crowns -- {beta}, {0,beta} at (0,0),
-  the two-run {beta, 2beta-alpha} at (0,0), {0,beta} at (1,0) -- so every
-  corner-window closure satisfies 27(valley sum) + C = 0 mod Delta with
-  C in {36, 63, 68, 90}. Rung 13 grades both completion halves of the
-  single-run crowns by one jump ladder (budgeted subset-sum over the
-  (2/3)-orbit; first-jump horizons 1/3/8). Rungs 14-16 close the ladder
-  base: all four vertex rows are dead (oriented reduction 3^K -> 2^A plus
-  a strict integer sandwich under Delta > 2^(A-74)); the fourth crown has
-  one frozen one-site arc and one ladder with constants (39,16,3), floor
-  13/3 - 4.9e-42 and horizon 5; the whole one-jump stratum is
-  closure-free; and every surviving ladder obeys the m-cut recursion and
-  adjacent-cut transfer. Its first jump lies in a K-independent window
-  (ceiling 76/78/77/79 by crown), its last jump lies past 0.6309K, every
-  internal quotient is even, and it has at least 91 jumps. The m-cut
-  rows form one monotone telescope orbit; the internal-unit-quotient
-  instrument and the valuation envelope past J = 91 are spent. Rung 17
-  walls the odd-part rise congruence: localized at 2 it is an identity
-  of the adjacent-cut transfer on every staircase (closure invisible to
-  Z_(2) since Delta is odd), and every congruence read on the source row
-  at 2-adic depth <= g_m+1 is content-blind, the first non-local bit
-  sitting at a computed threshold d*_m — leaving the global-height/budget
-  coupling at that depth as the priced object. The corrected
-  constant certificate proves floor(T) = t_0 exactly, and the bottom
-  233,899 integers of the demand window are closure-free, shrinking the
-  live window to (Y, X*]. Rung 10 walls
-  universal unit-gap telescopes (no bounded-term reduction of the valley
-  below 6.8e19 terms). Tier 0, author-recorded.
+  Open lead: an exact full-modulus normal form for corner carries —
+  rho(w) = 2^(A-2) sum 2^(d_m) G^m mod Delta, (d_m) the deviation
+  from the standard word, G^K = 2, G^A = 3. Jump grading proves the
+  J <= 1 strata closure-free; the single-run classification leaves
+  one open S-unit row (G^a = 1 + G^b mod Delta); the Archimedean
+  corridor and crown collapse leave four crowns; later rungs close
+  the ladder base and force at least 91 jumps. Tier 0,
+  author-recorded.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T21:30:42Z
-updated: 2026-08-01T13:18:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/_index|evidence/]]: Exact stdlib-only checks for the G-deviation jump filtration lead.
-main.py: rungs 1-7 over the 62 cells with K < A < 2K, A <= 20.
-window_mass.py: rung 8 (term identity, sandwich, rigorous log2-3
-enclosure, corridor constants, two-level exclusion).
-t0_side_check.py: the corridor floor's side.
-crown_normal_form.py + crown_normal_form_audit.py: rung 9 (crown
-normal form, 647,787 words, translated-target and mutation controls).
-unit_gap_telescope.py: rung 10 (telescope identities, the oriented
-sign-site identity, the corner large-defect family).
-corner_arc_floor.py: rung 11 (the arc floor Phi, the E=4 census, five
-controls). crown_constant.py, ceiling_sensitivity.py,
-window_repricing.py: rung 11 constants and thresholds.
-weighted_census.py: rung 12 (corrected FOUR-crown census, exact short
-arcs both orientations, two controls). crown_census_audit.py: rung 12
-independent audit path (fourth-crown floor 13/3, brute-force ground
-truth at two cells, the 68/27 constant). weighted_verify.py: the
-weighted sandwich literal on analogue words. arc_ladder.py: rung 13
-(arc-ladder factorization, horizons, sliver, vertex rows, 31 checks).
-vertex_and_one_jump.py + vertex_and_one_jump_audit.py: rung 14 (vertex
-rows dead, fourth crown, one-jump kill; 25 + 6 checks, two code
-paths). mcut_recursion.py + mcut_recursion_audit.py: rung 15 (m-cut
-family, K-free first-jump ceiling, jump-count floor; 12 + 14 checks,
-two code paths). mcut_battery.py: rung 15 on every real analogue
-ladder (2,501,389 words, 221,818 cut instances). mcut_transfer.py:
-rung 16 (adjacent-cut transfer, parity/valuation, J >= 91 and
-telescope; 64 checks). q_enclosure.py: corrected constant certificate
-(7 checks). sliver_collapse.py: corrected bottom-window corollary
-(8 checks). mersenne_rigidity.py + mersenne_rigidity_audit.py: rung 17
-(the localized rise wall: trichotomy collapse, zero DEAD on all 44,368
-nonclosing ladders, budget-endpoint domination, seven controls; audit
-path with the row-depth ledger (DL0+), the uniform (W) wall, 400 blind
-pairs, the integral population, order coarsening, and the rung 15(a)
-iff stress; 17 + 33 checks, two code paths).
-All exit 0 bare from this location; outputs land in the gitignored
-output/; expected terminal line status=pass.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/_index|evidence/]]: Exact stdlib-only checks for the G-deviation jump filtration lead:
+main.py covers rungs 1-7 over the 62 cells with K < A < 2K, A <= 20;
+the window-mass, corridor, crown, telescope, arc-floor, and
+weighted-census engines carry rungs 8-12 (with independent audit
+paths); the arc-ladder, vertex/one-jump, m-cut, transfer, and
+mersenne-rigidity engines carry rungs 13-17, plus the corrected
+constant certificate and bottom-window corollary. All exit 0 bare
+from this location, ending status=pass.
 
 ***
 

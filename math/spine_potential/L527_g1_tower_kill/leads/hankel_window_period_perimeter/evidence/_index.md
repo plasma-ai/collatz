@@ -71,3 +71,10 @@ grows with p and fills the corridor — the DIV*-free re-framing
 against L687's tape form. Closing line `RESULT: 7/7 checks passed`.
 
 ***
+
+One driver per perimeter claim, each closing with a printed verdict
+line; `main.py` runs all seven and gates on the printed content —
+closing lines, check counts, absence of FAIL lines, every armed
+mutation fired — with the booleans computed, never hardcoded. Every
+verdict-determining comparison is exact rational or integer
+arithmetic.

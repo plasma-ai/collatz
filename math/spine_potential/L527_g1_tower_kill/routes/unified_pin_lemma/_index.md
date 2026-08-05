@@ -1,14 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/unified_pin_lemma
 desc: |
-  THEOREM P's L-bit alignment, the tracking dictionary's forecast bit
-  law, and the event dictionary are one congruence family: one predicate
-  P(N, Lambda), six presentations, sharpest form the 2-adic pullback
-  v2(x_N+1) >= Lambda iff |n - z*_N|_2 <= 2^{-(N+Lambda)} with rational
-  centers z*_N in Z[1/3]. Machine battery green both directions with
-  mutation controls; the supply-cap face dissolves into the
-  measure-to-pointwise gap; v3-defect census of the centers probed
-  (max defect 11, event-conditioned refinement posed).
+  THEOREM P's L-bit alignment, the tracking dictionary's forecast
+  bit law, and the event dictionary are one congruence family: one
+  predicate P(N, Lambda), six presentations, sharpest form the
+  2-adic pullback v2(x_N+1) >= Lambda iff |n - z*_N|_2 <=
+  2^{-(N+Lambda)} with rational centers z*_N in Z[1/3]. Machine
+  battery green both directions with mutation controls; the
+  supply-cap face dissolves into the measure-to-pointwise gap; the
+  centers' v3-defect census is probed and a refinement posed.
 tags: []
 sources: []
 status: open

@@ -26,3 +26,8 @@ Gauss reduction) and the crude-versus-idea boundary.
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/small_m_exact_cvp_compressions/evidence/run.log|run.log]]: ...
 
 ***
+
+One exact probe beside its formulation note: Gauss reduction over
+every three-block split of the toy cells, with held-out cells
+separating the crude claim from the idea. Committed logs are
+provenance only — re-run the probe; exit 0 is green.

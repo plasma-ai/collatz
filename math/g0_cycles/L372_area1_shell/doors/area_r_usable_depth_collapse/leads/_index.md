@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-07-30T21:15:53Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads
@@ -14,29 +14,29 @@ updated: 2026-07-30T21:15:53Z
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|..]]
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index|adjacent_cluster_transport/]]: Lead (candidate, tier 0): the mixed rung's coalescence is not special
-to 2+1 — any letter-valid defect cluster on CONSECUTIVE heights
-coalesces to one carry monomial eta c 2^V 3^B before the Wronskian,
-and M21-X's T/H transport closes it wherever |c'| |D_{j-1}| <
-3^{q_{j-1}} (implied by |c'| < (5/4) q_j) and Cond+ holds. Instantiated
-at the area-3 three-consecutive-unit stratum: all 32 coefficient
-cases nonzero, |c'| <= 47, per-site certificate green at j = 7,8,
-envelope closure exact at j = 7..13, uniform for j >= 14 via L328.
-The genuinely open area-3 shape is non-adjacent support. Needs a
-claim id from the root before promotion to a shell.
+to 2+1 — a letter-valid defect cluster on CONSECUTIVE heights
+coalesces to one carry monomial before the Wronskian. After
+adversarial verification, re-scoped to the surviving area-3
+three-consecutive-unit width (all 32 coefficient cases nonzero,
+certificates green at j = 7,8, envelopes exact at j = 7..13, uniform
+for j >= 14 via L328); arbitrary width is unproved, not refuted.
+Needs a root claim id before promotion.
 
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled/_index|semiconvergent_refinement_walled/]]: Walled lead (tier 0). The precisely defined consecutive-refinement
-variant -- insert intermediate-fraction depths inside a {1,2}-run
-with the same activation law N(P,P') = P' - 3P - 21 -- adds no
-W1-active depth (both refined budgets are negative symbolically,
-from P_- < P alone), and the sign-uniform outer extension to
-semiconvergent cells is FALSE: the (11,7) cell is Delta-negative
-(2^11 - 3^7 = -139) and carries the realized 3n-1 seven-cycle of 17
-(rho = 2363 = 17*139). Walling brick: prose judgment plus the exact
-twin witness (the transportability doctrine), not a theorem
-citation. Reopening condition: a semiconvergent program that is
-Delta>0-scoped or exception-classifying (the filed semiconvergent
-shell route), never a DE(b) demand shrink. Evidence: the door's
-evidence/depth_free/demand_set_output.json, key
-semiconvergent_variant_verdict.
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled/_index|semiconvergent_refinement_walled/]]: Walled lead (tier 0). The consecutive-refinement variant — insert
+intermediate-fraction depths inside a {1,2}-run — adds no W1-active
+depth (both refined budgets negative symbolically), and the
+sign-uniform outer extension to semiconvergent cells is FALSE: the
+Delta-negative (11,7) cell carries the realized 3n-1 seven-cycle of
+17. Walling brick: prose judgment plus the twin witness. Reopening:
+a Delta>0-scoped or exception-classifying semiconvergent program,
+never a DE(b) demand shrink.
 
 ***
+
+Leads attached to the usable-depth-collapse door, one directory per
+idea. Two are filed: adjacent_cluster_transport — the mixed rung's
+coalescence generalized to letter-valid defect clusters on consecutive
+heights, re-scoped to its surviving three-consecutive-unit width — and
+semiconvergent_refinement_walled, the walled consecutive-refinement
+variant whose sign-uniform outer extension is refuted by the (11,7)
+twin witness.

@@ -2,15 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/f1_endclass_two_log_floor
 desc: |
   Re-scoped by the owning front to a quoted-source base-rung
-  candidate, unranked: L548's F1 weld composed with the quoted p-adic
-  two-log lower bound (Bugeaud-Laurent 1996 Cor. 1 at (3;2,m), Chim
-  2025 constants claimed) would give a family-cut-free windowed
-  floor. The driver checks the F1 identity and 8 grid cells exactly
-  and evaluates the quoted bound as calibration only; the (3;2,m)
-  source specialization and the Chim sharpening are unwalked and
-  owed, and the consumer-coverage census has not run. If the owed
-  checks land it supplies a published partial Phi-trigger on
-  f1-collapsed cells (the E-steady kill's named consumer shape).
+  candidate, unranked: L548's F1 weld composed with the quoted
+  p-adic two-log lower bound (Bugeaud-Laurent 1996, Chim 2025
+  constants) would give a family-cut-free windowed floor. The driver
+  checks the F1 identity and 8 grid cells exactly, the quoted bound
+  as calibration only; the source specialization, the Chim
+  sharpening and the consumer-coverage census are owed. If landed
+  it gives a published partial Phi-trigger on f1-collapsed cells.
 status: open
 created: 2026-08-01T04:27:20Z
 updated: 2026-08-01T04:30:47Z

@@ -25,3 +25,9 @@ W-tameness ⟺ bank-floor equivalence for W ≤ 4, and the two
 controls (O ↦ O+1 word mutation; endpoint swap).
 
 ***
+
+The pack freezes its formulation before execution: FORMULATION states
+P3 as tested, probe.py checks the odd-bank and even-bank identities
+and the W-tameness/bank-floor equivalence with Fractions only, and
+output.json records the counts. Both mutation controls must fire on
+their one-step witnesses for a run to count.

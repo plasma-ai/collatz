@@ -1,31 +1,26 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 desc: |
-  GAP B: the fuel/capital ledger, seed-window transfer, corner reduction,
-  and terminal 2-adic forecast coordinate. (T6) reads the parity bit as a
-  gap-window seed digit; (T8) splits the minimal infinite-support target;
-  (T9)–(T13) price the deficit, repetition, integer, MAC, and two-lane
-  coordinates; (T14) gives the exact local law, frozen-pin wall,
-  eventually-periodic weld, and creature geometry; (T15) refutes the
-  López–Stoll completion bridge and proves the Archimedean coordinate
-  information-free at every supercritical density; (T16) welds p* to the
-  deposit threshold, repairs A1 at depth one, identifies Phi/support and
-  the raw-carry forecast site, maps the margin certificate, and kills the
-  unbounded depth-two-window-excess subclass. GAP B remains open at the
-  forecast-site nonstabilization proposition; the lane is terminal under
-  the campaign stop order, not a mathematical wall or landing.
+  GAP B: the fuel/capital ledger, seed-window transfer, corner
+  reduction and terminal 2-adic forecast coordinate. (T6)-(T16) read
+  the parity bit as a seed digit, split the infinite-support target,
+  price the deficit/repetition/integer/MAC/two-lane coordinates,
+  give the local law and frozen-pin wall, refute the Lopez-Stoll
+  bridge, weld p* to the deposit threshold and kill the unbounded
+  window-excess subclass. Open at forecast-site nonstabilization;
+  the lane is held terminal, not a wall.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-08-01T08:33:38Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate. util/ carries the primary exact probes for (T3b)–(T16), including T16's deposit-ledger and pool8 repair drivers with five mutation teeth, beside the corner-reduction bank's 14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is the shared-nothing exact cylinder/carry/forecast and reduced-value audit with five further discriminating witnesses. Every driver takes an explicit scratch output destination; committed outputs carry no evidentiary weight.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate. util/ carries the primary exact probes for (T3b)–(T16), including T16's deposit-ledger and pool8 repair drivers with five mutation teeth, beside the corner-reduction bank's 14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is the shared-nothing exact cylinder/carry/forecast and reduced-value audit with five discriminating witnesses. Every driver takes an explicit scratch output destination; committed outputs carry no evidentiary weight.
 
 ***
 

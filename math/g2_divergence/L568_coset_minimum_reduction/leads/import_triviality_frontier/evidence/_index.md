@@ -33,3 +33,10 @@ util/verify.py dispatches the 57-check character verifier
 (verify_deepen.py), then checks 16 combined invariants.
 
 ***
+
+The frontier-map battery: a two-leg exact driver — the
+character-cell boundary engine at the recorded mixed cells and the
+(27,17) full-period demand census — run beside a separate verifier
+by main.py into a temporary directory, exiting 0 only when every
+recorded figure reproduces. No outputs are committed; the figures
+regenerate on demand.

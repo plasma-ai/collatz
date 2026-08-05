@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:22:14Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/evidence
@@ -26,9 +26,9 @@ identity with the split criterion, and the sieve property -- over 300
 13, 7153 (+ 5077565 full). Exact integer arithmetic in every verdict;
 deterministic (seeded).
 
-[[g2_divergence/L568_coset_minimum_reduction/evidence/verify/_index|verify/]]: ...
+[[g2_divergence/L568_coset_minimum_reduction/evidence/verify/_index|verify/]]: Independent verification lane for L568: the pooled fresh-context verification report, whose recorded verdict refutes L568 as stated, kept beside harness/ -- the rerunnable identity-attack leg that rechecks the claim's word/coset identities by structurally disjoint arithmetic.
 
-[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/_index|windowed_table_independent/]]: ...
+[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/_index|windowed_table_independent/]]: Independent reconstruction of the 18 anchored rung/sign windowed-table rows from the frozen pin, by two structurally disjoint legs (forward doubling scan and reverse halving from the far offset) whose CSVs must be byte-identical to each other and to the committed table; carries the convention ledger, the b = 1 indexed and halving-oriented dual readings, three firing mutation controls, and a bounded non-gating consistency rider. Exact integers only; aggregate prints LOT5_AGGREGATE PASS.
 
 ***
 

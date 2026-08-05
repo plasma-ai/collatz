@@ -1,10 +1,10 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness
-desc: ...
+desc: The runnable verifier-side harness for the Zone-II statement, written from the frozen card's definitions rather than the author's probe code: seven audit legs plus an author-gate attack, driven by run_all.py under bounded_run.py's time budget, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author's exit-gating claim.
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness
@@ -33,8 +33,17 @@ updated: 2026-08-05T01:37:13Z
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/common.py|common.py]]: ...
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/fixtures/_index|fixtures/]]: ...
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/fixtures/_index|fixtures/]]: Fixture data for the Zone-II verifier harness: primality_certificates.json, the recursively verified complete-factorization Pocklington certificates for the conductor factors; common.py re-verifies every factorization, prime certificate, congruence, and gcd witness at run time, so the fixture's truth does not depend on its generator.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/run_all.py|run_all.py]]: ...
 
 ***
+
+The adopted verifier-side harness: seven audit legs and an
+author-gate attack, all written from the frozen card's definitions
+and dispatched by run_all.py, with bounded_run.py adding the time
+budget. Every load-bearing decision is exact integer arithmetic, and
+the fixtures' primality certificates are re-verified by common.py,
+so their truth does not depend on the generator. The expected pass
+line reports 15 corroborations and 1 reproduced refutation — the
+frozen author's false exit-gating claim, not a harness failure.

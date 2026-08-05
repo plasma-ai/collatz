@@ -37,7 +37,7 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-08-05T01:37:13Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L567_deep_funnel_identification
@@ -51,7 +51,7 @@ stops at conductor 3^{2k_1}; the funnel weld to L568 remains
 citable only as residual NAMING until a conductor-transport or
 index-3 descent claim is filed.
 
-[[g2_divergence/L567_deep_funnel_identification/evidence/_index|evidence/]]: ...
+[[g2_divergence/L567_deep_funnel_identification/evidence/_index|evidence/]]: Evidence lane for L567, which carries no author evidence leg of its own; the directory holds verify/ -- the independent pooled fresh-context verification record and its rerunnable attack harness, whose recorded verdict refutes L567 as stated.
 
 [[g2_divergence/L567_deep_funnel_identification/leads/_index|leads/]]:
 The claim's lead folder: durable graded observations on the

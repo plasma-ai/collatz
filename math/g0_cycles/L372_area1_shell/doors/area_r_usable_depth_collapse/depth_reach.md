@@ -7,9 +7,9 @@ desc: |
   forces a partial quotient a_{r+1} >= 3 (so depth 3 is inadmissible at
   every level, a theorem); a reach bound through small-quotient
   stretches; and the direction correction — the obstruction to an
-  all-levels selector is an exponentially long run of SMALL partial
-  quotients, while a giant quotient is self-repairing for existence.
-  Checker: evidence/depth_free/depth_reach_check.py.
+  all-levels selector is an exponentially long run of SMALL quotients,
+  while a giant quotient is self-repairing for existence.
+  Checker: depth_free/depth_reach_check.py.
 tags: []
 sources: []
 created: 2026-07-30T09:16:32Z

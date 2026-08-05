@@ -1,7 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/FORMULATION
 title: Recovered-(RES)-sawtooth composition leg
-desc: ...
+desc: |
+  Formulation of the composition leg: the recovered (RES) sawtooth is
+  regenerated independently with exact thresholds to 200,000 symbols
+  against a pinned SHA-256, a suffix automaton measures its exact
+  factor complexity at three horizons, and a symbol-flip mutation
+  must change the route-facing vector; the log-bounded-rho
+  hypothesis itself is tested by composition_proof.md, whose failure
+  is exit-determining for the composition.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z

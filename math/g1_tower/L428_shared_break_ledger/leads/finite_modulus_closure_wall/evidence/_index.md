@@ -21,3 +21,9 @@ updated: 2026-07-30T13:37:07Z
 [[g1_tower/L428_shared_break_ledger/leads/finite_modulus_closure_wall/evidence/03_congruence_forcing_checks.py|03_congruence_forcing_checks.py]]: the exact-verification suite (joint inhabitation at mixed moduli, odd-side determinism, both-pay emptiness, mod-p handoff, counterfamily and creature replays).
 
 ***
+
+One script and its log: 03_congruence_forcing_checks.py replays every
+machine-checkable display behind the wall's three engines and its
+forcing menu with exact integers, and the log records the run's
+all-sections PASS. A fresh rerun of the script, not the committed
+log, is what carries evidentiary weight.

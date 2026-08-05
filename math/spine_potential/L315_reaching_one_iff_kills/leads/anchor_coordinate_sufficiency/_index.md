@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency
 desc: |
-  Tier-0 sufficiency lead. The orbit-free condition KA requires
-  the power-of-three anchor representative Phi to escape on every abstract
-  block word with expanding 3/2 scale and summable inverse scale; KC is the
-  subcritical cycle-carry nonvanishing law. L683 and L325 supply the convergent
-  reciprocal and inverse-scale ledgers; an exact one-step product derives the
-  finite anchor bank and B1 pinch, so KA excludes every divergent positive
-  orbit. KC excludes every nontrivial positive cycle via L260, and L315 gives
-  Collatz. The narrower H2_V-only condition does not
-  cover the L527 horn and is recorded as a failed certificate, not used.
-  Section 10 records the converse: K_anchor is equivalent to the conjecture,
-  so no strict weakening of either clause retains sufficiency, and each
-  clause's truth cell is its original problem.
+  Tier-0 sufficiency lead. KA requires the power-of-three anchor
+  representative Phi to escape on every block word with expanding 3/2
+  scale and summable inverse scale; KC is subcritical cycle-carry
+  nonvanishing. Via the L683/L325 ledgers KA kills divergence, KC kills
+  nontrivial cycles through L260, and L315 gives Collatz. The H2_V-only
+  condition misses the L527 horn (failed certificate, not used). The
+  converse also holds, so each clause's truth cell is its original
+  problem.
 tags: []
 sources: []
 status: open

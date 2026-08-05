@@ -1,25 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch/evidence
 desc: |
-  Exact stdlib-only drivers for the re-anchor/realizer pinch package.
-  composition_driver.py is THEOREM P's seam battery (44,131 cylinder
-  identities, 44,131 alignment congruences, 515,085 pointwise height/carry
-  checks, 515,085 localized virtual-lock checks over seeds 1..1023, all
-  sign decisions integer power comparisons) with both
-  composition-essentiality mutations rebuilt and failing named predicates.
-  mu_sharpness_driver.py builds the greedy cascade per L (up to 100,000),
-  recomputes depths/scores/pd from the word, and certifies the exact
-  telescoping identity and q/L -> 3/2 (THEOREM L3). c_star_balance.py
-  certifies the 40-digit balance identity log3(mu) = c_* (LEMMA L4).
-  least_realizer_driver.py computes least prefix-realizers of the cascade
-  exactly and audits each by running T forward with parity-word match.
-  tower_driver.py builds the 9-block cascade tower w* (word length
-  40,302), verifies the pd inventory positionwise by suffix maxima from
-  the word itself, the H1 depth floors, the strictly diverging lock
-  margins, the block-end prefix-realizers, and the kappa-deleted mutant
-  failing the named depth-floor predicate with an explicit witness
-  (THEOREM T). Each driver takes its output-report path as argument and
-  is exit-determining in the content sense.
+  Exact stdlib-only drivers for the pinch package:
+  composition_driver.py: THEOREM P's seam battery over seeds 1..1023,
+  both essentiality mutations firing; mu_sharpness_driver.py: the
+  greedy cascade and q/L -> 3/2 (L3); c_star_balance.py: the 40-digit
+  balance identity (L4); least_realizer_driver.py forward-audits least
+  prefix-realizers; tower_driver.py: the 40,302-letter tower — pd
+  inventory from the word, depth floors, lock margins, kappa mutant
+  (THEOREM T). Each driver is exit-determining.
 tags: []
 sources: []
 created: 2026-07-31T13:20:00Z
@@ -49,3 +38,12 @@ updated: 2026-07-31T13:33:49Z
 [[spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch/evidence/tower_report.json|tower_report.json]]: ...
 
 ***
+
+Five exact stdlib drivers back the pinch package, one per proved item:
+the THEOREM P seam battery, the mu-sharpness cascade, the c_* balance
+identity, the least-realizer audit, and the THEOREM T tower build. Each
+driver recomputes its objects from the word or the displayed rules,
+takes its output-report path as argument (the committed report JSONs
+are regenerable and carry no evidentiary weight), and is
+exit-determining in the content sense; the composition and tower legs
+carry firing mutation controls.

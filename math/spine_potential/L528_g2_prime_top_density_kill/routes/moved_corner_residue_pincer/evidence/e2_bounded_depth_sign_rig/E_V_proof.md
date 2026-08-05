@@ -1,7 +1,13 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/E_V_proof
 title: The bounded-depth event \(\mathcal E(V)\) and the separator frontier
-desc: ...
+desc: |
+  Candidate proof, awaiting adversarial audit: for a globally
+  depth-bounded plus-lane word with convergent ledger, a
+  positive-integer realizer is equivalent to bounded returns of the
+  normalized quantity G_j 2^{-rho_j} at infinitely many prefixes —
+  the E(V) equivalence grounding the SIGN-RIG leg's separator
+  frontier.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z

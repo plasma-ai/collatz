@@ -2,21 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/verify
 desc: |
   Two records. (1) The package's first COMPLETED independent
-  verification cycle, graded ASSERTED at a non-author seat: the
-  sealed steward's six keeper legs adopted verbatim as
-  lot1..6_reproduce.py (lots 1/2/4/6 refutation-failed on the package
-  core; lots 3/5 refuted-as-stated with the two-scalar defect
-  repaired on the page), each leg stdlib-only, exit-determining, with
-  a named failing input; README carries verdicts, the dependency
-  audit, rerun commands, and the grading-seat re-run record. (2) A
-  steward-filed, UNGRADED verdict on the commissioned M-plus
-  component and, as its designated plausible referent, this lead's
-  N-family: refuted-as-stated, carrying the N1(5) limit correction
-  (the true limit 4·log2(3) − 5, not 4/3, strictly above by
-  3^12 > 2^19) that the page now displays; N1(1)-(4), the nine exact
-  delta values, N2's recursion, the pure-zero-gap identity, and the
-  toll rent-floor upgrade survived. Steward-filed standing only; no
-  grading iteration ran.
+  verification cycle, graded ASSERTED at a non-author seat: six keeper
+  legs adopted verbatim as lot1..6_reproduce.py (lots 1/2/4/6
+  refutation-failed; 3/5 refuted-as-stated, repaired on the page).
+  (2) A steward-filed, UNGRADED verdict on the M-plus component and
+  N-family: refuted-as-stated, carrying the N1(5) limit correction the
+  page now displays; N1(1)-(4), N2's recursion and the toll rent-floor
+  upgrade survived.
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z

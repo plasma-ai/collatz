@@ -6,11 +6,10 @@ desc: |
   standard word, and every letter-valid mixed magnitude-2 + magnitude-1
   configuration on its cyclic necklace, D_j does not divide rho(w') --
   uniform over every letter-valid site for j >= 7 (the adjacent carries
-  coalesce to one binomial defect before the Wronskian is applied;
-  frames T/H close it), definition-first exact finite checks at
-  j = 3,4,5,6 in both census conventions. Discharges bar item 6 at
-  candidate; bar 7's non-author audit outstanding. Checkers:
-  evidence/mixed_rung/.
+  coalesce to one binomial defect before the Wronskian; frames T/H
+  close it), definition-first checks at j = 3,4,5,6 in both census
+  conventions. Discharges bar item 6 at candidate; non-author audit
+  outstanding.
 tags: []
 sources: []
 created: 2026-07-30T02:24:28Z

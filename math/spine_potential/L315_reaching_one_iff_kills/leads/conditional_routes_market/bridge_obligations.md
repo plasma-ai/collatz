@@ -1,7 +1,12 @@
 ---
 name: spine_potential/L315_reaching_one_iff_kills/leads/conditional_routes_market/bridge_obligations
 title: Priced bridge obligations for the live market rows
-desc: ...
+desc: |
+  Tier-0 priced obligations for the market's live rows (ABC-RAD,
+  PADIC-PREFIX, GRH-ARTIN, ESS-EFFECTIVE): each names its target ladder,
+  the input actually bought, the open bridges with their sign-sites, a
+  first increment, and the kill condition. Future obligations only; they
+  inform and support no current claim.
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z

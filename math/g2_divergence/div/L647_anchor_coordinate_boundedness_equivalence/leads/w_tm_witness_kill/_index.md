@@ -1,16 +1,14 @@
 ---
 name: g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/w_tm_witness_kill
 desc: |
-  Candidate kill of ONE explicit aperiodic corner word (tier 0): the
-  Thue-Morse block word W_TM = (2+t_m, 1) has 2-adic seed
-  -(1/243)[287(243/115) - 36 F_TM(128/243)], transcendental by
-  Bugeaud-Yao 2017 at (p,w,r,s) = (2,7,1,243) — hence no realizer and
+  Candidate kill of ONE explicit aperiodic corner word (tier 0):
+  the Thue-Morse block word W_TM = (2+t_m, 1) has a 2-adic seed
+  transcendental by Bugeaud-Yao — hence no realizer and
   Phi_m -> infinity: the first aperiodic member of the band-deficit
-  immune family on which the non-archimedean obligation holds.  Exact
-  composition battery green (13/13 welds, four deep welds through
-  2^1024, 256 prefix A1 identities); the published theorem is consumed
-  through a preserved primary-source audit, never machine-reproved.
-  Scope: one countable word, no family uniformity, closes no shell.
+  immune family decided.  Exact composition battery green; the
+  published theorem is consumed through a preserved primary-source
+  audit, never machine-reproved.  Scope: one countable word, no
+  family uniformity, closes no shell.
 tags: []
 sources: []
 status: open

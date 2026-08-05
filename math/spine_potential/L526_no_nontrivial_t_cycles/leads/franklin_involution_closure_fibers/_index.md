@@ -3,15 +3,12 @@ name: spine_potential/L526_no_nontrivial_t_cycles/leads/franklin_involution_clos
 desc: |
   Open lead (wild-card lane): a Franklin-style sign-reversing
   involution on enriched closure fibers targeting N_0 = 0 by the
-  pentagonal mechanism. The necklace-local instantiation is exactly
+  pentagonal mechanism. The necklace-local instantiation is
   falsified: every necklace size divides the odd corner A, so any
-  necklace-preserving involution has a fixed point — at the twin AND
-  at the forward corner alike. Any surviving version must mix
-  necklaces or carry signed states whose orientation consumes the +1.
-  The cheapest cross-necklace instantiation — dihedral reflection — is
-  also falsified: through A <= 18 no closure fiber has two necklaces,
-  and reflection is not a closure symmetry on the inhabited twin. Any
-  surviving version must first construct an enriched state space.
+  necklace-preserving involution has a fixed point. The cheapest
+  cross-necklace form, dihedral reflection, falls through A <= 18.
+  Any survivor must construct an enriched state space mixing
+  necklaces, its signed orientation consuming the +1.
 tags: []
 sources: []
 status: open

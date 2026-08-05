@@ -2,25 +2,14 @@
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/hr_geometric_gap
 title: The HR clause as a geometric-gap demand on large continued-fraction digits
 desc: |
-  Bar item 4's heavy-run clause, reduced twice. Depth-free: (G) is monotone in
-  the depth, so q_j > 2^(j-2) alone gives HR(j) for ANY position of the large
-  digits, and the exact form is the deficit inequality r_j > j + 1 - log_2 q_j
-  -- so the residue is a ladder-GROWTH demand (above one bit per index; the
-  all-1 floor is 0.6942, the measured value 1.60-1.68, Levy's a.e. value
-  1.7118), not a run-length demand, and the corpus's run-length sentence states
-  one horn of a disjunction. Ladder-free: because q_j >= F_(j+1) for every continued
-  fraction, HR(j) holds whenever F_(j+1) > 2^(t+2), so HR can fail only if the
-  continued fraction of log_2 3 has no digit >= 3 in the window
-  (j/c_phi + 2.694, j-1] -- equivalently only if the positions n_k of the
-  digits >= 3 violate n_(k+1) < c_phi*n_k - c_phi(2+log2 phi) (the constant
-  = 8.8117, certified bracket (8.8116, 8.8119)), with the exact constant
-  c_phi = 1/log_2(2/phi) = 3.27055945... The constant is SHARP: the completion
-  1^(h-1) 3 1^inf kills HR at j/h -> c_phi. The companion facts: the exact
-  dyadic threshold for {1,2}-runs is strictly above average digit 3/2 (at
-  average exactly 3/2 no arrangement survives), and the (W) allowance at a
-  depth is EXPONENTIAL in the index while the (G) allowance is LINEAR -- which
-  is why the 2-bar wall family dies through (W) and never through (G).
-  Checker: evidence/depth_free/hr_geometric_gap.py.
+  Bar item 4's heavy-run clause, reduced twice. Depth-free: (G) is
+  monotone in the depth, so q_j > 2^(j-2) alone gives HR(j) for ANY
+  position of the large digits — the residue is a ladder-GROWTH demand
+  (above one bit per index), not a run-length demand. Ladder-free: HR
+  can fail only if the positions of log_2 3's digits >= 3 violate a
+  geometric-gap law with sharp constant c_phi = 3.2706. Companion: the
+  (W) allowance is EXPONENTIAL, (G)'s LINEAR — the 2-bar wall dies
+  through (W), never (G).
 tags: []
 sources: []
 created: 2026-07-30T20:00:00Z

@@ -2,15 +2,13 @@
 name: g1_tower/L613_pair_uniform_census_rate
 desc: |
   L613 (the pair-uniform census and its rate ceiling): ESS
-  coefficient-uniformity makes the L612 count orbit-free and bank-free —
-  for every ordered mantissa pair, at most B_W depths land on it after W
-  hops, with no divergence hypothesis at all — which upgrades to an
-  explicit square-root bank-record law uniform in window position, and
-  which is SHARP: the finite Eulerian word saturates the pigeonhole, so
-  no multiplicity bound can force a faster window rate (onset/rarity
-  scoped to the finite extremal object). Stated conditional on the
-  L580(b)/L611/L612 carriers as repaired. Prices the census currency
-  for the rank-1 door's supply lane. Map: T.
+  coefficient-uniformity makes the L612 count orbit- and bank-free
+  (at most B_W depths per ordered mantissa pair after W hops; no
+  divergence hypothesis), upgrading to a square-root bank-record law
+  uniform in window position; SHARP: the Eulerian word saturates the
+  pigeonhole — no multiplicity bound forces a faster rate.
+  Conditional on the repaired L580(b)/L611/L612 carriers. Prices the
+  rank-1 door's supply-lane census currency. Map: T.
 tags: []
 sources: []
 id: L613

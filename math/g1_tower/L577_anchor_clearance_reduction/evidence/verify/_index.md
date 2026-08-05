@@ -10,16 +10,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-07-29T23:44:48Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L577_anchor_clearance_reduction/evidence/verify
 
 [[g1_tower/L577_anchor_clearance_reduction/evidence/_index|..]]
 
-[[g1_tower/L577_anchor_clearance_reduction/evidence/verify/README|README]]: The exact re-run command, the structural-disjointness rationale
-against the author route, and the concrete failing input of every
-mutation and quantifier control.
+[[g1_tower/L577_anchor_clearance_reduction/evidence/verify/README|README]]: Run sheet for the independent L577 attack harness: the exact rerun
+command, the harness's structural disjointness from the author's
+route (anchor-to-anchor batch map, direct all-pairs future maxima,
+explicit 1 <-> 2 tail), the mandatory saturation skeletons, and the
+per-leg mutation and quantifier controls with their failing inputs.
 
 [[g1_tower/L577_anchor_clearance_reduction/evidence/verify/main.py|main.py]]: The structurally disjoint checker: jumps anchor-to-anchor by the
 closed batch map, rebuilds only the run/gap depth skeleton, computes

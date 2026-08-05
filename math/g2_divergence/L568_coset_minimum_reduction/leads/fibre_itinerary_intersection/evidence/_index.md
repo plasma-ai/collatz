@@ -28,3 +28,10 @@ carries the driver (driver.py) and the independent recurrence-based
 verifier (verify.py).
 
 ***
+
+The identity-chain battery: one exact driver and one independent
+recurrence-based verifier, run together by main.py into a temporary
+directory and exiting 0 only when the recorded V-counts,
+intersection and genesis identities, and individual witnesses all
+reproduce. No outputs are committed; the figures regenerate on
+demand.

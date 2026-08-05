@@ -3,13 +3,12 @@ name: g1_tower/L610_two_run_hop_ceiling/evidence/verify
 desc: |
   The keeper harness of the pooled independent docket pass whose
   adversarial audit adjudicated the pre-repair card refuted-as-stated
-  -- the author drivers' fixpoint side-condition legs use an upper
-  enclosure of c_M, which cannot certify the displayed lower-bound
-  side conditions -- while the two-run ceiling, corrected sign, orbit
-  count, C-to-T bridge, and first-power-log floor survived conditional
-  on repaired L591(A.4)/(C.2)/(C.3); its Leg A certifies the side
-  conditions with lower enclosures, and the repaired card consumed
-  those findings.
+  -- the author drivers certified lower-bound side conditions with an
+  upper enclosure of c_M -- while the two-run ceiling, corrected
+  sign, orbit count, C-to-T bridge, and first-power-log floor
+  survived conditional on repaired L591(A.4)/(C.2)/(C.3); Leg A
+  certifies the side conditions with lower enclosures, and the
+  repaired card consumed those findings.
 tags: []
 sources: []
 created: 2026-07-30T19:22:50Z

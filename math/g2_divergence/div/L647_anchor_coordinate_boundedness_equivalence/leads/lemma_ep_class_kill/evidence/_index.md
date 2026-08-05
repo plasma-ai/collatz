@@ -26,3 +26,10 @@ dependency, never this computation.  Courtesy transcripts are
 driver-written on each run and are not committed.
 
 ***
+
+The EP-kill battery: main.py reruns the 15 exact checks over the two
+representative profiles — the pure periodic word attaining the T3
+floor exactly, and the eventually periodic preperiod — plus the
+same-word 3x-1 twin control realizing the word at +5. The universal
+EP quantifier rides the lead page's stated L260/T2 dependency, never
+this computation.

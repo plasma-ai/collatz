@@ -2,13 +2,13 @@
 name: g1_tower/L580_bounded_bank_sunit_exclusion/leads/ess_uniform_count
 desc: |
   Open lead: L580(b)'s endpoint-only bridge identity normalizes to an
-  Evertse-Schlickewei-Schmidt equation of rank at most 2W+1 whose
-  exponent word is recoverable from the normalized tuple, so the
-  imported QUALITATIVE finiteness is replaceable by ESS Theorem 1.1's
-  coefficient-uniform COUNT -- an explicit closed form for the number
-  of bounded-bank anchor pairs on any divergent orbit. Counts, does
-  not locate: heights, moving banks, and pd transfer stay open.
-  Tier-0 lead material; candidate proof awaiting adversarial audit.
+  ESS equation of rank at most 2W+1 whose exponent word is
+  recoverable from the normalized tuple, so the imported QUALITATIVE
+  finiteness is replaceable by ESS Theorem 1.1's coefficient-uniform
+  COUNT -- an explicit closed form for the number of bounded-bank
+  anchor pairs on any divergent orbit. Counts, does not locate:
+  heights, moving banks, and pd transfer stay open. Tier-0; candidate
+  proof awaiting adversarial audit.
 tags: []
 sources: []
 status: open

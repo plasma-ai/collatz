@@ -2,14 +2,13 @@
 name: spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence
 desc: |
   Five exact-integer/Boolean legs: live-row fidelity for every row the
-  lead cites (fifteen tier-pinned carrying rows, ten quoted
-  rows); the two direction-law premises (the ghost ray's strict
-  divergence from size 4, the three closed T_{-1} cycles with
-  their exact tree census at the certified counting exponent);
+  lead cites (fifteen tier-pinned carrying rows, ten quoted rows); the
+  two direction-law premises (the ghost ray's strict divergence from
+  size 4, the three closed T_{-1} cycles with their exact tree census);
   the corrected universal-companion truth table and concrete
-  some-companion countermodel;
-  the Type-M ceiling dichotomy over the enumerated offset range;
-  and the surviving ray at each checked finite modulus.
+  some-companion countermodel; the Type-M ceiling dichotomy over the
+  enumerated offset range; and the surviving ray at each checked finite
+  modulus.
 tags: []
 sources: []
 created: 2026-07-30T06:50:39Z

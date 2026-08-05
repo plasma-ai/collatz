@@ -1,7 +1,12 @@
 ---
 name: g1_tower/L578_clearance_financing_cap/evidence/verify/README
 title: L578 independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L578 attack harness: the exact rerun
+  command, structural disjointness from the frozen author evidence
+  (anchor-to-anchor batch map, window values from 3^t 2^(d-t) m - 1,
+  direct all-later-anchor clearances), the per-leg mutation failing
+  inputs, and the realized O = 0 positive-clearance boundary window.
 tags: []
 sources: []
 created: 2026-07-29T23:41:42Z

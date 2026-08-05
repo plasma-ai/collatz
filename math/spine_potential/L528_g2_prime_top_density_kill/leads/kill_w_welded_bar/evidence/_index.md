@@ -27,3 +27,9 @@ through j = 16, and runs the duplicate-values control (block j = 8
 duplicated breaks the cap).
 
 ***
+
+probe.py rebuilds the geometric-tower realizer from its design and
+certifies the welded bar's block arithmetic by exact sixth-power
+comparisons; FORMULATION freezes the probe's terms against the KILL-W
+boundary. Committed outputs carry zero evidentiary weight; re-run
+`python3 probe.py` and require exit 0.

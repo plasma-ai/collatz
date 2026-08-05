@@ -1,16 +1,14 @@
 ---
 name: g2_divergence/L419_coset_minimum_reduction/routes/planted_sunit_avoidance
 desc: |
-  Dead route (graved at the owning front's adoption pass): the
-  premise -- the anomalous small-value supply of the coset family
-  is exhaustively the planted two-term S-unit orbit -- is refuted
-  by the route's own declared kill condition, fired and re-verified
-  at A,K <= 12: 317 of 1126 coset minima below D/(8I) are unplanted
+  Dead route: the premise -- the coset family's anomalous
+  small-value supply is exhaustively the planted two-term S-unit
+  orbit -- is refuted by the route's own declared kill condition at
+  A,K <= 12: 317 of 1126 coset minima below D/(8I) are unplanted
   (unconditional witness m = 35 at D = 18659, 2-3-free), so
   bounding the planted family bounds nothing about the windowed
-  coset minimum. The A,K <= 8 survival is small-sample (few minima
-  clear D/(8I) there at all). Brick: the probe's exact witnesses.
-  Reopening condition on the card.
+  coset minimum. The A,K <= 8 survival is small-sample. Brick: the
+  probe's exact witnesses; reopening condition on the card.
 tags: []
 sources: []
 status: dead

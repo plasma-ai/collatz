@@ -1,7 +1,14 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/evidence/scale_audit
 title: Scale audit of the corrected escape estimate
-desc: ...
+desc: |
+  Audit prose for the corrected escape estimate's reach, not the truth
+  of a uniform fiber theorem: for L = 2^b - 1 with b >= 18 the
+  guaranteed exponent is too weak whenever s <= 32 b(b-1), so the
+  Fourier triangle argument fails below a modulus bit-length computed
+  exactly by scale_audit.py at the corner's cube dimension — a
+  large-modulus regime absent from the survey sketch's pricing, which
+  a fixed-k decomposition alone would not remove.
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z

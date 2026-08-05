@@ -3,18 +3,16 @@ name: spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeli
 desc: |
   Definition-first exact kill of the j=8 area-3 branch: all
   8*C(665,3) = 390,339,040 formal signed three-seam configurations at
-  convergent level j = 8 scanned against D_8 = 2^1054 − 3^665 --
-  388,578,112 non-wrap via an exact 2+1 lookup in 877,812 queries (all
-  1,328 signed increments distinct mod |D_8|), 1,760,928 wrap directly
-  -- ZERO divisibility survivors, coverage counters summing to the
-  full census, 2,003 word-rebuild comparisons mismatch-free. Includes
-  the falsified-and-retracted fixed-unit wrap identity's audit driver
-  (exits 1 as documented; the retraction is part of the record). Three
-  planted controls (planted_hit, drop_wrap, bad_wrap_scale) exit 1.
+  convergent level j = 8 scanned against D_8 = 2^1054 − 3^665 — ZERO
+  divisibility survivors, coverage counters summing to the full
+  census, 2,003 word-rebuild comparisons mismatch-free. Includes the
+  falsified-and-retracted fixed-unit wrap identity's audit driver
+  (exits 1 as documented; the retraction is part of the record) and
+  three exit-1 planted controls.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z
-updated: 2026-07-30T17:46:02Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill
@@ -31,17 +29,13 @@ updated: 2026-07-30T17:46:02Z
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/j8_formula_audit_output.json|j8_formula_audit_output.json]]: The recorded falsification: status fail, one D1/direct-rho mismatch at a wrap-seam sample (seams 239, 414, 665).
 
-[[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/j8_subtorus_classification|j8_subtorus_classification]]: The definition-first reduction note for the j = 8 area-3 kill: every
-one of 8*C(665,3) = 390,339,040 formal signed three-seam
-configurations at convergent level j = 8 has nonzero rho residue
-modulo D_8 = 2^1054 − 3^665 — zero survivors. The classification
-evaluates the literal Bohm-Sontacchi numerator under seam moves (no
-candidate D1 collapse consumed): 388,578,112 non-wrap triples by an
-exact 2+1 lookup in 877,812 queries (the 1,328 signed increments are
-pairwise distinct mod |D_8|), 1,760,928 wrap triples by the exact
-wrap-rescaling formula; disjoint censuses summing to the full count;
-2,003 direct word-rebuild comparisons mismatch-free. Carries the
-retraction of the falsified fixed-unit wrap identity. Exact finite
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/j8_subtorus_classification|j8_subtorus_classification]]: Reduction note for the definition-first j = 8 area-3 kill: every
+one of 390,339,040 signed three-seam configurations has nonzero rho
+residue mod D_8 = 2^1054 − 3^665 — zero survivors. The
+classification evaluates the literal Bohm-Sontacchi numerator under
+seam moves: non-wrap triples by an exact 2+1 lookup, wrap triples
+by the wrap-rescaling formula, censuses summing to the full count.
+Carries the fixed-unit wrap identity's retraction. Finite
 computation at j = 8 only.
 
 ***

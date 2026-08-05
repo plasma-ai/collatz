@@ -1,27 +1,19 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification
 desc: |
-  The moving-conductor start-side moment survives only in quenched or
-  stratified form: on exhaustive finite populations (odd starts to
-  2^22, 14 crossings, certified dyadic brackets) the annealed and
-  quenched per-crossing exponents separate exactly (~2.69 vs ~12.5
-  bits in the upper-half cohort), the certified annealed mean
-  E[1/L_r] exceeds 46^(-r) from r = 7 on, and survivor-conditioned
-  lag-1 prime recycling is ZERO at 9 of 12 tested primes (strong
-  suppression, not independence; unconditional one-point frequencies
-  sit at 1/p, not 1/(p-1)). A plain-moment decay target of > 5.52
-  bits per crossing therefore fails at toys as posed, while a
-  smooth-stratum refutation of the decay lemma also does not follow:
-  it would need a hard conductor cap (5^100 is 5-smooth and exceeds
-  (2^71)^3), the survivor-conditioned smoothness probability, and a
-  two-sided fiber bound at the actual signed target. The honest pose
-  is stratified: P_x(log2 L_r <= y r) <= 2^(-g(y) r) plus a
+  The MCLD start-side moment survives only quenched or stratified:
+  annealed and quenched per-crossing exponents separate exactly on
+  exhaustive populations, the annealed mean E[1/L_r] exceeds 46^(-r)
+  from r = 7, and conditioned lag-1 prime recycling is ZERO at 9 of
+  12 primes. A plain-moment decay target fails at toys, but a
+  smooth-stratum refutation of the decay lemma also does not follow.
+  Honest pose: P_x(log2 L_r <= y r) <= 2^(-g(y) r) plus a
   smooth-moduli multiplicity input. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T01:40:00Z
-updated: 2026-08-01T01:47:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification
@@ -29,15 +21,13 @@ updated: 2026-08-01T01:47:30Z
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/evidence/_index|evidence/]]: moment_probe.py: certified dyadic brackets for annealed vs quenched
-conductor-lcm exponents over exhaustive odd-start populations
-(--max-x 4194304 --max-r 14 reproduces the recorded rows).
+conductor-lcm exponents over exhaustive odd-start populations.
 mixing_probe.py: exact one-point and lagged two-point conductor-hit
 counts at twelve primes, with and without crossing-survival
-conditioning ([2^19, 2^20) exhaustive). dickman_audit.py: exact
-controls for the two gaps between a principal-moment floor and a
-refutation (--smooth-exponent 100). dickman_audit.md: the audit
-prose. Integer-only decisions; all scripts exit 0 from this
-location.
+conditioning. dickman_audit.py: exact controls for the two gaps
+between a principal-moment floor and a refutation.
+dickman_audit.md: the audit prose. Integer-only decisions; all
+scripts exit 0 from this location.
 
 ***
 

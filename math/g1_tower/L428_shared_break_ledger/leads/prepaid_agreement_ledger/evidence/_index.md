@@ -29,3 +29,10 @@ residue exhaustion, and both controls (center-sign flip on a
 supercritical witness; two-digit spend mutation fails at m = 15).
 
 ***
+
+The pack freezes P2 in FORMULATION before execution; probe.py
+exhausts every odd start below 2^16 with exact integers, checking the
+affine window law, center sign, spend and prepayment laws, and the
+flagship residue exhaustion; output.json and deep_output.json record
+the four-hop and eight-hop window censuses. Both controls must fire
+for a run to count.

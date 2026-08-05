@@ -1,7 +1,14 @@
 ---
 name: g1_tower/L601_tape_infinitude_form/evidence/verify/README
 title: L601 independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L601 attack harness: the exact
+  bounded rerun commands, structural disjointness (closed cylinder
+  residues from C_N and O_N against the author's bit-toggling lift),
+  what each leg establishes — the proposition's boundary cases with
+  the naive-form fence's exact witness, and the ramp-and-reset
+  quantifier fence against weakening H1 — plus both negative
+  controls.
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z

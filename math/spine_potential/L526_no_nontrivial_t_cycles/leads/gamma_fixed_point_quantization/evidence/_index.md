@@ -35,3 +35,8 @@ counts, rotation quantum) with its elementary group-action proof.
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/gamma_fixed_point_quantization/evidence/symmetry_deepening.py|symmetry_deepening.py]]: ...
 
 ***
+
+Two exact probes with their prose companions: the quantization battery
+beside the lemma-shaped formulation note, and the symmetry-deepening
+engine beside the dihedral-kill note. Committed logs are provenance
+only — re-run the scripts; exit 0 is green.

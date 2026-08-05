@@ -1,18 +1,15 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/three_gap_rotation_port
 desc: |
-  Dead: the naive three-distance port of the displacement demand --
-  "the universal ladder near the window is locally an {n alpha}
-  ruler, the target progression is a rotation, zero-avoidance is
-  Slater-decidable" -- fails on exact data: the ladder's rank
-  increments across one window vary 233 to 1 (no single rotation
-  exists), and its gap alphabet roughly doubles per octave (sizes
-  9, 23, 49, 102, 192, 385, 711 at successive heights), so no finite
-  interval-exchange model covers any fixed scale. Only a
-  band-renormalized, infinite-alphabet S-adic version remains, and no
-  published three-gap/Slater/bounded-remainder theorem covers that
-  class. Reopens only on a published S-adic three-gap theorem for
-  expanding alphabets. Tier 0.
+  Dead: the naive three-distance port of the displacement demand
+  fails on exact data — the ladder's rank increments across one
+  window vary 233 to 1, and its gap alphabet roughly doubles per
+  octave, so no finite interval-exchange
+  model covers any fixed scale. Only a band-renormalized,
+  infinite-alphabet S-adic version remains, and no published
+  three-gap/Slater/bounded-remainder theorem covers that class.
+  Reopens only on a published S-adic three-gap theorem for expanding
+  alphabets. Tier 0.
 tags: []
 sources: []
 status: dead

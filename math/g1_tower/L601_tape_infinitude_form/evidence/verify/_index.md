@@ -11,16 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L601_tape_infinitude_form/evidence/verify
 
 [[g1_tower/L601_tape_infinitude_form/evidence/_index|..]]
 
-[[g1_tower/L601_tape_infinitude_form/evidence/verify/README|README]]: The exact bounded rerun commands, the structural-disjointness
-rationale against the author route, and the named failing input of
-each leg.
+[[g1_tower/L601_tape_infinitude_form/evidence/verify/README|README]]: Run sheet for the independent L601 attack harness: the exact
+bounded rerun commands, structural disjointness (closed cylinder
+residues from C_N and O_N against the author's bit-toggling lift),
+what each leg establishes — the proposition's boundary cases with
+the naive-form fence's exact witness, and the ramp-and-reset
+quantifier fence against weakening H1 — plus both negative
+controls.
 
 [[g1_tower/L601_tape_infinitude_form/evidence/verify/l601_h1_weakening.py|l601_h1_weakening.py]]: The fence witness that "unbounded pd depths" cannot replace H1 in
 the iff: ramp schedules d_{i+1} = floor((5d_i+2)/3) reset to depth 2
@@ -41,16 +45,13 @@ least linearly; a shifted cylinder carry as the named failing input.
 [[g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_check_quantifiers.py|subkappa_check_quantifiers.py]]: The independent quantifier-model leg (residue-first enumeration, disjoint from the author's affine bit-lift): finite-tape roundtrips, the exact model instances separating eventually-always H1 from unbounded-but-not-H1 and the pd-free vacuity convention, and the saturation seeds; negative controls dictionary/tape/saturation/quantifier each exit nonzero (quantifier: singleton pd inventory {3} at K=4).
 
 [[g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_record|subkappa_record]]: A steward-filed, UNGRADED verdict on the commissioned sub_kappa
-subject and, as its designated plausible referent, L601's
-terminating-tape quantifier surfaces: refuted-as-stated — the
-commissioned name resolves to no object on the permitted pinned
-surfaces, the "pd times recur" label accepts a singleton pd
-inventory, and an isolated residue corruption changes every one-bit
-tally while the aggregate stays green. The finite-support
-realization, exact divergence transfer, TIF* equivalence, literal H1
-quantifier order, pd-free vacuity convention, and H1-implies-DIV*
-collapse were all re-derived and survived. No grading iteration ran;
-this record carries steward-filed standing only.
+subject and its plausible referent, L601's terminating-tape
+quantifier surfaces: refuted-as-stated — the name resolves to no
+pinned object, "pd times recur" accepts a singleton inventory, and
+a residue corruption leaves the aggregate green. The finite-support
+realization, divergence transfer, TIF* equivalence, H1 quantifier
+order, vacuity convention, and H1-implies-DIV* collapse survived
+re-derivation. No grading iteration ran.
 
 ***
 

@@ -3,14 +3,12 @@ name: g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class
 desc: |
   Lead (fence-grade): the class-level demand any fixed prime p | Delta
   forces at the corner is x-free -- b_A - S = Delta identically, so
-  closure gives S == b_A == 0 (mod d) for every d | Delta with x
-  cancelling exactly -- hence its whole exclusionary power is counting
-  against the admissible completion set, and the counting fails at
-  every depth: p = 17218217 ~ 2^24.04 is the only prime factor of
-  Delta below 2e8 (v_p = 1), one exhibited L575-admissible completion
-  family of size 2^28 surjects onto Z/p, and the reach bound
-  |R_k| <= 2^{72.345-k} puts the counting/sweep crossover at k ~ 48.3.
-  Surviving shape: a structural omission proof.
+  closure gives S == b_A == 0 (mod d) for every d | Delta -- its whole
+  power is counting against the admissible completion set, which fails
+  at every depth: p = 17218217 is the only prime factor of Delta below
+  2e8, an exhibited L575-admissible 2^28 family surjects onto Z/p, the
+  counting/sweep crossover at k ~ 48.3. Surviving shape: a structural
+  omission proof.
 tags: []
 sources: []
 status: open

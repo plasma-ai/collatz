@@ -23,3 +23,8 @@ standard-library exact check of the separating exhibit and L290's recorded
 certificates; prints every verified fact and exits 0 iff all checks pass.
 
 ***
+
+The dead route's obstruction-confirming probe, kept runnable so the
+verdict stays checkable: one stdlib engine verifying the separating
+exhibit and L290's recorded certificates with explicit runtime checks
+that raise — no assert nodes.

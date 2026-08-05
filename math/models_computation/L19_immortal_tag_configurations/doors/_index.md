@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:52:38Z
-updated: 2026-07-30T04:47:15Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/doors
@@ -19,13 +19,12 @@ updated: 2026-07-30T04:47:15Z
 
 [[models_computation/L19_immortal_tag_configurations/doors/minimal_programmable_extension/_index|minimal_programmable_extension/]]: Open door: the exact boundary between the 3n+1 instance and the
 Conway-programmable generalized family. What is the smallest
-extension of the exact Syracuse map that Conway-style
-constructions can program, and what obstruction separates the
-extensions below it? Bar (a): the object posed with both sides
-exact -- smallest programmed extension, obstruction below, first
-probe green -- filed per anatomy. Bar (b): honest closure -- the
-published boundary shown already tight against every extension
-axis the pose names, with anchors cited. Open.
+extension of the exact Syracuse map that Conway-style constructions
+can program, and what obstruction separates the extensions below
+it? Bar (a): the object posed with both sides exact -- smallest
+programmed extension, obstruction below, first probe green. Bar
+(b): honest closure -- the published boundary shown already tight
+against every extension axis the pose names.
 
 [[models_computation/L19_immortal_tag_configurations/doors/novelty_against_the_literature/_index|novelty_against_the_literature/]]:
 Open door: whether the two periodic words, or the observation that De Mol's

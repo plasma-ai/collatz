@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L618_depth_m_collapse_identity/evidence/verify/README
 title: L618 independent verifier
-desc: ...
+desc: Rerun instructions for the independent L618 verifier -- the harness audits a frozen commit with a route structurally disjoint from the author's (Euclidean-descent digit certification, balanced Bohm-Sontacchi evaluation, recursive path matchings, capped Stein gcds), imports no author code in its mathematical legs, and demonstrates every planted negative control.
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z

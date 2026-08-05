@@ -1,16 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence
 desc: |
-  Machine evidence for the reset-toll instrument and its ceiling:
-  the anchor frame and hop, L577(C)'s recursion, the local toll and
-  its exact-identity branch, the gap window, the global clearance
-  cone with the exact (x+1) transfer, the single-charge cone, the
-  reduction to L577(C) summed, the
-  telescope's consecutive-tail obstruction and its cofinal-subsequence
-  falsifier, and the H2 bridge through L577(E) -- plus two sharpness
-  families, the bank-sign counterinput, firing mutations, and the
-  grammar/creature controls. Exact int/Fraction; 16 legs, exit 0 =
-  green.
+  Machine evidence for the reset-toll instrument and ceiling: the
+  anchor frame and hop, L577(C)'s recursion, the local toll and
+  exact-identity branch, the gap window, the global clearance cone
+  with (x+1) transfer, the single-charge cone, the summed L577(C)
+  reduction, the telescope's consecutive-tail obstruction and
+  cofinal falsifier, and the L577(E) H2 bridge -- plus sharpness
+  families, the bank-sign counterinput, firing mutations,
+  grammar/creature controls. Exact int/Fraction; 16 legs, exit 0.
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z

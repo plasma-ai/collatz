@@ -1,7 +1,7 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/evidence/h1_derivation
 title: Candidate proof of the H1 obligation for the W_F skeleton
-desc: ...
+desc: Tier-0 candidate proof that the W_F skeleton word satisfies H1 in the eventually-always TENDING form -- greedy recovery clearances Q_j grow linearly (positive slope exactly because lambda < 5/3), late recovery anchors are the pd anchors, and the minimum pd depth ceil(Q_j/5) tends to infinity -- plus the exact stage-end excess bound E(N_j) >= j-3. Discharges only the H1 and excess obligations, not DIV*, factor complexity, or integer realizability.
 tags: []
 sources: []
 created: 2026-07-31T15:26:17Z

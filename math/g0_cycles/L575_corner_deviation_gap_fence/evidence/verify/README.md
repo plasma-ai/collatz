@@ -1,7 +1,7 @@
 ---
 name: g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/README
 title: L575 independent verification harness
-desc: ...
+desc: Rerun instructions for the independent L575 verifier -- the harness audits a frozen commit, imports no author module in its independent legs, runs the real legs plus every planted negative control, exhibits the statement-strength attack, and re-runs the frozen author evidence from committed bytes.
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z

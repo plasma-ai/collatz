@@ -1,6 +1,14 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall
-desc: ...
+desc: |
+  The relative_phase_wall page's engines (stdlib, exact; Delta is
+  never materialized): phase_wall.py — the rational-log certificate
+  for Delta > 2^(A-74), the weighted-binomial C(A,K) certificate, the
+  92-block data, and finite phase models, run with its controls by
+  run_all.py; phase_wall_extension.py — the four CONVERGE extensions;
+  three mutually independent re-derivations using disjoint log
+  decompositions; the (7,5) exemplar replay; and main.py
+  orchestrating the full battery.
 tags: []
 sources: []
 created: 2026-07-31T11:26:27Z
@@ -28,3 +36,10 @@ updated: 2026-07-31T11:26:27Z
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall/run_all.py|run_all.py]]: ...
 
 ***
+
+The wall's battery is deliberately redundant: the attack pair, the
+CONVERGE extensions, and two later fully independent implementations
+use disjoint logarithm decompositions and separate counting routes, so
+no shared series or code path can carry a common bug. main.py runs
+everything, including the verdict-flipping controls, into a temporary
+output tree.

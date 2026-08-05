@@ -10,37 +10,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-30T21:15:53Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
 
 [[g0_cycles/L372_area1_shell/_index|..]]
 
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse/]]: Open door (bar fixed before pricing): extend the convergent-cell
-shell mechanism to r distinct signed unit seams through the r-free
-staircase cover (Cond_r) plus, at Cond_r-failing levels, a usable
-depth collapse UC_mS -- the depth-m determinant identity is exact
-and its gcd clause is EXACTLY cross-conductor coprimality (no new
-information), so the whole open content is Archimedean: a proved
-size bound on the normalized collapse. First rung r = 3. The
-depth-free frame rule is proved at the whole close-or-kill horizon
-(candidate, tier 0): the exact rule at j = 8, the shared-threshold
-rule at j = 10..13, and bar item 4's conditional uniform selector
-(hypotheses (W)/(G)/coprimality; H4 deleted) with its proved size
-package, the finite range decided to j = 117, the fixed-horizon and
-low-run renewal theorems, and the L328-route wall isolating the
-residue -- restated 2.10 as the exact demand set HR ∧ WR ∧ CP
-(demand_set.md) with HR a ladder-growth/geometric-gap demand
-(hr_geometric_gap.md; the average form refuted by exact witness);
-the exact base tables close
-j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
-named rung, met at candidate by Theorem M21-X (mixed_rung.md: the
-adjacent carries coalesce to one binomial defect before the Wronskian;
-bar 7's audit outstanding); the magnitude-3
-partition is cycle-vacuous. Promoted from
-L576's area_r_staircase_cover lead; its research record is kept
-whole below.
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse/]]: Open door (bar fixed before pricing): extend the shell mechanism to
+r distinct signed unit seams via the r-free staircase cover (Cond_r)
+plus a usable depth collapse UC_mS at Cond_r-failing levels; the
+open content is purely Archimedean. First rung r = 3. Depth-free
+frame rule proved at the close-or-kill horizon (candidate, tier 0;
+exact demand set HR ∧ WR ∧ CP); finite range decided to j = 117;
+mixed 2+1 rung met at candidate (Theorem M21-X); magnitude-3
+partition cycle-vacuous.
 
 [[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound/]]:
 Open door: G0 as a gcd UPPER bound. A fibration lemma sends every word at cell
@@ -58,18 +42,13 @@ a Stewart-grade input; the deepest known prime (17218217 | D_43, full rank) sits
 seven orders below the threshold at its own level.
 
 [[g0_cycles/L372_area1_shell/doors/two_defect_frontier/_index|two_defect_frontier/]]: Open door (bar stated): extend the shell exclusion to the metric
-area-2 shell. The two-distinct-unit-defect leg's dossier (L576)
-is CANDIDATE-REPAIRED, audit pending: Lemma SZ re-derived at the
-exact integer predicates 49 q_{j+1} / 16 q_{j+1} after the
-commissioned audit refuted the old 3.47/2.47 margins (exact
-0.003433 deficit). The magnitude-2 single-defect leg is LANDED at
-every magnitude as L587 (candidate proof, tier-1 inputs only,
-letter-invalid hence cycle-vacuous above magnitude 1). The live
-frontier is the independent audit of the repaired dossier; the
+area-2 shell. The two-distinct-unit-defect leg's dossier (L576) is
+CANDIDATE-REPAIRED, audit pending (Lemma SZ re-derived at exact
+integer predicates); the magnitude-2 single-defect leg is LANDED as
+L587. Live frontier: independent audit of the repaired dossier; the
 r >= 3 family is re-classified by the area_r_usable_depth_collapse
-door (promoted from the area_r_staircase_cover lead). The recorded
-4-term S-unit premise and the 92.8/76.0 percent split are repaired
-as unsupported.
+door. The 4-term S-unit premise and 92.8/76.0 split are repaired as
+unsupported.
 
 ***
 

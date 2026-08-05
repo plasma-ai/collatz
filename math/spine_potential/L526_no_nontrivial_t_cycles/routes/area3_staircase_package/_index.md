@@ -1,15 +1,13 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package
 desc: |
-  Open route: the area-3 stratum's partition dossier plan -- the
+  Open route: the area-3 stratum's partition dossier plan — the
   single-seam magnitude-3 partition is RETIRED as a cycle obligation
-  (letter-invalid whole, L587's row; its formal-shell dossier stays
-  available but buys no cycle ground), the unit-plus-magnitude-2
-  partition carries the letter-valid content (exact two-family
-  classification now on the area_r_usable_depth_collapse door), and
-  the three-units partition reduces exactly on that door
-  (U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
-  the semiconvergent extension as the stratum's sharpenings. Lead
+  (letter-invalid whole, L587's row), the unit-plus-magnitude-2
+  partition carries the letter-valid content, and the three-units
+  partition reduces exactly on the area_r_usable_depth_collapse door
+  (U_3 <== Cond_3 OR UC_mS OR B_3); the staircase-span law and the
+  semiconvergent extension are the stratum's sharpenings. Lead
   language throughout.
 tags: []
 sources: []

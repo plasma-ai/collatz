@@ -2,18 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window
 desc: |
   The 2-adic cyclotomic-Hankel window: the instrument is a LOCATED
-  PRINT -- Rochev 2011 Theorem 1.1 (Izv. Math. 75:1, 177-221) is
-  already p-adic and m-point, so nothing remains to transpose -- and
-  the window is computed: the lower threshold tau > tau_0 ~ 0.5835
-  sits below the corridor start 0.6309, so the window contains the
-  whole corridor. Candidate rung, conditional on the Rochev import
-  (statement primary-verified, proof unaudited) and the frozen R1(a)
-  carrier. The closure in fact covers the whole positive quadrant --
-  the corridor is DIV*, which the tape-form target does not consume.
-  The wall is now the measured period perimeter (the perimeter
-  lead). Measure honesty: Rochev's measure is weaker than every
-  polynomial bound, so the extension over R1(b)'s half is
-  qualitative only.
+  PRINT -- Rochev 2011 Theorem 1.1 is already p-adic and m-point --
+  and the computed window contains the whole corridor, indeed the
+  whole positive quadrant. Candidate rung, conditional on the Rochev
+  import (statement primary-verified, proof unaudited) and the frozen
+  R1(a) carrier. The wall is the measured period perimeter; Rochev's
+  measure is weaker than every polynomial bound, so the R1(b)
+  extension is qualitative only.
 tags: []
 sources: []
 status: open

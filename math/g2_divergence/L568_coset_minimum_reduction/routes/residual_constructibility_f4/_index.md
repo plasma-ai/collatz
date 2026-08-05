@@ -2,15 +2,13 @@
 name: g2_divergence/L568_coset_minimum_reduction/routes/residual_constructibility_f4
 desc: |
   Open route (lead): the [PH]-residual's arithmetic half is
-  constructible — covering-tradition CRT/lattice stacking manufactures
-  h = 1 resonant members of the conductor family (measured witnesses
-  at (Δ,S) = (279,440) and (2697,4070), both C_π-surviving), so
+  constructible — covering-tradition CRT/lattice stacking
+  manufactures h = 1 resonant members of the conductor family, so
   resonance-scarcity is no safety and the re-pose's weight rests on
-  order recovery. The F4 test: Pocklington-certified ord_{M_π}(2) on
-  the smallest constructible stacked witnesses — recovery gives the
-  first h = 1 adversarial datum, non-recovery a new falsification
-  family; either outcome converts the blueprint from construction to
-  calibration.
+  order recovery. The F4 test: Pocklington-certified ord_{M_π}(2)
+  on the smallest stacked witnesses — recovery gives the first
+  h = 1 adversarial datum, non-recovery a new falsification family;
+  either outcome converts construction to calibration.
 tags: []
 sources: []
 status: open

@@ -2,15 +2,12 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/pushforward_dilation_ladder/evidence
 desc: |
   Machine evidence for the pushforward_dilation_ladder lead: main.py
-  drives four stdlib-only exact-arithmetic engines (the corrected
-  ladder + corner factor-mismatch certificate with the analogue
-  battery and mandatory controls; the weight-agnostic wall with the
-  m = 5 cousin-rig counter-models; the scarcity currency pre-kill;
-  and the independent third implementation of the certificate with
-  the formal free-ring identity proofs and the
-  instrument-inside-the-class interpretation). Expected terminal
-  line: status=pass. Run outputs land in output/ (git-ignored,
-  regenerate-on-demand).
+  drives four stdlib-only exact-arithmetic engines — the corrected
+  ladder and corner factor-mismatch certificate with the analogue
+  battery and mandatory controls, the weight-agnostic wall with the
+  m = 5 cousin-rig counter-models, the scarcity currency pre-kill,
+  and the independent third implementation with the free-ring
+  identity proofs. Expected terminal line: status=pass.
 tags: []
 sources: []
 created: 2026-07-31T19:05:00Z

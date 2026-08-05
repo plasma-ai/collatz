@@ -3,13 +3,12 @@ name: models_computation/L19_immortal_tag_configurations/doors/minimal_programma
 desc: |
   Open door: the exact boundary between the 3n+1 instance and the
   Conway-programmable generalized family. What is the smallest
-  extension of the exact Syracuse map that Conway-style
-  constructions can program, and what obstruction separates the
-  extensions below it? Bar (a): the object posed with both sides
-  exact -- smallest programmed extension, obstruction below, first
-  probe green -- filed per anatomy. Bar (b): honest closure -- the
-  published boundary shown already tight against every extension
-  axis the pose names, with anchors cited. Open.
+  extension of the exact Syracuse map that Conway-style constructions
+  can program, and what obstruction separates the extensions below
+  it? Bar (a): the object posed with both sides exact -- smallest
+  programmed extension, obstruction below, first probe green. Bar
+  (b): honest closure -- the published boundary shown already tight
+  against every extension axis the pose names.
 tags: []
 sources: []
 status: open

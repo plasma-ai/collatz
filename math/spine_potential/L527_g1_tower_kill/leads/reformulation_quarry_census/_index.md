@@ -2,15 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/reformulation_quarry_census
 desc: |
   The graded census of foreign reformulation candidates for the tower
-  kill: what each printed problem family offers, why it does or does
-  not transport, and the standing empties -- the Erdos-ternary
-  difficulty bar, the conjugacy inventory pinned to primaries, the
-  Furstenberg times-2-times-3 category void on Z_2 with its exact
-  reopening condition (confirmed unfilled), the wrong-completion
-  genres, the tape-form voids (Cobham type mismatch, spacetime CA
-  rigidity, two-valuation logic, zero-set rigidity), the Siegel
-  F_{2,3} frame dictionary with its refuted import direction, and the
-  re-confirmed absence of any foreign clause-(ii) supplier.
+  kill: what each printed family offers, why it transports or not,
+  and the standing empties — the Erdos-ternary difficulty bar, the
+  conjugacy inventory pinned to primaries, the Furstenberg
+  times-2-times-3 category void on Z_2 with its reopening condition
+  unfilled, the wrong-completion genres, the tape-form voids, the
+  Siegel F_{2,3} frame dictionary with its refuted import direction,
+  and no foreign clause-(ii) supplier.
 tags: []
 sources: []
 status: open

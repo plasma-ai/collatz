@@ -4,9 +4,8 @@ desc: |
   The 2-adic Tschakaloff transposition, filed durably as a candidate:
   Zudilin's completion-agnostic approximants transpose to Q_2 with the
   same golden window, and the Collatz pair (3,2) sits INSIDE it
-  (ω₂ = log₂3 < 144/89 at shift β = 3/5; certificates 3^5 < 2^8,
-  3^89 < 2^144; 30/30 exact valuation identities, margin signs and the
-  q1-clearing mutation all machine-checked). Candidate only: the
+  (ω₂ = log₂3 < 144/89 at shift β = 3/5; 30/30 exact valuation
+  identities and the controls machine-checked). Candidate only: the
   cut_criterion_wall fence stands (ladder-exactness; no +1 site); the
   fresh-context verification of the transposition is the R2 event, its
   audit commissioning the front's.

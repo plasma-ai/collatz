@@ -23,3 +23,8 @@ identity with the gcd(A,K) = 1 qualifier and control protocol.
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/bilinear_gcd_strip/run.log|run.log]]: ...
 
 ***
+
+One probe run against a formulation fixed before probing, per the
+experiment discipline: the bilinear identity checks, the planted
+corrupted-H control, and the determinant-strip corollary. The
+committed log is provenance only — re-run the probe.

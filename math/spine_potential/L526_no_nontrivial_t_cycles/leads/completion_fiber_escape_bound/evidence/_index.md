@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z
-updated: 2026-08-01T01:47:30Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/evidence
@@ -20,7 +20,13 @@ updated: 2026-08-01T01:47:30Z
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/evidence/escape_probe.py|escape_probe.py]]: ...
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/evidence/scale_audit|scale_audit]]: ...
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/evidence/scale_audit|scale_audit]]: Audit prose for the corrected escape estimate's reach, not the truth
+of a uniform fiber theorem: for L = 2^b - 1 with b >= 18 the
+guaranteed exponent is too weak whenever s <= 32 b(b-1), so the
+Fourier triangle argument fails below a modulus bit-length computed
+exactly by scale_audit.py at the corner's cube dimension — a
+large-modulus regime absent from the survey sketch's pricing, which
+a fixed-k decomposition alone would not remove.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/evidence/scale_audit.py|scale_audit.py]]: ...
 

@@ -3,16 +3,13 @@ name: g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_record
 title: Terminating-tape quantifier audit — steward-filed record (ungraded)
 desc: |
   A steward-filed, UNGRADED verdict on the commissioned sub_kappa
-  subject and, as its designated plausible referent, L601's
-  terminating-tape quantifier surfaces: refuted-as-stated — the
-  commissioned name resolves to no object on the permitted pinned
-  surfaces, the "pd times recur" label accepts a singleton pd
-  inventory, and an isolated residue corruption changes every one-bit
-  tally while the aggregate stays green. The finite-support
-  realization, exact divergence transfer, TIF* equivalence, literal H1
-  quantifier order, pd-free vacuity convention, and H1-implies-DIV*
-  collapse were all re-derived and survived. No grading iteration ran;
-  this record carries steward-filed standing only.
+  subject and its plausible referent, L601's terminating-tape
+  quantifier surfaces: refuted-as-stated — the name resolves to no
+  pinned object, "pd times recur" accepts a singleton inventory, and
+  a residue corruption leaves the aggregate green. The finite-support
+  realization, divergence transfer, TIF* equivalence, H1 quantifier
+  order, vacuity convention, and H1-implies-DIV* collapse survived
+  re-derivation. No grading iteration ran.
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z

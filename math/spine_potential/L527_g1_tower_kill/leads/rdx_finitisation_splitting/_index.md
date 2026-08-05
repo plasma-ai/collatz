@@ -1,43 +1,33 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting
 desc: |
-  The finitisation step of the SUST instrument named exactly and its
-  positional face closed: (S) ⟺ (S_tail) ∧ RDX (candidate proof), and
-  word-level RDX is FALSE by the burst–cooldown witness w* — an explicit
-  parity word with DIV*, every anchor pd, dips Q ≤ 2 infinitely often,
-  unbounded high-clearance episodes, and every positional corpus law
-  satisfied, its finite prefixes realized by genuine integer orbits.
-  Consequence: a finitisation proof must consume ν(w)-integrality on the
-  DIV* ∧ ¬H1(episode-unbounded) word class; RDX-TIF is a second
-  Bernstein–Lagarias slice, disjoint from TIF*'s. The steering lemma
-  (frontier-digit identity + two-gap freedom) prescribes one realizer
-  digit per cycle inside the class: explicit enemy words with
-  non-integer, even 2-adically irrational, realizers at candidate level,
-  and the S3 decision-robustness bar — any RDX proof must consume the
-  rigid stretches uniformly.
+  The SUST finitisation step named exactly: (S) ⟺ (S_tail) ∧ RDX
+  (candidate proof), and word-level RDX is FALSE by the burst–cooldown
+  witness w*, an explicit DIV* word meeting every positional corpus
+  law — so a finitisation proof must consume ν(w)-integrality on the
+  DIV* ∧ ¬H1 class, and RDX-TIF is a second Bernstein–Lagarias slice
+  disjoint from TIF*'s. The steering lemma prescribes a realizer digit
+  per cycle: enemy words with 2-adically irrational realizers, and the
+  S3 decision-robustness bar.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T09:20:00Z
-updated: 2026-07-30T13:27:35Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/evidence/_index|evidence/]]: The independent burst–cooldown witness probe: wstar_probe.py rebuilds
-the three-cycle w* prefix from its schedule in exact integers, checks
-strict anchor-score descent, the R-A ledgers, the dip/episode clearance
-pattern, realizes the 1782-bit cylinder lift and follows its true orbit
-to termination verifying every designed anchor's global pd status and
-clearance class, and fires the two structural mutation controls
-(cooldown gap 29 -> 27; delete-cooldown). steering_probe.py checks the
-frontier-digit identity against the independent cylinder residue,
-builds the 9-cycle steered word with alternating digit prescriptions
-(all verified off the residue, both gap branches exercised), and fires
-the gap-27 mutation. main.py runs both and exits 0 iff every decisive
-check is green.
+[[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/evidence/_index|evidence/]]: Independent exact-integer probes of the burst–cooldown witness:
+wstar_probe.py rebuilds the three-cycle w* prefix, realizes the
+1782-bit cylinder lift, follows the true orbit to termination
+verifying each anchor's pd and clearance class, and fires two
+mutation controls; steering_probe.py checks the frontier-digit
+identity off the independent residue and builds the 9-cycle steered
+word, firing its own mutation. main.py runs both; exit 0 iff every
+decisive check is green.
 
 ***
 

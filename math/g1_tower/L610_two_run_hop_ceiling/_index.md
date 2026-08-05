@@ -5,10 +5,10 @@ desc: |
   hop with both endpoint mantissas <= M has bank length
   d <= 9.4e13·ln max(M,2) for M <= 10^100, and d <= Psi_0(M) with no
   range restriction — a displayed effective form of L580(a)'s
-  bounded-endpoint face, gap hypothesis deleted, every L591-consuming
-  display an explicit conditional on repaired L591(A.4)/(C.2)/(C.3);
-  plus the single-sided low-landing source-bank floor at kappa = 1 and
-  the C→T value-transfer lemma behind T-side uses of L29(i). Map: T.
+  bounded-endpoint face, gap hypothesis deleted, L591-consuming
+  displays explicitly conditional on repaired L591(A.4)/(C.2)/(C.3);
+  plus the kappa = 1 single-sided source-bank floor and the C→T
+  value-transfer lemma behind T-side L29(i) uses. Map: T.
 tags: []
 sources: []
 id: L610

@@ -4,11 +4,11 @@ desc: |
   Reformulation entry (direction: STRONGER; bridge: Morse-Hedlund,
   elementary). The complexity floor p_{bits(nu(w))}(n) >= n+1 for every
   H1 word implies the tracked-integrality frontier's minimal form and
-  also kills rational seeds. Machine datum: the tower word has minimal
-  input complexity p(n) = n+1 while bits(nu(w*)) shows maximal 2-kernel
-  F2-rank at every level and full p(n) = 2^n through n = 9 — maximal
-  complexity amplification. The regularity lane's polarity inverts;
-  identification lanes are dead; the floor is the live pose.
+  also kills rational seeds. Machine datum: the tower word pairs
+  minimal input complexity p(n) = n+1 with maximal amplification in
+  bits(nu(w*)) — full p(n) = 2^n through n = 9. The regularity lane's
+  polarity inverts; identification lanes are dead; the floor is the
+  live pose.
 tags: []
 sources: []
 status: open

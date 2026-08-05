@@ -1,7 +1,13 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/verify/HARNESS_NOTES
 title: Lot 1 independent harness
-desc: ...
+desc: |
+  How to run the structurally disjoint verification harness
+  (verify_lot1.py) — backward-generated honest hops, the autonomous
+  anchor recurrence, exhaustive max-plus recursion, suffix-score
+  dynamic programming — and the catalogue of inputs that make each
+  leg fail, from the exclusive reset/carry counterexample to the
+  seed-4 tiling boundary.
 tags: []
 sources: []
 created: 2026-07-30T13:34:09Z

@@ -1,54 +1,34 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle
 desc: |
-  The pointwise carry non-stabilisation principle (NSP) stated claim-shaped on
-  the unit-gap family, with both built-in controls; a first proved class by a
-  new instrument; and the corrected target certified nonempty. THEOREM U: the
-  universal pair-balance collapse nu(W_mu(xi)) = -269/115 - (2/27) T_xi(128/243)
-  for EVERY binary word xi, with T_xi the +-1 generating value; injective in xi;
-  the Thue-Morse collapse is its fixed-point instance, and the (D,m) family its
-  letter-scaled instance. THEOREM 2: the self-contained Pade/doubling pinch for
-  P(128/243) not in Q_2-rationals. THEOREM 3: infinite binary support on the
-  shifted-Thue-Morse-tail class -- honestly placed as ground the filed
-  repetition mechanism already reaches. THEOREM U2: any enemy seed in the
-  pair-balanced class is 3 mod 4, at most one enemy word per integer, no
-  eventually periodic member realizes any integer, and a deterministic peel
-  machine-excludes every seed up to 10^6. LEMMA M: bounded square period in xi
-  transports to bounded repetition demand in mu(xi), so THEOREMs A/E/V are
-  provably silent there. THEOREM W: the regular paperfolding word has all
-  square periods <= 7 (self-contained), so mu(pf) is a 2-automatic aperiodic
-  admissible code with the repetition-demand mechanism (THEOREMs A/E/V)
-  provably silent on it — though the equal-factor collision face fires on it
-  (E = infinity), so the page has no completed target off the collision
-  face — with exact seed
-  -269/115 - (2/27) T_pf(128/243), T_pf(z) = 1/(1+z^2) + z T_pf(z^2): the
-  corrected NSP target is nonempty and named, and the truncation route to it
-  provably fails, leaving an exact Pade order/height bar. All candidate/tier 0.
+  The pointwise carry non-stabilisation principle (NSP), claim-shaped
+  on the unit-gap family; a first proved class by a new instrument
+  (THEOREM U's injective universal pair-balance collapse, the
+  Pade/doubling pinch, infinite support on shifted-TM tails);
+  enemy-seed exclusions, peel to 10^6; the corrected target
+  nonempty on the paperfolding word (repetition
+  mechanism provably silent, though the collision face fires;
+  truncation route fails, exact Pade order/height bar). All
+  candidate/tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T02:17:08Z
-updated: 2026-08-01T03:22:09Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilisation principle lead:
-the RESOLVE battery (397,513 exact checks -- THEOREM U's
-three-route seed identity on 14 words at three precisions, the
-injectivity valuation 2 + 7 n0, THEOREM U2's peel excluding every
-seed <= 10^6, THEOREM W's paperfolding invariants, LEMMA M's
-transport with the exhaustive {0,1}^12 pullback, the functional
-equation and truncation height table, and the Thue-Morse square
-kill spot-check); the two attack-side drivers (shared-nothing
-implementations of the deposit/product identities, the Pade order
-and doubled valuation, and the finite-prefix transport); and the
-convergence battery (the seed three ways from raw dynamics, the
-Pade data without the rationality hypothesis, shift transport,
-and the TM-square counter-finding). Every driver exits 0 = green;
-outputs committed beside each driver.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilisation principle: the
+RESOLVE battery (397,513 exact checks: THEOREM U's seed identity,
+injectivity, U2's peel, W's paperfolding invariants, LEMMA M's
+transport, truncation table, TM square kill); two shared-nothing
+attack drivers (deposit/product identities, Pade order/doubled
+valuation, finite-prefix transport); and the convergence battery
+(seed three ways, Pade data without rationality, shift transport,
+TM-square counter-finding). All drivers exit 0.
 
 ***
 

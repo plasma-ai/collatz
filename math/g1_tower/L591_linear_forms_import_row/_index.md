@@ -3,13 +3,12 @@ name: g1_tower/L591_linear_forms_import_row
 desc: |
   L591 (the explicit linear-forms import row, archimedean + 2-adic):
   three source-carried lower-bound theorems — the Matveev-lineage
-  archimedean carrier (Ddamulira–Luca–Rakotomalala arXiv 1707.07229v1,
-  §2 Thm 2), the Yu-lineage 2-adic bound (de Weger, CWI Tract 65,
-  Lemma 2.6, full printed constant table), and Bugeaud–Laurent's
-  sharper two-log 2-adic bound (JNT 61 (1996), Thm 3) — with
-  source-literal specializations, three consumer interfaces (C1–C3),
-  the degenerate-case ledger, and SHA-256 source pins. Consumed as
-  published; single-source import on each leg. Map: none consumed.
+  archimedean carrier (Ddamulira–Luca–Rakotomalala), the Yu-lineage
+  2-adic bound (de Weger, CWI Tract 65), and Bugeaud–Laurent's
+  sharper two-log 2-adic bound — with source-literal specializations,
+  three consumer interfaces (C1–C3), the degenerate-case ledger, and
+  SHA-256 source pins. Consumed as published; single-source import on
+  each leg. Map: none consumed.
 tags: []
 sources:
   - "M. Ddamulira, F. Luca, M. Rakotomalala, arXiv 1707.07229v1, §2, Theorem 2 (the Matveev-lineage quotation carrier; frozen copy pinned on this card: sha256 9af6c763…)"

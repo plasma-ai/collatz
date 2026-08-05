@@ -1,14 +1,13 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas
 desc: |
-  The transfer-gap complement classified: the margin trichotomy
-  (shell / strip / deep) crossed with increment periodicity and
-  factor entropy covers every DIV*-and-H1 word except two inhabited
-  cells (the strip entropy cell and the deep void) plus two priced
-  walls; the L614 saturation word is placed (Tschakaloff-reached,
-  band-to-digit-invisible, no third mechanism needed); two enemy
-  words with exact failure coordinates calibrate every instrument;
-  ring-1 elimination is closed to bookkeeping. Lead language
+  The transfer-gap complement classified: the margin trichotomy crossed
+  with increment periodicity and factor entropy covers every DIV*-and-H1
+  word except two inhabited cells (strip entropy cell, deep void) plus
+  two priced walls; the L614 saturation word is placed
+  (Tschakaloff-reached, band-to-digit-invisible, no third mechanism
+  needed); two enemy words with exact failure coordinates calibrate every
+  instrument; ring-1 elimination closed to bookkeeping. Lead language
   throughout.
 tags: []
 sources: []

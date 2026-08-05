@@ -2,22 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/carry_spectrum_gap_instrument
 desc: |
   Open lead: an exact oriented successor instrument for the carry
-  spectrum at the literal full modulus, and the class boundary it runs
-  into. F1a/F1b give the exact G presentation rho(w) = 3^(K-1) sum_s
-  G^(K q_(s+1) - A s) mod Delta with its exact single-site alphabet;
-  F1c derives the standard-word phase law from an adjacent-fraction
-  floor factorization, on-chain, replacing an outside-surface
-  dependency; F2 is the certificate reduction (positivity of every
-  oriented upper gap on the certified window implies no corner
-  closure); F3 is the half-spectrum theorem -- a unique exponent cut
-  answers exact successor/predecessor queries at every target with at
-  most 2^floor(A/2) + 2^ceil(A/2) stored states and no Cartesian
-  product, which is classical meet-in-the-middle transported to this
-  spectrum, still exponential at rate A/2 and far above the census
-  ceiling. F4 walls the quotient-blind kernel-phase compression class:
-  a query reading only the half list's full-modulus residue/Fourier
-  data and the target's characters is Delta-periodic, so it cannot
-  answer an integer successor query. Tier 0, author-recorded.
+  spectrum at the full modulus. F1: the exact G presentation of
+  rho(w) with single-site alphabet and standard-word phase law; F2:
+  the certificate reduction (positive oriented upper gaps imply no
+  corner closure); F3: the half-spectrum theorem —
+  meet-in-the-middle, still exponential at rate A/2; F4 walls the
+  quotient-blind kernel-phase compression class (Delta-periodic
+  queries cannot answer integer successors). Tier 0, author-recorded.
 tags: []
 sources: []
 status: open

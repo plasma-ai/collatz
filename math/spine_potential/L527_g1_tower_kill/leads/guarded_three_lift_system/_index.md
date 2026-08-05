@@ -2,15 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system
 desc: |
   A finite pass-density lower operator for guarded reverse Collatz
-  trees, rooted at a residue class mod 3^k: the three-lift device
-  keeps the ternary digit the single-integer rooting loses, the
-  saturated D3/exit registers undercount the exact guarded forest
-  (candidate proof), and exact rational Collatz-Wielandt certificates
-  enclose every finite truncation -- global rho = 1 carried only by
-  pass-free doubling components, every pass-carrying component
-  subcritical at every tested cap, with the caps rising in R.  The
-  exact obstruction to a uniform theorem: an R-to-infinity source of
-  high exit-clearance register mass.  Tier 0 throughout.
+  trees rooted at a residue class mod 3^k: three lifts keep the
+  ternary digit single-integer rooting loses, saturated D3/exit
+  registers undercount the guarded forest (candidate proof), and
+  rational Collatz-Wielandt certificates leave rho = 1 only on
+  pass-free doubling, every pass-carrying component subcritical at
+  each tested cap. A uniform theorem needs an R-to-infinity source
+  of high exit-register mass. Tier 0 throughout.
 tags: []
 sources: []
 status: open

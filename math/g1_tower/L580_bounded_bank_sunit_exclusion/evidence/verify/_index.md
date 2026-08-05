@@ -10,17 +10,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-07-29T23:44:48Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/evidence/_index|..]]
 
-[[g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/README|README]]: The exact re-run command -- including recreating the frozen
-pre-repair root via `git archive` -- the structural-disjointness
-rationale, the primary-source audit scope, and the mutation failing
-inputs.
+[[g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/README|README]]: Run sheet for the independent L580 attack harness: recreating the
+frozen pre-repair root for the citation-carriage leg, the exact
+rerun command, structural disjointness (backwards THEOREM U word
+generation, rescaled projective recovery), the mathematical
+Evertse-1984 audit, and the per-leg failing inputs.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/main.py|main.py]]: The structurally disjoint checker: generates exponent words backward
 from endpoints by solving THEOREM U for each preceding mantissa,

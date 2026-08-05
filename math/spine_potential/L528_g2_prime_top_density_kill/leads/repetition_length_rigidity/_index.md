@@ -1,45 +1,34 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity
 desc: |
-  Lead: repetition-length rigidity on the H2 face -- the finite,
-  effective form of L11(3)'s mechanism: j consecutive copies of a
-  parity block of length L force 2^{L(j-1)} | x_{k+L} - x_k. Refutes
-  the aggregate-clearance obstruction record's aperiodic enemy
-  grammar as an infinite object, kills every equality-corner member
-  with unbounded early squares, and re-aims the H2 enemy design
-  space into word complexity, where a measured density wall pinches
-  the corner against NT. A density-2/9 candidate c survives the
-  100,275-letter census with S0=906, but the proposed infinite
-  inventory proof has a false gap-sum lemma. It is finite evidence,
-  not an infinite law-affordable member. THEOREM V (candidate): the
-  varying-pattern fixed-point form of the law -- any occurrence
-  sequence with qL_sigma - D_sigma log2 3 - rho_j -> infinity forces
-  infinite binary support; overlap-free codes (Thue-Morse, excess
-  >= 5b/2 at b = 2^m) are INSIDE the reach, and the honest dividing
-  line is bounded repetition demand, not bounded exponent.
+  Repetition-length rigidity on the H2 face (L11(3), effective
+  form): j copies of a length-L parity block force
+  2^{L(j-1)} | x_{k+L} - x_k. Refutes the aperiodic enemy grammar as
+  infinite, kills unbounded-early-square members, re-aims H2 design
+  at word complexity. A density-2/9 candidate survives the census;
+  its inventory proof has a false gap-sum lemma. THEOREM V
+  (candidate), the varying-pattern form, forces infinite binary
+  support; the dividing line is bounded repetition demand, not
+  exponent.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:07:18Z
-updated: 2026-07-30T23:22:49Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/_index|evidence/]]: Machine evidence for the repetition-length rigidity lead: the law
-on 97k real repetitions with a sharpness control firing on every
-case; the enemy grammar's prefixes obeying the law with the exact
-crossover table; the 8^j | x+5 form with saturation; the
-member-family checks on four words; the early-square demo; the
-scans of the four dead constructions; the density-wall windows;
-and the candidate-member census (survivor_word.py: T-A no
-early squares on the 100,275-letter prefix, guarded S0 = 906
-affordability ranking on 78,401 stretches with 33 near-binding
-exact checks, family membership, and the (F) gamma/rho closure).
-The census uses guarded float ranking plus exact controls; every
-driver exits 0 = green.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/_index|evidence/]]: Machine evidence for repetition-length rigidity: the law on 97k
+real repetitions with firing sharpness control; the enemy
+grammar's prefixes with exact crossover table; the 8^j | x+5 form
+with saturation; member-family checks; the early-square demo; the
+four dead-construction scans; the density-wall windows; and the
+candidate-member census (survivor_word.py: the 100,275-letter
+prefix, guarded affordability ranking with exact controls, family
+membership, gamma/rho closure). All drivers exit 0.
 
 ***
 

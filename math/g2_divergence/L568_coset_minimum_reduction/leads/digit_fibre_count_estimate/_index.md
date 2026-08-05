@@ -3,19 +3,13 @@ name: g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimat
 desc: |
   Open lead: the periodic core's one remaining opening is a
   CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
-  |V_2(q)| <= C*q*2^{-2L} -- forced-separator words whose image
-  under a fixed odd unit mod 2^{kS} lands in (0,q) -- not an order
-  lower bound. Two equivalent formulations (Dirichlet-kernel
-  product / Beatty-digit dual), the restricted-digit literature
-  home with the base-degeneracy caveat, and a three-door
-  convergence: L393's two-band residual and L565's up-window tail
-  want the hard lower-bound half of the same Maynard-template
-  instrument, this lead the easy upper-bound half. Measured margins
-  43x-1e8 at fourteen decided hard rows say the ask is loose.
-  The folding fence |F_2 mod ord_q(2)| = 2L is mandatory beyond the
-  conductor family (two measured fold exhibits at q = 2^S - 1;
-  fourteen-row audit green; exhaustive L <= 8 census, zero full-fold
-  reduced conductors). Claim-sized spawn material.
+  |V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Two
+  equivalent formulations; three-door convergence: L393's two-band
+  residual and L565's up-window tail want the hard lower-bound
+  half of the same Maynard-template instrument, this lead the easy
+  upper-bound half. The folding fence |F_2 mod ord_q(2)| = 2L is
+  mandatory beyond the conductor family. Claim-sized spawn
+  material.
 tags: []
 sources: []
 status: open

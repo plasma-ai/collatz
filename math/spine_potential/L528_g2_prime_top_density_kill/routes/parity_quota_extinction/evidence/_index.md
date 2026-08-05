@@ -32,3 +32,10 @@ with the exhaustive 608-pair, 4,240-edge verification record.
 [[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/weight_candidate_kill.py|weight_candidate_kill.py]]: ...
 
 ***
+
+main.py re-verifies the fuel-functional coordinate laws; the
+cylinder-obstruction pair proves no existential-lift
+finite-cylinder state space excludes the rails;
+weight_candidate_kill.py probes the recorded inverse-Jacobian weight
+candidate. Committed outputs carry zero evidentiary weight; re-run
+`python3 main.py` and the probes and require exit 0.

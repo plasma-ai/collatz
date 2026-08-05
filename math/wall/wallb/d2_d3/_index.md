@@ -10,23 +10,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-31T19:45:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # wall/wallb/d2_d3
 
 [[wall/wallb/_index|..]]
 
-[[wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]: L195 (door-2 instrument): a fresh exact evaluator — shortcut map,
-nu2, arbitrary-length window increment data with exact remainder,
-the s1/s2/s2a schedules computed exactly, symbolic a + b log2(3)
-arithmetic — agrees MATCH-EXACT on (o, D, h0, h1) with the
-canonical evaluator (L167's, imported at run time, never copied)
-on 371 seeded-random + 192 kill-family windows; the endpoint
-identity 2^k x_k = 3^o x_0 + cp is asserted per random window.
-The calculus is exact; seeded-random corpus membership is selected
-reproducibly using one MT19937 binary-float comparison. Proved;
-map: T, q = 3.
+[[wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]: L195 (door-2 instrument): a fresh exact evaluator (exact window
+increment data, the s1/s2/s2a schedules, symbolic a + b log2(3)
+arithmetic) agrees MATCH-EXACT on (o, D, h0, h1) with the canonical
+evaluator (L167's, imported at run time, never copied) on 371
+seeded-random + 192 kill-family windows; the endpoint identity
+2^k x_k = 3^o x_0 + cp is asserted per random window. Seeded-random
+membership is reproducible via one MT19937 binary-float comparison.
+Proved; map: T, q = 3.
 
 [[wall/wallb/d2_d3/L196_four_family_farkas/_index|L196_four_family_farkas/]]:
 L196 (door-2 bar-FAIL, s1 with c < 1): for every rational c in (0, 1) there is
@@ -166,17 +164,13 @@ of the door's published identity), valuation-1 run rigidity (V),
 the valuation budget (B). Candidate proof, tier 0. Map: T, q = 3.
 
 [[wall/wallb/d2_d3/L645_drift_threshold/_index|L645_drift_threshold/]]: L645 (the drift-threshold lemma, repaired T0-T6 + the event-pair
-law T7-T9): the exact all-epoch transition law (GT) with the
-drop-mismatch term explicit — old T1 is its equal-drop
-specialization, valid through the first margin event and refuted
-at every unequal-drop row; the companion margin identity; the
-exact event criterion; the honest two-arm threshold (strict only
-on the positive arm); the agreed-prefix envelope with its exact
-scope; gap-0 words event-free; the carrier pair PSI/CHI, the
-alternation theorem, the exact persistence criterion, the event
-cost, and the corrected head-free recurrence. The Case A/B split
-of the margin_events door obligation. Candidate proof, tier 0.
-Map: T, q = 3.
+law T7-T9): the all-epoch transition law (GT) with explicit
+drop-mismatch term (old T1 its equal-drop specialization); the
+margin identity; the exact event criterion; the honest two-arm
+threshold; the agreed-prefix envelope; gap-0 words event-free; the
+carrier pair PSI/CHI, alternation, persistence, event cost, and the
+corrected head-free recurrence. The margin_events door's Case A/B
+split. Candidate proof, tier 0. Map: T, q = 3.
 
 [[wall/wallb/d2_d3/L646_spine_window_family/_index|L646_spine_window_family/]]: L646 (the event spine, the window law, and the in-window family):
 the states between head and margin event are one deterministic

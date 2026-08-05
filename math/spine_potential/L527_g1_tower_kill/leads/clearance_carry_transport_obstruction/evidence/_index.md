@@ -43,3 +43,10 @@ both exit 0 and write top-level "status": "PASS" (parsed from each
 leg's JSON result, never substring-matched from the log).
 
 ***
+
+The two legs prove the same transport by disjoint routes: the primary
+checker walks the recurrence forms (T)/(A)/(H)/(H*) while the audit
+re-derives every quantity by direct T iteration with no shared code, so
+their agreement guards against a common bug. Both decide every verdict in
+exact integer or Fraction arithmetic and carry mutation controls that must
+fire for a run to count as green; main.py aggregates the two verdicts.

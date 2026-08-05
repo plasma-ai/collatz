@@ -1,6 +1,12 @@
 ---
 name: g1_tower/L381_u2_collar/leads
-desc: ...
+desc: |
+  The claim's lead folder: candidate-proof leads showing the
+  exceptional-fiber condition is the L579(vi) telescope error, so
+  high-value anchor pairs sit on their ratio's fiber and the
+  off-fiber/K5 selection route is walled — on high-value windows and,
+  under H1, along the entire late witness stream. One directory per
+  lead.
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
@@ -28,3 +34,11 @@ fiber-condition lead: the off-fiber/K5 route is dead on the ENTIRE
 late H1 witness stream, not just outside a band.
 
 ***
+
+Both leads attack the same door from the same identity: the
+exceptional-fiber condition of COROLLARY K5 is not a side constraint
+but the L579(vi) telescope error itself. The first lead proves the
+identity and walls the off-fiber selection route on high-value
+windows; the second extends it along the late H1 witness stream, where
+every positive-clearance consecutive-pd witness pair is eventually on
+its fiber, leaving K5 nothing to select.

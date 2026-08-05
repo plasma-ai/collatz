@@ -25,3 +25,8 @@ along-pd-anchors equivalence survived; the repaired card consumed
 those findings.
 
 ***
+
+The split is deliberate: author-side evidence rides each lead's own
+evidence home, so this directory carries only the adversarial keeper
+— the verify/ harness that re-attacked the repaired statement surface
+from a fresh context and whose findings the card consumed.

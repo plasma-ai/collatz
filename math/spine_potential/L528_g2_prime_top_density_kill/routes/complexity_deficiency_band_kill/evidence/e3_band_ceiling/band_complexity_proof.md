@@ -1,7 +1,12 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e3_band_ceiling/band_complexity_proof
 title: Cubic factor complexity of every logarithmic greedy band
-desc: ...
+desc: |
+  Candidate proof, awaiting adversarial audit: for every fixed c > 0
+  the gap-one greedy band's depth and parity words have factor
+  complexity O_c(n^3), via the exact ceiling normal form for the
+  greedy counter, an O_c(n^2) bound on circular-order changes of the
+  thresholds, and at most n+1 phase words per order cell.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z

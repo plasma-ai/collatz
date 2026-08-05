@@ -6,10 +6,9 @@ desc: |
   obstruction theorem (L600), the tape-bit dictionary, and the SUST
   instrument as held links; proving (S) — any sustainable-horizon
   bound F(B) — and the finitisation step as the ordered gap docket.
-  The second map of the kill's portfolio, genuinely distinct from
-  the clearance path: it removes the block/window/ledger machinery
-  and fights on integrality of the 2-adic seed. Lead language
-  throughout.
+  The kill portfolio's second map, distinct from the clearance
+  path: it drops the block/window/ledger machinery and fights on
+  integrality of the 2-adic seed. Lead language.
 tags: []
 sources: []
 status: open

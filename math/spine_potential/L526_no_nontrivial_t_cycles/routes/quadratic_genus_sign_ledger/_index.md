@@ -5,8 +5,8 @@ desc: |
   represented as Delta = 2x^2 - y^2 with an explicit smooth square root
   of 2 modulo Delta, the divisibility Delta | rho becomes one ideal
   congruence in Z[sqrt 2], and Delta == 7 (mod 8) forces an
-  odd-multiplicity sign-split prime -- the one surveyed corner instrument
-  that breaks on the twin at its first line. Consumption inequality: the
+  odd-multiplicity sign-split prime -- the one surveyed corner
+  instrument that breaks on the twin at its first line. The
   statistical half is dead by its own null-census criterion; the
   ledger-statement half stays open. Lead language throughout.
 tags: []

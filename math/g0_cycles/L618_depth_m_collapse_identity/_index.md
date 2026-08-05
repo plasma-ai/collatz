@@ -1,19 +1,14 @@
 ---
 name: g0_cycles/L618_depth_m_collapse_identity
 desc: |
-  L618 (depth-m collapse identity package): the exact transfer
-  determinant rho_j D_r - rho_r D_j = (-1)^{r+1} 2^{p_{r+1}+p_r-2}
-  K_{r,j} at every depth m = j - r, K the (2,3)-deformed continuant
-  with initial data (0,1) on the shared recurrence proved in the
-  dossier — the depth-m generalization of the adjacent Wronskian
-  proved there (prior occurrences: L337(N1)/(N2)), with W2S the
-  m = 2 instance; the matching-sum S-unit form of K; the gcd law
-  gcd(K_{r,j}, D_j) = gcd(D_r, D_j) (the transfer cofactor's gcd is
-  EXACTLY cross-conductor coprimality, never new information); the
-  depth-3 closed form, odd and prime to 3. No Archimedean bound on
-  K is claimed BY THIS CLAIM; the candidate size-law addendum
-  (size_law_addendum, tier 0, audit pending) carries the two-sided
-  growth law separately. Proved; map: exact (3x+1)/2^e steps.
+  L618 (depth-m collapse identity package, proved): the exact transfer
+  determinant identity at every depth m = j - r, with the
+  (2,3)-deformed continuant cofactor K_{r,j} — the depth-m
+  generalization of the adjacent Wronskian, W2S the m = 2 instance;
+  the matching-sum S-unit form; the gcd law (EXACTLY cross-conductor
+  coprimality, never new information); the depth-3 closed form. No
+  Archimedean bound on K is claimed here; the size-law addendum
+  (candidate, tier 0) carries the growth law separately.
 tags: []
 sources: []
 id: L618
@@ -58,18 +53,18 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-07-30T17:46:02Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L618_depth_m_collapse_identity
 
 [[g0_cycles/_index|..]]
 
-[[g0_cycles/L618_depth_m_collapse_identity/_proof|_proof]]: ...
+[[g0_cycles/L618_depth_m_collapse_identity/_proof|_proof]]: Proof dossier for L618, the depth-m collapse identity package -- imports only L372(iii) Theorem CG and L375(i); the shared (2,3)-deformed continuant recurrence, the adjacent Wronskian, and the cross-conductor divisor law are proved inside the dossier; L337(N1)/(N2)/(N6) are cited as lineage only, never as warrant; every clause is verified by two preserved independent implementations.
 
 [[g0_cycles/L618_depth_m_collapse_identity/evidence/_index|evidence/]]: Exact-integer checks for the L618 depth-m collapse identity package.
-main.py certifies the CF digits of log2 3 (alternation + mediant
-crossing), builds the ladder, and checks all four clauses: the
+main.py certifies the CF digits of log2 3, builds the ladder, and
+checks all four clauses: the
 determinant at all 91 pairs r < j <= 13 with K recovered
 independently by exact rational elimination, the matching-sum form
 by explicit matching enumeration at m <= 6, the gcd law with the
@@ -78,17 +73,12 @@ the W2S anchor. Deterministic, stdlib only, exit 0 iff all pass.
 
 [[g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]: Candidate addendum to the L618 dossier (tier 0, non-author audit
 pending): a one-page Dirichlet-only derivation of the two-sided
-growth law for the normalized depth-m cofactor K_{r,j} -- T-form
-statement of record (3^(q_j - q_{r+1}) 2^(-c) <= K_{r,j} <=
-N_{r,j} 2^c 3^(q_j - q_{r+1}), c <= 4), the F-cap/two-column ledger
-form as the equivalent dual with the conversion stated, the exact
-valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier fixtures
-(the m = 8 j = 11 four-bit margin, the (14,11) wall). Independent
-135-pair exact re-derivation GREEN: 135/135 factor-two bracket by
-integer cross-multiplication, zero valuation or sandwich exceptions,
-fixtures exact; receipts under evidence/size_law_135/. A separate
-candidate surface: the identity itself claims no Archimedean bound
-on K -- this addendum carries the growth law separately.
+growth law for the normalized depth-m cofactor K_{r,j} -- the T-form
+statement of record (factor-two bracket, c <= 4), the F-cap ledger
+form as its equivalent dual, the exact valuation law (v_2 = 0,
+v_3 = q_r [m even]), and falsifier fixtures (the m = 8 j = 11
+four-bit margin, the (14,11) wall). Independent 135-pair exact
+re-derivation GREEN, zero exceptions.
 
 ***
 

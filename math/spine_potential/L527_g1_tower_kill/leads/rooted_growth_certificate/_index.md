@@ -2,14 +2,13 @@
 name: spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate
 desc: |
   A rooted-path soundness wrapper for the two-post-tape weld demand:
-  exact witnesses settle every threshold through 27; K-path turns a
-  safe rooted reverse path below 2^h into two post-tape compliant pd
-  anchors; K-count gives the exact binomial count needed to force such
-  a path.  The exit-register, ternary-digit-loss, and one-sided
-  saturation obstructions pin the missing guarded three-lift theorem,
-  and the width identity with the freeze theorem re-poses it as a
-  positive pass-density demand: the guarded rooted reverse tree
-  provably freezes at the probed root.  Tier 0 throughout.
+  exact witnesses settle thresholds through 27; K-path turns a safe
+  rooted reverse path into two post-tape compliant pd anchors, K-count
+  the binomial count forcing one. Exit-register, ternary-digit-loss,
+  and one-sided saturation obstructions pin the missing guarded
+  three-lift theorem, and the width identity plus freeze theorem
+  re-pose it as a positive pass-density demand: the guarded tree
+  freezes at the probed root. Tier 0.
 tags: []
 sources: []
 status: open

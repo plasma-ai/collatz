@@ -10,16 +10,27 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-08-05T00:54:49Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/FORMULATION|FORMULATION]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/FORMULATION|FORMULATION]]: Formulation of the composition leg: the recovered (RES) sawtooth is
+regenerated independently with exact thresholds to 200,000 symbols
+against a pinned SHA-256, a suffix automaton measures its exact
+factor complexity at three horizons, and a symbol-flip mutation
+must change the route-facing vector; the log-bounded-rho
+hypothesis itself is tested by composition_proof.md, whose failure
+is exit-determining for the composition.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/composition_proof|composition_proof]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/composition_proof|composition_proof]]: Candidate proof, awaiting adversarial audit: the recovered (RES)
+sawtooth generator's rho profile grows on the order of sqrt(N), so
+it never satisfies Lane A's log-bounded-rho hypothesis — the
+proposed composition with the band kill is dead by profile
+mismatch, independently of the schedule's measured factor
+complexity.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/lane_a_probe.py|lane_a_probe.py]]: ...
 

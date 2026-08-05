@@ -2,17 +2,14 @@
 name: g2_divergence/L568_coset_minimum_reduction/leads/split_scale_repose
 desc: |
   Split-scale re-pose of the k=2 fair-share obligation (candidate,
-  tier 0): the exact factorization Ahat_2(g) = Lhat(g) * Ahat_1(g mod
-  2^S) makes the prefix sum a correlation of two k=1-type factors, one
-  per scale; the bottom factor is provably fair (Lemma W, one-line
-  pigeonhole), the transfer half is a stated finite-spectral lemma
-  (T1), and the ENTIRE open k=2 content collapses to one scalar
-  top-factor correlation (Lemma D) gated by the dlog-profile law
-  s == Delta + r - dlog_3 G (mod 2^{S-2}).  Measured at 46075: twisted
-  prefix 1.044x fair vs untwisted 102.9x; bottom factor fair to four
-  significant figures; anchor-uniformity measured true at both
-  enumerable rows, putting the spend on this frequency-side frame.
-  Lead language throughout.
+  tier 0): the exact factorization
+  Ahat_2(g) = Lhat(g) * Ahat_1(g mod 2^S) makes the prefix sum a
+  correlation of two k=1-type factors; the bottom factor is
+  provably fair (Lemma W), the transfer half is a stated
+  finite-spectral lemma (T1), and the ENTIRE open k=2 content
+  collapses to one scalar top-factor correlation (Lemma D) gated by
+  the dlog-profile law.  Measured at 46075: twisted prefix 1.044x
+  fair vs untwisted 102.9x.
 tags: []
 sources: []
 status: open

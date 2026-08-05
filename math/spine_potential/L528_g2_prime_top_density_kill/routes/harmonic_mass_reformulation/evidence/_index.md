@@ -19,3 +19,9 @@ updated: 2026-07-30T10:37:49Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/harmonic_mass_reformulation/evidence/main.py|main.py]]: ...
 
 ***
+
+The single driver certifies the bridge's dip checks on three
+templates, the S_B suffix bookkeeping, the real-orbit controls, and
+the all-odd mutation convicting omission of the
+reciprocal-divergence input. Committed outputs carry zero
+evidentiary weight; re-run `python3 main.py` and require exit 0.

@@ -1,30 +1,19 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure
 desc: |
-  Open lead: the pd-predecessor closure. Three elementary laws --
-  consecutive pd times obey 2(t'-t) <= 3 d_{t'} + 2; pd propagates
-  backward inside an odd run; hence d_t <= d_{t'} + 1 -- make the
-  immediate pd predecessor of every depth-<=V pd time a depth-<=V+1
-  pd time CONSECUTIVE to it inside that larger checkpoint set, at
-  distance at most floor((3V+2)/2). The bounded-odd-step hypothesis
-  is therefore free on the predecessor-closed set, with no recurrence
-  assumption. Consequence (Theorem C0, self-contained): a divergent
-  orbit with infinitely many depth-0 pd times has infinite prime
-  support at its coasts together with the single step before each,
-  via the two-variable S-unit equation 2X - 3Y = 1. In general the
-  closure costs one attached point per checkpoint, not a depth level.
-  Weaker-but-informative feed to the L528 horn: it constrains the
-  hypothetical object, it does not kill it. Residual gap: exactly the
-  bounded-run recurrence at the hypothesis level; odd-free returns to
-  the checkpoint set are rigid halving hops of exactly determined
-  length, and under the finite-support hypothesis the odd-carrying
-  returns flee to unbounded pd-distance. Tier-0,
-  author-recorded.
+  Open lead: the pd-predecessor closure. Three elementary laws make
+  the immediate pd predecessor of every depth-<=V pd time a
+  consecutive depth-<=V+1 pd time at distance <= floor((3V+2)/2);
+  the bounded-odd-step hypothesis comes free on the closed set,
+  without recurrence. Theorem C0: a divergent orbit with infinitely
+  many depth-0 pd times has infinite prime support at its coasts
+  (2X - 3Y = 1). Constrains the horn's object, does not kill it; the
+  residual gap is the bounded-run recurrence. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T11:29:20Z
-updated: 2026-07-31T12:21:32Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure
@@ -32,16 +21,12 @@ updated: 2026-07-31T12:21:32Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/evidence/_index|evidence/]]: One exact-arithmetic leg. main.py rebuilds the pd predicate from
-L527's definition by backward recursion with cycle relaxation, then
-checks the per-step D3 recurrence, Lemma R (backward pd propagation
-inside a run), the case split, Lemma S and Lemma P with their
-sharpness witnesses, Lemma C's three closure properties
-(predecessor in A_{V+1}, consecutive there, interval within M) at
-V = 0..4, and Lemma H's exact length law for odd-free consecutive
-A_V pairs with the excursion depth and length bounds on the
-odd-carrying ones -- over 20,012 orbits, 1,351,813 preperiod times
-and 799,368 consecutive pd pairs. It also prints the (BRR) quantity
-the route avoids. Exits 0 iff RESULT GREEN.
+L527's definition, then checks the per-step D3 recurrence, Lemma R,
+the case split, Lemmas S and P with sharpness witnesses, Lemma C's
+three closure properties at V = 0..4, and Lemma H's exact length
+law -- over 20,012 orbits, 1,351,813 preperiod times and 799,368
+consecutive pd pairs. It also prints the (BRR) quantity the route
+avoids. Exits 0 iff RESULT GREEN.
 
 ***
 

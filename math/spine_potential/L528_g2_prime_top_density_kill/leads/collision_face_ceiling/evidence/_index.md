@@ -3,14 +3,12 @@ name: spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceilin
 desc: |
   Exact stdlib-only drivers for the collision face: the collapse
   identity, the firing functional E_T, the Thue-Morse optimum and
-  complexity counts, an independent re-derivation of Proposition F's
-  ingredients, the conversion lemma, and literal two-sided repeat
-  checks; main.py is the exit-determining green gate. It runs all seven
-  gate drivers with pinned arguments, sends every report to a fresh
-  temporary directory outside evidence/ (nothing writes into evidence/
-  at run time), and exits 0 iff every driver exits 0 and prints its
-  verdict lines. explicit_witness.py (Theorem PB4's finite legs) is a
-  standalone eighth driver beside the gate.
+  complexity counts, an independent Proposition F re-derivation, the
+  conversion lemma, and literal two-sided repeat checks. main.py is
+  the green gate: it runs the seven gate drivers with pinned args,
+  reports to a temp directory outside evidence/, and exits
+  0 iff every driver does, verdict lines printed.
+  explicit_witness.py (Theorem PB4) runs standalone beside the gate.
 tags: []
 sources: []
 created: 2026-08-01T06:06:58Z

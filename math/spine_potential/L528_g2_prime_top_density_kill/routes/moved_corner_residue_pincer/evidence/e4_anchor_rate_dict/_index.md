@@ -3,14 +3,11 @@ name: spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue
 desc: |
   The DICT/anchor-rate dictionary leg: the exact augmented-minimum
   shift checked by the producer driver and two further
-  implementations (7,172 separator + 179 band prefixes; a
-  2,372,088-check independent sweep with orbit realization and brute
-  minimality), the exact c-range certificates, the individual-code
-  complexity dictionary (4,036 identities), the seed-window digit
-  checks with the t = 0 censuses and N8 stress runs, and the
-  Theorem P periodic-class certificates (15,812 words at per-period
-  clock <= 18, 0 undecided; the three joint-period-unwalkable
-  separator words decided COVERED). main.py exit 0 = green.
+  implementations (including a 2,372,088-check independent sweep),
+  the exact c-range certificates, the individual-code complexity
+  dictionary, the seed-window digit checks with t = 0 censuses and
+  N8 stress runs, and the Theorem P periodic-class certificates
+  (15,812 words, 0 undecided). main.py exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-31T12:28:37Z

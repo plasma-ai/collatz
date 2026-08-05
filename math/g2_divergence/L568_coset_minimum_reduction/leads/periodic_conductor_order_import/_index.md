@@ -2,24 +2,18 @@
 name: g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import
 desc: |
   Open lead: the mod-2 parity program's periodic-core kill reaches
-  this claim's ground as ONE importable arithmetic statement --
-  all-pattern PP-COS-ESC follows from a multiplicative-order lower
-  bound at the REDUCED conductors M_pi = |3^Delta-2^S|/gcd(C_pi,
-  |3^Delta-2^S|); operative dominant case ord_{M_pi}(2^S) > 2^Delta
-  * ceil(M_pi/2^S) (the power form 2^Delta * M_pi^{Delta/S} is
-  unsatisfiable at every pattern -- the repair is proved on the
-  page). The repaired import is itself FALSE as a universal
-  statement: the exact census through period 22 kills 41 of 115
-  reduced-conductor classes on exact r-windows, 15 order-hopeless
-  among them. Every surviving pose concedes the failing windows --
-  the per-(pi, r) disjunction on this page (phase cover OR corrected
-  size demand OR projection capacity) and the two-clause
-  factor-aware re-pose on this claim's routes ladder.
+  this claim's ground as ONE importable statement -- all-pattern
+  PP-COS-ESC follows from a multiplicative-order lower bound at the
+  REDUCED conductors M_pi. The repaired import is FALSE
+  universally: the exact census through period 22 kills 41 of 115
+  reduced-conductor classes (15 order-hopeless). Every surviving
+  pose concedes the failing windows (the per-(pi, r) disjunction
+  here; the factor-aware re-pose on the routes ladder).
 tags: []
 sources: []
 status: open
 created: 2026-07-31T02:20:00Z
-updated: 2026-07-31T09:15:00Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import
@@ -29,9 +23,8 @@ updated: 2026-07-31T09:15:00Z
 [[g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/evidence/_index|evidence/]]: One stdlib exact-integer gate, main.py: the display-repair
 inequality 2^(Delta*S) > M_pi^L over every primitive supercritical
 pattern of periods 2..12 (the power form is unsatisfiable); the
-14-row calibration table re-certified from scratch (multiply-back +
-Miller-Rabin factorizations, power-check + minimality orders,
-indices, coarse minima + criterion flags, all-r phase flags); the
+14-row calibration table re-certified from scratch
+(factorizations, orders, indices, minima, phase flags); the
 min_k = 2^Delta*ceil(M/2^S) closed form on every row; the 46075
 datum |V_1| = 719, |V_2| = 10 by direct enumeration and the
 m-dual, agreeing. ~0.4 s; exit 0 = green.

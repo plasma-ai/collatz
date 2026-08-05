@@ -11,14 +11,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T19:50:13Z
-updated: 2026-07-30T09:47:37Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g0_cycles/L587_single_seam_shell_all_magnitudes/evidence
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|..]]
 
-[[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/cover/_index|cover/]]: ...
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/cover/_index|cover/]]: The claim-wide exact driver for L587 -- main.py exhausts every absolute cyclic seam (wrap included) and both signs at each tested level, checks L372's imports and the two-step ladder identity, decides Lemma 2's collapse against directly rebuilt words, fires Lemma 5's two-shift certificate at every magnitude to the reported boundary, and confirms the mu >= 2 vacuity fact; exact integer arithmetic, exit 0 iff all checks pass.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/_index|mag2_census/]]: The exhaustive magnitude-2 single-seam census at j = 3..8 with
 per-configuration verdicts and the kill-test fixtures (twin

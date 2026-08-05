@@ -25,3 +25,11 @@ C8.  The docket report of record is adopted whole on
 bare_spine_composition's verify surface.
 
 ***
+
+The verify surface for the compositions docket's inventory half: the
+grading record preserves the accepted verdicts of record for
+components C5-C8 — all refutation-failed, accepted at standing —
+together with the commissioning-chain classification of the C8 (e)
+record as a split. The docket report of record itself is adopted
+whole on bare_spine_composition's verify surface rather than
+duplicated here.

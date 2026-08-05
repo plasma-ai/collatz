@@ -2,17 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/j8_subtorus_classification
 title: 'The j=8 area-3 branch: definition-first exact classification'
 desc: |
-  The definition-first reduction note for the j = 8 area-3 kill: every
-  one of 8*C(665,3) = 390,339,040 formal signed three-seam
-  configurations at convergent level j = 8 has nonzero rho residue
-  modulo D_8 = 2^1054 − 3^665 — zero survivors. The classification
-  evaluates the literal Bohm-Sontacchi numerator under seam moves (no
-  candidate D1 collapse consumed): 388,578,112 non-wrap triples by an
-  exact 2+1 lookup in 877,812 queries (the 1,328 signed increments are
-  pairwise distinct mod |D_8|), 1,760,928 wrap triples by the exact
-  wrap-rescaling formula; disjoint censuses summing to the full count;
-  2,003 direct word-rebuild comparisons mismatch-free. Carries the
-  retraction of the falsified fixed-unit wrap identity. Exact finite
+  Reduction note for the definition-first j = 8 area-3 kill: every
+  one of 390,339,040 signed three-seam configurations has nonzero rho
+  residue mod D_8 = 2^1054 − 3^665 — zero survivors. The
+  classification evaluates the literal Bohm-Sontacchi numerator under
+  seam moves: non-wrap triples by an exact 2+1 lookup, wrap triples
+  by the wrap-rescaling formula, censuses summing to the full count.
+  Carries the fixed-unit wrap identity's retraction. Finite
   computation at j = 8 only.
 tags: []
 sources: []

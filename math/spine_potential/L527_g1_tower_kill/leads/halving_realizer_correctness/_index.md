@@ -3,18 +3,17 @@ name: spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness
 desc: |
   Candidate all-of-L_{3/2} correctness for the five-state
   division-by-two relation and a delay-optimal strict
-  right-sequential realization: externally restricting both tapes to
-  canonical words, the raw relation's graph is exactly
-  {(<2n>, <n>)}, carried by the invariant N' = 2N + c and its
-  accepting-split telescope [in] = 2[out]; the restricted function is
-  a total 9-state sequential transduction with no final-output
-  function and optimal delay 2. Canonical-language restrictions
+  right-sequential realization: the raw relation's graph on canonical
+  tapes is exactly {(<2n>, <n>)}, carried by the invariant
+  N' = 2N + c and its accepting-split telescope [in] = 2[out]; the
+  restricted function is a total 9-state sequential transduction, no
+  final-output function, delay 2. Canonical-language restrictions
   remain external; five and nine states are realization counts.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T17:30:00Z
-updated: 2026-07-31T16:54:29Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness
@@ -22,19 +21,22 @@ updated: 2026-07-31T16:54:29Z
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/derivation|derivation]]: The self-contained candidate proofs behind the halving realizer:
-the canonical digit recursion (A1), the one-step carry invariant
-N' = 2N + c with exact closure {0,1,2} (A2), doubling on every
-canonical word with the exact terminal carry (A3); transition-level
-inversion (B1), the accepting-split value telescope [in] = 2[out]
-(B2), uniqueness of the L-output split (B3), odd-input exclusion
-(B4); the exact length offset len<c_m> in {1,2} (C1), the 39-state
-right-subsequential extension (C2), strict right-sequentiality with
-9 states and no final function (C3), delay-2 optimality (C4), and
-the two-letter accepting-split window (C5). Author-recorded;
-candidate proofs throughout; both canonical-language restrictions
-are external to the finite machine.
+doubling on every canonical word via the carry invariant
+N' = 2N + c (A1-A3); inversion, the accepting-split telescope
+[in] = 2[out], split uniqueness, odd-input exclusion (B1-B4);
+length offset, right-subsequential extension, the strict 9-state
+no-final-function machine, delay-2 optimality, split window
+(C1-C5). Author-recorded candidate proofs throughout;
+canonical-language restrictions stay external to the machine.
 
-[[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/evidence/_index|evidence/]]: ...
+[[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/evidence/_index|evidence/]]: Four independent implementations behind the halving realizer:
+main.py rebuilds both transition tables from the arithmetic law,
+byte-compares the filed presentation, and checks predicates P0-P7;
+the util legs audit the strict 9-state sequential machine against
+the tables as printed in derivation.md, replay schedule-driven
+composite tape dynamics on words alone, and re-verify the raw
+relation from the printed definitions with splits enumerated at
+every position. Exact arithmetic throughout.
 
 ***
 

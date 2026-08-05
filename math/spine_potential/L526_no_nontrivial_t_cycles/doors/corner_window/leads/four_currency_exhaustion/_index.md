@@ -2,32 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/four_currency_exhaustion
 desc: |
   Closed lead (survey negative of record): the published shelf at the
-  corner's distinguished point is EMPTY, and the emptiness is
-  structural. Every published distinguished-point technology --
-  machinery deciding membership of one specific residue in an
-  exponentially sparse explicit set modulo one specific huge integer
-  of unknown factorization -- buys its pointwise power from one of
-  exactly four currencies, and each is individually annihilated at
-  the corner by a committed fence: (F1) a NAMED place with computable
-  valuation (Strassmann/Skolem/Yu/Beukers-Pade) dies on Delta's
-  unknown factorization plus the fixed-conductor amendment, with the
-  accessible places 2, 3 degenerating to parity-cylinder data (L118);
-  (F2) BOUNDED multiplicative order (Mann/Conway-Jones/
-  Dvornicich-Zannier) dies on the small_order_strata_sieve's scanned
-  floor (every prime of Delta has ord_p(g) > 20000 -- the huge-order
-  regime where the classification is silent); (F3) FEWNESS of terms
-  (Pillai/Baker two-log/Gyory-Yu/ESS, effective only at <= 3-4 terms
-  or 2 unknowns) dies on the fourth amendment's forced m >= 92 (184
-  unit terms; the <= 91 range is the consumed Hercher ladder); (F4)
-  Archimedean size dies on L5 plus the fourth amendment (size window
-  exhausted; the corpus's certified brackets already beat every
-  published Archimedean bound at the distinguished pair). This is a
-  survey exhaustion of the published shelf (prose judgment, declared
-  -- not a theorem): its warrant is the named-author frontier map in
-  the evidence, not a walling brick. What survives it is what the
-  door already names: the global oriented comparison at the full
-  modulus, plus the classification's own live residue (the
-  small-order trichotomy repair, posed on the sieve route). Tier 0.
+  corner's distinguished point is EMPTY. Every published technology
+  there runs on one of four currencies, each fenced: named places
+  with computable valuation (Delta's unknown factorization), bounded
+  multiplicative order (ord > 20000), fewness of terms (the forced
+  m >= 92), and Archimedean size. A declared survey judgment,
+  not a theorem; survivors: the global oriented comparison and the
+  small-order trichotomy repair. Tier 0.
 tags: []
 sources: []
 status: dead

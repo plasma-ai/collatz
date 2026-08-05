@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve
 desc: |
-  Open route: factorization-free small-order elimination at the full
-  modulus via the proved identity gcd(Delta, cleared(g^d-1)) =
-  gcd(Delta, 2^d-1, 3^d-1), O(d)-bit per order. Corner scan: G_d = 1
-  for all d <= 100000, so every prime of the corner modulus has
-  ord_p(g) > 100000; radical-mass ledger certified at
-  2,084,081 <= sum log2 H_d < 2,084,082 bits, below 6.5e-15 of A-74.
-  The two-branch transfer dichotomy is false: the third branch
-  (Phi_d | R_d != 0) is inhabited, half-turn symmetric, routing to the
-  two-term-reducible strata; the Mann/Conway-Jones/Dvornicich-Zannier
-  vanishing-sums classification is the recorded published repair
-  skeleton. Posed: rebuild the word-level R_d harness, repair the
-  branch on the CJ/DZ skeleton; extend the scan.
+  Open route: factorization-free small-order elimination via the
+  proved identity gcd(Delta, cleared(g^d-1)) =
+  gcd(Delta, 2^d-1, 3^d-1). Corner scan: every prime of the corner
+  modulus has ord_p(g) > 100000, the radical-mass ledger certified
+  far below the A-74 budget. The two-branch transfer dichotomy is
+  false (the third branch is inhabited); the Mann/Conway-Jones/
+  Dvornicich-Zannier classification is the repair skeleton. Posed:
+  rebuild the R_d harness, repair the branch, extend the scan.
 tags: []
 sources: []
 status: open

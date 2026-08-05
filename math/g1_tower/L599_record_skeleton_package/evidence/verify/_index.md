@@ -11,16 +11,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z
-updated: 2026-07-30T15:57:27Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g1_tower/L599_record_skeleton_package/evidence/verify
 
 [[g1_tower/L599_record_skeleton_package/evidence/_index|..]]
 
-[[g1_tower/L599_record_skeleton_package/evidence/verify/README|README]]: The exact bounded rerun command, the structural-disjointness
-rationale against the author route, and the named failing inputs
-including the twin-cycle certificate.
+[[g1_tower/L599_record_skeleton_package/evidence/verify/README|README]]: Run sheet for the independent L599 attack harness: the exact
+bounded rerun command, structural disjointness (direct all-pairs
+maxima against the author's suffix pass, explicit 1,2-cycle tail),
+what the leg establishes — parts (a)-(h), the fences, and the
+twin-cycle certificate behind PLUS-LANE ONLY — and the three
+printed failing inputs.
 
 [[g1_tower/L599_record_skeleton_package/evidence/verify/l599_direct_pairs.py|l599_direct_pairs.py]]: Structurally disjoint exact-integer reproduction of (a)-(h): every
 relevant time/anchor compared directly with every later one, the

@@ -2,15 +2,13 @@
 name: g1_tower/L592_moving_threshold_bridge_height
 desc: |
   L592 (the moving-threshold bridge-height law; candidate proof,
-  import-conditional on the u ≠ 1 face via L591's interface C1, the
-  u = 1 face on L328 alone): a W-uniform effective endpoint
-  bridge-height law (the import applied once, after all intermediate
-  mantissas cancel), composed with the cross-window height recursion
-  (H-REC)/(H-DROP), yields two effective moving thresholds for
-  bounded-bank endpoint returns on late consecutive-pd stretches —
-  K_M(t_-) linear in the stretch-minimum exit height, and H_0^M(Q)
-  logarithmic in the current clearance via the geometric tail floor.
-  A lower SPACING law, not a payment/supply law. Map: T.
+  import-conditional on u ≠ 1 via L591's C1, the u = 1 face on L328
+  alone): the W-uniform endpoint bridge-height law composed with the
+  (H-REC)/(H-DROP) height recursion yields two effective moving
+  thresholds for bounded-bank endpoint returns on late consecutive-pd
+  stretches — K_M(t_-), linear in the stretch-minimum exit height,
+  and H_0^M(Q), logarithmic in the current clearance. A lower SPACING
+  law, not a payment/supply law. Map: T.
 tags: []
 sources: []
 id: L592

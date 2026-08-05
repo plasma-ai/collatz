@@ -2,15 +2,13 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/minus_two_ledger_port
 desc: |
   Open reformulation route: the Jacobi symbol of -2 against the
-  conductor reads the Archimedean sign -- (-2 | |2^A - 3^K|) =
-  sgn(3^K - 2^A) at every cell with A >= 3 -- so L526 at A >= 3 is
+  conductor reads the Archimedean sign for A >= 3, so L526 there is
   equivalent to the producer gap H: plus-cell cycle existence never
   yields u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
-  uniform in m. The bridge is priced by the closure-blindness lemma:
-  no residue-level functional mod Delta can be the producer -- the
-  producer must consume integrality/Archimedean input. Foreign tools
-  exposed: representation theory of x^2 + 2y^2 (h(-8) = 1), ring class
-  fields of Z[sqrt(-2)], theta series. Lead language throughout.
+  uniform in m. The closure-blindness lemma prices the bridge: no
+  residue-level functional mod Delta can be the producer. Foreign
+  tools: x^2 + 2y^2 representations, ring class fields of
+  Z[sqrt(-2)], theta series. Lead language throughout.
 tags: []
 sources: []
 status: open

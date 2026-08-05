@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T05:30:00Z
-updated: 2026-07-31T06:22:17Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/anchor_barrier
@@ -26,7 +26,12 @@ The three legs under `util/`: `subgroup_enumeration.py` (exact, K<=17),
 exponentiation), `index_table.py` (the exact index table to K=53;
 deterministic Pollard rho + Miller-Rabin, no discrete log).
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/anchor_barrier/util/_index|util/]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/anchor_barrier/util/_index|util/]]: Utility drivers for the anchor-barrier legs:
+subgroup_enumeration.py (exact <2,3> mod D enumeration at every
+enumerable rung), bsgs_hit.py (the decisive translated-window hit
+at K = 29 by baby-step giant-step discrete log), and
+index_table.py (the index of <2> in (Z/D)*, the structural reason
+translated windows reach representatives).
 
 ***
 

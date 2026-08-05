@@ -3,16 +3,12 @@ name: g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/conductor_cyclotomic_
 desc: |
   Open lead, fence-grade: the corner conductor Delta = 2^A - 3^K has NO
   prime in any accessible cyclotomic family -- exact modexp-gcd
-  negatives close the 3-side structured family below p > 1.2e17, the
-  accessible 2-side families, and every doubly-small-order pair up to
-  1200 -- so the cheap half of the corner_window door's
-  larger-conductor reopening lane is closed for every residue-shaped
-  instrument. Folded in: the power-residue forced-class law (2 is an
-  8th and a 53rd power mod every prime of Delta; smooth 32nd roots
-  explicit), extending the quadratic-symbol law to the full divisor
-  structure of (K, A) -- conductor scarcity is FORCED, and any future
-  conductor hunt sieves in the forced classes. Lead language
-  throughout.
+  negatives close the 3-side family below 1.2e17, the 2-side families,
+  and doubly-small-order pairs to 1200 -- the cheap half of the
+  corner_window larger-conductor reopening lane is closed for
+  residue-shaped instruments. Folded in: the power-residue forced-class
+  law -- conductor scarcity is FORCED and future hunts sieve in the
+  forced classes. Lead language.
 tags: []
 sources: []
 status: open

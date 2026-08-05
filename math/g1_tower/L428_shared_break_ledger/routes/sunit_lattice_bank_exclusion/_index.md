@@ -1,15 +1,14 @@
 ---
 name: g1_tower/L428_shared_break_ledger/routes/sunit_lattice_bank_exclusion
 desc: |
-  The S-unit-lattice bank exclusion: moving the endpoint mantissas from
-  the coefficient/enumeration role into the S-unit variable role
-  extends the bounded-bank exclusions to mantissas of any size in any
-  fixed finitely generated multiplicative lattice — Evertse 1984
-  qualitatively, the ESS 2002 uniform count explicitly when 3 is
-  outside S — forcing recurrent prime injection into the anchor bank
-  stream on every divergent orbit. An arithmetic-injection-form
-  fragment; posed sub-problem: the mantissa-extraction lemma and the
-  enlarged-group re-run. Lead language throughout.
+  The S-unit-lattice bank exclusion: moving the endpoint mantissas
+  from the coefficient to the S-unit variable role extends the
+  bounded-bank exclusions to mantissas of any size in any fixed
+  finitely generated multiplicative lattice (Evertse 1984; ESS 2002
+  uniform count for 3 outside S), forcing recurrent prime injection
+  into the anchor bank stream on every divergent orbit. An
+  arithmetic-injection-form fragment; posed: mantissa-extraction
+  lemma and enlarged-group re-run. Lead language throughout.
 tags: []
 sources: []
 status: open

@@ -35,3 +35,9 @@ in a 40-block horizon with witness margins growing along both parities.
 All mismatch counters gate the exit code.
 
 ***
+
+A single exit-bound stdlib driver carrying the horn-split lead's finite
+support in exact integer arithmetic: the block/depth identity, the
+kernel-definition D3/IsPd comparisons, the retired-clause identification
+on the gap word, and the horn-containment counterexample. Consistency
+evidence for candidate proofs; nothing here promotes a tier.

@@ -4,8 +4,8 @@ desc: |
   Structural checks of the theorem's five conclusions on ATS0 and
   ATS2 (d_0 = 24, 25 run pairs each): toll activity with density one,
   strictly decreasing anchor scores, positive growing clearances, the
-  carry contraction, the exact sub-critical test (first holds at pair
-  20 and 23, then contiguously), growing seed floors, sampled and
+  carry contraction, the exact sub-critical test (first at pairs 20
+  and 23), growing seed floors, sampled and
   whole-prefix seed lifts; the adjacent-gap brute audit with the
   odd-U scope guard; the fixed-gap falsifier labeled finite
   counterexample search. Three mutation controls must exit nonzero.

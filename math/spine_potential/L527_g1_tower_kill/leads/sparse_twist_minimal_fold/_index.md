@@ -1,15 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/sparse_twist_minimal_fold
 desc: |
-  Lead: the minimal q-Pade vanishing demand of the drift tower's
-  first rung -- 2-adic irrationality of the twisted ramp series
-  F_S(z) = Sigma z^n Q^{-C(n,2)} u^{D(n)} for every infinite
-  density-zero insertion set S -- kills the family through L601's
-  iff. Split: eventual ratio >= 9 follows from the standing VW
+  Lead: the minimal q-Pade vanishing demand of the drift tower's first
+  rung -- 2-adic irrationality of the twisted ramp series F_S for every
+  infinite density-zero insertion set S -- kills the family through
+  L601's iff. Split: eventual ratio >= 9 follows from the standing VW
   measure by an elementary pairing (conditional on that import); the
   sub-geometric band (S = {2^k}) needs a genuinely new fold --
-  coefficient-tolerant q-Pade at log-height o(n), unclaimed in
-  print. Tier 0.
+  coefficient-tolerant q-Pade at log-height o(n), unclaimed in print.
+  Tier 0.
 tags: []
 sources: []
 status: open

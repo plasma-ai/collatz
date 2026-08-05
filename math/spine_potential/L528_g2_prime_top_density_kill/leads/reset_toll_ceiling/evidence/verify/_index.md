@@ -10,14 +10,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:35:00Z
-updated: 2026-07-30T13:34:09Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/verify
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: How to run the structurally disjoint verification harness
+(verify_lot1.py) — backward-generated honest hops, the autonomous
+anchor recurrence, exhaustive max-plus recursion, suffix-score
+dynamic programming — and the catalogue of inputs that make each
+leg fail, from the exclusive reset/carry counterexample to the
+seed-4 tiling boundary.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/verify/verify_lot1.py|verify_lot1.py]]: ...
 

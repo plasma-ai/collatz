@@ -2,29 +2,31 @@
 name: spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence
 desc: |
   Four independent implementations of the band-to-digit transfer's
-  exact layer (attack primary, two verification-seat rebuilds, one
-  audit rebuild), all stdlib exact integers/Fraction, every
-  load-bearing leg with a firing mutation: digit extraction with exact
-  tail valuation, the lift-correct zero-run/coset weld (sign and
-  lift mutations), the transfer identity with its lift dichotomy,
-  the CV1 interface identity, the CV2 branch criterion, the CV4
-  parity criterion, the diagonal escape class with the coordinate
-  weld, the failed-approach witnesses, and the adaptive stress
-  (macro and NT-guarded letter adversaries, four objectives). The
-  demand-law flank's three exact-integer drivers (the root front's
-  independent construction, folded into this lead) live under
-  demand_law_flank/ with their own card.
+  exact layer (attack primary, two verification rebuilds, one audit
+  rebuild), stdlib exact int/Fraction, every load-bearing leg with a
+  firing mutation: digit extraction, the zero-run/coset weld, the
+  transfer identity with lift dichotomy, the CV1 interface, CV2
+  branch and CV4 parity criteria, the diagonal escape class,
+  failed-approach witnesses and adaptive stress. Demand-law flank
+  drivers live under demand_law_flank/ (own card).
 tags: []
 sources: []
 created: 2026-07-30T18:50:00Z
-updated: 2026-08-05T00:54:49Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/TRANSFER_SPEC|TRANSFER_SPEC]]: ...
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/TRANSFER_SPEC|TRANSFER_SPEC]]: Specification of the band-to-digit transfer instrument — its
+adaptive-corner domain and quantifiers, the two completions
+(bounded Archimedean carry sum in, exact 2-adic digit extraction
+out), the conductor form and L568 weld, the anchored-floor
+quantitative engine interface, the sign-site and twin control, and
+the ghost answer with single divergence consumption. A constructed
+interface with candidate-proof components; the uniform anchored
+floor is open, so no L528 conclusion.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/converge_attack.py|converge_attack.py]]: ...
 
@@ -33,18 +35,13 @@ updated: 2026-08-05T00:54:49Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/cv4_parity_criterion.py|cv4_parity_criterion.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|demand_law_flank/]]: Exact-integer evidence for the demand-law flank (the root front's
-independent construction, folded into this lead). main.py
-(no arguments, exits 0 = green): the greedy word from its threshold
-rule, formula (11) agreement, band/strip/carry, the cylinder tower
-walked on T itself, factor counts against the O(q^4) bound, four
-c = 2 collision certificates, three c-family certificates, the
-firing condition on real orbit data, and the positive-entropy
-boundary word. middle_row_checks.py (writes its report to the
-output directory named by its first argument; run with a scratch
-path) and mutation_controls.py: the theta = 1/4 bracket word
-generated exactly, strip, corner membership, four collision
-certificates, six mutation controls. Stdlib only; every verdict an
-integer or Fraction comparison.
+construction folded into this lead): main.py (greedy word, formula
+(11), band/strip/carry, the cylinder tower on T, factor counts vs
+O(q^4), collision/c-family certificates, the firing condition on
+orbit data, the positive-entropy boundary word);
+middle_row_checks.py and mutation_controls.py (the theta = 1/4
+bracket word, corner membership, collision certificates, six
+mutation controls). Stdlib only; integer/Fraction verdicts.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/diagonal_escape.py|diagonal_escape.py]]: ...
 

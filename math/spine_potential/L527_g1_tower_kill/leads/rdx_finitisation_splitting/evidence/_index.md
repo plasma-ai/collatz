@@ -1,18 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/evidence
 desc: |
-  The independent burst–cooldown witness probe: wstar_probe.py rebuilds
-  the three-cycle w* prefix from its schedule in exact integers, checks
-  strict anchor-score descent, the R-A ledgers, the dip/episode clearance
-  pattern, realizes the 1782-bit cylinder lift and follows its true orbit
-  to termination verifying every designed anchor's global pd status and
-  clearance class, and fires the two structural mutation controls
-  (cooldown gap 29 -> 27; delete-cooldown). steering_probe.py checks the
-  frontier-digit identity against the independent cylinder residue,
-  builds the 9-cycle steered word with alternating digit prescriptions
-  (all verified off the residue, both gap branches exercised), and fires
-  the gap-27 mutation. main.py runs both and exits 0 iff every decisive
-  check is green.
+  Independent exact-integer probes of the burst–cooldown witness:
+  wstar_probe.py rebuilds the three-cycle w* prefix, realizes the
+  1782-bit cylinder lift, follows the true orbit to termination
+  verifying each anchor's pd and clearance class, and fires two
+  mutation controls; steering_probe.py checks the frontier-digit
+  identity off the independent residue and builds the 9-cycle steered
+  word, firing its own mutation. main.py runs both; exit 0 iff every
+  decisive check is green.
 tags: []
 sources: []
 created: 2026-07-30T08:21:36Z

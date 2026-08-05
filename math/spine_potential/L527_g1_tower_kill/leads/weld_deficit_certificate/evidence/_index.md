@@ -29,3 +29,13 @@ FACT B, the pinned least witnesses, and the seed-cost law.
 [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/verify_witness.py|verify_witness.py]]: independent stepwise replay of a single seed.
 
 ***
+
+main.py is the sub-minute default gate for the witnesses, certificates,
+demand shapes, and controls. The remaining drivers reproduce the
+exhaustive odd-seed sweep behind the executed frontier: search_witness.c
+is the exact kernel, run_parallel_search.py shards it across cores with
+a manifest, full_frontier.sh compiles, runs, and audits end-to-end,
+frontier_audit.py checks coverage and replays every hit, and
+verify_witness.py replays any single seed independently. The fpt/ leg
+carries the record-post-tape dichotomy, census, and seed-cost-law
+checks.

@@ -13,23 +13,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:25:00Z
-updated: 2026-08-01T05:59:33Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/_index|evidence/]]: Exact-integer driver for the carry-seed alignment recurrence section:
-main.py runs carry_seed_recurrence_laws.py (LEMMA Z closed form +
-append recursion + carry identity + sign law exhaustively on all
-32,767 words of length <= 14; the corrected nested hit identity on
-652,732 positive forced-window pairs; boundary and nested transfer,
-positive-term hit, and valuation laws on the explicitly sampled pd
-sites of seeds 1..4095, depth zero included -- 72,630 boundary pairs,
-59,985 nested pairs; plus red-capable window-cylinder and integer-wall
-checks), then requires each of six named mutation controls to exit
-nonzero. Exact census assertions gate every displayed count. Stdlib only.
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/_index|evidence/]]: Exact-integer driver for the carry-seed alignment recurrence
+section: main.py runs carry_seed_recurrence_laws.py — LEMMA Z
+closed form, append recursion, carry identity, and sign law
+checked exhaustively on short words; the nested hit identity on
+forced-window pairs; boundary and nested transfer, positive-term
+hit, and valuation laws on sampled pd sites; red-capable
+window-cylinder and integer-wall checks — then requires six
+named mutation controls to exit nonzero. Stdlib only.
 
 ***
 

@@ -2,20 +2,14 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall
 title: The moving-cofactor saturation wall at the corner
 desc: |
-  The first-crossing cofactor is a moving, value-sensitive modulus -- it is not
-  killed by carry-collapse and it is not the tautological prefix congruence --
-  and it is still blind. For odd u = 3^b M with gcd(M,6) = 1, the tail cell's
-  carry set covers every residue mod u when 3 does not divide u and exactly the
-  residues nonzero mod 3 otherwise, provided a >= 6b, k >= b, a - k >= 5b and
-  M <= min(k-b, a-k-5b)+1; at the corner those margins hold with slack at least
-  5.29e19, so for every deep first crossing (s >= 8) some formal completion
-  satisfies the full moving-modulus closure target. The same argument, applied to
-  a joint conductor, walls every finite collection of same-tail cofactor readings
-  below the bar. Across rotations the whole vector collapses: for an actual
-  prefix, 2^n D_n = 3^f D, so every moving-cofactor congruence in the crossing
-  sequence is one divisibility lcm_nu c_nu | D of a single scalar defect, and
-  adjacent conductors share at most 2^d - 1. What survives is one named
-  obligation: growth of that actual moving lcm. Tier 0, rungs per result.
+  The first-crossing cofactor is a moving, value-sensitive modulus
+  (the candidate carry-collapse does not pre-kill) — and still blind:
+  at the corner the tail cell's carry set saturates every admissible
+  residue, so every deep first crossing admits a formal completion; a
+  joint conductor walls every finite same-tail collection. Across
+  rotations the crossing vector collapses to one divisibility
+  lcm_nu c_nu | D. The surviving obligation: growth of that actual
+  moving lcm. Tier 0, rungs per result.
 tags: []
 sources: []
 created: 2026-07-31T22:40:00Z

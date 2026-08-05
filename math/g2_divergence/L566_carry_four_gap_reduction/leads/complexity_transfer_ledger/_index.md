@@ -3,20 +3,18 @@ name: g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledg
 desc: |
   Open lead: the undecidability compass -- Conway's
   generalized-Collatz undecidability and the tag-system simulation
-  place the +1 as the affine defect that every computational
-  costume must carry (auxiliary register, extra production, +D
-  carry); a reformulation that removes the carry from the
-  transition rule has moved it into the section, never killed it.
-  The costume table is filed with the complexity statement,
-  direction versus a named fragment, and bridge price per row; the
-  certificate-class strictness record and the shape barrier (with
-  its executed kill) sit beside it. Tier-0 compass; the shape-kill
+  place the +1 as the affine defect every computational costume
+  must carry; removing the carry from the transition rule only
+  moves it into the section. The costume table files per-row
+  complexity statement, direction versus a named fragment, and
+  bridge price; the certificate-class strictness record and the
+  shape barrier sit beside it. Tier-0 compass; the shape-kill
   probe is run.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-30T04:09:57Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledger
@@ -24,15 +22,13 @@ updated: 2026-07-30T04:09:57Z
 [[g2_divergence/L566_carry_four_gap_reduction/leads/_index|..]]
 
 [[g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledger/certificate_class_strictness|certificate_class_strictness]]: Scoped obstruction record, not an impossibility theorem: per
-certificate class, the direction actually held and the exact
-obstruction to equivalence with a named fragment -- the global
-tag-termination target is theoremically empty (L19), the small P1
-automatic class is killed at every threshold (L347), validity
-decides no semantics (L91), L48/L91-only grammars are sign-blind
-against the L146/L147 sign datum, and fixed-r slices are
-nonuniform (L274/L275). The common unpaid bridge: a sign-reading,
-relative, uniform proof-system completeness theorem. Tier-0
-composition of named in-tree rows; cited rows retain their tiers.
+certificate class, the held direction and the exact obstruction
+to equivalence -- tag-termination theoremically empty (L19), the
+small P1 automatic class killed at every threshold (L347),
+validity decides no semantics (L91), L48/L91-only grammars
+sign-blind (L146/L147), fixed-r slices nonuniform (L274/L275).
+The common unpaid bridge: a sign-reading, relative, uniform
+proof-system completeness theorem. Tier-0 composition.
 
 [[g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledger/evidence/_index|evidence/]]: The shape kill executed in exact arithmetic: one NP-emptiness
 typing erected over four Pi-1 sentences from three unrelated
@@ -44,14 +40,13 @@ behind the run-closer census, and the parity bijection separating
 the two censuses. Exit 0 confirms the docket.
 
 [[g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledger/shape_barrier|shape_barrier]]: The shape barrier for the complexity costume: every Pi-1 fragment
-with a coNP matrix is equivalent, by a one-line shape-determined
-construction, to emptiness of an NP language -- so an
-instance-side complexity equivalent of such a fragment transfers
-nothing. Closes the emptiness slot, prices the two that survive
-(TFNP typing pays a polynomial stopping-time bound; proof-side
-typing owes proof-system completeness), and supplies the shape
-kill that screens future candidates before a probe is written.
-Author-recorded, elementary; the normal form itself is folklore.
+with a coNP matrix is equivalent to emptiness of an NP language
+-- so an instance-side complexity equivalent of such a fragment
+transfers nothing. Closes the emptiness slot, prices the two
+that survive (TFNP typing pays a polynomial stopping-time bound;
+proof-side typing owes proof-system completeness), and supplies
+the shape kill that screens candidates before a probe is
+written. Author-recorded; the normal form is folklore.
 
 ***
 

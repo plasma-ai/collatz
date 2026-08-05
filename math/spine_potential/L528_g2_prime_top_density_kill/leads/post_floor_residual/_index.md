@@ -1,25 +1,19 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
 desc: |
-  Lead: PF-H2-minus, the post-FLOOR residual — no n, V with
-  Div and H2_V and NT and (F) — equivalent to L528 on L683 + L325(e)
-  alone (tier 1 both). The forced package (PACKAGE) stays OUT of the
-  statement (tier-0 warrant); the out-(i) domination fence is
-  one-way (a dominated per-cell currency's divergence contradicts
-  (F); the former instrument-shape equivalences are refuted); the
-  exact two-sided mantissa/clock bound ties fixed-anchor
-  bounded-depth mantissa ratios to the tame clock, with Archimedean
-  stabilization a distinguished — not proved sole — surviving datum.
-  NT does not separate the L34 ghost (positive-width last-tame-time
-  law; the width-0 tame set is empty); the twin duty is
-  non-transport. The transfer consumption restates the residual as
-  one firing statement with a single named gap (G-W1). Repaired at
-  4.11 (see the verification record).
+  PF-H2-minus, the post-FLOOR residual — no n, V with Div and H2_V
+  and NT and (F) — equivalent to L528 on tier-1 L683 + L325(e). The
+  forced package stays OUT of the statement; the out-(i) domination
+  fence is one-way; the mantissa/clock bound ties bounded-depth
+  ratios to the tame clock, Archimedean stabilization the
+  distinguished (not proved sole) datum. NT does not separate the
+  L34 ghost; the twin duty is non-transport; the transfer
+  consumption leaves one firing statement, one named gap (G-W1).
 tags: []
 sources: []
 status: open
 created: 2026-07-30T11:25:00Z
-updated: 2026-07-31T02:01:22Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
@@ -27,17 +21,13 @@ updated: 2026-07-31T02:01:22Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/evidence/_index|evidence/]]: Corroborating leg for PF-H2-minus: the clock-identity + ghost-law
-harness. On 15 convergent-fixture cells (five seeds, three tail
-bases, widths 0-6) it checks the door tame clock equals L325(e)'s
-W-tame set elementwise, A = R at odd points with the Syracuse
-cross-representation, and the tame-value bound; on the L34 ghost it
-checks the last-tame-time boundary floor(W/(log2(3)-1)) at widths
-0-8, where the width-0 row is a sentinel 0, not a member (T_0 is
-empty; the law holds for W >= 1 — see the lead's verification
-record); plus the mantissa-clock leg (the two-sided bound
-2^-(V+1) A <= m'/m <= 2^(V+1) P A at bounded-depth pairs on real
-orbits, exact, with a dropped-factor negative control). Alignment
-and separation only; proves nothing about divergent orbits.
+harness. 15 convergent-fixture cells check door tame clock =
+L325(e) W-tame set elementwise, A = R at odd points via Syracuse
+cross-representation, and the tame-value bound; on the L34 ghost,
+the last-tame-time boundary at widths 0-8 (width 0 sentinel; law
+holds for W >= 1); plus the mantissa-clock two-sided bound on
+bounded-depth pairs, dropped-factor control.
+Alignment/separation only; proves nothing about divergent orbits.
 
 ***
 

@@ -2,21 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/band_coordinate_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the band coordinate. Held prefix at
-  tier 1 (L315; PF-H2-minus on L683 + L325(e)); the anchor-height
-  dictionary makes the band parameter c a height coordinate, so a
-  five-cell partition of anchor words partitions residual orbits.
-  Cell A dies on FLOOR (every grammar); cell B (1 < c < c_*) on the
-  entropy pinch behind one audit gap, with the census slice
-  1 < c < 139/138 closed transversely on B and band-locked D; face C
-  carries its named arms behind the deficit-partition fence (the
-  N1/R2 deficit-sign family is vacuous on all of B/C, which are
-  frequency-pinned thin); cell E splits into an archimedean-immune
-  bounded-run steady face (the restricted Phi -> infinity kill; the
-  block-power repetition family is priced off it whole — reach
-  exactly {E = infinity}, mu-null — and the one sighted corridor is
-  the kick-forcing monovariant) and an unbounded-run deep face with
-  burst geometry; cells D/E carry structured gaps with owners.
-  Tier 0.
+  tier 1; the anchor-height dictionary partitions residual orbits
+  into five cells of anchor words. Cell A dies on FLOOR; cell B on
+  the entropy pinch (one audit gap), the (1, 139/138) census slice
+  closed on B and band-locked D; C sits behind the
+  deficit-partition fence; cell E splits into a bounded-run steady
+  face (Phi kill; kick-forcing corridor) and an unbounded-run deep
+  face; D/E carry structured gaps with owners. Tier 0.
 tags: []
 sources: []
 status: open

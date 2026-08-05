@@ -1,7 +1,11 @@
 ---
 name: g1_tower/L428_shared_break_ledger/evidence/verify/README
 title: L428-repair independent attack harness
-desc: ...
+desc: |
+  Run sheet for the independent L428-repair attack harness: the exact
+  rerun command, the harness's structural disjointness from the frozen
+  author program (block-level triples, direct clearance comparison),
+  the per-leg failing-input mutations, and the saturation battery.
 tags: []
 sources: []
 created: 2026-07-29T23:41:42Z

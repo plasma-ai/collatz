@@ -26,3 +26,10 @@ decision and hop identity on the genuine orbit, tallies total and
 record-only refill, and runs the telescoping control.
 
 ***
+
+probe.py builds the deterministic CRT hop schedule, verifies its
+50,171-bit least realizer hop by hop on the genuine orbit, and
+tallies the refill totals against the record-only telescoping
+control; FORMULATION freezes the finite-prefix scope. Committed
+outputs carry zero evidentiary weight; re-run `python3 probe.py` and
+require exit 0.

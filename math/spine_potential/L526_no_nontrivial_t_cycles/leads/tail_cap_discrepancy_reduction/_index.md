@@ -1,60 +1,31 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction
 desc: |
-  The moving-tail cap bridge (TC) -- the localization the tier-1
-  universal-prefix lemma needs before it can be invoked on an MCLD
-  residual cell -- reduces, via the exact split identity
-  S(w) = 3^k S(P) + 2^n S(V), to the ONE-SIDED DISCREPANCY BOUND
-  delta_r > -log2(1250/267) = -2.2270 inside the band-forced strip
-  delta_r <= log2(767/500) = 0.6173. The block-law dichotomy is
-  DECIDED, branch (b): the whole-word block law plus the upper edge
-  force nothing -- explicit band-admissible families breach the lower
-  edge unboundedly, including one word W* at the actual corner cell
-  carrying the full carry band, window-admissible at the real level.
-  Stronger, a THEOREM: the band and the strip are quantitatively
-  incompatible -- the block-carry identity turns the band into the
-  l^1 budget sum 2^{delta_nu} <= 2301/500, so AT MOST 16 crossings of
-  any band word lie in the strip, a universal constant; composed with
-  the strict excursion bridge x_n > x_0 2^{-delta} this refutes the
-  uniform (1250/267)-excursion cap for every corner cycle with
-  r_total >= r_2 + 24 (all lambda <= 3.6867... but a 1.5864e-18
-  sliver). The surviving obligation is (TC-EXISTS) -- one usable
-  strip crossing among the <= 16, a tail-local question -- and, in
-  element form, the per-crossing near-integrality pin
-  x_{n_r} in (H_r - mincap/3^k, H_r], a window holding at most two
-  integers: g1's integrality core, not a word-balance condition.
-  Tier 0.
+  The moving-tail cap bridge (TC) — the localization the tier-1
+  universal-prefix lemma needs on an MCLD residual cell — reduces via
+  the exact split identity to a one-sided discrepancy bound inside
+  the band-forced strip. Band and strip are quantitatively
+  incompatible by THEOREM (at most 16 strip crossings per band word),
+  refuting the uniform excursion cap. Surviving: (TC-EXISTS), one
+  usable strip crossing, in element form the near-integrality pin —
+  g1's integrality core. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T08:14:18Z
-updated: 2026-08-05T00:33:35Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/evidence/_index|evidence/]]: Exact drivers for the (TC) reduction and its adjudication -- standard
-library only, exact int/Fraction arithmetic throughout, deterministic;
-each writes only the JSON beside itself; drivers locate the repo root
-by walking up from their own path, so all run from this directory.
-Reduction drivers: tc_reduction.py (split identity on 15,302 word/split
-pairs; the f >= 2 rational sign computation; the falsification sweep;
-planted control `--control band` exits 1); tc_witness_check.py (both
-filed (TC) countermodels against the band hypothesis);
-strip_upper_edge.py (band-forced upper edge, 2,943 rows);
-delta_dynamics.py (the exact 2^{delta_n} identity on 502 rows).
-Adjudication drivers: block_law_dichotomy.py (the branch-(b) families,
-39/39); excursion_bridge.py (the strict bridge, the non-converse row,
-the finite-threshold correction, 45/45); band_strip_count.py (the
-block-carry identity on 2,805 words, the 2301/500 budget, the <= 16
-strip-count bound, the corner application, 23/23);
-corner_tc_countermodel.py (the W* word at the actual corner: totals,
-full carry band, upper edge, breach pattern, 35/35);
-resolve_check.py (independent re-derivation: orbit-realized S(w)
-convention, element-pin equivalence both directions on 87 splits,
-W* window-admissibility brackets, L619 budget-test pass, 51/51).
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/evidence/_index|evidence/]]: Exact drivers for the (TC) reduction and its adjudication —
+stdlib-only int/Fraction arithmetic, deterministic, each writing
+only the JSON beside itself. Reduction: tc_reduction.py,
+tc_witness_check.py, strip_upper_edge.py, delta_dynamics.py.
+Adjudication: block_law_dichotomy.py, excursion_bridge.py,
+band_strip_count.py, corner_tc_countermodel.py, resolve_check.py.
 Every clean driver exits 0 with a printed PASS line; every planted
 control exits 1.
 

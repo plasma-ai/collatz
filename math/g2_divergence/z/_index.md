@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-07-30T22:00:59Z
+updated: 2026-08-05T02:50:54Z
 ---
 
 # g2_divergence/z
@@ -62,25 +62,23 @@ at every value scale b0 <= 23683 on the certified ladder, boundary exact. The
 residual is named exactly: availability beyond the ladder (R-a) and the
 uniform-intercept timing lemma (R-b). Proved.
 
-[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583_canonical_word_values_form_all_scale/]]: L583 (canonical-word values-form kill, reminted surviving core, all scales and all
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583_canonical_word_values_form_all_scale/]]: L583 (canonical-word values-form kill, all scales and all
 intercepts): the CF agreement plateau has length h + h' - 1 at
 EVERY supercritical convergent rung (not only certified pairs),
 which raises L441's shifted window from h' - 2 to h + h' - 2 and
 makes L261 Theorem A's cell fire at every value scale with no
-CF-growth hypothesis; the intercept quantifier is absorbed by the
-classical Sturmian occurrence input at a cost of one bit of
-ceiling. (R-a) and (R-b) both dissolve in the values form. Map: T,
-q = 3.
+CF-growth hypothesis; the intercept quantifier is absorbed by
+classical Sturmian occurrence at one bit of ceiling. (R-a) and
+(R-b) both dissolve in the values form. Map: T, q = 3.
 
 [[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584_canonical_word_values_form_all_scale/]]: L584 (canonical-word values-form kill, all scales and all
 intercepts): the CF agreement plateau has length h + h' - 1 at
 EVERY supercritical convergent rung (not only certified pairs),
 which raises L441's shifted window from h' - 2 to h + h' - 2 and
 makes L261 Theorem A's cell fire at every value scale with no
-CF-growth hypothesis; the intercept quantifier is absorbed by the
-classical Sturmian occurrence input at a cost of one bit of
-ceiling. (R-a) and (R-b) both dissolve in the values form. Map: T,
-q = 3.
+CF-growth hypothesis; the intercept quantifier is absorbed by
+classical Sturmian occurrence at one bit of ceiling. (R-a) and
+(R-b) both dissolve in the values form. Map: T, q = 3.
 
 ***
 
