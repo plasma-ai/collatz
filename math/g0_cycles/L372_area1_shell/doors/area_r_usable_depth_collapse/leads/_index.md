@@ -6,12 +6,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|..]]
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adaptive_depth_resonance_runs/_index|adaptive_depth_resonance_runs/]]: Falsifier lead (tier 0): every fixed-window adaptive-depth selector
+with W <= 2 is dead — witnessed gcd-resonance runs chain DISTINCT
+primes across consecutive depths, certified at length 3 (j = 171)
+and length 5 (j = 3357). Salvage: the reuse law (common divisors
+of H_u, H_v divide the intervening CF transfer continuant). The
+covering re-pose is priced unprovable — exponential distinct-prime
+budget against linear per-run supply — so pose docket item 2 must
+not be priced as a covering problem.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index|adjacent_cluster_transport/]]: Lead (candidate, tier 0): the mixed rung's coalescence is not special
 to 2+1 — a letter-valid defect cluster on CONSECUTIVE heights
@@ -34,9 +43,11 @@ never a DE(b) demand shrink.
 ***
 
 Leads attached to the usable-depth-collapse door, one directory per
-idea. Two are filed: adjacent_cluster_transport — the mixed rung's
+idea. Three are filed: adjacent_cluster_transport — the mixed rung's
 coalescence generalized to letter-valid defect clusters on consecutive
-heights, re-scoped to its surviving three-consecutive-unit width — and
+heights, re-scoped to its surviving three-consecutive-unit width;
 semiconvergent_refinement_walled, the walled consecutive-refinement
 variant whose sign-uniform outer extension is refuted by the (11,7)
-twin witness.
+twin witness; and adaptive_depth_resonance_runs, the falsifier of
+record on pose docket item 2's fixed-window design space, with the
+generalized reuse law and the covering-bound pricing fence.

@@ -4,7 +4,7 @@ desc: Non-author verification record for L619 -- the corner_rescope harness (fiv
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify
@@ -14,6 +14,15 @@ updated: 2026-08-05T02:50:54Z
 [[g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/_index|corner_rescope/]]: Independent five-leg harness preserved for L619 -- leg1_mechanism.py re-derives the budget mechanism, leg2_swap_rmin.py the adjacent-swap exact tail minimum, leg3_caps_chain.py the cap chain, leg4_closure_exclusion.py the class-exclusion conclusion, and leg5_author_run.py re-runs the frozen author evidence; run_all.py requires every real leg to pass and every planted control to flip.
 
 [[g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope_report|corner_rescope_report]]: Pool-4 pooled corner re-verification report; lot 5 carries the L619 verdict (refutation-failed; first cycle survived).
+
+[[g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/kernel_correspondence|kernel_correspondence]]: Statement-correspondence record for the future non-author fidelity
+auditor of the landed L619 kernel triple: the four-part statement
+shape partA-partD, the stage-1 row-to-declaration map with the
+unique +1 sign-site, the recorded omissions (hypotheses bound but
+not consumed, strengthening disclosed), the CONVERGE-repaired
+chain-middle conjunct, the BudgetKilled equality fence, and the
+vacuity posture. Not a tier assertion; the non-author
+whole-statement audit is the open gate.
 
 ***
 

@@ -480,9 +480,18 @@ mechanically.
    depths, select one avoiding gcd(D_{j-m}, D_j) > 1, or file the
    first level where every survivor has a common factor. The scout's
    coprimality chart (bar item 5) says the selection problem is easy
-   through j = 20; the lemma should be cheap and general (adaptive
-   depth: every Cond_r-failing level admits a bounded nearby depth
-   with conductor gcd 1).
+   through j = 20, but no fixed-window design closes it: witnessed
+   gcd-resonance runs chain DISTINCT primes across consecutive depths
+   (certified length 3 at j = 171, length 5 at j = 3357), so every
+   fixed-window adaptive-depth bound W <= 2 is false and no fixed W
+   is safe; and the covering re-pose — bound the run length by the
+   distinct-prime budget — is priced unprovable (<= 1.585 L bits of
+   prime supply per length-L run against an exponential budget), so
+   this item must NOT be priced as a covering problem. Certificates,
+   the generalized reuse law (any common divisor of H_u, H_v divides
+   the intervening continuant K(a_{u+2}..a_v)), and the pricing fence
+   are on
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adaptive_depth_resonance_runs/_index|adaptive_depth_resonance_runs]].
 3. **Mixed 13-coefficient rung.** ANSWERED at candidate by
    [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]
    (uniform normalization for both families; no hit). Remaining on

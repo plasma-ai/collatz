@@ -47,7 +47,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T19:48:53Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g0_cycles/L587_single_seam_shell_all_magnitudes
@@ -63,6 +63,12 @@ from L372 alone) and mag2_census/ (the exhaustive magnitude-2
 census at j = 3..8 with direct raw controls, the j = 3 formal
 counterexample, and the twin/loophole fixtures). Exact integer
 arithmetic, standard library only; exit 0 = both probes green.
+
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L587 dossier
+(pool 8, lot 2, frozen pin 5204a79c) — refuted-as-stated narrowly on
+two dossier surfaces, with the divisibility exclusion and both
+licensed pool6 repairs surviving by name; the repair shapes are
+recorded and NOT executed here. No tier is asserted.
 
 ***
 

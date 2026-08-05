@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # g0_cycles/L618_depth_m_collapse_identity
@@ -79,6 +79,15 @@ form as its equivalent dual, the exact valuation law (v_2 = 0,
 v_3 = q_r [m even]), and falsifier fixtures (the m = 8 j = 11
 four-bit margin, the (14,11) wall). Independent 135-pair exact
 re-derivation GREEN, zero exceptions.
+
+[[g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L618 size-law
+addendum (pool 8, lot 5, frozen pin 5204a79c) — refuted-as-stated
+for two independent reasons (the undefined F-cap inventory; the
+proof's consumption of the inadmissibly graded L618(ii) row), with
+the two-sided size law, all 135 exact rows, and every licensed
+numerical repair surviving by name; repair shapes recorded, NOT
+executed here. The verdict rides the addendum, never the L618
+identity package. No tier is asserted.
 
 ***
 

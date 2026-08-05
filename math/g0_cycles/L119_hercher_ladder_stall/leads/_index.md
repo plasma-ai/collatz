@@ -6,12 +6,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:21:17Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g0_cycles/L119_hercher_ladder_stall/leads
 
 [[g0_cycles/L119_hercher_ladder_stall/_index|..]]
+
+[[g0_cycles/L119_hercher_ladder_stall/leads/tower_confinement/_index|tower_confinement/]]: Open lead: a recorded confinement observation on the per-m
+exclusion ladder -- through band ~100 the live tower is confined
+to K = a*q_43 + b*q_42 with K >= q_43 -- graded two-line mintable
+but never minted; conventions (band range, coefficient domain)
+must be pinned at mint time. Tier 0.
 
 [[g0_cycles/L119_hercher_ladder_stall/leads/unconditional_corner_m_floor/_index|unconditional_corner_m_floor/]]: Open lead: candidate derivation of the corner-cell m-floor m >= 92
 from only L2's cycle equation, the +1 run law, and Theta at the cell

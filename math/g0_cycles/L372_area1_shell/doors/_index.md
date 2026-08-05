@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
@@ -49,6 +49,14 @@ L587. Live frontier: independent audit of the repaired dossier; the
 r >= 3 family is re-classified by the area_r_usable_depth_collapse
 door. The 4-term S-unit premise and 92.8/76.0 split are repaired as
 unsupported.
+
+[[g0_cycles/L372_area1_shell/doors/unexplored_leads_shell_ascent/_index|unexplored_leads_shell_ascent/]]: Dormant door: the graded backlog of unexplored approaches to the
+depth-ladder / trade-calculus ground of the shell ascent -- the
+unit-depth excess problem, its posed carry lemma, two
+reformulations that open published literatures, and a
+counterexample-backed deformation fixture. Survey-graded rows,
+never pushed past their first tests; exact identities re-verified
+by this door's evidence leg.
 
 ***
 

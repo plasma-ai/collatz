@@ -59,6 +59,30 @@ own known-cycle probe (five cycles satisfying x D = c rho, the
 17-cycle at the non-convergent cell (7, 11)) is the same fibration
 read at the realized points.
 
+**Recorded instrument (its source campaign, not re-run here): the
+parse-collapse route to the run decomposition.** The gap this door
+owns on
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|s_unit_ascent_path]]
+link 7 — a finite rank/run decomposition writing every remaining
+cycle-shaped rho(w) as a controlled moving-target S-unit sum — has a
+recorded first object: a master parse identity
+D(v) * rho(w) - rho(v) * D = W * S_u (verified exact on 300/300
+instances at its source campaign), whose corridor cap
+E_i < i * alpha + 1 excludes every {s_{r-1}, s_{r-2}}-parsable word at
+every Delta > 0 cell once q_{r-1} > log_3(2 M' T); the exclusion fired
+119/119 at four cells including rung-sum tower cells, with 120/120
+controlled misses below the bar. The cap consumes Archimedean corridor
+structure jointly with the closure divisibility (L5-compliant by
+construction), and it converges with the
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline]]
+route, which measures the quotient the parse identity controls. Posed
+sub-problem: mint the identity as link 7's run-decomposition route.
+Flagged reconstruction-owing at filing: the recorded row does not
+exhibit its own objects (the block operands v and u of the parse, the
+cofactor W, the block sum S_u, or the constants M', T), so it cannot
+be carried as warrant — the mint must reconstruct the identity and its
+verification data before any grade is priced on it.
+
 **Sign stratification.** D > 0 is the Collatz fiber; the
 exceptional locus at the odd-branch fixed point is x = -1
 (negative, excluded) versus x = +1 for the 3n-1 twin; the subspace

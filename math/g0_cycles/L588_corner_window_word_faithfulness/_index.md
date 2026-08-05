@@ -80,7 +80,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-07-30T02:44:18Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g0_cycles/L588_corner_window_word_faithfulness
@@ -98,6 +98,14 @@ ladder with its partition property, the threshold envelope maximum and
 margin, the exact corner floor and window endpoints, the above-floor
 frame bounds, the frame-free sub-horizon envelope through j = 122, and
 the orbit anchors. Exit 0 = every printed assertion passed.
+
+[[g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L588 dossier
+(pool 8, lot 3, frozen pin 5204a79c) — refuted-as-stated narrowly on
+three licensed scope surfaces (stale keeper README, absent
+current-statement first-descent leg, overstated j = 123 sentence),
+with the word-faithfulness mathematics and the four-control repair
+surviving by name; repair shapes recorded, NOT executed here. No
+tier is asserted.
 
 ***
 

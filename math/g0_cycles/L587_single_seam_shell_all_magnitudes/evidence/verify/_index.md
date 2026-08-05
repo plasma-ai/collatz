@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T09:45:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify
@@ -19,6 +19,14 @@ updated: 2026-08-05T02:50:54Z
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/README|README]]: Rerun instructions for the three independent L587 verifier legs -- transport.py, mag2_direct.py, and uniform_and_surface.py, verifier-written, stdlib-only, exact arithmetic, importing none of the candidate's evidence code; each leg pairs with a planted negative control that must print VERDICT=FAIL and exit nonzero.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/mag2_direct.py|mag2_direct.py]]: Direct magnitude-2 census with raw controls, no normalization reuse.
+
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/pool8_lot2/_index|pool8_lot2/]]: The pool8 lot-2 preserved harness, adopted runnable at L587's
+verification home: author-aggregate rerun with byte-preservation of
+all 14 committed outputs, page-coupled audits of the two
+still-contradictory dossier surfaces, a frozen-history scope check,
+and a disjoint 466,572-configuration integer-only reproduction.
+Verdict surface: refuted-as-stated on the dossier; the divisibility
+exclusion survived. Six planted controls must flip.
 
 [[g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/report|report]]: Independent verification report for the area-2 shell docket (L587 and L576, plus the W2S implementation sweep), judged from a pinned commit by verifier-owned harness legs -- the L587 pinned artifact is refuted-as-stated pre-adjudication, with the surviving legs recorded; no tier change is made.
 

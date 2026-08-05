@@ -65,7 +65,7 @@ tier: 0
 lean: Collatz.L619.claim
 depends_on: [L2, L230, L370, L371]
 created: 2026-07-30T05:41:06Z
-updated: 2026-07-30T06:06:10Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g0_cycles/L619_corner_prefix_budget_exclusion
@@ -87,6 +87,9 @@ maintenance and the adjacent-swap tail minimum on all 32,764 binary
 words through length 14 (458,748 prefixes; 130,913 tail equality cases;
 odds-first attainment witnessed), the trivial-cycle closure, and the
 mod-4 minimality residue below 2^20.
+
+[[g0_cycles/L619_corner_prefix_budget_exclusion/leads/_index|leads/]]: Leads attached to the corner-prefix budget exclusion claim — one
+directory per idea, filed at the rung its artifacts support.
 
 ***
 
