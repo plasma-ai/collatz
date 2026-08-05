@@ -1144,6 +1144,27 @@ finite-horizon universality record; (4) the constant-depth run
 calculus (§4); (5) R10, the triadic-memory fence (its evidence leg
 beside this page).
 
+**Lot-1 probes worth mounting** (attack decomposition, filed with the
+docket): the (P5.3)/(P5.4) transition table and its CRT joins
+characterized by two structurally disjoint legs — exhaustive residue
+enumeration mod 32/96 against forward simulation of the shortcut map
+on `z = 2^d u` measuring `v₂(1 + 3^d u)` — any mismatch refuting the
+row as stated; a no-spurious-path check of (P5.1)/(P5.2) realizing
+finite P5 prefixes by an independent CRT lift and running the raw
+shortcut map `x ↦ (3x+1)/2, x/2` against the block recurrence step for
+step, hunting quantifier drift between every infinite path and every
+finite prefix; the (P5.5) spent-output exponent re-derived by
+independent modular inversion (the inverse power of 2 is exactly the
+off-by-one bug class an author-side algebra could share); the (P5.9)
+fine print — whether the least representative of a cylinder can fail
+to realize the infinite word while sharing its first `N_J` parity
+bits — plus (P5.10)'s carry-series summability at exact integer
+arithmetic to `J` in the hundreds; the §8 carrier standing graded as
+stated (any load-bearing use of tier-0 content inside §1 is itself a
+dependency-check finding); and the §1 consequence sentences audited
+one by one (the `≥ 9/8` drift bound exactly at its `d = 2` edge, the
+1/8–1/16–3/16 density constants by residue count).
+
 **Steward two — the walls, the weld, and the window (after steward
 one; 5 lots).** (1)–(3) the §5 instrument-fence inventory's
 candidate-proof walls — the fixed-modulus 3-adic finite-memory fence
