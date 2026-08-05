@@ -24,6 +24,9 @@ pinned toolchain (lean4 v4.32.0-rc1, mathlib per `lean/lake-manifest.json`).
 - `lake exe cache get` once per fresh worktree, then build. This lake rejects
   `-j4` ("unknown short option") — omit the flag; module builds are near-serial
   anyway.
+- Bootstrap shortcut: APFS-clone a sibling worktree's `.lake` after
+  byte-checking that its `lake-manifest.json` and `lean-toolchain` match —
+  faster than a fresh `lake exe cache get`.
 - Iterate with targeted builds: `lake build Collatz.<Area>.<Claim>.<Leaf>`. A
   leaf builds in ~1-10 s once mathlib is cached.
 - Regenerate `lean/Manifest.json` with `lake exe audit --emit` after landing;
@@ -305,3 +308,24 @@ inside them honest.
   class, ~$25–40 end-to-end at kernel-lane calibration. The build is BARRED
   under the sponsor wind-down ruling (shared-machinery build); commissioning is
   the root's decision at the next leg.
+- **OPEN ITEM — bare-namespace promotion backlog.** Nine generic unprefixed
+  L683-era names plus L325's `TOrbitDiverges_iterate` and `oddSteps_succ` sit in
+  the shared bare `Collatz` namespace; promote them into `Collatz/Core` only in
+  a dedicated core-refactor iteration, never as a side edit. This backlog feeds
+  the exposure the blind-spot item above measures: 24/29 claims consume at least
+  one bare-namespace constant in-statement.
+- **Temporal-custody hazards in staged correspondence prose** — the corpus
+  timelessness law made executable for statement-correspondence and verification
+  packs. Four machine-checkable classes: `mutable_generated_digest` (a digest
+  attached to a regenerating view — pin committed sources; cite generated views
+  by name, never through a digest); `stale_negative` (an absence assertion
+  without an authoring-time frame); `generated_line_anchor` (a generated view
+  cited by line number); `unretitled_procedure`/`mutable_expected_count` (an
+  executed procedure or an absolute expected total still written as a live
+  instruction). The linter implementing them exits 0 on no findings / 1 on
+  findings / 2 on execution error and writes JSON/TSV/MD reports; findings are
+  review candidates — prose semantics still need a human (a clean sweep of the
+  kernel lane's staged correspondence estate measures 42 files, 0 findings).
+  OPEN ITEM: the linter has no committed home in this repository; the adoption
+  target is `tools/` (a CLI command per the patterns recipes), and until it
+  lands the four classes bind as a manual review checklist.

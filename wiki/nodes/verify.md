@@ -107,10 +107,26 @@ looks dead.
    meeting the report contract — a report that does not exhibit real attacks is
    void."
 3. The exact claim statement(s), copied from the claim card, each with its map
-   convention named.
+   convention named, and the row-context list naming EVERY ledger row the frozen
+   page consumes — walked from the frozen bytes, not from the author's summary:
+   a schedule sentence can consume a live tier-1 row the headline premises never
+   mention. A seed that omits a consumed row forces the sealed verifier to
+   discover the dependency itself and file a priority seed-defect notice
+   mid-run; the omission books as a commissioning-record defect.
 4. The frozen artifact: branch, commit, and the paths of the claim pages and any
    code. The verifier reads committed bytes (`git archive <commit>` into a
-   scratch directory), never the author's working tree.
+   scratch directory), never the author's working tree. Two fences ride the
+   freeze. Search hygiene: every search the verifier runs names an allowed file
+   or path — path-scoped reads of the extracted archive only, never repo-wide
+   `grep`/`rg` over the working tree, which can surface contaminating surfaces
+   (predecessor records, sibling verdicts) and voids the blind. Pin-literal
+   sweep: a verifier seeded from a predecessor verifier's surfaces inherits the
+   SOURCE's mechanized pin literal in its step files — before start, grep the
+   deployed step files for every 40-hex literal and reconcile each against this
+   commission's pin, never sweeping for known predecessor nouns alone (the
+   frozen pin is this charter's central integrity datum; a stale inherited
+   literal earns one correct fail-loud stop, and the sweep is what makes the
+   stop unnecessary).
 5. The audit checklist — point at the section below; never paraphrase it.
 6. The report contract (below) and where to publish: the report lives on the
    verifier's own seed pages and findings route by radio — verifiers never edit
@@ -200,8 +216,9 @@ profile checks each iteration, each read from command output: worktree
 committed-clean with no merge commit on the branch; the merge-base against the
 parent, unmoved from the first-iteration hash; the pinned commit still
 resolving; and the artifact read by `git archive` from that pin, never a working
-tree. The verifier already runs these — the contract is that the report carries
-them, since the grader reads the report.
+tree. It also records that the seed's search-hygiene fence held — every search
+run named an allowed file or path. The verifier already runs these — the
+contract is that the report carries them, since the grader reads the report.
 
 ## Grading — the claim-card tier flow
 

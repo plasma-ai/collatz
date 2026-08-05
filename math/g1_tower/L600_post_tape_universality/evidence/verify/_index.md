@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z
-updated: 2026-07-30T16:13:53Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # g1_tower/L600_post_tape_universality/evidence/verify
@@ -23,6 +23,18 @@ updated: 2026-07-30T16:13:53Z
 [[g1_tower/L600_post_tape_universality/evidence/verify/README|README]]: The exact bounded rerun commands, the structural-disjointness
 rationale against the author route, and the named failing input of
 each leg.
+
+[[g1_tower/L600_post_tape_universality/evidence/verify/audit_surfaces.py|audit_surfaces.py]]: The pooled aggregator-gating audit (takes --frozen-root with the pre-repair extraction): demonstrated the ungated hop census here and the ungated instance-count/ray-label defects on the pooled pass's other two surfaces; red once a gate is repaired.
+
+[[g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record|census_gate_record]]: The verdict of record of a pooled isolated fresh-context adversarial
+pass on L600's evidence surface, graded accepted: the evidence gate
+was refuted-as-stated — the exact census count of 1,781,129 anchor
+hops was ungated (a doubled accumulator printed hops=3562258 while
+the aggregator still exited 0 with ALL CHECKS PASS). No mathematical
+defect was named on L600's fenced statement; its cited uses of L379,
+L577, and L326 match the live cards. The live evidence carries the
+adjudicated repair: an exact-count hop-census gate on
+extended_post_tape2.py.
 
 [[g1_tower/L600_post_tape_universality/evidence/verify/l600_clearance_refutation.py|l600_clearance_refutation.py]]: The CLEARANCE FENCE's witness construction: for H = 2, w = (1,0),
 each prescribed prefix W_r = (1,0,0,1^r,0) is lifted to its unique
@@ -36,6 +48,8 @@ closed carry formula, q recovered bitwise by Hensel lifting through
 f(q) = (9^q-1)/8, forward T-iteration only as the final check; the
 boundary family 2^N-1, 2^N-3, 2^N-5 with every prefix and eta bit;
 a flipped first parity letter as the named failing input.
+
+[[g1_tower/L600_post_tape_universality/evidence/verify/mutation_matrix.py|mutation_matrix.py]]: One external computed-result mutation for every remaining named leaf of the pooled pass's three evidence surfaces (takes --frozen-root); green only while the filed ungated-result defects reproduce and the repaired controls go red.
 
 ***
 

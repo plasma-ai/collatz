@@ -4,11 +4,14 @@ desc: |
   L603 (the collapse no-cancellation theorem): for every positive
   eventually quasi-affine block schedule, the aggregated coefficient
   of every q^Z orbit of the Tschakaloff collapse is nonzero — ell IS
-  the orbit count, unconditionally. Three elementary steps: an orbit
-  spans at most two consecutive q-levels; inside a level the 3-adic
-  valuations -W_s are pairwise distinct, the c_s = 0 pair combining
-  to X_s(1 - 2^(e_s)) != 0; the two-level valuation equation forces
-  max_H W - max_L W = -B, impossible. Both point-count levers shut
+  the orbit count, unconditionally. Two elementary steps after the
+  orbit-span argument: inside a level the coefficient 2-adic
+  valuations are strictly ordered (the c_s = 0 pair combining to
+  X_s(1 - 2^(e_s)) with odd factor), so every one-level partial sum
+  has a unique least valuation and is nonzero; in the two-level case
+  the point coordinates force v2(z*q) = B + E, and
+  v2((z*q)Sigma_H) >= B+E+b_0 > B+E >= v2(Sigma_L) — no
+  cancellation. Both point-count levers shut
   (with R2's regrouping direction). The 3-adic half of the
   cancellation equation IS satisfiable on its own — the obstruction
   is positivity of the depth intercepts, not a 3-adic coincidence.
@@ -33,7 +36,12 @@ statement: |
   `2^{c_s} z_s` with weight `−X_s 2^{e_s}`
   (`B_s = B + Σ_{r≤s} a_r`, `F_s = E + Σ_{r<s} c_r`; `X_s` the
   residue's base value at `n = 0`, `v_3(X_s) = −W_s` with
-  `W_s = Σ_{r≤s} b_r`; every weight a `(2,3)`-unit). Points of one
+  `W_s = Σ_{r≤s} b_r`; every weight a `(2,3)`-unit). (Sign
+  convention: this card lists the lower point with weight `+X_s` and
+  the upper with `−X_s 2^{e_s}` — the negative of the Mersenne split
+  as written on the
+  [[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/derivation|derivation page]],
+  a global factor −1, immaterial to nonvanishing.) Points of one
   `q^Z` orbit aggregate through the merge law
   `T_q(z) = 1 + z T_q(z/q)`: with base point `z*` (minimal `q`-level),
   `T_q(z* q^k) = z*^k q^{k(k+1)/2} T_q(z*) + (rational constant)`, the
@@ -53,28 +61,38 @@ statement: |
   (multiplying by `2^{c_s}` does not move it), `B_s = B + Sa(s)` with
   `Sa(s) = Σ_{r≤s} a_r ∈ [0, A]`, and same-orbit level differences
   `(B_{s'} − B_s)/A` are integers, so they lie in `{−1, 0, 1}`.
-  (2) Inside one level the 3-adic valuations `−W_s` are pairwise
-  distinct across residues (`W_s = Σ_{r≤s} b_r` strictly increasing
-  because every `b_r ≥ 1`); the one exception is a residue with
-  `c_s = 0`, whose two points coincide and combine to
-  `X_s (1 − 2^{e_s})`, nonzero because `e_s ≥ 1` — and two same-type
-  terms never cancel (transport by positive rationals preserves sign;
-  lower points carry `+`, upper `−`), so each level's partial sum is
-  nonzero with `v_3 = −max_{level} W_s`. (3) The two-level case: write
-  the orbit total as `Σ_L + (z* q) Σ_H` over the base level `L` and
-  level `H` above it; both partial sums are nonzero by step 2, so
-  vanishing forces `v_3(Σ_L) = v_3(z* q) + v_3(Σ_H)`. Now
-  `B_H = B_L − A`, i.e. `Sa_L − Sa_H = A`, which with `Sa ∈ [0, A]`
-  forces `Sa_L = A` and `Sa_H = 0`, hence `v_3(z* q) = −B`; the
-  valuation equation becomes `max_H W − max_L W = −B` — impossible,
-  since `max_H W ≥ b_0 ≥ 1` and `max_L W ≤ B`.
+  (2) Put `h_s = v2(X_s) = W_s + G_s` (`G_s = Σ_{r<s} e_r`). In face
+  order the coefficient 2-adic valuations are strictly increasing:
+  `h_s < h_s + e_s < h_{s+1}`, because `e_s ≥ 1` and
+  `h_{s+1} − (h_s + e_s) = b_{s+1} ≥ 1`; so they run from `h_0 = b_0`
+  up to `h_{K−1} + e_{K−1} = B + E`. If the two faces of a residue
+  coincide (`c_s = 0`), they combine to `X_s (1 − 2^{e_s})` whose
+  factor is odd (`e_s ≥ 1`), so the combined valuation remains `h_s`.
+  Hence every nonempty one-level partial sum has a unique least 2-adic
+  valuation and is nonzero. (3) In a two-level orbit, write the total
+  as `Σ_L + (z* q) Σ_H`. All faces at one point share their cumulative
+  slopes `(α, β)` (`α = Σ_{r≤s} a_r ∈ [0, A]`, `β = Σ_{r<s} c_r` lower
+  / `Σ_{r≤s} c_r` upper `∈ [0, C]`; point coordinates
+  `(v_2, v_3) = (B+α+E+β, −B−α)`), and multiplication by
+  `q = 3^A/2^{A+C}` shifts coordinates by `(−A−C, +A)`. Matching the
+  3-coordinates across the level step forces `α_L = A`, `α_H = 0`;
+  matching the 2-coordinates then forces `β_L = C`, `β_H = 0`. Hence
+  `v_2(z* q) = B + E`. Every face valuation lies in `[b_0, B+E]`, so
+  `v_2(Σ_L) ≤ B + E` (its unique least valuation) while
+  `v_2(Σ_H) ≥ b_0 ≥ 1`; therefore
+  `v_2((z* q) Σ_H) ≥ B + E + b_0 > B + E ≥ v_2(Σ_L)`. The two level
+  terms have unequal 2-adic valuations and cannot cancel. With the
+  one-level case this proves the theorem. Hypotheses used:
+  `a_s, c_s ≥ 0` bound `α, β`; `A > 0` defines distinct `q`-levels;
+  `b_s ≥ 1` gives the strict coefficient ordering and `b_0 ≥ 1`;
+  `e_s ≥ 1` orders each face pair and makes `1 − 2^{e_s}` odd.
 
   RECORDED FACT (the obstruction is intercept positivity, not a
   3-adic coincidence). The 3-adic half of the two-term cancellation
   condition, `2A(W_{s'} − W_s) = D(B_s + B_{s'} − A)` with
   `D = B_{s'} − B_s`, IS satisfiable on its own; the theorem closes
-  only through positivity of the depth intercepts (`b_r ≥ 1`, step 3)
-  — the Collatz side pinning the theta side.
+  only through positivity of the depth intercepts (`b_r ≥ 1`, the
+  two-level step) — the Collatz side pinning the theta side.
 
   CONSEQUENCE (both point-count levers shut). `ℓ` cannot be lowered
   from inside the mechanism; combined with R2's regrouping direction
@@ -142,7 +160,11 @@ aggregated-orbit nonvanishing swept exhaustively over `K ≤ 3`, slopes
 `0..3`, intercepts `1..3` — 2,958,876 schedules, 0 orbit-span
 violations, 0 repeated 3-adic valuations inside a level, 0 vanishing
 aggregated orbits. The sweep is finite evidence for the theorem's
-structural steps, never the theorem.
+structural steps, never the theorem. The sweep tests the orbit-span
+step and aggregated-orbit nonvanishing; it is blind to the
+replacement proof's two structural legs (the strict 2-adic face order
+and the two-level boundary extrema) — a red-capable checker for those
+is owed (roadmap).
 
 **Consumed rows.**
 [[g1_tower/L601_tape_infinitude_form/_index|L601]] — the 2-adic seed
@@ -167,12 +189,18 @@ consequence above).
 ## Current standing
 
 Proved, tier 0 — author-recorded; candidate proof (elementary, three
-steps). Single-seat authored (the source lead's fence); one non-author
+steps). The card's earlier three-step v₃ proof was REFUTED by the
+pooled verify docket (#10): its step-2 valuation identity is false
+(`v₃(1 − 2^{e_s}) = 1` at `e_s = 2`), and steps 2–3 died with it. The
+proof on the card is the steward's 2-adic replacement, verified by a
+three-seat author-side chain (walk + independent full-depth
+re-derivation, including the completed two-level boundary-coordinate
+derivation) — a rung confirmation, never a tier. One non-author
 machine pass is recorded on the lead — an independent fourth
 implementation re-ran the aggregation on fresh `K = 4` ground (260
 schedules, 0 vanishing orbits with `ℓ` running to 8) — machine
 evidence, never a tier. Independent fresh-context adversarial
-verification is owed.
+verification of the card as filed remains owed.
 
 ## Known consumers
 
@@ -189,7 +217,12 @@ verification is owed.
   the source lead.
 - [ ] Independent fresh-context adversarial verification (the pooled
   docket).
+- [ ] Red-capable checker for the 2-adic face order and the two-level
+  boundary extrema (the replacement proof's structural legs).
+- [ ] The CONSEQUENCE's R2 dependency standing (regrouping direction
+  is lead-rung on the ramp lead; "both levers shut" is NOT repaired by
+  the proof replacement).
 
 **Next:**
 
-1. Fresh-context adversarial verification of the three-step proof.
+1. Fresh-context adversarial verification of the replacement proof.

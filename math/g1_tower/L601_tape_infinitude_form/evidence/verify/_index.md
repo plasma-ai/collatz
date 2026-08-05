@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:57:27Z
-updated: 2026-07-30T16:13:53Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # g1_tower/L601_tape_infinitude_form/evidence/verify
@@ -35,6 +35,22 @@ nu = 0 all-even; the eventually-zero rational corner), the exact
 sandwich at every prefix, and the linear-corner critical word
 O_N = min{o : 3^o >= 2^N} with 1 <= P_N < 3 while DIV* grows at
 least linearly; a shifted cylinder carry as the named failing input.
+
+[[g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_audit_author_gating.py|subkappa_audit_author_gating.py]]: The quantifier-audit gating reproducer: truncates every pd list to pd[-1:] and corrupts a low-bit residue in a temporary copy of this card's evidence, exiting 0 exactly while the aggregate stays green — the steward-filed defect.
+
+[[g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_check_quantifiers.py|subkappa_check_quantifiers.py]]: The independent quantifier-model leg (residue-first enumeration, disjoint from the author's affine bit-lift): finite-tape roundtrips, the exact model instances separating eventually-always H1 from unbounded-but-not-H1 and the pd-free vacuity convention, and the saturation seeds; negative controls dictionary/tape/saturation/quantifier each exit nonzero (quantifier: singleton pd inventory {3} at K=4).
+
+[[g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_record|subkappa_record]]: A steward-filed, UNGRADED verdict on the commissioned sub_kappa
+subject and, as its designated plausible referent, L601's
+terminating-tape quantifier surfaces: refuted-as-stated — the
+commissioned name resolves to no object on the permitted pinned
+surfaces, the "pd times recur" label accepts a singleton pd
+inventory, and an isolated residue corruption changes every one-bit
+tally while the aggregate stays green. The finite-support
+realization, exact divergence transfer, TIF* equivalence, literal H1
+quantifier order, pd-free vacuity convention, and H1-implies-DIV*
+collapse were all re-derived and survived. No grading iteration ran;
+this record carries steward-filed standing only.
 
 ***
 

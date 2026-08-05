@@ -72,6 +72,21 @@ each campaign must author the screen as launch collateral before its first lane
 merge. Resolution: ship the screen as a `tools` subcommand implementing the
 page's contract, and point the page at it.
 
+**The evidence-output home law lacks a complete mechanical carrier.**
+`.gitignore` covers `**/evidence/output/` but NOT the anatomy-conforming
+multi-probe layout `evidence/<probe>/output/` — one line
+(`**/evidence/*/output/`) closes it. Two illegally named output homes remain,
+wanting renames rather than ignore lines:
+`math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output_independent`
+and its sibling `output_kill`. And one committed machine-local absolute path
+survives in driver source at
+`math/spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/evidence/m3_corner_pin/walk_record_witness_test.py`
+— reflint's absolute-path rule covers link references, not driver source. Where
+it bites: every multi-probe battery whose driver writes beside itself, and every
+hygiene sweep that trusts the ignore file as the law's carrier. Resolution: land
+the ignore line, rename the two output homes into `output/` subtrees, strip the
+driver's absolute path, and extend the absolute-path rule to driver source.
+
 ## Thresholds the canon states only qualitatively
 
 **The verify-wake governor is priced outside the canon.** The tier law and the
@@ -215,3 +230,34 @@ surface and grades as one.
   ask (loop auto-pause / exponential backoff on consecutive zero-spend failures)
   is filed for plasma-fractal. After any outage, each node's first attached seat
   re-anchors its iteration-keyed cadences explicitly.
+
+## A repair gate that reads pages but never driver stdout
+
+**A prose repair to a theorem statement is not complete until every driver that
+prints that theorem's constants is re-run and READ.** The convention gates read
+pages, not driver standard output, so a driver may print a value its own sibling
+engine refutes and still exit 0. The recorded exhibit: a pinning-depth repair
+landed on its wall page while a dependent route page and two sibling engines
+under the same door still printed the superseded constant, and a calibration
+engine passed on the false printed assertion — one evidence cluster
+self-contradictory on a named constant, every leg green. Where it bites: every
+prose repair to a statement whose constants are printed by more than one
+committed driver. Resolution: an evidence-cluster cross-consistency check — no
+two drivers under one door may print contradictory values for the same named
+constant — run at the repair, with every affected driver re-run and its output
+read, never merely exit-checked.
+
+## Engine clauses of the cannot-fail genre
+
+**An engine clause that cannot fail passes with correct constants while checking
+nothing.** A key-set comparison standing in for an exactness check is the type
+case: the clause is satisfied by construction, so its green adds no evidence,
+and the correctness of the constants it prints is a coincidence of the inputs
+rather than a verified fact. A recorded instance sits in the cycle front's
+merged deviation-lead engine set — its text must not ship as written even though
+its constants are correct — and the genre has recurred at that front enough
+times to be a standing review duty. Where it bites: every evidence gate graded
+by exit code and terminal line alone. Resolution: a gate's clause must be read,
+not just its exit code — review every evidence gate for clauses no input can
+falsify, and replace each with a check whose failure is reachable (shown by a
+discriminating control in the same run).

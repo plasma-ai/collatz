@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:04:09Z
-updated: 2026-07-30T11:10:49Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # g1_tower/L614_supply_side_positional_saturation/evidence
@@ -20,6 +20,13 @@ updated: 2026-07-30T11:10:49Z
 
 [[g1_tower/L614_supply_side_positional_saturation/evidence/main.py|main.py]]: Deterministic standard-library driver: five raw-replay cases over both
 rays, the clause-(d) exact certificates, and six negative controls.
+
+[[g1_tower/L614_supply_side_positional_saturation/evidence/verify/_index|verify/]]: The independent verify steward's instruments, adopted unchanged as
+keeper legs beside the card's verification_record: the independent
+finite-seam reproduction (descending exhaustive cylinder enumeration,
+green on the live tree including the standing saturation-family leg;
+five named red controls), and the stale-cache gating reproducer for
+the final author gate.
 
 ***
 

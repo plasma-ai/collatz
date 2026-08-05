@@ -11,12 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T04:30:00Z
-updated: 2026-07-24T04:28:55Z
+updated: 2026-08-05T00:04:22Z
 ---
 
 # g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
 
 [[g2_divergence/div/L325_divclose_equivalence_package/evidence/_index|..]]
+
+[[g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/kernel_correspondence|kernel_correspondence]]: Statement-correspondence record for the future non-author fidelity
+auditor of the landed L325 kernel triple: the four-part statement
+shape (a), (b), (c), (e) with no (d), the reproduced
+unfolded-statement fingerprint, and the binding disclosure addendum
+(conditional dyadic bracket, tail P_inf, T-clock x_{s0}, simpa pin,
+vacuity profile). Not a tier assertion; the non-author
+whole-statement audit is the open tier-2 gate.
 
 [[g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/main.py|main.py]]:
 Certified log-bracket verification of a shape neither the filed

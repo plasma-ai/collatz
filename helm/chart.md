@@ -128,14 +128,16 @@ on the repaired *tending* H1 horn. The shell and ladder indexes are
 **Held base and campaign landings.** L577, L578, L579, and L580 are tier 1: the
 anchor-clearance equivalence, its financing cap, bounded-recycling exclusion,
 and bounded-bank S-unit exclusions. L601 is tier 0: its tape equivalence remains
-mathematically intact, but its tier-2 gate is blocked by the
-disclosure/materiality seam and a fresh non-author re-audit after the
-kernel-side repair. The replacement six-lot verification report for the
-digit-forcing alignment bridge is filed, with its narrow refutations and
-surviving cores distinguished. The digit-forcing door's Mahler package
-(L696–L699 plus its reach companion) is complete at tier 0 on the unmerged door
-branch, identified for intake by radios `3C8EF652` and `B564F07D`; no consumer
-should read it above tier 0 before the staged pooled pass.
+mathematically intact; the lane-side disclosure repairs and the vacuity-family
+witness are complete and merged, and the tier-2 gate for its row
+(`proved | 0 | Collatz.L601.claim`) now waits on one fresh non-author re-audit
+after that kernel-side disclosure repair — priced ~$150 at the tower front's
+pen. The replacement six-lot verification report for the digit-forcing alignment
+bridge is filed, with its narrow refutations and surviving cores distinguished.
+The digit-forcing door's Mahler package (L696–L699 plus its reach companion) is
+complete at tier 0 on the unmerged door branch, identified for intake by radios
+`3C8EF652` and `B564F07D`; no consumer should read it above tier 0 before the
+staged pooled pass.
 
 The owner branch also minted L604 and L605 at tier 0. L604 is the exact
 toll-transfer seed-lift law; L605 constructs two toll-selected subcritical
@@ -271,28 +273,35 @@ The two-cycle survivor/kernel-target set is
 L683 and L582 are tier 2. L581-PI is a kernel fragment rather than a separate
 ledger row; the enclosing L581 remains tier 0. L326 is live tier 1, and its
 global-cap premise has been discharged in the kernel package, making the L581-PI
-core unconditional at that package's stated scope. L325 is live tier 1. The
-kernel lane reports its rigid stage-2 triple complete and its
-`Collatz.L325.claim` pin applied, but this does not alter the shared tier cell:
-the non-author whole-statement audit required for tier 2 is still absent from
-the shared corpus. Its earlier correspondence and kernel source are at
-`main.collatz.kernel:.fractal/main.collatz.kernel/staged/l325_core/l325_stage1_correspondence.md`
-and
-`main.collatz.kernel:lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/Content.lean`;
-its forward reconnaissance of the next kernel lifts is at
-`main.collatz.kernel:.fractal/main.collatz.kernel/staged/phase2_lift_recon.md`.
+core unconditional at that package's stated scope. L325 is live tier 1 with its
+rigid kernel triple landed and its `Collatz.L325.claim` pin applied, but the pin
+does not alter the tier cell: the non-author whole-statement audit required for
+tier 2 has not run. Its statement-correspondence record for that auditor is
+filed in-tree at
+`math/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/`, and
+its kernel source is
+`lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/`.
 
-The next dependency-ready named spine is L577. The L328 uniform-tail route rests
-on an external Rhin input not present in pinned mathlib, so its honest kernel
-shape is conditional; the G0 census route is beyond ordinary kernel scale
-without a native decision procedure. These are reconstruction facts, not armed
-work.
+Phase-2 lift feasibility, exact shapes (documentation, not armed work). L577 is
+the one dependency-ready named target (`depends_on: [L527]`,
+`Collatz.L527.statement` resident; the row's two fences loud; the seed-27
+negative-control witness ready). The L328 uniform-tail route rests on Rhin 1987,
+absent from pinned mathlib (checked, not assumed) and gating the L371/L372
+uniform tails; the honest kernel shape is a conditional lift
+`RhinProposition → L328statement` plus the elementary certified-window half as a
+genuine partial. The G0 census finite content exceeds kernel scale (L369's
+1.04e9 census; `native_decide` forbidden corpus-wide); the honest shapes are a
+named census predicate plus a lifted reduction, or small-scale clauses only.
+L527 and L529 are statement-only kernel surfaces — "consuming L527" consumes a
+hypothesis, never a theorem. These shapes price the walls a relaunch lift would
+otherwise rediscover.
 
 The kernel fingerprint rider now tracks claim-local unfolded declarations, but
 shared bare-namespace dependencies remain a measured blind spot. A per-claim
-`sharedDeps` digest is an OPEN ITEM at the kernel pen; no build was started
-under the drain. The L601 disclosure repair is likewise lane-side and awaits its
-merge plus fresh re-audit. The correspondence is at
+`sharedDeps` digest is an OPEN ITEM at the kernel pen; no build has started. The
+L601 lane-side disclosure repairs and the vacuity-family witness have merged
+(both parallel witness modules kept); what remains is the fresh non-author
+re-audit priced in the G1 section. The correspondence is at
 `main.collatz.kernel:.fractal/main.collatz.kernel/staged/l601_disclosure/CORRESPONDENCE.md`.
 
 ## Ranked open questions
@@ -359,9 +368,32 @@ merge plus fresh re-audit. The correspondence is at
 Claim identifiers: the port owns the earlier L684–L692 keyhole/tape-form block
 and L693–L695 from the root's third block; the digit-forcing door was issued
 L696–L703; L704–L713 are granted to g1 under the drain mint constraint; root
-holds L714–L792. Issuance remains radio-controlled. The verify pool has
-approximately 3,427 uncommitted, with 250 staged for the Mahler package. These
-are capacity records, not authorizations under the drain.
+holds L714–L792. Of the port's third block, L693 and L694 are spent (live ledger
+rows); L695 is reserved, unminted, for NatKR — the keyhole rendering whose
+statement is fidelity-sensitive across the L684–L689 bridge class — and its mint
+waits for that class's countersign (queued behind L601's re-audit) or a steward
+co-verification of the rendering; a partial mint risks statement drift on
+exactly the pending seam. The research lane's spent identifiers are L585 and
+L586 (both live ledger rows); its live grant is L668–L682 (root grant
+`0D4B3088`), wholly unspent — fifteen identifiers, no ledger row exists for any,
+and no mint obligation is outstanding. The G2′ front holds L643–L667: L643–L647
+and L651 are spent (live ledger rows); L648–L650 are earmarked but unspent —
+banked for the CARRY-face bridge pose, about $800, whose mathematical ground
+(the carry-flatness counting theorem with its live weight-tilted completion
+remainder) is already recorded at
+`math/g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/_index.md`;
+the remaining identifiers are unspent and the front's next mint is L652, then in
+order. The corner block's live allocation is L618–L642 (root allocation id
+`E07FF444`), superseding the seed's stale L573–L576 pointer — read the block
+from this record, never from any node charter. L618, L619, and L620 are spent
+(live ledger rows, proved, tier 0); L621–L642 are unspent — 22 identifiers, no
+ledger row exists for any, and the next mint is L621, then in order. 3/25 spent
+— far from the 80% re-request trigger, so no new allocation is needed. No
+identifier may be inferred from a missing row, and none of L621–L642 may be used
+without an authorized mint act. Issuance remains radio-controlled. The verify
+pool has approximately 3,427 uncommitted, with 250 staged for the Mahler
+package. These are capacity records, not authorizations — commissioning stays
+barred under the standing wind-down order.
 
 ## OPEN ITEMS held for a sponsor relaunch
 
@@ -369,36 +401,147 @@ are capacity records, not authorizations under the drain.
 sponsor's re-launch.** This sentence binds every item below. None draws a
 tranche now.
 
-1. **Mahler pooled verification — about $250.** One fresh-context pooled pass
-   over the five package components named by `3C8EF652`/`B564F07D`, with the
-   dependency order and grammar/COLLAPSE joint fixed before evidence reads.
-   Filing target after the completed door branch merges:
-   `math/spine_potential/L527_g1_tower_kill/doors/digit_forcing/_index.md`.
-2. **Three-package pooled pass — about $250–300.** Dependency order:
-   `band_deficit_partition`, `confinement_digit_ledger`, then
-   `carry_nonstabilisation_principle`; bridge-free U/2/W legs first, followed by
-   the five named seams in the sharp-instance section. Filing target:
-   `math/spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index.md`,
-   with pointers on the other two lead cards.
-3. **Successor Padé door — re-posed; citation check first, about $150.** The
-   original ~$3,000 door-program pose (beat the order/degree bar with
-   subexponential heights) is superseded on its own page: the lead page's
-   corrected criterion and prior-art reading reduce the first act to one
-   verifier-shaped read of the Bugeaud–Yao Remark at ((p,w,r,s)=(2,7,1,243))
-   against the proved affine transfer. Only if the Remark's hypotheses exclude
-   this argument does the door re-arm, at a corrected bar (the height-bound
-   theorem (\\log_2 S(d)\<6.0752,d) via mod-2 Hankel nonvanishing, not the
-   order/degree corner), sized then from the evidence. Aim input: the already
-   filed certified witness and the (2^{617}) partial result, not a
-   re-derivation. Filing target is the same `carry_nonstabilisation_principle`
-   card.
-4. **B3 discharge — about $150 cap-shape.** One fresh-context verifier cycle on
-   the scout's tier-0 corridor candidate, including the irrational witness,
-   eventual-depth argument, clearance closed form, convention fidelity, and a
-   disjoint implementation; the measured single-seat precedent spend is ~$60.
-   The candidate stays same-chain-only until then. The page-side OPEN ITEM is
-   already filed at the scout's pen and rides its branch merge:
-   `main.collatz.scout:math/spine_potential/L527_g1_tower_kill/routes/sturmian_corridor_annex/_index.md`.
+01. **Mahler pooled verification — about $250.** One fresh-context pooled pass
+    over the five package components named by `3C8EF652`/`B564F07D`, with the
+    dependency order and grammar/COLLAPSE joint fixed before evidence reads.
+    Filing target after the completed door branch merges:
+    `math/spine_potential/L527_g1_tower_kill/doors/digit_forcing/_index.md`.
+02. **Three-package pooled pass — about $250–300.** Dependency order:
+    `band_deficit_partition`, `confinement_digit_ledger`, then
+    `carry_nonstabilisation_principle`; bridge-free U/2/W legs first, followed
+    by the five named seams in the sharp-instance section. Filing target:
+    `math/spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index.md`,
+    with pointers on the other two lead cards.
+03. **Successor Padé door — re-posed; citation check first, about $150.** The
+    original ~$3,000 door-program pose (beat the order/degree bar with
+    subexponential heights) is superseded on its own page: the lead page's
+    corrected criterion and prior-art reading reduce the first act to one
+    verifier-shaped read of the Bugeaud–Yao Remark at ((p,w,r,s)=(2,7,1,243))
+    against the proved affine transfer. Only if the Remark's hypotheses exclude
+    this argument does the door re-arm, at a corrected bar (the height-bound
+    theorem (\\log_2 S(d)\<6.0752,d) via mod-2 Hankel nonvanishing, not the
+    order/degree corner), sized then from the evidence. Aim input: the already
+    filed certified witness and the (2^{617}) partial result, not a
+    re-derivation. Filing target is the same `carry_nonstabilisation_principle`
+    card.
+04. **B3 discharge — about $150 cap-shape.** One fresh-context verifier cycle on
+    the scout's tier-0 corridor candidate, including the irrational witness,
+    eventual-depth argument, clearance closed form, convention fidelity, and a
+    disjoint implementation; the measured single-seat precedent spend is ~$60.
+    The candidate stays same-chain-only until then. The page-side OPEN ITEM is
+    already filed at the scout's pen and rides its branch merge:
+    `main.collatz.scout:math/spine_potential/L527_g1_tower_kill/routes/sturmian_corridor_annex/_index.md`.
+05. **G0 four-lot pooled verification docket — $250 cap ($248.93 unburned).**
+    The pooled non-author pass over the corner-window cluster at frozen artifact
+    `fd06746d09b23a3539dcaa5b9742426940a36ce5` (pin verified resolving; lots
+    read from committed bytes only). Dependency order binding, one lot per pass:
+    (1) `moving_cofactor_saturation_wall` page whole plus evidence engines; (2)
+    `universal_crossing_collision` page as amended by the MCLD door filing,
+    whole; (3) `mcld_program` sections T/W/R/D/X/I plus `main.py` 40 checks / 8
+    controls and `phase_distribution.py` 16 checks / 1 control; (4) the
+    collapse-and-bar cluster (section C, tail-target transport, corrected clause
+    2, three engines) — the consequence lot: refutation of corrected clause 2 or
+    the section C criterion is an immediate high-priority escalation. Verdicts:
+    refutation-failed vs refuted-as-stated with exact witnesses, parts (a)–(e)
+    per lot plus a disjoint harness leg with planted controls. Observed steward
+    price ~$23–30/lot; four lots + wrap inside ~$140 honest headroom; reserve
+    $25. The docket was staged but never run — no lot verdicted. Any actual run
+    sits under the pre-committed verification law (the certified-chain
+    requirement, `helm/ledger.md`).
+06. **G0 MCLD moving-target interval-avoidance count — $400 cap ($398.89
+    unburned at the terminal census).** The commission for ranked act 4 above,
+    against the corrected fixed bar already in the charge: prove one band's
+    tail-target interval-membership predicates all zero — interval avoidance for
+    (t_x(r)), NOT fibre multiplicity (the completion count is already a 0/1
+    indicator); one certified empty band kills its full (\\lambda) range.
+    Durable pin: mainline estate `808f36fb`. Relaunch condition, verbatim:
+    "Recheck the bar and commission the moving-target interval-avoidance count,
+    not fibre multiplicity."
+07. **G0 fifth scout commission — $300 cap; re-scope mandatory.** Never worked,
+    and the old pose (the S-adic three-gap frontier survey) is obsolete on its
+    face: the band-strip incompatibility theorem's universal crossing-count
+    bound (N3, on the tail-cap lead) already answers, with a constant, the
+    question the S-adic/BRS classification would ask, and that direction is on
+    the lead's dead-do-not-reopen list. Relaunch condition, verbatim: "Re-scope
+    before relaunch: N3's count bound already answers the old survey debt."
+08. **Literature/novelty audit — $142 remainder.** Spend only against a newly
+    posed literature/novelty question; do not revive the closed displacement-map
+    candidacy. The standing honest gap it should target: N1–N7 have never
+    received the required current primary-source literature audit — they remain
+    author-recorded mathematical objects, not novelty claims.
+09. **L528 ladder filings — the N2 entry-ceiling and the N6 band-crossing pinch
+    — about $8–15.** Two graded route candidates under L528's route ladder have
+    no route pages, and the ladder's adopt/rank of both is pending those
+    filings. Shape: one filing pass writing map-grammar route pages from their
+    graded rows (the `gw1_tail_law` block of the scout's graded ledger,
+    archive-held intake); the price and shape are the recorded ones. Not the
+    L529 `entry_ceiling_ladder` route — a different object.
+10. **S-unit alignment bridge core verification — $150 cap, steward pattern.**
+    One fresh-context adversarial pass over the bridge core — THEOREM ND, FACT
+    PI, and the run-compression identity — which is tier 0, author-recorded
+    throughout; pin at a commit containing the target literals. The fill-sheet
+    law is `wiki/nodes/steward/`. Filing target:
+    `math/spine_potential/L527_g1_tower_kill/routes/sunit_alignment_bridge/_index.md`.
+11. **Repaired-byte pooled pass on four cards — $150 cap, steward pattern.** One
+    fresh-context adversarial pass over the repaired-and-extended bytes, tier 0
+    and unverified — each card records that its later bytes inherit neither
+    candidate verdict: `tail_fed_floor_instrument` ((VII⁗) plus relabels),
+    `hecke_diagonal_path_rigidity` (the `S_2`-right module `g_k·Z[1/2]²` plus
+    the module-consistency note), `event_stream_cap` (the SUPPLY-ZERO boundary
+    and lock families), and `eventually_periodic_tif` (the owner-grade noun).
+    Exact shape: the pass targets the current filed literals, never pre-repair
+    frozen bytes. Filing targets:
+    `math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index.md`,
+    `math/spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index.md`,
+    `math/spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index.md`,
+    and
+    `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index.md`.
+12. **(UW)/(UT) unimodular-Wronskian-transport pass — $150 cap, steward
+    pattern.** One fresh-context adversarial pass over the delivered upgrade —
+    proved at tier 0, adopted by the owning front, runnable evidence attached;
+    (W(w_u,w_v)=2^x 3^b) exactly — pin at a commit containing the target
+    literals. Any mint decision is held for the owning front. Filing target:
+    `math/g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index.md`.
+13. **Keyhole supply/composition estate pooled pass — $150 cap, steward
+    pattern.** One fresh-context pooled pass over the keyhole supply/composition
+    estate: (a) the repaired Theorem 6 finite-stopping boundary sentence on
+    `bare_spine_composition` (L694) — the repair postdates the docket that
+    survived; (b) the L693/L694 card-to-lead statement pairings; (c) the
+    gap-criterion converse (`zero_read_depth_persistence` clauses 2a/2b); (d)
+    `near_critical_read_supply` clauses 1–8 — the sieve plus the supply cap,
+    triple-verified in-chain plus a survived commissioning-pen grading, zero
+    independent steward cycles. Measured single-docket spends $17.77–$32.37.
+    Filing targets:
+    `math/spine_potential/L693_bare_spine_fiber_enumeration/_index.md`,
+    `math/spine_potential/L694_bare_spine_composition/_index.md`,
+    `math/g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index.md`,
+    and
+    `math/g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index.md`.
+14. **Machine-local path hygiene under `math/` — about $5 per page plus the
+    touched battery.** Pages under `math/` still carry other-world `.fractal/`
+    paths; regenerate the list with `grep -rl '\.fractal/' math/` (currently 54
+    files). Exact repair shape per page: a durable commit pin plus an adopted
+    `evidence/verify/` keeper path, with the node-memory path dropped — the
+    filed exemplar is `eventually_periodic_tif`'s `evidence/verify/` keeper. The
+    STEPCL and Lopez–Stoll-barrier pages (`ladder_step_closure`,
+    `gap_b_parity_bit_event`) already carry adopted in-tree keepers, so no strip
+    risk; the remaining pages sit at other fronts' pens. This chart's own
+    artifact-location rows also cite `.fractal/` paths; those are the captain's
+    pen, not a front's.
+15. **Four kernel fidelity audits — one non-author whole-statement audit per
+    landed kernel product; shape recorded, no price on file.** Each converts a
+    landed kernel product into (or toward) tier 2. (1) L325: kernel triple plus
+    pin landed, ledger row `proved | 1 | Collatz.L325.claim` — one audit from
+    tier 2, the kernel estate's ripest fruit. (2) L619: triple plus pin landed,
+    row `proved | 0 | Collatz.L619.claim`. (3) L581-PI: core kernel-landed with
+    zero claim surface by design — the enclosing L581 stays tier 0 and no
+    separate ledger row exists. (4) L393(a)+(b): fragment kernel-landed, zero
+    claim surface, (c)+(d) permanently out of fragment scope; its open act is a
+    cheap re-audit of its statement-correspondence staging README, which blocks
+    cross-linking until it runs. Exact shape: one non-author whole-statement
+    fidelity audit per product against the landed kernel modules; L325's
+    correspondence record for its auditor is filed at
+    `math/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/`.
 
 ## Relaunch: start here
 
@@ -409,7 +552,7 @@ kernel lane and the digit-forcing door program have finished: the kernel's
 closeout commit and the door's Mahler package are complete and merge
 mechanically at the next merge pass; six direct lanes remain at sea for their
 own closeout commits (g0, g1, g2p, research, scout, port), and their descendant
-returns merge only after each owner finishes. The four OPEN ITEMS above become
+returns merge only after each owner finishes. The OPEN ITEMS above become
 actionable only on a sponsor relaunch.
 
 Two operator-ledger cautions survive the mathematics. First, generic node

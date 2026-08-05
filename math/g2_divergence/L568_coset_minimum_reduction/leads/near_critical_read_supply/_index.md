@@ -497,6 +497,16 @@ its finite-local zero persists at near-critical rungs, by the universal ray
 rather than the three-rung family.  Cross-link
 [[g2_divergence/L568_coset_minimum_reduction/leads/window_zone_localization/_index|window_zone_localization]]
 only as the posed Zone-II question; refuted L419 is never cited as support.
+Cross-link
+[[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
+(L528's ladder, tier 0): its exact criterion (C.4) and the orbit-global
+gate crux of clauses 5–7 share one crux shape — global non-stabilisation
+of a plus-sign-generated deterministic carry — rendered in two different
+coordinate systems, parity-time `(a_t, kappa_t)` there against
+conductor-offset `(B_h, j)` with subgroup membership plus smallness here.
+No bridging identity is known (search-bounded across the L568 and L528
+ladders).  Open: the C.4-to-keyhole coordinate bridge, a named research
+target.
 
 **Evidence** (`evidence/`): stdlib-only dispatcher `main.py` binding twelve
 drivers — near-critical rung enumerator, lowest-endpoint census,

@@ -12,10 +12,20 @@ where, the prediction differs from the truth.
 LEG 3 (magnitudes).  Two representatives of the same class q mod 2^20 with
 y in the millions of bits: the window's bank comparisons, regime flags and
 v_3 values must agree.
+
+The LEG 2 census vector is claim-bearing and asserted exactly.  Mutation
+control: `python3 extended_post_tape2.py m_hop_count_double` doubles the
+reported hop count; the exact-vector assertion must reject it (nonzero
+exit).
 """
 from __future__ import annotations
 
+import sys
 from collections import Counter
+
+MUTATIONS = ("none", "m_hop_count_double")
+MUTATION = sys.argv[1] if len(sys.argv) > 1 else "none"
+assert MUTATION in MUTATIONS, f"unknown mutation: {MUTATION}"
 
 
 def T(x: int) -> int:
@@ -91,6 +101,12 @@ for seed in range(1, 100000):
         x, d, m = xn, dn, mn
 tot = sum(agree.values())
 dis = agree[(True, False)] + agree[(False, True)]
+# the filed census is claim-bearing: assert the exact vector, never just print
+EXPECTED = {"hops": 1781129, "disagreements": 0}
+got = {"hops": tot, "disagreements": dis}
+if MUTATION == "m_hop_count_double":       # the firing control
+    got["hops"] *= 2
+assert got == EXPECTED, f"coverage/exact-counts: expected={EXPECTED}, got={got}"
 print(f"   hops = {tot}; prediction wrong at {dis} ({dis/tot:.6%})")
 print(f"   breakdown (pred m'<=m, true m'<=m): {dict(agree)}")
 print(f"   all disagreements have 2^(d'+g) > 3^d and m < 2^g - 1:")

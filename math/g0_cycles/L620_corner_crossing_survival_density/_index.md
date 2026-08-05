@@ -76,7 +76,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-08-01T05:59:05Z
+updated: 2026-08-04T23:14:27Z
 ---
 
 # g0_cycles/L620_corner_crossing_survival_density
@@ -112,6 +112,12 @@ cylinders (91,1) and (91,1,1,1) with masses 2^-93/2^-95, the exact
 tails 2^-91/2^-140, finer truncations landing inside the brackets, the
 depth-3 tail identity, and the display-law checks; two planted
 controls must exit 1; expected terminal RESULT: PASS (20/20 checks).
+
+[[g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620 — refuted-as-stated on the
+narrow universal bounded-depth survival clause with the stated core
+surviving by name, the owner-executed whole-statement repair at the
+pinned commit, and the outstanding root countersign receipt for the
+repaired statement. No tier is asserted; L620 remains tier 0.
 
 ***
 

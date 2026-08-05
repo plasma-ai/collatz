@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L577, L604]
 created: 2026-07-31T23:20:00Z
-updated: 2026-07-31T23:20:00Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # g1_tower/L605_toll_selected_subcritical_family
@@ -76,6 +76,15 @@ carry contraction, the exact sub-critical test (first holds at pair
 whole-prefix seed lifts; the adjacent-gap brute audit with the odd-U
 scope guard; the fixed-gap falsifier labeled finite counterexample
 search. Three mutation controls must exit nonzero.
+
+[[g1_tower/L605_toll_selected_subcritical_family/verification_record|verification_record]]: Adopted verdict of record for the first independent adversarial cycle
+on this card, graded accepted: refuted-as-stated on the evidence
+surface plus the batch citation rule (forced-false subcritical
+decisions accepted, clearance not independently recomputed, a
+decorative selector count gate, and the declared L604 dependency
+failing the batch rule), while the RESTRICTED-family mathematics
+survived the independent attack whole and mint fidelity was exact at
+the restricted scope. No tier move.
 
 ***
 
@@ -265,7 +274,21 @@ None yet.
 - [x] Statement, proof on the card, and runnable evidence with three
   firing mutation controls.
 - [ ] Independent fresh-context adversarial verification (the pooled
-  docket), jointly with L604.
+  docket), jointly with L604. The first independent cycle discharged
+  refuted-as-stated on the EVIDENCE surface plus the batch rule: the
+  exact subcritical predicate accepts forced-false decisions at two
+  pairs, the checker never independently recomputes the suffix-max
+  clearance (a corrupted `Q_i` stays green), a selector count gate is
+  decorative, and the declared L604 dependency fails the batch
+  citation rule (L604's own row was refuted-as-stated on evidence in
+  the same batch); the RESTRICTED-family mathematics itself survived
+  the independent attack (steward report, docket #11).
+- [ ] OPEN ITEM (repair debt, exact shape): exact-vector assertions
+  on the subcritical decisions and selector counts, independent
+  suffix-max clearance recomputation in the checker, named firing
+  controls each demonstrated red (the `pd_horizon_check.py` pattern);
+  the (e) leg clears when L604's row passes a future cycle. Price:
+  one bounded evidence pass (~$25).
 - [ ] The parametric wedge upgrade lives on the route page
   ([[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]);
   closing its named gaps (effective `d_0`, early-block DIV*) would

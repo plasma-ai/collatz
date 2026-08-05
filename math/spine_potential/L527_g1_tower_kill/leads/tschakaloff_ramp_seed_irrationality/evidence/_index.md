@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:37:49Z
-updated: 2026-07-31T06:38:18Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence
@@ -22,5 +22,15 @@ updated: 2026-07-31T06:38:18Z
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/growing_gap_theta_check.py|growing_gap_theta_check.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verify/]]: Second-cycle survival record: an isolated fresh-context adversarial
+pass, graded accepted, at which the R1/R2 core survived a second
+independent hostile cycle — the two-point regrouping identity, the
+VW threshold algebra with theta* bracketed by exact rationals, cell
+membership, and R2's q -> q^(k^2) scaling with gamma invariant all
+verified by a structurally disjoint exact-Fraction route; the SATZ
+hypotheses checked at the printed source (pages 200-201, pinned scan
+SHA-256 matching). The import stays conditional exactly as fenced;
+the strip 1 <= h, h/c <= theta* remains open. No tier move.
 
 ***

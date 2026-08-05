@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:20:00Z
-updated: 2026-07-31T23:20:00Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # g1_tower/L604_toll_transfer_seed_lift
@@ -71,6 +71,14 @@ complete run pair; and a raw-orbit audit of every odd seed <= 2001
 step, the lift dichotomy on all four of its faces, and the
 generalized boundary-word form K0(v) on two-hop windows. Three
 mutation controls must exit nonzero.
+
+[[g1_tower/L604_toll_transfer_seed_lift/verification_record|verification_record]]: Adopted verdict of record for the first independent adversarial cycle
+on this card, graded accepted: refuted-as-stated on the EVIDENCE
+surface alone (three ungated computed results), while the seed-lift
+law, the exact four-face lift dichotomy, the adjacent-gap lemma, and
+the generalized odd-K_0(v) form survived independent mathematical
+attack in full and mint fidelity was clean. No tier move: tier 0 in,
+tier 0 out.
 
 ***
 
@@ -248,7 +256,18 @@ adversarial verification is owed.
 - [x] Statement, self-contained proof on the card, and runnable
   two-leg evidence with three firing mutation controls.
 - [ ] Independent fresh-context adversarial verification (the pooled
-  docket).
+  docket). The first independent cycle discharged refuted-as-stated
+  on the EVIDENCE surface alone: three computed results are ungated
+  (`orbit_pairs`, `two_hop_pairs`, and the schedule activity
+  predicate each accept deliberate corruption while printing PASS);
+  the seed-lift law, lift dichotomy, adjacent-gap lemma, and
+  general-`K₀(v)` form all survived the independent mathematical
+  attack (steward report, docket #11).
+- [ ] OPEN ITEM (repair debt, exact shape): gate the three computed
+  results with exact-vector assertions + named firing doubling/flip
+  controls (the `pd_horizon_check.py` `expected_counts` pattern);
+  re-run baseline green and demonstrate each control red. Price: one
+  bounded evidence pass (~$20).
 
 **Next:**
 

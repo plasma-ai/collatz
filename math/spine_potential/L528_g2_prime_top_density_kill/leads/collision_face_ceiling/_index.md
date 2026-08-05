@@ -425,7 +425,10 @@ wall-SEVEN placement.
 **Open on this section.** The `5.26` gap between the proved upper bound and
 the exhibited collision's exact score is slack in PB3's constants; whether the
 sup `E(d*)` is attained at `(208,240,60)` is evidence (the argmax freezes over
-a `3000`-position scan), not proof.
+a `3000`-position scan), not proof. The exact recurrence threshold for the
+general unit-gap `{2,3}` class — the analogue of PB2's `2c/7` slope — is open
+(PB2 prices the pair-balanced stratum only). Whether `d*` has a realizer is
+open: off-face says nothing — Theorem CF is silent there.
 
 ## 4c. The repetition board collapses into the collision face
 

@@ -58,6 +58,12 @@ desc: |
   with no overlap bound at all.  The surviving object is unchanged: the
   global oriented comparison at the full modulus, now also barred from
   being an aggregate of a normalized kernel.
+  The three-threshold blindness pattern (aiming synthesis) aligns the
+  corner's 3-adic wall, L118's parity-cylinder blindness, and the
+  2-adic row-depth ledger into one design law: any instrument whose
+  input is a read below its own completion's blindness threshold is
+  dead before it is built -- state the threshold first, then build
+  above it.
 tags: []
 sources: []
 status: open
@@ -516,6 +522,35 @@ theta_phase_certificate lead]]). Rungs: the two identities and the
 reduction are proved statements (elementary, exact arithmetic); the
 weight-concentration measurement and the corner threshold table are
 computational evidence.
+
+THE THREE-THRESHOLD BLINDNESS PATTERN (aiming synthesis, tier 0; each
+constituent stands at its own recorded tier). Three independent
+derivations, on three different grounds, produce the same object: a
+computable threshold below which no read distinguishes a closure from a
+nonclosure, the separating information living only at the full modulus.
+(1) The 3-adic leg at the corner: depth saturation and covering by
+theorem below A/6 -- zero exclusion at every feasible depth (the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall
+page]], tier 0). (2) The parity-cylinder leg: joint-local blindness
+([[g0_cycles/L118_joint_local_blindness/_index|L118]], tier 1). (3) The
+2-adic leg on the push-forward ground: the row-depth ledger (the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/_index|g_deviation_jump_filtration
+lead]], rung 17(f), author-recorded) -- modulo 2^{g_m} the row R_m is
+its own next-rise term, with first non-pivot content at
+d*_m = min(v + p_{m+1} + g_m, v + v_2(1+D) + L - j_{m+1}, A - j_{m+1}),
+strictly above g_m; corollary (W'): every rejection event at 2-adic row
+depth <= g_m + 1 is content-blind, exhibited by closure/nonclosure
+pairs congruent at the read depth. The design law the pattern yields:
+any instrument whose input is a read below its own completion's
+blindness threshold is dead before it is built -- state the threshold
+first, then build above it. Cross-links, stated exactly: the row-depth
+ledger is the 2-adic blindness threshold and the corner's padic wall
+the 3-adic one; and the per-crossing element pin R-1 with the strict
+excursion/crown bridge (the
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction
+lead]]) is the same object class as the deviation-stratum ground -- a
+deviation stratum transporting a literal orbit displacement to a
+narrow integer target.
 
 **What it rides.** The corner-cell structure already filed: the
 ladder stall ([[g0_cycles/L119_hercher_ladder_stall/_index|L119]])

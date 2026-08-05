@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T23:20:00Z
-updated: 2026-07-31T23:20:00Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # g1_tower/L605_toll_selected_subcritical_family/evidence
@@ -27,6 +27,15 @@ lifts), the certificates 3^12 > 2^19 and 2^5 > 3^3 exactly, the
 adjacent-gap brute audit with the odd-U scope guard, and the
 fixed-gap falsifier (labeled finite counterexample search), then
 writes the JSON report under output/. Exit 0 = green.
+
+[[g1_tower/L605_toll_selected_subcritical_family/evidence/verify/_index|verify/]]: The independent verify steward's instruments, adopted unchanged as
+keeper legs beside the card's verification_record: the exact
+independent reproduction of the RESTRICTED-family mathematics
+(precision-doubling Hensel inverse, suffix-max clearances, Fraction
+height bounds, binary-lift representative search; green on the live
+tree, named red control at ATS0 pair 19), and the pinned-defect
+gating reproducer for the ungated subcritical decisions and selector
+counts.
 
 ***
 

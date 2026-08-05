@@ -8,11 +8,11 @@ desc: |
   atom-flatness measurement, the one-bit-past-horizon defect decay,
   the ceiling-tail modular sieve with its reverse-tree deepening, and
   the pd-decision-horizon decision-agreement harness (5,250,639 sites,
-  three firing mutation controls).
+  four firing mutation controls, including the exact coverage-count gate).
 tags: []
 sources: []
 created: 2026-07-30T22:46:36Z
-updated: 2026-07-31T20:44:52Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence
@@ -42,6 +42,18 @@ updated: 2026-07-31T20:44:52Z
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/terminal_chain_scan.py|terminal_chain_scan.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/thmA_exact.py|thmA_exact.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/verify/_index|verify/]]: The verdict of record of an isolated fresh-context adversarial pass
+over the pd-horizon package, graded accepted: refuted-as-stated on
+two filed surfaces — the pinned decimal equality 12.2394... is FALSE
+(exact integer certificates bracket the constant in
+(12.2392, 12.2393)) and the 5,250,639 site count was not
+content-gated — while the exact violating-offset certificate, the
+strict < 12.24 horizon, the pure-tower corollary, the monotone K*(H)
+decision procedure, the finite word-window consequence, the Z2-FALSE
+fence, and the kernel-composability calculation all survived. The
+live route page and evidence carry the adjudicated repairs. No tier
+move.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/witness_accounting.py|witness_accounting.py]]: ...
 

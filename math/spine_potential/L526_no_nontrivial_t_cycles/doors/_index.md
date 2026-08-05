@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T16:47:59Z
+updated: 2026-08-04T23:14:27Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -73,6 +73,12 @@ and at any s <= 0.4588 the trivial support bound closes the aggregate
 with no overlap bound at all.  The surviving object is unchanged: the
 global oriented comparison at the full modulus, now also barred from
 being an aggregate of a normalized kernel.
+The three-threshold blindness pattern (aiming synthesis) aligns the
+corner's 3-adic wall, L118's parity-cylinder blindness, and the
+2-adic row-depth ledger into one design law: any instrument whose
+input is a read below its own completion's blindness threshold is
+dead before it is built -- state the threshold first, then build
+above it.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying

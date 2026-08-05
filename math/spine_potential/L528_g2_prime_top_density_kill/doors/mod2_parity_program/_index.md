@@ -111,6 +111,27 @@ realizable words it is provable only by proving the class empty.
 The OR race prices this reading split alongside the risk asymmetry
 above.
 
+**The two-lane composition question (open; unpriced — the door's
+first pose).** (16.20)'s unrestricted non-stabilization proposition
+— the forecast site on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]],
+y_t ≢ ω_t (mod 2) infinitely often — and the NSP target on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]],
+#supp₂ ν(W_ε) = ∞, are the same SHAPE of statement in two coordinate
+systems — an UNPROVED candidate correspondence: the class domains and
+the anchoring invariants (Φ_j → ∞ on the NSP lead vs R_{N_j} → ∞ at
+(16.20)) are bridged on neither page, and the gap-site restriction
+does NOT transport (the sitewise form is refuted on the census the
+NSP lead records). The two lanes hold complementary instruments: the
+event-clock system (EVENT-FLOOR on this door's banked ground, the
+depth-2 return system, (TRI-ret), the pinned B = 1 jump carrier — all
+on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]])
+and the forecast-site frontier ((T16)'s raw-carry forecast site
+(16.20), the transferred depth-2 window subclass kill, the (T15)
+barrier — all on gap_b_parity_bit_event). Proving or refuting the
+correspondence is the door's first pose.
+
 ## The bar (fixed before pricing)
 
 A candidate passes this door only if ALL of:

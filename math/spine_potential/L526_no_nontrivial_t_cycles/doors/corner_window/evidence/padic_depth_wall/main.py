@@ -351,18 +351,23 @@ def main() -> int:
                    for n in range(1, 30) for m in range(1, n + 1))
     strength_bits = Fraction(35 * k0 - 20 * a0, 48)
     source_bits = Fraction(91 * k0, 2)
+    doubled_deficit = 2 * (source_bits - a0)
     check("V6c depth-a sieve strength at the pivot vs the source side (certified)",
           pivot_upper_ok and lower_ok and 35 * k0 - 20 * a0 > 0
           and a0 * a0 > 2 * (k0 + 1) ** 2
-          and source_bits > a0,
+          and source_bits > a0
+          and source_bits - a0 > 98155 * 10 ** 15
+          and source_bits / a0 > Fraction(2870, 100)
+          and doubled_deficit.denominator == 1,
           {"entropy_bound_valid_small_n": pivot_upper_ok,
            "lower_bound_valid_small_n": lower_ok,
            "35k-20a": 35 * k0 - 20 * a0,
            "strength_at_h=a_at_least_bits": f"{float(strength_bits):.4e}",
            "strength_ceiling_bits_a": f"{float(a0):.4e}",
            "source_side_at_least_bits": f"{float(source_bits):.4e}",
-           "certified_deficit_bits": f"{float(source_bits - a0):.4e}",
-           "shortfall_factor_at_least": f"{float(source_bits / a0):.2f}",
+           "certified_deficit_lower_bound_bits": "9.8155e19",
+           "shortfall_factor_lower_bound": "28.70",
+           "exact_doubled_deficit": doubled_deficit.numerator,
            "a^2 - 2(k+1)^2": a0 * a0 - 2 * (k0 + 1) ** 2})
 
     # ------------------------------------------------------------------
@@ -542,14 +547,30 @@ def main() -> int:
                           for i, d in enumerate((d0, d1, d2))) % mod
                 seen.setdefault(key, []).append((d0, d1, d2))
     collisions = max(len(v) for v in seen.values())
+    # The repaired endpoint pinning in Theorem 5(iii): uniqueness inside the
+    # stated window needs its length below 3^46, not the absolute comparison
+    # X* < 3^47.  The odd depth-45 pair proves leastness.
+    depth45_x = T0_BANKED + 2
+    depth45_y = depth45_x + 2 * 3 ** 45
+    pinning_ok = (
+        3 ** 46 < T0_BANKED < XSTAR_BANKED < 2 * 3 ** 46
+        and XSTAR_BANKED - T0_BANKED < 3 ** 46
+        and T0_BANKED < depth45_x < depth45_y <= XSTAR_BANKED
+        and depth45_x % 2 == depth45_y % 2 == 1
+        and (depth45_y - depth45_x) % 3 ** 45 == 0
+    )
     check("V10 Theorem Q: c mod 3^m reads only the top m exponents; on closing "
-          "words it pins x mod 3^m; the 3-adic decode branches",
-          mirror_ok and mirror_cycle_ok and parity_only and collisions > 1,
+          "words it pins x mod 3^m; depth 46 is the least corner-window "
+          "pinning depth; the 3-adic decode branches",
+          mirror_ok and mirror_cycle_ok and parity_only and collisions > 1
+          and pinning_ok,
           {"congruence_rows": mirror_rows,
            "cycle_rows": cycle_rows,
            "d_read_only_mod_2": parity_only,
            "distinct_residues_hit": len(seen), "of_modulus": mod,
-           "max_fibre_size_at_m=3": collisions})
+           "max_fibre_size_at_m=3": collisions,
+           "pinning_depth": 46,
+           "depth45_odd_witness": [depth45_x, depth45_y]})
 
     # ------------------------------------------------------------------
     # V11.  Proposition R (saturation).  If A >= 6m then the depth-m 3-adic
@@ -608,7 +629,7 @@ def main() -> int:
           saturates,
           {"max_d_used_by_depth": widths,
            "corner_A_over_6": A // 6,
-           "pinning_depth_47_far_below_bound": 47 <= A // 6,
+           "pinning_depth_46_far_below_bound": 46 <= A // 6,
            "K_above_the_bound": K > A // 6})
 
     failures = [row for row in rows if not row["pass"]]

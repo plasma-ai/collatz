@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:25:00Z
-updated: 2026-07-31T18:53:14Z
+updated: 2026-08-01T05:59:33Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census
@@ -23,11 +23,13 @@ updated: 2026-07-31T18:53:14Z
 [[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/_index|evidence/]]: Exact-integer driver for the carry-seed alignment recurrence section:
 main.py runs carry_seed_recurrence_laws.py (LEMMA Z closed form +
 append recursion + carry identity + sign law exhaustively on all
-32,767 words of length <= 14; boundary and nested transfer laws,
-positive-term hit recurrence, and the valuation law on the full pd
-stream of seeds 1..4095 -- 54,423 boundary pairs, 42,682 nested
-pairs), then requires each of the three named mutation controls to
-exit nonzero. Stdlib only; exit 0 = green.
+32,767 words of length <= 14; the corrected nested hit identity on
+652,732 positive forced-window pairs; boundary and nested transfer,
+positive-term hit, and valuation laws on the explicitly sampled pd
+sites of seeds 1..4095, depth zero included -- 72,630 boundary pairs,
+59,985 nested pairs; plus red-capable window-cylinder and integer-wall
+checks), then requires each of six named mutation controls to exit
+nonzero. Exact census assertions gate every displayed count. Stdlib only.
 
 ***
 
@@ -203,26 +205,40 @@ bijection, so this congruence holds for every word and **excludes
 nothing** — any use of it as a cost must supply an independent
 restriction on the class.
 
-**The transfer law, total on the pd stream (Candidate proof).** For
-forced windows `(t,L)`, `(t',L')` of one word, `t < t'`:
+**The transfer law, total on the pd stream (Candidate proof).** A
+forced window may have length zero (`1^0` is the empty word); this is
+the exact-depth convention at a depth-zero pd time. For forced windows
+`(t,L)`, `(t',L')` of one word, `L,L' ≥ 0` and `t < t'`:
 (i) *boundary* (`t' = t+L+h`, `h ≥ 1`, gap word `v`):
 `A(t') = A(t) − 2^{t+L}3^{−O_{t'}}K₀(v)`;
 (ii) *nested* (`t < t' ≤ t+L`): `A(t') = A(t)` exactly. *Proof.* For
 `u = w[t:t']`, `A(t') − A(t) = 2^t 3^{−O_{t'}} δ(u)`; in (i)
 `δ(1^L v) = 2^L δ(v) = −2^L K₀(v)`; in (ii) `δ(1^{t'−t}) = 0` by
-LEMMA Z's sign law. ∎ **Totalisation corollary:** `IsPd` (L527's
-statement module) is a predicate on every time and H1 quantifies over
-pd TIMES; along the full pd stream the centre is constant inside each
-odd run and moves only across run boundaries (on seeds 1..4095: 42,682
-nested against 54,423 boundary consecutive pairs — a law stated only on
-anchors does not visibly cover the horn's quantifier).
+LEMMA Z's sign law. The same proof includes `L=0` or `L'=0`: a
+depth-zero start is necessarily a boundary start, while `L'=0` can be
+the co-terminal endpoint of a nested run. ∎ **Totalisation corollary:**
+`IsPd` (L527's statement module) is a predicate on every time and H1
+quantifies over pd TIMES; along the full pd stream the centre is
+constant inside each odd run and moves only across run boundaries. A
+law stated only on positive-depth anchors would not cover the horn's
+quantifier.
 
 **The hit recurrence, positive-term (Candidate proof).** With
 `H = (y_t+1)/2^L`, `H' = (y_{t'}+1)/2^{L'}`:
 (i) boundary: `2^{h+L'}H' = 3^{L+b}H + K₀(v)` — every term positive;
-(ii) nested: `H' = 3^{t'−t}H`. The one-hop case `v = 0^g` is L379's
-THEOREM U verbatim (`K₀(0^g) = 2^g − 1`) — an identification, not a new
-law. **Valuation form** (both windows at exact depth, so `H, H'` odd):
+(ii) nested, putting `s=t'−t`:
+`2^{s+L'}H' = 3^s2^L H`, equivalently over the dyadic rationals
+`H' = 3^s2^{L−s−L'}H`. Here the `+1` sign-site is explicit:
+`T^s(y_t)+1=3^s(y_t+1)/2^s`. Thus the former displayed subcase
+`H'=3^sH` holds **iff** `L'=L−s`, equivalently the two chosen windows
+are co-terminal; in particular it holds when both lengths are exact
+depths. It is false for merely forced windows in general: seed `7` has
+orbit prefix `7,11,17,26`; the nested forced windows `(t,L)=(0,2)` and
+`(t',L')=(1,2)` give `H=2`, `H'=3`, whereas `3^{t'−t}H=6` (the corrected
+cross-products are both `24`). The one-hop boundary case `v = 0^g` is
+L379's THEOREM U verbatim (`K₀(0^g) = 2^g − 1`) — an identification,
+not a new law. **Valuation form** (both windows at exact depth, including
+depth zero, so `H, H'` odd):
 `L' = v2(3^{L+b}H + K₀(v)) − h`; hence along the pd-anchor stream H1's
 TENDING horn is exactly `v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞` — the
 horn in a currency that does not freeze at tape exhaustion. This is an
@@ -247,12 +263,24 @@ family-level pre-kill live on
 bar block.
 
 **Evidence.** [evidence/main.py](evidence/main.py) — LEMMA Z
-exhaustively on all 32,767 words of length ≤ 14; boundary + nested
-transfer, positive-term hit, and valuation laws on the full pd stream
-of seeds 1..4095 (54,423 boundary + 42,682 nested pairs); three named
-mutation controls must fire. Verification state: attack chain 3.17
-(two detached fresh-context passes + attached audit, audits.md 3.17 in
-the owning front's memory — a rung confirmation, never a tier).
+exhaustively on all 32,767 words of length ≤ 14; the corrected hit law
+on all 652,732 positive forced nested-window pairs in the stated
+seeds-1..4095 corpus; and boundary + nested transfer, positive-term hit,
+and valuation laws at every pd site (depth zero included) in the
+explicitly sampled terminating-orbit prefixes (72,630 boundary + 59,985
+nested pairs; 35,510 depth-zero pd sites). The terminating `1↔2` tail is
+classified exactly rather than by a truncated suffix. The formerly
+ungated least-representative surfaces are exercised at 214,961 window
+cylinders and 189,367 post-bit-length integer prefixes. Exact census
+assertions and six named mutation controls must fire, including a
+doubled-boundary-count mutation, a zero-least-representative mutation,
+and omission of the corrected nested length factor. Verification state:
+the pre-repair bytes carried attack chain 3.17 (two detached
+fresh-context passes + attached audit, audits.md 3.17 in the owning
+front's memory — a rung confirmation, never a tier); that chain did not
+catch the nested-subcase defect recorded above, so it does **not**
+transfer. The repaired clause and the repaired evidence surface are
+author-recorded (tier 0) pending a fresh non-author pass.
 
 ## The toll-transfer seed-lift law and its reach
 

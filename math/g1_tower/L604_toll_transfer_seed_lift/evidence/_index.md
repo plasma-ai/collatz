@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T23:20:00Z
-updated: 2026-07-31T23:20:00Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # g1_tower/L604_toll_transfer_seed_lift/evidence
@@ -27,6 +27,13 @@ leg (real shortcut-T orbits of every odd seed <= 2001, brute
 small-modulus residues, cylinder identity at every step, lift
 dichotomy on all four faces, generalized K0(v) form on two-hop
 windows), then the JSON report under output/. Exit 0 = green.
+
+[[g1_tower/L604_toll_transfer_seed_lift/evidence/verify/_index|verify/]]: The independent verify steward's instruments, adopted unchanged as
+keeper legs beside the card's verification_record: the exact
+independent reproduction of the seed-lift law, lift dichotomy,
+adjacent-gap lemma, and generalized odd-K_0(v) form (green on the
+live tree, named red control), and the pinned-defect gating
+reproducer for the three ungated computed results.
 
 ***
 

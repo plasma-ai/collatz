@@ -105,6 +105,10 @@ page is how the `wiki` CLI behaves while you write one.
   `-O`-immune) -- it is also the area convention for `main.py`. And when quoting
   an assertion count as evidence weight, count substantive checks: a per-step
   termination guard inside a loop can be >90 pct of a naive counter.
+- **A card's How-to-verify must run VERBATIM in place on bare `python3` at the
+  filing pen.** A staged harness that resolves `--python` as a cwd-relative Path
+  passes only for seats that feed absolute venv paths and silently fails bare
+  invocation -- resolve interpreter arguments with a `shutil.which` resolver.
 - **Frozen checkers keep their frozen-era names.** A verifier checker preserved
   verbatim under `evidence/verify/` follows the anatomy's verify-leg law:
   maintained, never re-derived — mechanical maintenance (paths, filenames,
@@ -121,6 +125,21 @@ page is how the `wiki` CLI behaves while you write one.
   ignores it. Deleting the dirs
   (`find math -name __pycache__ -exec rm -rf {} +`) keeps trees clean but is
   hygiene, not a required pre-update step.
+- **Clear battery/driver residue BEFORE `wiki update`/`wiki lint`.** Update on
+  residue ADOPTS untracked junk into tracked link rows. Legal `output/` homes
+  are exclude-covered; illegally named output homes (e.g. `final_output/`) are
+  not, and a hurried commit sweeps them whole into the lead directory. Evidence
+  drivers write only under git-excluded `output/` (or `--outdir`), never in
+  place.
+- **Full evidence batteries dirty other claims' outputs — restore before
+  commit.** A full battery re-runs other claims' `evidence/main.py`, which can
+  rewrite their committed outputs with run noise and drop new untracked output
+  files. Committed outputs carry zero evidentiary weight (the green log is the
+  evidence), so before committing: restore tracked outputs outside your write
+  fence to HEAD bytes (`git show HEAD:<f> > <f>`) and delete stray untracked
+  outputs. `wiki update --path math` will also auto-link a stray evidence output
+  into that claim's generated evidence index — restore the index to HEAD bytes
+  too.
 - **Profile before believing a full mode is compute-heavy.** A 45-minute full
   mode can be nothing but a per-sample rebuild bug (a DFA construction sitting
   inside a sample-generator loop; hoisted, the identical coverage ran in 15 s).

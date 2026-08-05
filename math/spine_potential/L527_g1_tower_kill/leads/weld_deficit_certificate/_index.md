@@ -221,11 +221,19 @@ demand:
 > "the first two pd anchors both have \(Q > V\)" — two links, no pre-tape
 > compliance burden, and the first link's pd-ness automatic.
 
-Every witness is of exactly one kind: record-post-tape, with compliant prefix of
-length exactly two; or record-pre-tape, whose pre-tape pd anchors must clear
-\(V\) as well, so its prefix is longer. Both branches are inhabited: 655961 is
-record-pre-tape, 1915 is record-post-tape and is the least witness at
-\(V = 4, 5, 6\).
+Every witness is of exactly one kind: record-post-tape, whose compliant prefix
+*begins* with the two post-tape links — the second post-tape pd anchor has
+placement index exactly two; or record-pre-tape, whose pre-tape pd anchors must
+clear \(V\) as well, so its second post-tape anchor sits deeper. The dichotomy
+is one of placement, not of length: returning when the second post-tape anchor
+is first seen proves its placement index is two; it says nothing about later
+compliant pd anchors, and a record-post-tape witness can carry more than two.
+Three do, below \(3 \cdot 10^6\): 775835, 1551659, and 2068893 are
+record-post-tape with a compliant pd prefix of three anchors at each of
+\(V = 1, 2, 3\) — 775835 (bitlength 20, first pd anchor at clock 20) has prefix
+\((r, d, Q) = (20, 17, 5),\ (42, 5, 4),\ (48, 2, 10)\), all post-tape. Both
+branches are inhabited: 655961 is record-pre-tape, 1915 is record-post-tape and
+is the least witness at \(V = 4, 5, 6\).
 
 The branch is not free, and its price is exact.
 
@@ -256,10 +264,15 @@ eight links but keeps all \(\beta\) bits of seed freedom; a record-post-tape
 witness pays for two links but keeps only \(\beta/3\). At a cost of \(c\) bits per
 link per unit \(V\) the two ceilings are \(\beta/(5.5c)\) and \(\beta/(6c)\).
 Measured (`Computational evidence`, all odd seeds below \(3 \cdot 10^6\)): 16
-record-post-tape seeds, of which 7 are witnesses, all with prefix length exactly
-two; best threshold 6 among them against 10 overall; the prefix-length census
-over all witnesses is
-\(3{:}2452,\;4{:}11662,\;5{:}25016,\;6{:}30899,\;7{:}25602,\;8{:}14726,\;9{:}5995,\;10{:}1657,\;11{:}249,\;12{:}25\).
+record-post-tape seeds, of which 7 are witnesses — four with compliant prefix
+length two, and the three length-three seeds recorded above; best threshold 6
+among them against 10 overall. The placement-index census of the second
+post-tape pd anchor at threshold zero is
+\(2{:}7,\;3{:}2452,\;4{:}11662,\;5{:}25016,\;6{:}30899,\;7{:}25602,\;8{:}14726,\;9{:}5995,\;10{:}1657,\;11{:}249,\;12{:}25\)
+— its \(2{:}7\) bin is the record-post-tape branch. The prefix-length census —
+the actual compliant-prefix length at each seed's maximum positive threshold —
+is
+\(2{:}4,\;3{:}1042,\;4{:}2979,\;5{:}4659,\;6{:}5251,\;7{:}3305,\;8{:}1648,\;9{:}722,\;10{:}319,\;11{:}145,\;12{:}70,\;13{:}40,\;14{:}28,\;15{:}15,\;16{:}1\).
 
 **Consequence for the route.** Redistributing which links sit before and after
 the seed horizon buys nothing: the deficit price of moving the record past the
@@ -336,8 +349,8 @@ its range. The seeds are least over the exhaustive envelope
 \([1, 6 \cdot 10^{10})\), which — because the maximum threshold is computed for
 every seed in one pass — is exhaustive for *all* thresholds simultaneously, not
 one threshold at a time. The dry envelope for \(V = 22\) covers
-\([1, 6 \cdot 10^{10})\) and \([2 \cdot 10^{11}, 2.1 \cdot 10^{11})\) by this
-route, and \([6 \cdot 10^{10}, 2 \cdot 10^{11})\) by the native sweep above.
+\([1, 6 \cdot 10^{10})\) by this route, and
+\([6 \cdot 10^{10}, 2 \cdot 10^{11})\) by the native sweep above.
 
 Least squares over the twenty-one thresholds gives
 
@@ -357,48 +370,34 @@ therefore exactly what the cost law predicts, and is not evidence against the
 demand at any strength.** The same law puts \(V = 25\) near \(3 \cdot 10^{13}\)
 and \(V = 30\) near \(8 \cdot 10^{15}\): the search route exhausts within a few
 thresholds of the current boundary, and past that only construction can supply
-witnesses. (The finer density law below prices \(V = 22\) more sharply, nearer
-\(2^{38}\); the placement fit is the conservative reading.)
+witnesses.
 
-## The witness density law
+## The witness density heuristic
 
-A second measurement, over the same vocabulary, prices the demand per seed rather
-than per threshold. Counting witnesses exhaustively over \(1.5 \cdot 10^8\) odd
-seeds in each window \([2^k, 2^k + 3\cdot10^8)\), \(k = 28, 32, 36, 40, 44\), the
-density is exponential in the bitlength:
+A second reading, over the same vocabulary, prices the demand per seed rather
+than per threshold: an exponential density in the bitlength,
 
 \[
 \operatorname{density}(\beta, V) \approx 2^{-c(V)\beta - e(V)},
 \qquad
-\#\{\text{witnesses at }\beta\} \approx 2^{(1 - c(V))\beta - e(V) - 2},
+\#\{\text{witnesses at }\beta\} \approx 2^{(1 - c(V))\beta - e(V) - 2}.
 \]
 
-with (least squares, \(R^2 \ge 0.994\) on every row)
+The decay is expected to be exponential in \(\beta\) for a structural reason: the
+compliant prefix must begin at the *first* pd anchor, so every pd anchor before
+tape exhaustion must clear \(V\) as well; pd anchors occur at positive density
+per clock, so the pre-tape burden grows linearly in \(\beta\) and each link costs
+a constant factor. Hence \(c(V) \approx \rho\,h(V)\) with \(\rho\) the pd-anchor
+density per clock and \(h(V) = -\log_2 \Pr(Q > V \mid \text{pd})\).
 
-| \(V\) | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| \(c(V)\) | 0.1560 | 0.1797 | 0.1977 | 0.2275 | 0.2397 | 0.2422 |
-| \(e(V)\) | 2.99 | 3.69 | 4.14 | 5.93 | 6.86 | 7.65 |
-
-The decay is exponential in \(\beta\) for a structural reason: the compliant prefix
-must begin at the *first* pd anchor, so every pd anchor before tape exhaustion must
-clear \(V\) as well; pd anchors occur at positive density per clock, so the
-pre-tape burden grows linearly in \(\beta\) and each link costs a constant factor.
-Hence \(c(V) \approx \rho\,h(V)\) with \(\rho\) the pd-anchor density per clock and
-\(h(V) = -\log_2 \Pr(Q > V \mid \text{pd})\).
-
-The exponent decides the demand. **Witnesses exist at every sufficiently large
-bitlength precisely when \(c(V) < 1\)**; were \(c(V) > 1\), the count would shrink
-with \(\beta\) and the total over all bitlengths would converge. Fitting \(c(V)\)
-linearly in \(V\) would put the crossing at \(V \approx 47\) and so predict the
-demand fails there — but that fit also predicts no witness at \(V = 21\) below
-\(2^{47}\), and 41308974939 is one at \(2^{35.3}\). **The linear model is
-excluded by the frontier itself.** A power fit \(c(V) \approx 0.153\,V^{0.264}\) is
-consistent with the observed least witnesses at \(V = 5, 10, 15, 21\) to within two
-bits and crosses 1 only near \(V \approx 1235\). So \(c(V)\) grows sublinearly and
-no crossing is in evidence; that \(c(V) < 1\) for all \(V\) is unproved, and is the
-analytic form the open core takes when asked of the density rather than of a single
-word (`Computational evidence`; the criterion itself is a heuristic).
+The exponent decides the demand on this model: witnesses exist at every
+sufficiently large bitlength precisely when \(c(V) < 1\), and were \(c(V) > 1\)
+the count would shrink with \(\beta\) and the total over all bitlengths would
+converge. Whether \(c(V) < 1\) for all \(V\) is unproved; it is the analytic form
+the open core takes when asked of the density rather than of a single word. The
+whole discussion is heuristic: no committed computation produces density
+surfaces or fitted exponents, so no measured \(c(V)\), fit quality, or crossing
+prediction is displayed here, and the criterion supports no exclusion.
 
 ## Mersenne-tail obstruction
 
@@ -455,11 +454,11 @@ leave all clearances unchanged. Thus \(n\) and \(m\) have the same weld
 count.
 
 The exhaustive dry boundary for threshold \(22\) reaches
-\(2.32\cdot10^{11}\).  Dedicated sweeps checked all odd seeds in
-\([6\cdot10^{10},2\cdot10^{11})\) and \([2\cdot10^{11},2.32\cdot10^{11})\)
-with zero skips; the nested lower threshold sweeps and replayed maxima
-exclude every smaller seed.  The least \(V=22\) witness, if any, therefore
-exceeds \(2.32\cdot10^{11}\).  This is not a refutation.
+\(2\cdot10^{11}\), the committed driver's endpoint.  The native sweep checks
+all odd seeds in \([6\cdot10^{10},2\cdot10^{11})\) with zero skips; the
+nested lower threshold sweeps and replayed maxima exclude every smaller
+seed.  The least \(V=22\) witness, if any, therefore exceeds
+\(2\cdot10^{11}\).  This is not a refutation.
 
 Constructed rooted witnesses extend the settled range through threshold
 \(25\) on
@@ -482,6 +481,28 @@ clocks at least \(\beta\), and the crossing (1). The pivot is equivalent to
 The remaining issue is conditional non-vanishing on this complete grammar,
 not on the non-complete all-anchors-pd subgrammar.
 
+## Dependencies
+
+- [[g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, read
+  live) supplies the anchor vocabulary and the (A)/(B) anchor-record and
+  clearance forms consumed throughout — the page's only ledger-carded
+  premise.
+- [[g1_tower/L600_post_tape_universality/_index|L600]] (tier 0) is
+  load-bearing in the Mersenne-tail obstruction above, which imports its
+  realization, THEOREM 1 bound, and Corollary C; the cylinder identity is
+  re-derived here by its one-line affine induction and does not stand on
+  L600.
+- [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]
+  (tier 0, an author-recorded lead with no ledger claim row): its
+  PROPOSITION Δ marginal law is load-bearing for the record-post-tape
+  pricing above and for the correlation question below.
+- [[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
+  (tier 0, an author-recorded lead with no ledger claim row): THEOREM W's
+  placement at \(2q+3\) is imported by the companion
+  [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]'s
+  Mersenne-carrier pricing; the next-pd identity used by THEOREM DL-U is
+  re-derived inline above, not imported.
+
 ## Evidence and fences
 
 `evidence/main.py` independently checks the named witnesses, six complete
@@ -489,11 +510,13 @@ finite certificates, the special demand shapes through \(V=200\), and three
 firing controls: a depth decrement breaks compliance, removing the least
 crossing zero breaks the crossing, and corrupting a cylinder/witness digit
 breaks replay. It is the sub-minute default check.  `evidence/fpt/main.py`
-checks FACT A on every odd seed below \(60001\), the record-post-tape
-census and dichotomy fingerprint below \(300000\), FACT B on every
-record-post-tape seed found, the twenty-one pinned least witnesses at
-their thresholds and one above, the seed-cost slope window, and four
-firing controls; it is self-contained and sub-minute. The exhaustive finite
+checks FACT A on every odd seed below \(60001\), the corrected
+placement-index and prefix-length censuses on every odd seed below
+\(3 \cdot 10^6\) with the three length-three record-post-tape witnesses
+pinned exactly, FACT B on every record-post-tape seed found, the twenty-one
+pinned least witnesses at their thresholds and one above, the seed-cost
+slope window decided in exact rationals, and five firing controls; it is
+self-contained and runs in about a minute. The exhaustive finite
 boundary has a separate exact driver:
 
 ```sh

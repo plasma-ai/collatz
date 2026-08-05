@@ -73,7 +73,9 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("output_dir", nargs="?", type=Path,
                         default=Path(__file__).resolve().with_name("sieve_out"))
-    parser.add_argument("--max-a", type=int, default=16)
+    parser.add_argument("--max-a", type=int, default=24)
+    parser.add_argument("--control", choices=("cycle-count",), default=None,
+                        help="mutate a claimed positive-control cycle; must exit 1")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
@@ -91,6 +93,8 @@ def main() -> int:
                 carry = sum(3 ** (k - 1 - j) * 2 ** q for j, q in enumerate(times))
                 assert carry == x * delta, (a, k, x)
                 cycles.append(x)
+        if args.control == "cycle-count" and (a, k) == (2, 1):
+            cycles = [1001]
 
         # 2-adic sieve, every depth.  Admissible iff the peel to depth h uses
         # at most k odd steps and the remaining a-h steps can host the rest.
@@ -147,15 +151,17 @@ def main() -> int:
               f"head&tail={len(both)} synergy={row['consistency_beats_BOTH_sides']}")
 
     # Aggregate verdicts.
-    exact = all(row["two_adic_survivors_by_depth"][row["cell"][0]]
-                == len(row["actual_cycles"]) for row in report)
+    head_exact = all(row["two_adic_survivors_by_depth"][row["cell"][0]]
+                     == len(row["actual_cycles"]) for row in report)
+    tail_exact = all(row["tail_only"] == len(row["actual_cycles"])
+                     for row in report)
     tail_bites = [row["cell"] for row in report
                   if row["tail_only"] < row["odd_candidates"]]
     pinch_bites = [row["cell"] for row in report
                    if row["consistency_beats_BOTH_sides"]]
     print()
     print(f"cells={len(report)}")
-    print(f"2-adic sieve at h=a is exactly the cycle test on every cell: {exact}")
+    print(f"recorded (not gated): 2-adic sieve at h=a is exactly the cycle test on every cell: {head_exact}")
     print(f"cells where the 3-adic tail relation excludes anything: {tail_bites}")
     print(f"cells where head/tail consistency beats BOTH sides alone: {pinch_bites}")
     full = [row for row in report if row["cell"][1] <= 8]
@@ -163,12 +169,38 @@ def main() -> int:
           + str([[row["cell"], row["three_adic_survivors_by_depth"][row["cell"][1]],
                   len(row["actual_cycles"])] for row in full
                  if row["cell"][1] in row["three_adic_survivors_by_depth"]]))
+    expected_head_excess = {
+        (a, k): n for (a, k), n in {((5, 3), 1), ((7, 4), 1), ((8, 5), 2)}
+        if a <= args.max_a
+    }
+    observed_head_excess = {
+        tuple(row["cell"]): row["head_only"] - len(row["actual_cycles"])
+        for row in report
+        if row["head_only"] != len(row["actual_cycles"])
+    }
+    expected_cycles = {
+        (a, k): ([1] if (a, k) in {(2, 1), (4, 2)} else [])
+        for a, k in cells(args.max_a)
+    }
+    observed_cycles = {tuple(row["cell"]): row["actual_cycles"] for row in report}
+    checks = {
+        "cell_inventory": len(report) == len(cells(args.max_a)),
+        "published_15_cell_inventory": args.max_a != 24 or len(report) == 15,
+        "positive_controls_and_no_other_cycles": observed_cycles == expected_cycles,
+        "depth_A_false_survivors_exact": observed_head_excess == expected_head_excess,
+        "depth_K_tail_equals_cycles": tail_exact,
+        "head_tail_no_extra_synergy": pinch_bites == [],
+    }
+    status = "pass" if all(checks.values()) else "fail"
+    for name, ok in checks.items():
+        print(f"CHECK {name}: {'PASS' if ok else 'FAIL'}")
     (args.output_dir / "report.json").write_text(
-        json.dumps({"cells": report, "two_adic_exact_at_h_eq_a": exact,
+        json.dumps({"cells": report, "two_adic_exact_at_h_eq_a": head_exact,
                     "three_adic_bites": tail_bites,
-                    "consistency_bites": pinch_bites}, indent=2) + "\n")
-    print("status=pass")
-    return 0
+                    "consistency_bites": pinch_bites,
+                    "checks": checks, "status": status}, indent=2) + "\n")
+    print(f"status={status}")
+    return 0 if status == "pass" else 1
 
 
 if __name__ == "__main__":

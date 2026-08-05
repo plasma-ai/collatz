@@ -40,6 +40,16 @@ INTO-1 shape are NOT it (they bound different quantities). The door
 reopens the moment such an instrument is proved; until then there is
 nothing to push.
 
+**Kernel contact (not an unlock).** The door's non-sweeper half is
+kernel-certified: `divclose_infinite_tame_forces_divergence`
+(`lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/TameWindow.lean`,
+the L325 kernel package) certifies exactly the contrapositive-of-(e)
+leg the target above invokes -- a divergent orbit with infinitely many
+W-tame times has divergent reciprocal sum and non-summable dyadic
+occupancy. The door stays blocked on the sweeper pin exactly as above;
+what changes is that a future sweeper instrument now meets a certified
+partner rather than a prose one.
+
 **Honesty rider.** The face kill and the bare floor are not proved
 interchangeable (the direction gap named on the claim index): winning
 through this door empties the tame face but does NOT by itself prove

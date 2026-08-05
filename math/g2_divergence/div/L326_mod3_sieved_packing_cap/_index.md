@@ -181,6 +181,18 @@ harness is preserved verbatim as
 [[g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/_index|verify]]
 evidence.
 
+**Sharp-constant note (tier 0, kernel-anchored).** The filed GLOBAL CAP
+constant (10/9) e^{1/3} = 1.550680... is provably not sharp: the sharper
+constant 40/27 = 1.481481... is kernel-certified beside it
+(`lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/GlobalCapSharp.lean`,
+which recovers the filed cap as a corollary); the true constant is 4/3
+(computational), and the per-term supremum is 1/ln(4/3) = 3.4760...
+(independently reconfirmed). This is a constants note, not a statement
+repair: the statement of record keeps its certified displayed constants
+(certified, not optimized — this card's own discipline), and any tightening
+is the owning front's action, through the same exact integer-power
+certification.
+
 ## Roadmap
 
 - [ ]

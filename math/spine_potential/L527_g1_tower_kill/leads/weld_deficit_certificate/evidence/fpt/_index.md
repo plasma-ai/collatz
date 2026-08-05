@@ -13,6 +13,6 @@ updated: 2026-07-31T07:59:34Z
 
 [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/fpt/main.py|main.py]]: standard-library, no arguments, exit-determining; 53 checks with four firing controls.
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/fpt/main.py|main.py]]: standard-library, no arguments, exit-determining; 82 checks with five firing controls.
 
 ***

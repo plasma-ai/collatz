@@ -210,6 +210,15 @@ mechanism that never evaluates per-candidate membership — with the
 displacement-tautology fence binding in full: a bound that merely
 re-reads the displacement from the target is empty.
 
+## Independent-verification debt
+
+The full-target coordinate-collapse result, affine-primitivity rigidity, the
+reduction of the displacement question to (TC), and the A1/A2 control repairs
+are author-recorded at tier 0. They owe independent fresh-context adversarial
+verification before tier motion or use outside the authoring subtree. This
+debt does not include the universal-prefix lemma, which already survived its
+own fresh-context verification, or the countersigned relative-phase wall.
+
 ## Adjacent in-tree strata, distinguished
 
 The Ostrowski/three-distance stratum (L188, tier 1, with L46/L187) is

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T04:30:00Z
-updated: 2026-07-31T06:38:18Z
+updated: 2026-08-04T23:34:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/evidence
@@ -25,5 +25,15 @@ updated: 2026-07-31T06:38:18Z
 [[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/evidence/lift_bit_grammar_check.py|lift_bit_grammar_check.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/evidence/verify/_index|verify/]]: The verdict of record of a pooled isolated fresh-context adversarial
+pass on this lead's evidence surface, graded accepted:
+refuted-as-stated on the evidence gate alone — the exact 34,502
+endpoint-bound/endpoint-identity instance count was ungated (an
+isolated n_alpha += 2 printed 69,004 with the aggregator still "all
+legs green"). No mathematical defect: the L614-informs fence and the
+qualified C6 import-certificate scope survived, and the lead consumes
+L379/THEOREM U and L577(E) in TENDING form, both matching the live
+cards. The regating repair is the OPEN ITEM on the lead page.
 
 ***
