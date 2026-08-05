@@ -64,10 +64,22 @@ the nonzero Hankel subsequence from non-eventual-periodicity. Consumed by
 [[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/w_tm_witness_kill/_index|w_tm_witness_kill]]
 at (p, w, r, s) = (2, 7, 1, 243): F(128/243) transcendental in Q_2, hence
 the W_TM corner word's 2-adic seed is transcendental — one countable
-explicit word, no family conclusion. Scope caution: the paper attaches
-max(r p^w, s) < p^{2w} to the irrationality-exponent bound, not to
-transcendence; the consuming card's hypothesis set lists it anyway (a
-harmless superset — it holds at 243 < 2^14).
+explicit word, no family conclusion. Also consumed by
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+at the same (2, 7, 1, 243) for G_{0,2} (their (4.6) at (alpha, beta) =
+(0, 2)) through that page's proved affine transfer T_pf = 2G - 1/(1-z):
+the Remark's hypotheses were read against this instance clause by clause
+and admit it (coprimality and 2 not dividing rs; the (3.1) shape at d = 2
+with B*C*D nonvanishing along the orbit (128/243)^{2^m} in (0,1); the
+mod-2 Hankel rho = 1 route of Theorem 4.4/4.1(i); size condition
+243 < 2^14) — closing that page's NSP open instance at the prior-art
+rung. Scope caution: the paper attaches max(r p^w, s) < p^{2w} to the
+irrationality-exponent bound, not to transcendence; the consuming cards'
+hypothesis sets list it anyway (a harmless superset — it holds at
+243 < 2^14). Dependency caution: both the Remark's transcendence clause
+and Theorem 3.1's own proof lean on Wang-Xu [WX06, p. 464] for the final
+Mahler-method transcendence step — the corpus's recorded Wang 2006
+prior-art debt covers exactly that leg.
 
 ### zudilin_2007_three_halves_power_bound.pdf
 

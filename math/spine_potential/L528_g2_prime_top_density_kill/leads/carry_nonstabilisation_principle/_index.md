@@ -535,24 +535,37 @@ of a published object: with `u` the regular-paperfolding 0/1 code of
 following Bugeaud–Yao Theorem 3.1 "gives transcendence at `rp^w/s`, covering
 `(p,w,r,s) = (2,7,1,243)`" (recorded there for the Thue–Morse value at this
 same argument), and the pincer route records that "the same Remark applies"
-to the paperfolding member. On the corpus's own recorded reading of that
-source, composed through the affine transfer, **the open instance above is
-closed by published prior art** — at the rung *prior-art reading, external
-verification owed*: the transfer identity is proved; the Remark's
-admissible-argument hypotheses have not been read against `G_{0,2}` at
-`(2, 7, 1, 243)` by any seat of this corpus (the source's argument-scope
-sweep is the same one `moved_corner_residue_pincer` already declares owed).
-The one owed act is that read.
+to the paperfolding member. That read has been performed against the held
+manuscript (`library/diophantine/rational_approximation`), clause by
+clause, and **the Remark's hypotheses admit the instance**: `r = 1` and
+`s = 243` are coprime with `r ≠ 0`, `s > 0`, and `2 ∤ rs`; `G_{0,2}` has
+integer coefficients and its (4.6) is exactly the paper's (3.1) shape at
+`d = 2` with `A = 1`, `B = 1 − z⁴`, `C = z`, `D = 1` in `Z[z]`; the orbit
+values `(128/243)^{2^m}` lie in `(0, 1)`, where `B·C·D` never vanishes;
+the nonzero Hankel subsequence with `ρ = 1` is the paper's own
+Theorem 4.4/4.1(i) route (`B(0) ≡ 1`, `C(0) ≡ 0` mod 2, and `G_{0,2}`
+mod 2 not rational since `β ≠ α + 1`); and the Remark's size condition
+`max{rp^w, s} = 243 < 2^{14}` holds, so even its irrationality-exponent
+clause applies — `μ(G_{0,2}(128/243)) ≤ 14/(14 − log_2 243) = 2.3044…`
+— though the instance needs only irrationality. Hence,
+composed through the proved affine transfer, **the open instance above is
+closed by published prior art**: `T_{pf}(128/243)` is transcendental in
+`Q_2`, so `#supp_2 ν(W_{ε*}) = ∞` and `Φ_j(W_{ε*}) → ∞`. Honest rungs
+carried with the close: the citation read is author-recorded; the Remark's
+transcendence clause rides Wang–Xu [WX06, p. 464] — the same Wang 2006
+primary source the corpus already carries as a binding prior-art debt —
+and its μ clause is stated with verification omitted ("slightly technical,
+but direct and routine"), the same conditional standing
+`moved_corner_residue_pincer` records for its own instance.
 
-**The door-shaped pose, re-posed accordingly:** (i) read the Remark and
-check its hypotheses admit `(2, 7, 1, 243)` for `G_{0,2}` — a citation
-check, not a construction; (ii) only if that fails, prove
-`log_2 S(d) < 6.0752·d` for the paperfolding Padé denominators as a theorem
-(measured `≤ d` here) — which is what the mod-2 Hankel-determinant
-nonvanishing route for paperfolding (the same machinery the citation runs
-on) supplies. Neither step needs "beat `1.1321…` with subexponential
-heights", and neither is door-shaped at the successor door's original
-price.
+**The door-shaped pose, discharged:** step (i) — read the Remark and
+check its hypotheses admit `(2, 7, 1, 243)` for `G_{0,2}` — has run and
+passed (the clause-by-clause record above), so step (ii) — prove
+`log_2 S(d) < 6.0752·d` for the paperfolding Padé denominators as a
+theorem (measured `≤ d` here) via the mod-2 Hankel-determinant
+nonvanishing route — is not needed for the instance and stays recorded
+only as the citation-independent alternative should the Remark's reading
+ever be refuted. The successor door does not re-arm.
 
 **Dead micro-route, recorded (the naive automatic-source construction).**
 Coding a square-free source word through a block code does NOT bound image
@@ -678,15 +691,7 @@ fresh-context pooled steward pass over
 and this page, in that dependency order; bridge-free legs first (THEOREM U,
 THEOREM 2, THEOREM W), then the five named seams: THEOREM U resummation
 legality, LEMMA M(1) even-period counting, THEOREM W's odd-K alternating
-factor, U2(iii) |u|-growth, and the truncation-height telescope. The
-successor-door pose this pass gates is §7.3's re-posed pair (citation
-check first; the height-bound theorem only if the citation fails).
-
-**Successor Padé door (re-posed; citation check ~$150 first).** Shape and
-estimate only; commissioning barred under 2E4E09B6; arms on the sponsor's
-re-launch. First act: one verifier-shaped read of the Remark following
-Bugeaud–Yao Theorem 3.1 checking its hypotheses admit
-`(p,w,r,s) = (2,7,1,243)` for `G_{0,2}` through §7.3's proved affine
-transfer. Only if excluded: the door re-arms at the corrected bar (§7.3's
-height-bound theorem `log_2 S(d) < 6.0752·d` via mod-2 Hankel
-nonvanishing), sized from the evidence then in hand.
+factor, U2(iii) |u|-growth, and the truncation-height telescope. §7.3's
+citation read has run and passed (recorded there); its clause-by-clause
+record is inside this pass's audit scope like any other page content, but
+no successor-door pose waits on the pass.

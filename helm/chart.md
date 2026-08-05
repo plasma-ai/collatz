@@ -334,33 +334,24 @@ whose in-tree materials are named there.
 
 ## Ranked open questions
 
-1. **The NSP point instance, now citation-first.** Settle the displayed
-   (T\_{pf}(128/243)) avoidance: first verify the recorded prior-art reading
-   (one read of the Bugeaud–Yao Remark at ((p,w,r,s)=(2,7,1,243)) through the
-   proved affine transfer); only if its hypotheses exclude this argument, prove
-   the height bound (\\log_2 S(d)\<6.0752,d) for the paperfolding Padé
-   denominators — the certified (2^{617}) partial result and the 110/110
-   nonvanishing certificates already stand. Wall: the existing truncation
-   telescope loses exponentially; reopening requires the Padé order/height trade
-   rather than a longer truncation.
-2. **Unified L527/L528 non-Archimedean residual.** On each stated carrier, turn
+1. **Unified L527/L528 non-Archimedean residual.** On each stated carrier, turn
    the actual cylinder seed/actual full-modulus phase into a pointwise
    nonvanishing law. Wall: Archimedean deficits and phase-blind summaries
    coexist with enemies; reopening requires an actual-phase or actual-seed
    quantity, not a magnitude or density proxy.
-3. **Digit forcing on (w^\*).** Prove (\\beta(N)\\to\\infty) on the subcritical
+2. **Digit forcing on (w^\*).** Prove (\\beta(N)\\to\\infty) on the subcritical
    tower word. Wall: nested-cylinder amortization; reopening is a
    non-Archimedean finiteness or toll-arithmetic theorem that controls the
    cofinal family, not isolated packets.
-4. **G0 moving-conductor tail avoidance.** Certify one empty MCLD band for the
+3. **G0 moving-conductor tail avoidance.** Certify one empty MCLD band for the
    actual (t_x(r)) targets. Wall: every local/phase-blind family has been
    closed; reopening requires the global oriented full-modulus comparison.
-5. **L527 map gaps.** Supply the demand-rate law and fiber-threaded recycling
+4. **L527 map gaps.** Supply the demand-rate law and fiber-threaded recycling
    composition. The S-unit route reduces one few-run jaw to a single
    growing-term-count finiteness obligation; adoption remains the front's.
-6. **L528 map gaps.** Close KS mass on the DIV face and the four CARRY gaps; the
+5. **L528 map gaps.** Close KS mass on the DIV face and the four CARRY gaps; the
    center-gate increment remains the highest-leverage common purchase.
-7. **L529 portfolio gap.** Either close both horns on the cross-horn board or
+6. **L529 portfolio gap.** Either close both horns on the cross-horn board or
    file a genuinely distinct end-to-end map. Equivalent coordinate changes do
    not count as a shortening.
 
@@ -448,26 +439,14 @@ Prices are calibrated estimates, not authorizations.
     by the five named seams in the sharp-instance section. Filing target:
     `math/spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index.md`,
     with pointers on the other two lead cards.
-03. **Successor Padé door — re-posed; citation check first, about $150.** The
-    original ~$3,000 door-program pose (beat the order/degree bar with
-    subexponential heights) is superseded on its own page: the lead page's
-    corrected criterion and prior-art reading reduce the first act to one
-    verifier-shaped read of the Bugeaud–Yao Remark at ((p,w,r,s)=(2,7,1,243))
-    against the proved affine transfer. Only if the Remark's hypotheses exclude
-    this argument does the door re-arm, at a corrected bar (the height-bound
-    theorem (\\log_2 S(d)\<6.0752,d) via mod-2 Hankel nonvanishing, not the
-    order/degree corner), sized then from the evidence. Aim input: the already
-    filed certified witness and the (2^{617}) partial result, not a
-    re-derivation. Filing target is the same `carry_nonstabilisation_principle`
-    card.
-04. **B3 discharge — about $150 cap-shape.** One fresh-context verifier cycle on
+03. **B3 discharge — about $150 cap-shape.** One fresh-context verifier cycle on
     the tier-0 corridor candidate, including the irrational witness,
     eventual-depth argument, clearance closed form, convention fidelity, and a
     disjoint implementation; the calibrated single-seat price is ~$60. The
     candidate remains unverified until then. The page-side OPEN ITEM is filed
     in-tree at
     `math/spine_potential/L527_g1_tower_kill/routes/sturmian_corridor_annex/_index.md`.
-05. **G0 four-lot pooled verification docket — about $250.** No lot has been
+04. **G0 four-lot pooled verification docket — about $250.** No lot has been
     verdicted; the docket stands entirely open. The pooled non-author pass over
     the corner-window cluster at frozen artifact
     `fd06746d09b23a3539dcaa5b9742426940a36ce5` (pin verified resolving; lots
@@ -485,8 +464,8 @@ Prices are calibrated estimates, not authorizations.
     headroom against the $250 shape, leaving ~$25 in reserve. Any run of it sits
     under the pre-committed verification law (the certified-chain requirement,
     `helm/ledger.md`).
-06. **G0 MCLD moving-target interval-avoidance count — about $400, unstarted.**
-    The commission for ranked act 4 above, against the corrected fixed bar
+05. **G0 MCLD moving-target interval-avoidance count — about $400, unstarted.**
+    The commission for ranked act 3 above, against the corrected fixed bar
     already in the charge: prove one band's tail-target interval-membership
     predicates all zero — interval avoidance for (t_x(r)), NOT fibre
     multiplicity (the completion count is already a 0/1 indicator); one
@@ -494,19 +473,19 @@ Prices are calibrated estimates, not authorizations.
     estate `808f36fb`. Relaunch condition, verbatim: "Recheck the bar and
     commission the moving-target interval-avoidance count, not fibre
     multiplicity."
-07. **G0 fifth scout commission — about $300; re-scope mandatory.** Unstarted,
+06. **G0 fifth scout commission — about $300; re-scope mandatory.** Unstarted,
     and the old pose (the S-adic three-gap frontier survey) is obsolete on its
     face: the band-strip incompatibility theorem's universal crossing-count
     bound (N3, on the tail-cap lead) already answers, with a constant, the
     question the S-adic/BRS classification would ask, and that direction is on
     the lead's dead-do-not-reopen list. Relaunch condition, verbatim: "Re-scope
     before relaunch: N3's count bound already answers the old survey debt."
-08. **Literature/novelty audit — $142 remainder.** Spend only against a newly
+07. **Literature/novelty audit — $142 remainder.** Spend only against a newly
     posed literature/novelty question; do not revive the closed displacement-map
     candidacy. The standing honest gap it should target: N1–N7 have never
     received the required current primary-source literature audit — they remain
     author-recorded mathematical objects, not novelty claims.
-09. **L528 ladder filings — the N2 entry-ceiling and the N6 band-crossing pinch
+08. **L528 ladder filings — the N2 entry-ceiling and the N6 band-crossing pinch
     — about $8–15.** Two route candidates under L528's route ladder have no
     route pages, and the ladder's adopt/rank of both is pending those filings.
     The two names were only ever queue entries: no graded rows for them exist
@@ -514,13 +493,13 @@ Prices are calibrated estimates, not authorizations.
     ladder materials rather than transcribe existing grades. Price it as a
     re-derivation, not a transcription. Not the L529 `entry_ceiling_ladder`
     route — a different object.
-10. **S-unit alignment bridge core verification — $150 cap, steward pattern.**
+09. **S-unit alignment bridge core verification — $150 cap, steward pattern.**
     One fresh-context adversarial pass over the bridge core — THEOREM ND, FACT
     PI, and the run-compression identity — which is tier 0, author-recorded
     throughout; pin at a commit containing the target literals. The fill-sheet
     law is `wiki/nodes/steward/`. Filing target:
     `math/spine_potential/L527_g1_tower_kill/routes/sunit_alignment_bridge/_index.md`.
-11. **Repaired-byte pooled pass on four cards — $150 cap, steward pattern.** One
+10. **Repaired-byte pooled pass on four cards — $150 cap, steward pattern.** One
     fresh-context adversarial pass over the repaired-and-extended bytes, tier 0
     and unverified — each card records that its later bytes inherit neither
     candidate verdict: `tail_fed_floor_instrument` ((VII⁗) plus relabels),
@@ -534,13 +513,13 @@ Prices are calibrated estimates, not authorizations.
     `math/spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index.md`,
     and
     `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index.md`.
-12. **(UW)/(UT) unimodular-Wronskian-transport pass — $150 cap, steward
+11. **(UW)/(UT) unimodular-Wronskian-transport pass — $150 cap, steward
     pattern.** One fresh-context adversarial pass over the delivered upgrade —
     proved at tier 0, adopted by the owning front, runnable evidence attached;
     (W(w_u,w_v)=2^x 3^b) exactly — pin at a commit containing the target
     literals. Any mint decision is held for the owning front. Filing target:
     `math/g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index.md`.
-13. **Keyhole supply/composition estate pooled pass — $150 cap, steward
+12. **Keyhole supply/composition estate pooled pass — $150 cap, steward
     pattern.** One fresh-context pooled pass over the keyhole supply/composition
     estate: (a) the repaired Theorem 6 finite-stopping boundary sentence on
     `bare_spine_composition` (L694) — the repair postdates the docket that
@@ -555,7 +534,7 @@ Prices are calibrated estimates, not authorizations.
     `math/g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index.md`,
     and
     `math/g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index.md`.
-14. **Four kernel fidelity audits — one non-author whole-statement audit per
+13. **Four kernel fidelity audits — one non-author whole-statement audit per
     landed kernel product; shape recorded, no price on file.** Each converts a
     landed kernel product into (or toward) tier 2. (1) L325: kernel triple plus
     pin landed, ledger row `proved | 1 | Collatz.L325.claim` — one audit from
