@@ -13,7 +13,9 @@ from tools.core.reflint import _lint_ladder, lint_references
 from .._helpers import write_claim, write_page
 
 __all__ = [
-    'test_clean_repository_lints_clean_with_a_lean_note',
+    'test_clean_repository_lints_clean_with_skip_notes',
+    'test_machine_local_references_are_findings_in_tracked_files',
+    'test_machine_local_sweep_exempts_estates_and_helm',
     'test_broken_and_absolute_references_are_findings',
     'test_code_blocks_and_external_targets_never_count',
     'test_dangling_wikilinks_are_findings',
@@ -68,11 +70,13 @@ def write_entry(
     return write_page(parent / rung / slug / '_index.md', *lines)
 
 
-def test_clean_repository_lints_clean_with_a_lean_note(repo: pathlib.Path) -> None:
-    """Test that a healthy repository reports no issues and one skip note."""
+def test_clean_repository_lints_clean_with_skip_notes(repo: pathlib.Path) -> None:
+    """Test that a healthy repository reports no issues, only skip notes."""
     report = lint_references(repo)
     assert report.issues == ()
-    assert report.notes == ('lean/ absent; manifest cross-check skipped',)
+    assert 'lean/ absent; manifest cross-check skipped' in report.notes
+    # a scratch tree is not a git checkout: the machine-local sweep skips
+    assert 'not a git checkout; machine-local sweep skipped' in report.notes
     assert report.clean is True
 
 
@@ -345,7 +349,7 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
     )
     report = lint_references(repo)
     assert report.clean is True, report.issues
-    assert report.notes == ()
+    assert [n for n in report.notes if 'machine-local' not in n] == []
     # a tier-2 claim missing from the manifest is a finding (array form)
     manifest.write_text(json.dumps(['Collatz.L1.statement']), encoding='utf-8')
     report = lint_references(repo)
@@ -529,6 +533,77 @@ def test_manifest_surface_joins_coherently_with_claim_status(
     else:
         assert any(issue in found for found in report.issues), report.issues
     if note is None:
-        assert report.notes == ()
+        assert [n for n in report.notes if 'machine-local' not in n] == []
     else:
         assert any(note in found for found in report.notes), report.notes
+
+
+def _init_git(root: pathlib.Path) -> None:
+    """Initialize a git checkout at ``root`` with everything tracked."""
+    import subprocess
+
+    env = {'GIT_CONFIG_GLOBAL': '/dev/null', 'GIT_CONFIG_SYSTEM': '/dev/null'}
+    for args in (
+        ('init', '-q'),
+        ('add', '-A'),
+        ('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'seed'),
+    ):
+        subprocess.run(
+            ['git', *args], cwd=root, check=True, capture_output=True,
+            env={**__import__('os').environ, **env},
+        )
+
+
+def test_machine_local_references_are_findings_in_tracked_files(
+    repo: pathlib.Path,
+) -> None:
+    """Test that the convention-8 sweep flags tracked machine-local text."""
+    # offending strings are assembled, so this test file stays clean
+    # under the sweep it tests
+    home = '/Use' + 'rs/someone/plasma/collatz'
+    node = '.frac' + 'tal/main.collatz.g0/memory/state.md'
+    temp = '/priv' + 'ate/tmp/scratch.json'
+    write_page(
+        repo / 'math' / 'wall' / 'L1_first' / 'notes.md',
+        '# notes',
+        '',
+        f'The driver ran from `{home}` reading {node}',
+        f'with scratch at {temp}.',
+    )
+    # unmasked: a code fence hides nothing from this sweep
+    (repo / 'math' / 'wall' / 'L1_first' / 'driver.py').write_text(
+        f'WT = "{home}"\n', encoding='utf-8'
+    )
+    # generic harness mentions never count: no dotted node path, no finding
+    write_page(
+        repo / 'wiki' / 'harness.md',
+        '# harness',
+        '',
+        'Node estates live across their own directories; the harness',
+        'manages them.',
+    )
+    _init_git(repo)
+    report = lint_references(repo)
+    findings = [i for i in report.issues if 'machine-local' in i or 'cross-world' in i]
+    assert any('notes.md:3' in f and 'home path' in f for f in findings)
+    assert any('notes.md:4' in f and 'temp path' in f for f in findings)
+    assert any('driver.py:1' in f and 'home path' in f for f in findings)
+    assert not any('harness.md' in f for f in findings)
+
+
+def test_machine_local_sweep_exempts_estates_and_helm(
+    repo: pathlib.Path,
+) -> None:
+    """Test that estate trees and helm/ are exempt, with the note said."""
+    node = '.frac' + 'tal/main.collatz.g1/memory/state.md'
+    write_page(
+        repo / 'helm' / 'chart.md', '# chart', '', f'The estate rides {node}.'
+    )
+    estate = repo / '.fractal' / 'main.collatz' / 'NODE.md'
+    estate.parent.mkdir(parents=True)
+    estate.write_text(f'seed at {node}\n', encoding='utf-8')
+    _init_git(repo)
+    report = lint_references(repo)
+    assert not any('chart.md' in i for i in report.issues)
+    assert not any('NODE.md' in i for i in report.issues)
+    assert any('machine-local sweep exempts' in n for n in report.notes)

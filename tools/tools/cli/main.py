@@ -22,6 +22,8 @@ def cli(**kwargs: Any) -> None:
     cmd.ledger(app)
     cmd.reflint(app)
     cmd.display_gate(app)
+    cmd.gate(app)
+    cmd.screen(app)
     # repository commands
     cmd.install_hooks(app)
     # run app

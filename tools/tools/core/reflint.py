@@ -1,17 +1,20 @@
 """Implements the repository reference linter.
 
-Five surfaces are checked across the repository: every relative path
+Six surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
 links that cross the ``math/`` and ``wiki/`` roots), every wikilink
 under the three wiki roots resolves to a page or asset, generated files
 regenerate to an empty diff, the approach-ladder entries under
 ``math/`` obey the door law (per-rung status vocabulary, one slug per
-ladder, no nested ladders under lead or route entries), and -- when
+ladder, no nested ladders under lead or route entries), -- when
 ``lean/`` exists -- the claim surface and ``lean/Manifest.json`` join
 coherently: tier-2 claims name manifest declarations, manifest
 claim-surface declarations belong to pinned claims whose status matches
 what was declared, and every kernel dependency the manifest records for
-a claim is disclosed in that claim's ``depends_on`` frontmatter.
+a claim is disclosed in that claim's ``depends_on`` frontmatter, and
+every tracked text file is free of machine-local references (absolute
+home paths, the private temp root, cross-world node estate paths) —
+the convention-8 sweep, unmasked and repository-wide.
 Findings are ``path:line: message`` diagnostics; advisory notes (a
 skipped manifest check while ``lean/`` is absent, a proof landed ahead
 of its wiki promotion) travel separately.
@@ -101,6 +104,9 @@ def lint_references(root: PathLike) -> LintReport:
     manifest_issues, manifest_notes = _lint_lean_manifest(root)
     issues.extend(manifest_issues)
     notes.extend(manifest_notes)
+    machine_issues, machine_notes = _lint_machine_local(root)
+    issues.extend(machine_issues)
+    notes.extend(machine_notes)
     # return the assembled report
     return LintReport(issues=tuple(issues), notes=tuple(notes))
 
@@ -331,7 +337,9 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
     # a lean corpus without its manifest cannot warrant any claim surface
     manifest_path = root / LEAN_MANIFEST
     if not manifest_path.is_file():
-        return [f'{LEAN_MANIFEST}:1: missing manifest (run `lake exe audit`)'], []
+        return [
+            f'{LEAN_MANIFEST}:1: missing manifest (run `lake exe audit --emit`)'
+        ], []
     # read the declared names
     try:
         declarations = _manifest_declarations(manifest_path)
@@ -432,6 +440,78 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
                     f'{where}: kernel dependency {dep} (per {LEAN_MANIFEST})'
                     f' missing from depends_on'
                 )
+    return issues, notes
+
+
+#: convention-8 patterns: machine-local homes and cross-world node paths.
+#: Each source is written so it never matches its own text (bracketed
+#: slashes), keeping this module clean under its own sweep.
+_MACHINE_LOCAL_PATTERNS = (
+    ('machine-local home path', re.compile(r'[/]Users[/]')),
+    ('machine-local home path', re.compile(r'[/]home[/][a-z]')),
+    ('machine-local temp path', re.compile(r'[/]private[/]tmp')),
+    (
+        'cross-world node path',
+        re.compile(r'\.fractal[/][A-Za-z0-9_-]+\.[A-Za-z0-9_.-]*'),
+    ),
+    ('cross-world worktree path', re.compile(r'\.worktrees[/]')),
+)
+
+#: tracked path prefixes exempt from the convention-8 sweep: the node
+#: estates themselves (other worlds by definition, pending disposal) and
+#: helm/ (the captain's present-state surface, adjudicated at the helm)
+# (prefixes assembled so this module never matches its own sweep)
+_MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/', 'helm/')
+
+
+def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
+    """Sweep every tracked text file for machine-local references.
+
+    Convention 8: committed content never references other worlds — no
+    absolute home paths, no private temp root, no cross-world node
+    estate paths. The sweep is unmasked (code spans and fences count:
+    driver source and run recipes leaked exactly there) and covers ALL
+    tracked text files, read from ``git ls-files``; binary files are
+    sniffed and skipped. Outside a git checkout the sweep is skipped
+    with a note — untracked scratch must never red the gate.
+    """
+    import subprocess
+
+    listing = subprocess.run(
+        ['git', 'ls-files', '-z'],
+        cwd=root,
+        capture_output=True,
+        text=True,
+    )
+    if listing.returncode != 0:
+        return [], ['not a git checkout; machine-local sweep skipped']
+    issues = []
+    notes = []
+    for name in sorted(filter(None, listing.stdout.split('\0'))):
+        if name.startswith(_MACHINE_LOCAL_EXEMPT):
+            continue
+        path = root / name
+        if not path.is_file():
+            continue
+        try:
+            raw = path.read_bytes()
+        except OSError:
+            continue
+        if b'\0' in raw[:8192]:
+            continue  # binary
+        text = raw.decode('utf-8', errors='replace')
+        for number, line in enumerate(text.split('\n'), start=1):
+            for label, pattern in _MACHINE_LOCAL_PATTERNS:
+                match = pattern.search(line)
+                if match:
+                    issues.append(
+                        f'{name}:{number}: {label} {match.group(0)!r}'
+                    )
+                    break
+    notes.append(
+        'machine-local sweep exempts the node estate trees and helm/'
+        ' (estates pending disposal; helm is adjudicated at the helm)'
+    )
     return issues, notes
 
 

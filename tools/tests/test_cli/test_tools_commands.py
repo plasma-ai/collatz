@@ -121,9 +121,10 @@ def test_display_gate_command_reports_every_hit_and_passes_live_tree() -> None:
         env=environment,
     )
     assert result.returncode == 0, (result.stdout, result.stderr)
-    assert 'EXACT      math/g2_divergence/b1/' in result.stdout
-    assert '`27/64 = 0.421875`' in result.stdout
-    assert 'offending: 0; other issues: 0' in result.stdout
+    # the stream convention: issues on stdout, notes (hits, summary) on stderr
+    assert 'EXACT      math/g2_divergence/b1/' in result.stderr
+    assert '`27/64 = 0.421875`' in result.stderr
+    assert 'offending: 0; other issues: 0' in result.stderr
     assert result.stdout.endswith('Display extinction passed.\n')
 
 

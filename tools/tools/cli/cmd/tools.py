@@ -3,15 +3,17 @@
 from __future__ import annotations
 
 import pathlib
-from typing import Optional
+from typing import List, Optional
 
 import typer
 
 import tools
 import tools.core.display_extinction
+import tools.core.gate
 import tools.core.hooks
 import tools.core.ledger
 import tools.core.reflint
+import tools.core.screen
 from tools.constants import LEDGER_FILE, MATH_DIR
 
 from ..utils import command
@@ -21,6 +23,8 @@ __all__ = [
     'ledger',
     'reflint',
     'display_gate',
+    'gate',
+    'screen',
     'install_hooks',
 ]
 
@@ -165,28 +169,175 @@ def display_gate(app: typer.Typer) -> typer.Typer:
             root = pathlib.Path(path).expanduser().resolve()
         else:
             root = pathlib.Path.cwd()
-        # run the complete audit
+        # run the complete audit; issues go to stdout, notes to stderr —
+        # the one stream convention every tools command shares
         report = tools.core.display_extinction.audit_display_extinction(root)
         for hit in report.hits:
             typer.echo(
                 f'{hit.direction:10s} {hit.path}:{hit.line}  '
-                f'`{hit.display}`  exact={hit.exact}'
+                f'`{hit.display}`  exact={hit.exact}',
+                err=hit.offending is False,
             )
         for issue in report.issues:
             suffix = f'  `{issue.display}`' if issue.display else ''
-            typer.echo(
-                f'{issue.path}:{issue.line}: {issue.message}{suffix}',
-                err=True,
-            )
+            typer.echo(f'{issue.path}:{issue.line}: {issue.message}{suffix}')
         typer.echo(
             f'files swept: {report.files_swept}; '
             f'displays parsed: {len(report.hits)}; '
             f'offending: {len(report.offending)}; '
-            f'other issues: {len(report.issues)}'
+            f'other issues: {len(report.issues)}',
+            err=True,
         )
         if not report.clean:
             raise SystemExit(1)
         typer.echo('Display extinction passed.')
+
+    return app
+
+
+def gate(app: typer.Typer) -> typer.Typer:
+    """Register the ``gate`` command."""
+    # repository root option
+    path_help = 'Repository root to gate (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+    # lean flag
+    lean_help = 'Run the heavy Lean legs (lake build + audit --check).'
+    lean = typer.Option(False, '--lean', help=lean_help)
+    # pre-commit flag
+    precommit_help = 'Run the pre-commit leg (on by default).'
+    precommit = typer.Option(True, '--precommit/--no-precommit', help=precommit_help)
+
+    @command(app, 'gate')
+    def _gate(
+        path: Optional[str] = path,
+        lean: bool = lean,
+        precommit: bool = precommit,
+    ) -> None:
+        """Run the whole convention-6 gate battery as one command.
+
+        Runs every binding pre-commit gate with a per-leg summary and
+        one exit code: ledger freshness, `wiki update`/`wiki lint` per
+        wiki root, the reference linter, the display gate, the tools
+        test suite, and pre-commit. The Lean legs are opt-in via
+        --lean and otherwise report SKIPPED — a skipped leg is
+        visible, never silently certified.
+        """
+        # resolve the repository root
+        if path:
+            root = pathlib.Path(path).expanduser().resolve()
+        else:
+            root = pathlib.Path.cwd()
+        if not root.is_dir():
+            raise NotADirectoryError(f'No repository at: {root}')
+        # run the battery and print the per-leg summary
+        legs = tools.core.gate.run_gate(root, lean=lean, precommit=precommit)
+        failed = [leg for leg in legs if leg.failed]
+        for leg in legs:
+            detail = f'  {leg.detail}' if leg.detail else ''
+            typer.echo(f'[{leg.state}] {leg.name}{detail}', err=not leg.failed)
+        typer.echo(
+            f'gate: {len(legs)} leg(s), {len(failed)} failed',
+            err=not failed,
+        )
+        if failed:
+            raise SystemExit(1)
+        typer.echo('Gate battery passed.')
+
+    return app
+
+
+def screen(app: typer.Typer) -> typer.Typer:
+    """Register the ``screen`` command."""
+    # options mirror the integration gate's contract
+    path_help = 'Repository root holding the branches (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+    owner_help = "The candidate's owner (custody exemption is by this name)."
+    owner = typer.Option(..., '--owner', help=owner_help)
+    docket_help = 'Comma-separated owned path prefixes.'
+    docket = typer.Option(..., '--docket', help=docket_help)
+    target_help = 'Target ref the candidate would merge into.'
+    target = typer.Option(..., '--target', help=target_help)
+    candidate_help = 'Candidate ref to screen.'
+    candidate = typer.Option(..., '--candidate', help=candidate_help)
+    id_block_help = 'lo:hi allocated claim ids (required for fresh mints).'
+    id_block = typer.Option(None, '--id-block', help=id_block_help)
+    custody_help = 'prefix=custodian (repeatable).'
+    custody = typer.Option(['math/wall=g2p'], '--custody', help=custody_help)
+    anchor_help = 'Revision the checks run against (pin for audits).'
+    anchor = typer.Option('HEAD', '--anchor', help=anchor_help)
+    admit_help = (
+        'CHECK:path finding to waive (repeatable; each needs a --warrant).'
+    )
+    admit = typer.Option([], '--admit', help=admit_help)
+    warrant_help = 'Warrant text for the matching --admit, in order.'
+    warrant = typer.Option([], '--warrant', help=warrant_help)
+
+    @command(app, 'screen')
+    def _screen(
+        path: Optional[str] = path,
+        owner: str = owner,
+        docket: str = docket,
+        target: str = target,
+        candidate: str = candidate,
+        id_block: Optional[str] = id_block,
+        custody: List[str] = custody,
+        anchor: str = anchor,
+        admit: List[str] = admit,
+        warrant: List[str] = warrant,
+    ) -> None:
+        """Screen a lane candidate before it merges.
+
+        The integration gate's runnable carrier
+        (wiki/integration_gate.md): resolves the hashes, rehearses the
+        merge in a scratch worktree, prints one verdict line per check
+        and a final verdict. Exit 0 iff no BLOCK and the baseline
+        holds; FLAGs report for a reader's ruling and never block by
+        themselves. A recorded waiver (`--admit CHECK:path` with its
+        `--warrant '<text>'`) prints a WAIVED verdict line so the
+        output is the complete decision record.
+        """
+        # resolve the repository root
+        if path:
+            root = pathlib.Path(path).expanduser().resolve()
+        else:
+            root = pathlib.Path.cwd()
+        if not root.is_dir():
+            raise NotADirectoryError(f'No repository at: {root}')
+        # pair the recorded waivers
+        if len(admit) != len(warrant):
+            raise ValueError(
+                f'{len(admit)} --admit option(s) with {len(warrant)}'
+                ' --warrant option(s): each admission carries exactly one'
+                ' warrant, in order'
+            )
+        admissions = []
+        for entry, text in zip(admit, warrant):
+            check, _, admitted = entry.partition(':')
+            if check not in tools.core.screen._WAIVABLE or not admitted:
+                raise ValueError(
+                    f'unusable --admit {entry!r}: expected CHECK:path with'
+                    f' CHECK one of {", ".join(tools.core.screen._WAIVABLE)}'
+                )
+            admissions.append(
+                tools.core.screen.Admission(
+                    check=check, path=admitted, warrant=text
+                )
+            )
+        # run the screen and print its record
+        result = tools.core.screen.run_screen(
+            root,
+            owner=owner,
+            docket=docket,
+            target=target,
+            candidate=candidate,
+            id_block=id_block,
+            custody=tuple(custody),
+            anchor=anchor,
+            admissions=tuple(admissions),
+        )
+        for line in result.lines:
+            typer.echo(line)
+        raise SystemExit(result.exit_code)
 
     return app
 

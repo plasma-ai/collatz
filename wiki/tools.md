@@ -92,9 +92,14 @@ writes the view, `tools ledger --check` reports staleness without writing (exit
 `wiki update --path math` so a claim edit and its ledger row land together. A
 sweep run without it leaves the view stale until the check catches it.
 
+**The stream convention, shared by every command:** findings/issues print to
+stdout; advisory notes and informational detail print to stderr. Scripted
+consumers branch on the exit code and parse stdout only — a parser reading
+stderr as findings rewrites a recorded mis-triage class.
+
 ## Reference linter contract
 
-`tools reflint [--path <repo root>]` checks five surfaces and exits nonzero on
+`tools reflint [--path <repo root>]` checks six surfaces and exits nonzero on
 findings (`path:line: message` on stdout, advisory notes on stderr):
 
 1. Every relative path reference in the repository's markdown resolves on disk,
@@ -125,6 +130,16 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    landed first) is an advisory note -- wiki promotion by a non-author remains
    pending -- never a finding. While `lean/` is absent the check is skipped with
    a note.
+6. Machine-local references (convention 8): every tracked text file, read from
+   `git ls-files` and swept UNMASKED (code spans and fences count -- driver
+   source and run recipes leaked exactly there), is free of other-world
+   references: absolute home paths (a leading slash before `Users/` or `home/`),
+   the private temp root, and cross-world node estate paths (a dotted node name
+   under the estate directory). Exempt by rule: the estate trees themselves
+   (other worlds by definition, pending disposal) and `helm/` (the captain's
+   present-state surface, adjudicated at the helm) -- the exemption is disclosed
+   as a note on every run. Outside a git checkout the sweep is skipped with a
+   note.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose
@@ -141,6 +156,35 @@ under `math/`, parses each rational decimal display, and reports it with its
 source line and exact direction; the registered repaired and irrational sites
 must remain present and visible to the parser. Exit 0 means every display is
 honest and every registered site is intact.
+
+## Gate battery contract
+
+`tools gate [--path <repo root>] [--lean] [--precommit/--no-precommit]` runs the
+whole binding convention-6 battery as one command with a per-leg summary line
+(`[PASS]`/`[FAIL]`/`[SKIPPED]`, failures on stdout, the rest on stderr) and a
+single exit code: the generated ledger current, `wiki update --check` +
+`wiki lint` clean per wiki root present, the reference linter clean, the display
+gate clean, the tools test suite green, and pre-commit clean. The Lean legs
+(`lake build` + `lake exe audit --check`) are heavy and opt-in via `--lean`;
+skipped legs print SKIPPED visibly — a skipped leg is never silently certified.
+
+## Merge screen contract
+
+`tools screen --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']...`
+is the integration gate's runnable carrier — the mechanical contract is
+[[integration_gate]]'s: resolved hashes printed, the merge rehearsed uncommitted
+in a self-managed scratch worktree, one verdict line per check (C1 scope, C2
+custody, C3 ids, C4 tiers, C5 freshness, C6 gates, C7 refuted standing), and a
+final verdict; exit 0 iff no BLOCK and the baseline holds (2 on a failed
+baseline). C6 runs the binding gates on the rehearsed tree: wiki lint per
+touched root, the reference linter, the display gate, plus the conditional legs
+— pytest when `tools/` is touched, pre-commit on paths outside `math/` and
+`lean/`; a `lean/` touch is FLAGGED (build + audit owed, never silently
+certified). A recorded waiver — `--admit CHECK:path` paired in order with
+`--warrant '<text>'` — prints a `[WAIVED]` verdict line carrying the warrant, so
+the screen's output is the complete decision record: re-running with the
+recorded waivers reproduces the decision, not just the blocks. Unused admissions
+are disclosed as notes.
 
 ## Hooks contract
 
