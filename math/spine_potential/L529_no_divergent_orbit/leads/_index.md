@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -35,6 +35,33 @@ integers vanishing on finite sets exist in every world
 stopping levels), so the forbidden object is always present and
 the channel carries no divergence information; the only mean-form
 equivalent is basin-anchored and oracle-circular.
+
+[[spine_potential/L529_no_divergent_orbit/leads/band_crossing_pinch/_index|band_crossing_pinch/]]: Two-sided pinch on the escape clock: 2.7095 H* - 1 <= N* <=
+32 S_inf 2^{H*} + lower order — the upper bound is the first exact
+UPPER instrument on N* — resting on the exact word-side crossing
+law C1-C4 (descents pre-paid by ascents). N* <= f(n) reduces to
+PEAK(g), ghost clause relocated to peak refusal. Sibling: the
+corridor deficit cap S(M) >= (M-3)/64, so infinite-corridor words
+have S_inf infinite. H* and the C1-C4 clause bodies are
+reconstruction-owing; the audit-shaped increment is posed.
+
+[[spine_potential/L529_no_divergent_orbit/leads/cell_a_import_stones/_index|cell_a_import_stones/]]: Dead lead: the cell-(a) import stones -- finite-modulus
+equidistribution is exact and vacuous (dies at the carry
+crossing); pure-2-power coset repulsion is provably absent
+(Terras saturation: the center gate never gets cheaper at
+2-power conductors); word-level/statistical closure at D >= 2 is
+total by inhabited witnesses; and the three-wall resistance
+statement any surviving cell-(a) kill must thread. Opt-ins
+recorded per stone.
+
+[[spine_potential/L529_no_divergent_orbit/leads/chi_finiteness_reformulation/_index|chi_finiteness_reformulation/]]: Reformulation (equivalent as posed; bridge owed): L529 iff
+chi(n) < infinity for every n >= 1, chi the coefficient stopping
+time of the Terras first-passage frame (L21/L22's vocabulary). The
+bridges named at grading: L683 plus the extraction/L147(c) side.
+Sign consumption witnessed: the forward direction's twin transport
+is falsified at the 3n-1 seeds 1, 5, 17. Opens first-passage
+machinery. Flag of record: L21/L22 were cited via a dead aside's
+read — re-confirm those rows before any mint.
 
 [[spine_potential/L529_no_divergent_orbit/leads/cs_r_renormalization/_index|cs_r_renormalization/]]: Lead (reformulation): CS-R -- L529-critical is equivalent, modulo
 two mintable bridges, to: for every drifted-Beatty placement
@@ -80,6 +107,15 @@ L529); the integer slice of Bernstein–Lagarias Periodicity on
 expanding words, no published partial. MI: L568's named-missing
 windowed coset-minimum bound, its three window regimes the three
 shells' filters. Bridges priced. Tier 0.
+
+[[spine_potential/L529_no_divergent_orbit/leads/ghost_model_strength_ladder/_index|ghost_model_strength_ladder/]]: Open lead: semantic independence pricing by the ghost-model
+method run UP the carrier ladder -- locate the first carrier
+(axioms, statistics, pd-depth laws, the coset dictionary, T=F)
+whose statement-shadow admits no divergent abstract model; below
+it a carrier provably cannot kill L529 alone, above it is where
+genuine wild-place input enters. First task: axiomatize the
+zero-run dictionary as an abstract depth-sequence law and attempt
+the ghost construction -- either outcome is a purchase.
 
 [[spine_potential/L529_no_divergent_orbit/leads/l529_eff_family/_index|l529_eff_family/]]: Reformulation lead (stronger direction): the effective family
 L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01

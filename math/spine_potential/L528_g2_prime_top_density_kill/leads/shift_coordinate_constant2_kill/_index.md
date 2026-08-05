@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill
@@ -26,6 +26,14 @@ reverse construction, the traveling fixed point, the capital
 formula, the theorem's group and digit-window legs (v = 2..9), the
 ledger refutation datum, and the (2,2,2,1) bridge probe; exit 0 =
 green.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/verification_record|verification_record]]: Non-author adversarial disposition for the shift-coordinate
+constant-2 kill (frozen sections 1-3) on the sealed four-lot
+G2-prime docket: REFUTED-AS-STATED on the twin-coordinate display
+alone — the plus-lane core (shift coordinate, renewal, exact
+sustaining set, capital formula, and the theorem excluding
+eventually constant depth 2) survived every refutation attempt.
+No tier is asserted; the lead remains tier 0.
 
 ***
 

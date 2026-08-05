@@ -181,6 +181,28 @@ numerator by 3 before testing altitude, counting a strict subset of
 the L581 set at pre-step A(j). Scope stands: word-level countermodel
 only — no fixed realizer, (RES) not settled.
 
+**The schedule's L581 S-escape check is answered at candidate rung
+(candidate proof, audit owed).** On the recovered (RES) sawtooth
+schedule, at every first descent time `M_i` with `A(M_i) ≤ 8`, the
+supercritical count satisfies `nu(M_i) ≥ i − 1`, hence
+`S(M_i) > (i − 1)/3`, for the abstract infinite word (`A`, `nu`, `S`
+as [[g2_divergence/div/L581_supercritical_count_escape/_index|L581]]
+defines them). All 23 finite crossings pass — final `nu = 108`
+against the structural bound `22` — and the threshold recurrence is
+certified through horizon 200,000 plus 2,527 direct-power pairs.
+This is exactly the check `evidence/e2_res_schedule/materialize.py`
+names as the funder's first check if the contiguity pose is
+re-opened, and the one unverified leg named at the
+[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]]
+door's contiguous-dwell reopening condition. Scope: word-level only —
+it supplies no realizer and does not settle (RES). The five-step
+crossing derivation is not carried in this tree; the owed adversarial
+audit begins by re-deriving the crossing argument against the
+`evidence/e2_res_schedule/` artifacts. **Never conflate:** the
+trough-monotonicity sharpening — "`nu` is a strict record at every
+completed trough" — is separately FALSIFIED: the completed-trough
+`nu` sequence starts 4, 8, 2, and cycle 3 kills it.
+
 **Composition probe verdict: DEAD, by a profile-mismatch theorem
 rather than measured complexity**
 (`evidence/e4_res_composition/composition_proof.md`). Independent

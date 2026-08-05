@@ -91,6 +91,20 @@ The door's window scale sits inside the open gap of the entire
 published record, per species, with each species' missing hypothesis
 named.
 
+## Prime-support pricing at the conductors (adjacent anti-re-buy record)
+
+The combined-sum prime-support vacuum, recorded here because this
+route's conductor species are where the demand recurs: NO published
+Zsygmondy-for-sums analogue exists (primitive-divisor statements for
+S-unit combinations of three or more terms), and the obstruction is
+real, not bibliographic — 3-term S-unit sums vanish or go smooth in
+engineered families. The published heir of the demand is the
+S-unit-equation COUNT (the bought form, L611), and BHV 2001 is the
+genre's sharpest effective member, binary recurrences only. Durable
+pricing rule: any future "sum-Zsygmondy" claim is
+red-flag-or-breakthrough, nothing between — price it as one or the
+other, never as an increment.
+
 ## Calibrator record (registered domains; evidence/)
 
 The pre-registered calibrator ran exact at its registered domains

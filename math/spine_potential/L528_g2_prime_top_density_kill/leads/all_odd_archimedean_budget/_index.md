@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget
@@ -24,6 +24,14 @@ criticality and depth-symmetry), the pinned onset's exact integer
 margin, extinction of the full unbeamed all-odd supercritical tree
 at depth exactly 465, the realized density's headroom above (M2)'s
 floor, and the contrapositive length bound; exit 0 = green.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/verification_record|verification_record]]: Non-author adversarial disposition for the all-odd Archimedean
+budget on the sealed four-lot G2-prime docket: (M1)
+REFUTED-AS-STATED on its consequence sentences with the finite
+census surviving whole; (M2) REFUTATION-FAILED — shifted ledger,
+margin accounting, p* formula and decimal, strict inequality,
+and contrapositive all survived. No tier is asserted; the lead
+remains tier 0.
 
 ***
 

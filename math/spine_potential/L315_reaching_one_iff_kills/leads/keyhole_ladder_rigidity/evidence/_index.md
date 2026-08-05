@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:58:33Z
-updated: 2026-08-01T06:18:39Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence
@@ -26,6 +26,15 @@ updated: 2026-08-01T06:18:39Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/question3_impossibility.py|question3_impossibility.py]]: ...
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/question3_sharp.py|question3_sharp.py]]: ...
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/verify/_index|verify/]]: The rigidity steward's verification instruments, adopted whole:
+main.py runs the eight independent legs twice each -- ordinary
+run green, negative control nonzero; no author code, exact
+arithmetic only. report.md is the docket report of record
+(C1/C2/C3/C5/C6/C8 refutation-failed; C4/C7 refuted-as-stated,
+repaired by the owning lane); grading_record.md carries the
+accepted verdicts. The pin grades the steward's freeze, not the
+working tree.
 
 ***
 

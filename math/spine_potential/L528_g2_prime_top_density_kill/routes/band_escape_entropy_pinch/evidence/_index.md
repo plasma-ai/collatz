@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:22:08Z
-updated: 2026-07-30T15:22:08Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/evidence
@@ -19,6 +19,14 @@ updated: 2026-07-30T15:22:08Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/evidence/verify/_index|verify/]]: Verification record and preserved keeper leg for the pinch
+route's fresh-context steward cycle: verdict refuted-as-stated
+at the frozen pin on the c-uniform O_c(N) ramp count (exact de
+Bruijn counterexample family), the rotation-language equality,
+and the exact-arithmetic evidence descriptor — with the repaired
+per-word entropy pinch and the greedy all-target exclusion
+surviving the attacks. Neither closes nor adjudicates L528.
 
 ***
 

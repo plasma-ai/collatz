@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-07-30T22:00:59Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law
@@ -25,6 +25,14 @@ three live corner words and two adaptive adversarial words, the
 both mutations firing on every word) plus an independent
 brute-enumeration re-verification of every transition on a disjoint
 code path; exit 0 = green.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/verification_record|verification_record]]: Non-author adversarial disposition for the parity transfer law —
+REFUTATION-FAILED whole on the sealed four-lot G2-prime docket:
+the transfer identity, lift uniqueness, 160-row compressed
+carrier, exact one-hop state, twin/dead-cylinder consequences,
+and the fixed-carrier nonclosure clause all survived the
+exhibited attacks. Carrier-specific scope caveat carried. No
+tier is asserted; the lead remains tier 0.
 
 ***
 

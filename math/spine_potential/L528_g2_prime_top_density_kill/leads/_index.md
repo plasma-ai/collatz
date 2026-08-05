@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -183,6 +183,15 @@ with extension totals through period 32 (zero survivors, zero
 unresolved). The r-tail is finite since theta = Delta/S lies in
 [1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
 multiplicative-order lower bound at the reduced conductors M_pi.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/h2_flat_spike_split/_index|h2_flat_spike_split/]]: Dead lead (probe-design tautology): the flat/spike split of H2
+events has no measurable arithmetic content beyond its definition
+-- flat is P and spike is NOT-P, so the split's XOR is exhaustive
+under EVERY threshold and the required non-tunability control
+cannot fire; even the strengthened interior cap did not fail
+(58,214 pairs, max ratio 3/6). Opt-in: independent arithmetic
+characterizations of flat and spike whose equivalence to the
+P/NOT-P split is a theorem.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Dead reformulation lead as recorded, under every convention its text
 offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and
