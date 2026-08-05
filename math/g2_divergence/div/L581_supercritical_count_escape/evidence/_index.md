@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T18:43:38Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/evidence
@@ -38,6 +38,13 @@ first '11' (shift 3) — multiplier band (1/3,3), ratio < 9, 14 record highs
 with S growing 0.5 -> 1658.2 in exact Fractions (finite data only; the
 infinite escape is the proof page's rotation argument), plus the
 non-record deficient-count control. 15/15 checks; ~5 s.
+
+[[g2_divergence/div/L581_supercritical_count_escape/evidence/verify/_index|verify/]]: Verification lane for L581: the statement-correspondence records the
+fragment's open non-author fidelity audit reads — the L581-PI
+kernel-content correspondence (component map, disclosed proof-route
+substitution, exposure discipline, addendum corrections) and the
+L326 GLOBAL CAP discharge statement walk. Author records; no tier
+asserted.
 
 ***
 

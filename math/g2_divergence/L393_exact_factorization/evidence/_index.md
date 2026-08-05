@@ -41,6 +41,7 @@ or kill(DIV) definition flips the exit to nonzero at named masks.
 
 Run `python3 main.py --quick` (or full) from this folder; both
 modes cover every check (~1 s). The adopted harness runs from the
-repository root with the exact invocation recorded in the steward's
-report (48 seeds, odd-cap 96, w-max 12, dip constant 3, pin
-a4704788); exit 0 = green.
+repository root with the complete self-contained invocation recorded
+on the verify page (48 seeds, odd-cap 96, w-max 12, dip constant 3,
+pin a4704788, plus the remaining bound parameters the harness
+requires); exit 0 = green.

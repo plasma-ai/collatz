@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -271,6 +271,15 @@ circular, and the measured binding structure
 (membership dead at two pairs, lift alone binding at the
 anchor-perfect pairs). Kills the cocycle-repulsion opener; the
 windowed-minimum door itself stays open. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/s_unit_visibility_split/_index|s_unit_visibility_split/]]: Open lead: the three-way split -- pure-plant / planted-family /
+DARK (2-3-free after both expansions, the m = 35 at D = 18659
+class) -- of the planted probe's 1126 retained coset minima at
+A,K <= 12. The dark fraction is by construction a permanent
+visibility ceiling for every term-count-bounded S-unit method at
+the gate. Named probe: run the classifier; a persistent or
+growing dark fraction proves term-count-bounded machinery partial
+at the gate.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/selection_independent_floors/_index|selection_independent_floors/]]: Two selection-independent floors beside the budget-reach lemma of
 anchor_transport_inventory: the per-slab supply cap (at most

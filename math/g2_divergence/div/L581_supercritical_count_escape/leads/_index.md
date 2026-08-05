@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:48:33Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/leads
@@ -22,6 +22,14 @@ depth >= 3: -1 is not in <3>), while the mirror's Z- = 0 iff
 plus-only by a proved group fact; the diagonal exposure statement
 is sign-blind — it walls routes but cannot supply the sign
 distinction a kill consuming L321's plus-only obstruction needs.
+
+[[g2_divergence/div/L581_supercritical_count_escape/leads/christoffel_cell_extremals/_index|christoffel_cell_extremals/]]: Dead lead (crude formulation): Cell(V,W,N) was UNDEFINED as posed
+-- three defensible finite models disagree on the extremum in 144
+cells over all 33,554,430 words of length <= 24, and the primary
+model has non-mechanical extrema in 112 cells including all six
+(V,W) cells at N = 24 (unique, non-Christoffel). Neither payoff
+collectable; the infinite-width question NOT decided. Opt-in: a
+canonical cell from L581's actual quantifiers plus a swap lemma.
 
 [[g2_divergence/div/L581_supercritical_count_escape/leads/diagonal_exposure_wall/_index|diagonal_exposure_wall/]]: Lead (wall): the diagonal-exposure species is walled by theorem.
 Statement A (exposure-inertness): past the seed's bitlength the

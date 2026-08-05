@@ -11,12 +11,20 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # models_computation/L19_immortal_tag_configurations/leads
 
 [[models_computation/L19_immortal_tag_configurations/_index|..]]
+
+[[models_computation/L19_immortal_tag_configurations/leads/hardness_frontier_register/_index|hardness_frontier_register/]]: Open lead (fence register): hardness-frontier verdicts and mapped
+print absences that gate spend -- no complexity-class bridge in
+print (structural reason mapped); the fast-growth independence
+channel aims at a witness the truth-picture says does not exist;
+the Goedelian residual per shell with its verification asymmetry;
+universality frontier rows beyond the modulus band; and the print
+absences (affine x2x3 at the wild places is virgin terrain).
 
 [[models_computation/L19_immortal_tag_configurations/leads/immortality_tradition_citations/_index|immortality_tradition_citations/]]:
 Open lead: the novelty door's charged search pinned to three verified
