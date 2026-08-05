@@ -7,12 +7,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T08:33:38Z
-updated: 2026-08-01T08:33:38Z
+updated: 2026-08-05T05:57:59Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/verify
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|pool8/]]: The GAP-B route's two lots of the sealed six-lot cycle at pin
+a2bc488a, adopted: lot (e)'s structurally disjoint reverse/high-bit
+transfer attack — the 1,016-word, 6,152-row reverse enumeration
+behind the route's survival statement, with the position-22-versus-21
+discriminating witness — and lot (f)'s symbolic boundary and exact
+ledger leg, which produced the counterexample to exact successor
+capital.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/verify/t16_salvage/_index|t16_salvage/]]: T16 shared-nothing verification: exhaustive prefix residues versus the
 deposit ledger and tape carry, exact critical-shell paths, raw-column and

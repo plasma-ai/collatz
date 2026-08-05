@@ -224,7 +224,12 @@ consequence). No counterexample to the mathematical core was found: Lemma P
 (fixed phase and the seven-rung all-phase clause), Lemma D+, Theorem C with
 the (R-a) dissolution, the carry bound, Corollary U's pigeonhole, and the
 independently recomputed entering-value constants 67/490/24737 all survived
-the independent exact attacks. No external verification tier is asserted. The statement block
+the independent exact attacks. That cycle's report and its two legs — the
+disjoint Stern–Brocot recomputation and the executed gate mutation — are
+adopted at
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/_index|evidence/verify/]],
+so both the survival and the gate defect re-run from this tree. No external
+verification tier is asserted. The statement block
 is self-contained except for its explicit dependencies: Lemma P's
 fixed-phase plateau is
 proved from the floor identity outright (no import consumed as a

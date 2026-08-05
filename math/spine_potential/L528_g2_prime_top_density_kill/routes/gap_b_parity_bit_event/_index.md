@@ -404,7 +404,11 @@ the endpoint law with the all-low bound; four mutations firing
 **Pool8 adjudication.**  The mathematical identity `b_N = G_N`, the clock
 weld, and the parity criterion survived a structurally disjoint 6,152-row
 reverse enumeration, including the discriminating attack on the bit at
-`L_N+d_N` versus either adjacent bit and both sign mutations.  The original
+`L_N+d_N` versus either adjacent bit and both sign mutations.  That
+enumeration is adopted and runnable at
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|evidence/verify/pool8/]],
+beside the symbolic ledger leg that produced the successor-capital
+counterexample below.  The original
 rung was nevertheless refuted on proof custody: DICT/N1, endpoint transport,
 and THEOREM D's no-wrap bound are load-bearing tier-0 premises.  Agreement of
 the filed code paths is corroboration, not N-fold bug-class independence,

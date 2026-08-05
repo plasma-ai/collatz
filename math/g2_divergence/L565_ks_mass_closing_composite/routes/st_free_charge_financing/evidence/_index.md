@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T05:57:59Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence
@@ -49,6 +49,14 @@ evidence at the enumerated levels; the crossover display
 [[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/table.txt|table.txt]]: ...
 
 [[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verdict.json|verdict.json]]: ...
+
+[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/_index|verify/]]: This route's independent verification lane, adopted from the sealed
+six-lot cycle at pin a2bc488a: the six-lot report of record, the
+docket record for the route's three lots, and their adopted legs —
+the exact sliver refutation and reverse-graph census (b), the
+horizon/sufficiency/saturation legs that produced the 63093
+correction (c), and the independence attack and disjoint reverse
+sample over the extended levels (d).
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T01:25:00Z
-updated: 2026-07-30T22:06:04Z
+updated: 2026-08-05T05:57:59Z
 ---
 
 # g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence
@@ -32,6 +32,13 @@ on every run of evidence/main.py. Regenerate-on-demand, untracked;
 carries zero evidentiary weight -- verify by re-running.
 
 [[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/plateau_all_rungs.py|plateau_all_rungs.py]]: ...
+
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/_index|verify/]]: L583's independent verification lane, adopted from the sealed
+six-lot cycle at pin a2bc488a: the lot-(a) verdict record and its
+two legs — independent_exact.py, the disjoint Stern-Brocot
+recomputation that reproduces the entering points 67/490/24737, and
+mutation_gate.py, the executed mutation showing the page's exact
+entering-point evidence is printed but not exit-determining.
 
 ***
 

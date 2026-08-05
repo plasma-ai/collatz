@@ -33,6 +33,14 @@ replay of the j = 10 display-failure witness
 **Status: open.** Recorded by its author; tier 0. Lead language throughout:
 navigation for the front that owns the claim, never standing.
 
+**Independent verification lane.** The sealed six-lot cycle that adjudicated
+this route — three of its lots do — is adopted at
+[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/_index|evidence/verify/]]:
+the report of record, the docket record, and the runnable legs behind the
+corrections this page carries (the exact slope gap, the corrected scopes, and
+the `j = 100000` crossing cell). Every lot verdict there is
+refuted-as-stated, and the record moves no tier.
+
 **The defect this route repairs.** The composite's ST-free charge route
 (hypothesis (2)(ii): O(j^2) per window) prices each window as the tier-1
 per-run cap 2L\*(j)-1
