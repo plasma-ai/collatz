@@ -41,7 +41,9 @@ every position. Exact arithmetic throughout.
 ***
 
 **Status: open. Tier 0 — candidate proof awaiting independent
-adversarial audit; no claim id is assigned.**
+adversarial audit. The claim of record for this package is
+[[spine_potential/L606_halving_realizer_correctness/_index|L606]]; this
+lead remains the derivation home.**
 
 For LSD-first canonical base-3/2 words, let `R` be the explicit raw
 five-state inverse of the doubling carry machine (three carries

@@ -1,13 +1,15 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/evidence
 desc: |
-  Four exact-arithmetic legs for the band pinch route: the band probe
-  (greedy c=2 certification to 60,000 anchors, window balance law with
-  planted mutation, Theorem-A injectivity with firing tau+1 mutation,
-  x0=27 control, exact T-word complexities); the rational enclosure of
-  h_0 and c_*; the block parser (exhaustive, firing 3-letter mutation);
-  the greedy floor normal form and rotation-language stabilization
-  (firing wrong-slope mutation). main.py runs all four; exit 0; ~15 s.
+  Legs for the band pinch route: the band probe (greedy c=2
+  certification to 60,000 anchors, window balance law (planted
+  mutation), Theorem-A injectivity (firing tau+1 mutation), x0=27
+  control, T-word complexities), the h_0/c_* rational enclosure,
+  and the block parser (exhaustive, firing 3-letter mutation) —
+  exact arithmetic; and the greedy floor normal form and
+  rotation-language stabilization, a finite high-precision
+  diagnostic (firing wrong-slope mutation). main.py runs all four;
+  exit 0; ~15 s.
 tags: []
 sources: []
 created: 2026-07-30T15:22:08Z

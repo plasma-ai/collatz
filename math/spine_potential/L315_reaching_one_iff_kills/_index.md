@@ -22,7 +22,7 @@ tier: 2
 lean: Collatz.L315.claim
 depends_on: [L526, L527, L528, L529, L25]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-30T05:25:41Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills
@@ -36,6 +36,8 @@ front, and the tower front. Each door routes to its shell's own ranked ways in.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/_index|leads/]]: Leads on the L315 decomposition: cross-front instruments and
 conditional inputs priced before adoption by an owning front.
+
+[[spine_potential/L315_reaching_one_iff_kills/routes/_index|routes/]]: ...
 
 ***
 

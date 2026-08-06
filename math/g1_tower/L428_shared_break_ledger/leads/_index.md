@@ -2,13 +2,13 @@
 name: g1_tower/L428_shared_break_ledger/leads
 desc: |
   The claim's lead folder: durable graded observations on the shared
-  break ledger — the two-completion pin (L561's dictionary from
-  kernel minima to the demanded 2-power form), the re-anchoring
-  nexus (one minted law discharges the rate law's un-cross-wired
-  wall/g1_tower filings), the cross-break rate mint (the nexus's law
-  with L351's break-crossing flow: L527's two needs, one filing),
-  and one-purchase-both-horns (five links pay both horns of L529).
-  Tier-0 by construction; one directory per idea.
+  break ledger. Four aim at the named missing object — the
+  two-completion pin, the re-anchoring nexus, the cross-break rate
+  mint, and one-purchase-both-horns — beside the carry/refill
+  instrument rows (refill-occupancy drift, seam-refill depth
+  production, carry handoff, floors, records) and the dead records
+  (schedule-level insufficiency, uniform flat-run law, tao-decay
+  instrument). Tier-0 by construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
@@ -172,8 +172,10 @@ alone.
 
 ***
 
-Four leads stand on this claim, all open, all aimed at the named missing
-object. The two-completion pin records the 3-adic road: the estates are
+Of this folder's seventeen leads, four aim at the named missing object —
+the two-completion pin, the re-anchoring nexus, the cross-break rate
+mint, and one-purchase-both-horns — and the paragraphs below map that
+object's roads. The two-completion pin records the 3-adic road: the estates are
 landed rows, L561's clause (e) is the exact dictionary between their
 power-of-three-conductor coset minima and the 2-power-modulus
 representatives this claim's self-tuning demand names, and one

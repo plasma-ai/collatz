@@ -301,12 +301,17 @@ N1's critical surface in the limsup reading.
    the `β = 0` endpoint edge `w**` (this theorem, by N1(2)'s δ-channel;
    `R = 13/8 < 5/3`, the cell the corridor's parametrization cannot reach —
    its H1 constraint `R < (5+2β)/3` forces `β > 0` there). The WEDGE-WIDE
-   kill is CONJECTURED, not proved: it needs (i) the general interior pd
-   inventory (the named gap — the suffix-maximum pattern is expected to
-   carry but is unproved there), and (ii) a `δ − δ̂` control on interior
-   schedules before either channel's kill transfers (for `β > 0` the
-   envelope alone is lossy by the zero count and the carry sum is
-   required). The two proved cells already witness the class meeting.
+   kill needs, beyond this theorem's two cells, (i) the general interior
+   pd inventory (the named gap — the suffix-maximum pattern is expected
+   to carry but is unproved there) and (ii) a `δ − δ̂` control on
+   interior schedules (for `β > 0` the envelope alone is lossy by the
+   zero count and the carry sum is required). Obligation (ii) is
+   discharged and the kill side of the entire open wedge interior is
+   closed (`ν ∉ Q`, strictly stronger than R2's predicate) at tier-0
+   composition, attained limits only, on
+   [[spine_potential/L527_g1_tower_kill/leads/wedge_interior_height_kill/_index|wedge_interior_height_kill]];
+   obligation (i) alone remains, for the class-meeting/pd-inventory
+   side. The two proved cells already witness the class meeting.
 4. **The partition (repaired — the exact-δ partition, two channels named).**
    The partition scalar is the exact carry-aware `δ`: a word is
    super-critical when `limsup_i[−δ(t_i,L_i)] = +∞`, and there N1(2)'s

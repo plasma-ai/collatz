@@ -210,8 +210,11 @@ all 922 wrap rows). All three surfaces are repaired in place. The wrap `nu = -1`
 size estimate — the one proof obligation those repairs left open — is
 now written into section 5's wrap block at candidate ((W0)/(W1)/(WM):
 both wrap terms below `B_0/9` under the stated `mu_max(j)` budget, W2
-parity witness, no new hypothesis); the verifier's 922-row exact scan
-is corroboration for it, pending the next pooled verification.
+parity witness, no new hypothesis); the wrap block's estimate is reproduced under pooled
+verification — the pool-6 second cycle closed the wrap estimate, and
+the pool-8 lot-2 disjoint integer-only leg reproduced all 922 wrap rows
+(the 464 odd-wrap rows against the exact W0/W1 bound); see
+[[g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|verification_record]].
 Proof: `_proof.md`. Exact
 evidence: `evidence/main.py` (aggregator over two probes:
 `evidence/cover/` — the all-magnitudes two-shift cover at j = 5, 7, 8 —
@@ -247,10 +250,16 @@ the twin/loophole fixtures).
   All three surfaces repaired in place: keeper index brought current,
   the census rerun made index-preserving, the cover docstring made
   honest about its Decimal seeds.
-- [ ] Regrade of the repaired dossier in the next pooled verification
-  cycle (verify debt, priced with the pool); under the concentration
-  ruling a survival there routes to the kernel queue, not a third
-  audit.
+- [x] Regrade of the repaired dossier ran as pool 8, lot 2 (frozen pin
+  5204a79c): refuted-as-stated narrowly on two dossier record surfaces
+  (keeper currentness; the j = 22 sentence), with the divisibility
+  exclusion, both licensed pool6 repairs, and the full population
+  surviving by name — no counterexample; not a survival of the dossier
+  as stated, so no kernel-queue routing.
+- [ ] Execute the recorded repair shapes at the owner's pen: make the
+  keeper tree explicitly historical and pin-scoped, add a page-coupled
+  current-repair leg, and delete/qualify the j = 22 sentence or
+  preserve its actual exact engine.
 - [ ] The sharp magnitude constant mu_max(j) (NOT claimed; the proved bound
   stands at (q_j - q_{j-1} - 2Q_j - 7)/(2 log_3 2)).
 

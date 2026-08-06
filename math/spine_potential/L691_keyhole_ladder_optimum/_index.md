@@ -66,8 +66,9 @@ lead's Question 3 (iv) (candidate proof: at a tight `(A,1)` rung collided
 seeds are adjacent with `[-3 nu]_{2^A} in {0,1,2}`; reduction mod 16 leaves
 `{0, 5, 10}`; the `(4,3)` anchor numerators `{0, 7, 14}` against threshold 5
 kill the last two; the converse is (i)); the content survived the rigidity
-steward's independent hostile cycle and an in-chain graded audit, on the
-node's record.
+steward's independent hostile cycle and the commissioning chain's graded
+audit — docket report and grading record at
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/verify/_index|the rigidity lead's evidence/verify/]].
 
 ## Scope and sign-site
 

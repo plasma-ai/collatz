@@ -239,7 +239,7 @@ literature check alongside the standing flags on
 
 - [x] (i)–(vi) proved and machine-checked fence-free; the fragment is cited
   on L428's repaired card and on the rank-1 door's fragment ledger.
-- [x] (vi)'s FLOOR sharpening filed: with L683 (read live, tier 1) the
+- [x] (vi)'s FLOOR sharpening filed: with L683 (read live, tier 2) the
   telescope error on divergent orbits is an orbit constant
   (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so deficit certificates are N-free there;
   the log-in-count display remains the general-tail claim.

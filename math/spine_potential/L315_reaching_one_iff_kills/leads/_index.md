@@ -149,9 +149,12 @@ content is the kernel composition. Tier-0 author-recorded.
 
 The pillar's cross-front instrument shelf. Three orbit-free sufficiency
 conditions (anchor coordinate, coset-minimum descent, integrality floor)
-share one cycle clause in three coordinates; the keyhole family
+share one cycle clause in three coordinates, with the family's two
+cross-front welds beside them (the exact-delta partition of K_A's truth
+cell; the K_C/corner_window weld); the keyhole family
 (information ledger, ladder rigidity, intrinsics, shell rendering,
-bare-spine composition) develops the residue-reading coordinate; the tape
+bare-spine composition, the (LC)/(S) measure-discharge lead) develops
+the residue-reading coordinate; the tape
 coordinate spine restates the charter conjecture without an orbit
 quantifier; barrier unification and the conditional-routes market price
 no-go mechanisms and external bridge inputs. Everything here is tier-0

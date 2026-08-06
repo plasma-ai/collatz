@@ -106,8 +106,11 @@ Write `band_to_digit_transfer`'s anchor coordinates as that page does:
 > anchor). For every stage `N ≥ 1`: `2^{H_N + d_0} = 2^{n_N + d_N}`, the
 > integer `2^{d_0} r̄_N − 1` **is** the tape residue `R_{n_N + d_N}` of the
 > word `1^{d_0}0^{g_0}…1^{d_N}`, and `x_{n_N+d_N} + 1 = 3^{d_N} a^a_N` on the
-> orbit of that residue — i.e. `a^a_N` is that seed's mantissa at the `N`-th
-> anchor.
+> orbit of that residue. NOT asserted — refuted at the second-cycle record
+> (`evidence/verify/`, exact witness `d = (1,2)`, `g = (1)`, `N = 1`): that
+> `a^a_N` is that seed's mantissa at the `N`-th anchor; the least
+> representative need not preserve exact terminal depth, and the
+> transported value can be even.
 
 *Proof.* `H_N = G_N + D_{N+1} − d_0` from the recursion, so
 `H_N + d_0 = G_N + D_N + d_N = n_N + d_N`. `C^a_N` is odd for `N ≥ 1` (the
@@ -118,13 +121,18 @@ The anchor cylinder pins the mantissa class `m_0 ≡ r̄_N (mod 2^{H_N})`
 realization), and the odd mantissa class corresponds under `x_0 = 2^{d_0}m_0 − 1`
 to the seed class `x_0 ≡ 2^{d_0}r̄_N − 1 (mod 2^{H_N + d_0})` — a single
 residue class at exactly the modulus of the length-`(n_N+d_N)` parity prefix.
-Every seed in it realizes the anchor word through stage `N` (the fence again),
-i.e. realizes the parity prefix; the prefix's realizer class is also a single
-class at that modulus (L260(T1)), and a class contained in a class of the same
-modulus equals it. The least representative is `2^{d_0}r̄_N − 1` itself
-(`r̄_N < 2^{H_N}`). The mantissa display is
-[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](D)'s block-exit law
-(`x_r + 1 = 2^d m_r` ⟹ `x_{e(r)} = 3^d m_r − 1`) read on that orbit. ∎
+Every seed in it realizes the finite parity prefix (the fence again — the
+one-prefix, NOT the exact anchor word through stage `N`: exact terminal
+depth is not preserved by the least representative); the prefix's realizer
+class is also a single class at that modulus (L260(T1)), and a class
+contained in a class of the same modulus equals it. The least
+representative is `2^{d_0}r̄_N − 1` itself (`r̄_N < 2^{H_N}`). The displayed
+endpoint identity is the fence read at `m_0 = r̄_N` along the realized
+prefix — a displayed equality only, never
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](D)'s block-exit
+law (`x_r + 1 = 2^d m_r` ⟹ `x_{e(r)} = 3^d m_r − 1`) read on that orbit,
+whose hypotheses (exact anchor depth, odd quotient) the canonical
+representative can fail. ∎
 
 > **THEOREM 3 (candidate proof; tier 0).** `a^a_N ≤ P^a_N` at every stage of
 > every anchor word: the high-lift branch of `band_to_digit_transfer` (C) is

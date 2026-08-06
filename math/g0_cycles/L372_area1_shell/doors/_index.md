@@ -5,8 +5,10 @@ desc: |
   the mechanism's true boundary past the shell (open; the
   two-unit-defect leg won at tier 0 by L576 pending audit), the
   BCZ/subspace gcd-upper-bound road on the necklace conductor
-  (open), and the level-uniform certificate route priced out by
-  the saturation law (dormant).
+  (open), the level-uniform certificate route priced out by the
+  saturation law (dormant), and the graded backlog of unexplored
+  shell-ascent approaches to the depth-ladder / trade-calculus
+  ground (dormant).
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
@@ -61,9 +63,11 @@ by this door's evidence leg.
 ***
 
 Anything a door produces of independent value graduates to its own
-claim; the walling vocabulary of the area chapter applies. All three
+claim; the walling vocabulary of the area chapter applies. All five
 doors here sit on the far side of the shell theorem's mechanism: one
-asks what replaces the single-unit collapse at area 2, one recasts
+asks what replaces the single-unit collapse at area 2, one extends
+the mechanism to r distinct signed unit seams, one recasts
 the no-nontrivial-cycles statement as a gcd upper bound for subspace
-machinery, and one prices the certificate route the mechanism made
-unnecessary at area 1.
+machinery, one prices the certificate route the mechanism made
+unnecessary at area 1, and one holds the graded backlog of unexplored
+shell-ascent approaches.

@@ -64,7 +64,7 @@ status: proved
 tier: 1
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-07-29T16:56:17Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # g0_cycles/L372_area1_shell
@@ -82,8 +82,10 @@ and the fence-cell prime.
 the mechanism's true boundary past the shell (open; the
 two-unit-defect leg won at tier 0 by L576 pending audit), the
 BCZ/subspace gcd-upper-bound road on the necklace conductor
-(open), and the level-uniform certificate route priced out by
-the saturation law (dormant).
+(open), the level-uniform certificate route priced out by the
+saturation law (dormant), and the graded backlog of unexplored
+shell-ascent approaches to the depth-ladder / trade-calculus
+ground (dormant).
 
 [[g0_cycles/L372_area1_shell/evidence/_index|evidence/]]: Machine evidence for
 L372, exact arithmetic throughout: the certified convergent table with sign

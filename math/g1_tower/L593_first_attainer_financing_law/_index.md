@@ -130,10 +130,11 @@ coverage sentence (the first-attainer cross-check skipped the `Q = 0`
 face; witness seed 259, anchor time 0: true first attainer at time 7 with
 score −5 against the immediate anchor's −7), and the harness now checks
 the raw first attainer on every role including that face, with its own
-firing mutation control. Tier stays 0: the row consumes L577 at tier 0
-(the pooled dependency-ordered verify pass is staged). Custody: this
+firing mutation control. Tier stays 0: the row consumes L577 at its
+live tier 1 (the pooled dependency-ordered verify pass ran and booked
+it; this row's own tier assertion is a separate act). Custody: this
 front (transferred at adoption). Row citations read live tiers: L577 and
-L578 tier 0, L305 tier 1, L428 open (machinery citation).
+L578 tier 1, L305 tier 1, L428 open (machinery citation).
 
 ## Roadmap
 
@@ -144,8 +145,9 @@ L578 tier 0, L305 tier 1, L428 open (machinery citation).
   four identities, both repairs, and the scope correction survived; the
   evidence's `Q = 0` coverage blind spot repaired with its own firing
   control).
-- [ ] Tier assertion: gated on the pooled dependency-ordered verify pass
-  over the consumed spine rows (L577).
+- [ ] Tier assertion: its gate — the pooled dependency-ordered verify
+  pass over the consumed spine rows (L577) — has cleared (L577 holds
+  tier 1, read live); the assertion itself is the open act.
 
 **Next:**
 

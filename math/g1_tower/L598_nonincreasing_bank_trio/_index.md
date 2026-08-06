@@ -157,7 +157,7 @@ exact iterates). Consumed rows:
 measure at `(A_n, d_n)`),
 [[g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1,
 fenced), L29(i) (tier read live — divergence dichotomy), and
-[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](A)(D) (tier 0,
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](A)(D) (tier 1,
 repaired). No gap hypothesis anywhere; no L580 consumption (the
 positioning above is comparative only). `evidence/main.py` composes the
 two controls — the tail exclusion's control and the quantitative form's
@@ -181,9 +181,12 @@ walk now fails loudly when the step cap truncates any anchor stream
 (previously a truncated census was silently certified), and the exact
 iterate clause `E⁴(99) = 6,627,434,399` is now gated, not just printed
 (previously a wrong iterate left the control green). NBT-Q's rung stays
-candidate-proof as the statement labels it. Tier stays 0 throughout: the
-row consumes L577 at tier 0 (the pooled dependency-ordered verify pass is
-staged); nothing here promotes.
+candidate-proof as the statement labels it. Tier stays 0 throughout on
+this row's own gates (NBT-Q's candidate-proof rung; no fresh pass on the
+repaired card since the pin-70354aa1 cycle's coverage repairs landed);
+the consumed L577 row is read live at tier 1 (the pooled
+dependency-ordered verify pass ran and booked it). Nothing here
+promotes.
 
 ## Roadmap
 

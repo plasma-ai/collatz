@@ -83,15 +83,17 @@ followed by the least run restoring the endpoint multiplier to `≥ 1`):
 gaps and arbitrary gap ordering.
 
 Deduplication of record (the root's 1560D580): the root scout's 24.12
-block-boundary lacunarity candidate (frozen experiment evidence under a
-root audit steward, not yet merged to this tree) proves the same
+block-boundary lacunarity candidate (its verification is on record at
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/verify/ratio_corridor_record|evidence/verify/ratio_corridor_record]]
+— two independent fresh-context cycles, both refutation-failed, both
+keeper legs adopted runnable beside the record) proves the same
 two-completion truncation-tail mechanism for positive-coefficient series
 with condition limsup(l_n − lambda·e_{n−1}) = infinity, killing the
 bounded-gap ratio corridor log2(3) < lim d_{i+1}/d_i < 5/3. The criterion
 here and that candidate are one mechanism family in two packagings; this
-page is the family-kill record of record, and the scout's corridor
-instance folds in here when its audit lands — two mechanisms on one class
-is corroboration, not duplication.
+page is the family-kill record of record, and the fold-in of the corridor
+instance into this family-kill record remains the owner's act — two
+mechanisms on one class is corroboration, not duplication.
 
 **Consequences.**
 

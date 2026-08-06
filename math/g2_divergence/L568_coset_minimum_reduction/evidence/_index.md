@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:22:14Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/evidence
@@ -28,7 +28,15 @@ deterministic (seeded).
 
 [[g2_divergence/L568_coset_minimum_reduction/evidence/verify/_index|verify/]]: Independent verification lane for L568: the pooled fresh-context verification report, whose recorded verdict refutes L568 as stated, kept beside harness/ -- the rerunnable identity-attack leg that rechecks the claim's word/coset identities by structurally disjoint arithmetic.
 
-[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/_index|windowed_table_independent/]]: Independent reconstruction of the 18 anchored rung/sign windowed-table rows from the frozen pin, by two structurally disjoint legs (forward doubling scan and reverse halving from the far offset) whose CSVs must be byte-identical to each other and to the committed table; carries the convention ledger, the b = 1 indexed and halving-oriented dual readings, three firing mutation controls, and a bounded non-gating consistency rider. Exact integers only; aggregate prints LOT5_AGGREGATE PASS.
+[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_convention/_index|windowed_table_convention/]]: The maintained convention leg beside the frozen historical
+windowed-table harness: main.py semantically pins the card's
+current FINITE DATA conventions (whitespace-normalized fragments)
+and the frozen 18-row table's content digest, exit 0 = the live
+card and the frozen table agree with the README's freeze; the
+README freezes the pin and states the re-freeze rule for
+deliberate card-clause edits.
+
+[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/_index|windowed_table_independent/]]: Frozen historical reconstruction of the 18 anchored rung/sign windowed-table rows by two structurally disjoint legs (forward doubling, reverse halving), CSVs byte-identical to each other and to the committed table; convention ledger, dual readings, mutation controls, consistency rider. Exact integers only; the six sublegs run green (byte-identical digests across disjoint routes) while the aggregate diverges at its frozen convention pin -- the maintained pin is the convention leg beside it.
 
 ***
 

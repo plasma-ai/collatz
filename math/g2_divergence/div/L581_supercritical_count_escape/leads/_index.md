@@ -3,7 +3,9 @@ name: g2_divergence/div/L581_supercritical_count_escape/leads
 desc: |
   L581's leads shelf: the post-FLOOR wall and sign records — the
   diagonal-exposure wall (Statement A the brick; the pinch scoped to
-  depth >= 3) and the anchored cost's plus/mirror sign separation.
+  depth >= 3), the anchored cost's plus/mirror sign separation — and
+  the dead christoffel-cell extremal record (Cell(V,W,N) undefined
+  as posed; opt-in re-pose named).
 tags: []
 sources: []
 created: 2026-07-30T11:48:33Z
@@ -46,4 +48,8 @@ The post-FLOOR wall and sign records, one directory per lead: the
 diagonal-exposure wall stands on exposure-inertness alone with its
 pinch scoped to depth >= 3, and the anchored-cost sign audit proves
 the Z-FLOOR plus-only — the wall itself is sign-blind, so the
-plus/minus distinction a kill needs must come from elsewhere.
+plus/minus distinction a kill needs must come from elsewhere. Beside
+them sits the dead christoffel-cell extremal record: Cell(V,W,N) is
+undefined as posed — three defensible finite models disagree on the
+extremum — with the opt-in re-pose (a canonical cell from L581's
+actual quantifiers plus a swap lemma) named on the record.

@@ -72,7 +72,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-07-29T23:41:42Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # g1_tower/L428_shared_break_ledger
@@ -91,13 +91,13 @@ holds the keeper harness of the independent verification wave under
 verify/.
 
 [[g1_tower/L428_shared_break_ledger/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the shared
-break ledger — the two-completion pin (L561's dictionary from
-kernel minima to the demanded 2-power form), the re-anchoring
-nexus (one minted law discharges the rate law's un-cross-wired
-wall/g1_tower filings), the cross-break rate mint (the nexus's law
-with L351's break-crossing flow: L527's two needs, one filing),
-and one-purchase-both-horns (five links pay both horns of L529).
-Tier-0 by construction; one directory per idea.
+break ledger. Four aim at the named missing object — the
+two-completion pin, the re-anchoring nexus, the cross-break rate
+mint, and one-purchase-both-horns — beside the carry/refill
+instrument rows (refill-occupancy drift, seam-refill depth
+production, carry handoff, floors, records) and the dead records
+(schedule-level insufficiency, uniform flat-run law, tao-decay
+instrument). Tier-0 by construction; one directory per idea.
 
 [[g1_tower/L428_shared_break_ledger/routes/_index|routes/]]: The claim's route shelf, serving the demand rate law (gap g1 of
 L527's clearance_rate_path map): the collar-inertness consumption
@@ -169,8 +169,9 @@ grounds, both repaired: the consumed batch-internal L579 package was
 itself refuted-as-stated (the consumed L579(iv) bounded-tail
 fragment survived the pass's independent rederivation; L579's
 evidence and consequence surfaces are repaired on L579's card, and
-this row's L579 read stays provisional at tier 0 until L579's
-repaired package survives a verification pass), and the card's two
+L579's repaired card has since survived the repair-wave docket's
+isolated blind pass refutation-failed and holds tier 1, so this
+row's provisional rider is discharged), and the card's two
 pooled-docket rosters disagreed about L580 (they now agree: L577,
 L578, L579, L580, this row). The gap is quantitative on
 the divergent side: the NAMED MISSING OBJECT is the demand rate law
@@ -200,15 +201,16 @@ may be read with H1 alone.
   is a shared G0/G1 object.
 - [x] First divergent-side fragment:
   [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]] closes the
-  bounded-(g, m) corner fence-free (read provisional: L579 is tier 0
-  and its repaired card awaits a fresh verification pass).
+  bounded-(g, m) corner fence-free (L579 tier 1, read live).
 - [ ]
   [[g1_tower/L428_shared_break_ledger/doors/demand_rate_law/_index|demand_rate_law]]
   — the named missing object on the surviving face: unbounded bank or
   gaps, sparse recurrences (L427(b)), the g ≡ 1 coset demand.
 - [ ] An adversarial pass returning clean on this row's full package —
-  gated on L579's repaired card surviving a verification pass (the
-  pooled pass's grounds here, the L579 batch dependency and a
+  its L579 gate has cleared (L579's repaired card survived the
+  repair-wave docket's isolated blind pass refutation-failed and holds
+  tier 1), leaving the clean full-package pass itself as the open act
+  (the pooled pass's grounds here, the L579 batch dependency and a
   docket-roster contradiction, are repaired; the equivalence as one
   statement survived that pass).
 

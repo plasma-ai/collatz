@@ -108,9 +108,10 @@ regenerates and nothing beyond it.
 
 ## Current standing
 
-Proved as repaired, tier 0 — the statement above is the repaired
-statement; the refuted verdict attaches to the pre-repair statement
-only. A second independent cycle (the root pool's second-cycle docket,
+Proved as repaired, tier 1 — asserted by the commissioning front (root
+countersign flagged), never the author's seat; the statement above is
+the repaired statement, and the refuted verdict attaches to the
+pre-repair statement only. A second independent cycle (the root pool's second-cycle docket,
 lot 2, structurally disjoint from the first vehicle) refuted the
 pre-repair card AS PRINTED on two defects, graded at the root pen: (1)
 R-2's proof consumes L579(iv) load-bearing at tier 0 while the
@@ -131,10 +132,11 @@ conditional on L579(iv) (read live at its row) and asserts nothing
 outright; the unreproducible wild-subcorpus census sentence is deleted,
 the statement keeping exactly the counts the committed evidence
 regenerates (the full-corpus identity census and the firing mutation
-control), labeled as such. The tier gate stays exactly as before: gated
-on L579's repaired card surviving a verification pass; this row stays
-tier 0. The paragraph below records the FIRST cycle's result, kept for
-the record.
+control), labeled as such. The tier gate recorded with that repair —
+L579's repaired card surviving a verification pass — has since cleared:
+L579 survived the repair-wave docket's isolated blind pass
+refutation-failed and holds tier 1 (read live). The paragraph below
+records the FIRST cycle's result, kept for the record.
 
 First cycle: authored and verified same-chain
 (non-author within the front). The pinned statement survived an
@@ -157,7 +159,7 @@ commissioning front — never by the author's seat — with the root
 countersign flagged on the radio. The consequence
 sentence is pinned to its colon clause's narrow reading in the statement. Row
 citations read live tiers: L379 tier 1 (fenced to hop identities), L577
-and L579 tier 0, L428 open (machinery citation).
+and L579 tier 1, L428 open (machinery citation).
 
 ## Roadmap
 

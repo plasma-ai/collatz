@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -31,11 +31,14 @@ behind it), the CARRY four-gap reduction on its carrier, the coset-minimum
 center gate (one increment pays three programs), and the generating-function
 splice's priced closure.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|leads/]]: Leads of L528: the mantissa center dictionary -- the 2-adic center
-frame for the DIV face (depth as commitment to the -1 core,
-sign-repelled supercritical centers, the pd horizon, the
-realizability fence), orientation for the direct kill's deciding
-functional.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/_index|leads/]]: Leads of L528: forty-six on the shelf -- forty-two open, four
+dead on record (the E-steady coset-minimum transposition, the H2
+flat/spike split, the Hecke diagonal-path rigidity, the refill
+supply census). The open ground spans coordinate frames and
+dictionaries, band/tape transfer and complexity instruments,
+reformulations and routing laws, conditional riders, and fences,
+censuses, imports, and anti-re-buy baselines, with
+informative-failure and stub records kept beside them.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]]: The G2' shell's map shelf, ranked by the owning front: 1
 div_face_direct_kill, the map of record; 2

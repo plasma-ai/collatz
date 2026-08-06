@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -43,8 +43,8 @@ face; D/E carry structured gaps with owners. Tier 0.
 escape-time factor floor 2^{N/c-O(1)} vs the balance-forced
 binomial cap at rate H2(gamma)/(2+gamma). (II) The greedy member
 has polynomial complexity at EVERY c (Matveev), so the greedy
-family dies at every target (c <= 1 via FLOOR). Candidate proofs
-awaiting fresh-context audit; not a closure of L528.
+family dies at every target (c <= 1 via FLOOR). Repaired per the
+cycle verdict (evidence/verify/); not a closure of L528.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, adopted by the owning front as its second
 live map: the live g2 board (L565/L566/L567/L568 with
@@ -280,8 +280,8 @@ the tape face makes the kill a digit statement, the stratum
 trichotomy prices the archimedean channel out of two strata, and
 the confinement ledger is the instrument shelf on the canonical
 cell. Gap docket g1-g4; g1 (pointwise non-stabilisation) is the
-posed sub-problem of record, its first proved class and exact bar
-filed on carry_nonstabilisation_principle. Tier 0.
+posed sub-problem — first proved class and prior-art instance
+close on carry_nonstabilisation_principle. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization/]]: Open route (lead): the door's two frontier arms unified — the least
 realizer of every stage-N prefix factors exactly as

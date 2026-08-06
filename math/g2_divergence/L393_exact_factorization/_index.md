@@ -216,8 +216,13 @@ complete bounded (a)+(b)-repaired docket; report committed at
 this tree with both verdicts cited. The ROW's tier is held at 0 solely
 by clauses (c) and (d), which carry no independent verification — the
 ledger's single tier column prices the whole statement, and this card
-never claims above it. Clauses (a)+(b) are staged for kernel
-formalization.
+never claims above it. Clauses (a)+(b) carry landed kernel content
+(three plain-namespace modules at
+`lean/Collatz/G2Divergence/L393_ExactFactorization/`, zero claim
+surface, no `lean:` pin by design — a `Collatz.L393.*` triple would be
+statement drift because the filed row includes clauses (c)+(d)); the
+statement-correspondence record at `evidence/verify/staged_record/`
+awaits its non-author fidelity audit.
 
 **What this claim does NOT assert.** It does not close either kill: both cells
 of the factorization remain open problems. It does not assert the two-band

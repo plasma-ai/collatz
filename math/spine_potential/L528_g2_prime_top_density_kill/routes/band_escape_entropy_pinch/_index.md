@@ -7,33 +7,40 @@ desc: |
   escape-time factor floor 2^{N/c-O(1)} vs the balance-forced
   binomial cap at rate H2(gamma)/(2+gamma). (II) The greedy member
   has polynomial complexity at EVERY c (Matveev), so the greedy
-  family dies at every target (c <= 1 via FLOOR). Candidate proofs
-  awaiting fresh-context audit; not a closure of L528.
+  family dies at every target (c <= 1 via FLOOR). Repaired per the
+  cycle verdict (evidence/verify/); not a closure of L528.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:10:00Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/evidence/_index|evidence/]]: Four exact-arithmetic legs for the band pinch route: the band probe
-(greedy c=2 certification to 60,000 anchors, window balance law with
-planted mutation, Theorem-A injectivity with firing tau+1 mutation,
-x0=27 control, exact T-word complexities); the rational enclosure of
-h_0 and c_*; the block parser (exhaustive, firing 3-letter mutation);
-the greedy floor normal form and rotation-language stabilization
-(firing wrong-slope mutation). main.py runs all four; exit 0; ~15 s.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/evidence/_index|evidence/]]: Legs for the band pinch route: the band probe (greedy c=2
+certification to 60,000 anchors, window balance law (planted
+mutation), Theorem-A injectivity (firing tau+1 mutation), x0=27
+control, T-word complexities), the h_0/c_* rational enclosure,
+and the block parser (exhaustive, firing 3-letter mutation) —
+exact arithmetic; and the greedy floor normal form and
+rotation-language stabilization, a finite high-precision
+diagnostic (firing wrong-slope mutation). main.py runs all four;
+exit 0; ~15 s.
 
 ***
 
 **Route, tier 0 (author-recorded).** The two compositions below are
-**candidate proofs awaiting independent fresh-context audit** — the audit
-obligation is this entry's posed sub-problem and sits in the pooled
-verification queue. Consumed rows are read at their live tiers and never
+**candidate proofs carrying a completed fresh-context steward cycle** —
+the verdict of record (`evidence/verify/`) is REFUTED-AS-STATED at the
+frozen pin on three sentences (the c-uniform `O_c(N)` ramp count, the
+rotation-language equality, the exact-arithmetic evidence descriptor),
+with the repaired per-word pinch and the greedy all-target exclusion
+surviving the same pass; the compositions below carry the repaired
+forms, and grading is pending at the root per the adoption note's
+chain-(I) flag. Consumed rows are read at their live tiers and never
 strengthened: [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 2), [[wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
 (tier 1), and two tier-0 leads on this shelf —
@@ -120,24 +127,30 @@ from this directory.
    mutation). A length-`N` parity factor decomposes into two boundary
    fragments of length ≤ 2 each plus a run of complete code blocks over
    an anchor word of length `ℓ` with `K` depth-two letters,
-   `N − 4 ≤ 2ℓ + K ≤ N`. Ramp-window factors contribute `O_c(N)`; every
-   remaining factor has `|K − γℓ| < B_c` and `ℓ = N/(2+γ) + O_c(1)`, so
-   `p(N) ≤ O_c(N) + O_c(1)·max binom(ℓ, K) ≤
-   2^{H₂(γ)N/(2+γ) + O_c(log N)}`: **`limsup log₂p(N)/N ≤ h₀`**. The
-   boundary-code constant is an unspecified absolute constant — no
-   brittle prefactor is claimed.
+   `N − 4 ≤ 2ℓ + K ≤ N`. Ramp-window factors contribute `O_{c,J}(N)` —
+   onset-dependent, per-word `O_w(N)`; the c-uniform `O_c(N)` count is
+   REFUTED by an exact de Bruijn counterexample family
+   (`evidence/verify/`) — and every remaining factor has
+   `|K − γℓ| < B_c` and `ℓ = N/(2+γ) + O_c(1)`, so
+   `p(N) ≤ O_{c,J}(N) + O_c(1)·max binom(ℓ, K) ≤
+   2^{H₂(γ)N/(2+γ) + O_{c,J}(log N)}`: **`limsup log₂p(N)/N ≤ h₀`**,
+   per word. The boundary-code constant is an unspecified absolute
+   constant — no brittle prefactor is claimed.
 5. HELD — the exact constant enclosure (evidence leg, 120-term rational
    atanh series with certified remainder, `Fraction` comparisons):
    `1/c > h₀ ⟺ c < c_*`, with `3.11670 < c_* < 3.11671` and `1/2 > h₀`
    for the canonical `c = 2` word. Links 1–5 compose to (I).
 6. GAP — the independent fresh-context audit of links 1–5 **as one
-   statement** (owner: this entry's posed sub-problem, in the pooled
-   verification queue). The two seams the audit must attack: link 1's
-   imported telescope against the T-clock (each hop has length
-   `d_j + 1 ∈ {2,3}`; the exact block code, not a mean length, performs
-   the transfer), and link 4's quantifiers (the ramp separation and the
-   `O_c(1)` pair count). Until it survives, (I) is a candidate
-   composition and nothing more.
+   statement** (owner: this entry's posed sub-problem; the first pooled
+   cycle's verdict of record is at `evidence/verify/`). The two seams
+   the audit must attack are attacked there: link 1's imported
+   telescope against the T-clock (each hop has length `d_j + 1 ∈
+   {2,3}`; the exact block code, not a mean length, performs the
+   transfer) is re-derived surviving, and link 4's quantifiers are
+   REFUTED at the c-uniform ramp count (exact de Bruijn counterexample
+   family) with the repaired per-word form, carried in link 4,
+   surviving the same pass. Grading is pending at the root; (I) is a
+   candidate composition and nothing more.
 
 ## Chain (II): the greedy all-target corollary, link by link
 
@@ -163,7 +176,8 @@ from this directory.
    the rotation perturbed by `δ_{n,r} ≤ C₂ℓ/n`; the unperturbed
    labelled circle points have pairwise spacing `≥ C₁ℓ^{−κ}`, so for
    `n ≥ C₃ℓ^{κ+1}` no boundary crosses another and the factor set
-   equals the `(ℓ+1)`-word rotation language. Early starts contribute
+   is contained in the `(ℓ+1)`-word rotation language (containment
+   suffices for the count that follows). Early starts contribute
    one factor apiece: `p_a(ℓ) = O_c(ℓ^{κ+1})`, and the non-erasing code
    `1 ↦ 10, 2 ↦ 110` preserves this: **`p_y(N) = O_c(N^{κ+2})`, entropy
    zero, at every target `c > 0`**.
@@ -174,10 +188,13 @@ from this directory.
    realization forces convergence). **The greedy family dies at every
    target.**
 5. GAP — the fresh-context audit of link 3 (the boundary-order argument)
-   and of the Matveev specialization as used in link 2 (owner: the same
-   pooled verification queue; the specialization was checked against the
-   primary paper's Corollary 2.3 in this entry's probe record, but a
-   non-author check is the standing obligation).
+   and of the Matveev specialization as used in link 2 (owner: this
+   entry's posed sub-problem; the first pooled cycle's verdict of record
+   is at `evidence/verify/`): the printed "equals" is REFUTED — the
+   boundary-order argument delivers containment, the repaired form
+   carried in link 3 — and the Matveev quotation is checked faithful
+   against the primary source in the same non-author pass. Grading is
+   pending at the root.
 
 ## The audit contacts (stated for the auditor)
 
@@ -206,10 +223,11 @@ from this directory.
   chain (II) links 2–3) has a quantifier hole, the route collapses back
   onto the fence.
 - **The uniformity fence:** the constants in the ramp and parser
-  bounds (chain (I) links 3–4: `B_c`, the `O_c(N)` ramp count, the
-  `O_c(1)` pair count) are `c`-dependent. The route is pointwise in
-  each fixed `c`, not a single uniform assertion over `1 < c < c_*`;
-  no statement here is uniform in `c`.
+  bounds (chain (I) links 3–4: `B_c`, the `O_{c,J}(N)` ramp count, the
+  `O_c(1)` pair count) are `c`-dependent, and the ramp count is
+  onset-dependent besides. The route is pointwise in each fixed `c`,
+  not a single uniform assertion over `1 < c < c_*`; no statement here
+  is uniform in `c`.
 - **The twin answer:** the conclusions are divergence-only — cycles are
   not divergent. Known plus- and minus-side periodic cores fail chain
   (I) link 2's distinctness hypothesis outright, so nothing here falsely
@@ -248,11 +266,13 @@ absolute constant.
 **Posed sub-problem:** an independent fresh-context audit of chain (I)
 links 1–5 as one statement (the telescope/T-clock seam and the counting
 quantifiers), and of chain (II)'s boundary-order lemma with its Matveev
-specialization. **First cheap probe for the auditor:** attempt to break
-link 4's ramp separation — construct a band word whose ramp-window
-factors are NOT `O_c(N)` — and re-derive the enclosure of `c_*`
-independently; the evidence driver (`evidence/main.py`, exit 0 = green,
-~15 s) re-certifies every finite leg from this directory.
+specialization. The first pooled cycle's verdict of record is at
+`evidence/verify/`, and its posed cheap probe FIRED — the de Bruijn
+family gives band words whose ramp-window factors are NOT c-uniformly
+`O(N)` — so the compositions above carry the repaired per-word forms;
+the enclosure of `c_*` is independently reproduced in the same pass.
+The evidence driver (`evidence/main.py`, exit 0 = green, ~15 s)
+re-certifies every finite leg from this directory.
 
 ## Adoption note (owning front)
 

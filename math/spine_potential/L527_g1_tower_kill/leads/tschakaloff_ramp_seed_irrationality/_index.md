@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-08-05T21:42:20Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality
@@ -23,14 +23,15 @@ updated: 2026-08-05T21:42:20Z
 sign errors, hidden two-value independence, illicit Archimedean reuse,
 2-adic cancellation, denominator clearing, height-bound coverage,
 asymptotic coefficients, and edge cases -- none fatal. Author-chain
-only; the fresh-context non-author audit is the entry's posed
-sub-problem.
+only; two independent fresh-context refutation cycles have survived
+(evidence/verify/).
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/derivation|derivation]]: The self-contained candidate proof: collapse of the AP-ramp seed to a
 single Tschakaloff value, the specialized 2-adic Tschakaloff lemma
 (integer linear forms, exact valuation vs Archimedean height, the
 3^89 < 2^144 certificate), tail transport, and the DIV*-and-H1
-membership of the family. Author-recorded; no non-author audit yet.
+membership of the family. Author-recorded; survived two independent
+refutation cycles (evidence/verify/).
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/_index|evidence/]]: Five legs behind the AP-ramp candidate proof and its growing-gap
 extension: the 4096-bit collapse/q-difference/tail-transport battery,
@@ -103,12 +104,15 @@ certificate `3^89 < 2^144`. Exact checks: twenty AP collapses at
 changes every value) and twenty-four independently constructed
 odd-increment integer forms, all integral with exactly the predicted 2-adic
 valuations. Standing unchanged, stated loudly: the extension stands or
-falls exactly with the base derivation — it does not discharge, and is
-gated behind, this entry's posed fresh-context non-author audit; on
-survival the covered family includes the canonical witness word, and
-the candidate conclusion there would be the first proved-candidate
+falls exactly with the base derivation, and that coupling is
+author-recorded — neither survived cycle audited the odd-increment
+re-walk itself. The base derivation carries two survived independent
+fresh-context refutation cycles (evidence/verify/), so the covered
+family includes the canonical witness word at the survived-candidate
+rung, and the candidate conclusion there is the first proved-candidate
 non-integrality (indeed irrationality) of that word's seed — per-word,
-never the class (link 4's transfer gap is untouched). A companion
+never the class (link 4's transfer gap is untouched); mint HELD, no
+tier moved. A companion
 exchange display prices what any measure-strength version would buy:
 a finite 2-adic irrationality measure `μ` on a fiber family forces the
 sub-par deficit ceiling `δ₂(w, K) ≤ (1 − 1/μ)·K + O_c(1)` on the
@@ -132,9 +136,11 @@ sector consumes
    seed-irrational — strictly stronger than tape infinitude on the
    family, and the first inhabitant of
    [[g1_tower/L600_post_tape_universality/_index|L600]]'s survivor
-   route (i) (statements consuming integer realization). First
-   construction step: the fresh-context non-author audit of the
-   derivation — the posed sub-problem of this entry.
+   route (i) (statements consuming integer realization). Two
+   independent fresh-context refutation cycles stand on record
+   (evidence/verify/); the first construction step is now the mint of
+   the claim of record at the owner's pen (mint HELD; no tier moved by
+   the records alone).
 3. HELD — [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]
    (proved, tier 0 read live; scope: the anchor-only record criterion
    and clearance form). The derivation's §4 computes the anchor score

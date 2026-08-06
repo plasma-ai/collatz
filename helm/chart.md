@@ -236,29 +236,27 @@ reopens only with a quantity other than net in-block Archimedean contraction, or
 with one of its recorded primitive-hit/fast-valuation exhibits beyond the scan
 fences.
 
-**Sharpest open instance.** The current point target is the 2-adic value
+**Sharp instance, closed at the prior-art rung.** The former point target — the
+2-adic value
 
 \[ T\_{pf}(128/243)\\notin -\\frac{27}{2} \\left(\\frac{269}{115}+\\mathbb
 Z\_{\\ge0}\\right), \]
 
-for which (T\_{pf}(128/243)\\notin\\mathbb Q) suffices. Its lead page
-(`carry_nonstabilisation_principle` §7.3) records, at tier 0: a corrected
-crossing criterion in which the operative quantity is the order/height trade
-(7R-d\\log_2 243-\\log_2 S) with a pointwise nonvanishing certificate
-(v_2(r_R)\\le 6) — the earlier bar, order/degree above
-(\\log_2(243)/7=1.1321\\ldots) with subexponential heights, is that region's
-(o(d))-height corner, not the binding constraint; a certified unconditional
-partial result (if the 2-adic value equals (p/q) in lowest terms then
-(\\max(|p|,|q|)>2^{617}), exact-integer evidence, 110/110 degrees certified);
-and a prior-art reading at the rung *external verification owed* — the value is
-a (\\mathbb Q)-affine image of Bugeaud–Yao's paperfolding series (G\_{0,2}), and
-the corpus's own §3 and pincer-route records place the argument
-((p,w,r,s)=(2,7,1,243)) inside the cited Remark's scope, so the instance is
-likely already published; the owed act is one read of that Remark. The
-elementary truncation route is dead by its height telescope. The pooled
-verification seams beneath this target are THEOREM U resummation legality, LEMMA
-M(1) even-period counting, THEOREM W's odd-(K) alternating factor, U2(iii)
-(|u|)-growth, and the truncation-height telescope.
+for which (T\_{pf}(128/243)\\notin\\mathbb Q) suffices — is closed by published
+prior art: the Remark following Bugeaud–Yao Theorem 3.1, read clause-by-clause
+against the held manuscript on the lead page (`carry_nonstabilisation_principle`
+§7.3), admits ((p,w,r,s)=(2,7,1,243)) for the paperfolding series (G\_{0,2}),
+and composed through the proved affine transfer this gives (T\_{pf}(128/243))
+transcendental in (\\mathbb Q_2). The honest rungs ride with the close: the
+citation read is author-recorded, and the Remark's transcendence clause rides
+Wang–Xu [WX06], not held. The successor door does not re-arm. The lead page's
+corrected crossing criterion and the certified unconditional partial result (if
+the 2-adic value equals (p/q) in lowest terms then (\\max(|p|,|q|)>2^{617}),
+exact-integer evidence, 110/110 degrees certified) stand as subsumed
+methodology. The elementary truncation route is dead by its height telescope.
+The pooled verification seams beneath this instance are THEOREM U resummation
+legality, LEMMA M(1) even-period counting, THEOREM W's odd-(K) alternating
+factor, U2(iii) (|u|)-growth, and the truncation-height telescope.
 
 The dead forced-window route reopens only with a non-finitary, divergence-only
 family cut satisfying all three recorded clauses: it contains the divergent
@@ -403,21 +401,20 @@ statement is fidelity-sensitive across the L684–L689 bridge class — and its 
 waits for that class's countersign (queued behind L601's re-audit) or a steward
 co-verification of the rendering; a partial mint risks statement drift on
 exactly the pending seam. The g1 front's earlier identifiers are L602–L617:
-L602–L605 and L610–L614 are spent (live ledger rows); L606–L609 — from the root
-grant `B24A5E72`, the L608/L609 pair passed on under `DEA17162` — are spent on
-the front's transducer arm as L606 `halving_realizer_correctness`, L607
+L602–L614 are spent (live ledger rows); L606–L609 — from the root grant
+`B24A5E72`, the L608/L609 pair passed on under `DEA17162` — are spent on the
+front's transducer arm as L606 `halving_realizer_correctness`, L607
 `transducer_carry_sustainability`, L608 `occupancy_residue_pincer`, and L609
-`lifetime_occupancy_density`, and remain spent whether or not a live ledger row
-is present: identifiers are never reused, so none of the four may be issued
-again. L615–L617 (same root grant) are wholly unspent — three identifiers, no
-ledger row exists for any, and none may be used without an authorized mint act.
-The research lane's spent identifiers are L585 and L586 (both live ledger rows);
-its live grant is L668–L682 (root grant `0D4B3088`), wholly unspent — fifteen
-identifiers, no ledger row exists for any, and no mint obligation is
-outstanding. The G2′ front holds L643–L667: L643–L647 and L651 are spent (live
-ledger rows); L648–L650 are earmarked but unspent — banked for the CARRY-face
-bridge pose, about $800, whose mathematical ground (the carry-flatness counting
-theorem with its live weight-tilted completion remainder) is already recorded at
+`lifetime_occupancy_density`. L615–L617 (same root grant) are wholly unspent —
+three identifiers, no ledger row exists for any, and none may be used without an
+authorized mint act. The research lane's spent identifiers are L585 and L586
+(both live ledger rows); its live grant is L668–L682 (root grant `0D4B3088`),
+wholly unspent — fifteen identifiers, no ledger row exists for any, and no mint
+obligation is outstanding. The G2′ front holds L643–L667: L643–L647 and L651 are
+spent (live ledger rows); L648–L650 are earmarked but unspent — banked for the
+CARRY-face bridge pose, about $800, whose mathematical ground (the
+carry-flatness counting theorem with its live weight-tilted completion
+remainder) is already recorded at
 `math/g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/_index.md`;
 the remaining identifiers are unspent and the front's next mint is L652, then in
 order. The corner block's live allocation is L618–L642 (allocation id
@@ -490,16 +487,25 @@ Prices are calibrated estimates, not authorizations.
     before relaunch: N3's count bound already answers the old survey debt."
 07. **Literature/novelty audit — $142 remainder.** Spend only against a newly
     posed literature/novelty question; do not revive the closed displacement-map
-    candidacy. The standing honest gap it should target: N1–N7 have never
-    received the required current primary-source literature audit — they remain
-    author-recorded mathematical objects, not novelty claims.
+    candidacy. The standing honest gap it should target: N1–N8 carry only the
+    chartered partial primary-source pass recorded on the crossing-collision
+    page (Literature standing) — its NOT-FOUND grades aim, and do not discharge,
+    the audit — so the full current primary-source audit remains the open act
+    the $142 remainder targets; the rows stay author-recorded mathematical
+    objects, not novelty claims.
 08. **L528 ladder filings — the N2 entry-ceiling and the N6 band-crossing pinch
     — about $8–15.** Two route candidates under L528's route ladder have no
     route pages, and the ladder's adopt/rank of both is pending those filings.
-    The two names were only ever queue entries: no graded rows for them exist
-    anywhere in the tree, so the filing pass must pose both from L528's own
-    ladder materials rather than transcribe existing grades. Price it as a
-    re-derivation, not a transcription. Not the L529 `entry_ceiling_ladder`
+    The two names were queue entries. No graded N2 row exists anywhere in the
+    tree, so that filing poses from L528's own ladder materials rather than
+    transcribing an existing grade. The N6 object is ADJUDICATED identical
+    (captain's ruling) to the landed L529 `band_crossing_pinch` lead — same
+    source grading, same name, same mathematics: the two-sided pinch on the
+    escape clock `N*` with the crossing law C1–C4 — so the N6 half reconciles
+    rather than posing from scratch: the L528 ladder's adopt/rank reads the
+    landed row by cross-front citation, and the row's own reconstruction-owing
+    flags (`H*` and the C1–C4 clause bodies) remain its debt. Price the N2 half
+    as a re-derivation, not a transcription. Not the L529 `entry_ceiling_ladder`
     route — a different object.
 09. **S-unit alignment bridge core verification — $150 cap, steward pattern.**
     One fresh-context adversarial pass over the bridge core — THEOREM ND, FACT

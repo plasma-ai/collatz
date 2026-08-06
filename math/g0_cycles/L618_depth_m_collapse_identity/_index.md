@@ -113,8 +113,14 @@ sentence now names exactly the two preserved implementations plus
 the distinct cross-check — a successor tier-0 statement, not an
 upgrade; the fifth-route survival is pool4's finding, citable as the
 report's, never a tier. Open acts: the size-law addendum is FILED against the repaired statement
-(size_law_addendum.md beside the proof, candidate tier 0, its own
-non-author audit pending on the pooled channel — evidence at
-evidence/size_law_135/). Consumers: the
+(size_law_addendum.md beside the proof, candidate tier 0); its pooled
+non-author audit returned refuted-as-stated (pool 8, lot 5, frozen pin
+5204a79c — see
+[[g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]:
+the undefined F-cap inventory and the inadmissible L618(ii) consumption
+decide, with the two-sided size law and all 135 exact rows surviving by
+name), and the recorded repair shapes are the open act at the owner's
+pen — the verdict rides the addendum, never the identity package.
+Evidence at evidence/size_law_135/. Consumers: the
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
 door (the depth engine of UC_mS); L576's W2S is clause (i) at m = 2.

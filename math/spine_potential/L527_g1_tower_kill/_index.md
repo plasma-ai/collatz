@@ -147,7 +147,9 @@ mathematics lives in the tower-descent corpus it names]].
   and the `+1` forbids it); the criterion's reach is the density-deficient
   regime L63(iii) already excludes.
 - [ ] Dormant backlog:
-  [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower/_index|unexplored_leads_tower]].
+  [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower/_index|unexplored_leads_tower]],
+  [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_collapse_class/_index|unexplored_leads_collapse_class]],
+  [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_realization/_index|unexplored_leads_realization]].
 
 **Next:**
 

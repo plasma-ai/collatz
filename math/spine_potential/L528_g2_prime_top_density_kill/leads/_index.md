@@ -1,11 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads
 desc: |
-  Leads of L528: the mantissa center dictionary -- the 2-adic center
-  frame for the DIV face (depth as commitment to the -1 core,
-  sign-repelled supercritical centers, the pd horizon, the
-  realizability fence), orientation for the direct kill's deciding
-  functional.
+  Leads of L528: forty-six on the shelf -- forty-two open, four
+  dead on record (the E-steady coset-minimum transposition, the H2
+  flat/spike split, the Hecke diagonal-path rigidity, the refill
+  supply census). The open ground spans coordinate frames and
+  dictionaries, band/tape transfer and complexity instruments,
+  reformulations and routing laws, conditional riders, and fences,
+  censuses, imports, and anti-re-buy baselines, with
+  informative-failure and stub records kept beside them.
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
@@ -410,10 +413,17 @@ complement census with owners. Tier 0.
 
 ***
 
-Four leads stand on this kill, open: the mantissa-center dictionary; the
-rigidity reformulation (g2p_rig, equivalent direction, dichotomy bridge);
-the routing observation that the shallow horn reaches the kernel-pointwise
-object directly, so one center-gate purchase pays both horn branches
-(g2p_rep_routing); and the conditional coefficient-uniform S-unit rider
-(ess_rider), alive exactly while its consumer seam can still resolve
-anchored. Adoption and ranking are the owning front's.
+Forty-six leads stand on this kill: forty-two open and four dead on
+record (the E-steady coset-minimum transposition, the H2 flat/spike
+split, the Hecke diagonal-path rigidity, and the refill supply
+census). The open rows span the coordinate frames and dictionaries
+(the mantissa-center dictionary, the confinement digit ledger, the
+shift coordinate), the band/tape transfer and complexity instruments,
+the equivalence-grade reformulations and routing laws (g2p_rig,
+g2p_rep_routing, IFS finiteness, USS-J0), the conditional
+coefficient-uniform S-unit rider (ess_rider, alive exactly while its
+consumer seam can still resolve anchored), and the fences, censuses,
+imports, and anti-re-buy baselines -- among them the occupancy-vacuity
+currency, an informative-failure record, and the height-complexity
+stub folded into band_to_digit_transfer. Adoption and ranking are the
+owning front's.

@@ -49,8 +49,17 @@ all 1,960 fixed-cut interior coalescence identities, both j = 7, 8
 certificate populations, all seven finite envelopes). The statement
 below is re-scoped to that surviving width; a width-dependent
 hypothesis controlling k from c' is the named missing lemma for any
-wider claim. Needs a claim id before any shell promotion, and the
-non-author audit before any tier motion.
+wider claim. Needs a claim id before any shell promotion. The
+non-author audit has run (pool 8, lot 4 — see
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]]:
+refuted-as-stated on the spliced wider-witness row, the residual
+arbitrary-width transport prose, and the ungraded mixed_rung
+delegation, with the width-three k = 2 computation surviving whole);
+before any tier motion the three recorded repair shapes are owed at
+the owner's pen — restore one internally consistent four-seam witness
+row, restrict every transport claim to k = 2 retaining only
+arbitrary-width coalescence, and inline or independently grade the
+mixed_rung carrier.
 
 ## The observation
 

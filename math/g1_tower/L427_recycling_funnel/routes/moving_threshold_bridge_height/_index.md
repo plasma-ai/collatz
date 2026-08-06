@@ -46,7 +46,7 @@ a rate — H1's TENDING form gives no effective onset index — and the
 door-side composition (bar clause 3).  No claim id is requested for
 this route.
 
-The standing rows are read at their live tiers: L577–L580 are tier 0;
+The standing rows are read at their live tiers: L577–L580 are tier 1;
 L328, L379, L381, L521, L29, and L134 are tier 1.  Everything new on
 this page is author-recorded only.
 

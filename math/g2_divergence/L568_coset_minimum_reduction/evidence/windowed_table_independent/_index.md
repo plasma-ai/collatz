@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent
-desc: Independent reconstruction of the 18 anchored rung/sign windowed-table rows from the frozen pin, by two structurally disjoint legs (forward doubling scan and reverse halving from the far offset) whose CSVs must be byte-identical to each other and to the committed table; carries the convention ledger, the b = 1 indexed and halving-oriented dual readings, three firing mutation controls, and a bounded non-gating consistency rider. Exact integers only; aggregate prints LOT5_AGGREGATE PASS.
+desc: Frozen historical reconstruction of the 18 anchored rung/sign windowed-table rows by two structurally disjoint legs (forward doubling, reverse halving), CSVs byte-identical to each other and to the committed table; convention ledger, dual readings, mutation controls, consistency rider. Exact integers only; the six sublegs run green (byte-identical digests across disjoint routes) while the aggregate diverges at its frozen convention pin -- the maintained pin is the convention leg beside it.
 tags: []
 sources: []
 created: 2026-07-30T04:42:27Z
@@ -50,6 +50,13 @@ forward doubling from the offset-zero anchor and reverse halving
 from the far offset — and the aggregate passes only when both
 generated CSVs are byte-identical to the committed table, the frozen
 convention pins hold, the dual readings reproduce their artifacts,
-and all three mutation controls fire. The table is an exact anchored
+and all three mutation controls fire. The leg is preserved as the
+frozen historical leg: its six sublegs run green with byte-identical
+window-table digests across the disjoint routes, while the aggregate
+exits 1 at its frozen convention pin — `convention_audit.py` requires
+a card literal the repaired card deleted — and the maintained
+semantic pin lives beside it at
+[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_convention/_index|evidence/windowed_table_convention/]].
+The table is an exact anchored
 b = 0 product, not an exhaustive index-carrying family table; the
 README carries the rerun recipe and the recorded convention finding.

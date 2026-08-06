@@ -33,7 +33,17 @@ exceptions), the exception lists gate the exit code, the manifest
 lists exactly the committed files, the default reproduces the
 committed artifact, and the arithmetic backend version rides the
 receipt. The non-author
-audit of the repaired page is the open act before any tier motion.
+audit of the repaired page has run (pool 8, lot 5 -- see
+[[g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]])
+and returned refuted-as-stated, the size law and all 135 exact rows
+surviving by name; the open act before any tier motion is executing
+the recorded repair shapes at the owner's pen -- define and prove (or
+remove) the F-cap configuration inventory, derive the matching
+expansion locally or wait for an admissible L618 grade in place of the
+L618(ii) consumption, canonicalize the receipt by excluding timing or
+stating an exact tested normalization, and replace the displayed
+`O(3)` with a proved hard error or an honest `O(1)` -- then re-entry
+on the pooled channel.
 
 The size law for the normalized depth-m cofactor `K_{r,j}` of
 [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]] (proved, tier 0

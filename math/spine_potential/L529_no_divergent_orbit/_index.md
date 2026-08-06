@@ -15,7 +15,7 @@ status: open
 lean: Collatz.L529.statement
 depends_on: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T14:58:36Z
+updated: 2026-08-06T00:31:32Z
 ---
 
 # spine_potential/L529_no_divergent_orbit
@@ -27,13 +27,13 @@ target's single way in: the two-horn factoring -- no corpus instrument attacks
 divergence whole; every known route kills the tower horn and the top-density
 horn separately and assembles this claim from the partition.
 
-[[spine_potential/L529_no_divergent_orbit/leads/_index|leads/]]:
-Leads of L529: one open observation -- the dissipative skew-product frame, the
-nonsingular/infinite-ergodic coordinate in which the twins are type II_1 on Z_2
-and type III_1 flavored once the archimedean place is adjoined, and divergence
-is a marked null-lattice orbit escaping against the a.e. drift of an exactly
-invariant measure, with the Aaronson/Atkinson fences and the L30-grade
-quarantine carried on its face.
+[[spine_potential/L529_no_divergent_orbit/leads/_index|leads/]]: Leads of L529: twenty on the shelf -- seventeen live, three dead
+on record (the Banach-Tarski mean channel, the cell-(a) import
+stones, the dissipative skew-product frame). The live ground
+spans equivalence-grade reformulations of the no-divergence
+target, tape- and word-coordinate instruments and floors on the
+divergence cells, and the ghost-model and one-gate-three-cell
+method probes.
 
 [[spine_potential/L529_no_divergent_orbit/routes/_index|routes/]]: Routes of L529: the open cross-horn end-to-end map -- the kernel
 two-horn assembly exposes the G1 and G2' obligations, the map

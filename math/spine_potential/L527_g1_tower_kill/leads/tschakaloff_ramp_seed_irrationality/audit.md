@@ -6,8 +6,8 @@ desc: |
   sign errors, hidden two-value independence, illicit Archimedean reuse,
   2-adic cancellation, denominator clearing, height-bound coverage,
   asymptotic coefficients, and edge cases -- none fatal. Author-chain
-  only; the fresh-context non-author audit is the entry's posed
-  sub-problem.
+  only; two independent fresh-context refutation cycles have survived
+  (evidence/verify/).
 tags: []
 sources: []
 created: 2026-07-30T10:25:06Z

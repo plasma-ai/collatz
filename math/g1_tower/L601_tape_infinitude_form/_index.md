@@ -359,9 +359,9 @@ identification (recorded on the dictionary page cited below),
 thereby **a slice of the open half of the Bernstein–Lagarias
 Periodicity Conjecture** (eventually periodic word ⟺ rational seed):
 TIF\* asserts non-integrality of `Φ` on the DIV\* ∧ H1 word class. The
-dictionary page recording the identification is cited as inline code —
-`math/spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/`
-— pending its landing in-tree; the novelty seam is clean per its
+identification is recorded on
+[[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|the dictionary page]];
+the novelty seam is clean per its
 primary-source pass, and no novelty is claimed for any component. The
 prior-art pass is discharged with attribution: the ν series is verbatim
 in Bernstein 1994, Bernstein–Lagarias 1996, and Rozier 2019; the
@@ -420,8 +420,10 @@ kernel-checked alongside it as
   ([[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]]).
 - The tail-consuming instrument record — its conditional targets TIF\*
   for terminating tapes.
-- The Φ-conjugacy dictionary (its path is cited as inline code in the
-  classical-contact prose above) — the ν = Φ identification.
+- The Φ-conjugacy dictionary
+  ([[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]],
+  linked in the classical-contact prose above) — the ν = Φ
+  identification.
 
 ## Roadmap
 
@@ -449,11 +451,10 @@ kernel-checked alongside it as
   `Collatz.L601.claim` + the disclosure surfaces against the card,
   axiom audit re-run, no author contact; ~$150. The root concurs
   with waiting for the merge (its routing of record).
-- [ ] Convert the Φ-dictionary inline-code citation to a labeled
-  wikilink when the dictionary page lands in-tree.
+- [x] Convert the Φ-dictionary inline-code citation to a labeled
+  wikilink at the dictionary page's landing in-tree.
 
 **Next:**
 
 1. Re-verification of the repaired card and the two convention leads
    (the next pooled docket).
-2. The dictionary-link conversion at its landing.

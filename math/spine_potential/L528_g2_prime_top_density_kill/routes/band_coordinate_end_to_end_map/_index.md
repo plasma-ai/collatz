@@ -146,12 +146,19 @@ residual there and this map's gap g2 is one instrument menu for it.
    orbit-realization exclusion, not a language count.  It leaves the c=2
    flagship, all of C, non-band D, and E untouched.
 
-7. **GAP g1 (live audit link; owner: the pinch card's posed sub-problem in
-   the pooled verification queue).** The independent fresh-context audit of
-   chain (I) as one statement and chain (II)'s boundary-order lemma. The
-   card's two named seams: the imported telescope against the T-clock, and
-   the counting quantifiers. Until this survives, cell B's kill — and the
-   forced-entropy floor on cell C — are candidate-strength. Jaw split,
+7. **GAP g1 (live audit link; owner: the pinch card's posed sub-problem;
+   the first pooled cycle's verdict of record is at the pinch's
+   `evidence/verify/` home).** The independent fresh-context audit of
+   chain (I) as one statement and chain (II)'s boundary-order lemma: the
+   cycle's verdict is REFUTED-AS-STATED on the c-uniform `O_c(N)` ramp
+   count (exact de Bruijn counterexample family) and the
+   rotation-language equality (the argument delivers containment), with
+   the repaired per-word pinch and the greedy all-target exclusion
+   surviving the same pass. Cell B's kill rides the repaired per-word
+   form; it and the forced-entropy floor on cell C (whose jaws — the
+   telescope/T-clock and the escape-time injection — are re-derived
+   surviving in the same pass) stay candidate-strength, grading pending
+   at the root. Jaw split,
    recorded: the LOWER jaw (distinct states + cylinder bijection forcing
    `p_w(N) ≥ τ(N)`) is double-derived — the same two-row mechanism is
    independently derived on

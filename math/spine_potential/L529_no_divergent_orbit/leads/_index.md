@@ -1,13 +1,13 @@
 ---
 name: spine_potential/L529_no_divergent_orbit/leads
 desc: |
-  Leads of L529: one open observation -- the dissipative
-  skew-product frame, the nonsingular/infinite-ergodic coordinate
-  in which the twins are type II_1 on Z_2 and type III_1 flavored
-  once the archimedean place is adjoined, and divergence is a
-  marked null-lattice orbit escaping against the a.e. drift of an
-  exactly invariant measure, with the Aaronson/Atkinson fences and
-  the L30-grade quarantine carried on its face.
+  Leads of L529: twenty on the shelf -- seventeen live, three dead
+  on record (the Banach-Tarski mean channel, the cell-(a) import
+  stones, the dissipative skew-product frame). The live ground
+  spans equivalence-grade reformulations of the no-divergence
+  target, tape- and word-coordinate instruments and floors on the
+  divergence cells, and the ghost-model and one-gate-three-cell
+  method probes.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
@@ -195,13 +195,15 @@ at posing time on any front. Tier 0.
 
 ***
 
-One lead stands on this claim, open: the dissipative skew-product
-frame, which classifies the twins' nonsingular type (II_1 on Z_2,
-III_1 flavored once the archimedean place is adjoined), builds the
-exactly invariant skew product in which divergence is a marked-lattice
-escape against the a.e. drift, and carries its own fences -- the
-Aaronson and Atkinson anti-instrument statements and the L30-grade
-null-trace quarantine -- on its face. An equivalence-grade
-re-coordinatization whose value is the frame, never an instrument; its
-sharpening probe asks whether L261's certified rungs literally compute
-the Krieger ratio-set approach rate.
+Twenty leads stand on this claim: seventeen live and three dead on
+record. The live rows: the all-low endpoint transport, the
+band-crossing pinch, the chi-finiteness reformulation, CS-R, the
+denominator fibration, the drifted-slice score floor, the
+dual-completion demand law, the expanding-word master, the
+ghost-model strength ladder, L529-eff, the max-plus Bellman form, the
+mersenne shadow at depth 2, the one-gate-three-cell chain, the
+realized score dichotomy, record-jump termination, the strengthened
+GT ceiling, and the three-shell no-go routing law. Dead on record,
+each with its kill and any reopen condition stated on its face: the
+Banach-Tarski mean channel, the cell-(a) import stones, and the
+dissipative skew-product frame.

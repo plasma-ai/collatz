@@ -83,10 +83,12 @@ h1_appearance_floor C2 as held.
    kernel machinery staged).** Reduces TIF* to score-bounded words; retires
    eventually-all-ones and the super-5/3 cone.
 4. **GAP (the value-side completion; independent verification chains in
-   flight, owners as recorded).** (a) the ratio corridor — under
-   root-commissioned independent fresh-context verification; the first
-   completed refutation cycle failed to refute (recorded at the root), a
-   second blind cycle pending; (b) band-return floors — adversarial audit
+   flight, owners as recorded).** (a) the ratio corridor — both
+   independent fresh-context cycles complete, both refutation-failed;
+   record and keeper legs at
+   [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]'s
+   verify home (`evidence/verify/ratio_corridor_record`); (b)
+   band-return floors — adversarial audit
    of the floor derivation (audit surface named on
    [[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors]]);
    (c) widened lemma + comb ceiling + AMV retrieval (g1 audit fold +

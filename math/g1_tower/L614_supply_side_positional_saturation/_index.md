@@ -234,7 +234,13 @@ this witness is open (the lead below).
 
 Proved, tier 0 — author-recorded; one within-chain adversarial walk and two
 independent within-chain implementations of the checks (raw-replay spine and
-inverse-cylinder spine); no independent fresh-context pass. No novelty is claimed: L600/L601 already
+inverse-cylinder spine); a steward-filed, UNGRADED fresh-context verdict
+stands at
+[[g1_tower/L614_supply_side_positional_saturation/verification_record|verification_record]]
+— refuted-as-stated on the corollary 2-adic-transfer, evidence-gating, and
+dependency-contract surfaces, clauses (a)-(e) surviving whole — no graded
+independent pass, and the corollaries' statement repair is owed at the
+owner's pen. No novelty is claimed: L600/L601 already
 name the obstruction class and its integrality address, the variant ray is
 L34's verbatim, the finite-prefix realization fact is L600 THEOREM 2's, and
 the strategy — a 2-adic word satisfying every necessary condition, so that

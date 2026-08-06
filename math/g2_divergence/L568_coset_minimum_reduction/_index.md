@@ -40,9 +40,11 @@ statement: |
   the inventory theorem exists, that the family is exhaustive or
   unique, or that any windowed minimum grows. (FINITE DATA ONLY):
   the pinned 18-cell anchored table is data on the ruled b = 0,
-  doubling, [0, 200000), nine-rung reading -- with an independent
-  exact recomputation in the live evidence tree -- not a theorem
-  about all indices, primes, or rungs.
+  doubling, [0, 200000), chain-head (least odd y with 2y < D per
+  chain), per-prime (<2>-side family), chain-deduped, nine-rung
+  reading -- with an independent exact recomputation in the live
+  evidence tree -- not a theorem about all indices, primes, or
+  rungs.
 status: proved
 tier: 0
 depends_on: []
@@ -169,7 +171,7 @@ representative of the same coset, a contradiction. These arguments are
 universal; the sweeps test their implementation and edge conventions.
 
 **Verification notes (author-side; tier language unchanged).** The elementary
-layer carries two independent re-derivations beyond the author leg. First, the
+layer carries three independent re-derivations beyond the author leg. First, the
 pool2 steward's structurally disjoint exact-arithmetic harness -- 13,230 unit
 pairs over odd 3 <= D <= 255, 909,774 small-case digits, and both signs at
 four selected S-unit conductors -- found no defect in the dictionary clauses
@@ -180,7 +182,16 @@ the exactness identity S*D = b*(2^P - 1) tying one period's digit polynomial S
 to the expanded rational -b/D, and the no-all-odd-coset lemma (no coset of <2>
 is all-odd in canonical representatives, so z_max >= 1 always). Both are
 author-side verification notes: the row stays tier 0, and only an isolated
-verify child moves tiers. The 18-cell anchored table additionally carries the
+verify child moves tiers. Third, the elementary layer and the 18-cell
+table carry the structurally disjoint reproduction leg at
+[[g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint_harness/_index|evidence/verify/disjoint_harness/]],
+adopted with a later isolated non-author pass (vehicle
+`main.collatz.verify_l568_coset`, pin `363fde28`) that returned
+refuted-as-stated on the pinned finite-data/reproducibility surface -- the
+elementary dictionary, the conditional reduction clause, and all 18 exact
+cells surviving by name -- see
+[[g2_divergence/L568_coset_minimum_reduction/evidence/verify/verification_record|evidence/verify/verification_record]].
+The 18-cell anchored table additionally carries the
 independent exact recomputation at
 [[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/_index|evidence/windowed_table_independent/]]
 (two disjoint generators byte-identical, all three mutations fired); its

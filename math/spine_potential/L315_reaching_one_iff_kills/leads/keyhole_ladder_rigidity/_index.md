@@ -448,7 +448,10 @@ assignment, never a retyped one.
 
 ## What would upgrade it
 
-1. Independent adversarial audit of Lemma 1, Theorem 2 and (LC).
+1. Fresh-context audit of the L690/L691 card-to-lead pairings (those
+   rows' own open roadmap boxes); Lemma 1, Theorem 2 and (LC) survived
+   the rigidity steward's independent hostile docket (C2/C3
+   refutation-failed, record at `evidence/verify/`).
 2. Kernelization: Lemma 1 and Theorem 2 are finite, elementary, and
    quantifier-clean — the natural first kernel target on this surface, and an
    iff-shaped one.

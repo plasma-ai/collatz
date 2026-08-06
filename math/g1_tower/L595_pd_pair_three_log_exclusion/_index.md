@@ -119,7 +119,7 @@ carrying row named. Consumed rows: L591 (the import row, interface C1),
 face), [[g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U +
 f-bracket (tier 1, fenced), [[g1_tower/L381_u2_collar/_index|L381]] LEMMA
 LOCK's pair ledger (tier 1),
-[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](B)(E) (tier 0,
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](B)(E) (tier 1,
 repaired), [[g1_tower/L578_clearance_financing_cap/_index|L578]](a)–(d)
 (read live), and
 [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi) (read live).
@@ -144,9 +144,11 @@ refuted surface was a former explicit rate display
 φ(Q) = c''·(Q/5)/(C·log2(Q/5)) — its c'' was never defined and the
 load-bearing inversion of δ*(M) was never derived — so the statement now
 carries the surviving qualitative corollary only, with the inversion
-recorded as owed work below. Tier stays 0: the row consumes
-L577/L578/L579 at tier 0 (the pooled dependency-ordered verify pass is
-staged). The statement records its rung honestly; nothing here promotes.
+recorded as owed work below. Tier stays 0 on this row's own gate — the
+`u ≠ 1` face rides the L591 import at rung Conditional and no booking
+is asserted here; the consumed L577/L578/L579 rows are read live at
+tier 1 (the pooled dependency-ordered verify pass ran and booked them).
+The statement records its rung honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking
 

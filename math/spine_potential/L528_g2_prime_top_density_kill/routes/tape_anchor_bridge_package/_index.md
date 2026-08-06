@@ -58,7 +58,8 @@ finite-prefix closure rational:
 > **(ii) Two-prime ladder congruence.** At every `N`:
 > `m†_N ≡ m_*(W) (mod 2^{H_N})` and `m†_N ≡ b_N (mod 3^{D_N})`, where
 > `b_N` is the 3-adic reduction of the rung rational — and the rungs
-> nest.
+> nest in the dyadic cylinders (dyadic only: the ternary residues do
+> not nest, by the exact two-hop witness on `evidence/verify/`).
 
 **The repaired approximant semantics (part of the statement).** The rung
 rational `m†_N` is the **finite-prefix closure rational**, not a
@@ -97,11 +98,14 @@ and that page proves two facts this route consumes whole:
 
 Every statement on any front's chart moves verbatim to the other two;
 [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s coset
-machinery (tier 0) gains direct purchase on the aperiodic corner point;
-and the periodic sign criterion (L268(a), tier 1) becomes rung 0 of an
-explicit ladder whose rungs are L568's `−b/D` objects at S-unit
-conductors — so the cross-front integrality question reduces, in this
-vocabulary, to L568's named-missing windowed coset-minimum bound. On the
+machinery (tier 0) meets the aperiodic corner point only conditionally
+— its purchase rides that row's unproved exhaustive
+lift/anchor-carrying inventory hypothesis; and the periodic sign
+criterion (L268(a), tier 1) becomes rung 0 of an explicit ladder whose
+rungs are L568's `−b/D` objects at S-unit conductors — the cross-front
+integrality reduction in this vocabulary WOULD follow from L568's named
+inventory plus its named-missing windowed coset-minimum bound, and
+neither exists there. On the
 twin every rung negates exactly (`C → −C`, `ν⁻ = −ν`, L16 tier 1), and
 the constant word's twin rung `+1` is realized by the `5 → 7 → 10 → 5`
 cycle — the ladder is sign-honest rung by rung. The `+1` enters as the

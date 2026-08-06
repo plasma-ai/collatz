@@ -30,7 +30,8 @@ against it; the sign-flipped residue mutation fires. Leg 2 (Lemma 2 +
 Theorem 3): all anchor words with `<= --max-stages` gaps (default 3),
 depths `<= --max-d` (default 3), gaps `<= --max-g` (default 6) — 54,486
 stage-cases — the dictionary (`2^{d_0} r̄_N − 1` = the tape residue;
-mantissa display), `a_N <= P_N`; the index-shift mutation fires. Leg 3
+the displayed endpoint identity — the mantissa clause has no leg),
+`a_N <= P_N`; the index-shift mutation fires. Leg 3
 (Theorem 4): all 4,974 boundary cases obey `2·3^{d_{N−1}−1} | g_{N−1}`
 (all `g_{N−1}` even — none inside the `g` odd fence); the "odd" mutation
 fires on every one; the CONVERSE is refuted: 7,134 of the 12,108

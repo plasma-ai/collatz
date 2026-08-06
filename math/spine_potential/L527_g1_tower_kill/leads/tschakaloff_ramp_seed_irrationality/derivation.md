@@ -6,7 +6,8 @@ desc: |
   single Tschakaloff value, the specialized 2-adic Tschakaloff lemma
   (integer linear forms, exact valuation vs Archimedean height, the
   3^89 < 2^144 certificate), tail transport, and the DIV*-and-H1
-  membership of the family. Author-recorded; no non-author audit yet.
+  membership of the family. Author-recorded; survived two independent
+  refutation cycles (evidence/verify/).
 tags: []
 sources: []
 created: 2026-07-30T10:25:06Z

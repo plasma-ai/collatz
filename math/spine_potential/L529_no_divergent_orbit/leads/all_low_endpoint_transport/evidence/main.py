@@ -20,7 +20,8 @@ Leg 2 (LEMMA 2 + THEOREM 3, the anchor<->tape dictionary and a_N <= P_N):
   over all anchor words (d_0..d_K, g_0..g_{K-1}) with K <= --max-stages,
   1 <= d <= --max-d, 1 <= g <= --max-g, at every stage N >= 1: the page
   recursion's rbar_N satisfies 2^{d_0} rbar_N - 1 = R_{n_N + d_N} (tape
-  residue), x_{n_N + d_N} + 1 = 3^{d_N} a_N (mantissa display), and
+  residue), x_{n_N + d_N} + 1 = 3^{d_N} a_N (the displayed endpoint
+  identity; the refuted mantissa clause has no leg here), and
   a_N <= P_N.  MUTATION: the dictionary with tape time shifted by one must
   fail somewhere.
 

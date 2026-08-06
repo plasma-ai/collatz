@@ -67,13 +67,15 @@ tests. Each entry names a mechanism, its wall answer, and a priced first test.
 
 ***
 
-Both doors ride the repaired H1 form -- depths TENDING to
+The open doors ride the repaired H1 form -- depths TENDING to
 infinity along pd times, the shell's do-not-weaken warning -- so
 every rate and funnel statement below quantifies against the
 tending form, never the merely-unbounded one. Ranked per the g1
 chapter: the rate law is the missing object; the funnel is the
-composed structure behind it. Two further records: a dormant
-backlog door holding the front's graded unexplored approaches,
-and a walled door recording the killed
-bounded-remainder-discrepancy route with its salvage and reopen
-conditions.
+composed structure behind it; the digit-forcing door carries its
+own bar-met program record. Four further records: three
+dormant backlog doors -- the tower approaches, the
+collapse-class complement cartography, and the
+realization-layer shelf -- and a walled door recording the
+killed bounded-remainder-discrepancy route with its salvage and
+reopen conditions.

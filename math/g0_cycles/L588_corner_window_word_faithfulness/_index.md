@@ -315,8 +315,15 @@ Open; candidate proof, author-recorded, no tier. Independent verification
 (pool #2) refuted one statement surface — the unqualified first-descent
 sentence, witness \(x=1\) — now repaired in place with the explicit
 \(x>X_w\) frame its own proof derives; the framed theorem and its
-certificates survived every other attack, and pool #4 re-verification of
-the repaired statement is the open verify debt (roadmap).
+certificates survived every other attack. The repaired statement's
+pooled re-verification has run (most recently pool 8, lot 3, judged
+against the pool6 repair license; see
+[[g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]])
+— refuted-as-stated narrowly on three licensed scope surfaces (stale
+keeper README, absent current-statement first-descent leg, overstated
+j = 123 sentence), with the word-faithfulness mathematics and its
+certificates surviving by name; the open debt is executing the three
+recorded repair shapes at the owner's pen (roadmap).
 Proof: `_proof.md`. Exact evidence: `evidence/main.py`; its default run
 certifies the log enclosures, the continued fraction through the corner
 convergent, the complete 44-stretch ladder with its partition property, the
@@ -369,10 +376,19 @@ lemma. It is off by default.
   NO counterexample to the repaired mathematical statement (the 44
   half-open stretches, the unimodular lemma, and the (123,195) envelope
   failure all reproduced). Both surfaces repaired in place.
-- [ ] Regrade of the repaired dossier in the next pooled verification
-  cycle (verify debt, priced with the pool); under the concentration
-  ruling a survival there routes to the kernel queue, not a third
-  audit.
+- [x] Regrade of the repaired dossier ran as pool 8, lot 3 (frozen pin
+  5204a79c, judged against the pool6 repair license): refuted-as-stated
+  narrowly on three licensed scope surfaces — the stale keeper README
+  calling \(x=1\) a current counterexample, the pool6-required
+  current-statement first-descent leg absent, and the j = 123 sentence
+  overstated as universal residue-class necessity — with the
+  word-faithfulness mathematics, the four-control repair, and the whole
+  population by a disjoint word-first route surviving by name (not a
+  survival as stated, so no kernel-queue routing).
+- [ ] Execute the recorded repair shapes at the owner's pen: relabel
+  the \(x=1\) leg as historical boundary regression, add a page-coupled
+  current qualifier/first-descent leg, and narrow the j = 123 sentence
+  to the proved chain/realisability-cap family.
 - [ ] Residual audit surfaces for any tier motion (any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),

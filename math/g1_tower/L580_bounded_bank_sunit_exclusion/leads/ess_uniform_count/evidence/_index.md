@@ -47,5 +47,5 @@ python3 mutation_audit.py  # both planted mutants must die at their checks
 ```
 
 Nothing here moves a tier: the lead's verdict remains conditional on
-L580 at tier 0, and this directory is the reproduction leg the docket
-named, preserved byte-exact.
+L580, read live at its row, and this directory is the reproduction leg
+the docket named, preserved byte-exact.

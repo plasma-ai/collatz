@@ -34,10 +34,15 @@ exact-integer generators (forward doubling from the anchor; far-end
 reverse halving), byte-identical to each other and to the recorded table,
 with a convention ledger, dual-reading alternatives (halving-oriented and
 b=1 indexed), and firing mutation controls. The leg lives at
-`evidence/windowed_table_independent/` on this claim (its `README.md`
-carries the exact rerun command against the pinned artifact; aggregate
-prints `LOT5_AGGREGATE PASS`, table sha256
-`0a54b76dee8e9d2e541540b56c2757ad07b8fb58300a670d391c037e9684b126`).
+`evidence/windowed_table_independent/` on this claim, preserved as the
+frozen historical leg (its `README.md` carries the exact rerun command
+against the pinned artifact; the six sublegs run green with
+byte-identical window-table digests across the disjoint routes, table
+sha256
+`0a54b76dee8e9d2e541540b56c2757ad07b8fb58300a670d391c037e9684b126`,
+while the aggregate's `LOT5_AGGREGATE PASS` line diverges at its frozen
+convention pin — the maintained pin is the convention leg at
+`evidence/windowed_table_convention/`).
 Three further independent implementations reproduce the same 18 rows
 field-by-field on the rung-transfer probe's chain (the
 [[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break

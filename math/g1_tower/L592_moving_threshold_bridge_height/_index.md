@@ -255,9 +255,11 @@ brackets) and refuted no displayed theorem; its two findings are repaired
 here — the proof page's threshold-onset note carries the exact
 `K_3(200 C_3) = 2` certificate with the evidence's lower surrogate named,
 and the evidence's `H_0^M` search helper fails loudly on cap exhaustion
-instead of returning the cap. Tier stays 0: the row consumes
-L577/L578/L579/L580 at tier 0 (the pooled dependency-ordered verify pass
-is staged), and the `u ≠ 1` face stays import-conditional. No novelty
+instead of returning the cap. Tier stays 0: the pooled dependency-ordered pass over the consumed rows
+has run and L577/L578/L579/L580 hold tier 1 (read live), but this row's
+own tier gate — the roadmap's tier-assertion item: the consumed-row leg
+plus the L591 interface — is not adjudicated for this card, and the
+`u ≠ 1` face stays import-conditional (L591's interface C1). No novelty
 assertion of any kind (L580's external-novelty flag remains blocking).
 
 ## Roadmap

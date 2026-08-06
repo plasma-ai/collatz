@@ -7,8 +7,8 @@ desc: |
   trichotomy prices the archimedean channel out of two strata, and
   the confinement ledger is the instrument shelf on the canonical
   cell. Gap docket g1-g4; g1 (pointwise non-stabilisation) is the
-  posed sub-problem of record, its first proved class and exact bar
-  filed on carry_nonstabilisation_principle. Tier 0.
+  posed sub-problem — first proved class and prior-art instance
+  close on carry_nonstabilisation_principle. Tier 0.
 tags: []
 sources: []
 status: open
@@ -217,12 +217,12 @@ no importable engine below the kill's strength).
    `ε* = μ(ξ^{pf})` (paperfolding) is aperiodic, 2-automatic, and provably
    beyond the entire filed repetition-demand mechanism (THEOREMs A/E/V
    silent by LEMMA M, not by measurement). The remaining open ground is
-   exactly the bounded-repetition-DEMAND class, with ONE exact open
-   instance: `T_{pf}(128/243) ∉ −(27/2)·(269/115 + Z_{≥0})`, and the exact
-   successor bar recorded on the card (its §7.3): *Padé-type pairs for the
-   inhomogeneous doubling equation with `ord/deg > log₂(243)/7 = 1.1321…` at
-   subexponential heights* — the truncation route to it provably fails
-   (height telescope, deficit `≈ −17.7·2^k`). Standing pre-filters, all
+   exactly the bounded-repetition-DEMAND class minus its closed instance:
+   the named instance `T_{pf}(128/243) ∉ −(27/2)·(269/115 + Z_{≥0})` is
+   CLOSED at the prior-art rung (the card's §7.3: the Bugeaud–Yao Remark
+   read clause-by-clause, author-recorded, its transcendence clause riding
+   the unheld Wang–Xu [WX06]), and the successor door does not re-arm.
+   Standing pre-filters, all
    binding: the principle must consume NT (digit geometry alone leaves a
    rich self-aligned class in Z_2); must couple unbounded rungs along ONE
    FIXED seed (the P-HIT no-go: every finite cylinder reading is reproduced
@@ -239,8 +239,10 @@ no importable engine below the kill's strength).
    remaining ground: a graded intermediate target — an aperiodic forcing
    class strictly between THEOREM E's linear reach and bounded repetition
    demand (codes with zero-window excess `Θ(log j)`) — to calibrate any
-   candidate principle before it attacks the named witness; the card's §7.3
-   bar (`1.1321…`) is the exact frontier such a calibration approaches.
+   candidate principle before it attacks the class's remaining ground; the
+   card's §7.3 records its bar corner (`1.1321…`) as not binding, with the
+   recalibrated height budget `log₂ S < 6.0752…·d` and the named instance
+   closed.
 
 8. **GAP g2 — bounded-depth census completion beyond the canonical cell
    (owners per sub-face).** The stratum-(i) complement of link 6's cell,
@@ -413,13 +415,14 @@ reopening condition is the stated obstruction failing, never a re-walk.
   (THEOREM U on the g1 rung's card). Distinct from the card's recorded dead
   micro-route (the coding of square-free source words), which fails at
   gapped squares instead.
-- **Conditional measure remark (kept beside the rung, not consumed).** On a
-  located print pair (Bugeaud–Yao 2017 Thm 3.1 + Remark; Wang–Xu 2006 —
-  recorded stronger prior art, NOT consumed by the filed instrument), the
-  flagship value would carry a conditional 2-adic irrationality measure
-  `μ(T(128/243)) ≤ 14/(14 − 5·log₂3) = 2.3045…` with per-member analogues —
-  an effectivity upgrade beyond what the kill needs, worth retrieving only
-  if the successor bar falls. The balanced-scale tower framing
+- **Conditional measure remark (kept beside the rung).** The Bugeaud–Yao
+  Remark's irrationality-exponent clause is read clause-by-clause and
+  recorded on the card (its §7.3, author-recorded): the flagship value
+  carries a conditional 2-adic irrationality measure
+  `μ(T(128/243)) ≤ 14/(14 − log₂ 243) = 2.3044…` with per-member
+  analogues, conditional on the unheld Wang–Xu [WX06] that the Remark's
+  transcendence clause rides — an effectivity upgrade beyond what the
+  kill needs. The balanced-scale tower framing
   `z_{k,w} = 2^{3k+w}/3^{2k+w}` (macro-alphabet collapse at every scale
   pair) is subsumed by THEOREM U's letter-scaled diagonal on the filed
   card; recorded here only as the coordinate in which the scalar-Mahler
@@ -428,7 +431,8 @@ reopening condition is the stated obstruction failing, never a re-walk.
 ## What would sharpen this map
 
 The ordered gap docket is the sharpening program: g1's remaining ground
-(bounded repetition demand — the card's §7.3 bar), then g2(a)/(b) census
+(bounded repetition demand minus the closed instance — the card's §7.3),
+then g2(a)/(b) census
 arithmetic, then g3's insertion-phase mechanism, with g4 riding the root's
 verification lane. The graded intermediate target (zero-window excess
 `Θ(log j)`) is the cheapest next calibration object: one focused
