@@ -21,7 +21,7 @@ statement: |
   equivalent to `L528TapeForm`. An equivalence, never a reduction. [map: T]
 status: proved
 tier: 0
-lean: Collatz.L601.l528_iff_l528TapeForm
+lean:
 depends_on: [L527, L528, L601]
 created: 2026-07-31T03:30:00Z
 updated: 2026-07-31T03:56:13Z
@@ -74,7 +74,11 @@ python3 evidence/main.py
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. Whole-statement fidelity against the Lean
+Proved, tier 0 — author-recorded. The statement is kernel-held as
+`Collatz.L601.l528_iff_l528TapeForm`, an interior theorem of
+L601's namespace — no claim-surface declaration of this card's own exists,
+so the ledger row's lean cell is deliberately empty (a lean cell certifies
+a claim triple, never a pointer into another claim's namespace). Whole-statement fidelity against the Lean
 declaration has not yet survived non-author audit.
 
 ## Roadmap

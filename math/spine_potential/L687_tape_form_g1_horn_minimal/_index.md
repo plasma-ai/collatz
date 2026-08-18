@@ -21,7 +21,7 @@ statement: |
   occurs in the tape form. An equivalence, never a reduction. [map: T]
 status: proved
 tier: 0
-lean: Collatz.L601.l527_iff_tifStarMinimal
+lean:
 depends_on: [L527, L601]
 created: 2026-07-31T03:30:00Z
 updated: 2026-07-31T03:56:13Z
@@ -76,7 +76,11 @@ python3 evidence/main.py
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. The card/declaration rendering awaits an
+Proved, tier 0 — author-recorded. The statement is kernel-held as
+`Collatz.L601.l527_iff_tifStarMinimal`, an interior theorem of
+L601's namespace — no claim-surface declaration of this card's own exists,
+so the ledger row's lean cell is deliberately empty (a lean cell certifies
+a claim triple, never a pointer into another claim's namespace). The card/declaration rendering awaits an
 independent whole-statement fidelity audit.
 
 ## Roadmap

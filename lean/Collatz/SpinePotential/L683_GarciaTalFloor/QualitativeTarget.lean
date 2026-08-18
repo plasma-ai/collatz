@@ -1,8 +1,8 @@
 /-
-CONVERGE 70.3 scratch probe (this seat's own work; not staged for filing).
+The L683 reduction with a qualitative target.
 
-PREFIX PROVENANCE: everything up to the CONVERGE ADDITION banner below is the
-l683 leaf's staged draft L683Reduction.lean, quoted byte-for-byte.
+PREFIX PROVENANCE: everything up to the QUALITATIVE WEAKENING banner below is
+the staged draft L683Reduction.lean, quoted byte-for-byte.
 Its sha256 (whole original file, including the tail this probe replaces):
   27f7610703539e21db840bf93c084c39c3fc5e0562732c1bfe0a47940ccb223b
 
@@ -11,12 +11,12 @@ EXISTENTIAL threshold without weakening the reduction -- a strictly weaker
 obligation for the O3 construction leaf.
 -/
 /-
-75.1 CONVERGE scratch — the L683 reduction skeleton.
+The L683 reduction skeleton.
 
 Goal: machine-check that O3 (the Garcia--Tal window bound GT(6)) is the ONLY
 gap, by proving `GT6Dyadic → GarciaTalFloor` with no other hypothesis.
 
-Plain `namespace Collatz`, scratch only, imports Core + Mathlib only.
+Plain `namespace Collatz`, imports Core + Mathlib only.
 No claim-surface name appears anywhere: these are vocabulary-landing
 declarations, never a claim surface.
 
@@ -264,7 +264,7 @@ theorem garciaTalFloor_of_gt6 (hGT : GT6Dyadic) : GarciaTalFloor := by
 
 
 /-! ###########################################################################
-    ## CONVERGE ADDITION (70.3, kernel-lane CONVERGE seat)
+    ## QUALITATIVE WEAKENING: the existential threshold
 
     Finding that motivates this: `gtMajorant j = 2(j+1)((39/40)^j+3(399/400)^j)`
     satisfies `gtMajorant j ≥ 1` for every `j ≤ 4032` (first `j` with
@@ -413,7 +413,7 @@ theorem garciaTalFloor_of_gt6_eventual (hGT : GT6DyadicEventual) :
 
 
 /-! ###########################################################################
-    ## CONVERGE ADDITION, part 2 (70.3): the fully QUALITATIVE target
+    ## QUALITATIVE WEAKENING, part 2: the fully qualitative target
 
     The weakening above removes the explicit threshold.  This part removes the
     explicit constants as well.  The reduction never needs the specific rationals

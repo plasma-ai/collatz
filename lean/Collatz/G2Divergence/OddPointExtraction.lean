@@ -1,8 +1,7 @@
 /-
 Odd-point extraction for actual shortcut-T orbits.
 
-Scratch candidate for iteration 70.5.  All declarations are deliberately in
-the plain `Collatz` namespace: this is interface vocabulary for the already
+All declarations are deliberately in the plain `Collatz` namespace: this is interface vocabulary for the already
 landed L393(a)+(b) fragment and the L683 reduction, not a claim surface.
 -/
 import Collatz.Core
