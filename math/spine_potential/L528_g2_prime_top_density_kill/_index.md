@@ -17,19 +17,20 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-08-06T00:31:32Z
+updated: 2026-08-18T21:41:28Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
 
 [[spine_potential/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/doors/_index|doors/]]: The
-top-density front's ranked ways in, per the DIV/CARRY working decomposition: the
-KS-mass closing composite (kill(S)'s single object, with the floor factorization
-behind it), the CARRY four-gap reduction on its carrier, the coset-minimum
-center gate (one increment pays three programs), and the generating-function
-splice's priced closure.
+[[spine_potential/L528_g2_prime_top_density_kill/doors/_index|doors/]]: The top-density front's ranked ways in, per the DIV/CARRY
+working decomposition: the KS-mass composite door, discharged --
+the DIV face closes on the recorded L683 + L325(e) composition
+(post_floor_residual) -- then the CARRY four-gap reduction on
+its carrier, the coset-minimum center gate (one increment pays
+three programs), and the generating-function splice's priced
+closure.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|leads/]]: Leads of L528: forty-six on the shelf -- forty-two open, four
 dead on record (the E-steady coset-minimum transposition, the H2
@@ -121,11 +122,14 @@ corpus it names]].
   [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|routes/]].
 - [ ]
   [[spine_potential/L528_g2_prime_top_density_kill/doors/div_ks_mass/_index|div_ks_mass]]
-  (rank 1, DIV face): the KS-mass closing composite, kill(S)'s single remaining
-  object.
+  (DIV face): DISCHARGED by another instrument -- the DIV face closes on the
+  recorded L683 (tier 2) + L325(e) (tier 1) composition at
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]],
+  whose claim-card mint is the owed act; the KS-mass composite is superseded
+  as a purchase, its mathematics recorded on the door.
 - [ ]
   [[spine_potential/L528_g2_prime_top_density_kill/doors/carry_four_gaps/_index|carry_four_gaps]]
-  (rank 2, CARRY face): kill(CARRY) reduced to four named gaps on the
+  (rank 1, CARRY face): kill(CARRY) reduced to four named gaps on the
   depth-split carrier.
 - [ ]
   [[spine_potential/L528_g2_prime_top_density_kill/doors/coset_minimum_gate/_index|coset_minimum_gate]]
@@ -152,9 +156,10 @@ corpus it names]].
    verification of L581, pooled with the standing docket; and the
    cross-front clearance contingency (L527's anchor-clearance clauses) at
    the root's verify sequencing.
-3. Land the KS-mass composite -- closing the DIV face on all divergent
-   orbits, with the same purchase paying the kill(FD) cell through the
-   exact factorization.
+3. Mint the post-floor residual claim card -- the recorded L683 + L325(e)
+   composition closing the DIV face -- and pose the synchronized-collision
+   census against it in the CARRY regime; the kill(FD) cell rides the same
+   floor through L393(a), licensed when L393(a) grades to tier >= 1.
 4. Work the CARRY face's four gaps, the three bounded-branch gaps
    first.
 5. Any increment on the coset-minimum center gate -- the hardest and

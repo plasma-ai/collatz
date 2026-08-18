@@ -2,7 +2,7 @@
 name: spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
 desc: |
   PF-H2-minus, the post-FLOOR residual — no n, V with Div and H2_V
-  and NT and (F) — equivalent to L528 on tier-1 L683 + L325(e). The
+  and NT and (F) — equivalent to L528 on L683 (tier 2) + L325(e) (tier 1). The
   forced package stays OUT of the statement; the out-(i) domination
   fence is one-way; the mantissa/clock bound ties bounded-depth
   ratios to the tame clock, Archimedean stabilization the
@@ -32,7 +32,7 @@ Alignment/separation only; proves nothing about divergent orbits.
 ***
 
 **Lead, tier 0 (author-recorded page).** The equivalence below is
-elementary logic over two tier-1 rows; the statement itself is an OPEN
+elementary logic over rows read live at tier 2 and tier 1; the statement itself is an OPEN
 obligation, not a result. This page is the DIV-face residual of record
 for the map
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
@@ -53,10 +53,10 @@ x_k = T^k(n), d_k = v_2(x_k + 1); pd_n(k) is
 > **PF-H2-minus.** There are no n >= 1 and V >= 0 with
 > Div(n) and H2_V(n) and NT(n) and (F).
 
-**PF-H2-minus is equivalent to L528 on tier-1 ground alone.** (⇐) L528
+**PF-H2-minus is equivalent to L528 on tier >= 1 ground alone.** (⇐) L528
 says no n, V has Div(n) and H2_V(n), a superset of this configuration,
 so it implies PF-H2-minus. (⇒) Conversely
-[[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) gives
+[[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2, read live) gives
 Div ⟹ (F), and
 [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1), whose hypothesis is exactly L683's statement, gives Div ⟹ NT;

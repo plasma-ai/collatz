@@ -84,11 +84,18 @@ effective `|lam - p/q| >= C q^(-mu)` yields
 the constant is shrunk below `min(alpha, 1 - alpha)`), and conversely
 any effective measure for `alpha` yields one for `lam` with constant
 `C/(2 - alpha)` — same exponent, both directions. The transport is
-classical continued-fraction theory; no measure for either constant
-exists in this corpus, and none is asserted here. The transported
-statement is recorded so that any partial on either side — including a
-measure restricted to a denominator range — pays every front below at
-once.
+classical continued-fraction theory. The corpus holds a measure for
+`lam`: [[g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1,
+read live), `|log2(3) - p/q| > 1/(360 q^{14.3})` for all `q >= 1` — and
+by the displayed transport it yields an effective measure for `alpha`
+at the same exponent `14.3`. What this page does NOT assert is that
+that exponent quality pays arm 1's rate demand: whether N26.2's
+residual bounds close under `mu = 14.3` is an open pricing question
+(the derivation's own rider marks the rate input missing), and pricing
+that question against N26.2's explicit constants is the cheap open act
+this identity exposes. The transported statement is recorded so that
+any partial on either side — including a measure restricted to a
+denominator range — pays every front below at once.
 
 ## Front 1 (live payer): the transducer arm-1 rate demand is a log2(3) demand
 

@@ -227,9 +227,14 @@ record), adopted `face_freeze_anchor_form`, adopted `board_composition_path`,
 adopted `reset_chain_transience`, live unadopted `omega_core_reformulation`,
 live unadopted `pd_word_class_dictionary`, held `occupancy_capacity_squeeze`,
 and dead `forced_window_reduction`. The newer `band_coordinate_end_to_end_map`
-is an open tier-0 map awaiting ranking. The ranked doors are `div_ks_mass` (rank
-1), `carry_four_gaps` (rank 2), `coset_minimum_gate` (rank 3), and `zeta_splice`
-(rank 4), with the open `mod2_parity_program`, `stabilization_bridge`, and the
+is an open tier-0 map awaiting ranking. The `div_ks_mass` door stands DISCHARGED
+by another instrument: the DIV face closes on the recorded composition at the
+L528 `post_floor_residual` lead — L683 (tier 2) with L325(e) (tier 1) gives
+every divergent orbit never-cofinally-tame — and the composition's claim-card
+mint is the owed act; the KS-mass composite is superseded as a purchase, its
+mathematics staying recorded on the door. The ranked doors are therefore
+`carry_four_gaps` (rank 1), `coset_minimum_gate` (rank 2), and `zeta_splice`
+(rank 3), with the open `mod2_parity_program`, `stabilization_bridge`, and the
 unranked `steady_drift_lift_forcing` (no positive integer realizes any infinite
 steady-drift germ) alongside them. `twisted_continuant_invariant` is walled and
 reopens only with a quantity other than net in-block Archimedean contraction, or
@@ -347,8 +352,13 @@ whose in-tree materials are named there.
 4. **L527 map gaps.** Supply the demand-rate law and fiber-threaded recycling
    composition. The S-unit route reduces one few-run jaw to a single
    growing-term-count finiteness obligation; adoption remains the front's.
-5. **L528 map gaps.** Close KS mass on the DIV face and the four CARRY gaps; the
-   center-gate increment remains the highest-leverage common purchase.
+5. **L528 map gaps.** The DIV face is closed by the recorded L683 + L325(e)
+   composition (`post_floor_residual`; the claim-card mint is the owed act, and
+   the kill(FD) cell rides the same floor through L393(a), licensed when L393(a)
+   grades to tier >= 1 — its two survived cycles are on record). What remains:
+   the four CARRY gaps and the post-floor residual — never-cofinally-tame orbits
+   with cofinal bounded-depth pd times; the center-gate increment remains the
+   highest-leverage common purchase.
 6. **L529 portfolio gap.** Either close both horns on the cross-horn board or
    file a genuinely distinct end-to-end map. Equivalent coordinate changes do
    not count as a shortening.
@@ -396,7 +406,9 @@ Claim identifiers: the port owns the earlier L684–L692 keyhole/tape-form block
 and L693–L695 from the root's third block; the digit-forcing door was issued
 L696–L703; L704–L713 are granted to g1 under the drain mint constraint; root
 holds L714–L792. Of the port's third block, L693 and L694 are spent (live ledger
-rows); L695 is reserved, unminted, for NatKR — the keyhole rendering whose
+rows); the keyhole iff program's statement of record is the L315 route
+`keyhole_iff_program` (posed, tier 0 — the port lane's seed page; nothing arms
+off it); L695 is reserved, unminted, for NatKR — the keyhole rendering whose
 statement is fidelity-sensitive across the L684–L689 bridge class — and its mint
 waits for that class's countersign (queued behind L601's re-audit) or a steward
 co-verification of the rendering; a partial mint risks statement drift on

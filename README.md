@@ -32,7 +32,7 @@ the exact state of the war on each of them.
 - **The campaign board, as claims.** The single remaining object of kill(S) —
   the divergence program's summability leg (L565) — the CARRY four-gap reduction
   (L566), and the coset-minimum center gate (L568), with their doors.
-- **409 claims across six areas**, every one carrying its statement and
+- **474 claims across six areas**, every one carrying its statement and
   standing; runnable evidence and doors wherever the corpus law requires them.
 
 ## Layout

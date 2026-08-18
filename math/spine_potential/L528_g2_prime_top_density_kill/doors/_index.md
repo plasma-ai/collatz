@@ -2,11 +2,12 @@
 name: spine_potential/L528_g2_prime_top_density_kill/doors
 desc: |
   The top-density front's ranked ways in, per the DIV/CARRY
-  working decomposition: the KS-mass closing composite (kill(S)'s
-  single object, with the floor factorization behind it), the
-  CARRY four-gap reduction on its carrier, the coset-minimum
-  center gate (one increment pays three programs), and the
-  generating-function splice's priced closure.
+  working decomposition: the KS-mass composite door, discharged --
+  the DIV face closes on the recorded L683 + L325(e) composition
+  (post_floor_residual) -- then the CARRY four-gap reduction on
+  its carrier, the coset-minimum center gate (one increment pays
+  three programs), and the generating-function splice's priced
+  closure.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
