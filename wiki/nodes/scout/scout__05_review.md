@@ -19,7 +19,7 @@ Sixth step of the scout loop, deployed as `05-REVIEW.md`; it runs after
 04-EXPERIMENT probes the top leads and before 06-COMMIT, pinned to agent
 `claude`, model `claude-fable-5`, attached — the grading seat, its pin fixed per
 [[nodes/steps|steps]]. It is the scout's lead-grading pass, the contrast case to
-the crew loop's CONVERGE: CONVERGE re-litigates the attack product claim by
+the crew loop's ATTACK-II: ATTACK-II re-litigates the attack product claim by
 claim; this one grades leads on the merits. Its product is twofold: the graded
 ledger in node memory the parent steers by, and the durable entries filed into
 the target claims' `leads/` and `routes/` folders per [[anatomy]]'s ladder. No

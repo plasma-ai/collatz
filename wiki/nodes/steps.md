@@ -48,18 +48,18 @@ paragraph is the sole definition; step pages carry only the pin
 What earns each mode follows from the definition. Detachment earns long,
 self-contained work whose value comes from sustained, uninterrupted effort
 against a brief that is complete at dispatch — a heavyweight PREPARE, a deep
-ATTACK or EXPERIMENT run, a CONVERGE or RESOLVE pass over a finished product.
-Attachment earns work whose value comes from judgment applied against live state
-— the thread's radio contact (SYNC), planning, the review that finalizes the
-iteration, management, the commit gate. A detached step cannot ask questions, so
-its dispatching plan must pose everything it needs; an attached step can, so it
-carries the steering. Run length is protected law: an attack seat's step timeout
-(ATTACK, CONVERGE, RESOLVE, the scout's EXPERIMENT, the steward's EXECUTE) is
-never set under 30 minutes, and a spawner lengthens a child's max — up to about
-2 hours — as the child demonstrates discretion at choosing long against short
-work; long uninterrupted attack turns are where breakthroughs happen, and
-nothing in this canon trains a node toward short ones. The sizing mechanics are
-the crew MANAGE page's.
+ATTACK-I or EXPERIMENT run, an ATTACK-II or ATTACK-III pass over a finished
+product. Attachment earns work whose value comes from judgment applied against
+live state — the thread's radio contact (SYNC), planning, the review that
+finalizes the iteration, management, the commit gate. A detached step cannot ask
+questions, so its dispatching plan must pose everything it needs; an attached
+step can, so it carries the steering. Run length is protected law: an attack
+seat's step timeout (ATTACK-I, ATTACK-II, ATTACK-III, the scout's EXPERIMENT,
+the steward's EXECUTE) is never set under 30 minutes, and a spawner lengthens a
+child's max — up to about 2 hours — as the child demonstrates discretion at
+choosing long against short work; long uninterrupted attack turns are where
+breakthroughs happen, and nothing in this canon trains a node toward short ones.
+The sizing mechanics are the crew MANAGE page's.
 
 **Fence conflicts resolve toward containment.** When a plan's done-condition and
 a step's containment rule name incompatible product paths, literal simultaneous
@@ -88,53 +88,66 @@ operator's ledger, never a license to re-pin mid-run.
 The crew loop is nine steps, fixed:
 
 - `00-PREPARE` — detached, fable-5 — orientation: merges and the deltas brief.
+
 - `01-SYNC` — attached, fable-5 — the thread's one radio contact: inbox read and
   answered, feed scanned, directives held in-thread for PLAN.
+
 - `02-PLAN` — attached, fable-5 — the pose, the pricing, the delegation
   contract.
-- `03-ATTACK` — detached, gpt-5.6-sol — one full-force attempt at the posed
-  sub-problem.
-- `04-CONVERGE` — detached, opus-5 — the attack continued under inheritance:
+
+- `03-ATTACK-I` — detached, gpt-5.6-sol — one full-force attempt at the posed
+  sub-problem. The three attack movements are numbered, never named,
+  deliberately: ATTACK-II and ATTACK-III are continuations of the attack under
+  inheritance, not review steps — verification is each movement's floor, never
+  its ceiling. (Records written before this naming call ATTACK-II "CONVERGE" and
+  ATTACK-III "RESOLVE"; historical records keep the names they were written
+  under.)
+
+- `04-ATTACK-II` — detached, opus-5 — the attack continued under inheritance:
   claim-complete verification of the attack product at its stated rungs, then
   the remaining distance attacked in full.
-- `05-RESOLVE` — detached, fable-5 — the anchor attack: inherits the assault and
-  the verdicts, verifies what it stands on, and finishes the job.
+
+- `05-ATTACK-III` — detached, fable-5 — the anchor attack: inherits the assault
+  and the verdicts, verifies what it stands on, and finishes the job.
+
 - `06-REVIEW` — attached, fable-5 — the finalizer: the adversarial audit first
   (the central claim, hunted refutation-first), then the wrap-up — filing,
   grade, steer, memory, the fingerprint.
+
 - `07-MANAGE` — attached, fable-5 — subtree census, spawning, steering (required
   unless the node is a leaf).
+
 - `08-COMMIT` — attached, fable-5 — the commit and the gated finish.
 
 Effort is pinned in every fence beside the model, set by the seat: the attack
-seats — the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT, the
-steward's EXECUTE — run `effort: max`, the proven depth for the long detached
-grinds, and every other seat runs `effort: xhigh`. The loop is fixed: no menus,
-no optional steps, no per-node reshaping — a crew node's steps are these nine
-files, and a leaf's are eight. The one structural condition is MANAGE: required
-unless the node is a leaf, decided by structure, never judgment — a node with
-children, or a spawn allowance it may yet use, keeps it; a leaf has nothing to
-manage, and its seed drops that one file. REVIEW is unconditional, and its audit
-movement runs first in every iteration, however small: law compliance is not a
-judgment call.
+seats — the crew's ATTACK-I, ATTACK-II, and ATTACK-III, the scout's EXPERIMENT,
+the steward's EXECUTE — run `effort: max`, the proven depth for the long
+detached grinds, and every other seat runs `effort: xhigh`. The loop is fixed:
+no menus, no optional steps, no per-node reshaping — a crew node's steps are
+these nine files, and a leaf's are eight. The one structural condition is
+MANAGE: required unless the node is a leaf, decided by structure, never judgment
+— a node with children, or a spawn allowance it may yet use, keeps it; a leaf
+has nothing to manage, and its seed drops that one file. REVIEW is
+unconditional, and its audit movement runs first in every iteration, however
+small: law compliance is not a judgment call.
 
 Two cold inheritance passes sit in the attack, and they answer the same charge
-at different depths: CONVERGE verifies every claim of the attack product at its
-stated rungs and then attacks past them — the grind and the extension; RESOLVE
-spot-checks the convergence record, verifies at full depth everything its own
-attack stands on, and finishes — the anchor. The adversarial audit is REVIEW's
-first movement, run attached before anything files: it picks the central claim
-of the iteration's product and hunts the break — the law — its independence
-carried by the two fresh passes upstream, not by a cold session of its own. None
-of these substitutes for another, none repeats another's work, and none earns a
-tier.
+at different depths: ATTACK-II verifies every claim of the attack product at its
+stated rungs and then attacks past them — the grind and the extension;
+ATTACK-III spot-checks the convergence record, verifies at full depth everything
+its own attack stands on, and finishes — the anchor. The adversarial audit is
+REVIEW's first movement, run attached before anything files: it picks the
+central claim of the iteration's product and hunts the break — the law — its
+independence carried by the two fresh passes upstream, not by a cold session of
+its own. None of these substitutes for another, none repeats another's work, and
+none earns a tier.
 
-ATTACK, CONVERGE, and RESOLVE carry one charge in three seats: solve the problem
-in full. The names differ so an operator can read the loop at a glance; the
-difference in the work is inheritance — ATTACK opens cold on the pose, CONVERGE
-inherits the assault and must verify every claim before standing on it, RESOLVE
-inherits both and anchors the finish — the filing pen is REVIEW's. None of the
-three is a janitor for the one before it.
+ATTACK-I, ATTACK-II, and ATTACK-III carry one charge in three seats: solve the
+problem in full. The names differ so an operator can read the loop at a glance;
+the difference in the work is inheritance — ATTACK-I opens cold on the pose,
+ATTACK-II inherits the assault and must verify every claim before standing on
+it, ATTACK-III inherits both and anchors the finish — the filing pen is
+REVIEW's. None of the three is a janitor for the one before it.
 
 The fixed order carries one filing consequence, and the rule rides with it: the
 filing seat (REVIEW) runs before the subtree-intake seat (MANAGE), so a filing
@@ -153,7 +166,7 @@ re-write its cache prefix across the gaps), plus four detached line items priced
 individually against the posed attack. PLAN prices magnitudes, never shapes. The
 same constancy prices children: a crew child's `--max-cost` is a whole number of
 fully priced iterations plus wind-down and reserve — a crew that can die between
-ATTACK and CONVERGE wasted the attack.
+ATTACK-I and ATTACK-II wasted the attack.
 
 ## The attack invariant
 
@@ -164,7 +177,7 @@ problem this iteration is designing children from memory. The doctrine already
 holds this for door nodes — "door parents still solve their own door: ... the
 door's mathematics remains the parent's own primary work every iteration"
 (`helm/doctrine.md`, Doors and graves) — and the fixed loop holds it
-universally. ATTACK scales rather than omits: a heavy-MANAGE iteration attacks
+universally. ATTACK-I scales rather than omits: a heavy-MANAGE iteration attacks
 lightly, but a crew never ships an iteration with zero object-level contact —
 PLAN poses the iteration's attack sharply, never excuses one. Delegation
 suspends nothing: children in flight are the one wait-shaped state the loop
@@ -199,14 +212,14 @@ tier 0, never a promotion, upward label change, or door-status change; and the
 filing carries the marker `[EXITED AFTER <LAST_COMPLETED_STEP>]` in three places
 — the filing commit's message, the terminal handoff radio naming the filing and
 the commit that carries it, and an owed-audit item on the claim's roadmap
-(`[ ] parent audit owed — wind-down filing [EXITED AFTER RESOLVE]`). The marker
-states the cut and the fixed step order derives what is missing from it. The
-parent's next audit-bearing pass books the verdict and clears the roadmap item
-(clearing removes the marker line — a checked box still greps), or reverts the
-filing — and a live roadmap carrying `[EXITED AFTER` is the sweepable definition
-of an outstanding wind-down debt: campaign checkpoints track every hit to its
-parent's next audit-bearing pass, and close-out gates pass only when none
-remain.
+(`[ ] parent audit owed — wind-down filing [EXITED AFTER ATTACK-III]`). The
+marker states the cut and the fixed step order derives what is missing from it.
+The parent's next audit-bearing pass books the verdict and clears the roadmap
+item (clearing removes the marker line — a checked box still greps), or reverts
+the filing — and a live roadmap carrying `[EXITED AFTER` is the sweepable
+definition of an outstanding wind-down debt: campaign checkpoints track every
+hit to its parent's next audit-bearing pass, and close-out gates pass only when
+none remain.
 
 Every attack swings at its node's own altitude — the altitude law. Altitude is
 the structural level of the problem the node owns: the root attacks the whole
@@ -247,8 +260,8 @@ depth they live — its whole product is spawn material for the consumer's triag
 — and a steward owns a task, never a problem; neither holds an altitude.
 
 Proportionality is the same discipline read downstream, not its repeal: effort
-at ATTACK is always full; after it, VERIFICATION spend follows the product.
-CONVERGE and RESOLVE scale their verifying with what there is to verify, and
+at ATTACK-I is always full; after it, VERIFICATION spend follows the product.
+ATTACK-II and ATTACK-III scale their verifying with what there is to verify, and
 REVIEW its judging with what there is to judge — a clean win is confirmed and
 closed, never re-derived and decorated — and padding is banned in both
 directions: neither a rubber stamp nor a re-derivation of what held. What
@@ -338,7 +351,7 @@ doubt that the seat was designed with. No crew member is a tool.
 
 ## The scout contrast
 
-The scout's REVIEW is the contrast case to the crew's CONVERGE: CONVERGE
+The scout's REVIEW is the contrast case to the crew's ATTACK-II: ATTACK-II
 re-litigates everything by design; the scout's REVIEW is a grading step, not a
 second prosecution. It grades EXPERIMENT's output on the merits — what the lead
 is worth to the parent — and never re-litigates the experiment by default; a

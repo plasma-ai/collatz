@@ -1,9 +1,9 @@
 ---
-name: nodes/crew/crew__03_attack
+name: nodes/crew/crew__03_attack_i
 desc: |
   The detached attack step of the crew loop — one full-force, checkable
   attempt at the sub-problem the iteration's plan poses, every work
-  product left on disk for CONVERGE to verify, pinned agent: codex /
+  product left on disk for ATTACK-II to verify, pinned agent: codex /
   gpt-5.6-sol under the campaign math instructions.
 tags: []
 sources: []
@@ -11,15 +11,15 @@ created: 2026-07-24T22:46:06Z
 updated: 2026-07-24T22:46:06Z
 ---
 
-# nodes/crew/crew__03_attack
+# nodes/crew/crew__03_attack_i
 
-Fourth step of the crew loop, deployed as `03-ATTACK.md`: it runs after 02-PLAN
-poses the iteration's sub-problem and before 04-CONVERGE independently verifies
-its product, with `detached: true` — a long solo run against a brief that is
-complete at dispatch. It is pinned `agent: codex`, `model: gpt-5.6-sol`; the pin
-is fixed per [[nodes/steps|steps]]. The seat runs under the campaign math
-instructions ([[nodes/codex_math_instructions|codex_math_instructions]]) that
-govern claim discipline, staged as the session's system layer per
+Fourth step of the crew loop, deployed as `03-ATTACK-I.md`: it runs after
+02-PLAN poses the iteration's sub-problem and before 04-ATTACK-II independently
+verifies its product, with `detached: true` — a long solo run against a brief
+that is complete at dispatch. It is pinned `agent: codex`, `model: gpt-5.6-sol`;
+the pin is fixed per [[nodes/steps|steps]]. The seat runs under the campaign
+math instructions ([[nodes/codex_math_instructions|codex_math_instructions]])
+that govern claim discipline, staged as the session's system layer per
 [[nodes/node_types|node_types]]; the preflight below is misconfiguration defense
 — a session serving this seat without the math layer fails loud rather than
 attacking on a stock persona. The fenced step block below is the deployable step
@@ -70,8 +70,8 @@ stamp, and stop -- a loud no-op beats silent stock output. The step's specifics:
   iterations. Before writing anything, clear the previous run's leftovers out
   of it (archive anything worth keeping under `$NODE_DIR/tmp/attack/prev/`) and
   begin this run's `SUMMARY.md` fresh, opening with the current `$ITER_REF` on
-  its first line -- the stamp CONVERGE reads to tell this run's ledger from a
-  stale one; CONVERGE must never verify a stale artifact as this run's
+  its first line -- the stamp ATTACK-II reads to tell this run's ledger from a
+  stale one; ATTACK-II must never verify a stale artifact as this run's
   evidence. A leftover `SUMMARY.md` that already carries the current
   `$ITER_REF` is a dead predecessor's partial from this same iteration, never
   your head start: archive it under `prev/` the same way -- never delete it --
@@ -117,8 +117,8 @@ stamp, and stop -- a loud no-op beats silent stock output. The step's specifics:
   label and its explicit support; every computation is runnable code you
   execute HERE, with its artifacts -- scripts, inputs, outputs, logs -- and the
   exact re-run command preserved on disk. Remembered results are citations, not
-  checks. CONVERGE verifies you by reading and re-running, never by archaeology
-  -- a claim whose support you cannot point CONVERGE at on disk is unsupported.
+  checks. ATTACK-II verifies you by reading and re-running, never by archaeology
+  -- a claim whose support you cannot point ATTACK-II at on disk is unsupported.
   A driver you produce takes its output destination as an argument, defaulting
   beside itself, so a verifier can re-run it without writing into your
   artifacts as you left them.
@@ -134,7 +134,7 @@ stamp, and stop -- a loud no-op beats silent stock output. The step's specifics:
   you did not just run.
 - **Everything to scratch; flush the ledger early.** Write ALL work products --
   arguments, code, data, partial attempts, the obstruction log -- under
-  `$NODE_DIR/tmp/attack/`; CONVERGE and RESOLVE verify and extend from these
+  `$NODE_DIR/tmp/attack/`; ATTACK-II and ATTACK-III verify and extend from these
   artifacts, and REVIEW promotes what survives into tracked paths -- the wall
   between scratch and corpus is REVIEW's to open, never yours. Create the
   summary at `$NODE_DIR/tmp/attack/SUMMARY.md` as soon as you have a first

@@ -277,9 +277,9 @@ contract is that the report carries them, since the grader reads the report.
 
 A pass earns tier only when run by a named isolated vehicle — a spawned verify
 child under this charter, or an operator-run verification workflow — never a
-step of the author's own loop (an in-loop CONVERGE or RESOLVE, or the steward's
-own AUDIT), whatever the model split. The tier assertion names the vehicle; an
-assertion whose named pass is a loop step is invalid on sight.
+step of the author's own loop (an in-loop ATTACK-II or ATTACK-III, or the
+steward's own AUDIT), whatever the model split. The tier assertion names the
+vehicle; an assertion whose named pass is a loop step is invalid on sight.
 
 ## Audit checklist — the canonical failure modes
 

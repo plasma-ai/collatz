@@ -84,12 +84,12 @@ boundary-artifact discipline, and the fixed-loop doctrine are all
   [[nodes/crew/crew__01_sync|crew__01_sync]]
 - `02-PLAN.md` — claude / claude-fable-5 —
   [[nodes/crew/crew__02_plan|crew__02_plan]]
-- `03-ATTACK.md` — codex / gpt-5.6-sol, `detached: true` —
-  [[nodes/crew/crew__03_attack|crew__03_attack]]
-- `04-CONVERGE.md` — claude / claude-opus-5, `detached: true` —
-  [[nodes/crew/crew__04_converge|crew__04_converge]]
-- `05-RESOLVE.md` — claude / claude-fable-5, `detached: true` —
-  [[nodes/crew/crew__05_resolve|crew__05_resolve]]
+- `03-ATTACK-I.md` — codex / gpt-5.6-sol, `detached: true` —
+  [[nodes/crew/crew__03_attack_i|crew__03_attack]]
+- `04-ATTACK-II.md` — claude / claude-opus-5, `detached: true` —
+  [[nodes/crew/crew__04_attack_ii|crew__04_attack_ii]]
+- `05-ATTACK-III.md` — claude / claude-fable-5, `detached: true` —
+  [[nodes/crew/crew__05_attack_iii|crew__05_attack_iii]]
 - `06-REVIEW.md` — claude / claude-fable-5 —
   [[nodes/crew/crew__06_review|crew__06_review]]
 - `07-MANAGE.md` — claude / claude-fable-5, required unless leaf —
@@ -99,8 +99,8 @@ boundary-artifact discipline, and the fixed-loop doctrine are all
 
 The agent pin rides the model — codex for gpt-5.6-sol, claude for fable-5 and
 opus-5 — and the deployed step file carries both pins explicit, per Caps and
-inheritance below. The attack-chain triple is a roster invariant: ATTACK runs
-gpt-5.6-sol, CONVERGE runs claude-opus-5, and RESOLVE runs claude-fable-5 —
+inheritance below. The attack-chain triple is a roster invariant: ATTACK-I runs
+gpt-5.6-sol, ATTACK-II runs claude-opus-5, and ATTACK-III runs claude-fable-5 —
 exactly, at every crew node, at every depth. A deployed step whose
 `agent:`/`model:` frontmatter differs from its canonical fence is a defective
 seed (re-seed before start or kill-and-respawn, never patch in place), and a
@@ -157,7 +157,7 @@ Tier-0 language throughout.
 
 The scout's `05-REVIEW` is lead-grading: it grades EXPERIMENT's output on the
 merits and never re-litigates it by default ([[nodes/steps|steps]] carries the
-contrast with the crew CONVERGE). PREPARE runs detached on fable-5 under the
+contrast with the crew ATTACK-II). PREPARE runs detached on fable-5 under the
 same design and boundary-artifact discipline as the crew's PREPARE. Fan-out
 mechanics — the orchestrator's and every `agent()` call's model pins and the
 verify-it-actually-ran checks — are the SURVEY page's own binding text, not
@@ -318,8 +318,8 @@ child's recorded step rows — read via `fractal node activity`, never the raw d
 
 ### Codex instructions staging
 
-Every step gpt-5.6-sol crews — the crew ATTACK, the scout's EXPERIMENT, and the
-steward's EXECUTE — runs under the campaign math instructions, not the stock
+Every step gpt-5.6-sol crews — the crew ATTACK-I, the scout's EXPERIMENT, and
+the steward's EXECUTE — runs under the campaign math instructions, not the stock
 codex persona. The node's codex config dir (`.codex/`) carries `math_prompt.md`,
 byte-identical to the bytes extracted from the
 [[nodes/codex_math_instructions|codex_math_instructions]] fence, staged beside

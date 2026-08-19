@@ -109,7 +109,7 @@ never ride implicitly:
 - **`--step-timeout` on every init** -- one wedged invocation otherwise stalls
   the child's loop forever while its subtree spends unmanaged. The timeout is
   hang defense, never a pace-setter: an attack-seat timeout (the detached
-  ATTACK, CONVERGE, and RESOLVE; a scout's EXPERIMENT; a steward's EXECUTE) is
+  ATTACK-I, ATTACK-II, and ATTACK-III; a scout's EXPERIMENT; a steward's EXECUTE) is
   NEVER under 30m -- long uninterrupted attack turns are where breakthroughs
   happen. Managers run ~2h; start a fresh leaf at ~1h and lengthen its max
   toward ~2h as it demonstrates discretion at choosing long vs short work.
@@ -158,8 +158,8 @@ iteration:
 1. `steps/` holds exactly the intended profile, and EVERY step file carries
    explicit `agent:` and `model:` frontmatter -- open the files and look. On
    crew children the attack-chain triple reads exactly `codex`/`gpt-5.6-sol`
-   (ATTACK), `claude`/`claude-opus-5` (CONVERGE), `claude`/`claude-fable-5`
-   (RESOLVE); any other reading is a defective seed. The child's compact seed
+   (ATTACK-I), `claude`/`claude-opus-5` (ATTACK-II), `claude`/`claude-fable-5`
+   (ATTACK-III); any other reading is a defective seed. The child's compact seed
    block byte-compares equal to the parent's own block -- the definitive
    fidelity check behind node_authoring's three greps (sentinel heading,
    masthead first line, Kafka opener). On any freshly extracted seed (a
@@ -170,7 +170,7 @@ iteration:
    lawful divergence is the filled slot lines, so read the diff and confirm it
    is exactly the fills.
 2. Codex wiring, on codex-backed children -- every child has one: crew
-   children's ATTACK, the scout's EXPERIMENT, and every steward's EXECUTE
+   children's ATTACK-I, the scout's EXPERIMENT, and every steward's EXECUTE
    all pin `agent: codex`: the child's `.codex/math_prompt.md` exists and
    is byte-identical to the codex_math_instructions fence (extract per
    `node_types.md`, then `cmp`), and its `config.toml` carries

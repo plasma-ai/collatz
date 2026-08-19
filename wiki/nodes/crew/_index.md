@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T22:46:06Z
-updated: 2026-07-28T06:58:32Z
+updated: 2026-08-19T01:15:38Z
 ---
 
 # nodes/crew
@@ -32,27 +32,27 @@ replacement.
 it spot-checks PREPARE's deltas brief and settles parked conflicts, frames the
 iteration's attack pose lens-first, reconciles foundation ledger rows live,
 decomposes aloud, prices the fixed loop's two ledgers, and writes the delegation
-contract ATTACK runs on cold.
+contract ATTACK-I runs on cold.
 
-[[nodes/crew/crew__03_attack|crew__03_attack]]: The detached attack step of the
-crew loop — one full-force, checkable attempt at the sub-problem the iteration's
-plan poses, every work product left on disk for CONVERGE to verify, pinned
-agent: codex / gpt-5.6-sol under the campaign math instructions.
+[[nodes/crew/crew__03_attack_i|crew__03_attack_i]]: The detached attack step of
+the crew loop — one full-force, checkable attempt at the sub-problem the
+iteration's plan poses, every work product left on disk for ATTACK-II to verify,
+pinned agent: codex / gpt-5.6-sol under the campaign math instructions.
 
-[[nodes/crew/crew__04_converge|crew__04_converge]]: The detached convergence
-step of the crew loop — an attack step that inherits ATTACK's assault: it
+[[nodes/crew/crew__04_attack_ii|crew__04_attack_ii]]: The detached convergence
+step of the crew loop — an attack step that inherits ATTACK-I's assault: it
 verifies every inherited claim at its stated rung before standing on it (one
 verdict per claim, every computation re-run, every argument walked), then
 attacks the remaining distance itself, flags breakthroughs loud, stages
 corpus-shaped drafts for the filing seat, and leaves the convergence record that
 carries its verdicts across the step boundary.
 
-[[nodes/crew/crew__05_resolve|crew__05_resolve]]: The detached resolve step of
-the crew loop — the attack's anchor leg: it inherits ATTACK's assault and
-CONVERGE's verdicts, verifies everything it stands on at its recorded rung, then
-attacks to finish the objective, flags breakthroughs loud, stages corpus-shaped
-drafts for REVIEW, and leaves the resolution record that carries its claims
-across the step boundary.
+[[nodes/crew/crew__05_attack_iii|crew__05_attack_iii]]: The detached resolve
+step of the crew loop — the attack's anchor leg: it inherits ATTACK-I's assault
+and ATTACK-II's verdicts, verifies everything it stands on at its recorded rung,
+then attacks to finish the objective, flags breakthroughs loud, stages
+corpus-shaped drafts for REVIEW, and leaves the resolution record that carries
+its claims across the step boundary.
 
 [[nodes/crew/crew__06_review|crew__06_review]]: The attached review step of the
 crew loop, unconditional in every iteration — the seat that finalizes the state
@@ -79,8 +79,8 @@ is verbatim extraction per [[nodes/node_types|node_types]]; everything outside a
 fence is documentation.
 
 The loop is fixed, under the doctrine in [[nodes/steps|steps]]: 00-PREPARE,
-01-SYNC, and 02-PLAN open every iteration; 03-ATTACK, 04-CONVERGE, and
-05-RESOLVE carry the mathematics — the full-force attempt, the claim-complete
+01-SYNC, and 02-PLAN open every iteration; 03-ATTACK-I, 04-ATTACK-II, and
+05-ATTACK-III carry the mathematics — the full-force attempt, the claim-complete
 verification at stated rungs, and the anchor attack that finishes on the
 verified ground; 06-REVIEW, 07-MANAGE, and 08-COMMIT close it, REVIEW finalizing
 the state of the work: the adversarial audit first, then the filing, the grade,
@@ -95,8 +95,8 @@ law compliance is never a judgment call.
 
 Every attached seat (SYNC, PLAN, REVIEW, MANAGE, COMMIT) runs fable-5 at xhigh —
 one cached thread; every detached seat runs fresh (PREPARE on fable-5 at xhigh;
-the attack trio at max — ATTACK on gpt-5.6-sol, CONVERGE on opus-5, RESOLVE on
-fable-5). The pins are fixed per [[nodes/steps|steps]]: pin changes are canon
-revisions, made between campaigns from the accomplishments ledger, never mid-run
-— and every crew member's step is taken seriously and used to the maximum,
-whichever model produced it.
+the attack trio at max — ATTACK-I on gpt-5.6-sol, ATTACK-II on opus-5,
+ATTACK-III on fable-5). The pins are fixed per [[nodes/steps|steps]]: pin
+changes are canon revisions, made between campaigns from the accomplishments
+ledger, never mid-run — and every crew member's step is taken seriously and used
+to the maximum, whichever model produced it.

@@ -16,7 +16,7 @@ updated: 2026-07-25T01:15:33Z
 # nodes/crew/crew__06_review
 
 Seventh step of the crew loop, deployed as `06-REVIEW.md`, after the detached
-RESOLVE and before MANAGE; it runs attached on `agent: claude`,
+ATTACK-III and before MANAGE; it runs attached on `agent: claude`,
 `model: claude-fable-5` — the finalizing seat lives in the cached thread that
 already holds the plan. The iteration reaches it as raw product and leaves it
 settled, in two movements whose order is fixed: the adversarial audit first —
@@ -53,7 +53,7 @@ graded, steered, folded into memory, fingerprinted for the finish gate. Two
 movements, fixed order -- the adversarial audit, then the wrap-up -- the order
 is the guard: the thread that posed the plan audits its outcome, so the verdict
 lands before any filing it could flatter; independence is the two detached
-fresh-context passes upstream. No second verification pass (CONVERGE and RESOLVE
+fresh-context passes upstream. No second verification pass (ATTACK-II and ATTACK-III
 ran it), no spawn/kill/merge (MANAGE's), no commit (COMMIT's).
 
 **Stamps before belief -- establish the subject.** Scratch survives between
@@ -63,7 +63,7 @@ iterations, so check all three records yourself:
 its first line -- a record vouching for another is not a check, and file age
 cannot make the call. The model stamps beneath CONVERGENCE.md's and
 RESOLUTION.md's first lines must match the deployed
-`$NODE_DIR/steps/04-CONVERGE.md` / `05-RESOLVE.md` `model:` pins -- the pin,
+`$NODE_DIR/steps/04-ATTACK-II.md` / `05-ATTACK-III.md` `model:` pins -- the pin,
 never a recollection. A missing, stale, or wrong-model record FAILS: its
 `promote/` drafts leave the audit subject and promote nowhere -- an unverified
 claim never moves. Whatever subset fails, the step never stops: both movements
@@ -114,7 +114,7 @@ gate reads it as stale: a death mid-wrap-up still leaves the verdict on record.
 
 **Movement two -- wrap up: the verdict binds the filing.** First record each
 record failure as this iteration's failed approach, naming whose stamp broke --
-ATTACK's, CONVERGE's, or RESOLVE's. Then spot-check RESOLUTION.md before filing
+ATTACK-I's, ATTACK-II's, or ATTACK-III's. Then spot-check RESOLUTION.md before filing
 on it -- the pattern PLAN runs on PREPARE's brief at every detached-to-attached
 boundary: pick one verdict, re-run its one computation or walk its one argument
 step, and confirm the artifact says what the record says. The record is the map,

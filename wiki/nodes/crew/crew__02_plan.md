@@ -5,7 +5,7 @@ desc: |
   brief and settles parked conflicts, frames the iteration's attack pose
   lens-first, reconciles foundation ledger rows live, decomposes aloud,
   prices the fixed loop's two ledgers, and writes the delegation
-  contract ATTACK runs on cold.
+  contract ATTACK-I runs on cold.
 tags: []
 sources: []
 created: 2026-07-24T22:46:06Z
@@ -18,7 +18,7 @@ Third step of the crew loop, deployed as `02-PLAN.md`. It runs attached on the
 attached thread, pinned `agent: claude`, `model: claude-fable-5` — the seat
 where the loop's judgment concentrates; the pin is fixed per
 [[nodes/steps|steps]]. It receives the detached 00-PREPARE's deltas brief and
-runs immediately before the detached 03-ATTACK, which reads this iteration's
+runs immediately before the detached 03-ATTACK-I, which reads this iteration's
 plan files in `$PLANS_DIR` cold (the files headed with the current `$ITER_REF`)
 — so this step must leave a posed attack problem among them, every iteration.
 The step is lens-first by design: a hedged pose buys a hedged attack and an
@@ -52,7 +52,7 @@ be uncommitted changes (`git diff`, `git status`), or the last commit may be a
 backstop save -- check `git log -1` for a `(failed on <step>)` label, whose body
 names the failure and the steps that never ran. Adopt an existing plan and
 continue partial work rather than starting fresh -- but still go through every
-remaining step in order (don't skip CONVERGE or RESOLVE because a plan already
+remaining step in order (don't skip ATTACK-II or ATTACK-III because a plan already
 exists). After a backstop save, treat `$NODE_DIR/tmp/` scratch as stale until
 you regenerate it -- leftover artifacts there can impersonate completed work: an
 attack summary from an aborted run is the loudest impersonator of all, and a
@@ -115,7 +115,7 @@ this iteration attacks, the transfer identity it rides, and the sign-site it
 prices -- exactly where the +1 enters the instrument's pinch
 (`wiki/approach_vetting.md`, the lens: the vocabulary, and the live transfer
 identities named by their carrying claims). An instrument that cannot say
-where the +1 enters its pinch is pre-killed: spend no ATTACK on it -- record
+where the +1 enters its pinch is pre-killed: spend no ATTACK-I on it -- record
 the pre-kill and its reason in the plan, and reframe until the sign-site is
 explicit or pose a different sub-problem. A hedged lens ("attack the cycle
 structure generally") buys a hedged attack and an unverifiable claim; force it
@@ -208,11 +208,11 @@ landing wins and MANAGE winds the losers down). For complex goals, plan as a
 manager -- a plan that spawns contains the actual spawn commands, not deferred
 TODOs, and every command carries its explicit `--max-cost` priced from your
 remaining budget (for a crew child, a whole number of fully priced fixed-loop
-iterations plus wind-down and reserve -- a crew that can die between ATTACK and
-CONVERGE wasted the attack), its step profile, and its `--step-timeout`
+iterations plus wind-down and reserve -- a crew that can die between ATTACK-I and
+ATTACK-II wasted the attack), its step profile, and its `--step-timeout`
 (attack-seat timeouts never under 30m; size longer -- up to ~2h -- for
 demonstrated discretion, per MANAGE's sizing law); nothing rides a default.
-MANAGE executes the spawns. There is no plan without a pose: 03-ATTACK runs
+MANAGE executes the spawns. There is no plan without a pose: 03-ATTACK-I runs
 unconditionally and reads the plan cold, so every plan, however
 management-heavy, carries an explicit attack pose -- on a heavy-MANAGE iteration
 the pose is smaller, never absent -- and smaller means a tighter question at the
@@ -234,13 +234,13 @@ The `fractal` skill documents mechanics, configuration, and guardrails.
 Own-thread burn bills against the iteration cap when one is configured, and
 against your remaining budget when none is (see Context for both): each attached
 step (SYNC, PLAN, REVIEW, MANAGE unless leaf, COMMIT) bills one agent
-invocation, and each detached step (PREPARE, ATTACK, CONVERGE, RESOLVE) is its
+invocation, and each detached step (PREPARE, ATTACK-I, ATTACK-II, ATTACK-III) is its
 own line item. The loop is fixed, so the line items are the same every
-iteration; what the plan prices is their magnitude: size the CONVERGE and
-RESOLVE lines to what ATTACK is posed to produce -- a confirm-and-close
+iteration; what the plan prices is their magnitude: size the ATTACK-II and
+ATTACK-III lines to what ATTACK-I is posed to produce -- a confirm-and-close
 iteration is priced as one -- so padding shows up as a divergence between the
 priced line and the recorded spend row, banned in both directions -- and
-padding means decoration and re-derivation, never depth: a CONVERGE or RESOLVE
+padding means decoration and re-derivation, never depth: a ATTACK-II or ATTACK-III
 that overran its line carrying the problem further spent per the attack
 charge; record that divergence as calibration for the next plan's pricing,
 never as a defect. Spawns and scout tranches bill against your remaining budget,
@@ -251,21 +251,21 @@ per `wiki/nodes/scout/` -- leaves carry none), its tranche as a whole number
 of fully priced scout iterations (fan-out + weave + EXPERIMENT + REVIEW +
 COMMIT each -- a scout that can die between fan-out and grading is mispriced).
 Price codex-capped line items expecting soft-cap overshoot (~+17%,
-proportionally worse on small caps): a light iteration's ATTACK gets a modest
+proportionally worse on small caps): a light iteration's ATTACK-I gets a modest
 floor cap, never a fantasy-small one. If the line items exceed their ledger,
 trim the attack's scope, never the checks -- narrow the target, never the aim.
 
 **Delegate the attack; plan the continuation.** The iteration's full-force
-attempt belongs to the crew member seated at ATTACK: write the posed problem
-into the plan precisely enough that ATTACK can run on it cold -- statement,
+attempt belongs to the crew member seated at ATTACK-I: write the posed problem
+into the plan precisely enough that ATTACK-I can run on it cold -- statement,
 fences, done-condition, the published result to beat when the survey found one,
 and where the relevant prior artifacts live -- and name the tracked homes the
 surviving product should land in: routing guidance for REVIEW, never authority
-for ATTACK, which writes scratch only. Then plan the continuation: what
-CONVERGE verifies (which computations get re-run, which arguments get walked at
+for ATTACK-I, which writes scratch only. Then plan the continuation: what
+ATTACK-II verifies (which computations get re-run, which arguments get walked at
 their stated labels), what REVIEW promotes only if it survives, and what this
 node settles regardless of the attack's fate -- and state the expected weight
-of the attack's product, so CONVERGE and RESOLVE size their verification in
+of the attack's product, so ATTACK-II and ATTACK-III size their verification in
 proportion to it -- their attack legs spend to the distance left to the
 done-condition, never to the product's weight. A plan that only poses the
 attack has no continuation and is not a plan. And the continuation names its
@@ -281,7 +281,7 @@ plan file with `fractal plan init --name=<short_descriptive_name>` (snake_case)
 -- it seeds the file with a `# $ITER_REF <title>` heading ($ITER_REF is this
 iteration's run.iter reference; pass `--title` to set the title) and prints the
 path -- then write the plan below the heading. Use a separate
-`fractal plan init` per concern when the work splits cleanly -- ATTACK reads ALL
+`fractal plan init` per concern when the work splits cleanly -- ATTACK-I reads ALL
 of this iteration's plan files cold (the ones headed with the current
 `$ITER_REF`; `fractal plan list` names them), so exactly one of them must carry
 the attack pose: never two posing rival attacks, and never none.

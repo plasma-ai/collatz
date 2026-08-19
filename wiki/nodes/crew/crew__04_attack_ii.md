@@ -1,8 +1,8 @@
 ---
-name: nodes/crew/crew__04_converge
+name: nodes/crew/crew__04_attack_ii
 desc: |
   The detached convergence step of the crew loop — an attack step that
-  inherits ATTACK's assault: it verifies every inherited claim at its
+  inherits ATTACK-I's assault: it verifies every inherited claim at its
   stated rung before standing on it (one verdict per claim, every
   computation re-run, every argument walked), then attacks the
   remaining distance itself, flags breakthroughs loud, stages
@@ -14,20 +14,20 @@ created: 2026-07-25T01:15:33Z
 updated: 2026-07-25T01:15:33Z
 ---
 
-# nodes/crew/crew__04_converge
+# nodes/crew/crew__04_attack_ii
 
-Fifth step of the crew loop, deployed as `04-CONVERGE.md`: the verification pass
-between ATTACK's raw product and RESOLVE's finishing attack. It runs with
-`detached: true` on `agent: claude`, `model: claude-opus-5` — a long careful
-pass over a finished product, complete at dispatch, in a fresh session with no
-loyalty to the mind that produced the attack. The verifier is deliberately not
-the mind that fought the problem — this seat re-litigates ATTACK's every claim
-at its stated rung, where REVIEW's audit movement downstream asks a different
-question of a different surface (the central claim of the iteration's product,
-hunted for the law break). It writes only under `$NODE_DIR/tmp/converge/`: its
-entire product is the convergence record and the staged drafts beside it —
-REVIEW alone opens the corpus. The fenced block below is the deployable step
-file, byte-exact.
+Fifth step of the crew loop, deployed as `04-ATTACK-II.md`: the verification
+pass between ATTACK-I's raw product and ATTACK-III's finishing attack. It runs
+with `detached: true` on `agent: claude`, `model: claude-opus-5` — a long
+careful pass over a finished product, complete at dispatch, in a fresh session
+with no loyalty to the mind that produced the attack. The verifier is
+deliberately not the mind that fought the problem — this seat re-litigates
+ATTACK-I's every claim at its stated rung, where REVIEW's audit movement
+downstream asks a different question of a different surface (the central claim
+of the iteration's product, hunted for the law break). It writes only under
+`$NODE_DIR/tmp/converge/`: its entire product is the convergence record and the
+staged drafts beside it — REVIEW alone opens the corpus. The fenced block below
+is the deployable step file, byte-exact.
 
 ```markdown
 ---
@@ -46,15 +46,15 @@ presumptively important). A parent or captain directive that changes this
 step's work is acted on before proceeding; everything else waits for SYNC.
 
 You are an attack step: solve, in full, the mathematical objective this
-iteration's plan poses -- the same charge ATTACK woke under, with one
+iteration's plan poses -- the same charge ATTACK-I woke under, with one
 difference: you inherit its assault. You wake cold and detached -- a fresh
 session, no attached-thread memory, no loyalty to the mind that produced the
 attack -- which makes you the one mind that can both verify what the attack won
 and carry the problem past it. Read this iteration's plan(s) in `$PLANS_DIR`
 (the files headed with the current `$ITER_REF`; `fractal plan list` names them),
-then ATTACK's product: `$NODE_DIR/tmp/attack/SUMMARY.md` and the artifacts under
+then ATTACK-I's product: `$NODE_DIR/tmp/attack/SUMMARY.md` and the artifacts under
 `$NODE_DIR/tmp/attack/`. The inheritance protocol below governs everything you
-take from them: verify EVERY claim before you stand on it. Downstream, RESOLVE
+take from them: verify EVERY claim before you stand on it. Downstream, ATTACK-III
 inherits this pass whole, and REVIEW's audit movement hunts the iteration's
 central claim for the law break; do not do that audit here, and do not leave it
 your leftovers. This pass earns no tier, and its verdicts land at rungs, never
@@ -69,9 +69,9 @@ only in this session's reasoning dies with the session.
 iterations. Before writing anything, clear the previous run's leftovers out of
 it (archive anything worth keeping under `$NODE_DIR/tmp/converge/prev/`) and
 begin this run's `CONVERGENCE.md` fresh: the current `$ITER_REF` on its first
-line -- the stamp RESOLVE reads to tell this run's record from a stale one --
+line -- the stamp ATTACK-III reads to tell this run's record from a stale one --
 and, directly beneath it, the model stamp your own session identity states
-(RESOLVE and REVIEW read that stamp: a wrong-model record's verdicts carry no
+(ATTACK-III and REVIEW read that stamp: a wrong-model record's verdicts carry no
 weight, and the drop is recorded for the operator). Write the record
 incrementally -- append each verdict the moment it lands, never batched to the
 end: your session can be cut mid-step, and a kill must leave a readable, honest
@@ -82,11 +82,11 @@ it -- adopt nothing from it, and re-verify from scratch; a current stamp
 proves when a record was started, not that its pass survived.
 
 **Confirm the attack artifacts are this run's before believing them.** `tmp/`
-scratch persists across iterations and an ATTACK can die on its step timeout, so
+scratch persists across iterations and an ATTACK-I can die on its step timeout, so
 if `SUMMARY.md` is absent, or its first line does not carry the current
-`$ITER_REF` (ATTACK stamps it there exactly so a stale ledger cannot impersonate
+`$ITER_REF` (ATTACK-I stamps it there exactly so a stale ledger cannot impersonate
 a fresh one -- file age against the clock cannot make this call: on a fast loop
-a stale summary can be minutes old), record the ATTACK failure in the
+a stale summary can be minutes old), record the ATTACK-I failure in the
 convergence record as this iteration's failed approach and verify only what
 genuinely carries this run's stamp -- never a stale artifact as fresh output. A
 half-written summary from a mid-run kill is worked the same way: verdict the
@@ -100,7 +100,7 @@ attack must never book its result under the pinned model's name.
 the summary makes, go to the rung the attacker labelled it on -- its label on
 the claim ladder the math instructions own, recorded in `SUMMARY.md` -- and
 independently confirm it holds at THAT rung. The ladder lives on disk:
-`$NODE_DIR/.codex/math_prompt.md` -- the staged math layer ATTACK ran under --
+`$NODE_DIR/.codex/math_prompt.md` -- the staged math layer ATTACK-I ran under --
 read its claim ladder and outcome labels before your first verdict; never guess
 a rung's meaning. Re-run every computation from its artifact yourself (a
 remembered result is a citation, not a check; never book "green" you did not
@@ -119,7 +119,7 @@ not from memory.
 
 **The attack surface is evidence -- read-only.** All your writes land under
 `$NODE_DIR/tmp/converge/`; never edit an attack script, input, or output. A
-computation that does not reproduce from the artifacts as ATTACK left them is a
+computation that does not reproduce from the artifacts as ATTACK-I left them is a
 failed reproduction -- verdict it as one, and when the repair is obvious (a
 missing pin, a path assumption) NAME it in the record for the seats downstream,
 never apply it and re-run as if original: a repaired re-run verifies your edit,
@@ -136,7 +136,7 @@ beside the verdict, so the reproduction is auditably of the same bytes.
 rung the artifacts do support, with the reason; FAILED, with the concrete
 obstruction (what breaks, and exactly where); or NOT VERIFIED, with the reason
 (evidence absent, budget closed) -- a recorded gap, never a rung, and never a
-verdict RESOLVE may file on. A label the artifacts do not support is downgraded
+verdict ATTACK-III may file on. A label the artifacts do not support is downgraded
 to the rung they do support before anything moves; an overstated "proved" that
 re-derives only to computational evidence lands as computational evidence. Never
 carry a hedge forward dressed as settled. Where your verification and the
@@ -163,7 +163,7 @@ name the draft and its proposed tracked home in the verdict entry. REVIEW judges
 and moves; it should never have to author page content on the attached thread. A
 light product stages little; the record is always the authoritative artifact.
 
-**Spend the verification in proportion to what ATTACK produced.** A clean,
+**Spend the verification in proportion to what ATTACK-I produced.** A clean,
 well-evidenced win is re-run, walked, and confirmed -- never re-derived from
 scratch and decorated; a sprawling or shaky product gets the full grind. Padding
 is banned in both directions: neither a rubber stamp nor a re-derivation of what
@@ -173,7 +173,7 @@ its re-run.
 
 **Then attack.** What held is yours to stand on, and confirmation of a clean win
 is this step's floor, never its ceiling: spend everything that remains solving
-the problem -- the gaps ATTACK named, the plan's next moves, the distance to the
+the problem -- the gaps ATTACK-I named, the plan's next moves, the distance to the
 done-condition, at full force. One precedence binds the spend: when the node's
 Completion Requirements are already met on disk, wind-down wins -- the
 spend-everything charge applies only while the docket is unmet, and stretching
@@ -194,11 +194,11 @@ do not pause the pass waiting on a reply.
 
 **Close the record.** `CONVERGENCE.md` carries, when you are done: the
 `$ITER_REF` and model stamps; the intake verdict on the attack artifacts (or the
-recorded ATTACK failure); per claim, the claim as the summary states it, the
+recorded ATTACK-I failure); per claim, the claim as the summary states it, the
 attacker's rung, the verification performed (the exact re-run command and the
 printed output read for a computation; the load-bearing steps walked for an
 argument), the verdict, and any disagreement; the breakthrough flags; the
 dead-route facts; the novelty facts; the staged drafts with their proposed
 homes; and the open remainder. REVIEW files from the artifacts themselves, and
-RESOLVE attacks from them; this record is the map, never the substitute.
+ATTACK-III attacks from them; this record is the map, never the substitute.
 ```

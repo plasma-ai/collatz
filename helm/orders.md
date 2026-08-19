@@ -62,13 +62,13 @@ at the conjecture itself on the sponsor's go, under the crew canon of
     step canons and `wiki/nodes/steps.md`; pin changes are canon revisions, made
     between campaigns from the operator's accomplishments ledger, never mid-run.
     Effort is pinned in every step fence, by seat: `max` on the attack seats —
-    the crew's ATTACK, CONVERGE, and RESOLVE, the scout's EXPERIMENT, the
+    the crew's ATTACK-I, ATTACK-II, and ATTACK-III, the scout's EXPERIMENT, the
     steward's EXECUTE — the campaign-proven depth for the long detached grinds;
     `xhigh` on every other seat.
 08. **Long attack turns.** Open conjectures fall on 90-minute-plus turns:
-    attack-seat step timeouts — the crew's detached ATTACK, CONVERGE, and
-    RESOLVE, the scout's detached EXPERIMENT, the steward's detached EXECUTE —
-    are never set under 30 minutes, and the better a node's demonstrated
+    attack-seat step timeouts — the crew's detached ATTACK-I, ATTACK-II, and
+    ATTACK-III, the scout's detached EXPERIMENT, the steward's detached EXECUTE
+    — are never set under 30 minutes, and the better a node's demonstrated
     discretion at choosing long vs short work, the longer its parent sets its
     max, up to about 2 hours. Tightening toward the 30-minute floor takes truly
     terrible discretion — a node that just times out every step, a retune event
