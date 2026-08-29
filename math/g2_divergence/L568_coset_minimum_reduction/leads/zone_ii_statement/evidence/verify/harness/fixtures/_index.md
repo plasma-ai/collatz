@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/fixtures
-desc: Fixture data for the Zone-II verifier harness: primality_certificates.json, the recursively verified complete-factorization Pocklington certificates for the conductor factors; common.py re-verifies every factorization, prime certificate, congruence, and gcd witness at run time, so the fixture's truth does not depend on its generator.
+desc: 'Fixture data for the Zone-II verifier harness: primality_certificates.json, the recursively verified complete-factorization Pocklington certificates for the conductor factors; common.py re-verifies every factorization, prime certificate, congruence, and gcd witness at run time, so the fixture''s truth does not depend on its generator.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

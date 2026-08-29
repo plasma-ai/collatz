@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L567_deep_funnel_identification/evidence/verify/harness
-desc: The rerunnable attack harness for L567: verify_l567.py, importing no claim code -- it exhausts the L543 depth-mantissa factorization on odd pairs, searches a bounded box for counterexamples to 3^(2k) != |2^A - 3^K|, enumerates <2> and <8> modulo 3^(2k) checking index 3, and byte-compares the arithmetic rider shared by L566 and L567 -- plus the README rerun and negative-control recipe.
+desc: 'The rerunnable attack harness for L567: verify_l567.py, importing no claim code -- it exhausts the L543 depth-mantissa factorization on odd pairs, searches a bounded box for counterexamples to 3^(2k) != |2^A - 3^K|, enumerates <2> and <8> modulo 3^(2k) checking index 3, and byte-compares the arithmetic rider shared by L566 and L567 -- plus the README rerun and negative-control recipe.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

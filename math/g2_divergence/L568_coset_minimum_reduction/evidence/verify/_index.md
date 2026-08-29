@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/evidence/verify
-desc: Independent verification lane for L568: the pooled fresh-context verification report, whose recorded verdict refutes L568 as stated, kept beside harness/ -- the rerunnable identity-attack leg that rechecks the claim's word/coset identities by structurally disjoint arithmetic.
+desc: 'Independent verification lane for L568: the pooled fresh-context verification report, whose recorded verdict refutes L568 as stated, kept beside harness/ -- the rerunnable identity-attack leg that rechecks the claim''s word/coset identities by structurally disjoint arithmetic.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

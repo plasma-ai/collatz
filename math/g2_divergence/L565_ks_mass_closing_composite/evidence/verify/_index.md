@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L565_ks_mass_closing_composite/evidence/verify
-desc: Independent verification lane for L565: the pooled fresh-context verification report, whose recorded verdict refutes L565 as stated, kept beside harness/ -- the rerunnable, structurally disjoint countermodel leg that reproduces the under-support finding.
+desc: 'Independent verification lane for L565: the pooled fresh-context verification report, whose recorded verdict refutes L565 as stated, kept beside harness/ -- the rerunnable, structurally disjoint countermodel leg that reproduces the under-support finding.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

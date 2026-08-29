@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-18T21:41:28Z
+updated: 2026-08-29T01:58:19Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -322,7 +322,7 @@ post-FLOOR laws are word properties, PF-H2-minus of the
 bijection; the depth-1 cocycle is FLOOR-ledger subsumed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual/]]: PF-H2-minus, the post-FLOOR residual — no n, V with Div and H2_V
-and NT and (F) — equivalent to L528 on L683 (tier 2) + L325(e) (tier 1). The
+and NT and (F) — equivalent to L528 on L683 (tier 2) and L325(e). The
 forced package stays OUT of the statement; the out-(i) domination
 fence is one-way; the mantissa/clock bound ties bounded-depth
 ratios to the tame clock, Archimedean stabilization the

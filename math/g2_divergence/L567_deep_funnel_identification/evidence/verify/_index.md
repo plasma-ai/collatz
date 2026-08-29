@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L567_deep_funnel_identification/evidence/verify
-desc: Independent verification lane for L567: the pooled fresh-context verification report, whose recorded verdict refutes L567 as stated, kept beside harness/ -- the rerunnable factorization/rider attack leg built directly from the frozen statements.
+desc: 'Independent verification lane for L567: the pooled fresh-context verification report, whose recorded verdict refutes L567 as stated, kept beside harness/ -- the rerunnable factorization/rider attack leg built directly from the frozen statements.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/verify_lots
-desc: The adopted keeper harnesses from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_lot1.py for the quota-gap certificate leg, independent_lots23.py for the bridge and encoding legs) with their recorded JSON verdicts and run logs; no float enters a verdict.
+desc: 'The adopted keeper harnesses from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_lot1.py for the quota-gap certificate leg, independent_lots23.py for the bridge and encoding legs) with their recorded JSON verdicts and run logs; no float enters a verdict.'
 tags: []
 sources: []
 created: 2026-07-31T22:32:12Z

@@ -1,7 +1,7 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/README
 title: Lot 5 independent windowed-table harness
-desc: Rerun recipe and conventions for the independent windowed-table harness: the frozen-pin extraction, the exact aggregate invocation and its byte-identity gate, the bounded non-gating consistency rider, the exact-arithmetic and structural-disjointness discipline, the forced (3,2) spine-start convention finding, and the three failing mutation inputs.
+desc: 'Rerun recipe and conventions for the independent windowed-table harness: the frozen-pin extraction, the exact aggregate invocation and its byte-identity gate, the bounded non-gating consistency rider, the exact-arithmetic and structural-disjointness discipline, the forced (3,2) spine-start convention finding, and the three failing mutation inputs.'
 tags: []
 sources: []
 created: 2026-07-30T04:42:27Z

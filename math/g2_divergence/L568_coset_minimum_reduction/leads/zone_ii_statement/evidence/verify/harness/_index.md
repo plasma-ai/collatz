@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness
-desc: The runnable verifier-side harness for the Zone-II statement, written from the frozen card's definitions rather than the author's probe code: seven audit legs plus an author-gate attack, driven by run_all.py under bounded_run.py's time budget, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author's exit-gating claim.
+desc: 'The runnable verifier-side harness for the Zone-II statement, written from the frozen card''s definitions rather than the author''s probe code: seven audit legs plus an author-gate attack, driven by run_all.py under bounded_run.py''s time budget, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author''s exit-gating claim.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

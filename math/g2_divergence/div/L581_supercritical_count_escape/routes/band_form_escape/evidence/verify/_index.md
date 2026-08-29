@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/div/L581_supercritical_count_escape/routes/band_form_escape/evidence/verify
-desc: Independent verification lane for the band-form escape route: the proof-audit README and verify_band_form.py, an exact attack leg disjoint from the author probe -- it iterates actual shortcut-Collatz orbits by integer value, shifts the tail origin, recomputes odd returns by the Syracuse valuation primitive, checks the L325(c) tail-factor bridge and the local band assertions, and executes two hypothesis-teeth controls.
+desc: 'Independent verification lane for the band-form escape route: the proof-audit README and verify_band_form.py, an exact attack leg disjoint from the author probe -- it iterates actual shortcut-Collatz orbits by integer value, shifts the tail origin, recomputes odd returns by the Syracuse valuation primitive, checks the L325(c) tail-factor bridge and the local band assertions, and executes two hypothesis-teeth controls.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

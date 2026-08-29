@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L566_carry_four_gap_reduction/evidence/verify/harness
-desc: The rerunnable attack harness for L566: verify_l566.py, importing no author code -- it parses the frozen claim and every load-bearing dependency card, checks the exact four-gap conclusion against its tier-0 cards' own missing-warrant admissions and the four open doors, encloses log2(3) by exact rational atanh series, and re-derives the L544 density comparison; exit 0 reproduces the adverse finding, with a negative-control mutation mode.
+desc: 'The rerunnable attack harness for L566: verify_l566.py, importing no author code -- it parses the frozen claim and every load-bearing dependency card, checks the exact four-gap conclusion against its tier-0 cards'' own missing-warrant admissions and the four open doors, encloses log2(3) by exact rational atanh series, and re-derives the L544 density comparison; exit 0 reproduces the adverse finding, with a negative-control mutation mode.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z

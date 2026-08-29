@@ -1,6 +1,6 @@
 ---
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/demand_set
-title: The corrected demand-set theorem for DE_sel: HR, WR, CP exactly
+title: 'The corrected demand-set theorem for DE_sel: HR, WR, CP exactly'
 desc: |
   Candidate proof awaiting adversarial audit (tier 0). The full
   selector-availability question has an exact three-clause demand set:

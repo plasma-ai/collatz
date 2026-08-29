@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L393_exact_factorization/evidence/verify
-desc: Independent verify lane for L393: the adopted steward harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers.
+desc: 'Independent verify lane for L393: the adopted steward harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers.'
 tags: []
 sources: []
 created: 2026-07-30T15:29:00Z

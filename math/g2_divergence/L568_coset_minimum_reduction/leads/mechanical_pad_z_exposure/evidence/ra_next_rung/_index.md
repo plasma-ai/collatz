@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/evidence/ra_next_rung
-desc: The (R-a) next-rung battery for the mechanical-pad Z-exposure lead, structurally disjoint from both attack legs: indep_cf.py identifies the rung by running the continued fraction of an exact power-comparison interval, indep_z.py rebuilds the Theorem-Z machinery by rotation coding and Beatty brackets, ceiling_law_derived.py derives the per-rung ceiling law as a lemma, and plateau_zero_row.py proves the defect staircase's zero row for every rung; their outputs sit beside them.
+desc: 'The (R-a) next-rung battery for the mechanical-pad Z-exposure lead, structurally disjoint from both attack legs: indep_cf.py identifies the rung by running the continued fraction of an exact power-comparison interval, indep_z.py rebuilds the Theorem-Z machinery by rotation coding and Beatty brackets, ceiling_law_derived.py derives the per-rung ceiling law as a lemma, and plateau_zero_row.py proves the defect staircase''s zero row for every rung; their outputs sit beside them.'
 tags: []
 sources: []
 created: 2026-07-30T04:42:27Z

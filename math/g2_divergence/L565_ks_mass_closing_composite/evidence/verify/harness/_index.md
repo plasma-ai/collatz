@@ -1,6 +1,6 @@
 ---
 name: g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness
-desc: The rerunnable refutation harness for L565: verify_l565.py, structurally disjoint from the author evidence -- it derives the decimal-proxy crossover algebraically, gives exact countermodels to the recorded premises' entailment (slope-to-threshold and infinite-tail), and checks the frozen proof surface's tier-0 financing rows against its own disclaimers -- plus the README rebuild-and-rerun recipe against the frozen git-archive extraction.
+desc: 'The rerunnable refutation harness for L565: verify_l565.py, structurally disjoint from the author evidence -- it derives the decimal-proxy crossover algebraically, gives exact countermodels to the recorded premises'' entailment (slope-to-threshold and infinite-tail), and checks the frozen proof surface''s tier-0 financing rows against its own disclaimers -- plus the README rebuild-and-rerun recipe against the frozen git-archive extraction.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
