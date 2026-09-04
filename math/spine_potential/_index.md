@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-08-05T21:42:20Z
+updated: 2026-09-04T07:07:45Z
 ---
 
 # spine_potential
@@ -241,6 +241,15 @@ G0 and G1 and G2P, quantified over valid readings and every
 enumerated fiber member, with no lift index; per-shell L526/L527/
 L528/L529 iffs componentwise. Conditional, in-statement, on exactly
 the tier-0 rows: L601 and L684-L689 statement fidelity plus L690.
+
+[[spine_potential/L714_keyhole_form_conjecture/_index|L714_keyhole_form_conjecture/]]: L714 (the keyhole iff): the charter conjecture is equivalent, over
+every spread ladder, to three open conjuncts in the keyhole coordinate
+-- the sign/integrality bit of Delta = 2^A - 3^K read at the wild
+place 2 -- (G0-K), (G1-K), (G2P-K), with (DIV-K) their horn partition.
+The conjunction is the keyhole form of the conjecture; this row's
+proposition is the equivalence -- L315 re-coordinated, direction
+equivalent, the bridge an open obligation. Open, tier 0; no conjunct
+asserted. Map: C/T.
 
 [[spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]:
 L92 (renormalized value identity): along any Syracuse orbit the renormalized

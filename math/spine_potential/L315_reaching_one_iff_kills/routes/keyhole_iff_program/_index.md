@@ -29,7 +29,10 @@ sign/integrality bit of `Delta = 2^A - 3^K` read at the wild place 2. The
 pose asserts no conjunct's truth, licenses no kill, and moves no tier; its
 deliverable is the equivalence held at kernel strength, with the conjuncts
 left open by design. Every consumed object is cited at its recorded rung.
-This page is a statement, not a lane: nothing arms off it.
+This page is a statement, not a lane: nothing arms off it. Its claim of
+record — the equivalence as one ledger row, open at tier 0, the bridge to
+L315 filed as an open obligation — is
+[[spine_potential/L714_keyhole_form_conjecture/_index|L714]].
 
 ## Conventions
 

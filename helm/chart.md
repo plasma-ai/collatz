@@ -407,12 +407,15 @@ pin is an ancestor of `main`.
 Claim identifiers: the port owns the earlier L684–L692 keyhole/tape-form block
 and L693–L695 from the root's third block; the digit-forcing door was issued
 L696–L703; L704–L713 are granted to g1 under the drain mint constraint; root
-holds L714–L792. Of the port's third block, L693 and L694 are spent (live ledger
-rows); the keyhole iff program's statement of record is the L315 route
-`keyhole_iff_program` (posed, tier 0 — the port lane's seed page; nothing arms
-off it); L695 is reserved, unminted, for NatKR — the keyhole rendering whose
-statement is fidelity-sensitive across the L684–L689 bridge class — and its mint
-waits for that class's countersign (queued behind L601's re-audit) or a steward
+holds L715–L792, L714 spent on the keyhole iff's claim of record. Of the port's
+third block, L693 and L694 are spent (live ledger rows); the keyhole iff's
+program statement is the L315 route `keyhole_iff_program` (posed, tier 0 — the
+port lane's seed page; nothing arms off it) and its claim of record is L714
+`keyhole_form_conjecture` (open, tier 0: the equivalence over every spread
+ladder, the bridge to L315 an open obligation, no conjunct asserted); L695 is
+reserved, unminted, for NatKR — the keyhole rendering whose statement is
+fidelity-sensitive across the L684–L689 bridge class — and its mint waits for
+that class's countersign (queued behind L601's re-audit) or a steward
 co-verification of the rendering; a partial mint risks statement drift on
 exactly the pending seam. The g1 front's earlier identifiers are L602–L617:
 L602–L614 are spent (live ledger rows); L606–L609 — from the root grant
