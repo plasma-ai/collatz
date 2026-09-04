@@ -51,7 +51,8 @@ first for what this repository is.
 
 Start at `helm/chart.md` (the current position and ranked routes), then
 `wiki/anatomy.md` (the corpus law), then `math/lemmas.md` (the generated claim
-ledger) and the area chapters. The node canon for campaigns is `wiki/nodes/`.
+ledger) and the area chapters. The node canon for campaigns is `wiki/nodes/`;
+the templates it describes — the bytes a node is seeded from — are `nodes/`.
 
 ## Binding conventions
 

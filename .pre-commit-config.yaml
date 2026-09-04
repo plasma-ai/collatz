@@ -17,13 +17,16 @@ repos:
       - id: check-toml
       - id: check-yaml
       - id: trailing-whitespace
+        exclude: ^nodes/
       - id: end-of-file-fixer
+        exclude: ^nodes/
       - id: check-merge-conflict
       - id: detect-private-key
   - repo: https://github.com/hukkin/mdformat
     rev: 1.0.0
     hooks:
       - id: mdformat
+        exclude: ^nodes/
         additional_dependencies:
           - mdformat-gfm
           - mdformat-gfm-alerts

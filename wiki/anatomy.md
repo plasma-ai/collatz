@@ -12,17 +12,21 @@ updated: 2026-07-24T21:03:07Z
 
 # anatomy
 
-The repository has five layers. `math/` holds the mathematics — a wiki whose
+The repository has six layers. `math/` holds the mathematics — a wiki whose
 fundamental object is the **claim**. `lean/` holds the kernel corpus (one lake
 project). `tools/` holds the shared Python package, generators, and the
 reference linter. `wiki/` (this wiki) holds the ship's method. `helm/` (a wiki)
 holds the present: chart, orders, ledger, doctrine, runbook — single-writer,
 captain only, kept by rewriting and pruning: the past is deleted, never appended
-or struck through. `tmp/` (git-excluded) holds the transient: scratch work and
-workflow outputs that never enter version control and are never cited by corpus
-content; its layout is the operator's own. The past lives in git; the working
-tree is timeless: no logs, no memos, no append-only files anywhere outside
-`helm/`.
+or struck through. `nodes/` holds the node templates — the deployed bytes every
+agent node starts with (charter, steps, scripts, skills, agent settings, a
+config preset), one folder per node kind, read by the harness at the child's
+fork commit: edit, commit, spawn. The doctrine those files carry is
+`wiki/nodes/`; the bytes are `nodes/`; a page describes, a template deploys.
+`tmp/` (git-excluded) holds the transient: scratch work and workflow outputs
+that never enter version control and are never cited by corpus content; its
+layout is the operator's own. The past lives in git; the working tree is
+timeless: no logs, no memos, no append-only files anywhere outside `helm/`.
 
 ## Claims
 

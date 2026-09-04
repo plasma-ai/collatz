@@ -27,18 +27,18 @@ the corpus. Three binding companions travel with it —
 skeleton, the corpus rules restated for nodes, and the commissioning defaults),
 [[nodes/steps|steps]] (the step-structure doctrine: the attached/detached run
 modes, the fixed crew loop and its invariants, and the cache rationale for the
-pin layout), and the per-step pages under `wiki/nodes/`, which carry the
-deployable step files themselves.
+pin layout), and the per-step pages under `wiki/nodes/`, the doctrine of the
+step files the templates under `nodes/` carry.
 
 ## The node-type inventory
 
 Every node in the tree is one of six types, split into two families by how its
 steps are obtained.
 
-**Core types — canonical step pages, deployed by verbatim extraction.** The two
-core types have their step files authored once, as pages under `wiki/nodes/`; a
-node of either type is seeded by extracting those pages' fenced blocks
-byte-exact (see Deploying step files).
+**Core types — one template each.** The two core types have their step files
+authored once, as `nodes/crew/steps/` and `nodes/scout/steps/`, with one
+doctrine page per step under `wiki/nodes/`; a node of either type is seeded from
+its template at init (see Deploying step files).
 
 - **crew** — the attack role at every depth: the root, the branch managers, and
   the leaves all run the one fixed crew profile, whose sole structural variation
@@ -46,11 +46,14 @@ byte-exact (see Deploying step files).
 - **scout** — one persistent lead-hunter per managing crew node, re-surveying as
   its parent's work evolves.
 
-**Steward children — one template, four profiles.** Every other node deploys the
-steward template of [[nodes/steward/_index|steward]]: five canonical fences with
-four named slots, fixed by the commissioning profile (verify additionally runs
-the full commissioning ceremony in [[nodes/verify|verify]]). Stewards are always
-different-kind children and are never `--inherit`ed from a crew parent.
+**Steward children — one loop, four profile templates.** Every other node
+deploys the steward loop of [[nodes/steward/_index|steward]] from its profile's
+own template — `nodes/steward_verify/`, `nodes/steward_kernel/`,
+`nodes/steward_compute/`, `nodes/steward_general/` — five step files with the
+profile's fills baked in and one slot, the charge, filled at init (verify
+additionally runs the full commissioning ceremony in [[nodes/verify|verify]]).
+Stewards are always different-kind children, seeded from their template, never
+from a crew parent's surfaces.
 
 - **verify** — the fresh-context refutation node; the tree's Tier-1 promotion
   channel.
@@ -102,10 +105,10 @@ opus-5 — and the deployed step file carries both pins explicit, per Caps and
 inheritance below. The attack-chain triple is a roster invariant: ATTACK-I runs
 gpt-5.6-sol, ATTACK-II runs claude-opus-5, and ATTACK-III runs claude-fable-5 —
 exactly, at every crew node, at every depth. A deployed step whose
-`agent:`/`model:` frontmatter differs from its canonical fence is a defective
-seed (re-seed before start or kill-and-respawn, never patch in place), and a
-step served by any other model at runtime is void and re-runs under the drop
-law.
+`agent:`/`model:` frontmatter differs from its template step file is a defective
+seed (`fractal node diff` names the drift; re-init before start or
+kill-and-respawn, never patch in place), and a step served by any other model at
+runtime is void and re-runs under the drop law.
 
 **Config guidance.** Sync mode is retired fleet-wide: every node is spawned
 `--no-sync`, and each loop's canonical `01-SYNC` step is the thread's radio
@@ -117,11 +120,12 @@ commission rider, written into each affected child's NODE.md at spawn time — a
 rider absent from the seed does not exist. Give a steering child a spawn
 allowance (`--max-depth`, `--max-children`, `--max-descendants`) sized to its
 role; spawn mechanics and the post-spawn verification battery are the crew
-MANAGE page's law. A single-mission crew leaf — MANAGE dropped, the leaf
-lockdown (spawn allowances 0/0/0) — is additionally steered by editing its
-NODE.md, which it re-reads every step, and posts the one-line outbox update at
-COMMIT so it never looks dead and gets pruned. Caps and `--step-timeout` per the
-same commissioning defaults; a leaf that must decompose gets a small steering
+MANAGE page's law. A single-mission crew leaf — spawned
+`--exclude=steps/07-MANAGE.md`, the leaf lockdown (spawn allowances 0/0/0, the
+crew preset's default) — is additionally steered by editing its NODE.md, which
+it re-reads every step, and posts the one-line outbox update at COMMIT so it
+never looks dead and gets pruned. Caps and `--step-timeout` per the same
+commissioning defaults; a leaf that must decompose gets a small steering
 allowance and keeps MANAGE instead of the leaf lockdown.
 
 ## scout
@@ -167,13 +171,12 @@ config.
 workflow skill the scout seed carries at `$NODE_DIR/skills/workflow/` (its
 `SKILL.md` owns the fan-out mechanics) and treats that directory's absence as a
 DEFECTIVE seed: it never improvises an unpinned fan-out — it skips the launch
-and radios the parent. The stock node seed does not include this skill, so it
-propagates by copy: the vetted master lives as the canonical fenced page
-[[nodes/workflow|workflow]] under `wiki/nodes/`, deployed by extraction like the
-step pages — the root's copy is extracted from it at operator stand-up, and the
-spawner copies its own vetted copy into each scout's `skills/` between
-`node init` and `node start`, verifying the directory exists before starting the
-scout.
+and radios the parent. The skill is a surface of the scout template,
+`nodes/scout/skills/workflow/SKILL.md`, deployed at init beside the four package
+skills the template carries with it (a template's `skills/` deploys whole, so
+the package skills ride as copies, refreshed at each fractal upgrade);
+[[nodes/workflow|workflow]] is its doctrine, and `fractal node diff` proves the
+deployed copy.
 
 **Config guidance.** A scout is spawned `--no-sync` like every node — its
 `01-SYNC` step is the thread's radio contact, and the weave is a line item of
@@ -208,8 +211,8 @@ reformulation-entry contract.
 ## The steward type
 
 One template for every non-crew, non-scout node — verify, kernel, and compute
-children, corpus-maintenance stewards, and any ad hoc node. Five canonical step
-fences, deployed byte-exact to every steward:
+children, corpus-maintenance stewards, and any ad hoc node. Five step files,
+deployed byte-exact to every steward from its profile's template:
 `00-PREPARE, 01-PLAN, 02-EXECUTE, 03-AUDIT, 04-COMMIT` — the pages of
 [[nodes/steward/_index|steward]], with `detached: true` on EXECUTE alone — the
 steward's one attack seat, `agent: codex` / `model: gpt-5.6-sol` / `effort: max`
@@ -220,17 +223,20 @@ fable auditing the detached attack model's product, the crew REVIEW pattern —
 and PREPARE is always present — its boundary behavior is the profile's, not a
 judgment.
 
-Four named slots carry everything that varies, per
+Four named fills carry everything that varies between profiles, per
 [[nodes/steward/steward__profiles|steward__profiles]]: `PREPARE_PROFILE`
 (verify's isolation guard — never merge, inbox sealed; kernel's `lean/` resync;
 compute's frozen-brief input check; general's mainline merge), `AUDIT_FOCUS`
 (report contract; statement fidelity; central recomputation; corpus central
-claim), `GATES` (the kernel gate chain with the fresh manifest; the shared
-ledger/wiki/reflint/evidence chain for the rest), and `EXECUTE_CHARGE`, the one
-slot authored fresh per commission under the profiles page's contract. The
-commissioner deploys, fills, and verifies — exactly five files, one `##` title
-each, and `grep -rn '{''{'` over the seed printing nothing; a surviving slot
-token is a seed defect.
+claim), and `GATES` (the kernel gate chain with the fresh manifest; the shared
+ledger/wiki/reflint/evidence chain for the rest) are baked into each profile's
+template steps; `EXECUTE_CHARGE` — the one fill authored fresh per commission
+under the profiles page's contract — is the template's `charge` slot, filled at
+init from the `--values` sheet, and the verify and compute templates carry the
+frozen artifact as their `pin` slot (`--pin`). Fractal refuses an unfilled slot
+or any non-slot double brace at init and `node diff` reports residue; the
+commissioner still verifies — exactly five files, one `##` title each — and the
+node's own brace grep at PREPARE stays as the backstop.
 
 The verify, kernel, and compute profiles, unabbreviated: **verify** is the
 fresh-context refutation node, the tree's Tier-1 promotion channel — isolation
@@ -260,56 +266,77 @@ corpus and seeds its own children the same way.
 
 ### Deploying step files
 
-Each step page under `wiki/nodes/` carries the canonical step file, byte for
-byte, inside its fenced step block (the \`\`\`markdown fence; marker length is
-the formatter's to set, and extraction matches the opening fence's own length).
-Deploy a step by extracting that fenced block VERBATIM — frontmatter and all —
-and writing it as `$NODE_DIR/steps/<NN>-<NAME>.md`; the fence content is the
-deployable artifact, no placeholders and no elision, and everything outside the
-fence is documentation. Every canonical step's frontmatter —
-`requires_approval: false` on all steps, explicit `agent:`/`model:`/`effort:`
-pins on every step (effort per [[nodes/steps|steps]]'s seat law),
-`detached: true` on the detached seats (per the step-inventory rows above) —
-rides inside the fence and deploys with it. Each node runs the step files in its
-own seed dir (`$NODE_DIR/steps/`), in filename order (`00-`, `01-`, ...).
+Every deployable file of a node type lives in that type's template folder under
+`nodes/` at the repository root — `nodes/crew/`, `nodes/scout/`, and one
+`nodes/steward_<profile>/` per steward profile — each holding `config.json` (the
+preset and, by its presence, the template marker), `NODE.md` (the charter with
+its slots), `steps/<NN>-<NAME>.md`, `scripts/{setup,test,lint}.sh`,
+`agents/claude/settings.json`, `agents/codex/{config.toml,math_prompt.md}`, and
+for the scout `skills/`. A child is seeded with
+`fractal node init <name> --template=nodes/<kind> --values=<sheet.toml> [--pin=<sha>] [--exclude=steps/07-MANAGE.md]`:
+fractal reads the folder from git at the child's fork commit (the spawner's
+branch tip — never a working tree, so a template edit is committed before it can
+seed; `--template=nodes/<kind>@main` reads the root's copy when fractal's notice
+says the two differ), fills every `{{slot}}` once from the sheet, merges the
+preset under the flags, deploys the surfaces, and records `path`, `commit`, the
+trim, and the values in the child's `_template.toml`. Every canonical step's
+frontmatter — `requires_approval: false` on all steps, explicit
+`agent:`/`model:`/`effort:` pins on every step (effort per
+[[nodes/steps|steps]]'s seat law), `detached: true` on the detached seats (per
+the step-inventory rows above) — rides inside the step file and deploys with it.
+Each node runs the step files in its own seed dir (`$NODE_DIR/steps/`), in
+filename order (`00-`, `01-`, ...).
 
-`--inherit=all` is the crew-to-crew rule — always `all`, never a subset, and
-there is no lawful hand-picked variant: a spawn that passes any narrower
-`--inherit` value to a crew child is a seed-fidelity defect the spawn battery
-must catch, not a configuration choice. It expands to `steps`, `scripts`,
-`skills`, and `config` (the config.json flags; caps and NODE.md never inherit),
-yielding identical bytes at every depth. The agent settings dirs (`.claude/`,
-`.codex/` in the node dir) are not a surface: they inherit unconditionally on
-every init, flag or no flag — model, env, and permission settings flow down the
-tree by default. Different-kind children (scout and the steward profiles) are
-always seeded from the pages above, never inherited. Deleting step files from a
-child's `steps/` before starting it is how a spawner shapes the deployed set,
-and for a crew child exactly one deletion is legal: dropping `07-MANAGE.md` from
-a leaf's seed — every other crew step deploys at every crew node, every
-iteration; a steward deploys all five of its files, always. The seed is
-immutable to the node itself — a node never edits its own `NODE.md`, `steps/`,
-or `skills/`; only the spawner shapes a child's seed, so the deployed steps must
-be right at spawn time.
+Surfaces deploy whole: a template's `scripts/` and `skills/` replace the package
+set entirely, so every template carries the complete script trio and the scout
+template carries the four package skills beside `workflow/`. `--inherit` of a
+surface the template carries is refused — crew children are seeded from
+`nodes/crew` like every other kind, identical bytes at every depth by
+construction, with the commit recorded — and `--inherit=config` alone remains
+legal for preference keys. The agent settings dirs (`.claude/`, `.codex/` in the
+node dir) are template surfaces too: `agents/<agent>/<file>` deploys
+byte-for-byte to `.<agent>/<file>`, the template beating a parent's live copy,
+so model, env, and permission settings have one versioned source. Shaping a
+child's deployed set is a recorded trim, never a deletion: a crew leaf is
+spawned `--exclude=steps/07-MANAGE.md` — the only legal trim on a crew child;
+every other crew step deploys at every crew node, every iteration, and a steward
+deploys all five of its files, always. The seed is immutable to the node itself
+— a node never edits its own `NODE.md`, `steps/`, or `skills/`; only the spawner
+shapes a child's seed, so the deployed seed must be right at spawn time:
+`fractal node diff <child>` exits 0 against the recorded template, or the child
+is re-initialized before it starts. A canon revision reaches a stopped node
+through `fractal node reseed <node> [--ref <commit>]` (steps, scripts, skills,
+agent files — never NODE.md, config, or memory); running nodes finish on their
+seeds.
+
+The step pages under `wiki/nodes/` are each step file's doctrine — what the seat
+is for and why its text reads as it does — and each names the file it governs; a
+change to a step lands in the template file and its page in one commit, and the
+templates are kept out of the repository's formatters so the deployed bytes are
+exactly the committed ones.
 
 ### Caps and inheritance
 
-Caps and NODE.md never inherit. `--inherit` carries only the opted-in surfaces
-(steps, scripts, skills, config); the agent config rides unconditionally, and
-config inheritance carries pacing and preference keys but never caps. The
-spawner prices every child's `--max-cost` explicitly as a capped share of its
-own REMAINING budget, covering the child's whole iteration shape — solve plus
-wind-down plus reserve, and for a manager or scout its fan-outs as line items.
-Never copy a parent's dollar pools into a child seed: the pricing rule
-propagates, the numbers do not.
+Caps and NODE.md never inherit. A template's `config.json` preset carries the
+type's fixed shape under the spawn flags — agent, `--no-sync`, the leaf
+lockdown, the step-timeout ceiling, a scout's sleep; flag beats preset beats
+package default — and never a cap; `--inherit=config` carries pacing and
+preference keys but never caps. The spawner prices every child's `--max-cost`
+explicitly as a capped share of its own REMAINING budget, covering the child's
+whole iteration shape — solve plus wind-down plus reserve, and for a manager or
+scout its fan-outs as line items. Never copy a parent's dollar pools into a
+child seed: the pricing rule propagates, the numbers do not.
 
 Model assignment is always explicit, never inherited — both `agent:` and
 `model:` on every step row (deployed verbatim from the step pages, the steward's
 one authored slot bound by its contract), and the model pinned on every workflow
 `agent()` call. The Claude side of the pin is the child's agent config:
-`--agent=claude` at init, then the child's `.claude/settings.json` set per the
-model policy in force and verified existence-first between `node init` and
-`node start` — never a `--model` flag at init. The codex side is the step row
-plus the `.codex/` staging below. Nothing rides a node or session default; a
+`agent: claude` from the template preset, and the child's
+`.claude/settings.json` deployed byte-for-byte from the template's
+`agents/claude/settings.json` — the model policy in force, never
+`CLAUDE_CODE_SUBAGENT_MODEL` in its env block (it would defeat fractal's scrub)
+— never a `--model` flag at init. The codex side is the step row plus the
+`.codex/` staging below. Nothing rides a node or session default; a
 tier-critical step that ran on the wrong model is void and re-runs — a model
 drop is an invocation-time event, and the gate converts a silent quality loss
 into a detectable, retryable one. MANAGE/COMMIT verify the pins on a spawned
@@ -320,37 +347,44 @@ child's recorded step rows — read via `fractal node activity`, never the raw d
 
 Every step gpt-5.6-sol crews — the crew ATTACK-I, the scout's EXPERIMENT, and
 the steward's EXECUTE — runs under the campaign math instructions, not the stock
-codex persona. The node's codex config dir (`.codex/`) carries `math_prompt.md`,
-byte-identical to the bytes extracted from the
-[[nodes/codex_math_instructions|codex_math_instructions]] fence, staged beside
-`config.toml`, which names it with `model_instructions_file = "math_prompt.md"`
-— the key placed ABOVE the first `[section]` header, because below a header it
-lands inside that table and silently names nothing. Children receive the file
-through fractal's instructions-file seeding; codex fails closed on a missing
-file. The post-spawn verification — byte-compare against the master copy, key
-placement, reading the persona answer in the output rather than the exit code —
-is the crew MANAGE page's spawn-verification law. A gpt-5.6-sol step's own
-prompt only INVOKES this system layer ("your system instructions govern; these
-are the step's specifics") and never restates the claim ladder or the outcome
-labels it already mandates.
+codex persona. The node's codex config dir (`.codex/`) carries `math_prompt.md`
+and `config.toml`, deployed from the template's `agents/codex/` — every template
+carries the same two files, generated together, the prompt's doctrine being
+[[nodes/codex_math_instructions|codex_math_instructions]] — and `config.toml`
+names the prompt with `model_instructions_file = "math_prompt.md"`, the key
+placed ABOVE the first `[section]` header, because below a header it lands
+inside that table and silently names nothing. Codex fails closed on a missing
+file. The post-spawn verification — `fractal node diff` clean, the key placement
+read, the persona answer read in the output rather than the exit code — is the
+crew MANAGE page's spawn-verification law. A gpt-5.6-sol step's own prompt only
+INVOKES this system layer ("your system instructions govern; these are the
+step's specifics") and never restates the claim ladder or the outcome labels it
+already mandates.
 
 ### NODE.md authoring
 
-Every child's NODE.md is authored fresh. Its skeleton — the compact seed block
-copied verbatim with its sentinel heading grepped before `fractal node start`,
-then mission (opening with the sponsor's go message verbatim), role, budget, and
-radio/tandem wiring — is fixed here; each part's content is
-[[nodes/node_authoring|node_authoring]]'s law: point there, restate nothing. On
-top of that skeleton, the spawner writes:
+Every child's NODE.md is rendered from its template's `NODE.md` at init: the
+harness stub's Context and Rules, the compact seed block as fixed text (its six
+binding pointers, the role charter per kind, the tier language, the
+commit-authorization sentence, the closer), and the slots the spawner fills from
+its `--values` sheet — `go` (the sponsor's go message, verbatim, opening the
+Mission), `mission` (mission, role, budget, radio/tandem wiring, and the blocks
+below), `completion` (the Completion Requirements), and on the verify and
+compute stewards `pin` (the frozen artifact's commit, `--pin`, which also gates
+the charter's `pin:` line). Each part's content is
+[[nodes/node_authoring|node_authoring]]'s law: point there, restate nothing.
+Into the mission and completion values the spawner writes:
 
 - the completion requirements — and, when the child attacks a target the corpus
   already bounds, an escalated-deliverable contract naming the number to beat,
   set mechanically from the ledger row at spawn time, never from a
   hand-remembered figure, with completion binding to the REVIEW having run on
   the FINAL text;
-- the commit-authorization sentence, verbatim as the crew MANAGE fence carries
-  it (it is the canonical wording's deployed carrier) — without it the math
-  instructions withhold commit authorization from gpt-5.6-sol steps;
+- nothing for commit authorization: the sentence rides the template's seed
+  block, verbatim as the crew MANAGE step carries it (the canonical wording's
+  deployed carrier) — without it the math instructions withhold commit
+  authorization from gpt-5.6-sol steps, and `node diff` names a template that
+  lost it;
 - the foundations pointer block: the ledger rows the child stands on, written as
   pointers, never copies — the ledger row always wins; cite, never re-prove. A
   row needed at a tier it does not hold is a verification task, not a license.
@@ -390,6 +424,6 @@ commissioning defaults; it governs on any gap here. [[nodes/steps|steps]] — th
 step-structure doctrine: run modes, the fixed crew loop and its invariants, and
 the cache rationale for the pin layout. [[nodes/verify|verify]] — the full
 verify-child commissioning ceremony. [[lean_authoring|lean_authoring]] — the
-Lean law a kernel child works under. The per-step pages under `wiki/nodes/`
-carry the deployable step files for the two core types; the crew MANAGE page
-carries the spawn mechanics and the post-spawn verification battery.
+Lean law a kernel child works under. The per-step pages under `wiki/nodes/` are
+the doctrine of the step files the templates under `nodes/` carry; the crew
+MANAGE page carries the spawn mechanics and the post-spawn verification battery.

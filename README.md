@@ -44,6 +44,7 @@ the exact state of the war on each of them.
 | `tools/` | the shared Python package, generators, and reference linter         |
 | `wiki/`  | the ship's method: corpus law, node canon, tooling contracts        |
 | `helm/`  | the present: chart, orders, ledger, doctrine — a single-writer wiki |
+| `nodes/` | the node templates the harness deploys: one folder per node kind    |
 
 The corpus law — claim anatomy, door vocabulary, evidence contract, tier
 definitions — is `wiki/anatomy.md`. The ledger `math/lemmas.md` is generated

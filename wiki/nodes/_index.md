@@ -5,12 +5,13 @@ desc: |
   (node_authoring), the commissioning taxonomy (node_types), the step
   doctrine (steps), the verifier charter (verify), the per-role
   charters and step canons (area_manager, crew, scout, steward), the
-  scout fan-out skill (workflow), and the fenced agent instructions
-  (codex_math_instructions).
+  scout fan-out skill (workflow), and the codex agent instructions
+  (codex_math_instructions); the deployable files are the templates
+  under nodes/.
 tags: []
 sources: []
 created: 2026-07-23T16:01:34Z
-updated: 2026-07-29T07:27:24Z
+updated: 2026-09-04T08:35:41Z
 ---
 
 # nodes
@@ -25,16 +26,16 @@ must know. Calibrated by a landed exemplar (`math/spine_potential/`).
 [[nodes/codex_math_instructions|codex_math_instructions]]: The codex system
 layer — the replacement base prompt every step gpt-5.6-sol crews (the crew
 ATTACK, the scout EXPERIMENT, and the steward EXECUTE) runs under via
-model_instructions_file. The fenced block is the deployed file, byte-for-byte:
-extract it verbatim to the node's .codex/math_prompt.md, named by config.toml
-with the key above the first [section] header; children receive it through
-fractal's seeding; codex fails closed if absent.
+model_instructions_file. Every template under nodes/ carries the deployed file
+byte-for-byte as agents/codex/math_prompt.md beside the config.toml that names
+it (key above the first [section] header); fractal deploys both into the node's
+.codex/ at init; codex fails closed if absent.
 
 [[nodes/crew/_index|crew/]]: The crew step-prompt canon, 00-PREPARE through
 08-COMMIT: the single attack-role profile for every crew node, root to leaf. The
 loop is fixed — nine steps, fixed pins, MANAGE required unless leaf as the one
-structural condition. Each page's fenced block is the deployed step file,
-extracted verbatim per node_types.
+structural condition. Each page is the doctrine of one step file of the crew
+template, nodes/crew/steps/.
 
 [[nodes/node_authoring|node_authoring]]: The node-authoring canon: what every
 NODE.md commissioned on this corpus must contain — the binding-context preamble
@@ -50,9 +51,10 @@ propagation recursion: an operator stands up the root from here, and every node
 seeds its own children from the corpus alone.
 
 [[nodes/scout/_index|scout/]]: The scout step canon: the seven step prompts
-(00-PREPARE through 06-COMMIT) whose fenced blocks are the deployed step files,
-plus the design that binds them — one persistent scout per managing crew node,
-depth over polish, width from fan-out, the whole-iteration tranche.
+(00-PREPARE through 06-COMMIT) whose deployed step files are the scout
+template's (nodes/scout/steps/), plus the design that binds them — one
+persistent scout per managing crew node, depth over polish, width from fan-out,
+the whole-iteration tranche.
 
 [[nodes/steps|steps]]: The step-structure doctrine: what a step list is and the
 attached/detached distinction with PREPARE as its worked example, the fixed
@@ -62,11 +64,12 @@ literature license, the cache-optimality rationale for the pin layout, and the
 respect doctrine that governs the crew.
 
 [[nodes/steward/_index|steward/]]: The steward type — the one template for every
-non-crew, non-scout node: five canonical step fences (PREPARE, PLAN, EXECUTE
-detached on gpt-5.6-sol at max, AUDIT attached, COMMIT) deployed byte-exact with
-four named slots fixed by commissioning profile (verify, kernel, compute,
-general). AUDIT is mandatory on every steward; PREPARE is always present, its
-behavior the profile's.
+non-crew, non-scout node: five canonical step files (PREPARE, PLAN, EXECUTE
+detached on gpt-5.6-sol at max, AUDIT attached, COMMIT) deployed byte-exact from
+one template per commissioning profile (nodes/steward_verify, _kernel, _compute,
+_general) with the profile's fills baked in and the charge as the one slot.
+AUDIT is mandatory on every steward; PREPARE is always present, its behavior the
+profile's.
 
 [[nodes/verify|verify]]: The verify charter: how a fresh-context verifier is
 commissioned, seeded, priced, and graded — the only road to tier 1. Seed
@@ -76,10 +79,9 @@ canonical failure modes.
 
 [[nodes/workflow|workflow]]: The scout fan-out skill — the seed surface at
 $NODE_DIR/skills/workflow/ whose SKILL.md owns how SURVEY launches its priced
-width of opus-pinned ultracode agents and where the run is recorded. The fenced
-block is the deployed file, byte-for-byte: the root's copy is installed at
-operator stand-up, and each scout's copy is placed by its spawner between node
-init and node start.
+width of opus-pinned ultracode agents and where the run is recorded. The
+deployed file is the scout template's nodes/scout/skills/workflow/SKILL.md,
+seeded by fractal at node init and proved by node diff.
 
 ***
 

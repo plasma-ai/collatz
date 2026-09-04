@@ -19,15 +19,16 @@ updated: 2026-07-25T01:15:33Z
 The doctrine for structuring a node's step list — the layer between the
 node-type charter and the step pages. [[nodes/node_types|node_types]] names the
 roles and pins each role's step inventory; the per-step pages under
-`wiki/nodes/` carry the deployable fences. This page teaches how to read and
-work a step list: what the list is and what its run modes mean, the fixed crew
-loop and the invariants that bind it, why the pin layout is what it is, and the
-crew that holds it. Every commissioned node works its list under this doctrine.
+`wiki/nodes/` are the doctrine of the step files the templates under `nodes/`
+carry. This page teaches how to read and work a step list: what the list is and
+what its run modes mean, the fixed crew loop and the invariants that bind it,
+why the pin layout is what it is, and the crew that holds it. Every commissioned
+node works its list under this doctrine.
 
 ## What a step list is
 
 A node's loop is its step files, run in filename order (`00-`, `01-`, ...) from
-`$NODE_DIR/steps/`, each deployed from its step page's fence per
+`$NODE_DIR/steps/`, each deployed from its type's template under `nodes/` per
 [[nodes/node_types|node_types]]. The step list is that inventory read as a
 design: an ordered sequence of seats, each seat carrying a fixed run mode
 (attached or detached) and a fixed model pin. The pins are fixed per
@@ -43,7 +44,7 @@ operator can watch and steer as it happens. A detached step is dispatched to run
 long and alone: nothing steers it mid-flight, and its product is collected at
 the boundary — the loop touches it twice, at dispatch and at collection. This
 paragraph is the sole definition; step pages carry only the pin
-(`detached: true` in the fence frontmatter) and never restate it.
+(`detached: true` in the step file's frontmatter) and never restate it.
 
 What earns each mode follows from the definition. Detachment earns long,
 self-contained work whose value comes from sustained, uninterrupted effort
@@ -119,12 +120,12 @@ The crew loop is nine steps, fixed:
 
 - `08-COMMIT` — attached, fable-5 — the commit and the gated finish.
 
-Effort is pinned in every fence beside the model, set by the seat: the attack
-seats — the crew's ATTACK-I, ATTACK-II, and ATTACK-III, the scout's EXPERIMENT,
-the steward's EXECUTE — run `effort: max`, the proven depth for the long
-detached grinds, and every other seat runs `effort: xhigh`. The loop is fixed:
-no menus, no optional steps, no per-node reshaping — a crew node's steps are
-these nine files, and a leaf's are eight. The one structural condition is
+Effort is pinned in every step file beside the model, set by the seat: the
+attack seats — the crew's ATTACK-I, ATTACK-II, and ATTACK-III, the scout's
+EXPERIMENT, the steward's EXECUTE — run `effort: max`, the proven depth for the
+long detached grinds, and every other seat runs `effort: xhigh`. The loop is
+fixed: no menus, no optional steps, no per-node reshaping — a crew node's steps
+are these nine files, and a leaf's are eight. The one structural condition is
 MANAGE: required unless the node is a leaf, decided by structure, never judgment
 — a node with children, or a spawn allowance it may yet use, keeps it; a leaf
 has nothing to manage, and its seed drops that one file. REVIEW is
@@ -135,12 +136,16 @@ Two cold inheritance passes sit in the attack, and they answer the same charge
 at different depths: ATTACK-II verifies every claim of the attack product at its
 stated rungs and then attacks past them — the grind and the extension;
 ATTACK-III spot-checks the convergence record, verifies at full depth everything
-its own attack stands on, and finishes — the anchor. The adversarial audit is
-REVIEW's first movement, run attached before anything files: it picks the
-central claim of the iteration's product and hunts the break — the law — its
-independence carried by the two fresh passes upstream, not by a cold session of
-its own. None of these substitutes for another, none repeats another's work, and
-none earns a tier.
+its own attack stands on, and finishes — the anchor. The second depth is owed to
+load-bearing products — anything another node or team consumes, or that is
+headed for verification; for a product nothing else builds on, PLAN records the
+single-check call and ATTACK-III adopts the convergence verdicts after its
+spot-check — one internal check, the captain's call per iteration, on the
+record. The adversarial audit is REVIEW's first movement, run attached before
+anything files: it picks the central claim of the iteration's product and hunts
+the break — the law — its independence carried by the two fresh passes upstream,
+not by a cold session of its own. None of these substitutes for another, none
+repeats another's work, and none earns a tier.
 
 ATTACK-I, ATTACK-II, and ATTACK-III carry one charge in three seats: solve the
 problem in full. The names differ so an operator can read the loop at a glance;
@@ -332,8 +337,8 @@ the finalizing seat is attached fable: REVIEW lives in the thread that already
 holds the plan, reading a prefix PLAN paid to write instead of re-ingesting the
 iteration cold. A model drop on an attached seat is a fail-and-retry-same-model
 event, never a re-seat. And the same fact read as law: with fixed pins, the
-expected model at every seat is always the fence pin, so the VOID gates have
-nothing to adjudicate — nothing legitimate deviates.
+expected model at every seat is always the step file's pin, so the VOID gates
+have nothing to adjudicate — nothing legitimate deviates.
 
 ## The crew
 
@@ -363,5 +368,6 @@ not test what it claims.
 [[nodes/node_types|node_types]] — the node-type charter: the roles, each role's
 step inventory with its pins, and the deployment and seeding rules.
 [[nodes/node_authoring|node_authoring]] — the node-authoring canon a
-commissioned NODE.md follows. The per-step pages under `wiki/nodes/` carry the
-deployable step fences and the pin lines this page's doctrine fixes.
+commissioned NODE.md follows. The per-step pages under `wiki/nodes/` are the
+doctrine of the deployable step files under `nodes/` and of the pin lines this
+page's doctrine fixes.

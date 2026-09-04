@@ -32,11 +32,19 @@ Every node's Instructions then open with binding context, read in this order:
 1. `wiki/anatomy.md` — the corpus law: claims, leads, routes, doors, evidence,
    tiers, generated views, naming.
 2. `helm/orders.md` — the standing orders in force.
-3. The node's role charter (e.g. [[nodes/area_manager|area_manager]]) — method
-   for its kind of work.
-4. [[nodes/node_types|node_types]] — the NODE.md skeleton and step profiles.
-5. A landed exemplar to imitate (for corpus writers: an existing area, e.g.
-   `math/spine_potential/`).
+3. The node's role charter — the step canon of its kind under `wiki/nodes/`
+   (crew, scout, steward; a verify steward reads [[nodes/verify|verify]] beside
+   it) — method for its kind of work.
+4. [[nodes/node_types|node_types]] — the node-type charter: step inventories,
+   pins, deployment, seeding; with this page and [[nodes/steps|steps]] beside
+   it.
+5. `helm/chart.md` — the position and ranked routes the node steers by.
+6. `wiki/approach_vetting.md` — the lens and the executable kill tests every
+   plan poses with.
+
+These six pointers are fixed text in the template `NODE.md` of every node kind
+under `nodes/`; a landed exemplar to imitate (for corpus writers: an existing
+area, e.g. `math/spine_potential/`) is named in the mission where one helps.
 
 The skeleton itself — where the seed block sits, the foundations pointer block,
 escalated-deliverable contracts, commit authorization — is
@@ -45,8 +53,10 @@ charters'; this page never restates either.
 
 ### The compact seed block
 
-Each campaign authors one canonical compact seed block from this law — authored
-fresh per campaign, never stored here as frozen text:
+Each campaign carries one canonical compact seed block, authored from this law
+into the template `NODE.md` of every node kind under `nodes/` — fixed text
+there, versioned, deployed by fractal at init, and proved by
+`fractal node diff`; never stored here as frozen text:
 
 - **Contents.** The block's sentinel heading (a grep target of Propagation,
   below), then the masthead letter, the Kafka clause, the binding pointers
@@ -61,15 +71,16 @@ fresh per campaign, never stored here as frozen text:
   license for its lemma-scale tool that the root holds for the spine
   (`helm/orders.md`, the Mission). The license is the charge's reading, not an
   extra block sentence — the verbatim closer above is the block's last text.
-- **Propagation.** The block is copied verbatim into every child NODE.md — never
-  paraphrased, never edited per child. Copy means copy: byte-for-byte from the
-  parent's own block, never re-typed and never compressed however faithful the
-  paraphrase feels — a block reproduced from memory is a defective seed. The
-  spawner greps the child's NODE.md for the block's sentinel heading, the
-  masthead letter's first line, and the Kafka clause's opening line before
-  `node start`, and repairs the seed if any of the three is absent.
+- **Propagation.** The block reaches every child through its template `NODE.md`
+  — never paraphrased, never edited per child, never re-typed: the template is
+  the only carrier, and a block reproduced from memory into a values sheet is a
+  defective seed. The spawner's fidelity check is `fractal node diff <child>`
+  exiting 0, with the three greps — the block's sentinel heading, the masthead
+  letter's first line, the Kafka clause's opening line — as the human-readable
+  backstop before `node start`.
 - **The sponsor's go message — his launch words at start — opens every child's
-  Mission section**, verbatim; the masthead letter already rides the block.
+  Mission section**, verbatim, as the `go` value of the child's fill sheet; the
+  masthead letter already rides the block.
 - **The block points; the pages stay current.** Children re-read the charter
   pages whenever a PREPARE merge changes them — the seed block is a map to
   binding law, not a snapshot of it.
@@ -264,12 +275,13 @@ library, never a boundary. Belief fuels the search; it never inflates a tier.
 - **Naming**: a node is named for what it owns — a front for its area, a steward
   for its service, and the root for the whole problem: the campaign root is
   named `collatz`.
-- **Sizing**: seeds are typed, never tailored — a crew leaf drops only
-  `07-MANAGE.md`, stewards deploy all five template files — with single-mission
-  leaves capped to the whole mission — tight against padding, never against the
-  swing (one generous cap beats staged small caps, per Caps) (every node of
-  every type spawns `--no-sync`, per [[nodes/node_types|node_types]]). Managers
-  keep an integration iteration in reserve before every spawn wave.
+- **Sizing**: seeds are typed, never tailored — a crew leaf is `nodes/crew` with
+  `--exclude=steps/07-MANAGE.md` and nothing else trimmed, stewards deploy all
+  five of their template's files — with single-mission leaves capped to the
+  whole mission — tight against padding, never against the swing (one generous
+  cap beats staged small caps, per Caps) (every node of every type spawns
+  `--no-sync`, per [[nodes/node_types|node_types]]). Managers keep an
+  integration iteration in reserve before every spawn wave.
 - **Width directives order against the cap**: a per-item width instruction is
   written as a preference ordered against the descendant allowance — "one worker
   per item where the cap permits; otherwise bundle by coherent family and keep a
@@ -311,14 +323,18 @@ library, never a boundary. Belief fuels the search; it never inflates a tier.
   evidence homes) cites the anatomy's rule beside any sentence that paraphrases
   it — nothing screens a paraphrase against the law it restates, so the citation
   is what lets a careful seat catch an inverted copy.
-- **The gate script is real**: the spawner populates every child's
-  `scripts/test.sh` with the child's real gate battery at seed time, invoked via
-  a pinned absolute interpreter; an empty or no-op `test.sh` is a rubber stamp
-  and a defective seed — the finish gate is only as real as this script. Quick
-  mode is a fast pre-check, never the acceptance: the battery pattern
-  `main.py --quick || main.py` runs the full leg only when quick FAILS, so its
-  green proves quick scope only — a battery of record carries explicit full-mode
-  legs for every claim whose driver accepts `--quick`.
+- **The gate script is real**: every template carries its kind's real gate
+  battery as `scripts/test.sh`, deployed at seed time; it runs the campaign
+  venv's interpreter and tools — the venv named by `VIRTUAL_ENV`, which
+  fractal's `start.sh` forwards from the launching shell (or `COLLATZ_BIN`,
+  naming the bin directory outright), refusing to run when neither is set — and
+  prints the resolved paths, so the provenance is on the record; an empty or
+  no-op `test.sh` is a rubber stamp and a defective seed — the finish gate is
+  only as real as this script. Quick mode is a fast pre-check, never the
+  acceptance: the battery pattern `main.py --quick || main.py` runs the full leg
+  only when quick FAILS, so its green proves quick scope only — a battery of
+  record carries explicit full-mode legs for every claim whose driver accepts
+  `--quick`.
 - **Gates before merge**: `wiki update` + `wiki lint` clean on every wiki root;
   every touched evidence leg green; generated views regenerate to an empty diff;
   the reference linter clean; (lean work) build + audit green with a fresh
@@ -463,9 +479,15 @@ The machinery reports success generously; these habits are what catch it.
   revision under certification, untracked overlays named or excluded by rule —
   and refuses, rather than warns, when the precondition fails: a green taken
   without it describes a state no commit pins and no re-run can reproduce.
-- **Batteries and gate scripts invoke a pinned absolute interpreter, never bare
-  `python3`** — committed content carries version pins, never machine-local
-  paths.
+- **Batteries and gate scripts run the campaign venv, never bare `python3`,
+  never a PATH lookup, and never a machine-local path** — the venv is named to
+  the node by `VIRTUAL_ENV` (activate it before `fractal node start`; the
+  harness forwards it) or by `COLLATZ_BIN`, its bin directory is printed at the
+  top of the run, and a battery with neither named refuses rather than runs a
+  shim's answer; committed content carries version pins, never machine-local
+  paths, and `tools reflint` sweeps `nodes/` for them (exempting only the
+  package skills mirrored byte-for-byte from the fractal seed, which are
+  fractal's text).
 - **Batteries import the tree under test, never the editable install.** A pinned
   interpreter resolves the shared `tools` package to the primary working tree's
   editable install, whichever worktree's bytes are being verified — so

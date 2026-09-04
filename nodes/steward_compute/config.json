@@ -1,0 +1,8 @@
+{
+  "agent": "claude",
+  "sync": false,
+  "step_timeout": "1h",
+  "max_depth": 0,
+  "max_children": 0,
+  "max_descendants": 0
+}

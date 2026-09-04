@@ -16,29 +16,32 @@ updated: 2026-07-25T01:15:33Z
 
 Slot mechanics, binding on the commissioner:
 
-- Deploy the five fences byte-exact as `$NODE_DIR/steps/00-PREPARE.md` through
-  `04-COMMIT.md`.
-- Every slot token stands alone on its own flush-left line. Replace exactly that
-  line with the fill text -- verbatim from the sheets below for
-  `PREPARE_PROFILE`, `AUDIT_FOCUS`, and `GATES`; authored fresh per the contract
-  below for `EXECUTE_CHARGE`. Fills are flush-left; the blank lines above and
-  below the token line stay; nothing is re-indented.
+- The five step files deploy from the profile's template
+  (`nodes/steward_<profile>/steps/00-PREPARE.md` through `04-COMMIT.md`) at
+  `fractal node init --template=nodes/steward_<profile>`. The fills below for
+  `PREPARE_PROFILE`, `AUDIT_FOCUS`, and `GATES` are baked into those files,
+  verbatim, one profile per template -- each fill standing where its slot line
+  stood, flush-left, the blank lines above and below it kept, nothing
+  re-indented -- and `EXECUTE_CHARGE` is the template's `charge` slot, authored
+  fresh per the contract below and passed in the `--values` sheet.
 - No fill contains double braces or fenced code blocks (inline code only), so
-  wiki-fence extraction and the brace grep stay sound.
+  the slot pass and the brace grep stay sound.
 - A fill sheet is verbatim except where it names a placeholder, and every named
   placeholder carries its substitution beside it: in the verify and compute
-  PREPARE_PROFILE sheets, `<commit>` is a fill slot -- substitute the frozen
-  artifact's literal pinned hash at deploy time (copied literally, the shell
-  parses `<commit>` as an input redirection and the isolation check is
-  unusable). The sheets' other angle-bracket tokens -- `<uuid>`, read from the
+  PREPARE_PROFILE sheets, `<commit>` is the frozen artifact's pinned hash and
+  deploys as the `pin` slot of those two templates, filled by `--pin=<sha>` at
+  init (which also gates the charter's `pin:` line) -- copied literally, the
+  shell parses `<commit>` as an input redirection and the isolation check is
+  unusable. The sheets' other angle-bracket tokens -- `<uuid>`, read from the
   radio listing, and `<hash>`, the recorded pre-merge hash -- are runtime
   placeholders the running node fills from its own command output: they deploy
   as-is, never substituted at deploy time. A fill sheet containing an
   angle-bracket token neither rule names is a canon defect to fix here, never a
   deployment option.
-- Verify the seed before `fractal node start`:
-  `grep -rn '{''{' "$NODE_DIR/steps/"` prints nothing -- any hit is a seed
-  defect; exactly five step files, one `## ` title each; `detached: true` in
+- Verify the seed before `fractal node start`: `fractal node diff <node>` exits
+  0 (the deployed files are the template rendered with the recorded values --
+  fractal already refused an unfilled slot or any non-slot double brace at
+  init); exactly five step files, one `## ` title each; `detached: true` in
   `02-EXECUTE.md` frontmatter only; `agent: codex` / `model: gpt-5.6-sol` /
   `effort: max` in `02-EXECUTE.md`; `requires_approval: false` in all five and
   `agent: claude` / `model: claude-fable-5` / `effort: xhigh` in the other four.
@@ -47,14 +50,15 @@ Slot mechanics, binding on the commissioner:
 - Seed the node SHAPE with the seed text, in the same authoring pass, before
   `fractal node start` (the four canonical-element drops of the 100K campaign
   all lived here):
-  1. **Lockdown on the spawn line**: every steward (and every leaf) inits with
-     explicit `--max-depth 0 --max-children 0 --max-descendants 0` — unset shape
-     caps on a sealed node are an escape hatch, and config blanks were the
-     fleet's most-repeated seeding defect.
-  2. **Battery populated AT seeding**: copy `scripts/test.sh` byte-for-byte from
-     the spawner's last steward (or the profile battery); a stub battery
-     (`grep -q 'No-op by default' scripts/test.sh`) means the node's gates run
-     no checks — the seed is DEFECTIVE until replaced.
+  1. **Lockdown from the preset**: every steward template (and the crew
+     template, for its leaves) presets `max_depth`, `max_children`, and
+     `max_descendants` to 0; read the child's config and confirm the zeros —
+     unset shape caps on a sealed node are an escape hatch, and config blanks
+     were the fleet's most-repeated seeding defect.
+  2. **Battery deployed with the seed**: the profile template carries the
+     profile's battery as `scripts/test.sh`; a stub battery
+     (`grep -q 'No-op by default' scripts/test.sh`) means the template lost it —
+     the seed is DEFECTIVE until replaced.
   3. **Gate before start**: run the spawner's seed gate (term greps: sentinel
      heading, masthead, Kafka clause, go opening, escalation term,
      pre-adjudication term, search + process-diagnostics fences, seed-block

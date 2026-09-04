@@ -1,0 +1,73 @@
+# Example --values sheet for `fractal node init --template=nodes/steward_kernel`.
+# Top-level string keys only; every key is a lowercase slot name; values are
+# TOML multi-line literal strings (no escapes). Angle-bracketed <<PLACEHOLDER>>
+# text is what the spawner authors per child -- none of it may reach a seed.
+# Values are NOT re-rendered: a value must never contain a double brace.
+#
+#   fractal node init <name> --template=nodes/steward_kernel --values=<this file> \
+#       --max-cost=<usd> --step-timeout=1h --local
+
+# `go` -- the sponsor's launch words, VERBATIM, opening the Mission (the same
+# text on every spawn of a campaign; copy it from the campaign's mandate record,
+# never retype it). Blockquote it as the run-1 charters did.
+go = '''
+The sponsor's go, verbatim:
+
+> <<PLACEHOLDER: the sponsor's go message, verbatim, one blockquote>>
+'''
+
+# `mission` -- everything authored per child under "## Mission" after the go
+# text: mission statement, role, budget, radio/tandem wiring, the foundations
+# pointer block (ledger rows as pointers, never copies), and every term the
+# commission orders into the seed: the Tier-1 claim to formalize, its statement and map convention, the lean/ module it lands in. The heading and the go text are the
+# template's; do not repeat them.
+mission = '''
+<<PLACEHOLDER: the mission statement -- the target, the door it pushes on, the
+escalated-deliverable contract where the corpus already bounds the target>>
+
+## Role
+
+<<PLACEHOLDER: the role, at this node's altitude>>
+
+## Budget
+
+<<PLACEHOLDER: the cap as a share of the spawner's remaining budget, the
+iteration shape it covers, wind-down and reserve>>
+
+### Foundations (pointer block)
+
+Rows this node stands on -- read them live before building:
+
+- <<PLACEHOLDER: L<id> (slug, tier) -- why it is stood on; row + owner page>>
+
+SENTINEL: the ledger row always wins. Your first act in every PLAN is reading
+these rows in the live `math/lemmas.md` and reconciling -- tiers move, refuted
+rows get repaired. Cite, never re-prove: re-derivation of a verified row is
+burn. A row you need at a tier it does not hold is a verification task, not a
+license.
+
+## Radio wiring
+
+<<PLACEHOLDER: subscriptions, tandem partner, escalation route>>
+'''
+
+# `charge` -- the EXECUTE_CHARGE slot, authored fresh per commission under the
+# contract on wiki/nodes/steward/steward__profiles.md: second person, "--"
+# dashes, a bold lead-in naming the work statement, one to three flush-left
+# paragraphs of roughly 8-20 lines, inline code only, in-repo paths only.
+charge = '''
+**<<PLACEHOLDER: the work statement, step-scoped>>** -- <<PLACEHOLDER: what one
+EXECUTE pass does with the plan's posed target>>.
+
+<<PLACEHOLDER: the write surface, exact, closed with the out-of-jurisdiction
+sentence>>
+
+<<PLACEHOLDER: the artifact discipline specifics and the done shape>>
+'''
+
+# `completion` -- the body of "## Completion Requirements" (the heading is the
+# template's). Checkable on disk; binds to the REVIEW having run on the FINAL
+# text where the charter says so.
+completion = '''
+<<PLACEHOLDER: numbered completion requirements, each checkable on disk>>
+'''

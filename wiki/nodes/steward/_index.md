@@ -2,10 +2,11 @@
 name: nodes/steward
 desc: |
   The steward type — the one template for every non-crew, non-scout
-  node: five canonical step fences (PREPARE, PLAN, EXECUTE
+  node: five canonical step files (PREPARE, PLAN, EXECUTE
   detached on gpt-5.6-sol at max, AUDIT attached, COMMIT) deployed
-  byte-exact with four named slots fixed by commissioning profile
-  (verify, kernel, compute, general). AUDIT is mandatory on every
+  byte-exact from one template per commissioning profile
+  (nodes/steward_verify, _kernel, _compute, _general) with the
+  profile's fills baked in and the charge as the one slot. AUDIT is mandatory on every
   steward; PREPARE is always present, its behavior the profile's.
 tags: []
 sources: []
@@ -54,12 +55,13 @@ EXECUTE_CHARGE.
 
 ***
 
-One page per step of the steward loop plus the profile fill sheets. The fences
-are the deployable step files — deployment is verbatim extraction per
-[[nodes/node_types|node_types]], then slot fill per
-[[nodes/steward/steward__profiles|steward__profiles]]; a deployed step
-containing `{{` is a seed defect, grep-checked before start and at every
-PREPARE. Everything outside a fence is documentation.
+One page per step of the steward loop plus the profile fill sheets. The
+deployable step files are the four profile templates' (`nodes/steward_verify/`,
+`nodes/steward_kernel/`, `nodes/steward_compute/`, `nodes/steward_general/`),
+deployed per [[nodes/node_types|node_types]] with the fills of
+[[nodes/steward/steward__profiles|steward__profiles]] baked in; a deployed step
+containing a double brace is a seed defect fractal refuses at init, grep-checked
+again at every PREPARE. Each page is one step's doctrine.
 
 The loop is fixed at five files for every steward — no step is optional, AUDIT
 least of all — and the profiles fix the slots, so no commissioning judgment

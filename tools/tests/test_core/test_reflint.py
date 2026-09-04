@@ -613,6 +613,24 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_helm(
     assert any('machine-local sweep exempts' in n for n in report.notes)
 
 
+def test_machine_local_sweep_exempts_package_skill_mirrors_but_sweeps_steps(
+    repo: pathlib.Path,
+) -> None:
+    """Test that mirrored package skills are exempt and template steps are swept."""
+    worktree = '.work' + 'trees/<branch>'
+    mirror = repo / 'nodes' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
+    mirror.parent.mkdir(parents=True)
+    mirror.write_text(f'cd <child worktree>  # {worktree}\n', encoding='utf-8')
+    step = repo / 'nodes' / 'scout' / 'steps' / '00-PREPARE.md'
+    step.parent.mkdir(parents=True)
+    step.write_text(f'read the sibling at {worktree}\n', encoding='utf-8')
+    _init_git(repo)
+    report = lint_references(repo)
+    assert not any('skills/fractal/SKILL.md' in i for i in report.issues)
+    assert any('00-PREPARE.md:1' in i and 'cross-world' in i for i in report.issues)
+    assert any('package-skill mirrors' in n for n in report.notes)
+
+
 def test_depends_on_ids_must_name_existing_claims(repo: pathlib.Path) -> None:
     """Test that a depends_on edge naming no existing claim is a finding."""
     write_claim(

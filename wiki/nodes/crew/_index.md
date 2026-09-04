@@ -4,8 +4,8 @@ desc: |
   The crew step-prompt canon, 00-PREPARE through 08-COMMIT: the single
   attack-role profile for every crew node, root to leaf. The loop is
   fixed — nine steps, fixed pins, MANAGE required unless leaf as the
-  one structural condition. Each page's fenced block is the deployed
-  step file, extracted verbatim per node_types.
+  one structural condition. Each page is the doctrine of one step file
+  of the crew template, nodes/crew/steps/.
 tags: []
 sources: []
 created: 2026-07-24T22:46:06Z
@@ -74,9 +74,9 @@ node finish only over the committed final text.
 ***
 
 One page per step of the crew loop — the single attack-role profile every crew
-node runs, root to leaf. The fences are the deployable step files — deployment
-is verbatim extraction per [[nodes/node_types|node_types]]; everything outside a
-fence is documentation.
+node runs, root to leaf. The deployable step files are the crew template's,
+`nodes/crew/steps/`, deployed per [[nodes/node_types|node_types]]; each page is
+one step's doctrine.
 
 The loop is fixed, under the doctrine in [[nodes/steps|steps]]: 00-PREPARE,
 01-SYNC, and 02-PLAN open every iteration; 03-ATTACK-I, 04-ATTACK-II, and

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-07-30T02:08:28Z
+updated: 2026-09-04T08:35:41Z
 ---
 
 # collatz
@@ -61,7 +61,8 @@ law); this page is the tooling how-to.
 NODE.md inherits (node_authoring), the commissioning taxonomy (node_types), the
 step doctrine (steps), the verifier charter (verify), the per-role charters and
 step canons (area_manager, crew, scout, steward), the scout fan-out skill
-(workflow), and the fenced agent instructions (codex_math_instructions).
+(workflow), and the codex agent instructions (codex_math_instructions); the
+deployable files are the templates under nodes/.
 
 [[tools|tools]]: The shared Python layer: what tools/ provides (maps, orbit
 calculus, exact arithmetic, the evidence harness), the ledger generator,

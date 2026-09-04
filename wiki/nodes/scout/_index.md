@@ -2,7 +2,8 @@
 name: nodes/scout
 desc: |
   The scout step canon: the seven step prompts (00-PREPARE through
-  06-COMMIT) whose fenced blocks are the deployed step files,
+  06-COMMIT) whose deployed step files are the scout template's
+  (nodes/scout/steps/),
   plus the design that binds them — one persistent scout per
   managing crew node, depth over polish, width from fan-out, the
   whole-iteration tranche.
