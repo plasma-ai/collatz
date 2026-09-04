@@ -136,10 +136,9 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    references: absolute home paths (a leading slash before `Users/` or `home/`),
    the private temp root, and cross-world node estate paths (a dotted node name
    under the estate directory). Exempt by rule: the estate trees themselves
-   (other worlds by definition, pending disposal) and `helm/` (the captain's
-   present-state surface, adjudicated at the helm) -- the exemption is disclosed
-   as a note on every run. Outside a git checkout the sweep is skipped with a
-   note.
+   (other worlds by definition, pending disposal) -- the exemption is disclosed
+   as a note on every run; `helm/` is swept like every other layer. Outside a
+   git checkout the sweep is skipped with a note.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose

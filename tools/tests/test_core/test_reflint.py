@@ -15,7 +15,7 @@ from .._helpers import write_claim, write_page
 __all__ = [
     'test_clean_repository_lints_clean_with_skip_notes',
     'test_machine_local_references_are_findings_in_tracked_files',
-    'test_machine_local_sweep_exempts_estates_and_helm',
+    'test_machine_local_sweep_exempts_estates_but_sweeps_helm',
     'test_depends_on_ids_must_name_existing_claims',
     'test_broken_and_absolute_references_are_findings',
     'test_code_blocks_and_external_targets_never_count',
@@ -595,10 +595,10 @@ def test_machine_local_references_are_findings_in_tracked_files(
     assert not any('harness.md' in f for f in findings)
 
 
-def test_machine_local_sweep_exempts_estates_and_helm(
+def test_machine_local_sweep_exempts_estates_but_sweeps_helm(
     repo: pathlib.Path,
 ) -> None:
-    """Test that estate trees and helm/ are exempt, with the note said."""
+    """Test that estate trees are exempt, with the note said, and helm/ is not."""
     node = '.frac' + 'tal/main.collatz.g1/memory/state.md'
     write_page(
         repo / 'helm' / 'chart.md', '# chart', '', f'The estate rides {node}.'
@@ -608,7 +608,7 @@ def test_machine_local_sweep_exempts_estates_and_helm(
     estate.write_text(f'seed at {node}\n', encoding='utf-8')
     _init_git(repo)
     report = lint_references(repo)
-    assert not any('chart.md' in i for i in report.issues)
+    assert any('chart.md:3' in i and 'cross-world' in i for i in report.issues)
     assert not any('NODE.md' in i for i in report.issues)
     assert any('machine-local sweep exempts' in n for n in report.notes)
 

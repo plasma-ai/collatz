@@ -89,9 +89,10 @@ complete repair list.
 
 - **C1 scope containment.** Every changed path lies in a surface the candidate's
   docket owns. Shared admissions are the generated claim ledger (screened by C5)
-  and the shared wiki root. A candidate's own orchestration seed is admitted —
-  its descendants' seeds included, since a descendant's branch extends the
-  candidate's name; a node's outside the subtree is not.
+  and the shared wiki root. Paths under the node estate root are not screened at
+  all: a lane's branch carries its own estate, the harness strips it at
+  merge-up, and nothing under it reaches the mainline — the screen reports how
+  many such paths it set aside.
 - **C2 custody.** A card under another owner's custody is byte-untouched — its
   claim page and its generated ledger row both. The custodian itself is exempt,
   by name.

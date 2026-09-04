@@ -527,7 +527,15 @@ The machinery reports success generously; these habits are what catch it.
   code that decides what is enforced or what enters history.
 - **State prohibitions as an explicit list, first.** A constraint buried in
   prose is not operative. Every brief carries its prohibitions as a denylist,
-  each with the reason and the sanctioned alternative.
+  each with the reason and the sanctioned alternative — and "create no files
+  outside <the named scratch directory>" is always one of them: a delegate reads
+  "edit nothing" as "modify no existing file" and drops its downloads and probe
+  output at the repository root.
+- **An instrument run at more than one beat is not scratch.** It is versioned in
+  the operator's own space, validated in both directions, and takes every path
+  it reads or writes as an explicit argument. It is committed to the repository
+  only if it works without the harness — an instrument that needs the harness to
+  run stays the operator's, however often it runs.
 
 ## Wind-down
 

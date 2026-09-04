@@ -20,6 +20,7 @@ __all__ = [
     'test_fresh_mint_outside_block_and_missing_block_fail_safe',
     'test_tier_increase_flags_and_refuted_deletion_blocks',
     'test_custody_blocks_a_non_custodian_card_touch',
+    'test_estate_paths_are_set_aside_and_a_foreign_estate_never_admits_others',
 ]
 
 
@@ -235,3 +236,43 @@ def test_custody_blocks_a_non_custodian_card_touch(repo: pathlib.Path) -> None:
     )
     assert result.exit_code == 1
     assert any('[BLOCK] C2 custody' in line for line in result.lines)
+
+
+def test_estate_paths_are_set_aside_and_a_foreign_estate_never_admits_others(
+    repo: pathlib.Path,
+) -> None:
+    """Test that estate paths leave the delta while a stray beside them blocks."""
+    git(repo, 'checkout', '-q', 'lane')
+    estate = repo / '.fractal' / 'main.lane' / 'memory' / 'notes.md'
+    estate.parent.mkdir(parents=True)
+    estate.write_text('estate scratch\n', encoding='utf-8')
+    lane_commit(repo, 'estate write')
+    # the estate alone: excluded from the delta, C1 passes, and the count is said
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='math/wall',
+        target='main',
+        candidate='lane',
+        custody=('math/wall=wall',),
+    )
+    assert result.exit_code == 0, result.lines
+    assert any('1 estate path(s) excluded' in line for line in result.lines)
+    assert any('[PASS] C1 scope' in line for line in result.lines)
+    # a stray beside the estate still blocks: exclusion is per path, not per lane
+    git(repo, 'checkout', '-q', 'lane')
+    write_page(repo / 'math' / 'g1_tower' / 'stray.md', '# stray')
+    lane_commit(repo, 'stray beside the estate')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='math/wall',
+        target='main',
+        candidate='lane',
+        custody=('math/wall=wall',),
+    )
+    assert result.exit_code == 1
+    assert any(
+        '[BLOCK] C1 scope' in line and 'math/g1_tower/stray.md' in line
+        for line in result.lines
+    )

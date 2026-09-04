@@ -490,10 +490,9 @@ _MACHINE_LOCAL_PATTERNS = (
 )
 
 #: tracked path prefixes exempt from the convention-8 sweep: the node
-#: estates themselves (other worlds by definition, pending disposal) and
-#: helm/ (the captain's present-state surface, adjudicated at the helm)
+#: estates themselves (other worlds by definition, pending disposal)
 # (prefixes assembled so this module never matches its own sweep)
-_MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/', 'helm/')
+_MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/')
 
 
 def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
@@ -541,8 +540,8 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
                     )
                     break
     notes.append(
-        'machine-local sweep exempts the node estate trees and helm/'
-        ' (estates pending disposal; helm is adjudicated at the helm)'
+        'machine-local sweep exempts the node estate trees'
+        ' (other worlds by definition, pending disposal)'
     )
     return issues, notes
 

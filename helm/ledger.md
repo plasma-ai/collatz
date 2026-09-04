@@ -112,8 +112,7 @@ and the chartroom matures the one axis the wall never priced, vertical transfer
 up the S-unit conductor tower (the L568 ladder transport law), as its priority
 object. The captain personally owns the program statement and its first lemma
 target (the rung-transfer lemma), circulated to all fronts by radio. The crow's
-nest and chartroom hardness redirect (recorded in the runlog) rides under this
-same steer.
+nest and chartroom hardness redirect rides under this same steer.
 
 **The 35K top-up, the sponsor's words verbatim:**
 
@@ -282,6 +281,45 @@ EDITABLE installs of plasma-wiki and plasma-fractal from local checkouts; the
 launch battery records both checkouts' git SHAs and dirty state at every launch
 (in place of PyPI pin checks) and the wind-down re-verifies; upstream changes
 ship as PRs after the run's stress test.
+
+**The check-in rulings (budget and mandate), the sponsor's words verbatim where
+they stand alone:**
+
+> Let's run the pre-attack run prior to the next attack run as an independent
+> run
+
+> Just to be clear, these are bounties paid to agents' budgets, yes? If so, I
+> approve, and I am also fine with increasing the bounty amounts for more
+> important lemmas. This should be a lever that the captain maintains (and crew
+> nodes should be free to propose bounties to the captain).
+
+Scope: (1) THE PRE-RUN — the outward-facing work sails as its own run before the
+attack run: the prior-art debts, the literature and novelty checks that must
+precede any paper, the cheap decisive computations (the moving-target
+interval-avoidance count is ungated — no outside review is bought, ever, and
+nothing waits on one), a measure-rigidity reading pass as one node capped at
+1,000, and the unified-claim work; its budget envelope is priced in this ledger
+before its go is recorded; the attack run arms afterward under the arming
+pre-commitment above. No paper is drafted until the sponsor commissions it after
+the pre-run. (2) THE SYSTEM TEST — the legacy node's owed close-out ceremony,
+run on the new stack as the end-to-end test of it, is capped at 250 and priced
+here before the node starts; the old run's working directories and branches are
+deleted only after it. (3) THE ESCALATION FLOAT — of the attack run's armed
+45,000, the 15,000 above the panel table is reserved for escalation draws (a
+breakthrough-path boost, a second team on a distinct angle at a declared
+breakthrough path, the pre-priced surges); escalation draws outrank re-funding,
+and routine re-funding draws from lane under-spend or a fresh sponsor word,
+never from the float — this replaces the standing re-arm allowance the
+pre-commitment described. (4) BOUNTIES — a captain-maintained lever, never a
+committed structure: the captain posts and sizes target lemmas by radio and may
+raise the amount for a more important lemma; crew nodes may propose targets; a
+win pays as an ordinary `max_cost` top-up to the landing lane only after
+independent verification, recorded here like any re-arm. (5) THE
+MISSED-DISCOVERY AUDIT — a standing audit of "nothing found" reports, about 150
+a month, first sample after the first big merge, publishing a miss rate beside
+the false-kill rate; it audits grading, not mathematics, so it sits outside the
+verification law's spend bar. (6) GATED GRANTS carry an owner and a review date
+in the captain's own per-run directive ledger, never in this page.
 
 ## Armed
 

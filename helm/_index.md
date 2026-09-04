@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T20:35:56Z
-updated: 2026-08-05T05:51:24Z
+updated: 2026-09-04T06:34:23Z
 ---
 
 # helm
@@ -33,8 +33,9 @@ appended.
 
 [[runbook|runbook]]: The captain's standing procedure at the fleet boundary: the
 durability law that routes a ruling to the layer owning it, reading a fleet as a
-population, the pause and the resume, and how a judgment call reaches the
-sponsor. Captain-only; single writer, pruned in place.
+population, the pause and the resume, how a judgment call reaches the sponsor,
+the launch rebuild from a fresh clone, what the heartbeat watches, and how a run
+ends. Captain-only; single writer, pruned in place.
 
 ***
 

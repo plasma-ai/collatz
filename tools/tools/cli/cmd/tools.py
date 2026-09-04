@@ -262,7 +262,7 @@ def screen(app: typer.Typer) -> typer.Typer:
     id_block_help = 'lo:hi allocated claim ids (required for fresh mints).'
     id_block = typer.Option(None, '--id-block', help=id_block_help)
     custody_help = 'prefix=custodian (repeatable).'
-    custody = typer.Option(['math/wall=g2p'], '--custody', help=custody_help)
+    custody = typer.Option([], '--custody', help=custody_help)
     anchor_help = 'Revision the checks run against (pin for audits).'
     anchor = typer.Option('HEAD', '--anchor', help=anchor_help)
     admit_help = (

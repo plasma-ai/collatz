@@ -77,4 +77,5 @@ ledger) and the area chapters. The node canon for campaigns is `wiki/nodes/`.
 7. **Claim ids** are `L<n>`, immutable, never reused; new ids mint from
    captain-allocated blocks issued by radio (ledger lint enforces uniqueness).
 8. **No references to other worlds**: no machine-local paths, no session
-   artifacts, no prior-campaign archives in committed content.
+   artifacts, no prior-campaign archives in committed content. The repository
+   stands alone — nothing committed names a file outside its own tree.

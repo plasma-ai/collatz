@@ -50,7 +50,8 @@ at the conjecture itself on the sponsor's go, under the crew canon of
 03. **Losslessness.** Not a single kernel of valuable information may be lost.
     Anything dropped is dropped by explicit decision, reported to the captain.
 04. **No old-world references** in committed content. The rewritten corpus
-    stands alone.
+    stands alone: nothing committed names a file outside the repository's own
+    tree — no operator scratch, no working folder, no captain's notes.
 05. **Verify by re-running.** Committed outputs carry zero evidentiary weight.
     Every claim's `evidence/main.py` is the warrant, designed for minimal
     friction-to-reverify.
@@ -86,3 +87,26 @@ at the conjecture itself on the sponsor's go, under the crew canon of
     (`math/lemmas.md`) — the next block starts at the highest existing id plus
     one — and ids are never reused. Ledger lint enforces uniqueness at every
     merge.
+11. **One check for routine work.** A product nothing else builds on gets one
+    internal check, not two; anything another team consumes, or that is headed
+    for verification, keeps the full pipeline. Load-bearing is the captain's
+    call per cycle, recorded at the seat that makes it.
+12. **One owner, one problem.** At most one seat at a time may hold a single
+    hard problem across iterations, graded on a pre-registered milestone list
+    instead of per-iteration output: the captain reviews it every iteration
+    (continue, redirect, or kill), and its charter runs three days, renewable by
+    the captain with a recorded reason. Every other seat files every cycle.
+13. **A second team.** At a declared breakthrough path the captain may fund one
+    second team with sole ownership of a distinct angle on the same target; the
+    relay of ideas between teams runs regardless. The call weighs the size of
+    the potential breakthrough against the confidence that a path exists, and is
+    recorded in the ledger with that reasoning. Two teams on the same angle is
+    never ordered.
+14. **No outside asks.** The campaign never asks outside mathematicians for help
+    on its problems and buys no outside review of them; its problems are priced
+    by its own judgment.
+15. **Cross-model passes for the pillars.** Every result the attack plans rest
+    on that has not survived an independent adversarial cycle — the MCLD
+    program, the Mahler package (L696–L699), the carry chain, the S-unit bridge
+    — gets at least one verification pass from a different model family than the
+    one that produced it, the serving model recorded with the verdict.

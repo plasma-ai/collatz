@@ -40,6 +40,11 @@ _SHARED_PREFIXES = ('wiki/',)
 #: the generated claim ledger, screened by C5 and admitted in C1
 _GENERATED_LEDGER = f'{MATH_DIR}/{LEDGER_FILE}'
 
+#: the harness's node estate root: a lane's branch carries its own estate,
+#: the harness strips it at merge-up, and nothing under it reaches the
+#: mainline -- so estate paths are excluded from the screened delta
+_ESTATE_PREFIX = '.fractal' + '/'
+
 #: checks that accept recorded waivers
 _WAIVABLE = ('C1', 'C2', 'C3', 'C4', 'C7')
 
@@ -79,7 +84,7 @@ def run_screen(
     target: str,
     candidate: str,
     id_block: str | None = None,
-    custody: tuple[str, ...] = ('math/wall=g2p',),
+    custody: tuple[str, ...] = (),
     anchor: str = 'HEAD',
     admissions: tuple[Admission, ...] = (),
 ) -> ScreenResult:
@@ -210,20 +215,17 @@ def run_screen(
             'diff', '--no-renames', '--name-status', target_hash, rehearsed_tree
         ).stdout.splitlines()
         changed = [(ln.split('\t')[0], ln.split('\t')[1]) for ln in delta if ln]
-        result.emit(f'delta: {len(changed)} path(s)')
+        estate = [pair for pair in changed if pair[1].startswith(_ESTATE_PREFIX)]
+        changed = [pair for pair in changed if not pair[1].startswith(_ESTATE_PREFIX)]
+        result.emit(
+            f'delta: {len(changed)} path(s)'
+            + (f'; {len(estate)} estate path(s) excluded' if estate else '')
+        )
 
         # ---- C1 scope containment ------------------------------------------
-        # contract: "A candidate's own orchestration seed is admitted — its
-        # descendants' seeds included" (node-branch commits carry node seed
-        # dirs; the merge machinery seed-strips the squash, and the operator
-        # verifies the strip post-merge). Own dir extends the dotted name;
-        # a bare string extension is NOT a descendant and stays blocked.
-        own_seed = (f'.fractal/{candidate}/', f'.fractal/{candidate}.')
         viol = []
         for st, path in changed:
             if path == _GENERATED_LEDGER:
-                continue
-            if path.startswith(own_seed):
                 continue
             if any(path.startswith(p) for p in owned):
                 continue

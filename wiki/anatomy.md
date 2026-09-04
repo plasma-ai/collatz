@@ -20,8 +20,9 @@ holds the present: chart, orders, ledger, doctrine, runbook — single-writer,
 captain only, kept by rewriting and pruning: the past is deleted, never appended
 or struck through. `tmp/` (git-excluded) holds the transient: scratch work and
 workflow outputs that never enter version control and are never cited by corpus
-content. The past lives in git; the working tree is timeless: no logs, no memos,
-no append-only files anywhere outside `helm/`.
+content; its layout is the operator's own. The past lives in git; the working
+tree is timeless: no logs, no memos, no append-only files anywhere outside
+`helm/`.
 
 ## Claims
 
@@ -137,8 +138,13 @@ equivalent to or stronger than the claim, opening tools the claim resists —
 additionally states its implication direction (equivalent, stronger, or
 weaker-but-informative) and its bridge obligation: until the bridge to the claim
 is proved and filed as its own claim, a "stronger statement" is two open
-problems, and any grade prices the bridge, not just the reformulation. A lead
-may equally name missing mathematics, designed: what must exist, what it would
+problems, and any grade prices the bridge, not just the reformulation. It also
+declares which of three things it is — a genuine weakening that would still
+suffice, an import of an outside tool, or a restatement in other vocabulary —
+and a restatement names the concrete move it enables (the tool, computation, or
+reduction the original phrasing resists) or files as an index entry rather than
+a page; no funded work prices a restatement without a named payoff. A lead may
+equally name missing mathematics, designed: what must exist, what it would
 deliver against the claim, and the first construction step — what should exist
 is corpus material, never a wish.
 
@@ -345,6 +351,16 @@ a claim below tier 2 (a partial-warrant or vocabulary-landing pin) is not
 covered by the forward check — a pin naming no surfaced declaration rests on
 source grep, while a claim that surfaces in the manifest has its pin gated by
 the backward check at any tier.
+
+## Library cards
+
+Every card in `math/library/` — one per held PDF — carries a **read status**
+line naming which of its statements the corpus consumes and at what depth:
+*claims checked* (the consumed statements were read against the primary text,
+hypotheses clause by clause) or *proof verified* (the proof of each consumed
+statement was checked by the corpus, with the check's location). A card without
+the line is an unpaid prior-art debt, and a consumer of a merely claims-checked
+statement says so where it consumes it.
 
 ## Naming
 

@@ -3,8 +3,10 @@ name: runbook
 desc: |
   The captain's standing procedure at the fleet boundary: the durability
   law that routes a ruling to the layer owning it, reading a fleet as a
-  population, the pause and the resume, and how a judgment call reaches
-  the sponsor. Captain-only; single writer, pruned in place.
+  population, the pause and the resume, how a judgment call reaches the
+  sponsor, the launch rebuild from a fresh clone, what the heartbeat
+  watches, and how a run ends. Captain-only; single writer, pruned in
+  place.
 tags: []
 sources: []
 created: 2026-08-05T07:05:40Z
@@ -82,8 +84,9 @@ Four movements, in order.
    real state — before anything else sails. Infrastructure failure can look like
    work failing, and it fails every lane at once.
 2. **Cold repairs land only while the fleet is quiescent** — damage sweep for
-   dirty trees and interrupted merges, canon and seed repairs made at the source
-   and then propagated to every deployed copy, breakers re-armed. The proving
+   dirty trees and interrupted merges, canon and template repairs made at the
+   source (the tracked template folders) and carried to every deployed copy by
+   the harness, never patched in a node by hand, breakers re-armed. The proving
    lane stands down before the repairs begin.
 3. **Restart in dependency order**: leaves and stewards, then managers, then
    root — with standing orders pinned into every inbox before the restart, not
@@ -119,11 +122,52 @@ fleet-boundary procedure to this page, standing constraints to `helm/orders.md`,
 mandate and budget to `helm/ledger.md`, position and routes to `helm/chart.md`,
 method and canon to `wiki/`, mathematics to `math/`.
 
-The captain's working layer is machine-local by design. It is a desk, never a
-home: it is rebuilt from committed content before a launch rather than recovered
-afterward, and it holds the sole copy of nothing. Anything uncommitted is lost
-at the next compaction or the next machine, and the loss is silent — which is
-why promotion happens at the beat and not at the end.
+The captain's scratch is a desk, never a home. Nothing in it is part of the
+record, its layout is the captain's own, and it holds the sole copy of nothing
+worth keeping: whatever is uncommitted is lost at the next compaction or the
+next machine, and the loss is silent — which is why promotion happens at the
+beat and not at the end. The instruments the captain runs from that desk are
+private to the captain and specific to the harness; the repository carries what
+they watch (below), never the scripts.
+
+## The launch rebuild
+
+A campaign is rebuilt from a fresh clone and the two tool packages alone;
+nothing else may be assumed. The order is fixed: the two tool packages first,
+installed editable from their working checkouts (installing the corpus tools
+first would pull a released wiki underneath them), then the corpus tools and the
+repo-local hooks, then the harness's initialization; provenance asserted before
+any instrument is trusted. The sponsor's go is recorded verbatim in
+`helm/ledger.md` before any node exists, and every node's fill values are
+checked against that text before its spawn — a go pasted forward from an earlier
+run is a falsified consent. The heartbeat's baseline — the provenance of the
+three checkouts and the binaries — is written before the first spawn and is the
+launch record; the heartbeat itself is armed machine-locally and runs every
+fifteen minutes for the life of the run.
+
+## The heartbeat
+
+Every beat reads the whole population and reports what it enumerated. It
+watches: spend against each lane's cap, and any node no lane owns; the end
+reason of every node that finished since the last beat; three instant zero-cost
+failures at any node, which is the credit breaker — the account is dead and the
+fleet pauses; every merge onto the mainline, swept for deletions and
+resurrections of tracked paths; every resumed node, re-pinned with a fresh
+inbox; template drift on every active node; any new audit order against a result
+already at the two-cycle ceiling; and the deadlines in the captain's directive
+ledger, gated grants included. A leg is trusted only after it has fired on a
+known-bad case and stayed quiet on a known-good one; an instrument that has not
+done both is worthless, whatever it reports.
+
+## The end of a run
+
+After the drain, the last merge-up, and the last true-up: one final beat, every
+alert acted on; the tree clean and the gate green; every ruling of the run in
+the layer that owns it, or dropped by a decision written down — anything durable
+still only on the desk is a defect; the tree proven to stand alone (nothing
+committed names the desk, the workspace, a log, or a machine); the desk deleted
+whole; and the fresh-clone property proven — the gate green with no scratch
+present at all.
 
 ## Waking cold
 
@@ -136,3 +180,7 @@ re-assert tool provenance before trusting any instrument.
 Read the committed record before any summary of it, including the last
 captain's. An operating record that is not committed did not survive, whatever a
 summary says about it.
+
+A compaction summary is a structured state document — role and constraints, the
+rulings with their file locations, the repository state, the remaining work in
+order — never a narrative. Anything in neither a file nor that document is gone.
