@@ -136,6 +136,16 @@ claim.
    (indeed it proves they satisfy it), does not bound anything on the
    aperiodic class, and must never be cited as progress toward TIF* itself
    or as an unconditional exact-rational classification.
+   The aperiodicity forcing is 2-adic through and through — the one bit it
+   reads, whether `ν(w)` has finite binary support (a non-negative
+   integer), lives at the prime 2, and `DIV*` forces `ν(w) < 0`, which
+   clears it — so transported to a frame (an ambient modulus `M` in the
+   covering-system sense) it binds only where `v2(M) ≥ 1`: at odd frames
+   (`v2(M) = 0`) the mechanism is empty and constrains nothing, and the
+   recorded odd-frame witness — an explicit tower of odd frames carrying, as
+   received, a periodic, payable relaxation at every depth — is the
+   [[spine_potential/L527_g1_tower_kill/leads/odd_frame_periodic_relaxation/_index|odd_frame_periodic_relaxation]]
+   lead.
 
 ## Evidence
 

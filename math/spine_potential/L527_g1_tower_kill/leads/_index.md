@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-05T23:20:25Z
+updated: 2026-09-04T07:54:41Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -314,6 +314,15 @@ claim; no contact reaches exclusion inside the supply class,
 address-local firing geometry, or the entropy-indexed dichotomy.
 Nearest contacts, discrepancy flags, residual exposures recorded;
 facts as printed with locators; tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/odd_frame_periodic_relaxation/_index|odd_frame_periodic_relaxation/]]: Tier-0 lead: the eventually-periodic TIF* record's aperiodicity
+forcing is 2-adic -- transported to a covering frame L it binds only
+where v2(L) >= 1. Witness, carried as received: the odd tower
+L_u = 3^u Q12^2 with a periodic, payable relaxation at every depth
+(single-use labels at exact masses 1/(q-1), 1/(q-1)^2; arithmetic
+re-derived exactly, semantics reconstruction-owing), plus the frame
+functional d0(L) = 1 - R*(L0) at two frames, the arena trio (exact
+rationals), and the descent identity.
 
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index|pd_ladder_and_h1_reach/]]: The pd ladder: pd times are the suffix maxima of the score
 A_k = 3v_k - 2k; depth increments pinned and density >= 2/5 under
