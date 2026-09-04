@@ -28,8 +28,9 @@ only; each leg documents a failing input.
 ***
 
 **Adopted and graded by the owning front.** The import row is minted
-([[spine_potential/L683_garcia_tal_floor/_index|L683]], proved, tier 1 on
-the live ledger) and is consumed by the front's map of record (the
+([[spine_potential/L683_garcia_tal_floor/_index|L683]], proved, tier 2 on
+the live ledger — kernel-held with non-author fidelity) and is consumed by the
+front's map of record (the
 div_face_direct_kill entry-3 closure) and the post_floor_residual lead;
 the kill(DIV)/kill(FD) consequence sentence stays dependency-held at
 L393(a) exactly as this page fences it (L393 is refuted-as-stated on

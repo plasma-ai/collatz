@@ -93,11 +93,17 @@ routes below) — and its item links whichever rung holds it: the roadmap points
 at leads, routes, and doors, never duplicates them. Roadmaps are pruned in place
 like every timeless surface: no dates, no session references; a checked box is a
 current fact, not a log entry, and delivered items fold into the standing prose
-(or drop) whenever the section is rewritten. One debt item is sanctioned
-verbatim: a wind-down filing's owed-audit item — the `[EXITED AFTER` marker of
-[[nodes/steps|steps]] — stands until the parent audit clears or reverts the
-filing, never pruned as a session reference. A closed claim with nothing open
-says so in one line.
+(or drop) whenever the section is rewritten. A record that discharges a roadmap
+item, a verify-debt sentence, or a tier read trues the owning page in the same
+act that lands it: the box is checked, the debt sentence rewritten, the read
+raised, in the landing edit itself — never left for a later polish. A record
+landed without the pages it discharges manufactures stale facts at the scale of
+the landing, so an integration brief that lands records carries the
+true-the-page duty as part of the landing, not as a follow-up. One debt item is
+sanctioned verbatim: a wind-down filing's owed-audit item — the `[EXITED AFTER`
+marker of [[nodes/steps|steps]] — stands until the parent audit clears or
+reverts the filing, never pruned as a session reference. A closed claim with
+nothing open says so in one line.
 
 `_proof.md` and `_refutation.md` are reserved for claims — only propositions
 have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
@@ -345,12 +351,18 @@ row records `depends` — the kernel dependency check: the ids of the other clai
 whose namespace constants the claim triple's proof closure reaches — and the
 reference linter gates every recorded id against the claim page's `depends_on`,
 so a page always discloses what its kernel proof rides on. A claim's `lean:`
-field names its fully qualified declaration; the reference linter's forward
-check verifies it against the manifest for tier-2 claims only — a `lean:` pin on
-a claim below tier 2 (a partial-warrant or vocabulary-landing pin) is not
-covered by the forward check — a pin naming no surfaced declaration rests on
-source grep, while a claim that surfaces in the manifest has its pin gated by
-the backward check at any tier.
+field names a fully qualified declaration in that claim's own namespace
+(`Collatz.L<id>.*`) — the cell certifies the claim's own
+statement/claim/refutation triple and never points into another claim's
+namespace; a card whose statement is kernel-held only by an interior theorem of
+another claim leaves the cell empty and names the holding theorem in its
+standing prose. The reference linter's forward check verifies the pin against
+the manifest for tier-2 claims only — a `lean:` pin on a claim below tier 2 (a
+partial-warrant or vocabulary-landing pin) is not covered by the forward check —
+a pin naming no surfaced declaration rests on source grep, while a claim that
+surfaces in the manifest has its pin gated by the backward check at any tier,
+which enforces the own-namespace rule for surfaced claims; the rule binds
+unsurfaced pins by the same law even though only source grep can check them.
 
 ## Library cards
 

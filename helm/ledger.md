@@ -98,6 +98,22 @@ two-cycle trigger escalates a proposal, never fires the rudder), except in the
 budget endgame, where the prior pre-authorization stands. `helm/doctrine.md`
 (The voyage) carries the amended law.
 
+**The scout-budget steer, the sponsor's words verbatim:**
+
+> Just confirming -- have we gotten rid of scout sleeps? It looks like some are
+> still idle. And why did the G2' scout just wind down? I think scouts need
+> bigger budgets ...
+
+Scope: scout tranches are sized generously, sponsor-directed — the captain
+prices each tranche from the fleet's observed per-iteration scout cost, and the
+captain's standing pricing rule under this steer is a floor of four whole priced
+iterations per tranche (never a partial one); a scout is never left to wind down
+at its cap while its parent runs — exhaustion is re-armed at the parent's MANAGE
+per `wiki/nodes/scout/`, and a re-arm is recorded here like any other. The
+pacing half of the question is settled by the later sponsor-ruled paced cadence
+(a 45-minute sleep at every rank) carried in `wiki/nodes/scout/` and
+`wiki/nodes/node_types.md`; it supersedes the no-sleeps reading.
+
 **The one-bit steer, the sponsor's words verbatim:**
 
 > This was a truly excellent analysis. Use it to steer the ship. You are the
@@ -113,6 +129,21 @@ up the S-unit conductor tower (the L568 ladder transport law), as its priority
 object. The captain personally owns the program statement and its first lemma
 target (the rung-transfer lemma), circulated to all fronts by radio. The crow's
 nest and chartroom hardness redirect rides under this same steer.
+
+**The hardness redirect, the sponsor's words verbatim:**
+
+> It feels like with a problem as seemingly impenetrable as Collatz, the
+> impenetrability is itself a clue … maybe the Banach-Tarski book is a dead end,
+> but it feels like there are, in a way, finitely many hard problems in math. Is
+> it possible that Collatz reduces to P vs NP? It it possible that it's a co
+> sequence of RH is true? Etc. I think wherever we land (I'm about to go for a
+> hike), I'd like to re-direct the top-level scout and the research node towards
+> taking on the hardness of the problem head-on.
+
+Scope: an aiming steer riding under the one-bit steer's ratification — lanes and
+budgets unchanged. The crow's nest and the chartroom aim at the hardness
+frontier: reductions to and from the great problems, conditional results, the
+universality boundary, and unification of the corpus's own barrier theorems.
 
 **The 35K top-up, the sponsor's words verbatim:**
 
@@ -186,6 +217,40 @@ mechanism triggers an immediate margin-funded wave — parallel verification,
 kernel lift, and hostile stress — without deliberation. Sponsor budget grant
 standing: the captain monitors budgets and adds on as needed (additive top-ups
 at judgment; whole-work-unit re-arms).
+
+**The upstream-hunter directive (sponsor program, relayed intent — no verbatim
+exists).**
+
+Scope: a standing sufficiency hunt, additive to the port lane and diverting
+nothing — find statements K, orbit-free in the corpus's own coordinates, with K
+⇒ Collatz and the truth of K optional; on a find, loop between attacking K's
+truth and weakening K while it stays upstream of Collatz, one hunter per landed
+candidate. Every candidate clears the four admissibility bars of
+`wiki/approach_vetting.md` § Upstream sufficiency candidates — an orbit-free
+statement; an auditable, pillar-factored implication certificate; truth
+independently attackable in a named domain; a plausibly false K acceptable, the
+certificate being the durable asset — and each weakening successor carries both
+certificates (strict weakening plus re-proved sufficiency). Seed corpus:
+Korec–Znám, Monks' sufficient sets, Böhm–Sontacchi, Berg–Meinardus, Simons–de
+Weger, and the corpus's own fragments. A conditional theorem K ⇒ Collatz is a
+kernel target while K stays open. Output of record: three families filed as
+tier-0 leads on the L315 ladder — `anchor_coordinate_sufficiency`,
+`integrality_floor_sufficiency`, `coset_minimum_descent_sufficiency` (with
+`anchor_horn_split` and `delta_partition_truth_cell`) — each a self-auditing
+certificate chain; none is graded and none arms anything until an independent
+port-lane grading cycle lands (`helm/chart.md` OPEN ITEMS).
+
+**The concentration approval, the sponsor's words verbatim:**
+
+> Whatever you want to arm is approved captain!
+
+Scope: the captain's concentration proposal (33CB3FC3 — the escalation fired
+lawfully by the ratio-corridor kill's two survived cycles: +9,000 on the L527
+realization layer) is approved in full under the concentration amendment's
+sponsor-approval clause. (a) g1 re-arms 9,000 → 15,000 with 6,000 earmarked to
+the realization lane; (b) the root digit-forcing door program on the 2-adic
+branch arms at 3,000, bar fixed before pricing; the root cap rises by the sum.
+Nothing is diverted from a running lane; the Armed table carries the rows.
 
 **The wind-down order — in force, superseding the arming rows below.** Received
 from the operator seat (relay of the sponsor's direction) at
@@ -368,7 +433,11 @@ captain's reserve (the remainder, up to the ceiling). Re-arms price the
 remainder above the last exit spend, never at or below it; scout re-arms in
 whole priced iterations; manager closeouts priced backward from the closeout.
 The port-program lane's pre-charter (~2,500) is payable from the margin only on
-its arming triggers.
+its arming triggers. A lane whose re-arm is an item of a proposal before the
+sponsor is not topped up by the captain while the ruling is pending — a captain
+re-arm would pre-empt the decision. The lane runs on its remainder; only a hard
+wall reached before the ruling earns a minimal bridge from the tabled margin,
+sized to the in-flight commitments and recorded here.
 
 ## Position
 
@@ -404,6 +473,12 @@ irrational in Z_2) very likely already published (Bugeaud–Yao 2017 via a
 machine-proved affine transfer; the author manuscript is shelved at
 math/library) with an unconditional certified partial in hand (any rational
 value forces max(|p|,|q|) > 2^617, 110/110 degrees certified). The verification
-economy stands calibrated on both edges (zero false survivals; measured
-false-kill 0/5). Estate map of record: `helm/chart.md` (cold-relaunch reading
-order inside).
+economy stands calibrated on both edges: zero false survivals, meaning no
+refuted row ever passed through the verification channel into consumption — no
+row at the two-cycle audit ceiling has been refuted, and the one first-cycle
+tier-1 booking later refuted as stated (L596; core surviving both cycles,
+repaired, tier 0) was caught by the second, structurally disjoint cycle before
+any consumer read it; a naive reading of the clause over raw ledger history ("no
+row ever went survived → refuted") is false on L596 and is not what is claimed.
+Measured false-kill 0/5. Estate map of record: `helm/chart.md` (cold-relaunch
+reading order inside).

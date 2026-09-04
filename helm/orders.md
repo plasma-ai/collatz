@@ -65,7 +65,13 @@ at the conjecture itself on the sponsor's go, under the crew canon of
     Effort is pinned in every step fence, by seat: `max` on the attack seats —
     the crew's ATTACK-I, ATTACK-II, and ATTACK-III, the scout's EXPERIMENT, the
     steward's EXECUTE — the campaign-proven depth for the long detached grinds;
-    `xhigh` on every other seat.
+    `xhigh` on every other seat. Cross-model data is a by-product, never a
+    purchase: no leaf, cell, or steward is commissioned to contrast one model
+    against another, and no lane budget is drawn for it. Whatever the campaign
+    learns about the models accrues from the pinned seats doing their ordinary
+    work — the attack seats attacking, and the cross-model verification passes
+    of order 15, which are bought for the verdict and never for the comparison —
+    into the operator's own notes.
 08. **Long attack turns.** Open conjectures fall on 90-minute-plus turns:
     attack-seat step timeouts — the crew's detached ATTACK-I, ATTACK-II, and
     ATTACK-III, the scout's detached EXPERIMENT, the steward's detached EXECUTE
@@ -86,7 +92,10 @@ at the conjecture itself on the sponsor's go, under the crew canon of
     issued by radio; the captain allocates a block by reading the live ledger
     (`math/lemmas.md`) — the next block starts at the highest existing id plus
     one — and ids are never reused. Ledger lint enforces uniqueness at every
-    merge.
+    merge. A captain-allocated block is sized to the fleet's width and
+    sub-allocated by the root at no fewer than twenty ids per front; a front
+    whose sub-block is more than four-fifths spent radios the captain directly
+    for its next block, so a mint is never gated on the root's inbox queue.
 11. **One check for routine work.** A product nothing else builds on gets one
     internal check, not two; anything another team consumes, or that is headed
     for verification, keeps the full pipeline. Load-bearing is the captain's
@@ -110,3 +119,19 @@ at the conjecture itself on the sponsor's go, under the crew canon of
     program, the Mahler package (L696–L699), the carry chain, the S-unit bridge
     — gets at least one verification pass from a different model family than the
     one that produced it, the serving model recorded with the verdict.
+16. **Anchored effective engines are fenced (CV1).** Baker-type effective lower
+    bounds on linear forms in logarithms anchored at a conductor — Stewart's
+    two-base digit theorem, Yu's p-adic linear forms, the Bugeaud–Laurent
+    two-log bounds and their kin — are theorem-closed against the keyhole and
+    coset-minimum objects: their strength is doubly logarithmic in the value
+    scale, below every polylog target the windowed object demands, so no tranche
+    anywhere may point a route or lead at them as a load-bearing step, and a
+    survey buys only non-anchored bodies (character sums, equidistribution,
+    positional counting). Such works stay survey frontier: cited for shape,
+    never consumed. A page that imports one says so loudly and the import is not
+    adjudicated; whether a non-Baker effective-irrationality input falls under
+    the fence is the captain's scoping call, recorded where it is made.
+17. **Width before depth of queue.** A manager holds at most two ungraded
+    intakes — completed children whose verdicts it has not graded — before it
+    spawns again; grading is part of the spawn's cost, and a manager that
+    outruns its grading is steered, not topped up.

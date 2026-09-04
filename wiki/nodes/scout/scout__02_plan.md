@@ -174,8 +174,9 @@ and the Context spend figures; reconcile the previous plan's pricing table
 (`fractal plan list`) against what those rows show actually landed -- each
 iteration's table is the calibration record the next PLAN prices from. On the
 first iteration use a conservative prior anchored to the measured Scout-pricing
-row of `wiki/nodes/node_authoring.md` (~$78 fully loaded at width 5, the SURVEY
-fan-out alone ~$46; a grade-first no-launch iteration ~$72), label it PRIOR,
+row of `wiki/nodes/node_authoring.md` (~$95–140 fully loaded at width 5, the
+SURVEY fan-out alone ~$95–120; a grade-first no-launch iteration ~$72), label it
+PRIOR,
 and replace it with telemetry next time:
 
 - fan-out: N agents x per-agent burn (opus-5 at ultracode, N within the 5-10

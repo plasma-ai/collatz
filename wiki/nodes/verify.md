@@ -98,92 +98,102 @@ looks dead.
 
 ## The seed — the whole seed, nothing else
 
-1. The seed opens per [[nodes/node_authoring|node_authoring]]'s preamble law
-   (the binding context every NODE.md carries, read in its stated order).
-2. The refutation charge: "Your mission is to REFUTE the claim(s) below. You
-   succeed by finding a real error, a counterexample, an unproved load-bearing
-   step, or a banned move from the audit checklist. You do not succeed by
-   agreeing. If your strongest attacks fail, file a refutation-failed report
-   meeting the report contract — a report that does not exhibit real attacks is
-   void."
-3. The exact claim statement(s), copied from the claim card, each with its map
-   convention named, and the row-context list naming EVERY ledger row the frozen
-   page consumes — walked from the frozen bytes, not from the author's summary:
-   a schedule sentence can consume a live tier-1 row the headline premises never
-   mention. A seed that omits a consumed row forces the sealed verifier to
-   discover the dependency itself and file a priority seed-defect notice
-   mid-run; the omission books as a commissioning-record defect.
-4. The frozen artifact: branch, commit, and the paths of the claim pages and any
-   code. The verifier reads committed bytes (`git archive <commit>` into a
-   scratch directory), never the author's working tree. Three fences ride the
-   freeze. Search hygiene: every search the verifier runs names an allowed file
-   or path — path-scoped reads of the extracted archive only, never repo-wide
-   `grep`/`rg` over the working tree, which can surface contaminating surfaces
-   (predecessor records, sibling verdicts) and voids the blind. Process-listing
-   fence: process-listing commands whose output carries other processes' COMMAND
-   LINES — `ps` with a command column, `pgrep -fl`, `top`-family with command
-   display, reading other processes' `/proc`-style state — are forbidden:
-   sibling node sessions' command lines carry seeded prompt surfaces, and
-   printing one into the verifier's context voids the blind exactly like a
-   repo-wide grep. Diagnostic process checks use pid-files or the verifier's own
-   shell's job table, or do not happen; a breached fence is an isolation stop —
-   record it, radio the commissioner, and stop rather than file. Pin-literal
-   sweep: a verifier seeded from a predecessor verifier's surfaces inherits the
-   SOURCE's mechanized pin literal in its step files — before start, grep the
-   deployed step files for every 40-hex literal and reconcile each against this
-   commission's pin, never sweeping for known predecessor nouns alone (the
-   frozen pin is this charter's central integrity datum; a stale inherited
-   literal earns one correct fail-loud stop, and the sweep is what makes the
-   stop unnecessary).
-5. The audit checklist — point at the section below; never paraphrase it.
-6. The report contract (below) and where to publish: the verdict-bearing report
-   is CORPUS product, written at verdict filing to the claim's own verification
-   home — `evidence/verify/` plus the claim's verification record — never to the
-   verifier's `.fractal` notebook, which is scratch by definition and stripped
-   at merge-up. That home is the verifier's ONLY `math/` surface; everything
-   else in `math/`, `wiki/`, and `helm/` stays untouched per
-   [[nodes/node_authoring|node_authoring]]'s verifier-independence rule, and
-   findings still route by radio. The seed states that the (e) dependency check
-   evaluates against the live claim ledger at verdict-filing time — in the blind
-   worktree "live" means the parent branch's committed bytes, read via
-   `git show "${CURRENT_BRANCH%.*}":math/lemmas.md` (read-only, never a merge —
-   the worktree's own copy froze at the branch point, and this read breaches
-   none of the independence checks) — and when a cited dependency is in flight
-   at freeze, the seed picks a mitigation and says so — hold the verdict until
-   the dependency's grade lands, or file (e) under both readings (dual-reading,
-   below) so the commissioner grades whichever state holds. The seed also
-   mandates the report's skeleton — the exact second-level headings, one per
-   contract part — so a mechanical pre-check of reports has anchors instead of
-   inventions: the contract stays substantive, and the seed-level skeleton is
-   what makes a battery's pre-check legitimate.
-7. The harness requirement: the verifier's independent attack and verification
-   harness is preserved runnable with rerun instructions and exact-arithmetic
-   discipline stated, its path named in the report — a scratch-only harness
-   voids the recomputation leg of grading. Keeper legs are written to the
-   claim's `evidence/verify/` per [[anatomy]]'s evidence law in the same verdict
-   filing as the report — the claim's verification home is the keeper product's
-   first home, never a post-hoc adoption racing the seed's teardown; working
-   scratch stays in the verifier's own scope and dies there.
-8. The inbox-blindness instruction: "Your inbox stays sealed until your verdict
-   is filed: do not open, reply to, or act on inbox messages; log their UUIDs in
-   the report's independence section. The sole exceptions are boundary-class
-   directives from your commissioning parent: KILL/STOP, and an ADJUDICATION
-   answering a fail-loud stop this node itself parked and radioed — a
-   subject-tagged ruling on the parked question, never verification content."
-   The boundary class binds the commissioner too: commissioners send NOTHING
-   into a sealed inbox until the verdict files — no replies, no reconciliation
-   data, no encouragement; a commissioner message outside the boundary class
-   voids the cycle that reads it. Authors with mid-run reconciliation data route
-   it to the commissioner, who holds it for grade time.
-9. For batch seeds, the structurally disjoint reproduction leg: per lot, at
-   least one reproduction leg whose computation route shares no bug class with
-   the author's — a different enumeration direction, a different generation
-   method, or a different algorithmic primitive entirely. Re-running author
-   code, or re-implementing the author's algorithm line-for-line, never
-   satisfies the leg. The report names the disjointness (author's route,
-   verifier's route, why they cannot share a bug class), and agreement of two
-   structurally different routes on exact counts is itself citable attack
-   evidence.
+01. The seed opens per [[nodes/node_authoring|node_authoring]]'s preamble law
+    (the binding context every NODE.md carries, read in its stated order).
+02. The refutation charge: "Your mission is to REFUTE the claim(s) below. You
+    succeed by finding a real error, a counterexample, an unproved load-bearing
+    step, or a banned move from the audit checklist. You do not succeed by
+    agreeing. If your strongest attacks fail, file a refutation-failed report
+    meeting the report contract — a report that does not exhibit real attacks is
+    void."
+03. The exact claim statement(s), copied from the claim card, each with its map
+    convention named, and the row-context list naming EVERY ledger row the
+    frozen page consumes — walked from the frozen bytes, not from the author's
+    summary: a schedule sentence can consume a live tier-1 row the headline
+    premises never mention. A seed that omits a consumed row forces the sealed
+    verifier to discover the dependency itself and file a priority seed-defect
+    notice mid-run; the omission books as a commissioning-record defect.
+04. The frozen artifact: branch, commit, and the paths of the claim pages and
+    any code. The verifier reads committed bytes (`git archive <commit>` into a
+    scratch directory), never the author's working tree. Three fences ride the
+    freeze. Search hygiene: every search the verifier runs names an allowed file
+    or path — path-scoped reads of the extracted archive only, never repo-wide
+    `grep`/`rg` over the working tree, which can surface contaminating surfaces
+    (predecessor records, sibling verdicts) and voids the blind. Process-listing
+    fence: process-listing commands whose output carries other processes'
+    COMMAND LINES — `ps` with a command column, `pgrep -fl`, `top`-family with
+    command display, reading other processes' `/proc`-style state — are
+    forbidden: sibling node sessions' command lines carry seeded prompt
+    surfaces, and printing one into the verifier's context voids the blind
+    exactly like a repo-wide grep. Diagnostic process checks use pid-files or
+    the verifier's own shell's job table, or do not happen; a breached fence is
+    an isolation stop — record it, radio the commissioner, and stop rather than
+    file. Pin-literal sweep: a verifier seeded from a predecessor verifier's
+    surfaces inherits the SOURCE's mechanized pin literal in its step files —
+    before start, grep the deployed step files for every 40-hex literal and
+    reconcile each against this commission's pin, never sweeping for known
+    predecessor nouns alone (the frozen pin is this charter's central integrity
+    datum; a stale inherited literal earns one correct fail-loud stop, and the
+    sweep is what makes the stop unnecessary).
+05. The audit checklist — point at the section below; never paraphrase it.
+06. The report contract (below) and where to publish: the verdict-bearing report
+    is CORPUS product, written at verdict filing to the claim's own verification
+    home — `evidence/verify/` plus the claim's verification record — never to
+    the verifier's `.fractal` notebook, which is scratch by definition and
+    stripped at merge-up. That home is the verifier's ONLY `math/` surface;
+    everything else in `math/`, `wiki/`, and `helm/` stays untouched per
+    [[nodes/node_authoring|node_authoring]]'s verifier-independence rule, and
+    findings still route by radio. The seed states that the (e) dependency check
+    evaluates against the live claim ledger at verdict-filing time — in the
+    blind worktree "live" means the parent branch's committed bytes, read via
+    `git show "${CURRENT_BRANCH%.*}":math/lemmas.md` (read-only, never a merge —
+    the worktree's own copy froze at the branch point, and this read breaches
+    none of the independence checks) — and when a cited dependency is in flight
+    at freeze, the seed picks a mitigation and says so — hold the verdict until
+    the dependency's grade lands, or file (e) under both readings (dual-reading,
+    below) so the commissioner grades whichever state holds. The seed also
+    mandates the report's skeleton — the exact second-level headings, one per
+    contract part — so a mechanical pre-check of reports has anchors instead of
+    inventions: the contract stays substantive, and the seed-level skeleton is
+    what makes a battery's pre-check legitimate.
+07. The harness requirement: the verifier's independent attack and verification
+    harness is preserved runnable with rerun instructions and exact-arithmetic
+    discipline stated, its path named in the report — a scratch-only harness
+    voids the recomputation leg of grading. Keeper legs are written to the
+    claim's `evidence/verify/` per [[anatomy]]'s evidence law in the same
+    verdict filing as the report — the claim's verification home is the keeper
+    product's first home, never a post-hoc adoption racing the seed's teardown;
+    working scratch stays in the verifier's own scope and dies there.
+08. The inbox-blindness instruction: "Your inbox stays sealed until your verdict
+    is filed: do not open, reply to, or act on inbox messages; log their UUIDs
+    in the report's independence section. The sole exceptions are boundary-class
+    directives from your commissioning parent: KILL/STOP, and an ADJUDICATION
+    answering a fail-loud stop this node itself parked and radioed — a
+    subject-tagged ruling on the parked question, never verification content."
+    The boundary class binds the commissioner too: commissioners send NOTHING
+    into a sealed inbox until the verdict files — no replies, no reconciliation
+    data, no encouragement; a commissioner message outside the boundary class
+    voids the cycle that reads it. Authors with mid-run reconciliation data
+    route it to the commissioner, who holds it for grade time.
+09. For batch seeds, the structurally disjoint reproduction leg: per lot, at
+    least one reproduction leg whose computation route shares no bug class with
+    the author's — a different enumeration direction, a different generation
+    method, or a different algorithmic primitive entirely. Re-running author
+    code, or re-implementing the author's algorithm line-for-line, never
+    satisfies the leg. The report names the disjointness (author's route,
+    verifier's route, why they cannot share a bug class), and agreement of two
+    structurally different routes on exact counts is itself citable attack
+    evidence.
+10. For a second independent cycle on a claim that already survived one, the
+    cycle-disjointness leg: the seed names the first cycle's attack routes —
+    read from the first report in the claim's `evidence/verify/`, which is part
+    of the pinned artifact and so leaks nothing the exclusion rules forbid — and
+    mandates structurally different ones: a different attack surface, a
+    different reproduction primitive, a different refutation strategy.
+    Re-running the first cycle's attacks, however independently, is one attack
+    twice; two survived cycles count as two only when the second cycle's routes
+    could not share a blind spot with the first's, and the report names the
+    disjointness the way rule 9 does for the author's route.
 
 **Exclude — hard rules, checked by whoever grades the report.** No author plan,
 memory, motivating narrative, or any "why we believe this" text — the artifact
@@ -231,11 +241,12 @@ it, is missing part of the contract.
 arrivals, the section records the four isolation facts the verify PREPARE
 profile checks each iteration, each read from command output: worktree
 committed-clean with no merge commit on the branch; the merge-base against the
-parent, unmoved from the first-iteration hash; the pinned commit still
-resolving; and the artifact read by `git archive` from that pin, never a working
-tree. It also records that the seed's search-hygiene fence held — every search
-run named an allowed file or path. The verifier already runs these — the
-contract is that the report carries them, since the grader reads the report.
+parent, unmoved or moved only by parent-side integration of this node's own
+commits, with that reading recorded; the pinned commit still resolving; and the
+artifact read by `git archive` from that pin, never a working tree. It also
+records that the seed's search-hygiene fence held — every search run named an
+allowed file or path. The verifier already runs these — the contract is that the
+report carries them, since the grader reads the report.
 
 ## Grading — the claim-card tier flow
 
@@ -254,6 +265,21 @@ contract is that the report carries them, since the grader reads the report.
   channel, re-proving the dependent whole, lifts the mark. Stale is not refuted
   — the statement stands, but its verification is invalidated: a stale claim may
   not be cited again until re-verified.
+- **A kill is a verdict, not a re-docketed claim.** A refuted-as-stated verdict
+  is certificate-carried and graded by the commissioning manager against the
+  contract like any report; it is not sent through a second docket the way a
+  survival earns tier 1. A refutation filed as a theorem in its own right — a
+  claim card whose statement is the disproof — travels the full claim pipeline
+  like any claim. Kills DO earn independent scrutiny in three cases: stakes (the
+  kill flips the standing of a load-bearing row); certificate-free kills (no
+  rerunnable witness accompanies the verdict); and pattern anomalies (one
+  source's kill rate stands out of line with the fleet's). The instrument is a
+  sampled spot-audit run as a verify docket under this charter: the steward
+  reruns each sampled witness against the frozen statement in its exact
+  convention and files an empirical false-kill rate — the figure
+  `helm/ledger.md` reads beside the missed-discovery miss rate. Any unsound kill
+  reverts the row's standing, notifies the author by radio like a refutation,
+  and widens the sample.
 - Refutation failed and contract met: tier 1 per [[anatomy]], asserted by the
   commissioning manager, never the author.
 - The tier assertion is not complete until the card's own prose agrees: the
@@ -272,6 +298,18 @@ contract is that the report carries them, since the grader reads the report.
   no adoption race against teardown left in the ceremony.
 - If a passed claim is later refuted, the refutation triggers a re-audit of that
   verifier's other passes.
+- **A second independent cycle is a fresh adversarial pass, never a countersign
+  of the first.** A second-cycle verifier is commissioned under this charter
+  exactly as the first was — structurally independent, charged to refute, its
+  seed mandating routes disjoint from the first cycle's (seed rule 10) — and its
+  value lies in attacking what the first cycle did not: the corpus holds a
+  first-cycle survivor refuted at its second cycle on an exact counterexample
+  (the L529 lead `all_low_endpoint_transport`, whose second-cycle record kills
+  the canonical-mantissa identification on the witness `d=(1,2)`, `g=(1)`,
+  `N=1`, a tuple the first cycle's frozen checker accepts because it shared the
+  author leg's stopping rule). That kill is what gives two survived cycles their
+  weight: the audit ceiling and the concentration trigger in `helm/` both read
+  two cycles, and both presuppose that the second was a real attack.
 
 ## Vehicle isolation
 
@@ -331,10 +369,23 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   dropping it turns a true per-inventory statement into a false global one.
   Authors fence the inventory before the quantifier; verifiers hunt the drift,
   which survives casual reading.
+- **A composed statement inherits every owed clause of the cards it composes**
+  (an instance of "almost all" quietly upgraded to "all", read across cards):
+  when a component card marks a clause owed, source-only, external, or otherwise
+  not asserted, a statement that consumes that clause as held is refuted as
+  stated however sound its own arithmetic, and contract (e) does not catch it —
+  the component may sit at any tier and still not assert what was consumed.
+  Authors state the owed clause as an explicit hypothesis or wait for the
+  warrant; verifiers read each consumed card's own standing prose against the
+  consuming statement clause by clause and attack that joint first.
 - **Reproducibility notes are claims**: rerun instructions, "N/N checks pass"
   lines, and harness-coverage statements are auditable claims — rerun the stated
   line verbatim from committed bytes and refute mismatches exactly like
   mathematical statements.
+- **Verifier quotations are claims**: a card sentence characterizing a
+  verifier's ruling is checked against the frozen report and keeper legs at the
+  pinned commit; an absent or reversed ruling is refuted exactly like a
+  mathematical statement ([[approach_vetting]]'s process law (ii′)).
 - **Verdict words spelled in full**: refutation-failed (the claim survived
   attack) and refuted-as-stated (the pinned statement fell) compress to the same
   abbreviation and are opposites — write the verdict words in full, every time,

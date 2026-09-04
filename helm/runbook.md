@@ -75,6 +75,11 @@ design, while a terminated lane must be re-armed rather than resumed.
 iteration, which seat. The resume is ordered and priced from that record, and a
 boundary not written down cannot be reconstructed once the fleet is dark.
 
+A stop, finish, or kill issued to a manager reaches its entire subtree, children
+first — stopping a manager stops every lane under it. A drain therefore stops
+only the loop it targets, letting leaves end at their own boundaries, or accepts
+the cascade deliberately, with every lane's boundary recorded before the signal.
+
 ## The resume
 
 Four movements, in order.
@@ -106,6 +111,24 @@ mishandled boundary, an exhausted budget, or a seat ended on a condition nobody
 chose — but the rule is the investigation, not the list, and the check is the
 lane's docket against the record written at the boundary.
 
+## The drain
+
+A drain is a controlled finish under a spawn freeze: every lane runs its
+in-flight work to COMMIT, files what it produced, and stops spawning. "Finish
+and file" covers only work already at sea — a seat or child that exists. A
+planned wave is not in flight, however many steps of the plan have executed: a
+freeze binds a node's plan as well as its next idea, and a plan authored before
+the directive is re-read against it before any further step executes. Every
+child the plan would have spawned is filed instead as a priced OPEN ITEM on the
+owning page, with its exact shape. Two managers reading the same order
+differently is the expected failure — one cancels its wave, one launches it — so
+the captain does not rely on the reading: after a freeze the heartbeat's census
+is read for zero new spawns at every manager, and a spawn that appears is a
+breach to kill and correct by directive, not a status to log. A correction
+radioed to a running manager lands only at its next attached seat
+(`wiki/nodes/node_authoring.md` § Operator discipline), so the correction is
+followed by a watch on that node's next census, not assumed delivered.
+
 ## The sponsor's desk
 
 A judgment call is posed as a numbered question in plain English, one question
@@ -114,6 +137,13 @@ else, with lettered options and the recommendation first.
 
 The answer is recorded verbatim beside the question. A decision that exists only
 in conversation is a decision that did not happen.
+
+The sponsor is woken by a verdict or a shipwreck, never by a candidate. An
+independent refutation-failed verdict on a claim the campaign turns on earns the
+interruption; a tier-0 candidate does not, whatever its radio priority — it
+reaches the sponsor in the ordinary report, with its tier language intact. A
+sponsor already live in session is told in-channel, and that discharges the
+wake.
 
 ## The durability law
 
@@ -153,13 +183,67 @@ reason of every node that finished since the last beat; three instant zero-cost
 failures at any node, which is the credit breaker — the account is dead and the
 fleet pauses; every merge onto the mainline, swept for deletions and
 resurrections of tracked paths; every resumed node, re-pinned with a fresh
-inbox; template drift on every active node; any new audit order against a result
-already at the two-cycle ceiling; and the deadlines in the captain's directive
-ledger, gated grants included. A leg is trusted only after it has fired on a
-known-bad case and stayed quiet on a known-good one; an instrument that has not
-done both is worthless, whatever it reports.
+inbox; every mailbox addressed to the captain — the root node's inbox and the
+operator seat's own mailbox alike, at one priority floor: children radio
+breakthrough flags and fail-loud stops to the root, where alone the escalation
+watch can see them, and decisions, ratifications, and DRAINED signals land in
+either; each manager's grading queue — its completed children whose verdicts it
+has not yet graded, more than two of which is a width fault: the manager is
+spawning faster than it grades, and it is steered before it spawns again;
+template drift on every active node; after a freeze, zero new spawns at every
+manager; any new audit order against a result already at the two-cycle ceiling;
+and the deadlines in the captain's directive ledger, gated grants included. A
+leg is trusted only after it has fired on a known-bad case and stayed quiet on a
+known-good one; an instrument that has not done both is worthless, whatever it
+reports. A beat that reads one of the captain's inboxes and not the other
+reports a quiet it never measured, and a ruling that lands in the unread one
+delays the fleet for exactly as long as it sits there.
+
+At 80% of a lane's cap the captain decides on the record: re-price or wind down,
+never a drip-fed tail (the subtree judgments at 50% and 75% are the manager's,
+`wiki/nodes/crew/crew__07_manage.md` § Manage).
+
+Every step row the harness still holds active is cross-checked against a live
+process — a torn seat leaves its row active with nothing running, and a fleet
+read that trusts the row alone reports thinking where there is a corpse. A spend
+reading is never a liveness reading either: a seat's cost lands when the seat
+lands, so a flat spend row on a long seat is silence, not evidence of a stall.
+The check is against the process, not the clock — a seat is called stalled only
+from the liveness of its process against a stall bar set above the attack-seat
+step timeouts, since a detached seat inside its timeout is thinking, not stalled
+(`helm/orders.md` order 08) — and a confirmed-dead seat is removed at the seat
+itself, never by an action at its manager that takes the whole subtree down with
+it.
+
+Every node that flips active is checked at the beat it flips — its deployed
+bytes against its template, its caps on disk, its fill values against the
+ledger's go — by the operator, whatever the spawner already ran. A defect caught
+while the node has produced nothing, before its first COMMIT, is repaired in
+place by the operator (the node reseeded from its template, blank caps set
+live), the check re-run, and the clean result recorded in the beat: no product
+predates the repair, so nothing is voided and no re-run is owed. That window is
+the operator's, not the spawner's: the spawner never patches a seed in place,
+and a defect found after the node's first COMMIT is a defective seed — kill and
+respawn. Either way the spawner is radioed with the defect, and a defect
+recurring three times at one spawner is a systemic fix, never a fourth repair.
+
+A directive the captain radios is booked in the per-run directive ledger with
+the artifact that proves it done and a deadline. When the deadline passes
+without the artifact, the captain escalates by radio — delivery verified at the
+recipient, the acceptance test restated verbatim — and moves the deadline with
+the escalation noted. The artifact closes the entry, never a reply. The ledger
+itself is the captain's desk instrument and is never committed.
 
 ## The end of a run
+
+A drain deadline in the captain's directive ledger is a tracking bar, not a kill
+line. A lane whose current iteration is legitimate finish-and-file work is
+nudged, not stopped: a directive names its last working iteration and the
+closeout iteration that follows, and the lane runs to that closeout's commit
+even when the bar slips, because an orderly closeout with its estate map
+outranks the clock — the wind-down order itself runs every in-flight iteration
+to its COMMIT. Stopping a lane at the bar is reserved for one that has stopped
+producing or is breaching the wind-down's terms.
 
 After the drain, the last merge-up, and the last true-up: one final beat, every
 alert acted on; the tree clean and the gate green; every ruling of the run in

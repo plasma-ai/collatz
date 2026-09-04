@@ -59,7 +59,15 @@ Slot mechanics, binding on the commissioner:
      heading, masthead, Kafka clause, go opening, escalation term,
      pre-adjudication term, search + process-diagnostics fences, seed-block
      byte-compare) with exit 0 recorded in the MANAGE record. A start before a
-     clean gate is a canon breach.
+     clean gate is a canon breach. The gate certifies only the bytes it read: a
+     seed edited after the gate is ungated, and a gate that ran while seed files
+     were still landing read a partial seed — either way a mid-seeding rewrite
+     can silently drop a term the earlier version carried (the go opening, the
+     pre-adjudication term) and the exit 0 certifies nothing. The gate therefore
+     runs after the LAST write to the seed and immediately before `node start` —
+     the start is the only ordering fence a gate can trust — and any later edit
+     voids the recorded exit 0 until the gate is re-run against the finished
+     seed.
 
 ## {{PREPARE_PROFILE}}
 

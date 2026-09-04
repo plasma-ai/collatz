@@ -60,7 +60,12 @@ cap with nothing produced is a stall, not a finish. Then steer:
   read the child's latest plan and spend row, then re-price, narrow, or kill
   by NODE.md edit or radio, the decision recorded; the census adds the timing --
   decide this iteration -- and the re-price: a child whose scope legitimately
-  grew gets re-priced rather than left to silently overshoot.
+  grew gets re-priced rather than left to silently overshoot. At 50% and again
+  at 75% of a child's cap, judge the subtree before its budget -- is the
+  decomposition still right, are its children aimed at what the record has
+  since settled, should it be re-formed, split, or partly retired -- and price
+  an extension only after that judgment; at 80% the call belongs to the
+  captain, on the record.
 - **Kill stalled children.** Slowness with progressing output is fleet load,
   never a kill call, and a child mid-flight in a detached attack seat inside
   its step timeout is thinking, not stalled -- its detached steps post nothing
@@ -115,7 +120,14 @@ never ride implicitly:
   toward ~2h as it demonstrates discretion at choosing long vs short work.
   Tightening toward the 30m floor takes truly terrible discretion (a child
   that just times out every step) -- a retune event that should essentially
-  never happen, never a default.
+  never happen, never a default. A step read alive in substantive work as it
+  nears its step-timeout wall is thinking, not stalled, and the wall is hang
+  defense -- it must never kill live work. The remedy is a reactive raise of
+  that node's `--step-timeout`, landed live by `node config set` (a running
+  loop reads the new timeout without restart; never restart a node for a
+  pacing nicety), scoped to the node that brushed the wall while its siblings
+  hold the standing ceiling. A parent that lets a live step die at the wall
+  has committed the pace-setter failure this bullet forbids.
 - **`--no-sync` on every init** -- sync mode is retired fleet-wide: each loop's
   canonical SYNC step is the thread's radio contact. Steering by radio lands at
   the child's next SYNC; the scout's weave remains a line item of its priced
@@ -180,8 +192,13 @@ iteration:
    fail-closes on a missing file; only the bytes tell you which failure you
    have.
 3. NODE.md carries the commit-authorization sentence (grep for it verbatim), a
-   non-empty Completion Requirements section, and the foundations pointer
-   block.
+   non-empty Completion Requirements section, the foundations pointer block, a
+   Mission that opens with the sponsor's go message verbatim, and every term
+   the commission orders into the seed (the escalation term; any rider, door,
+   or map term the child is owed) -- grep each term by name. The template
+   bytes are proved by the harness's own diff; these terms are filled fresh
+   into every NODE.md, so a term carried on one seed and dropped from the next
+   is exactly the defect the byte-compare cannot see.
 4. The cap and timeout are recorded on disk: the child's `fractal node list` row
    shows its cap, and its fractal config carries the step timeout -- read them
    there; recalling the init command you just ran is not a check.

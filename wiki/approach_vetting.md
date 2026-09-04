@@ -274,6 +274,27 @@ planned spend across one audited batch — including a whole program (the
 incompressibility ledger, recorded on its door in the wall corpus) killed by
 three pre-registered legs before any node existed.
 
+## Upstream sufficiency candidates
+
+An upstream sufficiency candidate is a condition K that implies the conjecture;
+its truth is optional. A candidate is admissible only when all four bars hold:
+(1) K is orbit-free — stated in the corpus's residue, digit, or tape coordinates
+with no orbit quantifier, so that a restatement of the conjecture in disguise is
+not a candidate; (2) the implication K → Collatz carries an auditable
+certificate, factored through the pillar shells it kills and consuming only
+documented corpus rows where it does so; (3) K's truth is independently
+attackable in a named domain outside the orbit dynamics; and (4) a plausibly
+false K is acceptable, because the implication certificate is the durable asset.
+A landed candidate splits into a truth cell (attack K) and a weakening cell
+(find K′ with a strict-weakening certificate K → K′ and a re-proved sufficiency
+certificate K′ → Collatz; a successor carries both or is not a successor). The
+conditional theorem K → Collatz is a kernel target while K stays open. Honesty
+rider, which the three families on L315's lead shelf show: when the converse
+Collatz → K is also proved, K is equivalent to the conjecture, the weakening
+loop below it is closed (no strictly weaker sufficient successor exists), and
+the candidate is recorded as a coordinate vehicle — a new orbit-free attack
+surface — never as a truth reduction.
+
 ## Recording a proposed instrument
 
 An instrument is bought twice — once when it is funded and once when the corpus
@@ -301,12 +322,19 @@ no front owns the ground — never the record's.
 
 ## Process law (minting)
 
-Four rulings, binding on any minting workflow: (i) no claim mints while a
+Five rulings, binding on any minting workflow: (i) no claim mints while a
 verifier's REQUIRED repair is undischarged — the repair blocks the mint, not the
 follow-up; (ii) quotation at minting preserves qualifiers — a quoted statement
 carries its fences, caps, and conditionals verbatim, never a strengthened
-paraphrase. The first two rulings price one defect class: a mint carrying text a
-verifier had already flagged.
+paraphrase; (ii′) a verifier's ruling is quoted from the frozen tree — a card
+sentence that quotes, paraphrases, or characterizes a verifier's verdict ("pool
+N cleared this conditionally", "the steward accepted the fence") is checked,
+before the card commits, against the frozen verifier record it names: the report
+and keeper legs under the claim's `evidence/verify/` at the verifier's pinned
+commit; a characterization the frozen record does not carry, or one it reverses,
+is a fidelity defect that blocks the commit. The first three rulings price one
+defect class: a mint carrying text a verifier had already flagged or never
+wrote.
 
 (iii) The statement-strength audit, at minting and at every repair: a statement
 sentence claims exactly what its argument forces — a fence the proof assumes

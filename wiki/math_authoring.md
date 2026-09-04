@@ -91,6 +91,18 @@ page is how the `wiki` CLI behaves while you write one.
   restriction files a wrong number even when the conclusion survives -- when a
   sentence states a restriction, recompute the quoted value under exactly that
   restriction at the pen.
+- **Every sentence on a claim page is a claim surface -- write it as one.**
+  Independent refutation lands mostly on consequence sentences ("hence X"),
+  reproducibility and rerun notes, quoted counts, and exact boundary corners of
+  a stated range, while the mathematical core survives; a refuted-as-stated
+  verdict on any such sentence is a verdict against the pinned statement as
+  written, and the surviving core earns standing only through a narrow repair
+  and a fresh pass. At the pen: state exactly what the display proves and no
+  more, name each boundary case of a range explicitly (proved, excluded, or not
+  claimed), quote only figures recomputed under the sentence's own restriction,
+  and prefer budget phrasing ("depletes at rate r, repaid by Z") to forcing
+  phrasing ("forces Z") for quantitative consequences -- the verifier attacks
+  each of these separately ([[nodes/verify|verify]]).
 - **Evidence homes in practice.** Two facts to know when checking the anatomy's
   evidence layout (main.py, util/, assets/, output/) mechanically: `wiki update`
   generates a legal `_index.md` inside each `evidence/` directory (it is a wiki

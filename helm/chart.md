@@ -253,17 +253,16 @@ against the held manuscript on the lead page (`carry_nonstabilisation_principle`
 §7.3), admits ((p,w,r,s)=(2,7,1,243)) for the paperfolding series (G\_{0,2}),
 and composed through the proved affine transfer this gives (T\_{pf}(128/243))
 transcendental in (\\mathbb Q_2). The honest rungs ride with the close: the
-citation read is author-recorded, and the Remark's transcendence clause is
-discharged from the held Wang 2006 paper's Theorem 1 (the cited Wang–Xu [WX06]
-itself is obtainable, not yet held). The successor door does not re-arm. The
-lead page's corrected crossing criterion and the certified unconditional partial
-result (if the 2-adic value equals (p/q) in lowest terms then
-(\\max(|p|,|q|)>2^{617}), exact-integer evidence, 110/110 degrees certified)
-stand as subsumed methodology. The elementary truncation route is dead by its
-height telescope. The pooled verification seams beneath this instance are
-THEOREM U resummation legality, LEMMA M(1) even-period counting, THEOREM W's
-odd-(K) alternating factor, U2(iii) (|u|)-growth, and the truncation-height
-telescope.
+citation read is author-recorded, and the Remark's transcendence clause is read
+against the held Wang–Xu [WX06] Theorem and, independently, the held Wang 2006
+paper's Theorem 1. The successor door does not re-arm. The lead page's corrected
+crossing criterion and the certified unconditional partial result (if the 2-adic
+value equals (p/q) in lowest terms then (\\max(|p|,|q|)>2^{617}), exact-integer
+evidence, 110/110 degrees certified) stand as subsumed methodology. The
+elementary truncation route is dead by its height telescope. The pooled
+verification seams beneath this instance are THEOREM U resummation legality,
+LEMMA M(1) even-period counting, THEOREM W's odd-(K) alternating factor, U2(iii)
+(|u|)-growth, and the truncation-height telescope.
 
 The dead forced-window route reopens only with a non-finitary, divergence-only
 family cut satisfying all three recorded clauses: it contains the divergent
@@ -440,8 +439,11 @@ pointer elsewhere. L618, L619, and L620 are spent (live ledger rows, proved,
 tier 0); L621–L642 are unspent — 22 identifiers, no ledger row exists for any,
 and the next mint is L621, then in order. No identifier may be inferred from a
 missing row, and none of L621–L642 may be used without an authorized mint act.
-This paragraph is the durable record of the allocation blocks; issuance is
-captain-controlled. Commissioning is barred until a sponsor relaunch.
+The root's first block is L573–L592: L573–L588, L591, and L592 are spent (live
+ledger rows); L589 and L590 are unspent — no ledger row exists for either, and
+neither may be used without an authorized mint act. This paragraph is the
+durable record of the allocation blocks; issuance is captain-controlled.
+Commissioning is barred until a sponsor relaunch.
 
 ## OPEN ITEMS held for a sponsor relaunch
 
@@ -595,6 +597,13 @@ Prices are calibrated estimates, not authorizations.
     Pin at a commit containing the current filed literals, never pre-repair
     bytes. The fill-sheet law is `wiki/nodes/steward/`. Filing target:
     `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index.md`.
+16. **Upstream-hunter family grading — steward pattern, about $150 per family.**
+    One fresh-context adversarial pass per family over the certificate chain and
+    the orbit-free vocabulary audit; author-recorded at tier 0, no independent
+    cycle on record. Filing targets:
+    `math/spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/_index.md`,
+    `math/spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/_index.md`,
+    `math/spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/_index.md`.
 
 ## Relaunch: start here
 
