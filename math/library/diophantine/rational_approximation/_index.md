@@ -5,13 +5,15 @@ desc: |
   Zudilin's lower bound for the distance from (3/2)^k to the integers,
   the Calegari-Dimitrov-Tang arithmetic holonomy bounds program for
   effective irrationality (the 2024 full development and the 2025
-  survey installment), and the Bugeaud-Yao Pade/Hankel method for
-  p-adic transcendence and irrationality exponents of automatic and
-  Mahler p-adic numbers.
+  survey installment), the Bugeaud-Yao Pade/Hankel method for p-adic
+  transcendence and irrationality exponents of automatic and Mahler
+  p-adic numbers, and Wang's p-adic transcendence theorem for values of
+  Mahler-type functions (the source under Bugeaud-Yao's transcendence
+  step).
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-25T02:49:47Z
+updated: 2026-09-04T06:38:32Z
 ---
 
 # library/diophantine/rational_approximation
@@ -38,6 +40,13 @@ log 2 / log 3 irrationality measures.
 Mahler (1968): Z-numbers -- reals x with frac(x (3/2)^n) < 1/2 for every n --
 number at most x^0.7 below x, reduced to carry-propagation dynamics on
 base-(3/2) expansions.
+
+[[library/diophantine/rational_approximation/wang_2006_padic_transcendence_mahler_values.pdf|wang_2006_padic_transcendence_mahler_values.pdf]]:
+Wang (2006): p-adic transcendence of f(alpha) for algebraic alpha with
+0 < |alpha|_p < min(1, R) when f satisfies a polynomial Mahler-type functional
+equation in f(z^rho) -- the theorem under Bugeaud-Yao's transcendence step
+(their first-order equation is its n_0 = 1 case) -- with transcendence
+measures for the first-order rational case.
 
 [[library/diophantine/rational_approximation/zudilin_2007_three_halves_power_bound.pdf|zudilin_2007_three_halves_power_bound.pdf]]:
 Zudilin (2007): the lower bound ||(3/2)^k|| >= 0.5803^k for all large k -- the
@@ -85,22 +94,61 @@ Ser. 22 (2006) 187-194, Zbl 1110.11022, DOI 10.1007/s10114-005-0534-4,
 is obtainable, its Theorem 1 stated in full in Bundschuh's signed zbMATH
 review, and stands as a candidate ALTERNATIVE discharge for the same
 transcendence leg — two papers, two debts, never conflated).
-Acquisition standing for the WX06 debt: the primary text — Wang Tian-qin and Xu Guang-shan, *p-adic
-transcendence measures for the values of functions satisfying algebraic
-functional equation of Mahler type*, Adv. Math. (China) 35 (2006), no. 4,
-463-475; Zbl 1482.11142, MR2289669 — is not held and is unobtained
-through open channels: zbMATH Open (the record is a one-line summary, no
-statement) and its author-works mapping, MathSciNet's public tools (a
-signed review by Damien Roy exists, subscription-gated), the journal's
-own archive (the article record exists; 2006 full texts are not
-digitized) and its web captures (none for 2006), and CN-database mirrors
-(paywalled or geo-blocked). The citation chain is bibliographically
+Standing of the WX06 debt: the primary text — Wang Tian-qin and Xu
+Guang-shan, *p-adic transcendence measures for the values of functions
+satisfying algebraic functional equation of Mahler type*, Adv. Math.
+(China) 35 (2006), no. 4, 463-475 (issue-internal pages 81-93; written in
+English); Zbl 1482.11142, MR2289669, ISSN 1000-0917, no DOI — is not
+held. It is obtainable: the article is in the CNKI China Academic
+Journals database (filename SXJZ200604010; a per-article purchase on the
+overseas platform, or free through a library that licenses the database)
+and in VIP's holdings; the journal's own archive lists it without a full
+text, and no open copy exists. The citation chain is bibliographically
 verified: WX06 is a zbMATH-indexed entry of the published Bugeaud-Yao
 reference list, Bugeaud-Yao is its sole indexed citing work, and both
 in-text leans at [WX06, p. 464] are exactly the consumed step — what
-stays open is the statement read, not the chain. Acquisition path: a
-library pull of Adv. Math. (China) 35 (2006) 463-475 (ISSN 1000-0917;
-the article spans issue-internal pages 81-93 of vol. 35, no. 4).
+stays open is the statement read, not the chain. The consumed step no
+longer rests on this unread source alone: the held Wang 2006 paper below
+covers it (its Theorem 1 at `n_0 = 1`), author-recorded; the WX06 read
+stays owed because the citation names it.
+
+Read status: claims checked — Theorem 3.1 and the Remark after it read
+clause by clause against the consumed instance `(p, w, r, s) = (2, 7, 1,
+243)` (the hypothesis sets listed above); proofs not verified; the
+Remark's transcendence clause rides [WX06, p. 464], read via the held
+Wang 2006 paper's Theorem 1 rather than WX06 itself.
+
+### wang_2006_padic_transcendence_mahler_values.pdf
+
+Tian Qin Wang, *p-adic Transcendence and p-adic Transcendence Measures for
+the Values of Mahler Type Functions*, Acta Math. Sin. (Engl. Ser.) 22
+(2006), no. 1, 187-194 (publisher PDF; Zbl 1110.11022, MR2200775, DOI
+10.1007/s10114-005-0534-4). Sole author; a DISTINCT paper from the Wang-Xu
+[WX06] above — two papers, two debts, never conflated. Setting (pp.
+187-188): `p` a fixed prime, `C_p` the completion of the algebraic closure
+of `Q_p`, `K ⊆ C_p` an algebraic number field, `f` holomorphic near 0 and
+transcendental over `C_p(z)` with coefficients in `K` and radius of
+convergence `R`. Theorem 1 (p. 188): if `f` satisfies
+`Q_0(z, f(z))·f(z^ρ)^{n_0} + Q_1(z, f(z))·f(z^ρ)^{n_0 - 1} + … +
+Q_{n_0}(z, f(z)) = 0` with `Q_i ∈ K[z, u]` relatively prime, `Q_0 ≢ 0`,
+`n_0 ≥ 1`, `ρ ≥ 2`, `m_0 = max deg_u Q_i`, `M_0 = max{ρ, m_0}`, and
+`M_0 · n_0^2 < ρ^2`, then for every algebraic `α` with `0 < |α|_p <
+min{1, R}` and `g(α^{ρ^k}) ≠ 0` for all `k ≥ 0` (where `g ∈ K[z]`, `g ≢ 0`,
+lies in the ideal the `Q_i` generate), `f(α)` is transcendental. Theorem 2
+(p. 188) gives transcendence measures for the first-order rational case
+`f(z^ρ) = Q_1(z, f(z)) / Q_2(z, f(z))`. Consumed by the Bugeaud-Yao card
+above as the discharge of its Remark's transcendence clause: the step
+`f(z) = A/B + (C/D)·f(z^d)` at `b = p^w` (or `r p^w / s`) is the `n_0 = 1`,
+`ρ = d` case of Theorem 1 — `Q_0 = B·C`, `Q_1 = A·D − B·D·u`, `m_0 = 1`,
+`M_0 = d < d^2`; integer coefficients give `R ≥ 1`; `g = B·C`, so the
+nonvanishing condition is `B(b^{d^k})·C(b^{d^k}) ≠ 0` for all `k`, weaker
+than the `B·C·D ≠ 0` Bugeaud-Yao assume along the orbit — with the
+coprimality normalization of `A/B` and `C/D` as the one hypothesis to
+carry.
+
+Read status: claims checked — Theorem 1 read clause by clause against the
+consumed step (the `n_0 = 1` reduction above), author-recorded and owed a
+fresh-context check; proofs not verified.
 
 ### zudilin_2007_three_halves_power_bound.pdf
 

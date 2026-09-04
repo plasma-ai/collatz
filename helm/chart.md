@@ -253,15 +253,17 @@ against the held manuscript on the lead page (`carry_nonstabilisation_principle`
 §7.3), admits ((p,w,r,s)=(2,7,1,243)) for the paperfolding series (G\_{0,2}),
 and composed through the proved affine transfer this gives (T\_{pf}(128/243))
 transcendental in (\\mathbb Q_2). The honest rungs ride with the close: the
-citation read is author-recorded, and the Remark's transcendence clause rides
-Wang–Xu [WX06], not held. The successor door does not re-arm. The lead page's
-corrected crossing criterion and the certified unconditional partial result (if
-the 2-adic value equals (p/q) in lowest terms then (\\max(|p|,|q|)>2^{617}),
-exact-integer evidence, 110/110 degrees certified) stand as subsumed
-methodology. The elementary truncation route is dead by its height telescope.
-The pooled verification seams beneath this instance are THEOREM U resummation
-legality, LEMMA M(1) even-period counting, THEOREM W's odd-(K) alternating
-factor, U2(iii) (|u|)-growth, and the truncation-height telescope.
+citation read is author-recorded, and the Remark's transcendence clause is
+discharged from the held Wang 2006 paper's Theorem 1 (the cited Wang–Xu [WX06]
+itself is obtainable, not yet held). The successor door does not re-arm. The
+lead page's corrected crossing criterion and the certified unconditional partial
+result (if the 2-adic value equals (p/q) in lowest terms then
+(\\max(|p|,|q|)>2^{617}), exact-integer evidence, 110/110 degrees certified)
+stand as subsumed methodology. The elementary truncation route is dead by its
+height telescope. The pooled verification seams beneath this instance are
+THEOREM U resummation legality, LEMMA M(1) even-period counting, THEOREM W's
+odd-(K) alternating factor, U2(iii) (|u|)-growth, and the truncation-height
+telescope.
 
 The dead forced-window route reopens only with a non-finitary, divergence-only
 family cut satisfying all three recorded clauses: it contains the divergent

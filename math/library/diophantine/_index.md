@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-08-01T11:26:51Z
+updated: 2026-09-04T06:38:32Z
 ---
 
 # library/diophantine
@@ -27,9 +27,11 @@ reference-only.
 Zudilin's lower bound for the distance from (3/2)^k to the integers,
 the Calegari-Dimitrov-Tang arithmetic holonomy bounds program for
 effective irrationality (the 2024 full development and the 2025
-survey installment), and the Bugeaud-Yao Pade/Hankel method for
-p-adic transcendence and irrationality exponents of automatic and
-Mahler p-adic numbers.
+survey installment), the Bugeaud-Yao Pade/Hankel method for p-adic
+transcendence and irrationality exponents of automatic and Mahler
+p-adic numbers, and Wang's p-adic transcendence theorem for values of
+Mahler-type functions (the source under Bugeaud-Yao's transcendence
+step).
 
 [[library/diophantine/s_unit/_index|s_unit/]]: S-unit equations and
 multiplicative-group Diophantine analysis: the Bugeaud-Corvaja-Zannier gcd upper

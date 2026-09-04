@@ -356,11 +356,12 @@ the backward check at any tier.
 
 Every card in `math/library/` — one per held PDF — carries a **read status**
 line naming which of its statements the corpus consumes and at what depth:
-*claims checked* (the consumed statements were read against the primary text,
-hypotheses clause by clause) or *proof verified* (the proof of each consumed
-statement was checked by the corpus, with the check's location). A card without
-the line is an unpaid prior-art debt, and a consumer of a merely claims-checked
-statement says so where it consumes it.
+*unread* (held, its consumed statements not yet read against the text — an open
+prior-art debt named as such), *claims checked* (the consumed statements were
+read against the primary text, hypotheses clause by clause), or *proof verified*
+(the proof of each consumed statement was checked by the corpus, with the
+check's location). A card without the line is an unpaid prior-art debt, and a
+consumer of a merely claims-checked statement says so where it consumes it.
 
 ## Naming
 

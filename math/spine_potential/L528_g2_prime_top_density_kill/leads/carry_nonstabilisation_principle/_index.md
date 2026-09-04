@@ -589,14 +589,15 @@ closed by published prior art**: `T_{pf}(128/243)` is transcendental in
 `Q_2`, so `#supp_2 ν(W_{ε*}) = ∞` and `Φ_j(W_{ε*}) → ∞`. Honest rungs
 carried with the close: the citation read is author-recorded; the Remark's
 transcendence clause rides Wang–Xu [WX06, p. 464] — Adv. Math. (China) 35
-(2006) 463–475, not held; the library card carries its acquisition
-standing, and a DISTINCT Wang solo paper (Acta Math. Sin. Engl. Ser. 22
-(2006) 187–194, obtainable, its Theorem 1 stated in full in a signed
-zbMATH review) is a candidate alternative discharge for the same
-transcendence leg, unread — and its μ clause is stated with verification
-omitted ("slightly technical, but direct and routine"), the same
-conditional standing `moved_corner_residue_pincer` records for its own
-instance.
+(2006) 463–475, not held (obtainable; the library card carries its
+standing) — and the same transcendence leg is discharged, author-recorded
+from the held text, by the DISTINCT Wang 2006 paper (Acta Math. Sin. Engl.
+Ser. 22 (2006) 187–194), whose Theorem 1 covers the Remark's first-order
+equation as its `n_0 = 1` case (the library card states the reduction and
+its one carried hypothesis, the coprimality normalization) — and its μ
+clause is stated with verification omitted ("slightly technical, but
+direct and routine"), the same conditional standing
+`moved_corner_residue_pincer` records for its own instance.
 
 **The door-shaped pose, discharged:** step (i) — read the Remark and
 check its hypotheses admit `(2, 7, 1, 243)` for `G_{0,2}` — has run and
