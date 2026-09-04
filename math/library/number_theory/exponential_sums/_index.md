@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-07-25T02:49:47Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/number_theory/exponential_sums
@@ -67,6 +67,15 @@ prospective -- no corpus page cites the sum-product literature, the theorems
 here run mod p prime while the rung conductors are S-units |2^A - 3^K|, and the
 gate's own page records extreme-value terrain with no precedent of a win.
 
+Read status: unread — no statement consumed. The paper is named only as
+prospective terrain: L568's and L419's dlog-avoidance leads list its
+"multiplicative translates in residue rings" among candidate coset counts
+(no theorem number, exponents "to be recomputed before leaning"), and the
+L561 long-window lead, L568's effective-density calibration, and L526's
+order-carrier route cite it as the mod-p shelf the prime-power question
+lies outside. Nothing has been read against the text; the debt opens when
+the windowed-minimum-bound door first leans on a coset estimate.
+
 ### bourgain_varju_2010_expansion_sld.pdf
 
 Jean Bourgain and Peter P. Varju, *Expansion in SL_d(Z/qZ), q arbitrary*,
@@ -81,6 +90,12 @@ shallow-hover backlog door records as the joint (2^a x 3^b) transfer-operator
 lead, "literally the named reopen condition"]]. Prospective — the corpus names
 no expansion literature and the lead is dormant, unwalked.
 
+Read status: unread — no consumer. The corpus names the paper once, as
+the "multi-scale template" for a uniform-in-level twist on L526's
+corner-displacement backlog, and L528's shallow-hover door names the
+reopen condition without citing it; no statement is consumed and none has
+been read against the text.
+
 ### salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf
 
 Alireza Salehi Golsefidy and Peter P. Varju, *Expansion in perfect groups*,
@@ -93,6 +108,11 @@ backward-tree equidistribution reopen condition demands — the same prospective
 hook on
 [[spine_potential/L528_g2_prime_top_density_kill/doors/unexplored_leads_shallow_hover/_index|L528's
 joint transfer-operator lead]] as the card above; nothing consumes either paper.
+
+Read status: unread — no consumer. The one corpus mention is L527's
+realization backlog recording the expansion genre dead at import scope
+(`Aff(Z[1/6])` is solvable, not perfect); no statement is consumed and
+none has been read against the text.
 
 ### maynard_2016_primes_restricted_digits.pdf
 
@@ -117,6 +137,16 @@ the full circle method exists for), the lead the easy upper-bound / major-arc
 half of the same decomposition. Prospective -- the three pages name the shared
 template, and nothing yet consumes an estimate from the paper.
 
+Read status: unread — no estimate consumed. The paper is a template, not
+an input: L568's digit-fibre-count lead names the Lemma 10.2-10.4
+ℓ¹/moment/level-set kit as transferable only at the price of re-proving
+two block-matrix spectral bounds ("an obligation, never an assumption")
+and notes Lemma 10.1's hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) empty at
+base-power moduli; L393's two-band-residual and L565's up-window-tail
+doors and L568's fibre-lattice route name the same template shape. No
+consumed statement has been read clause by clause against the text; the
+debt opens with the first estimate actually leaned on.
+
 ### kowalski_2024_exponential_sums_small_subgroups.pdf
 
 Emmanuel Kowalski, *Exponential sums over small subgroups, revisited*,
@@ -140,6 +170,13 @@ Prospective, with the fit gap stated: BGK bounds complete sums over
 a whole small subgroup, while the wall's window L <= 2k sits far
 inside the orbit; neither claim names this literature.
 
+Read status: unread — no statement consumed. The survey is named only as
+the held account of BGK: L561's long-window lead and L526's order-carrier
+route cite it as mod-p shelf material beside the prime-power question,
+and L568's import-triviality frontier records the complete-sum subgroup
+bodies (BGK, Heath-Brown-Konyagin, Shkredov) dead below `D^{3/4}`;
+neither L84 nor L85 names it. Nothing has been read against the text.
+
 ### bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields (reference only)
 
 Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin,
@@ -156,3 +193,9 @@ above, on the same prospective g0 wall
 incomplete-window localization]],
 [[g0_cycles/L85_two_shift_normal_form/_index|L85's corner-vs-box
 coordinates]]).
+
+Read status: unread — no file held and no statement consumed. The one
+corpus citation is L568's import-triviality frontier, which lists the
+paper among complete-sum subgroup bodies ruled dead below `D^{3/4}`;
+any future read runs against the Kowalski survey above, which carries
+the proof.

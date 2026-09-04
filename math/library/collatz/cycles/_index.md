@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-07-25T02:36:45Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/collatz/cycles
@@ -65,6 +65,8 @@ deep-agreement pin]] and the wild-places pricing; on the spine it
 feeds [[spine_potential/L526_no_nontrivial_t_cycles/_index|L526's
 corner-window door on band-scale gaps above m = 92]].
 
+Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each re-read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their C++ proofs unverified (the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified.
+
 ### knight_2026_high_cycles.pdf
 
 Kevin Knight, *Collatz High Cycles Do Not Exist*, HAL hal-04261183
@@ -80,6 +82,8 @@ and the second leg of the owed literature pass that
 [[g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411's
 roadmap declares binding]].
 
+Read status: unread — no consumer: the paper is held as the prior-art boundary against which L375's novelty deltas are drawn and as the second leg of L411's owed literature pass; its high-cycle exclusion sits on no proof path, and neither page records a read of that statement against the text. The one statement of the paper the corpus has looked at is Lemma 3.3 (the intermediate linear-form floor), which L428's dlog_linear_forms_trichotomy route read closely enough to decline — context-conditioned by the surrounding cycle argument, one-sided, its printed chain closing only with the unrounded constant — and consumes nothing from; the owed pass is prospective until it runs.
+
 ### halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf
 
 Lorenz Halbeisen and Norbert Hungerbuhler, *Optimal bounds for the
@@ -94,6 +98,8 @@ then-verified range. Held because
 [[g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411's
 roadmap names the owed Lemma-9 literature pass]] as binding before
 any mint-grade consumption of Theorem TP.
+
+Read status: unread — the only statement of the paper the corpus takes is the counting-function recursion phi(u0) = phi(u), phi(u1) = 3 phi(u) + 2^{l(u)} (with Phi_R(u) = -phi(u)/3^{h(u)}), used as a definitional convention in L528's gap_b_parity_bit_event evidence (lopez_stoll_barrier.py) and attributed to the paper there without a read against its text — the fixtures that program replays are López–Stoll's printed values, not this paper's. Nothing else is consumed: the paper is held for the Lemma-9 leg of L411's owed literature pass, which has not run; L46 records the Eliahou-style neighborhood as consistency-only with no source on the proof path; and L526's corner-window door, L528's Lopez–Stoll route and L580's lineage lead name it as adjacent prior art or a catalog witness. No page records a read of any of its statements against the text.
 
 ### barina_2020_convergence_verification.pdf
 
@@ -113,3 +119,5 @@ population]] through
 conditional length floor]], and by
 [[g0_cycles/L46_records_are_rungs/_index|L46's rung-certified
 thresholds]].
+
+Read status: unread — the consumed statement is the verified floor (every starting value below 2^68 converges), taken by L4, L46, L9, L83 and the W92* chain L227–L230 as a named conditional hypothesis, cited and not re-run; no page records reading that statement against the held text (the cards and consumers restate the headline), and the floor the chain actually prices, X0 = 2^71 − 1, is read on L4's proof page from Barina 2025 (Section 6), a distinct paper the shelf does not hold.

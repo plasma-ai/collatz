@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-04T06:38:32Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/diophantine/rational_approximation
@@ -165,6 +165,14 @@ is the family's record specimen, unnamed there. Name caution: "Zudilin" in
 corpus prose means Zudilin 2004, the digit-level cross-check on L328's
 provenance chain, a different paper.
 
+Read status: unread — Theorem 1 (p. 312), the bound `||(3/2)^k|| >=
+0.5803^k` for `k >= K0`, is the one statement the corpus consumes, and
+only as the record specimen of the exponential fractional-parts family
+the m = 92 obstruction map prices dead and the L529 demand-law page
+names as an unimproved published row; neither consumer reads the
+theorem's hypotheses or its effective `K0` against the text — an open
+prior-art debt; proofs not verified.
+
 ### calegari_dimitrov_tang_2025_holonomy_bounds.pdf
 
 Frank Calegari, Vesselin Dimitrov, and Yunqing Tang, *Arithmetic
@@ -181,6 +189,13 @@ development lands"]]; any effective mu < 14.3 extracted from this
 machinery would propagate through
 [[g1_tower/L328_rhin87_effective_measure/_index|L328's anchored depth
 law]] into the corpus's cycle bounds.
+
+Read status: unread — no theorem of this survey is consumed; the
+corpus consumes the paper only as a named candidate source on L328's
+holonomy row (arXiv id and genre), excluded for want of a named
+(mu, kappa, q0) in the (ln 2, ln 3) plane, and the holonomy ICM lead
+records that re-check as an open reading task against the held texts —
+an open prior-art debt named as such; proofs not verified.
 
 ### mahler_1968_powers_three_halves.pdf
 
@@ -200,6 +215,15 @@ on L62's capstone as the untouched live design space]] -- is where this paper's
 carry dynamics would enter; Mahler is unnamed there. Composes with the held
 zudilin_2007_three_halves_power_bound.pdf.
 
+Read status: unread — the statements the corpus consumes are the
+Z-number count (at most `x^0.7` below `x`) and the reduction to
+carry-propagation dynamics on base-(3/2) expansions, and it consumes
+them only as a named published wall, difficulty gauge, and fence (the
+sparse-decoupling lead, the AFS tape dichotomy's Z-number calibration,
+L528's shallow-hover fence), never as a lemma; the decoupling map and
+counting were read from Flatto-Lagarias-Pollington and AFS, not from
+this text — an open prior-art debt named as such; proofs not verified.
+
 ### calegari_dimitrov_tang_2024_holonomy_bounds.pdf
 
 Frank Calegari, Vesselin Dimitrov, and Yunqing Tang, *The linear
@@ -218,3 +242,11 @@ full development]]; any effective mu < 14.3 for the (ln 2, ln 3)
 plane extracted from this machinery propagates
 [[g1_tower/L328_rhin87_effective_measure/_index|L328's u=1 kill
 threshold]] below 2^295.
+
+Read status: unread — no theorem of this development is consumed; the
+corpus consumes the paper only as a named candidate source on L328's
+holonomy row (arXiv id and genre), and the charge "re-check when the
+full development lands" is now a reading task against this held text
+(read it for a named (mu, kappa, q0) in the (ln 2, ln 3) plane) that
+the holonomy ICM lead records as open — an open prior-art debt named
+as such; proofs not verified.

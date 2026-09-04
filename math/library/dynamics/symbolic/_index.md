@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-07-25T22:20:38Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/dynamics/symbolic
@@ -62,6 +62,8 @@ walks]], alongside the shelf's Ostrowski-automata line
 Sturmian sequences, numeration, transcendence) makes it the shelf's
 general reference.
 
+Read status: unread — ch. 3's Ostrowski numeration facts (unique digit expansion with `0 <= c_0 <= a_1 - 1`, `0 <= c_j <= a_{j+1}`, and `c_j = a_{j+1}` forcing `c_{j-1} = 0`; the `E(b)` sign-alternating expansion and the `beta` recurrence) are consumed by L187 as classical input cited not re-proved, never read clause by clause against the held text; proofs not verified.
+
 ### alessandri_berthe_1998_three_distance_theorems.pdf
 
 Pascal Alessandri and Valerie Berthe, *Three distance theorems and combinatorics
@@ -84,6 +86,8 @@ its CF/Ostrowski geography --
 long-range zero-law door]] and
 [[g1_tower/L217_ostrowski_battery_negative/_index|L217's Ostrowski battery,
 whose companion slice records three-distance necessity]].
+
+Read status: unread — the one consumed statement, factor complexity `2n` for rotation words (the setting of L346's Proposition J7), is imported as a classical fact credited to the survey and never read against the held text (no theorem number or page cited); the three-distance hooks at L378's long-range zero-law door, L441's uniform-intercept door, L261 and L217 are shape-only citation base, consumed at no strength; proofs not verified.
 
 ### grepstad_lev_2014_bounded_discrepancy_rotation.pdf
 
@@ -110,6 +114,8 @@ tool]], and
 s3-giant-O door, read as an aperiodic-address war rather than a
 constant hunt]].
 
+Read status: unread — no consumer; the parallelepiped construction and the equidecomposability characterization of Riemann-measurable bounded remainder sets are named as prospective instrument only (L377's s3-giant-O door, L526's corner-displacement leads, the wall's L44/L265/L321 fronts), consumed by no proof path; the card's summary is not a read against the text.
+
 ### kesten_1966_bounded_remainder.pdf
 
 Harry Kesten, *On a conjecture of Erdos and Szusz related to uniform
@@ -135,6 +141,8 @@ missing-floor door]]), and g1's s3 giant-O front
 ([[g1_tower/L377_u1_residual_collapse/doors/s3_giant_o/_index|L377's s3-giant-O
 door]]).
 
+Read status: unread — the consumed statement is the bounded-remainder characterization (`R(M, xi, a, b)` bounded iff `b - a = {j xi}`, i.e. `[1-c, 1)` bounded-remainder iff `c` in `Z + alpha Z`), invoked by L346's Proposition J7 to place its rotation words outside the balanced stratum, priced and walled at L527's Kesten-timetable door, and named by L428's stretch-exit route as "consumed at statement level pending transcription"; no page records reading it against the scan (no text layer; no page or theorem cited), and the hard necessity direction is what every consumer leans on; proofs not verified.
+
 ### hieronymi_terry_2014_ostrowski_addition_automata.pdf
 
 Philipp Hieronymi and Alonza Terry Jr., *Ostrowski numeration systems, addition
@@ -157,6 +165,8 @@ models area's survivor-automaton growth-law door (L68), the program this adder
 is held for]], with [[models_computation/L21_fixed_level_obstruction/_index|its
 Beatty dip law (L21), the staircase substrate beneath that program]].
 
+Read status: unread — no consumer; the three-pass Ostrowski addition algorithm and the quadratic-base automaton-recognizability theorem are held as candidate tooling for L229's zero-bin-automaton door and L68's ndk-growth-law door, which name the shelf as held inputs and consume nothing from it; the card's summary is not a read against the text.
+
 ### hieronymi_2021_decidability_sturmian_words.pdf
 
 Philipp Hieronymi, Dun Ma, Reed Oei, Luke Schaeffer, Chris Schulz, and Jeffrey
@@ -173,6 +183,8 @@ regularity question]] and the models area's survivor-automaton laws
 growth-law door, the program this decidability layer is held for]],
 [[models_computation/L21_fixed_level_obstruction/_index|L21's Beatty dip law
 beneath it]]) — no page consumes this source.
+
+Read status: unread — no consumer; the decidability theorem for first-order Sturmian statements with slope quantification, and the Pecan re-derivations, are held as the decidability layer above the Hieronymi-Terry adder for the same L229 and L68 doors, which consume nothing from it; the card's summary is not a read against the text.
 
 ### baranwal_schaeffer_shallit_2021_ostrowski_automatic (reference only)
 
@@ -192,3 +204,5 @@ two held cards above link, with no page consuming any member.
 Baranwal's openly hosted MMath thesis *Decision algorithms
 for Ostrowski-automatic sequences* (Waterloo, 2020) covers the same
 material and is the open surrogate should a held copy be needed.
+
+Read status: unread — no file held (Elsevier paywall, no arXiv version) and no consumer; the Ostrowski-automatic sequence definitions, generalized adder and decision procedures are bundle hooks for the same L229 and L68 doors as the two held Ostrowski cards, consumed by no page; nothing has been read against any text.

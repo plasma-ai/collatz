@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-07-25T02:36:45Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/dynamics/rigidity
@@ -55,6 +55,16 @@ remark2-repair door specifies]], and the repulsion input of
 [[spine_potential/L528_g2_prime_top_density_kill/doors/coset_minimum_gate/_index|L528's
 coset-minimum gate]].
 
+Read status: claims checked — Theorem 1.10 (`a, b` multiplicatively
+independent, `(ab, N) = 1`, `m ∈ (Z/NZ)^×`, the range `0 < k, l < 3 log N`,
+`κ_7 (log log N)^{-κ_2/100}`-density) read against the published text by
+its two consumers, L568's effective-density-calibration lead and L315's
+conditional-routes source notes, both spending it in the fill-in direction
+only — the `(ab, N) = 1` clause excludes `N = 3^n`, so it calibrates and
+never floors; Lemmas 3.3 and 3.5 named there at statement-shape level,
+not clause by clause; proofs not verified; the g1 hooks above stay
+prospective.
+
 ### varju_2016_bernoulli_convolutions.pdf
 
 Peter P. Varju, *Recent progress on Bernoulli convolutions*, arXiv:1608.04210v1
@@ -69,6 +79,12 @@ the entropy/Fourier toolkit is the field that solved it, prospectively feeding
 middle-range-decay door]] and the character-sum decay that
 [[g2_divergence/b2/L435_tao_axiom_compliance/_index|L435's inhomogeneous
 offset-word functionals leave open]]. Consumed nowhere yet.
+
+Read status: unread — no consumer: no math/ page outside this shelf
+names the survey or Bernoulli convolutions (the corpus's Varjú citations
+are to other papers), and the L440 and L435 hooks above are prospective;
+the summary above is not a read against the text; nothing to check until
+a statement is consumed.
 
 ### rudolph_1990_x2_x3_invariant_measures.pdf
 
@@ -87,3 +103,12 @@ stream -- exactly the kind of joint x2/x3 structure the dichotomy
 forbids at positive entropy -- and the pricing benchmark for
 [[wall/foundations/L66_no_affine_linearization/_index|L66's
 no-affine-linearization theorem and its repair remark]].
+
+Read status: unread — the theorem (a Borel probability measure on the
+circle invariant and ergodic under the joint `×2, ×3` action is Lebesgue
+or has zero entropy under both maps) is consumed only as the obstruction
+that kills L527's rj-affine-rigidity-program lead, whose hypothesis list
+(joint invariance, semigroup ergodicity, positive entropy for a semigroup
+element) is taken from Tal's survey, not read against this text; the
+held primary is an open prior-art debt named as such; proofs not
+verified.

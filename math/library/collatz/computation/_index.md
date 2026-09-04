@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:33:00Z
-updated: 2026-07-25T02:33:00Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/collatz/computation
@@ -41,6 +41,8 @@ provenance of
 re-derived bridge construction, whose proof remains
 self-contained]].
 
+Read status: unread — the consumed statements are the definition of the 2-tag system D (a -> bc, b -> a, c -> aaa, deletion number 2, unary encoding a^n) and its theorem that D computes the iterated Collatz shortcut, consumed by L17 as provenance only; neither has been read against the held text (the halting convention, step order, and which Collatz map the paper's theorem names are pinned by L17's own re-derivation, not by a page-cited read of De Mol), so the attribution is an open prior-art debt; the general two-way tag/Collatz-like simulation is not consumed. Proofs not verified against the paper; L17's self-contained proof carries the mathematics.
+
 ### de_mol_2009_solvability_boundaries_tag_systems.pdf
 
 Liesbeth De Mol, *On the boundaries of solvability and unsolvability in tag
@@ -52,3 +54,5 @@ Held for the literature search that
 [[models_computation/L19_immortal_tag_configurations/doors/novelty_against_the_literature/_index|L19's
 novelty-against-the-literature door explicitly charges as unsearched]] — a held
 input to that open door, not yet consumed grounding.
+
+Read status: unread — no consumer; held as an input to L19's novelty-against-the-literature door, whose search (whether the failure of uniform termination of D, or any immortal configuration, is recorded in the tag-system literature) is charged as unsearched, so no statement of the survey is consumed and none has been read against the text.

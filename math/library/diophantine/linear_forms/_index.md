@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-25T22:20:38Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/diophantine/linear_forms
@@ -93,6 +93,8 @@ log B, not the polynomial shape the consumption needs)]], and
 proves a better Baker-grade constant cannot close the m-cycle
 window -- the log is structural]].
 
+Read status: unread — no consumer: every corpus citation of "Evertse" is to the 1984 S-unit paper or the 2004 ESS-count carrier (L580's evertse_primary_pass lead, L372's citation ledger), never to this chapter; held for orientation, no statement read against the text.
+
 ### evertse_2023_linear_forms_logarithms.pdf
 
 Jan-Hendrik Evertse, *Linear forms in logarithms* (Chapter 5 of the
@@ -103,6 +105,8 @@ edition because citations to "Evertse, Ch. 5" in working notes may
 target either numbering. Same shelf role and same prospective
 standing as the 2014 edition above; no corpus page cites either
 edition.
+
+Read status: unread — no consumer: no corpus page cites either edition of the chapter (the corpus's "Evertse" citations are the 1984 and 2004 S-unit papers); held beside the 2014 edition for citation-numbering cover only, no statement read against the text.
 
 ### wu_2003_linear_independence_logs.pdf
 
@@ -119,6 +123,8 @@ height convention; p. 911's 7.6155 asymptotic record is the ledger's
 sharpening bench, with no printed validity threshold)]], which links
 this PDF directly.
 
+Read status: claims checked — the two statements the corpus consumes are digit-level cross-checks, read at page level against the held text by L328's source ledger and L372's demand_set_published_frontier citation ledger: p. 902 (Rhin's 7.616 measure credited under the same height convention), p. 907 (the Rhin-Toffin measure superseded), and p. 911 (nu(1, ln 2, ln 3) <= 7.6155 asymptotic, with the read's point being the hypothesis it lacks — no printed validity threshold, so it is never substituted for L328's constants); proofs not verified; author-recorded.
+
 ### palojarvi_seppala_2022_padic_linear_form.pdf
 
 Neea Palojarvi and Louna Seppala, *A p-adic lower bound for a linear
@@ -133,6 +139,8 @@ p-adic-logarithm bridge condition fails for every p >= 5 and the
 power-product form must be consumed directly]]. Prospective: the door
 names Yu's bound, not this paper, and nothing consumes it.
 
+Read status: unread — the p-adic lower bound (the card's stated tool) is consumed nowhere: L75's bhv-primitive-ladder door names Yu's bound, and L591's import row and L219's chim_wild_prime_cap lead list this paper only as the Yu-line bench, never substituted for the statements they carry; the one corpus contact with the text is L528's moved_corner_residue_pincer route (evidence/e3_pade_r2), which transcribes the Lemma 4.2 determinant matrix and Lemma 5.1 from the held PDF as Padé machinery and tests it in exact arithmetic — a construction borrowed for a negative probe, not a statement read hypothesis by hypothesis.
+
 ### yamada_2025_argument_algebraic_power.pdf
 
 Tomohiro Yamada, *A note on Laurent's paper on linear forms in two logarithms:
@@ -145,6 +153,8 @@ Laurent card below:
 [[g0_cycles/L80_primitive_part_effectivity/doors/coprime_base_points/_index|L80's
 coprime-base-points door instantiates Laurent's Corollary 2 literally and
 records it consumed nowhere on the proof path]]; no corpus page names Yamada.
+
+Read status: unread — no consumer: L413's two_log_second_measure and composed_rider_closure leads name it only as the nearest held text to the unheld Laurent-Mignotte-Nesterenko and Gouillon bounds, and L80's coprime-base-points door instantiates Laurent 2008, not this note; no statement read against the text.
 
 ### wu_2000_linear_independence_thesis.pdf
 
@@ -159,6 +169,8 @@ source consumed by the corpus's effective irrationality measure claim
 by the Université de Lorraine repository
 (docnum.univ-lorraine.fr, record 2000METZ011S via theses.fr).
 
+Read status: claims checked — Proposition III-1.1 (p. 82) read against the held page by L328's source ledger, the statement quoted verbatim (H = max(|u1|, |u2|) >= 2 gives |Lambda| >= H^(-13.3); the effectively calculable H0 attaches only to the 7.616 companion), the page image held at L328's evidence/assets/wu2000_p82_prop_III_1_1.png and re-transcribed by L328's fresh-context adversarial pass; consumed as a corroborating restatement of Rhin's Proposition, not as primary; proof not verified (the page's Padé-integral sketch is read only for its natural-log convention).
+
 ### waldschmidt_2016_linear_independence_logs.pdf
 
 Michel Waldschmidt, *Linear Independence of Logarithms of Algebraic
@@ -171,6 +183,8 @@ consumed by
 source ledger as one of its three agreeing restatements of Rhin's
 Proposition]] (log = ln throughout the notes; the B >= 2 validity
 condition explicit), which links this PDF directly.
+
+Read status: claims checked — the ch. 12 (p. 12-4) restatement of Rhin's bound read against the held notes by L328's source ledger, hypotheses named: B = max{|b1|, |b2|} >= 2 explicit, 7.616 only "for sufficiently large B", log = ln throughout; consumed as one of three corroborating restatements of Rhin's Proposition, not as primary; proof not verified (the notes restate, they do not prove, the measure).
 
 ### simons_de_weger_2010_mcycles_bounds.pdf
 
@@ -191,6 +205,8 @@ dissects the printed chain -- Lemma 4/Corollary 5, Lemmas 6, 7, and
 12, Theorem 3(d), the champion table -- at printed strength]], and
 [[g0_cycles/L119_hercher_ladder_stall/_index|L119's stall certificate
 consumes printed Theorem 3(d)'s entry bound and ceiling]].
+
+Read status: claims checked — the consumed statements read against v1.44: the Lemma 12 proof line (p. 10, "We apply the Proposition on p. 160 of [Rh] with u0 = 0, H = u1 = K + L, and u2 = -K") by L328's source ledger for the page number, free u0, and height convention; Lemma 4 / Corollary 5, Lemma 6, Lemma 7, Lemma 8's floor-dependent fudge, Lemma 12, Theorem 3(d) with its four range ceilings and floors, the Sec. 2.1 m >= 2 convention, and the Sec. 8 (p. 16) border commentary by L116 (_proof.md part A, constants carried as printed, two errata folded in, range labels re-checked against v1.44 by its fresh-context refutation pass); Theorem 3(d)'s entry bound K > 7.5311e11 and ceiling 1.4784 m delta^m by L119. Proofs consumed at printed strength, not verified — L116 re-derives inline only the run-condition step (C2) and the L2/L3 fragments, and the two-log step rides Rhin's measure through Lemma 12 as printed.
 
 ### rhin_1987_pade_effective_measures.pdf
 
@@ -216,6 +232,8 @@ The held secondary chain remains beside it:
 wu_2000_linear_independence_thesis.pdf (p. 82, Prop. III-1.1),
 waldschmidt_2016_linear_independence_logs.pdf (ch. 12), and
 simons_de_weger_2010_mcycles_bounds.pdf (Lemma 12).
+
+Read status: claims checked — the Proposition (p. 160) read directly against the held pages by L328 (the provenance grade on its _index and its source ledger), hypotheses clause by clause: integers u0, u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7) |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the effectively calculable H0 attaching only to the asymptotic companion (8) at 7.616 — exactly the seam L328's fresh-context pass attacked; L116 carries the 13.3 exponent as printed through SdW's Lemma 12; L411's UK-2 import of the measure remains, by that page's own account, unverified against this original (22x slack declared). Proof not verified — L328 consumes the Proposition as published on a single Padé-approximant chain (the single-source rider L413's two_log_second_measure lead prices), and no corpus page checks Rhin's construction.
 
 ### bugeaud_laurent_1996_padic_distance_powers.pdf
 
@@ -243,6 +261,8 @@ two-log constants beat the held Yu-genre bound
 (palojarvi_seppala_2022); prospective there, neither door names a
 supplier.
 
+Read status: claims checked — Theorem 3 (with Corollary 1) transcribed hypothesis by hypothesis by L591's import row, section C: v(p) = 1, alpha_1, alpha_2 algebraic p-adic units, b_1, b_2 positive integers, log A_i >= max{h(alpha_i), log p / D}, b' = b_1/(D log A_2) + b_2/(D log A_1), g the least exponent making both alpha_i^g principal units, multiplicative independence — specialized source-literally at (p, alpha_1, alpha_2, b_1, b_2) = (2, 3, 1/m, d, 1) to the display (C.2), the dependent face m = 3^r closed exactly by LTE (C.3); L591's SHA-256 pin 6eb97121... is this file's hash, so the held copy is the pinned source. Consumed as published, proof not verified (L591: Theorem (C.1) is "not 'verified' by the finite evidence"; the evidence checks pins, specialization algebra, and negative controls only). Further consumers ride L591's interface: L580's two_completion_bank_pinch lead (the specialization audited by its fresh-context verifier), L568's gap_cost_dlog_law lead, and L528's f1_endclass_two_log_floor route (Corollary 1). The card's "not yet consumed" prose predates L591.
+
 ### bennett_2001_pillai_exponential_equations.pdf
 
 Michael A. Bennett, *On Some Exponential Equations of S. S. Pillai*,
@@ -263,6 +283,8 @@ subject]], and
 conductor ladder D = |2^A - 3^K|, whose rung sizes are the Pillai
 gaps this paper bounds]].
 
+Read status: claims checked — the one statement the corpus touches, Theorem 1.1 (with 1.3): a^x - b^y = c has at most two solutions in positive integers for fixed a, b >= 2 and nonzero c, sharp (the known two-solution triples listed), with the explicit-Pillai uniqueness clause c >= b^{2a^2 log a} — transcribed from the author PDF pp. 1-6 by L579's pillai_source_pass lead (a tier-0 report of facts, every transcription sourced). No proof path consumes it: L427's bounded_type_hop_ceiling route cites the at-most-two ceiling only as a consistency check on its in-vivo type census (max two distinct occurrences), L591's import row and L428's route name it as "the sharper Pillai-equation cross-check, not an input to (I.8)", L393's wave_minima_sunit_count lead records that it supplies no theorem for a correlated chain, and the corpus's dagger thresholds are self-derived from L376/L328. Proof not verified.
+
 ### mignotte_voutier_2022_three_logs_kit.pdf
 
 Maurice Mignotte and Paul Voutier, with an appendix by Michel Laurent,
@@ -279,6 +301,8 @@ collar O*L3 - log2(u) -- is nothing the corpus has]]: this kit
 carries the sharpest explicit three-log constants published.
 Prospective -- the door names no supplier and nothing consumes the
 kit.
+
+Read status: unread — no consumer: L427's above_fence_boundary door, L580's two_completion_bank_pinch lead (its THREE-LOG next step asks to extract constants "from a held three-log bound", not yet done), L413's two-log leads, and L591's import row name the kit only as the sharpest three-log bench, never substituted for a carried statement; no statement read against the text.
 
 ### laurent_2008_two_logs_interpolation_ii (reference only)
 
@@ -302,3 +326,5 @@ technology, whatever the constants, cannot close the residual
 window]]. The held
 yamada_2025_argument_algebraic_power.pdf sharpens this paper's bound
 in the argument case and is the closest held text.
+
+Read status: unread — no file held, so no read against the text is possible from this shelf; the one consumed statement is Corollary 2 with its published constant table, instantiated literally by L80's coprime_base_points door (log |Lambda| >= -C2(m) (max{log(n/log 3 + k) + 19/50, m})^2 log 3, C2(10) = 252/10 down to C2(30) = 179/10 at (b1, alpha1, b2, alpha2) = (n, 2, k, 3)) and recorded there as consumed nowhere on the proof path; L116's m_aware_margin_bound door prices it as the baseline genre by shape only. An open prior-art debt until a copy is held and Corollary 2's hypotheses are read.

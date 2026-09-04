@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-25T02:36:45Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/collatz/stochastic_models
@@ -52,6 +52,8 @@ kontorovich_lagarias_2009 card instead. Vocabulary caution:
 shortcut map (wall/smooth_flow L171/L177/L178, sourced on
 library/collatz/real_dynamics), a different paper.
 
+Read status: unread — no consumer: nothing in math/ cites this paper (every corpus "Chamberland" is the 1996 extension f_C sourced on library/collatz/real_dynamics), so no statement is consumed and none has been read against the text; the card is a bibliographic summary, and the debt opens only when a page runs weighted orbit averages.
+
 ### kontorovich_lagarias_2009_stochastic_models.pdf
 
 Alex V. Kontorovich and Jeffrey C. Lagarias, *Stochastic models for the 3x+1 and
@@ -89,6 +91,8 @@ this paper's subject). Prospective:
 m94_wide_cells door asks for return-time mathematics on the residual's orbit
 statistics]] -- exactly this paper's toolbox, not yet consumed. Map-convention
 caution (T vs C vs Syr) applies to every quoted constant.
+
+Read status: claims checked, at lead grade only — eqs. 4.3-4.7 and Theorem 4.2 (RRW rate function and scaled stopping-time distribution, alpha range included) read from the held copy at L225's rrw_band_pricing lead; Theorems 5.1(iii) and 5.2 (the Structure Theorem restatement, sec. 5.1, pp. 28-29) read at L135's sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape quoted with the printed constants at L192's rrw_extremal_shapes lead, without page pins. All three are open leads whose upgrade computations have not run; proofs not verified (the paper attributes them to Lagarias-Weiss and Kontorovich-Sinai, neither held); the pervasive 5x+1 falsifier discipline consumes the paper's heuristic divergence prediction as attribution only, no theorem; nothing is consumed at warranted grade.
 
 ### terras_1976_stopping_time_problem.pdf
 
@@ -128,6 +132,8 @@ L135's Part B run-start rider -- the coding theorem at the all-ones word]] and
 ccchallenge_pipeline lead cites the held scan in its source row]] -- open
 leads, nothing yet consumed at warranted grade.
 
+Read status: unread — no statement consumed at warranted grade: L205 and L64 cite the scan for attribution only (L205 re-derives the density-1 finite-stopping-time statement itself; L64 takes only the T-convention namesake), L32 cites the theorem as comparison only, and the limiting-distribution theorem, the coefficient stopping time and the parity-vector coding theorem have not been read against the scan (no text layer); L135's terras_run_start_source lead names that read — the coding-theorem clause pinned by page and display — as its upgrade condition still to be run.
+
 ### korec_1994_density_estimate.pdf
 
 Ivan Korec, *A density estimate for the 3x+1 problem*, Math. Slovaca
@@ -149,3 +155,5 @@ bounds what that whole input grade can prove. The library/collatz
 interface caveat records that Korec's a.e. n^theta dip carries the
 same exceptional-null-set gap as Tao's ensemble method, at lower
 grade. Map-convention caution applies to the quoted exponent.
+
+Read status: unread — no consumer: L32 cites the n^theta density theorem as comparison only (its Korec-type dip is derived from Ax1-Ax3 at theta = 0.97) and L71 bounds the whole input grade; the theorem's statement has not been read against the held copy, so the exponent theta > log 3 / log 4 quoted above is bibliographic until the sharper_constants door consumes it.

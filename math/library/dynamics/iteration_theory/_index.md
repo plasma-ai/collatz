@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-23T19:55:04Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/dynamics/iteration_theory
@@ -44,6 +44,8 @@ flow-embedding criterion decides real-analytic interpolation for
 the Chamberland extension]], and no page there consumes this paper
 yet.
 
+Read status: unread — no consumer; the card summarizes the paper's subject (complete analytic iterates) but records no statement read against the text, and no corpus page consumes it (the smooth-flow family is named as the prospective hook only). An open prior-art debt named as such.
+
 ### jarczyk_2014_iterative_roots.pdf
 
 Witold Jarczyk, *Recent results on iterative roots*, ESAIM Proc.
@@ -55,6 +57,8 @@ prospective — no corpus page poses an iterative-root question yet; the
 natural home would be [[wall/smooth_flow/_index|the smooth-flow
 family]], whose embedding results subsume roots of all orders where a
 flow exists.
+
+Read status: unread — no consumer; the card summarizes the survey's subject (iterative roots) but records no statement read against the text, and no corpus page poses an iterative-root question or consumes it. An open prior-art debt named as such.
 
 ### zdun_2014_embedding_problem_iteration.pdf
 
@@ -71,3 +75,5 @@ extension through the Koenigs-clock coordinates of
 [[wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171's
 connection cocycle]] (the Schroder-linearization language this survey
 systematizes), and no page there consumes this survey yet.
+
+Read status: unread — no consumer; the card summarizes the survey's subject (embeddability in a real flow via Abel/Schroder equations) but records no statement read against the text, and neither L177's flow-embedding criterion nor L171's connection cocycle cites it — the corpus answers its own instance independently. An open prior-art debt named as such.

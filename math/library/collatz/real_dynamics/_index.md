@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-25T11:39:33Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/collatz/real_dynamics
@@ -57,6 +57,8 @@ the modulus is annihilable by slope-faithful deformation]].
 Attribution-grade provenance, not a proof dependency: every f_C fact
 those pages use is re-derived and machine-checked in-tree.
 
+Read status: unread — the one statement the corpus consumes is the definition of the entire extension f_C(x) = x + 1/4 - ((2x+1)/4) cos(pi x) (named in the map conventions of L171, L177, L178 as attribution-grade provenance); its formula, integer agreement f_C(n) = T(n), and every analytic fact used are re-derived and machine-checked in-tree, but no page records reading the paper's formula or its dynamics theorems (the two attracting cycles) against the text; no theorem of the paper is consumed; proofs not verified.
+
 ### misiurewicz_rodrigues_2005_real_3x1.pdf
 
 Michal Misiurewicz and Ana Rodrigues, *Real 3x+1*, Proc. Amer. Math.
@@ -70,6 +72,8 @@ free-semigroup picture; the corpus's live real-line front is
 [[wall/smooth_flow/_index|the smooth-flow family]], which works on a
 single interpolating extension rather than the two free generators.
 
+Read status: unread — no consumer; the card's summary of the free-semigroup action of T0(x) = x/2 and T1(x) = (3x+1)/2 on the positive reals is not a read of any statement against the text, and no page consumes the free-semigroup picture; proofs not verified.
+
 ### konstadinidis_2006_real_3x1.pdf
 
 Pavlos B. Konstadinidis, *The Real 3x+1 Problem*, arXiv:math/0410481v3
@@ -81,3 +85,5 @@ generators. Hook prospective — the same single-map lane as
 [[wall/smooth_flow/_index|the smooth-flow family]], whose
 flow-embedding rigidity results are proved for Chamberland's extension
 f_C, not for this U; no page consumes the U-extension yet.
+
+Read status: unread — no consumer; the card's summary of the single continuous extension U and its U-trajectory conjecture is not a read of any statement against the text, and no page consumes the U-extension (the smooth-flow family's results are proved for Chamberland's f_C, not U); proofs not verified.

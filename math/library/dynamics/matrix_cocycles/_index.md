@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-07-25T02:49:47Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/dynamics/matrix_cocycles
@@ -56,6 +56,8 @@ dormant close-the-sup door, the program that would decide it]], and
 exact-rate door, where the question lives]] — held inputs to those programs, not
 grounding any consumes yet.
 
+Read status: unread — no consumer; the finiteness-counterexample theorem (the explicit alpha whose maximal growth is attained only along Sturmian words) is held as an input to L494's pin-the-aperiodic-rate door, L495's close-the-sup door, and L47's exact-rate door, none of which consume it; nothing in the tree records a read of its statement against the text.
+
 ### jenkinson_2019_ergodic_optimization.pdf
 
 Oliver Jenkinson, *Ergodic optimization in dynamical systems*,
@@ -74,6 +76,8 @@ component-level-blindness door, which names a coboundary-style annihilation
 argument as the machinery its component calculus needs -- the
 subaction / Mane-Conze-Guivarc'h toolkit this survey carries]].
 
+Read status: unread — no consumer; the subaction / Mane-Conze-Guivarc'h toolkit and the maximizing-measure LP frame are named as prospective tooling for L142 + L112's LP hook, L529's derandomization-transfer door, and L143's component-level-blindness door, none of which consume a statement of the survey; nothing in the tree records a read of any of its statements against the text.
+
 ### damanik_lenz_2004_uniform_ergodic_theorem.pdf
 
 David Damanik and Daniel Lenz, *A Condition of Boshernitzan and Uniform
@@ -90,6 +94,8 @@ survival cocycle's rate over its Sturmian driving word exists as a genuine
 limit, not merely a lim sup. The fit is not verbatim: this theorem covers
 locally constant SL(2,R) cocycles, while the door's cocycle is a nonnegative
 counting pair.
+
+Read status: unread — no consumer; the uniform-cocycle theorem (locally constant SL(2,R) cocycles over Boshernitzan subshifts have uniform Lyapunov exponents) is held as the uniform-convergence input to L498's limit-existence door, which does not consume it and whose cocycle (a nonnegative counting pair) the theorem does not cover verbatim; nothing in the tree records a read of its statement against the text.
 
 ### morris_2011_mather_sets_jsr.pdf
 
@@ -109,3 +115,5 @@ survival spectral gap]], companion to
 [[models_computation/L495_truncated_spectral_ladder/_index|L495's
 truncated spectral ladder]] — held inputs, unconsumed by those
 pages' proofs.
+
+Read status: unread — no consumer; the Mather-set structure theory for maximal-growth matrix products is held as the prospective ergodic-optimization frame for L47's exact-rate door, L492's survival spectral gap, and L495's close-the-sup door, none of which consume a statement of the paper; nothing in the tree records a read of any of its statements against the text.

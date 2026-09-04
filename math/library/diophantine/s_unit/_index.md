@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-07-25T02:49:47Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/diophantine/s_unit
@@ -59,6 +59,8 @@ wall's wild-places obstruction, whose per-word route is a factorization black
 box at corner scale -- nothing computes v_p(Delta) for Delta = 2^p' - 3^q']].
 All three prospective: only L372's door names this machinery.
 
+Read status: claims checked — the Theorem (multiplicatively independent integers a, b >= 2, every epsilon > 0, n sufficiently large, gcd(a^n - 1, b^n - 1) < exp(epsilon n)) and Remark (5)'s ineffectivity clause read against the held copy at L568's periodic_conductor_order_import lead, which records the hypothesis walk and the exact non-fit (fixed bases, one shared exponent) it consumes; author-recorded and owed a fresh-context check; every other consumer (L372's bcz_gcd_upper_bound door and demand_set frontier lead, L219's chim_wild_prime_cap lead, L526's s_unit_ascent_path route, L527's clearance_carry_perimeter_rail and band_return_seed_floors routes, L527's valuation_axis_ceiling lead) names the theorem's shape only; proof not verified.
+
 ### corvaja_zannier_2005_height_sunit_points.pdf
 
 Pietro Corvaja and Umberto Zannier, *A lower bound for the height of a
@@ -74,6 +76,8 @@ two-defect frontier / bcz_gcd_upper_bound door on L372]],
 break-ledger door]], and the wall's wild-places obstruction pricing
 (see the card above). Prospective on all fronts except L372's door,
 which names the machinery.
+
+Read status: claims checked — Corollary 1 (Gamma a finitely generated subgroup of G_m^2(Q); for multiplicatively independent pairs (u, v) in Gamma, h((u - 1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the held copy at L568's periodic_conductor_order_import lead, which records why the height form is cited rather than the introduction's integer gcd statement (Theorem 1's exceptional subtorus translates do not arise for multiplicatively independent pairs) and consumes only the reachable ord -> infinity substatement; author-recorded and owed a fresh-context check; the Main Theorem and Theorem 1 are named, not read, by the remaining consumers (L372's bcz_gcd_upper_bound door, L527's valuation_axis_ceiling lead, L526's s_unit_ascent_path route) — the 'Corvaja–Zannier Main-Theorem data point' of L527's band_return_seed_floors route is the Acta Math. 193 (2004) rational-approximation paper, not this one; proofs not verified.
 
 ### stewart_2013_divisors_lucas_lehmer.pdf
 
@@ -92,6 +96,8 @@ Stewart-grade rank supply for
 level-uniform certificates door]]; on the wall's
 wild-places side it is the primitive-divisor control companion to the
 Bugeaud-Corvaja-Zannier gcd bound (factorization of 2^p' - 3^q').
+
+Read status: claims checked — display (2) (Zsigmondy / Birkhoff–Vandiver as restated by Stewart: for integers a > b > 0 and n > 2, P(a^n - b^n) >= n + 1) read against the held copy at L75, which consumes it as one citable carrier of its primitive-divisor backbone and checks the (2, 1, 6) exception (P(63) = 7 = 6 + 1) against it; Theorem 1 / display (8) (P(Phi_n(alpha, beta)) > n exp(log n / 104 log log n) for n > C, C effectively computable in omega(alpha beta) and the discriminant of Q(alpha/beta)) is restated with its effectivity clause at L568's periodic_conductor_order_import lead and L526's mixed_exponent_prime_frontier route and named as unextracted-threshold rank supply on L80's coprime_base_points door and L372's level_uniform_certificates door, but no consumer walks its hypotheses on (alpha, beta) — that read stays owed; author-recorded; proofs not verified.
 
 ### evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf
 
@@ -115,6 +121,8 @@ spine's new-arithmetic door (L526), whose named next stratum --
 the two-defect corner/straddle four-term family -- nothing yet
 prices]].
 
+Read status: claims checked — Theorem 1.1 (Gamma <= (K^*)^n of finite rank r over an algebraically closed field of characteristic 0; at most exp((6n)^{3n}(r + 1)) nondegenerate solutions of a_1 x_1 + ... + a_n x_n = 1, uniformly in the coefficients) transcribed from journal page 808 of this frozen copy (SHA-256 pinned) at L611 together with the preceding definitions and the following coefficient-uniformity paragraph, and that transcription survived L611's fresh-context adversarial pass (tier 1); the introduction's n = p - 1 lower-bound example (permutations of -zeta - ... - zeta^{p-1} = 1, A(n, 0) >= n!) read and scoped verbatim at L238's proof appendix; the nondegeneracy convention alone is consumed by L184; L220's contrast and the S-unit doors and leads (L5's s_unit_subspace_recast, L372's two_defect_frontier, L526's new_arithmetic, L580's ess_uniform_count) name the count only; proofs not verified — imported as published.
+
 ### levin_2019_gcd_vojta_blowups (reference only)
 
 Aaron Levin, *Greatest common divisors and Vojta's conjecture for
@@ -134,3 +142,5 @@ bcz_gcd_upper_bound door -- write the exact quantifier gap between
 Levin's strongest moving-target theorem and the staircase-sum
 statement -- consumes this text]]; the door names Levin (Invent.
 2019, incl. moving targets) verbatim.
+
+Read status: unread — no copy held, so nothing has been read against the text; the corpus consumes only the name and shape of its gcd inequalities for polynomials at S-unit arguments, on L372's bcz_gcd_upper_bound door (whose declared first test — the exact quantifier gap between Levin's strongest moving-target theorem and the staircase-sum statement — is the read this card owes) and as a named member of the moving-target family on L527's clearance_carry_perimeter_rail and band_return_seed_floors routes and L526's s_unit_ascent_path route; L372's demand_set frontier lead quarantines the Levin row as unopened; an open prior-art debt.

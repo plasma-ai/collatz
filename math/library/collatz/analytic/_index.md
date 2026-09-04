@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-25T02:49:47Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/collatz/analytic
@@ -82,6 +82,8 @@ prior_art_positioning door]]. Context:
 ap_dichotomy_indicator door]] runs the same Polya-Carlson dichotomy engine at
 radius exactly 1 on a forward-orbit object.
 
+Read status: claims checked — the consumed statement is the Section 7 open problem on the forward-orbit generating functions h_{k,n} (with its easy half, eventually periodic orbit implies rational h_{k,n}), read directly from the held PDF and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty scan records "a direct read of section 7 from the paper PDF"); L172's fresh-context verifier flagged the family scope k == +-1 (mod 6) from the quoted passage, with no re-read of the PDF recorded on its part. The paper's natural-boundary theorems (its main results) are not consumed and were not read against the text -- summary grade only. Proofs not verified (there is no proof to check behind an open problem; C3 supplies the missing implication itself).
+
 ### neklyudov_2021_functional_analysis_collatz.pdf
 
 Mikhail Neklyudov, *Functional Analysis Approach to the Collatz Conjecture*,
@@ -99,6 +101,8 @@ determinant is the untruncated cycle zeta]], and
 [[wall/foundations/L289_exact_mahler_data/_index|L289 computes the corpus's own
 composition operator on Mahler coefficients over Z_2]] -- a different space with
 no hypercyclicity content; the fit is not verbatim.
+
+Read status: unread — no consumer; the Fredholm-index cycle bound (index of Id - T on H^2(D) bounds the number of cycles) and the hypercyclicity dictionary are summarized from the paper, not read clause by clause, and the only in-tree contact is L269's open neklyudov_index_twin_audit lead, whose author-recorded page-level pass through the held PDF (sign-covariance of the quantitative skeleton) awaits the fresh-context audit and consumes nothing. Proofs not verified.
 
 ### krasikov_lagarias_2003_bounds_difference_inequalities.pdf
 
@@ -121,6 +125,8 @@ this paper is the printed source for. The ladder rungs
 untruncated-supremum identities to Table 2's gamma_k values to all printed
 decimals]].
 
+Read status: claims checked — Theorem 6.1 (pi_a(x) >= x^0.84 for each positive a with 3 not dividing a, for all sufficiently large x, threshold unspecified), Theorem 2.2's scale-free form (phi_k^m(y) >= (c_k^m / (4 max c_k^m)) lambda^y with the infimum over non-cycle targets and the LP constraint c_k^m >= 1) and the Table 2 k = 11 row (lambda = 1.7922310, C_max = 98.4009647, attributed to D. Applegate's numeric computation) read against the primary text with hypotheses discharged line by line in L83's _proof.md, and re-read verbatim by L83's fresh-context refutation campaign in its literature-interface audit (tier 1); L148/L149 pin Table 2's gamma_k digits as consistency data only. Proofs not verified: L83 does not re-prove Theorems 6.1/2.2, and the k = 11 LP feasibility is consumed at numeric-LP grade behind the open exact_lp_certification door.
+
 ### bernstein_1994_noniterative_2adic.pdf
 
 Daniel J. Bernstein, *A non-iterative 2-adic statement of the 3N+1
@@ -139,6 +145,8 @@ are v2-depth classes -- 2-adic balls in substance, stated in
 ultrametric vocabulary]]. Frame-grade hooks: neither claim names
 Bernstein (the corpus's attribution home for the 2-adic conjugacy is
 L219 -- see the bernstein_lagarias_1996 card).
+
+Read status: claims checked — the consumed statement is the defining expansion of Phi (display (2): Phi(z) = -sum_i 2^{a_i} 3^{-(i+1)} over the ones-positions a_i of z), with Corollary 1 (Phi(Q cap Z_2) subset Q cap Z_2) and Theorem 3 (a positive integer's parity word is never finite or cofinite), read against the held PDF (SHA-256 pinned) on L527's phi_conjugacy_dictionary lead and machine-checked against the corpus's 2-adic seed nu(w) (sparse_bank_stratification evidence, PROBE 1: four seeds, 120 letters, zero mismatches), author-recorded; consumed by L601 (nu(w) is Phi(w) verbatim, so TIF* is a slice of the Periodicity Conjecture's open half) and read again at display (2) by L563's published_rebase_imports route; L27/L112 state the frame unattributed. Proofs not verified.
 
 ### bernstein_lagarias_1996_conjugacy_map.pdf
 
@@ -160,6 +168,8 @@ germ/channel frame (L27, L112) states the same 2-adic reading
 unattributed -- see the bernstein_1994 card. Vocabulary caution: the
 corpus writes "parity word", never "parity vector", and does not
 distinguish this paper from bernstein_1994; this shelf holds both.
+
+Read status: claims checked — the consumed statements are the conjugacy's defining displays (1.4) Phi(x) == x (mod 2), (1.5) Phi^{-1}(x) = sum_i (T^i(x) mod 2) 2^i, (1.6) the Phi expansion, and Appendix A's isometry (parity agreement equals 2-adic proximity; Cor. A.3 for uniqueness), read against the held retypeset PDF (SHA-256 pinned) on L527's phi_conjugacy_dictionary lead -- which also records the paper's k == +-1 (mod 6) no-divergence equivalence and its "not related to the 3x+1 Conjecture" disclaimer -- and at (1.6)/Cor. A.3 by L563's published_rebase_imports route, author-recorded; consumed by L601 (TIF* as a slice of the Periodicity Conjecture's open half, via the lead's machine-checked identification nu(w) = Phi(w)) and at attribution grade by L219/L218, whose proofs re-derive the isometry self-contained rather than checking the paper's. Proofs not verified; the Phi_n cycle-structure theorems are not consumed.
 
 ### tao_2019_almost_all_orbits.pdf
 
@@ -196,6 +206,8 @@ import does not cover, and
 reopened spectral program]] prices Tao-adjacent character-sum contraction
 without citing the paper.
 
+Read status: unread — the consumed statement is the almost-bounded-values theorem (Col_min(N) < f(N) for almost all N in logarithmic density, for any f tending to infinity), consumed statement-grade by L437 (Step 3 of (alpha-3)) and minted into L433's Ax4/Ax5 and L434's inventory from the arXiv citation and a survey-grade inventory, never read against the held text: L437's convention bridge covers "whichever of the three standard conventions" the theorem carries rather than pinning the paper's, no consuming page or verify record cites a theorem number or page, and L302's reconstruction is cited from memory behind its source fence. L434's headline_decay_pin lead reads Proposition 1.17, Proposition 1.14, Remark 1.18 and Lemma 1.12 against the paper, but as tier-0 context consumed by nothing while the character_sum_import door's pin stays unrecorded. Proofs not verified.
+
 ### bell_miles_ward_2013_polya_carlson_dichotomy.pdf
 
 Jason Bell, Richard Miles, and Thomas Ward, *Towards a Polya-Carlson dichotomy
@@ -213,6 +225,8 @@ Borel-Dwork line) on [[g2_divergence/gf/L180_pinning_package/_index|L180's
 pinning package]]. Hook prospective -- no corpus page cites this paper. Shelved
 beside bell_lagarias_2014_genfun_natural_boundaries.pdf.
 
+Read status: unread — no consumer; no corpus page cites the paper, and the card summarizes the rationality/natural-boundary dichotomy and its S-integer results without reading any statement clause by clause; L180's mt1_below_radius_one_criterion door names it as the shelf's specimen only. Proofs not verified.
+
 ### applegate_lagarias_1995_density_bounds_1.pdf
 
 David Applegate and Jeffrey C. Lagarias, *Density bounds for the 3x+1
@@ -227,6 +241,8 @@ the tree-search method itself. The nearest live front is
 [[g2_divergence/b1/_index|the b1 program's C-native
 predecessor-pressure ladder]], the same backward-tree counting
 mathematics rebuilt with exact Perron certificates.
+
+Read status: unread — no consumer; the card summarizes Theorem 1.2's bound ((1.302)^k <= n_k(a) <= (1.359)^k, hence pi_a(x) >= x^0.65) without a clause-by-clause read, and the pages that open the held PDF are open leads, not consumers: L83's tree_search_cycle_root lead reads Theorem 1.2 and Theorem 2.1's proof (display (2.15)) off the source for a door route, and L191's tree_search_fence_bypass and L564's four_move_supply_weld leads cite it at survey grade; no claim consumes the tree-search method. Proofs not verified.
 
 ### applegate_lagarias_1995_density_bounds_2.pdf
 
@@ -246,6 +262,8 @@ congruence-counting class]], whose raise_the_certified_ladder door
 extends certified rungs by Bellman-game certificates -- an ancestry
 hook, prospective: neither that page nor its door names this paper.
 
+Read status: unread — consumed at attribution grade only: L149's complete Table 2 pin credits the gamma_k values through k = 9 to Applegate-Lagarias, read from Krasikov-Lagarias 2003's Table 2 rather than from this paper; no statement of this paper (the nonlinear program mod 3^9, the x^0.81 certificate) has been read against the held text by any corpus page, and L564's four_move_supply_weld lead cites it at survey grade. Proofs not verified.
+
 ### krasikov_1989_how_many_numbers (reference only)
 
 Ilia Krasikov, *How many numbers satisfy the 3x+1 conjecture?*,
@@ -260,3 +278,5 @@ corpus page names this paper; its method reaches the corpus only
 through the held descendants, consumed at
 [[g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's asymptotic
 size floor]].
+
+Read status: unread — no file held and no consumer; no corpus page names the paper, its difference inequalities (theta(x) > c x^{3/7}) are summarized from the descendants' citations, and its method reaches the corpus only through Krasikov-Lagarias 2003's Theorems 6.1 and 2.2 as consumed at L83. Proofs not verified.

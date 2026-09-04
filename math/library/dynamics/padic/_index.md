@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-07-25T02:26:23Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/dynamics/padic
@@ -44,6 +44,8 @@ Mahler windows]], and
 [[wall/foundations/L289_exact_mahler_data/doors/transfer_operator_variant/_index|L289's
 dormant transfer-operator-variant door]].
 
+Read status: unread — no consumer; the measure-preservation and ergodicity criteria are held as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.
+
 ### anashin_2011_van_der_put_automata.pdf
 
 Vladimir Anashin, *Automata finiteness criterion in terms of van der Put series
@@ -71,3 +73,5 @@ budgets]], and
 A1' converse door, live Nerode classes against binding-endpoint atoms]]. (A
 circulating citation of this title
 under arXiv id 1108.4222 is wrong; 1112.5089 is the correct id.)
+
+Read status: unread — no consumer read against the text; the automata-finiteness criterion is held as prospective tooling (the L289/L290 hooks above, L289's transfer-operator-variant door, and the L491/L114/L128 doors each name it as tier-0 literature context, consumed nowhere), and the one page that leans on it — L527's tracking-dictionary-excess-census route, which fences finite-state forecast instruments as dead by invoking "the van der Put finiteness criterion" alongside the exact prefix split — invokes the criterion without a theorem citation, page, or hypothesis check, so no consumed statement has been read against the text; an open prior-art debt.

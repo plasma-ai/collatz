@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T20:24:33Z
-updated: 2026-08-05T20:24:33Z
+updated: 2026-09-04T06:53:36Z
 ---
 
 # library/collatz/garcia_tal_1999_dossier
@@ -67,12 +67,16 @@ load-bearing as an unread constant: the import record's evidence holds
 an independent classical-case re-derivation with explicit
 `(δ1, δ2) = (1/20, 199/200)`.
 
+Read status: proof verified — the consumed statement is GT(6), the window-uniform bound Theorem 1's proof supplies, at `(M, d) = (3, 2)` only, together with its supporting Lemmas 1–2 and Fundamental Lemma 3. The proof is kernel-checked in `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`: `O3dFundamental.lean` formalizes Lemma 1, Lemma 2 and Fundamental Lemma 3 against the paper's lines with two proof-text repairs made explicit (the anchor `z` may be zero; translated residuals keep their witnesses in the original window), `CensusCore.lean`/`CensusAssembly.lean` replace the Heppner Proposition 1 input with an in-tree census, `Dyadic.lean` proves `GT6Dyadic` (`cvg_gt6Dyadic`) with explicit constants, and `Proof.lean` closes `Collatz.L683.claim` on the standard axiom trio. The line-by-line read of the source is of Fundamental Lemma 3's proof (source lines 153–178) and Theorem 1's hypothesis walk, carried in the kernel files' own line-referenced comments; the whole-statement fidelity audit is adopted at `spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report.md` (fidelity-confirmed). The paper's general-parameter theorem and its Proposition 1 census are not verified here; only the specialization the corpus consumes is.
+
 ### source.pdf
 
 Byte-identical to official.pdf — same SHA-256
 `dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8` —
 held as a separate file only because the adjudication manifest lists
 both names; the byte-identity was itself a verified adjudication fact.
+
+Read status: proof verified — byte-identical to official.pdf (same SHA-256), so every read and check recorded on that card is a read of this file; no page consumes it under this name except the manifest custody check (`shasum -a 256 -c` against its MANIFEST.sha256 row). See official.pdf for the consumed statements and the check's location.
 
 ### MANIFEST.sha256
 
@@ -89,3 +93,5 @@ whose mathematical content is consumed whole on the import record and
 in L683's verification home — and fetch traces whose provenance facts
 this card carries. Their digests remain checkable against the held
 manifest should copies resurface.
+
+Read status: claims checked — not a paper; the file carries no mathematical statement. Its consumed content is the custody fact: the two held payloads (official.pdf, source.pdf) check against their manifest rows by `shasum -a 256 -c`. The other eleven rows (source_numbered.txt, source.txt, page-4.png, page-5.png, audit.py, audit_output.txt, AUDIT.md, FORMULATION.md, source_compare.txt, source_info.txt, heppner_fetch_headers.txt) name adjudication payloads not held in the library; the 13/13 verification they record was the adjudication's own and is not reproducible from this folder — the library's custody claim is the two digests that are.
