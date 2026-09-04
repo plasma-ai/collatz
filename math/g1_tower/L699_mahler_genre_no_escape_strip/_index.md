@@ -173,16 +173,15 @@ record those fences anticipate. Nothing below changes any standing.
   If its point scope is general algebraic `alpha` in `C_p` with
   `0<|alpha|_p<1` (the standard form), then `q=(2/3)^D` is in scope and
   NT's value conclusion is a weak special case of a published
-  transcendence theorem. The held Wang 2006 paper (library card
-  `wang_2006_padic_transcendence_mahler_values.pdf`), which covers the
-  Bugeaud-Yao step, has exactly that point scope in its Theorem 1 —
-  algebraic `alpha` with `0 < |alpha|_p < min(1, R)` under a polynomial
-  Mahler-type equation with `M_0 n_0^2 < rho^2` — so the coverage
-  question is now answerable from a held text by reading NT's function
-  and point against those hypotheses; that read is owed. The WX06 text
-  itself is not held (obtainable; its standing lives on the library's
-  Bugeaud-Yao card); the coverage question is UNRESOLVED pending the read
-  against Wang 2006, and no novelty language may attach to NT before it.
+  transcendence theorem. Both texts are now held (library cards
+  `wang_xu_2006_padic_transcendence_measures_mahler.pdf` and
+  `wang_2006_padic_transcendence_mahler_values.pdf`): WX06's p. 464
+  Theorem has exactly that point scope — `alpha` in the coefficient field
+  `K` with `0 < |alpha|_p < 1`, under `P(z, f(z), f(z^d)) = 0` meeting
+  its conditions (2) — so the coverage question is now answerable by
+  reading NT's function and point against those hypotheses; that read is
+  owed, the question is UNRESOLVED until it lands, and no novelty language
+  may attach to NT before it.
 
 - **Misattribution guard.** Mahler, *Uber transzendente P-adische
   Zahlen*, Compositio Math. 2 (1935) 259-275 -- the obvious citation

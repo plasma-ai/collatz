@@ -220,10 +220,10 @@ no importable engine below the kill's strength).
    exactly the bounded-repetition-DEMAND class minus its closed instance:
    the named instance `T_{pf}(128/243) ∉ −(27/2)·(269/115 + Z_{≥0})` is
    CLOSED at the prior-art rung (the card's §7.3: the Bugeaud–Yao Remark
-   read clause-by-clause, author-recorded, its transcendence clause
-   discharged from the held Wang 2006 Theorem 1 at `n_0 = 1`, with the
-   cited Wang–Xu [WX06] itself still unread), and the successor door does
-   not re-arm.
+   read clause-by-clause, author-recorded, its transcendence clause read
+   against the held Wang–Xu [WX06] p. 464 Theorem and, independently, the
+   held Wang 2006 Theorem 1 at `n_0 = 1`), and the successor door does not
+   re-arm.
    Standing pre-filters, all
    binding: the principle must consume NT (digit geometry alone leaves a
    rich self-aligned class in Z_2); must couple unbounded rungs along ONE
@@ -422,9 +422,9 @@ reopening condition is the stated obstruction failing, never a re-walk.
   recorded on the card (its §7.3, author-recorded): the flagship value
   carries a conditional 2-adic irrationality measure
   `μ(T(128/243)) ≤ 14/(14 − log₂ 243) = 2.3044…` with per-member
-  analogues, its transcendence clause discharged from the held Wang 2006
-  Theorem 1 (the cited Wang–Xu [WX06] itself still unread) — an
-  effectivity upgrade beyond what the kill needs. The balanced-scale tower framing
+  analogues, its transcendence clause read against the held Wang–Xu [WX06]
+  Theorem and the held Wang 2006 Theorem 1 — an effectivity upgrade beyond
+  what the kill needs. The balanced-scale tower framing
   `z_{k,w} = 2^{3k+w}/3^{2k+w}` (macro-alphabet collapse at every scale
   pair) is subsumed by THEOREM U's letter-scaled diagonal on the filed
   card; recorded here only as the coordinate in which the scalar-Mahler

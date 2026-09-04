@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-04T06:38:32Z
+updated: 2026-09-04T07:21:12Z
 ---
 
 # library/diophantine
@@ -29,9 +29,10 @@ the Calegari-Dimitrov-Tang arithmetic holonomy bounds program for
 effective irrationality (the 2024 full development and the 2025
 survey installment), the Bugeaud-Yao Pade/Hankel method for p-adic
 transcendence and irrationality exponents of automatic and Mahler
-p-adic numbers, and Wang's p-adic transcendence theorem for values of
-Mahler-type functions (the source under Bugeaud-Yao's transcendence
-step).
+p-adic numbers, and the two 2006 Wang papers on p-adic transcendence of
+values of Mahler-type functions (Wang-Xu's transcendence measures, the
+source under Bugeaud-Yao's transcendence step, and Wang's theorem it
+generalizes).
 
 [[library/diophantine/s_unit/_index|s_unit/]]: S-unit equations and
 multiplicative-group Diophantine analysis: the Bugeaud-Corvaja-Zannier gcd upper
