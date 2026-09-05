@@ -11,12 +11,25 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-04T06:53:36Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # library/collatz_analytic
 
 ***
+
+Three interfaces deserve separate treatment: inverse-tree counts,
+forward-orbit encodings, and ensemble estimates. Add
+[[library/applegate_lagarias_1995_tree_distribution/_index|tree distributions]]
+to the difference-inequality line, retaining the distinction between an average
+and a bound for each root.
+[[library/lagarias_soundararajan_2006_benford/_index|Benford's law for iterates]]
+illustrates a finite-horizon ensemble conclusion. The
+[[library/reading_routes|reading routes]] connect generating-function questions
+to Mahler rigidity: first construct the relevant equation and coefficient
+bounds, then ask whether an analytic theorem forces the desired orbit property.
+
+## Source catalog
 
 Sources in this subject are catalogued individually:
 
@@ -30,3 +43,13 @@ Sources in this subject are catalogued individually:
 - [[library/applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1]]
 - [[library/applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2]]
 - [[library/krasikov_1989_how_many_numbers/_index|krasikov_1989_how_many_numbers]]
+
+## Analytic foundations
+
+[[library/flajolet_sedgewick_2009_analytic_combinatorics/_index|Flajolet–Sedgewick]]
+provides a reading map for combinatorial constructions, generating functions,
+and coefficient asymptotics. A transfer theorem becomes useful after proving
+the orbit-related series has the required analytic continuation and singular
+behavior. The source card is an orientation record, not a checked theorem
+import. [[library/probability|Probability foundations]] connect finite-state
+models and deviation estimates to the stochastic literature.

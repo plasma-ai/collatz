@@ -10,12 +10,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-04T06:53:36Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # library/diophantine_linear_forms
 
 ***
+
+[[library/matveev_2000_linear_forms/_index|Matveev's explicit linear-forms
+paper]] provides an additional foundational reference; its card is unread at
+theorem-consumption depth. Compare exact parameter dependence with the
+specialized bounds below. For an application, state the algebraic numbers,
+logarithm choices, nonvanishing, degrees, heights, and coefficient bounds.
+The research question is often whether orbit structure improves those inputs,
+rather than merely changing the numerical constant.
+
+## Source catalog
 
 Sources in this subject are catalogued individually:
 

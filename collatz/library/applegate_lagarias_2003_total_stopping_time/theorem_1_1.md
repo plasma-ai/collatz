@@ -1,0 +1,39 @@
+---
+name: library/applegate_lagarias_2003_total_stopping_time/theorem_1_1
+title: "Theorem 1.1: infinitely many long convergent trajectories"
+desc: |
+  A ones-ratio of at least 14/29 infinitely often, and the resulting total-stopping-time lower bound.
+tags: []
+sources: []
+created: 2026-09-05T00:00:00Z
+updated: 2026-09-05T00:00:00Z
+---
+
+# Theorem 1.1: infinitely many long convergent trajectories
+
+[[library/applegate_lagarias_2003_total_stopping_time/_index|Source digest]]
+
+Use `T(n)=n/2` on even positive integers and `T(n)=(3n+1)/2` on odd ones.
+For an input that reaches 1, let `sigma_inf(n)` be the least nonnegative
+iteration count reaching 1. Its ones-ratio `rho(n)` is the proportion of odd
+entries in `n,T(n),...,T^(sigma_inf(n)-1)(n)`, excluding the terminal 1.
+For `n>1`, put `gamma(n)=sigma_inf(n)/log(n)`, with natural logarithms.
+
+There are infinitely many positive integers with finite total stopping time
+and `rho(n) >= 14/29`. Consequently infinitely many `n>1` satisfy
+
+    gamma(n) >= 29 / (29 log(2) - 14 log(3)) = 6.14316... .
+
+This is an existence theorem about long trajectories that converge, not a
+lower bound holding for every input and not a universal convergence theorem.
+The displayed exact constant, rather than a rounded decimal, is the bound.
+
+**Read status: claims checked; proof not verified.** The statement is
+Theorem 1.1 on p. 4 of the
+[2001 preprint](https://arxiv.org/pdf/math/0103054v1); definitions are on pp. 1–2.
+The proof in Section 4 combines Theorem 3.1's extension argument with the
+certificate of Theorem 4.1, using the noncyclic target 41 which reaches 1.
+The reported finite search reaches depth 60. Its certificates and search have
+not been rerun here. This source can constrain proposed universal upper bounds,
+but importing its computationally supported proof requires retaining that
+source-evidence limitation.

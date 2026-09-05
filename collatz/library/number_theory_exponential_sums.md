@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-04T06:53:36Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # library/number_theory_exponential_sums
@@ -25,3 +25,21 @@ Sources in this subject are catalogued individually:
 - [[library/maynard_2016_primes_restricted_digits/_index|maynard_2016_primes_restricted_digits]]
 - [[library/kowalski_2024_exponential_sums_small_subgroups/_index|kowalski_2024_exponential_sums_small_subgroups]]
 - [[library/bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields]]
+
+## Foundations and transfer questions
+
+Read [[library/davenport_1980_multiplicative_number_theory/_index|Davenport]]
+for classical character methods and
+[[library/iwaniec_kowalski_2004_analytic_number_theory/_index|Iwaniec–Kowalski]]
+for a wider analytic toolkit. For structure-sensitive estimates, compare
+[[library/tao_vu_2006_additive_combinatorics/_index|Tao–Vu]],
+[[library/tao_2012_higher_order_fourier/_index|higher-order Fourier analysis]],
+and [[library/tao_2006_structure_randomness/_index|the structure/randomness
+survey]]. These are reading maps with no newly verified theorem imports.
+
+A Collatz application should identify an actual residue set or weighted sum,
+its ambient group and modulus, and the correlations that would obstruct the
+desired estimate. A theorem for a multiplicative subgroup does not automatically
+apply to a trajectory-selected subset of that subgroup. The bridge question is
+whether the arithmetic restrictions supply enough invariance, small doubling,
+or controlled correlations for one of these methods.

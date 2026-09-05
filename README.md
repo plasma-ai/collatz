@@ -25,6 +25,10 @@ Start with the [mathematics index](collatz/_index.md) and the
 and verification tier. The [repository wiki](wiki/_index.md) explains how to
 read, contribute to, and verify the corpus.
 
+For literature, use the [reading routes](collatz/library/reading_routes.md) to
+find relevant papers, books, and extracted results for a mathematical question.
+Source cards distinguish inspected statements from proposed applications.
+
 Some central results and targets:
 
 - **The reduction.** L315 states the equivalence between the charter conjecture

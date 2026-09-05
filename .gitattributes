@@ -13,6 +13,7 @@
 # Binary files
 # ============
 *.db     binary
+*.pdf    binary
 *.p      binary
 *.pkl    binary
 *.pickle binary

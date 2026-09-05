@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-25T02:49:47Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # library/dynamics
@@ -33,3 +33,8 @@ rotation-coding combinatorics.
 - [[library/dynamics_padic|dynamics_padic]]
 - [[library/dynamics_rigidity|dynamics_rigidity]]
 - [[library/dynamics_symbolic|dynamics_symbolic]]
+
+The [[library/probability|probability guide]] supplies related foundations for
+mixing, tree models, and rare-event questions. The
+[[library/reading_routes|reading routes]] make the arithmetic transfer
+obligations explicit.

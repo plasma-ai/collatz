@@ -10,12 +10,28 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-04T06:53:36Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # library/collatz_stochastic_models
 
 ***
+
+Read Terras and [[library/everett_1977_iteration/_index|Everett]] for finite
+descent, then Korec and [[library/tao_2019_almost_all_orbits/_index|Tao]] for
+different almost-all bounds. Compare
+[[library/lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss]] with
+Kontorovich–Lagarias: model predictions require a separate deterministic
+transfer. [[library/applegate_lagarias_2003_total_stopping_time/_index|Long
+stopping-time trajectories]] and
+[[library/lagarias_soundararajan_2006_benford/_index|Benford behavior]] offer
+more focused test cases; retain the latter's ensemble size versus horizon
+condition. [[library/rozier_terracol_2026_paradoxical_behavior/_index|Paradoxical
+segments]] isolate the additive remainder between multiplicative contraction
+and actual descent. The bridge question is which conditioned estimates survive
+for arithmetic starts selected by their own trajectory.
+
+## Source catalog
 
 Sources in this subject are catalogued individually:
 
@@ -23,3 +39,9 @@ Sources in this subject are catalogued individually:
 - [[library/kontorovich_lagarias_2009_stochastic_models/_index|kontorovich_lagarias_2009_stochastic_models]]
 - [[library/terras_1976_stopping_time_problem/_index|terras_1976_stopping_time_problem]]
 - [[library/korec_1994_density_estimate/_index|korec_1994_density_estimate]]
+
+## Foundations
+
+The [[library/probability|probability guide]] connects mixing, tree methods,
+large deviations, and perturbations to explicit questions about which estimates
+can be transported to deterministic orbit families.

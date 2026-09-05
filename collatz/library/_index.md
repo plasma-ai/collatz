@@ -7,12 +7,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-05T08:30:44Z
 ---
 
 # library
 
 [[_index|..]]
+
+[[library/adamczewski_bell_2017_mahler_functions/_index|adamczewski_bell_2017_mahler_functions/]]: Simultaneous Mahler equations in independent bases force rationality.
+
+[[library/adamczewski_bell_smertnig_2023_height_gap/_index|adamczewski_bell_smertnig_2023_height_gap/]]: Five coefficient-height classes and the regularity threshold for Mahler series.
+
+[[library/adamczewski_bugeaud_2007_digit_complexity/_index|adamczewski_bugeaud_2007_digit_complexity/]]: Subspace-theorem restrictions on actual Hensel digit sequences, distinct from Collatz parity words.
+
+[[library/adamczewski_faverjon_2020_multivariate_mahler/_index|adamczewski_faverjon_2020_multivariate_mahler/]]: Multivariate Mahler methods with an explicit main-paper/addendum version seam.
+
+[[library/adamczewski_faverjon_2023_nishioka/_index|adamczewski_faverjon_2023_nishioka/]]: Regular-point transcendence-degree transfer and homogeneous relation lifting.
 
 [[library/alessandri_berthe_1998_three_distance_theorems/_index|alessandri_berthe_1998_three_distance_theorems/]]: Alessandri-Berthe (1998): three distance theorems and their
 combinatorics-on-words generalizations.
@@ -34,6 +44,12 @@ backward trees to depth 30 certify pi_a(x) >= x^0.65.
 [[library/applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2/]]: Applegate-Lagarias (1995), part II: Krasikov's difference inequalities as a
 nonlinear program mod 3^9, certifying pi_a(x) >= x^0.81.
 
+[[library/applegate_lagarias_1995_tree_distribution/_index|applegate_lagarias_1995_tree_distribution/]]: Inverse-tree statistics and branching models; Theorem 6.1 checked in the journal edition.
+
+[[library/applegate_lagarias_2003_total_stopping_time/_index|applegate_lagarias_2003_total_stopping_time/]]: Infinitely many long convergent trajectories; preprint Theorem 1.1 checked.
+
+[[library/applegate_lagarias_2006_semigroup/_index|applegate_lagarias_2006_semigroup/]]: Exact rational semigroup characterization; a proved weakening of the orbit problem.
+
 [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic/]]: Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
 sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142
 (ScienceDirect pii S0304397521000311). No file held: Elsevier paywall, no
@@ -44,6 +60,14 @@ first-order predicates about such sequences....
 
 [[library/barina_2020_convergence_verification/_index|barina_2020_convergence_verification/]]: Barina (2020): the record computational convergence verification -- the
 printed source behind the corpus's verified-floor input.
+
+[[library/barina_2025_improved_verification_limit/_index|barina_2025_improved_verification_limit/]]: Published computational coverage below 2^71, with algorithms and distributed task accounting.
+
+[[library/bell_bugeaud_coons_2015_mahler_numbers/_index|bell_bugeaud_coons_2015_mahler_numbers/]]: Archimedean approximation bounds for reciprocal-integer Mahler values.
+
+[[library/bell_coons_2017_transcendence_tests/_index|bell_coons_2017_transcendence_tests/]]: Eigenvalue and finite Hankel-rank tests after an exact Mahler equation is known.
+
+[[library/bell_coons_rowland_2013_mahler_dichotomy/_index|bell_coons_rowland_2013_mahler_dichotomy/]]: D-finite Mahler functions are rational; function transcendence needs a value bridge.
 
 [[library/bell_lagarias_2014_genfun_natural_boundaries/_index|bell_lagarias_2014_genfun_natural_boundaries/]]: Bell-Lagarias (2014): 3x+k inverse-orbit generating functions have the unit
 circle as natural boundary for almost all starting points -- the
@@ -82,6 +106,8 @@ orbits of Diophantine-generic points.
 [[library/bourgain_varju_2010_expansion_sld/_index|bourgain_varju_2010_expansion_sld/]]: Bourgain-Varju (2010): expansion in SL_d(Z/qZ) for arbitrary modulus q --
 spectral gap uniform in the level.
 
+[[library/brox_2000_cycles_few_descents/_index|brox_2000_cycles_few_descents/]]: Finiteness for odd-map cycles whose descending-element count grows slowly with period.
+
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|bugeaud_corvaja_zannier_2003_gcd_upper_bound/]]: Bugeaud-Corvaja-Zannier (2003): the subexponential upper bound gcd(a^n-1,
 b^n-1) < exp(epsilon n) via the Schmidt subspace theorem.
 
@@ -112,12 +138,8 @@ surface -- the fastest map from an approach idea to its prior literature.
 [[library/chamberland_2015_averaging_structure/_index|chamberland_2015_averaging_structure/]]: Chamberland (2015): weighted averages over 3x+1 orbits and the
 functional-equation structure behind the contracts-on-average heuristic.
 
-[[library/collatz|collatz]]: Papers on the 3x+1 problem itself: the surveys and annotated bibliographies,
-analytic reformulations (generating functions, transfer operators), cycle
-exclusion and computational verification, Collatz-like functions as
-computation, averaging/stochastic structure, and real-line extensions of the
-map. The index body carries the catalog-level synthesis: map conventions,
-frontier edges by family, and the per-tool interface caveat.
+[[library/collatz|collatz]]: Source interfaces for the 3x+1 problem: map conventions, established
+conclusions, arithmetic bridge questions, and guides to thematic reading.
 
 [[library/collatz_analytic|collatz_analytic]]: Analytic reformulations of the 3x+1 problem: inverse-orbit generating
 functions and their natural boundaries (Bell-Lagarias, with the
@@ -127,16 +149,11 @@ transfer-operator/functional-analysis reading of cycles and divergence
 Krasikov-Lagarias x^0.84), Tao's almost-all-orbits log-density theorem, and
 the Bernstein/Bernstein-Lagarias 2-adic conjugacy pair.
 
-[[library/collatz_computation|collatz_computation]]: Collatz-like functions as computation: De Mol's tag systems computing the
-Collatz iteration and her survey of the solvability/unsolvability frontier
-for small tag systems.
+[[library/collatz_computation|collatz_computation]]: Tag-system encodings, semigroup relaxations, exhaustive finite verification,
+and affine-block computations for huge sampled starting integers.
 
-[[library/collatz_cycles|collatz_cycles]]: Cycle exclusion for the 3x+1 problem: Hercher's m-cycle exclusion for m <=
-91 (the current frontier), Knight's high-cycles exclusion, the
-Halbeisen-Hungerbuhler optimal bounds for the length of rational Collatz
-cycles, and Barina's computational convergence verification. The
-map-convention caution of library/collatz applies with force -- every cycle
-bound travels with its map (C, T, or Syr).
+[[library/collatz_cycles|collatz_cycles]]: Cycle arithmetic: rational parity words, descent and block restrictions,
+Diophantine bounds, and published finite verification inputs.
 
 [[library/collatz_real_dynamics|collatz_real_dynamics]]: Extensions of the 3x+1 system to the positive real line: Chamberland's
 entire extension f_C (the primary source of the smooth-flow family's central
@@ -150,9 +167,8 @@ and the functional equations they satisfy, and the Kontorovich-Lagarias
 stochastic models paper (3x+1 versus 5x+1 as the canonical negative
 control).
 
-[[library/collatz_surveys|collatz_surveys]]: Surveys and annotated bibliographies of the 3x+1 problem: the Chamberland
-survey (results to 2003) and the two Lagarias annotated bibliographies
-covering 1963-1999 and 2000-2009.
+[[library/collatz_surveys|collatz_surveys]]: Surveys and annotated bibliographies: Lagarias 1985 and 2010, Chamberland,
+and bibliographies covering 1963–1999 and 2000–2009.
 
 [[library/corvaja_zannier_2005_height_sunit_points/_index|corvaja_zannier_2005_height_sunit_points/]]: Corvaja-Zannier (2005): height lower bounds for rational functions at S-unit
 points -- the general moving-target form of the gcd bound.
@@ -161,16 +177,16 @@ points -- the general moving-target form of the gcd bound.
 subshifts), every locally constant SL(2,R) cocycle is uniform — Lyapunov
 exponents exist as genuine uniform limits.
 
+[[library/davenport_1980_multiplicative_number_theory/_index|davenport_1980_multiplicative_number_theory/]]: Davenport, second edition: Dirichlet characters and distribution estimates.
+
 [[library/de_mol_2008_tag_systems_collatz/_index|de_mol_2008_tag_systems_collatz/]]: De Mol (2008): a small tag system computing the Collatz function, and the
 general two-way simulation between tag systems and Collatz-like functions.
 
 [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|de_mol_2009_solvability_boundaries_tag_systems/]]: De Mol (2009): survey of the boundaries of solvability and unsolvability in
 tag systems, with computer-experimental results on very small tag systems.
 
-[[library/diophantine|diophantine]]: The Baker-theory and rational-approximation inputs to the cycle and
-divergence questions: explicit lower bounds for linear forms in logarithms
-(archimedean and p-adic) and effective irrationality / distance-to-integer
-bounds for powers of rationals.
+[[library/diophantine|diophantine]]: Linear forms, rational approximation, S-unit equations, heights, and
+Mahler methods for cycle arithmetic and orbit-related analytic questions.
 
 [[library/diophantine_linear_forms|diophantine_linear_forms]]: Linear forms in logarithms: Evertse's textbook chapter (Baker's theorem with
 explicit bounds), Wu's explicit independence measures for logarithms of
@@ -186,13 +202,10 @@ transcendence and irrationality exponents of automatic and Mahler numbers;
 and the 2006 Wang-Xu transcendence measures underlying Bugeaud-Yao, with
 Wang's theorem as a special case.
 
-[[library/diophantine_s_unit|diophantine_s_unit]]: S-unit equations and multiplicative-group Diophantine analysis: the
-Bugeaud-Corvaja-Zannier gcd upper bound for a^n-1 and b^n-1 and the
-Corvaja-Zannier height lower bound at S-unit points -- the subspace-theorem
-school's control of gcd's shaped like gcd(rho, 2^A - 3^K) -- plus Stewart's
-superlinear lower bound for the greatest prime factor of Lucas and Lehmer
-numbers. Levin's blowup gcd/Vojta theorems are cataloged reference-only (no
-open copy exists).
+[[library/diophantine_s_unit|diophantine_s_unit]]: S-unit equations, multiplicative groups, gcd estimates, and height methods,
+with foundational reading and growing-parameter transfer questions.
+
+[[library/dubickas_2006_fractional_parts_lacunary/_index|dubickas_2006_fractional_parts_lacunary/]]: Avoidance for lacunary real frequencies with a chosen multiplier and a fixed shift.
 
 [[library/dynamics|dynamics]]: General dynamics inputs beyond the Collatz specifics: iteration theory
 (fractional iterates, iterative roots, embeddings into flows), matrix
@@ -221,16 +234,19 @@ results (explicit density rates and entropy dichotomies), and Varju's survey
 of recent progress on Bernoulli convolutions and the entropy/Fourier-decay
 methods behind it.
 
-[[library/dynamics_symbolic|dynamics_symbolic]]: Symbolic dynamics of irrational rotations: the Alessandri-Berthe survey of
-three distance theorems and their combinatorics-on-words formulations
-(Sturmian codings, factor frequencies), the bounded-remainder-set line
-(Kesten's one-dimensional characterization and the Grepstad-Lev
-multi-dimensional theory), plus the Ostrowski-numeration automata line --
-the Hieronymi-Terry addition automaton and the decidability of first-order
-Sturmian theories.
+[[library/dynamics_symbolic|dynamics_symbolic]]: Rotation codings, numeration automata, arithmetic origins of parity words,
+digit complexity, and rigidity of Mahler series.
+
+[[library/edixhoven_evertse_1993_diophantine_approximation/_index|edixhoven_evertse_1993_diophantine_approximation/]]: Edixhoven and Evertse (eds., 1993): approximation, Subspace Theorem, heights, and arithmetic geometry lectures.
+
+[[library/einsiedler_katok_lindenstrauss_2006_littlewood/_index|einsiedler_katok_lindenstrauss_2006_littlewood/]]: Higher-rank measure rigidity and the distinction between small exceptional sets and no exceptional points.
+
+[[library/elsenhans_2025_billion_digit_verification/_index|elsenhans_2025_billion_digit_verification/]]: Fast affine block composition for huge random starting integers; no exhaustive interval claim.
 
 [[library/erdos_jabotinsky_1960_analytic_iteration/_index|erdos_jabotinsky_1960_analytic_iteration/]]: Erdos-Jabotinsky (1960): when a function admits complete analytic iterates
 -- the classical foundation of continuous iteration.
+
+[[library/everett_1977_iteration/_index|everett_1977_iteration/]]: Everett 1977 density-of-descent paper; abstract inspected, full-text statements unread.
 
 [[library/evertse_2014_linear_forms_logarithms/_index|evertse_2014_linear_forms_logarithms/]]: Evertse (2014 edition): textbook chapter on Baker's lower bounds for linear
 forms in logarithms, with explicit versions and applications.
@@ -241,6 +257,10 @@ different complex-logarithm setup and updated statements.
 [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/]]: Evertse-Schlickewei-Schmidt (2002): uniform bound on the number of
 nondegenerate solutions of linear equations in n variables from a
 multiplicative group of finite rank.
+
+[[library/flajolet_sedgewick_2009_analytic_combinatorics/_index|flajolet_sedgewick_2009_analytic_combinatorics/]]: Flajolet and Sedgewick: exact symbolic counting, transfer matrices, and asymptotic coefficient methods.
+
+[[library/freidlin_wentzell_2012_random_perturbations/_index|freidlin_wentzell_2012_random_perturbations/]]: Freidlin and Wentzell: small-noise dynamics, action functionals, and exit problems.
 
 [[library/garcia_tal_1999_dossier/_index|garcia_tal_1999_dossier/]]: The custody-frozen primary source behind the FLOOR import: Garcia-Tal
 (1999), the published collision-free-transversal density theorem for
@@ -267,6 +287,10 @@ decidable, with automated proofs via Ostrowski automata.
 [[library/hieronymi_terry_2014_ostrowski_addition_automata/_index|hieronymi_terry_2014_ostrowski_addition_automata/]]: Hieronymi-Terry (2015): addition in quadratic Ostrowski numeration systems
 is recognizable by a finite automaton.
 
+[[library/hindry_silverman_2000_diophantine_geometry/_index|hindry_silverman_2000_diophantine_geometry/]]: Hindry and Silverman (2000): height conventions, S-unit equations, and finiteness versus effectivity.
+
+[[library/iwaniec_kowalski_2004_analytic_number_theory/_index|iwaniec_kowalski_2004_analytic_number_theory/]]: Iwaniec and Kowalski: characters, exponential sums, and sieve methods.
+
 [[library/jarczyk_2014_iterative_roots/_index|jarczyk_2014_iterative_roots/]]: Jarczyk (2014): survey of existence and non-existence of iterative roots
 (fractional iterates) of real and complex functions.
 
@@ -292,6 +316,8 @@ predict from what they prove.
 Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
 multiplicative subgroups of prime fields.
 
+[[library/kraft_monks_2010_shift_endomorphisms/_index|kraft_monks_2010_shift_endomorphisms/]]: Continuous block maps classify quotient systems conjugate to the shortcut Collatz map.
+
 [[library/krasikov_1989_how_many_numbers/_index|krasikov_1989_how_many_numbers/]]: Ilia Krasikov, *How many numbers satisfy the 3x+1 conjecture?*, Internat. J.
 Math. Math. Sci. 12 (1989) 791-796 (doi 10.1155/S0161171289000979). No file
 held: the journal is nominally open access, but neither the Wiley-hosted
@@ -303,11 +329,23 @@ krasikov_lagarias_2003 sharpens to x^0.84. Hook...
 [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities/]]: Krasikov-Lagarias (2003): the x^0.84 density lower bound from systems of
 difference inequalities -- the strongest unconditional bound of its kind.
 
+[[library/lagarias_1985_generalizations/_index|lagarias_1985_generalizations/]]: Lagarias survey; original 1985 publication distinguished from the revised 1996 HTML text.
+
+[[library/lagarias_1990_rational_cycles/_index|lagarias_1990_rational_cycles/]]: Periodic parity words determine rational cycles; integrality remains a separate divisibility constraint.
+
 [[library/lagarias_2003_annotated_bibliography_1/_index|lagarias_2003_annotated_bibliography_1/]]: Lagarias: annotated 3x+1 bibliography, part I (1963-1999), one entry per
 work.
 
 [[library/lagarias_2006_annotated_bibliography_2/_index|lagarias_2006_annotated_bibliography_2/]]: Lagarias: annotated 3x+1 bibliography, part II (2000-2009), same format and
 role as part I.
+
+[[library/lagarias_2006_wild_wooley/_index|lagarias_2006_wild_wooley/]]: Wooley membership decidability and the distinction between two rational semigroups.
+
+[[library/lagarias_2010_overview/_index|lagarias_2010_overview/]]: Lagarias 2010 overview, deposited in 2021; map conventions and historical orientation.
+
+[[library/lagarias_soundararajan_2006_benford/_index|lagarias_soundararajan_2006_benford/]]: Quantitative discrepancy for most finite shortcut-orbit prefixes, with the seed-size constraint explicit.
+
+[[library/lagarias_weiss_1992_stochastic_models/_index|lagarias_weiss_1992_stochastic_models/]]: Original probabilistic-model source for trajectory heuristics; no deterministic theorem imported.
 
 [[library/laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii/]]: Michel Laurent, *Linear forms in two logarithms and interpolation
 determinants II*, Acta Arith. 133 (2008) 325-348 (doi 10.4064/aa133-4-3). No
@@ -325,9 +363,19 @@ State page links only a read-only Springer SharedIt copy (rdcu.be/8ANE).
 Note the title: it is "blowups of algebraic tori", not "of projective
 space". Proves gcd inequalities for multivariable polynomials evaluated...
 
+[[library/levin_peres_wilmer_2009_markov_chains_mixing_times/_index|levin_peres_wilmer_2009_markov_chains_mixing_times/]]: Levin, Peres, and Wilmer: finite Markov chains, coupling, and mixing; first-edition source.
+
+[[library/lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
+
 [[library/mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves/]]: Mahler (1968): Z-numbers -- reals x with frac(x (3/2)^n) < 1/2 for every n
 -- number at most x^0.7 below x, reduced to carry-propagation dynamics on
 base-(3/2) expansions.
+
+[[library/matthews_1992_borel_measures/_index|matthews_1992_borel_measures/]]: Profinite invariant measures and their heuristic relation to integer residue frequencies.
+
+[[library/matthews_watts_1984_generalized_syracuse/_index|matthews_watts_1984_generalized_syracuse/]]: Residue-affine maps and Haar-typical residue frequencies on the d-adic completion.
+
+[[library/matveev_2000_linear_forms/_index|matveev_2000_linear_forms/]]: Original explicit logarithmic-form bounds; constants and hypotheses remain unread.
 
 [[library/maynard_2016_primes_restricted_digits/_index|maynard_2016_primes_restricted_digits/]]: Maynard (2016): infinitely many primes omit any fixed decimal digit —
 circle-method counting inside a digit-constrained set of density x^c with
@@ -338,6 +386,8 @@ code, for explicit lower bounds on linear forms in three logarithms.
 
 [[library/misiurewicz_rodrigues_2005_real_3x1/_index|misiurewicz_rodrigues_2005_real_3x1/]]: Misiurewicz-Rodrigues (2005): the free semigroup of the two branch maps on
 the positive reals -- what survives of 3x+1 rigidity without the integers.
+
+[[library/monks_yazinski_2004_autoconjugacy/_index|monks_yazinski_2004_autoconjugacy/]]: Rational preservation by the Collatz autoconjugacy as an exact periodicity interface.
 
 [[library/morris_2011_mather_sets_jsr/_index|morris_2011_mather_sets_jsr/]]: Morris (2011): Mather sets for sequences of matrices — the
 ergodic-optimization structure theory of maximal-growth products and joint
@@ -362,16 +412,36 @@ over very small subgroups (the BGK original is reference-only).
 linear form in logarithms -- the tool for 2-adic and 3-adic divisibility
 constraints.
 
+[[library/peres_schlag_2010_lacunary_sequences/_index|peres_schlag_2010_lacunary_sequences/]]: Quantitative integer-avoidance multipliers and the free-parameter limitation for Collatz.
+
+[[library/probability|probability]]: Probability foundations for mixing, tree models, large deviations, and
+perturbations, with explicit deterministic transfer questions.
+
+[[library/reading_routes|reading_routes]]: Thematic reading paths from primary literature to explicit arithmetic,
+probabilistic, symbolic, and analytic bridge questions for Collatz research.
+
 [[library/rhin_1987_pade_effective_measures/_index|rhin_1987_pade_effective_measures/]]: Rhin (1987): effective irrationality measures for linear forms in the
 logarithms of small rationals via Pade approximation -- the proposition
 Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind log
 2 / log 3 measures.
+
+[[library/robert_2000_padic_analysis/_index|robert_2000_padic_analysis/]]: Robert (2000): p-adic topology, continuous-function expansions, and analytic prerequisites.
+
+[[library/rozier_2023_abc/_index|rozier_2023_abc/]]: Conditional lower bounds for finite parity patterns with exactly one even term.
+
+[[library/rozier_terracol_2026_paradoxical_behavior/_index|rozier_terracol_2026_paradoxical_behavior/]]: Coefficient contraction can coexist with finite orbit growth; finiteness would imply Collatz.
 
 [[library/rudolph_1990_x2_x3_invariant_measures/_index|rudolph_1990_x2_x3_invariant_measures/]]: Rudolph (1990): a measure invariant and ergodic under x2 and x3 with
 positive entropy is Lebesgue.
 
 [[library/salehi_golsefidy_varju_2012_expansion_perfect_groups/_index|salehi_golsefidy_varju_2012_expansion_perfect_groups/]]: Salehi Golsefidy-Varju (2012): expansion in perfect groups -- the general
 super-approximation theorem for square-free moduli.
+
+[[library/serre_1973_arithmetic/_index|serre_1973_arithmetic/]]: Serre (1973): a compact p-adic prerequisite and local-global comparison source.
+
+[[library/serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
+
+[[library/simons_2005_no_two_cycles/_index|simons_2005_no_two_cycles/]]: Historical two-cycle exclusion preceding the general m-cycle literature.
 
 [[library/simons_de_weger_2010_mcycles_bounds/_index|simons_de_weger_2010_mcycles_bounds/]]: Simons-de Weger (2010, v1.44): bounds for m-cycles of the 3n+1 problem --
 the refereed application whose Lemma 12 proof consumes Rhin's proposition
@@ -380,12 +450,22 @@ with the height-over-(u1, u2) convention.
 [[library/stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer/]]: Stewart (2013): the greatest prime factor of Lucas and Lehmer numbers grows
 superlinearly -- effective primitive-divisor rank supply.
 
+[[library/tao_2006_structure_randomness/_index|tao_2006_structure_randomness/]]: Tao: structure and randomness survey, held as the December 2005 preprint.
+
+[[library/tao_2012_higher_order_fourier/_index|tao_2012_higher_order_fourier/]]: Tao: higher-order Fourier analysis, with held draft pagination distinguished.
+
+[[library/tao_2016_erdos_discrepancy/_index|tao_2016_erdos_discrepancy/]]: Unbounded homogeneous-progression discrepancy and its limited implications for Collatz orbit words.
+
 [[library/tao_2019_almost_all_orbits/_index|tao_2019_almost_all_orbits/]]: Tao (2019): almost all Collatz orbits attain almost bounded values in
 logarithmic density, via fine-scale equidistribution of the Syracuse random
 variables mod 3^n.
 
+[[library/tao_vu_2006_additive_combinatorics/_index|tao_vu_2006_additive_combinatorics/]]: Tao and Vu: additive energy, Fourier methods, and inverse structure.
+
 [[library/terras_1976_stopping_time_problem/_index|terras_1976_stopping_time_problem/]]: Terras (1976): the stopping time has a limiting distribution F with F(k) ->
 0 -- almost every n stops; the parity-vector engine's founding paper.
+
+[[library/touchette_2009_large_deviation_statistical_mechanics/_index|touchette_2009_large_deviation_statistical_mechanics/]]: Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
 
 [[library/varju_2016_bernoulli_convolutions/_index|varju_2016_bernoulli_convolutions/]]: Varju (2016): survey of recent progress on the regularity of Bernoulli convolutions.
 
@@ -422,12 +502,20 @@ the state of the art on how close powers of 3/2 sit to integers.
 
 ***
 
-The literature holdings. Each `author_year_slug/` folder contains the source
-PDF when held and a digest recording its citation, relationship to the corpus,
-and reading status. A source without a held PDF records that limitation
-explicitly. Source filenames and the frozen Garcia–Tal custody dossier retain
-their exact bytes. The PDF is canonical; text conversions can be regenerated
-from it.
+Start with the [[library/reading_routes|reading routes]] to find sources for a
+particular mathematical question, or use the subject guides below. Each
+`author_year_slug/` folder contains a source digest with its citation, edition
+or version, relationship to the corpus, and reading status. A source without a
+bundled PDF gives its public bibliographic or full-text reference explicitly;
+access to a catalog record does not imply access to the complete text.
+
+Bundled PDFs preserve the source bytes. New full-text additions record their
+redistribution basis and attribution; a freely downloadable paper is not
+automatically licensed for republication. Personal copies and acquisition
+records stay outside the tracked corpus. A digest or extracted result remains
+readable without those private records. Source filenames and the frozen
+Garcia–Tal custody dossier retain their exact bytes; text conversions can be
+regenerated from the canonical PDF.
 
 An extracted result gets its own page under the source folder, named for the
 source's label (`theorem_1`, `lemma_2_3`, or a descriptive name for an
@@ -437,9 +525,18 @@ source page does not inherit a Collatz specialization's verification tier.
 Reading and extraction coverage remain explicit; an index entry does not imply
 a clause-by-clause read or a verified proof.
 
+Use a source's hypotheses to design an attack: identify the object to which its
+result would apply and the missing bridge needed to reach that object. A
+probabilistic conclusion, a statement about all 2-adic inputs, or a finite
+computation can be useful without already proving the desired statement about
+every positive integer. Keep proposed applications distinguishable from the
+source's own results, and link an explicit proof obligation where the bridge
+is still open.
+
 ## Subject guides
 
 - [[library/collatz|Collatz literature, map conventions, and published frontiers]]
 - [[library/diophantine|Diophantine approximation and linear forms]]
 - [[library/dynamics|Dynamical systems and symbolic methods]]
 - [[library/number_theory|Analytic and combinatorial number theory]]
+- [[library/probability|Probability, mixing, trees, and large deviations]]
