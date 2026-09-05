@@ -18,10 +18,12 @@ it. Read actual remaining resources with `fractal node time remaining` and
 
 ## Instructions
 
-Read `README.md`, `AGENTS.md`, `wiki/anatomy.md`, `wiki/verification.md`, and
-`fractal/AGENTS.md`, then `fractal/guides/commissioning.md`,
-`fractal/guides/operations.md`, and `fractal/guides/stations.md`. Read other
-guides when needed; the corpus rules own mathematical standing and evidence.
+Read `README.md`, `AGENTS.md`, `wiki/anatomy.md`, and `fractal/AGENTS.md`, then
+`fractal/guides/commissioning.md`, `fractal/guides/operations.md`, and
+`fractal/guides/stations.md`. Before commissioning, conducting, or grading an
+independent review, read `wiki/verification.md` and
+`fractal/guides/verification.md` in full. Read other guides when needed; the
+corpus rules own mathematical standing and evidence.
 
 {{ commission | indent('> ', first=true, blank=true) }}
 

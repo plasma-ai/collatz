@@ -25,10 +25,12 @@ The current commission supplies the target, authority, resources, and deliverabl
 
 {{ commission | indent('> ', first=true, blank=true) }}
 
-Follow root `AGENTS.md`, `fractal/AGENTS.md`, `wiki/anatomy.md`, and
-`wiki/verification.md`. Use `fractal/guides/commissioning.md` and
-`fractal/guides/operations.md` for the operating procedure. Read the relevant
-mathematics and supplied inputs before relying on them.
+Follow root `AGENTS.md`, `fractal/AGENTS.md`, and `wiki/anatomy.md`. Read the
+relevant task inputs before relying on them. Use `fractal/guides/commissioning.md`
+and `fractal/guides/operations.md` for the operating actions you perform.
+`wiki/verification.md` remains binding for independent review; read it and
+`fractal/guides/verification.md` in full before commissioning, conducting, or
+grading such a review.
 
 For a sustained mathematical attack, maintain an editable prose proof sketch
 in its research home or an authorized draft. State the target, proposed argument, supported links, provisional

@@ -25,10 +25,12 @@ The current commission supplies the target, authority, resources, and deliverabl
 
 {{ commission | indent('> ', first=true, blank=true) }}
 
-Follow root `AGENTS.md`, `fractal/AGENTS.md`, `wiki/anatomy.md`, and
-`wiki/verification.md`. Use `fractal/guides/commissioning.md` and
-`fractal/guides/operations.md` for the operating procedure. Read the relevant
-mathematics and supplied inputs before relying on them.
+Follow root `AGENTS.md`, `fractal/AGENTS.md`, and `wiki/anatomy.md`. Read the
+relevant task inputs before relying on them. Use `fractal/guides/commissioning.md`
+and `fractal/guides/operations.md` for the operating actions you perform.
+`wiki/verification.md` remains binding for independent review; read it and
+`fractal/guides/verification.md` in full before commissioning, conducting, or
+grading such a review.
 
 You may explore before a credible proof sketch exists. When a direction becomes
 a sustained attack, maintain an editable prose sketch of its target, argument,
@@ -40,8 +42,10 @@ target, and improve or replace the decomposition when the mathematics warrants.
 Meet the commission's actual scouting deliverable with its mathematical basis,
 limitations, and essential evidence. A useful route, a precise obstruction, or
 a source finding can be the result when it answers the assigned question.
-Independent review is not a generic condition of run completion; a claim to
-resolve an open problem still needs a complete proof and warranted scrutiny.
+Independent review is not a generic condition of run completion. A proposed
+solution to Collatz needs whole-conclusion independent scrutiny before
+presentation as accepted. A complete intermediate proof may remain
+author-recorded without triggering review.
 
 An exhausted allocation does not settle the research question. At a resource
 boundary, preserve the work and communicate what remains unresolved.
