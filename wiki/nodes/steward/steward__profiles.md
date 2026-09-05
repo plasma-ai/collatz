@@ -1,11 +1,10 @@
 ---
 name: nodes/steward/steward__profiles
 desc: |
-  The steward template's slot law and profile fill sheets: the four
-  slots, the deploy-fill-verify mechanics binding the commissioner,
-  verbatim fills for PREPARE_PROFILE, AUDIT_FOCUS, and GATES across
-  the four profiles (verify, kernel, compute, general), and the
-  authoring contract for the one per-commission slot, EXECUTE_CHARGE.
+  The steward template's profile law and commissioning inputs: fixed
+  PREPARE_PROFILE, AUDIT_FOCUS, and GATES text across the four profiles
+  (verify, kernel, compute, general), the authoring contract for the
+  per-commission EXECUTE_CHARGE, and the seed verification procedure.
 tags: []
 sources: []
 created: 2026-07-25T01:15:33Z
@@ -14,18 +13,20 @@ updated: 2026-07-25T01:15:33Z
 
 # nodes/steward/steward__profiles
 
-Slot mechanics, binding on the commissioner:
+Profile and input mechanics, binding on the commissioner:
 
 - The five step files deploy from the profile's template
   (`nodes/steward_<profile>/steps/00-PREPARE.md` through `04-COMMIT.md`) at
   `fractal node init --template=nodes/steward_<profile>`. The fills below for
   `PREPARE_PROFILE`, `AUDIT_FOCUS`, and `GATES` are baked into those files,
-  verbatim, one profile per template -- each fill standing where its slot line
-  stood, flush-left, the blank lines above and below it kept, nothing
-  re-indented -- and `EXECUTE_CHARGE` is the template's `charge` slot, authored
-  fresh per the contract below and passed in the `--values` sheet.
-- No fill contains double braces or fenced code blocks (inline code only), so
-  the slot pass and the brace grep stay sound.
+  verbatim, one profile per template, flush-left with the surrounding blank
+  lines preserved. `EXECUTE_CHARGE` is rendered from four text inputs authored
+  fresh per the contract below: `work_statement`, `execution_brief`,
+  `write_surface`, and `artifact_requirements`. Pass them in the `--values`
+  file; the EXECUTE template supplies formatting and paragraph breaks.
+- Author charge content as literal data, with inline code only and no fenced
+  code blocks. Jinja expressions belong in template source; supplied values are
+  never evaluated as templates. Literal braces are not a missing-input test.
 - A fill sheet is verbatim except where it names a placeholder, and every named
   placeholder carries its substitution beside it: in the verify and compute
   PREPARE_PROFILE sheets, `<commit>` is the frozen artifact's pinned hash and
@@ -39,14 +40,15 @@ Slot mechanics, binding on the commissioner:
   angle-bracket token neither rule names is a canon defect to fix here, never a
   deployment option.
 - Verify the seed before `fractal node start`: `fractal node diff <node>` exits
-  0 (the deployed files are the template rendered with the recorded values --
-  fractal already refused an unfilled slot or any non-slot double brace at
-  init); exactly five step files, one `## ` title each; `detached: true` in
-  `02-EXECUTE.md` frontmatter only; `agent: codex` / `model: gpt-5.6-sol` /
-  `effort: max` in `02-EXECUTE.md`; `requires_approval: false` in all five and
-  `agent: claude` / `model: claude-fable-5` / `effort: xhigh` in the other four.
-  The node re-runs the brace grep at every PREPARE -- a backstop, never a
-  substitute for this check.
+  0 (the deployed files are the template rendered with the recorded values;
+  fractal refuses missing required inputs at init); exactly five step files, one
+  `## ` title each; `detached: true` in `02-EXECUTE.md` frontmatter only;
+  `agent: codex` / `model: gpt-5.6-sol` / `effort: max` in `02-EXECUTE.md`;
+  `requires_approval: false` in all five and `agent: claude` /
+  `model: claude-fable-5` / `effort: xhigh` in the other four. The node checks
+  step drift with `fractal node diff` at every PREPARE -- a backstop, never a
+  substitute for this check. Authorized script additions do not count as step
+  drift.
 - Seed the node SHAPE with the seed text, in the same authoring pass, before
   `fractal node start` (the four canonical-element drops of the 100K campaign
   all lived here):
@@ -210,21 +212,25 @@ and note the mission-relevant deltas -- ledger rows added or moved, doors
 walled or reopened, pages the mission consumes changed -- for PLAN.
 ```
 
-## {{EXECUTE_CHARGE}} -- authoring contract (no verbatim fill exists)
+## EXECUTE_CHARGE -- authoring contract
 
-The commissioner authors this slot fresh per commission, to fence quality:
-second person, "--" dashes, a bold lead-in naming the work statement, one to
-three flush-left paragraphs of roughly 8-20 lines, timeless, inline code only --
-no fenced code blocks, no double braces, in-repo paths only, no step-selection
-or loop language, no model comparisons. It states, in order:
+The commissioner authors four inputs fresh per commission: `work_statement`,
+`execution_brief`, `write_surface`, and `artifact_requirements`. The rendered
+charge fences quality: second person, "--" dashes, a bold lead-in naming the
+work statement, one to three flush-left paragraphs of roughly 8-20 lines,
+timeless, inline code only -- no fenced code blocks, in-repo paths only, no
+step-selection or loop language, no model comparisons. The work statement is
+unformatted text; the execution brief ends with its own punctuation. The
+artifact requirements carry both the artifact discipline and the done shape. The
+charge states, in order:
 
 1. **The work statement, step-scoped** -- what one EXECUTE pass does with the
    plan's posed target: the mission verb and its object. The docket and
    completion requirements are NODE.md's; the charge is the seat's, and a charge
    that restates them is defective. The charge's subject -- the claim id or
-   target row the mission verb acts on -- is filled from one declared slot,
-   never hand-carried from a cloned wave; before `node start` the commissioner
-   greps the filled charge's subject against the seed's binding pins (the frozen
+   target row the mission verb acts on -- is supplied in `work_statement`, never
+   hand-carried from a cloned wave; before `node start` the commissioner greps
+   the filled charge's subject against the seed's binding pins (the frozen
    commit, NODE.md's docket rows), so a charge naming a stale subject is a seed
    defect caught before start.
 2. **The write surface, exact** -- the tracked paths this steward writes, closed

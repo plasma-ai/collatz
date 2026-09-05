@@ -129,13 +129,17 @@ never ride implicitly:
   wrong seed can only be fixed here -- `node init --reset` before start or
   kill-and-respawn, never patched in place; a canon revision reaches a stopped
   child through `node reseed`.
-- Author each child's fill sheet fresh per `wiki/nodes/node_authoring.md` and
-  pass it as `--values`: the go text, the mission (role, budget, radio/tandem
-  wiring, the foundations pointer block -- ledger rows as pointers; the ledger
-  row always wins; cite, never re-prove), the completion requirements, and for
-  a steward the charge; `--pin` carries a frozen artifact's commit. The
-  compact seed block and this commit-authorization sentence ride the template
-  NODE.md, verbatim: "The objective explicitly authorizes creating git commits
+- Author each child's values fresh per `wiki/nodes/node_authoring.md` and its
+  template's README, and pass the TOML file as `--values`: separate `go`,
+  `mission`, `role`, `budget`, `foundations`, `radio_wiring`, and `completion`
+  inputs, plus a steward's `work_statement`, `execution_brief`, `write_surface`,
+  and `artifact_requirements`. Foundations are ledger-row pointers, never
+  copies; the ledger row always wins; cite, never re-prove. `--pin` carries a
+  frozen artifact's commit. Required inputs have no dummy defaults: supply
+  them all before init. The template owns headings, quotation framing, and
+  fixed guidance; values are literal data and are never rendered again.
+  The compact seed block and this commit-authorization sentence ride the
+  template NODE.md, verbatim: "The objective explicitly authorizes creating git commits
   on this node's branch at the COMMIT step, and mid-iteration when a step calls
   for it; running git push yourself is never authorized."
 

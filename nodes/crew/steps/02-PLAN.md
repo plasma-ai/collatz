@@ -192,8 +192,8 @@ TODOs, and every command carries its explicit `--max-cost` priced from your
 remaining budget (for a crew child, a whole number of fully priced fixed-loop
 iterations plus wind-down and reserve -- a crew that can die between ATTACK-I and
 ATTACK-II wasted the attack), its template (`--template=nodes/<kind>`, with
-`--exclude=steps/07-MANAGE.md` for a crew leaf) and its `--values` sheet, and
-its `--step-timeout`
+`--exclude=steps/07-MANAGE.md` for a crew leaf) and its `--values` file with
+all required inputs from that template's README, and its `--step-timeout`
 (attack-seat timeouts never under 30m; size longer -- up to ~2h -- for
 demonstrated discretion, per MANAGE's sizing law); nothing rides a default.
 MANAGE executes the spawns. There is no plan without a pose: 03-ATTACK-I runs

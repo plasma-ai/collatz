@@ -50,10 +50,10 @@ its template at init (see Deploying step files).
 deploys the steward loop of [[nodes/steward/_index|steward]] from its profile's
 own template — `nodes/steward_verify/`, `nodes/steward_kernel/`,
 `nodes/steward_compute/`, `nodes/steward_general/` — five step files with the
-profile's fills baked in and one slot, the charge, filled at init (verify
-additionally runs the full commissioning ceremony in [[nodes/verify|verify]]).
-Stewards are always different-kind children, seeded from their template, never
-from a crew parent's surfaces.
+profile's fills baked in and the charge rendered from commission inputs at init
+(verify additionally runs the full commissioning ceremony in
+[[nodes/verify|verify]]). Stewards are always different-kind children, seeded
+from their template, never from a crew parent's surfaces.
 
 - **verify** — the fresh-context refutation node; the tree's Tier-1 promotion
   channel.
@@ -230,13 +230,15 @@ compute's frozen-brief input check; general's mainline merge), `AUDIT_FOCUS`
 (report contract; statement fidelity; central recomputation; corpus central
 claim), and `GATES` (the kernel gate chain with the fresh manifest; the shared
 ledger/wiki/reflint/evidence chain for the rest) are baked into each profile's
-template steps; `EXECUTE_CHARGE` — the one fill authored fresh per commission
-under the profiles page's contract — is the template's `charge` slot, filled at
-init from the `--values` sheet, and the verify and compute templates carry the
-frozen artifact as their `pin` slot (`--pin`). Fractal refuses an unfilled slot
-or any non-slot double brace at init and `node diff` reports residue; the
-commissioner still verifies — exactly five files, one `##` title each — and the
-node's own brace grep at PREPARE stays as the backstop.
+template steps; `EXECUTE_CHARGE` is authored fresh per commission under the
+profiles page's contract, as `work_statement`, `execution_brief`,
+`write_surface`, and `artifact_requirements` in the `--values` file. The step
+source supplies its formatting. Verify and compute carry the frozen artifact as
+their `pin` input (`--pin`). Fractal refuses missing required inputs at init;
+`node diff` compares the rendered seed against its recorded source and values.
+Literal braces in supplied data are valid. The commissioner still verifies —
+exactly five files, one `##` title each — and PREPARE checks the steps against
+the recorded template as its backstop.
 
 The verify, kernel, and compute profiles, unabbreviated: **verify** is the
 fresh-context refutation node, the tree's Tier-1 promotion channel — isolation
@@ -269,23 +271,27 @@ corpus and seeds its own children the same way.
 Every deployable file of a node type lives in that type's template folder under
 `nodes/` at the repository root — `nodes/crew/`, `nodes/scout/`, and one
 `nodes/steward_<profile>/` per steward profile — each holding `config.json` (the
-preset and, by its presence, the template marker), `NODE.md` (the charter with
-its slots), `steps/<NN>-<NAME>.md`, `scripts/{setup,test,lint}.sh`,
+preset and, by its presence, the template marker), `NODE.md` (the Jinja
+charter), `_template.toml` (literal `[values]` defaults), `README.md` (required
+inputs), `steps/<NN>-<NAME>.md`, `scripts/{setup,test,lint}.sh`,
 `agents/claude/settings.json`, `agents/codex/{config.toml,math_prompt.md}`, and
 for the scout `skills/`. A child is seeded with
 `fractal node init <name> --template=nodes/<kind> --values=<sheet.toml> [--pin=<sha>] [--exclude=steps/07-MANAGE.md]`:
 fractal reads the folder from git at the child's fork commit (the spawner's
 branch tip — never a working tree, so a template edit is committed before it can
 seed; `--template=nodes/<kind>@main` reads the root's copy when fractal's notice
-says the two differ), fills every `{{slot}}` once from the sheet, merges the
-preset under the flags, deploys the surfaces, and records `path`, `commit`, the
-trim, and the values in the child's `_template.toml`. Every canonical step's
-frontmatter — `requires_approval: false` on all steps, explicit
-`agent:`/`model:`/`effort:` pins on every step (effort per
-[[nodes/steps|steps]]'s seat law), `detached: true` on the detached seats (per
-the step-inventory rows above) — rides inside the step file and deploys with it.
-Each node runs the step files in its own seed dir (`$NODE_DIR/steps/`), in
-filename order (`00-`, `01-`, ...).
+says the two differ), merges the template's defaults with the `--values` file
+and then `--set` overrides, renders Jinja once, merges the config preset under
+the flags, and deploys the surfaces. The child's generated `_template.toml`
+records `path`, `commit`, the trim, and all resolved values. Required inputs
+have no placeholder defaults; missing inputs fail before a worktree exists.
+Values are literal data, not recursively rendered source. The defaults file and
+README are not deployed. Every canonical step's frontmatter —
+`requires_approval: false` on all steps, explicit `agent:`/`model:`/`effort:`
+pins on every step (effort per [[nodes/steps|steps]]'s seat law),
+`detached: true` on the detached seats (per the step-inventory rows above) —
+rides inside the step file and deploys with it. Each node runs the step files in
+its own seed dir (`$NODE_DIR/steps/`), in filename order (`00-`, `01-`, ...).
 
 Surfaces deploy whole: a template's `scripts/` and `skills/` replace the package
 set entirely, so every template carries the complete script trio and the scout
@@ -366,14 +372,17 @@ already mandates.
 Every child's NODE.md is rendered from its template's `NODE.md` at init: the
 harness stub's Context and Rules, the compact seed block as fixed text (its six
 binding pointers, the role charter per kind, the tier language, the
-commit-authorization sentence, the closer), and the slots the spawner fills from
-its `--values` sheet — `go` (the sponsor's go message, verbatim, opening the
-Mission), `mission` (mission, role, budget, radio/tandem wiring, and the blocks
-below), `completion` (the Completion Requirements), and on the verify and
-compute stewards `pin` (the frozen artifact's commit, `--pin`, which also gates
-the charter's `pin:` line). Each part's content is
-[[nodes/node_authoring|node_authoring]]'s law: point there, restate nothing.
-Into the mission and completion values the spawner writes:
+commit-authorization sentence, the closer), and the separate inputs the spawner
+supplies in its `--values` file: `go` (the sponsor's launch words, verbatim),
+`mission`, `role`, `budget`, `foundations`, `radio_wiring`, and `completion`.
+The template frames the go message as a blockquote, supplies the section
+headings, and carries the foundations guidance and sentinel. The values supply
+only the content under those headings; `foundations` contains the Markdown list
+entries. Verify and compute also require `pin` (the frozen artifact's commit,
+`--pin`, which gates the charter's `pin:` line). Each template's README lists
+its inputs; `nodes/README.md` defines their syntax and scope. Each part's
+content is [[nodes/node_authoring|node_authoring]]'s law: point there, restate
+nothing. The spawner supplies:
 
 - the completion requirements — and, when the child attacks a target the corpus
   already bounds, an escalated-deliverable contract naming the number to beat,
@@ -385,7 +394,7 @@ Into the mission and completion values the spawner writes:
   deployed carrier) — without it the math instructions withhold commit
   authorization from gpt-5.6-sol steps, and `node diff` names a template that
   lost it;
-- the foundations pointer block: the ledger rows the child stands on, written as
+- the `foundations` entries: the ledger rows the child stands on, written as
   pointers, never copies — the ledger row always wins; cite, never re-prove. A
   row needed at a tier it does not hold is a verification task, not a license.
 
@@ -413,7 +422,7 @@ NODE.md is injected above every step at runtime and owns the loop-wide law once
 — a step prompt never restates template law. Step files still carry their own
 step-scoped mechanics (the COMMIT fences carry the completion check and finish
 mechanics, the attached crew fences their radio and memory escape hatches);
-filling a steward's charge slot means honoring those shapes, never stripping
+authoring a steward's charge inputs means honoring those shapes, never stripping
 them.
 
 ## See also

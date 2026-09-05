@@ -29,7 +29,11 @@ this iteration's plan(s) in `$PLANS_DIR` -- the files headed with the current
 to its done-condition, inside its fences. The charge below states the mission's
 work and its artifact discipline; the discipline after it binds every mission.
 
-{{charge}}
+**{{work_statement}}** -- {{execution_brief}}
+
+{{write_surface}}
+
+{{artifact_requirements}}
 
 **Start from a clean surface; record as you go.** `$NODE_DIR/tmp/execute/`
 survives between iterations: clear the previous run's leftovers (archive keepers

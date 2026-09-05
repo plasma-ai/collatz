@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:01:34Z
-updated: 2026-09-04T08:35:41Z
+updated: 2026-09-05T00:05:38Z
 ---
 
 # nodes
@@ -67,9 +67,9 @@ respect doctrine that governs the crew.
 non-crew, non-scout node: five canonical step files (PREPARE, PLAN, EXECUTE
 detached on gpt-5.6-sol at max, AUDIT attached, COMMIT) deployed byte-exact from
 one template per commissioning profile (nodes/steward_verify, _kernel, _compute,
-_general) with the profile's fills baked in and the charge as the one slot.
-AUDIT is mandatory on every steward; PREPARE is always present, its behavior the
-profile's.
+_general) with the profile's fills baked in and the charge rendered from
+commission inputs. AUDIT is mandatory on every steward; PREPARE is always
+present, its behavior the profile's.
 
 [[nodes/verify|verify]]: The verify charter: how a fresh-context verifier is
 commissioned, seeded, priced, and graded — the only road to tier 1. Seed

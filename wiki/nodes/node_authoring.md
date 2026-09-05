@@ -79,7 +79,8 @@ there, versioned, deployed by fractal at init, and proved by
   letter's first line, the Kafka clause's opening line — as the human-readable
   backstop before `node start`.
 - **The sponsor's go message — his launch words at start — opens every child's
-  Mission section**, verbatim, as the `go` value of the child's fill sheet; the
+  Mission section**, verbatim, as the `go` input in the child's values file.
+  Supply the words alone; the template provides the quotation framing. The
   masthead letter already rides the block.
 - **The block points; the pages stay current.** Children re-read the charter
   pages whenever a PREPARE merge changes them — the seed block is a map to

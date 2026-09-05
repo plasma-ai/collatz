@@ -118,9 +118,35 @@ warrant.
 
 ## Mission
 
-{{go}}
+The sponsor's go, verbatim:
+
+{{ go | indent('> ', first=true, blank=true) }}
 
 {{mission}}
+
+## Role
+
+{{role}}
+
+## Budget
+
+{{budget}}
+
+### Foundations (pointer block)
+
+Rows this node stands on -- read them live before building:
+
+{{foundations}}
+
+SENTINEL: the ledger row always wins. Your first act in every PLAN is reading
+these rows in the live `math/lemmas.md` and reconciling -- tiers move, refuted
+rows get repaired. Cite, never re-prove: re-derivation of a verified row is
+burn. A row you need at a tier it does not hold is a verification task, not a
+license.
+
+## Radio wiring
+
+{{radio_wiring}}
 
 ## Completion Requirements
 

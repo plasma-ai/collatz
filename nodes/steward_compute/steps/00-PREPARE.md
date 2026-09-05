@@ -21,11 +21,13 @@ exactly. Your radio stance beyond the Radio-first rule above is the profile's:
 any inbox processing past that rule happens exactly when the profile's
 paragraph says to, and never otherwise.
 
-**Seed integrity first -- an unfilled slot is a seed defect.** Run
-`grep -rn '{''{' "$NODE_DIR/steps/"` and read its output: it must print nothing.
-Any hit means a commissioning slot was never filled and a later step would run
-on template text -- never improvise a fill: park the defect at the top of the
-notes below, raise it to your parent now
+**Seed integrity first -- the steps must match their recorded template.** Run
+`fractal node diff` and read its output: any difference in `steps/`, or an error
+replaying the recorded template, is a seed defect. Authorized additions to the
+setup/test/lint scripts are not step drift. Literal braces in supplied text are
+valid -- never infer a missing input from braces alone. Never repair a defective
+seed yourself: park the defect at the top of the notes below, raise it to your
+parent now
 (`fractal radio send "<defect>" --parent --subject="seed defect" --priority=9`
 -- a send, never a read, whatever the profile's inbox stance), and do no mission
 work this iteration; the fixed loop still runs, carrying the stop.
