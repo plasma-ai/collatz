@@ -1,0 +1,63 @@
+---
+name: library/kontorovich_lagarias_2009_stochastic_models
+desc: |
+  Kontorovich-Lagarias (2009): stochastic models for the 3x+1 and 5x+1
+  problems -- the canonical negative control separating what heuristics
+  predict from what they prove.
+tags: []
+sources: []
+created: 2026-07-23T19:53:05Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# library/kontorovich_lagarias_2009_stochastic_models
+
+[[library/_index|..]]
+
+[[library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]]: ...
+
+***
+
+## Source
+
+[[library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]] is the canonical source.
+
+## Digest and reading status
+
+Alex V. Kontorovich and Jeffrey C. Lagarias, *Stochastic models for the 3x+1 and
+5x+1 problems*, arXiv:0910.1944v1 (2009; published in "The Ultimate Challenge:
+The 3x+1 Problem", AMS, 2010; 66 pp.). Builds the repeated-random-walk and
+branching-process models for 3x+1 orbits side by side with their 5x+1 twins,
+where the same heuristics predict divergence — the canonical negative control
+against arguments that "prove too much". Consumed at lead grade only — tier-0
+context that moves no standing:
+[[research/wall/wallb/d1/bs4_corridor_bar_l225/leads/rrw_band_pricing/_index|L225's
+rrw_band_pricing lead reads eqs. 4.3-4.4's RRW rate function and Theorem 4.2
+against the corridor band]],
+[[research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|L192's
+rrw_extremal_shapes lead runs Theorems 4.1-4.4's excursion laws and the
+two-segment extremal shape at the p^{5/6} bar]], and
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|L135's
+sinai_structure_source lead reads sec. 5.1's Structure Theorem restatement
+(Theorems 5.1-5.2) at the run-start rider]]. Beyond those it is held as the
+literature home of the believed-divergence of 5x+1 that the corpus wields
+pervasively as falsifier discipline: [[theory/g1_tower/_index|the g1 area chapter's
+graded scope bound rejects on sight any tower proof whose premises hold at the
+5x+1 cousin]],
+[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
+mt1 door attaches the 5x+1 kill test to its residual route (d)]],
+[[theory/g2_divergence/_index|the g2 chapter's Z_5 transport test declares any
+mechanism working verbatim over Z_5 dead on arrival]],
+[[theory/wall/foundations/L65_shadow_episode_structure/_index|L65(iii)'s binding
+falsifier constraint]] with
+[[theory/wall/foundations/L94_entry_chaining_rigidity/_index|L94's map-genericity
+control]] on the wall, and
+[[theory/spine_potential/L142_syracuse_wedge_price/_index|L142's lemma-grade 5x+1
+reversal on the spine]] (the 3n-1 leg is priced separately by L143 and is not
+this paper's subject). Prospective:
+[[research/g0_cycles/m92_free_kills_l374/doors/m94_wide_cells/_index|L374's
+m94_wide_cells door asks for return-time mathematics on the residual's orbit
+statistics]] -- prospective use of this paper's toolbox by that approach. Map-convention
+caution (T vs C vs Syr) applies to every quoted constant.
+
+Read status: claims checked, at lead grade only — eqs. 4.3-4.7 and Theorem 4.2 (RRW rate function and scaled stopping-time distribution, alpha range included) read from the held copy at L225's rrw_band_pricing lead; Theorems 5.1(iii) and 5.2 (the Structure Theorem restatement, sec. 5.1, pp. 28-29) read at L135's sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape quoted with the printed constants at L192's rrw_extremal_shapes lead, without page pins. All three are open leads whose upgrade computations have not run; proofs not verified (the paper attributes them to Lagarias-Weiss and Kontorovich-Sinai, neither held); the pervasive 5x+1 falsifier discipline consumes the paper's heuristic divergence prediction as attribution only, no theorem; nothing is consumed at warranted grade.

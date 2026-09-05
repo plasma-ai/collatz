@@ -1,0 +1,32 @@
+---
+name: library/collatz_analytic
+desc: |
+  Analytic reformulations of the 3x+1 problem: inverse-orbit generating
+  functions and their natural boundaries (Bell-Lagarias, with the
+  Bell-Miles-Ward Polya-Carlson dichotomy shelved beside it), the
+  transfer-operator/functional-analysis reading of cycles and divergence
+  (Neklyudov), the density-bounds line (Applegate-Lagarias I/II to the
+  Krasikov-Lagarias x^0.84), Tao's almost-all-orbits log-density theorem, and
+  the Bernstein/Bernstein-Lagarias 2-adic conjugacy pair.
+tags: []
+sources: []
+created: 2026-07-23T19:53:05Z
+updated: 2026-09-04T06:53:36Z
+---
+
+# library/collatz_analytic
+
+***
+
+Sources in this subject are catalogued individually:
+
+- [[library/bell_lagarias_2014_genfun_natural_boundaries/_index|bell_lagarias_2014_genfun_natural_boundaries]]
+- [[library/neklyudov_2021_functional_analysis_collatz/_index|neklyudov_2021_functional_analysis_collatz]]
+- [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities]]
+- [[library/bernstein_1994_noniterative_2adic/_index|bernstein_1994_noniterative_2adic]]
+- [[library/bernstein_lagarias_1996_conjugacy_map/_index|bernstein_lagarias_1996_conjugacy_map]]
+- [[library/tao_2019_almost_all_orbits/_index|tao_2019_almost_all_orbits]]
+- [[library/bell_miles_ward_2013_polya_carlson_dichotomy/_index|bell_miles_ward_2013_polya_carlson_dichotomy]]
+- [[library/applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1]]
+- [[library/applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2]]
+- [[library/krasikov_1989_how_many_numbers/_index|krasikov_1989_how_many_numbers]]

@@ -1,0 +1,39 @@
+---
+name: library/yamada_2025_argument_algebraic_power
+desc: |
+  Yamada (2025): sharpening of Laurent's two-logarithm bound for the argument
+  of an algebraic power -- the two-variable shape of log 2 / log 3 questions.
+tags: []
+sources: []
+created: 2026-07-23T19:53:05Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# library/yamada_2025_argument_algebraic_power
+
+[[library/_index|..]]
+
+[[library/yamada_2025_argument_algebraic_power/yamada_2025_argument_algebraic_power.pdf|yamada_2025_argument_algebraic_power.pdf]]: ...
+
+***
+
+## Source
+
+[[library/yamada_2025_argument_algebraic_power/yamada_2025_argument_algebraic_power.pdf|yamada_2025_argument_algebraic_power.pdf]] is the canonical source.
+
+## Digest and reading status
+
+Tomohiro Yamada, *A note on Laurent's paper on linear forms in two logarithms:
+the argument of an algebraic power*, arXiv:1906.00419v5 (2025; 10 pp.). Sharpens
+Laurent's two-logarithm lower bound into an improved bound for the argument of a
+power of an algebraic number on the unit circle. Two-variable forms are exactly
+the shape of log 2 / log 3 questions, where specialized constants beat the
+general theory. Prospective, on the same margin-side front as the reference-only
+[[library/laurent_2008_two_logs_interpolation_ii/_index|Laurent source]]:
+[[research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|L80's
+coprime-base-points door instantiates Laurent's Corollary 2 literally and
+records it consumed nowhere on the proof path]]. L413's
+two_log_second_measure and composed_rider_closure research notes name this
+paper as a nearby held source, without consuming its statement.
+
+Read status: unread — no consumer: L413's two_log_second_measure and composed_rider_closure leads name it only as the nearest held text to the unheld Laurent-Mignotte-Nesterenko and Gouillon bounds, and L80's coprime-base-points door instantiates Laurent 2008, not this note; no statement read against the text.

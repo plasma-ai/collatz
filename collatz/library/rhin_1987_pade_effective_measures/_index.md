@@ -1,0 +1,56 @@
+---
+name: library/rhin_1987_pade_effective_measures
+desc: |
+  Rhin (1987): effective irrationality measures for linear forms in the
+  logarithms of small rationals via Pade approximation -- the proposition
+  Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind log
+  2 / log 3 measures.
+tags: []
+sources: []
+created: 2026-07-23T19:53:05Z
+updated: 2026-09-05T01:00:21Z
+---
+
+# library/rhin_1987_pade_effective_measures
+
+[[library/_index|..]]
+
+[[library/rhin_1987_pade_effective_measures/proposition|proposition]]: Rhin's unnumbered Proposition on p. 160: the natural-logarithm linear form
+in 1, log 2, and log 3 is at least H^-13.3 for H >= 2. The checked statement
+is consumed as published; its 7.616 asymptotic companion has an effectively
+calculable but unspecified threshold.
+
+[[library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]]: ...
+
+***
+
+## Source
+
+[[library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]] is the canonical source.
+
+## Digest and reading status
+
+Georges Rhin, *Approximants de Padé et mesures effectives
+d'irrationalité*, in Séminaire de Théorie des Nombres, Paris 1985-86
+(C. Goldstein, ed.), Progr. Math. 71, Birkhäuser, Boston, 1987,
+155-164. Held as a sponsor-purchased copy (the chapter is paywalled,
+doi 10.1007/978-1-4757-4267-1_11; no open copy exists). The primary
+printed source of the Proposition (p. 160): for integers u0, u1, u2
+with H = max(|u1|, |u2|) >= 2, inequality (7)
+|u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the
+effectively calculable H0 attaching only to the asymptotic companion
+(8) at exponent 7.616 -- confirmed by direct read of the held pages,
+settling exactly the seam
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328's provenance
+chain otherwise consumes only through restatements]].
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|g0's L411
+declares its UK-2 import unverified against this French original
+(22x slack) -- the read is now possible from this card]];
+[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's two-log exponent
+constant A = 13.3 is Rhin's measure, carried at printed strength]].
+The held secondary chain remains beside it:
+wu_2000_linear_independence_thesis.pdf (p. 82, Prop. III-1.1),
+waldschmidt_2016_linear_independence_logs.pdf (ch. 12), and
+simons_de_weger_2010_mcycles_bounds.pdf (Lemma 12).
+
+Read status: claims checked — the Proposition (p. 160) read directly against the held pages by L328 (the provenance grade on its _index and its source ledger), hypotheses clause by clause: integers u0, u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7) |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the effectively calculable H0 attaching only to the asymptotic companion (8) at 7.616 — exactly the seam L328's fresh-context pass attacked; L116 carries the 13.3 exponent as printed through SdW's Lemma 12; L411's UK-2 import of the measure remains, by that page's own account, unverified against this original (22x slack declared). Proof not verified — L328 consumes the Proposition as published on a single Padé-approximant chain (the single-source rider L413's two_log_second_measure lead prices), and no corpus page checks Rhin's construction.
