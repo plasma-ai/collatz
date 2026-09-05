@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T06:37:10Z
+updated: 2026-09-05T07:10:46Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -184,14 +184,12 @@ Equivalent to "the sub-linear band is seedless" modulo the score
 dichotomy; no partial result exists in print. Bridge obligation:
 exactly the dichotomy's mint. Tier 0.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/three_shell_no_go_convergence/_index|three_shell_no_go_convergence/]]: Lead: one routing law proved independently on three shells --
-informative welds are tape-tail-fed (L527), no coordinate change
-is progress on the CARRY corner (L529), the surviving supply-side
-instrument is infinitary and tail-coherent (L527) -- composed with
-the filed band-to-digit transfer, whose firing condition is a tail
-complexity functional. The filter: a candidate reading only
-prefixes, finite windows, or re-coordinatizations is rejectable
-at posing time on any front. Tier 0.
+[[research/spine_potential/no_divergent_orbit_l529/leads/three_shell_no_go_convergence/_index|three_shell_no_go_convergence/]]: Comparison of scoped obstructions on the L527 and L529 routes:
+the two weld shapes, the CARRY normal form, and finite-window
+realized-word counting. Constrained-prefix and tail-fed approaches
+remain open; the band-to-digit transfer supplies one tail-complexity
+mechanism. Tier 0, with L614's disputed routing corollaries carried
+at their recorded ungraded standing.
 
 ***
 

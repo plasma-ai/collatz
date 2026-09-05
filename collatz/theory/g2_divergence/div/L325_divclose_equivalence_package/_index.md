@@ -70,9 +70,10 @@ ledger. Exact integer/Fraction arithmetic; exit 0 = green.
 ***
 
 **Significance.** This is the setup claim of the reciprocal-sum floor
-program (DIV-CLOSE): the conjecture that every divergent positive
-T-orbit has *finite* reciprocal sum over its odd points. The five-way
-equivalence (c) converts that single target into five interchangeable
+program (DIV-CLOSE): every divergent positive T-orbit has *finite*
+reciprocal sum over its odd points. That floor is now proved separately
+by [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2).
+The five-way equivalence (c) expresses it in five interchangeable
 currencies -- product growth, renormalized value, clock ratios, and
 dyadic occupancy -- and every later claim of the lane prices the floor
 in whichever currency its mechanism reads. The dyadic form (5) is the
@@ -88,15 +89,19 @@ congruence layer: it powers the sieved packing cap
 consumes (b) for its sieve step) and the landing-parity rigidity of
 L330(d).
 
-**What this claim does NOT assert.** The floor itself is open -- this
-claim is the reduction skeleton, not progress on the target. Clause
-(e) proves floor => face-emptiness (no divergent orbit is cofinally
-W-tame); the CONVERSE is unproved, and known dip profiles show why it
-is not obvious (a divergent orbit could in principle bank an infinite
-reciprocal sum through dips of size ~ p log p at odd-step time p while
-never being W-tame). The two program targets -- the bare floor and the
-tame-face kill -- are therefore NOT proved interchangeable; an attack
-must pick one. Nothing here claims which occupancies orbits realize.
+**Scope and later progress.** Clause (e) proves floor => face-emptiness
+(no divergent orbit is cofinally W-tame). L683 supplies its floor
+hypothesis, so the forward composition gives the tame-face exclusion;
+the author-recorded
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-FLOOR residual]]
+spells out this use of L683 (tier 2) and L325(e) (tier 1).
+The CONVERSE remains unproved by this claim: the recorded dip-profile
+caveat concerns an infinite reciprocal sum through dips of size
+~ p log p at odd-step time p while never being W-tame. That hypothetical
+profile is not an exhibited divergent orbit or a counterexample to L683.
+Clause (e) itself is a one-way reduction, not a proof that the two
+conditions are interchangeable; the floor is supplied by the separate
+theorem. Nothing here claims which occupancies orbits realize.
 
 **Conventions.** Blocks are B_j = [2^j, 2^{j+1}); the map convention
 (T with Syracuse odd-point clock) is named in the statement, and the
@@ -117,8 +122,10 @@ bounded, not just log;
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] cuts
 that log rate by a further 1/3.
 
-**Program standing (the frontier).** The floor reduces along this lane to
-run-mass convergence (the run-mass identity of
+**Program standing.** FLOOR and the tame-face exclusion are established
+by L683 and its forward composition with (e). The earlier lane remains
+an alternative approach: the floor reduces to run-mass convergence
+(the run-mass identity of
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]]), and the
 residual splits into a hover part (long dwells in one block) and a spray part
 (entry counts across blocks). The hover residual is closed on distinct-values
@@ -128,10 +135,11 @@ L*(j) - 1, which fires the hover-kill criterion of
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]] (any cap
 sequence with sum_j L*(j) D_j 2^{-j} finite). The SPRAY residual -- capping the
 number R_j of block-j runs at a summable log-weighted shape, R_j = O(2^j/(j^2
-(log j)^{1+eps})) suffices -- is the program's sole surviving obstruction, and
-the live attack is the chain-pinning contraction question (the
+(log j)^{1+eps})) suffices -- remains an open mechanism in this
+decomposition, with the chain-pinning contraction question posed on the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
-door). The dormant face-internal route is the
+door. These method questions are not unresolved requirements for FLOOR
+or the tame-face exclusion. The dormant face-internal route is the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction/_index|face_internal_contradiction]]
 door. The sibling crash-table lane
 [[theory/g2_divergence/div/L271_taut_crash_absorption/_index|L271]] attacks the same
@@ -199,6 +207,9 @@ evidence.
 
 ## Roadmap
 
+The earlier method questions below remain optional approaches and possible
+refinements; they are not needed to establish the floor or tame-face result.
+
 - [ ]
   [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
   (open): cap the block-run entry counts R_j at the summable log-weighted shape
@@ -209,10 +220,14 @@ evidence.
 - [ ]
   [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction/_index|face_internal_contradiction]]
   (dormant): blocked on a proved sweeper pin no verified claim supplies.
-- [ ] The floor itself and the tame-face kill remain open and NOT
-  proved interchangeable -- an attack must pick one.
+- [x] The floor is proved by
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]; with clause (e)
+  it gives the tame-face exclusion recorded in
+  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].
+  L325 itself still supplies only the forward implication, with no converse
+  proof here.
 
-**Next:**
+**Possible continuations within the earlier approach:**
 1. Attack the contraction question on
    [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]:
    do joint entry-pair class counts grow strictly slower than the product of the

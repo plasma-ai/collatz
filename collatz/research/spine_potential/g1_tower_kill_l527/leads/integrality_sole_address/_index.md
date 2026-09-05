@@ -1,14 +1,12 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address
 desc: |
-  The integrality ceiling is the sole surviving supply-side address:
-  L614's saturation word closes the infinite-tail branch of L600's
-  trichotomy for bank-level conclusions, and the finite-window
-  exchange rate proves the mandatory integrality currency is
-  uncashable at any finite window — so the surviving supply-side
-  instrument must be a genuinely infinitary, tail-coherent
-  integrality theorem. Explains the forest pincer's recorded stall;
-  re-points it at the weighted transfer-operator form.
+  Finite-window realized-word counting equals positional counting
+  on the stated depth-word class. A candidate supply-side routing
+  conclusion through L614's corollaries carries their scoped,
+  ungraded adverse verdict. The forest pincer's raw-count stall
+  motivates a weighted transfer-operator approach; it does not
+  exclude new constraints or other inputs.
 tags: []
 sources: []
 status: open
@@ -28,13 +26,18 @@ zero violations. Realized-word counting equals positional counting.
 
 ***
 
-**Status: open (routing consequence of a filed no-go pair; tier 0,
+**Status: open (candidate routing consequence; tier 0,
 author-recorded). Rungs are labelled per sentence; the routing
-identification at the end is prose judgment, not a theorem.**
+identification at the end is prose judgment, not a theorem.** L614's
+corollaries carry a steward-filed, ungraded refuted-as-stated verdict
+on their finite-prefix-to-integer transfer; their repair remains open
+on [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]].
+This page inherits that uncertainty and does not adjudicate the verdict
+or change the claim's `proved`, tier-0 standing.
 
-## What the ground forces
+## The saturation word and candidate routing inference
 
-**(1) Theorem-level (tier 0;
+**(1) Saturation word (tier 0;
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]).** There
 is an explicit anchor word `w` satisfying `DIV*(w)` and `H1(w)` — by
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] the *complete*
@@ -42,43 +45,47 @@ positional content of L527's horn — on which
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] LEMMA A forces the
 bank to rise strictly at **every** hop, for **every** source mantissa, and
 whose finite prefixes are realized by positive integers with every bank
-above any prescribed floor. Hence no supply-side instrument reading only
-positional data plus DIV\*, H1, and the displayed
+above any prescribed floor. L614 COROLLARY 1 asserts that no supply-side
+instrument reading only positional data plus DIV\*, H1, and the displayed
 L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
-landing (L614 COROLLARY 1).
+landing. The recorded adverse verdict challenges that inference from
+changing finite-prefix realizers to one actual orbit; the word and
+finite-prefix clauses survived the same ungraded pass.
 
-**(2) Theorem-level, inside L600's own trichotomy.** L600's COROLLARY
+**(2) Candidate routing inside L600's own trichotomy.** L600's COROLLARY
 offers three inputs: (i) the infinite tail (divergence or H1's
 quantifier); (ii) the seed's own bitlength; (iii) archimedean `x_N`
-against the seed, which L326 pre-kills. The witness *has* (i) outright and
-still admits no low bank. So for bank-level conclusions **(i) is
+against the seed, which L326 pre-kills. L614 COROLLARY 2 argues that,
+because the witness has (i), for bank-level conclusions **(i) is
 insufficient by itself and (iii) is dead, leaving only (ii)** — or an
-additive global currency outside the display set (L614 COROLLARY 2). In
-L601's vocabulary: a surviving supply-side instrument must consume the
-**integrality of `ν(w)`**.
+additive global currency outside the display set. In L601's vocabulary,
+that proposed routing conclusion points to the **integrality of `ν(w)`**.
+It shares the ungraded adverse standing stated above; the named display
+set does not exhaust possible new inputs.
 
-The operative consequence: "we consume the infinite tail, so we clear the
-post-tape class" is the justification every supply-side posing on this
-lane has used —
+The routing question concerns the inference "we consume the infinite tail,
+so we clear the post-tape class" —
 [[theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] §4 states it in exactly
 those words ("the infinite tail is consumed ONLY through L29(i)'s
-divergence input") — and it is now known to be **necessary but not
-sufficient**. A candidate that offers only (i) can be rejected at posing
-time, before any derivation depth is bought.
+divergence input"). A supply-side sketch using this route must explain how
+its tail hypothesis and bank conclusion hold on the same realizations.
+The disputed corollaries do not establish a blanket rejection rule for
+new tail-based arguments.
 
 ## The finite-window exchange rate (exact, tier 0, negative)
 
-Can realized-deep-word counting cash the mandatory integrality currency at
-a finite window? **No, decisively.** The source class of a depth word is a
+For the finite depth-word class here, mere realizability does not reduce
+the positional count. The source class of a depth word is a
 residue class modulo `2^{A_W+1}` in `m_0`, i.e. modulo
 `2^{d_0+A_W+1} = 2^L` in the anchor, where `L = Σ_{i≤W} d_i + (W+1)` is
 the raw prefix length through the terminal odd-run exit. Its least member
 therefore has **at most `L` bits** and, by L30(ii), realizes the whole
 word. So **every finite depth word of raw length `L` is realized by a
 positive integer below `2^L`**: finite-window realized-word counting is
-*identical* to positional counting and carries no integrality information
-whatsoever. (The `w_0 = 1` scoping is exact: the all-zero word's least
-positive realizer is `2^L` itself, `L+1` bits.)
+*identical* to positional counting. This count does not distinguish which
+infinite words have one fixed integer seed. (The `w_0 = 1` scoping is
+exact: the all-zero word's least positive realizer is `2^L` itself,
+`L+1` bits.)
 
 Verified by `evidence/main.py` (exits 0): 775 words exhaustive over 1–3
 hops with coordinates in {1..5}, 0 violations; plus four large rays, e.g.
@@ -88,12 +95,12 @@ hops with coordinates in {1..5}, 0 violations; plus four large rays, e.g.
 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/evidence/main.py
 ```
 
-**Consequence — this pins the difficulty exactly.** COROLLARY 2 says
-integrality is *mandatory*; the exchange rate says integrality is
-*uncashable at any finite window*. Together: the surviving supply-side
-instrument must be a genuinely infinitary, tail-coherent integrality
-theorem. No finite computation, no finite-window census, and no
-realized-deep-word count at any depth can supply it.
+**Consequence within the stated counting class.** Discarding a prefix
+solely because it lacks any positive integer realizer cannot improve
+the raw positional count. This does not rule out finite computations
+establishing additional restrictions or supporting a proved reduction.
+A tail-coherent integrality theorem is one proposed continuation; the
+broader routing conclusion still depends on the disputed COROLLARY 2.
 
 ## Why the one grade that killed the analogous witness does not kill this one
 
@@ -110,9 +117,10 @@ Every anchor of every finite-prefix realization of `w` is a genuine
 positive integer `x_i = 2^{d_i}m_i − 1`, so it has the unique even
 preimage `2x_i` and the full odd-preimage law BX1 demands. The witness is
 arithmetic exactly where L34's ghost is abstract. So the BX-grade death of
-the *sparse-ray shape* leaves this witness standing, and COROLLARY 2 is
-not weakened by it. Whether some *other* BX-grade argument reaches the
-witness is open (the probe rides L614's roadmap).
+the *sparse-ray shape* leaves these finite-prefix witnesses standing.
+It does not settle the separate challenge to COROLLARY 2. Whether some
+*other* BX-grade argument reaches the witness is open (the probe rides
+L614's roadmap).
 
 ## The convergence worth acting on — prose judgment, flagged as such
 
@@ -124,27 +132,23 @@ the trivial ceiling; it bites only with an **integrality-reading ceiling**
 (realized-deep-word counting, or the weighted ceiling from the
 depth-marked transfer-operator lead on the shallow door)."
 
-**The judgment:** that stall and COROLLARY 2 name the *same* address from
-opposite directions. COROLLARY 2 derives, from the supply side, that
-integrality is mandatory; the forest pincer discovers, from the counting
-side, that it stalls without exactly an integrality-reading ceiling. A
-positional argument cannot tell a realized deep word from an unrealized
-one, so "realized-deep-word counting" *is* an integrality reading of
-`ν(w)` in counting form — and the exchange rate above proves that reading
-is void at every finite window: the "trivial ceiling" the pincer dies
-against **is** `2^L`, and realized-word counting provably cannot beat it.
-The pincer's stall should therefore stop being read as a defect of that
-route and start being read as the price COROLLARY 2 says every route must
-pay; its repair must be sought in the *weighted / depth-marked
-transfer-operator* form the same entry names as its alternative, never in
-realized-word counting.
+**The candidate judgment:** the pincer's stall motivates an integrality
+reading of `ν(w)`, the address COROLLARY 2 proposes from the supply side.
+The raw finite-window count cannot perform that reading: its trivial
+ceiling **is** `2^L`, and mere realized-word counting cannot beat it.
+The *weighted / depth-marked transfer-operator* form named by the door is
+a proposed repair of this particular count. A new restriction on the
+counted words or another input may support a different argument. The
+pincer's stall does not prove that every route must take the proposed
+form, and the interpretation through COROLLARY 2 retains its disputed
+standing.
 
 **The honest hazard, stated up front.** Route (ii) is the per-orbit
 *ineffective* variant the door's
 [[research/spine_potential/g1_tower_kill_l527/leads/ineffectivity_quantifier_note/_index|ineffectivity
-quantifier note]] admits. Any instrument on this branch should expect to
-be non-uniform in seed bitlength, which is a real weakening — COROLLARY 2
-says that is the price of entry, not that the price is affordable.
+quantifier note]] admits. An instrument pursuing this branch may be
+non-uniform in seed bitlength. That weakening is available within the
+proposed route; no affordability or existence statement follows.
 
 ## Standing disclosures
 
@@ -156,21 +160,18 @@ already own the obstruction class and its integrality address, the ray is
 L34's, the backward kit is Krasikov–Lagarias via L96, and the fleet-wide
 Steiner / Simons–de Weger prior-art sweep remains owed.
 
-## Owner's grade (the front that owns this ladder)
+## Historical owner assessment
 
-**ADOPTED — rank 2 of the 3.9 intake, steering-grade.** Not an
-instrument: a routing theorem-pair (L614's corollaries plus the exact
-finite-window exchange rate) that names the sole surviving supply-side
-address and rejects consume-the-tail-only postings at posing time —
-adopted as binding on this front's poses on the supply lane. The
-S-unit/radical and coset closures on the
+**ADOPTED — rank 2 of the 3.9 intake, steering-grade.** The owner
+treated L614's corollaries and the finite-window exchange rate as naming
+a sole supply-side address and made that routing recommendation binding
+on the front's poses. The assessment cited the S-unit/radical and coset
+closures on the
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
-door independently corroborate the routing: every priced currency has
-either died as an accounting shadow or been proved slack, and what
-survives at the door is exactly this entry's address (the integrality
-of `nu(w)`, TIF\*'s content). Consumption condition: the successor
-problem this entry re-points at — a genuinely infinitary, tail-coherent
-integrality theorem at the weighted/depth-marked transfer-operator
-form — is spawn-decision material for the front's next planning pass;
-its per-orbit ineffectivity hazard is priced by the entry itself and
-stands.
+door as corroboration and proposed a tail-coherent theorem on the
+integrality of `nu(w)`, TIF\*'s content, using a weighted/depth-marked
+transfer operator. This is the historical strategy assessment, not a
+current admission condition or an independent warrant for L614's
+disputed corollaries. The scoped counting result, proposed continuation,
+and per-orbit ineffectivity qualification remain available as described
+above.

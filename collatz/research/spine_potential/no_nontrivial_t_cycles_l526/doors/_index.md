@@ -1,11 +1,10 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors
 desc: |
-  The cycle front's ranked ways in: the corner window's priced
-  purchases (the named residue and the floor buy), genuinely new
-  arithmetic past the proved barriers (Delta-consuming
-  instruments, the next S-unit word stratum), and the unhandled
-  wild primes.
+  Cycle research directions: corner-window computations and open
+  transfer questions, arithmetic beyond scoped method obstructions,
+  and the unhandled wild primes. Includes undeveloped hypotheses
+  and proposed first tests.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
@@ -80,15 +79,16 @@ coverage.
 
 ***
 
-Ranked per the campaign board: the corner window is
-purchase-shaped (computations with prices, terminal for the
-window), new arithmetic is the front's research demand (the
-barriers bind every known family), and the wild primes are a
-recorded wall. The front's proved base -- the cycle bijection
+The corner window offers concrete computations and open transfer questions;
+its interval-cover bounds remain conditional on the stated finite-net transfer.
+The new-arithmetic door examines approaches beyond the recorded, scoped method
+obstructions. The wild-prime door records a remaining gap. These directions
+do not exhaust possible approaches to the cycle target.
+
+The front's proved base -- the cycle bijection
 ([[theory/g0_cycles/L1_cycle_bijection/_index|L1]]), the cycle equation
 ([[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]), and
 the C1 kernel packages
 ([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) -- holds at tier 2.
-Beside the ranked routes, a dormant backlog door holds the
-front's graded unexplored approaches -- named by a systematic
-ideation sweep, never pushed; none is a route until pushed.
+The unexplored-approach pages retain initial hypotheses and proposed first
+tests, with their present support and limitations.

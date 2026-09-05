@@ -66,9 +66,11 @@ constants (S_g, Sd the per-period gap and depth sums). Here
 q = 3^{2a}/2^{2a} is the specialized lemma's exact stated shape and
 v_2(z_post) > 0, so the lemma applies VERBATIM: nu(w) is irrational for
 every comb word and every eventual shift-agreement (tail transport
-unchanged) -- conditional on exactly the already-commissioned fleet-pool
-audit of the shared mechanism, zero new analytic input. p = 1 reproduces
-the ramp card's boxed collapse; the family strictly contains it and is
+unchanged) -- conditional on the shared specialized lemma and this
+candidate extension's bookkeeping, with zero new analytic input. The
+ramp page records the base derivation's survived independent cycles;
+those do not establish an independent warrant for this extension.
+p = 1 reproduces the ramp card's boxed collapse; the family strictly contains it and is
 not eventually-AP for p >= 2. The standard deep/shallow H1 witness shape
 (deep 2k+3 / shallow 1, gaps 1) is the deep-first instance:
 nu = -1 - (8/27 + 32/81) T_{9/4}(2^8/3^6).
@@ -117,11 +119,14 @@ mutations, positional DIV*/H1 checks on 20k-letter prefixes. (2) The one
 non-machine leg of A: finite quadratic score bookkeeping that deep comb
 anchors are eventually pd with clearance -> infinity for ALL parameters;
 plus leg B's resonance converse (partial-slope-sum divisibility iff one
-slope track). (3) The owner folds the audit increment into the
-already-commissioned fleet-pool pass; no G1 chain leans on leg A's
-irrationality before that audit survives. Odd per-period exponent sums
-(q = 3^e/2^e, e odd) are excluded as stated -- the e-uniform extension is
-the auditor's call, never assumed.
+slope track). Independent review of the extension remains outstanding.
+G1 sketches may use leg A's irrationality provisionally with its
+dependencies and candidate standing explicit; reuse does not itself
+trigger review. Commission review when pivotal uncertainty plainly
+threatens substantial wasted downstream effort. Odd per-period exponent
+sums (q = 3^e/2^e, e odd) are excluded as stated -- the e-uniform
+extension requires its own argument and disclosed standing, never an
+assumed enlargement of this statement.
 
 ## Scope note on leg B's boundary
 

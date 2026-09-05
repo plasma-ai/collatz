@@ -127,10 +127,13 @@ area.
 **What would upgrade it.** Three steps, in order. (i) Verify the
 word-convention identification by a finite check — the two carries and end
 classes rebuilt independently from L548's and this claim's displayed formulas,
-compared word-by-word on a `(k_1, k_2)` grid — and, once this claim's
-independent verification lands so the corollary consumes a verified row, file
+compared word-by-word on a `(k_1, k_2)` grid — and record
 the one-line corollary `m(w) > 5*10^9` on the F1 family at `tau >= 55` as its
-own claim. (ii) Run this claim's threshold-pruned enumeration restricted to
+own author-recorded claim, carrying the inputs' actual standing and
+qualifications. L564 remains author-recorded at tier 0;
+filing the corollary does not itself trigger review
+or confer verified standing.
+(ii) Run this claim's threshold-pruned enumeration restricted to
 the F1 subfamily, together with clause (5)'s exact minima below `tau = 55`, to
 extract exact conductor-indexed early-segment floors an L561-successor can
 state with explicit segment quantifiers. (iii) Raise the census threshold past

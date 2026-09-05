@@ -39,8 +39,8 @@ frozen pin on three sentences (the c-uniform `O_c(N)` ramp count, the
 rotation-language equality, the exact-arithmetic evidence descriptor),
 with the repaired per-word pinch and the greedy all-target exclusion
 surviving the same pass; the compositions below carry the repaired
-forms, and grading is pending at the root per the adoption note's
-chain-(I) flag. Consumed rows are read at their live tiers and never
+forms, and the retained steward verdict remains ungraded, as the
+adoption note records. Consumed rows are read at their live tiers and never
 strengthened: [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 2), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
 (tier 1), and two tier-0 leads on this shelf —
@@ -140,17 +140,18 @@ from this directory.
    atanh series with certified remainder, `Fraction` comparisons):
    `1/c > h₀ ⟺ c < c_*`, with `3.11670 < c_* < 3.11671` and `1/2 > h₀`
    for the canonical `c = 2` word. Links 1–5 compose to (I).
-6. GAP — the independent fresh-context audit of links 1–5 **as one
-   statement** (owner: this entry's posed sub-problem; the first pooled
-   cycle's verdict of record is at `evidence/verify/`). The two seams
-   the audit must attack are attacked there: link 1's imported
+6. VERIFICATION STANDING — the completed independent fresh-context
+   audit of links 1–5 **as one statement** is recorded at
+   `evidence/verify/`. The two named seams were attacked there: link 1's
+   imported
    telescope against the T-clock (each hop has length `d_j + 1 ∈
    {2,3}`; the exact block code, not a mean length, performs the
    transfer) is re-derived surviving, and link 4's quantifiers are
    REFUTED at the c-uniform ramp count (exact de Bruijn counterexample
    family) with the repaired per-word form, carried in link 4,
-   surviving the same pass. Grading is pending at the root; (I) is a
-   candidate composition and nothing more.
+   surviving the same pass. The retained verdict remains ungraded;
+   (I) keeps its candidate standing. This is a verification qualification,
+   not an additional mathematical link.
 
 ## Chain (II): the greedy all-target corollary, link by link
 
@@ -187,14 +188,14 @@ from this directory.
    ((BAND) at `c ≤ 1` makes `Σ 2^{−ρ_j}` diverge; a divergent positive
    realization forces convergence). **The greedy family dies at every
    target.**
-5. GAP — the fresh-context audit of link 3 (the boundary-order argument)
-   and of the Matveev specialization as used in link 2 (owner: this
-   entry's posed sub-problem; the first pooled cycle's verdict of record
-   is at `evidence/verify/`): the printed "equals" is REFUTED — the
+5. VERIFICATION STANDING — the completed fresh-context audit of link 3
+   (the boundary-order argument) and of the Matveev specialization in
+   link 2 is recorded at `evidence/verify/`: the printed "equals" is
+   REFUTED — the
    boundary-order argument delivers containment, the repaired form
    carried in link 3 — and the Matveev quotation is checked faithful
-   against the primary source in the same non-author pass. Grading is
-   pending at the root.
+   against the primary source in the same non-author pass. The retained
+   verdict remains ungraded; the composition keeps its candidate standing.
 
 ## The audit contacts (stated for the auditor)
 
@@ -219,7 +220,7 @@ from this directory.
   bite. **This route's two caps are precisely the missing-ingredient
   shape** — the binomial cap at rate `h₀ < 1/c` on the band subface, and
   the polynomial greedy cap at every `c` — so this contact is the
-  audit's first attack: if either cap's derivation (chain (I) link 4;
+  subject for focused review: if either cap's derivation (chain (I) link 4;
   chain (II) links 2–3) has a quantifier hole, the route collapses back
   onto the fence.
 - **The uniformity fence:** the constants in the ramp and parser
@@ -241,7 +242,8 @@ from this directory.
 
 ## What this buys, and what it does not
 
-If the audit survives, the moved corner's entire named enemy family below
+If the candidate arguments hold, the moved corner's entire named enemy
+family below
 `c_*` dies: the canonical `c = 2` witness, the near-critical family, and
 every greedy band word at every target — the first aperiodic-word
 exclusions in the corner, repricing the corner to high-entropy band words
@@ -249,7 +251,7 @@ only. What remains open — the successor face — is
 **`{c ≥ c_*, h_w ≥ 1/c}`** (high-entropy band words), all non-band words,
 and the shell's strictly weaker bounded-depth pd-subsequence hypothesis
 (this route's depth-{1,2} gap-one grammar is the all-depths-bounded face,
-not L528's). No closure of L528 is claimed at any audit outcome.
+not L528's). No closure of L528 is claimed by these family conclusions.
 
 Scope repairs carried from the probe record (each is part of the
 statement): the window balance law starts at `j ≥ max(J, ℓ)`; the factor
@@ -261,30 +263,31 @@ height cap to essentially linear at `c ≤ 1`) and routes through FLOOR
 summability instead; the boundary-code prefactor is an unspecified
 absolute constant.
 
-## Posed sub-problem and first probe
+## Verification record and scope seams
 
-**Posed sub-problem:** an independent fresh-context audit of chain (I)
-links 1–5 as one statement (the telescope/T-clock seam and the counting
-quantifiers), and of chain (II)'s boundary-order lemma with its Matveev
-specialization. The first pooled cycle's verdict of record is at
-`evidence/verify/`, and its posed cheap probe FIRED — the de Bruijn
-family gives band words whose ramp-window factors are NOT c-uniformly
+The independent fresh-context audit covered chain (I) links 1–5 as one
+statement (the telescope/T-clock seam and the counting quantifiers), and
+chain (II)'s boundary-order lemma with its Matveev specialization. The
+first pooled cycle's verdict of record is at `evidence/verify/`, and its
+probe FIRED — the de Bruijn family gives band words whose ramp-window
+factors are NOT c-uniformly
 `O(N)` — so the compositions above carry the repaired per-word forms;
 the enclosure of `c_*` is independently reproduced in the same pass.
 The evidence driver (`evidence/main.py`, exit 0 = green, ~15 s)
 re-certifies every finite leg from this directory.
 
-## Adoption note (owning front)
+## Historical adoption and present standing
 
-ADOPTED into the ladder's reading order at the pincer's flank, graded
-on merits: candidate proofs with runnable exact-arithmetic legs,
-consumed rows read at live tiers, no closure claimed. The mandatory
-audit contacts stated above are the adoption condition — the audit
-obligation is pooled-verification material at this front. **Flag
-carried on chain (I):** the chain carries a fresh-context steward
-refutation-as-stated report (verify steward, root's pen), grading
-pending at the root; the chain's links are consumed here at
-candidate rung with that flag carried.
+The owning front ADOPTED this route into the ladder's reading order at
+the pincer's flank, graded on merits: candidate proofs with runnable
+exact-arithmetic legs, consumed rows read at live tiers, no closure
+claimed. **Flag carried on chain (I):** the chain carries a fresh-context steward
+refutation-as-stated report (verify steward, root's pen), still
+ungraded; the chain's links are consumed here at candidate rung with
+that flag carried. Explicit provisional use retains these qualifications.
+The named review seams remain available, but adoption or reuse does not
+itself trigger an audit. Commission review when pivotal uncertainty
+plainly threatens substantial wasted downstream effort.
 
 **Composition contact, refuted as a source of new kill content.**
 The dictionary is exact: this page's `γ = (2−λ)/(λ−1)` IS the
@@ -306,7 +309,7 @@ progress on the density target (H) follows from composing them. At
 carrier inventory does not imply pathwise strictness on an adaptive
 path — that tie is its own successor question, out of scope here.
 The composition verdict is candidate rung: its scope-intersection
-and cap-direction legs require independent verification, and its
+and cap-direction legs still lack independent verification, and its
 scope lemma consumes
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]](E)
 whose pullback-sign qualifier is undischarged. Reopen only if an

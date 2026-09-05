@@ -55,9 +55,11 @@ in the multiplier.
   threshold sqrt(48.93 x 1.58496) ~ 8.806, so every insertion set with
   s_{K+1} >= 9 s_K eventually is killed. Conditionality: exactly the
   standing VW import (proof unaudited; hypothesis fidelity checked on
-  the ramp ground) plus the pairing's own bookkeeping, which needs its
-  own evidence leg and a fresh-context audit before it is a claim of
-  record.
+  the ramp ground) plus the pairing's own bookkeeping, whose evidence
+  leg and independent review remain outstanding. A precise conditional
+  claim may be recorded at author standing with those obligations
+  explicit; recording or provisional reuse does not itself trigger
+  review or confer a higher tier.
 - **1b -- the minimal fold (the genuine new-theorem target).** For
   liminf s_{K+1}/s_K <= 8.8 -- canonical test object S = {2^k}, ratio 2
   -- the pairing is structurally out of reach of the whole printed
@@ -125,7 +127,7 @@ residual named.
    the exact-algebra floor under both regimes.
 4. GAP -- the pairing lemma as a corpus claim (owner: the L527 front).
    What must exist: the cleared-form bookkeeping (heights, valuations,
-   the race) written claim-grade and audited fresh-context, the VW
+   the race) written as a precise argument, the VW
    import carried as the same conditionality the theta flank already
    holds, plus the transport-no-go positioning check run by the
    fold-program route's owner. Delivered: every insertion family of

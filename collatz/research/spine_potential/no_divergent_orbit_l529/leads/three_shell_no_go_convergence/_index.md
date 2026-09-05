@@ -1,14 +1,12 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/leads/three_shell_no_go_convergence
 desc: |
-  Lead: one routing law proved independently on three shells --
-  informative welds are tape-tail-fed (L527), no coordinate change
-  is progress on the CARRY corner (L529), the surviving supply-side
-  instrument is infinitary and tail-coherent (L527) -- composed with
-  the filed band-to-digit transfer, whose firing condition is a tail
-  complexity functional. The filter: a candidate reading only
-  prefixes, finite windows, or re-coordinatizations is rejectable
-  at posing time on any front. Tier 0.
+  Comparison of scoped obstructions on the L527 and L529 routes:
+  the two weld shapes, the CARRY normal form, and finite-window
+  realized-word counting. Constrained-prefix and tail-fed approaches
+  remain open; the band-to-digit transfer supplies one tail-complexity
+  mechanism. Tier 0, with L614's disputed routing corollaries carried
+  at their recorded ungraded standing.
 tags: []
 sources: []
 status: open
@@ -22,89 +20,83 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Lead, tier 0 (author-recorded).** A routing composition, not an
-instrument: three fronts have independently proved the same no-go law in
-their own currencies, and a fourth filed mechanism names the surviving
-channels. Filing the composition at L529 — the disjunction level all
-three shells serve — ends the re-buying of a dead shape that has now
-been bought and killed independently at least three times.
+**Lead, tier 0 (author-recorded).** A comparison of three scoped
+obstructions and one candidate mechanism relevant to L529. The sources do
+not establish a common no-go law for every prefix, finite-window, or
+coordinate approach. In particular, the weld source has refuted its former
+exhaustive dichotomy, and L614's broader routing inference carries an
+ungraded adverse verdict. The comparison inherits those qualifications.
 
-## The three legs, each with its fence quoted
+## The three legs and their scopes
 
 1. **L527 — the weld dichotomy.**
    [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]
-   (f): an informative weld must be fed by the tape TAIL —
-   prefix-determined rules are vacuous-or-false, with exact densities.
-   Fence carried verbatim: its (g) clause is conditional on L601's
-   positionality inventory
+   proves that the existential CRT-lift statement is vacuous and the
+   canonical-unit statement is false. Its corrected (e)–(f) clauses give
+   an informative prefix-determined rule, so they do not force every
+   informative weld to read the tail. The lift-freedom result leaves the
+   task of constraining the rule beyond prefix-determinism. Clause (g)
+   remains conditional on L601's positionality inventory
    ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], tier 0 read
    live), and
    [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
-   resolves (g)'s disjunction for the FLOOR-narrowed class in favour of
-   every-prefix-realized (washout, not vacuity).
+   records that the FLOOR-narrowed class still realizes every prefix
+   (washout, not vacuity). Its scoped obstructions leave the general
+   approximation-quality route open.
 2. **L529 — the demand-law lane closure.**
    [[research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]:
-   on the CARRY corner the normal form is proved exactly equivalent to
-   non-realization — no further coordinate change is progress; only an
-   instrument on the residue stream is. Fence carried verbatim: its
-   quantitative clauses are conditional on
+   on the stated CARRY family, the normal form expresses non-realization
+   through the residue stream. The equivalence leaves its truth open;
+   a further coordinate change is useful when it enables a new estimate,
+   omission statement, or other instrument. Its quantitative clauses
+   remain conditional on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]'s
-   growth band; its "missing object" — a band-to-digit transfer — is
-   now on disk as leg 4.
-3. **L527 — the sole surviving supply address.**
+   growth band. The recorded band-to-digit transfer is leg 4 below.
+3. **L527 — finite-window counting and candidate supply-side routing.**
    [[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address]]:
-   the surviving supply-side instrument is a genuinely infinitary,
-   tail-coherent integrality theorem — finite windows are uncashable.
+   mere finite-prefix realizability does not reduce the positional word
+   count in its stated class. Its broader routing conclusion depends on
+   L614's corollaries, scoped to the enumerated displays and carrying a
+   steward-filed, ungraded refuted-as-stated verdict. A tail-coherent
+   integrality theorem is a proposed continuation; the comparison does
+   not adjudicate the disputed corollaries or exclude new inputs.
 
-**Leg 4 (the filed mechanism naming the channels).**
+**Leg 4 (one filed mechanism).**
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
-the one filed exclusion mechanism on the shells fires through a tail
+the recorded exclusion mechanism fires through a tail
 complexity functional (`p_w`), and its conclusion is the tail behaviour
-of the least representatives — both named channels are tail data.
+of the least representatives. This supplies one tail-data approach,
+alongside the proposed integrality reading of `ν(w)`.
 
-## The filter
+## How the scopes guide an attack
 
-> **Joint posing-time admission filter (routing law, tier 0).** Every
-> surviving tape/coset/bank instrument on all three shells is tail-fed,
-> and the two named tail channels are integrality of `ν(w)` and
-> word-complexity data. A candidate instrument that reads only
-> prefixes, finite windows/rungs, or re-coordinatizations of held
-> objects is rejectable at posing time on ANY front by citing the
-> trio — the burden shifts to the candidate to name which tail channel
-> it consumes and where.
+Compare a proposed argument with the exact hypotheses and conclusion of
+each obstruction. A contradiction within one recorded rule class does not
+extend to every prefix rule, and an equivalence does not rule out useful
+work in the new coordinates. A sketch can explore additional constraints
+on a prefix rule, a weighted census, or a tail comparison while exposing
+the missing implication to its target.
 
-The filter is fleet-economic: the same dead shape (a prefix-determined
-structure claim) was bought and killed independently on the L527 tape
-lane (complete-prefix washout), the L529 CARRY corner (lane closure
-with three refuting witnesses), and the L527 supply side (finite
-windows uncashable). It also fixes what a census may legitimately
-measure: only tail statistics of lift-invariant streams — never
-per-rung membership — can matter.
-
-## Scope, stated so it is not over-read
-
-The filter is a REJECTION form for posing-time triage, not a theorem
-about all possible instruments: each leg's fence above is part of the
-filter's own statement, and a candidate that genuinely consumes a tail
-channel passes the filter regardless of its surface syntax. The filter
-never grades an idea dead — it prices the posing: a prefix-shaped
-proposal must either name its tail consumption or expect the trio's
-obstruction to apply.
+The earlier blanket admission filter is withdrawn. These sources support
+their scoped counterexamples and limitations, not rejection of a new route
+solely because it uses prefixes, finite windows/rungs, or a coordinate
+change. A finite computation may support a proved reduction or a new
+restriction; the argument must establish the properties it consumes.
 
 ## Lens
 
-A routing composition, sign-free at this level; each cited leg carries
+The comparison asserts no new sign-dependent result; each cited leg carries
 its own twin record (the demand-law's σC lane; the dichotomy's
 sign-covariant bridge with the FLOOR kill content plus-lane only; the
-transfer's plus-lane distinctness input). Ghost: not owed
-(negative/routing entry). Crude vs idea: nothing computational can
-kill a routing composition; the risk is fidelity to the legs' exact
-scopes, which is why each leg's fence is quoted in its entry above.
+transfer's plus-lane distinctness input). A proposed composition still
+needs the hypotheses of its adjacent steps to match. The corrected weld
+source illustrates why a counterexample to an asserted scope transfer
+must change the resulting research guidance.
 
 ## What would sharpen this
 
-A fourth independent leg from the G0 shell (a cycles-side no-go of the
-same shape) would make the filter fleet-universal; and any candidate
-instrument that passes the filter by naming its tail channel becomes,
-by that act, a sharper entry on its own shell's ladder — the filter's
-value grows with each passage it forces to be explicit.
+A useful next result would give an additional constraint on a prefix rule,
+a weighted count, or a tail functional that closes a named implication
+beyond the recorded obstruction's scope. A comparison with G0 can be useful
+where the hypotheses match; another scoped example alone would not make a
+universal admission rule.

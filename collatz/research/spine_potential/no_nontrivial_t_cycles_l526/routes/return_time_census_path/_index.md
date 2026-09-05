@@ -83,16 +83,25 @@ stack is the pinning stack — and diverge at every gap.
    word census for the minimum-orbit candidates, and every first-dip
    class cut sound with no per-class threshold check below the horizon.
    The resulting claim should compose into this map.
-   Delivered at candidate: L588 (open row, candidate dossier) is the
-   frame, graded PASS against the repaired bar; its independent
+   L588 (open row, candidate dossier) supplies the candidate frame,
+   initially graded PASS against the repaired bar; its independent
    verification (pool #2's row 3) returned a statement-surface
    refutation — the unqualified descent-index sentence, exact witness
    x = 1, outside the window — now REPAIRED in place with the
    explicit x > X_w frame the proof itself derives, satisfied by
    every corner-window element (the window sits entirely above
    1.35 X_w). The keeper harness rides the row's `evidence/verify/`.
-   Remaining before this gap closes: pool #4 re-verification of the
-   repaired statement (the named verify debt on the L588 roadmap).
+   Re-verification has since run through pool 8, lot 3. L588 remains
+   open with no tier: that pass returned a narrow refuted-as-stated
+   verdict on three dossier surfaces, while the word-faithfulness
+   mathematics and certificates survived by name. The remaining
+   repairs on the
+   [[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588 roadmap]]
+   are to label the x = 1 leg as a historical boundary regression,
+   add a page-coupled current-qualifier/first-descent leg, and narrow
+   the j = 123 sentence to the proved chain/realisability-cap family.
+   This map retains r1 as open; provisional use of the candidate frame
+   inherits those qualifications.
 7. **GAP r2 — the certified class-level computation (owner: the front
    that prices g1's purchases).** The class-level instrument now exists
    at candidate: the corner-prefix budget exclusion

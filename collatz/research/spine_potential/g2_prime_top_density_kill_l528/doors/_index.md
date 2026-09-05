@@ -84,7 +84,7 @@ the balanced-word kill proved beneath it.
 
 ***
 
-Ranked per the campaign board, read through the working
+The proposed ranking is read through the working
 decomposition G2' <=> kill(DIV) AND kill(CARRY) (working advice,
 not a theorem -- the g2 chapter carries the honest gap). The DIV
 door is closest to purchase-shaped; the CARRY door is a target

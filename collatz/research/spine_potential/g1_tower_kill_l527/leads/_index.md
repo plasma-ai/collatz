@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-05T07:10:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -227,14 +227,12 @@ rightly price such statements dead; the height-darkness opt-in
 zero-multiplicity corners, and its discharge would buy this shell
 more than a rate law.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address/]]: The integrality ceiling is the sole surviving supply-side address:
-L614's saturation word closes the infinite-tail branch of L600's
-trichotomy for bank-level conclusions, and the finite-window
-exchange rate proves the mandatory integrality currency is
-uncashable at any finite window — so the surviving supply-side
-instrument must be a genuinely infinitary, tail-coherent
-integrality theorem. Explains the forest pincer's recorded stall;
-re-points it at the weighted transfer-operator form.
+[[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address/]]: Finite-window realized-word counting equals positional counting
+on the stated depth-word class. A candidate supply-side routing
+conclusion through L614's corollaries carries their scoped,
+ungraded adverse verdict. The forest pincer's raw-count stall
+motivates a weighted transfer-operator approach; it does not
+exclude new constraints or other inputs.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/j_coset_clock_wall/_index|j_coset_clock_wall/]]: The J>0 coset event's 2-adic price is exactly the clock: the coset
 dictionary for over-depth, the clock duality (forced-digit count /
