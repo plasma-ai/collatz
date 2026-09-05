@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import pathlib
-from typing import List, Optional
+from typing import Optional
 
 import typer
 
@@ -58,7 +58,7 @@ def version(app: typer.Typer) -> typer.Typer:
 def ledger(app: typer.Typer) -> typer.Typer:
     """Register the ``ledger`` command."""
     # math root option
-    path_help = 'Math root holding the claim tree (default: math/ under the cwd).'
+    path_help = 'Corpus root holding theory/ claims (default: collatz/ under the cwd).'
     path = typer.Option(None, '--path', help=path_help)
     # check flag
     check_help = 'Report staleness without writing (exit 1 when stale).'
@@ -71,7 +71,7 @@ def ledger(app: typer.Typer) -> typer.Typer:
     ) -> None:
         """Regenerate the claim ledger from claim frontmatter.
 
-        Scans the math root for claim folders and rewrites its
+        Scans the corpus's theory/ tree for claim folders and rewrites its
         `lemmas.md` (one row per claim), preserving the existing
         file's frontmatter. An empty corpus yields a valid empty
         ledger. With --check, reports staleness without writing;
@@ -116,10 +116,7 @@ def reflint(app: typer.Typer) -> typer.Typer:
         Checks that relative markdown path references resolve
         (including plain cross-root links), that wikilinks under the
         wiki roots resolve to a page or asset, that generated files
-        regenerate to an empty diff, that approach-ladder entries
-        under math/ obey the door law (per-rung status vocabulary,
-        one slug per ladder, no nested ladders under lead or route
-        entries), and that tier-2 claims and the lean manifest name
+        regenerate to an empty diff, and that tier-2 claims and the Lean manifest name
         each other exactly (skipped with a note while lean/ is
         absent). Scripts should branch on the exit code rather than
         parse the findings (0 clean, 1 findings).
@@ -158,7 +155,7 @@ def display_gate(app: typer.Typer) -> typer.Typer:
     ) -> None:
         """Gate rational and registered irrational decimal displays.
 
-        Recursively scans every `.md` and `.py` file under `math/`,
+        Recursively scans every `.md` and `.py` file under `collatz/`,
         reports each parsed rational display with its original source
         line and exact direction, and verifies the registered repaired
         and irrational sites. Exit 0 means every display is honest and
@@ -263,11 +260,14 @@ def screen(app: typer.Typer) -> typer.Typer:
     id_block = typer.Option(None, '--id-block', help=id_block_help)
     custody_help = 'prefix=custodian (repeatable).'
     custody = typer.Option([], '--custody', help=custody_help)
+    exclude_prefix_help = (
+        'Directory prefix to exclude from the screened delta (repeatable; '
+        'none by default). The caller must remove these records before merging.'
+    )
+    exclude_prefix = typer.Option([], '--exclude-prefix', help=exclude_prefix_help)
     anchor_help = 'Revision the checks run against (pin for audits).'
     anchor = typer.Option('HEAD', '--anchor', help=anchor_help)
-    admit_help = (
-        'CHECK:path finding to waive (repeatable; each needs a --warrant).'
-    )
+    admit_help = 'CHECK:path finding to waive (repeatable; each needs a --warrant).'
     admit = typer.Option([], '--admit', help=admit_help)
     warrant_help = 'Warrant text for the matching --admit, in order.'
     warrant = typer.Option([], '--warrant', help=warrant_help)
@@ -280,10 +280,11 @@ def screen(app: typer.Typer) -> typer.Typer:
         target: str = target,
         candidate: str = candidate,
         id_block: Optional[str] = id_block,
-        custody: List[str] = custody,
+        custody: list[str] = custody,
+        exclude_prefix: list[str] = exclude_prefix,
         anchor: str = anchor,
-        admit: List[str] = admit,
-        warrant: List[str] = warrant,
+        admit: list[str] = admit,
+        warrant: list[str] = warrant,
     ) -> None:
         """Screen a lane candidate before it merges.
 
@@ -319,9 +320,7 @@ def screen(app: typer.Typer) -> typer.Typer:
                     f' CHECK one of {", ".join(tools.core.screen._WAIVABLE)}'
                 )
             admissions.append(
-                tools.core.screen.Admission(
-                    check=check, path=admitted, warrant=text
-                )
+                tools.core.screen.Admission(check=check, path=admitted, warrant=text)
             )
         # run the screen and print its record
         result = tools.core.screen.run_screen(
@@ -334,6 +333,7 @@ def screen(app: typer.Typer) -> typer.Typer:
             custody=tuple(custody),
             anchor=anchor,
             admissions=tuple(admissions),
+            exclude_prefix=tuple(exclude_prefix),
         )
         for line in result.lines:
             typer.echo(line)
@@ -354,9 +354,11 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
     ) -> None:
         """Install the repo-local git hooks (the pre-push backstop).
 
-        Writes `.git/hooks/pre-push` to refuse every push, per
-        helm/orders.md standing order 1 (no node or operator ever
-        pushes this repo). In a linked worktree the hook lands in the
+        Writes `.git/hooks/pre-push` to reject pushed tips containing
+        private runtime paths: `.fractal/`, `.worktrees/`, `tmp/`, and
+        `collatz/tmp/`. Clean contribution branches may be pushed.
+        The guard checks each tip's tree, not its history.
+        In a linked worktree the hook lands in the
         clone's shared common git directory, guarding every checkout.
         Re-running is idempotent: the installer overwrites only its
         own hook and refuses to clobber a pre-push hook it did not
@@ -386,7 +388,7 @@ def _resolve_math_root(path: Optional[str]) -> pathlib.Path:
     """Resolve the math root from ``--path`` or the cwd default.
 
     An explicit ``path`` must name an existing directory; the default
-    is ``math/`` under the current working directory.
+    is ``collatz/`` under the current working directory.
 
     Raises:
         NotADirectoryError: If the resolved root does not exist.

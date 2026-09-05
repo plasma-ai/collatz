@@ -8,24 +8,20 @@ import pathlib
 import pytest
 
 from tools.core.ledger import write_ledger
-from tools.core.reflint import _lint_ladder, lint_references
+from tools.core.reflint import lint_references
 
 from .._helpers import write_claim, write_page
 
 __all__ = [
     'test_clean_repository_lints_clean_with_skip_notes',
     'test_machine_local_references_are_findings_in_tracked_files',
-    'test_machine_local_sweep_exempts_estates_but_sweeps_helm',
+    'test_machine_local_sweep_exempts_estates_but_sweeps_manual',
     'test_depends_on_ids_must_name_existing_claims',
     'test_broken_and_absolute_references_are_findings',
     'test_code_blocks_and_external_targets_never_count',
     'test_dangling_wikilinks_are_findings',
     'test_wikilink_code_and_placeholder_targets_never_count',
     'test_generated_ledger_must_regenerate_to_an_empty_diff',
-    'test_ladder_entry_status_must_match_its_rung',
-    'test_duplicate_ladder_slugs_across_rungs_are_findings',
-    'test_nested_ladders_under_lead_and_route_entries_are_findings',
-    'test_live_corpus_ladder_lints_clean',
     'test_lean_manifest_and_tier_two_claims_name_each_other',
     'test_manifest_kernel_dependencies_must_be_disclosed',
     'test_manifest_surface_joins_coherently_with_claim_status',
@@ -40,18 +36,18 @@ def repo(tmp_path: pathlib.Path) -> pathlib.Path:
         tmp_path / 'wiki' / 'anatomy.md',
         '# anatomy',
         '',
-        'Claims live in [math](../math/lemmas.md).',
+        'Claims live in [math](../collatz/lemmas.md).',
     )
-    write_claim(tmp_path / 'math', 'wall', 1, 'first')
+    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     write_page(
-        tmp_path / 'math' / 'wall' / 'L1_first' / '_proof.md',
+        tmp_path / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_proof.md',
         '# proof',
         '',
-        'The law is [anatomy](../../../wiki/anatomy.md); see the',
-        '[statement](_index.md) and the [ledger](../../lemmas.md).',
+        'The law is [anatomy](../../../../wiki/anatomy.md); see the',
+        '[statement](_index.md) and the [ledger](../../../lemmas.md).',
     )
     # generate the current ledger
-    write_ledger(tmp_path / 'math')
+    write_ledger(tmp_path / 'collatz')
     return tmp_path
 
 
@@ -91,7 +87,7 @@ def test_broken_and_absolute_references_are_findings(repo: pathlib.Path) -> None
         'See [missing](no_such_page.md) for nothing.',
         '',
         'See [absolute](/etc/hosts) for leakage.',
-        'See [anchored](../math/nope.md#section) for anchors.',
+        'See [anchored](../collatz/nope.md#section) for anchors.',
     )
     report = lint_references(repo)
     assert report.clean is False
@@ -101,7 +97,8 @@ def test_broken_and_absolute_references_are_findings(repo: pathlib.Path) -> None
     assert "wiki/method.md:3: broken reference 'no_such_page.md'" in report.issues
     assert "wiki/method.md:5: absolute path reference '/etc/hosts'" in report.issues
     assert (
-        "wiki/method.md:6: broken reference '../math/nope.md#section'" in report.issues
+        "wiki/method.md:6: broken reference '../collatz/nope.md#section'"
+        in report.issues
     )
 
 
@@ -176,11 +173,12 @@ def test_wikilink_code_and_placeholder_targets_never_count(
         repo / 'wiki' / 'examples.md',
         '# examples',
         '',
-        'A door row names [[math/…/L9_missing/_index]] by placeholder,',
+        'A door row names [[collatz/…/L9_missing/_index]] by placeholder,',
         'and a recipe names [[<area>/<claim>/_index]] by slot.',
         '',
         '```markdown',
         'A fenced [[broken_in_fence]] link.',
+        'A fenced [[bracketed_in_fence|a clause [d2] beyond the bracket]] link.',
         '```',
         '',
         '  ```',
@@ -192,9 +190,39 @@ def test_wikilink_code_and_placeholder_targets_never_count(
         '````',
         '',
         'An inline `[[broken_in_span]]` link.',
+        'An inline `[[bracketed_in_span|the group Z[1/6]]]` link.',
     )
     report = lint_references(repo)
     assert report.issues == ()
+
+
+@pytest.mark.parametrize('separator', ['|', r'\|'])
+@pytest.mark.parametrize(
+    'label',
+    [
+        "L521's clause [d2] prices the bound",
+        'the affine group Z[1/6] over\na second line',
+        'the first difference lies in [1, 17/8]',
+    ],
+)
+def test_wikilinks_with_bracketed_and_wrapped_labels(
+    repo: pathlib.Path, separator: str, label: str
+) -> None:
+    """Mathematical brackets in labels never hide a missing link target."""
+    write_page(
+        repo / 'wiki' / 'bracketed.md',
+        '# Bracketed labels',
+        '',
+        f'[[anatomy#tiers{separator}{label}]] and '
+        f'[[missing{separator}{label}]] then [[another_missing|a final link]].',
+    )
+    report = lint_references(repo)
+    missing_line = 3 + label.count('\n')
+    last_line = 3 + 2 * label.count('\n')
+    assert report.issues == (
+        f"wiki/bracketed.md:{missing_line}: dangling wikilink 'missing'",
+        f"wiki/bracketed.md:{last_line}: dangling wikilink 'another_missing'",
+    )
 
 
 def test_generated_ledger_must_regenerate_to_an_empty_diff(
@@ -202,121 +230,37 @@ def test_generated_ledger_must_regenerate_to_an_empty_diff(
 ) -> None:
     """Test that a missing or stale ledger is a finding until regenerated."""
     # a stale ledger (corpus grew after generation) is a finding
-    write_claim(repo / 'math', 'wall', 2, 'second')
+    write_claim(repo / 'collatz', 'wall', 2, 'second')
     report = lint_references(repo)
     assert any('stale generated ledger' in issue for issue in report.issues)
     # a missing ledger is a finding too
-    (repo / 'math' / 'lemmas.md').unlink()
+    (repo / 'collatz' / 'lemmas.md').unlink()
     report = lint_references(repo)
     assert any('missing generated ledger' in issue for issue in report.issues)
     # regeneration clears both
-    write_ledger(repo / 'math')
+    write_ledger(repo / 'collatz')
     report = lint_references(repo)
     assert report.clean is True, report.issues
     # a malformed claim surfaces as findings instead of a crash
-    write_claim(repo / 'math', 'wall', 3, 'broken', status='wrong')
+    write_claim(repo / 'collatz', 'wall', 3, 'broken', status='wrong')
     report = lint_references(repo)
     assert any(
-        "math/wall/L3_broken/_index.md: invalid status 'wrong'" in issue
+        "collatz/theory/wall/L3_broken/_index.md: invalid status 'wrong'" in issue
         for issue in report.issues
     ), report.issues
 
 
-@pytest.mark.parametrize(
-    ('rung', 'status', 'issue'),
-    [
-        # lead and route entries carry exactly open or dead
-        ('leads', 'open', None),
-        ('leads', 'dead', None),
-        ('leads', 'dormant', "invalid status 'dormant' (expected open | dead)"),
-        ('routes', 'open', None),
-        ('routes', 'walled', "invalid status 'walled' (expected open | dead)"),
-        # door entries carry exactly open, walled, or dormant
-        ('doors', 'open', None),
-        ('doors', 'walled', None),
-        ('doors', 'dormant', None),
-        ('doors', 'dead', "invalid status 'dead' (expected open | walled | dormant)"),
-        # every entry carries the status key at all
-        ('leads', None, 'missing status (expected open | dead)'),
-        ('doors', None, 'missing status (expected open | walled | dormant)'),
-    ],
-)
-def test_ladder_entry_status_must_match_its_rung(
-    repo: pathlib.Path,
-    rung: str,
-    status: str | None,
-    issue: str | None,
-) -> None:
-    """Test that ladder entries carry their rung's exact status vocabulary."""
-    # file one entry on the rung under the claim
-    claim = repo / 'math' / 'wall' / 'L1_first'
-    write_entry(claim, rung, 'idea', status)
-    # legal statuses lint clean; illegal or missing ones name the entry
-    report = lint_references(repo)
-    if issue is None:
-        assert report.clean is True, report.issues
-    else:
-        where = f'math/wall/L1_first/{rung}/idea/_index.md:1'
-        assert report.issues == (f'{where}: {issue}',)
-
-
-def test_duplicate_ladder_slugs_across_rungs_are_findings(
-    repo: pathlib.Path,
-) -> None:
-    """Test that one slug on two rungs of one ladder is a finding."""
-    # the same slug on two rungs of one claim, and once on a second claim
-    claim = repo / 'math' / 'wall' / 'L1_first'
-    write_entry(claim, 'leads', 'shared_idea', 'open')
-    write_entry(claim, 'routes', 'shared_idea', 'open')
-    write_entry(claim, 'doors', 'lone_idea', 'dormant')
-    other = write_claim(repo / 'math', 'wall', 2, 'second')
-    write_entry(other, 'doors', 'shared_idea', 'open')
-    write_ledger(repo / 'math')
-    # the collision is one finding on the later rung, naming the earlier;
-    # the same slug on another claim's ladder never counts
-    report = lint_references(repo)
-    assert report.issues == (
-        'math/wall/L1_first/routes/shared_idea/_index.md:1: duplicate ladder'
-        " slug 'shared_idea' (also under math/wall/L1_first/leads/)",
+def test_research_has_no_required_ladder_taxonomy(repo: pathlib.Path) -> None:
+    """Research accepts free-form pages and optional legacy topic folders."""
+    research = repo / 'collatz' / 'research' / 'wall' / 'question_l1'
+    write_page(
+        research / 'notes.md', '# An unfinished approach', '', 'A useful question.'
     )
-
-
-def test_nested_ladders_under_lead_and_route_entries_are_findings(
-    repo: pathlib.Path,
-) -> None:
-    """Test that doors alone carry nested ladders; lead and route nests flag."""
-    # a door's own leads/ and routes/ are legal (the claim shape again),
-    # the rung folder's tool-owned card is exempt, and an entry's
-    # evidence/ subtree is never descended into
-    claim = repo / 'math' / 'wall' / 'L1_first'
-    write_entry(claim, 'doors', 'gap_door', 'open')
-    door = claim / 'doors' / 'gap_door'
-    write_entry(door, 'leads', 'door_lead', 'open')
-    write_entry(door, 'routes', 'door_route', 'dead')
-    write_page(claim / 'doors' / '_index.md', '---', 'name: doors', '---')
-    write_entry(door / 'evidence', 'leads', 'raw_decoy', 'bogus')
+    write_entry(research, 'leads', 'idea', None)
+    write_entry(research, 'routes', 'idea', 'exploratory')
+    write_entry(research / 'leads' / 'idea', 'routes', 'subquestion', None)
     report = lint_references(repo)
-    assert report.clean is True, report.issues
-    # a routes/ folder nested under a lead entry is a finding
-    write_entry(claim, 'leads', 'seed_idea', 'open')
-    write_entry(claim / 'leads' / 'seed_idea', 'routes', 'sub_idea', 'open')
-    report = lint_references(repo)
-    assert report.issues == (
-        'math/wall/L1_first/leads/seed_idea/routes: nested routes/ inside a'
-        ' leads entry (lead and route entries never carry their own ladders)',
-    )
-
-
-def test_live_corpus_ladder_lints_clean() -> None:
-    """Test that the live corpus passes the ladder leg with zero findings."""
-    # locate the live repository above this suite (absent when the
-    # package is exercised outside the corpus checkout)
-    root = pathlib.Path(__file__).resolve().parents[3]
-    if not (root / 'math').is_dir():
-        pytest.skip('no live math corpus above the suite')
-    # the leg holds the corpus's 100%-clean ladder at zero findings
-    issues = _lint_ladder(root)
-    assert issues == [], issues
+    assert report.clean, report.issues
 
 
 def test_lean_manifest_and_tier_two_claims_name_each_other(
@@ -324,13 +268,13 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
 ) -> None:
     """Test the two-way check between tier-2 claims and the lean manifest."""
     # promote the claim to tier 2 and stand up a lean corpus
-    claim_index = repo / 'math' / 'wall' / 'L1_first' / '_index.md'
+    claim_index = repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_index.md'
     content = claim_index.read_text(encoding='utf-8')
     content = content.replace(
         'status: open', 'status: proved\ntier: 2\nlean: Collatz.L1.claim'
     )
     claim_index.write_text(content, encoding='utf-8')
-    write_ledger(repo / 'math')
+    write_ledger(repo / 'collatz')
     (repo / 'lean').mkdir()
     # a lean corpus without its manifest is a finding
     report = lint_references(repo)
@@ -403,17 +347,25 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
     """Test that manifest-recorded kernel dependencies appear in depends_on."""
     # two proved claims (plus a third for over-disclosure); L2's kernel
     # proof consumes L1 per the manifest
-    write_claim(tmp_path / 'math', 'wall', 3, 'third')
+    write_claim(tmp_path / 'collatz', 'wall', 3, 'third')
     write_claim(
-        tmp_path / 'math', 'wall', 1, 'first',
-        status='proved', lean='Collatz.L1.claim',
+        tmp_path / 'collatz',
+        'wall',
+        1,
+        'first',
+        status='proved',
+        lean='Collatz.L1.claim',
     )
     write_claim(
-        tmp_path / 'math', 'wall', 2, 'second',
-        status='proved', lean='Collatz.L2.claim',
+        tmp_path / 'collatz',
+        'wall',
+        2,
+        'second',
+        status='proved',
+        lean='Collatz.L2.claim',
         depends_on=page_deps or None,
     )
-    write_ledger(tmp_path / 'math')
+    write_ledger(tmp_path / 'collatz')
     # the manifest records both surfaces and L2's kernel dependencies
     (tmp_path / 'lean').mkdir()
     (tmp_path / 'lean' / 'Manifest.json').write_text(
@@ -523,8 +475,8 @@ def test_manifest_surface_joins_coherently_with_claim_status(
 ) -> None:
     """Test that surfaced claims must exist, pin, and match their status."""
     # build one claim, its current ledger, and the declared manifest surface
-    write_claim(tmp_path / 'math', 'wall', 1, 'first', status=status, lean=lean)
-    write_ledger(tmp_path / 'math')
+    write_claim(tmp_path / 'collatz', 'wall', 1, 'first', status=status, lean=lean)
+    write_ledger(tmp_path / 'collatz')
     (tmp_path / 'lean').mkdir()
     names = [f'Collatz.L1.{leaf}' for leaf in declared]
     (tmp_path / 'lean' / 'Manifest.json').write_text(
@@ -553,7 +505,10 @@ def _init_git(root: pathlib.Path) -> None:
         ('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'seed'),
     ):
         subprocess.run(
-            ['git', *args], cwd=root, check=True, capture_output=True,
+            ['git', *args],
+            cwd=root,
+            check=True,
+            capture_output=True,
             env={**__import__('os').environ, **env},
         )
 
@@ -568,14 +523,14 @@ def test_machine_local_references_are_findings_in_tracked_files(
     node = '.frac' + 'tal/main.collatz.g0/memory/state.md'
     temp = '/priv' + 'ate/tmp/scratch.json'
     write_page(
-        repo / 'math' / 'wall' / 'L1_first' / 'notes.md',
+        repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'notes.md',
         '# notes',
         '',
         f'The driver ran from `{home}` reading {node}',
         f'with scratch at {temp}.',
     )
     # unmasked: a code fence hides nothing from this sweep
-    (repo / 'math' / 'wall' / 'L1_first' / 'driver.py').write_text(
+    (repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'driver.py').write_text(
         f'WT = "{home}"\n', encoding='utf-8'
     )
     # generic harness mentions never count: no dotted node path, no finding
@@ -595,20 +550,47 @@ def test_machine_local_references_are_findings_in_tracked_files(
     assert not any('harness.md' in f for f in findings)
 
 
-def test_machine_local_sweep_exempts_estates_but_sweeps_helm(
+def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
+    """New destinations are checked while ignored scratch and deletions are not."""
+    _init_git(repo)
+    original = repo / 'wiki' / 'anatomy.md'
+    moved = repo / 'wiki' / 'conventions.md'
+    original.rename(moved)
+    local = '/Use' + 'rs/someone/project'
+    write_page(repo / 'scripts' / 'new.md', '# Helper', '', f'Read `{local}`.')
+    write_page(
+        repo / 'fractal' / 'manual' / 'guide.md', '# Guide', '', 'See [[absent]].'
+    )
+    (repo / '.gitignore').write_text('tmp/\ncollatz/tmp/\n', encoding='utf-8')
+    write_page(repo / 'tmp' / 'notes.md', '# Scratch', '', '[bad](absent.md)', local)
+    report = lint_references(repo)
+    assert any('scripts/new.md:3: machine-local home path' in i for i in report.issues)
+    assert any(
+        'fractal/manual/guide.md:3: dangling wikilink' in i for i in report.issues
+    )
+    assert any(
+        'broken reference' in i and 'wiki/anatomy.md' in i for i in report.issues
+    )
+    assert not any('tmp/notes.md' in i for i in report.issues)
+
+
+def test_machine_local_sweep_exempts_estates_but_sweeps_manual(
     repo: pathlib.Path,
 ) -> None:
-    """Test that estate trees are exempt, with the note said, and helm/ is not."""
+    """Test that estate trees are exempt, with the note said, and the manual is not."""
     node = '.frac' + 'tal/main.collatz.g1/memory/state.md'
     write_page(
-        repo / 'helm' / 'chart.md', '# chart', '', f'The estate rides {node}.'
+        repo / 'fractal' / 'manual' / 'operation.md',
+        '# chart',
+        '',
+        f'The estate rides {node}.',
     )
     estate = repo / '.fractal' / 'main.collatz' / 'NODE.md'
     estate.parent.mkdir(parents=True)
     estate.write_text(f'seed at {node}\n', encoding='utf-8')
     _init_git(repo)
     report = lint_references(repo)
-    assert any('chart.md:3' in i and 'cross-world' in i for i in report.issues)
+    assert any('operation.md:3' in i and 'cross-world' in i for i in report.issues)
     assert not any('NODE.md' in i for i in report.issues)
     assert any('machine-local sweep exempts' in n for n in report.notes)
 
@@ -617,11 +599,11 @@ def test_machine_local_sweep_exempts_package_skill_mirrors_but_sweeps_steps(
     repo: pathlib.Path,
 ) -> None:
     """Test that mirrored package skills are exempt and template steps are swept."""
-    worktree = '.work' + 'trees/<branch>'
-    mirror = repo / 'nodes' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
+    worktree = '.work' + 'trees/main.candidate'
+    mirror = repo / 'fractal' / 'nodes' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
     mirror.parent.mkdir(parents=True)
     mirror.write_text(f'cd <child worktree>  # {worktree}\n', encoding='utf-8')
-    step = repo / 'nodes' / 'scout' / 'steps' / '00-PREPARE.md'
+    step = repo / 'fractal' / 'nodes' / 'scout' / 'steps' / '00-PREPARE.md'
     step.parent.mkdir(parents=True)
     step.write_text(f'read the sibling at {worktree}\n', encoding='utf-8')
     _init_git(repo)
@@ -631,15 +613,26 @@ def test_machine_local_sweep_exempts_package_skill_mirrors_but_sweeps_steps(
     assert any('package-skill mirrors' in n for n in report.notes)
 
 
+def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) -> None:
+    """Bare runtime roots and parameterized paths do not name a prior run."""
+    write_page(
+        repo / 'fractal' / 'manual' / 'runtime.md',
+        '# Runtime paths',
+        '',
+        'The runtime roots are `.fractal/` and `.worktrees/`.',
+        'A recipe can use `.worktrees/<branch>`.',
+    )
+    _init_git(repo)
+    report = lint_references(repo)
+    assert report.clean, report.issues
+
+
 def test_depends_on_ids_must_name_existing_claims(repo: pathlib.Path) -> None:
     """Test that a depends_on edge naming no existing claim is a finding."""
-    write_claim(
-        repo / 'math', 'wall', 2, 'second', depends_on=['L1', 'L999']
-    )
-    write_ledger(repo / 'math')
+    write_claim(repo / 'collatz', 'wall', 2, 'second', depends_on=['L1', 'L999'])
+    write_ledger(repo / 'collatz')
     report = lint_references(repo)
     assert any(
-        'depends_on names no existing claim (L999)' in issue
-        for issue in report.issues
+        'depends_on names no existing claim (L999)' in issue for issue in report.issues
     ), report.issues
     assert not any('(L1)' in issue for issue in report.issues)

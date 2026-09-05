@@ -5,6 +5,8 @@ from __future__ import annotations
 import pathlib
 from typing import Optional
 
+from tools.constants import AREAS
+
 __all__ = [
     'write_claim',
     'write_page',
@@ -32,7 +34,12 @@ def write_claim(
     """
     # build the claim folder
     name = f'L{folder_id if folder_id is not None else claim_id}_{slug}'
-    folder = math_root / area / name
+    home = (
+        math_root / 'theory'
+        if math_root.name == 'collatz' and area in AREAS
+        else math_root
+    )
+    folder = home / area / name
     folder.mkdir(parents=True)
     # render the frontmatter (statement as a block scalar)
     lines = ['---', f'id: L{claim_id}', 'statement: |']

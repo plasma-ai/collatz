@@ -1,6 +1,6 @@
 """Implements the claim ledger generator.
 
-``math/lemmas.md`` is a generated view: one row per claim, read from
+``collatz/lemmas.md`` is a generated view: one row per claim, read from
 each claim folder's ``_index.md`` frontmatter. Sources are
 hand-written, views are generated, and the gate is
 regenerate-and-diff-empty -- so generation preserves the existing
@@ -24,6 +24,7 @@ from tools.constants import (
     LEDGER_FILE,
     STANDINGS,
     STATUSES,
+    THEORY_DIR,
     TIERS,
 )
 from tools.typing import PathLike
@@ -65,7 +66,7 @@ class Claim:
     id: int
     # claim folder name (L<id>_<slug>)
     name: str
-    # area folder directly under the math root
+    # area folder directly under theory/
     area: str
     # exact statement prose, folded to one line
     statement: str
@@ -84,11 +85,12 @@ class Claim:
 
 
 def scan_claims(root: PathLike) -> list[Claim]:
-    """Scan the math tree for claim folders and read their frontmatter.
+    """Scan the corpus's theory tree for claim folders and read frontmatter.
 
     A claim folder is any directory named ``L<id>_<slug>`` holding an
-    ``_index.md``; ``evidence/`` and ``library/`` subtrees and dot
-    directories are never descended into. Claims live at claim homes
+    ``_index.md`` under ``theory/``; ``evidence/`` subtrees and dot
+    directories are never descended into. Library and research pages never
+    mint claims, even when a folder resembles a claim. Claims live at claim homes
     only: a claim-shaped directory under a ladder folder (``leads/``,
     ``routes/``, ``doors/``) or inside another claim aggregates as an
     issue, never a row. Problems aggregate before raising, so one pass
@@ -111,7 +113,7 @@ def scan_claims(root: PathLike) -> list[Claim]:
     pattern = re.compile(CLAIM_DIR_PATTERN)
     claims = []
     issues = []
-    for dirpath, dirnames, _ in os.walk(root):
+    for dirpath, dirnames, _ in os.walk(root / THEORY_DIR):
         dirnames[:] = sorted(
             name
             for name in dirnames
@@ -309,8 +311,8 @@ def _read_claim(
         problems.append(f'{where}: tier 2 requires a lean declaration')
     depends_value = format.read_frontmatter_field(frontmatter, 'depends_on')
     depends_on = tuple(re.findall(r'L\d+', depends_value or ''))
-    # derive the area from the top-level folder under the math root
-    area = relative.split('/', 1)[0]
+    # theory is the first component; the area is its direct child
+    area = relative.split('/')[1]
     if problems:
         return None, problems
     # return the assembled claim

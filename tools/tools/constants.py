@@ -15,19 +15,17 @@ STATUSES = ('open', 'proved', 'refuted')
 STANDINGS = ('stale',)
 #: scrutiny tiers a claim can survive
 TIERS = (0, 1, 2)
-#: approach-ladder rung folders under a claim, in rung order
+#: legacy approach folder names, forbidden as claim homes in theory
 LADDER_DIRS = ('leads', 'routes', 'doors')
-#: ladder entry statuses by rung folder (anatomy's exact vocabularies)
-LADDER_STATUSES = {
-    'leads': ('open', 'dead'),
-    'routes': ('open', 'dead'),
-    'doors': ('open', 'walled', 'dormant'),
-}
 
 #: generated claim ledger filename, at the math root
 LEDGER_FILE = 'lemmas.md'
 #: math wiki root directory name, at the repository root
-MATH_DIR = 'math'
+MATH_DIR = 'collatz'
+#: precise claims live in this child of the mathematics wiki
+THEORY_DIR = 'theory'
+#: wiki roots, including the optional Fractal reference manual
+WIKI_ROOTS = (MATH_DIR, 'wiki', 'fractal/manual')
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
 #: claim index filename inside every claim folder

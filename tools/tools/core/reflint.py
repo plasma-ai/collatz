@@ -2,17 +2,15 @@
 
 Six surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
-links that cross the ``math/`` and ``wiki/`` roots), every wikilink
+links that cross the ``collatz/`` and ``wiki/`` roots), every wikilink
 under the three wiki roots resolves to a page or asset, generated files
-regenerate to an empty diff, the approach-ladder entries under
-``math/`` obey the door law (per-rung status vocabulary, one slug per
-ladder, no nested ladders under lead or route entries), -- when
+regenerate to an empty diff, and -- when
 ``lean/`` exists -- the claim surface and ``lean/Manifest.json`` join
 coherently: tier-2 claims name manifest declarations, manifest
 claim-surface declarations belong to pinned claims whose status matches
 what was declared, and every kernel dependency the manifest records for
 a claim is disclosed in that claim's ``depends_on`` frontmatter, and
-every tracked text file is free of machine-local references (absolute
+every non-ignored working-tree text file is free of machine-local references (absolute
 home paths, the private temp root, cross-world node estate paths) —
 the convention-8 sweep, unmasked and repository-wide.
 Findings are ``path:line: message`` diagnostics; advisory notes (a
@@ -24,22 +22,18 @@ from __future__ import annotations
 
 import dataclasses
 import json
-import os
 import pathlib
 import re
-from typing import Optional
-
-from wiki.core import format
 
 import tools.core.ledger
 from tools.constants import (
     CLAIM_INDEX,
-    LADDER_DIRS,
-    LADDER_STATUSES,
     LEAN_MANIFEST,
     LEDGER_FILE,
     MATH_DIR,
+    WIKI_ROOTS,
 )
+from tools.core.files import repository_files
 from tools.typing import PathLike
 
 __all__ = [
@@ -47,17 +41,14 @@ __all__ = [
     'lint_references',
 ]
 
-#: directories never descended into during the markdown walk
-_SKIP_DIRS = ('node_modules',)
-
 #: wiki root directories scanned for wikilinks, at the repository root
-_WIKI_ROOTS = (MATH_DIR, 'wiki', 'helm')
+_WIKI_ROOTS = WIKI_ROOTS
 
 #: inline markdown link (or image), capturing the target
 _LINK_PATTERN = re.compile(r'!?\[[^\]]*\]\(([^()\s]+)(?:\s+"[^"]*")?\)')
 
-#: wikilink (plain or labeled), capturing the target
-_WIKILINK_PATTERN = re.compile(r'\[\[([^\]]+)\]\]')
+#: Capture the target separately: labels can contain single brackets and wrap.
+_WIKILINK_PATTERN = re.compile(r'\[\[([^\]|]+)(?:\|.*?)?\]\]', re.DOTALL)
 
 #: URL schemes that mark a link as external
 _SCHEME_PATTERN = re.compile(r'^[a-z][a-z0-9+.-]*:')
@@ -84,23 +75,21 @@ class LintReport:
 def lint_references(root: PathLike) -> LintReport:
     """Lint every reference surface of the repository at ``root``.
 
-    Walks all tracked-tree markdown for relative path references that
+    Walks all non-ignored working-tree markdown for relative path references that
     fail to resolve, resolves every wikilink under the wiki roots,
-    regenerates the ledger against ``math/`` to verify an empty diff,
-    checks the approach-ladder entries under ``math/`` against the
-    door law, and cross-checks the claim surface against
+    regenerates the ledger against ``collatz/`` to verify an empty diff,
+    and cross-checks the claim surface against
     ``lean/Manifest.json`` in both directions -- skipping that check
     with a note while ``lean/`` is absent.
     """
     # normalize the root
     root = pathlib.Path(root).expanduser().resolve()
-    # sweep the five reference surfaces
+    # sweep the reference surfaces
     issues = []
     notes = []
     issues.extend(_lint_markdown_links(root))
     issues.extend(_lint_wikilinks(root))
     issues.extend(_lint_generated(root))
-    issues.extend(_lint_ladder(root))
     issues.extend(_lint_depends_on(root))
     manifest_issues, manifest_notes = _lint_lean_manifest(root)
     issues.extend(manifest_issues)
@@ -164,18 +153,19 @@ def _lint_wikilinks(root: pathlib.Path) -> list[str]:
     """
     # walk every markdown file under the wiki roots present
     issues = []
+    markdown = _markdown_files(root)
     for wiki_root in (root / name for name in _WIKI_ROOTS):
         if not wiki_root.is_dir():
             continue
-        for path in sorted(wiki_root.rglob('*.md')):
+        for path in (path for path in markdown if path.is_relative_to(wiki_root)):
             relative = path.relative_to(root).as_posix()
             # scan the masked page whole -- labels wrap across lines
             masked = _mask_code(path.read_text(encoding='utf-8'))
             for match in _WIKILINK_PATTERN.finditer(masked):
                 number = masked.count('\n', 0, match.start()) + 1
-                # table cells escape the label pipe as \| -- split on
-                # both forms and drop the escape's backslash
-                target = match.group(1).split('|')[0].split('#')[0]
+                # Table cells may escape the label pipe as \|; discard
+                # that escape along with any fragment before resolving.
+                target = match.group(1).split('#')[0]
                 target = target.rstrip('\\').strip()
                 # skip empty targets and placeholder doc examples
                 if not target or '…' in target or '<' in target:
@@ -198,7 +188,7 @@ def _lint_wikilinks(root: pathlib.Path) -> list[str]:
 def _lint_generated(root: pathlib.Path) -> list[str]:
     """Check that generated files regenerate to an empty diff.
 
-    The one generated view is the claim ledger: when a ``math/`` tree
+    The one generated view is the claim ledger: when a ``collatz/`` tree
     exists, its ``lemmas.md`` must exist and match regeneration
     byte-for-byte; claim-frontmatter problems surface here as
     per-file findings.
@@ -220,93 +210,6 @@ def _lint_generated(root: pathlib.Path) -> list[str]:
     if ledger.read_text(encoding='utf-8') != content:
         return [f'{where}:1: stale generated ledger (run `tools ledger`)']
     return []
-
-
-def _lint_ladder(root: pathlib.Path) -> list[str]:
-    """Check the approach-ladder entries under ``math/`` against the door law.
-
-    Every entry directory under a ``leads/``, ``routes/``, or
-    ``doors/`` folder carries ``status:`` in its ``_index.md``
-    frontmatter, drawn from the rung's exact vocabulary (leads and
-    routes: open | dead; doors: open | walled | dormant); one slug
-    never sits on two rungs of the same ladder; and lead and route
-    entries never carry nested ``leads/`` or ``routes/`` of their own
-    (a door, sharing the claim shape, may). The rung folders' own
-    tool-owned ``_index.md`` cards are exempt, and ``evidence/`` and
-    ``library/`` subtrees are never descended into.
-    """
-    # a repository without a math tree has no ladder to lint
-    math_root = root / MATH_DIR
-    if not math_root.is_dir():
-        return []
-    # walk the tree for rung folders, pruning non-ladder subtrees
-    issues = []
-    rungs: dict[tuple[str, str], str] = {}
-    for dirpath, dirnames, _ in os.walk(math_root):
-        dirnames[:] = sorted(
-            name
-            for name in dirnames
-            if not name.startswith('.') and name not in ('evidence', 'library')
-        )
-        folder = pathlib.Path(dirpath)
-        rung = folder.name
-        if rung not in LADDER_DIRS:
-            continue
-        relative = folder.relative_to(root).as_posix()
-        # a leads/ or routes/ folder nested inside a lead or route entry
-        if rung != 'doors':
-            enclosing = next(
-                (
-                    part
-                    for part in reversed(relative.split('/')[:-1])
-                    if part in LADDER_DIRS
-                ),
-                None,
-            )
-            if enclosing is not None and enclosing != 'doors':
-                issues.append(
-                    f'{relative}: nested {rung}/ inside a {enclosing} entry'
-                    f' (lead and route entries never carry their own ladders)'
-                )
-        # check each entry's status against the rung's vocabulary
-        home = relative.rsplit('/', 1)[0]
-        options = ' | '.join(LADDER_STATUSES[rung])
-        for slug in dirnames:
-            where = f'{relative}/{slug}/{CLAIM_INDEX}'
-            status = _entry_status(folder / slug / CLAIM_INDEX)
-            if status is None:
-                issues.append(f'{where}:1: missing status (expected {options})')
-            elif status not in LADDER_STATUSES[rung]:
-                issues.append(
-                    f'{where}:1: invalid status {status!r} (expected {options})'
-                )
-            # one slug never sits on two rungs of the same ladder
-            first = rungs.setdefault((home, slug), rung)
-            if first != rung:
-                issues.append(
-                    f'{where}:1: duplicate ladder slug {slug!r}'
-                    f' (also under {home}/{first}/)'
-                )
-    # return the findings
-    return issues
-
-
-def _entry_status(index: pathlib.Path) -> Optional[str]:
-    """Read one ladder entry's ``status:`` frontmatter value.
-
-    A missing index, missing frontmatter, or missing key all read as
-    ``None`` -- the caller flags each as one missing-status finding.
-    """
-    # an entry without its index has no status at all
-    if not index.is_file():
-        return None
-    # read the status key from the frontmatter block
-    frontmatter, _ = format.extract_frontmatter(
-        index.read_text(encoding='utf-8').split('\n')
-    )
-    if not frontmatter:
-        return None
-    return format.read_frontmatter_field(frontmatter, 'status')
 
 
 def _lint_depends_on(root: pathlib.Path) -> list[str]:
@@ -426,7 +329,7 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
         ):
             issues.append(
                 f'{where}: lean declaration {claim.lean!r} does not name one'
-                f' of the claim\'s own declarations in {LEAN_MANIFEST}'
+                f" of the claim's own declarations in {LEAN_MANIFEST}"
             )
         # the statement declaration anchors every surfaced claim
         if 'statement' not in leaves:
@@ -437,8 +340,7 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
         # status coherence: the declared surface matches the claim lifecycle
         if 'claim' in leaves and 'refutation' in leaves:
             issues.append(
-                f'{LEAN_MANIFEST}:1: L{claim_id} declares both claim and'
-                f' refutation'
+                f'{LEAN_MANIFEST}:1: L{claim_id} declares both claim and refutation'
             )
         if 'refutation' in leaves and claim.status != 'refuted':
             issues.append(
@@ -452,8 +354,7 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
             )
         if claim.status == 'proved' and 'claim' not in leaves:
             issues.append(
-                f'{where}: status proved but no claim declaration in'
-                f' {LEAN_MANIFEST}'
+                f'{where}: status proved but no claim declaration in {LEAN_MANIFEST}'
             )
         if 'claim' in leaves and claim.status == 'open':
             notes.append(
@@ -486,11 +387,13 @@ _MACHINE_LOCAL_PATTERNS = (
         'cross-world node path',
         re.compile(r'\.fractal[/][A-Za-z0-9_-]+\.[A-Za-z0-9_.-]*'),
     ),
-    ('cross-world worktree path', re.compile(r'\.worktrees[/]')),
+    # Bare runtime roots and placeholder recipes are portable documentation;
+    # a named checkout points at a particular private working tree.
+    ('cross-world worktree path', re.compile(r'\.worktrees[/][A-Za-z0-9_-]+')),
 )
 
 #: tracked path prefixes exempt from the convention-8 sweep: the node
-#: estates themselves (other worlds by definition, pending disposal)
+#: estates themselves (private runtime content on local branches)
 # (prefixes assembled so this module never matches its own sweep)
 _MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/')
 
@@ -498,20 +401,20 @@ _MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/')
 #: node templates mirror byte-for-byte from the fractal seed (fractal's text,
 #: not this repository's -- a template's skills/ deploys wholesale)
 _MACHINE_LOCAL_EXEMPT_RE = re.compile(
-    r'^nodes/[^/]+/skills/(fractal|memory|radio|wiki)/'
+    r'^fractal/nodes/[^/]+/skills/(fractal|memory|radio|wiki)/'
 )
 
 
 def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
-    """Sweep every tracked text file for machine-local references.
+    """Sweep every non-ignored working-tree text file for machine-local references.
 
     Convention 8: committed content never references other worlds — no
     absolute home paths, no private temp root, no cross-world node
     estate paths. The sweep is unmasked (code spans and fences count:
     driver source and run recipes leaked exactly there) and covers ALL
-    tracked text files, read from ``git ls-files``; binary files are
-    sniffed and skipped. Outside a git checkout the sweep is skipped
-    with a note — untracked scratch must never red the gate.
+    tracked and non-ignored untracked files; binary files are sniffed and
+    skipped. Ignored scratch stays outside the sweep. Outside a Git checkout
+    the machine-local sweep is skipped with a note.
     """
     import subprocess
 
@@ -525,13 +428,11 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
         return [], ['not a git checkout; machine-local sweep skipped']
     issues = []
     notes = []
-    for name in sorted(filter(None, listing.stdout.split('\0'))):
+    for path in repository_files(root):
+        name = path.relative_to(root).as_posix()
         if name.startswith(_MACHINE_LOCAL_EXEMPT):
             continue
         if _MACHINE_LOCAL_EXEMPT_RE.match(name):
-            continue
-        path = root / name
-        if not path.is_file():
             continue
         try:
             raw = path.read_bytes()
@@ -544,14 +445,12 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
             for label, pattern in _MACHINE_LOCAL_PATTERNS:
                 match = pattern.search(line)
                 if match:
-                    issues.append(
-                        f'{name}:{number}: {label} {match.group(0)!r}'
-                    )
+                    issues.append(f'{name}:{number}: {label} {match.group(0)!r}')
                     break
     notes.append(
         'machine-local sweep exempts the node estate trees'
-        ' (other worlds by definition, pending disposal)'
-        ' and the package-skill mirrors under nodes/'
+        ' (private runtime state)'
+        ' and the package-skill mirrors under fractal/nodes/'
     )
     return issues, notes
 
@@ -613,32 +512,20 @@ def _manifest_depends(path: pathlib.Path) -> dict[int, tuple[str, ...]]:
         depends = entry.get('depends')
         if not (isinstance(claim_id, str) and re.fullmatch(r'L\d+', claim_id)):
             continue
-        if isinstance(depends, list) and all(
-            isinstance(dep, str) for dep in depends
-        ):
+        if isinstance(depends, list) and all(isinstance(dep, str) for dep in depends):
             result[int(claim_id[1:])] = tuple(depends)
     return result
 
 
 def _markdown_files(root: pathlib.Path) -> list[pathlib.Path]:
-    """Collect the repository's markdown files, skipping non-tree subtrees.
-
-    Dot directories (``.git``, ``.fractal``, ``.worktrees``, ``.wiki``)
-    and the directories in ``_SKIP_DIRS`` are pruned.
-    """
-    # walk the tree, pruning skipped directories
-    result = []
-    for dirpath, dirnames, filenames in os.walk(root):
-        dirnames[:] = sorted(
-            name
-            for name in dirnames
-            if not name.startswith('.') and name not in _SKIP_DIRS
-        )
-        for filename in sorted(filenames):
-            if filename.endswith('.md'):
-                result.append(pathlib.Path(dirpath) / filename)
-    # return the collected files
-    return result
+    """Collect current source markdown, excluding ignored scratch and runtime."""
+    return [
+        path
+        for path in repository_files(root)
+        if path.suffix == '.md'
+        and not any(part.startswith('.') for part in path.relative_to(root).parts)
+        and 'node_modules' not in path.relative_to(root).parts
+    ]
 
 
 def _mask_code(text: str) -> str:

@@ -25,7 +25,7 @@ __all__ = [
 def test_empty_corpus_yields_a_valid_empty_ledger(tmp_path: pathlib.Path) -> None:
     """Test that a claimless math tree generates a header-only ledger."""
     # write the ledger over an empty corpus
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     math_root.mkdir()
     changed = write_ledger(math_root)
     assert changed is True
@@ -41,7 +41,7 @@ def test_empty_corpus_yields_a_valid_empty_ledger(tmp_path: pathlib.Path) -> Non
 def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
     """Test that claims render one row each, sorted by id, cells escaped."""
     # build a corpus across areas, subgroup homes, and tricky statements
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     write_claim(
         math_root,
         'g0_cycles',
@@ -59,7 +59,7 @@ def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
         'charter_reaches_one',
         statement='Line one.\nLine two.',
     )
-    subgroup = math_root / 'g0_cycles' / 'algebraic'
+    subgroup = math_root / 'theory' / 'g0_cycles' / 'algebraic'
     write_claim(subgroup, 'product', 8, 'deep_product', status='refuted', tier=0)
     # generate and split out the table rows
     content = generate_ledger(math_root)
@@ -78,7 +78,10 @@ def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
     assert '| g0_cycles | proved | 2 | `Collatz.L3.claim` |' in rows[1]
     # links point at each claim's index, nested subgroup homes included,
     # and the area still derives from the top-level folder
-    assert '[L1_charter_reaches_one](wall/L1_charter_reaches_one/_index.md)' in rows[0]
+    assert (
+        '[L1_charter_reaches_one](theory/wall/L1_charter_reaches_one/_index.md)'
+        in rows[0]
+    )
     assert 'algebraic/product/L8_deep_product/_index.md' in rows[2]
     assert '| g0_cycles | refuted | 0 |' in rows[2]
 
@@ -97,7 +100,7 @@ def test_standing_marks_the_status_cell(
 ) -> None:
     """Test that a stale standing marks its row while absent stays normal."""
     # build one proved claim with the standing under test
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     write_claim(
         math_root, 'wall', 1, 'marked', status='proved', standing=standing, tier=0
     )
@@ -115,7 +118,7 @@ def test_generation_preserves_existing_frontmatter(tmp_path: pathlib.Path) -> No
     regenerate-and-diff-empty gate flap.
     """
     # write a ledger, then let a "sweep" stamp its frontmatter
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     write_claim(math_root, 'wall', 1, 'first')
     write_ledger(math_root)
     ledger = math_root / 'lemmas.md'
@@ -139,10 +142,11 @@ def test_generation_preserves_existing_frontmatter(tmp_path: pathlib.Path) -> No
 def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> None:
     """Test that claim-shaped folders under ``evidence/`` and ``library/`` are ignored."""
     # build one real claim with decoys in pruned subtrees
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     claim = write_claim(math_root, 'wall', 1, 'real')
     write_claim(claim / 'evidence' / 'util', 'fixtures', 99, 'decoy')
     write_claim(math_root, 'library', 98, 'catalog_decoy')
+    write_claim(math_root / 'research', 'wall', 97, 'research_decoy')
     # only the real claim scans
     claims = scan_claims(math_root)
     ids = [claim.id for claim in claims]
@@ -152,7 +156,7 @@ def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> No
 def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None:
     """Test that claim-shaped folders inside ladders or claims never mint rows."""
     # a legal claim alone scans into one row
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     claim = write_claim(math_root, 'wall', 1, 'real')
     ids = [claim.id for claim in scan_claims(math_root)]
     assert ids == [1]
@@ -160,7 +164,7 @@ def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None
     write_claim(claim, 'leads', 90, 'lead_decoy')
     write_claim(claim, 'routes', 91, 'route_decoy')
     write_claim(claim, 'doors', 92, 'door_decoy')
-    write_claim(math_root / 'wall', 'L1_real', 93, 'nested_decoy')
+    write_claim(math_root / 'theory' / 'wall', 'L1_real', 93, 'nested_decoy')
     # the scan raises loudly, naming every illegal home -- no false rows
     with pytest.raises(ValueError) as error:
         scan_claims(math_root)
@@ -180,7 +184,7 @@ def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None
 def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> None:
     """Test that one scan reports all malformed claims in a single failure."""
     # build a corpus where every claim is broken differently
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     write_claim(math_root, 'wall', 1, 'good')
     write_claim(math_root, 'wall', 2, 'bad_status', status='conjectured')
     write_claim(math_root, 'wall', 3, 'open_with_tier', tier=1)
@@ -188,7 +192,7 @@ def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> No
     write_claim(math_root, 'wall', 5, 'mismatch', folder_id=6)
     write_claim(math_root, 'wall', 8, 'bad_standing', standing='fresh')
     write_claim(math_root, 'g0_cycles', 1, 'duplicate')
-    empty = math_root / 'wall' / 'L7_missing_statement'
+    empty = math_root / 'theory' / 'wall' / 'L7_missing_statement'
     empty.mkdir(parents=True)
     (empty / '_index.md').write_text(
         '---\nid: L7\nstatus: open\n---\n', encoding='utf-8'

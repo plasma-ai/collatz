@@ -24,11 +24,11 @@ primitives instead of restating them:
   sign of `a + b*log2(3)` and certified `log2` enclosures.
 - `tools.core.harness` -- the `Checker` pass/fail protocol and the standard
   `evidence/main.py` argument parser (`--quick`).
-- `tools.core.ledger` -- the generator behind `math/lemmas.md`.
+- `tools.core.ledger` -- the generator behind `collatz/lemmas.md`.
 - `tools.core.reflint` -- the repository reference linter.
 - `tools.core.display_extinction` -- the display-equality extinction gate behind
   `tools display-gate` (rational and registered irrational decimal displays
-  under `math/`).
+  under `collatz/`).
 - `tools.core.hooks` -- the repo-local git hook installer (the pre-push
   backstop).
 
@@ -46,16 +46,17 @@ script.
 
 ## Usage
 
-Regenerate the claim ledger (`math/lemmas.md`, one row per claim) from claim
-`_index.md` frontmatter:
+Regenerate the claim ledger (`collatz/lemmas.md`, one row per claim) from claim
+`_index.md` frontmatter under `collatz/theory/`. Library and research pages
+never mint claim rows; research has no mandatory lead/route/door taxonomy:
 
 ```shell
-tools ledger --path math
-tools ledger --path math --check   # report staleness; exit 1 when stale
+tools ledger --path collatz
+tools ledger --path collatz --check   # report staleness; exit 1 when stale
 ```
 
 The ledger is regenerated explicitly, never as a side effect of a wiki sweep:
-run `tools ledger` after any claim edit and before `wiki update --path math`,
+run `tools ledger` after any claim edit and before `wiki update --path collatz`,
 and let `--check` catch a stale view at the gate.
 
 Lint every reference surface of the repository:
@@ -64,19 +65,19 @@ Lint every reference surface of the repository:
 tools reflint --path .
 ```
 
-The linter checks that every relative markdown path reference resolves
-(including plain cross-root links between `math/` and `wiki/`), that every
-wikilink under the wiki roots (`math/`, `wiki/`, `helm/`) resolves to a page or
-asset, that generated files regenerate to an empty diff, that approach-ladder
-entries under `math/` obey the door law (per-rung status vocabulary, one slug
-per ladder, no nested ladders under lead or route entries), and -- when `lean/`
-is present -- that the claim surface and `lean/Manifest.json` name each other
-exactly: tier-2 claims name manifest declarations, manifest claim-surface
-declarations belong to pinned claims whose status matches what was declared, and
-every kernel dependency the manifest records for a claim is disclosed in that
-claim's `depends_on` frontmatter. While `lean/` is absent the manifest check is
-skipped with a note on stderr. Findings print as `path:line: message`
-diagnostics; the exit code is the contract (0 clean, 1 findings).
+The linter checks tracked and non-ignored untracked working files, including new
+destinations of unstaged moves. Ignored scratch is excluded. Every relative
+markdown path reference must resolve (including plain cross-root links between
+`collatz/` and `wiki/`), that every wikilink under the wiki roots (`collatz/`,
+`wiki/`, `fractal/manual/`) resolves to a page or asset, that generated files
+regenerate to an empty diff, and -- when `lean/` is present -- that the claim
+surface and `lean/Manifest.json` name each other exactly: tier-2 claims name
+manifest declarations, manifest claim-surface declarations belong to pinned
+claims whose status matches what was declared, and every kernel dependency the
+manifest records for a claim is disclosed in that claim's `depends_on`
+frontmatter. While `lean/` is absent the manifest check is skipped with a note
+on stderr. Findings print as `path:line: message` diagnostics; the exit code is
+the contract (0 clean, 1 findings).
 
 Gate the decimal displays of the math tree:
 
@@ -84,7 +85,7 @@ Gate the decimal displays of the math tree:
 tools display-gate --path .
 ```
 
-The gate scans every `.md` and `.py` file under `math/`, reports each parsed
+The gate scans every `.md` and `.py` file under `collatz/`, reports each parsed
 rational display with its original source line and exact direction, and verifies
 the registered repaired and irrational sites; exit 0 means every display is
 honest and every required site remains present and visible to the parser.
@@ -95,12 +96,30 @@ Install the repo-local git hooks (the pre-push backstop):
 tools install-hooks
 ```
 
-The installer writes `.git/hooks/pre-push` to refuse every push, per
-`helm/orders.md` standing order 1 (no node or operator ever pushes this repo).
-In a linked worktree the hook lands in the clone's shared common git directory,
-so one install guards every checkout. Re-running is idempotent: the installer
-overwrites only its own hook and refuses to clobber a pre-push hook it did not
-write.
+The installer writes `.git/hooks/pre-push` to reject pushed tips containing
+runtime records under `.fractal/`, `.worktrees/`, `tmp/`, or `collatz/tmp/`. It
+permits clean main and contribution branches. In a linked worktree the hook
+lands in the clone's shared common Git directory. Re-running is idempotent; the
+installer upgrades its previous blanket-denial hook and refuses to overwrite an
+unrelated hook.
+
+This is a **tip-tree check**, not a history or prose audit. It does not
+recognize run records copied into ordinary documentation, and cannot establish
+that prior commits are suitable for publication. Review contribution branches
+and commit messages before publishing. Local campaign configuration and
+integration procedures belong to the optional
+[Fractal manual](../fractal/manual/_index.md).
+
+`tools gate` checks the current working files without requiring staging. Its
+pre-commit leg includes non-ignored new files as well as tracked files. Lean's
+build and universal audit run with `tools gate --lean`; otherwise they are
+visibly marked skipped.
+
+`tools screen` rehearses a candidate merge using ordinary Git and the corpus
+checks. It checks the entire contribution by default. An integration that
+separately removes runtime paths may explicitly pass `--exclude-prefix`; the
+screen reports the excluded surface, and the caller remains responsible for
+ensuring those paths are actually removed before publication.
 
 Library use from evidence code:
 

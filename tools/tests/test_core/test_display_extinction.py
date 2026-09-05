@@ -96,7 +96,7 @@ def test_emphasis_parenthesised_equals_and_false_prefixes() -> None:
 
 def test_fixture_exclusion_is_path_and_content_pinned() -> None:
     """Test that quoted syntax alone never exempts a display."""
-    owner = 'math/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py'
+    owner = 'collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/main.py'
     for _, display in FIXTURE_VECTORS:
         owned = scan_text(owner, f"'{display}'")
         assert len(owned.hits) == 1
@@ -105,7 +105,7 @@ def test_fixture_exclusion_is_path_and_content_pinned() -> None:
         assert elsewhere.hits[0].fixture is False
         assert elsewhere.hits[0].offending is True
     quoted_defect = scan_text(
-        'math/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py',
+        'collatz/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/main.py',
         "'273/640 = 0.4266'",
     )
     assert quoted_defect.hits[0].fixture is False
@@ -151,7 +151,7 @@ def test_old_form_fixture_tree_fails_with_correct_directions(
     tmp_path: pathlib.Path,
 ) -> None:
     """Test rational and irrational old forms in a real scratch math tree."""
-    math_root = tmp_path / 'math'
+    math_root = tmp_path / 'collatz'
     math_root.mkdir()
     (math_root / 'old.md').write_text(
         '\n'.join(
@@ -181,7 +181,7 @@ def test_old_form_fixture_tree_fails_with_correct_directions(
 
 def test_every_registered_site_deletion_fails(tmp_path: pathlib.Path) -> None:
     """Test every path-pinned rational and irrational deletion."""
-    (tmp_path / 'math').mkdir()
+    (tmp_path / 'collatz').mkdir()
     for site in REPAIRED_SITES:
         path = tmp_path / site.path
         path.parent.mkdir(parents=True, exist_ok=True)

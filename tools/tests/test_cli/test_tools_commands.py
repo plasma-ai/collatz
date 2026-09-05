@@ -8,8 +8,12 @@ import subprocess
 import sys
 
 import pytest
+import typer
+from typer.testing import CliRunner
 
 import tools
+import tools.core.screen
+from tools.cli.cmd.tools import screen
 
 from .._helpers import write_claim, write_page
 from .conftest import run_git, run_tools
@@ -20,7 +24,10 @@ __all__ = [
     'test_ledger_command_fails_cleanly_off_a_math_root',
     'test_reflint_command_reports_findings_with_exit_codes',
     'test_display_gate_command_reports_every_hit_and_passes_live_tree',
+    'test_screen_exclusions_are_optional_and_repeatable',
     'test_install_hooks_plants_the_pre_push_backstop',
+    'test_install_hooks_upgrades_the_legacy_backstop',
+    'test_install_hooks_checks_every_ref_and_skips_deletions',
     'test_install_hooks_never_clobbers_a_foreign_hook',
 ]
 
@@ -34,27 +41,27 @@ def test_version_flag_reports_the_package_version(tmp_path: pathlib.Path) -> Non
 
 def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> None:
     """Test the ledger command's write, check, and convergence behavior."""
-    # generate over an empty corpus, defaulting to math/ under the cwd
-    (tmp_path / 'math').mkdir()
+    # generate over an empty corpus, defaulting to collatz/ under the cwd
+    (tmp_path / 'collatz').mkdir()
     result = run_tools(tmp_path, 'ledger')
     assert result.returncode == 0, result.stderr
     assert result.stdout == 'Wrote lemmas.md.\n'
-    assert (tmp_path / 'math' / 'lemmas.md').is_file()
+    assert (tmp_path / 'collatz' / 'lemmas.md').is_file()
     # a fresh ledger checks current
     result = run_tools(tmp_path, 'ledger', '--check')
     assert result.returncode == 0, result.stderr
     assert result.stdout == 'lemmas.md is up to date.\n'
     # growing the corpus makes the check fail with exit 1
-    write_claim(tmp_path / 'math', 'wall', 1, 'first')
+    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     result = run_tools(tmp_path, 'ledger', '--check')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert 'stale' in result.stdout
     # regenerating converges: write, then a no-op write
-    result = run_tools(tmp_path, 'ledger', '--path', 'math')
+    result = run_tools(tmp_path, 'ledger', '--path', 'collatz')
     assert result.stdout == 'Wrote lemmas.md.\n'
-    result = run_tools(tmp_path, 'ledger', '--path', 'math')
+    result = run_tools(tmp_path, 'ledger', '--path', 'collatz')
     assert result.stdout == 'lemmas.md is up to date.\n'
-    content = (tmp_path / 'math' / 'lemmas.md').read_text(encoding='utf-8')
+    content = (tmp_path / 'collatz' / 'lemmas.md').read_text(encoding='utf-8')
     assert '| L1 |' in content
 
 
@@ -73,13 +80,13 @@ def test_reflint_command_reports_findings_with_exit_codes(
 ) -> None:
     """Test that reflint separates findings (stdout, exit 1) from notes (stderr)."""
     # a healthy scratch repository lints clean with the lean skip note
-    write_claim(tmp_path / 'math', 'wall', 1, 'first')
+    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     run_tools(tmp_path, 'ledger')
     write_page(
         tmp_path / 'wiki' / 'anatomy.md',
         '# anatomy',
         '',
-        'The [ledger](../math/lemmas.md) is generated.',
+        'The [ledger](../collatz/lemmas.md) is generated.',
     )
     result = run_tools(tmp_path, 'reflint')
     assert result.returncode == 0, (result.stdout, result.stderr)
@@ -122,25 +129,68 @@ def test_display_gate_command_reports_every_hit_and_passes_live_tree() -> None:
     )
     assert result.returncode == 0, (result.stdout, result.stderr)
     # the stream convention: issues on stdout, notes (hits, summary) on stderr
-    assert 'EXACT      math/g2_divergence/b1/' in result.stderr
+    assert 'EXACT      collatz/theory/g2_divergence/b1/' in result.stderr
     assert '`27/64 = 0.421875`' in result.stderr
     assert 'offending: 0; other issues: 0' in result.stderr
     assert result.stdout.endswith('Display extinction passed.\n')
 
 
+@pytest.mark.parametrize(
+    'prefixes',
+    [(), ('.fractal/', 'private-runtime/')],
+)
+def test_screen_exclusions_are_optional_and_repeatable(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    prefixes: tuple[str, ...],
+) -> None:
+    """Test the CLI preserves explicit exclusions and supplies none by default."""
+    received = {}
+
+    def run_screen(
+        root: pathlib.Path, **kwargs: object
+    ) -> tools.core.screen.ScreenResult:
+        received.update(kwargs)
+        return tools.core.screen.ScreenResult(lines=['FINAL: PASS'])
+
+    monkeypatch.setattr(tools.core.screen, 'run_screen', run_screen)
+    app = screen(typer.Typer())
+    args = [
+        '--path',
+        str(tmp_path),
+        '--owner',
+        'contributor',
+        '--docket',
+        'collatz/research',
+        '--target',
+        'main',
+        '--candidate',
+        'topic',
+    ]
+    for prefix in prefixes:
+        args.extend(['--exclude-prefix', prefix])
+    result = CliRunner().invoke(app, args)
+    assert result.exit_code == 0, result.output
+    assert received['exclude_prefix'] == prefixes
+
+
 @pytest.mark.parametrize('layout', ['clone', 'worktree'])
+@pytest.mark.parametrize('prefix', ['.fractal', '.worktrees', 'tmp', 'collatz/tmp'])
+@pytest.mark.parametrize('record_kind', ['directory', 'file', 'symlink'])
 def test_install_hooks_plants_the_pre_push_backstop(
     tmp_path: pathlib.Path,
     layout: str,
+    prefix: str,
+    record_kind: str,
 ) -> None:
-    """Test that install-hooks writes a push-refusing hook idempotently."""
+    """Reject runtime tips while allowing clean trees and historical records."""
     # stand up a scratch clone with one commit and a local bare remote
     remote = tmp_path / 'remote.git'
     remote.mkdir()
     run_git(remote, 'init', '--bare')
     clone = tmp_path / 'clone'
     clone.mkdir()
-    run_git(clone, 'init')
+    run_git(clone, 'init', '-b', 'main')
     run_git(clone, 'remote', 'add', 'origin', f'{remote}')
     run_git(clone, 'config', 'user.name', 'tools')
     run_git(clone, 'config', 'user.email', 'tools@collatz.test')
@@ -158,15 +208,103 @@ def test_install_hooks_plants_the_pre_push_backstop(
     assert result.stdout == 'Wrote .git/hooks/pre-push.\n'
     hook = clone / '.git' / 'hooks' / 'pre-push'
     assert os.access(hook, os.X_OK)
-    # the hook refuses the push, citing the standing order
+    # a clean main or contribution branch can be published
+    result = run_git(root, 'push', 'origin', 'HEAD')
+    assert result.returncode == 0, result.stderr
+    branch = run_git(root, 'branch', '--show-current').stdout.strip()
+    initial_oid = run_git(root, 'rev-parse', 'HEAD').stdout.strip()
+    # runtime paths in the pushed tip are rejected, even when ignored locally
+    record = root / prefix
+    if record_kind == 'directory':
+        record = record / 'run.txt'
+    record.parent.mkdir(parents=True, exist_ok=True)
+    if record_kind == 'symlink':
+        record.symlink_to(os.path.relpath(root / 'readme.md', record.parent))
+    else:
+        record.write_text('runtime record\n', encoding='utf-8')
+    record_path = str(record.relative_to(root))
+    run_git(root, 'add', '-f', record_path)
+    run_git(root, 'commit', '-m', 'local runtime record')
     result = run_git(root, 'push', 'origin', 'HEAD')
     assert result.returncode != 0, result.stdout
-    assert 'standing order 1' in result.stderr
-    assert not any((remote / 'refs' / 'heads').iterdir())
+    assert 'runtime records in pushed tip' in result.stderr
+    assert record_path in result.stderr
+    assert (
+        run_git(remote, 'rev-parse', f'refs/heads/{branch}').stdout.strip()
+        == initial_oid
+    )
+    # the publication rule examines the tip, deliberately not its ancestry
+    run_git(root, 'rm', record_path)
+    run_git(root, 'commit', '-m', 'remove runtime record from published tree')
+    result = run_git(root, 'push', 'origin', 'HEAD')
+    assert result.returncode == 0, result.stderr
     # re-running converges: the hook is already current
     result = run_tools(root, 'install-hooks')
     assert result.returncode == 0, result.stderr
     assert result.stdout == '.git/hooks/pre-push is up to date.\n'
+
+
+def test_install_hooks_upgrades_the_legacy_backstop(tmp_path: pathlib.Path) -> None:
+    """Upgrade the previously managed blanket no-push hook in place."""
+    run_git(tmp_path, 'init')
+    hook = tmp_path / '.git' / 'hooks' / 'pre-push'
+    hook.write_text(
+        '#!/bin/sh\n'
+        '# standing order 1 backstop: no node or operator ever pushes this repo\n'
+        'exit 1\n',
+        encoding='utf-8',
+    )
+    result = run_tools(tmp_path, 'install-hooks')
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == 'Wrote .git/hooks/pre-push.\n'
+    assert 'collatz publication guard' in hook.read_text(encoding='utf-8')
+    assert os.access(hook, os.X_OK)
+    result = run_tools(tmp_path, 'install-hooks')
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == '.git/hooks/pre-push is up to date.\n'
+
+
+def test_install_hooks_checks_every_ref_and_skips_deletions(
+    tmp_path: pathlib.Path,
+) -> None:
+    """A later dirty ref blocks a batch, while deleting that ref is allowed."""
+    remote = tmp_path / 'remote.git'
+    remote.mkdir()
+    run_git(remote, 'init', '--bare')
+    clone = tmp_path / 'clone'
+    clone.mkdir()
+    run_git(clone, 'init', '-b', 'main')
+    run_git(clone, 'remote', 'add', 'origin', f'{remote}')
+    run_git(clone, 'config', 'user.name', 'tools')
+    run_git(clone, 'config', 'user.email', 'tools@collatz.test')
+    (clone / 'readme.md').write_text('# scratch\n', encoding='utf-8')
+    run_git(clone, 'add', 'readme.md')
+    run_git(clone, 'commit', '-m', 'scratch')
+    run_git(clone, 'branch', 'a-clean')
+    run_git(clone, 'checkout', '-b', 'z-runtime')
+    (clone / 'tmp').mkdir()
+    (clone / 'tmp' / 'run.txt').write_text('runtime record\n', encoding='utf-8')
+    run_git(clone, 'add', '-f', 'tmp/run.txt')
+    run_git(clone, 'commit', '-m', 'local runtime record')
+    run_git(clone, 'checkout', 'main')
+    result = run_tools(clone, 'install-hooks')
+    assert result.returncode == 0, result.stderr
+    # Inspect all pushed refs, including ones other than the checked-out branch.
+    result = run_git(clone, 'push', 'origin', 'a-clean', 'z-runtime')
+    assert result.returncode != 0, result.stdout
+    assert 'runtime records in pushed tip refs/heads/z-runtime' in result.stderr
+    assert not any((remote / 'refs' / 'heads').iterdir())
+    # Seed only this disposable remote with a dirty ref to exercise deletion.
+    result = run_git(clone, 'push', '--no-verify', 'origin', 'z-runtime')
+    assert result.returncode == 0, result.stderr
+    result = run_git(clone, 'push', 'origin', 'a-clean', ':z-runtime')
+    assert result.returncode == 0, result.stderr
+    assert (
+        run_git(remote, 'rev-parse', '--verify', 'refs/heads/a-clean').returncode == 0
+    )
+    assert (
+        run_git(remote, 'rev-parse', '--verify', 'refs/heads/z-runtime').returncode != 0
+    )
 
 
 @pytest.mark.parametrize('layout', ['clone', 'worktree'])

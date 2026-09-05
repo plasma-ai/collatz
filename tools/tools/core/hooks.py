@@ -1,9 +1,10 @@
 """Implements the repo-local git hook installer.
 
-One hook is managed: a ``pre-push`` backstop that refuses every push,
-per ``helm/orders.md`` standing order 1 (no node or operator ever
-pushes this repo). The installer recognizes its own hook by its marker
-comment and never clobbers a pre-push hook it did not write.
+One hook is managed: a ``pre-push`` guard that rejects runtime records
+in the tree of each pushed tip. Clean contribution branches and main
+may be pushed, even when earlier commits contain runtime records. The
+installer recognizes its current and former markers and never clobbers
+a pre-push hook it did not write.
 """
 
 from __future__ import annotations
@@ -19,13 +20,35 @@ __all__ = [
 ]
 
 #: marker comment the installer recognizes its own hook by
-_MARKER = '# standing order 1 backstop: no node or operator ever pushes this repo'
+_MARKER = '# collatz publication guard: pushed tips contain no runtime records'
+_LEGACY_MARKER = (
+    '# standing order 1 backstop: no node or operator ever pushes this repo'
+)
 
-#: the managed pre-push hook, refusing every push
+#: inspect pushed trees, not the checkout or the history being transferred
 _PRE_PUSH_HOOK = f"""#!/bin/sh
 {_MARKER}
-echo "pre-push hook: pushes are refused on this clone (helm/orders.md standing order 1)" >&2
-exit 1
+while read -r local_ref local_oid remote_ref remote_oid
+do
+    # A deletion has an all-zero local object id (SHA-1 or SHA-256).
+    case "$local_oid" in
+        *[!0]*) ;;
+        *) continue ;;
+    esac
+    if ! records=$(git ls-tree -r --name-only "$local_oid" -- \\
+        .fractal .worktrees tmp collatz/tmp)
+    then
+        echo "pre-push hook: cannot inspect pushed tip $local_ref" >&2
+        exit 1
+    fi
+    if [ -n "$records" ]; then
+        echo "pre-push hook: runtime records in pushed tip $local_ref:" >&2
+        printf '%s\\n' "$records" >&2
+        echo "Keep run records local; publish a clean contribution tree." >&2
+        exit 1
+    fi
+done
+exit 0
 """
 
 
@@ -63,7 +86,7 @@ def install_pre_push(root: PathLike) -> bool:
     hook = git_dir / 'hooks' / 'pre-push'
     if hook.is_file():
         content = hook.read_text(encoding='utf-8')
-        if _MARKER not in content:
+        if not any(marker in content for marker in (_MARKER, _LEGACY_MARKER)):
             raise ValueError(
                 f'Unrecognized pre-push hook at: {hook} (refusing to overwrite)'
             )

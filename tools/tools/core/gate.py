@@ -4,7 +4,7 @@ One command runs the binding pre-commit gates with a per-leg summary
 and a single exit code: the generated ledger current, `wiki update`
 pending-free and `wiki lint` clean on every wiki root present, the
 reference linter clean, the display gate clean, the tools test suite
-green, and pre-commit clean outside ``math/`` and ``lean/``. The Lean
+green, and pre-commit clean outside ``collatz/`` and ``lean/``. The Lean
 legs (`lake build` + `lake exe audit --check`) are too heavy to run by
 default and are never silently certified: they run under ``--lean``
 and otherwise report SKIPPED, visibly.
@@ -19,9 +19,10 @@ import sys
 from pathlib import Path
 
 import tools.core.display_extinction
+import tools.core.files
 import tools.core.ledger
 import tools.core.reflint
-from tools.constants import LEDGER_FILE, MATH_DIR
+from tools.constants import LEDGER_FILE, MATH_DIR, WIKI_ROOTS
 
 __all__ = [
     'LegResult',
@@ -29,7 +30,10 @@ __all__ = [
 ]
 
 #: wiki roots the battery lints, when present
-_WIKI_ROOTS = (MATH_DIR, 'wiki', 'helm')
+_WIKI_ROOTS = WIKI_ROOTS
+
+#: keep subprocess argument lists bounded without skipping covered files
+_PRECOMMIT_BATCH_SIZE = 200
 
 
 @dataclasses.dataclass(frozen=True)
@@ -67,14 +71,12 @@ def run_gate(
             legs.append(
                 LegResult('ledger --check', 'PASS')
                 if current
-                else LegResult(
-                    'ledger --check', 'FAIL', 'stale (run `tools ledger`)'
-                )
+                else LegResult('ledger --check', 'FAIL', 'stale (run `tools ledger`)')
             )
         except ValueError as e:
             legs.append(LegResult('ledger --check', 'FAIL', f'{e}'))
     else:
-        legs.append(LegResult('ledger --check', 'SKIPPED', 'no math/ root'))
+        legs.append(LegResult('ledger --check', 'SKIPPED', f'no {MATH_DIR}/ root'))
 
     # wiki update pending-free + lint clean, per root present
     for name in _WIKI_ROOTS:
@@ -137,17 +139,37 @@ def run_gate(
     else:
         legs.append(LegResult('pytest tools', 'SKIPPED', 'no tools/ package'))
 
-    # pre-commit outside math/ and lean/ (its configured coverage)
+    # Cover existing tracked and untracked files so an unstaged migration
+    # receives the same checks as its eventual committed tree.
     if precommit and (root / '.pre-commit-config.yaml').is_file():
-        pc = _run_binary('pre-commit', 'run', '--all-files', cwd=root)
-        if pc.returncode == 127:
-            legs.append(LegResult('pre-commit', 'SKIPPED', 'pre-commit unavailable'))
-        else:
-            legs.append(
-                LegResult('pre-commit', 'PASS')
-                if pc.returncode == 0
-                else LegResult('pre-commit', 'FAIL', _tail(pc))
+        covered = [
+            path.relative_to(root).as_posix()
+            for path in tools.core.files.repository_files(root)
+            if not path.relative_to(root)
+            .as_posix()
+            .startswith((f'{MATH_DIR}/', 'lean/'))
+        ]
+        failures = []
+        unavailable = False
+        for start in range(0, len(covered), _PRECOMMIT_BATCH_SIZE):
+            pc = _run_binary(
+                'pre-commit',
+                'run',
+                '--files',
+                *covered[start : start + _PRECOMMIT_BATCH_SIZE],
+                cwd=root,
             )
+            if pc.returncode == 127:
+                unavailable = True
+                break
+            if pc.returncode:
+                failures.append(_tail(pc))
+        if unavailable:
+            legs.append(LegResult('pre-commit', 'SKIPPED', 'pre-commit unavailable'))
+        elif failures:
+            legs.append(LegResult('pre-commit', 'FAIL', '; '.join(failures)))
+        else:
+            legs.append(LegResult('pre-commit', 'PASS', f'{len(covered)} file(s)'))
     else:
         legs.append(
             LegResult(
@@ -192,9 +214,7 @@ def _run_binary(name: str, *args: str, cwd: Path) -> subprocess.CompletedProcess
         binary = sys.executable
     else:
         executable = Path(sys.executable)
-        binary = shutil.which(name, path=f'{executable.parent}') or shutil.which(
-            name
-        )
+        binary = shutil.which(name, path=f'{executable.parent}') or shutil.which(name)
     if binary is None:
         return subprocess.CompletedProcess(
             args=(name, *args), returncode=127, stdout=f'{name} unavailable', stderr=''

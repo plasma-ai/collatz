@@ -40,10 +40,8 @@ _SHARED_PREFIXES = ('wiki/',)
 #: the generated claim ledger, screened by C5 and admitted in C1
 _GENERATED_LEDGER = f'{MATH_DIR}/{LEDGER_FILE}'
 
-#: the harness's node estate root: a lane's branch carries its own estate,
-#: the harness strips it at merge-up, and nothing under it reaches the
-#: mainline -- so estate paths are excluded from the screened delta
-_ESTATE_PREFIX = '.fractal' + '/'
+#: keep subprocess argument lists bounded without skipping changed files
+_PRECOMMIT_BATCH_SIZE = 200
 
 #: checks that accept recorded waivers
 _WAIVABLE = ('C1', 'C2', 'C3', 'C4', 'C7')
@@ -87,23 +85,29 @@ def run_screen(
     custody: tuple[str, ...] = (),
     anchor: str = 'HEAD',
     admissions: tuple[Admission, ...] = (),
+    exclude_prefix: tuple[str, ...] = (),
 ) -> ScreenResult:
     """Screen ``candidate`` for merging into ``target`` at ``root``.
 
     Returns the assembled result; ``exit_code`` is 0 iff no BLOCK and
     the baseline holds (2 on a failed baseline). Builds and destroys
-    its own scratch worktrees.
+    its own scratch worktrees. Explicit ``exclude_prefix`` entries remove
+    directory prefixes from the screened delta and are disclosed in the
+    result. No directory is excluded by default; the caller remains
+    responsible for removing excluded records before integration.
     """
     result = ScreenResult()
     owned = tuple(p.rstrip('/') + '/' for p in docket.split(','))
+    excluded_prefixes = tuple(p.rstrip('/') + '/' for p in exclude_prefix)
     custody_map = dict(c.split('=', 1) for c in custody)
     admits = {
-        (admission.check, admission.path): admission.warrant
-        for admission in admissions
+        (admission.check, admission.path): admission.warrant for admission in admissions
     }
     used_admits: set[tuple[str, str]] = set()
 
-    def git(*args: str, cwd: Path = root, check: bool = True):
+    def git(
+        *args: str, cwd: Path = root, check: bool = True
+    ) -> subprocess.CompletedProcess:
         return subprocess.run(
             ['git', *args], cwd=cwd, check=check, capture_output=True, text=True
         )
@@ -215,11 +219,18 @@ def run_screen(
             'diff', '--no-renames', '--name-status', target_hash, rehearsed_tree
         ).stdout.splitlines()
         changed = [(ln.split('\t')[0], ln.split('\t')[1]) for ln in delta if ln]
-        estate = [pair for pair in changed if pair[1].startswith(_ESTATE_PREFIX)]
-        changed = [pair for pair in changed if not pair[1].startswith(_ESTATE_PREFIX)]
+        excluded = [pair for pair in changed if pair[1].startswith(excluded_prefixes)]
+        changed = [
+            pair for pair in changed if not pair[1].startswith(excluded_prefixes)
+        ]
         result.emit(
             f'delta: {len(changed)} path(s)'
-            + (f'; {len(estate)} estate path(s) excluded' if estate else '')
+            + (
+                f'; {len(excluded)} path(s) excluded under prefixes: '
+                + ', '.join(excluded_prefixes)
+                if excluded_prefixes
+                else ''
+            )
         )
 
         # ---- C1 scope containment ------------------------------------------
@@ -245,17 +256,15 @@ def run_screen(
             result.verdict('C1 scope', 'PASS', 'every changed path admitted')
 
         # ---- C2 custody ------------------------------------------------------
-        # leads/ and routes/ subpaths are the corpus's filing pen (any node
-        # writes them per the scout/chartroom charters); custody protects the
-        # card pages and everything else under the prefix
+        # Research is open to contributions within the admitted scope;
+        # custody protects theory claims and other controlled surfaces.
         viol = []
         for _, p in changed:
             for pref, cust in custody_map.items():
                 if (
                     p.startswith(pref.rstrip('/') + '/')
                     and owner != cust
-                    and '/leads/' not in p
-                    and '/routes/' not in p
+                    and not p.startswith(f'{MATH_DIR}/research/')
                 ):
                     if not waived('C2', p):
                         viol.append(p)
@@ -279,7 +288,7 @@ def run_screen(
         c3_viol, c4_flags, c7_viol = [], [], []
         fresh_mints = []
         for st, path in changed:
-            if not re.fullmatch(rf'{MATH_DIR}/.*/_index\.md', path):
+            if not re.fullmatch(rf'{MATH_DIR}/theory/.*/_index\.md', path):
                 continue
             new = blob(rehearsed_tree, path)
             old = blob(target_hash, path)
@@ -299,23 +308,22 @@ def run_screen(
                 if id_lo is not None and not (id_lo <= n <= id_hi):
                     if not waived('C3', path):
                         c3_viol.append(
-                            f'{fm_new["id"]}: outside allocated block'
-                            f' {id_lo}:{id_hi}'
+                            f'{fm_new["id"]}: outside allocated block {id_lo}:{id_hi}'
                         )
                 if int(fm_new.get('tier', '0') or 0) > 0:
                     if not waived('C4', path):
                         c4_flags.append(
-                            f'{fm_new["id"]}: fresh mint born at tier'
-                            f' {fm_new["tier"]}'
+                            f'{fm_new["id"]}: fresh mint born at tier {fm_new["tier"]}'
                         )
             if st == 'M' and fm_old and fm_new:
                 t_old = int(fm_old.get('tier', '0') or 0)
                 t_new = int(fm_new.get('tier', '0') or 0)
                 if t_new > t_old and not waived('C4', path):
                     c4_flags.append(f'{cid}: tier {t_old} -> {t_new} (reader rules)')
-                if fm_old.get('status') == 'refuted' and fm_new.get(
-                    'status'
-                ) != 'refuted':
+                if (
+                    fm_old.get('status') == 'refuted'
+                    and fm_new.get('status') != 'refuted'
+                ):
                     if not waived('C7', path):
                         c7_viol.append(
                             f'{cid}: refuted standing removed by status flip'
@@ -359,22 +367,24 @@ def run_screen(
         c5 = _ledger_check(wt)
         if c5:
             result.blocks.append('C5')
-            result.verdict('C5 freshness', 'BLOCK', f'ledger drift on merged tree: {c5}')
+            result.verdict(
+                'C5 freshness', 'BLOCK', f'ledger drift on merged tree: {c5}'
+            )
         else:
             result.verdict('C5 freshness', 'PASS', 'generated ledger current')
 
         # ---- C6 gate battery: synced to the binding convention-6 gates -------
         # wiki lint per touched root, reflint, and display-gate always; the
         # pytest leg is conditional on a tools/ touch and the pre-commit leg
-        # on any touch outside math/ and lean/ (their convention coverage);
+        # on any touch outside collatz/ and lean/ (their convention coverage);
         # a lean/ touch is flagged — the Lean build and audit are too heavy
         # to run per-merge and are never silently certified.
         roots = {MATH_DIR}
         for _, p in changed:
             if p.startswith('wiki/'):
                 roots.add('wiki')
-            if p.startswith('helm/'):
-                roots.add('helm')
+            if p.startswith('fractal/manual/'):
+                roots.add('fractal/manual')
         c6_fail = []
         for root_name in sorted(roots):
             r1 = _run_tool('wiki', 'lint', '--path', root_name, cwd=wt)
@@ -387,31 +397,34 @@ def run_screen(
         if r3.returncode:
             c6_fail.append(f'display-gate: {r3.stdout.strip()[:200]}')
         if any(p.startswith('tools/') for _, p in changed):
-            r4 = _run_tool(
-                'python', '-m', 'pytest', str(wt / 'tools'), '-q', cwd=wt
-            )
+            r4 = _run_tool('python', '-m', 'pytest', str(wt / 'tools'), '-q', cwd=wt)
             if r4.returncode:
                 c6_fail.append(f'pytest: {r4.stdout.strip()[-200:]}')
         outside = [
             p
-            for _, p in changed
-            if not p.startswith((f'{MATH_DIR}/', 'lean/'))
+            for status, p in changed
+            if status != 'D'
+            and (wt / p).is_file()
+            and not p.startswith((f'{MATH_DIR}/', 'lean/'))
         ]
-        if outside:
+        for start in range(0, len(outside), _PRECOMMIT_BATCH_SIZE):
             r5 = _run_tool(
-                'pre-commit', 'run', '--files', *outside[:200], cwd=wt
+                'pre-commit',
+                'run',
+                '--files',
+                *outside[start : start + _PRECOMMIT_BATCH_SIZE],
+                cwd=wt,
             )
             if r5.returncode == 127:
                 result.flags.append(
-                    'pre-commit unavailable: leg skipped, never silently'
-                    ' certified'
+                    'pre-commit unavailable: leg skipped, never silently certified'
                 )
+                break
             elif r5.returncode:
                 c6_fail.append(f'pre-commit: {r5.stdout.strip()[-200:]}')
         if any(p.startswith('lean/') for _, p in changed):
             result.flags.append(
-                'lean/ touched: Lean build + audit required, never silently'
-                ' certified'
+                'lean/ touched: Lean build + audit required, never silently certified'
             )
             result.verdict('C6 gates', 'FLAG', 'lean/ touched (build+audit owed)')
         if c6_fail:
@@ -428,9 +441,7 @@ def run_screen(
         for note in notes:
             result.emit(f'note: {note}')
         for check, path in sorted(set(admits) - used_admits):
-            result.emit(
-                f'note: unused admission {check}:{path} (nothing to waive)'
-            )
+            result.emit(f'note: unused admission {check}:{path} (nothing to waive)')
         if result.blocks:
             result.emit(f'FINAL: BLOCK ({", ".join(result.blocks)})')
             result.exit_code = 1
@@ -513,6 +524,4 @@ def _run_tool(name: str, *args: str, cwd: Path) -> subprocess.CompletedProcess:
         return subprocess.CompletedProcess(
             args=(name, *args), returncode=127, stdout=f'{name} unavailable', stderr=''
         )
-    return subprocess.run(
-        [binary, *args], cwd=cwd, capture_output=True, text=True
-    )
+    return subprocess.run([binary, *args], cwd=cwd, capture_output=True, text=True)
