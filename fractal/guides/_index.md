@@ -1,0 +1,59 @@
+---
+name: guides
+desc: |
+  Task guides for the optional Fractal integration: commission useful
+  research, operate nodes, maintain stations, and preserve durable results.
+tags: []
+sources: []
+created: 2026-09-05T00:00:00Z
+updated: 2026-09-05T06:35:55Z
+---
+
+# guides
+
+[[commissioning|commissioning]]: Start one useful assignment: choose a station,
+supply reachable inputs and authority, set limits, inspect the rendered node,
+and launch it.
+
+[[operations|operations]]: Supervise useful work, receive directives and child
+returns, diagnose failures, pause or continue safely, and finish with an honest
+handoff.
+
+[[principles|principles]]: The judgment behind the workflow: aim at the theorem,
+keep attacking, learn from precise obstructions, spend scrutiny where it changes
+decisions, and leave mathematics others can continue.
+
+[[research|research]]: Pursue consequential mathematical progress through
+editable proof routes, sustained attacks, useful scouting, bounded probes, and
+honest provisional work.
+
+[[runtime|runtime]]: Keep live commissions and node history private while
+preserving useful mathematics, exact evidence, and clean durable contributions.
+
+[[stations|stations]]: Choose among admiral, scout, crew, and surveyor by the
+work and product needed; keep reusable station definitions distinct from
+launched nodes.
+
+[[templates|templates]]: Maintain station sources, understand rendering and
+inheritance, prune complete workflows, and validate stopped-node changes without
+hidden drift.
+
+[[verification|verification]]: Run a warranted independent audit with a frozen
+subject, isolated surveyor, narrow live dependency reads, durable evidence, and
+an eligible grader.
+
+***
+
+Start with [[commissioning]] to launch one useful assignment and [[operations]]
+to supervise it through completion. [[runtime]] explains the boundary between
+private run state and durable work. [[stations]] helps choose a reusable role;
+the actual templates live in [stations/](../stations/README.md).
+
+[[research]] explains sustained attacks, editable proof routes, scouting, and
+provisional collaboration. [[principles]] gives the judgment behind those
+defaults. Read [[verification]] when commissioning or grading an independent
+audit, and [[templates]] when changing or tailoring a station.
+
+The [repository guidance](../../wiki/_index.md) owns corpus conventions and
+scientific standing, independently of Fractal. These guides contain reusable
+procedures, never an active commission, budget, assignment, or run record.

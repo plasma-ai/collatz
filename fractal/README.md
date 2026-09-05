@@ -1,34 +1,40 @@
 # Fractal integration
 
-This directory contains the optional Fractal setup for Collatz research. The
-mathematical corpus and its contribution rules work without it: start with the
-repository [README](../README.md) and [AGENTS](../AGENTS.md).
+Fractal is an optional workflow for sustained Collatz research. The mathematical
+corpus works without it; begin with the repository [README](../README.md) and
+[AGENTS](../AGENTS.md) for the shared contribution rules.
 
-Install `plasma-fractal` for campaigns. Before launching, read
-[AGENTS](AGENTS.md), the [commissioning guide](manual/commissioning.md), and the
-[runbook](manual/runbook.md). Check the actual executable and package
-provenance, render the intended template, and inspect the resulting task,
-permissions, limits, and required reading before starting work.
+[Stations](stations/README.md) are reusable role templates. A launched instance
+is a **node** with its own private commission and resources. The four stations
+are admiral for research direction and integration, scout for discovering
+routes, crew for sustained attacks, and surveyor for commissioned independent
+examination or grading. A small assignment can use one crew leaf.
 
-| Task                                          | Guide                                                                                                                    |
-| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Select and commission a role                  | [Commissioning](manual/commissioning.md) and [node types](manual/nodes/node_types.md).                                   |
-| Operate, pause, resume, integrate, and finish | [Runbook](manual/runbook.md).                                                                                            |
-| Keep campaign records private                 | [Runtime and publication](manual/runtime.md).                                                                            |
-| Understand the method and nautical language   | [Doctrine](manual/doctrine.md).                                                                                          |
-| Change templates and step behavior            | [Node authoring](manual/nodes/node_authoring.md) and [steps](manual/nodes/steps.md).                                     |
-| Commission independent verification           | [Verifier procedure](manual/nodes/verify.md), implementing the neutral [verification standard](../wiki/verification.md). |
+Read [Fractal AGENTS](AGENTS.md), then follow
+[commissioning](guides/commissioning.md): supply the problem and authority,
+verify compatible tooling, render the station, inspect the actual inputs and
+limits, and start with supervision ready. Continue through
+[operations](guides/operations.md) and the [runtime boundary](guides/runtime.md)
+to integrate a useful result.
 
-The [manual](manual/_index.md) is a reference wiki. The [nodes](nodes/)
-directory holds the authoritative deployable templates: `crew` for sustained
-research, `scout` for surveying approaches, and `steward_verify`,
-`steward_kernel`, `steward_compute`, and `steward_general` for bounded
-specialist work. A small task can use one leaf; it need not launch a fleet.
+| Task                                                   | Guide                                                                        |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| Choose a role or launch one assignment                 | [Stations](guides/stations.md) and [commissioning](guides/commissioning.md). |
+| Sustain an attack, find a route, or plan useful probes | [Research](guides/research.md) and [principles](guides/principles.md).       |
+| Supervise, pause, continue, or finish                  | [Operations](guides/operations.md).                                          |
+| Preserve mathematics and keep run records private      | [Runtime and integration](guides/runtime.md).                                |
+| Change station behavior or prune its default chain     | [Templates](guides/templates.md).                                            |
+| Commission or grade a warranted independent audit      | [Verification](guides/verification.md).                                      |
 
-Actual missions, filled values, grants, budgets, assignments, messages, and run
-logs belong in ignored repository `tmp/`, external storage, or Fractal's private
-runtime records. Configure campaigns as local so node branches are not pushed.
-The tracked `fractal/` integration is distinct from harness-managed `.fractal/`.
-Private node commits are permitted; contributions to `main` and public PR
-branches contain durable mathematics, reproducible evidence, reusable code, and
-standing guidance. Review both the paths and the meaning of the contribution.
+The [guides](guides/_index.md) are a reference wiki; the station sources own
+deployed behavior, and [prompts/math.md](prompts/math.md) supplies shared
+research instructions. Sustained attacks keep editable proof routes and may
+freely build on clearly provisional premises. Independent verification is
+selective, aimed at pivotal uncertainty that could waste substantial effort.
+Dedicated formalization follows verification under a separate commission.
+
+Actual assignments, grants, filled values, budgets, messages, and checkpoints
+stay in ignored `tmp/` or private runtime storage. Configure local operation
+before launching; node branches may retain private commits. Public contributions
+preserve useful mathematics, exact evidence, reusable code, and timeless
+guidance so a fresh contributor can continue without recovering an old run.

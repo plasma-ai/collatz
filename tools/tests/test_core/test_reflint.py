@@ -15,7 +15,7 @@ from .._helpers import write_claim, write_page
 __all__ = [
     'test_clean_repository_lints_clean_with_skip_notes',
     'test_machine_local_references_are_findings_in_tracked_files',
-    'test_machine_local_sweep_exempts_estates_but_sweeps_manual',
+    'test_machine_local_sweep_exempts_estates_but_sweeps_guides',
     'test_depends_on_ids_must_name_existing_claims',
     'test_broken_and_absolute_references_are_findings',
     'test_code_blocks_and_external_targets_never_count',
@@ -559,14 +559,14 @@ def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
     local = '/Use' + 'rs/someone/project'
     write_page(repo / 'scripts' / 'new.md', '# Helper', '', f'Read `{local}`.')
     write_page(
-        repo / 'fractal' / 'manual' / 'guide.md', '# Guide', '', 'See [[absent]].'
+        repo / 'fractal' / 'guides' / 'guide.md', '# Guide', '', 'See [[absent]].'
     )
     (repo / '.gitignore').write_text('tmp/\ncollatz/tmp/\n', encoding='utf-8')
     write_page(repo / 'tmp' / 'notes.md', '# Scratch', '', '[bad](absent.md)', local)
     report = lint_references(repo)
     assert any('scripts/new.md:3: machine-local home path' in i for i in report.issues)
     assert any(
-        'fractal/manual/guide.md:3: dangling wikilink' in i for i in report.issues
+        'fractal/guides/guide.md:3: dangling wikilink' in i for i in report.issues
     )
     assert any(
         'broken reference' in i and 'wiki/anatomy.md' in i for i in report.issues
@@ -574,13 +574,13 @@ def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
     assert not any('tmp/notes.md' in i for i in report.issues)
 
 
-def test_machine_local_sweep_exempts_estates_but_sweeps_manual(
+def test_machine_local_sweep_exempts_estates_but_sweeps_guides(
     repo: pathlib.Path,
 ) -> None:
-    """Test that estate trees are exempt, with the note said, and the manual is not."""
+    """Test that estate trees are exempt, with the note said, and the guides are not."""
     node = '.frac' + 'tal/main.collatz.g1/memory/state.md'
     write_page(
-        repo / 'fractal' / 'manual' / 'operation.md',
+        repo / 'fractal' / 'guides' / 'operation.md',
         '# chart',
         '',
         f'The estate rides {node}.',
@@ -595,28 +595,28 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_manual(
     assert any('machine-local sweep exempts' in n for n in report.notes)
 
 
-def test_machine_local_sweep_exempts_package_skill_mirrors_but_sweeps_steps(
+def test_machine_local_sweep_checks_station_skills_and_steps(
     repo: pathlib.Path,
 ) -> None:
-    """Test that mirrored package skills are exempt and template steps are swept."""
+    """Test that all retained station instructions must be self-contained."""
     worktree = '.work' + 'trees/main.candidate'
-    mirror = repo / 'fractal' / 'nodes' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
+    mirror = repo / 'fractal' / 'stations' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
     mirror.parent.mkdir(parents=True)
     mirror.write_text(f'cd <child worktree>  # {worktree}\n', encoding='utf-8')
-    step = repo / 'fractal' / 'nodes' / 'scout' / 'steps' / '00-PREPARE.md'
+    step = repo / 'fractal' / 'stations' / 'scout' / 'steps' / '00-PREPARE.md'
     step.parent.mkdir(parents=True)
     step.write_text(f'read the sibling at {worktree}\n', encoding='utf-8')
     _init_git(repo)
     report = lint_references(repo)
-    assert not any('skills/fractal/SKILL.md' in i for i in report.issues)
+    assert any('skills/fractal/SKILL.md' in i for i in report.issues)
     assert any('00-PREPARE.md:1' in i and 'cross-world' in i for i in report.issues)
-    assert any('package-skill mirrors' in n for n in report.notes)
+    assert not any('package-skill mirrors' in n for n in report.notes)
 
 
 def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) -> None:
     """Bare runtime roots and parameterized paths do not name a prior run."""
     write_page(
-        repo / 'fractal' / 'manual' / 'runtime.md',
+        repo / 'fractal' / 'guides' / 'runtime.md',
         '# Runtime paths',
         '',
         'The runtime roots are `.fractal/` and `.worktrees/`.',

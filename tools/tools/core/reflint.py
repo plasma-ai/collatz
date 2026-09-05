@@ -397,13 +397,6 @@ _MACHINE_LOCAL_PATTERNS = (
 # (prefixes assembled so this module never matches its own sweep)
 _MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/')
 
-#: tracked paths exempt from the convention-8 sweep: the package skills the
-#: node templates mirror byte-for-byte from the fractal seed (fractal's text,
-#: not this repository's -- a template's skills/ deploys wholesale)
-_MACHINE_LOCAL_EXEMPT_RE = re.compile(
-    r'^fractal/nodes/[^/]+/skills/(fractal|memory|radio|wiki)/'
-)
-
 
 def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     """Sweep every non-ignored working-tree text file for machine-local references.
@@ -432,8 +425,6 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
         name = path.relative_to(root).as_posix()
         if name.startswith(_MACHINE_LOCAL_EXEMPT):
             continue
-        if _MACHINE_LOCAL_EXEMPT_RE.match(name):
-            continue
         try:
             raw = path.read_bytes()
         except OSError:
@@ -450,7 +441,6 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     notes.append(
         'machine-local sweep exempts the node estate trees'
         ' (private runtime state)'
-        ' and the package-skill mirrors under fractal/nodes/'
     )
     return issues, notes
 

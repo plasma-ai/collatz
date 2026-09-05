@@ -1,13 +1,21 @@
 # collatz
 
-An open, machine-audited research corpus on the Collatz Conjecture: precise
-claims, proofs, refutations, research directions, and the evidence needed to
-check them. Humans and agents can contribute using their preferred tools.
-[Fractal](fractal/README.md) provides an optional workflow for agent campaigns.
+A research repository working toward a proof or disproof of the Collatz
+Conjecture: precise claims, proofs, refutations, research directions, and the
+evidence needed to check them. Humans and agents can contribute using their
+preferred tools. [Fractal](fractal/README.md) provides an optional workflow for
+agent campaigns.
 
 **The conjecture remains open.** The corpus includes a Lean-proved reduction of
 the conjecture to three named mathematical targets. Its other claims carry
 explicit verification standing and remaining obligations.
+
+Pursue consequential mathematical gaps and promising new routes. Existing
+reductions and obstructions are useful prior knowledge, not restrictions on the
+strategy. Sustained attacks maintain editable proof sketches; collaborators can
+build on explicit provisional premises while keeping their conclusions honest.
+Independent review is commissioned when pivotal uncertainty threatens
+substantial wasted effort. See the [research conventions](wiki/anatomy.md).
 
 ## Reading the corpus
 
@@ -43,7 +51,7 @@ Some central results and targets:
 | `lean/`             | The Lean project and universal axiom audit.                             |
 | `tools/`            | Shared mathematical code, generators, and repository checks.            |
 | `scripts/`          | Durable standalone helpers for repository work.                         |
-| `fractal/`          | Optional templates and the reference wiki in `fractal/manual/`.         |
+| `fractal/`          | Optional templates and the reference wiki in `fractal/guides/`.         |
 
 The mathematics is one wiki with three subject directories. An open or refuted
 claim still belongs in `theory/`; exploratory work belongs in `research/` and

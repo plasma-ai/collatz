@@ -44,6 +44,10 @@ pip install -e tools/
 The editable install exposes the `tools` import package and the `tools` console
 script.
 
+To run the repository gate, install the test runner in the same environment:
+`pip install pytest-xdist`. The test configuration uses its parallel workers;
+installing the package alone does not install development dependencies.
+
 ## Usage
 
 Regenerate the claim ledger (`collatz/lemmas.md`, one row per claim) from claim
@@ -69,7 +73,7 @@ The linter checks tracked and non-ignored untracked working files, including new
 destinations of unstaged moves. Ignored scratch is excluded. Every relative
 markdown path reference must resolve (including plain cross-root links between
 `collatz/` and `wiki/`), that every wikilink under the wiki roots (`collatz/`,
-`wiki/`, `fractal/manual/`) resolves to a page or asset, that generated files
+`wiki/`, `fractal/guides/`) resolves to a page or asset, that generated files
 regenerate to an empty diff, and -- when `lean/` is present -- that the claim
 surface and `lean/Manifest.json` name each other exactly: tier-2 claims name
 manifest declarations, manifest claim-surface declarations belong to pinned
@@ -108,7 +112,7 @@ recognize run records copied into ordinary documentation, and cannot establish
 that prior commits are suitable for publication. Review contribution branches
 and commit messages before publishing. Local campaign configuration and
 integration procedures belong to the optional
-[Fractal manual](../fractal/manual/_index.md).
+[Fractal guides](../fractal/guides/_index.md).
 
 `tools gate` checks the current working files without requiring staging. Its
 pre-commit leg includes non-ignored new files as well as tracked files. Lean's

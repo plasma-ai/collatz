@@ -1,0 +1,12 @@
+# Relative to the deployed CODEX_HOME: <worktree>/.fractal/<branch>/.codex.
+# Read the shared prompt from this node's own committed Collatz worktree.
+model_instructions_file = "../../../fractal/prompts/math.md"
+model_reasoning_effort = "max"
+plan_mode_reasoning_effort = "max"
+sandbox_mode = "danger-full-access"
+
+[features]
+fast_mode = false
+
+[analytics]
+enabled = false

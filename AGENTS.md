@@ -4,12 +4,19 @@ Guidance for agents working on the Collatz research corpus. Read `README.md`
 first, then `wiki/anatomy.md` for the corpus conventions. The repository can be
 used without Fractal; its optional instructions start at `fractal/AGENTS.md`.
 
+Aim at solving meaningful mathematical problems. Sustained attacks own editable
+proof sketches and may replace their decomposition or the existing strategy.
+Scouting can precede a sketch. Collaborators may build on explicit provisional
+premises; sharing or reusing a result does not trigger an independent audit.
+Commission review when pivotal uncertainty threatens substantial wasted effort,
+and preserve the exact standing of every retained result.
+
 ## Installation and checks
 
 Install the shared tools and wiki tooling in your development environment:
 
 ```sh
-pip install -e tools
+pip install -e tools pytest-xdist
 pipx install plasma-wiki
 pipx install pre-commit
 pre-commit install
@@ -28,14 +35,14 @@ Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
 )
 ```
 
-The three wiki roots are `collatz/`, `wiki/`, and `fractal/manual/`. After
+The three wiki roots are `collatz/`, `wiki/`, and `fractal/guides/`. After
 changing claims, regenerate the ledger before updating the mathematics wiki:
 
 ```sh
 tools ledger
 wiki update --path collatz && wiki lint --path collatz
 wiki update --path wiki && wiki lint --path wiki
-wiki update --path fractal/manual && wiki lint --path fractal/manual
+wiki update --path fractal/guides && wiki lint --path fractal/guides
 tools gate --lean
 ```
 
