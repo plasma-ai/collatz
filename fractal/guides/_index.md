@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T06:35:55Z
+updated: 2026-09-05T21:18:33Z
 ---
 
 # guides
@@ -30,9 +30,9 @@ honest provisional work.
 [[runtime|runtime]]: Keep live commissions and node history private while
 preserving useful mathematics, exact evidence, and clean durable contributions.
 
-[[stations|stations]]: Choose among admiral, scout, crew, and surveyor by the
-work and product needed; keep reusable station definitions distinct from
-launched nodes.
+[[stations|stations]]: Choose a research, examination, Lean, or computational
+station by its promised result, then remove unnecessary steps from its complete
+chain.
 
 [[templates|templates]]: Maintain station sources, understand rendering and
 inheritance, prune complete workflows, and validate stopped-node changes without

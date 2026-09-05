@@ -22,6 +22,8 @@ recovery notes stay private under [[runtime]].
 1. **Prepare and reconcile.** Read the current commission and allowed updates,
    inspect actual repository state, and recover interrupted work. Resolve stop
    directives, changed premises, or incompatible instructions before new work.
+   Incorporate inspected authorized upstream commits using [[runtime]]'s private
+   procedure; an upstream author may continue working after that revision.
    Frozen [[verification|surveyor]] inputs are an explicit exception to normal
    synchronization.
 2. **Work against the question.** Keep the route and next mathematical move
@@ -29,22 +31,26 @@ recovery notes stay private under [[runtime]].
    productive attack through its granted time; a change of step need not mean
    abandoning the approach.
 3. **Read returns and challenge conclusions.** Inspect actual artifacts and
-   their limitations. Crew's default fresh challenge is internal research
-   review, with no tier effect. Integrate completed child work before expanding
-   beyond the capacity to assess it.
+   their limitations. Detached station advice is internal research
+   collaboration, with no tier effect. Integrate eligible child work before
+   expanding beyond the capacity to assess it.
 4. **Review, check, and commit.** Inspect the final product, reconcile its
    standing and explanatory prose, regenerate affected views, and run relevant
-   mathematical evidence after the last changes. For an authorized Fractal
-   commit, the committing lint hook supplies the required repository battery.
+   mathematical evidence after the last changes. Invoke the authorized local
+   `fractal commit "short lowercase summary"`; its lint hook supplies the full
+   `tools gate --lean` battery, so do not duplicate it immediately beforehand.
    Use the station's `test.sh` when validation is needed without a commit.
    Inspect the hook result and any rewrites; resolve failures and rerun checks
-   affected by subsequent changes. Partial work has an honest partial handoff.
-   Follow [[runtime]] before adoption into a public contribution. An isolated
-   surveyor can instead complete its commissioned private handoff; the parent
-   handles corpus integration and its gates.
+   affected by subsequent changes. A no-op creates no new revision. An authority
+   denial requires a permitted partial handoff, never a different commit tool or
+   bypass flag. An authorized gate failure calls for repair within scope. Follow
+   [[runtime]] before adoption into a public contribution. An isolated surveyor
+   can instead complete its commissioned private handoff; the parent handles
+   corpus integration and its gates.
 5. **Continue or finish deliberately.** Renew only when the remaining question,
-   observed progress, and resources justify it. A commit preserves bytes;
-   finishing ends a run. Verify both when the assignment is complete.
+   observed progress, and resources justify it. Self-finish follows the checked
+   deliverable and necessary child disposition. Ordinary iterations may retain
+   active children; the parent/operator observes final runtime cleanup.
 
 A parent may prune a task's default chain under [[templates]], while retaining
 the inputs and outcomes that later work needs. Prose updates within the existing
@@ -88,6 +94,20 @@ iteration. Confirm that the loop ended before using `start --continue`.
 Configured and served models are different facts: inspect available session
 attribution before claiming which model did the work, and disclose uncertainty.
 
+A retained advisory step is a runtime dependency. When its failure attempts are
+exhausted, the remaining iteration tail does not run and the loop may force-save
+partial bytes. It may then try the same chain in a later iteration; there is no
+automatic same-iteration Astra fallback after Fable fails. Pause/resume
+re-enters the interrupted step. The parent repairs the route or prunes it only
+at a fully stopped boundary, preserving partial artifacts before continuation.
+
+A subsequently reached owner distinguishes an excluded adviser from a retained
+step's completed, partial, stale, or missing report. Inspect the actual deployed
+inventory and advice, its `$ITER_REF`, question, relevant input bytes, and
+complete/partial status. An old report is not this iteration's completed review;
+removing a stage does not erase a prior unresolved objection. Consume applicable
+advice and do the substantive repair or next work in the surviving owner step.
+
 Repeated immediate failures with no work call for stopping new launches into the
 affected environment and diagnosing the error. Do not infer a credit failure
 from zero spend alone, or keep retrying an unchanged launch defect. Escalate a
@@ -103,6 +123,22 @@ the inbox before depending on current directives; reconcile a resumed plan
 against messages received while it was paused. A correction cannot retroactively
 change a completed step. Use lifecycle controls when a boundary must hold now.
 
+For an ordinary node, these commands list all inbox metadata and read selected
+messages; use the commissioned channels rather than assuming other feeds are
+permitted:
+
+```sh
+fractal radio messages --all --json
+fractal radio read MESSAGE_UUID
+```
+
+`read` marks a message read, not resolved. Revisit read requests still awaiting
+action, and inspect their threads with `fractal radio thread MESSAGE_UUID`.
+Reconcile each consequential request with the current commission: act, answer,
+decline with reasons, or retain an explicit pending owner. When replies are
+authorized, use `fractal radio reply MESSAGE_UUID "disposition and artifact"`.
+Do not clear an obligation merely because it disappeared from the unread view.
+
 Keep routine updates brief: what changed mathematically, the artifact to read,
 what remains uncertain, and what decision or action is needed. Verify assertions
 such as "committed" or "filed" against Git and the owning page. Definitions and
@@ -113,8 +149,13 @@ A parent's child ownership includes launch preflight, a complete census,
 supervision, reading the result, and integration or an explicit disposition.
 Check that a delegated probe actually ran. Fund synthesis as part of a survey;
 raw fan-out output is not a reviewed recommendation. Integrate coherent,
-committed returns at the next safe boundary, keeping unresolved conflicts with
-their responsible owner. Coordinate shared ledgers and index regeneration.
+committed returns at the next safe boundary using [[runtime]]'s private intake
+procedure. Check the exact offered revision, settled ownership, descendants, and
+tracked, untracked, and relevant ignored residual work; prevent concurrent
+re-arm during intake. A stopped child can have useful uncommitted files, and an
+active child's commits are not a settled return. Keep unresolved conflicts and
+residual work with an explicit owner. Coordinate shared ledgers and index
+regeneration. A Git merge alone does not compose mathematical interfaces.
 
 ## Pause, stop, resume, and continue
 
@@ -168,6 +209,14 @@ process, confirm its recorded identity and exact worktree ownership; a shared
 name prefix can match a sibling's job. A verifier must not inspect other process
 command lines even for diagnosis.
 
+The loop waits for children before the final step only when a finish signal is
+already present at that boundary. A finish arriving during or after the final
+step can cause a later cleanup wait without another integration seat. Do not
+self-signal finish early to obtain this drain: finish also signals descendants.
+For self-closeout, stop new commitments, arrange child settlement and intake,
+check the deliverable, and complete its authorized commit or private handoff
+before `fractal node finish --reason="delivered commissioned result"`.
+
 At closeout, account for every useful return, preserve exact mathematical
 inputs, and distinguish attempted, unexecuted, and still open work. Reconcile
 titles, introductions, claim standing, and route gaps with the actual delivered
@@ -175,12 +224,21 @@ content. A new discovery can remain provisional; closeout does not trigger an
 audit or grant a tier. An already commissioned but incomplete audit remains
 explicitly incomplete.
 
-Verify the final artifacts, required check results, and any hook rewrites, stop
-owned background compute, and observe the ended run and any commissioned
-closeout commit. A surveyor's private delivery may finish before the parent
-adopts it into the corpus. A force commit or timeout can save partial bytes
-while interrupting finish; inspect the finish record and ensure the loop is no
-longer iterating. Do not delete a worktree until its current contents have been
+The final seat rechecks late returns and settles owned writers before final
+checks and filing. Returns arriving afterward belong to the named parent or
+operator, who inspects the ended run's status, exit reason, failed or unrun
+steps, actual commits and files, and remaining descendants. Complete any
+required intake and affected checks before accepting delivery. An iteration
+limit can produce `completed` without a drain; a finish can be recorded as
+`completed` with a failed final iteration. Neither certifies checked
+integration.
+
+A surveyor's private delivery may finish before corpus adoption. A runtime
+force-save bypasses normal scope, lint, and hooks and preserves unvalidated
+partial work; it is not a successful normal commit. Merely omitting a COMMIT
+instruction does not disable this backstop. Report-only work stays inside its
+allowed private output boundary; a prohibition on all Git writes needs verified
+runtime support. Do not delete a worktree until its current contents have been
 inspected and all needed work retained.
 
 For cold recovery, start with the current corpus and its evidence. To resume an

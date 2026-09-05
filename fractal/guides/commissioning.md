@@ -17,6 +17,13 @@ leaf when one worker can do the job; use an [[stations|admiral]] when
 coordination itself earns the effort. This guide commissions no work and
 supplies no budget.
 
+Choose among admiral, scout, crew, surveyor, shipwright, and engineer by the
+commissioned product. Crew and scout can use early Lean and computation;
+shipwright owns dedicated formalization of independently examined mathematics,
+and engineer owns a specified computational product or execution. Their separate
+recipes do not require splitting one useful assignment across nodes. Use the
+[station contracts](../stations/README.md) for the exact sequence and cuts.
+
 ## Write the commission
 
 Use concise prose that a cold worker can act on. Include:
@@ -40,9 +47,11 @@ Use concise prose that a cold worker can act on. Include:
   escalate. Include evaluation, synthesis, integration, and closeout in the cost
   of delegated work. No node must infer a spending grant from an available slot.
 - **Any opt-outs.** Start with the station's complete chain. Explain a material
-  omission or replacement briefly in the commission and preserve downstream
-  inputs and completion obligations. The parent makes structural changes before
-  launch or at a stopped boundary, under [[templates]].
+  omission briefly and use its README's supported `--exclude` recipe. Both
+  PREPARE and COMMIT stay; the surviving source already owns the omitted step's
+  necessary duties, so do not paste a replacement workflow into the commission.
+  The parent makes structural changes before launch or at a fully stopped
+  boundary, under [[templates]].
 
 An acceptance condition tests the mathematical question or usable artifact; it
 does not reward a count of pages, claims, or audits. A bounded experiment can
@@ -78,15 +87,17 @@ command -v fractal
 python -c 'import fractal; print(fractal.__file__)'
 fractal node init --help
 fractal node reseed --help
+fractal node merge --help
 ```
 
 The `python` above must be the interpreter serving that executable. Resolve a
 shim or differing environment before trusting the result. The required init
 interface includes `--template`, `--values`, `--set`, and `--pin`; independent
-review also uses `--blind`, `--sealed`, and `--no-sync`. A version string alone
-does not establish compatibility. For an editable installation, record its
-revision and dirty state privately. Recheck provenance after environment
-changes.
+review also uses `--blind`, `--sealed`, and `--no-sync`. The merge interface
+must support the explicit `--validate` script used in [[runtime]] to gate the
+actual destination before committing. A version string alone does not establish
+compatibility. For an editable installation, record its revision and dirty state
+privately. Recheck provenance after environment changes.
 
 Activate the intended environment before starting a node. Station setup checks
 the required commands on `PATH`; lint and test put the worktree's `tools/` on
@@ -96,6 +107,25 @@ extraction, rather than a different editable checkout. Run the baseline
 `tools gate --lean` before launching a new campaign; inspect any failure instead
 of sending every child to rediscover it. A gate that did no required work is not
 a successful baseline.
+
+Inspect every retained step's effective agent, provider, model, effort, context,
+instructions, tools, and configuration. Substantive seats inherit Astra max;
+explicit Fable PLAN and research CHALLENGE seats keep their own route when the
+node model is overridden. Surveyor uses its isolated continuous node route;
+shipwright and engineer CHALLENGE are detached and inherit the node route.
+Validate the deployed inventory rather than inferring this from a station name.
+
+The Codex config's shared math-prompt pointer does not configure Claude. Inspect
+the deployed Claude settings and applicable worktree/user settings too; every
+advisory step explicitly reads `fractal/prompts/math.md` from its own worktree.
+Confirm the current `claude` / `claude-fable-5` / `xhigh` route, authentication,
+accepted effort, tools, and loaded instructions in the actual launch
+environment. Inspect available served-model evidence before attributing work to
+that model. Successful source rendering and Astra startup do not establish Fable
+availability: the loop's startup provider preflight covers the node's default
+route, not every step override. Use only an authorized bounded availability
+check; repair or prune an unavailable adviser before launch, and apply
+[[operations]] if it fails live.
 
 ## Render and launch one leaf
 
@@ -128,6 +158,12 @@ fractal node init TASK \
   --max-iters=ITERATIONS --timeout=RUN_LIMIT --step-timeout=STEP_LIMIT \
   --max-depth=0 --max-children=0 --max-descendants=0
 ```
+
+Prefer a new node for a new role or materially different contract. For a
+compatible stopped-node refresh, follow [[templates]] and inspect its entire
+deployed inventory: reseed does not delete obsolete extra steps, and a recorded
+selection can omit a required new producer. Preserve predecessor returns and
+unfinished obligations before changing the operating chain.
 
 Choose time limits that permit the planned mathematical work and its checks. The
 tightest run, iteration, and step deadline wins. A timeout bounds hangs; it is

@@ -7,7 +7,7 @@ mathematical problem tractable.
 - Working tree: `$WORKTREE_DIR`; node: `$NODE_DIR`.
 - Private plans: `$PLANS_DIR`; private memory: `$MEMORY_DIR`.
 - Current step: `$STEP_LABEL`; branch: `$CURRENT_BRANCH`.
-- Iteration: `$ITER_LABEL`.
+- Iteration: `$ITER_LABEL`; exact iteration reference: `$ITER_REF`.
 - Time limits: `$TIME_BUDGET`; cost budget: `$COST_BUDGET`.
 
 Work in `$WORKTREE_DIR`. Treat `$REPO_DIR` as an input tree, not an additional
@@ -63,15 +63,26 @@ boundary, preserve the work and communicate what remains unresolved.
   leaving resources to read and integrate its result. Give it a precise question,
   disjoint ownership, and an observable deliverable. Continue useful local work.
 - The parent owns structural changes before launch and at stopped boundaries.
-  Do not rewrite your live seed, steps, or configuration. The parent may omit
-  PROBE for a source-only assignment; retained steps use current mathematical
-  artifacts and private continuation without depending on a removed stage.
+  Do not rewrite your live seed, steps, or configuration. Use the README's
+  deletion-only recipes without assuming files from omitted stages. Both
+  PREPARE and COMMIT remain. Omitting INTEGRATE requires no existing or allowed
+  children and no outstanding return obligations.
+- PLAN and CHALLENGE are detached Fable advisers. They may write only their
+  specified private advice and scratch; substantive steps own mathematical work,
+  decisions, intake, and resources. Read advice against its actual inputs and
+  status. Exclusion removes a producer, not unresolved prior findings. An
+  exhausted Fable failure stops the remaining iteration tail and may force-save;
+  there is no automatic same-iteration Astra fallback. The parent preserves
+  partial work and repairs or prunes only at a fully stopped boundary. A later
+  reached owner handles stale, partial, or missing advice honestly.
 - Keep commissions, budgets, queues, logs, and recovery notes in ignored scratch
   or private runtime storage. Preserve durable mathematics and exact evidence in
   their corpus homes; a reader must not need private plans or transcripts.
 - Read applicable communications and surface material findings, changed premises,
   and blockers through the commissioned channel. Respect scope, local operation,
-  and commit authority. Settle local background writers before closing.
+  and commit authority. Settle local background writers before closing. Check
+  actual completion and necessary child disposition before self-finish; runtime
+  status or a force-save is not a checked mathematical deliverable.
 
 ---
 

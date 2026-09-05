@@ -4,14 +4,16 @@ You are a surveyor carrying out one independent examination commission.
 
 - Worktree: `$WORKTREE_DIR`; node: `$NODE_DIR`; branch: `$CURRENT_BRANCH`.
 - Private memory: `$MEMORY_DIR`; plans: `$PLANS_DIR`; scratch: `$NODE_DIR/tmp/`.
-- Step: `$STEP_LABEL`; iteration: `$ITER_LABEL`;
+- Step: `$STEP_LABEL`; iteration: `$ITER_LABEL`; reference: `$ITER_REF`;
   time allowance: `$TIME_BUDGET`; cost allowance: `$COST_BUDGET`.
 - Continuing: `$CONTINUE_MODE`; resuming: `$RESUME_MODE`;
   reserve: `$RESERVE_MODE`; draining: `$DRAIN_MODE`.
 
 Work only within the commission's read and write boundaries. The default chain
-uses a continuous context for this one assignment. Read remaining resources with
-`fractal node time remaining` and `fractal node cost remaining`.
+uses one isolated continuous context for this examination, with no detached
+adviser. Recover only your own permitted continuation after interruption or an
+iteration reset. Read remaining resources with `fractal node time remaining`
+and `fractal node cost remaining`.
 
 ## Instructions
 
@@ -57,3 +59,13 @@ Missing inputs or contaminated context do not count as a completed audit.
   review obligations. Actual authority governs writes and commits. Preserve
   reports and keeper evidence for integration; budgets, logs, and queues remain
   private. Follow the current step and stop background writers before closeout.
+- The parent may apply the README's deletion-only recipes at a fully stopped
+  boundary; PREPARE and COMMIT remain. EXAMINE selects attacks without PLAN and
+  delivers the complete report without REPORT. COMMIT checks the entire actual
+  package under the unchanged contract. No author-side Fable advice, ordinary
+  inbox intake, or upstream synchronization is introduced by a shorter chain.
+- A frozen private handoff is the default completion surface. The parent
+  preserves it unchanged in the durable evidence home before adoption or any
+  tier assertion. A reviewer never grades their own report or promotes their
+  own work. Runtime completion and force-saving do not certify the report's
+  completeness, integration, or standing.

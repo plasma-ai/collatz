@@ -74,29 +74,56 @@ includes any needed repository update at the stopped boundary.
 
 ## Complete default chains and opt-outs
 
-Use the station's source as the exact sequence and model configuration. The
-default chains cover these jobs:
+Each [station README](../stations/README.md) owns its exact filenames, models,
+cut conditions, and complete exclusion commands. Start with its full chain.
+Supported recipes require only ordinary commission/configuration values and
+exclusions; the remaining prompts already own the necessary duties. A parent
+should not need to paste a deleted step into its successor.
 
-| Station  | Work sequence                                                                       | Normal simplification                                                                    |
-| -------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| Admiral  | Orient, direct research, integrate returns, close the iteration.                    | A one-worker task can use crew directly.                                                 |
-| Scout    | Orient, survey routes, run useful probes, synthesize and close.                     | Remove the probe step for a source-only or analytic survey.                              |
-| Crew     | Orient, sustain the attack, integrate child returns, take a fresh challenge, close. | Remove child integration for a leaf; remove the challenge when its added value is small. |
-| Surveyor | Establish the frozen boundary, examine the commissioned subject, deliver and close. | Narrow the subject and work, retaining the audit contract when a tier is sought.         |
+| Station    | Default work                                                                        | Common cuts                                                                                                                    |
+| ---------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Admiral    | Prepare, plan, direct, integrate, challenge, resolve, commit.                       | Remove advice for fixed choices; keep child intake and mathematical resolution while children exist.                           |
+| Crew       | Prepare, plan, attack, integrate, challenge, resolve, commit.                       | A leaf drops child intake; an established frontier can drop advice. A tiny exact repair can also drop separate resolution.     |
+| Scout      | Prepare, plan, survey, probe, integrate, challenge, synthesize, commit.             | A source-only leaf keeps preparation, survey, synthesis, and delivery.                                                         |
+| Surveyor   | Prepare frozen subject, plan attacks, examine, inspect report, deliver.             | A narrow examination drops separate planning/report steps; EXAMINE and COMMIT still own their duties.                          |
+| Shipwright | Prepare, translate, plan, formalize, integrate, challenge, revise, commit.          | A short leaf with complete supplied correspondence keeps preparation, formalization, final author/kernel checks, and delivery. |
+| Engineer   | Prepare, specify, plan, build, integrate, exercise, run, challenge, revise, commit. | Omit building for a supplied instrument, or production RUN for tool-only work; actual consumer checks remain.                  |
 
-Parents start with these chains and prune through explicit opt-outs before
-launch or while fully stopped. At init, use the station README's exact
-`--exclude` paths so the trim is recorded. Before removing a step, identify
-every later reader of its output and supply or remove that dependency. A leaf
-still integrates its own work and checks the final artifact. Removing a fresh
-challenge does not remove ordinary author checks; adding one does not create
-independent verification.
+Keep PREPARE and COMMIT in every supported recipe. Preparation may have no
+upstream change; private report delivery may have no project commit. Those
+outcomes do not require artificial work. Remove child INTEGRATE only when there
+are no existing children, pending intake obligations, or permitted new children.
+A later child grant invalidates that recipe. Bounded probes never silently turn
+a worker into an admiral or authorize independent review.
 
-Positive child allowances permit only the bounded probes in the commission. They
-do not silently change crew into a manager, authorize an audit, or permit
-recursive expansion. The parent retains supervision and intake obligations. An
-audit, grading assignment, or dedicated formalization is a separate commission
-when it is warranted, using the appropriate [[stations|station]].
+Keep the stage that does the actual job. Individually useful cuts can conflict:
+removing both construction and production is appropriate only when a retained
+stage performs the commissioned examination or supplied-artifact check. A
+supplied specification, correspondence, or pilot must be applicable to the
+actual current inputs. Removing an expensive RUN does not remove ordinary
+execution of a tool or checker. Do not replay a discovery search when its
+retained sufficient certificate answers the question.
+
+For research, prune advisory planning when the next useful move is already clear
+and challenge when its likely contribution is redundant. Retained advice still
+costs an invocation; a brief report need not mean cheap orientation. Neither an
+iteration boundary nor an unresolved target requires a fresh strategy, new
+literature survey, or repeat of an already answered criticism. A rich source
+gives options to remove, not a quota of work to manufacture.
+
+Protect substantive owner work after useful criticism or composition. RESOLVE,
+SYNTHESIZE, and REVISE repair the actual product and pursue the opening exposed
+by the new input. A tiny exact Crew leaf with no external findings can omit a
+separate RESOLVE because ATTACK already reconciles its work and COMMIT checks
+its final artifact. Ordinary self-checks never disappear with CHALLENGE and
+never become independent verification because that step is present.
+
+Each consumer inspects the deployed inventory and distinguishes an excluded
+producer, an applicable complete return, and a stale, partial, or missing return
+from a retained producer. Do not manufacture an experiment report or treat
+absent criticism as approval. Unresolved prior findings survive a later cut. The
+source handles those cases; unusual changes outside documented recipes still
+require checking their dependencies before deployment.
 
 ## Step boundaries and sustained work
 
@@ -107,8 +134,9 @@ choice with a new body. Parent control at a stopped boundary is an integration
 rule even though the engine exposes stronger mutation tools. Nodes do not
 rewrite their own steering files.
 
-Continuous steps share the main session within an iteration. A detached step
-starts a separate agent invocation; it does not by itself establish scientific
+Continuous steps share a session per agent within an iteration. A different
+model on the same agent is not a new independent context. A detached step starts
+a separate agent invocation; it does not by itself establish scientific
 independence or promise that work will survive its launcher. The main session
 resets across iterations, so sustained attack requires a concise private
 checkpoint of the actual frontier and its supporting artifacts. Avoid forced
@@ -120,6 +148,22 @@ contexts need readable on-disk artifacts, not a claim that another session
 remembers them. Check inherited assertions before extending them and retain all
 qualifications. Preparation records meaningful deltas and unresolved conflicts;
 the next decision-maker checks them against the actual changes.
+
+The standard advisory returns are `$NODE_DIR/tmp/plan.md` and
+`$NODE_DIR/tmp/challenge.md`. They identify `$ITER_REF`, the question, relevant
+input identity, artifact paths, and complete or partial status. Bind meaningful
+uncommitted inputs to their actual bytes; a Git revision alone misses them.
+Astra reads current advice and adjudicates material findings before proceeding.
+Fable explicitly reads `fractal/prompts/math.md` from its own worktree; inspect
+its deployed settings separately from the Codex instruction pointer. Advisory
+steps restrict writes and actions to their stated private return and scratch.
+Those boundaries must be in the step itself, not inferred from whole-node
+DETACHED mode or from broad owner authority.
+
+The runtime can stop an iteration tail after an exhausted advisory failure; it
+does not automatically hand failed advice to the next Astra step. A partial
+budget return, timeout, and paused invocation have different recovery behavior.
+See [[operations]] before continuing or pruning a failed provider route.
 
 Containment wins if an output request conflicts with an explicit write fence:
 keep the work inside the allowed surface and report the conflicting path to the
@@ -138,8 +182,10 @@ evidence in their durable homes before corpus adoption or tier assertion.
 ## Change a deployed node
 
 Prefer a newly commissioned node for a new role, materially different subject,
-or changed input contract. Preserve its predecessor's useful results and
-unfinished work. For a compatible source refresh:
+or changed input contract. A major chain expansion should use a new node;
+recorded exclusions can become stale when optional filenames change. Preserve
+its predecessor's useful results and unfinished work. For a compatible source
+refresh:
 
 1. Stop the affected node and account for its descendants and partial work. A
    paused run retains an interrupted cursor and is not a safe structural
@@ -164,8 +210,10 @@ deletes extra files and preserves `NODE.md`, `config.json`, and `memory/`. Bare
 reseed uses recorded values. An explicit `--ref` or `--template` adds new
 defaults, but every recorded value wins over a changed default. A successful
 reseed can therefore leave charter drift, obsolete extra steps, or unchanged
-configuration. `node diff` compares recorded template outputs and can omit
-unexpected extra files; inspect the inventory separately.
+configuration. Stale exclusions may warn without removing a renamed step.
+Same-width obsolete steps can coexist with new ones even when malformed or
+mixed-width inventories are rejected. `node diff` compares recorded template
+outputs and can omit unexpected extra files; inspect the inventory separately.
 
 To follow a moved source, the supported re-point form is
 `fractal node reseed NODE --template=fractal/stations/STATION@REF`. It preserves

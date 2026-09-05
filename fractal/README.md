@@ -5,10 +5,12 @@ corpus works without it; begin with the repository [README](../README.md) and
 [AGENTS](../AGENTS.md) for the shared contribution rules.
 
 [Stations](stations/README.md) are reusable role templates. A launched instance
-is a **node** with its own private commission and resources. The four stations
+is a **node** with its own private commission and resources. The six stations
 are admiral for research direction and integration, scout for discovering
-routes, crew for sustained attacks, and surveyor for commissioned independent
-examination or grading. A small assignment can use one crew leaf.
+routes, crew for sustained attacks, surveyor for commissioned independent
+examination or grading, shipwright for faithful Lean construction, and engineer
+for computational instruments and execution. A small assignment can use one crew
+leaf. Supporting code can stay with the worker who owns the result.
 
 Read [Fractal AGENTS](AGENTS.md), then follow
 [commissioning](guides/commissioning.md): supply the problem and authority,

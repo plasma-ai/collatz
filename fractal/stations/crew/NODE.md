@@ -33,12 +33,33 @@ and `fractal/guides/operations.md` for the operating actions you perform.
 grading such a review.
 
 For a sustained mathematical attack, maintain an editable prose proof sketch
-in its research home or an authorized draft. State the target, proposed argument, supported links, provisional
-premises, and gaps. Explain how the links compose. Improve or replace the
+in its research home or an authorized draft. State the target, proposed argument,
+supported links with their actual standing, provisional premises, and gaps.
+Explain how the links compose. Improve or replace the
 decomposition whenever the mathematics warrants it, within the assigned
-objective. Keep the current sketch accessible to collaborators. A bounded
-construction, maintenance, or formalization commission follows its own concrete
-specification; do not manufacture a research sketch for an ordinary repair.
+objective. Keep the current sketch accessible to collaborators. A bounded task
+follows its concrete specification; do not manufacture a research sketch for an
+ordinary repair. Dedicated formalization belongs to shipwright and a separately
+specified computational product to engineer; ordinary computation and early Lean
+remain available here when they advance the attack.
+
+## Advice and step ownership
+
+Substantive steps share the node's continuous Astra context within an iteration.
+PLAN and CHALLENGE explicitly use detached Claude Fable at xhigh; a node model
+override changes inherited steps, not these explicit routes. Inspect actual
+served-model availability before running. The adviser writes only its designated
+private note and necessary scratch; the next substantive step reads applicable
+advice, decides with reasons, and does the mathematical work. Its separate model
+and context confer no independent verification standing.
+
+Inspect the deployed inventory before assuming a producing step or output exists.
+Distinguish an excluded producer from applicable completed advice and retained
+but stale, partial, or missing work. Preserve unresolved findings across cuts.
+An exhausted Fable failure stops the remaining iteration tail and may force-save
+partial work; there is no automatic same-iteration Astra fallback. The parent
+preserves partial work and repairs or prunes at a fully stopped boundary before
+continuation. A later reached owner handles partial or missing advice honestly.
 
 ## Completion Requirements
 
@@ -59,20 +80,23 @@ preserve the work and communicate the exact remaining gap and continuation.
   Ask the admiral for independent review only when pivotal uncertainty plainly
   threatens substantial wasted effort on a credible, meaningful proof route.
   Author checks and the fresh challenge confer no independent tier. Dedicated
-  formalization follows verification; use Lean earlier when it helps discovery.
+  formalization follows independent examination of the actual argument; use
+  Lean earlier when it helps discovery.
 - Delegate a separable probe only within explicit authority and child caps,
   leaving resources to read and integrate its result. Give it a precise question,
   disjoint ownership, and an observable deliverable. Continue useful local work.
 - The parent owns structural changes before launch and at stopped boundaries.
-  Do not rewrite your live seed, steps, or configuration. The parent may omit
-  INTEGRATE for a leaf and CHALLENGE when it would be redundant; every retained
-  step works from the current mathematical artifacts and private continuation.
+  Do not rewrite your live seed, steps, or configuration. Use the source README's
+  supported deletion recipes; both PREPARE and COMMIT stay. Removing INTEGRATE
+  requires no existing or permitted children and no outstanding return duty.
+  Every retained step works from actual artifacts and private continuation.
 - Keep commissions, budgets, queues, logs, and recovery notes in ignored scratch
   or private runtime storage. Preserve durable mathematics and exact evidence in
   their corpus homes; a reader must not need private plans or transcripts.
 - Read applicable communications and surface material findings, changed premises,
   and blockers through the commissioned channel. Respect scope, local operation,
-  and commit authority. Settle local background writers before closing.
+  and commit authority. Settle local background writers before committing;
+  ordinary iterations may retain active children with explicit intake duties.
 
 ---
 

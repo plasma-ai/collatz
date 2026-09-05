@@ -70,6 +70,81 @@ including unused ones. Supply only data the worker needs and keep the resulting
 node branch private. A path filter cannot detect sensitive run details hidden
 inside an ordinary Markdown paragraph.
 
+## Private upstream and child integration
+
+Private node branches may retain ordinary Git ancestry. This procedure differs
+from public squash adoption below; locality and actual integration authority
+must cover the destination and incoming scope. Resolve the upstream relationship
+from node configuration and provenance, including any configured `base`; do not
+derive it solely by stripping a dotted branch name. Read permitted updates
+before selecting a committed upstream revision. The upstream author need not
+stop while the node incorporates that fixed revision.
+
+Child intake additionally requires a settled child and its relevant descendants,
+an inspected offered commit, and an owner preventing concurrent re-arm. Inspect
+its actual worktree, including tracked, untracked, and relevant ignored files.
+Account separately for useful residual work that the offered commit omits;
+neither a stopped status nor a successful merge proves that it was retained.
+Preserve such work for authorized reconciliation instead of copying an active
+child's files into the destination. Frozen surveyors consume neither moving
+upstream inputs nor child writeback while their review is open.
+
+Work from the destination worktree with its writers coordinated. Recover any
+interrupted Git operation first. Preserve owned dirty work by an authorized
+checked commit or a recoverable private copy/stash; verify its contents and
+restore it deliberately. Never discard another author's changes. Resolve the
+source ref to an immutable commit and inspect it before beginning. Check
+relevant ignored files too: ordinary status output omits them, and incoming
+tracked paths can overwrite them.
+
+```sh
+git rev-parse --verify 'INCOMING_REF^{commit}'
+git rev-parse HEAD
+git status --short --untracked-files=all
+git log --oneline HEAD..INCOMING_SHA
+git diff HEAD...INCOMING_SHA
+```
+
+Use the resolved SHA, not a ref that can advance during inspection. For an
+authorized upstream intake, start an ordinary merge without committing it:
+
+```sh
+git merge --no-ff --no-commit INCOMING_SHA
+```
+
+For a settled child, use the same command with `-m "merge CHILD"` to label its
+prepared merge message. Inspect the actual result. Already-up-to-date is a
+normal no-op, and does not create a merge commit. For a pending merge:
+
+1. Resolve each conflict from the mathematical statements, evidence, and edit
+   ownership. Regenerate ledgers and wiki index rows from resolved sources;
+   never choose one author's side indiscriminately. If resolution exceeds
+   current authority or understanding, preserve needed work and run
+   `git merge --abort`. Record the exact unresolved inputs and affected work
+   privately; only independent work can proceed on the restored tree.
+2. Inspect the whole proposed change against the authorized integration scope;
+   ordinary Git will not enforce the node's scope for you. Stage reviewed
+   resolutions with `git add -- RESOLVED_PATHS`. Regenerate the affected views,
+   run relevant mathematical evidence and `tools gate --lean` before the merge
+   commit, following [AGENTS](../../AGENTS.md). This special merge-completion
+   operation pays its required checks at PREPARE or INTEGRATE, before later
+   steps resume.
+3. Complete it with `git commit --no-edit`, preserving the prepared merge
+   message. Inspect hook output and rewrites, rerun affected checks, and verify
+   `git status`, `git log -1`, and the actual merged content and parents. Leave
+   no `MERGE_HEAD`, unmerged paths, or unresolved conflict markers across a step
+   boundary. Reapply preserved work with the same care and check affected
+   inputs.
+
+This ordinary Git completion also handles an ancestry-only merge: the current
+`fractal commit` can report no staged change while such a merge remains pending.
+It is not a substitute for the terminal station's authorized normal
+`fractal commit "short lowercase summary"`, whose lint runs the full battery
+once for that commit. Do not bypass a scope or authority denial with ordinary
+Git, `--ignore-scope`, or `--force`. Inspect what actually arrived against the
+recorded pre-merge revision and compose its mathematical interfaces; Git
+ancestry does not establish a proof.
+
 ## Integrate a durable contribution
 
 Use the [integration screen](../../wiki/integration_gate.md) against the actual
@@ -82,16 +157,41 @@ it does not remove files.
 1. Inspect the candidate's effective content change and its ownership. Read the
    final mathematics and evidence, not only the worker's summary. Review
    ordinary prose for active instructions, budgets, and chronological logs.
+
 2. Run the screen on resolved target and candidate revisions. Resolve source
    conflicts with the responsible authors; regenerate shared ledgers and index
    rows from the merged sources. If either input advances, screen again.
-3. Integrate with the verified harness squash procedure, ordinarily
-   `fractal node merge NODE`. Inspect the actual result, including runtime
-   restoration, scope, deletions, and required evidence. A conflicted merge uses
-   the installed `node merge --continue` procedure after reviewed resolution.
-4. Reconcile claims, dependencies, route gaps, and verification standing in one
-   consistent change. Regenerate generated views and run applicable repository
-   gates. Describe only checks actually run on the resulting state.
+
+3. Integrate with the verified harness squash procedure and an explicit
+   destination validation script:
+
+   ```sh
+   fractal node merge NODE --validate=fractal/stations/crew/scripts/lint.sh
+   ```
+
+   This script runs the full repository battery from the target's own tools
+   source. The harness invokes it after restoring runtime paths and refreshing
+   its wiki views, before committing the actual assembled destination. Verify
+   this installed interface before use; a plain squash does not run station
+   lint. The validator must pass without changing the staged tree or leaving
+   tracked unstaged changes. Run relevant claim evidence separately.
+
+4. Inspect the actual result, including runtime restoration, scope, deletions,
+   and required evidence. If a conflict or failed validation requires repair,
+   follow the command's diagnosis. A fresh failed squash restores the target;
+   redo `git merge --squash CHILD_SHA` there, resolve the actual sources,
+   reconcile claims and standing, regenerate affected views, and stage the
+   inspected changes. Then finish with the same validation:
+
+   ```sh
+   fractal node merge NODE --continue --validate=fractal/stations/crew/scripts/lint.sh
+   ```
+
+   Keep the child at that inspected SHA. A failed continuation preserves the
+   operator's resolution for further repair. Do not hand-roll runtime removal or
+   bypass a failed check. Inspect commit-hook results and rerun checks affected
+   by later rewrites. Describe only checks actually run on the resulting state.
+
 5. Before any authorized publication, inspect the public branch's effective
    diff, history, and commit messages for private run material. Describe the
    durable change in the public commit message.
@@ -103,6 +203,15 @@ The filter preserves a contaminated target's existing records; it does not clean
 the baseline. An ordinary Git merge can import private history even if a later
 tree deletes those files. Destination squash cannot undo material already
 published on a source branch or pull request.
+
+The harness squash runs Git commit hooks; its explicit validation option above
+supplies the additional repository battery before the commit. It may also
+advance the child's merge base; a dirty child can cause that advance to be
+skipped even though the target squash succeeded. Inspect notices and residual
+files before declaring intake complete or retiring the child. The harness lock
+serializes its squashes, not arbitrary Git writers. A final return arriving
+after the last agent step still needs the parent/operator's post-run intake
+under [[operations]].
 
 ## Preserve content before retirement
 

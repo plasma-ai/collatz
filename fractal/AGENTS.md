@@ -19,18 +19,21 @@ grading an independent audit.
    publication permission, or external communication authority. Supply the
    actual task, reachable inputs, permitted actions, limits, and completion
    condition privately. Existing instructions remain applicable to their task.
-3. **Start from the complete chain.** Parents may prune or replace steps before
-   launch or at a fully stopped boundary, preserving downstream inputs and
-   required outcomes. Nodes do not rewrite their own steering files. Bounded
-   child probes require delegated resources and an owner for supervision and
-   integration.
+3. **Start from the complete chain.** Station READMEs give exact exclusions for
+   supported recipes; surviving steps already own the necessary duties. Keep
+   PREPARE and COMMIT. Parents tailor before launch or at a fully stopped
+   boundary; nodes do not rewrite their steering files. Optional advice needs an
+   actual owner to consume it. Bounded child probes require delegated resources,
+   supervision, and integration; do not prune their intake step.
 4. **Keep scientific standing honest.** Author checks and the crew's fresh
    challenge are internal review. Commission independent verification when a
    pivotal uncertainty on a credible route plainly merits scrutiny to avoid
    substantial wasted work; reuse, gap closure, and run completion are not
    automatic audit triggers. A tier requires the full neutral warrant. Dedicated
-   formalization follows verification under a separate commission; Lean may help
-   an attack earlier.
+   formalization follows examination of the actual argument under a separate
+   commission, without requiring a tier-promotion queue; Lean may help an attack
+   earlier. Shipwright owns faithful kernel construction, including supporting
+   generators; Engineer owns computational products and exact execution scope.
 5. **Inspect what will run.** `stations/` owns deployable station behavior and
    `prompts/math.md` owns shared research instructions. Read the resolved
    commission, config, complete step inventory, instruction file, and real
@@ -44,5 +47,7 @@ grading an independent audit.
 7. **Finish the integration.** Screen the actual candidate and target, using
    `--exclude-prefix .fractal/` only with a procedure that restores that runtime
    path. Inspect the resulting content and history, run required gates, and
-   observe actual completion. Preserve useful partial work at its honest
+   observe actual completion. The parent/operator checks late returns and
+   remaining obligations after the loop exits; a runtime status or force-save
+   does not prove checked delivery. Preserve useful partial work at its honest
    standing; a fresh contributor must not inherit run cleanup.
