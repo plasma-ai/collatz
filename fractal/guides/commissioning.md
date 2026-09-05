@@ -136,6 +136,15 @@ integration work, including unfinished useful results. Each launch arms a
 per-run cost cap; authorized campaign totals and restart accounting remain
 private responsibilities of the parent.
 
+Fractal's run total already includes its descendant runs; count their spend
+once. Codex costs are token-price estimates, and an invocation can overshoot the
+remaining cap before its usage settles. Startup model-acceptance probes run
+outside the step ledger, so include them separately in campaign accounting,
+including repeated probes. Leave headroom for delayed usage and those extra
+costs. Resolve warnings about unpriced steps before relying on the displayed
+balance: their unknown costs are excluded from its sum. Distinguish these
+estimates from actual provider billing.
+
 Use init's returned locations to inspect the node's `NODE.md`, `config.json`,
 `_template.toml`, complete `steps/` inventory, scripts, and agent instructions.
 Check the task against the user instruction, every input's reachability, actual
