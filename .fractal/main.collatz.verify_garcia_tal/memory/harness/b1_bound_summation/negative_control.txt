@@ -1,2 +1,0 @@
-ValueError: this certificate is specialized to delta2=199/200
-negative-control exit status: 1

@@ -1,8 +1,0 @@
-[marginal] PROPOSITION DELTA exact at N=16: #(Delta>=K)=2^(N-1-K) for K=0..15  PASS
-[conditional] r=1: ALL 1 cylinders exact (uniform AP + geometric tail K<=15 + atom law above; 1 atom checks)  PASS
-[conditional] r=4: ALL 8 cylinders exact (uniform AP + geometric tail K<=12 + atom law above; 32 atom checks)  PASS
-[conditional] r=8: ALL 128 cylinders exact (uniform AP + geometric tail K<=8 + atom law above; 1024 atom checks)  PASS
-[conditional] r=12: ALL 2048 cylinders exact (uniform AP + geometric tail K<=4 + atom law above; 24576 atom checks)  PASS
-[conditional] r=14: ALL 8192 cylinders exact (uniform AP + geometric tail K<=2 + atom law above; 114688 atom checks)  PASS
-[event] depth>=3 first-anchor event (8192 words): P(Delta>=K | event) = 2^-K exactly for K<=12  PASS
-THEOREM A: exhaustively verified at N=16.

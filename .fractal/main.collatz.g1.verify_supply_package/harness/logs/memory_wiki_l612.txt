@@ -1,4 +1,0 @@
-$ /Users/aturner/.pyenv/versions/plasma/bin/wiki update --path=.fractal/main.collatz.g1.verify_supply_package/memory
-Nothing to update.
-$ /Users/aturner/.pyenv/versions/plasma/bin/wiki lint --path=.fractal/main.collatz.g1.verify_supply_package/memory
-No issues found.

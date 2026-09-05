@@ -1,2 +1,0 @@
-CONTROL_REJECTED: dropping (2^g-1) failed on 555988 hops
-EXIT=1

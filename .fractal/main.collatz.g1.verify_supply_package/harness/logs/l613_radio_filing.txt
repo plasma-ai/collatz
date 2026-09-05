@@ -1,8 +1,0 @@
-B5D7B4EB priority=8 2026-07-30T16:09:30.816Z L613 finding: evidence note miscounts 14 checks as 13
-DFC835B3 priority=9 2026-07-30T16:11:48.512Z FLEET-CRITICAL L613 finding: Eulerian finite/infinite scope gap
-151513BC priority=8 2026-07-30T16:16:50.359Z L613 finding: vertical-family author check is tautological decoration
-53EEE390 priority=8 2026-07-30T16:17:09.395Z L613 finding: evidence driver called exact but uses floats
-11BEC0E8 priority=8 2026-07-30T16:17:52.283Z L613 finding: clause (f) even-M threshold is not exact
-CDC26DB3 priority=7 2026-07-30T16:26:56.314Z L613 verdict: refuted-as-stated
-8225CF23 priority=7 2026-07-30T16:26:56.446Z REPORT READY — L610 refuted-as-stated; L611 refuted-as-stated; L612 refuted-as-stated; L613 refuted-as-stated
-RESULT PASS: all five findings, verdict, and report-ready signals present

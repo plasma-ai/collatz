@@ -1,9 +1,0 @@
-C5 CORROBORATED: M=W*N^II in every stated k=5 deep-threshold cell
-  detail: Pohlig--Hellman prime-power lifting with CRT (no BSGS and no orbit enumeration) partitions 21 classes and checks 3150 (class,v,W) cells; pins={'v36_class7_W63': (126, 34, 63), 'v36_class13_W62': (62, 33, 62), 'v34_class11_W63': (315, 133, 189), 'v37_class7_W2': (2, 1, 2)}
-  failing input: moving any anchor by one offset, deleting a Zone-II head, or requiring the identity after inserting a Zone-I start fails
-C5 CORROBORATED: the S2-prime repair is false
-  detail: the PH/CRT leg finds 315 failing deep cells; in particular class {7,21}, v=36, W=63 has (M,S2,S2-prime) =(126,34,63)
-  failing input: replacing M=126 by 63 or removing head 21 makes the strict repair violation disappear and fails the pin
-C5 CORROBORATED: gap, shell, window/locality, and dead-reduction lemmas
-  detail: exact small-rung audit={'shell_rows': 144, 'gap_rows': 136, 'dead_reduction_failures': 9}; window union/decomposition is also realized by every PH/CRT deep cell
-  failing input: the false W-free cap N<=P/2^v fails in exactly 9 of the 136 enumerated rows, so expecting zero failures makes the leg fail

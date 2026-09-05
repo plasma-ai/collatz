@@ -1,1 +1,0 @@
-93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f  .fractal/main.collatz.g2p.scout/tmp/experiment/p3_yah_stage_b/rewriting-collatz.pdf

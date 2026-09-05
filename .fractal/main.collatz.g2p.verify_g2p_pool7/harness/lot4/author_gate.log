@@ -1,9 +1,0 @@
-[PASS] E1 A1/nesting/ladder/strict-Phi on 28602 prefixes (exhaustive)
-[PASS] E2 corner grammar: 4096 separator prefixes (NT + H2_2 + ladder + strict Phi), Thue-Morse ledger bounded at 128 letters
-[PASS] E3 ladder stabilization on 12 realized words (206 blocks): n_min nondecreasing, <= n, = n past 2^N > n, stabilized value in every prefix cylinder
-[PASS] E4 B1 converse: factorisation/bank on 147 blocks, rep = anchor and Phi = (n+1)P - 2^-rho < (n+1) max P on 140
-[PASS] E5 mutation controls: corrupted deposit breaks MASTER on 17/17 blocks; carry bump breaks the ladder (38 violations observed)
-PASS: all L647 checks green
-real 0.27
-user 0.26
-sys 0.00

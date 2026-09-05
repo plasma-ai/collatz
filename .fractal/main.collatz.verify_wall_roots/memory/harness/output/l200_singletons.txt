@@ -1,6 +1,0 @@
-L200 SINGLETON-CLASS COUNTEREXAMPLE FAMILY CONFIRMED
-  odd_t_cases=99; range=5..201; exact integers only
-  C_t: x == 2^t (mod 2^(2t)) has exactly one member 2^t in [2^t,2^(t+1)) and pins its full k=2t scheduled word.
-  word=0^t followed by t alternating letters starting at 1; endpoint=2; o=(t+1)/2; D=(1-t,0,0,0,0).
-  WOULD_FAIL_IF: any odd t violates the word, endpoint, response, singleton scale intersection, or three independently sampled lifts.
-EXIT_CODE=0

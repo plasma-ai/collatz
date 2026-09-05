@@ -1,1 +1,0 @@
-968cc128ae2a0151fd42456ec6b9aed7bd02237567a77a3757bf49e48fc2559f  /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/tmp/execute/pin_freezone_124_2/math/spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/evidence/main.py

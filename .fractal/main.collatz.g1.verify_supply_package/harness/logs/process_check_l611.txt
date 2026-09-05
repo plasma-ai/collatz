@@ -1,2 +1,0 @@
-COMMAND: ps -axo pid=,ppid=,command= | grep -E <L611 launched-process patterns>
-LAUNCHED_PROCESS_SURVIVORS=NONE

@@ -1,9 +1,0 @@
-command: git archive 837cce4d04f7ea8f7e5a7578a0c5de1de2d27382 math/g1_tower/L612_low_low_hop_census math/lemmas.md | tar -x -C .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612
-pin: 837cce4d04f7ea8f7e5a7578a0c5de1de2d27382
-files:
-.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612/math/g1_tower/L612_low_low_hop_census/_index.md  b874132293a7d9869db8bbea8a824e87dda7df3211d83132f48a618555479160
-.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612/math/g1_tower/L612_low_low_hop_census/_proof.md  a7373bd824b01f878bc209aa62de3c12e5b4ba70d3c00989cbe8821066f7705c
-.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612/math/g1_tower/L612_low_low_hop_census/evidence/_index.md  add00abd0473ce8b6900a633b1662e8af45cde2bc238b6c74eddf0e784b26816
-.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612/math/g1_tower/L612_low_low_hop_census/evidence/main.py  68836d5e61cb020569e5e91f385bd9f021bfa910386ca56adb9e2f747d470212
-.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612/math/g1_tower/L612_low_low_hop_census/evidence/results.json  7802c35793a65e2d3ad45ff96ac285fb0965dfc6e14574db32b8b8d8242cb1a4
-.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l612/math/lemmas.md  9931272d8c4af3577a7313679fa3eb99a2b5f1023f03e1981856a6e8590979f4

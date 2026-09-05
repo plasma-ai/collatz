@@ -1,9 +1,0 @@
-COMMAND: wiki update --path memory
-Nothing to update.
-COMMAND: wiki lint --path memory
-_index.md: Needs desc
-_index.md: Empty content
-report.md: Wrapped list marker (line 38): the line reads as a list item; rejoin the wrapped line or open a real list after a blank line
-report.md: Wrapped list marker (line 40): the line reads as a list item; rejoin the wrapped line or open a real list after a blank line
-
-2 issues, 2 notes.

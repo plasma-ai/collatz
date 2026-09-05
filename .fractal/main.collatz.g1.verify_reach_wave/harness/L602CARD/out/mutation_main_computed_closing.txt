@@ -1,8 +1,0 @@
-case=main_computed_closing
-target=main.py
-command=<WORKTREE>/.fractal/main.collatz.g1.verify_reach_wave/tmp/venv/bin/python3 .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L602CARD/main_computed_closing/main.py
-returncode=1
---- process stdout+stderr ---
-== reach_cell.py --trials 400 --blocks 400
-FAIL: reach_cell.py closing line 'CHECKS=all stated checks passed [MUTATED]' != 'CHECKS=all stated checks passed'
---- generated output file ---

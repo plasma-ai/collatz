@@ -1,9 +1,0 @@
-L598 PINNED AUTHOR CAP PROBE
-step_cap=100 seed_max=100000
-exhausted_streams=12750 first_exhausted=[703, 871, 937, 1055, 1071]
-author_summary exit=0 green=True all_hops=890745 frozen_hops=12958 longest=14 M1=293
-FAIL author accepted cap-truncated streams as a complete GREEN census
-failure_count=1
-L598 AUTHOR CAP PROBE RESULT RED
-
-exit=1

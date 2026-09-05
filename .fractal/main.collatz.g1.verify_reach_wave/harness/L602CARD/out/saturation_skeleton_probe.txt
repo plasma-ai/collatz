@@ -1,5 +1,0 @@
-exact integer/Fraction probe: N=64, steps=512
-seed=2^64-1: cylinder prefixes=513, complete_blocks=119, wrong-exponent controls=119/119
-seed=2^64-3: cylinder prefixes=513, complete_blocks=120, wrong-exponent controls=120/120
-seed=2^64-5: cylinder prefixes=513, complete_blocks=170, wrong-exponent controls=170/170
-SATURATION_SKELETON_PROBE=GREEN

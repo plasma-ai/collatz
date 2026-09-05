@@ -1,9 +1,0 @@
-DISJOINT ROUTE: mixed-radix reverse generation + canonical lattice key
-ARITHMETIC: Python integers and fractions.Fraction only
-schedules swept: 2958876 (expected 2958876; K<=3, slopes 0..3, intercepts 1..3)
-orbit-span violations: 0
-zero within-level partial sums: 0
-vanishing aggregated orbits: 0
-3-adic-half witness: K=2, a=(2,2), b=(1,2), s=0, s'=1; lhs=16, rhs=16, satisfiable=True
-zero-gap mutation control: K=1, a=(1), b=(1), c=(0), e=(0); vanishing_orbits=1, caught=True
-DISJOINT_ORACLE_EXPECTATIONS_MET=True

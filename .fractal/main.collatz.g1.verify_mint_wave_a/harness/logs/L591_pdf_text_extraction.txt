@@ -1,9 +1,0 @@
-text_line_counts:
-     494 /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/execute/source_text/arxiv_1707.07229v1.txt
-    1389 /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/execute/source_text/bugeaud_laurent_1996_padic_distance_powers.txt
-   14494 /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/execute/source_text/de_weger_1989_cwi_tract_65.txt
-   16377 total
-text_sha256:
-20a36f41a36e9a4a2c2febc2436a23d01bb4ec075cd49eeba7868451664faec4  /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/execute/source_text/arxiv_1707.07229v1.txt
-18b625ee7d53ad1ced2fbaf82c55ba0138e4aefdaa86b0721129f568fcc8062b  /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/execute/source_text/bugeaud_laurent_1996_padic_distance_powers.txt
-acdde39705eccfa877c720d5cb60fad25a8c4e0a152cd98e83ed771ee3513b87  /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/execute/source_text/de_weger_1989_cwi_tract_65.txt

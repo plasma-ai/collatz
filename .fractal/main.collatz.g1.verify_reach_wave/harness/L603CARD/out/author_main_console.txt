@@ -1,3 +1,0 @@
-== no_cancellation_proof.py --kmax 3 --slope 3 --intercept 3
-ok: no_cancellation_proof.py -> no_cancellation_proof.txt (CHECKS=all stated checks passed)
-no-cancellation sweep green (closing line verified)

@@ -1,5 +1,0 @@
-input: K=1, (a,b,c,e)=(1,1,0,1)
-frozen analyse result: span_ok=True, distinct_ok=True, vanished=0
-combined coefficient=-2/3; actual_v3=-1; claimed_v3=-1
-card Step-2 valuation identity holds: True
-AUTHOR_STEP2_BLINDNESS_REPRODUCED=False

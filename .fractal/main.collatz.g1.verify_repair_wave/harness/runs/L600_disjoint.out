@@ -1,3 +1,0 @@
-L600 DISJOINT PASS arithmetic=integers only boundary_rows=12
-named_failing_inputs={'width': 7, 'q': 5, 'flipped_q': 69, 'target': 85}
-json=.fractal/main.collatz.g1.verify_repair_wave/harness/runs/L600_disjoint.json

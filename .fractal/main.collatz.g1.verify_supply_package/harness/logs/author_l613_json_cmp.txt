@@ -1,3 +1,0 @@
-BYTE_COMPARE PASS author_l613_results.json == pinned results.json
-50308dd4d6594c2003f1b083bf5532549771dc9636488eb1e5e6cefdec270138  .fractal/main.collatz.g1.verify_supply_package/tmp/author_l613_results.json
-50308dd4d6594c2003f1b083bf5532549771dc9636488eb1e5e6cefdec270138  .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/evidence/results.json

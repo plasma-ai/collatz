@@ -1,6 +1,0 @@
-COMMAND: .fractal/main.collatz.g1.verify_mint_wave_a/scripts/lint.sh
-_index.md: Needs desc
-_index.md: Empty content
-No issues found (2 notes).
-No issues found.
-EXIT: 0

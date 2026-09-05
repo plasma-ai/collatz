@@ -1,3 +1,0 @@
-L599 DISJOINT PASS arithmetic=integers and Fraction only boundary_rows=12
-named_failing_inputs={'q_zero': {'seed': 3, 'Q': 0, 'raw': -3, 'next_pd': True}, 'predecessor': {'seed': 27, 'pd_pair': [26, 33], 'all_anchor_h': 30, 'Q': 10, 'wrong_previous_pd_value': 16}, 'twin': {'cycle': [5, 7, 10, 5], 'minus_factor': [8, 9], 'plus_factor': [10, 9]}}
-json=.fractal/main.collatz.g1.verify_repair_wave/harness/runs/L599_disjoint.json

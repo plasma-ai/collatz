@@ -1,6 +1,0 @@
-COMMAND: wiki update --path memory
-Nothing to update.
-COMMAND: wiki lint --path memory
-_index.md: Needs desc
-_index.md: Empty content
-No issues found (2 notes).

@@ -1,5 +1,0 @@
-=== byte comparison ===
-IDENTICAL fresh results.json == committed results.json
-=== sha256 ===
-6a1aeeed6c76a8aa1a3b8a8df60e3fa65e50d1d68902d114b271a373f9a2f712  committed results.json
-6a1aeeed6c76a8aa1a3b8a8df60e3fa65e50d1d68902d114b271a373f9a2f712  fresh results.json

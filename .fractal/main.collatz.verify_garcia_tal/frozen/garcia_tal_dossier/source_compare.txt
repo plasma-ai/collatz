@@ -1,3 +1,0 @@
-dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8  .fractal/main.collatz.scout/tmp/experiment/06_e5_garcia_tal/source.pdf
-dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8  .fractal/main.collatz.scout/tmp/experiment/06_e5_garcia_tal/official.pdf
-byte_identical=0

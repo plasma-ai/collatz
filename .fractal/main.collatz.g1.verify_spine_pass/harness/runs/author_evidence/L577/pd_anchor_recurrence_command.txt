@@ -1,1 +1,0 @@
-/opt/homebrew/bin/timeout 300s /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_spine_pass/.fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python math/g1_tower/L577_anchor_clearance_reduction/evidence/pd_anchor_recurrence.py --seed-max 20000 --cap 1000000

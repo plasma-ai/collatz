@@ -1,9 +1,0 @@
-COMMAND: gtimeout 120s <venv>/bin/python memory/harness/verify_l195.py --leg a
-PIN: 5a653c701af5d55cf8c7e46b001febf8b2d43c72
-PIN_TREE: .fractal/main.collatz.verify_wall_roots/tmp/pin_tree
-LEG A PASS: affine-composition evaluator MATCH-EXACT
-  compared=898; endpoint-singular-excluded=101; max_start_bits=335; max_k=130
-  DISJOINTNESS: frozen evaluators build forward orbit lists; this leg composes 2^i*x_i=A_i*x0+cp_i and obtains x_k by exact division.
-  WOULD_FAIL_IF: any (x0,k,m) gives a different (o,D,h0,h1), cp, or endpoint identity; the o+1 negative control is detected.
-HARNESS VERDICT: frozen L195 is refuted-as-stated
-EXIT_CODE: 0

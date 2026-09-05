@@ -1,6 +1,0 @@
-drop-loops exit=1
-word-length exit=1
-force-faster exit=1
-swap-d2 exit=1
-drop-distinctness exit=1
-drop-odd-step exit=1

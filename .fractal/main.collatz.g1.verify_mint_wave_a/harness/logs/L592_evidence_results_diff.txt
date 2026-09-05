@@ -1,4 +1,0 @@
-=== endpoint JSON byte comparison ===
-MATCH
-=== height recursion JSON byte comparison ===
-MATCH

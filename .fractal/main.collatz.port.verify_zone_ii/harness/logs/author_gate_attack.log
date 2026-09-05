@@ -1,5 +1,0 @@
-/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_zone_ii/.fractal/main.collatz.port.verify_zone_ii/harness/author_gate_attack.py:42: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
-  tar.extractall(root)
-C4/C5 REFUTED: the evidence note that main.py exits 0 only if all five probes pass
-  detail: two load-bearing inputs are corrupted: the k=5 S2 witness becomes the anchor 1 and rung-5 P becomes 1. Output explicitly says `CERTIFICATE VALID: False` and `2^P mod D = 2 (must be 1)`, yet labels both probes PASS, prints ALL PROBES PASS, and exits 0
-  failing input: WITNESS[5]=1 together with rung5_exact_deep P=1 in a fresh git-archive copy of the pinned artifact

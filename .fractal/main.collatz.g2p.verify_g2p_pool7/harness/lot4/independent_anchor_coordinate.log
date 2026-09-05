@@ -1,5 +1,0 @@
-PASS independent L647: words=526287 block_prefixes=2662854 parity_letters=10501048; exhaustive_bits<= 20, random_words=2000, max_random_blocks=40, seed=6472026
-PASS mechanisms: direct T simulation, MASTER, deposit-vs-step carry, A1 no-wrap, Phi by two congruence solves, nested nondecreasing n_min, strict Phi, three seeds per terminal cylinder
-real 21.56
-user 21.51
-sys 0.04

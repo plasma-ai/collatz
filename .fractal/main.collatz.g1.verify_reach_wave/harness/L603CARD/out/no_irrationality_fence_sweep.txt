@@ -1,7 +1,0 @@
---- card-path hits for irrationality/VW terminology ---
-.fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/g1_tower/L603_collapse_no_cancellation/_index.md:15:  No irrationality content. Candidate proof. Map: T.
-.fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/g1_tower/L603_collapse_no_cancellation/_index.md:119:the lead carries the VW-conditional family treatments and the full
-.fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/g1_tower/L603_collapse_no_cancellation/_index.md:127:[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]
-.fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/g1_tower/L603_collapse_no_cancellation/_index.md:129:irrationality content anywhere on this card, and no VW conditionality
-.fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/g1_tower/L603_collapse_no_cancellation/_index.md:150:the setting are exact algebra over. The Vaananen–Wallisser theorem is
-.fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/g1_tower/L603_collapse_no_cancellation/_index.md:153:(verified against the printed equation, VW p. 199, on the source

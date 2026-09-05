@@ -1,2 +1,0 @@
-ValueError: this certificate is specialized to q >= 11N/20
-negative-control exit status: 1

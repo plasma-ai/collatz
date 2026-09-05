@@ -1,1 +1,0 @@
-/opt/homebrew/bin/timeout 600s .fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python .fractal/main.collatz.g1.verify_spine_pass/harness/l580_disjoint.py --source-m-max 127 --d-max 3 --g-max 3 --bridge-w-max 3 --saturation-hops 8 --output .fractal/main.collatz.g1.verify_spine_pass/harness/runs/disjoint/L580/results.json 

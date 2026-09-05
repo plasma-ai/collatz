@@ -1,7 +1,0 @@
-$ python3 -m venv .fractal/main.collatz.g1.verify_supply_package/tmp/venv_l612
-$ .fractal/main.collatz.g1.verify_supply_package/tmp/venv_l612/bin/python --version
-Python 3.13.12
-$ .fractal/main.collatz.g1.verify_supply_package/tmp/venv_l612/bin/python -m pip freeze --all
-pip==25.3
-verdict-bearing external dependencies: none
-venv_bootstrap_exit=0

@@ -1,7 +1,0 @@
-command=(cd $NODE_DIR/harness && ../tmp/venv37_1/bin/python l595_delta_star.py --m-values 3 --target-shift 1)
---- output ---
-FAIL  M=3 delta_star=259805692301158 reported_target=259805692301159 rational_log_terms=36 doublings=47 certificate=fail_at_delta_minus_1,pass_at_delta,derivative_below_19_over_30
-arithmetic=Fraction+integer_sqrt; floating_point_decisions=0
-RESULT RED
---- end output ---
-exit_code=1

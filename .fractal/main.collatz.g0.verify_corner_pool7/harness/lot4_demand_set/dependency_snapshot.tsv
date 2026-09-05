@@ -1,4 +1,0 @@
-parent_tip	1a6475f4f402b8044b5a38bc4a40260f64daa56f
-claim	status	ledger_tier	stale	role	required_text
-L328	proved	1		load-bearing premise	q_(k+1) < 360 * q_k^(133/10) for all k >= 0
-L372	proved	1		identification target and sign-site context; not a premise of theorem (D)	door owner only

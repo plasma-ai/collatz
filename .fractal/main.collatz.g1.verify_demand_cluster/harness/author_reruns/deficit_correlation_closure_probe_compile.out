@@ -1,3 +1,0 @@
-Apple clang version 21.0.0 (clang-2100.1.1.101)
-compile command: timeout 120 clang++ -std=c++20 -O2 probe.cpp -o node-tmp/deficit_probe
-COMPILE_BINARY_PRESENT

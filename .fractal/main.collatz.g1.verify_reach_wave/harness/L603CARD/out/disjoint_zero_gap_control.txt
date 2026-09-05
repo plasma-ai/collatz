@@ -1,4 +1,0 @@
-input: K=1, a=(1), b=(1), c=(0), e=(0)
-dropped hypothesis: e_0 >= 1 (positive gaps)
-vanishing aggregated orbits: 1
-CLAIM_SURVIVES_CONTROL=False

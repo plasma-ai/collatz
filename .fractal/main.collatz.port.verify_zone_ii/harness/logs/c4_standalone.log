@@ -1,6 +1,0 @@
-C4 CORROBORATED: S2 holds throughout its k=3,4 domain
-  detail: a fresh cyclic sliding-maximum computation checked 3984 (j,v,W) cells; per-rung largest observed M values={3: 1190, 4: 998998}
-  failing input: replacing the factor-two denominator 2^v by the raw denominator 2^(v+1) produces known failing cells; a zero bound also fails
-C4 CORROBORATED: S2 fails at each k=5,6,7,8
-  detail: exact certificates (x,v,W,bound)={5: (7, 37, 2, 1), 6: (7, 55, 2, 1), 7: (7, 72, 2, 1), 8: (11, 138, 2, 1)}; each has the three required Zone-II values and therefore M>=2>1
-  failing input: using anchor x=1 at k=5 makes all three values Zone I and fails the certificate, exactly the mutation used against author gating

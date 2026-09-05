@@ -1,1 +1,0 @@
-RESULT {"all_plus_rule_instances_match_direct_canonical_definition": true, "all_twin_conjugacy_controls_pass": true, "elapsed_seconds": 0.11952966600074433, "maximum_representative_bits": 157, "parity_one_count": 1187, "stage_a_arithmetic_faithfulness_passes": true, "transitions_checked": 2360}

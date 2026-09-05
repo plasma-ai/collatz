@@ -1,4 +1,0 @@
-driver_counter: rc=1; expected=RED; required_text=True; expectation_met=True
-main_rejects_child_counter: rc=1; expected=RED; required_text=True; expectation_met=True
-main_computed_closing: rc=1; expected=RED; required_text=True; expectation_met=True
-MUTATION_GATES_ALL_RED=True

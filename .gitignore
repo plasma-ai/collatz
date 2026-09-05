@@ -2,6 +2,11 @@
 
 # Scratch directory
 /tmp/
+/collatz/tmp/
+
+# Local Fractal runtime and worktrees; reusable integration lives in fractal/
+/.fractal/
+/.worktrees/
 
 # Editor config
 .vscode/
@@ -77,8 +82,8 @@ coverage.xml
 cover/
 # "cover" is mathematical vocabulary in the corpus (staircase covers);
 # the coverage-tool pattern above must not swallow math evidence dirs
-!math/**/cover/
-!math/**/cover/**
+!collatz/**/cover/
+!collatz/**/cover/**
 
 # Translations
 *.mo
@@ -247,13 +252,11 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Regenerate-on-demand evidence artifacts (declared on their evidence pages)
-math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv
-math/g1_tower/L610_two_run_hop_ceiling/evidence/output/
-# Evidence-driver run outputs are regenerate-on-demand fleet-wide (the
-# 25.4 settlement / g0 2.10 standing rule): drivers write output trees
-# beside themselves, and battery runs must never sweep them into wiki
-# link rows or commits. Already-tracked outputs stay tracked; an
-# intentional new committed output uses `git add -f`.
+collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv
+collatz/theory/g1_tower/L610_two_run_hop_ceiling/evidence/output/
+# Evidence drivers regenerate output beside themselves. Wiki updates and
+# ordinary commits exclude these run outputs. Retain a generated artifact
+# deliberately as a mathematical input when a claim needs it for verification.
 **/evidence/output/
 **/evidence/*/output/
 **/evidence/aggregate_output/

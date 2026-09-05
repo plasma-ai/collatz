@@ -1,6 +1,6 @@
 # https://pre-commit.com
 
-exclude: ^(\.hold|\.fractal|lean|math)/
+exclude: ^(\.hold|\.fractal|\.worktrees|lean|collatz|tmp)/
 
 repos:
   - repo: local
@@ -17,16 +17,16 @@ repos:
       - id: check-toml
       - id: check-yaml
       - id: trailing-whitespace
-        exclude: ^nodes/
+        exclude: ^fractal/nodes/
       - id: end-of-file-fixer
-        exclude: ^nodes/
+        exclude: ^fractal/nodes/
       - id: check-merge-conflict
       - id: detect-private-key
   - repo: https://github.com/hukkin/mdformat
     rev: 1.0.0
     hooks:
       - id: mdformat
-        exclude: ^nodes/
+        exclude: ^fractal/nodes/
         additional_dependencies:
           - mdformat-gfm
           - mdformat-gfm-alerts

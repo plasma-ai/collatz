@@ -1,3 +1,0 @@
-PASS disjoint census: recursive period subtraction matches pattern/class rows L=15..32
-PASS reverse-transversal audit: 8100 artificial group cases
-PASS disjoint period-15 boundary: classes=129 phase=116 finite_r=756 criterion=506 exact=250 reverse-orbits=4176 max_escape_depth=0 survivors=0 unresolved=0

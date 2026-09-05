@@ -1,4 +1,0 @@
-# Reproduction environment used by the verifier (metadata, not a pip input).
-python_implementation=CPython
-python_version=3.13.12
-third_party_packages=[]

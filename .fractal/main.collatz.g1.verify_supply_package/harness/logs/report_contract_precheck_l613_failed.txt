@@ -1,4 +1,0 @@
-PASS headings 27
-Traceback (most recent call last):
-  File "<stdin>", line 15, in <module>
-AssertionError

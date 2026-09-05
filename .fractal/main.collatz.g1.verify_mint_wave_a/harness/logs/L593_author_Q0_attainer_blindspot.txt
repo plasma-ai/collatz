@@ -1,3 +1,0 @@
-seed=259 role_anchor_time=0 Q=0 immediate_anchor_index=1 true_first_attainer=2 true_first_time=7
-immediate_score=-7 future_max_score=-5 wrong_clipped_formula=0 frozen_first_arg=None frozen_failures=[]
-RESULT RED frozen checker accepts an unchecked Q=0 attainer role

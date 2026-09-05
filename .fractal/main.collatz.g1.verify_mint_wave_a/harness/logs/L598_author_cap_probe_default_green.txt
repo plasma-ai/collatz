@@ -1,8 +1,0 @@
-L598 PINNED AUTHOR CAP PROBE
-step_cap=500000 seed_max=100000
-exhausted_streams=0 first_exhausted=[]
-author_summary exit=0 green=True all_hops=1056632 frozen_hops=21818 longest=19 M1=330
-failure_count=0
-L598 AUTHOR CAP PROBE RESULT GREEN
-
-exit=0

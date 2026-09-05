@@ -1,8 +1,0 @@
-GOVERNANCE CHECK PASSED bits=14: 309 events (303 with m<0, every one post-gate with k*+1 <= j <= k*+1+d asserted)
- boundary-layer census (j-k*-1): {'layer_10': 20, 'layer_11': 25, 'layer_12': 14, 'layer_13': 14, 'layer_14': 20, 'layer_15': 16, 'layer_16': 16, 'layer_17': 9, 'layer_18': 16, 'layer_19': 12, 'layer_2': 17, 'layer_20': 13, 'layer_21': 7, 'layer_22': 11, 'layer_23': 4, 'layer_24': 1, 'layer_25': 2, 'layer_26': 2, 'layer_3': 8, 'layer_4': 11, 'layer_5': 11, 'layer_6': 14, 'layer_7': 22, 'layer_8': 10, 'layer_9': 14}; max layer = 26
- m>0 events: 6 (pre-gate 0, post-gate 6)
- pure-orbit box: 3334 margins x 300 steps, identity + negative-sign asserted
- output=out/governance.json
-== governance_check.py
-[PASS] governance_check.py
-all L643 legs passed

@@ -1,9 +1,0 @@
-PASS L614 saturation word (in C_res): lift bits do NOT terminate on the tested range -- {'N': 3000, 'ones': 1511, 'density': 0.5037, 'longest_zero_run': 9, 'ones_in_second_half': 773, 'last_one_at': 2999}
-PASS L614 saturation word (in C_res): lift-bit density is far from 0 (no terminating expansion in sight) -- {'density': 0.5037}
-PASS STRATA-2 greedy strip witness (in C_fire): lift bits do NOT terminate on the tested range -- {'N': 3000, 'ones': 1510, 'density': 0.5033, 'longest_zero_run': 14, 'ones_in_second_half': 751, 'last_one_at': 2999}
-PASS STRATA-2 greedy strip witness (in C_fire): lift-bit density is far from 0 (no terminating expansion in sight) -- {'density': 0.5033}
-PASS control: integer seed 27 has a terminating expansion -- {'last_one_at': 4, 'bit_length': 5, 'ones': 4, 'popcount': 4}
-PASS control: integer seed 703 has a terminating expansion -- {'last_one_at': 9, 'bit_length': 10, 'ones': 8, 'popcount': 8}
-PASS control: integer seed 27649 has a terminating expansion -- {'last_one_at': 14, 'bit_length': 15, 'ones': 5, 'popcount': 5}
-WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_demand_cluster/.fractal/main.collatz.g1.verify_demand_cluster/harness/author_reruns/generated/seed_digits_of_cell_words.json
-CHECKS=7 FAILURES=0

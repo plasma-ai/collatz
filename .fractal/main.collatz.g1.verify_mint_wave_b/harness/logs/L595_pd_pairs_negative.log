@@ -1,9 +1,0 @@
-command=(cd $NODE_DIR/harness && ../tmp/venv37_1/bin/python l595_pd_pairs.py --seed-max 3000 --max-anchor-hops 20000 --skeleton-hops 96 --bank-max 9 --delta-threshold 1)
---- output ---
-PASS  saturation_skeletons seeds=12 checked_hops=1152 exponents=64,128,256,1024 offsets=1,3,5
-PASS  pd_pair_prerequisites positive_clearance_pairs=11250 failures=[]
-FAIL  bounded_bank_threshold bank_max=9 delta_threshold=1 bounded_pairs=995 max_bounded_depth=5 first_bounded_pair=(7, 0, 4, 3, 1, 7) first_failure=[(7, 0, 4, 3, 1, 7)]
-coverage=finite_counterexample_search; no inference about divergent-orbit existence
-RESULT RED
---- end output ---
-exit_code=1
