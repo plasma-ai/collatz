@@ -196,11 +196,10 @@ candidate, the conflict path included — so it is safe to invoke per merge.
 Reproduction is by re-run: the verdict lines are the product, and a committed
 log carries no weight.
 
-The revision the checks are run against is a second anchor beside the recorded
-hashes, and it is a first-class parameter — defaulting to `HEAD` for the merge
-ceremony, settable to a pinned hash for any later audit. Hard-wiring it to
-`HEAD` re-imports the mutability the hashes removed: the verdict certifies only
-while `HEAD` is the merge, and the next ordinary commit flips it to a refusal
-naming a failure that did not occur. The rule generalizes: a certification whose
-anchor is not itself pinned is a one-shot ceremony receipt, not re-runnable
-evidence, and is never ordered re-run as if it were.
+The screen resolves `--anchor` (default `HEAD`) and prints that reference hash
+for the operator's record. It does not use the anchor to select or check a tree.
+The actual comparison uses the resolved target and candidate, their merge base,
+and the rehearsed merge result. Preserve those exact inputs when reproducing an
+integration screen. A separate audit must identify and read its own frozen
+subject; setting `--anchor` does not enforce that boundary or confer
+verification standing.

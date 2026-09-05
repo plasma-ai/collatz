@@ -32,12 +32,16 @@ recovery notes stay private under [[runtime]].
    their limitations. Crew's default fresh challenge is internal research
    review, with no tier effect. Integrate completed child work before expanding
    beyond the capacity to assess it.
-4. **Review, check, and commit.** Inspect the final product, rerun applicable
-   checks after the last changes, reconcile its standing and explanatory prose,
-   and commit through the configured gate. Partial work has an honest partial
-   handoff. Follow [[runtime]] before adoption into a public contribution. An
-   isolated surveyor can instead complete its commissioned private handoff; the
-   parent handles corpus integration and its gates.
+4. **Review, check, and commit.** Inspect the final product, reconcile its
+   standing and explanatory prose, regenerate affected views, and run relevant
+   mathematical evidence after the last changes. For an authorized Fractal
+   commit, the committing lint hook supplies the required repository battery.
+   Use the station's `test.sh` when validation is needed without a commit.
+   Inspect the hook result and any rewrites; resolve failures and rerun checks
+   affected by subsequent changes. Partial work has an honest partial handoff.
+   Follow [[runtime]] before adoption into a public contribution. An isolated
+   surveyor can instead complete its commissioned private handoff; the parent
+   handles corpus integration and its gates.
 5. **Continue or finish deliberately.** Renew only when the remaining question,
    observed progress, and resources justify it. A commit preserves bytes;
    finishing ends a run. Verify both when the assignment is complete.
@@ -171,13 +175,13 @@ content. A new discovery can remain provisional; closeout does not trigger an
 audit or grant a tier. An already commissioned but incomplete audit remains
 explicitly incomplete.
 
-Check the final artifacts and applicable gates, stop owned background compute,
-and observe the ended run and any commissioned closeout commit. A surveyor's
-private delivery may finish before the parent adopts it into the corpus. A force
-commit or timeout can save partial bytes while interrupting finish; inspect the
-finish record and ensure the loop is no longer iterating. Do not delete a
-worktree until its current contents have been inspected and all needed work
-retained.
+Verify the final artifacts, required check results, and any hook rewrites, stop
+owned background compute, and observe the ended run and any commissioned
+closeout commit. A surveyor's private delivery may finish before the parent
+adopts it into the corpus. A force commit or timeout can save partial bytes
+while interrupting finish; inspect the finish record and ensure the loop is no
+longer iterating. Do not delete a worktree until its current contents have been
+inspected and all needed work retained.
 
 For cold recovery, start with the current corpus and its evidence. To resume an
 old process, also recover its private commission, boundaries, and allowances. If

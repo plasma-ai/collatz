@@ -89,10 +89,13 @@ Gate the decimal displays of the math tree:
 tools display-gate --path .
 ```
 
-The gate scans every `.md` and `.py` file under `collatz/`, reports each parsed
-rational display with its original source line and exact direction, and verifies
-the registered repaired and irrational sites; exit 0 means every display is
-honest and every required site remains present and visible to the parser.
+The gate scans corpus `.md` and `.py` files under `collatz/` and reports
+recognized rational equality displays with their original source lines and exact
+directions. The rational checks use a restricted integer arithmetic grammar;
+registered repaired and irrational sites have separate checks. Exit 0 means
+those checks pass and the required sites remain present. Exponent expressions
+and unregistered irrational displays are outside that coverage and need separate
+justification.
 
 Install the repo-local git hooks (the pre-push backstop):
 

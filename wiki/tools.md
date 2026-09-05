@@ -89,9 +89,9 @@ another claim) fails the run, naming every offending file.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `tools ledger`
 writes the view, `tools ledger --check` reports staleness without writing (exit
-1 when stale), and the gate battery runs the writer before
-`wiki update --path collatz` so a claim edit and its ledger row land together. A
-sweep run without it leaves the view stale until the check catches it.
+1 when stale). Run the writer before `wiki update --path collatz` so a claim
+edit and its ledger row land together. The gate's ledger comparison and
+`wiki update --check` report stale generated views without rewriting them.
 
 **The stream convention, shared by every command:** findings/issues print to
 stdout; advisory notes and informational detail print to stderr. Scripted
@@ -150,11 +150,13 @@ silently skips it.
 
 ## Display gate contract
 
-`tools display-gate [--path <repo root>]` sweeps every `.md` and `.py` file
-under `collatz/`, parses each rational decimal display, and reports it with its
-source line and exact direction; the registered repaired and irrational sites
-must remain present and visible to the parser. Exit 0 means every display is
-honest and every registered site is intact.
+`tools display-gate [--path <repo root>]` scans corpus `.md` and `.py` files
+under `collatz/` and reports recognized rational equality displays with their
+source lines and exact directions. The rational checks use a restricted integer
+arithmetic grammar; registered repaired and irrational sites have separate
+checks. Exit 0 means those checks pass and the required sites remain present.
+Exponent expressions and unregistered irrational displays are outside that
+coverage and need separate justification.
 
 ## Gate battery contract
 

@@ -102,9 +102,11 @@ lake build
 lake exe audit --check
 ```
 
-Or equivalently `scripts/gate.sh` (in-place). At every tier-2
-promotion a non-author runs the clean-checkout form, which archives a
-revision to a temp dir and gates it end-to-end:
+`scripts/gate.sh` runs these commands in place and additionally checks that
+the audit self-test stamp matches the audited surface. If the stamp is missing
+or stale, run `scripts/audit_selftest.sh` and inspect its result. At every
+tier-2 promotion a non-author runs the clean-checkout form, which archives a
+revision to a temp dir and runs those checks end-to-end:
 
 ```sh
 scripts/gate.sh --clean [rev]   # default rev: HEAD

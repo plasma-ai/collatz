@@ -164,6 +164,23 @@ fractal node status NODE
 fractal node list --all --json
 ```
 
+For a headless launch, replace the start line with
+`fractal node start NODE --headless`. This runs in a detached process group
+without tmux; `--tmux` explicitly selects tmux instead.
+
+For `start`, including `start --continue`, selection is: explicit flag, then
+`FRACTAL_HEADLESS`, then the node's recorded backend (tmux initially). Without a
+flag, the variable accepts only `true` (headless) or `false` (tmux),
+case-insensitively; other values refuse the launch. Successful launches record
+the choice: unsetting the variable does not reset a headless node to tmux.
+Fractal exports the running node's backend to its agent seats, so child starts
+inherit it unless overridden. `fractal node resume NODE` uses each paused node's
+recorded backend, not the caller's environment.
+
+A headless launch reports its `headless.log` path. Follow that file with
+`tail -f`; it appends across launches. `fractal node attach NODE` cannot attach
+to a headless node.
+
 Confirm the actual process and first useful work, not only an active row. Follow
 [[operations]] through interruption, review, finish, and integration. Successful
 rendering is a preflight result; it is not evidence that a research run

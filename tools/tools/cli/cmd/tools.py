@@ -265,7 +265,9 @@ def screen(app: typer.Typer) -> typer.Typer:
         'none by default). The caller must remove these records before merging.'
     )
     exclude_prefix = typer.Option([], '--exclude-prefix', help=exclude_prefix_help)
-    anchor_help = 'Revision the checks run against (pin for audits).'
+    anchor_help = (
+        'Reference revision recorded in output; does not select the checked trees.'
+    )
     anchor = typer.Option('HEAD', '--anchor', help=anchor_help)
     admit_help = 'CHECK:path finding to waive (repeatable; each needs a --warrant).'
     admit = typer.Option([], '--admit', help=admit_help)

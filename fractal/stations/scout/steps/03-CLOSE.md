@@ -15,10 +15,13 @@ artifact paths, useful discoveries, failed attempts, unresolved questions, and
 the best next investigation. Preserve durable mathematics and exact evidence in
 authorized corpus homes, or provide them to the authorized integrator.
 
-For changes, run the regeneration and repository gates required by root
-`AGENTS.md`, together with relevant mathematical evidence checks. Inspect the
-final diff and any hook rewrites. Commit only as the commission permits, using
-the local workflow; surface a failed gate or unsettled work honestly.
+For changes, regenerate affected views and run the relevant mathematical
+evidence required by root `AGENTS.md`. The authorized Fractal commit's lint hook
+supplies the required full repository battery. Use
+`bash "$NODE_DIR/scripts/test.sh"` when validation is needed without a commit.
+Inspect the final diff, hook result, and any rewrites; resolve failures and rerun
+checks affected by subsequent changes. Commit only as the commission permits,
+using the local workflow; surface a failed gate or unsettled work honestly.
 
 If the actual deliverable is met, communicate the result and run
 `fractal node finish --reason="<delivered outcome>"` during this run. Otherwise

@@ -82,9 +82,13 @@ built-in base instructions; repository AGENTS instructions still apply.
 
 Setup checks dependencies already installed in the launch environment. It does
 not retarget shared editable installs. The lint hook runs `tools gate --lean`
-against the node's own tools source; `test.sh` invokes the same battery. Update
-generated views before committing. Required claim evidence is run separately
-when relevant, not repeatedly because a file was touched earlier in the branch.
+against the node's own tools source. During an authorized Fractal commit, this
+hook supplies the required mechanical battery. Regenerate affected views and run
+relevant claim evidence before committing, then inspect the hook result and any
+formatter rewrites. Resolve failures and rerun checks affected by subsequent
+changes. Use `bash "$NODE_DIR/scripts/test.sh"` when validation is needed without
+a commit; it invokes the same battery. Required claim evidence remains separate
+and runs when relevant to the final mathematical changes.
 
 The pre-commit formatter excludes this template tree to preserve deployed
 prompt formatting. Parent inspection and the repository gate remain required.
