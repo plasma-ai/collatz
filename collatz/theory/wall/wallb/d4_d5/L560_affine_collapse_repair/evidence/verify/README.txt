@@ -12,9 +12,11 @@ bash run_all.sh   # exit 0 iff every leg passes
 ```
 
 Legs 1-4 are pure-stdlib Python (integer + fractions.Fraction arithmetic
-only; no floats, no sampling). Leg 5 extracts the frozen claim directory
-and the shared `tools` package at the pinned commit into a throwaway
-directory and reruns the author's evidence verbatim in both modes.
+only; no floats, no sampling). Leg 5 extracts the frozen author program and the shared `tools` import
+closure from `../assets/frozen_author_rerun/` into a throwaway directory
+and reruns the author's evidence verbatim in both modes. The snapshot
+manifest identifies every original path and hash at the pinned commit;
+the old Git object is not needed.
 
 ## Legs
 

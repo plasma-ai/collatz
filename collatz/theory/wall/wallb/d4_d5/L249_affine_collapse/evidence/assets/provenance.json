@@ -1,0 +1,13 @@
+{
+  "description": "Exact historical six-row census fixture consumed by evidence/verify/leg_a_wordside.py. Check B3 rebuilds every census before comparing the cell counts, totals, and hashes with this fixture. The fixture is an expected input, not a cached verification result or a new verification verdict.",
+  "source_revision": "c4f63274ec2969223b6bda01b5f6321a74d6e370",
+  "files": [
+    {
+      "asset": "joint_census.md",
+      "source_path": "math/wall/wallb/d4_d5/L249_affine_collapse/evidence/output/joint_census.md",
+      "git_blob": "d16a59b8870550c5d94affe3e1356ed790bf0eb7",
+      "bytes": 786,
+      "sha256": "55f451e7c114137d0b1f6abe77939e842fd92e19778cc894d3b38698908da9dd"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 #!/bin/bash
-# L247 verify leg A — author-route rerun from committed bytes at the pin.
+# L247 verify leg A — author-route rerun from preserved committed bytes at the pin.
 #
 # Extracts the frozen claim evidence (L247), the sibling L246 evidence
 # (the statement's "forward cross-validation ... 200/2001/20011 bits"
-# exhibit lives there), and the pinned `tools` package into a fresh
-# scratch directory; runs both evidence legs in FULL mode with the
+# exhibit lives there), and the pinned `tools` import closure from
+# the claim-local snapshot into a fresh scratch directory; runs both evidence legs in FULL mode with the
 # pinned tools first on PYTHONPATH; and asserts the statement's
 # committed-exhibit numerics appear in the output verbatim.
 #
@@ -14,18 +14,24 @@ set -uo pipefail
 PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
 PY=${PLASMA_PY:-python3}
 HERE="$(cd "$(dirname "$0")" && pwd)"
-# adopted-copy adaptation: original computed NODE/REPO from the verifier
-# seed layout and used node-dir scratch; the adopted home resolves the
-# repo root via git and scratches in a temp dir.
-REPO="$(git -C "$HERE" rev-parse --show-toplevel)"
+# Mechanical self-containment maintenance: the original pin's input bytes
+# are preserved beside this leg and still extracted into fresh scratch.
+SNAPSHOT="$HERE/../assets/frozen_author_rerun"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 fail=0
 
-cd "$REPO"
-git cat-file -e "$PIN" || { echo "FAIL pin does not resolve"; exit 1; }
-git archive "$PIN" math/wall/wallb/d2_d3/L247_shallow_chain_kill \
-    math/wall/wallb/d2_d3/L246_chain_ledger tools | tar -x -C "$WORK"
+"$PY" -c '
+import hashlib, json, pathlib, sys
+snapshot = pathlib.Path(sys.argv[1])
+manifest = json.loads((snapshot / "manifest.json").read_text())
+archive = snapshot / "author_rerun.tar.gz"
+if (manifest["source_commit"] != sys.argv[2]
+        or hashlib.sha256(archive.read_bytes()).hexdigest() != manifest["archive_sha256"]):
+    raise SystemExit("frozen author inputs do not match their manifest/pin")
+' "$SNAPSHOT" "$PIN" || { echo "FAIL frozen input snapshot missing or altered"; exit 1; }
+tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$WORK" || exit 1
+cd "$WORK"
 
 export PYTHONPATH="$WORK/tools"
 GOT_TOOLS="$("$PY" -c 'import tools; print(tools.__file__)')"

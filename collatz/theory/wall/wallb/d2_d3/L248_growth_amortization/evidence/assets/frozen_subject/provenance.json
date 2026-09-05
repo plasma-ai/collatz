@@ -1,0 +1,27 @@
+{
+  "description": "Exact historical text inputs consumed by evidence/verify/l248_corridor_text.py. The claim card and proof supply the original audited text fences; evidence/main.py supplies constant anchors and is read as text, never executed. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. These inputs retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "516e138917a80a8d9eecd321dd40236f87efafa1",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/_index.md",
+      "git_blob": "8bee466f87572854a49889465b825a33a6006add",
+      "bytes": 16547,
+      "sha256": "8144b2b55617c9a6284ae76753bc7a19a5010b7ebb04981d65ed54e7886e65bc"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/_proof.md",
+      "git_blob": "90d8268ef828186d80278fa8d5eba3c64b58b773",
+      "bytes": 9910,
+      "sha256": "80cd949161cd299334ad1e0d64fb49e23fd2893b417b00638f6975fecbd07b31"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/evidence/main.py",
+      "git_blob": "f0ba34fcf51fbefc1c7abb375900ebf1a539363c",
+      "bytes": 15704,
+      "sha256": "f2bffaf2347ebc5d64e81f9b4901bee7c0c717914f95d1b0103d04dc3297f66a"
+    }
+  ]
+}

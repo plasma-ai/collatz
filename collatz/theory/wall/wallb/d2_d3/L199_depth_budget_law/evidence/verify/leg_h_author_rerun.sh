@@ -1,7 +1,7 @@
 #!/bin/bash
 # Leg H — the author's reproducibility notes, rerun verbatim from
-# committed bytes (reproducibility notes are claims: the stated line
-# is rerun exactly and the stated outcomes are asserted).
+# preserved committed bytes (reproducibility notes are claims: the
+# stated line is rerun exactly and the stated outcomes are asserted).
 #
 # Asserts: the committed evidence/main.py at the pin, run full and
 # --quick, exits 0 with "ALL CHECKS PASS (17 checks)" resp.
@@ -23,13 +23,23 @@ set -uo pipefail
 PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
 CLAIM=math/wall/wallb/d2_d3/L199_depth_budget_law
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SNAPSHOT="$HERE/../assets/frozen_author_rerun"
 REPO="$(git -C "$HERE" rev-parse --show-toplevel)"  # adopted-copy adaptation: original computed ../../.. from the verifier seed
 
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
-git -C "$REPO" cat-file -e "$PIN" || { echo "pin missing"; exit 1; }
-git -C "$REPO" archive "$PIN" "$CLAIM" | tar -x -C "$WORK"
+# The original leg uses the repository tools package; that import is unchanged.
+python3 -c '
+import hashlib, json, pathlib, sys
+snapshot = pathlib.Path(sys.argv[1])
+manifest = json.loads((snapshot / "manifest.json").read_text())
+archive = snapshot / "author_rerun.tar.gz"
+if (manifest["source_commit"] != sys.argv[2]
+        or hashlib.sha256(archive.read_bytes()).hexdigest() != manifest["archive_sha256"]):
+    raise SystemExit("frozen author inputs do not match their manifest/pin")
+' "$SNAPSHOT" "$PIN" || { echo "frozen input snapshot missing or altered"; exit 1; }
+tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$WORK" || exit 1
 
 fail=0
 cd "$WORK/$CLAIM/evidence"

@@ -2,13 +2,14 @@
 # run_all.sh — every leg of the verify_l198 attack harness; exits 0
 # iff all legs pass. Rerun from a clean clone of this repo:
 #   bash collatz/theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh
-# Requirements: python3 and git on PATH; network not required.
+# Requirements: python3 and tar on PATH; pip must resolve the frozen
+# package dependencies.
 # Exact-arithmetic discipline: every leg is integer-only (no floats on
 # any claim-bearing path); see each leg's docstring.
 set -u
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
-REPO="$(git -C "$HERE" rev-parse --show-toplevel)"  # adopted-copy adaptation: original computed ../../.. from the verifier seed
+SNAPSHOT="$HERE/../assets/frozen_author_rerun"
 PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
 WORK="${TMPDIR:-/tmp}/verify_l198_harness.$$"
 mkdir -p "$WORK"
@@ -46,14 +47,20 @@ mutate_red "leg 2" python3 "$HERE/leg2_simulation_scan.py"
 mutate_red "leg 3" python3 "$HERE/leg3_lte_firstprinciples.py"
 mutate_red "leg 4" python3 "$HERE/leg4_survival_cone.py"
 
-# leg 5: author evidence rerun, verbatim, from committed bytes at the
-# pin (never a working tree). The shared tools package is extracted at
-# the same pin into an isolated venv.
+# leg 5: author evidence rerun, verbatim, from preserved bytes at the
+# pin. The claim-local snapshot contains the program, the tools import
+# closure and its original installation metadata for the isolated venv.
 echo "=== leg 5: author evidence rerun from pinned bytes ==="
-if git -C "$REPO" cat-file -e "$PIN" 2>/dev/null; then
-  git -C "$REPO" archive "$PIN" tools \
-      math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence \
-      | tar -x -C "$WORK"
+if python3 -c '
+import hashlib, json, pathlib, sys
+snapshot = pathlib.Path(sys.argv[1])
+manifest = json.loads((snapshot / "manifest.json").read_text())
+archive = snapshot / "author_rerun.tar.gz"
+if (manifest["source_commit"] != sys.argv[2]
+        or hashlib.sha256(archive.read_bytes()).hexdigest() != manifest["archive_sha256"]):
+    raise SystemExit("frozen author inputs do not match their manifest/pin")
+' "$SNAPSHOT" "$PIN" \
+    && tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$WORK"; then
   python3 -m venv "$WORK/venv"
   "$WORK/venv/bin/pip" -q install "$WORK/tools" || fail=1
   start=$(date +%s)
@@ -64,7 +71,7 @@ if git -C "$REPO" cat-file -e "$PIN" 2>/dev/null; then
     echo "--- leg FAILED"; fail=1
   fi
 else
-  echo "--- leg FAILED (pin does not resolve)"; fail=1
+  echo "--- leg FAILED (frozen input snapshot does not resolve)"; fail=1
 fi
 
 echo

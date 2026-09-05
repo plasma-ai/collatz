@@ -10,9 +10,11 @@ of L204 (`math/wall/wallb/d4_d5/L204_exclusion_ledger/` at pinned commit
 bash run_all.sh   # exit 0 iff every leg passes
 ```
 
-Runs from any clean state; requires only `git` (for the pinned extraction
-in leg E) and Python 3.8+ (3.13 used). Legs A-D are pure standard library.
-Total runtime ~15 s.
+Runs from any clean state with `tar`, Python 3.11+ and the original
+shared-package dependencies installed (see the snapshot README). Legs
+A-D are pure standard library. Total runtime ~15 s. Leg E uses the
+claim-local `../assets/frozen_author_rerun/` snapshot; its manifest lists
+the original paths and hashes, so the historical Git object is not needed.
 
 ## Exact-arithmetic discipline
 
@@ -44,7 +46,8 @@ caps); no unbounded grinds.
 - `leg_e_verbatim_rerun.sh` — the author-route reproducibility check: the
   frozen `evidence/main.py` rerun verbatim from committed bytes (both
   modes), regenerated `output/ledger_summary.md` diffed against the
-  committed snapshot. This leg is deliberately the author's own route and
+  comparison fixture preserved at its original path inside the snapshot.
+  This leg is deliberately the author's own route and
   is NOT the structurally disjoint leg.
 
 ## The structurally disjoint reproduction leg

@@ -17,7 +17,8 @@ enumeration direction and a different algorithmic primitive. The two
 routes agree cell-for-cell if and only if the claim's word<->class
 bijection and 2^(N-A-1) cell law are right; the leg then requires the
 sha256 of the rebuilt census to EQUAL the committed
-evidence/output/joint_census.md value for all six (q, c), and
+evidence/output/joint_census.md value, retained byte for byte in
+../assets/joint_census.md, for all six (q, c), and
 cross-checks a small orbit-side census (my own Syracuse code) at
 N = 10. The collapse identity is verified via the CLOSED FORM
 C_i = c sum q^(i-1-j) 2^(A_j) (the author uses the recursion), and —
@@ -45,7 +46,7 @@ Checks (failing input named per check):
       == 2^(N-A-1); overflow rows by subtraction; the rebuilt
       census serialized with the author's committed serialization
       and its sha256 compared against the committed
-      joint_census.md rows (extracted from the pin) — all six
+      joint_census.md rows (frozen from the pin) — all six
       must match, and one spot member per word must realize the
       word under my own Syracuse iteration. FAILS IF: the
       bijection, the cell law, or the committed artifact is wrong.
@@ -83,19 +84,22 @@ Checks (failing input named per check):
       differs by >= 2 (fence false) or no cell differs (the
       restriction would be vacuous).
 
+The exact census source path, Git blob ID, and SHA-256 are recorded
+in ../assets/provenance.json. No historical Git objects are needed.
+
 Rerun: python3 leg_a_wordside.py       (~0.3 s, exit 0 = green)
 """
 
 import hashlib
-import subprocess
 import sys
-import tempfile
-import os
 import random
+from pathlib import Path
 
 PIN = "c4f63274ec2969223b6bda01b5f6321a74d6e370"
 CENSUS_PATH = ("math/wall/wallb/d4_d5/L249_affine_collapse/"
                "evidence/output/joint_census.md")
+CENSUS_ASSET = Path(__file__).resolve().parent.parent / "assets" / "joint_census.md"
+CENSUS_SHA256 = "55f451e7c114137d0b1f6abe77939e842fd92e19778cc894d3b38698908da9dd"
 
 
 def v2(n):
@@ -244,18 +248,14 @@ def orbitside_census(q, c, N, M, lo=None, hi=None):
 
 
 def committed_census_rows():
-    """Extract the committed joint_census.md at the pin."""
-    root = subprocess.run(
-        ["git", "rev-parse", "--show-toplevel"], capture_output=True,
-        text=True, check=True).stdout.strip()
-    with tempfile.TemporaryDirectory() as scratch:
-        tar = os.path.join(scratch, "a.tar")
-        with open(tar, "wb") as fh:
-            subprocess.run(["git", "-C", root, "archive", PIN,
-                            CENSUS_PATH], stdout=fh, check=True)
-        subprocess.run(["tar", "-xf", tar, "-C", scratch], check=True)
-        with open(os.path.join(scratch, CENSUS_PATH)) as fh:
-            text = fh.read()
+    """Read the exact committed joint_census.md bytes retained from the pin."""
+    raw = CENSUS_ASSET.read_bytes()
+    actual_sha256 = hashlib.sha256(raw).hexdigest()
+    if actual_sha256 != CENSUS_SHA256:
+        raise ValueError(
+            f"frozen census {PIN}:{CENSUS_PATH} has SHA-256 "
+            f"{actual_sha256}, expected {CENSUS_SHA256}")
+    text = raw.decode()
     rows = {}
     for line in text.splitlines():
         parts = [p.strip() for p in line.split("|")]

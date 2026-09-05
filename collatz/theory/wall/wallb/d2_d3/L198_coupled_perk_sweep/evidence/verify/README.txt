@@ -8,11 +8,13 @@ verification of L198 at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
 Rerun everything from a clean clone of this repo:
 
 ```sh
-bash math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh
+bash collatz/theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh
 ```
 
-Exit 0 iff every leg passes. Requires `python3` and `git` on PATH; no
-network. Individual legs run directly (`python3 legN_*.py`); each leg
+Exit 0 iff every leg passes. Requires `python3` and `tar` on PATH. The
+retained pip-install step needs its declared dependencies and build
+backend available from an index, cache or offline wheelhouse. Individual
+legs run directly (`python3 legN_*.py`); each leg
 prints per-check PASS/FAIL lines and exits nonzero on any failure.
 
 **Exact-arithmetic discipline.** Every leg is Python
@@ -47,8 +49,10 @@ comparisons (e.g. the bound v <= 2 + log2(K+1) is checked as
   (B1 in {1,2,5}, other betas at the worst admissible sign +1, gamma
   budget 8) with the explicit n0 computed and asserted.
 - leg 5 (inside `run_all.sh`) — the author's evidence rerun VERBATIM
-  from committed bytes: `git archive` of the pin (evidence + the
-  shared tools package) into an isolated venv, never a working tree.
+  from committed bytes preserved in `../assets/frozen_author_rerun/`
+  (author program + tools import closure and installation metadata)
+  into an isolated venv. The manifest records the original paths and
+  hashes at the pin; the old Git object is not needed.
 
 **No leg is decoration.** `run_all.sh` re-runs legs 1-4 under
 `MUTATE=1`, which flips one expected constant per leg (wrong traversal

@@ -14,9 +14,10 @@ bash run_all.sh        # runs every leg; exit 0 iff all pass
 
 The Python interpreter defaults to `python3` (override with
 `PLASMA_PY=...`); legs B and C are stdlib-only and run on any
-Python >= 3.11. Leg A extracts committed bytes fresh from the pin on
-every run (into a temp directory, wiped on exit), so a clean state is
-re-established by the leg itself.
+Python >= 3.11. Leg A extracts the pin's preserved input bytes from
+`../assets/frozen_author_rerun/` on every run (into a temp directory,
+wiped on exit). The manifest records every original path and hash; the
+old Git object is not needed.
 
 ## Exact-arithmetic discipline
 
@@ -32,7 +33,8 @@ Fractions.
 - **leg_a_author_rerun.sh** — the author's route, re-run from committed
   bytes: extracts the L247 evidence, the sibling L246 evidence (the
   statement's "forward cross-validation … 200/2001/20011 bits" exhibit
-  is committed there, not under L247), and the pinned `tools` package;
+  is committed there, not under L247), and the pinned `tools` import
+  closure from the claim-local snapshot;
   runs both `evidence/main.py` in full mode with the pinned tools forced
   first on `PYTHONPATH` (and asserts the import actually resolved to the
   pin extraction); greps the statement's committed-exhibit numerics

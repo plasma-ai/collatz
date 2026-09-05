@@ -1,9 +1,9 @@
 #!/bin/bash
 # Leg E -- author-route reproducibility check (NOT the disjoint leg).
 #
-# Extracts the frozen claim directory and the shared tools package from
-# the pinned commit into a throwaway directory, reruns the author's
-# stated evidence line verbatim (main.py --quick, then full), requires
+# Extracts the frozen author program, tools import closure and required
+# table fixture from the claim-local snapshot into a throwaway directory.
+# Reruns the author's stated evidence line verbatim (main.py --quick, then full), requires
 # exit 0 from both, and diffs the regenerated output/ledger_summary.md
 # against the committed bytes. Would-fail inputs: a red author check, or
 # a regenerated summary differing from the committed snapshot.
@@ -11,13 +11,22 @@ set -euo pipefail
 
 PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
 CLAIM=math/wall/wallb/d4_d5/L204_exclusion_ledger
-REPO="$(git -C "$(dirname "$(realpath "$0")")" rev-parse --show-toplevel)"
+HERE="$(cd "$(dirname "$(realpath "$0")")" && pwd)"
+SNAPSHOT="$HERE/../assets/frozen_author_rerun"
 
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
-git -C "$REPO" cat-file -e "$PIN"
-git -C "$REPO" archive "$PIN" "$CLAIM" tools | tar -x -C "$TMP"
+python3 -c '
+import hashlib, json, pathlib, sys
+snapshot = pathlib.Path(sys.argv[1])
+manifest = json.loads((snapshot / "manifest.json").read_text())
+archive = snapshot / "author_rerun.tar.gz"
+if (manifest["source_commit"] != sys.argv[2]
+        or hashlib.sha256(archive.read_bytes()).hexdigest() != manifest["archive_sha256"]):
+    raise SystemExit("frozen author inputs do not match their manifest/pin")
+' "$SNAPSHOT" "$PIN"
+tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$TMP"
 
 cd "$TMP/$CLAIM/evidence"
 cp output/ledger_summary.md "$TMP/committed_ledger_summary.md"
