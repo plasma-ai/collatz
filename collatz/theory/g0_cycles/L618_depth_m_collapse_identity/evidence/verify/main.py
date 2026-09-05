@@ -33,7 +33,8 @@ from typing import Iterator
 
 
 FROZEN_COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
-PARENT_BRANCH = "main.collatz.g0"
+# Exact verdict-time parent ledger recorded in report.md, not a later repair.
+PARENT_COMMIT = "60088d0498436095d52b8cc1d1f74a6635444441"
 CLAIM_PATH = "math/g0_cycles/L618_depth_m_collapse_identity"
 EXPECTED_AUTHOR_REPORT_SHA256 = (
     "d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029"
@@ -342,7 +343,7 @@ def surface_attack(repo_root: Path, audit: Audit) -> dict[str, object]:
         repo_root, FROZEN_COMMIT, f"{CLAIM_PATH}/_proof.md"
     ).decode()
     live_ledger_bytes = git_bytes(
-        repo_root, PARENT_BRANCH, "math/lemmas.md"
+        repo_root, PARENT_COMMIT, "math/lemmas.md"
     )
     live_ledger = live_ledger_bytes.decode()
     l337_status, l337_tier = parse_ledger_row(live_ledger, "L337")

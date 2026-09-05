@@ -10,6 +10,8 @@ import subprocess
 
 
 EXTERNAL = ("L2", "L119", "L183", "L229", "L370")
+# Exact verdict-time parent ledger recorded in corner_rescope_report.md.
+PARENT_COMMIT = "88a7966938475d1a5adb3c57bcbbafb88436a75a"
 
 
 def ledger_rows(markdown: str) -> dict[str, tuple[str, int]]:
@@ -56,7 +58,7 @@ def part_e_fails(l575_tier: int, batch_verdict: str) -> bool:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("--repo-root", type=Path, default=Path("."))
-    parser.add_argument("--parent-branch", default="main.collatz.g0")
+    parser.add_argument("--parent-branch", default=PARENT_COMMIT)
     parser.add_argument(
         "--report",
         type=Path,
