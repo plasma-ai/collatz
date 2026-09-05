@@ -1,0 +1,368 @@
+---
+name: research/frontiers
+desc: |
+  A mathematical map of the three open Collatz kills, their held
+  reductions, approaches, obstructions, and kernel interfaces.
+tags: []
+sources: []
+created: 2026-09-05T00:40:29Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/frontiers
+
+The Collatz conjecture remains open. This page connects precise claims to
+research approaches and records the gaps that prevent their composition into a
+proof. It is a navigation aid: the owning claim or research page carries the
+statement, evidence, qualifications, and verification standing. Read
+[[lemmas|the generated claim ledger]] before relying on a tier quoted here.
+[[research/verification_obligations|Verification obligations]] separates
+unverified mathematics and incomplete statement audits from established results.
+
+## The reduction and its kernel interfaces
+
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 2:
+`CollatzConjectureC` is equivalent to the conjunction of
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] (no nontrivial
+shortcut-map cycles) and
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] (no divergence).
+The latter is assembled from the complementary divergence horns
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]. These four
+kill claims are open and have no tier. Their Lean statement declarations
+provide exact interfaces; they are not proofs of the kills.
+
+The tier-2 structural results provide the following entry points. Their
+declarations are `Collatz.L<n>.claim`; the ledger links each to its card.
+
+| Claims | Role |
+| --- | --- |
+| L1, L2 | C/T cycle bijection and exact shortcut-cycle equation |
+| L24, L25 | Windowed-descent schema and reaching-one map bridges |
+| L142, L153 | Syracuse wedge price; offset-sum telescope and lattice dichotomy |
+| L175 | Windowed-format infeasibility ceiling |
+| L212, L213 | Chain structure, realization tower, and last-letter shift |
+| L244 | First-letter valuation dichotomy |
+| L260, L261 | Periodic-schedule rigidity and continued-fraction ladder separators |
+| L315, L375 | Three-kill reduction and C1 kernel package |
+| L582 | Every finite nonzero word has a convergent completion |
+| L683 | Reciprocal sums converge on divergent orbits (FLOOR) |
+
+## G0: no nontrivial cycles
+
+L1, L2, and L375 form a tier-2 base. The corner program isolates the `m = 92`
+frontier and records the limits of a complete census. Its phase-blind, local
+`p`-adic, and normalized-kernel families meet explicit walls. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative-phase wall]]
+carries a tier-1 warrant; the independent report and decisive harness are in
+the corner approach's
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|verification evidence]].
+
+The end-to-end approaches are
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path/_index|corner integrality]],
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|S-unit ascent]],
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/_index|return-time census]],
+and
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|order-carrier omission]].
+The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/conductor_discrepancy_orbit/_index|conductor-discrepancy orbit]]
+is a further study, not a complete map. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner-window]],
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic/_index|new-arithmetic]],
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/wild_primes/_index|wild-primes]],
+and
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1/d3 orbit-partition]]
+programs preserve their posed targets and limits. Actual-phase/full-modulus
+methods, the universal carry ladder, and conductor discrepancy remain distinct
+directions. Auxiliary-modulus, bounded-term-reduction, character-only, and
+conjugation approaches retain their recorded obstructions; the research
+indexes also retain the closed ideation and unexplored possibilities.
+
+The moving-conductor question is an **avoidance count**, not a multiplicity
+bound. In the notation of the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|MCLD program]],
+for `r >= r_2` count starts `x` whose actual tail target
+`t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x)` belongs to the
+free-tail carry interval. One certified empty band excludes its entire admitted
+`lambda` range. Completion is already a zero-or-one indicator, so a bound on
+fibre multiplicity cannot supply that exclusion. The needed comparison is
+oriented, global, and at the full modulus. Fourier magnitudes, local decodes,
+and nonnegative normalized kernels do not provide it.
+
+The universal carry-ladder lemma has a tier-1 whole-statement survivor record at
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma|its lemma page]].
+Three narrower scope or identity failures must travel with the surrounding
+survivors: least pinning depth is 46, not 47, in the `p`-adic depth wall;
+the theta dual expansion has the wrong sign at `t = 2147977`; and L620's
+universal bounded-depth survival clause failed. The theta repair remains
+mathematically required despite the genre's independent dead status.
+[[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620]] records its
+repaired threshold event and certified probability brackets at tier 0; the
+repaired whole statement has not received an independent audit.
+
+## G1: no tower-horn divergence
+
+L527 uses the *tending* H1 horn, not mere unboundedness. L577–L580 are tier 1:
+anchor-clearance equivalence, its financing cap, bounded-recycling exclusion,
+and bounded-bank S-unit exclusions. The anchor-clearance reduction supplies
+the common coordinate bridge for the approaches
+[[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance rate]],
+[[research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape]],
+[[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable-family exclusion]],
+[[research/spine_potential/g1_tower_kill_l527/routes/fixed_point_return_composition/_index|fixed-point return composition]],
+and
+[[research/spine_potential/g1_tower_kill_l527/routes/record_financing_map/_index|record financing]].
+
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] rephrases this horn as
+tape infinitude: divergence and H1 are word conditions, leaving integrality of
+the actual 2-adic seed as the obstruction. It is an equivalence, not a proof
+of the horn. Its repaired mathematical statement, disclosure surfaces, and
+vacuity-family witnesses are present, including both parallel witness modules.
+The row is `proved`, tier 0, with a Lean rendering; its repaired whole-statement
+and fidelity obligations are still open.
+
+[[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]] gives the exact
+toll-transfer seed-lift law, and
+[[theory/g1_tower/L605_toll_selected_subcritical_family/_index|L605]] gives two
+toll-selected subcritical families with `beta(N) -> infinity`. Both are tier 0.
+They exclude those explicit families, not the concentrated word `w*` and not
+L527. The
+[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/_index|digit-forcing]]
+Mahler package L696–L699, with its `periodic_gap_family_reach` companion, is
+also tier 0. Its scope is the stated schedule grammar. The owning approach
+records a tier-0 obstruction to raw scalar fixed-base and normalized termwise
+finite-residue grammars for `w*`; the surviving possibility requires exact
+non-termwise repackaging with the sign-site preserved. Bounded-gap family
+reach is exactly eventual periodicity at the recorded candidate standing.
+The digit-forcing alignment bridge has an independent
+six-part verification record distinguishing narrow refutations from surviving
+cores.
+
+The
+[[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|S-unit alignment bridge]]
+records normalized nondegeneracy and leaves a growing-term-count `p`-adic
+finiteness statement open. Its core is author-recorded at tier 0. The
+[[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/_index|Sturmian corridor annex]]
+has an unverified tier-0 candidate for B3. The
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|ledger-rate]]
+and
+[[research/spine_potential/g1_tower_kill_l527/doors/recycling_funnel/_index|recycling-funnel]]
+approaches need a divergent-side demand-rate law and a recycling composition
+that threads the relevant fibres. Finite-window additive versions are dead.
+A surviving rate argument must instead supply an ineffective per-orbit tail
+law, or a functional `Psi(w,K)` that lower-bounds every realizer and tends to
+infinity on the residual cell.
+
+The
+[[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|Kesten timetable discrepancy]]
+approach reopens only if a verified statement forces unboundedly many
+fixed-band revisits or a forbidden rotation interval, so the forced count
+exceeds `O(1)` per band. On `w*`, the exact digit-forcing target remains
+`beta(N) -> infinity`. Its obstruction is nested-cylinder amortization:
+packet nonvanishing does not follow from the alignment recurrence alone.
+The missing theorem must control the cofinal family, not isolated packets.
+
+## G2 prime: no bounded-depth horn
+
+L683 and L582 are tier 2; L647's anchor-coordinate boundedness equivalence
+is tier 1. L581 is tier 0 as a whole, despite its unconditional kernel
+fragment L581-PI. The DIV/CARRY reduction claims L565, L566, and L568 are
+tier 0. The chain
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band-deficit partition]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement digit ledger]],
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry nonstabilisation]]
+is author-recorded at tier 0. It exhausts the named Archimedean mechanism on
+its stated families and exposes a pointwise nonstabilisation/nonvanishing
+input; it does not prove L528. L651 is a tier-0 KS-ledger power-saving bound
+under its cited inputs; its source-scope ruling and whole-row audit obligation
+remain part of the claim. The
+[[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/_index|carry-flatness instrument]]
+poses the counting theorem with its weight-tilted completion remainder; that
+remainder remains part of the mathematical target.
+
+The recorded approaches include
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|direct DIV exclusion]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face-freeze anchor form]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board composition]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience/_index|reset-chain transience]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/omega_core_reformulation/_index|omega-core reformulation]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/pd_word_class_dictionary/_index|pd-word dictionary]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/occupancy_capacity_squeeze/_index|occupancy/capacity squeeze]],
+and the tier-0
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map/_index|band-coordinate map]].
+Their owning pages distinguish complete chains from gaps and hypotheses.
+
+The DIV face is closed by the recorded
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor composition]]:
+L683 (tier 2) with L325(e) (tier 1) gives that every divergent orbit is
+never-cofinally-tame. This composition still lacks its own claim card. Its
+mathematics supersedes the KS-mass approach as a way to close that face while
+preserving the latter's results. L393(a)+(b) already carry a tier-1 fragment
+warrant, although the entire L393 row remains tier 0 because (c)+(d) have no
+independent verification. L683 with L393(a)'s factorization also yields
+`kill(FD)`: the divergent-reciprocal-sum cell is excluded. No whole-row tier
+is inferred from that fragment.
+
+The residual consists of never-cofinally-tame orbits with cofinal bounded-depth
+pd times. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/carry_four_gaps/_index|four CARRY gaps]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|coset-minimum gate]],
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/zeta_splice/_index|zeta splice]]
+remain research targets, alongside
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/mod2_parity_program/_index|mod-2 parity]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization]],
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady-drift lift forcing]]
+(exclude positive integer realizers of infinite steady-drift germs).
+
+The
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/twisted_continuant_invariant/_index|twisted-continuant]]
+approach reopens only through a quantity other than net in-block Archimedean
+contraction, or a recorded primitive-hit/fast-valuation exhibit beyond its scan
+fences. The dead
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/_index|forced-window reduction]]
+requires a non-finitary, divergence-only family cut satisfying all three
+conditions: it contains divergent events; it excludes every finite
+integer-prefix event; and its decider is neither value-comparable from below
+nor of linear-corridor type.
+
+### The paperfolding instance and its limits
+
+The carry-nonstabilisation page, section 7.3, closes the named instance
+`T_pf(128/243) not in -(27/2)(269/115 + Z_{>=0})` by prior art. Its
+clause-by-clause source read applies the Remark after Bugeaud–Yao Theorem 3.1
+at `(p,w,r,s) = (2,7,1,243)` to the paperfolding series `G_(0,2)`, then uses
+the proved affine transfer to obtain transcendence in `Q_2`. The source read
+is author-recorded; the transcendence clause is checked against the held
+Wang–Xu theorem and independently the held Wang 2006 Theorem 1. This does not
+close the general nonstabilisation problem or justify re-opening that point
+instance as unsolved.
+
+The exact-integer partial remains useful methodology: if the value is `p/q`
+in lowest terms, then `max(|p|,|q|) > 2^617`; all 110 examined degrees are
+certified. The corrected crossing criterion travels with that result. The
+elementary truncation approach is dead by its height telescope. The remaining
+audit seams are resummation legality (THEOREM U), even-period counting (LEMMA
+M(1)), the odd-`K` alternating factor (THEOREM W), `|u|` growth (U2(iii)),
+and the truncation-height telescope itself.
+
+## Cross-horn assembly and keyhole coordinates
+
+L529's
+[[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/_index|cross-horn map]]
+contains five held links and five gaps, joined by the exact horn partition.
+Its
+[[research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map/_index|residual-region panel]]
+and
+[[research/spine_potential/no_divergent_orbit_l529/routes/three_cell_partition/_index|three-cell partition]]
+organize the geometry. The latter is an equivalent reformulation, not a
+reduction; its continuation is
+[[research/spine_potential/no_divergent_orbit_l529/routes/bare_cell_deep_entry_budget/_index|bare-cell deep entry]].
+The
+[[research/spine_potential/no_divergent_orbit_l529/doors/two_horn_factoring/_index|two-horn factoring]]
+approach needs both horns. The
+[[research/spine_potential/no_divergent_orbit_l529/doors/derandomization_transfer/_index|derandomization transfer]]
+must satisfy its two recorded kill tests and concludes no divergence, not entry
+into a finite set. Its direct-ideation obstruction and cross-gap possibilities
+remain in the research record. The
+[[research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder/_index|entry-ceiling ladder]]
+and CS-R renormalization are tier-0 studies, not complete end-to-end maps.
+
+The shared candidate obstruction is the sign/integrality bit of
+`Delta = 2^A - 3^K` at the wild places. Vertical transfer along the S-unit
+conductor ladder, including L568's rung-transfer question, studies a coordinate
+that the existing magnitude bounds do not settle. This is a research judgment,
+not a new reduction theorem. On the charted carrier families the remaining
+L527/L528 questions concern the actual cylinder seed or full-modulus phase;
+Archimedean deficits and phase-blind summaries still admit counterexamples.
+The odd-branch `+1` enters through cylinder carry and deposit recurrences and
+must survive the proposed comparison.
+
+L690–L692 record a machine-checked keyhole rigidity core at tier 0. L568's
+completion-reading score `Read <=> S = 0` is distinct from the integrality
+predicate `NatKR`/`EZ` in the
+[[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|keyhole iff program]];
+the latter does not consume the former. Its claim
+[[theory/spine_potential/L714_keyhole_form_conjecture/_index|L714]] is open with no
+tier: equivalence over every stated spread ladder, with the bridge to L315
+still an obligation and no conjunct proved. The NatKR rendering remains
+fidelity-sensitive across L684–L689. A conditional interface or a coordinate
+change must not be read as a proof of any kill.
+
+### Orbit-free sufficient conditions
+
+Seek statements `K` in residue, digit, or tape coordinates with an auditable
+`K -> Collatz` certificate. The truth of `K` is a separate research question;
+even a plausibly false sufficient condition can expose useful mathematical
+structure. A candidate must have no orbit quantifier, factor its implication
+through the precise kill shells it addresses, and offer an independent truth
+question in a named mathematical domain. A strict weakening `K'` needs both
+`K -> K'` with strictness and a new `K' -> Collatz` certificate. If the converse
+`Collatz -> K` also holds, the candidate is equivalent to Collatz and cannot
+have a strictly weaker sufficient successor; it is an alternative coordinate
+surface, not a truth reduction.
+
+The author-recorded tier-0 families are
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor-coordinate sufficiency]],
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality-floor sufficiency]],
+and
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset-minimum descent sufficiency]],
+with the `anchor_horn_split` and `delta_partition_truth_cell` companions.
+Their certificate chains and orbit-free scope need independent verification.
+The source program draws on Korec–Znám, Monks' sufficient sets,
+Böhm–Sontacchi, Berg–Meinardus, Simons–de Weger, and the corpus's own
+fragments. Conditional implications can be kernel targets while `K` stays
+open. A separate hardness direction asks for reductions to or from other hard
+problems, conditional implications, a precise universality boundary, and
+unification of the corpus's barrier theorems; merely naming another hard
+problem supplies no implication.
+
+## Scope barriers and kernel work
+
+**The sign test.** The `3n - 1` twin's cycles refute sign-blind conclusions
+that forbid such cycles, force every orbit to dip, or force reaching one.
+Those cycles alone say nothing about divergence. Divergence arguments face
+their own constant-stride ghost and almost-all/all barriers in
+[[theory/wall/_index|the wall chapter]]. A successful comparison must explain which
+actual sign, phase, seed, or integer-realizability condition defeats the
+relevant counterexample.
+
+**Conductor-anchored effective bounds (CV1).** The existing Baker-type
+linear-form engines, including Stewart's two-base theorem, Yu's `p`-adic
+forms, and Bugeaud–Laurent two-log bounds, do not supply the needed
+keyhole/coset-minimum window estimate. Their doubly logarithmic strength in
+the value scale falls below the recorded polylogarithmic target. The
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|Stewart source and crossover]]
+records the exact statement, locality/alignment gaps, and finite-scale
+comparison. Such references are survey context, not established load-bearing
+inputs for the unmet window bound. A changed bound or a special-family
+improvement must establish its exact scope and quantitative bridge. A
+non-Baker effective-irrationality input needs its own comparison; it is not
+excluded merely by the word "effective". Non-anchored counting, character
+sums, equidistribution, and positional counting remain distinct possibilities,
+with no theorem imported by genre alone.
+
+**Formalization shapes.** L325 is tier 1 despite its Lean claim declaration;
+whole-statement fidelity remains unverified. L581-PI has no separate claim row;
+its enclosing L581 remains tier 0. L326's global-cap premise is discharged in
+the kernel package, making the L581-PI fragment unconditional at its stated
+scope. L577 has a resident L527 statement interface, two explicit fences, and
+the seed-27 negative control available for a conditional lift. Consuming an
+L527 or L529 statement shell consumes a hypothesis, not a theorem.
+
+L328's uniform-tail route uses Rhin 1987 and supports the L371/L372 uniform
+tails. Whether that exact input exists in pinned mathlib must be checked when
+formalizing it; the record does not establish absence. The honest conditional
+shape is `RhinProposition -> L328statement`, with the elementary
+certified-window half available as a genuine partial result. L369's
+`1.04e9` census exceeds the recorded practical kernel scale; `native_decide`
+is disallowed. A named census predicate plus a proved reduction, or explicitly
+small-scale clauses, preserves the distinction between finite computation and
+kernel certification.
+
+Claim-local unfolded fingerprints do not cover shared bare-namespace
+dependencies. The proposed per-claim `sharedDeps` digest is a tooling gap
+described in `wiki/lean_authoring.md`; no completeness guarantee follows from
+the current fingerprint alone.

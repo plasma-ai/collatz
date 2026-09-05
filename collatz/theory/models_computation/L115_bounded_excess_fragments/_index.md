@@ -1,0 +1,270 @@
+---
+name: theory/models_computation/L115_bounded_excess_fragments
+desc: |
+  L115 (bounded-excess fragments): the height-E truncations of the
+  survival cocycle, with exact shed/escape ledgers. Per-E all-k
+  window rate brackets (m = 3, L = 512; m = 5, L = 256); a corrected
+  anti-coverage theorem for the certified set E in {2,4,5,6} along a
+  dyadic subsequence (J1 = 18409), uniform-in-E form blocked for
+  this window mechanism by the crossing E0 = 12; balanced-ray and
+  all-ones witnesses. b-blind coefficient layer. Proved; map:
+  shortcut T.
+tags: []
+sources: []
+id: L115
+statement: |
+  Fix m in {3, 5} under the shortcut map T(n) = n/2 for even n,
+  (m n + b)/2 for odd n; every object below is b-blind (part v).
+  Objects from the survival cocycle
+  ([[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]]):
+  nu_m(j) = least a with m^a > 2^j; driving word s_j = 1 iff
+  nu_m(j) = nu_m(j-1) + 1 (level j is a jump); excess of a parity
+  word w_1..w_j is e_j = a_j - nu_m(j) with a_j = #{i <= j :
+  w_i = 1}; N_m(k) = number of length-k never-dip words (e_i >= 0
+  for all i). For a height E >= 0, the E-fragment truncation acts on
+  vectors indexed by excess 0..E from the base g_1 = [1] at excess 0:
+  at non-jump levels g'(e) = g(e) + g(e-1) with the flow from e = E
+  to E+1 dropped (escape mass Esc_E); at jump levels g'(e) = g(e) +
+  g(e+1) with the down-child of e = 0 dropped (shed mass Shed_E).
+  S_E(k) is the total mass at level k. THEOREM.
+  (i) Encoding, ledger, nesting: S_E(k) equals the number of parity
+  words w_1..w_k with 0 <= e_i <= E for every i <= k and (by the
+  local Terras bijection, one residue class mod 2^k per word,
+  instance-verified) the number of residue classes mod 2^k with that
+  excess history; exact per-level ledger S_E(j) = 2 S_E(j-1) -
+  Shed_E(j) - Esc_E(j) with Shed_E(j) = 0 at non-jump and
+  Esc_E(j) = 0 at jump levels; S_E(k) is nondecreasing in k and in
+  E; S_E(k) <= N_m(k) with equality whenever E >= k - nu_m(k).
+  (ii) Per-E all-k window rate theorems: with B the L+1 interval
+  blocks of [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]](i)
+  (an exact superset of all length-L windows of the driving word),
+  W_E(w) the truncated window product of a block w, mincol_E and
+  maxcol_E the min/max column sums over w in B and e in 0..E: for
+  every k >= 1 and rational num/den > 1, mincol_E den^L > num^L
+  implies S_E(k) >= (num/den)^(k-L), and maxcol_E den^L < num^L
+  implies S_E(k) <= (2 den/num)^L (num/den)^k. Certified instances
+  (m = 3, L = 512; largest passing lower, smallest passing upper):
+  E = 2, 4, 5, 6, 7, 8, 12, 16, 24, 32, 48 with lower 5/3, 9/5,
+  28/15, 15/8, 15/8, 17/9, 19/10, 19/10, 19/10, 19/10, 19/10 and
+  upper 7/4, 28/15, 17/9, 243/128, 39/20, 39/20, 39/20, 39/20,
+  63/32, 63/32, 255/128. m = 5 (L = 256): lower 7/4, 15/8, 19/10,
+  19/10, 19/10 and upper 9/5, 39/20, 63/32, 255/128, 2/1 at
+  E = 2, 4, 8, 16, 32 (the E = 32 upper is vacuous: L = 256 is too
+  short to separate from 2).
+  (iii) Anti-coverage along a dyadic subsequence (m = 3 only): write
+  c = (10/19)^512, u = 19/20, vhat = 483/500. Inputs:
+  [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]
+  gives N_3(k) >= (19/10)^(k-512);
+  [[theory/models_computation/L498_m3_survival_upper_bound/_index|L498]]
+  gives N_3(k)^65 <= R^k with R < (1932/1000)^65, so
+  N_3(k)/2^k <= vhat^k. The predicate P(J): c u^J >= 2 vhat^(2J)
+  (integer form 19^J 10^512 500^(2J) >= 2 * 20^J 19^512 483^(2J))
+  is monotone in J and holds exactly for J >= J1 = 18409. For every
+  J >= J1 there is a jump level j in (J, 2J] with g_(j-1)(0)/2^j >=
+  (c/2) u^J / J, and for every E in the certified set {2, 4, 5, 6}
+  (upper certificate num/den < 19/10) the fragment share satisfies
+  Shed_E(j)/g_(j-1)(0) <= (2 den/num)^512 (19/10)^512 J
+  (10 num/(19 den))^J -> 0 exponentially: along an explicit infinite
+  subsequence of jump levels, every certified-set fragment covers a
+  vanishing share of first-dips. Uniformity failure, witnessed: at
+  E0 = 12 the lower certificate already gives S_12(k) >=
+  (19/10)^(k-512) — the full family's certified lower rate — so no
+  upper certificate at any L can place S_12 strictly below 19/10,
+  and this window mechanism cannot extend the certified set to
+  E >= 12 against the current full-family constant. The
+  uniform-in-E anti-coverage statement is OPEN (blocked for this
+  mechanism, not refuted; a certified full-family lower rate
+  strictly above sup_E of the fragment rates would reopen it).
+  Nothing is asserted for E in {7,...,11}. No anti-coverage claim
+  is made for m = 5.
+  (iv) Witnesses: the balanced ray w_1 = 1, w_j = s_j (j >= 2) has
+  excess exactly 0 at every level, never dips, and lies in the
+  E-fragment for every E >= 0, realized at each level k by exactly
+  one residue class mod 2^k in each of the four rigs (m, b) — so
+  "every class in the fragment dips" is false already at E = 0. The
+  all-ones word has excess j - nu_m(j) -> infinity (from
+  3^12 > 2^19 resp. 5^7 > 2^16): it exits every fragment and never
+  dips — fragment coverage of survivors fails absolutely.
+  (v) b-blindness: b enters no defining object; every statement
+  holds verbatim for b = -1 (semantically re-verified from raw
+  orbits at k <= 16 for (3,+1), (3,-1), (5,+1) and k <= 12 for
+  (5,-1)). All parts are coefficient-layer structure facts about
+  the survival DP, not convergence mechanisms. [map: shortcut T;
+  cousin rigs b-blind with semantic re-verification as stated]
+status: proved
+tier: 1
+depends_on:
+  - L497
+  - L498
+created: 2026-07-23T19:40:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# theory/models_computation/L115_bounded_excess_fragments
+
+[[theory/models_computation/_index|..]]
+
+[[theory/models_computation/L115_bounded_excess_fragments/_proof|_proof]]: Proof of L115 (bounded-excess fragments): the excess move table
+and truncation exactness, the ledger as conservation of doubling,
+the gate argument, window column-sum bracketing and the two-sided
+chaining, the telescoped death ledger with the exact integer
+crossing J1 = 18409 and per-E share collapse, the E0 = 12
+crossing logic, and the witness inductions.
+
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/_index|evidence/]]: Machine evidence for L115: the ceiling-E truncation rebuilt from
+claim-local code and cross-checked by brute-force word enumeration
+and raw-orbit recounts in all four rigs, the ledger and gate
+laws with the binding threshold, the window certificates
+re-derived with threshold extremality (certified set {2,4,5,6},
+crossing E0 = 12), the anti-coverage integer crossing at
+J1 = 18409, the k = 40 death ledger, both witnesses with
+2-adic realizations, and mutation probes. Quick ~0.2 s, full ~3 s.
+
+***
+
+**Significance.** The fragment family is the rate-side answer to
+"how much of the survival DP does a bounded window of excess see?"
+Each height E carries a genuine two-sided growth bracket certified
+by one integer inequality per side, and the brackets separate
+sharply from the full family below the crossing: for E in
+{2, 4, 5, 6} the fragment's share of first-dips collapses along an
+explicit dyadic subsequence of jump levels. The crossing E0 = 12 is
+the honest boundary of the mechanism — the E = 12 fragment already
+certifies the full family's lower rate 19/10, so no window
+certificate at any L can separate it, and the uniform-in-E form is
+exactly as open as the sup_E question (doors). The witnesses pin
+the shape of what is provable: rate statements are the strongest
+true uniform form over fragments (the balanced ray kills uniform
+dip claims at E = 0 already), and no fixed fragment sees the
+survivor spine (the all-ones word exits them all).
+
+**Conventions.** The excess ceiling E is a coefficient-layer
+parameter of the survival cocycle
+([[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]]
+objects; survivor-word counts N_m(k) as in
+[[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]):
+e_j = a_j - nu_m(j) on abstract LSB-first parity words. It is NOT
+the carry bound C of the carry-bounded language W^(C)
+([[theory/models_computation/L114_carry_language_nonregular/_index|L114]],
+[[theory/models_computation/L128_carry_bounded_atoms/_index|L128]]), which
+bounds the normalized additive accumulator max_i ceil(|rho_i|/2^i)
+of the extension state. The two layers are distinct and no
+identification is claimed; the correspondence is an open interface
+question (doors). Ledger-base convention: the cocycle starts at
+g_1 = [1] (the surviving word "1" at level 1), and the level-1
+death (the word "0") is carried as the separate 1/2 term of the
+death ledger, so Shed_E(1) = 0 by convention; the prose reading of
+Shed_E(j) as "length-j words with fragment-confined excess through
+j-1 that dip at j" is exact for j >= 2. The anti-coverage argument
+uses only jump levels j > J1, where the convention is invisible.
+
+**Area frame.** [[theory/models_computation/_index|The models_computation
+chapter frames the survival-spectra lane this claim stratifies: the
+bounded-excess windows into the cocycle, and their honest boundary
+against the full family's rates]].
+
+**How to verify.** `python3 evidence/main.py --quick` (0.2 s
+measured) or `python3 evidence/main.py` (full, 3.2 s measured
+niced under concurrent load). Quick mode: fragment tables S/Shed/Esc rebuilt
+by an independent state DP and cross-checked by brute-force word
+enumeration at k <= 12, ledger and gate laws on every row, the
+anti-coverage integer chain (P(J1) holds, P(J1 - 1) fails, share
+constants, certified-set membership), both witnesses with their
+2-adic realizations at k <= 12, and mutation probes. Full mode
+adds: semantic raw-orbit recounts in all four rigs (k <= 14 for
+m = 3, k <= 12 for m = 5), the L = 512 / L = 256 window column-sum
+recomputes at every threshold-claiming height with threshold
+extremality (the recorded rationals are the extreme passing ones),
+k <= 40 table extension, and the k = 40 full death ledger.
+
+**Standing.** Proved (see [_proof.md](_proof.md)): the truncation
+implements exactly the allowed excess moves, the ledger is
+conservation of doubling, the window brackets chain from block
+column sums over the L497 superset, the anti-coverage chain
+telescopes the death ledger against the L497 floor and
+[[theory/models_computation/L498_m3_survival_upper_bound/_index|the L498
+decay bound that supplies the vhat^k input of part (iii)]] with
+an exact integer crossing at J1 = 18409, and the witnesses are
+two-line inductions. The certified set {2, 4, 5, 6} and the
+crossing E0 = 12 are finite explicit data; the zone E in {7,...,11}
+is undecided at the shipped window lengths (neither certificate
+reaches 19/10 at L = 512 — larger L may move this boundary), and
+sup_E of the fragment rates versus the full-family rate is open
+(doors). An earlier sketch of a uniform-in-E anti-coverage via
+polynomially-decaying jump terms was wrong (death terms decay
+exponentially); part (iii) is the corrected form, and the
+uniformity failure at the crossing is a witnessed mathematical
+fact, not a write-up compromise. Anti-coverage does not bound the
+fragment share at every jump level (only along the constructed
+subsequence) and does not cover E >= 7. The m = 5 death series
+does not exhaust (the ledger keeps positive survivor mass in the
+limit), so no forcing of late death terms exists there and no
+anti-coverage statement is claimed — a subcritical phenomenon.
+Holding at tier 1: an independent fresh-context verification
+campaign (exact arithmetic throughout) reproduced the fragment
+ladder from the statement text alone with the exact ledger identity
+at every level to k = 1500 for eight E values at both multipliers,
+rebuilt the block family by an independent factor-scan construction
+(513 and 257 blocks exactly), re-derived all sixteen quoted rate
+certificate cells as single integer inequalities, verified the
+anti-coverage chain's endpoints P(18409)/P(18408) and the k = 40
+death ledger directly, confirmed both witness families (the
+balanced ray to j = 200,000, realized by exactly one residue class
+mod 2^k in all four rigs), checked b-blindness at the statement's
+exact horizons, and probed the undecided zone at window lengths
+beyond the shipped L = 512: at L = 1024 the E = 8 LOWER certificate
+passes the 19/10 frontier exactly, so by the certified-set nesting
+the window mechanism can never place any E >= 8 below 19/10 — the
+genuinely undecided zone is exactly E = 7, whose exact bracket
+still straddles 19/10 at L = 1024. That probe strengthens and never
+contradicts the statement: nothing here asserts E in {7,...,11},
+and the uniformity failure at E0 = 12 stands. No
+Lean declaration is planned for this claim; kernel status: none.
+
+## Roadmap
+
+- [x] Proved with the corrected anti-coverage form (iii) and the
+  witnessed uniformity failure at E0 = 12; holding at tier 1
+  (independent fresh-context campaign, exact arithmetic, ledger
+  identity to k = 1500, all sixteen certificate cells re-derived).
+- [x] Evidence green in quick and full modes: truncation recounts in
+  all four rigs, window certificates with threshold extremality, the
+  J1 = 18409 integer crossing, both witnesses, mutation probes.
+- [x] Refutation program walled at
+  [[research/models_computation/bounded_excess_fragments_l115/doors/refute_the_fragments/_index|refute_the_fragments]]
+  (every prong a re-derivation; the one delta is the recorded j = 1 ledger-base
+  convention).
+- [ ] sup_E of the fragment rates versus the full-family rate, and the
+  uniform-in-E anti-coverage form blocked at the crossing:
+  [[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage]]
+  (campaign probe at L = 1024 leaves E = 7 the only genuinely undecided value).
+- [ ] The excess-vs-carry correspondence (ceiling E versus carry bound C of
+  W^(C)) — distinct layers, no identification claimed:
+  [[research/models_computation/bounded_excess_fragments_l115/doors/excess_vs_carry_interface/_index|excess_vs_carry_interface]].
+- [ ] No anti-coverage statement for m = 5 (subcritical: the death
+  series does not exhaust) and none for E in {7,...,11}.
+- [ ] Kernel: no Lean declaration exists for this claim, and the
+  blocker is the dependency chain plus scale — every object is
+  defined over L47's cocycle, part (iii)'s rate inputs are L497 and
+  L498's theorems, none in the kernel, and the window-certificate
+  legs are executed computations over the 513-block family at
+  L = 512 whose kernel replay needs a verified-reflection layer.
+  The self-contained small pieces (the J1 = 18409 integer crossing,
+  the witness inductions) are not separable from those inputs in
+  any faithful rendering of the statement.
+
+**Next:**
+
+1. Push
+   [[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage]]:
+   decide E = 7 (its exact bracket still straddles 19/10 at L = 1024), and
+   pursue the reopening input the door names — a stronger certified full-family
+   lower constant.
+2. Work the interface question at
+   [[research/models_computation/bounded_excess_fragments_l115/doors/excess_vs_carry_interface/_index|excess_vs_carry_interface]]:
+   relate the excess ceiling to the carry bound of the bounded-carry hierarchy.
+
+## Research
+
+Approaches and exploratory work concerning L115 are collected in
+[[research/models_computation/bounded_excess_fragments_l115/_index|its research collection]].

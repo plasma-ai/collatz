@@ -1,0 +1,298 @@
+{
+  "description": "Finite census and explicit witnesses for the congruence-forcing boundary; reconstruct using ../03_congruence_forcing_checks.py. Stored examples do not replace rerunning the checks.",
+  "counterfamily": {
+    "mantissa_class": {
+      "residue": 7,
+      "modulus": 24
+    },
+    "mantissa_exclusive_upper_bound": 1000000,
+    "members": 41667,
+    "source_depth": 1,
+    "gap": 2,
+    "landing_depth_formula": "v2(m + 1) - 2",
+    "gcd_m_m_next": 1,
+    "novelty": 3,
+    "m_next_less_than_m": true,
+    "m_next_divisible_by_3": true,
+    "landing_depth_counts": {
+      "1": 20834,
+      "2": 10416,
+      "3": 5209,
+      "4": 2604,
+      "5": 1302,
+      "6": 651,
+      "7": 326,
+      "8": 162,
+      "9": 82,
+      "10": 40,
+      "11": 21,
+      "12": 10,
+      "13": 5,
+      "14": 2,
+      "15": 2,
+      "17": 1
+    }
+  },
+  "depth_classes": {
+    "parameter": "D",
+    "t_D": "inverse(9, 2^D) * (2^(D-1) - 3) mod 2^D",
+    "mantissa_residue": "24*t_D + 7",
+    "mantissa_modulus": "3*2^(D+3)"
+  },
+  "deep_instances": [
+    {
+      "D": 10,
+      "mantissa_bits": 15,
+      "landing_depth": 10,
+      "novelty": 3,
+      "reset_entry": 26
+    },
+    {
+      "D": 20,
+      "mantissa_bits": 25,
+      "landing_depth": 20,
+      "novelty": 3,
+      "reset_entry": 56
+    },
+    {
+      "D": 40,
+      "mantissa_bits": 45,
+      "landing_depth": 40,
+      "novelty": 3,
+      "reset_entry": 116
+    },
+    {
+      "D": 100,
+      "mantissa_bits": 105,
+      "landing_depth": 100,
+      "novelty": 3,
+      "reset_entry": 296
+    },
+    {
+      "D": 500,
+      "mantissa_bits": 505,
+      "landing_depth": 500,
+      "novelty": 3,
+      "reset_entry": 1496
+    }
+  ],
+  "example_tuple": {
+    "t": 3,
+    "m": 79,
+    "m_next": 15,
+    "gap": 2,
+    "landing_depth": 2
+  },
+  "generalized_forcing_menu": [
+    {
+      "source_depth": 1,
+      "gap": 2,
+      "landing_depth": 7,
+      "cofactor_residue": 1,
+      "cofactor_modulus": 3,
+      "AP_modulus": 3072,
+      "sample_members": 3,
+      "novelty": 3
+    },
+    {
+      "source_depth": 1,
+      "gap": 2,
+      "landing_depth": 7,
+      "cofactor_residue": 0,
+      "cofactor_modulus": 3,
+      "AP_modulus": 3072,
+      "sample_members": 3,
+      "novelty": 1
+    },
+    {
+      "source_depth": 1,
+      "gap": 3,
+      "landing_depth": 5,
+      "cofactor_residue": 1,
+      "cofactor_modulus": 7,
+      "AP_modulus": 3584,
+      "sample_members": 3,
+      "novelty": 7
+    },
+    {
+      "source_depth": 1,
+      "gap": 3,
+      "landing_depth": 5,
+      "cofactor_residue": 0,
+      "cofactor_modulus": 7,
+      "AP_modulus": 3584,
+      "sample_members": 3,
+      "novelty": 1
+    },
+    {
+      "source_depth": 2,
+      "gap": 4,
+      "landing_depth": 6,
+      "cofactor_residue": 1,
+      "cofactor_modulus": 15,
+      "AP_modulus": 30720,
+      "sample_members": 3,
+      "novelty": 15
+    },
+    {
+      "source_depth": 2,
+      "gap": 4,
+      "landing_depth": 6,
+      "cofactor_residue": 3,
+      "cofactor_modulus": 15,
+      "AP_modulus": 30720,
+      "sample_members": 3,
+      "novelty": 5
+    },
+    {
+      "source_depth": 2,
+      "gap": 4,
+      "landing_depth": 6,
+      "cofactor_residue": 5,
+      "cofactor_modulus": 15,
+      "AP_modulus": 30720,
+      "sample_members": 3,
+      "novelty": 3
+    },
+    {
+      "source_depth": 2,
+      "gap": 4,
+      "landing_depth": 6,
+      "cofactor_residue": 0,
+      "cofactor_modulus": 15,
+      "AP_modulus": 30720,
+      "sample_members": 3,
+      "novelty": 1
+    },
+    {
+      "source_depth": 5,
+      "gap": 6,
+      "landing_depth": 4,
+      "cofactor_residue": 1,
+      "cofactor_modulus": 63,
+      "AP_modulus": 129024,
+      "sample_members": 3,
+      "novelty": 63
+    },
+    {
+      "source_depth": 5,
+      "gap": 6,
+      "landing_depth": 4,
+      "cofactor_residue": 21,
+      "cofactor_modulus": 63,
+      "AP_modulus": 129024,
+      "sample_members": 3,
+      "novelty": 3
+    },
+    {
+      "source_depth": 3,
+      "gap": 2,
+      "landing_depth": 9,
+      "cofactor_residue": 2,
+      "cofactor_modulus": 3,
+      "AP_modulus": 12288,
+      "sample_members": 3,
+      "novelty": 3
+    }
+  ],
+  "orbit_census": {
+    "seeds": 10000,
+    "hops": 162980,
+    "novelty_3_payment_hops": 36945,
+    "consecutive_payment_violations": 0,
+    "identities": [
+      "gcd(m,m_next) = gcd(m,2^g-1)",
+      "even g implies 3 divides m_next",
+      "interior 3 divides m iff preceding gap is even"
+    ]
+  },
+  "transport_failure": {
+    "two_hop_domain": {
+      "mantissa_residue": 7,
+      "mantissa_modulus": 8,
+      "mantissa_exclusive_upper_bound": 1000000
+    },
+    "first_hop_3_payments": 83333,
+    "consecutive_second_hop_3_payments": 0,
+    "alternating_gap_prefix": {
+      "seed": 77679,
+      "seed_exclusive_upper_bound": 200000,
+      "length": 14,
+      "gaps": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        1,
+        2,
+        1,
+        4,
+        1,
+        2,
+        1,
+        2
+      ],
+      "interior_3_payments": 7,
+      "odd_to_even_transitions": 7
+    }
+  },
+  "perturbed_cycle": {
+    "map": "shortcut 3x+q",
+    "q": 5077565,
+    "q_formula": "2^27 - 3^17",
+    "q_factorization": {
+      "5": 1,
+      "71": 1,
+      "14303": 1
+    },
+    "q_mod_3": 2,
+    "anchor": 129009091,
+    "word": {
+      "m": 1023,
+      "d": 17,
+      "g": 10
+    },
+    "shortcut_steps": 27,
+    "odd_steps": 17,
+    "even_steps": 10,
+    "hop_identity": "1023*2^27 = 3^17*1023 + q*(2^10 - 1)",
+    "gcd_m_m_next": 1023,
+    "naive_novelty": 1,
+    "saturated_mantissa_class": "0 mod (2^g - 1)"
+  },
+  "consecutive_7_part_payment_witness": {
+    "prime": 7,
+    "multiplicative_order_of_2": 3,
+    "seed": 87,
+    "hop_indices": [
+      0,
+      1
+    ],
+    "tuple_fields": [
+      "d",
+      "m",
+      "g",
+      "d_next",
+      "m_next"
+    ],
+    "hops": [
+      [
+        3,
+        11,
+        3,
+        1,
+        19
+      ],
+      [
+        1,
+        19,
+        3,
+        3,
+        1
+      ]
+    ],
+    "conclusion": "Consecutive 7-part payments occur; the multiplier-3 self-quenching law does not extend to prime 7."
+  }
+}

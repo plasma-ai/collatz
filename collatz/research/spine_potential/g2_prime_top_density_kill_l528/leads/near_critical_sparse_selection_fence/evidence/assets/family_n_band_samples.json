@@ -1,0 +1,139 @@
+{
+  "scope": "Finite samples for the single-shallow-letter greedy Family N construction. General all-index band arguments remain in the generator; sample validation alone does not establish them.",
+  "generators": [
+    "../band.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "initial_Delta": 20,
+    "constructed_blocks": 120,
+    "materialized_anchors": 337192,
+    "construction_rows": [
+      {
+        "n": 0,
+        "Delta": 20,
+        "L": 24,
+        "sigma": 1,
+        "error_rounded": "-1.000000"
+      },
+      {
+        "n": 1,
+        "Delta": 34,
+        "L": 44,
+        "sigma": 0,
+        "error_rounded": "-0.846612"
+      },
+      {
+        "n": 2,
+        "Delta": 61,
+        "L": 82,
+        "sigma": 2,
+        "error_rounded": "-0.634575"
+      },
+      {
+        "n": 3,
+        "Delta": 111,
+        "L": 153,
+        "sigma": 1,
+        "error_rounded": "-0.306865"
+      },
+      {
+        "n": 4,
+        "Delta": 206,
+        "L": 287,
+        "sigma": 0,
+        "error_rounded": "-0.139800"
+      },
+      {
+        "n": 5,
+        "Delta": 385,
+        "L": 540,
+        "sigma": 1,
+        "error_rounded": "+0.024321"
+      },
+      {
+        "n": 20,
+        "Delta": 4930031,
+        "L": 6948486,
+        "sigma": 1,
+        "error_rounded": "+0.029086"
+      },
+      {
+        "n": 60,
+        "Delta": 448772807385670581,
+        "L": 632509746999039664,
+        "sigma": 2,
+        "error_rounded": "+0.269008"
+      },
+      {
+        "n": 119,
+        "Delta": 6558622360649698727846646333400033,
+        "L": 9243859034515210149730741504479390,
+        "sigma": 1,
+        "error_rounded": "-0.276338"
+      }
+    ],
+    "maximum_error_rounded": "0.418311",
+    "minimum_error_rounded": "-1.000000",
+    "predicted_envelope_rounded": "0.465037",
+    "exact_power_blocks": 18,
+    "asserted_structure": {
+      "blocks": 13,
+      "anchors": 95472,
+      "pd_anchors": 13,
+      "pd_density": "1/7344",
+      "largest_skipped_clearance": 178699
+    },
+    "harmonic_minorant_rounded": "2.188566",
+    "density_rows": [
+      {
+        "block": 0,
+        "anchors": 25,
+        "pd_anchors": 1,
+        "density_rounded": "4.000e-02"
+      },
+      {
+        "block": 9,
+        "anchors": 14373,
+        "pd_anchors": 10,
+        "density_rounded": "6.957e-04"
+      },
+      {
+        "block": 29,
+        "anchors": 4340932767,
+        "pd_anchors": 30,
+        "density_rounded": "6.911e-09"
+      },
+      {
+        "block": 59,
+        "anchors": 719392354203968668,
+        "pd_anchors": 60,
+        "density_rounded": "8.340e-17"
+      },
+      {
+        "block": 90,
+        "anchors": 224041257444715320112679094,
+        "pd_anchors": 91,
+        "density_rounded": "4.062e-25"
+      },
+      {
+        "block": 119,
+        "anchors": 19757470159593442860418872586741690,
+        "pd_anchors": 120,
+        "density_rounded": "6.074e-33"
+      }
+    ],
+    "initial_Delta_counterexamples": [
+      {
+        "initial_Delta": 3,
+        "unreachable_block": 0
+      },
+      {
+        "initial_Delta": 4,
+        "forced_first_L": 1,
+        "next_Delta": 3,
+        "unreachable_block": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "mutations": [
+    {
+      "mutation": "l315_filter",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l315_theorem6_drop_block",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l315_k2_wrap_threshold",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l568_inverse_sign",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l568_collision_label",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l568_reach_count",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    }
+  ],
+  "all_killed": true
+}

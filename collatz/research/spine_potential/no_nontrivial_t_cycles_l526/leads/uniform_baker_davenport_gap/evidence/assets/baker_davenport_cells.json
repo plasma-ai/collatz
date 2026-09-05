@@ -1,0 +1,294 @@
+[
+  {
+    "cell": {
+      "K": 3,
+      "A": 7,
+      "signed_delta": 101
+    },
+    "words": 35,
+    "distinct_phases": 32,
+    "zero_phase_present": false,
+    "M": 7,
+    "convergents_tested": 54,
+    "epsilon_evaluations": 1728,
+    "common_positive_convergents": 54,
+    "phases_with_some_positive_instance": 32,
+    "phases_without_any_positive_instance": 0,
+    "per_instance_proxy_constant_max": 100,
+    "best_common_row": {
+      "q": 50247984153525417450,
+      "min_epsilon": "0.0396039603960396038925329712304825948652370782088271589112004353374803021588650016797160367859123583039603960396039603960",
+      "positive_for_all_phases": true,
+      "phases_nonpositive": 0
+    },
+    "first_rows": [
+      {
+        "q": 53,
+        "min_epsilon": "0.0086152027480863836331488250630455471385577163865562738860621949555277853226762745309735083595592139491445187827518872970",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 306,
+        "min_epsilon": "0.0094785249145604758890159560249419615422632574924512982023840468343841335358429029227970765252125786825592195965384221980",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 665,
+        "min_epsilon": "0.00946013311698523383531493281514182207383318159967347946149212108873971627079244888339915728933207638600627760947703009901",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 15601,
+        "min_epsilon": "0.00971724540211791945895071909846223206192186287817909237024347961515283752543836078283428065275303962619701279638889009901",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 31867,
+        "min_epsilon": "0.00982762251076919689761151442019755596979143604133509670120318166041423923971770751575039796402401693559245003650179009901",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 79335,
+        "min_epsilon": "0.0197649706776092286340247199610374171520419610925386019381341459972946560757059160483631876950020354579824097530889801980",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 111202,
+        "min_epsilon": "0.00986463203117977024378481426114033683755145514681629674326705546509978118381377166540701224922000127959023830321199009901",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 190537,
+        "min_epsilon": "0.0198013287454393593803389156008871793243914960447322061849661004331849739017931344819660764358810440793822704597709801980",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      }
+    ]
+  },
+  {
+    "cell": {
+      "K": 4,
+      "A": 9,
+      "signed_delta": 431
+    },
+    "words": 126,
+    "distinct_phases": 117,
+    "zero_phase_present": false,
+    "M": 9,
+    "convergents_tested": 53,
+    "epsilon_evaluations": 6201,
+    "common_positive_convergents": 52,
+    "phases_with_some_positive_instance": 117,
+    "phases_without_any_positive_instance": 0,
+    "per_instance_proxy_constant_max": 100,
+    "best_common_row": {
+      "q": 4242721909926539673,
+      "min_epsilon": "0.0208816705336426897959410346283961809059311089977412821812680137672265629657075826458262844521534615002320185614849187935",
+      "positive_for_all_phases": true,
+      "phases_nonpositive": 0
+    },
+    "first_rows": [
+      {
+        "q": 306,
+        "min_epsilon": "-0.0109528283210270884679135649291121376520956928653961637899040109848542042205095328971126788332411422281186527357770439118",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 4
+      },
+      {
+        "q": 665,
+        "min_epsilon": "0.0110341119544999390475944862393087616058975707096698776567894856802389013440497078636545990005717815364195415272639904408",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 15601,
+        "min_epsilon": "0.0113646848925276777065547828892921458762973037820342371108983752141986286714515945914997576106844485595219153390078104408",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 31867,
+        "min_epsilon": "0.00222585585853971124469373716606089676745609539618144983870503223560034469720220313541146428964371968419705655690570208817",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 79335,
+        "min_epsilon": "0.00227260194574987934709770298872487670333406890614465529891754508174503904502862683575803552791673076885402032264510208817",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 111202,
+        "min_epsilon": "0.00227343952763901983263083696155875788314754853180013560707286998448175576818285704211282551346712812647992718553310208817",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 190537,
+        "min_epsilon": "0.00231934803296004744950166881138885663921204241610786075913005792788973339285505053610460676618974185351098408837910208817",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 10590737,
+        "min_epsilon": "0.00231950653154174653695320546742222277288892794285155255561573963500117554166551839162627471873898279590480464497610208817",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      }
+    ]
+  },
+  {
+    "cell": {
+      "K": 4,
+      "A": 11,
+      "signed_delta": 1967
+    },
+    "words": 330,
+    "distinct_phases": 327,
+    "zero_phase_present": false,
+    "M": 11,
+    "convergents_tested": 53,
+    "epsilon_evaluations": 17331,
+    "common_positive_convergents": 52,
+    "phases_with_some_positive_instance": 327,
+    "phases_without_any_positive_instance": 0,
+    "per_instance_proxy_constant_max": 100,
+    "best_common_row": {
+      "q": 88137602400801597322430002552,
+      "min_epsilon": "0.00711743772241992882562277577045983680186652080833512204319979998589092237949555446506485943772241992882562277580071174377",
+      "positive_for_all_phases": true,
+      "phases_nonpositive": 0
+    },
+    "first_rows": [
+      {
+        "q": 306,
+        "min_epsilon": "-0.00859674645712901725869026900601178899444442902029092281505998497348217352308973454891379988884595754963408454819911427453",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 7
+      },
+      {
+        "q": 665,
+        "min_epsilon": "0.00286594360374263031243640962259429384372872594232390495936761905507578391124326339732953290337031444086680633009127587189",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 15601,
+        "min_epsilon": "0.00530353082964254452832772401087257918850865163213623312456866084721760282233147574158676031380966236940242527403868779868",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 31867,
+        "min_epsilon": "0.00090148489311031197260861793028482433300527117830563291460243767584139168803430276316465487869964247277878343834421596340",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 79335,
+        "min_epsilon": "0.000450230590956236800700727092855040334394398040141134046761853619581591179867344033254400225957911740062448636293907981698",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 111202,
+        "min_epsilon": "0.00350158475461975895431765189487767418671458437354833211644251593221302877456248491191330498319419641649874456310335587189",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 190537,
+        "min_epsilon": "0.00355769515001212604160422415578112822190452134325777396895685675193389031582849918234770429207739097175892522213735587189",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      },
+      {
+        "q": 10590737,
+        "min_epsilon": "0.00101594682677946621870352363194866722853428873534686956860441338622018494237835474298275651426051960931047554598581596340",
+        "positive_for_all_phases": true,
+        "phases_nonpositive": 0
+      }
+    ]
+  },
+  {
+    "cell": {
+      "K": 7,
+      "A": 11,
+      "signed_delta": -139
+    },
+    "words": 330,
+    "distinct_phases": 130,
+    "zero_phase_present": true,
+    "M": 11,
+    "convergents_tested": 53,
+    "epsilon_evaluations": 6890,
+    "common_positive_convergents": 0,
+    "phases_with_some_positive_instance": 129,
+    "phases_without_any_positive_instance": 1,
+    "per_instance_proxy_constant_max": 100,
+    "best_common_row": {
+      "q": 378155609259623725703103696043,
+      "min_epsilon": "-4.991380519375159686722713876184387636668744750056753728804869E-30",
+      "positive_for_all_phases": false,
+      "phases_nonpositive": 1
+    },
+    "first_rows": [
+      {
+        "q": 306,
+        "min_epsilon": "-0.016222572588293226714714671649631514464703707108750505936564814663365244189078550003921425714977121759090108950842734",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 5
+      },
+      {
+        "q": 665,
+        "min_epsilon": "-0.00069277525746733410037497827776157804239227049895723383066796813353631573288485048167402581549089552354600505780908",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 1
+      },
+      {
+        "q": 15601,
+        "min_epsilon": "-0.0002887416665445424060901712611152194896814856327341278312015475920299823327269889254188319586865247175319926212333",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 1
+      },
+      {
+        "q": 31867,
+        "min_epsilon": "-0.0001152919243782492881946357555311390630292992334889781682648729494763510674308726308363618981178460884820198153416",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 1
+      },
+      {
+        "q": 79335,
+        "min_epsilon": "-0.000058157817788043829700899750052941363622887165756171494671801693077280197865243663746108162450832540567952990549",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 1
+      },
+      {
+        "q": 111202,
+        "min_epsilon": "-0.000057134106590205458493736005478197699406412067732806673593071256399070869565628967090253735667013547914066824797",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 1
+      },
+      {
+        "q": 190537,
+        "min_epsilon": "-0.000001023711197838371207163744574743664216475098023364821078730436678209328299614696655854426783818992653886165763",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 1
+      },
+      {
+        "q": 10590737,
+        "min_epsilon": "-8.299907090950420997300538672961675002816764477415142628972390975578130868206510182602625569689519503277077E-7",
+        "positive_for_all_phases": false,
+        "phases_nonpositive": 1
+      }
+    ]
+  }
+]

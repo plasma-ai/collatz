@@ -4,7 +4,7 @@ proof of claim L24 (windowed descent schema), by minimal
 counterexample over the well-founded value order.
 
 The argument is the wiki proof page's
-(math/spine_potential/L24_windowed_descent_schema/_proof.md): if some
+(collatz/theory/spine_potential/L24_windowed_descent_schema/_proof.md): if some
 orbit misses the target, the Φ-image of the set of bad starting
 points has an `r`-minimal element Φ(n) (well-foundedness); `n` is not
 the target (its own orbit at k = 0), so the per-point alternative

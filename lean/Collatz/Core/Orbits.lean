@@ -15,7 +15,7 @@ start, matching claim L25's base case). -/
 def ReachesOne (f : ℕ → ℕ) (n : ℕ) : Prop :=
   ∃ k : ℕ, f^[k] n = 1
 
-/-- The **Collatz conjecture, charter form** (the campaign's target
+/-- The **Collatz conjecture, charter form** (the corpus's target
 theorem): every positive integer's `collatzC`-orbit contains 1. -/
 def CollatzConjectureC : Prop :=
   ∀ n : ℕ, 1 ≤ n → ReachesOne collatzC n

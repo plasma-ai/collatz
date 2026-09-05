@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L315_ReachingOneIffKills/Statement.lean -- the
 statement of claim L315 (the reaching-one iff).
 
-Wiki claim: math/spine_potential/L315_reaching_one_iff_kills.
+Wiki claim: collatz/theory/spine_potential/L315_reaching_one_iff_kills.
 Statement field: the charter conjecture is equivalent to the
 conjunction of the three kills -- every positive C-orbit reaches 1
 iff (G0) there is no nontrivial T-cycle, and (G1) no divergent orbit
@@ -11,7 +11,7 @@ top-density horn. [map: C/T]
 
 The right-hand side is literally the conjunction of the sibling
 shell statements (claims L526, L527, L528), so this claim is exactly
-the equivalence between the campaign's target and its three-front
+the equivalence between the Collatz conjecture and its three-front
 decomposition; `CollatzConjectureC` is Core's charter form.
 -/
 import Collatz.SpinePotential.L526_NoNontrivialTCycles.Statement

@@ -1,0 +1,22 @@
+{
+  "iter_ref": "depth_free",
+  "rows": [
+    {
+      "certified": 600,
+      "first_residuals": [],
+      "j": 8,
+      "letter_valid_tested": 600,
+      "q": 665,
+      "residual": 0
+    }
+  ],
+  "sample_per_level": 600,
+  "sampling": {
+    "generator": "deterministic LCG in ../../depth_free/util/random_sample_scan.py",
+    "seed": 1008
+  },
+  "shifts": [
+    0,
+    1
+  ]
+}

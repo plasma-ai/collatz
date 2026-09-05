@@ -2,7 +2,7 @@
 Collatz/G0Cycles/L1_CycleBijection/Fidelity.lean --
 statement-fidelity suite for claim L1 (cycle bijection).
 
-Wiki claim: math/g0_cycles/L1_cycle_bijection. The restatement pins
+Wiki claim: collatz/theory/g0_cycles/L1_cycle_bijection. The restatement pins
 below are transcribed from the PROSE statement field (Φ(Γ_C) = Γ_C \ D
 with D = {3u+1 : u ∈ Γ_C odd}, Ψ(Γ_T) = Γ_T ∪ E, mutually inverse
 bijections, same odd elements, lengths p ↦ p − w, trivial cycles

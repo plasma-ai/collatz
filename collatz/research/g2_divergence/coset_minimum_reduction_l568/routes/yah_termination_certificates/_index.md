@@ -1,0 +1,250 @@
+---
+name: research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates
+desc: |
+  Open route: dock the windowed-minimum door bar's sufficient form
+  onto SAT-searched exact-string rewriting termination certificates
+  (Yolcu-Aaronson-Heule). Stage (a) machine-checked and audited;
+  stage (b) deepened to a 223-rule typed local system with quota
+  tape and conditional one-way bridge, blind-steward verified
+  (bridge one-way, conditional; the encoding-lemma lot refuted on
+  ARTIFACT FIDELITY only, provenance debt open). Stage
+  (c)'s SAT gate pends the quantified macro-step encoding lemma.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T06:20:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates
+
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/_index|..]]
+
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/_index|evidence/]]: Stage-(a) legs: the end-marked encoding driver and the disjoint
+regeneration audit over the registered 2,360-transition domain,
+verdict records, and the nonregularity note fencing stage (b)
+(locality_boundary.md). stage_b/ carries the stage-(b) legs:
+the digit schema, the literal/typed smokes, the 223-rule compact
+system with the binary quota tape, the controller audit, the
+encoding-lemma and bridge-scope notes, and the quota-gap
+certificate.
+
+***
+
+**Status: open. Tier 0 (author-recorded).** The one published,
+kill-direction, pointwise, fence-legal mechanism found at the exact
+statement shape of this claim's windowed-minimum door bar:
+Yolcu–Aaronson–Heule exact-string rewriting termination certificates
+(SAT-searched natural/arctic matrix interpretations; their Theorem 6
+is a machine-certified "every nonconvergent trajectory hits
+{2,3,4,6} mod 8", i.o.-free by tail-invariance; their unary-negative
+theorem is the creature test in print). Door-facing conclusions are
+the door owner's to adopt; this route holds the dock at claim level.
+
+**The mechanism.** Encode the corner all-odd/low-lift quota system
+and the mod-8 demand-restricted system as nondeterministic exact
+rewriting over end-marked finite binary words, and search for
+termination certificates on the RESTRICTED systems. A found
+certificate is door-bar-legal partial credit (a fixed-credit-slack
+quota system) or a full bar-legal kill; a failed search ships the
+failure geometry as a brick.
+
+**Why exact strings.** Finite-state (cylinder/quotient) operators on
+this ground are dead by a recorded obstruction (candidate-proof note
+plus exhaustive finite verification): every negative
+strict-EXACT rail edge has a positive exact lift realizing the same
+finite cylinder, so no existential-lift finite-cylinder refinement
+excludes the enemy rails, and the canonical inverse-Jacobian
+weighting that prices them is killed by the realized twin ray
+(evidence on
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/_index|parity_quota_extinction]]).
+End-marked exact strings escape that obstruction — negative rationals
+have no finite positive word — at the price of a countably infinite
+configuration space, which is exactly what termination certificates
+handle.
+
+**Stage (a) stands machine-checked.** The end-marked dynamic rule —
+`A = 3^{d_N} b_N + 1`, the unique `j ∈ [0, 2^e)` with
+`2^e | A + j·3^{D_{N+1}}`, `e = 1 + d_{N+1}` terminal zero bits
+removed, decode — agrees exactly with both the parity-transfer carry
+recurrence and the independent canonical definition
+`[C_{N+1} 2^{−H_{N+1}}]_{3^{D_{N+1}}}` on the full registered domain
+(2,360 transitions from forty words in `{1,2}^62`; all end-marker
+round trips, terminal-zero removals, cone bounds, and top-correction
+parity bits pass; the deposit `−1` conjugacy control passes on every
+transition). A disjoint audit regenerates every transition without
+importing the producer, reproduces its digest, and rejects three
+serialization/arithmetic mutations; deleting the `+1` changes the
+decoded output at all 2,360 transitions and the stale conductor phase
+changes 684 parities — deposit and phase are load-bearing, not
+metadata. (`evidence/encoding_driver.py`,
+`evidence/independent_audit.py`, compact records
+`evidence/result.json`, `evidence/audit.json`.) The registered twin
+cycles `(1)`, `(5,7,10)`, and the 11-state cycle from 17 are checked
+as standing soundness witnesses: any termination certificate must
+leave the twin encoding UNSAT. The L34 ghost fails the cleared
+integer relation before encoding, as required.
+
+**The locality boundary — stage (b)'s design fence.** The binary
+language `{bin(3^D)}` is nonregular: its word-length set is the
+Beatty set `⌊D log₂ 3⌋ + 1`, whose irrational density precludes
+ultimate periodicity (`evidence/locality_boundary.md`). So the
+passing binary driver cannot become a finite local rewrite system by
+adding finitely many carry states — the mixed-base auxiliary rules
+and an explicit unbounded quota-counter interface are genuinely
+load-bearing proof obligations, not implementation details.
+
+**The posed sub-problem (staged).** (b) The faithful finite local
+mixed-base auxiliary rule system plus the quota-counter interface,
+with the encoding lemma (termination ⇔ the door statement's
+sufficient form) at candidate-proof rung, respecting the
+nonregularity fence. (c) SAT interpretation search, dimensions 2–6,
+both semirings, negative branching, on the RESTRICTED systems only
+(days of CPU; gated on (b) landing and on adoption by the front). (d)
+Any found certificate ships with an exact stdlib verifier and five
+mutation teeth: deposit flip, twin UNSAT, separator bit, matrix
+perturbation, repunit pricing. Search failure ships the failure
+geometry and re-aims at reload-frequency pricing.
+
+**First probe.** Draft the stage-(b) rule schema on paper against the
+registered domain: the mixed-base carry rules for one multiplication
+step and the counter interface for one quota check, faithfulness
+tested by the same driver/audit pair already in `evidence/`.
+
+**Stage-(b) record (schema drafted and deepened, fence-legal; lead
+language; evidence/stage_b/).** The first probe ran and deepened well
+past its pose; every leg below is integer-exact on the registered
+2,360-transition domain, freshly regenerated by the stage-(a)
+producer/audit pair before use, with formulations pre-registered
+before each computation (the FORMULATION files beside each leg).
+
+- *Digit schema.* 72 finite digit-transition rules — mixed-base long
+  division `3r + a = qy + r'` at `q ∈ {4, 8}`, carry states stopping
+  at 7, the `+1` deposit appended locally, the modulus carried as the
+  LENGTH of the exact ternary word — replay all 2,360 transitions
+  with exactly one accepting initial carry per row, equal to
+  stage (a)'s `j`, every output value and parity matching; deleting
+  the appended `+1` changes all 2,360 outputs
+  (`RULE_SCHEMA.md`, `schema_smoke.py`, `verdict.json`).
+- *Literal locality.* A literal token-rewrite engine (every left side
+  at most two tokens; 2,113 generated rules) executes 1,952,488 local
+  rewrites across all rows and all candidate carries: exactly one
+  branch completes per row, all 11,752 wrong-carry branches stop,
+  longest branch 296 rewrites (`literal_srs_smoke.py`,
+  `literal_verdict.json`; the full generated family regenerates from
+  the script — the compact family is the committed artifact).
+- *Typed whole-system handoffs.* All 1,187 odd rows recreate the
+  exact next typed boundary and capital, all 1,173 even rows stop at
+  parity fire, all 608 depth-1 rows one token below required capital
+  block (`full_typed_srs_smoke.py`, `typed_verdict.json`).
+- *Compact system.* A semantics-preserving unbounded BINARY capital
+  tape (91 carry/borrow rules implementing `+581` and conditional
+  `-1419`, accepting subtraction iff capital ≥ 1419; exhaustive on
+  capitals 0..20000 plus 200 deterministic 256-bit controls) reduces
+  the full typed system to **223 rules** reproducing every
+  value/parity/capital handoff and the underflow teeth
+  (`COUNTER_COMPRESSION_FORMULATION.md`, `binary_counter_rules.json`,
+  `compact_typed_srs_smoke.py`, `compact_typed_rules.json`).
+- *Static semantics audit.* Every one of the 223 rules preserves
+  controller uniqueness, all four delimiter multiplicities, and
+  controller order (`static_rule_audit.py`, verdict
+  STATIC-CONTROLLER-FACTORIZATION-PASS);
+  `MALFORMED_FACTORING_CANDIDATE.md` holds the arbitrary-string
+  factorization argument with interval isolation named as its
+  unaudited weakest step; `DOOR_BRIDGE_SCOPE.md` records why that
+  converse is unnecessary for certificate soundness — a legal corner
+  transition expands to a nonempty rewrite, so an infinite corner
+  path would itself refute all-string termination, and malformed
+  loops can only cause search false negatives.
+- *The candidate bridge (one-way, conditional).* The quota identity
+  gives `Q_n = 2000·k_2(n) − 1419·n`; with the M2 supercritical
+  density interface as filed (tier 0 at its row) the deficit is
+  bounded below because `p* > 1419/2000` — certified integer-exactly
+  via the equivalent `3^3419 < 2^5419`
+  (`bridge_arithmetic_check.py`, `bridge_arithmetic_verdict.json`) —
+  so a finite capital preload legalizes every prefix. Conditional on
+  the schema's candidate macro-step lemma and the filed tier-0 M2/E′
+  interfaces, all-string termination of the 223-rule system would
+  force the E′ parity event on the depth-{1,2} low-lift corner.
+- *Fence verdict.* The schema never constructs `bin(3^D)`: the
+  nonregularity fence does not block this one-hop local presentation,
+  and the finite auxiliary phases carry explicit decreasing measures
+  (`ENCODING_LEMMA_AUDIT.md` carries a candidate proof of the prefix
+  invariant and unique-carry lemma — unaudited — and isolates the
+  remaining obligations).
+
+**Stage-(b) verification record (135.1, three lots adjudicated at the
+front's pen from a blind steward's independent cycle).** Lot 2 (the
+quota-gap certificate) and lot 3 (the door bridge): REFUTATION-FAILED —
+the exact inequality, both equivalences, and the conditional preload
+role survived independent exact recomputation and the consuming-site
+audit; the bridge is genuinely ONE-WAY and CONDITIONAL with its premise
+inventory disclosed (E′ not inverted) — survived-cycle marks, first
+independent cycle; neither verifies M2 nor strengthens the route beyond
+its tier-0 conditional wording. Lot 1 (the encoding lemma):
+REFUTED-AS-STATED on ARTIFACT FIDELITY ONLY — the 223-rule
+legal-boundary arithmetic and counter semantics SURVIVED the attacks;
+the three false evidence assertions at the audited pin were (i) the
+fresh wrapper's doubled producer path, (ii) a source digest pointing at
+an untracked prior-node scratch path, (iii) two cited rule JSONs never
+committed (regenerable by design). Repair standing of record (the
+pool9 fidelity lot, lot d of the sealed five-lot docket):
+`run_fresh_stage_a.py` repointed, REFUTATION-FAILED -- it runs whole
+from the frozen artifact (2,360 rows regenerated and validated,
+mutation teeth rejected); the rule-JSON citations corrected to the
+committed compact family, REFUTATION-FAILED -- the replacements
+resolve, canonical hashes/counts pass, and bounded reconstructed
+invocations reproduce the committed compact files byte-for-byte;
+`source_sha256.txt` converted to an honest annotated provenance
+record, but the provenance itself REFUTED-AS-STATED at the
+audited strength -- no cited PDF exists in the frozen artifact,
+so the recorded digest cannot be recomputed from committed bytes; and
+the claimed regeneration commands REFUTED-AS-STATED -- only script
+names are on the page, and bare invocations fail at required
+arguments. The steward's disjoint keeper harness is adopted at
+`evidence/stage_b/verify_lots/` and re-runs clean from the filed
+location (lots 2–3: zero false leaves; lot 1: the false leaves are
+exactly the pin-state artifact defects, preserved as the refutation
+record), but it pins the pre-repair commit and none of its
+reproducibility findings gates its exit -- it verifies the old-pin
+mathematical core, never the later repairs.
+
+**Open verification obligation — artifact provenance and reproducibility.**
+Independent verification is required for the following repairs, in dependency
+order: (1) resolve the
+source provenance -- commit or otherwise make resolvable the cited
+`rewriting-collatz.pdf` so its recorded SHA-256
+`93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f`
+recomputes from committed bytes (the current record is an honest
+annotation of an unresolved gap, not a verifiable leg); (2) supply
+the regeneration commands verbatim and runnable -- the four bounded
+invocations of `literal_srs_smoke.py`, `full_typed_srs_smoke.py`,
+`binary_counter_smoke.py`, and `compact_typed_srs_smoke.py` with
+explicit rows/rules/output/timeout arguments (bare script names exit
+asking for required arguments); (3) a current-pin keeper leg whose
+exit gates all three repairs (the adopted keeper pins the pre-repair
+commit and its reproducibility findings are informational only). The
+223-rule mathematical core needs no re-audit under this item.
+
+What remains before stage (c): the quantified macro-step encoding
+lemma at candidate-proof rung (`ENCODING_LEMMA_AUDIT.md`'s candidate
+proof of the prefix invariant and unique-carry lemma is still
+author-recorded — the lot-1 cycle attacked the boundary arithmetic and
+artifacts, not that lemma); then translation of the 223-rule system
+into the certificate-search format with the five mutation teeth
+retained. No SAT or interpretation search has run — the stage-(c) gate
+stands.
+
+**Fence-legality.** The repunit brick is evaded by full-string state
+(no fixed-modulus closed dynamics); no equidistribution step
+anywhere; certificates are margin-covariant and respect the 450/465
+knife-edge.
+
+**Sign-site.** The margin account `m_0 + S_N ≥ 2^{H_N}` (the door
+bar's margin item); the twin dies by soundness (tooth 2: the twin
+encoding must be UNSAT); the creature is answered by the published
+unary-negative theorem.
+
+**Scope.** A landed certificate is door-bar-legal partial credit or a
+periodic-core-plus-corner kill at the door's statement shape — it is
+not L260/L261 bulk pricing and not L528.

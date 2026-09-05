@@ -1,0 +1,27 @@
+---
+name: research/g2_divergence/realization/joint_involution_statement_l131
+desc: |
+  Approaches and exploratory material concerning L131:
+  joint involution statement, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/realization/joint_involution_statement_l131
+
+[[research/g2_divergence/realization/_index|..]]
+
+[[research/g2_divergence/realization/joint_involution_statement_l131/doors/_index|doors/]]: Doors on L131: one open approach -- extend the chain-native
+derivation to general odd multipliers and match full instance
+tables across the three formalisms (the transport lemma, boundary
+law, and L106's dictionary/trichotomy are already general-m; the
+derived tables beyond the m = 5 first-column facts are not).
+
+***
+
+These approaches concern [[theory/g2_divergence/realization/L131_joint_involution_statement/_index|L131]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

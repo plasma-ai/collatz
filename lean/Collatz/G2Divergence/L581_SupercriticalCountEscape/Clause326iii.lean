@@ -62,7 +62,7 @@ theorem l581OddR_bounded_below_cutoff (x : ℕ → ℤ) (r q : ℕ) :
 /-- **L326(iii) as filed**, in exact rational arithmetic.
 
 The card
-(`math/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md`, statement
+(`collatz/theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md`, statement
 clause (iii)) reads: on the odd points of a positive T-orbit with pairwise
 distinct values, "for `p >= 2`, `max_{j<p} x_j >= 3p-5`, and at that argmax time
 `R_j = x_j/y_j >= (3p-5) / (x_0 (10/9) e^{1/3} (3p-2)^{1/9})`", with L325's

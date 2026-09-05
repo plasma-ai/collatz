@@ -3,7 +3,7 @@ Collatz/G2Divergence/L325_DivcloseEquivalencePackage/Statement.lean
 -- statement surface for L325 (DIV-CLOSE equivalence package).
 
 Statement authority:
-  math/g2_divergence/div/L325_divclose_equivalence_package/_index.md
+  collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md
 
 Map and clock conventions: `collatzT` is the positive shortcut map.  Actual
 shortcut times use `collatzT^[k] n`; odd points use the resident Syracuse

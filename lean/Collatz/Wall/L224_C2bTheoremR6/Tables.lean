@@ -5,7 +5,7 @@ sweeps, census witnesses and exact minima at r = 6, and the 13
 non-word kill certificates.
 
 PROVENANCE + SCOPE (vocabulary landing, no claim surface). Kernel
-fragment of the card math/wall/chains/L224_c2b_theorem_r6 -- the
+fragment of the card collatz/theory/wall/chains/L224_c2b_theorem_r6 -- the
 card's executed objects, each certified by `decide +kernel` against
 the reflection layer (sibling Reflection leaf; every literal below
 is re-verified by the kernel at the point of use, so the tables

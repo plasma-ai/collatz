@@ -2,7 +2,7 @@
 Collatz/Wall/L176_TowerIdentity/Statement.lean -- the statement of
 claim L176 (tower identity).
 
-Wiki claim: math/wall/sign_datum/L176_tower_identity.
+Wiki claim: collatz/theory/wall/sign_datum/L176_tower_identity.
 Statement field: backward tree of the charter-form family M_{3,c}
 (c in {+1, -1}) in the fenced generation-step form (children of an
 odd node v are the odd positive (2^s v - c)/3, s >= 1); for a

@@ -1,0 +1,26 @@
+---
+name: research/g2_divergence/bx/backward_tree_floor_l97
+desc: |
+  Approaches and exploratory material concerning L97:
+  backward tree floor, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/bx/backward_tree_floor_l97
+
+[[research/g2_divergence/bx/_index|..]]
+
+[[research/g2_divergence/bx/backward_tree_floor_l97/doors/_index|doors/]]: Doors of L97: the open level2_phase_average program -- lift
+gamma above 1/4 from the same axiom subset by phase-averaging the
+mod-9 doubling 6-cycle with an exact Perron-root certificate;
+first rungs realized as the level-2/level-3 phase engines.
+
+***
+
+These approaches concern [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

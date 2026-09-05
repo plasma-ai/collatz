@@ -1,0 +1,26 @@
+---
+name: research/wall/wallb/d1/floor_word_l298
+desc: |
+  Approaches and exploratory material concerning L298:
+  floor word, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/wall/wallb/d1/floor_word_l298
+
+[[research/wall/wallb/d1/_index|..]]
+
+[[research/wall/wallb/d1/floor_word_l298/doors/_index|doors/]]: Doors of L298: the two fences the theorem package leaves open
+-- whether any integral orbit realizes a funded floor segment,
+and the census/characterization terrain beyond the N <= 45
+fence where the counted non-tight words live.
+
+***
+
+These approaches concern [[theory/wall/wallb/d1/L298_floor_word/_index|L298]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L153_OffsetSumTelescope/Fidelity.lean --
 statement-fidelity suite for claim L153 (offset sum telescope).
 
-Wiki statement (math/g2_divergence/c1/L153_offset_sum_telescope),
+Wiki statement (collatz/theory/g2_divergence/c1/L153_offset_sum_telescope),
 conjuncts (a)-(d) plus the both-sign tails sentence. The definition
 pins fix the chain vocabulary against an independent transcription of
 the card's conventions; the restatement pins transcribe each card

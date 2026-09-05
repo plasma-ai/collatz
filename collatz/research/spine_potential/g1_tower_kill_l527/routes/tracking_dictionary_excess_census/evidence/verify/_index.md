@@ -1,0 +1,77 @@
+---
+name: research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/verify
+desc: |
+  Verdict of record of an isolated fresh-context adversarial pass
+  over the carry-seed recurrence package, graded accepted:
+  refuted-as-stated on four evidence/scope surfaces (pd-stream
+  scope, an ungated count, an over-strong H1 consequence, a
+  nested-hit clause false over merely-forced windows); the core
+  identities — LEMMA Z, window-cylinder, transfer, hit, valuation,
+  the bitlength freeze — survived. The live route page and
+  evidence carry the adjudicated repairs; no tier move.
+tags: []
+sources: []
+created: 2026-08-04T23:27:19Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/verify
+
+[[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/_index|..]]
+
+[[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/verify/README|README]]: Exact rerun commands, the structural-disjointness rationale, and the
+named failing inputs of the independent recurrence legs: the exact
+reproduction, the deliberately red-capable as-stated nested-hit
+companion (green only under co-terminality), and the pinned-defect
+gating reproducer.
+
+[[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/verify/audit_author_gating.py|audit_author_gating.py]]: ...
+
+[[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/verify/check_nested_hit_as_stated.py|check_nested_hit_as_stated.py]]: ...
+
+[[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/verify/check_recurrence.py|check_recurrence.py]]: ...
+
+***
+
+## Verdict of record (graded accepted)
+
+An isolated fresh-context verify steward audited the frozen carry-seed
+recurrence package at commit
+`aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
+**refuted-as-stated** on evidence/scope surfaces; the grade was
+accepted, and the four flags were independently confirmed and repaired
+on the live route page and evidence:
+
+1. **"FULL pd stream" was false.** The pre-repair checker filtered
+   `depth[j] >= 1`, silently dropping genuine depth-zero pd times
+   (seed 3's states 8 and 4). The live page states the honest
+   full-stream counts.
+2. **The 54,423 boundary-pair count was ungated.** Doubling the
+   computed increment still printed the terminal all-checks-pass line.
+   The live evidence gates every displayed count with exact-vector
+   assertions and firing controls.
+3. **The "exactly H1" consequence dropped the clearance/all-pd-time
+   inventory.** Witness block family `d_i = i + 2`,
+   `g_i = ceil(3 d_{i+1} / 2)`: boundary depths tend to infinity yet
+   H1 fails.
+4. **The nested-hit clause `H' = 3^s H` is false over merely-forced
+   windows.** Seed 7, `(t,L) = (0,2)`, `(t',L') = (1,2)` gives
+   `H' = 3`, not `6`. The general law is
+   `H' = 3^s H · 2^{L−s−L'}`, so the clause holds exactly for
+   co-terminal windows (`L' = L − s`) — which exact depths supply. The
+   live page displays the corrected identity with the iff-co-terminal
+   fence and this counterexample.
+
+**Surviving mathematics** (independently re-derived, structurally
+disjoint route — reverse-lexicographic word enumeration with closed
+inverse-cylinder residues, never the author's forward orbit scan):
+LEMMA Z (`delta(u) = −K_0(u)`), the window-cylinder identity and its
+no-exclusion fence, the boundary/nested transfer identities, the
+BOUNDARY positive-term hit and exact valuation identities, the
+nested-hit clause in exact-depth/co-terminal form, the THEOREM U
+one-hop specialization, and the integer bitlength freeze.
+
+The keeper legs beside this record are the steward's independent
+exact-arithmetic instruments, adopted unchanged; `README` carries the
+exact rerun commands, the disjointness account, and each leg's named
+failing input.

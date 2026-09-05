@@ -1,0 +1,69 @@
+{
+  "instrument": "../../conductor_sieve/conductor_sieve_ext.c",
+  "known_divisor_control": 17218217,
+  "nondivisor_control": 17218219,
+  "ranges": [
+    {
+      "divisors_found": [],
+      "lower_inclusive": 200000000,
+      "primes_tested": 39768597,
+      "upper_inclusive": 1000000000
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 1000000000,
+      "primes_tested": 490708317,
+      "upper_inclusive": 11999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 12000000000,
+      "primes_tested": 466753693,
+      "upper_inclusive": 22999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 23000000000,
+      "primes_tested": 457065115,
+      "upper_inclusive": 33999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 34000000000,
+      "primes_tested": 450894084,
+      "upper_inclusive": 44999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 45000000000,
+      "primes_tested": 446374022,
+      "upper_inclusive": 55999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 56000000000,
+      "primes_tested": 442811667,
+      "upper_inclusive": 66999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 67000000000,
+      "primes_tested": 439899086,
+      "upper_inclusive": 77999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 78000000000,
+      "primes_tested": 437422607,
+      "upper_inclusive": 88999999999
+    },
+    {
+      "divisors_found": [],
+      "lower_inclusive": 89000000000,
+      "primes_tested": 435278688,
+      "upper_inclusive": 99999999999
+    }
+  ],
+  "scope": "Finite conductor-divisor sieve coverage; rerun the instrument to verify these census values.",
+  "total_primes_tested": 4106975876
+}

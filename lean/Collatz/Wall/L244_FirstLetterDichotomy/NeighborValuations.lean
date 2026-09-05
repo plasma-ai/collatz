@@ -6,8 +6,8 @@ integers.
 
 Shared-vocabulary staging: the theorems here ARE claim L244's two
 displays (the claim's card, at
-math/wall/wallb/d1/L244_first_letter_dichotomy, names both
-declarations; the ledger row is math/lemmas.md). They live in this
+collatz/theory/wall/wallb/d1/L244_first_letter_dichotomy, names both
+declarations; the ledger row is collatz/lemmas.md). They live in this
 claim folder as plain `namespace Collatz` vocabulary until a third
 committed Wall consumer prompts the area manager to promote them to
 area-shared vocabulary. The wider wall swap-domain vocabulary (the

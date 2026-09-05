@@ -1,0 +1,119 @@
+---
+name: theory/wall/foundations/L586_recorded_transport_pair_form/verification_record
+desc: |
+  Adopted candidate verification record for the five component lemmas, the
+  explicit boundary between those verdicts and the repaired assembly, the
+  charged full-statement pass, and the root's non-author countersign that
+  warrants the tier-1 assertion.
+tags: []
+sources: []
+created: 2026-07-29T00:00:00Z
+updated: 2026-07-29T23:28:42Z
+---
+
+# theory/wall/foundations/L586_recorded_transport_pair_form/verification_record
+
+An isolated fresh-context verifier audited the six frozen D1--D3 claims at
+commit `000f274e3b86af8167b2a0700c6a80094d9da96b`.  The claim-level
+disposition and the verifier-authored executable leg are adopted locally in
+this claim; no external worktree or session artifact is required to interpret
+or rerun them.
+
+Candidate verdicts in that report:
+
+| Clause | Verdict |
+|---|---|
+| 1a, germ coboundary splitting | refutation-failed |
+| 1b, end-bit formula | refutation-failed |
+| 1c, primitive word/component bijection | refutation-failed |
+| 1d, disjoint-union factorization | refutation-failed |
+| 1e, untransported order generator | refutation-failed |
+| 1f, old deletion assembly | refuted-as-stated |
+
+The deletion-form assembly failed because the admitted global bit \(c\) is
+itself a factoring invariant while the twins' unmarked word partitions
+agree.  L586 classifies the interface by a pair that retains the bit and
+proves sharpness of the second coordinate; its statement further covers the
+whole line, with the cyclic classification as the eventually-periodic
+sub-case.
+
+The report also found that the source artifact's promised exact component
+checks lived only at uncommitted scratch paths.  The filing-time repair is the
+self-contained primary `evidence/main.py`, whose default output is in its
+canonical `output/` home.  The verifier's structurally disjoint integer-orbit
+leg is preserved unchanged at `evidence/verify/lot1_integer_orbits.py`, with a
+claim-local driver at `evidence/verify/main.py`.
+
+The five surviving component verdicts cover the cyclic component claims
+only.  They do **not** verify the pair-form assembly, and they do not touch
+the full-interface clauses (sign purity, itinerary injectivity, tail-class
+completeness) at all.  On their own they warrant no tier: the whole
+full-line statement, including sharpness and scope, required its own
+charged pass and the commissioning parent's countersign, both recorded
+below.
+
+## Full-statement steward-2 disposition
+
+The charged fresh-context vehicle `verify_capacity_l586` audited the frozen
+L586 bytes at commit `a5b4ddfd544f175e325795dcfcf16897d5141646`.
+Its report is
+adopted at `evidence/verify/report.md`, with its independent harness at
+`evidence/verify/harness/`.
+The isolation record names all four required facts: no merge and no project
+modification in the verifier worktree; invariant merge-base
+`c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42`; resolving frozen pin; and
+fresh `git archive` extraction with SHA-256 inventory.  The verifier consumed no
+author communications and did not delegate the audit.
+
+Candidate verdicts adopted from those bytes:
+
+| L586 surface | Candidate verdict |
+|---|---|
+| clause (i), realized tail classes and periodic reconstruction | refutation-failed |
+| clause (ii), signs and marks | refutation-failed |
+| clause (iii), edge/germ reconstruction and scope | refutation-failed |
+| clause (iv), negation and sharp global orientation | refutation-failed |
+| clause (v), fixed-sign constancy | refutation-failed |
+| whole L586 statement | refutation-failed |
+
+The symbolic proof survived.  The report did find two evidence-contract
+defects: the finite component leg checked an equal suffix only after a merge
+and therefore overstated its negative tail-equivalence coverage, and its
+fifth mutation was a hard-coded false assertion.  The cyclic leg's
+endpoint-plus-one mutation was algebraically automatic.  These do not
+refute the statement, but they block treating the old harness language as
+promotion evidence.
+
+The filing-time evidence repair makes tail equivalence an exact
+eventual-periodic cycle-word key and checks both directions on every bounded
+resolved pair; its mutation coarsens that implemented key and discovers a
+failing pair.  The cyclic repair checks each affine germ at a second point
+of the same residue class and rejects a reciprocal-slope mutation that was
+forced to interpolate the original endpoint.  Both normal and optimized
+drivers pass from the staged bytes.
+
+This disposition covers the full L586 statement. Separate D1–D3 sharpness
+questions are outside this audit and are not inputs to its tier warrant.
+
+## Root countersign and the row edit
+
+The commissioning root countersigned the full-statement disposition from
+its own seat, each leg fresh there: the steward harness re-run whole with
+the report's pinned arguments (every leg sentinel printed); independence
+re-checked from the committed isolation record (no author communications,
+invariant merge-base, frozen `git archive` reads, resolving
+pins); the owner's grading act read against the report (verdict table
+matches; the two evidence-contract defects carry filing-time repairs); the
+repaired primary `evidence/main.py` run fresh to its all-legs sentinel; and
+a fidelity spot-check of clause (ii) against the audited surface.  The
+countersign cures the author-equals-commissioning-manager defect, so the
+tree warrants tier 1 on the whole five-clause statement as stated, subject
+to the owner's full-card fidelity walk at the row edit — executed at that
+edit: the card's clauses (i)–(v) each agree with the report's audited
+restatements (tail classes labelling components with numerical
+reconstruction; sign purity, zero, cyclic mark formula, and the
+information-theoretic aperiodic mark; interface-factoring invariants as
+functions of the pair; negation identifying the unmarked twins while the
+recorded orientation stays sharp and global; fixed-sign constancy), with
+clause (iv) walked in full against the report's N T_c N = T_{−c}
+reconstruction argument.

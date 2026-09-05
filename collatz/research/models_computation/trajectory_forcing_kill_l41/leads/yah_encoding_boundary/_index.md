@@ -1,0 +1,110 @@
+---
+name: research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary
+desc: |-
+  Open lead: Yolcu-Aaronson-Heule's automated-Collatz program
+  (JAR 2023; CADE-28 2021) SAT-searches interpretation classes
+  among those L41's ladder empties -- additive weights, natural
+  and arctic matrix interpretations -- but over mixed
+  binary-ternary encodings, not L17's a^n, so the kills do
+  not yet cover its search space. Either the kills transport (a
+  published-search-futility fence for beyond_the_five_classes) or
+  the mixed-base encoding escapes Lemma N -- a live door and a new
+  L42-style rig.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary
+
+[[research/models_computation/trajectory_forcing_kill_l41/leads/_index|..]]
+
+***
+
+**Status: open.**
+
+**Where it points.** A published program -- Emre Yolcu, Scott
+Aaronson, Marijn J. H. Heule, "An Automated Approach to the Collatz
+Conjecture", Journal of Automated Reasoning 67, article 15 (2023);
+conference version in Proc. CADE-28, LNCS 12699, Springer (2021),
+pp. 468-484 -- searches for automated termination proofs of
+Collatz-encoding rewriting systems using interpretation classes of
+the shape
+[[theory/models_computation/L41_trajectory_forcing_kill/_index|L41]]'s
+kill ladder empties on the De Mol encoding -- linear/additive
+weights, natural matrix interpretations, and arctic (max-plus)
+matrix interpretations, the shapes of L41's (C1)/(C3)/(C4); the
+ladder additionally empties (C2) compositional monotone algebras
+and (C5) tropical, which the paper does not search. It reports
+success on weakened variants (e.g. a Collatz variant proved
+terminating via arctic interpretations found by SAT) and failure
+on the full conjecture. L41's theorem says that failure is
+NECESSARY for those classes over the D/a^n encoding, uniformly --
+but the paper's mixed binary-ternary string encodings are not the
+L17 encoding, so the corpus kills do not yet cover their search
+space. The paper is tier-0 context: cited from print, unaudited
+here, and no shelf holding exists -- the citation above is the
+full pointer.
+
+**What it rests on.** On the corpus side, the kill ladder:
+[[theory/models_computation/L41_trajectory_forcing_kill/_index|L41
+empties the five per-step certificate classes -- additive weights,
+compositional monotone algebras, standard matrix-N, arctic,
+tropical -- on the De Mol encoding]], with
+[[theory/models_computation/L43_affine_measure_unsat/_index|L43's exact
+affine-cone UNSAT (the mod-2 instance)]],
+[[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51's
+per-residue-affine impossibility (every finite modulus)]],
+[[theory/models_computation/L90_polynomial_trajectory_impossibility/_index|L90's
+per-residue-polynomial lift (any degree, any modulus)]], and
+[[theory/models_computation/L137_macro_step_cone/_index|L137's macro-step
+cone UNSAT]] the affine/polynomial/macro-step rungs -- all posed
+over
+[[theory/models_computation/L17_tag_system_equivalence/_index|L17's tag
+system D and unary encoding a^n, the encoding every kill
+quantifies over]]. On the tooling side, the paper's SAT-driven
+natural/arctic matrix-interpretation prover over string rewriting
+is the nearest published genre to the tuple-mode nu2-native
+termination prover
+[[research/g0_cycles/marf_checker_benchmarks_l179/doors/nu2_native_termination/_index|L179's
+nu2_native_termination door names as its owed positive lane]] --
+string-mode rather than tuple-mode nu2-native. This lead is the
+corpus's sole record of the paper and the encoding mismatch: no
+page outside L41's subtree names Yolcu or Heule (the corpus's
+Aaronson is Jon Aaronson, ergodic theory -- the Aaronson/Atkinson
+fences on the spine),
+[[research/models_computation/immortal_tag_configurations_l19/doors/novelty_against_the_literature/_index|L19's
+novelty door still holds the tag-system immortality /
+mortality-problem-tradition literature search open]], and the two
+dormant door leads that presuppose exactly this SRS genre --
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|L526's
+depth-budget relative-termination ladder over the known 11-rule
+string-rewriting system]] and
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
+fuel-labelled dependency pairs with arctic search]] -- carry no
+citation and record different connections.
+
+**What it buys.** The models_computation fence inventory, by
+dichotomy. Either the kills transport to the paper's encodings --
+a citable published-search-futility fence, strengthening
+[[research/models_computation/trajectory_forcing_kill_l41/doors/beyond_the_five_classes/_index|L41's
+beyond_the_five_classes door, the open boundary of the five
+kills]] -- or the mixed-base encoding escapes L41's Lemma-N
+per-residue-affine trajectory forcing, naming a genuinely live
+certificate door and a new rig for
+[[theory/models_computation/L42_cousin_kill_rig/_index|L42's cousin-rig
+family, the house genre for imported kill rigs with sign gates]].
+Either verdict is citable inventory; the boundary stands unpriced
+on both sides.
+
+**Upgrade condition.** Import the paper's rewriting systems as
+rigs (the L42 genre), prove or refute that their
+termination-certificate trajectories factor through
+per-residue-affine/polynomial normal forms on encodings of n, and
+file the verdict either as a kill-transport fence or as a new open
+door. The paper's SAT-search harness doubles as a positive-control
+battery for
+[[theory/g0_cycles/L179_marf_checker_benchmarks/_index|L179's
+exact-arithmetic certificate checker]].

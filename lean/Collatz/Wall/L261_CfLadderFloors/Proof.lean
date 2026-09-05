@@ -12,8 +12,8 @@ import Collatz.Wall.L261_CfLadderFloors.Cells
 /-!
 # L261: the CF ladder
 
-Formalizes claim L261 (card: `math/wall/wallb/d1/L261_cf_ladder/`;
-ledger row: `math/lemmas.md`). Imports the schedule-rigidity
+Formalizes claim L261 (card: `collatz/theory/wall/wallb/d1/L261_cf_ladder/`;
+ledger row: `collatz/lemmas.md`). Imports the schedule-rigidity
 vocabulary from
 `Collatz.L260` (words, `RealizesWord`/`AgreesTo`, the composite
 identity, `companion_congruence`, `defect_floor`, the `xwQ` core);
@@ -78,8 +78,8 @@ Faces F1/F2/F3, the G2'-Z all-scale CF condition, the Z
 defect-supply telescoping, and all analytic consumption are
 scope-outs documented on the claim card.
 
-Record: ledger row L261 (`math/lemmas.md`, tier 2); claim card
-`math/wall/wallb/d1/L261_cf_ladder/` (statement, _proof.md,
+Record: ledger row L261 (`collatz/lemmas.md`, tier 2); claim card
+`collatz/theory/wall/wallb/d1/L261_cf_ladder/` (statement, _proof.md,
 `evidence/main.py`); packaged decl `Collatz.L261.claim` landing on
 `Collatz.L261.statement`'s named parts, with
 `#print axioms Collatz.L261.claim` = exactly

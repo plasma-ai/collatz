@@ -1,0 +1,1017 @@
+[
+  {
+    "d": 6,
+    "system": "global_zero",
+    "R": [
+      0
+    ],
+    "resultant": 0,
+    "branch": "zero polynomial/global",
+    "prime_checks": []
+  },
+  {
+    "d": 6,
+    "system": "cyclotomic_degenerate",
+    "R": [
+      -1,
+      2,
+      -2,
+      1
+    ],
+    "resultant": 0,
+    "branch": "cyclotomic-degenerate",
+    "prime_checks": [
+      {
+        "p": 2,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 3,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 5,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 7,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 11,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 13,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 17,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 19,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 23,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 29,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 31,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 37,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 41,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 43,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 47,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 53,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 59,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 61,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 67,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 71,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 73,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 79,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 83,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 89,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 97,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      }
+    ]
+  },
+  {
+    "d": 6,
+    "system": "generic_control",
+    "R": [
+      2,
+      1,
+      1
+    ],
+    "resultant": 7,
+    "branch": "nonzero resultant",
+    "prime_checks": [
+      {
+        "p": 2,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 3,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 5,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 7,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 11,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 13,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 17,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 19,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 23,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 29,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 31,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 37,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 41,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 43,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 47,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 53,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 59,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 61,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 67,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 71,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 73,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 79,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 83,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 89,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 97,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      }
+    ]
+  },
+  {
+    "d": 6,
+    "system": "recorded_R6",
+    "R": [
+      -1,
+      1,
+      0,
+      -1,
+      1
+    ],
+    "resultant": 0,
+    "branch": "cyclotomic-degenerate",
+    "prime_checks": [
+      {
+        "p": 2,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 3,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 5,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 7,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 11,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 13,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 17,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 19,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 23,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 29,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 31,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 37,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 41,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 43,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 47,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 53,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 59,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 61,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 67,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 71,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 73,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 79,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 83,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 89,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 97,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      }
+    ]
+  },
+  {
+    "d": 18,
+    "system": "global_zero",
+    "R": [
+      0
+    ],
+    "resultant": 0,
+    "branch": "zero polynomial/global",
+    "prime_checks": []
+  },
+  {
+    "d": 18,
+    "system": "cyclotomic_degenerate",
+    "R": [
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      1
+    ],
+    "resultant": 0,
+    "branch": "cyclotomic-degenerate",
+    "prime_checks": [
+      {
+        "p": 2,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 3,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 5,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 7,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 11,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 13,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 17,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 19,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 23,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 29,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 31,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 37,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 41,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 43,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 47,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 53,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 59,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 61,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 67,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 71,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 73,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 79,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 83,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 89,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 97,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      }
+    ]
+  },
+  {
+    "d": 18,
+    "system": "generic_control",
+    "R": [
+      2,
+      1,
+      1
+    ],
+    "resultant": 37,
+    "branch": "nonzero resultant",
+    "prime_checks": [
+      {
+        "p": 2,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 3,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 5,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 7,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 11,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 13,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 17,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 19,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 23,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 29,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 31,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 37,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 41,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 43,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 47,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 53,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 59,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 61,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 67,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 71,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 73,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 79,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 83,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 89,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 97,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      }
+    ]
+  },
+  {
+    "d": 28,
+    "system": "global_zero",
+    "R": [
+      0
+    ],
+    "resultant": 0,
+    "branch": "zero polynomial/global",
+    "prime_checks": []
+  },
+  {
+    "d": 28,
+    "system": "cyclotomic_degenerate",
+    "R": [
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "resultant": 0,
+    "branch": "cyclotomic-degenerate",
+    "prime_checks": [
+      {
+        "p": 2,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 3,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 5,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 7,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 11,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 13,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 17,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 19,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 23,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 29,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 31,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 37,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 41,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 43,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 47,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 53,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 59,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 61,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 67,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 71,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 73,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 79,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 83,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 89,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 97,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      }
+    ]
+  },
+  {
+    "d": 28,
+    "system": "generic_control",
+    "R": [
+      2,
+      1,
+      1
+    ],
+    "resultant": 8149,
+    "branch": "nonzero resultant",
+    "prime_checks": [
+      {
+        "p": 2,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 3,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 5,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 7,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 11,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 13,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 17,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 19,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 23,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 29,
+        "common_root_over_algebraic_closure": true,
+        "p_divides_resultant": true
+      },
+      {
+        "p": 31,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 37,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 41,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 43,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 47,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 53,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 59,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 61,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 67,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 71,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 73,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 79,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 83,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 89,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      },
+      {
+        "p": 97,
+        "common_root_over_algebraic_closure": false,
+        "p_divides_resultant": false
+      }
+    ]
+  }
+]

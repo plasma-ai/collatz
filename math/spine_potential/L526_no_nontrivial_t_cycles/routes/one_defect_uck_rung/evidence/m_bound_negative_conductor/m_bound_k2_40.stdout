@@ -1,5 +1,0 @@
-COMMAND_BOUNDS m-bound lemma K=2..40; m>=2,k>=1,kprime>=1,K=(m-1)k+kprime; h,hprime in [1, floor(log2 3^K)], (kprime,hprime)!=(k,h); Delta=2^A-3^K>0; checks only the D(C)<0 stratum; exact integers only
-PARTITION tuples=5705210 DC_positive=5379526 DC_negative=325684
-LEMMA m_bound_violations=0 DCprime_positivity_violations=0 tight_at_M=39048 max_m_in_DC_negative_stratum=20
-RESULT SOUND
-OUTPUT m_bound_k2_40.json

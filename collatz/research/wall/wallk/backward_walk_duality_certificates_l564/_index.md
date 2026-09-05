@@ -1,0 +1,37 @@
+---
+name: research/wall/wallk/backward_walk_duality_certificates_l564
+desc: |
+  Approaches and exploratory material concerning L564:
+  backward walk duality certificates, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/wall/wallk/backward_walk_duality_certificates_l564
+
+[[research/wall/wallk/_index|..]]
+
+[[research/wall/wallk/backward_walk_duality_certificates_l564/leads/_index|leads/]]: Leads of L564: the walk-survival reformulation — clause (5)'s
+census minimum re-read as the survival record of the
+minimal-exponent backward walk, the residual pointwise gap as
+one orbit question; the F1 off-stem census floor — clause (4)
+along L548's F1 identity, flooring the f=1 end-class object and
+early positions of L561's coset walk; and the four-move supply
+weld — prior-art rider, L557 any-defect identification, census
+as floor generator, L543-to-L199 re-base, one line to the
+center gate.
+
+[[research/wall/wallk/backward_walk_duality_certificates_l564/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches on
+the backward-walk duality's ground — currently the minima growth
+law (the 3-adic Lower Bound Hypothesis with its one-defect
+proving ground and the Berg–Krüppel model check). Tier-0 by
+construction; one directory per idea.
+
+***
+
+These approaches concern [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

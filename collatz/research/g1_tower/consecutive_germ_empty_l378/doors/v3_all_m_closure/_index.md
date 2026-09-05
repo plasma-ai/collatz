@@ -1,0 +1,54 @@
+---
+name: research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure
+desc: |
+  Open approach: close the consecutive germ face at depth thresholds
+  w >= 3 for all mantissas (F_W-FIXED-POINT-FREE). The face reduces
+  to a one-variable fixed-point question F_w(m) = m; certified empty
+  for m < 2^31 at w in {3, 4} and m < 2^20 at w = 5, open beyond.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T20:10:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure
+
+[[research/g1_tower/consecutive_germ_empty_l378/doors/_index|..]]
+
+***
+
+**The question.** L378 empties the consecutive germ face at depth
+threshold 2: both endpoints deep (v >= 2), interior all depth 1. At
+threshold w >= 3 — both endpoints of depth >= w, interior allowed to
+contain points of depth 2 through w - 1 — the corridor argument does
+not close: the interior is no longer a strictly decreasing = 1 mod 4
+walk, and the theorem says nothing.
+
+**The reduction.** Consecutive pairs at threshold w split exactly as
+at w = 2: a start of depth d > w lands adjacently at (d - 1, 3m) —
+never a germ return — and a start at depth exactly w determines its
+successor mantissa as a one-variable function F_w(m) (follow the
+orbit from x0 = 2^w m - 1 until depth >= w recurs; every step is
+forced). The threshold-w consecutive germ face is therefore empty iff
+F_w has no odd fixed point: the named question is
+**F_W-FIXED-POINT-FREE**. At w = 2 the fixed-point freeness is L378's
+theorem, giving the reduction a proved base case and a
+zero-shared-code corroboration route.
+
+**Status: open** — certified empty by exhaustive scan for
+m < 2^31 at w in {3, 4} (start values through 2^35) and for m < 2^20
+at w = 5; no consecutive-deep germ return at v >= 5 exists with
+window length s <= 34 for any m. All-m closure at any single w >= 3
+is the open problem; nothing known obstructs it, but no mechanism of
+the w = 2 proof survives the interior depth-2 points.
+[[theory/g1_tower/L427_recycling_funnel/_index|The recycling funnel tracks
+this closure as a named open gap of its germ leg]]. A known
+alternative route through multiplicative-order floors is
+Artin-genre — conditional on order lower bounds outside this corpus'
+evidence discipline — and is not pursued here.
+
+**Machine leg.** `evidence/main.py` re-runs the fixed-point scan at
+bounded ranges (w in {3, 4, 5}) directly from the orbit definition of
+F_w — no closed form consumed — and confirms zero fixed points in
+range.

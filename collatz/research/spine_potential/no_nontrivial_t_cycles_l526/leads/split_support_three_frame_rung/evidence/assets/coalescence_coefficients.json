@@ -1,0 +1,562 @@
+{
+  "scope": "All 32 signed three-consecutive-unit-move coefficient cases and the printed bounded adjacent-triple tables for j=3 through 8. Counts in each row are retained as printed; do not infer independent per-level failure counts from cumulative counters.",
+  "coefficients": [
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": 38,
+      "stripped_coefficient": 19,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": 46,
+      "stripped_coefficient": 23,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": 58,
+      "stripped_coefficient": 29,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": 74,
+      "stripped_coefficient": 37,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": 26,
+      "stripped_coefficient": 13,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": 22,
+      "stripped_coefficient": 11,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": 34,
+      "stripped_coefficient": 17,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": 26,
+      "stripped_coefficient": 13,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": 20,
+      "stripped_coefficient": 5,
+      "power_of_2": 2,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": 28,
+      "stripped_coefficient": 7,
+      "power_of_2": 2,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": 22,
+      "stripped_coefficient": 11,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": 38,
+      "stripped_coefficient": 19,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": 8,
+      "stripped_coefficient": 1,
+      "power_of_2": 3,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": 4,
+      "stripped_coefficient": 1,
+      "power_of_2": 2,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": -2,
+      "stripped_coefficient": -1,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": -10,
+      "stripped_coefficient": -5,
+      "power_of_2": 1,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": 11,
+      "stripped_coefficient": 11,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": 19,
+      "stripped_coefficient": 19,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": 31,
+      "stripped_coefficient": 31,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": 47,
+      "stripped_coefficient": 47,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": -1,
+      "stripped_coefficient": -1,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": -5,
+      "stripped_coefficient": -5,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": 7,
+      "stripped_coefficient": 7,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": -1,
+      "stripped_coefficient": -1,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": -7,
+      "stripped_coefficient": -7,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": 1,
+      "stripped_coefficient": 1,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": -5,
+      "stripped_coefficient": -5,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": 11,
+      "stripped_coefficient": 11,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "letters": [
+        1,
+        1
+      ],
+      "coefficient": -19,
+      "stripped_coefficient": -19,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "letters": [
+        1,
+        2
+      ],
+      "coefficient": -23,
+      "stripped_coefficient": -23,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "letters": [
+        2,
+        1
+      ],
+      "coefficient": -29,
+      "stripped_coefficient": -29,
+      "power_of_2": 0,
+      "power_of_3": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "letters": [
+        2,
+        2
+      ],
+      "coefficient": -37,
+      "stripped_coefficient": -37,
+      "power_of_2": 0,
+      "power_of_3": 0
+    }
+  ],
+  "levels": [
+    {
+      "j": 3,
+      "q": 5,
+      "adjacent_triples": 2,
+      "T": 0,
+      "H": 2,
+      "identity_failures": 0,
+      "budget_failures": 2,
+      "certificate_failures": 2
+    },
+    {
+      "j": 4,
+      "q": 12,
+      "adjacent_triples": 16,
+      "T": 0,
+      "H": 16,
+      "identity_failures": 0,
+      "budget_failures": 15,
+      "certificate_failures": 11
+    },
+    {
+      "j": 5,
+      "q": 41,
+      "adjacent_triples": 68,
+      "T": 34,
+      "H": 34,
+      "identity_failures": 0,
+      "budget_failures": 15,
+      "certificate_failures": 11
+    },
+    {
+      "j": 6,
+      "q": 53,
+      "adjacent_triples": 92,
+      "T": 0,
+      "H": 92,
+      "identity_failures": 0,
+      "budget_failures": 15,
+      "certificate_failures": 21
+    },
+    {
+      "j": 7,
+      "q": 306,
+      "adjacent_triples": 558,
+      "T": 444,
+      "H": 114,
+      "identity_failures": 0,
+      "budget_failures": 15,
+      "certificate_failures": 21
+    },
+    {
+      "j": 8,
+      "q": 665,
+      "adjacent_triples": 1224,
+      "T": 636,
+      "H": 588,
+      "identity_failures": 0,
+      "budget_failures": 15,
+      "certificate_failures": 21
+    }
+  ],
+  "max_absolute_coefficient": 74,
+  "coefficient_budget": "|c| < (5/4)*q_j for q_j > 59",
+  "all_coefficients_nonzero": true,
+  "total_adjacent_triples": 1960,
+  "total_T": 1114,
+  "total_H": 846,
+  "total_identity_failures": 0,
+  "total_budget_failures": 15,
+  "total_certificate_failures": 21,
+  "failure_levels_outside_claimed_scope": [
+    3,
+    4,
+    6
+  ],
+  "claimed_scope": "j >= 7 analytically, together with j=5; j in {3,4,6} requires the separate exact-table base."
+}

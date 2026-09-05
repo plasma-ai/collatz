@@ -1,0 +1,26 @@
+---
+name: research/g2_divergence/c2/quantified_anchor_barrier_l57
+desc: |
+  Approaches and exploratory material concerning L57:
+  quantified anchor barrier, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/c2/quantified_anchor_barrier_l57
+
+[[research/g2_divergence/c2/_index|..]]
+
+[[research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/_index|doors/]]: Doors on L57: the open below-floor boundary (synthetic models at
+k >= 2, the dilation band A in [2, 3^k - 1), and the k = 1 band
+A in [2, 8)), and the walled rescaling-rescue attack refuted by
+dilation rigidity.
+
+***
+
+These approaches concern [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/_index|L57]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

@@ -2,7 +2,7 @@
 Collatz/G1Tower/L601_TapeInfinitudeForm/Statement.lean -- the exact
 kernel statement of claim L601 (the tape-infinitude form).
 
-Wiki claim: math/g1_tower/L601_tape_infinitude_form.
+Wiki claim: collatz/theory/g1_tower/L601_tape_infinitude_form.
 
 Rendering and boundary conventions (statement-fidelity critical):
 
@@ -35,7 +35,7 @@ Rendering and boundary conventions (statement-fidelity critical):
   the vacuous reading is deliberate on every Boolean stream and differs
   from a recurrence-presupposing reading of "tends to infinity along pd
   times." This is a material, not merely formal, boundary: the self-contained
-  source at `math/g1_tower/L601_tape_infinitude_form/leads/`
+  source at `collatz/research/g1_tower/tape_infinitude_form_l601/leads/`
   `pdfree_vacuity_stratum/` constructs a continuum-sized pd-free family inside
   the `DivStar ∧ WordH1` class, kernel-pinned in
   `PdFreeStratum.lean`; the sibling `VacuityFamily.lean` pins the same

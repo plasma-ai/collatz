@@ -1,0 +1,36 @@
+{
+  "scope": "Finite aggregate-clearance counts and control populations at the displayed bounds. A rational branch relaxation is not an integer orbit; the grammar alone omits Archimedean data.",
+  "generators": [
+    "../main.py",
+    "../independent_completion.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "honest_orbit_windows": 6969,
+    "honest_orbit_chains": 2514,
+    "zero_overlap_windows": 6335,
+    "sparse_grammar": {
+      "blocks": 4096,
+      "sum_Q_and_toll": 16345,
+      "Q_range": [
+        1,
+        4
+      ]
+    },
+    "rational_branch": {
+      "blocks": 4096,
+      "exact_financing_rows": 4096,
+      "integer_orbit": false
+    },
+    "prefix_completion_height_pairs": 5,
+    "exhaustive_short_words": 502,
+    "affine_control": {
+      "cycle_length": 27,
+      "odd_steps": 17
+    },
+    "independent_completions": {
+      "records": 10,
+      "full_clearance_replays": 6
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "censuses": [
+    {
+      "length": 13,
+      "number_of_twos": 7,
+      "survivor_description": "rotations of 2^7 1^6",
+      "survivors": 13
+    },
+    {
+      "failing_words": 0,
+      "length": 18,
+      "number_of_twos": 11,
+      "total_words": 31824
+    }
+  ],
+  "half_density_no_survivor_maximum_length": 18,
+  "norm_inequality_maximum_length": 14,
+  "norm_inequality_word_count": 32766,
+  "radical_bound": {
+    "expression": "sqrt(2) + sqrt(5) + sqrt(10)",
+    "upper_bound": "681256/100000"
+  },
+  "scope": "Finite census fixtures for norm_bound_check.py; these values require rerunning the checker for verification.",
+  "sigma_star_interval": [
+    "5296/10000",
+    "5297/10000"
+  ]
+}

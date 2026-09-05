@@ -1,0 +1,29 @@
+{
+  "purpose": "Exact original author records consumed by the independent L683 fidelity audit, including the original locator defects; historical audit inputs, not current operating instructions.",
+  "source_commit": "7840f2ce30cbd07cdf88029c005e29590e612c18",
+  "source_tree": "aa906ccbb90f8f4e7ce4f8337b1c0c38a5166f1a",
+  "archive": "original_author_record.tar.gz",
+  "archive_sha256": "28fc639221e62e6320a564e84f00d36f12af6f999d3b82bc26155a594c87888d",
+  "files": [
+    {
+      "name": "LANDED_DIGESTS.sha256",
+      "size": 744,
+      "sha256": "7bcc2301b8652713f308810e012f0125f6b6b997fa12437830ed455a9aaab28c"
+    },
+    {
+      "name": "LANDING.md",
+      "size": 1646,
+      "sha256": "0a669b0c5bed6c767e7de4067c1ffa96dcb92971ea48de1c7cb8884bad784115"
+    },
+    {
+      "name": "README.md",
+      "size": 4128,
+      "sha256": "871538c3bad0124bd9dd993a114c78400d3cecec10a8211bc40d0d36e7ef1089"
+    },
+    {
+      "name": "statement_correspondence.md",
+      "size": 9877,
+      "sha256": "04b88c4fc62dcedada0d631942adfd78771a3ae664ea6c8054916dcc58f217da"
+    }
+  ]
+}

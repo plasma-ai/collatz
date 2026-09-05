@@ -1,0 +1,116 @@
+---
+name: research/wall/sign_datum/blind_f_ownership_l415/doors/recorded_ideation_kills_sign
+desc: |
+  Walled door: graded ideation kills of proposals claiming sign
+  consumption on the mu-table / V-table terrain -- the mu
+  compiler, tropical/Perron amortizer, proof-rule escalation,
+  membership kernel, the parked sign-is-complex-conjugation
+  probe, and sign-split invariant objects. Each entry carries its
+  kill mechanism, grade, and opt-in. Recorded-only judgments,
+  Tier-0 capped except where cited rows carry their own tier.
+tags: []
+sources: []
+status: walled
+created: 2026-07-24T14:30:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/wall/sign_datum/blind_f_ownership_l415/doors/recorded_ideation_kills_sign
+
+[[research/wall/sign_datum/blind_f_ownership_l415/doors/_index|..]]
+
+***
+
+**Status: walled** (prose judgments over recorded computations;
+gauntlet grades carried -- three fresh-context skeptics per
+proposal -- and Tier-0 capped wherever the killing instrument is
+a recorded derivation). Six proposals whose claimed sign
+mechanism died against the certified record; the sign-datum
+ownership discipline this claim states is exactly what these
+kills enforce in the negative.
+
+**The mu compiler.** Compile the per-rank V-tables into one
+uniform-in-r object (cone generating functions, min-plus
+register automata) and read off a cross-scale surplus-transport
+inequality. Killed: the claimed sign mechanism (Ehrhart
+reciprocity as an interior/boundary swap under the sign flip)
+contradicts the certified record it builds on -- the flip is
+proved a rho-preserving shift RELABELING with mu equality on
+realized classes, and the sign content is confined to the
+blocked corner, where certified per-residue undercuts are
+non-uniform arithmetic a compiled uniform object would smooth
+over. Scope: uniform-in-r compilers whose sign mechanism is a
+reciprocity/relabeling read of the V-tables. Opt-in: a uniform
+object that CARRIES the certified non-uniform undercut data
+rather than smoothing it.
+
+**The tropical/Perron amortizer.** Aggregate the amortization
+residual as one global eigen-quantity (max-plus critical value,
+min-mean cycle, Perron eigenvalue) -- the unpriced eigenvalue is
+exactly log(3/2), so all content is the priced gap. Killed: the
+discriminator (zero-weight cycles forcing an unrealizable ray)
+only bites at unbounded register depth, and the bar is proved
+ATTAINED at c = +1 at every finite rank by realized positive
+witnesses, so attaining cells carry weight 0 at both signs and
+the min-mean is pinned at 0 exactly like the twin's. Scope:
+finite-register spectral/min-mean aggregates of the residual --
+unbounded-depth mechanisms lie outside the kill but are verbatim
+the tower gap addressed elsewhere. Opt-in: an
+unbounded-register-depth mechanism with its own warrant.
+
+**Proof-rule escalation.** Escalate the RULE, not the atoms:
+transition invariants glued by Ramsey, certificate trees with
+checkable Farkas leaves, a proof-relevant calculus with linear
+credits. Killed: the atom-level sign claim misquotes the corpus
+-- the cited chain law as proved is c-covariant and scoped to
+one chain class only (the audit cites the refuted unscoped
+form), and its named twin failure point was open with strong
+evidence FOR it at judgment time. The kill is against the
+premise, not against rule-escalation as such. Scope:
+rule-escalation programs whose leaf atoms are mu-margin /
+word-affine floors. Opt-in: leaf atoms that consume integrality
+at the atom level, correctly quoted.
+
+**The membership kernel.** Tabulate per-cell gaps between
+congruence-class minima and realized minima over genuine orbit
+segments. Killed: the claimed consumption is illusory -- at fixed
+rank, realization membership is pure cylinder/congruence data
+(each exponent word realized by exactly one class whose minimal
+representative is its own witness), so the gap is pinned to ZERO
+at both signs by a c-equivariant bijection; residual surplus is
+a cutoff artifact. Scope: fixed-rank realized-vs-congruence gap
+tabulations -- at fixed rank the object is proven empty of sign
+content. Opt-in: the rank-to-infinity limit only, which is the
+owned uniform-mechanism residual of the blindness lane.
+
+**The sign is complex conjugation** (parked, not killed on the
+mathematics). Since 2 is a primitive root in the 3-tower, the
+sign flip is literally the order-2 Galois element acting on the
+certified mu-table; all sign content lives in an anti-invariant,
+certified nonzero. The Galois identity is CORRECT
+(anti-equivariant, not sign-blind); the novelty skeptic found
+the corpse: this is a closed flip-atom shape -- the transported
+floor is refuted by explicit exhibits, and the closure ruling
+already covers anti-invariants built from realized per-class
+minima. Scope: anti-invariants of that class. Opt-in: an
+anti-invariant NOT built from realized per-class minima, i.e.
+one the closure ruling's refutation exhibits do not reach.
+
+**Sign-split invariant objects.** Build the inverse limit of
+order-annotated realization sets and its invariant theory
+(attractor-repeller structure, ordered K-theory, cyclic-cocycle
+indices conjecturally counting the cycle census). Killed: the
+proposal's anchor is contradicted by the certified record -- the
+shift law is proved across exactly the proposal's data range, so
+the two signs' order-annotated slices are relabel-equivalent
+there and the claimed non-relabeling premise fails. Scope:
+sign-split invariant objects anchored on the certified
+finite-rank slices. Opt-in: an invariant provably outside the
+relabeling's reach.
+
+**Reopens if** an entry's own opt-in is met. The general lesson
+this door adds to the claim it sits on: proposals die here not
+because sign reading is impossible but because each claimed
+consumption point was, on inspection, relabel-equivariant --
+ownership of the genuine sign datum is exactly what the claim
+above adjudicates.

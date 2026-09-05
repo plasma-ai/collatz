@@ -1,0 +1,265 @@
+{
+  "scope": "Exact finite affine-cycle and tail-scope witnesses. Twin cycles have elements at most 400; positive saturation cycles have elements at most 6000. General derivations remain in the generator.",
+  "generators": [
+    "../rederive_154_1_witnesses.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "twin_cycles": [
+      {
+        "least": 1,
+        "A": 1,
+        "K": 1,
+        "orbit": [
+          1
+        ]
+      },
+      {
+        "least": 5,
+        "A": 3,
+        "K": 2,
+        "orbit": [
+          5,
+          7,
+          10
+        ]
+      },
+      {
+        "least": 17,
+        "A": 11,
+        "K": 7,
+        "orbit": [
+          17,
+          25,
+          34,
+          37,
+          41,
+          55,
+          61,
+          68,
+          82,
+          91,
+          136
+        ]
+      }
+    ],
+    "twin_7_11_word": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+    ],
+    "twin_rotation_samples": [
+      [
+        17,
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        2363
+      ],
+      [
+        25,
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          10
+        ],
+        3475
+      ],
+      [
+        34,
+        [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        4726
+      ]
+    ],
+    "saturation": {
+      "K": 5,
+      "A": 8,
+      "c": 13,
+      "orbit_element_bound": 6000,
+      "cycles": 10,
+      "cycles_in_cell": 7,
+      "realized_words": 56,
+      "gcd_c_delta": 13
+    },
+    "normalized_prefix_samples": [
+      {
+        "A": 8,
+        "K": 5,
+        "cap": 60,
+        "size": 20,
+        "height_cap": 60,
+        "support_cap": "665/8"
+      },
+      {
+        "A": 11,
+        "K": 7,
+        "cap": 124,
+        "size": 58,
+        "height_cap": 124,
+        "support_cap": "6305/32"
+      },
+      {
+        "A": 9,
+        "K": 4,
+        "cap": "211/4",
+        "size": 16,
+        "height_cap": 252,
+        "support_cap": "211/4"
+      },
+      {
+        "A": 12,
+        "K": 8,
+        "cap": 124,
+        "size": 58,
+        "height_cap": 124,
+        "support_cap": "19171/64"
+      },
+      {
+        "A": 10,
+        "K": 3,
+        "cap": "65/2",
+        "size": 9,
+        "height_cap": 1020,
+        "support_cap": "65/2"
+      },
+      {
+        "A": 13,
+        "K": 9,
+        "cap": 124,
+        "size": 58,
+        "height_cap": 124,
+        "support_cap": "58025/128"
+      }
+    ],
+    "prefix_equivalence_counts": {
+      "cell_A_K": [
+        8,
+        5
+      ],
+      "membership": 240,
+      "gap_identity": 229,
+      "integrality": 240
+    },
+    "affine_gap_comparisons": 1113,
+    "literal_plus_one_tail": {
+      "start": 347,
+      "c": 1,
+      "blocks": [
+        {
+          "start": 347,
+          "s": 2,
+          "d": 1,
+          "u": 87,
+          "v_3free": 29,
+          "end": 391
+        },
+        {
+          "start": 391,
+          "s": 3,
+          "d": 1,
+          "u": 49,
+          "v_3free": 49,
+          "end": 661
+        }
+      ],
+      "n_r": 7,
+      "f_r": 5,
+      "endpoint": 661,
+      "L_prime": 1421,
+      "residual_cell_K_A": [
+        3,
+        6
+      ],
+      "tail_target": 98,
+      "collapse_lhs": 1381212,
+      "collapse_rhs": 262144,
+      "residual_spectrum_maximum": 152,
+      "tail_word": [
+        1,
+        4,
+        5
+      ],
+      "tail_deviation": 79,
+      "height_cap": 60,
+      "support_cap": "65/2"
+    },
+    "affine_tail": {
+      "K": 6,
+      "A": 11,
+      "c": 1319,
+      "start": 1361,
+      "orbit": [
+        1361,
+        2701,
+        4711,
+        7726,
+        3863,
+        6454,
+        3227,
+        5500,
+        2750,
+        1375,
+        2722
+      ],
+      "word": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        9
+      ],
+      "full_deviation": 696,
+      "full_cap": "2059/2",
+      "split_n": 4,
+      "tail_word": [
+        0,
+        2,
+        5
+      ],
+      "tail_cell_K_A": [
+        3,
+        7
+      ],
+      "tail_carry": 53,
+      "tail_deviation": 34,
+      "height_cap": 124,
+      "support_cap": "65/2"
+    },
+    "corner_margins": {
+      "K": 205632218873398596256,
+      "A": 325919355854421968365,
+      "height": 120287136981023372109,
+      "cross_multiplication": [
+        8616779572776974378680500,
+        8617246297068347304349867
+      ],
+      "coefficient": "103/8000",
+      "height_threshold": 8,
+      "ladder_tail": "18531/512",
+      "height_minus_origin_at_h7": "235/4"
+    }
+  }
+}

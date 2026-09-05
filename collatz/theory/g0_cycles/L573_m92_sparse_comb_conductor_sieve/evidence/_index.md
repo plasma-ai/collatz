@@ -1,0 +1,35 @@
+---
+name: theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence
+desc: |
+  Machine evidence for L573: primality/primitivity certificates at
+  p = 17218217, all 337650 exception-class certificates, the class
+  table's pinned-hash exit gate, the 25 base floors from a 400-bit
+  directed-series sandwich, the r >= 145 tail guard, the exact family
+  counts, the saturation and twin-cell controls, the docket coverage
+  arithmetic reconciled against L370, and the predecessor witness
+  (h,t,r) = (2,2,16) checked nonexceptional, non-enclosed, and
+  nonintegral mod the conductor prime.
+tags: []
+sources: []
+created: 2026-07-29T13:37:02Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence
+
+[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|..]]
+
+[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py|main.py]]: ...
+
+[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/_index|verify/]]: Independent verification instruments for L573: main.py contains the
+adversarial harness, frozen-pin author rerun, and planted controls;
+statement_surface_attack.py tests statement strength. report.md records
+the joint four-claim assessment against its frozen revision. These
+instruments assess that revision; corner_rescope/ holds the separate
+independent assessment of the repaired subject.
+
+***
+
+Run `python3 main.py` (optionally `--out-dir <dir>` to write the
+tables elsewhere); exit 0 = green. Committed outputs carry zero
+evidentiary weight — the run is the evidence.

@@ -1,0 +1,181 @@
+[
+  {
+    "sign": "forward",
+    "K": 5,
+    "A": 8,
+    "modulus": 13,
+    "words": 56,
+    "hits": 0,
+    "necklace_sizes": [],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "forward",
+    "K": 8,
+    "A": 13,
+    "modulus": 1631,
+    "words": 1287,
+    "hits": 0,
+    "necklace_sizes": [],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "forward",
+    "K": 13,
+    "A": 21,
+    "modulus": 502829,
+    "words": 203490,
+    "hits": 0,
+    "necklace_sizes": [],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 2,
+    "A": 3,
+    "modulus": 1,
+    "words": 3,
+    "hits": 3,
+    "necklace_sizes": [
+      3
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 7,
+    "A": 11,
+    "modulus": 139,
+    "words": 330,
+    "hits": 11,
+    "necklace_sizes": [
+      11
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 1,
+    "A": 1,
+    "modulus": 1,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 2,
+    "A": 2,
+    "modulus": 5,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 3,
+    "A": 3,
+    "modulus": 19,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 4,
+    "A": 4,
+    "modulus": 65,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 5,
+    "A": 5,
+    "modulus": 211,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 6,
+    "A": 6,
+    "modulus": 665,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 7,
+    "A": 7,
+    "modulus": 2059,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 8,
+    "A": 8,
+    "modulus": 6305,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 9,
+    "A": 9,
+    "modulus": 19171,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "sign": "twin",
+    "K": 10,
+    "A": 10,
+    "modulus": 58025,
+    "words": 1,
+    "hits": 1,
+    "necklace_sizes": [
+      1
+    ],
+    "all_necklaces_odd": true
+  },
+  {
+    "corner_A": 325919355854421968365,
+    "corner_A_odd": true,
+    "deduction": "every rotation-orbit size divides odd A and is odd"
+  }
+]

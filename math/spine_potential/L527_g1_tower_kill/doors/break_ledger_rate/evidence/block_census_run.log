@@ -1,8 +1,0 @@
-stamp=3.5
-RESULT PASS
-output=block_census_results.json (of record beside this log)
-anchor_hops=1888645
-nonempty_blocks_raw=364232
-nonempty_blocks_unique=18140
-v3_advertised_failures=13488
-pilot_pose_pair_reproduced=False

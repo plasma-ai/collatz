@@ -1,0 +1,21 @@
+{
+  "D_sign": -1,
+  "F1_dominance_budget": 2912,
+  "F1_dominance_ge2": 2912,
+  "F1_dominance_transport_closed": 428,
+  "F1_formal": 19208,
+  "F1_hits": 0,
+  "F1_identity_fail": 0,
+  "F1_resisting": 1583,
+  "F1_transport_closed": 674,
+  "F1_valid": 4495,
+  "F2_formal": 156800,
+  "F2_hits": 0,
+  "F2_identity_fail": 0,
+  "F2_near_pairs": 45008,
+  "F2_near_sites": 23290,
+  "F2_valid": 31500,
+  "j": 6,
+  "p": 84,
+  "q": 53
+}

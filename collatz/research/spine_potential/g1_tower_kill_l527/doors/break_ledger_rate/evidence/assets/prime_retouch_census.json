@@ -1,0 +1,84 @@
+{
+  "scope": "Finite later-retouch census for carry primes and matched controls. Decimal rates retain their printed precision.",
+  "generators": [
+    "../indep_controls.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "domain": "Integer seeds 1 <= n < 100000; giant saturation seeds omitted.",
+    "order_law": {
+      "instances": 58476,
+      "violations": 0
+    },
+    "sign_mutation": {
+      "broken_hops": 1781129,
+      "surviving_hops": 0
+    },
+    "prime_retouch": [
+      {
+        "prime": 3,
+        "order": 2,
+        "true_blocks": 140571,
+        "true_rate_rounded": "0.9719",
+        "control_blocks": 101189,
+        "control_rate_rounded": "0.9642"
+      },
+      {
+        "prime": 5,
+        "order": 4,
+        "true_blocks": 17104,
+        "true_rate_rounded": "0.7744",
+        "control_blocks": 87642,
+        "control_rate_rounded": "0.2716"
+      },
+      {
+        "prime": 7,
+        "order": 3,
+        "true_blocks": 91244,
+        "true_rate_rounded": "0.5157",
+        "control_blocks": 130362,
+        "control_rate_rounded": "0.9451"
+      },
+      {
+        "prime": 11,
+        "order": 10,
+        "true_blocks": 42,
+        "true_rate_rounded": "0.3810",
+        "control_blocks": 347,
+        "control_rate_rounded": "0.3314"
+      },
+      {
+        "prime": 17,
+        "order": 8,
+        "true_blocks": 676,
+        "true_rate_rounded": "0.6420",
+        "control_blocks": 3695,
+        "control_rate_rounded": "0.1424"
+      },
+      {
+        "prime": 31,
+        "order": 5,
+        "true_blocks": 13248,
+        "true_rate_rounded": "0.3143",
+        "control_blocks": 16781,
+        "control_rate_rounded": "0.4926"
+      },
+      {
+        "prime": 73,
+        "order": 9,
+        "true_blocks": 347,
+        "true_rate_rounded": "0.0058",
+        "control_blocks": 676,
+        "control_rate_rounded": "0.0237"
+      },
+      {
+        "prime": 127,
+        "order": 7,
+        "true_blocks": 3696,
+        "true_rate_rounded": "0.0076",
+        "control_blocks": 7012,
+        "control_rate_rounded": "0.0205"
+      }
+    ]
+  }
+}

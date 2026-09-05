@@ -1,0 +1,77 @@
+---
+name: research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density
+desc: |-
+  Open literature lead: Hasse computed the density of primes p
+  with ord_p(2) even -- exactly the subgroup fence -1 in <2> mod
+  p^r, r-independent -- to be 17/24, with finer densities by the
+  2-adic valuation of the order. The density half of the general-q
+  door's unbuilt classification; at composite S-unit conductors
+  the same data makes L568's twin-split criterion a finite
+  per-conductor check (matching v_2(ord_p(2)) across the prime
+  factors). Tier-0 context.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density
+
+[[research/wall/wallk/anchored_census_transport_l273/leads/_index|..]]
+
+***
+
+**Status: open.** Published anchor (statement shape verified against
+the published form, cited as tier-0 context, not refiled): H. Hasse,
+"Über die Dichte der Primzahlen p, für die eine vorgegebene
+ganzrationale Zahl a ≠ 0 von gerader bzw. ungerader Ordnung mod. p
+ist", Mathematische Annalen 166 (1966), 19-23. For a = 2 the density
+of primes p with ord_p(2) even is 17/24, and the finer densities are
+resolved by the 2-adic valuation of the order. No shelf copy; the
+citation carries in prose.
+
+**Where it points.** At an odd prime power q^r the claim's fence is
+an ord-parity condition: -1 is the cyclic unit group's unique
+involution, so -1 lies in <2> mod q^r iff ord_{q^r}(2) is even --
+one line in a cyclic group -- and since ord_{q^r}(2) is ord_q(2)
+times a power of q, the parity (indeed the whole 2-adic valuation of
+the order) is r-independent: the fence at prime conductors is
+decided at r = 1. Hasse's theorem is therefore the density half of
+the classification the
+[[research/wall/wallk/anchored_census_transport_l273/doors/general_q_transport/_index|general-q
+transport door names unbuilt -- which odd q fall on each side of the
+fence, with what density and structure along q]]: on prime
+conductors the transport side of the dichotomy has density 17/24,
+the thin-wall side 7/24, and the valuation-refined densities supply
+the finer structure.
+
+**The composite half is a finite check from the same data.** At
+composite odd D, -1 lies in <2> mod D iff v_2(ord_{p^e}(2)) takes
+one common positive value across the prime powers p^e exactly
+dividing D -- joint matching of the per-prime valuations, a finite
+per-conductor computation from the factorization of D. That
+predicate at S-unit conductors is
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's
+twin-split criterion (BOTH SIGNS: twin and plus data split iff -1 is
+not in <2> mod D)]], so the fence there becomes a per-rung decidable
+datum priced by data the board already buys: the same per-rung
+factoring that
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|the
+dlog-avoidance lead prices for its index caps]] evaluates the fence
+outright, and Hasse's valuation densities calibrate how often the
+matching should hold along the conductor family -- the null model
+behind the windowed-minimum door's sign-economy preference for
+sign-blind conductors. The in-corpus evaluation so far is one-sided:
+[[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73's Legendre case
+table pins the p mod 8/12/24 classes of primes p | 2^a - 3^b, where
+(2|p) = -1 forces ord_p(2) even]]; Hasse's theorem is the two-sided
+global calibration of the same predicate.
+
+**Upgrade.** File the ord-parity equivalence with its one-line
+cyclic-group proof as tier-0 context on the general-q door, and
+evaluate the fence at L568's nine certified ladder rungs from their
+factoring data -- an evidence-grade probe under this entry, exact
+integer arithmetic, exit 0 = green. A recorded per-conductor fence
+table with the observed match rate against the Hasse calibration
+upgrades this entry to a route on the classification.

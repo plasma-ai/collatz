@@ -1,0 +1,61 @@
+---
+name: research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill
+desc: |
+  Door (open): kill integer realizability of the delta-geometric
+  minima towers T-real(m). A kill forces polynomially confined
+  spread and collapses the SdW family ceiling m delta^m to m log m
+  via the flat-case theorem. L118 proves the joint local layer
+  cannot do it -- realizers of every tower exist at every scale --
+  so any kill must consume the closure congruence; the live route
+  is L118's closure-coupled profile constraint door.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T17:10:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill
+
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/_index|..]]
+
+***
+
+**Status: open.**
+
+**The question.** Part A localizes the exponential-in-m character of
+the SdW ceiling family in exactly one object: the real-admissibility
+of delta-geometric minima towers, the profile family T-real(m). Can
+integer T-cycles be shown NOT to realize such towers -- any bound
+R <= m^c on the minima spread of a nontrivial positive cycle? By the
+flat-case theorem, such a kill converts the family ceiling
+m delta^m to K = O(m log m) outright.
+
+**Why not a sharper chaining estimate.** Simons-de Weger's own
+assessment (Sec. 8, p. 16) is that the chained ceiling is close to
+sharp for the worst case: "at best we expect that the factor m c_m
+may be improved to a constant, but the exponential dependence on m
+in the term 2^{-((delta-1)/(delta^m-1))K} seems unavoidable." Within
+the real-variable frame the worst case IS the delta-geometric tower;
+the only way past it is to show integer cycles cannot realize it --
+this door, not a better Lemma 7.
+
+**What is already closed.** The kill cannot come from the joint
+local layer: [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]
+proves that the conjunction of all m run conditions, gap
+coordinates, and descent exactness is exactly one congruence class
+mod 2^{n(w)}, and that every circuit pattern -- ascending towers
+included -- is realized by integer orbit segments at every scale,
+with no spread bound even m-dependently. The Archimedean layer is
+equally blind (L5), and the identity layer holds word-universally
+([[theory/g0_cycles/L117_rotation_identity_catalog/_index|L117]]).
+
+**The live route.** Whatever kills towers must consume the cyclic closure -- the
+divisibility D(w) | rho(w) that selects the one forced solution and demands it
+be a positive integer in the size window. That residual object is recorded once,
+on
+[[research/g0_cycles/joint_local_blindness_l118/doors/closure_coupled_profile_constraint/_index|L118's
+closure-coupled profile constraint door]]; this door is the ceiling-side reading
+of the same opening, not a second object. A partial kill (R <= f(m) for any
+subexponential f) already improves the family ceiling proportionally -- the
+flat-case proof runs verbatim with log_2 R = log_2 f(m).

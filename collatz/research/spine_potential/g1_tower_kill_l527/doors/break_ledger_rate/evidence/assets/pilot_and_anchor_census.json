@@ -1,0 +1,311 @@
+{
+  "scope": "Finite pilot proportions and the complete listed anchor data for seed 94953 through its first visit to one.",
+  "generators": [
+    "../indep_pilot_and_pd.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "pilot_domain": "Odd seeds 3 <= n < 100000; at most 400 anchors per seed.",
+    "pilot_rows": [
+      {
+        "length": 1,
+        "gap": 3,
+        "count": 14804,
+        "total": 54272,
+        "rate_rounded": "0.272774"
+      },
+      {
+        "length": 2,
+        "gap": 3,
+        "count": 24785,
+        "total": 32287,
+        "rate_rounded": "0.767646"
+      },
+      {
+        "length": 2,
+        "gap": 2,
+        "count": 4840,
+        "total": 32287,
+        "rate_rounded": "0.149906"
+      }
+    ],
+    "orbit": {
+      "seed": 94953,
+      "seed_bits": 17,
+      "states_to_first_one": 138,
+      "maximum_even_exit_clearance": 28,
+      "anchors": [
+        {
+          "r": 0,
+          "d": 1,
+          "m": 47477,
+          "gap": 1,
+          "even_exit": 1,
+          "clearance": 10,
+          "pd": false
+        },
+        {
+          "r": 2,
+          "d": 4,
+          "m": 4451,
+          "gap": 1,
+          "even_exit": 6,
+          "clearance": 9,
+          "pd": true
+        },
+        {
+          "r": 7,
+          "d": 1,
+          "m": 90133,
+          "gap": 1,
+          "even_exit": 8,
+          "clearance": 13,
+          "pd": false
+        },
+        {
+          "r": 9,
+          "d": 5,
+          "m": 4225,
+          "gap": 1,
+          "even_exit": 14,
+          "clearance": 4,
+          "pd": true
+        },
+        {
+          "r": 15,
+          "d": 1,
+          "m": 256669,
+          "gap": 1,
+          "even_exit": 16,
+          "clearance": 8,
+          "pd": false
+        },
+        {
+          "r": 17,
+          "d": 2,
+          "m": 96251,
+          "gap": 1,
+          "even_exit": 19,
+          "clearance": 14,
+          "pd": false
+        },
+        {
+          "r": 20,
+          "d": 1,
+          "m": 216565,
+          "gap": 1,
+          "even_exit": 21,
+          "clearance": 18,
+          "pd": false
+        },
+        {
+          "r": 22,
+          "d": 4,
+          "m": 20303,
+          "gap": 1,
+          "even_exit": 26,
+          "clearance": 28,
+          "pd": false
+        },
+        {
+          "r": 27,
+          "d": 10,
+          "m": 803,
+          "gap": 1,
+          "even_exit": 37,
+          "clearance": 1,
+          "pd": true
+        },
+        {
+          "r": 38,
+          "d": 1,
+          "m": 11854087,
+          "gap": 2,
+          "even_exit": 39,
+          "clearance": 0,
+          "pd": true
+        },
+        {
+          "r": 41,
+          "d": 1,
+          "m": 4445283,
+          "gap": 3,
+          "even_exit": 42,
+          "clearance": 0,
+          "pd": true
+        },
+        {
+          "r": 45,
+          "d": 1,
+          "m": 833491,
+          "gap": 3,
+          "even_exit": 46,
+          "clearance": 6,
+          "pd": false
+        },
+        {
+          "r": 49,
+          "d": 4,
+          "m": 19535,
+          "gap": 1,
+          "even_exit": 53,
+          "clearance": 19,
+          "pd": true
+        },
+        {
+          "r": 54,
+          "d": 7,
+          "m": 6181,
+          "gap": 1,
+          "even_exit": 61,
+          "clearance": 4,
+          "pd": true
+        },
+        {
+          "r": 62,
+          "d": 2,
+          "m": 1689731,
+          "gap": 1,
+          "even_exit": 64,
+          "clearance": 1,
+          "pd": true
+        },
+        {
+          "r": 65,
+          "d": 1,
+          "m": 3801895,
+          "gap": 2,
+          "even_exit": 66,
+          "clearance": 0,
+          "pd": true
+        },
+        {
+          "r": 68,
+          "d": 1,
+          "m": 1425711,
+          "gap": 2,
+          "even_exit": 69,
+          "clearance": 2,
+          "pd": true
+        },
+        {
+          "r": 71,
+          "d": 2,
+          "m": 267321,
+          "gap": 9,
+          "even_exit": 73,
+          "clearance": 0,
+          "pd": true
+        },
+        {
+          "r": 82,
+          "d": 2,
+          "m": 1175,
+          "gap": 1,
+          "even_exit": 84,
+          "clearance": 7,
+          "pd": true
+        },
+        {
+          "r": 85,
+          "d": 3,
+          "m": 661,
+          "gap": 1,
+          "even_exit": 88,
+          "clearance": 4,
+          "pd": true
+        },
+        {
+          "r": 89,
+          "d": 2,
+          "m": 2231,
+          "gap": 1,
+          "even_exit": 91,
+          "clearance": 7,
+          "pd": true
+        },
+        {
+          "r": 92,
+          "d": 3,
+          "m": 1255,
+          "gap": 2,
+          "even_exit": 95,
+          "clearance": 5,
+          "pd": true
+        },
+        {
+          "r": 97,
+          "d": 3,
+          "m": 1059,
+          "gap": 4,
+          "even_exit": 100,
+          "clearance": 0,
+          "pd": true
+        },
+        {
+          "r": 104,
+          "d": 2,
+          "m": 447,
+          "gap": 1,
+          "even_exit": 106,
+          "clearance": 4,
+          "pd": true
+        },
+        {
+          "r": 107,
+          "d": 2,
+          "m": 503,
+          "gap": 1,
+          "even_exit": 109,
+          "clearance": 7,
+          "pd": true
+        },
+        {
+          "r": 110,
+          "d": 3,
+          "m": 283,
+          "gap": 3,
+          "even_exit": 113,
+          "clearance": 0,
+          "pd": true
+        },
+        {
+          "r": 116,
+          "d": 2,
+          "m": 239,
+          "gap": 1,
+          "even_exit": 118,
+          "clearance": 4,
+          "pd": true
+        },
+        {
+          "r": 119,
+          "d": 2,
+          "m": 269,
+          "gap": 2,
+          "even_exit": 121,
+          "clearance": 0,
+          "pd": true
+        },
+        {
+          "r": 123,
+          "d": 1,
+          "m": 303,
+          "gap": 2,
+          "even_exit": 124,
+          "clearance": 2,
+          "pd": true
+        },
+        {
+          "r": 126,
+          "d": 2,
+          "m": 57,
+          "gap": 9,
+          "even_exit": 128,
+          "clearance": 0,
+          "pd": true
+        }
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L24_WindowedDescentSchema/Fidelity.lean --
 statement-fidelity suite for claim L24 (windowed descent schema).
 
-Wiki statement (math/spine_potential/L24_windowed_descent_schema):
+Wiki statement (collatz/theory/spine_potential/L24_windowed_descent_schema):
 "Let S be a set, F : S -> S a map, t in S a target, (W, <) a
 well-founded strict partial order, Phi : S \ {t} -> W, and
 m : S \ {t} -> Z_{>=1}. Suppose for every n in S \ {t} at least one

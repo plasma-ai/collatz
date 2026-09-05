@@ -1,7 +1,7 @@
 /-
 Collatz/SpinePotential/L25_ReachingOneEquivalence/Proof.lean -- the
 proof of claim L25 (map bridges), following the wiki proof page
-(math/spine_potential/L25_reaching_one_equivalence/_proof.md) step for
+(collatz/theory/spine_potential/L25_reaching_one_equivalence/_proof.md) step for
 step: the step-fusing identities, then four orbit implications (two
 orbit-inclusions, two strong inductions on the step count of the
 ASSUMED reaching orbit -- never assuming unproved termination), then

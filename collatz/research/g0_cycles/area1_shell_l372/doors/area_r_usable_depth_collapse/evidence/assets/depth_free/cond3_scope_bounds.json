@@ -1,0 +1,37 @@
+{
+  "cond3_failure_at_these_levels": false,
+  "digit_3_levels": [
+    17,
+    55,
+    57,
+    58,
+    63,
+    80,
+    81
+  ],
+  "digit_4_levels": [
+    16,
+    28,
+    38,
+    45,
+    53,
+    87
+  ],
+  "finite_converse_levels": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "first_denominator_index_with_bit_length_at_least_18": 13,
+  "first_integer_L_with_exponential_dominance": 17,
+  "scope": "Supplemental finite fixtures for cond3_scope.py; the complete failing-level set is in ../../depth_free/cond3_scope_output.json.",
+  "three_fold_chain": {
+    "constant": "172071/100",
+    "log_coefficient": "2352637/1000",
+    "variable": "L = log2(q_(j-2))"
+  }
+}

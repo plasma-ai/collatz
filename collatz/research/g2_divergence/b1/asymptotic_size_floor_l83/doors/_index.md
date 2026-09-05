@@ -1,0 +1,38 @@
+---
+name: research/g2_divergence/b1/asymptotic_size_floor_l83/doors
+desc: |
+  Doors of L83: the open exact_lp_certification (upgrade the k = 11
+  numeric-LP constants of the effective leg to exact-arithmetic
+  certified) and the dormant cycle_root_effective_branch (extend
+  the effective leg to the B = B_cyc-only world that Thm 2.2's
+  cycle exclusion walls off).
+tags: []
+sources: []
+created: 2026-07-23T21:18:13Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/b1/asymptotic_size_floor_l83/doors
+
+[[research/g2_divergence/b1/asymptotic_size_floor_l83/_index|..]]
+
+[[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch/_index|cycle_root_effective_branch/]]: Dormant door: extend the effective leg (c) to the B = B_cyc-only
+world, where the S_V witness may be a nontrivial T-cycle minimum
+and Thm 2.2's infimum excludes exactly that target. Known routes:
+a no-cycles theorem above V (kills the branch), an effective
+general-target literature bound without cycle exclusion, or an
+off-cycle re-anchoring of the bridge.
+
+[[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact_lp_certification/]]: Open door: discharge part (c)'s provenance flag by certifying the
+k = 11 feasible point of the Krasikov-Lagarias linear program in
+exact arithmetic (or re-deriving a feasible point at any k with
+exact rational entries), upgrading the constant pair
+(C_max, gamma_11) from numeric-LP grade to certified.
+
+***
+
+Two doors, both on the effective leg (c) -- the ineffective leg (b)
+and the bridge (a) have no recorded attack surface of their own. The
+exponent-raising route that would close the 27/64-vs-0.84 gap lives
+on L81's theta_ladder door, not here (it targets the certified
+family, with this claim's ladder table as the measuring stick).

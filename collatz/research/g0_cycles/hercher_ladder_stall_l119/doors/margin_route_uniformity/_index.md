@@ -1,0 +1,71 @@
+---
+name: research/g0_cycles/hercher_ladder_stall_l119/doors/margin_route_uniformity
+desc: |
+  Door (walled): no uniform-in-m margin lower bound can close the
+  per-m window at any fixed verified floor. Refuted by exhibited
+  witnesses -- at every computed m (92..160 dense, 200/300/400/500),
+  the odd-index convergents p_n/q_n of delta in (entry, 0.9*ceiling)
+  give cycle-shaped pairs whose margin Lambda_n = p_n ln 2 -
+  q_n ln 3 already lies below the cycle-equation upper bound
+  U(q_n, m). By exhibited pairs, not constants: no two-log
+  refinement changes it.
+tags: []
+sources: []
+status: walled
+created: 2026-07-23T17:40:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g0_cycles/hercher_ladder_stall_l119/doors/margin_route_uniformity
+
+[[research/g0_cycles/hercher_ladder_stall_l119/doors/_index|..]]
+
+***
+
+**Status: walled** (prose judgment on certified computation: the
+refutation is by exhibited witness pairs, exhaustively at every
+computed m; no theorem row carries it because it is a
+counterexample family, not a positive claim).
+
+**The route.** The ladder's stall leaves the K-window
+(entry(m), ceiling(m)) open for every m >= 92 at any fixed floor.
+The margin route asks for a uniform-in-m lower bound on the margin
+Lambda = (K+L) ln 2 - K ln 3 -- some f with f(K) <= Lambda for all
+cycle-shaped (K, L) and all m -- strong enough to contradict the
+cycle-equation upper bound U(K, m) = m c_m 2^{-r_m K},
+r_m = (delta - 1)/(delta^m - 1) (the SdW Lemma-7 side; note r_m
+collapses like delta^{-m}) somewhere in the window, closing it
+without climbing the ladder.
+
+**The wall.** For an odd-index convergent p_n/q_n of delta the pair
+(K, L) = (q_n, p_n - q_n) is cycle-shaped -- the ratio (K+L)/K =
+p_n/q_n lies in the window on the upper side of delta and the
+margin is positive -- with margin EXACTLY
+Lambda_n = p_n ln 2 - q_n ln 3. Any admissible f therefore satisfies
+f(q_n) <= Lambda_n. The certified computation exhibits, for every
+computed m (92..160 dense and 200/300/400/500), that every odd
+convergent with q_n in (entry(m), 0.90 ceiling(m)) has
+Lambda_n < U(q_n, m): witness counts 10 / 10 / 18 / 33 / 52 / 75 /
+93 at m = 92 / 100 / 140 / 200 / 300 / 400 / 500, deepest witness
+q_n ~ 1e102; at m = 92 no certified non-witness below the ceiling
+exists at all, and where one exists it sits at 0.90-0.96 of the
+ceiling. Hence f(q_n) <= Lambda_n < U(q_n, m): no uniform f can
+contradict the cycle-equation bound anywhere below 0.9 ceiling(m),
+for any computed m -- and the deficit log_2(U(q_n, m)/Lambda_n)
+GROWS with m (the window widens ~log_2 delta bits per unit m while
+Lambda_n is m-free). The refutation is by exhibited pairs, not by
+constants: no refinement of the two-log constant (Rhin's 13.3, LMN,
+Matveev, or any future f) changes it.
+
+**What survives.** The only K-range a margin bound could still act on (the
+top <= 10 percent of the window, where the continued-fraction gap itself exceeds
+the cycle-equation bound) is reachable only by the ladder climb, whose stall is
+floor-priced by the parent claim. The surviving inputs are floor growth (priced
+as brute force in the parent's part E) and non-margin input at the witnessed
+convergents --
+[[research/g0_cycles/hercher_ladder_stall_l119/doors/integrality_at_witnessed_convergents/_index|the
+open Form-C door]]. The m-aware margin shape (an f growing with m) is a
+different ask -- that is
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116's N2
+door]], priced there as beyond current linear-forms technology; this door walls
+the m-UNIFORM version outright.

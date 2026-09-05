@@ -1,0 +1,146 @@
+{
+  "scope": "Three bounded prefix censuses with five displayed representative witness occurrences; witness samples do not enumerate every top-window hit. Fractions are exact.",
+  "generator": "../same_event_census.py",
+  "data": {
+    "censuses": [
+      {
+        "max_d": 3,
+        "max_g": 3,
+        "max_length": 4,
+        "prefix_count": 7380,
+        "equivalence_count": 7380,
+        "equivalence_domain": 7380,
+        "strict_tied_impossible_count": 7380,
+        "strict_tied_domain": 7380,
+        "top_window_hits": 1,
+        "representative_witnesses": [
+          {
+            "word": [
+              [
+                1,
+                2
+              ]
+            ],
+            "q": 3,
+            "M": 8,
+            "c": 1,
+            "R": 2,
+            "minimum": 5,
+            "gamma": "1/3",
+            "remainder": "8/3",
+            "g": "3",
+            "integral": true
+          }
+        ]
+      },
+      {
+        "max_d": 4,
+        "max_g": 4,
+        "max_length": 3,
+        "prefix_count": 4368,
+        "equivalence_count": 4368,
+        "equivalence_domain": 4368,
+        "strict_tied_impossible_count": 4368,
+        "strict_tied_domain": 4368,
+        "top_window_hits": 7,
+        "representative_witnesses": [
+          {
+            "word": [
+              [
+                1,
+                2
+              ]
+            ],
+            "q": 3,
+            "M": 8,
+            "c": 1,
+            "R": 2,
+            "minimum": 5,
+            "gamma": "1/3",
+            "remainder": "8/3",
+            "g": "3",
+            "integral": true
+          },
+          {
+            "word": [
+              [
+                1,
+                4
+              ]
+            ],
+            "q": 3,
+            "M": 32,
+            "c": 1,
+            "R": 2,
+            "minimum": 21,
+            "gamma": "1/3",
+            "remainder": "32/3",
+            "g": "11",
+            "integral": true
+          },
+          {
+            "word": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "q": 9,
+            "M": 128,
+            "c": 7,
+            "R": 8,
+            "minimum": 113,
+            "gamma": "7/9",
+            "remainder": "128/9",
+            "g": "15",
+            "integral": true
+          }
+        ]
+      },
+      {
+        "max_d": 6,
+        "max_g": 2,
+        "max_length": 3,
+        "prefix_count": 1884,
+        "equivalence_count": 1884,
+        "equivalence_domain": 1884,
+        "strict_tied_impossible_count": 1884,
+        "strict_tied_domain": 1884,
+        "top_window_hits": 1,
+        "representative_witnesses": [
+          {
+            "word": [
+              [
+                1,
+                2
+              ]
+            ],
+            "q": 3,
+            "M": 8,
+            "c": 1,
+            "R": 2,
+            "minimum": 5,
+            "gamma": "1/3",
+            "remainder": "8/3",
+            "g": "3",
+            "integral": true
+          }
+        ]
+      }
+    ],
+    "untied_g_control": {
+      "word": [
+        [
+          1,
+          2
+        ]
+      ],
+      "top_window_event": true,
+      "mutant_integral": false
+    }
+  }
+}

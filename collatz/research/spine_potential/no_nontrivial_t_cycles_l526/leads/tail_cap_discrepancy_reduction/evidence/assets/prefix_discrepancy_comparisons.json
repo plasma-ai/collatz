@@ -1,0 +1,161 @@
+{
+  "scope": "Finite identity and band-bound checks, displayed rounded edge comparisons, and two band-inadmissible countermodels. These do not establish the open deep-crossing discrepancy bound.",
+  "generators": [
+    "delta_dynamics.py",
+    "strip_upper_edge.py",
+    "tc_witness_check.py",
+    "tc_reduction.py"
+  ],
+  "prefix_identity": "2^delta_n = x_0/x_n + c*S(P)/(3^f*x_n), delta_n = n-f*log2(3)",
+  "prefix_identity_checks": 502,
+  "prefix_identity_cells": [
+    {
+      "K": 5,
+      "A": 8,
+      "c": 13
+    },
+    {
+      "K": 7,
+      "A": 11,
+      "c": -1
+    }
+  ],
+  "upper_edge": "2^n*(1-(2/3)^(K-f)) <= (767/500)*3^f",
+  "upper_edge_checked_split_rows": 2943,
+  "upper_edge_violations": 0,
+  "corner_minimum_lower_bound": 11235001691093021257301,
+  "band_upper_edge": "log2(767/500)",
+  "support_branch_corner_threshold": [
+    1250,
+    267
+  ],
+  "minimality_upper_edge": "log2(1+2^(sum d_nu)/t_0)",
+  "minimality_edge_comparisons_rounded": [
+    {
+      "halvings_in_excess": 1,
+      "minimality_edge_rounded": "0.000000",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "minimality"
+    },
+    {
+      "halvings_in_excess": 10,
+      "minimality_edge_rounded": "0.000000",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "minimality"
+    },
+    {
+      "halvings_in_excess": 30,
+      "minimality_edge_rounded": "0.000000",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "minimality"
+    },
+    {
+      "halvings_in_excess": 60,
+      "minimality_edge_rounded": "0.000148",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "minimality"
+    },
+    {
+      "halvings_in_excess": 70,
+      "minimality_edge_rounded": "0.144153",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "minimality"
+    },
+    {
+      "halvings_in_excess": 73,
+      "minimality_edge_rounded": "0.880217",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "band"
+    },
+    {
+      "halvings_in_excess": 76,
+      "minimality_edge_rounded": "2.949576",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "band"
+    },
+    {
+      "halvings_in_excess": 80,
+      "minimality_edge_rounded": "6.762927",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "band"
+    },
+    {
+      "halvings_in_excess": 100,
+      "minimality_edge_rounded": "26.749582",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "band"
+    },
+    {
+      "halvings_in_excess": 200,
+      "minimality_edge_rounded": "126.749582",
+      "band_edge_rounded": "0.6173",
+      "stronger_bound": "band"
+    }
+  ],
+  "crossover_expression": "log2(t_0)+log2(267/500)",
+  "crossover_rounded": "72.35",
+  "height_branch_coefficients": [
+    {
+      "f": 1,
+      "coefficient": "301/1500"
+    },
+    {
+      "f": 2,
+      "coefficient": "-97/4500"
+    },
+    {
+      "f": 3,
+      "coefficient": "-2291/13500"
+    },
+    {
+      "f": 4,
+      "coefficient": "-10873/40500"
+    },
+    {
+      "f": 5,
+      "coefficient": "-40619/121500"
+    },
+    {
+      "f": 6,
+      "coefficient": "-137857/364500"
+    },
+    {
+      "f": 7,
+      "coefficient": "-445571/1093500"
+    }
+  ],
+  "band_admissible_words_in_tc_toy_census": 65,
+  "tc_toy_cell_count": 7,
+  "affine_countermodel": {
+    "K": 6,
+    "A": 11,
+    "c": 1319,
+    "split_n": 4,
+    "tail_k": 3,
+    "carry": 1361,
+    "prefix_carry": 19,
+    "tail_carry": 53,
+    "band_cap_exact": [
+      559143,
+      500
+    ],
+    "tc_lhs": 34,
+    "D_H": 124,
+    "D_L": [
+      65,
+      2
+    ],
+    "tc_holds": false,
+    "in_band": false,
+    "band_derived_tail_bound_rounded": "37.83",
+    "tc_tail_threshold_rounded": "51.50"
+  },
+  "literal_countermodel": {
+    "start": 347,
+    "nominal_K": 8,
+    "nominal_A": 13,
+    "c": 1,
+    "is_cycle": false,
+    "band_hypothesis": "undefined without a full cycle carry"
+  }
+}

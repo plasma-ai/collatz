@@ -2,7 +2,7 @@
 Collatz/G0Cycles/L375_C1Kernel/Statement.lean -- the statement of
 claim L375 (C1 necklace coprimality and the loophole cells).
 
-Wiki claim: math/g0_cycles/L375_c1_kernel.
+Wiki claim: collatz/theory/g0_cycles/L375_c1_kernel.
 Statement field: Words are finite sequences of positive integers, the
 2-adic step exponents of the exact dynamics x -> (3x+1)/2^e on
 nonzero integers; E(w) is the letter sum, |w| the length,

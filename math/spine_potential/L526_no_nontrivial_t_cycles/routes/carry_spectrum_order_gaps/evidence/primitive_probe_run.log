@@ -1,5 +1,0 @@
-search: odd c <= 199 with 3 nmid c; starts x < 4000; box 30000
-PRIMITIVE positive-Delta inhabited cells found: 0
-
-
-VERDICT: NO_PRIMITIVE_COUNTERMODEL_IN_RANGE

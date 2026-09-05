@@ -2,9 +2,9 @@
 Collatz/Wall/L175_WindowedFormatInfeasibility/Statement.lean -- the
 statement of claim L175 (windowed format infeasibility).
 
-Wiki claim: math/wall/format/L175_windowed_format_infeasibility.
+Wiki claim: collatz/theory/wall/format/L175_windowed_format_infeasibility.
 Statement field: the setting is the C1 = 0 windowed level-3 format of
-L160 (math/wall/format/L160_windowed_format_recomputation) -- the
+L160 (collatz/theory/wall/format/L160_windowed_format_recomputation) -- the
 operator `T_q` on nonnegative vectors over the 18 unit classes
 U27 = (Z/27)^x, `(T_q u)(a) = sum over window slots p < 40 with 2^p a
 live of q^-(64p - 37) times the minimum of u over the mod-27 lift trio

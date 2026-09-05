@@ -1,0 +1,284 @@
+{
+  "scope": "Finite repetition, cylinder and height-supply examples, including exact crossover indices for the listed seed bit lengths. General refutations remain in the generators.",
+  "generators": [
+    "../repetition_law.py",
+    "../enemy_refutation.py",
+    "../sharpened.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "repetition_law_census": {
+      "repetitions": 97337,
+      "violations": 0,
+      "sharpness_counterexamples": 97337,
+      "longest_runs_by_block_length": {
+        "1": 11,
+        "2": 6,
+        "3": 5,
+        "4": 3,
+        "5": 3,
+        "6": 2
+      }
+    },
+    "enemy_prefix_rows": [
+      {
+        "blocks": 8,
+        "word_length": 21,
+        "seed_bits": 19,
+        "run_j": 3,
+        "demand_bits": 6,
+        "v2_difference": 6
+      },
+      {
+        "blocks": 16,
+        "word_length": 44,
+        "seed_bits": 42,
+        "run_j": 7,
+        "demand_bits": 18,
+        "v2_difference": 18
+      },
+      {
+        "blocks": 32,
+        "word_length": 91,
+        "seed_bits": 90,
+        "run_j": 15,
+        "demand_bits": 42,
+        "v2_difference": 42
+      },
+      {
+        "blocks": 64,
+        "word_length": 186,
+        "seed_bits": 186,
+        "run_j": 31,
+        "demand_bits": 90,
+        "v2_difference": 93
+      },
+      {
+        "blocks": 128,
+        "word_length": 377,
+        "seed_bits": 375,
+        "run_j": 63,
+        "demand_bits": 186,
+        "v2_difference": 187
+      },
+      {
+        "blocks": 256,
+        "word_length": 760,
+        "seed_bits": 759,
+        "run_j": 127,
+        "demand_bits": 378,
+        "v2_difference": 380
+      }
+    ],
+    "height_samples": [
+      {
+        "n": 16,
+        "log2_y": 185,
+        "upper_bound": 187
+      },
+      {
+        "n": 32,
+        "log2_y": 187,
+        "upper_bound": 190
+      },
+      {
+        "n": 64,
+        "log2_y": 192,
+        "upper_bound": 195
+      }
+    ],
+    "thousand_bit_seed_comparisons": [
+      {
+        "k": 2,
+        "run_j": 3,
+        "demand": 6,
+        "supply": 1001,
+        "outcome": "realizable"
+      },
+      {
+        "k": 3,
+        "run_j": 7,
+        "demand": 18,
+        "supply": 1002,
+        "outcome": "realizable"
+      },
+      {
+        "k": 4,
+        "run_j": 15,
+        "demand": 42,
+        "supply": 1003,
+        "outcome": "realizable"
+      },
+      {
+        "k": 5,
+        "run_j": 31,
+        "demand": 90,
+        "supply": 1006,
+        "outcome": "realizable"
+      },
+      {
+        "k": 6,
+        "run_j": 63,
+        "demand": 186,
+        "supply": 1011,
+        "outcome": "realizable"
+      },
+      {
+        "k": 7,
+        "run_j": 127,
+        "demand": 378,
+        "supply": 1022,
+        "outcome": "realizable"
+      },
+      {
+        "k": 8,
+        "run_j": 255,
+        "demand": 762,
+        "supply": 1044,
+        "outcome": "realizable"
+      },
+      {
+        "k": 9,
+        "run_j": 511,
+        "demand": 1530,
+        "supply": 1088,
+        "outcome": "REFUTED"
+      },
+      {
+        "k": 10,
+        "run_j": 1023,
+        "demand": 3066,
+        "supply": 1175,
+        "outcome": "REFUTED"
+      },
+      {
+        "k": 11,
+        "run_j": 2047,
+        "demand": 6138,
+        "supply": 1349,
+        "outcome": "REFUTED"
+      },
+      {
+        "k": 12,
+        "run_j": 4095,
+        "demand": 12282,
+        "supply": 1697,
+        "outcome": "REFUTED"
+      },
+      {
+        "k": 13,
+        "run_j": 8191,
+        "demand": 24570,
+        "supply": 2393,
+        "outcome": "REFUTED"
+      }
+    ],
+    "crossover_samples": [
+      {
+        "seed_bits": 64,
+        "k": 5,
+        "block_index": 32
+      },
+      {
+        "seed_bits": 256,
+        "k": 7,
+        "block_index": 128
+      },
+      {
+        "seed_bits": 1024,
+        "k": 9,
+        "block_index": 512
+      },
+      {
+        "seed_bits": 1000000,
+        "k": 19,
+        "block_index": 524288
+      },
+      {
+        "seed_bits": 1000000000,
+        "k": 29,
+        "block_index": 536870912
+      },
+      {
+        "seed_bits": 1000000000000000000,
+        "k": 59,
+        "block_index": 576460752303423488
+      }
+    ],
+    "sharpened_prefix_rows": [
+      {
+        "blocks": 8,
+        "run_j": 3,
+        "demand_bits": 9,
+        "v2_x_plus_5": 9,
+        "x_bits": 18,
+        "supply_bits": 20
+      },
+      {
+        "blocks": 16,
+        "run_j": 7,
+        "demand_bits": 21,
+        "v2_x_plus_5": 21,
+        "x_bits": 42,
+        "supply_bits": 44
+      },
+      {
+        "blocks": 32,
+        "run_j": 15,
+        "demand_bits": 45,
+        "v2_x_plus_5": 45,
+        "x_bits": 90,
+        "supply_bits": 93
+      },
+      {
+        "blocks": 64,
+        "run_j": 31,
+        "demand_bits": 93,
+        "v2_x_plus_5": 96,
+        "x_bits": 188,
+        "supply_bits": 191
+      },
+      {
+        "blocks": 128,
+        "run_j": 63,
+        "demand_bits": 189,
+        "v2_x_plus_5": 190,
+        "x_bits": 382,
+        "supply_bits": 386
+      },
+      {
+        "blocks": 256,
+        "run_j": 127,
+        "demand_bits": 381,
+        "v2_x_plus_5": 383,
+        "x_bits": 776,
+        "supply_bits": 781
+      },
+      {
+        "blocks": 512,
+        "run_j": 255,
+        "demand_bits": 765,
+        "v2_x_plus_5": 768,
+        "x_bits": 1562,
+        "supply_bits": 1568
+      }
+    ],
+    "affine_blocks": [
+      {
+        "word": "110",
+        "O": 2,
+        "L": 3,
+        "c": 5,
+        "fixed_point": -5
+      },
+      {
+        "word": "10",
+        "O": 1,
+        "L": 2,
+        "c": 1,
+        "fixed_point": 1
+      }
+    ],
+    "log2_9_over_8_upper": "17/100"
+  }
+}

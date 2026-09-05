@@ -1,0 +1,87 @@
+{
+  "scope": "Finite companion-tree, offset-system and ghost examples at the explicit bounds. Claim standing and verification tiers must be read from the current ledger.",
+  "generators": [
+    "../main.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "typed_classes": {
+      "M": [
+        "L34",
+        "L16"
+      ],
+      "R": [
+        "L5",
+        "L118"
+      ],
+      "C": [
+        "L26/L27",
+        "L38/L62",
+        "L167",
+        "L175",
+        "L19"
+      ]
+    },
+    "minus_one_census": {
+      "N": 1000000,
+      "cycle_lengths": {
+        "1": 1,
+        "5": 3,
+        "17": 11
+      },
+      "tree_sizes": {
+        "1": 327679,
+        "5": 323351,
+        "17": 348970
+      }
+    },
+    "balanced_system_census": {
+      "systems": 416,
+      "balanced": 416
+    },
+    "degenerate_images": [
+      3,
+      1,
+      1,
+      3
+    ],
+    "degenerate_prefix_counts": {
+      "N": 200000,
+      "counts": {
+        "1": 100000,
+        "3": 100000,
+        "4": 100000
+      }
+    },
+    "finite_modulus_ghost_samples": [
+      {
+        "k": 2,
+        "modulus": 4,
+        "C1": 5,
+        "steps": 500,
+        "final_decimal_digits": 90
+      },
+      {
+        "k": 3,
+        "modulus": 8,
+        "C1": 9,
+        "steps": 500,
+        "final_decimal_digits": 90
+      },
+      {
+        "k": 4,
+        "modulus": 16,
+        "C1": 17,
+        "steps": 500,
+        "final_decimal_digits": 90
+      },
+      {
+        "k": 6,
+        "modulus": 64,
+        "C1": 65,
+        "steps": 500,
+        "final_decimal_digits": 91
+      }
+    ]
+  }
+}

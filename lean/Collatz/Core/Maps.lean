@@ -3,7 +3,7 @@ Collatz/Core/Maps.lean -- the three maps and their per-parity value
 lemmas.
 
 Core is the corpus's shared vocabulary (see Collatz/Core.lean for the
-freeze discipline). The map conventions are the campaign's binding
+freeze discipline). The map conventions are the corpus's binding
 dictionary (`wiki/anatomy.md` names the areas; every claim statement
 names its map):
 
@@ -11,7 +11,7 @@ names its map):
 * shortcut map T(n) = n/2 for even n, (3n+1)/2 for odd n  -- `collatzT`
 * Syracuse map (odd-to-odd) Syr(n) = (3n+1)/2^{v2(3n+1)}  -- `syracuse`
 
-The campaign's target theorem (the Collatz conjecture) quantifies over
+The target theorem (the Collatz conjecture) quantifies over
 the charter map: `Collatz.CollatzConjectureC` (Core/Orbits.lean).
 -/
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
@@ -21,7 +21,7 @@ namespace Collatz
 /-! ## The three maps -/
 
 /-- The **charter map** `C`: `C(n) = n/2` for even `n`, `3n+1` for odd
-`n`. The campaign's target theorem (the Collatz conjecture,
+`n`. The target theorem (the Collatz conjecture,
 `CollatzConjectureC`) quantifies over this map. Trivial positive cycle:
 `1 → 4 → 2 → 1` (length 3). -/
 def collatzC (n : ℕ) : ℕ :=

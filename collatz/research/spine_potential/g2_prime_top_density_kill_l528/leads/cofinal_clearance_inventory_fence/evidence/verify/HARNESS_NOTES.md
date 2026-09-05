@@ -1,0 +1,44 @@
+---
+name: research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/verify/HARNESS_NOTES
+title: Lot 3 independent leg
+desc: |
+  How to run the structurally disjoint verification leg
+  (verify_lot3.py) and what it does differently from the frozen
+  driver — exhaustive two-macro enumeration, global anchor ranking by
+  the positional score S = 3d - 2p, terminal-dominance certification
+  before any finite maximum, parameterized mutation witnesses, exact
+  linear minimization — plus the named red-capable inputs that
+  convict each mutation.
+tags: []
+sources: []
+created: 2026-07-30T13:34:09Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# Lot 3 independent leg
+
+Run from the repository root:
+
+```sh
+ulimit -t 600
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/verify/verify_lot3.py
+```
+
+This is an exact-integer, structurally disjoint reproduction.  The frozen
+driver grows a few long schedules forward and asks its own future-clearance
+routine for maxima.  This leg instead:
+
+- enumerates every two-macro parameter pair in bounded boxes;
+- ranks anchors globally by the positional score `S = 3d - 2p`;
+- certifies why a finite terminal selected anchor dominates every omitted
+  continuation before using any finite maximum;
+- proves the sparse/run/mass mutations by parameterized witnesses; and
+- chooses alternating slope witnesses by bounded *linear* minimization with
+  exact power comparisons, rather than the author's doubling search.
+
+Red-capable inputs are named in the printed output.  In particular,
+`P(K,G)=(1,2)` and `Z(K,G)=(1,2)` convict upward-rounding mutations, the
+first 20 blocks `K_n=n+1` convict a `1/10` selected-density floor,
+`P(K,G)=(64,1)` convicts a skipped-clearance cap of 100, and the constructed
+target sequence `+1,-2,+3,-4,...` convicts one-sided slope monotonicity.
+

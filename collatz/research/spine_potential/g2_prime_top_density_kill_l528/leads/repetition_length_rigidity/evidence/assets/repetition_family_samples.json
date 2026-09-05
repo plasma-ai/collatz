@@ -1,0 +1,206 @@
+{
+  "scope": "Finite rational-branch family samples, repetition scans and bounded search outcomes. Nonintegral mantissa samples are not honest integer orbits. Search failure and finite aperiodicity checks do not prove universal absence or aperiodicity.",
+  "generators": [
+    "../family_and_evasion.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "margin_log2_3_minus_one_bracket": [
+      "5849/10000",
+      "585/1000"
+    ],
+    "family_members": [
+      {
+        "name": "Bernoulli(1/4), own LCG",
+        "blocks": 2940,
+        "one_count": 722,
+        "density_denominator": 2940,
+        "density_rounded": "0.2456",
+        "NT_margin_lower_rounded": "76.9",
+        "lift_blocks": 400,
+        "nonintegral_mantissas": 400,
+        "completion_exponent": 266
+      },
+      {
+        "name": "Sturmian slope sqrt(5)-2",
+        "blocks": 2940,
+        "one_count": 694,
+        "density_denominator": 2940,
+        "density_rounded": "0.2361",
+        "NT_margin_lower_rounded": "93.3",
+        "lift_blocks": 400,
+        "nonintegral_mantissas": 400,
+        "completion_exponent": 266
+      },
+      {
+        "name": "morphic word (4^6 blocks)",
+        "blocks": 4036,
+        "one_count": 807,
+        "density_denominator": 4036,
+        "density_rounded": "0.2000",
+        "NT_margin_lower_rounded": "213.3",
+        "lift_blocks": 200,
+        "nonintegral_mantissas": 200,
+        "completion_exponent": 14
+      },
+      {
+        "name": "square-free-coded (Thue)",
+        "blocks": 3540,
+        "one_count": 884,
+        "density_denominator": 3540,
+        "density_rounded": "0.2497",
+        "NT_margin_lower_rounded": "84.0",
+        "lift_blocks": 200,
+        "nonintegral_mantissas": 200,
+        "completion_exponent": 266
+      }
+    ],
+    "repetition_scans": [
+      {
+        "name": "dossier enemy (powers-of-two schedule)",
+        "parity_length": 17987,
+        "occurrences": 12531,
+        "prefix_square_lengths": [
+          1
+        ],
+        "maximum_excess_bits_rounded": "3750.1",
+        "maximum_evade_ratio_rounded": "2.607"
+      },
+      {
+        "name": "naive morphic candidate 0->0100,1->0000 (dead control)",
+        "parity_length": 45875,
+        "occurrences": 36017,
+        "prefix_square_lengths": [
+          1
+        ],
+        "maximum_excess_bits_rounded": "17552.9",
+        "maximum_evade_ratio_rounded": "8.038"
+      },
+      {
+        "name": "square-free-coded, suffix-nested (dead control)",
+        "parity_length": 66003,
+        "occurrences": 52982,
+        "prefix_square_lengths": [
+          1,
+          3,
+          6
+        ],
+        "maximum_excess_bits_rounded": "2880.9",
+        "maximum_evade_ratio_rounded": "1.419"
+      }
+    ],
+    "largest_excess_occurrences": [
+      [
+        [
+          3750.105,
+          6133,
+          3,
+          2048,
+          6141
+        ],
+        [
+          3745.935,
+          6133,
+          6,
+          1024,
+          6138
+        ],
+        [
+          3737.595,
+          6133,
+          12,
+          512,
+          6132
+        ]
+      ],
+      [
+        [
+          17552.915,
+          3823,
+          2867,
+          8,
+          20069
+        ],
+        [
+          13607.76,
+          3823,
+          5734,
+          4,
+          17202
+        ],
+        [
+          5717.45,
+          3823,
+          11468,
+          2,
+          11468
+        ]
+      ],
+      [
+        [
+          2880.95,
+          11254,
+          11264,
+          2,
+          11264
+        ],
+        [
+          1442.23,
+          5622,
+          5632,
+          2,
+          5632
+        ],
+        [
+          722.87,
+          2806,
+          2816,
+          2,
+          2816
+        ]
+      ]
+    ],
+    "sturmian_prefix_squares": [
+      1,
+      3,
+      6,
+      47,
+      94,
+      843,
+      1686,
+      15127
+    ],
+    "sturmian_excess_samples": [
+      [
+        843,
+        "213.54"
+      ],
+      [
+        1686,
+        "427.08"
+      ],
+      [
+        15127,
+        "3831.82"
+      ]
+    ],
+    "NT_window_bounded_search": {
+      "density": [
+        "0.20",
+        "0.285"
+      ],
+      "blocks": 2200,
+      "P0": 12,
+      "exponent_cap": 5,
+      "dead_cap": 60000,
+      "witness_found": false
+    },
+    "open_density_search_blocks": 1200,
+    "locator_density_window": [
+      "0.30",
+      "0.45"
+    ],
+    "locator_blocks": 1200,
+    "interior_period_search_max_q": 2000
+  }
+}

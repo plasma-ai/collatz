@@ -1,6 +1,0 @@
-stamp=3.5
-RESULT PASS
-delta=1/2 start=15252 run=14 claimed_bound=12
-delta=1/4 start=12835 run=7 claimed_bound=6
-delta=1/10 start=12999 run=4 claimed_bound=3
-output=staircase_counterexamples.json (of record beside this log)

@@ -1,0 +1,34 @@
+---
+name: research/models_computation/trajectory_forcing_kill_l41
+desc: |
+  Approaches and exploratory material concerning L41:
+  trajectory forcing kill, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/models_computation/trajectory_forcing_kill_l41
+
+[[research/models_computation/_index|..]]
+
+[[research/models_computation/trajectory_forcing_kill_l41/doors/_index|doors/]]: Doors of L41: the single-rate reduction refuted by the reducible
+dim-3 witness and walled by Lemma N's per-residue normal form, and
+the open boundary of the five kills -- non-standard matrix shapes,
+non-rational well-founded targets, and non-per-step certificate
+methods.
+
+[[research/models_computation/trajectory_forcing_kill_l41/leads/_index|leads/]]: Leads of L41: the YAH encoding boundary -- the published
+Yolcu-Aaronson-Heule automated-termination program that
+SAT-searches interpretation classes among those the kill ladder
+empties, but over mixed binary-ternary string encodings the
+kills do not yet cover; either a kill-transport fence or a live
+certificate door and a new L42-style rig.
+
+***
+
+These approaches concern [[theory/models_computation/L41_trajectory_forcing_kill/_index|L41]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

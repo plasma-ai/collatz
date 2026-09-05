@@ -1,0 +1,45 @@
+{
+  "scope": "Exact finite bound certificates and two integer witness comparisons. The exact real-exponent crossover and the floored-exponent variant are distinct.",
+  "generators": [
+    "../resolve_independent.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "sharp_exponent": "138/139",
+    "geometric_bracket_r": "277/278",
+    "head_sum": "405/2",
+    "absolute_bound_beta_138_139": "685045781/2",
+    "absolute_bound_beta_199_200_rounded": "1.021440e9",
+    "fifth_moment_ratio_start_j": 2000,
+    "crossover": {
+      "exact_real_exponent": 5611,
+      "floored_exponent_variant": 5561
+    },
+    "integer_certificate_rows": [
+      {
+        "c": "221/220",
+        "J": 1000000,
+        "occupancy_bits": 995471,
+        "cap_bits": 995024,
+        "violation_bits": 447,
+        "exact_inequality": true
+      },
+      {
+        "c": "206/205",
+        "J": 10000000,
+        "occupancy_bits": 9951452,
+        "cap_bits": 9950028,
+        "violation_bits": 1424,
+        "exact_inequality": true
+      }
+    ],
+    "random_word_domain": {
+      "words": 200,
+      "blocks": 12
+    },
+    "master_identity_example": {
+      "seed": 27,
+      "blocks": 30
+    }
+  }
+}

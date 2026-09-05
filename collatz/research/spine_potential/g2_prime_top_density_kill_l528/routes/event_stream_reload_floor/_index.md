@@ -1,0 +1,76 @@
+---
+name: research/spine_potential/g2_prime_top_density_kill_l528/routes/event_stream_reload_floor
+desc: |
+  The RC-floor face of the event-stream law, the corrected
+  reload-frequency pose: DIV* plus finite support forces the
+  deposit stream's rigid digits to produce cofinal deep agreements
+  (L528TapeForm read as an event floor), in the event dictionary
+  shared with the cap face. The conductor-phase stream is not a
+  third frontend: reload phases pull back to congruences on the pin
+  DEFICIT, above the cylinder window. Any floor must respect the
+  run-cluster overlap and quotient-reset dichotomy.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T11:50:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/spine_potential/g2_prime_top_density_kill_l528/routes/event_stream_reload_floor
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|..]]
+
+***
+
+**Status: open route (tier 0 throughout, author-recorded). Owner: g2p —
+this is the corrected reload-frequency pose. The cap face of the same law
+files on L527's ladder
+([[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/_index|event_stream_cap]],
+which carries the shared event dictionary, its verification record, and the
+calibration gates); the value-chart address of both faces is link 5 of
+[[research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map/_index|residual_region_map]].**
+
+## The floor face (this route's statement)
+
+**(RC-floor)** DIV* plus finite support (`nu(w) in Z_{>=0}` — the realizer
+condition) forces the deposit stream's rigid digits to produce cofinal deep
+agreements — [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L528TapeForm]]
+read as an event floor
+([[theory/spine_potential/L688_tape_form_horn_partition/_index|L688]] the splitter;
+tiers read live at filing: both proved 0). The two horns' terminal gaps are
+restated in ONE currency — not shortened, unified: neither face consumes
+the other.
+
+## The correction this pose carries (why "reload frequency" was mis-priced)
+
+The g2p conductor-phase stream `−j·9^{−1}·3^{D} (mod 2^k)` is NOT a third
+frontend of one common stream with the pin ledger and the cylinder chart
+(the literal three-stream identification is falsified — machine-checked at
+every tested block boundary). It is reachable from the tape triple
+`(N, O_N, C_N)` only through a typed map (gap-one depth-{1,2} block ends;
+carry weld `2^{d_0}·Cm = C_N − 3^{O_N} + 2^N`; two lookahead letters), and
+under that map every reload phase pulls back to a mod-`2^k` congruence on
+the pin DEFICIT — digits of the supply integer strictly ABOVE the cylinder
+window, disjoint from the seed digits for `k <= N`. A reload-frequency
+floor priced on seed digits double-counts; priced on deficit digits it is
+the event floor above.
+
+## The obstruction any floor must respect (exact, structural; established
+on the cap face's record)
+
+Consecutive pd events on gap-one words overlap in `d_i − 1 → ∞` coordinates
+while the odd-step quotient dichotomy (`h_{N+1} − h_N` is `0` at even pin,
+`−2^N` at odd pin) either reuses the same supply coordinates or resets the
+old bottom one-bit with zero window transport. Deep-agreement occurrences
+therefore cannot be counted as disjoint charges on one fixed integer: the
+floor's counting must quotient run clusters or price transport through an
+inter-event charge law. This is the route's posed sub-problem, shared with
+the cap face and stated once there in full.
+
+## Lens accounting
+
+As on the cap face: the `+1` enters at the event coordinate (`x_N + 1`) and
+at deposit positivity (supply one-sidedness); the ghost has no event stream
+(integral affine equalities spent at every event); the twin degenerates at
+the realized `b = 1` ray. DIV* enters this face as hypothesis only — the
+floor face is the DIV*-side reading, per the horn partition's scoping.

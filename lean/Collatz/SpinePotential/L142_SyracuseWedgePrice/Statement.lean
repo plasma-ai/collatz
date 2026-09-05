@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L142_SyracuseWedgePrice/Statement.lean -- the
 statement of claim L142 (Syracuse wedge price + 5x+1 reversal).
 
-Wiki claim: math/spine_potential/L142_syracuse_wedge_price.
+Wiki claim: collatz/theory/spine_potential/L142_syracuse_wedge_price.
 Statement field, clauses (i)-(iv): with
 Syr(x) = (a x + b)/2^{v(x)} on odd x and Collatz (a, b) = (3, 1),
 a span is a window of p >= 1 consecutive Syracuse blocks of a

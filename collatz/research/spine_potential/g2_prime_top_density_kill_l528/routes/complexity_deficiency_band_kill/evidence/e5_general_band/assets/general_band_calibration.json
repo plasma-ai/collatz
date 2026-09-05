@@ -1,0 +1,174 @@
+{
+  "scope": "Three 20,000-block finite band constructions and one anti-greedy counterexample; decimal margins and final values are rounded displays.",
+  "generator": "../general_band_probe.py",
+  "data": {
+    "bands": [
+      {
+        "band": "polylog band, phi = 2*log2(j+2)^2",
+        "blocks": 20000,
+        "first_crossing_J": 1245,
+        "minimum_band_margin_rounded": "3.071e-5",
+        "ceiling_normal_form_indices": 18755,
+        "worst_bracket_margin_rounded": "5.250e-5",
+        "last_rho_rounded": "408.5868",
+        "last_phi_rounded": "408.2816",
+        "parity_length": 54888,
+        "word_lengths": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "word_complexities": [
+          9,
+          26,
+          50,
+          85
+        ],
+        "depth_lengths": [
+          10,
+          20,
+          40,
+          80,
+          160
+        ],
+        "depth_complexities": [
+          20,
+          90,
+          544,
+          2804,
+          8990
+        ],
+        "escape_comparisons": [
+          {
+            "N": 16,
+            "word_complexity": 26,
+            "escape_demand_lower_rounded": "7.10299"
+          },
+          {
+            "N": 24,
+            "word_complexity": 50,
+            "escape_demand_lower_rounded": "11.0357"
+          },
+          {
+            "N": 32,
+            "word_complexity": 85,
+            "escape_demand_lower_rounded": "16"
+          }
+        ]
+      },
+      {
+        "band": "power band, phi = 2*(j+2)^(1/4)",
+        "blocks": 20000,
+        "first_crossing_J": 28,
+        "minimum_band_margin_rounded": "7.482e-7",
+        "ceiling_normal_form_indices": 19972,
+        "worst_bracket_margin_rounded": "1.279e-6",
+        "last_rho_rounded": "24.2664",
+        "last_phi_rounded": "23.7844",
+        "parity_length": 54231,
+        "word_lengths": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "word_complexities": [
+          9,
+          26,
+          56,
+          91
+        ],
+        "depth_lengths": [
+          10,
+          20,
+          40,
+          80,
+          160
+        ],
+        "depth_complexities": [
+          21,
+          62,
+          221,
+          724,
+          2354
+        ],
+        "escape_comparisons": [
+          {
+            "N": 16,
+            "word_complexity": 26,
+            "escape_demand_lower_rounded": "4096"
+          },
+          {
+            "N": 24,
+            "word_complexity": 56,
+            "escape_demand_lower_rounded": "20736"
+          },
+          {
+            "N": 32,
+            "word_complexity": 91,
+            "escape_demand_lower_rounded": "65536"
+          }
+        ]
+      },
+      {
+        "band": "power band, phi = 2*(j+2)^(1/2)",
+        "blocks": 20000,
+        "first_crossing_J": 141,
+        "minimum_band_margin_rounded": "7.890e-6",
+        "ceiling_normal_form_indices": 19859,
+        "worst_bracket_margin_rounded": "1.349e-5",
+        "last_rho_rounded": "283.4048",
+        "last_phi_rounded": "282.8498",
+        "parity_length": 54674,
+        "word_lengths": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "word_complexities": [
+          9,
+          26,
+          63,
+          116
+        ],
+        "depth_lengths": [
+          10,
+          20,
+          40,
+          80,
+          160
+        ],
+        "depth_complexities": [
+          31,
+          144,
+          741,
+          2645,
+          8610
+        ],
+        "escape_comparisons": [
+          {
+            "N": 16,
+            "word_complexity": 26,
+            "escape_demand_lower_rounded": "64"
+          },
+          {
+            "N": 24,
+            "word_complexity": 63,
+            "escape_demand_lower_rounded": "144"
+          },
+          {
+            "N": 32,
+            "word_complexity": 116,
+            "escape_demand_lower_rounded": "256"
+          }
+        ]
+      }
+    ],
+    "anti_greedy_control": {
+      "theta": "1/4",
+      "first_failure_j": 28
+    }
+  }
+}

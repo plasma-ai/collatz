@@ -1,7 +1,7 @@
 /-
 Collatz/Wall/L175_WindowedFormatInfeasibility/Certificates.lean -- the
 W1/W3 certificate layer of claim L160 (claim card
-math/wall/format/L160_windowed_format_recomputation) consumed by
+collatz/theory/wall/format/L160_windowed_format_recomputation) consumed by
 claim L175: the integer certificate vectors, the kernel-checked W1 bracket
 (feasible at 100477/10^5, infeasible at every q >= 100488/10^5), the
 W3 feasibility pin at 50331/50000 = 100662/10^5, and the feasible-set

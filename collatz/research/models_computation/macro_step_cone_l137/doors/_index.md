@@ -1,0 +1,50 @@
+---
+name: research/models_computation/macro_step_cone_l137/doors
+desc: |
+  Doors of L137: the walled grid-count honesty incident (a 32-of-32
+  claim once outran the true 30 on-disk certificates; the inventory
+  check now enforces the count), the open want of direct LP duals
+  for the j%16 pair (decided by theorem, not LP), and the standing
+  attack brief against the cone (tables, sub-cone split, duals,
+  re-decision, normalization prose).
+tags: []
+sources: []
+created: 2026-07-23T18:01:26Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/models_computation/macro_step_cone_l137/doors
+
+[[research/models_computation/macro_step_cone_l137/_index|..]]
+
+[[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty/]]: Walled process door: the claim's history contains a
+grid-completeness incident — a 32-of-32 certificate count was
+once asserted while the true on-disk state was 30 certificates
+(one heavy mode pair decided but untracked, one pair not yet
+run). The wall is procedural: the standing count is enforced by
+the evidence's inventory check, which recounts the committed
+certificates against the LP-decided cell set on every run.
+
+[[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals/]]: Door, mostly closed: verifying Farkas duals for both j%16 grid
+cells live in this tree — a fresh-context verifier's independent
+encoder and exact simplex, committed verbatim under
+evidence/verify/ as a frozen verify leg, re-run at the ceremonies
+that touch this claim.
+The pair's decision of record stays by-theorem. Remaining delta:
+the statement-level recount of the grid as 32 certificate-backed
+cells, which amends the verified statement and so waits on a
+fresh verdict.
+
+[[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone/]]: Walled attack brief against L137: table re-derivation, sub-cone
+split probe, independent dual verification, independent
+re-decision, and normalization presses. The program was run by
+the independent fresh-context campaign with zero breaches; its
+encoder/simplex and j%16 duals are preserved verbatim under
+evidence/verify/ as the frozen verify leg, re-run at the
+ceremonies that touch this claim. The wall reopens on a failing
+dual, a SAT cell, or a demonstrated missing D-side table row.
+
+***
+
+One approach per door; anything a door produces of
+independent value graduates to its own claim and is linked.

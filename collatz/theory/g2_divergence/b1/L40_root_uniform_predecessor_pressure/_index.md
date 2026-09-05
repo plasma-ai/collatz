@@ -1,0 +1,202 @@
+---
+name: theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure
+desc: |
+  L40 (root-uniform predecessor pressure): on the charter map C,
+  every root m not divisible by 3 has P_m(x) >= (1/4)(x/m)^(9/40)
+  for all real x >= m -- absolute constants, no exceptional roots,
+  no convergence input. Mod-9 fertility window + embedded binary
+  subtree; the whole proof reduces to 2^14 <= 3^9 and
+  22^9 <= 2^80. Sterile roots (3 | m) genuinely fail (logarithmic
+  count). Base rung of the predecessor-floor ladder. Proved;
+  map: C.
+tags: []
+sources: []
+id: L40
+statement: |
+  Charter map C on the positive integers: C(n) = n/2 for even n,
+  C(n) = 3n + 1 for odd n. For m in Z+ let
+  Pred(m) = {n in Z+ : C^k(n) = m for some k >= 0} and
+  P_m(x) = #(Pred(m) cap [1, x]). Then for EVERY m in Z+ with 3 not
+  dividing m and every real x >= m:
+  P_m(x) >= (1/4) (x/m)^(9/40). In normal form: theta = 9/40 =
+  0.225, c = 1/4, K = 1 (threshold x >= m, linear), all constants
+  absolute (independent of m). No exceptional roots, no averaging,
+  no convergence input. [map: C]
+status: proved
+tier: 1
+depends_on: []
+created: 2026-07-23T20:05:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure
+
+[[theory/g2_divergence/b1/_index|..]]
+
+[[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_proof|_proof]]: Proof of L40 (root-uniform predecessor pressure): inverse-step
+algebra, ray/branch-node structure, odd-parent uniqueness, the
+mod-9 fertility window, and an embedded binary subtree with
+fixed-depth injectivity; the theorem follows in three steps from
+the two integer certificates 2^14 <= 3^9 and 22^9 <= 2^80.
+
+[[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/evidence/_index|evidence/]]: Machine evidence for L40: the two integer certificates and the
+29/128 certificate-frontier failure, exhaustive inverse-step /
+ray / mod-9 window lemma checks with the 3n-1 mirror control,
+the embedded binary subtree to depth 12, the end-to-end floor at
+real-x resolution on odd/even/trivial-cycle fertile roots, and
+the sterile-root failure control. Exact integers only.
+
+***
+
+**Significance.** The base rung of the C-native predecessor-pressure
+ladder: a counting floor on the backward tree of the charter map,
+uniform in the root. Every root m with 3 nmid m -- odd or even, cycle
+member or not -- sees at least (1/4)(x/m)^(9/40) predecessors up to x,
+for every real x from m on. The two features that make the claim
+infrastructure rather than curiosity are UNIFORMITY (one exponent, one
+constant, threshold linear in m -- no exceptional roots, no
+"sufficiently large x") and MAP NATIVENESS (proved directly on C, with
+no bridge from the shortcut map T and no convergence assumption
+anywhere). The sharpened rungs of the ladder -- theta = 27/64
+([[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]]),
+149/256 ([[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]]),
+41/64 ([[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]]) --
+replace this page's worst-case window
+accounting with class-tracked systems and exact-rational Perron
+certificates, but they stand on the same elementary substrate proved
+here: the inverse-step algebra, the ray/branch-node structure, the
+odd-parent uniqueness, and the mod-9 fertility window (Lemmas A-D of
+[_proof.md](_proof.md)).
+
+**The dichotomy is exact.** The hypothesis 3 nmid m is not a
+convenience: for sterile roots (3 | m) the conclusion genuinely fails.
+The backward tree of such a root is a single ray {2^k m}, so
+P_m(x) = floor(log2(x/m)) + 1 exactly -- logarithmic, not a power
+(Lemma B(ii) of [_proof.md](_proof.md)). Divisibility by 3 of the root is
+precisely the branching dichotomy of the backward tree.
+
+**Honesty: what is NOT claimed.** theta = 9/40 is far below the truth:
+empirically the density P_m(x)/x converges to positive root-dependent
+constants for small fertile roots (e.g. about 93.8 percent of all
+n <= 2^30 pass through 5), so the honest expectation for each fixed
+root is positive density, exponent 1. Nor is exponent-uniformity in
+the root novel: Krasikov-Lagarias 2003 (Bounds for the 3x+1 problem
+using difference inequalities, Acta Arith. 109; arXiv collatz/0205002;
+[[library/collatz_analytic|the analytic shelf's held
+Krasikov-Lagarias 2003 card grounds this comparison-and-transfer
+citation -- not a proof dependency, the proof here is self-contained]])
+prove, for the shortcut map T(n) = n/2 (n even), (3n+1)/2 (n odd) and
+EVERY target a with a nmid 0 mod 3, that
+pi_a(x) = #{n <= x : T^j(n) = a, some j} satisfies pi_a(x) >= x^0.84
+for all sufficiently large x >= x_0(a) (their Theorem 6.1; the
+threshold is unspecified in a, hence ineffective as stated, and the
+k = 11 feasible point behind it was computed numerically). Since
+T-orbit values are a subsequence of C-orbit values,
+Pred_T(m) subset Pred_C(m) and their bound transfers to this page's
+P_m in the >= direction. What L40 adds is the fully explicit form:
+c = 1/4 and K = 1 hand-checkable, all real x >= m, charter-map native,
+no cycle exclusion anywhere (the internal Theorem 2.2 machinery of
+Krasikov-Lagarias excludes targets lying in T-cycles; a corpus that
+must not assume "no nontrivial cycles" cares), and an elementary proof
+with no computer-aided step -- the only load-bearing arithmetic is
+2^14 <= 3^9 and 22^9 <= 2^80.
+
+**No root-specific anchoring, and no obstruction.** The proof consumes
+no root-specific input: no anchoring at small explicit predecessors,
+no residue seeding mod 3^k. The mod-9 window regenerates at every
+fertile node of every backward tree -- that self-similarity is what
+makes the theorem root-uniform. The same is true of the 0.84-strength
+literature machinery: the Krasikov-Lagarias functions phi_k^m(y) are
+defined as infima over ALL targets a == m (mod 3^k) not in a T-cycle,
+so root-uniformity is built into the construction, and their Theorem
+2.2 bound holds scale-free for all y >= 0. There is no obstruction at
+the difference-inequality level to root-uniform floors; the open
+direction is only the SIZE of theta.
+
+**Cousin scope.** The argument uses only the backward-tree algebra of
+C and assumes nothing about forward convergence. Its analogues for
+3n - 1 (branch nodes z == 2 mod 6) and 5n + 1 (branch nodes
+z == 6 mod 10, mod-25 windows) are equally provable and equally true.
+No contradiction: predecessor pressure is not a convergence statement
+-- a map with divergent orbits still has large backward trees. The
+uniformity barrier for convergence proofs does not bite here; L40 is
+infrastructure about tree geometry, usable inside convergence
+arguments but not itself one. The evidence keeps the 3n - 1 mirror of
+the window algebra green as a control.
+
+**How to verify.** [_proof.md](_proof.md) is the complete self-contained
+argument -- five elementary lemmas and a three-step theorem, every
+congruence a one-line check, the two certificates pure integer
+comparisons. `evidence/main.py` re-verifies the certificates, the
+frontier at which the certificate route caps out (an exponent just
+above 9/40 must and does fail the tree-rate certificate), the
+inverse-step algebra and window lemmas exhaustively in ranges, the
+embedded binary subtree structure, the end-to-end floor at real-x
+resolution on a battery of fertile roots (including even roots and
+trivial-cycle members), the sterile-root failure, and the 3n - 1
+mirror of the window algebra.
+
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
+L40 as the base rung of its predecessor-pressure ladder -- the
+root-uniform backward-tree floor the sharpened rungs and the bad-set
+size floors stand on]].
+
+**Standing.** Proved by the self-contained argument in
+[_proof.md](_proof.md); machine evidence green in quick and full modes.
+Holding at tier 1: an
+independent fresh-context refutation campaign -- the filed statement
+matched to the registry row exactly (theta = 9/40, c = 1/4, K = 1
+absolute, no exceptional roots), Lemmas A-E and the 3-step theorem
+re-derived by hand (the inverse-step mod-6 classification, the k0
+table, the mod-9 window 3-cycle {1, 4, 7} under x4, odd-parent
+uniqueness via v_2, fixed-depth injectivity forced by
+(parent, exponent) uniqueness, and the certificates 2^14 <= 3^9 and
+22^9 <= 2^80), the empty depends_on confirmed honest, both evidence
+modes green with the arrival-point integer reduction checked correct
+for the real-x quantifier and the three negative controls confirmed
+real (the 29/128 frontier must-fail, the sterile-root analytic
+violation, the 3n - 1 mirror), teeth confirmed by mutation (c = 1
+goes red on root 7), and four original attacks (adversarial
+worst-exponent-chain roots m = 7, 13, 19, 25 with min real-x margin
+~3.76 against the analytic floor ~3.43; fresh-region sweeps at roots
+never probed to 2^24; Lemma E injectivity stress to depth 14, beyond
+the harness's 12; an independent frontier sweep q <= 200 confirming
+the best certifiable exponent 12/53 sits under the cap, so 9/40 is
+engineered honestly against the certificate) -- failed to refute the
+claim. No precision findings. The refinement program that this page's slack
+inventory calls for -- class-tracked states, min-over-lifts,
+exact-rational Perron certificates -- is exactly the ladder whose
+first rung is
+[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]] (the
+27/64 lift, consuming this page's Lemmas A, B, D as substrate), with
+L148 and L149 above it in this area.
+
+## Roadmap
+
+The delivered floor, its tier-1 scrutiny, and the ladder graduation
+(L52, L148, L149) are folded into the standing prose. Two dormant
+doors remain:
+
+- [ ]
+  [[research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors/count_more_of_the_tree/_index|count_more_of_the_tree]]
+  dormant: uncounted ray mass, even nodes, and union-over-levels slack remain
+  unexploited.
+- [ ]
+  [[research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors/literature_transfer/_index|literature_transfer]]
+  dormant: the Krasikov-Lagarias 0.84 transfer stands available for any consumer
+  needing only an ineffective high-exponent floor.
+
+**Next:**
+
+1. Fold ray mass into the growth states (a genuinely two-dimensional
+   odd-depth/ray-height count) -- the one direction in
+   count_more_of_the_tree that could move theta itself.
+2. Bank the cheap multiplicative-constant gains at fixed theta
+   (sterile rays, even nodes, union over levels).
+3. Open literature_transfer only when a consumer can afford an
+   ineffective threshold and a T-cycle target exclusion.
+
+## Research
+
+Approaches and exploratory work concerning L40 are collected in
+[[research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/_index|its research collection]].

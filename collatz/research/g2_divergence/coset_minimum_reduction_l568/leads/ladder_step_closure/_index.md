@@ -1,0 +1,367 @@
+---
+name: research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure
+desc: |
+  Open lead: the exact conductor step identity explains the ladder's
+  recurrences as step data. The fan closed form determines the
+  transported twist from the determinant mode alone (no discrete
+  log); signed closure (q <= 2) is refuted at seven deep conductors,
+  and (BETA-CL) shows <2,3>-level closure is automatic, so the beta
+  index absorbs the failure. Closed-form sign/beta/phase transport
+  at every rung. Tier-0 lead material.
+tags: []
+sources: []
+status: open
+created: 2026-07-26T07:37:13Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure
+
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/_index|..]]
+
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/_index|evidence/]]: Aggregate exact entry point for the ladder_step_closure sharpening: 19 core
+checks plus the full PRUNE census, seven phase/order certificates, and the
+702-cell transport-shift corroboration, with every evidence file run and
+exit-gated by main.py.
+
+***
+
+**Status: open.** Author-recorded, exact at all
+eight consecutive certified rung pairs: with
+(a, c) = (A_k - A_{k-1}, K_k - K_{k-1}) and e' := 2^a - 3^c, the
+signed errors satisfy **e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'**, with
+gcd(D_k, D_{k-1}) = 1, gcd(D_k, 6) = 1, gcd(e', D_{k-1}) = 1
+throughout. The e' sequence along the ladder is +1, -1, -139, +13,
+-7153, -7153, -7153, e_6: the skip step uses the omitted
+semiconvergent's error (-139 = e(11,7)); three consecutive steps share
+e' = -7153 -- so any minima recurrence with those constants (the
+observed 13-recurrence) is STEP DATA, not law -- and the step changes
+to (a, c) = (65,41) exactly at rung (149,94), the first structural
+break, precisely where the source program records the observed
+recurrence and collapse lemma dying.
+
+**Verification status (candidate; frozen pin `d6730a83`, verifier report
+commit `ef68d776`).** The fresh-context pass returned **refuted-as-stated**.
+The step identity, fan closed form, PROJ, seven deep quotient witnesses,
+explicit signed-closure failure, BETA-CL, transport laws, exact periods, and
+phase representatives all survived attack. The frozen page's claims that
+`main.py` covered all C1 witnesses and that either frozen script checked
+phase-order minimality fell. The present page assigns each finite statement to
+the script that actually checks it, and `phase_orders.py` supplies the missing
+complete certificates. This is author repair and asserts no verification tier.
+
+**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
+report commit `2d729e2a`).** The independent fresh-context pass returned
+**refutation-failed** for the whole filed package: conductor step
+identity/gcd riders, fan closed form, PROJ and signed-closure criterion;
+seven C1 conductors, the explicit C2 turn and C3 at its stated grade;
+BETA-CL and all-rung sign/beta/phase transport; seven phase/order
+certificates, the bounded PRUNE census, and premised stride collapse. This
+records one independent adversarial cycle. The lead remains tier 0; no
+promotion is asserted here.
+
+**Second-cycle verification status (candidate; frozen pin `481aa091`, merged
+report adopted at `evidence/verify/report.md`).** Two
+surfaces are distinguished. The frozen all-parts package was
+**refuted-as-stated** because the external transport theorem was counted as an
+internal component, the stated 10-turn/6-straight run had only a 3+3 carrier,
+and the PRUNE generator accepted deletion of its deep rows. The conductor/fan/
+PROJ/C1/C2/BETA/phase/stride mathematical core at that same pin was
+**refutation-failed** under a structurally disjoint cyclic-coordinate pass. The
+present scope and evidence changes are author repairs; later bytes inherit
+neither verdict and no promotion is asserted.
+
+**Dependency fence.** L261 and L146 supply coordinate vocabulary only;
+L337, L545, L568, L600, and L601 are theorem homes, target settings, or named
+conditions only, never premises of this lead. The exact conductor, fan,
+projection, beta, shift, and stride formulas are re-derived here, and no L580
+statement is consumed. In particular, nothing here consumes L601's statement or
+its upstream fidelity record.
+
+**Package boundary.** The strengthened beta-general transport theorem belongs
+to the sibling
+[[research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/_index|transport_window_induction]]
+route. That external tier-0 route is context for the finite transport-formula
+cross-check in `main.py`: it informs, never supports, and its theorem is neither
+a component nor a premise of the STEPCL package. This package consists only of
+the conductor identity and gcd riders, fan/PROJ/C1/C2/C3 statements, BETA-CL,
+the closed-form shift, PRUNE census, phase certificates, and premised stride
+collapse stated on this page.
+
+**In-tree law.** The identity is an instance of the word-general
+bilinear concatenation law
+[[theory/g0_cycles/L337_necklace_gcd_package/_index|L337 (N1) proves for
+all words -- D(uv) = 3^{|v|} D(u) + 2^{E_u} D(v), which with u the
+step word (E_u = a, |u| = c) and v the rung word reads
+e_k = 2^a e_{k-1} + 3^{K_{k-1}} e' exactly]] -- quantified over all
+words, so it covers every step change, the (149,94) structural break
+included, at L337's recorded standing (proof in-tree, author's tier
+0, adversarial pass owed). The gcd riders have their general law in
+the same package: N5 opens with consecutive-determinant coprimality
+on the convergent ladder, and N6 bounds cross-level prime sharing by
+gcd(D_i, D_j) | gcd(2^d - 1, 3^d - 1) at the slope determinant d.
+
+**Closure check (executed).** The earlier exact certificate is
+preserved: at modulus 1738366812781, the transported twist lies in <2>.
+The two remaining computable steps distinguish the strict and signed criteria.
+For H = <2> in (Z/D)^* and x = e' e_(k-2)^(-1) mod D_(k-1), preserving each
+sign coset requires x in H, whereas preserving the unordered two-sign family
+requires x in H union (-H).
+
+At the (84,53) step, D_(k-1) = 420491770248316829 =
+19*29*17021*44835377399 and x = 374237426643346734.  Strict closure fails:
+modulo P = 44835377399, ord_P(2) = 22417688699 and x^ord_P(2) = -1.  Signed
+closure holds, with -x = 2^1926357457633994 mod D_(k-1).  Thus this failure is
+a sign swap, not a new coset index.  At (149,94), x = 1, so strict closure
+holds.  No computed step forces an e'-index beyond the two signs.
+
+**The 3-index condition.** If I = phi(D)/ord_D(2) and q is the order of 3H in
+(Z/D)^*/H, then q divides I and also q divides K because 2^A = 3^K mod D.
+Hence q divides gcd(K,I), so gcd(K,I)=1 forces 3 in H.  The antecedent fires at
+(84,53), where I=32.  It fails at (149,94), where I=1920 and gcd(94,I)=2;
+there q=2 exactly.  Indeed 343 divides D, ord_343(2)=147, and
+3^147=-1 mod 343, proving 3 not in H, while 9 is a checked power of 2 modulo
+D.  The previous prose that every computed 3-index collapses to an anchor
+translation is therefore false at (149,94) and is replaced by this
+conductor-by-conductor statement.
+
+**The fan closed form (rung: candidate proof).** The formerly open piece —
+a general proof that the transported twist lies in +/-H at every deeper
+step — is settled by determinant mode, with no discrete log, and the answer
+is that signed closure is NOT general: it holds exactly when the
+turn-quotient condition below does. For w = (a,c) write E(w) = 2^a - 3^c.
+Let v = (A,K), r = (R,S), u = (a,c) have positive coordinates with
+|det(v,r)| = |det(v,u)| = 1, D = |E(v)| > 1, gcd(E(r),D) = 1; put
+x = E(u) E(r)^{-1} mod D and H = <2>.
+
+- **Straight** (det(v,u) = det(v,r), so u = r + n v): x ≡ 2^{nA} (mod D).
+  In particular x in H automatically.
+- **Turn** (det(v,u) = -det(v,r), so u + r = n v): x ≡ -2^a 3^{-S} (mod D),
+  hence x H = -3^{-S} H.
+- **Criterion.** At a turn, x in H ∪ (-H) iff 3^S H in {H, -H}. With
+  q = ord(3H) in (Z/D)^*/H: closure holds iff q = 1, or q = 2 and the
+  nontrivial class 3H equals -H. q > 2 is an exact obstruction.
+
+Proof: unimodularity makes v primitive, so a parallel integral vector is an
+integer multiple of v; then 3^K ≡ 2^A (mod D) gives E(u) ≡ 2^{nA} E(r)
+(straight) and 3^S E(u) ≡ -2^a E(r) (turn). For the case split:
+|det(v,r)| = 1 gives gcd(S,K) = 1, and q | K (from 3^K in H) gives
+gcd(q,S) = 1, so 3^S H has order q; when q = 2, K is even so S is odd and
+3^S H = 3H. Every element of {H, -H} has order <= 2, so q > 2 fails.
+The divisibility clause q | gcd(K,I) is exactly the 3-index condition
+already recorded above, cited, not new; what is new is the determinant-mode
+closed form, which replaces the earlier speculative target (quadratic
+characters of the previous conductor's primes) with an explicit criterion.
+In-corpus consequence: at the three turns of the recorded spine the index
+arithmetic settles closure with no discrete log — (K,I) = (5,1), (29,48),
+(41,112), each with gcd(K,I) = 1, so q = 1.
+
+**The mode word is the continued fraction of `log_2 3` (rung: proved; the
+run-length reading of a Stern-Brocot path is classical).** Run the
+Stern-Brocot bracket for `log_2 3` in `(A,K)` coordinates: start `lo = (1,1)`,
+`hi = (2,1)`; at each step form the mediant `r = lo + hi` and replace `lo` by
+`r` when `2^{r_0} < 3^{r_1}` (direction `L`), else replace `hi` (direction
+`R`). Write `d_i` for step `i`'s direction and `u_{i+1} = r_{i+1} - r_i`.
+Then: **(i)** `det(lo,hi) = +/-1` is preserved by mediant replacement, and
+both `r_{i-1}` and `u_{i+1}` are bracket endpoints at step `i` (by (ii)), so
+`|det(r_i, r_{i-1})| = |det(r_i, u_{i+1})| = 1` automatically — the fan
+step's unimodularity hypothesis never needs checking along the path;
+**(ii)** the increment is the endpoint that survived: `u_{i+1} = hi_i` if
+`d_i = L`, `u_{i+1} = lo_i` if `d_i = R`; **(iii)** the mode is the direction
+comparison: TURN iff `d_{i-1} = d_i`, STRAIGHT iff `d_{i-1} != d_i`. *Proof
+of (iii).* Exactly one bracket endpoint at step `i` is `r_{i-1}` (if
+`d_{i-1} = L` then `lo_i = r_{i-1}` and `hi_i = hi_{i-1}`, so
+`r_i = r_{i-1} + hi_{i-1}`; the `R` case is symmetric). Four cases via (ii):
+at `d_{i-1} = L, d_i = L`, `u_{i+1} = hi_i = hi_{i-1}`, so
+`det(r_i, r_{i-1}) = det(hi_{i-1}, r_{i-1})` while
+`det(r_i, u_{i+1}) = det(r_{i-1}, hi_{i-1})` — opposite signs, a turn;
+`d_{i-1} = R, d_i = R` is the mirror image, a turn; in the two mixed cases
+`u_{i+1} = r_{i-1}`, so the two determinants are literally equal — a
+straight. ∎ Hence the mode word is the adjacent-equality indicator of the
+direction word, and the direction word of a Stern-Brocot path is the
+continued fraction in unary (classical): a partial quotient `a` contributes
+`a-1` turns closed by one straight. So the ladder's turn/straight word is the
+continued fraction of `log_2 3` read as run lengths, and the mode at any
+depth is read off the partial quotients with no search and no census: the
+recorded spine's eligible counts — 10 turns / 6 straights at depth 19, 21 / 6
+at depth 30 (both carried by the evidence legs below) — follow from the large
+early partial quotients of `log_2 3` (its continued fraction is classically
+tabulated; the early quotient 23 is why turns dominate the deep ladder). This
+settles the mode half of the (C3) reconstruction below: "the second turn past
+`(149,94)`" is canonically defined. It settles nothing about which turns fail
+signed closure — that depends on the divisor quotients `q_m`, not the mode
+word.
+
+**The projection lemma (PROJ) (rung: candidate proof; standard group
+theory, no novelty claimed).** For gcd(D,6) = 1 and any divisor m | D with
+m > 1, gcd(m,6) = 1: **q_m | q_D.** Proof: reduction gives a surjection
+(Z/D)^* onto (Z/m)^* carrying H_D onto H_m, hence a surjection of quotients
+sending 3H_D to 3H_m; order divides under a homomorphism. Hence a single
+small divisor with q_m > 2 proves q_D > 2 — no factorization of D
+required. This gets past the factoring wall this ladder's index
+computations keep hitting, one-directionally: it refutes closure and cannot
+certify it. (If the local orders ord_{p^a}(2) are pairwise coprime the
+kernel is trivial and q_D = lcm_p q_{p^a} exactly.) Naming fence: the label
+(LOC) is already taken on
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count]]
+for the localization congruence; the two compose — (LOC) says which (A,K) a
+fixed small prime divides, (PROJ) says what such a divisor then proves
+about q_D.
+
+**The turn-quotient condition is FALSE (proved, finite exact checks).**
+(C1) q_D > 2 at these S-unit conductors D = |2^A - 3^K| on the Stern-Brocot
+path to log_2 3, each certified by small divisors alone via (PROJ):
+(317,200) (310 bits: 2593 gives q = 8, 6791 gives q = 5, so 40 | q_D);
+(3647,2301) (601: q = 3); (6809,4296) (961: q = 6); (13133,8286)
+(8719: q = 6); (22619,14271) (43 and 5953: q = 3); (25781,16266)
+(5167: q = 6); (125743,79335) (125,725 bits, factorization out of the
+question: 42937 gives q = 3). (C2) At r = (233,147), v = (317,200),
+u = (84,53) — a genuine unimodular fan turn (|det| = 1 both, opposite
+signs, u + r = v, gcd(E(r),D) = 1) — the twist x satisfies
+x mod 2593 = 886, and neither 886 nor -886 lies in <2>_{2593} (a group of
+order 81, enumerated exhaustively); since reduction maps <2>_D into
+<2>_{2593}, x is outside +/-<2>_D. Signed-class closure fails at this turn;
+independently confirmed at 6791, and consistent with the criterion via
+q_{2593} = 8 > 2. (C3, weaker — computational evidence + inference:
+reconstructing the spine as the Stern-Brocot path minus (11,7) reproduces
+all 9 recorded rungs and all 7 recorded fan modes; under that
+reconstruction the failing turn is the second turn past (149,94) and the
+first that fails, with five further failing spine turns. The corpus
+records no continuation past (149,94); the continuation's mode word,
+however, is canonical rather than fitted — the continued fraction of
+log_2 3 read as run lengths, per the mode-word paragraph above — so "the
+second turn past (149,94)" is well defined, while which turns fail stays
+computational evidence from the divisor quotients q_m; C1 and C2 do not
+depend on it.)
+
+**(BETA-CL): beta-level closure is automatic (rung: candidate proof).**
+Under the same hypotheses, x in +/-<2,3> at EVERY unimodular fan step:
+straight gives x = 2^{nA}, a turn gives x = -2^a 3^{-S}, and both are +/- a
+product of powers of 2 and 3. Since g D_pp = -sigma eps eta 3^{beta-K_p}
+x^{-1}, membership of the transported base in +/-3^{beta'} D_pp^{-1} <2>
+for some beta' is equivalent to x in +/-<2,3> — hence automatic. Verified
+on 1998 generic fan cells (1168 straight, 830 turns) and on the spine. So
+the q <= 2 condition was the <2>-level question, while the transport
+route's hover family is <2,3>-level: the failure C1/C2 exhibit is absorbed
+by the beta index the route already carries — do NOT read the refutation
+as "the route must carry a new class index of order 40"; that reading was
+tested and is false (all 1296 transported bases at the failing turn stay
+inside the predecessor's signed family). The closure obligation dissolves:
+false at the <2> level, unnecessary at the <2,3> level. The surviving
+obstruction is the window restriction 3^{beta'} 2^{r+T} < D_p on the
+index — DL-POSITION on
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count]],
+nothing else; its Fourier fence rides with it (character-sum
+equidistribution of the dlogs is priced closed at L545(c)/L568).
+
+**Closed-form transport shift (rung: proved; the finite runs corroborate).**
+Keep the notation of the fan closed form above, with `v = (A,K)` the predecessor
+rung, `r = (R,S)` its predecessor, `u = (a,c)` the increment, `D = |E(v)| > 1`,
+`D_r = |E(r)| > 1`, `x = E(u) E(r)^{-1} mod D`, under
+`|det(v,r)| = |det(v,u)| = 1`, `gcd(E(r),D) = 1` and `gcd(E(u),D) = 1`; write
+`eps = sgn E(v+u)`, `eta = sgn E(r)`. For every `sigma in {-1,+1}` and every
+`beta in Z` the transported base `g = -sigma*eps*3^{beta-K} E(u)^{-1} (mod D)`
+satisfies
+
+    TURN     : sigma' = +sigma*eps*eta,  beta' = beta + S,  phase = -(A_p + a)
+    STRAIGHT : sigma' = -sigma*eps*eta,  beta' = beta,      phase = -(1+n)*A_p
+
+(the leading minus in g = -sigma eps 3^{beta-K_p} (e')^{-1} cancels against
+the minus in x^{-1} = -2^{-a} 3^S at a turn and survives on a straight
+step — hence the opposite orientation signs). *Proof.* `|det(v,r)| = 1` forces
+`gcd(A,K) = 1`, so the turn relation `A(S+c) = K(R+a)` gives `R+a = nA`,
+`S+c = nK` and the straight relation gives `a-R = nA`, `c-S = nK` — one integer
+multiplier, forced. `D | 2^A - 3^K` gives `2^{jA} = 3^{jK} (mod D)` for all
+`j in Z` (2 and 3 are invertible: `D` is odd and prime to 3). Since
+`E(r) = eta D_r`, the recorded relation
+`g = -sigma eps eta 3^{beta-K} x^{-1} D_r^{-1}` holds by definition of `x`;
+substituting the fan closed form (`x = 2^{nA}` straight, `x = -2^a 3^{-S}` turn)
+and folding `3^{-K} = 2^{-A}` yields exactly the two displayed rows. (The two
+closed-form congruences are themselves immediate from the same two steps: a
+straight has `u = r + n v`, so `E(u) = 2^{R+nA} - 3^{S+nK} ≡ 2^{nA} E(r)
+(mod D)`; a turn has `u = n v - r`, so `E(u) = 2^{nA-R} - 3^{nK-S} ≡
+-2^{a} 3^{-S} E(r) (mod D)` — whence `x = 2^{nA}` and `x = -2^{a} 3^{-S}`,
+with no input beyond unimodularity and the conductor congruence.) Both are
+identities in `beta` and linear in `sigma`, so they hold at every eligible fan
+step, at every depth, for every integer `beta`. ∎ Nothing here is finite, so no
+carrier scope can under-cover it; the runnable legs corroborate.
+Verified exactly on 10 turns and 6 straight steps of
+the continued spine by the executable carrier at `sigma in {-1,+1}` and
+`beta in {0,1,2}` (96 exact cells), deepest modulus 3637 bits;
+`transport_shift.py` extends the corroboration to the generated spine at depth
+30 (27 eligible steps, `beta in [-6,6]` — 702 exact cells, deepest predecessor
+modulus 15230 bits) with three hypothesis controls that each turn the leg red.
+This
+removes the discrete logs from the transport machinery: the earlier
+certificates (2^26849092839 mod 1738366812781; the recorded
+2^1926357457633994 above) were needed because the 3-part was dissolved into
+the phase; in closed form it rides beta instead, so sign/beta/phase
+transport is available at every rung, arbitrarily deep, with no discrete
+log and no factorization. Corollary: the orientation after a run of steps
+is the recorded eps/eta product times the parity of the number of straight
+steps — a parity count, the shape an attachment argument can consume.
+
+**Route price after this pass** (for the transport route this lead
+serves): (1) generic-offset phase repulsion — the whole remaining load,
+= DL-POSITION, already filed and Fourier-fenced; (2) turn-quotient
+q <= 2 — dissolved, false (C1/C2) and unnecessary (BETA-CL); (3)
+beta-index transport — discharged in closed form above; (4) orientation
+attachment — owed, reduced to a parity count plus one anchor-side bit
+(L568's BOTH SIGNS clause); (5) consumer-window weld — untouched, same
+species as DL-ANCHOR. Implication direction, stated per the reformulation
+law: weaker-but-informative relative to L568's missing generic-offset
+lower bound — exact transport, exact sieve, exact kills; no coset-minimum
+lower bound is proved or implied.
+
+Checks, with scopes separated:
+
+- `evidence/main.py` is the deterministic, stdlib-only aggregate entry point:
+  19 named core checks cover the fan closed form on the recorded spine, the
+  bounded (PROJ) divisor sweep, the explicit C2 turn at 2593 and 6791, bounded
+  BETA-CL corroboration, the 10-turn/6-straight closed-form shift at
+  `sigma in {-1,+1}`, `beta in {0,1,2}` (96 exact cells), and the
+  (PRUNE) incidence spot checks; it then runs and exit-gates
+  `phase_orders.py`, `prune_census.py`, and `transport_shift.py` at the filed
+  full bounds.
+- `evidence/prune_census.py` with `evidence/prune_census.json` carries the full
+  census, including the other six displayed C1 conductor/divisor quotient
+  witnesses; its re-run command is on the evidence page.
+- `evidence/transport_shift.py` corroborates the proved transport shift on the
+  generated spine (27 eligible steps, 702 exact cells, deepest predecessor
+  modulus 15230 bits) and fires three hypothesis controls; it is aggregated
+  and exit-gated by `main.py`.
+- `evidence/phase_orders.py` factors all seven predecessor conductors, proves
+  every factor prime by complete trial division, derives and combines the
+  local orders of 2, performs nontrivial prime-cofactor tests, and verifies
+  every displayed phase lies in `[0,ord_D(2))` and realizes the transported
+  base up to sign.
+
+**Evidence scope.** These are finite tier-0 checks, not a proof at uncomputed
+rungs. The BETA-CL loop is explicitly bounded by its printed ranges. The
+aggregate entry point gates, but does not absorb into its own 19 core checks,
+the census driver's six additional C1 witnesses and the phase-order leg's seven
+factorization/minimality certificates.
+
+**Stride-increment collapse (merged offer, premise-scoped).** At
+conductor D = |2^A - 3^K|, one has 2^A == 3^K (mod D); if additionally
+3 == 2^s (mod D) for some s (i.e. 3 in <2>), then Ks == A modulo
+ord_D(2). Under the premise **gcd(K, phi(D)) = 1** the K-power map is a
+bijection of (Z/D)^* carrying <2> onto <2>, so from 3^K == 2^A in <2>
+it follows that 3 itself lies in <2>, and the stride is FORCED:
+s == A * K^{-1} (mod ord_D(2)) -- an effective index collapse (no
+discrete-log search; the stride is determined by the exponent data).
+The premise is load-bearing: the unpremised reading is FALSE at
+(A, K, D) = (1, 2, 7), where gcd(2, phi(7)) = 2, <2> = {1, 2, 4}
+excludes 3, yet 3^2 == 2 (mod 7) -- 3^K enters <2> without 3 doing so.
+Both directions re-derived by hand at adoption (the bijection argument
+and the (1,2,7) witness); origin: a scout-probed proof draft offered to
+this ladder, adopted here at tier 0 with the premise stated on the
+entry. Consumers: this lead's transported-twist criteria and the
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/stabilization_index_import/_index|stabilization_index_import]]
+interface -- any rung where gcd(K, phi(D)) = 1 holds gets its
+stabilization index by formula, not by search; rungs failing the
+premise get nothing (the fence above).
+
+**Sign-site.** The identity is conductor arithmetic among realizer
+denominators |2^A - 3^K| -- the +1's shadow -- and is the algebraic
+carrier of the transport law's recursion.

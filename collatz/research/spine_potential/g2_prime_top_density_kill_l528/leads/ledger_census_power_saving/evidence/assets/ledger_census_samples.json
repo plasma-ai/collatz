@@ -1,0 +1,173 @@
+{
+  "scope": "Finite ledger-census examples and bounds at the explicit parameters in each section. Approximate values are retained as printed; recompute with the generator before relying on them.",
+  "generators": [
+    "../ledger_census.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "orbit_identity_checks": {
+      "seeds": [
+        {
+          "seed": 3,
+          "blocks": 1,
+          "final_anchor": 1,
+          "Gamma_final": "5/9",
+          "Gamma_final_float": 0.5555555555555556,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        },
+        {
+          "seed": 7,
+          "blocks": 3,
+          "final_anchor": 1,
+          "Gamma_final": "347/243",
+          "Gamma_final_float": 1.4279835390946503,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        },
+        {
+          "seed": 27,
+          "blocks": 17,
+          "final_anchor": 1,
+          "Gamma_final": "195820718533800070543/36472996377170786403",
+          "Gamma_final_float": 5.368923257875472,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        },
+        {
+          "seed": 703,
+          "blocks": 25,
+          "final_anchor": 1,
+          "Gamma_final": "56309695251133807148215141713529/381520424476945831628649898809",
+          "Gamma_final_float": 147.59287219899923,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        },
+        {
+          "seed": 9663,
+          "blocks": 27,
+          "final_anchor": 1,
+          "Gamma_final": "33689818146850034972712603322585417/30903154382632612361920641803529",
+          "Gamma_final_float": 1090.1740880466077,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        },
+        {
+          "seed": 77671,
+          "blocks": 35,
+          "final_anchor": 1,
+          "Gamma_final": "46839514261565090597717018823993862180570339/3990838394187339929534246675572349035227",
+          "Gamma_final_float": 11736.760458601102,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        },
+        {
+          "seed": 159487,
+          "blocks": 25,
+          "final_anchor": 1,
+          "Gamma_final": "116986066445465997811277152438013441/3433683820292512484657849089281",
+          "Gamma_final_float": 34070.133584838935,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        },
+        {
+          "seed": 626331,
+          "blocks": 78,
+          "final_anchor": 1,
+          "Gamma_final": "128873604743660400843859680826753683501171520698085522535819288440864592472511914852652709164415/1499398741586788200414239710724876101933611366003344657118522818557991334322919287339806483",
+          "Gamma_final_float": 85950.18867848032,
+          "check_master": true,
+          "check_deposit": true,
+          "check_factor": true,
+          "check_increment": true,
+          "check_gronwall": true
+        }
+      ],
+      "MASTER_holds_everywhere": true,
+      "factorisation_holds_everywhere": true,
+      "increment_identity_holds_everywhere": true,
+      "gronwall_step_holds_everywhere": true
+    },
+    "reach_separation": {
+      "s_between_138/139_and_1": true,
+      "rows": [
+        {
+          "profile": "band_c=1.004 (inside old strip)",
+          "s": "1391/1400",
+          "partial_2e5": 11.466940397518465,
+          "partial_2e6": 13.846253176254379,
+          "series_still_growing_at_10x": false,
+          "predicted_excluded_by_LEDGER_CENSUS": true,
+          "probe_agrees": false
+        },
+        {
+          "profile": "band_c=1.007 (outside old strip, inside new)",
+          "s": "1391/1400",
+          "partial_2e5": 11.244389509766647,
+          "partial_2e6": 13.530829271037994,
+          "series_still_growing_at_10x": false,
+          "predicted_excluded_by_LEDGER_CENSUS": true,
+          "probe_agrees": false
+        },
+        {
+          "profile": "band_c=1.009 (outside new strip)",
+          "s": "1391/1400",
+          "partial_2e5": 11.099007914419612,
+          "partial_2e6": 13.32556001648253,
+          "series_still_growing_at_10x": false,
+          "predicted_excluded_by_LEDGER_CENSUS": false,
+          "probe_agrees": true
+        },
+        {
+          "profile": "band_c=2 (flagship enemy)",
+          "s": "1391/1400",
+          "partial_2e5": 0.4049109758096288,
+          "partial_2e6": 0.40491629114093686,
+          "series_still_growing_at_10x": false,
+          "predicted_excluded_by_LEDGER_CENSUS": false,
+          "probe_agrees": true
+        },
+        {
+          "profile": "half-density dips (no envelope)",
+          "s": "1391/1400",
+          "partial_2e5": 6.460607232902448,
+          "partial_2e6": 7.7151326664013125,
+          "series_still_growing_at_10x": false,
+          "predicted_excluded_by_LEDGER_CENSUS": true,
+          "probe_agrees": false
+        },
+        {
+          "profile": "witness profile (5)",
+          "s": "1391/1400",
+          "partial_2e5": 1.1617248130937494,
+          "partial_2e6": 1.1617373800594242,
+          "series_still_growing_at_10x": false,
+          "predicted_excluded_by_LEDGER_CENSUS": false,
+          "probe_agrees": true
+        }
+      ],
+      "all_probes_agree": false
+    }
+  }
+}

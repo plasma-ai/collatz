@@ -3,7 +3,7 @@ Collatz/ModelsComputation/L347_AutomaticCertificateKills/Statement.lean --
 the statement of claim L347 (automatic-certificate uniform kills),
 kernel scope.
 
-Wiki claim: math/models_computation/L347_automatic_certificate_kills.
+Wiki claim: collatz/theory/models_computation/L347_automatic_certificate_kills.
 The card's statement field packages the P1 certificate class, THEOREM P
 (threshold pumping), the executed window kills K3/K4, and LEMMA C (the
 side-condition collapse). The kernel package renders the threshold-

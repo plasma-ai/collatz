@@ -1,0 +1,39 @@
+---
+name: research/models_computation/congruence_covering_partition_l68/doors
+desc: |
+  Doors of L68: the walled refutation program cataloguing the
+  recorded independent attack surface (fresh DP, brute force,
+  exhaustive automaton comparison, layer-2 recount, and the repaired
+  novelty clause), and the open program for a growth law of the
+  minimal ND_k automaton sizes.
+tags: []
+sources: []
+created: 2026-07-23T17:35:13Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/models_computation/congruence_covering_partition_l68/doors
+
+[[research/models_computation/congruence_covering_partition_l68/_index|..]]
+
+[[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|ndk_growth_law/]]: Open door: no closed form or growth law is known for the minimal
+ND_k automaton sizes. The exact k <= 22 sequence stalls at
+non-Beatty levels (near-plateaus 24/25, 111/112, 1581/1582);
+a growth law would quantify survivor-automaton complexity and
+echo, at the class level, the event-automaton stalls recorded on
+the D_k side.
+
+[[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition/]]: Walled refutation program for L68: two independent attacks are on
+record. The first re-derived every count by fresh DP and brute
+force and felled only a novelty clause; the second (fresh-context,
+this tree) confirmed the P1-P4 mathematics under its own legs
+while refuting two statement wordings -- the lo quantification and
+the layer-1 identity -- both repaired at source, the two refuting
+legs now permanent evidence legs. The attack surface stays
+catalogued here.
+
+***
+
+Two doors: the recorded refutation program (walled by honest
+judgment: the attack ran and the mathematics held) and the open
+growth-law program for |ND_k|min.

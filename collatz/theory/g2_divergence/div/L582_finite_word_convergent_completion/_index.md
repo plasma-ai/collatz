@@ -1,0 +1,187 @@
+---
+name: theory/g2_divergence/div/L582_finite_word_convergent_completion
+desc: |
+  L582 (finite-word convergent completion): every finite nonzero
+  parity word has an honest positive-integer completion to a power
+  of two -- the realizer is exact, (2^E - c_u)/3^O with E solving a
+  primitive-root congruence -- so every finite pd/reset/tame
+  transcript occurs on convergent orbits. Upgrades the door's
+  19/19 realizability probe to an all-words theorem; the brick
+  under the transport-depletion verdict. Map: T, shortcut clock.
+tags: []
+sources: []
+id: L582
+statement: |
+  Setting: positive shortcut orbit T(x) = (3x+1)/2 (x odd), x/2
+  (x even); the parity word of an orbit records x_j mod 2 before
+  each step. For a finite binary word u of length N with O >= 1
+  ones, put O(j) = #{i < j : u_i = 1} and the affine carry
+  c_u = sum over one-positions j of 3^{O-O(j)-1} 2^j, so that
+  following u maps x to T_u(x) = (3^O x + c_u)/2^N. CLAIM:
+  (i) gcd(c_u, 3) = 1 (the last one-position contributes 2^{j*},
+  every earlier one a positive power of 3);
+  (ii) ord_{3^O}(2) = 2*3^{O-1} = phi(3^O), i.e. 2 is a primitive
+  root mod 3^O;
+  (iii) hence there are arbitrarily large integers E with
+  2^E == c_u (mod 3^O), and for every such E with E >= N+2 and
+  2^E > c_u, the integer n_E = (2^E - c_u)/3^O is a positive
+  integer whose T-orbit realizes u, satisfies T_u(n_E) = 2^{E-N},
+  and therefore reaches 1;
+  (iv) consequently EVERY finite nonzero parity word is realized
+  by a positive-integer orbit that converges, and every D3/pd
+  certificate displayed inside u remains valid on the completion:
+  the tail 0^{E-N} (10)^inf places its first one at distance >= 2
+  from the cutoff, so every tail contribution to a D3 score inside
+  u is 3 - 2k < 0. [map: T, shortcut clock; parity-cylinder
+  coordinates; the bijection step cites L260(T1), tier 2]
+status: proved
+tier: 2
+lean: Collatz.L582.claim
+depends_on:
+  - L260
+created: 2026-07-29T21:15:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# theory/g2_divergence/div/L582_finite_word_convergent_completion
+
+[[theory/g2_divergence/div/_index|..]]
+
+[[theory/g2_divergence/div/L582_finite_word_convergent_completion/_proof|_proof]]: Proof of L582: the carry-unit congruence, the primitive-root
+order induction (with the evenness step displayed), the
+bijection step through L260(T1), and the tail-score preservation
+of displayed pd certificates.
+
+[[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]: Machine evidence for L582: exhaustive materialisation over all
+502 nonzero words of length 1..8 -- carry, discrete log over the
+3-smooth order, realizer n_E, true T-orbit run with parity-word
+match, power-of-two endpoint, and convergence to 1 -- plus the
+primitive-root certificate at O = 3039. verify/ holds the adopted
+independent verify legs and their in-repo rerun recipes. Exact
+integer arithmetic; exit 0 = green.
+
+***
+
+**Significance.** The realizability side of the
+[[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
+door's critical-mechanical-word fence, carried as a theorem for ALL
+words: any finite transcript of pd/reset-seed certificates, tame
+multiplier inequalities, depth and multiplier-peak witnesses, and exact
+branch realization occurs on an honest CONVERGENT positive-integer
+orbit — so no finite or local bound derived from such a transcript can
+prove the door's clause (iii) (SC_HIRC), and a proof must consume one
+fixed escaping integer at unbounded precision. This is the brick under
+the transport-depletion verdict on the
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience/_index|reset_chain_transience]]
+route (its first-increment coupling test, answered NEGATIVE), and it
+upgrades the
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/_index|forced_window_reduction]]
+fence (iii)'s 19/19 realizability probe to an exhaustive statement.
+
+**Novelty, honestly.** No novelty is claimed. The parity-vector
+bijection is folklore (L260's own honesty clause records this); the
+primitive-root fact is classical; the completion-to-a-power-of-two
+construction is elementary and plausibly folklore in the 3x+1
+literature (Terras/Everett parity-vector results, Lagarias's surveys).
+The survey debt rides the roadmap below and is paid before any novelty
+language. What is corpus-new is only the exhaustive form replacing the
+recorded probe.
+
+**Tier 2.** All three legs of the tier-2 warrant stand on this tree.
+(i) The named kernel declaration `Collatz.L582.claim` exists and passes
+the universal axiom audit (standard trio, no sorry, no native_decide).
+(ii) Whole-statement fidelity is confirmed by a non-author statement
+audit: the fresh-context steward `main.collatz.verify_l582_fidelity`,
+auditing at pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
+returned **fidelity-confirmed** — the declaration renders the ledger
+statement's four clauses without a dropped quantifier, hypothesis,
+fence, map convention, or certificate clause, with every total
+definition fenced before it contributes to the conjunction; the full
+audit report is adopted at `evidence/verify/fidelity_report.md`.
+(iii) The adversarial history beneath it: the whole statement survived
+the independent fresh-context adversarial verification of the pooled
+verify steward (label `main.collatz.g2p.verify_g2p_pool2`), charged to
+refute the row frozen at pin
+`dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
+**refutation-failed** on a structurally disjoint harness — residue-first
+parity-cylinder enumeration, baby-step/giant-step discrete logarithms, and
+a closed-form evaluation of the infinite D3 tail — covering all 2,036
+nonzero words through length 10, including the clause (iv) surface the
+author leg does not exercise. The adopted keeper leg, its exact witness
+table, and the self-contained in-repo rerun recipe live under
+`evidence/verify/` — the durable record of that verification. The
+pool2 grading record remains incomplete as annotated: the adjudication
+was recorded only as "the commissioning node's review seat" — the second
+grader is unnamed, and no durable pass/void grading record accompanies
+that move (found by verify steward main.collatz.g2p.verify_g2p_pool4
+(2ea1eea7); annotated here, not repaired by invention — see the
+verification record below). The tier-2 warrant does not lean on that
+grading: it stands on the kernel triple and the fidelity audit. The
+warrant is the stewards' verification, never self-promotion.
+
+## Roadmap
+
+- [x] **Verify leg:** independent fresh-context adversarial pass
+  complete — the whole statement survived the pooled steward's disjoint
+  harness (refutation-failed).
+- [x] **Tier-2 gate:** kernel triple (`Collatz.L582.claim`) plus the
+  non-author whole-statement fidelity audit (fidelity-confirmed;
+  `evidence/verify/fidelity_report.md`) — tier 2 is the standing this
+  tree warrants.
+- [ ] **Survey debt:** the parity-vector completion literature
+  (Terras 1976, Everett 1977 — "Iteration of the number theoretic
+  function f(2n) = n, f(2n+1) = 3n+2", Adv. Math. 25 (1977) 42–45 —
+  and Lagarias's surveys) read before any novelty language is added
+  here or at any consumer.
+
+## Verification record (4.11)
+
+The L582 verification RECORD — this card's tier paragraph, the
+evidence page's verify-leg entry, and the cited pooled report/harness
+— was adjudicated **refuted-as-stated** at the 4.11 REVIEW on the
+report of verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7).
+Record defects only: the row's mathematics and its ledger standing
+were not re-adjudicated and are untouched. Defects found:
+
+- the corpus-local adoption bundle was missing — no `evidence/verify/`
+  tree existed, and the keeper leg was cited only at a
+  teardown-sensitive node path (repaired: the bundle now lives at
+  `evidence/verify/`);
+- the second grader was unnamed — "the commissioning node's review
+  seat" names no vehicle and carries no durable pass/void grading
+  record (annotated honestly in the tier paragraph; no name is
+  invented);
+- the advertised literal rerun recipe depended on uncommitted runtime
+  paths (a node-local venv and frozen tree) and exited 127 from
+  committed bytes (repaired: the `evidence/verify/` recipes use only
+  in-repo artifacts).
+
+What survives: the pooled harness reconstructs green from committed
+bytes — 9/9 grouped checks over 2,036 words, the regenerated table
+byte-identical to the committed one, the negative control red — and
+the steward's independent record audit replayed all 2,036 certificates
+by a third route (last-letter-first reconstruction plus direct integer
+replay), confirming the stated author/verifier structural
+disjointness. The defects are adoption-surface defects, not
+mathematical ones.
+
+## Pool-7 record reconciliation
+
+Pool 7 froze the L582 record at pin
+`9b36b5b9bea603d9a4b19902368e6f029dd66905` and returned
+**refuted-as-stated** on the record only: at that freeze, the adopted bundle
+still named no second grader and carried no durable verdict-bearing
+commissioning/grading record. The underlying all-word completion theorem and
+its executable mathematics survived that audit.
+
+That defect is recorded, not erased, but it is mooted for the standing tier by
+the later mainline adoption commit
+`009a3af42b189bd38eb6cf0a99a102c5c69b9313`. That commit adopted the
+652-line non-author `evidence/verify/fidelity_report.md`, whose overall verdict
+is `fidelity-confirmed` for the whole statement frozen at
+`5b452fa9fb5e61463189df82519fdd0ab2ec0603`, and paired it with the existing
+kernel triple `Collatz.L582.statement` / `.claim` / `.refutation` on the
+standard axiom trio. Thus the current tier-2 warrant does not rely on the
+defective pool-2 grading phrase attacked by pool 7: it relies on the kernel
+triple plus the later adopted, named non-author whole-statement fidelity audit.
+No statement repair or tier change is owed by the pool-7 verdict.

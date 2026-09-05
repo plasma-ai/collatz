@@ -1,0 +1,244 @@
+---
+name: research/verification_obligations
+desc: |
+  Mathematical verification, reconstruction, and statement-fidelity
+  gaps, with exact target scopes and links to the owning records.
+tags: []
+sources: []
+created: 2026-09-05T00:40:29Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/verification_obligations
+
+These are gaps in verification and mathematical reconstruction. The owning
+pages hold the exact target statements and their standing. A repaired statement
+does not inherit a verdict on an earlier statement; a fragment's warrant does
+not promote its enclosing row. The
+[[research/frontiers|frontier map]] explains what the results would contribute.
+
+## Repaired statements and their scope
+
+**L601: tape-infinitude form.** The
+[[theory/g1_tower/L601_tape_infinitude_form/_index|card]] is proved at tier 0 and has
+the Lean rendering `Collatz.L601.claim`. Its original adversarial disposition
+distinguishes the intact equivalence from the L600 dependency and
+finite-template disclosure failures. The repaired card and its
+`pdfree_vacuity_stratum` and `convention_inertness` companions need a fresh
+independent whole-statement read. The kernel disclosure and parallel
+`VacuityFamily.lean`, `PdFreeStratum.lean`, and `VacuityHarmless.lean` material
+are present. The fidelity audit must check the card against the actual
+`Statement.lean` conventions, per-carrier pins in `Fidelity.lean`, the vacuous
+H1 stratum, and the exact claim declaration, with an axiom-audit rerun. A
+kernel rendering alone does not close this obligation. L684–L689 and the
+NatKR rendering are sensitive consumers of the same convention seam.
+
+**L620: corner crossing-survival density.** The
+[[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|independent record]]
+refutes three clauses of the original form: a universal bounded-depth
+threshold fails on the positive-mass depth-one Haar cylinder `r = 2`,
+`E = K - 3`, `alpha_1 in (1,2)` with `P_1 - N q^2 < 0`; the old purported
+exact rationals for `sigma_1` and `sigma_2` were capped sums; and `2.2e-15`
+understates the exact depth-three tail allowance `5/2^51`. The telescope,
+displacement identity with its conditional certificate, phase law, stated
+decimals, outer `sigma_3` interval, and population/growth laws survive at
+their recorded scopes. The
+[[theory/g0_cycles/L620_corner_crossing_survival_density/_index|repaired card]]
+retains the threshold event, certified brackets, and safe width and remains
+proved at tier 0. Its repaired whole statement needs its own independent pass.
+Finite-band firing mass additionally needs finite-cylinder endpoint errors;
+the exponential decay rate remains unproved. Neither obligation is an
+unrecorded campaign closeout.
+
+**Theta dual expansion.** The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta page]]
+needs the positive sign in `e(+kt/P)` and an explicit multiset convention:
+`h_3` counts 32,509 triples, not 31,998 distinct residues. The wrong sign
+produces `Q(-t)`; `t = 2147977` is the counterexample. Its genre remains
+dead by the independently retained `Q(t) >= N(t)` wall. No phase-sensitive
+consequence may use the uncorrected dual subsection. The 57-state spacing
+certificate, `N(t) <= 1653`, census-free `N(0) = 0`, threshold endpoints,
+and safe upper decimals are the named surviving portions.
+
+**Four repaired research objects.** Independent verification must target the
+actual repaired literals of:
+
+- [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail-fed floor]]:
+  clause (VII⁗) and the relabels.
+- [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/_index|Hecke diagonal rigidity]]:
+  the `S_2` right module `g_k · Z[1/2]^2` and its module-consistency note.
+- [[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/_index|event-stream cap]]:
+  the SUPPLY-ZERO boundary and lock families.
+- [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually periodic TIF]]:
+  the corrected grading description and its exact scope.
+
+All four remain author-recorded at tier 0; the repairs inherit neither earlier
+candidate verdict. The same restriction applies to
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/_index|BARRIER]]
+(preamble and census gate) and
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|STEPCL]]
+(transport-shift and mode-word paragraphs). Their independent passes must
+address the repaired forms, not merely rerun checks on earlier inputs.
+
+## Package verification
+
+**Mahler and schedule grammar.** The
+[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/_index|digit-forcing package]]
+contains L696–L699 and the reach companion. Verify its dependency order and
+the grammar/COLLAPSE joint explicitly. The general-degree Padé
+existence/nonvanishing argument and the ordinary/2-adic coefficient comparison
+in L699 are particular audit targets; the package remains tier 0. The owning
+approach records tier-0 obstructions to raw scalar fixed-base and normalized
+termwise finite-residue grammars for `w*`. Extending coverage requires an
+exact non-termwise repackaging that preserves the sign-site; repeating an
+excluded grammar does not supply the bridge. Bounded-gap family reach is
+exactly eventual periodicity at candidate standing.
+
+**Band/carry chain.** Verify `band_deficit_partition`, then
+`confinement_digit_ledger`, then
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]].
+Check the bridge-free U/2/W legs first, then THEOREM U resummation legality,
+LEMMA M(1) even-period counting, THEOREM W's odd-`K` alternating factor,
+U2(iii) `|u|` growth, and the truncation-height telescope. The closed
+paperfolding instance's source-read status does not verify the whole package.
+
+**B3 corridor candidate.** The
+[[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/_index|Sturmian corridor annex]]
+needs an independent attack on the irrational witness, eventual-depth
+argument, clearance closed form, and convention fidelity, with a disjoint
+implementation. Its B3 candidate remains tier 0.
+
+**G0 moving-conductor cluster.** Four targets have no independent verdict
+recorded in the source inventory. Respect their dependency order:
+
+1. The whole `moving_cofactor_saturation_wall` page and evidence engines.
+2. The amended `universal_crossing_collision` page, including the MCLD scope.
+3. [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|MCLD]]
+   sections T/W/R/D/X/I, the main evidence suite (40 checks and 8 controls),
+   and `phase_distribution.py` (16 checks and 1 control).
+4. The consequence cluster: section C, tail-target transport, corrected
+   clause 2, and its three engines. A failure of corrected clause 2 or
+   the section C criterion invalidates the consequences that consume it.
+
+The recorded target pin is `fd06746d09b23a3539dcaa5b9742426940a36ce5`.
+An audit of a later form must identify the actual statement it reads instead
+of treating the pin as a verdict. Each target needs exact surviving/refuted
+scope and a disjoint harness with planted controls. The moving-target
+interval-avoidance count itself remains an open mathematical task; changing
+it to a fibre-multiplicity count would answer a different question.
+
+**S-unit alignment bridge.** The
+[[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|bridge core]]
+needs independent verification of THEOREM ND, FACT PI, and the run-compression
+identity. Those core statements are tier 0. Their survival would still leave
+the growing-term-count finiteness problem open.
+
+**Wronskian transport.** The
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/_index|rho-coset identification]]
+records the tier-0 (UW)/(UT) upgrade with runnable evidence and the exact
+identity `W(w_u,w_v) = 2^x 3^b`. Its whole repaired statement requires an
+independent pass; the identity alone is not a verdict on every consequence.
+
+**Keyhole supply and composition.** The target combines the repaired
+Theorem 6 finite-stopping boundary in `bare_spine_composition`, the
+[[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]] and
+[[theory/spine_potential/L694_bare_spine_composition/_index|L694]] card-to-research
+statement pairings, the converse clauses 2a/2b of
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence/_index|zero-read depth persistence]],
+and clauses 1–8 of
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/near_critical_read_supply/_index|near-critical read supply]].
+The last object's sieve and supply cap have internal checks, but no independent
+adversarial cycle is recorded. The repaired finite-stopping boundary is not
+covered by a verdict on its earlier form.
+
+**Upstream sufficiency families.** Independently verify the certificate chain
+and the orbit-free vocabulary of each family: anchor-coordinate sufficiency,
+integrality-floor sufficiency, and coset-minimum descent sufficiency. Their
+[[research/frontiers|frontier-map entries]] link the exact research records.
+Self-checking certificates remain author-recorded until independently audited;
+equivalence to Collatz, when present, closes the strict-weakening interpretation.
+
+**L651.** The
+[[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|KS-ledger power-saving]]
+statement remains tier 0. Its source-scope ruling and exact dependencies belong
+in its whole-row pass; the claimed ledger conclusion cannot be detached from
+those hypotheses.
+
+## Reconstruction and literature gaps
+
+**N2 and N6 are distinct obligations.** The L528 entry-ceiling candidate
+called N2 has no graded source row and no standalone route page; it requires
+re-derivation from L528's research material, not transcription of an absent
+result. N6 is the same mathematical object as L529's
+[[research/spine_potential/no_divergent_orbit_l529/leads/band_crossing_pinch/_index|band-crossing pinch]]:
+the two-sided bound on the escape clock `N*` and the candidate C1–C4 crossing
+law. Its `H*` definition and C1–C4 clause bodies are reconstruction gaps;
+they provide no warrant until actually supplied. L528 should cite that object
+rather than creating a competing copy. Neither N2 nor N6 is the separate
+L529 `entry_ceiling_ladder` approach.
+
+**N3 and novelty.** The tail-cap lead's band-strip incompatibility theorem
+already supplies a constant universal crossing-count bound (N3), answering
+the old S-adic/BRS survey question. Repeating that classification under the
+same target would not advance it. The N1–N8 objects have only the partial
+primary-source search recorded on the crossing-collision page; NOT-FOUND is
+not a novelty verdict. A complete source audit remains open, and the objects
+make no novelty or priority claim on that basis. The closed displacement-map
+candidacy is not an open literature target.
+
+## Kernel fidelity obligations
+
+| Product | Existing standing | Missing statement check |
+| --- | --- | --- |
+| L325 | Whole row tier 1; Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
+| L619 | Whole row tier 0; Lean triple and claim pin present | Non-author whole-statement comparison |
+| L581-PI | Kernel fragment, with no separate claim surface; L581 remains tier 0 | Audit the exact fragment and its scope, without promoting the enclosing row |
+| L393(a)+(b) | Tier-1 fragment and plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
+| L601 | Whole row tier 0; repaired Lean rendering and vacuity disclosures | Whole-statement and boundary-convention fidelity as specified above |
+
+L325's correspondence materials are in
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|its verification home]].
+The kernel source directories are under `lean/Collatz/` by claim name.
+L393's staged record is part of its evidence, not a grant of whole-row fidelity.
+The conditional L328 and finite-census formalization shapes, L577's exact
+fences and seed-27 control, and the shared-dependency fingerprint blind spot
+are explained in the frontier map; none is discharged by this inventory.
+
+## Independent records that must remain reachable
+
+The following are mathematical warrants and counterexamples. They are retained
+with their actual scope, not treated as run diaries. Frozen commit pins
+identify the bytes an audit read; scripts that read those bytes need equivalent
+committed inputs before any history reset.
+
+- G0 relative-phase wall: the
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|corner verification home]]
+  contains the independent countersign and decisive harness for frozen pin
+  `fcd08fb40b8834aa267eda51b37269f495dc6fba`.
+- G0 carry/corner record: the
+  [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|report]]
+  and keeper legs identify the universal-ladder survivor, `p`-adic least-depth
+  correction, theta sign counterexample, and L620 scope failure at `d4dcc55e`.
+- L585 and L586: their verification homes retain the independent countersign
+  and its six harness legs for `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
+- Digit-forcing alignment bridge: its
+  [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|verification README]]
+  records the six legs, verdicts, dependency audit, rerun commands, and named
+  failing inputs for `402c91c37b7f9d86a5c41494dc53ab07a8dabaae`.
+- G2 prime record: the
+  [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|financing report]]
+  at `a2bc488a` has eleven independent legs at their owning objects. L583's
+  canonical-word-values record distinguishes two defects, the surviving core,
+  and printed-but-not-gated evidence. Financing preserves the corrected census,
+  sliver, and horizon scopes and extended-levels record. The
+  [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|parity-bit event]]
+  records the T3/T6 adjudications and counterexample driver. Those
+  refuted-as-stated evidence/scope verdicts do not refute every retained core
+  identity or verify later repairs.
+- L582 and L683 retain their non-author fidelity reports with the claims;
+  those records, together with the kernel checks, warrant their tier-2 cells.
+
+In particular, an independent verdict on a frozen earlier statement must not be
+rewritten to imply that the verifier read a later repair. Continuing the
+mathematics requires the exact scope and the reproducible evidence, not the
+operator's assignments, prices, messages, or timing.

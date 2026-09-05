@@ -1,8 +1,0 @@
-{
-  "checked_closures": 18,
-  "all_high_pair_cosets_cancel_to_carry_masses": true,
-  "all_terminal_states_have_K_distinct_unit_cosets": true,
-  "all_terminal_states_D1_irreducible": true,
-  "all_D1_l1_lower_bounds_attained": true
-}
-ORBIT_AUDIT_OK

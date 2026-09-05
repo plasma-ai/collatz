@@ -1,0 +1,145 @@
+{
+  "scope": "Finite even-bank witness and corrected stage-word samples, with printed decimal enclosures. Exact rules and general arguments remain in the generator and claim pages.",
+  "generators": [
+    "../main.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "log2_3_bracket": [
+      "19/12",
+      "27/17"
+    ],
+    "anchor_and_prefix_count": 31306,
+    "tightest_ratio_rounded": "0.998047",
+    "witness_rows": [
+      {
+        "j": 1,
+        "R_lower_rounded": "0.1667",
+        "R_upper_rounded": "0.1765",
+        "exponential_term_rounded": "8.888889e-01"
+      },
+      {
+        "j": 10,
+        "R_lower_rounded": "-0.6667",
+        "R_upper_rounded": "-0.5882",
+        "exponential_term_rounded": "1.558977e+00"
+      },
+      {
+        "j": 100,
+        "R_lower_rounded": "12.5833",
+        "R_upper_rounded": "13.5294",
+        "exponential_term_rounded": "1.310348e-04"
+      },
+      {
+        "j": 1000,
+        "R_lower_rounded": "160.8333",
+        "R_upper_rounded": "170.5882",
+        "exponential_term_rounded": "4.058730e-50"
+      },
+      {
+        "j": 4000,
+        "R_lower_rounded": "659.6667",
+        "R_upper_rounded": "698.8235",
+        "exponential_term_rounded": "3.184237e-203"
+      },
+      {
+        "j": 12000,
+        "R_lower_rounded": "1991.8333",
+        "R_upper_rounded": "2109.4118",
+        "exponential_term_rounded": "0.000000e+00"
+      }
+    ],
+    "witness_series": {
+      "head_length": 12000,
+      "head_sum_rounded": "30.977632650",
+      "tail_upper": "10^-600",
+      "whole_upper": 31
+    },
+    "reset_toll_matching_blocks": 29238,
+    "cone_pairs": 801,
+    "corrected_stage_word": {
+      "ratio": "217599/89089",
+      "positive_drift_lower": "346109/186833174528",
+      "series_upper": 108,
+      "rows": [
+        {
+          "stage": 0,
+          "A": 4,
+          "B": 1,
+          "net_lower_rounded": "0.26466",
+          "net_upper_rounded": "0.26467"
+        },
+        {
+          "stage": 1,
+          "A": 11,
+          "B": 4,
+          "net_lower_rounded": "0.20901",
+          "net_upper_rounded": "0.20903"
+        },
+        {
+          "stage": 2,
+          "A": 41,
+          "B": 16,
+          "net_lower_rounded": "0.32627",
+          "net_upper_rounded": "0.32636"
+        },
+        {
+          "stage": 3,
+          "A": 158,
+          "B": 64,
+          "net_lower_rounded": "0.28552",
+          "net_upper_rounded": "0.28588"
+        },
+        {
+          "stage": 4,
+          "A": 627,
+          "B": 256,
+          "net_lower_rounded": "0.29246",
+          "net_upper_rounded": "0.29390"
+        },
+        {
+          "stage": 5,
+          "A": 2503,
+          "B": 1024,
+          "net_lower_rounded": "0.32020",
+          "net_upper_rounded": "0.32595"
+        },
+        {
+          "stage": 6,
+          "A": 10006,
+          "B": 4096,
+          "net_lower_rounded": "0.26127",
+          "net_upper_rounded": "0.28426"
+        },
+        {
+          "stage": 7,
+          "A": 40019,
+          "B": 16384,
+          "net_lower_rounded": "0.19547",
+          "net_upper_rounded": "0.28743"
+        },
+        {
+          "stage": 8,
+          "A": 160073,
+          "B": 65536,
+          "net_lower_rounded": "0.27211",
+          "net_upper_rounded": "0.63993"
+        }
+      ],
+      "endpoint_cross_gaps": [
+        "1/16",
+        "1/16"
+      ]
+    },
+    "word_decided_orbit_count": 353,
+    "constant_one_tightness": {
+      "seed_rule": "(4^k-1)/3",
+      "k_range": [
+        7,
+        12
+      ],
+      "ratio_rule": "1-2^(-(2*k-1))"
+    },
+    "adaptive_greedy_blocks": 20000
+  }
+}

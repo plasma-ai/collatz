@@ -1,0 +1,207 @@
+{
+  "scope": "Four finite periodic/code constructions and their 23 displayed prefixes; decimal entries are rounded calibration values, not exact integrality certificates.",
+  "generator": "../gamma_rigidity.py",
+  "data": [
+    {
+      "model": "CA-periodic (40 macros)",
+      "letters": 80,
+      "last_gamma_rounded": "4.170503879346",
+      "last_remainder_rounded": "7.273e-07",
+      "prefixes": [
+        {
+          "j": 1,
+          "gamma_rounded": "0.802469136",
+          "remainder_rounded": "7.901e-01",
+          "sum_rounded": "1.592592593",
+          "integral": false
+        },
+        {
+          "j": 2,
+          "gamma_rounded": "1.241426612",
+          "remainder_rounded": "7.023e-01",
+          "sum_rounded": "1.943758573",
+          "integral": false
+        },
+        {
+          "j": 4,
+          "gamma_rounded": "2.113320199",
+          "remainder_rounded": "4.933e-01",
+          "sum_rounded": "2.606590384",
+          "integral": false
+        },
+        {
+          "j": 10,
+          "gamma_rounded": "3.457816349",
+          "remainder_rounded": "1.709e-01",
+          "sum_rounded": "3.628704583",
+          "integral": false
+        },
+        {
+          "j": 40,
+          "gamma_rounded": "4.166950292",
+          "remainder_rounded": "8.528e-04",
+          "sum_rounded": "4.167803095",
+          "integral": false
+        },
+        {
+          "j": 80,
+          "gamma_rounded": "4.170503879",
+          "remainder_rounded": "7.273e-07",
+          "sum_rounded": "4.170504607",
+          "integral": false
+        }
+      ],
+      "distance_to_integer_rounded": "0.170504",
+      "top_window_events": 0
+    },
+    {
+      "model": "CB-periodic (40 macros)",
+      "letters": 80,
+      "last_gamma_rounded": "2.554600171969",
+      "last_remainder_rounded": "6.577e-14",
+      "prefixes": [
+        {
+          "j": 1,
+          "gamma_rounded": "0.802469136",
+          "remainder_rounded": "7.901e-01",
+          "sum_rounded": "1.592592593",
+          "integral": false
+        },
+        {
+          "j": 2,
+          "gamma_rounded": "1.358481939",
+          "remainder_rounded": "4.682e-01",
+          "sum_rounded": "1.826703246",
+          "integral": false
+        },
+        {
+          "j": 4,
+          "gamma_rounded": "1.994552129",
+          "remainder_rounded": "2.192e-01",
+          "sum_rounded": "2.213783322",
+          "integral": false
+        },
+        {
+          "j": 10,
+          "gamma_rounded": "2.497111959",
+          "remainder_rounded": "2.250e-02",
+          "sum_rounded": "2.519615760",
+          "integral": false
+        },
+        {
+          "j": 40,
+          "gamma_rounded": "2.554599517",
+          "remainder_rounded": "2.565e-07",
+          "sum_rounded": "2.554599773",
+          "integral": false
+        },
+        {
+          "j": 80,
+          "gamma_rounded": "2.554600172",
+          "remainder_rounded": "6.577e-14",
+          "sum_rounded": "2.554600172",
+          "integral": false
+        }
+      ],
+      "distance_to_integer_rounded": "0.445400",
+      "top_window_events": 0
+    },
+    {
+      "model": "CACB-periodic (40 macros)",
+      "letters": 80,
+      "last_gamma_rounded": "3.271282714336",
+      "last_remainder_rounded": "2.187e-10",
+      "prefixes": [
+        {
+          "j": 1,
+          "gamma_rounded": "0.802469136",
+          "remainder_rounded": "7.901e-01",
+          "sum_rounded": "1.592592593",
+          "integral": false
+        },
+        {
+          "j": 2,
+          "gamma_rounded": "1.241426612",
+          "remainder_rounded": "7.023e-01",
+          "sum_rounded": "1.943758573",
+          "integral": false
+        },
+        {
+          "j": 4,
+          "gamma_rounded": "2.195531897",
+          "remainder_rounded": "3.288e-01",
+          "sum_rounded": "2.524378686",
+          "integral": false
+        },
+        {
+          "j": 10,
+          "gamma_rounded": "3.051773648",
+          "remainder_rounded": "7.595e-02",
+          "sum_rounded": "3.127723974",
+          "integral": false
+        },
+        {
+          "j": 40,
+          "gamma_rounded": "3.271234336",
+          "remainder_rounded": "1.479e-05",
+          "sum_rounded": "3.271249125",
+          "integral": false
+        },
+        {
+          "j": 80,
+          "gamma_rounded": "3.271282714",
+          "remainder_rounded": "2.187e-10",
+          "sum_rounded": "3.271282715",
+          "integral": false
+        }
+      ],
+      "distance_to_integer_rounded": "0.271283",
+      "top_window_events": 0
+    },
+    {
+      "model": "the 152-bit minimizer code x2",
+      "letters": 72,
+      "last_gamma_rounded": "3.559902023883",
+      "last_remainder_rounded": "8.989e-10",
+      "prefixes": [
+        {
+          "j": 1,
+          "gamma_rounded": "0.802469136",
+          "remainder_rounded": "7.901e-01",
+          "sum_rounded": "1.592592593",
+          "integral": false
+        },
+        {
+          "j": 2,
+          "gamma_rounded": "1.241426612",
+          "remainder_rounded": "7.023e-01",
+          "sum_rounded": "1.943758573",
+          "integral": false
+        },
+        {
+          "j": 4,
+          "gamma_rounded": "2.113320199",
+          "remainder_rounded": "4.933e-01",
+          "sum_rounded": "2.606590384",
+          "integral": false
+        },
+        {
+          "j": 10,
+          "gamma_rounded": "3.290498028",
+          "remainder_rounded": "7.595e-02",
+          "sum_rounded": "3.366448354",
+          "integral": false
+        },
+        {
+          "j": 40,
+          "gamma_rounded": "3.559858657",
+          "remainder_rounded": "1.479e-05",
+          "sum_rounded": "3.559873446",
+          "integral": false
+        }
+      ],
+      "distance_to_integer_rounded": "0.440098",
+      "top_window_events": 0
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+---
+name: theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify
+desc: |
+  Adopted keeper harness from the fresh-context whole-row
+  verification of L199 (charged to refute; verdict refutation-failed,
+  contract met — the tier-1 pass): explicit inverse construction of
+  the word/endpoint bijection, closed-form budget-floor counting, the
+  anchor family at every orbit step, exhaustive depth-forcing attack
+  over every coarser modulus, and a word-side DFS census reproducing
+  every pinned count against the author's start-side route. Exit 0 =
+  all legs green.
+tags: []
+sources: []
+created: 2026-07-27T14:40:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/_index|..]]
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_a_bijection_inverse.py|leg_a_bijection_inverse.py]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_b_budget_floor.py|leg_b_budget_floor.py]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_c_anchor.py|leg_c_anchor.py]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_d_horizon_forcing.py|leg_d_horizon_forcing.py]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_e_census_words.py|leg_e_census_words.py]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_f_schedule.py|leg_f_schedule.py]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_h_author_rerun.sh|leg_h_author_rerun.sh]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/report.txt|report.txt]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/run_all.sh|run_all.sh]]: ...
+
+***
+
+**Provenance.** Written by an isolated fresh-context verifier
+commissioned to refute the whole displayed L199 statement at frozen pin
+`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, reading committed bytes only
+(`git archive` from the pin, never a working tree), without consuming
+author communications or other agents' output. Adopted here verbatim by the commissioning manager, with one
+location-adaptation in `leg_h_author_rerun.sh`: the repo root is
+resolved via `git rev-parse --show-toplevel` where the seed layout used
+a relative climb. The graded report is preserved beside the legs as
+`report.txt`.
+
+**What it re-establishes.** The bijection lemma by explicit inverse
+construction (leg A); the budget iff by closed-form floor counting
+against exhaustive enumeration (leg B); the anchor family's word, orbit
+descent congruence, and one-member-per-block sharpness at every n to 24
+(leg C); the strongest attack — depth-forcing without word-pinning over
+EVERY modulus 2^B, B <= n - 1, at four scales — finding zero forcing
+classes, exactly as the row's free-letter argument predicts (leg D); the
+census numbers 65359/33018/16395, the depth-15 singleton, and the
+2^(n-1) totals by a structurally disjoint word-side DFS with affine
+lifting, no orbit iteration on the counting path (leg E); and the author
+evidence green from pinned bytes, full and quick (leg H).
+
+**Verdict context.** Refutation-failed with the report contract met and
+the dependency check clean — the only consumed premise is L167 at
+tier 1; the SETTING import is definitional with the definition displayed
+inline. This is the harness behind the row's tier-1 grade; the grading
+record is quoted on the claim card and the graded report is
+`report.txt`.
+
+**Running it.** `bash run_all.sh` (exit 0 = all legs pass; exact integer
+arithmetic in every leg; per-leg rerun instructions in each header).

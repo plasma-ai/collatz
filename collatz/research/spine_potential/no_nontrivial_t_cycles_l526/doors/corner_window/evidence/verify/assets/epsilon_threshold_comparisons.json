@@ -1,0 +1,24 @@
+{
+  "scope": "The relative-phase gap A*ln(2)-K*ln(3) compared with epsilon/(1-epsilon); displayed decimals are approximations, not independent certificates.",
+  "comparisons": [
+    {
+      "epsilon_exponents": [
+        74,
+        100
+      ],
+      "gap_decimal_approximation": "8.9007552245656391470919719802388019237405e-23",
+      "threshold_decimal_approximation": "5.2939559992254676412784764301218361442953e-23",
+      "gap_to_threshold_ratio_rounded": "1.681305",
+      "certificate_inequality_holds": true
+    },
+    {
+      "epsilon_exponents": [
+        73
+      ],
+      "gap_decimal_approximation": "8.9007552245656391470919719802388019237405e-23",
+      "threshold_decimal_approximation": "1.0587911840678754238355152297266984379299e-22",
+      "gap_to_threshold_ratio_rounded": "0.840653",
+      "certificate_inequality_holds": false
+    }
+  ]
+}

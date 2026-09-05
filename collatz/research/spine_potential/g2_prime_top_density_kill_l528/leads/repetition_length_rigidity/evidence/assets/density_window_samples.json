@@ -1,0 +1,46 @@
+{
+  "scope": "Bounded density-window search observations at N_d=1200, P0=12 and dead-cap 60000. WALL means no witness found within these limits, not mathematical impossibility.",
+  "generators": [
+    "../pinning.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "displayed_NT_density_threshold": "0.29047",
+    "blocks": 1200,
+    "P0": 12,
+    "dead_cap": 60000,
+    "windows": [
+      {
+        "lower": "0.240",
+        "upper": "0.270",
+        "bounded_search_outcome": "WALL"
+      },
+      {
+        "lower": "0.270",
+        "upper": "0.285",
+        "bounded_search_outcome": "WALL"
+      },
+      {
+        "lower": "0.286",
+        "upper": "0.294",
+        "bounded_search_outcome": "WALL"
+      },
+      {
+        "lower": "0.295",
+        "upper": "0.310",
+        "bounded_search_outcome": "WALL"
+      },
+      {
+        "lower": "0.310",
+        "upper": "0.340",
+        "bounded_search_outcome": "FOUND"
+      }
+    ],
+    "found_word": {
+      "blocks": 1200,
+      "one_count": 398,
+      "parity_length": 3202,
+      "maximum_N1_demand_bits": 22
+    }
+  }
+}

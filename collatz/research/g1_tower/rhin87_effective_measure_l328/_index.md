@@ -1,0 +1,28 @@
+---
+name: research/g1_tower/rhin87_effective_measure_l328
+desc: |
+  Approaches and exploratory material concerning L328:
+  rhin87 effective measure, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g1_tower/rhin87_effective_measure_l328
+
+[[research/g1_tower/_index|..]]
+
+[[research/g1_tower/rhin87_effective_measure_l328/leads/_index|leads/]]: Leads of L328: the holonomy ICM installment -- the published
+proceedings form of the held Calegari-Dimitrov-Tang survey yields
+polynomial-shape effective measures with printed exponents but
+still names no (mu, kappa, q0) for the (ln 2, ln 3) plane; the
+source ledger's holonomy exclusion stands at this installment, and
+its re-check remains open against the held full development.
+
+***
+
+These approaches concern [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

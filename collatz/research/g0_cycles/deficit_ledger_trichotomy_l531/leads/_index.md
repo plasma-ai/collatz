@@ -1,0 +1,36 @@
+---
+name: research/g0_cycles/deficit_ledger_trichotomy_l531/leads
+desc: |
+  The claim's lead folder: durable graded observations on the
+  deficit ledger and survivor trichotomy. One directory per idea;
+  tier-0 by construction.
+tags: []
+sources: []
+created: 2026-07-28T09:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g0_cycles/deficit_ledger_trichotomy_l531/leads
+
+[[research/g0_cycles/deficit_ledger_trichotomy_l531/_index|..]]
+
+[[research/g0_cycles/deficit_ledger_trichotomy_l531/leads/translate_family_band_kill/_index|translate_family_band_kill/]]: Open lead: L369's full_window door needs a band-killing
+amplification consuming the first-order candidates' structural
+laws; this claim's Lemma T is a per-family kill law awaiting
+exactly that population. L120's block-move algebra (prefix-sum
+shifts +S / -S/2) is the two-slot transfer w_s(k_i + s, k_j - s),
+so the corner slice's per-zero-run geometry factors into translate
+families the survivor trichotomy decides family-at-a-time — bands
+instead of points. Tier-0 lead material.
+
+***
+
+One lead stands on this claim, open: the translate-family band kill —
+Lemma T's survivor trichotomy fed the population it awaits (L369's
+corner-slice census, killed one candidate at a time) through
+the classifier that already exists (L120's block-move algebra, whose
+single moves are exactly the two-block translate directions), so
+whole families decide at once — empty, everything, or one class mod
+ord_p(2/3). The recorded upgrade is a worked family kill on one
+certified census band. The lead is a navigation observation only —
+it names the chain and asserts nothing about standing.

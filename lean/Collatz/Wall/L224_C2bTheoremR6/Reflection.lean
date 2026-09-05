@@ -6,7 +6,7 @@ of rho (`rhoL`, `rhoP`), the complete composition enumerator
 kill certificate (`killB`).
 
 PROVENANCE + SCOPE (vocabulary landing, no claim surface). Kernel
-fragment of the card math/wall/chains/L224_c2b_theorem_r6: the
+fragment of the card collatz/theory/wall/chains/L224_c2b_theorem_r6: the
 reflection layer that lets `decide` certify the card's executed
 objects. `walkV` runs the backward INTO-1 walk on a List-word over ℕ
 (sign as a Bool); exact division forces integrality, so

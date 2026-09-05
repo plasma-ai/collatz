@@ -1,0 +1,66 @@
+---
+name: research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit
+desc: |
+  Open lead: the published Fredholm-index bound on cycle count
+  (Berg-Meinardus; Neklyudov, in-library) sits unaudited -- cycle
+  finiteness is open, so the claim is conditional, non-effective,
+  or gapped. The twin calibrates the audit: any sound reading must
+  output at least 3 on 3n-1; a mechanism blind to the difference
+  is vacuous and gets recorded as such. An author-recorded reading
+  finds the paper's quantitative skeleton sign-covariant
+  throughout, the index never computed a priori.
+tags: []
+sources:
+  - https://arxiv.org/abs/2106.11859
+status: open
+created: 2026-07-27T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit
+
+[[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/_index|..]]
+
+***
+
+**Status: open.**
+
+A published quantitative claim adjacent to G0 sits in the corpus
+library/_index.md unaudited: Berg-Meinardus (1994/95) and Neklyudov
+(arXiv:2106.11859; Results Math. 79:140, 2024;
+[[library/collatz_analytic|PDF held in-library/_index.md]]) associate a
+composition/transfer operator T to the map on the Hardy space H^2(D)
+and assert that the Fredholm index of Id - T upper-bounds the number
+of cycles. Cycle-count finiteness is open, so the published claim is
+conditional, non-effective, or gapped -- it deserves a corpus-grade
+audit, and the twin supplies the acceptance test: any sound reading
+must output at least 3 on 3n - 1 (the cycle classes of 1; 5, 7, 10;
+17, 25, ...). If the mechanism cannot see the difference, the bound is
+vacuous and gets recorded as such.
+
+**What an author-recorded reading already finds.** A page-level pass
+through the held PDF finds the paper's quantitative skeleton --
+expansiveness, the norm estimates, the cokernel computation, the
+sqrt-2 bound -- identical under the sign flip, with the index never
+computed a priori: the H^2 instrument re-encodes rather than prices
+the sign. That reading is author-recorded only, and it is exactly what
+the fresh-context audit below must confirm or break; the library/_index.md
+card's consumption status ("hook prospective, consumed nowhere")
+stands until the audit lands, and the card gets annotated with the
+verdict then.
+
+**Placement.** Filed beside
+[[research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|the
+operator-Fredholm promotion door]], which already carries the
+Berg-Meinardus functional-equation verdict (closed as a re-encoding of
+the window-landing quantity) but no audit of this paper's index bound.
+The index-theorem entry on
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|L526's
+unexplored-leads door]] records the K_*(O_2) = 0 risk for a
+Cuntz-frame index design -- a different object from this audit.
+
+**Upgrade condition.** Re-run the lemma-by-lemma sign-covariance audit
+fresh-context against the held PDF; record which lemma first breaks
+covariance, if any; attempt to compute the index or prove its
+non-computability; the >= 3 twin output is the acceptance test. Either
+outcome is corpus fuel: an attack point or a recorded vacuity.

@@ -3,7 +3,7 @@ Collatz/SpinePotential/L528_G2PrimeTopDensityKill/Statement.lean --
 the statement of claim L528 (the G2' top-density kill). OPEN:
 statement only, no claim.
 
-Wiki claim: math/spine_potential/L528_g2_prime_top_density_kill.
+Wiki claim: collatz/theory/spine_potential/L528_g2_prime_top_density_kill.
 Statement field: with pd times and checkpoint depths as in L527: no
 divergent positive T-orbit has a bounded-depth pd subsequence --
 i.e. for no divergent orbit is there a depth bound V met by pd times

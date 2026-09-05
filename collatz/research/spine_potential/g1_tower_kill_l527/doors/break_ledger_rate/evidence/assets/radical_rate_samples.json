@@ -1,0 +1,52 @@
+{
+  "scope": "Displayed finite scale comparisons for exponential-rank versus polynomial-rank count bounds. Grid values retain printed approximation precision; the exact no-crossover argument remains in the generator.",
+  "generators": [
+    "../radical_rate_slack.py"
+  ],
+  "interpretation": "Finite sample data only. Re-run the generator to verify; these values do not establish a universal claim.",
+  "data": {
+    "rank_constant_18_pow_9": 198359290368,
+    "log_N_onset": 595077871104,
+    "grid": [
+      {
+        "ln_N_rounded": "13.8155",
+        "demand_bits_rounded": "1.58496",
+        "envelope_bits_rounded": "10^6.20002",
+        "ratio_rounded": "10^-6"
+      },
+      {
+        "ln_N_rounded": "230.259",
+        "demand_bits_rounded": "1.58496",
+        "envelope_bits_rounded": "10^100.2",
+        "ratio_rounded": "10^-100"
+      },
+      {
+        "ln_N_rounded": "5.95078e+11",
+        "demand_bits_rounded": "1.58496",
+        "envelope_bits_rounded": "10^2.58439e+11",
+        "ratio_rounded": "10^-2.58439e+11"
+      },
+      {
+        "ln_N_rounded": "1.19016e+12",
+        "demand_bits_rounded": "2.37744",
+        "envelope_bits_rounded": "10^5.16878e+11",
+        "ratio_rounded": "10^-5.16878e+11"
+      },
+      {
+        "ln_N_rounded": "1e+13",
+        "demand_bits_rounded": "37.5744",
+        "envelope_bits_rounded": "10^4.34294e+12",
+        "ratio_rounded": "10^-4.34294e+12"
+      },
+      {
+        "ln_N_rounded": "1e+20",
+        "demand_bits_rounded": "3.99518e+08",
+        "envelope_bits_rounded": "10^4.34294e+19",
+        "ratio_rounded": "10^-4.34294e+19"
+      }
+    ],
+    "example_event_count": 1000000000000,
+    "exponential_rank_example": 1,
+    "degree_10_polynomial_rank_example_rounded": 16
+  }
+}

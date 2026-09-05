@@ -1,0 +1,25 @@
+---
+name: research/wall/value_floors/band_window_floor_l317
+desc: |
+  Approaches and exploratory material concerning L317:
+  band window floor, with the precise claim and its warrants in theory.
+tags: []
+sources: []
+created: 2026-09-04T00:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/wall/value_floors/band_window_floor_l317
+
+[[research/wall/value_floors/_index|..]]
+
+[[research/wall/value_floors/band_window_floor_l317/doors/_index|doors/]]: Doors of L317: the open anchored-transport program (reading the
+accumulated window premium along a divergent orbit's anchors) and
+the dormant per-width sharpness bookkeeping above B = 1.
+
+***
+
+These approaches concern [[theory/wall/value_floors/L317_band_window_floor/_index|L317]].
+The claim card owns its precise statement, proof or refutation, evidence, and
+verification standing. This collection retains useful observations, candidate
+constructions, and obstructions; each entry states its own support and limits.

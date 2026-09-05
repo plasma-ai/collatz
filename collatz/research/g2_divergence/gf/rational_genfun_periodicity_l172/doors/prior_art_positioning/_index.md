@@ -1,0 +1,60 @@
+---
+name: research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning
+desc: |
+  Open scholarship door: pin down the citable prior art for the
+  back half of L172's proof (parity-word periodicity => orbit
+  periodicity). A prior statement is reported at Lagarias, Acta
+  Arith. 56 (1990), Cor. 2.1b + p. 37 dichotomy (periodic-point
+  formula essentially Bohm-Sontacchi 1978); verify it against the
+  paper, absorb the citation, and keep the post-2015 resolution
+  sweep fresh. Correctness of L172 is unaffected either way.
+tags: []
+sources: []
+status: open
+created: 2026-07-23T22:30:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning
+
+[[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/_index|..]]
+
+***
+
+**The question.** L172's proof splits into a front half (Steps 1-3:
+rationality of F_n forces an eventually periodic parity word, via
+Fatou and the mod-2 companion-matrix pigeonhole) and a back half
+(Steps 4-6: an eventually periodic parity word forces an eventually
+periodic integer orbit, via the affine return map and the 2-adic
+valuation escape). The back half is close in spirit to known 2-adic
+arguments around Lagarias's periodicity conjecture (Lagarias 1985;
+Lagarias, Acta Arith. 56 (1990); Bernstein-Lagarias 1996; Wirsching,
+LNM 1681). The door's task: fix exactly where the novelty line
+falls, with verified citations.
+
+**State of the check.** A targeted search reported a citable prior
+statement of essentially the Steps-4-6 half: Lagarias, Acta Arith.
+56 (1990), Corollary 2.1b together with the dichotomy stated on
+p. 37 -- with the underlying periodic-point formula going back to
+Bohm-Sontacchi 1978, corroborated by Bernstein-Lagarias 1996,
+pp. 2-3. On that reading the novelty of L172 narrows to the front
+half plus the assembly, exactly the pre-declared fence in
+[_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section. Consistency check
+that supports the reading: Bell-Lagarias 2015 cite Lagarias 1990 and
+still call the section-7 problem open.
+
+**Why the door is open, not closed.** Two tasks remain:
+
+1. The Lagarias 1990 citation has not been re-verified against the
+   paper inside this tree (the paper is not yet in the corpus
+   library/_index.md). Fetch it, read Cor. 2.1b and the p. 37 dichotomy, and
+   either absorb the citation into _proof.md's attribution section as
+   verified prior art or correct the positioning.
+2. The novelty scan for the Bell-Lagarias sec.-7 resolution is a
+   snapshot (negative when swept; five probes recorded in _proof.md).
+   Before any external claim of the resolution, refresh the sweep
+   (post-2015 and folklore surfaces).
+
+**What this door cannot change.** The truth of Lemma A and C1-C3 is
+independent of attribution; only the novelty framing moves. No
+outcome of this door demotes the claim.

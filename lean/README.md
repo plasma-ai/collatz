@@ -67,7 +67,7 @@ A non-author auditing a claim statement reads `Collatz/Core.lean` (and
 its `Core/` leaves), the claim's `Statement.lean`, and the manifest
 pretty-print — never a proof file.
 
-Layout: one area directory per `math/` area (CamelCase of the stem),
+Layout: one area directory per `collatz/theory/` area (CamelCase of the stem),
 one claim folder per lean-bearing wiki claim
 (`Collatz/<Area>/L<id>_<CamelSlug>/` with `Statement.lean`,
 `Proof.lean` when proved, `Fidelity.lean` once the claim's
@@ -90,7 +90,7 @@ options recorded in the manifest itself. Pretty-print churn at
 toolchain bumps is accepted: visible, diffable, reviewable. The
 `declarations` array is the cross-check surface the repo-level
 reference linter (`tools reflint`) joins against claim frontmatter
-(`lean:` fields, tiers) in `math/`; reflint also gates each row's
+(`lean:` fields, tiers) in `collatz/theory/`; reflint also gates each row's
 `depends` against the claim page's `depends_on` disclosure.
 
 ## Building

@@ -1,0 +1,210 @@
+{
+  "description": "Mathematical constants, inequalities, and finite calibration witnesses for the C.2 absorption seam; reconstruct using ../02_c2_constants_check.py.",
+  "display_convention": "Endpoints below are rounded decimal displays with 18 fractional digits, not outward-rounded certificates. The driver computes exact rational brackets; rerun it for the inequalities.",
+  "constant_displays": [
+    {
+      "expression": "ln 2",
+      "displayed_lower": "0.693147180559945309",
+      "displayed_upper": "0.693147180559945309"
+    },
+    {
+      "expression": "ln 3",
+      "displayed_lower": "1.098612288668109691",
+      "displayed_upper": "1.098612288668109691"
+    },
+    {
+      "expression": "ln ln 2",
+      "displayed_lower": "-0.366512920581664327",
+      "displayed_upper": "-0.366512920581664327"
+    },
+    {
+      "expression": "e^{9.6}",
+      "displayed_lower": "14764.781565577272615554",
+      "displayed_upper": "14764.781565577272615554"
+    },
+    {
+      "expression": "48/(ln 2)^4 (C.2 prefactor)",
+      "displayed_lower": "207.940648084431463396",
+      "displayed_upper": "207.940648084431463396"
+    },
+    {
+      "expression": "lnln2 + 0.4 (additive const)",
+      "displayed_lower": "0.033487079418335673",
+      "displayed_upper": "0.033487079418335673"
+    },
+    {
+      "expression": "9.6 - lnln2 (ln of crossover)",
+      "displayed_lower": "9.966512920581664327",
+      "displayed_upper": "9.966512920581664327"
+    },
+    {
+      "expression": "b'* = e^{9.6}/ln 2 (exact crossover)",
+      "displayed_lower": "21301.077144467116468649",
+      "displayed_upper": "21301.077144467116468649"
+    },
+    {
+      "expression": "R = b'* - 1/ln3 (exact d-coefficient)",
+      "displayed_lower": "21300.166905240489631255",
+      "displayed_upper": "21300.166905240489631255"
+    },
+    {
+      "expression": "C_nat = 4800*ln3/(ln2)^4",
+      "displayed_lower": "22844.615129916722940044",
+      "displayed_upper": "22844.615129916722940044"
+    },
+    {
+      "expression": "C_bit = 4800*ln3/(ln2)^3",
+      "displayed_lower": "15834.680568278845228172",
+      "displayed_upper": "15834.680568278845228172"
+    },
+    {
+      "expression": "22845*ln2 (vs printed 15835)",
+      "displayed_lower": "15834.947339891950593637",
+      "displayed_upper": "15834.947339891950593637"
+    },
+    {
+      "expression": "e^{9.9665} (rounded-const crossover)",
+      "displayed_lower": "21300.801923938341739303",
+      "displayed_upper": "21300.801923938341739303"
+    },
+    {
+      "expression": "R' = e^{9.9665} - 1/ln3",
+      "displayed_lower": "21299.891684711714901909",
+      "displayed_upper": "21299.891684711714901909"
+    },
+    {
+      "expression": "uniform floor range 21300*ln2 (any m)",
+      "displayed_lower": "14764.034945926835090587",
+      "displayed_upper": "14764.034945926835090587"
+    },
+    {
+      "expression": "range at m = 2^64: 21300*64*ln2",
+      "displayed_lower": "944898.236539317445797571",
+      "displayed_upper": "944898.236539317445797571"
+    },
+    {
+      "expression": "S* = e^{9.6}*ln3/ln2 - 1",
+      "displayed_lower": "23400.625112778981441761",
+      "displayed_upper": "23400.625112778981441761"
+    },
+    {
+      "expression": "15835/(S* - 15835) (v/K threshold)",
+      "displayed_lower": "2.093019382265365509",
+      "displayed_upper": "2.093019382265365509"
+    },
+    {
+      "expression": "mu(S*) (symbolically = 10 exactly)",
+      "displayed_lower": "10.000000000000000000",
+      "displayed_upper": "10.000000000000000000"
+    },
+    {
+      "expression": "15835/(21300*ln2) (seam ratio)",
+      "displayed_lower": "1.072538778050550965",
+      "displayed_upper": "1.072538778050550965"
+    },
+    {
+      "expression": "F-demand at D=17: 27ln2-17ln3 (nats)",
+      "displayed_lower": "0.038564967760658601",
+      "displayed_upper": "0.038564967760658601"
+    }
+  ],
+  "inequalities_and_identities": [
+    {
+      "relation": "d <= 21300*ln H_m  =>  floor-10 active   (need R >= 21300)",
+      "displayed_margin": "0.166905 (of 21300: 7.84e-06 rel)"
+    },
+    {
+      "relation": "L610's certified remark 'threshold exceeds 21301' (b'* > 21301)",
+      "displayed_margin": "0.077144"
+    },
+    {
+      "relation": "21300 + 1/ln 3 <= b'* (the inline range check)",
+      "displayed_margin": "0.166905"
+    },
+    {
+      "relation": "cap coeff (nats): C_nat <= 22845",
+      "displayed_margin": "0.384870 (1.68e-05 rel)"
+    },
+    {
+      "relation": "certify coeff (bits): C_bit <= 15835",
+      "displayed_margin": "0.319432 (2.02e-05 rel)"
+    },
+    {
+      "relation": "under rounded 0.0335 the 21300 range FAILS (expect R' < 21300)",
+      "displayed_margin": "short by 0.108315"
+    },
+    {
+      "relation": "S* > 23399",
+      "displayed_margin": "1.625113"
+    },
+    {
+      "relation": "v >= 2.1*K suffices (need ratio < 2.1)",
+      "displayed_margin": "0.006981"
+    },
+    {
+      "relation": "mu(S*) brackets 10 tightly"
+    },
+    {
+      "relation": "v2(3^k+1) = 2 (k odd) / 1 (k even), k=1..199  [plus face <= 2]"
+    },
+    {
+      "relation": "v2(3^k-1) = 1 (k odd) / 2+v2(k) (k even), k=1..199  [(C.3) as printed]"
+    },
+    {
+      "relation": "dependent faces of v2(3^d m + 2^g-1): all instances <= 2"
+    },
+    {
+      "relation": "2^27 - 3^17 == 5077565"
+    },
+    {
+      "relation": "Ellison-leg floor holds at the creature: 5077565 > 2.56^17/2 (exact int)",
+      "displayed_margin": "ratio = 1.165752 (recorded tightest margin 1.165752)"
+    },
+    {
+      "relation": "F(17) > 0 and tiny (the creature's cell is allowed, not excluded)"
+    },
+    {
+      "relation": "certify at (d,g)=(17,10), v=27: 27 <= 15835*10 (carry alone)"
+    }
+  ],
+  "floor_regime": {
+    "active_iff": "b_prime = d/ln(H_m) + 1/ln(3) <= exp(9.6)/ln(2)",
+    "exact_d_bound": "d <= (exp(9.6)/ln(2) - 1/ln(3))*ln(H_m)",
+    "rounded_additive_constant": "0.0335",
+    "rounded_range_shortfall_display": "0.108315",
+    "separate_cap_roundings_difference_display": "0.052660",
+    "uniform_depth_bound_display": "14764.03",
+    "depth_1000_headroom_display": "14.8",
+    "bare_hop_seam_ratio_display": "1.0725",
+    "monotonicity": "2*s*M_prime/M <= 2/M <= 1/5 < 1 for M >= 10"
+  },
+  "perturbed_cycle": {
+    "q": 5077565,
+    "q_formula": "2^27 - 3^17",
+    "word": {
+      "m": 1023,
+      "d": 17,
+      "g": 10
+    },
+    "demanded_valuation": 27,
+    "ellison_floor_ratio_display": "1.165752"
+  },
+  "plus_form_calibration": {
+    "expression": "v2(3^d*m + 1)",
+    "mantissa_min": 3,
+    "mantissa_max": 2001,
+    "mantissa_parity": "odd",
+    "excluded_mantissas": "powers of 3",
+    "depth_min": 1,
+    "depth_max": 400,
+    "maximum": {
+      "valuation": 19,
+      "d": 370,
+      "m": 647
+    },
+    "cap_expression": "15835*log2(647)",
+    "cap_display": 147861,
+    "realized_to_cap_ratio_display": "1.28e-04",
+    "scope": "finite calibration, not a proof of the quantified cap"
+  }
+}

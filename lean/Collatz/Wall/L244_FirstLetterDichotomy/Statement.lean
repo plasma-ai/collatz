@@ -3,7 +3,7 @@ Collatz/Wall/L244_FirstLetterDichotomy/Statement.lean -- the
 statement of claim L244 (first-letter dichotomy: 2-adic neighbor
 valuations of odd qv).
 
-Wiki claim: math/wall/wallb/d1/L244_first_letter_dichotomy.
+Wiki claim: collatz/theory/wall/wallb/d1/L244_first_letter_dichotomy.
 Statement field: over the integers: for odd v and odd q >= 3,
 EXACTLY ONE of v_2(qv + 1), v_2(qv - 1) equals 1, where "exactly
 one" is the explicit disjunction (A and not B) or (B and not A).

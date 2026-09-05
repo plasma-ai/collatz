@@ -1,7 +1,7 @@
 /-
 Collatz/Wall/L244_FirstLetterDichotomy/Proof.lean -- the proof of
 claim L244 (first-letter dichotomy), following the wiki proof page
-(math/wall/wallb/d1/L244_first_letter_dichotomy/_proof.md): qv odd
+(collatz/theory/wall/wallb/d1/L244_first_letter_dichotomy/_proof.md): qv odd
 makes qv + 1 and qv - 1 consecutive even integers; v_2 = 1 picks out
 the residue 2 (mod 4), which exactly one neighbor occupies, and the
 owner congruence c == 2 - qv (mod 4) is the same residue statement

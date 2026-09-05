@@ -1,7 +1,7 @@
 /-
 Collatz/Wall/L212_ChainStructureTheorem/Proof.lean -- the proof of
 claim L212, following the wiki proof page
-(math/wall/chains/L212_chain_structure_theorem/_proof.md).
+(collatz/theory/wall/chains/L212_chain_structure_theorem/_proof.md).
 
 Route notes (statements exact; the proof follows the page):
 

@@ -2,7 +2,7 @@
 Collatz/SpinePotential/L683_GarciaTalFloor/Statement.lean -- candidate
 statement surface for L683 (the Garcia--Tal FLOOR).
 
-Wiki claim: math/spine_potential/L683_garcia_tal_floor.
+Wiki claim: collatz/theory/spine_potential/L683_garcia_tal_floor.
 
 Map convention: `collatzT n = n/2` for even `n` and
 `collatzT n = (3*n+1)/2` for odd `n`, on positive naturals.  The two

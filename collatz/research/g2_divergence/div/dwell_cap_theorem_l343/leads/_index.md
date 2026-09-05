@@ -1,0 +1,32 @@
+---
+name: research/g2_divergence/div/dwell_cap_theorem_l343/leads
+desc: |
+  The claim's lead folder: durable graded observations on the dwell-cap
+  theorem. One directory per idea; tier-0 by construction.
+tags: []
+sources: []
+created: 2026-07-27T14:17:39Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/div/dwell_cap_theorem_l343/leads
+
+[[research/g2_divergence/div/dwell_cap_theorem_l343/_index|..]]
+
+[[research/g2_divergence/div/dwell_cap_theorem_l343/leads/corset_chain_dependency_hub/_index|corset_chain_dependency_hub/]]: Open lead: L343 is the dependency hub of the div corset chain. Three
+displayed rows -- L533, L547, and (directly and again through L533) L534 --
+consume L343's clauses (a), (b), and (c) inside their own discharge
+arguments, so each is gated by L343's standing rather than by its own
+reasoning. One verification of L343 lifts the gate on all three;
+no amount of work on the three lifts it. Tier-0 observation about the
+corpus's own citation structure.
+
+***
+
+One lead stands on this claim, open: the corset-chain dependency hub — three
+displayed `div` rows (L533, L547, and, twice over, L534) consume this row's
+clauses (a), (b), and (c) inside their own discharge arguments, so the chain's
+verification cost concentrates here: one independent pass on this row lifts the
+citation cap on all three consumers at once, and no amount of work on the three
+lifts it. The lead is a citation-graph observation only — it names no approach
+to proving the row and asserts nothing about its truth.

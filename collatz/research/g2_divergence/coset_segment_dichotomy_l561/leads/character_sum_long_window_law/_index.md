@@ -1,0 +1,96 @@
+---
+name: research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
+desc: |
+  Open lead (literature): the Konyagin--Shparlinski tract's
+  character-sum bounds for exponential functions at prime-power
+  moduli -- q = 3^n with 2 a primitive root the strongest case --
+  force equidistribution of windowed segments of L561's
+  inverse-cube orbit once the window length passes an explicit
+  power of the order, so the windowed minimum goes small above
+  the crossover and L568's missing repulsion localizes to short
+  windows on the kernel branch.  Tier-0 context.
+tags: []
+sources: []
+status: open
+created: 2026-07-28T09:00:00Z
+updated: 2026-09-05T00:54:50Z
+---
+
+# research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
+
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/_index|..]]
+
+***
+
+**Status: open.**
+
+**The observation.** S. V. Konyagin and I. E. Shparlinski, *Character Sums
+with Exponential Functions and their Applications*, Cambridge Tracts in
+Mathematics 136, Cambridge University Press, 1999, is the standard source for
+bounds on character and exponential sums \(\sum_{k\in W}\chi(a g^k)\),
+\(\sum_{k\in W}e_q(a g^k)\) over windows \(W\) of consecutive exponents, and
+its coverage includes prime-power moduli.  This claim's modulus family is the
+strongest case for that machinery: \(q=3^n\) with \(g=2\) a primitive root, so
+the exponential function \(2^k\) has the maximal order \(2\cdot3^{n-1}\), and
+L561's orbit rides it directly — in discrete-log-base-2 coordinates
+\(M_n(k)=\operatorname{rep}_{3^n}(2^{-(3k+1)})\), so a window of \(L\)
+consecutive \(k\) is a length-\(L\), stride-3 arithmetic progression of
+exponents.  The tract's bounds go nontrivial once the window length passes an
+explicit power of the order, and a nontrivial windowed bound forces
+equidistribution of the value multiset \(\{M_n(k):k\in W\}\) across the
+available residues — which
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|the
+full-fibre lead]] pins as exactly the classes \(4,5\bmod9\) below the
+conductor, before asking for precisely a positional statement for this orbit.
+Equidistribution above the crossover length forces the windowed minimum down
+to the discrepancy scale — small, not floor-supporting — so no
+conductor-growing floor can live on a window longer than the crossover.  That
+is a positional visitation law for the long-window side, cited as literature:
+tier-0 context, and nothing here re-proves or grades the tract.
+
+**Where it points.** On the kernel branch — where the F1 weld of
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] makes
+\(M_n(k)\) the same object as F1's end-class minimand, so proper-segment
+floors for this orbit are the kernel face of the windowed coset-minimum
+genre — the zone split of
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|L568's
+window-zone localization]] gains what it lacks from above: an explicit upper
+window-length boundary past which the missing repulsion object cannot live,
+shrinking the genuinely open ground to short windows.  That complements
+[[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]], whose
+monotone least representatives and census certificates are floors from below
+at bounded depth, with a cap from above at long windows.  The consumer is
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
+coset-minimum center gate]], where one repulsion increment pays three
+programs at once — navigation only: the gate's conductors are the S-units
+\(|2^A-3^K|\), this lead's are the 3-powers, and no weld of the two families
+is asserted, matching L548's own fence.
+
+**What it rests on.** L561 clauses (a)-(b) — the full order of \(2\) modulo
+every 3-power and the mod-9 localisation — on the corpus side; the tract,
+cited above in full, on the literature side.  The tract is not on the shelf:
+the nearest held material,
+[[library/number_theory_exponential_sums|the exponential-sums shelf]],
+runs modulo \(p\) prime (the Bourgain-Konyagin-Shparlinski coset estimates,
+Kowalski's account of BGK), and the tract's prime-power chapters are exactly
+the piece those cards do not cover.
+
+**Fence.**
+[[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]'s
+pricing clause closes the Fourier, moment, and completion detours away from
+pointwise minima, and this lead does not reopen them: character-sum
+equidistribution buys the long-window side only — it says where the repulsion
+object cannot live, never that it exists — and the short-window clause
+remains the residual, untouched.  Making the crossover explicit is the L545
+fence rendered quantitative at power-of-three conductors, not an evasion of
+it.  Nothing here proves or implies anything about Collatz divergence, and
+the literature carries no standing in this tree.
+
+**What would upgrade it.** Recompute the tract's exponents at \(q=3^n\) —
+prime-power reduction at maximal order — and state the crossover window
+length explicitly against the wall-relevant window scale, the scope-fence
+seam window-zone localization names as its load-bearing unknown.  Crossover
+below that scale: this promotes to a route, the long-window half of the
+positional statement the full-fibre lead asks for.  Crossover above it: the
+lead is inert on the windows that matter — an outcome worth recording in its
+own right, as the L545 pricing made explicit at these conductors.
