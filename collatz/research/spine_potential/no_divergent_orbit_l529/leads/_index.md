@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-05T06:37:10Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -78,7 +78,7 @@ preserves denominators, and the denominator-q fiber is exactly the
 (no rational divergence) is the covariance-saturated target; the
 bounded-storage coasting creature is realized as a genuine cycle in
 fiber q = 5077565, forcing cell-(a) legs to consume the
-conductor/height datum. Carries an open cross-front consult.
+conductor/height datum. Its relation to L568 remains open.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]: Dead lead: the measure frame for divergence. The skew product
 over the shortcut map preserves Haar x e^{-t}dt exactly

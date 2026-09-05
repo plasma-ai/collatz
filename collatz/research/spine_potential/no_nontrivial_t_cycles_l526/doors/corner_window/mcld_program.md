@@ -587,8 +587,9 @@ Expected clean terminal line: `RESULT: PASS (16/16 checks)`.
 The transfer, wall, threshold, dense-branch, cancellation, and instrument
 parts, together with their clean and planted-control evidence, are
 author-recorded at tier 0 and owe independent fresh-context adversarial
-verification before tier motion or use outside the authoring subtree. The
-collapse-to-interval-membership result, the tail-target transport identity,
+verification before tier promotion. Provisional reuse retains their tier-0
+standing and does not itself trigger review. The collapse-to-interval-membership
+result, the tail-target transport identity,
 and the pointwise clause-2 universality statement owe the same verification.
 
 The program also owes the full primary-source literature audit. A chartered

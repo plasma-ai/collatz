@@ -7,7 +7,7 @@ desc: |
   (no rational divergence) is the covariance-saturated target; the
   bounded-storage coasting creature is realized as a genuine cycle in
   fiber q = 5077565, forcing cell-(a) legs to consume the
-  conductor/height datum. Carries an open cross-front consult.
+  conductor/height datum. Its relation to L568 remains open.
 tags: []
 sources: []
 status: open
@@ -41,13 +41,11 @@ conductor/height datum that separates fibers, or it proves too much.
 [[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]'s family, interpreted); the coupling transports fiber-wise.
 Ghost: the fibration is exact rational arithmetic the ghost lacks.
 
-**Consult note (open).** The height/denominator pinch here is
-coset-minimum-lane ground; a cross-front consult to the owning front on whether
-the fibration reading collides with or feeds the L568 lane is outstanding
-and unanswered — deeper filing (a route form, a fiber-uniform statement)
-waits on that answer. This entry records the durable observation so the
-shelf holds it meanwhile.
+**Open comparison with L568.** The height/denominator pinch here concerns
+the coset-minimum lane; whether the fibration reading collides with or feeds
+that lane remains open. A route form or fiber-uniform statement can explore
+that relation with the gap explicit.
 
-**What would sharpen it.** The consult's answer; then a fiber-uniform
-statement of one existing L529-side instrument (the natural first check:
-which of the shell's held fences are fiber-blind).
+**What would sharpen it.** A fiber-uniform statement of one existing
+L529-side instrument, beginning with which of the shell's held fences are
+fiber-blind, would help resolve the comparison with L568.

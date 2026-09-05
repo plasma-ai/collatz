@@ -179,7 +179,8 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    (no onset of the hypothesized decay), proving no asymptotic either
    way; the live replacement object is (DECAY)/the exit-side confinement
    estimate. Two ungraded scout candidates now ride this seam
-   (verify-before-consume; they inform, never support): the
+   (provisional premises; dependent conclusions inherit their unresolved
+   verification standing): the
    Terras-partition transfer posing the LOW j^-4 count closed AS WRITTEN
    for constant g (weighted leg stays open), and the (DECAY) reduction to
    k-fold energy flatness of the carry ensemble at scale 2^j — both filed

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
-updated: 2026-07-23T12:10:08Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # tools
@@ -168,6 +168,10 @@ gate clean, the tools test suite green, and pre-commit clean. The Lean legs
 skipped legs print SKIPPED visibly — a skipped leg is never silently certified.
 
 ## Merge screen contract
+
+The screen is optional coordination support when contributions have assigned
+ownership or custody constraints. It does not replace the required repository
+battery or establish the correctness of the mathematics.
 
 `tools screen --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']... [--exclude-prefix <prefix>]...`
 is the integration gate's runnable carrier — the mechanical contract is

@@ -283,9 +283,9 @@ the tail target.
 The exact crossing-collision law, conductor floor trade, recycling bound,
 three-part parity law, and reduction to the moving-target incidence count are
 author-recorded at tier 0. They owe independent fresh-context adversarial
-verification before tier motion or use outside the authoring subtree; the
-heuristic and conditional yield estimates retain their explicitly weaker
-standing.
+verification before tier promotion. Provisional reuse retains their tier-0
+standing and does not itself trigger review. The heuristic and conditional
+yield estimates retain their explicitly weaker standing.
 
 ## Literature standing (chartered primary-source pass, partial)
 

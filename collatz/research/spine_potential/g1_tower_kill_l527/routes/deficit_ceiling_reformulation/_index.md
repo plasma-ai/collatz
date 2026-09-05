@@ -232,7 +232,7 @@ Terras/L260(T1), tier 2) read against aligned boxes of length `2^b`:
 > per-instance tail (item 5) takes over — the split is mandatory, not
 > convenient.
 
-> **Q_AGG-S (the repaired target a prover should attack).** The naive
+> **Q_AGG-S (the repaired aggregate target).** The naive
 > form "the atom window is Fourier-flat over the guard class" is FALSE
 > at fixed scale — under guard conditioning the boundary window carries
 > a `b`-stable low-frequency bias (measured `≈ 2^{−5.4}` at `s = 2`)
@@ -246,7 +246,7 @@ Terras/L260(T1), tier 2) read against aligned boxes of length `2^b`:
 > speaking: the correct aggregate instrument is a transfer/renewal
 > statement on the anchor stream, not a bare character-sum bound.
 
-**The dual-Syracuse ladder (proof program, cheapest first).** The atom
+**The dual-Syracuse ladder (candidate proof steps).** The atom
 has the exact anchor-composed expansion
 `R ≡ −Σ_i 2^{A_i}(3^{d_i} − 2^{d_i})·3^{−D_{i+1}} (mod 2^{A_W})` — the
 precise 2↔3 mirror of the published Syracuse offset (Tao,
@@ -279,40 +279,42 @@ Above the boundary every fresh atom bit is carry-generated — Q_AGG's
 new regime is verbatim a max-frequency statement about the
 Mersenne-carry process, the sign-site read at its sharpest.
 
-## The fundable ladder (cheapest first)
+## Candidate proof steps
 
-1. E3′(ii)-R at the one-page level — the grammar, seam lemma, ceiling,
-   and sharpness above (L577 vocabulary; the seam is discharged, the
-   risk is now only the audit), with the `G_V` battery as its
+The following order is one way to develop this route; its decomposition may
+be revised.
+
+1. E3′(ii)-R — the grammar, seam lemma, ceiling, and sharpness above
+   (L577 vocabulary; the seam is discharged, the
+   independent-review obligation remains open), with the `G_V` battery as its
    evidence-grade harness. The adversarial leg is DISCHARGED both ways:
    the false forms are refuted with certificates (the fences above)
    and no in-grammar family beats `3/5 + δ(V)`.
-2. E1 + E2 (half a page each; E1 rides the existing audit gate).
+2. E1 + E2, retaining E1's independent-review obligation from the strip route.
 3. The Rozier reconciliation onto the route cards (locators above).
-4. Q_AGG-S via the dual-Syracuse ladder (DS1 transplant first — one
-   page, two constants to watch: the index-4 driver and the
+4. Q_AGG-S via the dual-Syracuse ladder (DS1 transplant as a possible first
+   step; two constants to watch: the index-4 driver and the
    `3^d − 2^d` block factor), or via the SM-G second-moment bypass.
 5. The per-instance tail transfer — the hard core; its only lawful
    non-measure shape is residue-defined exceptional sets linked by the
    exact T-linkage of consecutive tail atoms (ghost-killer: carries and
    lifts); Q_AGG's survivor sets arrive residue-defined for free.
-   Named, not funded.
+   The transfer remains open.
 
 ## What this route does NOT do
 
 No kill of L527 is claimed; Q is posed, not proved. Nothing here
 refines the collision mechanism (both cap laws honored: the counting
 saturation IS the proof that the next link must be non-collision). The
-pivot's second link is a different sub-branch and another node's
-commission.
+pivot's second link is a separate mathematical sub-branch.
 
-## Owner's grade (G1 front)
+## Relation to other routes
 
-**ADOPTED as a ranked route — the whole-kill reformulation of record on
-the entropy-corrected currency.** TARGET Q is word-side and tail-shaped,
-so it clears the door bar's height-arrival diagnosis by form (nothing
+This route reformulates the whole-kill target in the entropy-corrected
+currency. TARGET Q is word-side and tail-shaped, so it clears the door bar's
+height-arrival diagnosis by form (nothing
 here compares a scale-`K` count against reached height), and its two
-jaws are exactly the 3.12/3.13 currency corrections: `G_V` sharp at 3/5
+jaws are `G_V` sharp at 3/5
 (consume only E3′(ii)-R, the repaired form — the original is refuted
 with certificates and fenced above) and full factor entropy on the
 class. Composition: TARGET Q ⟹ TIF* whole ⟹ L527 via
@@ -320,6 +322,6 @@ class. Composition: TARGET Q ⟹ TIF* whole ⟹ L527 via
 the same address as the lift-bit program
 ([[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]),
 in aggregate (deficit ceiling) where the lift-bit law is local (digit
-forcing). The fundable ladder above stands as priced; the LBH
-reconciliation stays literature-fenced (Rozier's proved zone is
-disjoint from the divergence window — never cite it as progress).
+forcing). The candidate steps above retain their stated mathematical and
+verification gaps; the LBH reconciliation stays literature-fenced (Rozier's
+proved zone is disjoint from the divergence window — never cite it as progress).

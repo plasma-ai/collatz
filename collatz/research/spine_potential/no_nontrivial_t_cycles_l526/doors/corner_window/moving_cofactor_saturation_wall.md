@@ -215,8 +215,8 @@ the real-profile witness family re-derived from the block rule (68 profiles,
 Results 1--6, including the moving-modulus tail target, the mixed
 three-part/invertible-part saturation law, the rotation-defect collapse, and
 the MCLD reduction, are author-recorded at tier 0. They owe independent
-fresh-context adversarial verification before tier motion or use outside the
-authoring subtree.
+fresh-context adversarial verification before tier promotion. Provisional
+reuse retains their tier-0 standing and does not itself trigger review.
 
 ## Companion
 

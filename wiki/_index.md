@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-09-05T00:43:53Z
+updated: 2026-09-05T06:35:55Z
 ---
 
 # collatz
@@ -15,18 +15,16 @@ updated: 2026-09-05T00:43:53Z
 free-form research, evidence, verification tiers, source records, and naming.
 Binding for every contribution to collatz/, regardless of the tools used.
 
-[[approach_vetting|approach_vetting]]: The proven vetting method for proposed
-approaches: the two-completion lens with executable wall scoping, the covariance
-kill test, the two-pass novelty audit, the creature test, the sign
-classification, dedupe-before-testing, composition-over-search, inexpensive
-counterexample checks, instrument-record guidance, and checks for recording
-claims faithfully.
+[[approach_vetting|approach_vetting]]: Develop consequential proof routes with
+editable arguments, shared provisional work, and targeted checks. Scope
+countermodels and cost bounds to their actual hypotheses; use the corpus and
+literature without treating existing decompositions as the research boundary.
 
-[[integration_gate|integration_gate]]: The mechanical screen a contribution
-passes before it reaches the integration branch: the seven checks, what BLOCK,
-FLAG and BASELINE mean, rehearsed-target-delta attribution across cross-merges,
-the verdicts the screen cannot reach, and the merge facts a reader needs before
-treating a BLOCK as a defect.
+[[integration_gate|integration_gate]]: The optional mechanical screen for
+coordinated contributions: the seven checks, what BLOCK, FLAG and BASELINE mean,
+rehearsed-target-delta attribution across cross-merges, the verdicts the screen
+cannot reach, and the merge facts a reader needs before treating a BLOCK as a
+defect.
 
 [[lean_authoring|lean_authoring]]: Mechanics of authoring claim folders under
 lean/ on this toolchain: build-loop discipline, the WIP staging pattern that
@@ -57,16 +55,16 @@ calculus, exact arithmetic, the evidence harness), the ledger generator,
 reference linter, display gate, and hook installer contracts, and how evidence
 code builds on them.
 
-[[verification|verification]]: Independent mathematical verification: frozen
-subjects, fresh-context review, report and grading contracts, dependency
-standing, runnable evidence, and the canonical audit checklist. No harness is
-required.
+[[verification|verification]]: Selective independent review of pivotal
+uncertainty, focused assessments, and whole-statement verification: exact
+subjects, independence, warranted tiers, durable evidence, and the canonical
+audit checklist.
 
 [[weaving|weaving]]: The weaving contract: how a labeled edge is written into
 the corpus, what its label owes, where an edge may and may not live, the roadmap
-currency test, the library hook form, and the per-area work-list the weave is
-measured against. Complements anatomy.md (the law of labeled edges) and
-math_authoring.md (the CLI mechanics); this page is the weaving how-to.
+currency test, the library hook form, and optional navigation diagnostics.
+Complements anatomy.md (the law of labeled edges) and math_authoring.md (the CLI
+mechanics); this page is the weaving how-to.
 
 ***
 

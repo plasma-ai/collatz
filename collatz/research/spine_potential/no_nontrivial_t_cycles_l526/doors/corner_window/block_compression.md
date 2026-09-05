@@ -257,7 +257,7 @@ lead]]).
 ## Runnable checks
 
 All engines live in `evidence/block_compression/` (interpreter: any Python 3
-with stdlib; the campaign venv is `tmp/venv-m92`):
+with stdlib):
 
 ```sh
 python3 evidence/block_compression/block_compression.py <output-dir>

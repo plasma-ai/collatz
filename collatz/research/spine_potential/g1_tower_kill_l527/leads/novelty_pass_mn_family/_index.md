@@ -32,7 +32,7 @@ updated: 2026-09-05T00:54:50Z
 statements, never a verification of any theorem.** Subject: the family
 statement assembled on
 [[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]],
-whose card names this novelty question as the gate before any mint.
+with the published mechanism and the proposed additions distinguished below.
 
 ## The published mechanism, located
 
@@ -82,7 +82,7 @@ bare-uncountability readings of the family kill are NOT novel, and the
   subword entropy with height ruled out as the index. Dubickas contains
   both poles and prints the transcendence-field analogy himself.
 
-## The honest mint sentence (drafting aid for the owner's pen)
+## Candidate novelty statement
 
 "The collision mechanism is Dubickas (2009); its published reach ends
 at complexity slope `κ` under the universal envelope. New here: (i) an
@@ -94,12 +94,13 @@ subword entropy on this terrain, so the boundary is entropy-indexed —
 the first exclusion statement of any kind located inside the supply
 class, conditional on the filed exclusion law."
 
-## Discrepancy flags (facts; owners' pens, nothing edited here)
+## Attribution and scope questions
 
 1. [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]'s
    nearest-miss item (2) ("every published word-exclusion factors
    through cycle equations") is overdrawn as printed: Dubickas Thm 5 is
-   an infinite-word non-cycle exclusion. Re-scope at the owner's touch.
+   an infinite-word non-cycle exclusion. That sentence needs this scope
+   correction.
 2. The `κ` provenance chain can cite the Dubickas primary directly
    (locator above).
 3. The positional fence's LEMMA 1 appears in Dubickas' proof in
@@ -125,16 +126,19 @@ Subspace Theorem.
 
 ## What would sharpen this
 
-The two blocked fetches above; a MathSciNet-grade citation sweep; and
-the Stephan-method probe (state the S-unit equation on the family's
+Checking the remaining source exposures above; a MathSciNet-grade citation
+sweep; and the Stephan-method probe (state the S-unit equation on the family's
 greedy exponents) — if Subspace-theorem complexity floors run on
 supply-class shapes, wall witnesses gain unconditional entropy
 certificates and the dichotomy's boundary gains an independent check.
 
-## Owner's grade (G1 front)
+## Standing and remaining questions
 
-**ADOPTED as the novelty record of record for the M⁺/N lot.** The
-honest mint sentence drafted here rides the docket-#9 M⁺/N promotion
-lot — no mint before that docket's verify pass AND the outward
-literature gate both clear. Dubickas 2009 is the mechanism contact;
-bare uncountability is never claimed as novel anywhere on this front.
+Independent verification of the assembled M⁺/N statement remains open; this
+tier-0 literature comparison verifies no theorem. The proposed exclusion
+inside the supply class remains conditional on the filed exclusion law.
+The remaining source exposures could revise the novelty verdicts for that
+reach, the address-local firing geometry, or the entropy-indexed dichotomy.
+Dubickas 2009 is the published mechanism contact; bare uncountability is
+not claimed as novel. Provisional research and claim recording retain these
+qualifications.

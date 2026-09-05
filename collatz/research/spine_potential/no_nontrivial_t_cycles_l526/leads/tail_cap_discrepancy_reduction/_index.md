@@ -440,8 +440,8 @@ The band--strip incompatibility (N3), the window-admissible corner
 countermodel (N1/R-2), the element-pin equivalence (R-1), the block-law
 branch-(b) family (D1), and the strict excursion bridge with its finite-cell
 correction (D2) are author-recorded at tier 0. They owe independent
-fresh-context adversarial verification before tier motion or use outside the
-authoring subtree.
+fresh-context adversarial verification before tier promotion. Provisional
+reuse retains their tier-0 standing and does not itself trigger review.
 
 ## Evidence drivers
 

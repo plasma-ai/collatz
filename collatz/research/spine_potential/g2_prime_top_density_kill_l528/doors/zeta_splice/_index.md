@@ -51,4 +51,6 @@ full-family leg.
 **Why rank 4.** The lane is self-contained and cheap to verify
 forward, but its closure pays only this front -- unlike the
 center gate -- and its composed sentence still owes independent
-verification before anything consumes it.
+verification. Provisional use retains that unresolved obligation; commission
+review only when pivotal uncertainty threatens substantial wasted effort on a
+meaningful proof route.

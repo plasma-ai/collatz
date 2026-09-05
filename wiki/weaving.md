@@ -3,14 +3,14 @@ name: weaving
 desc: |
   The weaving contract: how a labeled edge is written into the corpus,
   what its label owes, where an edge may and may not live, the
-  roadmap currency test, the library hook form, and the per-area
-  work-list the weave is measured against. Complements anatomy.md
+  roadmap currency test, the library hook form, and optional
+  navigation diagnostics. Complements anatomy.md
   (the law of labeled edges) and math_authoring.md (the CLI
   mechanics); this page is the weaving how-to.
 tags: []
 sources: []
 created: 2026-07-25T06:00:00Z
-updated: 2026-07-25T06:00:00Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # weaving
@@ -30,19 +30,21 @@ that relationship as a labeled edge. A useful connection should be
 understandable from the corpus without a conversation or execution log.
 
 A proposed chain belongs in `collatz/research/`, linked to the claims it would
-connect. Explain the intended conclusion, the inputs already established, and
-the missing steps; use whatever organization makes those distinctions clear. No
-special headings, numbered map, or lead/route/door sequence is required for a
-research note. A task limited to research notes can record the connection there
-without editing a theory claim's proof. A proposed connection asserts
-possibility and navigation, never an increase in verification tier.
+connect. Explain the intended conclusion, established inputs, provisional
+assumptions, and missing steps; use whatever organization makes those
+distinctions clear. Sustained attacks keep an editable proof sketch under
+[[anatomy]], and may replace its links or decomposition. No special headings,
+numbered map, or lead/route/door sequence is required. Researchers may share and
+build on provisional connections with qualifications inherited downstream;
+writing the link neither raises a tier nor triggers independent verification.
 
 ## What an edge owes
 
-An edge is a claim about two pages. It is written only when its reason can be
-stated from both endpoint pages **as they stand** — read the consuming page's
-proof or `statement:` to learn the role the input actually plays, then read the
-target's `statement:` or `desc:` to confirm the target really supplies it.
+An asserted dependency needs a reason supported by both endpoint pages **as they
+stand** — read the consuming page's proof or `statement:` to learn the role the
+input plays, then read the target's statement and scope to confirm what it
+supplies. A proposed bridge can be linked in research before it is proved; state
+the missing implication instead of presenting it as an established edge.
 
 - **The label states the role, not the name.**
   `[[…/L73…/_index|L73 supplies the order-divisibility link]]` is an edge;
@@ -56,11 +58,11 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   and the **Dependency roles.** shape exists for exactly that case. Rewriting
   good prose to stuff the reason into the label twice is not a compliance step;
   it is damage.
-- **Scope qualifiers are part of the reason.** When an input is consumed at
-  printed strength, say so; when a source is cited for consistency and is not a
-  dependency, the label says *consistency-only*; when a shelf card is
-  reference-only, the label carries that word. An edge that quietly upgrades a
-  consistency citation into a grounding claim is the characteristic weaving lie.
+- **Scope qualifiers are part of the reason.** Make clear whether the source
+  supplies a premise, a comparison, or background, and preserve its conditions.
+  Labels such as *consistency-only* or *reference-only* can help when prose has
+  not already explained the role. A contextual citation does not ground a
+  theorem merely because the pages are linked.
 - **An edge never moves standing.** Tier language is read off the live page at
   the time of writing and never strengthened: weaving asserts navigation
   reasons, not mathematical standing. A page's tier claim is warranted by audit,
@@ -82,18 +84,17 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   strength", a classification the verdict inherits, the face a kill closes), the
   consumption wins, the edge is written at that paragraph, and the posture line
   stays bare where it stands.
-- **Pre-kill rule.** An edge whose reason cannot be stated from the two endpoint
-  pages is not written. If the unstatable edge is a frontmatter `depends_on`
-  row, that row is a *suspected-false dependency* — recorded for a targeted edit
-  that repairs frontmatter with the proof stated, never silently linked to make
-  the audit go quiet.
-- **Verify the name, not the echo.** Two traps recur before the pre-kill
-  verdict. An author name can denote two different results — corpus prose citing
-  "Kesten" may mean Furstenberg-Kesten subadditivity, not the 1966
-  bounded-remainder theorem — so match the mathematical content, never the
-  surname. And a page can name the right claim but the wrong door: when the
-  stated content is missing from the named door, read the sibling doors before
-  killing the edge — the reason is often statable one door over.
+- **Resolve unsupported dependencies.** If a frontmatter `depends_on` row lacks
+  support in the argument, inspect the mathematical use and correct the source
+  when warranted. Adding a decorative link does not resolve a missing premise.
+  If the connection is still conjectural, describe it that way in research.
+- **Verify the name, not the echo.** An author name can denote two different
+  results — corpus prose citing "Kesten" may mean Furstenberg-Kesten
+  subadditivity, not the 1966 bounded-remainder theorem — so match the
+  mathematical content, never the surname. And a page can name the right claim
+  but the wrong door: when the stated content is missing from the named door,
+  check the relevant sibling pages before concluding that the cited result is
+  absent.
 
 ## Where an edge may live
 
@@ -164,15 +165,19 @@ step to check:
    record and the exact statement it covers. Git history may help locate the
    record, but does not replace the warrant retained with the claim. A weaving
    edit may repair prose when the record unambiguously warrants the existing
-   tier; it never changes the tier itself. An ambiguous case needs verification
-   before the conflicting assertions can be reconciled.
-2. **Open items are lossless.** No open item's substance may vanish. An open
-   item may move onto the lead, route, or door that owns it — but only after
-   reading that page and confirming it carries the substance; the roadmap points
-   at leads, routes, and doors and never duplicates them.
-3. **Rank what remains.** The **Next** list is moves aimed at the claim's fall,
-   ranked by their mathematical value, never by ease of checking a box. A closed
-   claim with nothing open says so in one line and carries no Next list.
+   tier; it never changes the tier itself. If the record is ambiguous, expose
+   the unresolved warrant and investigate the relevant evidence. Do not resolve
+   the ambiguity by choosing the more favorable tier; the decision to commission
+   independent review follows [[verification]].
+2. **Keep obligations distinct from tactics.** A necessary mathematical gap
+   remains visible until it is discharged or the argument is replaced. Research
+   suggestions can be revised or retired when a better approach emerges;
+   preserve the reason and any independently useful mathematics. A gap may move
+   onto the research page that explains it, with the claim linking to that page.
+3. **Explain useful next moves.** Suggested continuations are judged by what
+   they could establish, not by ease of checking a box. They do not bind future
+   researchers to this decomposition. A closed claim with nothing open says so
+   in one line.
 4. **The section is prose plus checkboxes, never a changelog.** No dates, no
    session references, no history.
 
@@ -215,13 +220,15 @@ does not hold.
   `tools reflint` clean. `wiki update` rewrites `updated:` on every file it
   touches — that is the tool's own write, not a fence break.
 
-## The work-list
+## Optional navigation diagnostics
 
-Weaving is measured against the corpus's own connectivity census: for each claim
-page, how many frontmatter `depends_on` rows are labeled body edges (*linked*),
-how many appear only as bare ids (*named-only*), and how many appear nowhere in
-the body at all (*absent* — the suspected-false candidates). Two counting rules
-decide the numbers, and both are easy to get wrong:
+A connectivity census can locate navigation defects during a maintenance task:
+for each claim page, count frontmatter `depends_on` rows that are labeled body
+edges (*linked*), appear only as bare ids (*named-only*), or appear nowhere in
+the body (*absent*). These are prompts to read the argument, not findings of
+false mathematics or measures of research progress. There is no requirement to
+run a corpus-wide census after ordinary mathematical work. Two counting rules
+matter when using this diagnostic:
 
 - `depends_on` appears in two frontmatter syntaxes, inline `[L2, L328]` and
   block form with `- L2` rows. A field regex that lets whitespace cross the
@@ -231,14 +238,11 @@ decide the numbers, and both are easy to get wrong:
   target that ends in `doors/_index` also excludes links to *other* claims'
   doors, which are exactly the substantive cross-claim edges being counted.
 
-Under a real YAML parse and a parent-matched door rule, the census reads clean
-when every claim page's dependency rows are labeled body edges across all six
-areas, every claim carries its area frame, door flags stand adjudicated under
-the two overstatement classes below, and the shelf catalogs carry converted
-hooks — the bare ids that remain are lawful interpretive-context citations under
-anatomy's bare-id rule, each beside a real edge or a recorded reason. The census
-is re-derived, never quoted: re-run it before relying on any number, and measure
-fresh whenever new claims land.
+Use a real YAML parse and distinguish a page's own parent breadcrumb from links
+to other research pages. Check the meaning of any flagged relationship before
+editing it. A bare ID can be a lawful contextual citation under [[anatomy]], and
+a self-contained page may need no additional edge. If reporting census counts,
+derive them from the tree being described instead of quoting an old run.
 
 Two reasons a census overstates the work, both worth checking before a page is
 touched. First, **a row absent from the body is often recorded in `statement:`**
@@ -259,7 +263,7 @@ downstream consumer) into the labeled edge that prose justifies.
 
 ## The exemplars
 
-Read these before drafting; they are the forms this page describes, in place:
+These examples show the forms described above when a concrete model would help:
 
 - `collatz/theory/g0_cycles/L80_primitive_part_effectivity/_index.md` — a
   **Dependency roles.** paragraph carrying five inputs with per-clause roles,

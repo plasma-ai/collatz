@@ -129,11 +129,15 @@ recorded on that door's dead list (not a common supplier — walling brick
 
 ## Owner's grade (the owning front)
 
-**ADOPTED as an obligation record; the requested mint is HELD.** The
-common-injection obligation is real and stands as recorded above. The
-mint's condition, stated: the demand-rate-law door's bar is now
+**Recorded assessment: adopted as an obligation record, with claim creation
+deferred.** The common-injection obligation is real and stands as recorded
+above. The
+remaining scope question is the demand-rate-law door's bar, now
 entropy-side integrality
 ([[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]),
-so the common-injection statement must be restated against that bar and
-survive an independent verify pass before any mint — nothing mints from
-this front without surviving independent verification.
+so the common-injection statement still needs to be restated against that
+bar. Its independent-verification obligation remains open; a claim may be
+recorded or reused provisionally with these gaps explicit. Review is
+commissioned only when pivotal uncertainty threatens substantial wasted
+downstream effort on a meaningful proof route, and tier promotion still
+requires the corresponding independent warrant.

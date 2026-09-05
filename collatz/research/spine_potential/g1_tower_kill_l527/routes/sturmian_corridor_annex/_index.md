@@ -88,8 +88,11 @@ not apply here. Library check precedes any web fetch
   floors via integer power comparison, plus an eventual argument for a
   winning cell. STATE: a candidate discharge is held — the witness
   cell and elementary argument of the section below, tier 0,
-  independent fresh-context verification owed before the route
-  consumes it. The retarget clause is CORRECTED (see the drifted-class
+  with independent fresh-context verification still open. The route may use
+  this witness provisionally, retaining that standing. Commission review only
+  when pivotal uncertainty threatens substantial wasted effort on a meaningful
+  proof route.
+  The retarget clause is CORRECTED (see the drifted-class
   section below): if the candidate fails audit and no cell holds H1,
   the retarget target is the DRIFTED critical class, never the pure
   balanced Sturmian words.

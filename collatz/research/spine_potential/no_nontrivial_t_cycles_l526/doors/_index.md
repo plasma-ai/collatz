@@ -9,21 +9,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-05T06:39:22Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner_window/]]: Open door (rank 1, purchase-shaped): the corner cell's remaining
-objects, priced — the named integrality residue (the fleet's shared
-one-bit port, G0 coordinate), the L619 budget exclusion, the floor
-raise, and the band-scale gaps above m = 92 — plus the bar and its
-amendments pricing out the interval-cover, counting, degree-<=2
-carry-form, phase-blind, local p-adic, and normalized-kernel
-routes. The survivor is the global oriented comparison at the full
-modulus, phase-sensitive by theorem.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner_window/]]: Corner-cell integrality, the L619 budget exclusion, floor raising,
+and band-scale gaps above m = 92. Records conditional interval-cover
+bounds and scoped obstructions to counting, low-degree carry forms,
+phase-blind methods, local p-adic methods, and normalized kernels.
+The proposed route seeks a global oriented comparison at full modulus.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying

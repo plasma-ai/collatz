@@ -196,9 +196,10 @@ re-reads the displacement from the target is empty.
 The full-target coordinate-collapse result, affine-primitivity rigidity, the
 reduction of the displacement question to (TC), and the A1/A2 control repairs
 are author-recorded at tier 0. They owe independent fresh-context adversarial
-verification before tier motion or use outside the authoring subtree. This
-debt does not include the universal-prefix lemma, which already survived its
-own fresh-context verification, or the countersigned relative-phase wall.
+verification before tier promotion. Provisional reuse retains their tier-0
+standing and does not itself trigger review. This debt does not include the
+universal-prefix lemma, which already survived its own fresh-context
+verification, or the countersigned relative-phase wall.
 
 ## Adjacent in-tree strata, distinguished
 

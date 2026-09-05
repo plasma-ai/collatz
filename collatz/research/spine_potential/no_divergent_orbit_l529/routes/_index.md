@@ -62,21 +62,16 @@ face. Bounds nothing; lead language throughout.
 
 ***
 
-One map stands on this kill, open: the cross-horn board, the only chain the
-corpus currently supports from where it stands to the fall of divergence. It is
-necessarily AND-gated — the two-horn partition is a kernel fact, so both horns
-must be paid — and its ordered gap docket is the cross-horn posed sub-problem set
-until a rival shortens the path. Beside it stands one reformulation route, not a
-map: the three-cell partition, an equivalent statement of the target with the
-tameness vocabulary removed — navigation for whichever map consumes it, ranking
-the owning fronts'.
+The cross-horn board is an open proof sketch for L529 through the kernel-held
+two-horn partition. Both horns must be resolved for this sketch to establish
+the absence of divergence; its listed gaps describe the proposed argument.
+The three-cell partition is an equivalent statement of the target with the
+tameness vocabulary removed, available to this sketch or a different approach.
 
-The shelf is deliberately not a convention to imitate. This kill spans two fronts
-and expects a long campaign, so the portfolio duty holds in full: genuinely
-distinct maps are welcome beside this one — a chain through a reformulation of
-either horn, or one that reaches the fall without the DIV/CARRY split — and a
-one-map shelf is a young portfolio owing growth, per the map form's own law.
-Custody note: the two horns' internal legs belong to the fronts that own
+Contributors may improve or replace these decompositions. New routes are
+welcome, including a route through a reformulation of either horn or an
+argument independent of the DIV/CARRY split. The cross-horn sketch assembles
+the internal targets
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and
-[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]; what lives here is
-the cross-horn assembly, which belongs to neither front alone.
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] and keeps their
+composition questions visible here.

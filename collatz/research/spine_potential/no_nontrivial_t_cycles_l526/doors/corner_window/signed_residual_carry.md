@@ -114,8 +114,7 @@ fixtures for a stated sign-consuming reason.
 python3 evidence/signed_residual_carry/independent_recheck.py <output-dir>
 ```
 
-(interpreter: any Python 3 with stdlib; the campaign venv is
-`tmp/venv-m92`). Expected printed terminal line:
+(interpreter: any Python 3 with stdlib). Expected printed terminal line:
 `INDEPENDENT RECHECK PASS: 0 failures` (21 checks). It rebuilds every
 language cell to total length 12 from the *defining rule* and tests the
 recursion against that rebuild; checks the lift, dynamics and terminal

@@ -10,7 +10,7 @@ desc: |
   shapes that survive audit. Complements anatomy.md (tiers/audit
   law); this page is the tooling how-to.
 created: 2026-07-24T06:42:50Z
-updated: 2026-07-24T21:12:48Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # lean_authoring
@@ -18,6 +18,13 @@ updated: 2026-07-24T21:12:48Z
 The audit law (rigid triple, axiom hygiene, manifest) lives in
 [[anatomy|anatomy]]; this page is the practical layer a mason needs on the
 pinned toolchain (lean4 v4.32.0-rc1, mathlib per `lean/lake-manifest.json`).
+
+Lean is available during discovery when it helps expose an interface error,
+construct an object, or prove a useful implication. It is not an admission
+requirement for research. A dedicated formalization pass follows independent
+verification under [[verification]]; exploratory Lean can proceed earlier with
+its assumptions and gaps explicit. Proving a conditional implication in Lean
+does not establish its premises or close the final target.
 
 ## Build loop
 
@@ -38,15 +45,34 @@ pinned toolchain (lean4 v4.32.0-rc1, mathlib per `lean/lake-manifest.json`).
   module into one environment, so duplicate instance names across files collide
   ("environment already contains ...") — suffix instance names per file.
 
-## Staging discipline for proved cards
+## Exploratory sources and accepted claim surfaces
 
 Anything under `lean/Collatz/` is globbed into the library, so a half-built
 claim folder is a live audit/reflint subject: a namespace without `statement`
 fails the audit, and a statement-only surface for a `status: proved` card fails
-reflint the moment the manifest surfaces it. Until the triple is complete and
-green, keep WIP sources outside `lean/` (node scratch) or complete
-Statement+Proof in the same landing; never let a partial proved surface reach a
-commit.
+reflint the moment the manifest surfaces it. Complete the claimed proof surface
+before landing it as part of the accepted kernel corpus.
+
+Transient drafts can stay in ignored scratch. A useful, reusable exploratory
+`.lean` sketch may instead be retained with its research topic, for example in
+`collatz/research/<topic>/evidence/assets/sketch.lean`, outside the accepted
+import closure. Mark it exploratory and explain its target, unproved premises,
+and unfinished steps. It may import the accepted library; no accepted kernel
+module imports the sketch. Committing reusable incomplete mathematics does not
+assert a proof or raise a tier.
+
+Run such a sketch from `lean/` with the pinned environment, substituting its
+actual path relative to that directory for the example path:
+
+```sh
+lake env lean -DautoImplicit=false ../collatz/research/topic/evidence/assets/sketch.lean
+```
+
+The explicit option matches the library's binder discipline. This is a source
+check, not the accepted corpus's build and audit. A successful run with
+assumptions or unfinished holes does not prove the unconditional target. Keep
+`.olean` files and other generated output uncommitted; retain the source and any
+mathematical inputs needed to reproduce its useful content.
 
 ## Mathlib name drift on this pin
 
@@ -177,10 +203,10 @@ commit.
 `decide` is fine, sized right — and the size that is right depends on which
 evaluator runs it. Finset-lcm values, small-machine verdicts, and short
 `collatzT^[l]` orbits kernel-decide in milliseconds; the patterns below make far
-larger inventories tractable. A leg that stays intractable after them is scoped
-out (with the parent) rather than ground at by wall-clock — but that wall is the
-evaluator's, not the mathematics': a sharper reduction reopens the leg (the
-accumulator twin below is exactly such a reopening). `native_decide` is
+larger inventories tractable. If a leg remains intractable, assess another
+encoding, a sharper reduction, or a different use of the available effort. The
+cost belongs to this evaluator and formulation, not to the mathematics itself;
+the accumulator twin below illustrates a useful replacement. `native_decide` is
 forbidden corpus-wide regardless of scale.
 
 - **`decide +kernel` is the flag for big-data decides**: plain `by decide`
@@ -269,14 +295,14 @@ inside them honest.
 - **Enumerator-with-spec beats Fintype decide**: a structural generator `List`
   plus a membership spec lemma keeps kernel work linear in the actual inventory
   instead of the function space.
-- **Every literal is spliced from the generating script, never retyped**:
-  hand-copied constants survive visual review and die only at decide — mistypes
-  as small as one letter in a 19-letter word or one digit in a 320-digit
-  constant die exactly that way.
-- **Precheck before Lean sees it**: an exact-arithmetic script (the
-  integer/`Fraction` layer of [[tools|tools]]) verifies every kernel inequality
-  before it is stated, and each precheck leg must be FALSIFIABLE — name the
-  wrong input it would catch, or the leg proves nothing.
+- **Generate large literals directly from their source**: copying a long word or
+  integer by hand introduces avoidable transcription errors. Preserve the
+  generating inputs and the property the kernel checks.
+- **Precheck expensive numerical certificates when useful**: a small exact
+  integer/`Fraction` computation using [[tools|tools]] can catch a bad constant
+  before costly elaboration. A useful precheck would reject an identified wrong
+  input. It is not necessary to duplicate every kernel inequality in Python or
+  to build a precheck before trying a proof in Lean.
 - **Process that works**: write the full file with all statements, compile once,
   fix the clustered mechanical errors (def-unfold, Fin literals, omega
   nonlinearity, pin renames); factor analytic cores into small `have`s with

@@ -132,13 +132,17 @@ navigation, never standing.
    (the signed residual-carry collider on
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/signed_residual_carry|the
    door's signed_residual_carry page]]: the design survived all four
-   pre-kill gates, first lemma at candidate proof) and its covering
-   mechanism is PRICED OUT at the door's bar, unconditionally for
-   interval closure (Lemma C + Lemma D on
+   pre-kill gates, first lemma at candidate proof). Its interval-closure
+   mechanism is priced out at the door's bar CONDITIONAL on the open
+   absorbing-tail finite-net transfer (Lemma C + Lemma D on
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression|block_compression]]:
-   >= 2^67.09 leaves against the 2^64.44 census ceiling) and at the
-   already-booked census order for parity-cylinder closure. The
-   residue half's surviving shape is the full-modulus
+   >= 2^67.09 intervals against the 2^64.44 census ceiling once the
+   transfer lands; the original finite-family density argument is
+   refuted as stated). Parity-cylinder closure carries no held floor:
+   P(n) measures budget-surviving cylinders, and the claimed leaf floor
+   reverses a necessary condition. An extendability/equality theorem or
+   a re-scoped mode-5b definition remains open. A separate surviving
+   approach is the full-modulus
    exponential-congruence reformulation (92 blocks, 184 exponents in
    (Z/Delta)^x with the cell relation u^K 2^{A-K} == 1; the
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus

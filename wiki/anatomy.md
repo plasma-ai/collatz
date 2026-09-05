@@ -80,13 +80,14 @@ blocks. An existing ID never changes or gets reused. Neither allocation nor
 verification requires a particular agent role or communication system.
 
 The optional `standing` key takes exactly one sanctioned value, `stale`: a
-refuted premise has invalidated the claim's verification, so the ledger row
-warrants nothing until re-verified. A stale card may carry a fragment-survival
-note, with committed runnable evidence, showing that its reads consume only
-fragments surviving the refutation. That analysis is useful but does not lift
-the mark; independent re-verification of the dependent whole does. The claim's
-body states its significance, how to verify it, current standing, and roadmap. A
-refuted statement remains precise, with its reason visible.
+refuted or no-longer-warranted premise has invalidated the claim's verification.
+The row no longer warrants its prior verified standing, though qualified
+provisional use remains available. A stale card may carry a fragment-survival
+note, with retained mathematical evidence, showing that it consumes only
+surviving fragments. That analysis is useful but does not lift the mark;
+independent re-verification of the dependent whole does. The claim's body states
+its significance, how to verify it, current standing, and roadmap. A refuted
+statement remains precise, with its reason visible.
 
 `depends_on` declares substantive consumption, neither more nor less: a row owes
 a declared edge exactly when its statement or proof consumes the cited row's
@@ -107,21 +108,21 @@ establish. Detailed approaches live in research instead of being copied onto
 claim cards. A closed claim with nothing open says so in one line.
 
 Roadmaps are rewritten in place. They do not carry assignments, run dates,
-prices, session references, or wind-down markers. An outstanding audit remains
-an explicit mathematical verification obligation until it is discharged, even if
-the process that produced it has ended. When a result discharges a roadmap item,
-changes standing, or resolves verification debt, reconcile the owning page in
-the same change: check the item, rewrite the debt sentence, and state only the
-tier warranted by the accepted record. A superseding note beside incorrect
-standing prose is not a repair.
+prices, session references, or wind-down markers. Unresolved mathematical gaps
+and limitations on verification remain visible when work stops; a change of
+plans does not discharge them. When a result discharges a roadmap item or
+changes standing, reconcile the owning page in the same change: check the item,
+rewrite the limitation, and state only the tier warranted by the accepted
+record. A superseding note beside incorrect standing prose is not a repair.
 
 `_proof.md` and `_refutation.md` are reserved for claims — only propositions
 have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
 on a refuted-as-stated row the original argument remains the artifact of record;
-`_refutation.md` holds the disproof itself — the counterexample, the
-failed-premise walkthrough, the killing computation — and the two may coexist on
-one claim. The canonical proof is a judgment call; alternates live as supporting
-pages.
+`_refutation.md` identifies what was refuted: the statement, or a supplied
+argument. A counterexample or disproof defeats the statement; an invalid proof
+alone leaves its truth unresolved. Preserve failed-premise analyses with that
+distinction explicit. Proof and refutation records may coexist on one claim. The
+canonical proof is a judgment call; alternates live as supporting pages.
 
 ## Research
 
@@ -157,22 +158,41 @@ last case, name the concrete computation, theorem, or reduction the new wording
 enables. A missing ingredient can itself be useful research when the page says
 what must exist, what it would establish, and how one might construct it.
 
-A proposed end-to-end argument distinguishes **held links** from **gaps**. A
-held link cites the supporting claim, reads its current tier and standing, and
-carries every scope qualification. A gap states the missing mathematics and
-links the research or open claim that describes it. Explain how adjacent links
-compose, especially where their conventions or hypotheses differ. An argument
-with a gap proves nothing about its target; its established prefix has at most
-the weakest warrant of its inputs. A navigation sketch is not a new claim or an
-independently verified proof. When a result fills a gap, or a supporting row is
-refuted or becomes stale, reconcile the map accordingly.
+Every sustained attack maintains an editable **proof sketch**, on its research
+page or a linked page. Scouts may discover routes before a sketch exists. The
+sketch states the precise target and scope, proposed argument, dependencies and
+gaps, and current mathematical standing. Explain how the argument would reach
+the target, including how adjacent steps compose when their conventions or
+hypotheses differ. Prose is the default; no fixed headings, graph format, or
+Lean development is required. Contributors may improve or replace the
+decomposition, and wholly new routes are welcome.
 
-An assertion quantifying over objects it does not exhibit is marked as owing
-reconstruction: unnamed exceptional stems, unavailable finite data, or an
-unidentified exceptional set cannot serve as warrant. Research may explain the
-missing reconstruction, but does not silently import the conclusion. Precise
-results of independent value receive claim pages in theory, linked from the
-research that uses them; speculation itself carries no claim tier.
+A sketch distinguishes **held links**, **provisional premises**, and **gaps**. A
+held link cites its supporting argument or claim with its actual verification
+standing and scope qualifications. Distinguish an author-recorded proof from an
+assumption still lacking proof. A gap states the missing mathematics and links
+relevant research or an open claim when available. Shared provisional premises
+are normal: state them precisely in an accessible place and expose their use in
+the dependent argument. Contributors and separate lines of work may build on
+them without an audit or repeated per-use disclaimers.
+
+A composition of author-recorded proofs remains author-recorded. An argument
+using an unproved premise establishes at most an implication conditional on that
+premise; verifying the implication does not establish its antecedent. A sketch
+with unresolved gaps does not prove its unconditional target. State what the
+route does establish and what remains unsupported. Update the sketch when a
+premise changes, an argument fills a gap, or a supporting result is refuted or
+becomes stale, preserving valid conditional results and useful obstructions.
+Closing a gap, sharing a result, or drawing a complete sketch does not itself
+change a claim's tier.
+
+An argument using an inventory, witness, exceptional set, or computed data
+provides its construction or a proof of existence and of every property it
+consumes. Preserve exact data needed for computational checks. Merely naming an
+object with desired properties leaves an obligation; a valid nonconstructive
+proof does not require displaying every element. Precise results of independent
+value receive claim pages in theory, linked from the research that uses them;
+speculation itself carries no claim tier.
 
 Topic-specific probes live with the research in `evidence/`, under the evidence
 contract below. A probe checking an obstruction exits successfully when the
@@ -185,11 +205,13 @@ according to their scope.
 
 `main.py` is deterministic, states what it checks, exits nonzero on failure, and
 documents expected runtime. Offer `--quick` when a full run is expensive; the
-default run is the full check. Every statement clause needs an evidence leg that
-would fail if it were false. Any uncovered clause remains an explicit open
-obligation and cannot inherit the warrant of neighboring checks. A passing
-computation cannot establish a clause it never tests. For each check, be able to
-name a failing input; tautological checks warrant nothing.
+default run is the full check. Every asserted clause needs a proof or evidence
+of explicitly stated scope. Each computational check must test the property it
+claims and fail when its specified obligations fail. A clause outside that
+coverage remains unsupported by the check; a finite computation proves a broader
+claim only through a justified reduction. Preserve independent mathematical
+arguments for noncomputational results; do not manufacture code to stand in for
+a proof. Tautological checks warrant nothing.
 
 Every file in `evidence/` has a defined home:
 
@@ -207,10 +229,12 @@ Every file in `evidence/` has a defined home:
   a home for commissioning budgets, inbox transcripts, or process logs.
 
 A claim's independent verification legs are alternative derivations or
-constructions made by a fresh-context verifier. They follow the same executable
-contract as `main.py`: deterministic, with failure reported by a nonzero exit.
-They are frozen records, not continuously gated checks. Re-run them for
-adoption, promotion, re-verification, and removal of a stale mark.
+constructions made by a fresh-context verifier. Computational legs follow the
+same executable contract as `main.py`: deterministic, with failure reported by a
+nonzero exit. Noncomputational legs retain the mathematical derivation and
+attacks. These are frozen records, not continuously gated checks. Re-run
+relevant computational legs when assessing their content and for promotion,
+re-verification, and removal of a stale mark.
 
 Verification legs are **maintained, never re-derived**: mechanical maintenance
 of paths, filenames, comments, or self-containment is legal and recorded in Git;
@@ -252,17 +276,19 @@ declaration proving only a fragment is a **partial kernel warrant**: the claim
 keeps its evidence-earned tier and its standing prose explicitly names the
 covered scope. A populated `lean` field is not whole-statement coverage.
 
-Verification is required when an author-recorded claim becomes a load-bearing
-input: another proof consumes it, another line of work adopts it, or it is sent
-for kernel formalization. Authors can continue a provisional chain in their own
-line of work, provided that every dependent claim inherits the provisional
-standing and the entire chain's audit debt stays visible. An unverified claim
-may inform an independent line of work, but cannot support its established
-results. Kernel handoff, tier promotion, and independent adoption as a warranted
-premise wait for the verification verdict. Related provisional claims may be
-verified as one dependency-ordered batch. Earlier review is permitted; becoming
-load-bearing is the minimum trigger. The complete neutral procedure is
-[[verification|independent verification]].
+Independent review is commissioned only when pivotal mathematical uncertainty
+plainly threatens substantial wasted downstream effort on a credible route to a
+meaningful result. A promising route, candidate gap closure, or reuse makes a
+statement eligible for review; none is an automatic trigger. Shared provisional
+work keeps its explicit dependencies and inherited qualifications without
+creating an audit requirement. Dedicated formalization follows independent
+mathematical verification; Lean may be used earlier when it helps discovery. A
+proof or disproof of Collatz must receive whole-conclusion independent scrutiny
+before it is presented as an accepted solution. Intermediate complete arguments
+may be retained as author-recorded proofs without automatically commissioning
+review. The [[verification|independent verification contract]] distinguishes
+focused reviews for research decisions from whole-statement audits that warrant
+a tier.
 
 ## Generated views
 

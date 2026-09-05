@@ -1,14 +1,11 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window
 desc: |
-  Open door (rank 1, purchase-shaped): the corner cell's remaining
-  objects, priced — the named integrality residue (the fleet's shared
-  one-bit port, G0 coordinate), the L619 budget exclusion, the floor
-  raise, and the band-scale gaps above m = 92 — plus the bar and its
-  amendments pricing out the interval-cover, counting, degree-<=2
-  carry-form, phase-blind, local p-adic, and normalized-kernel
-  routes. The survivor is the global oriented comparison at the full
-  modulus, phase-sensitive by theorem.
+  Corner-cell integrality, the L619 budget exclusion, floor raising,
+  and band-scale gaps above m = 92. Records conditional interval-cover
+  bounds and scoped obstructions to counting, low-degree carry forms,
+  phase-blind methods, local p-adic methods, and normalized kernels.
+  The proposed route seeks a global oriented comparison at full modulus.
 tags: []
 sources: []
 status: open
@@ -254,34 +251,39 @@ The full argument with labels per part:
 [[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands/_index|the
 fixed_conductor_class_demands lead]].
 
-THIRD AMENDMENT (the interval-cover route priced out; recorded with
-its warrant, the blocks above stay the record). Any instrument whose
-kill mechanism is a rational-interval cover of the corner carry
-language that excludes the one-bit lattice by interval disjointness
-is priced BEFORE construction: consecutive permitted lattice points
-sit exactly 4*delta apart, so a lattice-free leaf interval meets at
+THIRD AMENDMENT (interval-cover pricing conditional on a finite-net
+transfer; recorded with its warrant, the blocks above stay the record).
+Any instrument whose kill mechanism is a rational-interval cover of the
+corner carry language that excludes the one-bit lattice by interval
+disjointness is priced BEFORE construction: consecutive permitted lattice
+points sit exactly 4*delta apart, so a lattice-free leaf interval meets at
 most two 4*delta-cells, and any such certificate carries at least
 N_occ/2 intervals, where N_occ counts occupied cells
 ([[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression|block_compression]],
 Lemma C -- the floor is on total interval count, unions included).
-N_occ >= 2^70.02 is PROVED for the m=92 class (Lemma D: the
-descending-comb family's residual closure is a full interval,
-4*delta-dense at depth 91; >= 2^68.09 with the depth-20 shallow
-class respected), so the floor is >= 2^67.09 intervals against this
-door's 2^64.44 census finishing ceiling -- over the finish by 6.3x
-to 24x, unconditionally. The parity-cylinder closure mode is priced
-separately at the same order as the L619 sweep the ceiling already
-books (P(n) census; prose-judgment identification, stated as such on
-the page). Consequence: the mod-Delta collider's design (the
+Lemma D's infinite IFS attractor is a full interval, but the claimed
+depth-91 absorbing-tail error bound is REFUTED-AS-STATED. Finite-family
+density remains OPEN pending a finite-net transfer. The figures
+N_occ >= 2^70.02 for the m=92 class and >= 2^68.09 with the
+depth-20 shallow class respected are conditional on that transfer.
+If it lands, the interval floor is
+>= 2^67.09 (>= 2^69.02 unconstrained) against this door's 2^64.44
+census finishing ceiling -- over the finish by 6.3x to 24x.
+The parity-cylinder P(n) census measures budget-surviving cylinders;
+using this necessary condition as a lower bound on leaves is also
+refuted as stated. No parity-cylinder floor is held; an
+extendability/equality theorem or a re-scoped mode-5b definition remains
+open. Consequence: the mod-Delta collider's design (the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/signed_residual_carry|signed_residual_carry
-page]]) survives its gates and its covering mechanism cannot clear
-this bar; the residue half's surviving shape at full modulus is the
-exponential-congruence reformulation (the
+page]]) survives its gates; its mode-5a pricing obstruction is conditional
+and its mode-5b floor remains open. A separate approach at full modulus
+is the exponential-congruence reformulation (the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus
-lead]]). Rungs: Lemma C and Lemma D candidate proofs
-(machine-checked, the covering step in exact rationals, not yet
-adversarially audited); the analogue-cell saturation and corner
-separation data computational evidence, corroboration only.
+lead]]). Rungs: Lemma C and Lemma D's attractor statement are
+candidate proofs; the exact-rational attractor covering survived the
+source page's recorded independent verification, which refuted the
+finite-family error bound. The analogue-cell saturation and corner
+separation data are computational evidence, corroboration only.
 
 FOURTH AMENDMENT (the counting route above m = 92 measured out at the
 corner; recorded with its warrant, the blocks above stay the record).
@@ -458,10 +460,12 @@ spine-side consumer.
 
 **Open scope and verification questions.** A proposed refinement of this
 door's demand is the corridor-restricted superlevel-run congruence of the
-jump-filtration corridor. Establishing the precise restricted statement
-and its verification remains necessary before using that refinement.
+jump-filtration corridor. Its precise restricted statement and verification
+remain open; a sketch may use the proposed refinement provisionally with this
+gap explicit.
 A cycles-ground return-coordinate constraint
 (`R_p/p − c` pinned in `(0, ~2.1/z_min]` on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion/_index|its
-gap_a route]]) is another candidate input; G0 applications require
-independent verification of its statement and scope.
+gap_a route]]) is another candidate input. G0 applications must retain its
+unverified standing and check the needed scope; independent review is selected
+when pivotal uncertainty threatens substantial wasted downstream effort.

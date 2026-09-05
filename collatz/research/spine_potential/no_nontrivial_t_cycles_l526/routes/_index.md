@@ -187,21 +187,16 @@ modular structure of the digit stream.
 
 ***
 
-Four end-to-end maps stand on this kill, open: the corner-window
-path (the map of record, the formalization of the front's ranked
-door order as a single chain to the fall), the S-unit ascent, the
-return-time census, and the order-carrier omission path (the
-candidate algebraic second map beside the map of record: one
-omission statement in a monogenic order, no residue sweep, no floor
-buy). The kill expects a long campaign, so the
-portfolio duty holds: genuinely distinct maps and route studies are
-welcome beside them -- a map through the new-arithmetic door
-directly, or through a reformulation -- and the gap docket of the
-map of record is the front's posed sub-problem set until a rival
-shortens the path. Beside the four, the conductor-discrepancy orbit
-reformulation stands as the strongest un-mapped route study on the
-shelf: the moving-modulus congruence form whose posed bridge (the
-geometric-sumset avoidance) would seed a fifth map if it lands.
+Four open end-to-end proof sketches are described here: the corner-window
+path, the S-unit ascent, the return-time census, and the order-carrier omission
+path. The corner-window sketch arranges its proposed reductions and open gaps
+as one chain to the target. The order-carrier sketch seeks one omission
+statement in a monogenic order, with no residue sweep or floor computation.
+New routes through different arithmetic or reformulations are welcome, and
+contributors may improve or replace the existing decompositions. The
+conductor-discrepancy orbit reformulation poses a moving-modulus
+geometric-sumset avoidance bridge that would supply another end-to-end sketch
+if established.
 
 The universal-ladder displacement route does **not yet seed a fifth
 end-to-end map**. Its tier-1 universal-prefix lemma removes the anchor-free
@@ -214,20 +209,16 @@ before the universal prefix applies. The sign, twin, and affine-covariance
 tests show that the raw \(x+1\) conductor and signed tail phase scale too;
 any repair must combine primitive \(c=1\) arithmetic with \(\Delta>0\). The
 natural home for that repair is the existing `mcld_program`
-interval-avoidance lane. Accordingly `carry_spectrum_order_gaps` remains an actionable route
-study under the corner map's g1, not a rival map. Reconsider map status only
-after a proved \(c=1\)-specific tail-localization-and-avoidance transfer that
+interval-avoidance lane. Accordingly `carry_spectrum_order_gaps` addresses the
+corner sketch's g1. The missing mathematical ingredient is a proved
+\(c=1\)-specific tail-localization-and-avoidance transfer that
 fails on both the \(c=\Delta\) saturation mutation and the inhabited
 \((7,11)\) twin, thereby closing or strictly reducing g1 rather than merely
-renaming it. The four open maps therefore remain the
-corner-window path, S-unit ascent, return-time census, and order-carrier
-omission.
+renaming it. This gap remains open alongside the four sketches described above.
 
-The
-shelf grows by authored rivals, never by
-imitation of the incumbent's shape. The tape-form reformulation
+The tape-form reformulation
 ([[theory/spine_potential/L684_tape_form_cycle_shell/_index|L684]]) was
-anchor-tested at 2.15 and ruled a re-encoding of the
+found to be a re-encoding of the
 cycle-equation stratum, not a rival: for periodic words the
 2-adic seed identity is L2's closure identity solved in Z_2
 (nu(w) = rho_p/(2^p - 3^k), odd denominator), so the tape demand

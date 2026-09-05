@@ -1,24 +1,30 @@
 ---
 name: integration_gate
 desc: |
-  The mechanical screen a contribution passes before it reaches the
-  integration branch: the seven checks, what BLOCK, FLAG and BASELINE
+  The optional mechanical screen for coordinated contributions:
+  the seven checks, what BLOCK, FLAG and BASELINE
   mean, rehearsed-target-delta attribution across cross-merges, the verdicts
   the screen cannot reach, and the merge facts a reader needs before
   treating a BLOCK as a defect.
 tags: []
 sources: []
 created: 2026-07-27T12:52:06Z
-updated: 2026-07-27T12:52:06Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # integration_gate
 
-A contribution is screened before it merges. The screen is mechanical: it
-decides path ownership, id discipline, custody, refuted standing, generated-view
-freshness and lint cleanliness, and it decides nothing about whether the
-mathematics inside an owned folder is true. Anything it cannot decide is named
-here rather than left to be discovered at the merge.
+`tools screen` is an optional aid for integrating coordinated contributions with
+assigned scopes, claim-ID blocks, or custody constraints. It checks those
+constraints, refuted standing, generated-view freshness, and lint cleanliness;
+it does not decide whether the mathematics is true. Ordinary research does not
+need an ownership docket or a screen verdict before it can proceed.
+
+The required repository battery in [AGENTS.md](../AGENTS.md) still applies
+before committing contributions, including Lean build and axiom audit when
+required. Using the screen does not replace those checks, and passing a
+mechanical check does not establish an independent mathematical verification
+tier.
 
 The same screen can review a contributor branch or a coordinated set of parallel
 changes. Ownership prefixes, allocated claim ids, and any custody constraints
@@ -27,13 +33,13 @@ Integrate small, reviewed changes regularly so that conflicts remain tractable.
 Keep screen transcripts in ignored scratch; the accepted code, mathematics, and
 verification warrants are the durable result.
 
-## Screen-before-merge law
+## When a workflow relies on the screen
 
-Screening precedes the merge and any publication of the resulting integration
-state. A published state can be consumed immediately by descendant branches;
-after that, resetting it would rewrite history another branch already
-incorporated. A post-merge screen may diagnose an incident, but it cannot repair
-this ordering error.
+Run the screen before the merge whose safety it is being used to assess. A
+published state can be consumed immediately by descendant branches; resetting it
+would rewrite history another branch already incorporated. A post-merge screen
+can diagnose a problem, but cannot make an earlier decision depend on checks
+that had not yet run.
 
 The screen records the resolved target and candidate hashes. Only those hashes
 were screened. If either named ref advances before the merge, the candidate is
@@ -101,8 +107,9 @@ complete repair list.
 - **C6 gate battery.** Wiki lint runs on every wiki root the delta touches — the
   mathematics root always, other configured roots whenever they are written —
   and the reference linter runs on the merged candidate. A `lean/` touch is
-  flagged as requiring the Lean build and audit, which are too heavy to run
-  per-merge and are never silently certified.
+  flagged as requiring the Lean build and audit. The screen does not run those
+  legs; complete the applicable repository checks before integration instead of
+  treating the flag as certification.
 - **C7 refuted standing.** No refuted card loses its standing — not by a status
   flip, and not by deletion of the card.
 

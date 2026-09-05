@@ -8,13 +8,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-24T21:10:00Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # math_authoring
 
 Anatomy (`wiki/anatomy.md`) is the law of what a claim folder contains; this
-page is how the `wiki` CLI behaves while you write one.
+page is how the `wiki` CLI behaves while you write one. Consult the relevant
+mechanics when retaining mathematics; they are not a checklist to complete
+before exploring an idea. Shared provisional work and editable arguments follow
+[[anatomy|the research conventions]].
 
 - **Names.** The math wiki's page `name:` is root-relative WITHOUT a `collatz/`
   prefix, and an `_index.md` takes its directory path as its name:
@@ -89,18 +92,14 @@ page is how the `wiki` CLI behaves while you write one.
   restriction files a wrong number even when the conclusion survives -- when a
   sentence states a restriction, recompute the quoted value under exactly that
   restriction while authoring.
-- **Every sentence on a claim page is a claim surface -- write it as one.**
-  Independent refutation lands mostly on consequence sentences ("hence X"),
-  reproducibility and rerun notes, quoted counts, and exact boundary corners of
-  a stated range, while the mathematical core survives; a refuted-as-stated
-  verdict on any such sentence is a verdict against the pinned statement as
-  written, and the surviving core earns standing only through a narrow repair
-  and a fresh pass. At the pen: state exactly what the display proves and no
-  more, name each boundary case of a range explicitly (proved, excluded, or not
-  claimed), quote only figures recomputed under the sentence's own restriction,
-  and prefer budget phrasing ("depletes at rate r, repaid by Z") to forcing
-  phrasing ("forces Z") for quantitative consequences -- the verifier attacks
-  each of these separately ([[verification]]).
+- **Consequences and evidence prose need the same precision as the statement.**
+  A correct core does not justify a false "hence X", a count outside the checked
+  window, or an omitted boundary hypothesis. State what the argument proves and
+  what remains open. If a correction changes audited mathematics, preserve the
+  original subject and explain which warrant applies under [[verification]]; do
+  not present the repaired statement as already independently reviewed. Routine
+  corrections can proceed without a new independent commission, and qualified
+  work can continue while mathematical uncertainty remains visible.
 - **Evidence homes in practice.** Two facts to know when checking the anatomy's
   evidence layout (main.py, util/, assets/, output/) mechanically: `wiki update`
   generates a legal `_index.md` inside each `evidence/` directory (it is a wiki
@@ -123,9 +122,9 @@ page is how the `wiki` CLI behaves while you write one.
   that asserts) passes vacuously under `python -O`: the asserts are stripped,
   the banner still prints, and exit 0 books green with zero verification
   performed. Use the shared `tools.Checker` (explicit pass/fail records,
-  `-O`-immune) -- it is also the area convention for `main.py`. And when quoting
-  an assertion count as evidence weight, count substantive checks: a per-step
-  termination guard inside a loop can be >90 pct of a naive counter.
+  `-O`-immune) -- it is also the area convention for `main.py`. Describe the
+  mathematical coverage rather than treating an assertion count as evidence
+  weight: repeated termination guards can dominate that count.
 - **Check messages evaluate before the guard.** Python evaluates every argument
   at the call site, so an eagerly-evaluated f-string in a check's detail crashes
   the very path its condition guards --
@@ -186,13 +185,12 @@ page is how the `wiki` CLI behaves while you write one.
   print. (Witnessed on a leg whose census exponent changed form across a parent
   merge -- both forms' inequalities were true, so the tooth catches provenance,
   not a false statement.)
-- **Profile before believing a full mode is compute-heavy.** A 45-minute full
-  mode can be nothing but a per-sample rebuild bug (a DFA construction sitting
-  inside a sample-generator loop; hoisted, the identical coverage ran in 15 s).
-  Detached measurement runs also give no progress signal while stdout is
-  buffered. Before recording a long measured runtime or splitting legs behind a
-  `--deep` flag, profile the run piecewise with prints and a timeout -- most
-  "expensive" evidence is a hoistable invariant, not real cost.
+- **Profile expensive evidence when it may expose avoidable work.** Rebuilding
+  the same DFA for each sample can dominate an otherwise cheap computation;
+  moving an invariant outside the loop preserves coverage. Use a bounded
+  measurement to distinguish such costs from an inherently large search before
+  investing in a longer run. A long runtime is not itself evidence of
+  mathematical depth.
 - **Formatting.** Lint rejects indented equation blocks inside list bullets --
   keep formulas inline in bullets, or lift the equation out of the list.
   Pre-commit excludes `collatz/` (the wiki gates own it), so mdformat never
@@ -214,27 +212,24 @@ page is how the `wiki` CLI behaves while you write one.
   lines undercounts offenses. Check a proposed fix against the parser directly
   (`tools.core.display_extinction.scan_text('x.md', text)` -- read
   `hit.offending`) before recording or reporting it.
-- **Evidence gates pin exact counts, never invented thresholds.** A check like
-  `pairs > 100_000` encodes a guess, not a fact, and fails for reasons unrelated
-  to its subject (a probe once went red purely on its author's count-threshold
-  guesses while the mathematics passed). Compute the exact count the declared
-  grid forces, pin it per mode (`888` full / `152` quick), and let a mismatch
-  mean what it says.
-- **Out-of-sample means varying the controlling invariant.** Two checked cells
-  that share the very invariant deciding the statement are one sample, not two
-  -- "two-cell-checked" is not out-of-sample. Identify the invariant that
-  controls the outcome and vary IT.
+- **Count checks need mathematical meaning.** If the declared grid forces an
+  exact count, pin it per mode so a mismatch detects missing or duplicate work.
+  An inequality such as `pairs > 100_000` is appropriate only when that bound is
+  justified and relevant to the stated check; a guessed threshold adds failure
+  modes unrelated to the mathematics.
+- **Vary the controlling invariant.** Two checked cells sharing the invariant
+  that decides the statement do not test its behavior when that invariant
+  changes. Choose additional cases for the distinction they can reveal.
 - **A battery green only inside the coincidence locus proves nothing about the
   constants.** A statement's explicit constants can be false while every checked
   profile sits exactly where the wrong and right forms coincide (a parameter at
   0, a dropped factor at 1). Identify the coincidence locus of wrong-vs-right
-  and test OFF it: the battery includes a cell where every parameter the
-  constants depend on is simultaneously nontrivial.
+  and test off it: include cases that can distinguish the competing formulas.
 - **Witness pins catch what aggregate counts cannot.** A recount with a
   uniformly shifted base can pass its aggregate checks by coincidence; a named,
-  fully-resolved witness row catches the shift immediately. Never ship a probe
-  on aggregates alone -- every probe pins at least one fully-resolved witness
-  row.
+  fully-resolved witness row catches the shift immediately. For a census or
+  table probe exposed to this failure, retain such a row alongside its aggregate
+  checks. Other probes should use controls suited to the property they test.
 - **Runtime prose states measured, robust figures.** An evidence index that says
   "under 1 s" about a run measured at 0.988 s is true by 12 ms and reads false
   on any slower machine. Round runtime prose to figures that survive machine
