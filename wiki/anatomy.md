@@ -1,78 +1,92 @@
 ---
 name: anatomy
 desc: |
-  The law of the corpus shape: the repository layout, the claim
-  anatomy (claims, leads, routes, doors, evidence), tier definitions,
-  and naming. Binding for every node that writes into math/.
+  The corpus law: repository layout, precise claims, free-form research,
+  evidence, verification tiers, source records, and naming. Binding for
+  every contribution to collatz/, regardless of the tools used.
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
-updated: 2026-07-24T21:03:07Z
+updated: 2026-09-05T00:00:00Z
 ---
 
 # anatomy
 
-The repository has six layers. `math/` holds the mathematics — a wiki whose
-fundamental object is the **claim**. `lean/` holds the kernel corpus (one lake
-project). `tools/` holds the shared Python package, generators, and the
-reference linter. `wiki/` (this wiki) holds the ship's method. `helm/` (a wiki)
-holds the present: chart, orders, ledger, doctrine, runbook — single-writer,
-captain only, kept by rewriting and pruning: the past is deleted, never appended
-or struck through. `nodes/` holds the node templates — the deployed bytes every
-agent node starts with (charter, steps, scripts, skills, agent settings, a
-config preset), one folder per node kind, read by the harness at the child's
-fork commit: edit, commit, spawn. The doctrine those files carry is
-`wiki/nodes/`; the bytes are `nodes/`; a page describes, a template deploys.
-`tmp/` (git-excluded) holds the transient: scratch work and workflow outputs
-that never enter version control and are never cited by corpus content; its
-layout is the operator's own. The past lives in git; the working tree is
-timeless: no logs, no memos, no append-only files anywhere outside `helm/`.
+`collatz/` is one mathematical wiki with three children:
+
+- `library/` holds source digests and individual literature results.
+- `research/` holds approaches, attempts, useful partial results, and dead ends.
+- `theory/` holds precisely stated claims, including open and refuted claims,
+  with their proofs or refutations, evidence, and independent verification.
+
+The distinction is purpose, not maturity: an open proposition belongs in theory;
+an approach to proving it belongs in research, even if it concerns only that
+claim. A source result has one canonical library page, linked wherever consumed.
+
+`lean/` holds the kernel corpus. `tools/` holds shared Python APIs, maintained
+commands, generators, and required checks. Repository-root `scripts/` holds
+durable standalone helpers that do not need the shared package. `wiki/` holds
+repository conventions and method; none of its rules requires an agent harness.
+Optional integration instructions and templates have their own home under
+`fractal/`.
+
+The corpus on `main` and public contribution branches is timeless: it states
+what is known, why, and what remains unresolved. It carries no current
+assignments, active budgets, run logs, checkpoints, or cleanup instructions
+inherited from a previous run. Scratch and operational records belong in ignored
+repository-root `tmp/` or private runtime storage, never in corpus citations.
+Mathematical verification records and useful witnesses are durable evidence, not
+operational logs. A fresh clone must support continuing the mathematics without
+recovering someone's private runtime state.
+
+Understand material before importing it: identify its statement, scope,
+dependencies, and warranted standing, and run available executable checks.
+Reorganization preserves useful mathematical content, evidence, and
+obstructions; a substantive omission needs an explicit mathematical reason.
+Removing duplication or run administration must not erase the only explanation,
+witness, or warrant.
 
 ## Claims
 
 A claim is a single, precisely stated mathematical proposition. Every claim gets
-a folder under its area — at any depth: areas may organize their claims into
-thematic subtrees (`g2_divergence/bx/L96_.../`), and deeper nesting for
-navigation is encouraged wherever a family of claims reads as a unit. A **claim
+a folder under an area in `collatz/theory/`, at any depth: thematic organizing
+subtrees are encouraged wherever related claims read as a unit. A **claim
 directory** is exactly a directory named `L<id>_<slug>` whose `_index.md`
-carries the matching `id:` — the ledger generator enforces the bijection both
-ways and fails on mismatches or duplicates. An **organizing directory** is
-anything else: plain name, no `id:`, just a desc. Claims never nest inside
-claims. Reorganizing a subtree moves path-based links with it — fix them in the
-same commit; lint and the reference linter catch strays.
+carries the matching `id:`. The ledger generator enforces the bijection and
+rejects mismatches or duplicates. An **organizing directory** has a plain name,
+no `id:`, and a description. Claims never nest inside claims. Reorganizing a
+subtree updates its links in the same change.
 
 ```
-math/<area>/L<id>_<slug>/
-├── _index.md          # REQUIRED: all metadata + statement + standing prose
-├── _proof.md          # conventional: the proof, when one exists
-├── _refutation.md     # conventional: the refutation, when one exists
-├── <freely named>.md  # supporting pages
-├── evidence/
-│   ├── main.py        # verification entry point: exit 0 = green
-│   ├── util/          # claim-local helpers — python only (imports tools/)
-│   ├── assets/        # hand-placed inputs main.py reads: fixtures, pinned data
-│   └── output/        # written by main.py runs only; zero evidentiary weight
-├── leads/<slug>/      # one durable observation per lead (see Leads and routes)
-├── routes/<slug>/     # one researched approach per route; same ladder shape
-└── doors/<slug>/      # one approach per door; same shape, minus doors/ and
-                       # minus _proof.md/_refutation.md (claims stay the
-                       # fundamental object)
+collatz/theory/<area>/L<id>_<slug>/
+├── _index.md          # required: metadata, statement, standing, roadmap
+├── _proof.md          # proof, when one exists
+├── _refutation.md     # refutation, when one exists
+├── <freely named>.md  # supporting mathematical pages
+└── evidence/
+    ├── main.py        # verification entry point: exit 0 = green
+    ├── util/          # claim-local Python helpers
+    ├── assets/        # exact inputs: fixtures, witnesses, pinned data
+    ├── verify/        # independent reports and runnable verification legs
+    └── output/        # ignored, reproducible run output; never committed
 ```
 
-`_index.md` frontmatter carries: `id` (L-number, immutable, minted from a
-captain-allocated block per `helm/orders.md`), `statement` (exact prose, map
-convention named), `status` (open | proved | refuted), `tier` (0/1/2; absent
-while open), `lean` (decl name, when formalized), `depends_on` (claim ids). An
-optional `standing` key takes exactly one sanctioned value, `stale` — a refuted
-premise has invalidated the claim's verification: the ledger row carries the
-mark, and the row warrants nothing until re-verified. A stale card may carry a
-fragment-survival note — a body section recording, with committed re-runnable
-evidence, that the claim's reads of the refuted row are proven to consume only
-fragments that survived the refutation; the note preserves the analysis and
-prices down the eventual re-verification, but it never lifts the mark: only the
-verify channel, re-proving the dependent whole, does that. The body:
-significance, how to verify, current standing, and the roadmap — timeless prose.
-A dead end reads like a textbook: this cannot work, because xyz.
+`_index.md` frontmatter carries `id` (an immutable L-number), `statement` (exact
+prose, with the map convention named), `status` (`open`, `proved`, or
+`refuted`), `tier` (0, 1, or 2; absent while open), `lean` (declaration name,
+when formalized), and `depends_on` (claim IDs). Coordinate new IDs with a
+maintainer before allocating them; concurrent work may use disjoint allocated
+blocks. An existing ID never changes or gets reused. Neither allocation nor
+verification requires a particular agent role or communication system.
+
+The optional `standing` key takes exactly one sanctioned value, `stale`: a
+refuted premise has invalidated the claim's verification, so the ledger row
+warrants nothing until re-verified. A stale card may carry a fragment-survival
+note, with committed runnable evidence, showing that its reads consume only
+fragments surviving the refutation. That analysis is useful but does not lift
+the mark; independent re-verification of the dependent whole does. The claim's
+body states its significance, how to verify it, current standing, and roadmap. A
+refuted statement remains precise, with its reason visible.
 
 `depends_on` declares substantive consumption, neither more nor less: a row owes
 a declared edge exactly when its statement or proof consumes the cited row's
@@ -86,28 +100,20 @@ not warrant — so lineage rides labeled links or bare-id prose instead, and a
 blast-radius ruling audits the cited statement and proof sites before assigning
 exposure to any declared edge.
 
-Every claim's body carries a `## Roadmap` section: the claim's work state at a
-glance. Checkbox items — `[x]` delivered, `[ ]` open — followed by a short
-**Next** list of moves aimed at the claim's fall, ranked by what each buys
-toward it, never by ease of the flip. Wherever the corpus aims a node — a Next
-list, a pose, a mission cell, a charge — the verb names the fall, never the
-attempt: refute, not attempt to refute; the fan-out attacks, it does not
-explore. An idea climbs the approach ladder — lead, route, door (see Leads and
-routes below) — and its item links whichever rung holds it: the roadmap points
-at leads, routes, and doors, never duplicates them. Roadmaps are pruned in place
-like every timeless surface: no dates, no session references; a checked box is a
-current fact, not a log entry, and delivered items fold into the standing prose
-(or drop) whenever the section is rewritten. A record that discharges a roadmap
-item, a verify-debt sentence, or a tier read trues the owning page in the same
-act that lands it: the box is checked, the debt sentence rewritten, the read
-raised, in the landing edit itself — never left for a later polish. A record
-landed without the pages it discharges manufactures stale facts at the scale of
-the landing, so an integration brief that lands records carries the
-true-the-page duty as part of the landing, not as a follow-up. One debt item is
-sanctioned verbatim: a wind-down filing's owed-audit item — the `[EXITED AFTER`
-marker of [[nodes/steps|steps]] — stands until the parent audit clears or
-reverts the filing, never pruned as a session reference. A closed claim with
-nothing open says so in one line.
+Every claim's body carries a `## Roadmap` section describing its current
+mathematical obligations and linking relevant research. Checkbox items may mark
+held and open obligations; any suggested next steps explain what they would
+establish. Detailed approaches live in research instead of being copied onto
+claim cards. A closed claim with nothing open says so in one line.
+
+Roadmaps are rewritten in place. They do not carry assignments, run dates,
+prices, session references, or wind-down markers. An outstanding audit remains
+an explicit mathematical verification obligation until it is discharged, even if
+the process that produced it has ended. When a result discharges a roadmap item,
+changes standing, or resolves verification debt, reconcile the owning page in
+the same change: check the item, rewrite the debt sentence, and state only the
+tier warranted by the accepted record. A superseding note beside incorrect
+standing prose is not a repair.
 
 `_proof.md` and `_refutation.md` are reserved for claims — only propositions
 have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
@@ -117,237 +123,152 @@ failed-premise walkthrough, the killing computation — and the two may coexist 
 one claim. The canonical proof is a judgment call; alternates live as supporting
 pages.
 
-## Leads and routes
+## Research
 
-The approach ladder is **lead → route → door**: an observation worth the shared
-record files as a lead, research that makes it actionable promotes it to a
-route, and commitment makes it a door: whoever prices funded work on an approach
-— the owning front, or the captain where no front owns the ground — files the
-door in the same motion, before the work starts. The first two rungs live under
-the claim as two graded folders, one directory per idea, and every rung shares
-one directory shape, so promotion is a `git mv`: the directory moves whole, its
-`_index.md` opening is rewritten for the new rung, and links move in the same
-commit — never a pointer stub left behind, and the source folder's card
-rewritten to match what remains (or removed with an emptied folder) in the same
-commit. A lead or route directory is the claim shape again, minus `doors/`,
-minus `_proof.md`/`_refutation.md`, and minus nested `leads/`/`routes/` of its
-own — a lead about a route is a sharper route, never a sub-lead — and most
-entries are a lone `_index.md`. An entry's slug never takes the claim
-directory's `L<n>_` form — the ledger generator pattern-matches that shape at
-any depth, and a matching non-claim directory breaks the build (the ledger
-scanner refuses ladder-resident claim shapes) rather than minting a false claim
-row. A door, sharing the claim shape, may carry its own `leads/` and `routes/`
-for approach-specific research.
+Research pages are free-form. Their useful content is the idea, its mathematical
+support, the obstruction or gap, and what would resolve it. They need no fixed
+headings, mandatory roadmap, promotion ladder, or campaign authorization. Review
+an idea for mathematical value and search existing material before adding it;
+raw brainstorming transcripts and chronological work diaries stay in scratch. If
+an idea is already ruled out, sharpen or extend the existing obstruction instead
+of creating a duplicate page.
 
-A **lead** (`leads/<slug>/`) is a durable observation: where it points, what it
-rests on, what would upgrade it. A **route** (`routes/<slug>/`) is a researched,
-actionable approach: the mechanism — why it could work — the evidence it stands
-on as labeled links, the posed sub-problem, and the first cheap probe. A
-reformulation entry, at either rung — a related statement that could become
-equivalent to or stronger than the claim, opening tools the claim resists —
-additionally states its implication direction (equivalent, stronger, or
-weaker-but-informative) and its bridge obligation: until the bridge to the claim
-is proved and filed as its own claim, a "stronger statement" is two open
-problems, and any grade prices the bridge, not just the reformulation. It also
-declares which of three things it is — a genuine weakening that would still
-suffice, an import of an outside tool, or a restatement in other vocabulary —
-and a restatement names the concrete move it enables (the tool, computation, or
-reduction the original phrasing resists) or files as an index entry rather than
-a page; no funded work prices a restatement without a named payoff. A lead may
-equally name missing mathematics, designed: what must exist, what it would
-deliver against the claim, and the first construction step — what should exist
-is corpus material, never a wish.
+**Lead**, **route**, and **door** remain optional descriptions: an observation,
+a developed approach, or a way into a target. Existing folders with those names
+may be retained for navigation. They are not required stages, and a funded or
+unfunded assignment never changes the mathematical category of an approach.
+Existing `open`/`dead` and `open`/`walled`/`dormant` status words can remain as
+compact descriptions; no research page needs that taxonomy. Conditionality and
+convention sensitivity belong in the prose.
 
-A route may run all the way to a kill: an **end-to-end map** is an ordinary
-route whose posed target is the claim itself, written as an ordered chain from
-the corpus as it stands to the fall, every link exactly one of two kinds — a
-**held link** (a labeled edge to a live ledger row carrying no standing mark —
-or a bundle of rows consumed together — tier read live and never strengthened,
-scope-qualified) or a **gap link** (missing mathematics in the designed-lead
-form above, pointing at the rung or open claim that owns its prosecution — an
-out-of-tree executor is noted on the owning rung; a gap with no owner files as a
-lead in the same commit). The composed warrant prices the contiguous held prefix
-only: the minimum tier over its held links, every scope qualification carried —
-a chain with any open gap warrants nothing about the target, and the map entry
-itself stays tier-0. The ordered gap docket is the map's posed sub-problem set,
-its first open gap the posed sub-problem of record; the first cheap probe
-falsifies the weakest joint — typically that two adjacent held rows' fence
-conditions actually compose — and every path states its sign-site. The notation
-is a numbered list, one link per entry in chain order, each entry a paragraph
-that argues its link — a few sentences where the link is plain, quite a bit
-longer where the argument needs it: a held entry names its rows as labeled
-edges, reads the tier live, carries its scope qualification, and says what the
-link buys toward the fall; a gap entry names its owner and states the missing
-mathematics in the designed-lead form — what must exist, what it delivers
-against the target, the first construction step. A bare arrow-chain is a sketch
-on the way to a map, never the filed form. The shape, variable parts in angle
-brackets, with elisions where a real map carries more:
+A dead end states its obstruction precisely enough to prevent rediscovery and,
+where appropriate, the condition that would justify reopening. Distinguish a
+proved obstruction, linked to its claim, from a tentative judgment. Reopening
+explains how the condition is met; it does not silently weaken or erase the old
+obstruction. Correcting a mistaken obstruction is an explicit, justified change.
+When a claim closes, reconcile research that the result settles while retaining
+independently useful ideas and refutations.
 
-```
-1. HELD -- <rows>, <what the link is> (tier <read live>, <scope
-   qualification as the rows state it>). <Why these rows hold this
-   link: what they prove in their own terms, how their fences meet
-   the chain's frame, and what the link buys toward the fall -- as
-   long a paragraph as the argument needs. ...>
-2. HELD -- <the next rows> (tier <n>, conditional on <the stated
-   hypotheses>). <...>
-3. GAP -- <what must exist> (owner: <the rung or open claim that
-   owns its prosecution>). <The designed-lead form argued in place:
-   what must exist, what it delivers against the target, the first
-   construction step, and why the gap is priced where it is. ...>
-   ...
-n. GAP -- <the widest gap, stated honestly> (owner: <...>). <...>
-```
+A reformulation states its implication direction: equivalent, stronger, or
+weaker but informative. An unproved bridge remains an open obligation; a
+rephrasing does not acquire the target's warrant. Explain whether the idea
+weakens the problem sufficiently, imports a tool, or changes vocabulary. In the
+last case, name the concrete computation, theorem, or reduction the new wording
+enables. A missing ingredient can itself be useful research when the page says
+what must exist, what it would establish, and how one might construct it.
 
-Lead language throughout — a map asserts navigation, never standing — and a
-claim expecting a long campaign keeps several genuinely distinct end-to-end maps
-live at once — a newly opened portfolio grows to that state as its front's
-iterations land — unless the remaining path is obvious and short: when a landed
-row closes a gap the link flips to held in the same filing pass, and when a held
-row is refuted or marked stale the link flips back to gap at the next
-reconciliation. A sparse map shelf reads as a young portfolio owing growth,
-never as evidence the corpus works without maps: a kill shell with few or no
-maps is unfilled ground and an invitation to author them, and every seat that
-sights a path files it.
+A proposed end-to-end argument distinguishes **held links** from **gaps**. A
+held link cites the supporting claim, reads its current tier and standing, and
+carries every scope qualification. A gap states the missing mathematics and
+links the research or open claim that describes it. Explain how adjacent links
+compose, especially where their conventions or hypotheses differ. An argument
+with a gap proves nothing about its target; its established prefix has at most
+the weakest warrant of its inputs. A navigation sketch is not a new claim or an
+independently verified proof. When a result fills a gap, or a supporting row is
+refuted or becomes stale, reconcile the map accordingly.
 
-Both rungs carry `status:` in `_index.md` frontmatter — exactly `open` or
-`dead`, every nuance in body prose — and a dead entry states its obstruction
-precisely enough that nobody re-walks the path, plus the condition that would
-justify reopening: the walled-door grammar at lighter weight; at the door rung
-the vocabulary widens to the door law's own. A dead entry reopens exactly by
-meeting its stated condition, the meeting recorded in the entry's prose — never
-a silent `status:` flip — and no edit, sharpening or a promotion's opening
-rewrite included, weakens or removes a recorded obstruction: a grade correction
-is its own deliberate change, per the door law. Everything under both folders is
-tier-0 by construction and speaks lead language — never claims of record. Filing
-is graded: raw brainstorm output never reaches the corpus — an entry lands
-because a grading pass judged it worth the record — and filing begins by
-searching the existing entries: a re-surfaced dead idea means the obstruction
-prose was too vague, and the fix is sharpening the existing entry, never a
-duplicate. And filing flags under-specified sources on sight: prose whose
-proposition quantifies over objects it does not exhibit — a bound holding
-"except two explicit stems" with the stems unnamed, an exceptional set asserted
-but never carried — is flagged at filing as reconstruction-owing: it cannot be
-carried as warrant, only reconstructed, and the flag makes the reconstruction
-obligation visible before any lane budgets on carriage. Python never sits loose
-beside `_index.md`: a probe files under the entry's `evidence/` with the
-standard legal homes and the same contract — deterministic, states what it
-checks, exit 0 = green (an obstruction-confirming probe checks that the
-obstruction holds) — run by whoever grades it, never a global gate. Ranking
-lives in the claim's roadmap; the folders are the complete unranked record —
-speculation accumulates there, never on the claim's `_index.md`, whose roadmap
-only ranks and points. When the claim closes — proved or refuted — the ladder
-closes with it: entries the closing fact moots are marked dead citing it or
-pruned, and material of independent value graduates to its own claim. The scout
-loop's grading pass is the canonical filing machinery
-([[nodes/scout/scout__05_review|scout__05_review]]).
+An assertion quantifying over objects it does not exhibit is marked as owing
+reconstruction: unnamed exceptional stems, unavailable finite data, or an
+unidentified exceptional set cannot serve as warrant. Research may explain the
+missing reconstruction, but does not silently import the conclusion. Precise
+results of independent value receive claim pages in theory, linked from the
+research that uses them; speculation itself carries no claim tier.
 
-## Doors
-
-A door is an approach to its claim. Status vocabulary: **open** (live way in),
-**walled** (cannot work — citing the walling claim when the brick is a theorem,
-prose judgment when it is not; the difference is visible and deliberate),
-**dormant** (nothing wrong, nobody has pushed — a door waiting for its pusher,
-never a resting grade). Status lives in the door's `_index.md` frontmatter as
-`status:` with exactly one of those three words; every nuance — conditionality,
-convention-sensitivity — lives in body prose, never in the status value. An open
-door receiving funded work states its bar — the fixed, mechanical test agreed
-before the pushing begins (`helm/doctrine.md`'s door law) — in its own
-`_index.md` prose before the work is priced, and the bar is edited only as a
-deliberate grade correction, the same law that binds walling prose. An open door
-under work also keeps its frontier current in the same prose — the ground held,
-the standing obstruction, where the next push enters — pruned in place like
-every timeless surface, so a fresh mind resumes the siege at the frontier, never
-at the threshold. Dead ends are graded, not forbidden: a walled door whose brick
-is not airtight states in that prose the condition that would justify digging
-again, and reopening is legitimate exactly by meeting the stated condition,
-recorded on the reopening work with the wall cited. The reopen never edits,
-weakens, or re-grades the original walling — a grade correction is its own
-deliberate change to the walled door's prose. Anything a door produces of
-independent value graduates to its own claim and is linked.
+Topic-specific probes live with the research in `evidence/`, under the evidence
+contract below. A probe checking an obstruction exits successfully when the
+stated obstruction holds. Such probes are run when their mathematical content is
+assessed; their presence does not make every exploration a global gate. Shared
+or reusable maintenance helpers belong in `tools/` or repository-root `scripts/`
+according to their scope.
 
 ## Evidence
 
 `main.py` is deterministic, states what it checks, exits nonzero on failure, and
-documents expected runtime; `--quick` where a full run is expensive (the default
-run is the full check). Every file in `evidence/` has exactly one legal home:
-`util/` is Python only; `assets/` holds hand-placed inputs `main.py` reads
-(fixtures, pinned data — inputs are part of the claim and fair game for a
-verifier's scrutiny); `output/` contains exactly what `main.py` writes when it
-runs — nothing else may exist there. A claim may additionally carry
-`evidence/verify/`: independent verification legs written by the claim's
-fresh-context verifier (an alternative derivation or construction, written blind
-from the statement and preserved runnable) — they follow the same law as
-`main.py` legs (deterministic, exit 0 = green). A verify leg is a frozen
-verification record, not a continuously gated check: the per-commit batteries
-run a claim's primary `main.py`, and verify legs re-run at the ceremonies that
-touch their claim — adoption, promotion, re-verification, un-staling. Verify
-legs are **maintained, never re-derived**: mechanical maintenance — paths,
-filenames, comments, self-containment repairs — is legal and lives in git like
-every other edit, but the checks themselves are never edited; a check that needs
-changing gets a new leg (or dies honestly), never a quiet patch. Provenance is
-the origin commit and the diff history against it — no hashes, no seals. (The
-`_index.md` cards the wiki tooling maintains throughout are tool-owned and
-exempt from the legal-home rule.) Committing `output/` is a courtesy snapshot of
-one run, carrying zero evidentiary weight: the philosophy is to make
-verification on the reader's machine as frictionless as possible, not to exhibit
-bytes produced on ours.
+documents expected runtime. Offer `--quick` when a full run is expensive; the
+default run is the full check. Every statement clause needs an evidence leg that
+would fail if it were false. Any uncovered clause remains an explicit open
+obligation and cannot inherit the warrant of neighboring checks. A passing
+computation cannot establish a clause it never tests. For each check, be able to
+name a failing input; tautological checks warrant nothing.
 
-A claim legitimately carried by two or more independent probes — where the
-independence is the point — takes the multi-probe shape: per-probe
-subdirectories under `evidence/`, each a runnable leg under the same contract
-(deterministic, exit 0 = green, the standard legal homes inside), with the
-top-level `main.py` an aggregating entry point whose only job is to run every
-probe and fail if any fails. The probes stay decoupled, and no probe ever parks
-outside the canonical home.
+Every file in `evidence/` has a defined home:
 
-A gate that reads cached artifacts instead of re-running its generators is
-DEFECTIVE: a final check that parses previously written summaries — return-code
-green over stale bytes — certifies nothing, and a false computed leaf sits green
-under it until an adversarial re-run pays to notice. Every gate re-executes the
-computation it vouches for, and verifiers check for the cache-wrapping gate
-explicitly ([[nodes/verify]]'s audit checklist). The same discipline covers a
-repair's blast radius across drivers: no two drivers under one claim or door may
-print contradictory values for the same named constant, so a prose repair to a
-statement whose constants are printed by more than one committed driver re-runs
-every affected driver and READS its output — a driver can print a value its own
-sibling engine refutes and still exit 0.
+- `util/` contains Python helpers.
+- `assets/` holds exact inputs read by the checker: fixtures, pinned data,
+  witnesses, useful finite coverage, or partial constructions. Inputs are part
+  of the mathematics and open to a verifier's scrutiny, even when generated by
+  an earlier search. Preserve the actual data and its scope, not just a prose
+  description or success summary.
+- `output/` contains only disposable files generated by a run. It is ignored and
+  never committed. Captured terminal output and cached success summaries carry
+  no evidentiary weight.
+- `verify/` holds independent assessments and runnable verification legs,
+  governed by [[verification|the independent verification contract]]. It is not
+  a home for commissioning budgets, inbox transcripts, or process logs.
+
+A claim's independent verification legs are alternative derivations or
+constructions made by a fresh-context verifier. They follow the same executable
+contract as `main.py`: deterministic, with failure reported by a nonzero exit.
+They are frozen records, not continuously gated checks. Re-run them for
+adoption, promotion, re-verification, and removal of a stale mark.
+
+Verification legs are **maintained, never re-derived**: mechanical maintenance
+of paths, filenames, comments, or self-containment is legal and recorded in Git;
+the substantive checks are not quietly changed. A changed check is a new leg, or
+the old leg is explicitly retired. Preserve the exact audited subject and its
+attribution. If a history reset would remove a necessary source revision, retain
+those exact inputs in durable assets first. Never relabel a repaired statement
+as the subject of an earlier audit. Wiki-generated `_index.md` cards are
+tool-owned and exempt from the evidence-file layout rule.
+
+Where two or more independent probes carry a claim, use per-probe subdirectories
+under `evidence/`, each following this contract. The top-level `main.py`
+aggregates every probe and fails if any fails. Keep the probes independent and
+their required inputs available.
+
+A gate that reads cached artifacts instead of rerunning the computation it
+vouches for is defective. Re-execute the relevant generators and read their
+outputs; exit 0 over stale summaries certifies nothing. A checker may validate a
+retained mathematical witness instead of repeating its discovery search, but
+must establish the property actually claimed from that witness. If several
+drivers print the same named constant, rerun every affected driver when its
+statement or calculation changes and reconcile contradictory outputs. A
+successful exit code alone does not establish agreement.
 
 ## Tiers
 
 Tier is the kind of scrutiny a claim has survived, warranted by this tree alone:
-**2** — the named Lean declaration exists here, passes the axiom audit (propext,
-Classical.choice, Quot.sound; no sorry; no native_decide), **and renders the
-claim's whole statement faithfully**, confirmed by a non-author statement audit;
-a declaration proving a fragment of the statement is a *partial kernel warrant*
-— the claim keeps its evidence-earned tier and its card carries an explicit
-kernel-scope disclosure naming what the fragment covers, so the ledger's `lean`
-column is never read as whole-statement coverage; **1** — survived an
-independent, fresh-context adversarial verification charged to refute it; **0**
-— recorded by its author. Never assert a tier the current tree cannot warrant.
-Never promote your own work.
 
-The trigger for verification is objective, never self-assessed: going
-load-bearing — another claim's proof chain citing it, another line of work
-consuming it, a kernel send ahead — is the event that commissions the pass,
-priced into the consuming plan; "the node feels done" is not the event, and the
-commission never halts the authoring chain's building. Three waits are hard: the
-kernel send, the tier assertion itself, and consumption from outside the
-authoring subtree — the author's own line, its descendants and the ancestors
-that grade and adopt its work; a sibling's tier-0 claim informs, never supports.
-Until the pass lands an author-recorded claim is usable within the authoring
-subtree but provisional, and provisional standing propagates: anything built
-there on a tier-0 claim inherits it until the foundation is verified — a
-late-caught error's blast radius is thereby bounded to the subtree that built on
-the provisional claim. Early verification to de-risk a big bet is permitted at
-discretion; the trigger is the floor. The machinery of the pass lives in
-[[nodes/verify]].
+- **2:** the named Lean declaration exists here, passes the axiom audit
+  (`propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`),
+  and faithfully renders the claim's whole statement, confirmed by a non-author
+  statement audit.
+- **1:** the claim survived independent, fresh-context adversarial verification
+  charged to refute it.
+- **0:** the claim is recorded by its author.
+
+Never assert a tier the tree cannot warrant. Never promote your own work. A Lean
+declaration proving only a fragment is a **partial kernel warrant**: the claim
+keeps its evidence-earned tier and its standing prose explicitly names the
+covered scope. A populated `lean` field is not whole-statement coverage.
+
+Verification is required when an author-recorded claim becomes a load-bearing
+input: another proof consumes it, another line of work adopts it, or it is sent
+for kernel formalization. Authors can continue a provisional chain in their own
+line of work, provided that every dependent claim inherits the provisional
+standing and the entire chain's audit debt stays visible. An unverified claim
+may inform an independent line of work, but cannot support its established
+results. Kernel handoff, tier promotion, and independent adoption as a warranted
+premise wait for the verification verdict. Related provisional claims may be
+verified as one dependency-ordered batch. Earlier review is permitted; becoming
+load-bearing is the minimum trigger. The complete neutral procedure is
+[[verification|independent verification]].
 
 ## Generated views
 
-`math/lemmas.md` (the ledger) is generated from claim frontmatter — hand-written
-sources, generated views; the gate is regenerate-and-diff-empty. On the Lean
-side there is no hand-maintained roster: `lake exe audit` walks every
+`collatz/lemmas.md` (the ledger) is generated from claim frontmatter —
+hand-written sources, generated views; the gate is regenerate-and-diff-empty. On
+the Lean side there is no hand-maintained roster: `lake exe audit` walks every
 declaration in the corpus (axiom hygiene has no opt-out and no silence), checks
 the claim surface (`Collatz.L<id>.statement` / `.claim` / `.refutation`), and
 emits `lean/Manifest.json`, committed and freshness-checked. Each manifest claim
@@ -370,23 +291,35 @@ unsurfaced pins by the same law even though only source grep can check them.
 
 ## Library cards
 
-Every card in `math/library/` — one per held PDF — carries a **read status**
-line naming which of its statements the corpus consumes and at what depth:
-*unread* (held, its consumed statements not yet read against the text — an open
-prior-art debt named as such), *claims checked* (the consumed statements were
-read against the primary text, hypotheses clause by clause), or *proof verified*
-(the proof of each consumed statement was checked by the corpus, with the
-check's location). A card without the line is an unpaid prior-art debt, and a
-consumer of a merely claims-checked statement says so where it consumes it.
+The library organizes sources in folders, with a source digest in `_index.md`
+and individual lemma or theorem pages where useful. Preserve original result
+labels in their filenames and headings. The source digest links its result
+pages; a result has one canonical statement and proof discussion, linked from
+its consumers rather than duplicated. A bibliography entry or a held PDF does
+not imply that all of its results have been extracted or verified.
+
+Each source digest in `collatz/library/` carries a **read status** identifying
+which statements the corpus consumes and at what depth: **unread** means the
+consumed statements have not been checked against the primary text; **claims
+checked** means their hypotheses and statements were read clause by clause;
+**proof verified** means the proofs of the consumed statements were checked,
+with links to those checks. A missing status is an open prior-art debt. A
+consumer of a merely claims-checked result discloses that limitation where it
+uses it. A result page can refine the source digest's coverage; it must not
+imply more coverage of its source than the record establishes.
 
 ## Naming
 
-Underscores, never dashes. Claim ids are `L<n>`, never reused. Areas: g0_cycles,
-g1_tower, g2_divergence, wall, models_computation, spine_potential. The
-literature lives at `math/library/` (PDFs canonical, domain-organized).
-Wikilinks resolve within one wiki root only; cross-root references are plain
-relative markdown links, checked by the reference linter. Every wikilink woven
-between claims, literature, and corpus states *why* — a labeled edge, never a
-naked link. A claim cited as a **bare id** — the `L<n>` alone, no wikilink —
-marks a read or interpretive context rather than a linked proof-chain edge;
-pages that consume an input this way say so explicitly.
+Use underscores, never dashes. Claim IDs are `L<n>`, immutable and never reused;
+claim-shaped names belong only to claim directories in theory. The mathematical
+areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
+`models_computation`, and `spine_potential`.
+
+Wikilinks resolve within one wiki root. `library/`, `research/`, and `theory/`
+share the `collatz/` root; cross-root references use relative Markdown links,
+checked by the reference linter. Links woven between claims, literature, and
+research state why the target matters. A claim mentioned as a **bare ID**, with
+no linked proof-chain edge, supplies reading or interpretive context; any
+substantive consumption must still be disclosed in `depends_on` and explained in
+the proof. Committed content never depends on a machine-local path, a private
+session artifact, or a file absent from the repository.

@@ -22,24 +22,20 @@ so a reader can tell a load-bearing edge from a decorative one.
 
 ## The standing hunt
 
-The weave is not only maintenance. Every seat that works the corpus is charged
-to hunt connections its work exposes: a mechanism this card shares with a
-distant one, an object two areas compute under different names, a recorded
-result that composes with the one under attack toward a docket the chart ranks.
-When both ends are recorded, wire the connection as a labeled edge then and
-there — an edge that dies in a step transcript is corpus the ship paid for and
-never received. The hunt binds every seat; the wiring surface does not — a seat
-whose mandate stops short of claim prose (a scout's ends at its target claims'
-`leads/` and `routes/`) discharges the hunt by filing the connection as a lead
-on the claim it would move or raising it to its parent, never by writing prose
-outside its mandate. When the connection is a chain worth real work — two or
-three recorded results that, composed, would move a kill — it files as a lead on
-the claim it would move, in the end-to-end map grammar where the chain runs to
-the kill itself ([[anatomy]]'s map form: a numbered list, one link per entry
-argued in a paragraph, held links labeled, gaps named with owners), under
-[[anatomy]]'s lead law: where it points, what it rests on, what would upgrade
-it. The bar for filing is the lead law's own, and tier honesty is untouched: a
-hunted connection asserts navigation and possibility, never standing.
+The weave is not only maintenance. Look for connections the work exposes: a
+mechanism one claim shares with a distant one, an object two areas compute under
+different names, or recorded results that may compose toward an open question.
+When both ends are recorded and their relationship can be justified, preserve
+that relationship as a labeled edge. A useful connection should be
+understandable from the corpus without a conversation or execution log.
+
+A proposed chain belongs in `collatz/research/`, linked to the claims it would
+connect. Explain the intended conclusion, the inputs already established, and
+the missing steps; use whatever organization makes those distinctions clear. No
+special headings, numbered map, or lead/route/door sequence is required for a
+research note. A task limited to research notes can record the connection there
+without editing a theory claim's proof. A proposed connection asserts
+possibility and navigation, never an increase in verification tier.
 
 ## What an edge owes
 
@@ -88,7 +84,7 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   stays bare where it stands.
 - **Pre-kill rule.** An edge whose reason cannot be stated from the two endpoint
   pages is not written. If the unstatable edge is a frontmatter `depends_on`
-  row, that row is a *suspected-false dependency* — recorded for a later pose
+  row, that row is a *suspected-false dependency* — recorded for a targeted edit
   that repairs frontmatter with the proof stated, never silently linked to make
   the audit go quiet.
 - **Verify the name, not the echo.** Two traps recur before the pre-kill
@@ -113,7 +109,7 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   claim:
 
   ```
-  **Area frame.** [[g0_cycles/_index|The g0_cycles chapter frames this claim's
+  **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this claim's
   cell-threshold lane: the floor, strip, and determinant-certificate machinery
   L371 unifies]].
   ```
@@ -121,9 +117,9 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   That form round-trips `wiki update` unchanged and lints clean; the generated
   `..` breadcrumb stays exactly as the tool writes it.
 
-- **Doors are reached through prose.** Per-door link rows written onto a claim
-  index lint as broken. A claim reaches its own doors, and another claim's
-  doors, through labeled prose edges.
+- **Approaches are reached through prose.** A theory claim links to related
+  research through labeled prose edges. Do not hand-add an approach to the
+  claim's generated child rows: the research belongs in a different subtree.
 
 - **Wikilink form is the explicit `/_index`, and `wiki lint` will not save
   you.** A link whose target names a claim, door, or shelf **directory** without
@@ -136,8 +132,8 @@ target's `statement:` or `desc:` to confirm the target really supplies it.
   target may not.
 
 - **Wikilinks resolve within one wiki root only.** A reference from `wiki/` to
-  `math/` is a plain path, and the reference linter checks any inline markdown
-  link on disk; naming a corpus path in backticks is the quiet form.
+  `collatz/` is a plain path, and the reference linter checks any inline
+  markdown link on disk; naming a corpus path in backticks is the quiet form.
 
 ## The dependency-row duty
 
@@ -150,9 +146,10 @@ input, grouped by the part of the claim each serves.
 
 ## The roadmap currency test
 
-Anatomy rules that delivered items fold into the standing prose or drop when the
-section is rewritten. Folding is the step that gets skipped, so it is the step
-to check:
+For theory claim Roadmaps, anatomy rules that delivered items fold into the
+standing prose or drop when the section is rewritten. Research notes are not
+required to carry Roadmaps. Folding is the step that gets skipped, so it is the
+step to check:
 
 1. **Read the item's fact, then look for it on the page.** A delivered item
    whose fact is already stated in the standing prose (or in the page's `desc:`)
@@ -163,18 +160,19 @@ to check:
    in frontmatter with no warrant on the page, which is the one loss this
    corpus's tier honesty cannot absorb. The converse defect also occurs: a body
    sentence asserting a *lower* tier than frontmatter, left stale by a later
-   promotion commit. Before repairing either side, read the history —
-   `git log -S` on the page plus the helm promotion commits decide which surface
-   is stale; the repair is always to the prose (the warrant sentence), never to
-   the frontmatter, and an ambiguous case goes to the tier owner instead of
-   being edited.
+   promotion. Before repairing either side, read the independent verification
+   record and the exact statement it covers. Git history may help locate the
+   record, but does not replace the warrant retained with the claim. A weaving
+   edit may repair prose when the record unambiguously warrants the existing
+   tier; it never changes the tier itself. An ambiguous case needs verification
+   before the conflicting assertions can be reconciled.
 2. **Open items are lossless.** No open item's substance may vanish. An open
    item may move onto the lead, route, or door that owns it — but only after
    reading that page and confirming it carries the substance; the roadmap points
    at leads, routes, and doors and never duplicates them.
 3. **Rank what remains.** The **Next** list is moves aimed at the claim's fall,
-   ranked by what each buys toward it, never by ease of the flip. A closed claim
-   with nothing open says so in one line and carries no Next list.
+   ranked by their mathematical value, never by ease of checking a box. A closed
+   claim with nothing open says so in one line and carries no Next list.
 4. **The section is prose plus checkboxes, never a changelog.** No dates, no
    session references, no history.
 
@@ -190,29 +188,30 @@ consumes, at the strength the page consumes it. A card whose hook is prospective
 says so; a decorative literature edge is worse than none, because it invites a
 reader to look for grounding that is not there.
 
-Acquisition follows the same rule from the other side: a new holding is bought
-only when a woven edge demands a source the shelves lack. The PDF is the
-canonical object and no text conversion is held beside it
-(`math/library/_index.md` owns the holding law); provenance-grade citations
-(page, display, equation number) are read against the PDF's own page image. A
-holding that defeats page-image reading is recorded as blocked with the conflict
-named, never worked around with a companion the tree does not hold.
+Acquisition follows the same rule from the other side: identify the mathematical
+use a new holding serves and link it to the relevant corpus material. The source
+holding and extraction policy is owned by `collatz/library/_index.md`;
+provenance-grade citations (page, display, equation number) are read against the
+PDF's own page image. A holding that defeats page-image reading is recorded as
+blocked with the conflict named, never worked around with a companion the tree
+does not hold.
 
 ## Fences
 
 - `statement:`, `status:`, `tier:`, `lean:`, `id:`, and `depends_on` are never
   touched by a weave. Neither is `desc:` — it is the source of generated link
   rows, so editing it edits a generated surface. A weave that wants to correct
-  mathematical content in any of these has left its mandate and needs its own
-  pose.
+  mathematical content in any of these is a separate mathematical edit, with its
+  own justification and applicable verification checks.
 - `_proof.md`/`_refutation.md` mathematical content, `evidence/`,
-  `math/lemmas.md`, and the generated link rows above `***` are out of bounds.
+  `collatz/lemmas.md`, and the generated link rows above `***` are out of
+  bounds.
 - One lint gotcha to save a cycle: a fenced block or a **code span that wraps
   across lines inside a list item** makes the *next* bullet lint as a "Wrapped
   list marker". Keep code spans on one line inside a list, or leave a blank line
   before the following item.
-- After a batch: `tools ledger` with an empty `math/lemmas.md` diff,
-  `wiki update --path math` and `wiki lint --path math` until silent, and
+- After a batch: `tools ledger` with an empty `collatz/lemmas.md` diff,
+  `wiki update --path collatz` and `wiki lint --path collatz` until silent, and
   `tools reflint` clean. `wiki update` rewrites `updated:` on every file it
   touches — that is the tool's own write, not a fence break.
 
@@ -262,13 +261,13 @@ downstream consumer) into the labeled edge that prose justifies.
 
 Read these before drafting; they are the forms this page describes, in place:
 
-- `math/g0_cycles/L80_primitive_part_effectivity/_index.md` — a **Dependency
-  roles.** paragraph carrying five inputs with per-clause roles, plus a
-  consistency-only literature edge that says so.
-- `math/g0_cycles/L371_t_equals_f/_index.md` — an edge routed through the claim
-  that imports the source rather than at the source directly.
-- `math/library/diophantine/linear_forms/_index.md` and
-  `math/library/collatz/cycles/_index.md` — shelf cards whose hooks are labeled
-  edges, including a reference-only card labeled as such.
-- `math/spine_potential/L315_reaching_one_iff_kills/_index.md` — roadmap and
-  door prose at the shape the currency test expects.
+- `collatz/theory/g0_cycles/L80_primitive_part_effectivity/_index.md` — a
+  **Dependency roles.** paragraph carrying five inputs with per-clause roles,
+  plus a consistency-only literature edge that says so.
+- `collatz/theory/g0_cycles/L371_t_equals_f/_index.md` — an edge routed through
+  the claim that imports the source rather than at the source directly.
+- `collatz/library/diophantine/linear_forms/_index.md` and
+  `collatz/library/collatz/cycles/_index.md` — shelf cards whose hooks are
+  labeled edges, including a reference-only card labeled as such.
+- `collatz/theory/spine_potential/L315_reaching_one_iff_kills/_index.md` —
+  roadmap and door prose at the shape the currency test expects.

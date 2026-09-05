@@ -1,7 +1,7 @@
 ---
 name: integration_gate
 desc: |
-  The mechanical screen a lane candidate passes before it reaches the
+  The mechanical screen a contribution passes before it reaches the
   integration branch: the seven checks, what BLOCK, FLAG and BASELINE
   mean, rehearsed-target-delta attribution across cross-merges, the verdicts
   the screen cannot reach, and the merge facts a reader needs before
@@ -14,33 +14,18 @@ updated: 2026-07-27T12:52:06Z
 
 # integration_gate
 
-A lane candidate is screened before it merges. The screen is mechanical: it
+A contribution is screened before it merges. The screen is mechanical: it
 decides path ownership, id discipline, custody, refuted standing, generated-view
 freshness and lint cleanliness, and it decides nothing about whether the
 mathematics inside an owned folder is true. Anything it cannot decide is named
 here rather than left to be discovered at the merge.
 
-The discipline is the same at every altitude. A lane manager merging its own
-sub-children screens them exactly as the integration branch screens the lane.
-
-## Integration cadence
-
-Merge debt is a standing hazard, not a style choice: branches that ride unmerged
-for days land under pressure, and the recorded merge casualties — stripped
-estates, silently dropped deletions, losses only the audit caught — cluster
-exactly at the big catch-up merges. The cadence is therefore ruled:
-
-- **Managers integrate their children at every iteration boundary.** A child
-  branch with new committed work is screened and merged at the parent's next
-  PREPARE, never batched for a later catch-up; an active child mid-iteration is
-  skipped by the merge law, not deferred by preference.
-- **Root merge-ups run every two days, or at every tier-2 or breakthrough event,
-  whichever comes first.** The event-triggered merge-up carries the breakthrough
-  into the shared tree while its verification context is warm; the
-  clock-triggered one keeps the debt small and the screens tractable.
-
-Every merge at every altitude passes the screen below; the cadence changes how
-often the screen runs, never what it checks.
+The same screen can review a contributor branch or a coordinated set of parallel
+changes. Ownership prefixes, allocated claim ids, and any custody constraints
+are inputs to the review; using the screen does not require an agent harness.
+Integrate small, reviewed changes regularly so that conflicts remain tractable.
+Keep screen transcripts in ignored scratch; the accepted code, mathematics, and
+verification warrants are the durable result.
 
 ## Screen-before-merge law
 
@@ -59,11 +44,13 @@ Ancestry of a mutable ref is not merge identity: "the lane tip is an ancestor of
 the integrated head" is monotone under history growth, can already be true
 before the merge under test, stays true forever after, and flips with nothing
 but the branch pointer moving — parameterizing the ref name does not revive it.
-The certifying predicate is hash-anchored: the head under certification is a
-two-parent merge whose parents are exactly the screened target and the screened
-candidate, with the candidate strictly past any previously absorbed tip and new
-to the target line. A ref-ancestry check is at most a convenience display, never
-the certifying predicate.
+Certification must identify the exact screened inputs and the resulting tree.
+For a conventional two-parent merge, check that its parents are exactly the
+screened target and candidate. For a squash integration, compare the result
+against the rehearsed tree, including any explicitly reviewed exclusions. A
+ref-ancestry display alone certifies neither case. Keep operational receipts
+private; a mathematical verification record preserves the exact audited subject
+and substantive judgment under [[verification]].
 
 ## What is screened
 
@@ -88,11 +75,11 @@ mode also prints every scope violation; a truncated diagnostic is never a
 complete repair list.
 
 - **C1 scope containment.** Every changed path lies in a surface the candidate's
-  docket owns. Shared admissions are the generated claim ledger (screened by C5)
-  and the shared wiki root. Paths under the node estate root are not screened at
-  all: a lane's branch carries its own estate, the harness strips it at
-  merge-up, and nothing under it reaches the mainline — the screen reports how
-  many such paths it set aside.
+  scope owns. Shared admissions are the generated claim ledger (screened by C5)
+  and the shared wiki root. Explicit `--exclude-prefix` inputs remove named
+  private bookkeeping paths from scope attribution. There are no default runtime
+  exclusions. An exclusion is not a publication filter: review the resulting
+  contribution to ensure excluded private material is absent.
 - **C2 custody.** A card under another owner's custody is byte-untouched — its
   claim page and its generated ledger row both. The custodian itself is exempt,
   by name.
@@ -112,10 +99,10 @@ complete repair list.
   `tools ledger --check` gates the worktree). Drift means the generated view was
   hand-edited or left stale.
 - **C6 gate battery.** Wiki lint runs on every wiki root the delta touches — the
-  math root always, the shared and helm roots whenever they are written — and
-  the reference linter runs on the merged candidate. A `lean/` touch is flagged
-  as requiring the Lean build and audit, which are too heavy to run per-merge
-  and are never silently certified.
+  mathematics root always, other configured roots whenever they are written —
+  and the reference linter runs on the merged candidate. A `lean/` touch is
+  flagged as requiring the Lean build and audit, which are too heavy to run
+  per-merge and are never silently certified.
 - **C7 refuted standing.** No refuted card loses its standing — not by a status
   flip, and not by deletion of the card.
 
@@ -130,11 +117,11 @@ not about the first.
 **BASELINE** means the base itself fails the freshness or lint battery, so every
 candidate would fail regardless of content. The screen runs those two checks
 against the base alone before judging any candidate; when the base fails, the
-verdict names the base's owner and the candidate is not evaluated. The merge is
-still refused — the tree is not mergeable — but nothing is implied about the
-candidate, and the repair belongs to whoever keeps the base. Without this, one
-stale base blocks every lane at once and every lane manager hunts a fault that
-is not theirs.
+verdict names the base's maintainer and the candidate is not evaluated. The
+merge is still refused — the tree is not mergeable — but nothing is implied
+about the candidate, and the repair belongs to whoever keeps the base. Without
+this, one stale base blocks every lane at once and every contributor hunts a
+fault that is not theirs.
 
 **A merge conflict confined to a generated view is neither a defect nor a lane's
 fault.** The claim ledger is regenerated by every candidate that adds or changes
@@ -145,11 +132,11 @@ build. The resolution is mechanical — take either side of the generated file,
 then regenerate — and it carries no implication about the work. Expect it on
 every merge after the first.
 
-**A branch-history BLOCK absent from the rehearsed target delta is not a lane
-defect.** It records already-published bytes appearing through a second history.
-The two reports are comparable only when they name the same resolved target and
-candidate hashes. A BLOCK that survives in the rehearsed target delta is
-candidate-owned and is never waived as cross-merge noise.
+**A branch-history BLOCK absent from the rehearsed target delta is not a
+contribution defect.** It records already-published bytes appearing through a
+second history. The two reports are comparable only when they name the same
+resolved target and candidate hashes. A BLOCK that survives in the rehearsed
+target delta is candidate-owned and is never waived as cross-merge noise.
 
 If the rehearsal itself conflicts, there is no target delta to attribute. The
 screen blocks explicitly rather than falling back to branch history. Generated
@@ -167,11 +154,11 @@ requires judgment before a new screen.
   screen cannot tell author from non-author, and cannot establish that an audit
   covered the whole statement.
 - **Whether an edit inside an admitted claim folder is the mechanical repair the
-  docket authorised or a substantive change it deferred.** Both look identical
-  to a path check. The admission therefore carries its license class in the
-  ruling record — the named mechanical edit class the docket authorised — and a
-  merge whose diff touches an admitted path is read against that class before
-  the verdict is consumed: path admission is entry, never license.
+  task authorised or a substantive change it deferred.** Both look identical to
+  a path check. The admission therefore carries its license class in the ruling
+  record — the named mechanical edit class the task authorised — and a merge
+  whose diff touches an admitted path is read against that class before the
+  verdict is consumed: path admission is entry, never license.
 - **The content of the shared wiki root.** Every candidate is admitted to write
   it, including the pages that state the corpus law; its staleness is screened,
   but no check reads what those pages say.

@@ -292,28 +292,24 @@ inside them honest.
   regression-proved on two independent part-body mutations). Never cite the
   legacy field as statement-fidelity evidence for a named-parts claim; the
   Fidelity pins and hand-transcription probes remain the actual defence.
-- **OPEN ITEM — residual fingerprint blind spot (bare shared namespace), build
-  barred under the wind-down ruling.** Constants in the bare `Collatz` namespace
-  (`collatzT`, shared coordinates, connector decls) are tracked by NO digest:
-  `sha256Unfolded` unfolds the claim's own namespace only, so mutating a shared
-  definition leaves every manifest field byte-identical (executed evidence: a
-  `Collatz.CollatzConjectureC` body mutation shipped a byte-identical manifest).
-  Measured exposure: 24/29 claims consume at least one bare-namespace constant
-  in-statement (13 via `collatzT`). The recorded estate is safe as recorded —
-  each landing's fresh build + `audit --check` verifies present state; the
-  exposure is future-change sensitivity only. Recommended repair shape: an
-  additive per-claim `sharedDeps` digest (each bare-`Collatz` constant
-  referenced by the statement closure, digested by the same pinned `ppExpr`
-  pipeline — option 2 of the kernel lane's measured record), light-iteration
-  class, ~$25–40 end-to-end at kernel-lane calibration. The build is BARRED
-  under the sponsor wind-down ruling (shared-machinery build); commissioning is
-  the root's decision at the next leg.
-- **OPEN ITEM — bare-namespace promotion backlog.** Nine generic unprefixed
-  L683-era names plus L325's `TOrbitDiverges_iterate` and `oddSteps_succ` sit in
-  the shared bare `Collatz` namespace; promote them into `Collatz/Core` only in
-  a dedicated core-refactor iteration, never as a side edit. This backlog feeds
-  the exposure the blind-spot item above measures: 24/29 claims consume at least
-  one bare-namespace constant in-statement.
+- **Residual fingerprint blind spot (bare shared namespace).** Constants in the
+  bare `Collatz` namespace (`collatzT`, shared coordinates, connector decls) are
+  tracked by NO digest: `sha256Unfolded` unfolds the claim's own namespace only,
+  so mutating a shared definition leaves every manifest field byte-identical
+  (executed evidence: a `Collatz.CollatzConjectureC` body mutation shipped a
+  byte-identical manifest). Claims consuming bare-namespace constants in their
+  statements are exposed. A fresh build plus `audit --check` verifies the
+  present tree; the blind spot concerns change detection, not a substitute for
+  that verification. Recommended repair shape: an additive per-claim
+  `sharedDeps` digest (each bare-`Collatz` constant referenced by the statement
+  closure, digested by the same pinned `ppExpr` pipeline). This is an
+  outstanding tooling improvement, not an instruction to change the audit during
+  unrelated mathematical work.
+- **Bare-namespace promotion backlog.** Nine generic unprefixed L683-era names
+  plus L325's `TOrbitDiverges_iterate` and `oddSteps_succ` sit in the shared
+  bare `Collatz` namespace; promote them into `Collatz/Core` only in a dedicated
+  core-refactor iteration, never as a side edit. This backlog feeds the exposure
+  described by the shared-definition fingerprint blind spot.
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
   timelessness law made executable for statement-correspondence and verification
   packs. Four machine-checkable classes: `mutable_generated_digest` (a digest
@@ -324,8 +320,6 @@ inside them honest.
   executed procedure or an absolute expected total still written as a live
   instruction). The linter implementing them exits 0 on no findings / 1 on
   findings / 2 on execution error and writes JSON/TSV/MD reports; findings are
-  review candidates — prose semantics still need a human (a clean sweep of the
-  kernel lane's staged correspondence estate measures 42 files, 0 findings).
-  OPEN ITEM: the linter has no committed home in this repository; the adoption
-  target is `tools/` (a CLI command per the patterns recipes), and until it
-  lands the four classes bind as a manual review checklist.
+  review candidates — prose semantics still need a human. Until a maintained
+  checker is available in `tools/`, use the classes as a manual review
+  checklist; no external session artifact is required to perform that review.

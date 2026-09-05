@@ -1,33 +1,28 @@
 ---
 name: collatz
 desc: |
-  The ship's wiki: the corpus law (anatomy), the node canon, and the
-  shared method pages every node reuses.
+  Repository conventions and mathematical working methods: corpus
+  anatomy, verification, authoring, source use, and shared tooling.
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-09-04T08:35:41Z
+updated: 2026-09-05T00:43:53Z
 ---
 
 # collatz
 
-[[anatomy|anatomy]]: The law of the corpus shape: the repository layout, the
-claim anatomy (claims, leads, routes, doors, evidence), tier definitions, and
-naming. Binding for every node that writes into math/.
+[[anatomy|anatomy]]: The corpus law: repository layout, precise claims,
+free-form research, evidence, verification tiers, source records, and naming.
+Binding for every contribution to collatz/, regardless of the tools used.
 
 [[approach_vetting|approach_vetting]]: The proven vetting method for proposed
 approaches: the two-completion lens with executable wall scoping, the covariance
 kill test, the two-pass novelty audit, the creature test, the sign
-classification, dedupe-before-testing, composition-over-search, kill-first
-pre-spawn economics, the instrument-record template, and the minting process
-laws.
+classification, dedupe-before-testing, composition-over-search, inexpensive
+counterexample checks, instrument-record guidance, and checks for recording
+claims faithfully.
 
-[[canon_friction|canon_friction]]: The standing register of where the canon
-chafes: ceremony that costs more than it buys, fences that mis-fit the work,
-laws that fight the docket, and tooling whose defaults misfire. Entries are
-pruned as the canon absorbs them.
-
-[[integration_gate|integration_gate]]: The mechanical screen a lane candidate
+[[integration_gate|integration_gate]]: The mechanical screen a contribution
 passes before it reaches the integration branch: the seven checks, what BLOCK,
 FLAG and BASELINE mean, rehearsed-target-delta attribution across cross-merges,
 the verdicts the screen cannot reach, and the merge facts a reader needs before
@@ -53,21 +48,19 @@ Collatz` leaves, the dedup/de-privatization decisions, and the build gotchas
 future masons of this cluster (an eventual L160 owner and its siblings) need.
 
 [[math_authoring|math_authoring]]: Mechanics of authoring claim pages under
-math/ with the wiki CLI: name normalization, link forms, generated stubs,
+collatz/ with the wiki CLI: name normalization, link forms, generated stubs,
 formatting conventions, and the update/lint cycle. Complements anatomy.md (the
 law); this page is the tooling how-to.
-
-[[nodes/_index|nodes/]]: The node canon: the authoring rules every future
-NODE.md inherits (node_authoring), the commissioning taxonomy (node_types), the
-step doctrine (steps), the verifier charter (verify), the per-role charters and
-step canons (area_manager, crew, scout, steward), the scout fan-out skill
-(workflow), and the codex agent instructions (codex_math_instructions); the
-deployable files are the templates under nodes/.
 
 [[tools|tools]]: The shared Python layer: what tools/ provides (maps, orbit
 calculus, exact arithmetic, the evidence harness), the ledger generator,
 reference linter, display gate, and hook installer contracts, and how evidence
 code builds on them.
+
+[[verification|verification]]: Independent mathematical verification: frozen
+subjects, fresh-context review, report and grading contracts, dependency
+standing, runnable evidence, and the canonical audit checklist. No harness is
+required.
 
 [[weaving|weaving]]: The weaving contract: how a labeled edge is written into
 the corpus, what its label owes, where an edge may and may not live, the roadmap
@@ -77,8 +70,12 @@ math_authoring.md (the CLI mechanics); this page is the weaving how-to.
 
 ***
 
-The ship's method. Start at [[anatomy|anatomy]] before writing into math/; the
-captain's surfaces — doctrine, chart, orders, ledger — live in `helm/`. The
-method is a hull, not a harbor: every gate here exists so that a genuine
-breakthrough survives its own verification — and making it home will take true
-breakthroughs. Learn the law, then walk brazenly through its gates.
+This wiki extends the root `AGENTS.md` with repository-specific conventions and
+context. It is independent of any execution harness. Start with [[anatomy]] for
+corpus structure and [[verification]] for what claim tiers warrant; use
+[[math_authoring]] and [[lean_authoring]] while writing the respective layers.
+
+[[approach_vetting]] explains mathematical tests for research proposals,
+[[weaving]] explains honest connections between results and sources, and
+[[tools]] and [[integration_gate]] describe the shared checks. The mathematical
+record itself is the [Collatz corpus](../collatz/_index.md).

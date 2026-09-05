@@ -1,86 +1,82 @@
 # collatz
 
-An open, machine-audited attack on the Collatz Conjecture — a corpus of claims,
-proofs, graded dead ends, and live leads, built and verified by fleets of AI
-agents working with human collaborators. Every claim carries a verification tier
-the tree itself can warrant; every dead end carries its reason; every open front
-carries its doors.
+An open, machine-audited research corpus on the Collatz Conjecture: precise
+claims, proofs, refutations, research directions, and the evidence needed to
+check them. Humans and agents can contribute using their preferred tools.
+[Fractal](fractal/README.md) provides an optional workflow for agent campaigns.
 
-**The conjecture remains open.** The corpus's spine is kernel-proved: the
-conjecture is *equivalent* to three named kills. The rest of the repository is
-the exact state of the war on each of them.
+**The conjecture remains open.** The corpus includes a Lean-proved reduction of
+the conjecture to three named mathematical targets. Its other claims carry
+explicit verification standing and remaining obligations.
 
-## Headline results
+## Reading the corpus
 
-- **The reduction (tier 2).** `Collatz.L315.claim`: the charter conjecture is
-  equivalent to the conjunction of three kills — no nontrivial T-cycles (L526),
-  the tower kill (L527), and the top-density kill (L528) — each a committed
-  statement shell in the kernel. See
-  `math/spine_potential/L315_reaching_one_iff_kills/`.
-- **Fourteen kernel-warranted rows (tier 2).** The reduction (L315) plus the
-  cycle bijection and cycle equation (L1, L2), the C1 packages (L375), the
-  offset-sum telescope (L153), the descent-schema interface and map bridges
-  (L24, L25), the Syracuse wedge price (L142), the windowed-format infeasibility
-  (L175), the chain structure theorem and the last-letter shift (L212, L213),
-  the first-letter dichotomy (L244), schedule rigidity and the CF ladder (L260,
-  L261) — each declaration passes the universal axiom audit and renders its
-  claim's whole statement, confirmed by non-author audit.
-- **The wall.** Quantified separator theorems pricing what any decisive method
-  must consume — sign data at unbounded germ scales, the aperiodic bulk above
-  the periodic cores, twin-strip finiteness (L321). Page of record:
-  `math/wall/_index.md`.
-- **The campaign board, as claims.** The single remaining object of kill(S) —
-  the divergence program's summability leg (L565) — the CARRY four-gap reduction
-  (L566), and the coset-minimum center gate (L568), with their doors.
-- **474 claims across six areas**, every one carrying its statement and
-  standing; runnable evidence and doors wherever the corpus law requires them.
+Start with the [mathematics index](collatz/_index.md) and the
+[research frontiers](collatz/research/frontiers.md). The generated
+[claim ledger](collatz/lemmas.md) links each claim's precise statement, status,
+and verification tier. The [repository wiki](wiki/_index.md) explains how to
+read, contribute to, and verify the corpus.
+
+Some central results and targets:
+
+- **The reduction.** L315 states the equivalence between the charter conjecture
+  and the conjunction of the no-nontrivial-cycles target L526, the tower target
+  L527, and the top-density target L528. See
+  [L315](collatz/theory/spine_potential/L315_reaching_one_iff_kills/_index.md).
+- **The wall.** Separator results describe the information a decisive method
+  must consume, including sign data at unbounded germ scales and the aperiodic
+  bulk outside periodic cores. See the
+  [wall chapter](collatz/theory/wall/_index.md).
+- **Divergence research.** The summability reduction L565, CARRY four-gap
+  reduction L566, and coset-minimum reduction L568 organize several remaining
+  research directions. Their claim pages distinguish established reductions from
+  the open steps needed to resolve the conjecture.
 
 ## Layout
 
-| Layer    | What it is                                                          |
-| -------- | ------------------------------------------------------------------- |
-| `math/`  | the mathematics: claims as folders, doors, evidence, the library    |
-| `lean/`  | the kernel corpus: one lake project, universally audited            |
-| `tools/` | the shared Python package, generators, and reference linter         |
-| `wiki/`  | the ship's method: corpus law, node canon, tooling contracts        |
-| `helm/`  | the present: chart, orders, ledger, doctrine — a single-writer wiki |
-| `nodes/` | the node templates the harness deploys: one folder per node kind    |
+| Directory           | Contents                                                                |
+| ------------------- | ----------------------------------------------------------------------- |
+| `collatz/library/`  | Source documents, digests, and individually addressable source results. |
+| `collatz/research/` | Approaches, experiments, obstructions, and useful continuations.        |
+| `collatz/theory/`   | Precise claims at every status, with proofs, refutations, and evidence. |
+| `wiki/`             | Repository conventions and context, independent of the agent harness.   |
+| `lean/`             | The Lean project and universal axiom audit.                             |
+| `tools/`            | Shared mathematical code, generators, and repository checks.            |
+| `scripts/`          | Durable standalone helpers for repository work.                         |
+| `fractal/`          | Optional templates and the reference wiki in `fractal/manual/`.         |
 
-The corpus law — claim anatomy, door vocabulary, evidence contract, tier
-definitions — is `wiki/anatomy.md`. The ledger `math/lemmas.md` is generated
-from claim frontmatter; the chart `helm/chart.md` carries the current position
-and ranked routes.
+The mathematics is one wiki with three subject directories. An open or refuted
+claim still belongs in `theory/`; exploratory work belongs in `research/` and
+links to its target claims. Operational logs, assignments, and live budgets
+belong in ignored local storage. A fresh clone contains the knowledge needed to
+continue the research without cleaning up a previous run.
 
-## Verify everything yourself
+## Verification
 
-Nothing in this repository asks to be taken on faith; it asks to be re-run.
+Install the shared package with `pip install -e tools`. See
+[AGENTS.md](AGENTS.md) for the Lean toolchain and wiki tooling setup.
 
 ```sh
-# the kernel corpus: build + universal audit (no roster, no silence)
-cd lean && lake exe cache get && lake build && lake exe audit --check
+# Build Lean and check axiom hygiene and manifest freshness.
+(cd lean && lake build && lake exe audit --check)
 
-# any claim's machine evidence (exit 0 = green)
-python math/<area>/<claim>/evidence/main.py --quick
+# From the repository root, run a particular claim's evidence.
+python collatz/theory/<area>/<claim>/evidence/main.py --quick
 
-# the generated ledger and every cross-reference
-tools ledger --check && tools reflint
+# Check the full repository, including Lean.
+tools gate --lean
 ```
 
-The `tools` console script installs with `pip install -e tools`;
-`tools install-hooks` plants the repo-local pre-push backstop (`helm/orders.md`
-standing order 1: no node or operator ever pushes).
+Some evidence programs offer `--quick`; their documentation defines its scope
+and the cost of the full check. The repository gate does not run every claim's
+mathematical computation. Cached success output carries no evidentiary weight.
 
-Committed outputs carry zero evidentiary weight; the scripts are the record.
-Verification tiers: **2** — the named Lean declaration passes the axiom audit
-(propext, Classical.choice, Quot.sound; no sorry; no native_decide) and renders
-the whole statement, confirmed by non-author audit; **1** — survived an
-independent fresh-context adversarial verification charged to refute it; **0** —
-recorded by its author.
+Verification tiers describe the scrutiny the retained record supports:
 
-## Method
+- **2:** a Lean kernel proof and independent audit of whole-statement fidelity.
+- **1:** independent, fresh-context adversarial verification.
+- **0:** author-recorded work.
 
-The corpus is built by fractal campaigns — trees of autonomous agent nodes with
-refutation-charged independent verification, losslessness discipline, and
-machine gates before every merge. The method lives in `wiki/`; the working
-record of any campaign lives in `helm/` while it runs and in git history
-afterward.
+The [verification standard](wiki/verification.md) explains the requirements.
+Useful witnesses, exact inputs, and independent mathematical assessments remain
+part of the corpus so readers can inspect and rerun the work.

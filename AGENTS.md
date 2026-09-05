@@ -1,82 +1,88 @@
 # AGENTS
 
-Guidance for coding agents working in this repository — the corpus of an
-ongoing, machine-audited attack on the Collatz Conjecture. Read `README.md`
-first for what this repository is.
+Guidance for agents working on the Collatz research corpus. Read `README.md`
+first, then `wiki/anatomy.md` for the corpus conventions. The repository can be
+used without Fractal; its optional instructions start at `fractal/AGENTS.md`.
 
-## Installation
+## Installation and checks
 
-- **Lean**: install [elan](https://github.com/leanprover/elan); the toolchain is
-  pinned by `lean/lean-toolchain`. Then:
+Install the shared tools and wiki tooling in your development environment:
 
-  ```sh
-  cd lean
-  lake exe cache get       # mathlib build cache (before building)
-  lake build               # full build
-  lake exe audit --check   # universal axiom audit + manifest freshness
-  ```
+```sh
+pip install -e tools
+pipx install plasma-wiki
+pipx install pre-commit
+pre-commit install
+git config merge.wiki.driver "wiki _merge %O %A %B %L %P"
+```
 
-- **Wiki tooling** (all three wiki roots: `math/`, `wiki/`, `helm/`):
+Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
+`lean/lean-toolchain`:
 
-  ```sh
-  pipx install plasma-wiki
-  wiki update --path math && wiki lint --path math
-  wiki update --path wiki && wiki lint --path wiki
-  wiki update --path helm && wiki lint --path helm
-  git config merge.wiki.driver "wiki _merge %O %A %B %L %P"
-  ```
+```sh
+(
+  cd lean &&
+  lake exe cache get &&
+  lake build &&
+  lake exe audit --check
+)
+```
 
-  `math/lemmas.md` regenerates only when `tools ledger` runs, never as a side
-  effect of a wiki sweep — run it after any claim edit, before
-  `wiki update --path math`.
+The three wiki roots are `collatz/`, `wiki/`, and `fractal/manual/`. After
+changing claims, regenerate the ledger before updating the mathematics wiki:
 
-- **Tools** (the shared package, generators, reference linter):
+```sh
+tools ledger
+wiki update --path collatz && wiki lint --path collatz
+wiki update --path wiki && wiki lint --path wiki
+wiki update --path fractal/manual && wiki lint --path fractal/manual
+tools gate --lean
+```
 
-  ```sh
-  pip install -e tools && python -m pytest tools
-  ```
-
-- **Fractal** (to run agent campaigns): `pipx install plasma-fractal`.
-
-- **Pre-commit** (everything outside `math/` and `lean/`, which are gated by
-  their own layers' checks): `pipx install pre-commit && pre-commit install`.
-
-- **Campaign operators**: the install lines above are for casual use — when a
-  campaign is armed, tooling installs are governed by the tooling amendment in
-  `helm/ledger.md`, and identity of a running tool is its path and its package's
-  location, never a version string; assert provenance before trusting any
-  instrument (`helm/runbook.md`).
+`tools gate --lean` runs the complete repository battery. Without `--lean`, the
+Lean checks are visibly skipped. Corpus checks require no Fractal installation.
+Run expensive claim evidence separately when the change affects it; passing the
+repository battery does not certify every mathematical computation.
 
 ## Orientation
 
-Start at `helm/chart.md` (the current position and ranked routes), then
-`wiki/anatomy.md` (the corpus law), then `math/lemmas.md` (the generated claim
-ledger) and the area chapters. The node canon for campaigns is `wiki/nodes/`;
-the templates it describes — the bytes a node is seeded from — are `nodes/`.
+- `collatz/lemmas.md` is the generated claim ledger.
+- `collatz/theory/` holds precise claims, proofs, refutations, and evidence.
+- `collatz/research/frontiers.md` maps research directions and obstructions.
+- `collatz/library/` holds source documents, digests, and extracted results.
+- `wiki/` extends these instructions with repository conventions and context.
+- `scripts/` holds durable standalone helpers; `tools/` holds the shared
+  package.
 
 ## Binding conventions
 
-1. **The corpus law is `wiki/anatomy.md`** — claim anatomy, door vocabulary, the
-   evidence contract, tier definitions, naming. It binds every write into
-   `math/`.
-2. **Tier honesty.** Tiers are warranted by this tree alone: 2 = kernel +
-   whole-statement fidelity by non-author audit; 1 = survived independent
-   fresh-context adversarial verification; 0 = author-recorded. Never assert a
-   tier the tree cannot warrant; never promote your own work.
-3. **Timelessness.** Corpus pages state what is true and why — never what
-   happened when. The past is git's; the present is `helm/` (captain only,
-   pruned not appended); scratch is `tmp/` (git-excluded).
-4. **Verify by re-running.** Committed outputs carry zero evidentiary weight.
-   Every claim's `evidence/main.py` exits 0 or the claim is not green.
-5. **Generated views are never hand-edited**: `math/lemmas.md`,
-   `lean/Manifest.json`, index link rows — fix the source, regenerate.
-6. **Gates before commits.** Wiki roots: `wiki update` + `wiki lint` clean.
-   Lean: `lake build` + `lake exe audit --check` green. Tools: pytest green.
-   Everything: `tools ledger --check`, `tools reflint`, and `tools display-gate`
-   clean. Pre-commit clean outside `math/` and `lean/`. One command runs the
-   whole battery: `tools gate`.
-7. **Claim ids** are `L<n>`, immutable, never reused; new ids mint from
-   captain-allocated blocks issued by radio (ledger lint enforces uniqueness).
-8. **No references to other worlds**: no machine-local paths, no session
-   artifacts, no prior-campaign archives in committed content. The repository
-   stands alone — nothing committed names a file outside its own tree.
+1. **Corpus law.** `wiki/anatomy.md` governs mathematical contributions;
+   `wiki/verification.md` defines independent verification. Research is
+   free-form, but its established results, conjectures, and limitations must be
+   distinguishable. Precise open and refuted claims belong in theory too.
+2. **Tier honesty.** Tiers are warranted by this tree: 2 = Lean kernel proof
+   plus independent whole-statement fidelity audit; 1 = independent,
+   fresh-context adversarial verification; 0 = author-recorded. Never promote
+   your own work or claim a tier the retained evidence cannot support.
+3. **Timelessness.** Retained pages explain the mathematics and reusable
+   procedures. Run logs, active assignments, budgets, queues, and session notes
+   belong in ignored `tmp/`, local runtime storage, or outside the repository. A
+   fresh clone must need no previous-run cleanup.
+4. **Re-runnable evidence.** Verify a claim by running its `evidence/main.py`.
+   Cached success output warrants nothing. Preserve necessary witnesses, exact
+   inputs, and independent verification records with the mathematical claim. A
+   path change must not change a check or the statement it audited.
+5. **Generated views.** Never hand-edit `collatz/lemmas.md`,
+   `lean/Manifest.json`, or wiki index link rows. Fix their source and
+   regenerate.
+6. **Gates before commits.** Wiki update and lint must be clean on all three
+   roots; tools tests, ledger freshness, reference checks, display checks, and
+   pre-commit must pass. Lean changes require build and axiom audit. Use
+   `tools gate --lean` for the full battery.
+7. **Claim IDs.** `L<n>` IDs are immutable and never reused. Coordinate new
+   allocations with the maintainers before parallel work; uniqueness is checked
+   by the ledger. Existing claims retain their IDs when moved.
+8. **Self-contained corpus.** Committed content must not depend on machine-local
+   paths, private session artifacts, or prior campaign archives. Mathematical
+   references and their required evidence must remain accessible to a reader of
+   the repository.

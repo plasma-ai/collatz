@@ -18,7 +18,7 @@ machine evidence (distribution `collatz-tools`, import name `tools`, one console
 script `tools`). Install it editable with `pip install -e tools/`; verify it
 with `python -m pytest` from `tools/`. Everything computes with exact integer
 and `fractions.Fraction` arithmetic -- no floats anywhere. `tools/README.md`
-documents the package itself; this page records the contracts other lanes build
+documents the package itself; this page records the contracts contributors build
 against.
 
 ## Library surface
@@ -73,23 +73,24 @@ L531 and L337.
 
 ## Ledger contract
 
-`tools ledger [--path <math root>] [--check]` regenerates `math/lemmas.md` from
-claim `_index.md` frontmatter: one row per claim with columns id | statement |
-area | status | tier | lean | link, sorted by id. A `standing: stale` mark
-renders inside the status cell (`proved (stale)`). A claim is any `L<id>_<slug>`
-folder holding an `_index.md` (`evidence/` and `library/` subtrees are never
-scanned); an empty corpus yields a valid empty ledger. Generation preserves the
+`tools ledger [--path <corpus root>] [--check]` regenerates `collatz/lemmas.md`
+from claim `_index.md` frontmatter: one row per claim with columns id |
+statement | area | status | tier | lean | link, sorted by id. A
+`standing: stale` mark renders inside the status cell (`proved (stale)`). A
+claim is any `L<id>_<slug>` folder holding an `_index.md` under
+`collatz/theory/` (research, library, and evidence subtrees are not claim
+homes); an empty corpus yields a valid empty ledger. Generation preserves the
 existing file's frontmatter byte-for-byte (the wiki sweep owns its stamps) and
 rewrites only the body, so the gate is regenerate-and-diff-empty. Malformed
 claim frontmatter (missing id or statement, id/folder mismatch, invalid status,
 standing, or tier, tier on an open claim, tier 2 without `lean:`, duplicate ids)
-or a claim-shaped folder outside a legal claim home (under a ladder rung or
-inside another claim) fails the run, naming every offending file.
+or a claim-shaped folder outside a legal claim home (outside theory or inside
+another claim) fails the run, naming every offending file.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `tools ledger`
 writes the view, `tools ledger --check` reports staleness without writing (exit
 1 when stale), and the gate battery runs the writer before
-`wiki update --path math` so a claim edit and its ledger row land together. A
+`wiki update --path collatz` so a claim edit and its ledger row land together. A
 sweep run without it leaves the view stale until the check catches it.
 
 **The stream convention, shared by every command:** findings/issues print to
@@ -103,17 +104,17 @@ stderr as findings rewrites a recorded mis-triage class.
 findings (`path:line: message` on stdout, advisory notes on stderr):
 
 1. Every relative path reference in the repository's markdown resolves on disk,
-   including plain cross-root links between `math/` and `wiki/`. External URLs,
-   anchors, and code-masked text are out of scope; absolute paths are findings.
-   Wikilinks belong to the wikilink sweep.
-2. Every wikilink under the wiki roots (`math/`, `wiki/`, `helm/`) resolves to a
-   page or asset -- `wiki lint` is blind to directory-form targets that never
-   arrive, so this sweep owns them; code-masked and placeholder targets never
-   count.
+   including plain cross-root links between `collatz/` and `wiki/`. External
+   URLs, anchors, and code-masked text are out of scope; absolute paths are
+   findings. Wikilinks belong to the wikilink sweep.
+2. Every wikilink under the wiki roots (the mathematics, repository guidance,
+   and optional integration manual) resolves to a page or asset -- `wiki lint`
+   is blind to directory-form targets that never arrive, so this sweep owns
+   them; code-masked and placeholder targets never count.
 3. Generated files regenerate to an empty diff (today: the ledger).
-4. Approach-ladder entries under `math/` obey the door law: per-rung status
-   vocabulary, one slug per ladder, no nested ladders under lead or route
-   entries.
+4. Claim ids and claim directory shapes stay inside `collatz/theory/`. Research
+   has no required lead/route/door taxonomy; its optional organizing labels do
+   not create claims or verification tiers.
 5. The claim surface and `lean/Manifest.json` join coherently, both directions.
    Forward: every `tier: 2` claim's `lean:` declaration appears in the manifest.
    Kernel-dependency disclosure: every id in a manifest claim row's `depends`
@@ -135,10 +136,9 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    source and run recipes leaked exactly there), is free of other-world
    references: absolute home paths (a leading slash before `Users/` or `home/`),
    the private temp root, and cross-world node estate paths (a dotted node name
-   under the estate directory). Exempt by rule: the estate trees themselves
-   (other worlds by definition, pending disposal) -- the exemption is disclosed
-   as a note on every run; `helm/` is swept like every other layer. Outside a
-   git checkout the sweep is skipped with a note.
+   under the estate directory). Private runtime data must not appear in the
+   publication tree. Outside a Git checkout the tracked-file sweep is skipped
+   with a note.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose
@@ -151,7 +151,7 @@ silently skips it.
 ## Display gate contract
 
 `tools display-gate [--path <repo root>]` sweeps every `.md` and `.py` file
-under `math/`, parses each rational decimal display, and reports it with its
+under `collatz/`, parses each rational decimal display, and reports it with its
 source line and exact direction; the registered repaired and irrational sites
 must remain present and visible to the parser. Exit 0 means every display is
 honest and every registered site is intact.
@@ -169,27 +169,28 @@ skipped legs print SKIPPED visibly — a skipped leg is never silently certified
 
 ## Merge screen contract
 
-`tools screen --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']...`
+`tools screen --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']... [--exclude-prefix <prefix>]...`
 is the integration gate's runnable carrier — the mechanical contract is
 [[integration_gate]]'s: resolved hashes printed, the merge rehearsed uncommitted
 in a self-managed scratch worktree, one verdict line per check (C1 scope, C2
 custody, C3 ids, C4 tiers, C5 freshness, C6 gates, C7 refuted standing), and a
-final verdict; exit 0 iff no BLOCK and the baseline holds (2 on a failed
-baseline). C6 runs the binding gates on the rehearsed tree: wiki lint per
-touched root, the reference linter, the display gate, plus the conditional legs
-— pytest when `tools/` is touched, pre-commit on paths outside `math/` and
-`lean/`; a `lean/` touch is FLAGGED (build + audit owed, never silently
-certified). A recorded waiver — `--admit CHECK:path` paired in order with
-`--warrant '<text>'` — prints a `[WAIVED]` verdict line carrying the warrant, so
-the screen's output is the complete decision record: re-running with the
-recorded waivers reproduces the decision, not just the blocks. Unused admissions
-are disclosed as notes.
+final verdict. Explicit private bookkeeping exclusions must be named with
+`--exclude-prefix`; no runtime directory is excluded by default. Exit 0 iff no
+BLOCK and the baseline holds (2 on a failed baseline). C6 runs the binding gates
+on the rehearsed tree: wiki lint per touched root, the reference linter, the
+display gate, plus the conditional legs — pytest when `tools/` is touched,
+pre-commit on paths outside `collatz/` and `lean/`; a `lean/` touch is FLAGGED
+(build + audit owed, never silently certified). A recorded waiver —
+`--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
+`[WAIVED]` verdict line carrying the warrant, so the screen's output is the
+complete decision record: re-running with the recorded waivers reproduces the
+decision, not just the blocks. Unused admissions are disclosed as notes.
 
 ## Hooks contract
 
-`tools install-hooks [--path <repo root>]` writes the repo-local
-`.git/hooks/pre-push` backstop that refuses every push (`helm/orders.md`
-standing order 1: no node ever pushes; the hook refuses every push as backstop).
-In a linked worktree the hook lands in the clone's shared common git directory,
-guarding every checkout. Re-running is idempotent: the installer overwrites only
-its own hook and refuses to clobber a pre-push hook it did not write.
+`tools install-hooks [--path <repo root>]` installs the repository's optional
+pre-push safeguard. A linked worktree shares the clone's common Git hooks, so
+installation affects every checkout in that clone. The installer refuses to
+overwrite a hook it does not own. Consult `tools/README.md` for the supported
+publication policy and invocation; a local hook complements review and does not
+make ordinary documentation timeless by itself.

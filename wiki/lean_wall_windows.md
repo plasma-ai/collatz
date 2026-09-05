@@ -66,7 +66,7 @@ those beside (or re-imports) these leaves.
   total leaf-build time; the 26 corner certificates (52-digit endpoints at
   powers 2459/2560) take ~6 s per gauge leaf; the whole L175 folder builds in
   well under a minute solo. Budget minutes, not tens of minutes, unless the box
-  is under heavy fleet load.
+  is under heavy concurrent load.
 - Instance-path pitfall: do NOT state a shared arithmetic certificate (e.g.
   `(100663 : ℕ)^320000 ≤ 2^3051 * 100000^320000`) in a minimal-import leaf (say
   `Mathlib.Data.Nat.Notation` only) and then consume it from a full-Mathlib

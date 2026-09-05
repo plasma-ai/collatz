@@ -32,8 +32,8 @@ area-shared vocabulary module:
   plain `namespace Collatz` decls and the card pin names them):
   `L224_C2bTheoremR6` (pin `Collatz.veryHigh_bound`). The module headers carry
   provenance plus an explicit NOT-covered disclosure. This shape is disclosed
-  and reversible: a captain ruling directing a full surface reworks this one
-  folder only.
+  and reversible: a deliberate expansion to the full claim surface reworks this
+  one folder only.
 - `Wall/Common.lean`: the shared chain-word layer (wE / rho / Realized abbrevs,
   margin identities, completion-congruence bank). It qualifies as area-common
   because the three chains folders all consume it. Nothing else has been
@@ -79,4 +79,4 @@ certificates, four kernel-certified Theorem-Z cells),
 `L224_C2bTheoremR6/Tables.lean` (~32 s: the ~80 decide+kernel table layer), and
 `L260_ScheduleRigidity/Census.lean` (~11 s: six censuses, the q=3 pair at
 maxHeartbeats 4M). Everything else in the area builds in seconds. Slowness with
-progressing output under fleet load is load, not a hang.
+progressing output under concurrent build load is load, not a hang.

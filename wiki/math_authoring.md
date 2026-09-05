@@ -1,7 +1,7 @@
 ---
 name: math_authoring
 desc: |
-  Mechanics of authoring claim pages under math/ with the wiki CLI:
+  Mechanics of authoring claim pages under collatz/ with the wiki CLI:
   name normalization, link forms, generated stubs, formatting
   conventions, and the update/lint cycle. Complements anatomy.md
   (the law); this page is the tooling how-to.
@@ -16,17 +16,17 @@ updated: 2026-07-24T21:10:00Z
 Anatomy (`wiki/anatomy.md`) is the law of what a claim folder contains; this
 page is how the `wiki` CLI behaves while you write one.
 
-- **Names.** The math wiki's page `name:` is root-relative WITHOUT a `math/`
+- **Names.** The math wiki's page `name:` is root-relative WITHOUT a `collatz/`
   prefix, and an `_index.md` takes its directory path as its name:
-  `spine_potential/L24_windowed_descent_schema` is the claim index,
-  `spine_potential/L24_windowed_descent_schema/_proof` its proof page.
-  `wiki update --path math` rewrites nonconforming names -- write them correctly
-  to keep diffs quiet.
+  `theory/spine_potential/L24_windowed_descent_schema` is the claim index,
+  `theory/spine_potential/L24_windowed_descent_schema/_proof` its proof page.
+  `wiki update --path collatz` rewrites nonconforming names -- write them
+  correctly to keep diffs quiet.
 - **Wikilinks.** A link to an index page uses the explicit `/_index` form:
-  `[[spine_potential/_index|area chapter]]`,
-  `[[spine_potential/L24_windowed_descent_schema/_index|L24]]`. A target that
-  names the directory without `/_index` does not resolve, and `wiki lint` does
-  not flag it -- `tools reflint` does: its wikilink sweep resolves every
+  `[[theory/spine_potential/_index|area chapter]]`,
+  `[[theory/spine_potential/L24_windowed_descent_schema/_index|L24]]`. A target
+  that names the directory without `/_index` does not resolve, and `wiki lint`
+  does not flag it -- `tools reflint` does: its wikilink sweep resolves every
   `[[target]]` under the wiki roots and reports the dangling ones. Same-folder
   non-index pages can use plain relative markdown links
   (`[_proof.md](_proof.md)`).
@@ -34,15 +34,13 @@ page is how the `wiki` CLI behaves while you write one.
   updated) PLUS the anatomy fields (id, statement, status, tier, lean,
   depends_on, and the optional standing) coexist in one block; `wiki update`
   preserves the anatomy fields and maintains `updated:`.
-- **Generated stubs.** `wiki update --path math` creates `_index.md` stubs for
-  new directories (e.g. `evidence/`) with `desc: ...` placeholders and generates
-  the link blocks in every `_index.md`. Fill the stub descs yourself -- lint
-  flags them -- and let the link blocks be regenerated, not hand-edited. Doors
-  included: adding `doors/<slug>/` directories generates a `doors/_index.md`
-  stub, and the claim index gets one generated `doors/` row -- hand-added
-  per-door link rows on the claim index lint as broken links; reach individual
-  doors through prose wikilinks instead. `leads/<slug>/` and `routes/<slug>/`
-  directories get the identical treatment.
+- **Generated stubs.** `wiki update --path collatz` creates `_index.md` stubs
+  for new directories (e.g. `evidence/`) with `desc: ...` placeholders and
+  generates the link blocks in every `_index.md`. Fill the stub descs yourself
+  -- lint flags them -- and let the link blocks be regenerated, not hand-edited.
+  This applies equally to claim evidence and subject-organizing folders in
+  research. Reach a particular research approach from a claim through a labeled
+  prose link; do not add a generated child row for a page elsewhere.
 - **Index prose lives below the separator.** In any `_index.md` (area, theme, or
   claim), body prose written above or among the generated link rows is silently
   dropped on the next `wiki update` -- put narrative content BELOW the `***`
@@ -57,28 +55,28 @@ page is how the `wiki` CLI behaves while you write one.
 - **Moving claims into theme subtrees.** `git mv` alone leaves every full-path
   wikilink stale (double-bracket `<area>/L..` forms with and without an
   `/_index` suffix, in prose, link rows, and `_proof.md` pages, from your own
-  branch and from in-flight children). After a move, rewrite
+  branch and from parallel contributions). After a move, rewrite
   `<area>/L<id>_<slug>` -> `<area>/<theme>/L<id>_<slug>` across the math tree
   (match the prefix followed by `/`, `]`, `|`, or `)` to catch all link forms),
   then `wiki update` + `wiki lint` until silent.
 - **The claim ledger is generated -- resolve its merge conflicts by
-  regeneration.** `math/lemmas.md` is rebuilt from claim frontmatter by
+  regeneration.** `collatz/lemmas.md` is rebuilt from claim frontmatter by
   `tools ledger`; hand edits are overwritten. When parallel branches both add
-  claims, every merge conflicts in `lemmas.md` -- never hand-merge the rows:
-  take either side (`git checkout --ours math/lemmas.md`), run `tools ledger`
-  over the merged filesystem, and commit the regenerated file.
+  claims, a merge may conflict in `lemmas.md` -- never hand-merge the rows: take
+  either side (`git checkout --ours collatz/lemmas.md`), run `tools ledger` over
+  the merged filesystem, and commit the regenerated file.
 - **Committed conflict markers block `wiki update` -- for everyone.** A merge
   can land literal conflict markers inside a page body (prose markers read as
   authored page text), and once committed they make `wiki update` refuse the
   whole path for every downstream branch that merges the commit. On the error,
-  `grep -rn '<<<<<<<' --include='*.md'` the tree, resolve by checking the
-  disputed wording against the pages it cites (prefer the side whose claims the
-  cited page's frontmatter actually supports), and rerun.
+  `rg -n '<<<<<<<' -g '*.md'` the tree, resolve by checking the disputed wording
+  against the pages it cites (prefer the side whose claims the cited page's
+  frontmatter actually supports), and rerun.
 - **Batch prose edits: guard the statement fields.** `statement:` frontmatter is
   the audited object of record -- fidelity audits match it clause-for-clause, so
   editorial sweeps (clock-words, dates, citations) must not touch it even when
   the offending phrase sits inside one. After any batch edit, run `tools ledger`
-  and diff `math/lemmas.md`: the ledger is generated from statements, so an
+  and diff `collatz/lemmas.md`: the ledger is generated from statements, so an
   unexpected row change is a statement-field edit to revert.
 - **A set-identity sentence names its quantification.** An equality of sets can
   be true under catalog semantics (an upper bound on every member's read set)
@@ -90,7 +88,7 @@ page is how the `wiki` CLI behaves while you write one.
   window.** Quoting the full-window value in a sentence that states a
   restriction files a wrong number even when the conclusion survives -- when a
   sentence states a restriction, recompute the quoted value under exactly that
-  restriction at the pen.
+  restriction while authoring.
 - **Every sentence on a claim page is a claim surface -- write it as one.**
   Independent refutation lands mostly on consequence sentences ("hence X"),
   reproducibility and rerun notes, quoted counts, and exact boundary corners of
@@ -102,7 +100,7 @@ page is how the `wiki` CLI behaves while you write one.
   claimed), quote only figures recomputed under the sentence's own restriction,
   and prefer budget phrasing ("depletes at rate r, repaid by Z") to forcing
   phrasing ("forces Z") for quantitative consequences -- the verifier attacks
-  each of these separately ([[nodes/verify|verify]]).
+  each of these separately ([[verification]]).
 - **Evidence homes in practice.** Two facts to know when checking the anatomy's
   evidence layout (main.py, util/, assets/, output/) mechanically: `wiki update`
   generates a legal `_index.md` inside each `evidence/` directory (it is a wiki
@@ -145,18 +143,19 @@ page is how the `wiki` CLI behaves while you write one.
   printed table -- never in an unquoted shell loop.
 - **A card's How-to-verify must run VERBATIM in place on bare `python3` at the
   filing pen.** A staged harness that resolves `--python` as a cwd-relative Path
-  passes only for seats that feed absolute venv paths and silently fails bare
-  invocation -- resolve interpreter arguments with a `shutil.which` resolver.
+  passes only for invocations that feed absolute venv paths and silently fails
+  bare invocation -- resolve interpreter arguments with a `shutil.which`
+  resolver.
 - **Frozen checkers keep their frozen-era names.** A verifier checker preserved
   verbatim under `evidence/verify/` follows the anatomy's verify-leg law:
   maintained, never re-derived — mechanical maintenance (paths, filenames,
-  imports) is legal, the checks themselves are never edited, and provenance is
-  the origin commit and the diff history against it, no hashes, no seals. Keep
-  that diff history trivial to audit: when one frozen module imports a sibling
-  by filename (`from l434 import ...`), renaming the sibling forces a matching
-  edit inside the frozen file. Keep frozen files under their frozen-era names —
-  even across a claim-id renumber — and put a preserved-labels note on the
-  estate page instead of rewriting labels.
+  imports) is legal; the checks themselves are never edited. Preserve the exact
+  audited subject and the maintenance history under [[verification]]. Keep that
+  diff history trivial to audit: when one frozen module imports a sibling by
+  filename (`from l434 import ...`), renaming the sibling forces a matching edit
+  inside the frozen file. Keep frozen files under their frozen-era names — even
+  across a claim-id renumber — and put a preserved-labels note on the
+  verification page instead of rewriting labels.
 - **Stray `__pycache__`.** Running evidence leaves `evidence/__pycache__/`
   behind; the math wiki's `.wiki/settings.json` exclude patterns cover
   `**/__pycache__` alongside `util/`, `output/`, and `assets/`, so `wiki update`
@@ -172,17 +171,14 @@ page is how the `wiki` CLI behaves while you write one.
 - **`git check-ignore` consults the index -- rule-coverage questions pass
   `--no-index`.** A path holding tracked files reports "not ignored" even when a
   rule matches it, so the naive sweep answers "does this hold committed
-  content", never "do the rules cover this" (the two readings disagreed on 112
-  of 130 output dirs in one fleet-wide sweep).
-- **Full evidence batteries dirty other claims' outputs — restore before
-  commit.** A full battery re-runs other claims' `evidence/main.py`, which can
-  rewrite their committed outputs with run noise and drop new untracked output
-  files. Committed outputs carry zero evidentiary weight (the green log is the
-  evidence), so before committing: restore tracked outputs outside your write
-  fence to HEAD bytes (`git show HEAD:<f> > <f>`) and delete stray untracked
-  outputs. `wiki update --path math` will also auto-link a stray evidence output
-  into that claim's generated evidence index — restore the index to HEAD bytes
-  too.
+  content", never "do the rules cover this" (the two readings answer different
+  questions).
+- **Evidence outputs stay ignored.** Full batteries may write output for many
+  claims. Drivers must use ignored `output/`, repository `tmp/`, or an explicit
+  external output location. Do not adopt output directories or success logs into
+  wiki indexes. If a generated witness or finite data set becomes necessary to
+  reproduce a result, retain it deliberately as a documented input under the
+  claim's assets; a saved PASS banner is not evidence.
 - **A battery record predating a merge is stale for a finish gate whenever the
   merge changed the BYTES of any in-set leg** -- even with perfect leg-set
   equality, because coverage predicates are provenance-blind. The catch is a
@@ -199,9 +195,9 @@ page is how the `wiki` CLI behaves while you write one.
   "expensive" evidence is a hoistable invariant, not real cost.
 - **Formatting.** Lint rejects indented equation blocks inside list bullets --
   keep formulas inline in bullets, or lift the equation out of the list.
-  Pre-commit excludes `math/` (the wiki gates own it), so mdformat never reflows
-  claim pages at commit — and never run bare mdformat over `math/` yourself: it
-  backslash-escapes wikilinks; `wiki update` owns the formatting.
+  Pre-commit excludes `collatz/` (the wiki gates own it), so mdformat never
+  reflows claim pages at commit — and never run bare mdformat over `collatz/`
+  yourself: it backslash-escapes wikilinks; `wiki update` owns the formatting.
 - **A list line that is wholly one code span reads as blank.** Lint's
   wrap-mangle pass masks code spans before scanning, so a wrapped continuation
   line consisting entirely of one code span masks to whitespace -- which resets
@@ -217,7 +213,7 @@ page is how the `wiki` CLI behaves while you write one.
   it down without adding the marker keeps the gate red, and counting ROUND-UP
   lines undercounts offenses. Check a proposed fix against the parser directly
   (`tools.core.display_extinction.scan_text('x.md', text)` -- read
-  `hit.offending`) before filing or radioing it.
+  `hit.offending`) before recording or reporting it.
 - **Evidence gates pin exact counts, never invented thresholds.** A check like
   `pairs > 100_000` encodes a guess, not a fact, and fails for reasons unrelated
   to its subject (a probe once went red purely on its author's count-threshold
@@ -261,6 +257,6 @@ page is how the `wiki` CLI behaves while you write one.
   the link-row section pure rows; every rerun block, sentinel, and narrative
   goes after the `***` separator.
 - **Cycle.** After adding or renaming pages: `tools ledger` when claim
-  frontmatter changed, then `wiki update --path math`, fix what
-  `wiki lint --path math` flags, repeat until lint is silent. Run the same cycle
-  on the wiki root you touched.
+  frontmatter changed, then `wiki update --path collatz`, fix what
+  `wiki lint --path collatz` flags, repeat until lint is silent. Run the same
+  cycle on the wiki root you touched.
