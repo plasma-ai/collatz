@@ -25,6 +25,14 @@ logarithm choices, nonvanishing, degrees, heights, and coefficient bounds.
 The research question is often whether orbit structure improves those inputs,
 rather than merely changing the numerical constant.
 
+[[library/schinzel_1967_two_theorems_gelfond/_index|Schinzel's Gelfond estimates
+and applications]] offer historical ordinary and p-adic logarithmic machinery;
+the card locates its applications while leaving the technical constants unread.
+[[library/stewart_1975_greatest_prime_factor/theorem_2|Stewart's prime-factor
+theorem]] is one example of logarithmic estimates feeding a concrete
+divisibility conclusion. Its prime-index hypotheses and fixed bases must be
+matched in any proposed application.
+
 ## Source catalog
 
 Sources in this subject are catalogued individually:

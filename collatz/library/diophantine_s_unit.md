@@ -21,6 +21,25 @@ Sources in this subject are catalogued individually:
 - [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group]]
 - [[library/levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups]]
 
+## Effective short equations and prime-power sums
+
+[[library/bajpai_bennett_2024_effective_sunit_equations/theorem_1|Bajpai–Bennett's
+five-term theorem]] gives an effective projective-height bound under fixed
+coefficient, nondegeneracy, and place-count hypotheses. Common S-unit scaling
+must be removed before treating it as an absolute size restriction. A useful
+attack question is whether a parity-word equation admits a short normalized
+representation with those hypotheses, or whether its structure permits an
+extension beyond them.
+
+[[library/tijdeman_wang_1988_sums_products_prime_powers/theorem_4|Tijdeman–Wang's
+prime-power representation result]] provides a concrete comparison for short
+sums involving powers of two and three. Its integer-exponent and unordered-sum
+conventions matter when comparing a word formula. Separately,
+[[library/stewart_1975_greatest_prime_factor/theorem_2|Stewart's cyclotomic
+prime-factor bounds]] apply to fixed bases at prime or twice-prime indices.
+To use such a divisor bound in an exclusion, identify the relevant factor and
+the additional arithmetic reason that its large divisor would be impossible.
+
 ## Foundations and growing-parameter questions
 
 [[library/hindry_silverman_2000_diophantine_geometry/_index|Hindry–Silverman]]

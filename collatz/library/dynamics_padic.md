@@ -1,10 +1,8 @@
 ---
 name: library/dynamics_padic
 desc: |
-  p-adic ergodic theory of 1-Lipschitz maps: Anashin's explicit ergodicity
-  criteria for transformations of Z_p (via Mahler and van der Put expansions)
-  and his automata finiteness criterion in terms of van der Put series --
-  which tail functionals of a 1-Lipschitz 2-adic map see beyond finite level.
+  p-adic dynamics, digit restrictions, and finite carry automata: analytic
+  coordinates, ergodicity criteria, arithmetic origins, and Cantor intersections.
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
@@ -33,6 +31,22 @@ Sources in this subject are catalogued individually:
 
 - [[library/anashin_2006_ergodic_transformations_padic/_index|anashin_2006_ergodic_transformations_padic]]
 - [[library/anashin_2011_van_der_put_automata/_index|anashin_2011_van_der_put_automata]]
+
+## Digit restrictions and finite carry models
+
+[[library/lagarias_2009_ternary_expansions_powers_2/theorem_1_4|Lagarias's
+ternary-digit counting bound]] concerns multiplication by powers of two in
+$\mathbb Z_3$. Its uniform count of visits to the digits-$\{0,1\}$ set can
+guide a search for arithmetic restrictions; a sublinear count still permits
+infinitely many visits. Identify the fixed parameter and the exact digit
+condition a proposed Collatz orbit would impose.
+
+[[library/abram_lagarias_2014_3adic_cantor_intersections/theorem_1_6|Abram–Lagarias's
+finite presentations]] turn finitely many simultaneous multiplication
+constraints into a graph and a dimension calculation. This supplies a concrete
+carry-model construction to adapt. The research bridge is to preserve the
+integer-origin and forward-orbit conditions in that graph, then control the
+growth of the presentation as more constraints are added.
 
 ## Foundations
 

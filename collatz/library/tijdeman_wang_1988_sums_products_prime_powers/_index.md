@@ -1,0 +1,34 @@
+---
+name: library/tijdeman_wang_1988_sums_products_prime_powers
+desc: |
+  Tijdeman–Wang: bounded representations by prime-power products.
+tags: []
+sources: []
+created: 2026-09-05T00:00:00Z
+updated: 2026-09-05T08:35:32Z
+---
+
+# library/tijdeman_wang_1988_sums_products_prime_powers
+
+[[library/_index|..]]
+
+[[library/tijdeman_wang_1988_sums_products_prime_powers/theorem_4|theorem_4]]: Theorem 4: exceptional shape and four decompositions for large rational
+numbers with more than three prime-power representations.
+
+***
+
+## Source and version
+
+R. Tijdeman and Lianxiang Wang, *Sums of products of powers of given prime numbers*, Pacific Journal of Mathematics 132(1) (1988), 177–193.
+
+[Public bibliographic record](https://msp.org/pjm/1988/132-1/p10.xhtml). Journal PDF, including publisher cover and back matter; journal year verified on the printed title page. The inspected encoding is pinned by SHA-256 `dd2668115132836b858ee757e868cd445fbfddb23f3ccf2ef7f81459104d5141` (1,500,476 bytes). Public access is not a redistribution license; the scan is not included here. Page references use printed journal pagination.
+
+## Digest and reading status
+
+Read status: **claims checked** for Theorem 4, including the integer-exponent and unordered-summand conventions on pp. 177 and 185. Its statement on p. 186 was inspected visually. The abstract, introduction, and statements of Theorems 1–3 were read as context; their solution lists have not been independently checked. No proof is verified.
+
+This paper studies coincidences among sums made from powers of specified primes. Its opening equations use both 2 and 3, with integer exponents rather than only nonnegative exponents. Consequently its ambient arithmetic includes rational numbers. Section 1 classifies several four-term equations; section 2 uses these classifications together with an S-unit finiteness theorem to control representations with one mixed term and two pure powers. The distinction between an exponent tuple and an unordered collection of summands is essential: permuting equal numerical summands does not produce a new representation.
+
+[[library/tijdeman_wang_1988_sums_products_prime_powers/theorem_4|Theorem 4]] identifies the exceptional shape that permits more than three representations above a fixed threshold and displays the four permitted decompositions. It is stronger than a generic finite-bound assertion, but the extracted statement does not supply a numerical threshold. Section 3 moves to a general fixed finite prime set and then algebraic number fields. Those later results are a reading direction, not extracted results here.
+
+For Collatz, a plausible interface is a normalized equality between short additive expressions in powers of 2 and 3. Before using the result, one must show that the expression has precisely the three-summand form in the theorem and account for the equivalence relation on representations. Arbitrarily long parity-word numerators have more terms, and a bound on representation multiplicity does not exclude even one admissible orbit or cycle. The paper therefore offers a tool for controlling repeated short decompositions, with a separate reduction needed to connect that control to a dynamical obstruction.

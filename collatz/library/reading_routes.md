@@ -63,6 +63,17 @@ conclusion of a fixed-rank theorem.
 suggests a complementary finite-word height question; its stated family and
 conditionality remain essential.
 
+For a short equation in powers of two and three, compare
+[[library/bajpai_bennett_2024_effective_sunit_equations/theorem_1|effective
+five-term S-unit bounds]] and
+[[library/tijdeman_wang_1988_sums_products_prime_powers/theorem_4|prime-power
+representations]]. Record normalization, fixed coefficients, and degenerate
+subsums in the proposed application. The
+[[library/stewart_1975_greatest_prime_factor/theorem_2|prime-factor route]]
+instead asks whether the word forces a prohibited divisor of an identifiable
+cyclotomic factor. [[library/schinzel_1967_two_theorems_gelfond/_index|Schinzel]]
+provides a reading map for related logarithmic tools.
+
 ## From parity dynamics to arithmetic origins
 
 Read [[library/bernstein_1994_noniterative_2adic/_index|Bernstein]] and
@@ -82,6 +93,14 @@ is another interface to test against the actual map. Compare
 [[library/matthews_watts_1984_generalized_syracuse/theorem_3|Haar frequency]]
 with [[library/matthews_1992_borel_measures/_index|profinite invariant measures]]:
 measure conclusions need an arithmetic bridge to a prescribed integer.
+
+The ternary side offers an explicit finite model to experiment with:
+[[library/lagarias_2009_ternary_expansions_powers_2/theorem_1_4|digit-omitting
+doubling times]] and
+[[library/abram_lagarias_2014_3adic_cantor_intersections/theorem_1_6|finite
+automata for Cantor intersections]]. A proposed carry encoding can use these
+as design examples while it develops the missing orbit correspondence. Keep
+the finite collection of constraints distinct from its infinite limit.
 
 ## From an orbit series to a rigid functional equation
 

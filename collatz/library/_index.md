@@ -7,12 +7,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-05T08:35:32Z
 ---
 
 # library
 
 [[_index|..]]
+
+[[library/abram_lagarias_2014_3adic_cantor_intersections/_index|abram_lagarias_2014_3adic_cantor_intersections/]]: Finite automata and Perron eigenvalues for intersections of multiplicative 3-adic Cantor translates.
 
 [[library/adamczewski_bell_2017_mahler_functions/_index|adamczewski_bell_2017_mahler_functions/]]: Simultaneous Mahler equations in independent bases force rationality.
 
@@ -49,6 +51,8 @@ nonlinear program mod 3^9, certifying pi_a(x) >= x^0.81.
 [[library/applegate_lagarias_2003_total_stopping_time/_index|applegate_lagarias_2003_total_stopping_time/]]: Infinitely many long convergent trajectories; preprint Theorem 1.1 checked.
 
 [[library/applegate_lagarias_2006_semigroup/_index|applegate_lagarias_2006_semigroup/]]: Exact rational semigroup characterization; a proved weakening of the orbit problem.
+
+[[library/bajpai_bennett_2024_effective_sunit_equations/_index|bajpai_bennett_2024_effective_sunit_equations/]]: Effective projective height bounds for nondegenerate five-term S-unit equations with at most three places.
 
 [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic/]]: Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
 sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142
@@ -223,10 +227,8 @@ maximal growth along Sturmian words, and Jenkinson's survey of ergodic
 optimization (maximizing measures, subactions, the Mane-Conze-Guivarc'h
 lemma).
 
-[[library/dynamics_padic|dynamics_padic]]: p-adic ergodic theory of 1-Lipschitz maps: Anashin's explicit ergodicity
-criteria for transformations of Z_p (via Mahler and van der Put expansions)
-and his automata finiteness criterion in terms of van der Put series --
-which tail functionals of a 1-Lipschitz 2-adic map see beyond finite level.
+[[library/dynamics_padic|dynamics_padic]]: p-adic dynamics, digit restrictions, and finite carry automata: analytic
+coordinates, ergodicity criteria, arithmetic origins, and Cantor intersections.
 
 [[library/dynamics_rigidity|dynamics_rigidity]]: Measure rigidity and self-similar measures: Rudolph's x2-x3 measure-rigidity
 dichotomy, the Bourgain-Lindenstrauss-Michel-Venkatesh effective x2-x3
@@ -341,6 +343,8 @@ role as part I.
 
 [[library/lagarias_2006_wild_wooley/_index|lagarias_2006_wild_wooley/]]: Wooley membership decidability and the distinction between two rational semigroups.
 
+[[library/lagarias_2009_ternary_expansions_powers_2/_index|lagarias_2009_ternary_expansions_powers_2/]]: Uniform digit-omission bounds for 3-adic doubling; finite-hit and infinite-hit sets distinguished.
+
 [[library/lagarias_2010_overview/_index|lagarias_2010_overview/]]: Lagarias 2010 overview, deposited in 2021; map conventions and historical orientation.
 
 [[library/lagarias_soundararajan_2006_benford/_index|lagarias_soundararajan_2006_benford/]]: Quantitative discrepancy for most finite shortcut-orbit prefixes, with the seed-size constraint explicit.
@@ -437,6 +441,8 @@ positive entropy is Lebesgue.
 [[library/salehi_golsefidy_varju_2012_expansion_perfect_groups/_index|salehi_golsefidy_varju_2012_expansion_perfect_groups/]]: Salehi Golsefidy-Varju (2012): expansion in perfect groups -- the general
 super-approximation theorem for square-free moduli.
 
+[[library/schinzel_1967_two_theorems_gelfond/_index|schinzel_1967_two_theorems_gelfond/]]: Schinzel: explicit archimedean and p-adic logarithm estimates and applications.
+
 [[library/serre_1973_arithmetic/_index|serre_1973_arithmetic/]]: Serre (1973): a compact p-adic prerequisite and local-global comparison source.
 
 [[library/serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
@@ -446,6 +452,8 @@ super-approximation theorem for square-free moduli.
 [[library/simons_de_weger_2010_mcycles_bounds/_index|simons_de_weger_2010_mcycles_bounds/]]: Simons-de Weger (2010, v1.44): bounds for m-cycles of the 3n+1 problem --
 the refereed application whose Lemma 12 proof consumes Rhin's proposition
 with the height-over-(u1, u2) convention.
+
+[[library/stewart_1975_greatest_prime_factor/_index|stewart_1975_greatest_prime_factor/]]: Stewart: large prime factors of cyclotomic values at prime and twice-prime indices.
 
 [[library/stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer/]]: Stewart (2013): the greatest prime factor of Lucas and Lehmer numbers grows
 superlinearly -- effective primitive-divisor rank supply.
@@ -464,6 +472,8 @@ variables mod 3^n.
 
 [[library/terras_1976_stopping_time_problem/_index|terras_1976_stopping_time_problem/]]: Terras (1976): the stopping time has a limiting distribution F with F(k) ->
 0 -- almost every n stops; the parity-vector engine's founding paper.
+
+[[library/tijdeman_wang_1988_sums_products_prime_powers/_index|tijdeman_wang_1988_sums_products_prime_powers/]]: Tijdeman–Wang: bounded representations by prime-power products.
 
 [[library/touchette_2009_large_deviation_statistical_mechanics/_index|touchette_2009_large_deviation_statistical_mechanics/]]: Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
 
