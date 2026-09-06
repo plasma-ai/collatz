@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T08:35:32Z
+updated: 2026-09-06T22:38:33Z
 ---
 
 # library
@@ -384,6 +384,10 @@ base-(3/2) expansions.
 [[library/maynard_2016_primes_restricted_digits/_index|maynard_2016_primes_restricted_digits/]]: Maynard (2016): infinitely many primes omit any fixed decimal digit —
 circle-method counting inside a digit-constrained set of density x^c with
 power savings.
+
+[[library/mazur_2026_positive_density_log_time/_index|mazur_2026_positive_density_log_time/]]: Version 2 reports an explicit positive lower natural density of starts
+reaching 1 in at most 10.46 log n ordinary Collatz steps, with a companion
+Lean package. Statements checked; source proof standing is recorded separately.
 
 [[library/mignotte_voutier_2022_three_logs_kit/_index|mignotte_voutier_2022_three_logs_kit/]]: Mignotte-Voutier (2022, appendix by Laurent): a worked kit, with shared
 code, for explicit lower bounds on linear forms in three logarithms.

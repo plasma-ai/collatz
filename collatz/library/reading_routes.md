@@ -29,6 +29,18 @@ almost-boundedness conclusions. Compare
 [[library/kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias]]
 to see which assumptions belong to a probabilistic model.
 
+For actual arrival at the fixed target 1, read
+[[library/mazur_2026_positive_density_log_time/theorem_1_1|Mazur's positive-density
+logarithmic-time theorem]]. The claims-checked source gives a positive lower
+natural-density set reaching 1 within 10.46 log n ordinary steps, rather than
+almost-boundedness on a density-one set. Its
+[[library/mazur_2026_positive_density_log_time/_index|weighted inverse-history
+construction]] combines finite ternary mixing with one convergent seed and
+preserves restricted histories through the conversion to counts. A potential
+bridge would establish arithmetic access from arbitrary starts to the favorable
+set, or a covering property of those inverse histories. Neither bridge, nor a
+positive-density conclusion for every target, is supplied by the source.
+
 A concrete bridge question is whether non-descending starts can be placed in
 arithmetic classes with a uniform conditional estimate, and whether recurrence
 or covering then eliminates an exceptional class. The source density statement

@@ -19,6 +19,25 @@ statement, evidence, qualifications, and verification standing. Read
 [[research/verification_obligations|Verification obligations]] separates
 unverified mathematics and incomplete statement audits from established results.
 
+## Positive-density convergence and the remaining starts
+
+[[library/mazur_2026_positive_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
+provides an explicit positive lower natural-density set of positive integers
+reaching 1 within (523/50) log n ordinary Collatz steps, with natural logarithm.
+This claims-checked source result strengthens the available convergence counts
+while leaving the remaining starts unresolved. Its
+[[library/mazur_2026_positive_density_log_time/_index|source card]] separates the
+paper statement from the formalization's retained warrant; no corpus claim
+acquires a stronger tier from this import.
+
+The construction is a useful input for studying inverse histories with a time
+bound. One possible research direction asks whether its favorable histories
+admit an arithmetic transport or covering argument reaching prescribed starts;
+the [[library/reading_routes|reading routes]] place that question alongside the
+earlier density and inverse-tree literature. Such a bridge remains to be proved.
+Positive density alone closes neither the cycle target nor either divergence
+horn below.
+
 ## The reduction and its kernel interfaces
 
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 2:

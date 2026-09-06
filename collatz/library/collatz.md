@@ -40,10 +40,20 @@ support different conclusions.
 [[library/korec_1994_density_estimate/_index|Korec]], and
 [[library/tao_2019_almost_all_orbits/_index|Tao]] give progressively different
 almost-all statements; natural density, logarithmic density, finite descent,
-and almost-boundedness must remain distinct. Such conclusions alone do not
-exclude a nonempty exceptional set. A useful next question is whether the
-exceptional starts obey an arithmetic restriction, covering relation, or
-recurrence principle that combines with these estimates. Corpus obstructions in
+and almost-boundedness must remain distinct.
+[[library/mazur_2026_positive_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
+instead gives explicit positive constants c and X0 such that, for every integer
+X >= X0, at least cX positive starts n < X reach 1 within (523/50) log n
+ordinary C steps. Here log is natural; the conclusion is positive lower natural
+density, not density one or existence of the natural density. This imported
+statement is claims checked; its
+[[library/mazur_2026_positive_density_log_time/_index|source card]] records the
+separate formalization standing.
+
+These conclusions alone do not exclude a nonempty set of nonconvergent starts.
+A useful next question is whether the remaining starts obey an arithmetic
+restriction, covering relation, or recurrence principle that combines with
+these estimates or reaches the favorable set. Corpus obstructions in
 [[theory/g2_divergence/_index|g2_divergence]] concern their stated input classes,
 not every possible strengthening of probabilistic methods.
 
