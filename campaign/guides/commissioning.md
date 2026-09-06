@@ -110,11 +110,11 @@ a successful baseline.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Main attack and completion steps inherit
-Astra max; explicit Fable PLAN, Crew FIRST_PASS, and research CHALLENGE steps
-keep their own route when the node model is overridden. Fable steps share one
-Claude session within the iteration; Astra uses a separate session. Surveyor
-uses its isolated continuous node route; shipwright and engineer CHALLENGE are
-detached and inherit the node route. Validate the deployed inventory rather than
+Astra max; explicit Fable PLAN, Crew INVADE, and research CHALLENGE steps keep
+their own route when the node model is overridden. Fable steps share one Claude
+session within the iteration; Astra uses a separate session. Surveyor uses its
+isolated continuous node route; shipwright and engineer CHALLENGE are detached
+and inherit the node route. Validate the deployed inventory rather than
 inferring this from a station name.
 
 Stations use native harness instructions plus explicit repository reading in

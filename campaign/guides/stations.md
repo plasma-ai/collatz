@@ -79,7 +79,7 @@ different contracts under [[verification]]. A reviewer never grades its own
 report, and an author cannot supply the independent grading of their work.
 
 Astra max owns the main attack and completion. Admiral, Scout, and Crew include
-Fable PLAN and CHALLENGE by default. Crew also includes a removable FIRST_PASS:
+Fable PLAN and CHALLENGE by default. Crew also includes a removable INVADE:
 Fable attacks the current frontier and edits its permitted artifacts before
 Astra continues the mathematics. Retained Fable steps share one Claude session
 within the iteration, separate from Astra's. Shipwright and Engineer include
@@ -88,8 +88,8 @@ continuous Astra context, with Sol max an optional whole-assignment
 substitution. The exact pins and effort live in source. Confirm the served route
 before attributing a result to a model.
 
-The complete chains are supersets, not spending targets. Prune FIRST_PASS when
-Astra already has a productive next move; retain it when a Fable construction or
+The complete chains are supersets, not spending targets. Prune INVADE when Astra
+already has a productive next move; retain it when a Fable construction or
 derivation could open the route. Prune advice before launch when the next move
 is already clear or scrutiny would be redundant. Keep it when a fresh
 perspective can change the research decision, and retain substantive owner work

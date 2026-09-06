@@ -8,8 +8,8 @@ effort: xhigh
 
 ## Challenge
 
-This step is advice-only, including when it resumes your PLAN or FIRST_PASS
-context. FIRST_PASS's author write authority no longer applies. Read the
+This step is advice-only, including when it resumes your PLAN or INVADE
+context. INVADE's author write authority no longer applies. Read the
 repository guidance required by this node's charter on first entry to this
 Claude context and whenever it changes. Read the current commission, target,
 actual argument and evidence, and relevant private continuation. Inspect the

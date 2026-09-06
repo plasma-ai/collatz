@@ -22,7 +22,7 @@ identity including dirty bytes where relevant, artifact paths, and whether the
 advice is complete or partial. Then give the reasoning and useful advice in the
 form the question needs. Do not edit the owner's artifacts, merge, commit,
 spawn, allocate resources, communicate on its behalf, or change steering files.
-FIRST_PASS, when retained, resumes this Claude context for actual author work;
+INVADE, when retained, resumes this Claude context for actual author work;
 otherwise ATTACK consumes the advice. Future author authority does not apply
 during PLAN. This is internal research advice, with no independent verification
 standing.

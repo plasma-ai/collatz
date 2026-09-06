@@ -5,17 +5,17 @@ requires_approval: false
 ## Attack
 
 Read the actual current artifacts and private frontier. Inspect the deployed
-inventory before looking for PLAN or FIRST_PASS output. If PLAN is retained, read
+inventory before looking for PLAN or INVADE output. If PLAN is retained, read
 `$NODE_DIR/tmp/plan.md` and its input/status header; distinguish applicable
 completed advice from stale, partial, or missing work. If PLAN is excluded,
 reason from the commission and artifacts without assuming the file exists.
 Accept, repair, or reject material applicable findings with reasons, preserving
 any unresolved prior objection even if its producing stage was later removed.
 
-If FIRST_PASS is retained, read `$NODE_DIR/tmp/first_pass.md` with its input/status
+If INVADE is retained, read `$NODE_DIR/tmp/invade.md` with its input/status
 header and inspect the actual changed artifacts and evidence. Distinguish an
 applicable complete handoff from stale, partial, or missing work; check what is
-actually present instead of treating a note as delivery. If FIRST_PASS is
+actually present instead of treating a note as delivery. If INVADE is
 excluded, attack directly without assuming that handoff exists. Preserve useful
 partial work and unresolved findings from an earlier opening even after its
 stage is removed. Fable's changes are already in this shared worktree; there is

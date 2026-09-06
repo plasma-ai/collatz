@@ -54,16 +54,16 @@ remain available here when they advance the attack.
 ## Advice and step ownership
 
 Inherited steps share the node's continuous Astra context within an iteration.
-PLAN, FIRST_PASS, and CHALLENGE explicitly use `claude-fable-5-1` at xhigh and
+PLAN, INVADE, and CHALLENGE explicitly use `claude-fable-5-1` at xhigh and
 share a separate continuous Claude context within that iteration. A node model
 override changes inherited steps, not these explicit routes. Inspect actual
 served-model availability before running. Each agent reads the actual current
 artifacts; a shared worktree does not share the other agent's conversation.
 
 The current step defines authority even when its context continues. PLAN is
-advice-only and writes its designated private note and scratch. FIRST_PASS may
+advice-only and writes its designated private note and scratch. INVADE may
 do actual author work within the commission's permitted artifacts and leaves
-`$NODE_DIR/tmp/first_pass.md`; it does not merge, commit, or launch children.
+`$NODE_DIR/tmp/invade.md`; it does not merge, commit, or launch children.
 ATTACK reads the artifacts and applicable return, decides with reasons, and
 continues the consequential mathematics. CHALLENGE returns to advice-only
 authority, inspects the current product including Astra's changes, and writes

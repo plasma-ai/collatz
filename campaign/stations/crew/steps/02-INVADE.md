@@ -6,7 +6,7 @@ model: claude-fable-5-1
 effort: xhigh
 ---
 
-## First pass
+## Invade
 
 Make a substantive opening attack on the current mathematical frontier. This
 step authorizes work on the commission's permitted artifacts; PLAN's
@@ -36,7 +36,7 @@ do not merge, commit, launch children, allocate resources, or change steering
 files during this step. Settle your local background writers before returning.
 Preserve useful partial artifacts even when the opening does not succeed.
 
-Write a concise `$NODE_DIR/tmp/first_pass.md` handoff with the current
+Write a concise `$NODE_DIR/tmp/invade.md` handoff with the current
 `$ITER_REF`, question, relevant input identity including dirty bytes, produced
 artifact paths, and complete/partial status. Explain what the work establishes,
 its remaining consequential gap, failed attempts worth avoiding, and the next

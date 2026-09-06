@@ -9,7 +9,7 @@ instance. See [role selection](../guides/stations.md) and
 | --- | --- | --- |
 | [admiral](admiral/README.md) | Direct and integrate research. | PREPARE, PLAN, DIRECT, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
 | [scout](scout/README.md) | Discover and probe routes. | PREPARE, PLAN, SURVEY, PROBE, INTEGRATE, CHALLENGE, SYNTHESIZE, COMMIT |
-| [crew](crew/README.md) | Sustain an attack. | PREPARE, PLAN, FIRST_PASS, ATTACK, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
+| [crew](crew/README.md) | Sustain an attack. | PREPARE, PLAN, INVADE, ATTACK, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
 | [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, PLAN, EXAMINE, REPORT, COMMIT |
 | [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, TRANSLATE, PLAN, FORMALIZE, INTEGRATE, CHALLENGE, REVISE, COMMIT |
 | [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, SPECIFY, PLAN, BUILD, INTEGRATE, EXERCISE, RUN, CHALLENGE, REVISE, COMMIT |
@@ -46,7 +46,7 @@ allowance. Initialize every node with `--local`; the preset cannot set this flag
 Sol max may replace the whole Surveyor assignment when appropriate.
 
 Ordinary research PLAN and CHALLENGE steps explicitly select continuous Claude,
-`claude-fable-5-1`, `xhigh`. Crew also includes a removable Fable FIRST_PASS for
+`claude-fable-5-1`, `xhigh`. Crew also includes a removable Fable INVADE for
 an actual opening attack before Astra continues. All retained Fable steps share
 one Claude session within the iteration; Astra has its own continuous session.
 Shipwright and Engineer use Fable for PLAN only; their detached CHALLENGE inherits
@@ -105,7 +105,7 @@ management and multi-agent v2, and cap concurrent threads at eight per session.
 This harness limit is separate from Fractal child caps and commission resources.
 Codex configuration does not configure Claude. Inspect each provider's deployed
 settings and full model/effort tuple. PLAN and CHALLENGE restrict their actions to
-private advice and scratch; Crew FIRST_PASS permits commissioned mathematical
+private advice and scratch; Crew INVADE permits commissioned mathematical
 edits. Resuming a session does not carry a previous step's action grant into the
 current step. Fable availability is a launch check,
 not established by an Astra boot or successful template rendering.

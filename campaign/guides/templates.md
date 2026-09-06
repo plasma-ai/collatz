@@ -97,14 +97,14 @@ Supported recipes require only ordinary commission/configuration values and
 exclusions; the remaining prompts already own the necessary duties. A parent
 should not need to paste a deleted step into its successor.
 
-| Station    | Default work                                                                        | Common cuts                                                                                                                                       |
-| ---------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Admiral    | Prepare, plan, direct, integrate, challenge, resolve, commit.                       | Remove advice for fixed choices; keep child intake and mathematical resolution while children exist.                                              |
-| Crew       | Prepare, plan, first pass, attack, integrate, challenge, resolve, commit.           | A leaf drops child intake; an established frontier can drop advice and Fable's first pass. A tiny exact repair can also drop separate resolution. |
-| Scout      | Prepare, plan, survey, probe, integrate, challenge, synthesize, commit.             | A source-only leaf keeps preparation, survey, synthesis, and delivery.                                                                            |
-| Surveyor   | Prepare frozen subject, plan attacks, examine, inspect report, deliver.             | A narrow examination drops separate planning/report steps; EXAMINE and COMMIT still own their duties.                                             |
-| Shipwright | Prepare, translate, plan, formalize, integrate, challenge, revise, commit.          | A short leaf with complete supplied correspondence keeps preparation, formalization, final author/kernel checks, and delivery.                    |
-| Engineer   | Prepare, specify, plan, build, integrate, exercise, run, challenge, revise, commit. | Omit building for a supplied instrument, or production RUN for tool-only work; actual consumer checks remain.                                     |
+| Station    | Default work                                                                        | Common cuts                                                                                                                                           |
+| ---------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Admiral    | Prepare, plan, direct, integrate, challenge, resolve, commit.                       | Remove advice for fixed choices; keep child intake and mathematical resolution while children exist.                                                  |
+| Crew       | Prepare, plan, invade, attack, integrate, challenge, resolve, commit.               | A leaf drops child intake; an established frontier can drop advice and Fable's opening attack. A tiny exact repair can also drop separate resolution. |
+| Scout      | Prepare, plan, survey, probe, integrate, challenge, synthesize, commit.             | A source-only leaf keeps preparation, survey, synthesis, and delivery.                                                                                |
+| Surveyor   | Prepare frozen subject, plan attacks, examine, inspect report, deliver.             | A narrow examination drops separate planning/report steps; EXAMINE and COMMIT still own their duties.                                                 |
+| Shipwright | Prepare, translate, plan, formalize, integrate, challenge, revise, commit.          | A short leaf with complete supplied correspondence keeps preparation, formalization, final author/kernel checks, and delivery.                        |
+| Engineer   | Prepare, specify, plan, build, integrate, exercise, run, challenge, revise, commit. | Omit building for a supplied instrument, or production RUN for tool-only work; actual consumer checks remain.                                         |
 
 Keep PREPARE and COMMIT in every supported recipe. Preparation may have no
 upstream change; private report delivery may have no project commit. Those
@@ -121,14 +121,14 @@ actual current inputs. Removing an expensive RUN does not remove ordinary
 execution of a tool or checker. Do not replay a discovery search when its
 retained sufficient certificate answers the question.
 
-Crew's FIRST_PASS is actual Fable authorship before Astra ATTACK. Retain it when
+Crew's INVADE is actual Fable authorship before Astra ATTACK. Retain it when
 another construction or derivation could open the current route; remove it when
-Astra already has a productive next move. PLAN and FIRST_PASS can be cut
-independently. FIRST_PASS can start from the commission and current sketch
-without PLAN; PLAN can advise Astra directly without FIRST_PASS. Preserve useful
-earlier work when cutting a producer. Keep ATTACK and reserve substantive Astra
-work after the handoff. The first pass advances the current frontier on each
-retained iteration, without repeating an already completed opening.
+Astra already has a productive next move. PLAN and INVADE can be cut
+independently. INVADE can start from the commission and current sketch without
+PLAN; PLAN can advise Astra directly without INVADE. Preserve useful earlier
+work when cutting a producer. Keep ATTACK and reserve substantive Astra work
+after the handoff. INVADE advances the current frontier on each retained
+iteration, without repeating an already completed opening.
 
 For research, prune advisory planning when the next useful move is already clear
 and challenge when its likely contribution is redundant. Retained advice still
@@ -162,7 +162,7 @@ rewrite their own steering files.
 
 Continuous steps share a session per agent within an iteration. A different
 model on the same agent is not a new independent context. Retained Fable PLAN,
-Crew FIRST_PASS, and research CHALLENGE steps share the Claude session even when
+Crew INVADE, and research CHALLENGE steps share the Claude session even when
 Astra steps run between them. Astra has its own Codex session. Neither session
 automatically receives the other's conversation; read the actual changed
 artifacts at each handoff. A detached step starts a separate agent invocation;
@@ -184,8 +184,8 @@ The standard advisory returns are `$NODE_DIR/tmp/plan.md` and
 input identity, artifact paths, and complete or partial status. Bind meaningful
 uncommitted inputs to their actual bytes; a Git revision alone misses them.
 Astra reads current advice and adjudicates material findings before proceeding.
-Crew's FIRST_PASS leaves actual mathematical artifacts and a short private
-`$NODE_DIR/tmp/first_pass.md` handoff with the same input identity and status
+Crew's INVADE leaves actual mathematical artifacts and a short private
+`$NODE_DIR/tmp/invade.md` handoff with the same input identity and status
 conventions. Astra reads both, then continues the attack, repairing or replacing
 the route when useful. Sequential work shares the node's worktree and needs no
 merge between authors.
@@ -193,7 +193,7 @@ merge between authors.
 Every Fable step explicitly reads its charter's required repository guidance
 from its own worktree. Inspect each agent's deployed settings and reading
 instructions; a Codex setting does not configure Claude. PLAN and CHALLENGE
-restrict writes and actions to their private return and scratch. FIRST_PASS
+restrict writes and actions to their private return and scratch. INVADE
 explicitly switches to authoring the permitted mathematical artifacts; CHALLENGE
 switches back to advice only. A resumed session follows the current phase's
 boundaries, not an earlier phase's broader or narrower grant. Merges and commits
