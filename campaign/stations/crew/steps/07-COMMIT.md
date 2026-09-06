@@ -7,8 +7,8 @@ requires_approval: false
 Inspect the actual final deliverable for mathematical consistency, honest
 standing, allowed scope, and essential evidence. Use the deployed inventory and
 current artifacts, including unresolved prior findings, whether or not PLAN,
-CHALLENGE, or RESOLVE ran. Settle local background writers. Refresh permitted
-messages and child status for late returns; inspect actual revisions and residual
+FIRST_PASS, CHALLENGE, or RESOLVE ran. Settle local background writers. Refresh
+permitted messages and child status for late returns; inspect actual revisions and residual
 work. Intake only eligible settled committed returns with no concurrent re-arm,
 using the operations and runtime procedures. Compose any late change into the
 argument and repeat the affected author checks. Otherwise retain its exact

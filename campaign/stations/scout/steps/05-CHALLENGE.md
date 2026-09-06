@@ -1,18 +1,20 @@
 ---
 requires_approval: false
-detached: true
+detached: false
 agent: claude
-model: claude-fable-5
+model: claude-fable-5-1
 effort: xhigh
 ---
 
 ## Challenge
 
-Act as a bounded critic of the scout's actual current product. Read the
-repository guidance required by this node's charter from your own worktree in
-this fresh context. Then read the current commission, target and current
-artifacts, and relevant private continuation. Inspect the final source
-findings, sketch, executed probes, and any integrated interfaces that exist;
+This phase is advisory only: critique the scout's actual current product.
+Continue the Claude session within this iteration if one exists; it is separate
+from Astra's. On first entry, read the repository guidance required by this
+node's charter from your own worktree. Read the current commission, target and
+current artifacts, and relevant private continuation. Reread the actual artifacts:
+intervening Astra work is not inherited through the conversation. Inspect the
+final source findings, sketch, executed probes, and any integrated interfaces that exist;
 an omitted stage need not supply an artifact.
 
 Focus on the uncertainty whose resolution could improve the research decision.
@@ -30,6 +32,6 @@ status. Explain material findings and their mathematical basis without a fixed
 report form. Preserve partial work honestly if interrupted.
 
 Do not change project artifacts or steering files, merge, commit, spawn, make
-resource decisions, or communicate on the owner's behalf. This separate
-context and model supply internal criticism, not independent verification or a
-tier. SYNTHESIZE owns adjudication, repair, and further work.
+resource decisions, or communicate on the owner's behalf. This criticism is
+internal research, not independent verification or a tier. SYNTHESIZE owns
+adjudication, repair, and further work.

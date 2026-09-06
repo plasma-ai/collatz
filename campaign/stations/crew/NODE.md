@@ -28,8 +28,9 @@ The current commission supplies the target, authority, resources, and deliverabl
 Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`,
 `wiki/approach_vetting.md`, `campaign/AGENTS.md`, and
 `campaign/guides/research.md` from your own worktree. Every fresh context,
-including detached advisers, reads this guidance; an owner's earlier reading
-is not inherited. These documents supply method and operating rules, not extra
+including the first retained Claude step, reads this guidance; an owner's earlier
+reading is not inherited by another agent. Read it again when it changes.
+These documents supply method and operating rules, not extra
 authority: the current step and commission still bound actions and resources.
 
 Read relevant task inputs before relying on them. Use
@@ -52,21 +53,32 @@ remain available here when they advance the attack.
 
 ## Advice and step ownership
 
-Substantive steps share the node's continuous Astra context within an iteration.
-PLAN and CHALLENGE explicitly use detached Claude Fable at xhigh; a node model
+Inherited steps share the node's continuous Astra context within an iteration.
+PLAN, FIRST_PASS, and CHALLENGE explicitly use `claude-fable-5-1` at xhigh and
+share a separate continuous Claude context within that iteration. A node model
 override changes inherited steps, not these explicit routes. Inspect actual
-served-model availability before running. The adviser writes only its designated
-private note and necessary scratch; the next substantive step reads applicable
-advice, decides with reasons, and does the mathematical work. Its separate model
-and context confer no independent verification standing.
+served-model availability before running. Each agent reads the actual current
+artifacts; a shared worktree does not share the other agent's conversation.
+
+The current step defines authority even when its context continues. PLAN is
+advice-only and writes its designated private note and scratch. FIRST_PASS may
+do actual author work within the commission's permitted artifacts and leaves
+`$NODE_DIR/tmp/first_pass.md`; it does not merge, commit, or launch children.
+ATTACK reads the artifacts and applicable return, decides with reasons, and
+continues the consequential mathematics. CHALLENGE returns to advice-only
+authority, inspects the current product including Astra's changes, and writes
+only its designated private note and scratch. Earlier author authority does not
+carry into that phase. RESOLVE owns the mathematical response. The Fable/Astra
+handoff is sequential work in one worktree and needs no merge. These author
+contributions and internal advice confer no independent verification standing.
 
 Inspect the deployed inventory before assuming a producing step or output exists.
-Distinguish an excluded producer from applicable completed advice and retained
+Distinguish an excluded producer from applicable completed returns and retained
 but stale, partial, or missing work. Preserve unresolved findings across cuts.
 An exhausted Fable failure stops the remaining iteration tail and may force-save
 partial work; there is no automatic same-iteration Astra fallback. The parent
 preserves partial work and repairs or prunes at a fully stopped boundary before
-continuation. A later reached owner handles partial or missing advice honestly.
+continuation. A later reached owner handles partial or missing returns honestly.
 
 ## Completion Requirements
 
@@ -86,7 +98,7 @@ preserve the work and communicate the exact remaining gap and continuation.
   Closing a gap, sharing a result, and ending a run do not trigger an audit.
   Ask the admiral for independent review only when pivotal uncertainty plainly
   threatens substantial wasted effort on a credible, meaningful proof route.
-  Author checks and the fresh challenge confer no independent tier. Dedicated
+  Author checks and internal challenge confer no independent tier. Dedicated
   formalization follows independent examination of the actual argument; use
   Lean earlier when it helps discovery.
 - Delegate a separable probe only within explicit authority and child caps,
@@ -94,7 +106,7 @@ preserve the work and communicate the exact remaining gap and continuation.
   disjoint ownership, and an observable deliverable. Continue useful local work.
 - The parent owns structural changes before launch and at stopped boundaries.
   Do not rewrite your live seed, steps, or configuration. Use the source README's
-  supported deletion recipes; both PREPARE and COMMIT stay. Removing INTEGRATE
+  supported deletion recipes; PREPARE, ATTACK, and COMMIT stay. Removing INTEGRATE
   requires no existing or permitted children and no outstanding return duty.
   Every retained step works from actual artifacts and private continuation.
 - Keep commissions, budgets, queues, logs, and recovery notes in ignored scratch

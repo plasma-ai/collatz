@@ -22,7 +22,7 @@ The complete ordered source chain is:
 | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra max, continuous | Recovery, authority, examined subject, current delta. |
 | `steps/01-TRANSLATE.md` | Astra max, continuous | Clause correspondence and formal interfaces. |
-| `steps/02-PLAN.md` | Fable xhigh, detached | Advice on consequential construction choices. |
+| `steps/02-PLAN.md` | Fable xhigh, continuous | Advice on consequential construction choices. |
 | `steps/03-FORMALIZE.md` | Astra max, continuous | Faithful proof and supporting computation. |
 | `steps/04-INTEGRATE.md` | Astra max, continuous | Eligible returns and mathematical composition. |
 | `steps/05-CHALLENGE.md` | Astra max, detached | Construction and fidelity challenge. |
@@ -31,8 +31,11 @@ The complete ordered source chain is:
 
 Node defaults are Codex `gpt-6-astra` at `max`, continuous context, `sync: false`,
 and zero child allowances. A node model override changes inherited steps,
-including CHALLENGE, but not PLAN's explicit `claude` / `claude-fable-5` /
-`xhigh` route. Confirm actual served-model availability during preflight.
+including CHALLENGE, but not PLAN's explicit `claude` / `claude-fable-5-1` /
+`xhigh` route, with `detached: false`. PLAN uses a Claude session separate
+from Astra's; CHALLENGE remains detached on the inherited model. Each new
+iteration starts fresh sessions, so private notes preserve needed continuity.
+Confirm actual served-model availability during preflight.
 Detached context is not independent verification. Author correspondence checks
 do not confer tier 2; the separate whole-statement fidelity warrant remains
 required for that standing.
@@ -40,9 +43,10 @@ required for that standing.
 PLAN writes `$NODE_DIR/tmp/plan.md`; CHALLENGE writes
 `$NODE_DIR/tmp/challenge.md`, with current `$ITER_REF`, question, input identity,
 paths, and complete/partial status. Each reads the repository guidance listed
-in `NODE.md` from its own worktree. Both are limited to advice and necessary
-private scratch; they cannot mutate the product, steer, delegate, commit, or
-communicate for the owner.
+in `NODE.md` from its own worktree and the actual current artifacts; another
+agent's conversation is not inherited. Both phases are advisory only, limited
+to the named note and necessary private scratch; they cannot mutate the
+product, steer, delegate, commit, or communicate for the owner.
 The next substantive owner assesses applicable advice and then works. Fable
 failure exhaustion may stop the iteration tail and force-save; there is no
 automatic same-iteration Astra fallback. Repair or prune at a fully stopped

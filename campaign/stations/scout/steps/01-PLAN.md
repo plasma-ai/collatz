@@ -1,17 +1,18 @@
 ---
 requires_approval: false
-detached: true
+detached: false
 agent: claude
-model: claude-fable-5
+model: claude-fable-5-1
 effort: xhigh
 ---
 
 ## Plan
 
-Act as a bounded research adviser to the scout. Read the repository guidance
-required by this node's charter from your own worktree in this fresh context.
-Then read the current commission, target and current artifacts, and relevant
-private continuation. Use the actual frontier and changes to identify advice
+This phase is advisory only. Continue the Claude session within this iteration
+if one exists; it is separate from Astra's. On first entry, read the repository
+guidance required by this node's charter from your own worktree. Read the
+current commission, target and current artifacts, and relevant private
+continuation. Use the actual frontier and changes to identify advice
 that can improve the next research decision; no new plan, alternative route,
 or criticism is required merely because this step ran.
 

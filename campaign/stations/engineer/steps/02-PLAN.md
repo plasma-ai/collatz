@@ -1,18 +1,19 @@
 ---
 requires_approval: false
-detached: true
+detached: false
 agent: claude
-model: claude-fable-5
+model: claude-fable-5-1
 effort: xhigh
 ---
 
 ## Plan
 
-Read the repository guidance required by this node's charter from your own
-worktree in this fresh context. Then read the current commission, contract or
-supplied equivalent, actual implementation and inputs, consumer, and relevant
-private continuation. Advise on a consequential design choice: algorithm,
-exact representation, discovery/checking split, coverage argument, failure
+This phase is advisory only. Use the Claude session for this iteration,
+separate from Astra's; no Astra conversation is inherited. On first entry, read
+the repository guidance required by this node's charter from your own worktree.
+Read the current commission, contract or supplied equivalent, actual
+implementation and inputs, consumer, and relevant private continuation. Advise
+on a consequential design choice: algorithm, exact representation, discovery/checking split, coverage argument, failure
 control, or cost of the intended execution. Bound the effort to a useful
 decision. No alternative or objection is required when existing choices are
 suitable; do not turn an execution-only assignment into a redesign.

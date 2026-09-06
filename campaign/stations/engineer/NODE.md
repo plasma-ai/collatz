@@ -22,10 +22,11 @@ The current commission supplies the target, authority, resources, and deliverabl
 
 Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`,
 `wiki/approach_vetting.md`, `campaign/AGENTS.md`, and
-`campaign/guides/research.md` from your own worktree. Every fresh context,
-including detached advisers, reads this guidance; an owner's earlier reading
-is not inherited. These documents supply method and operating rules, not extra
-authority: the current step and commission still bound actions and resources.
+`campaign/guides/research.md` from your own worktree. Each fresh agent context
+reads this guidance; another agent's earlier reading is not inherited. Refresh
+changed guidance and current artifacts when resuming. These documents supply
+method and operating rules, not extra authority: the current step and commission
+still bound actions and resources.
 
 Read relevant evidence, tools, and actual consumers before relying on them. Use
 `campaign/guides/operations.md` and `campaign/guides/runtime.md` for recovery,
@@ -68,7 +69,10 @@ scientific completion; retain partial coverage and an honest continuation.
   the actual deployed step inventory; never assume a removed producer's file
   exists. Surviving steps own their stated duties without a replacement workflow
   pasted into the commission. Do not rewrite live steering or configuration.
-- Detached PLAN and CHALLENGE are advisers. They read the repository guidance
+- PLAN uses continuous Claude context for the iteration, separate from Astra.
+  CHALLENGE uses a detached inherited-model context. A new iteration starts
+  fresh sessions; private notes preserve needed continuity. Both phases are
+  advisory only. They read the repository guidance
   required above from their own worktree, current commission, artifacts, and
   relevant private continuation. Their only writes are the named advice file and
   necessary private scratch; no merge, commit, spawn, resource decision,

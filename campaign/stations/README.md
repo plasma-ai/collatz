@@ -9,7 +9,7 @@ instance. See [role selection](../guides/stations.md) and
 | --- | --- | --- |
 | [admiral](admiral/README.md) | Direct and integrate research. | PREPARE, PLAN, DIRECT, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
 | [scout](scout/README.md) | Discover and probe routes. | PREPARE, PLAN, SURVEY, PROBE, INTEGRATE, CHALLENGE, SYNTHESIZE, COMMIT |
-| [crew](crew/README.md) | Sustain an attack. | PREPARE, PLAN, ATTACK, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
+| [crew](crew/README.md) | Sustain an attack. | PREPARE, PLAN, FIRST_PASS, ATTACK, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
 | [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, PLAN, EXAMINE, REPORT, COMMIT |
 | [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, TRANSLATE, PLAN, FORMALIZE, INTEGRATE, CHALLENGE, REVISE, COMMIT |
 | [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, SPECIFY, PLAN, BUILD, INTEGRATE, EXERCISE, RUN, CHALLENGE, REVISE, COMMIT |
@@ -45,9 +45,12 @@ use Codex, `gpt-6-astra`, `max`, and no descendants until the parent grants an
 allowance. Initialize every node with `--local`; the preset cannot set this flag.
 Sol max may replace the whole Surveyor assignment when appropriate.
 
-Ordinary research PLAN and CHALLENGE steps explicitly select detached Claude,
-`claude-fable-5`, `xhigh`. Shipwright and Engineer use Fable for PLAN only; their
-detached CHALLENGE inherits Astra. Surveyor keeps one isolated continuous worker.
+Ordinary research PLAN and CHALLENGE steps explicitly select continuous Claude,
+`claude-fable-5-1`, `xhigh`. Crew also includes a removable Fable FIRST_PASS for
+an actual opening attack before Astra continues. All retained Fable steps share
+one Claude session within the iteration; Astra has its own continuous session.
+Shipwright and Engineer use Fable for PLAN only; their detached CHALLENGE inherits
+Astra. Surveyor keeps one isolated continuous worker.
 A node model override changes inherited steps, not explicit step overrides.
 Inspect the complete effective routing and actual instruction sources.
 
@@ -65,14 +68,14 @@ handles optional outputs. Keep PREPARE and COMMIT. Remove child INTEGRATE only
 with no existing children, outstanding returns, or permission to create them.
 Individual cuts are not a promise that every combination is meaningful.
 
-Detached advice is internal collaboration and confers no independent tier.
+Advice is internal collaboration and confers no independent tier.
 Astra consumes its actual current artifacts, then continues substantive work in
 RESOLVE, SYNTHESIZE, or REVISE. An omitted adviser, incomplete return, and old
 report are different facts. Unresolved previous criticism remains relevant even
 after its producing step is removed. Continuous steps share context per agent
 within an iteration; private continuation carries the frontier across iterations.
 
-Use exact paths with `--exclude`, such as crew's `steps/04-CHALLENGE.md`; these are not
+Use exact paths with `--exclude`, such as crew's `steps/05-CHALLENGE.md`; these are not
 globs. Do not exclude the whole steps directory: fallback steps may then seed.
 Avoid live or paused sequence edits. `reseed` preserves NODE, config, and memory
 and does not delete extra files. A substantially different contract should use
@@ -97,10 +100,14 @@ settings for inherited instruction overrides as well as template configuration.
 When migrating from a replacement prompt, use fresh Codex sessions: a resumed
 session can retain its earlier base instructions.
 
+Codex presets disable approval prompts and memories, enable experimental context
+management and multi-agent v2, and cap concurrent threads at eight per session.
+This harness limit is separate from Fractal child caps and commission resources.
 Codex configuration does not configure Claude. Inspect each provider's deployed
-settings and full model/effort tuple. The advisory step restricts its actions to
-private advice and scratch; broad owner authority does not grant it merges,
-commits, delegation, or steering changes. Fable availability is a launch check,
+settings and full model/effort tuple. PLAN and CHALLENGE restrict their actions to
+private advice and scratch; Crew FIRST_PASS permits commissioned mathematical
+edits. Resuming a session does not carry a previous step's action grant into the
+current step. Fable availability is a launch check,
 not established by an Astra boot or successful template rendering.
 
 An exhausted advisory failure stops the rest of that iteration; it does not

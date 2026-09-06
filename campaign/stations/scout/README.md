@@ -18,11 +18,11 @@ The complete chain is:
 | Ordered file | Model and context |
 | --- | --- |
 | `00-PREPARE.md` | Inherited Codex / gpt-6-astra / max, continuous |
-| `01-PLAN.md` | Claude / claude-fable-5 / xhigh, detached adviser |
+| `01-PLAN.md` | Claude / claude-fable-5-1 / xhigh, continuous adviser |
 | `02-SURVEY.md` | Inherited Astra, continuous |
 | `03-PROBE.md` | Inherited Astra, continuous |
 | `04-INTEGRATE.md` | Inherited Astra, continuous |
-| `05-CHALLENGE.md` | Claude / claude-fable-5 / xhigh, detached adviser |
+| `05-CHALLENGE.md` | Claude / claude-fable-5-1 / xhigh, continuous adviser |
 | `06-SYNTHESIZE.md` | Inherited Astra, continuous |
 | `07-COMMIT.md` | Inherited Astra, continuous |
 
@@ -31,13 +31,16 @@ inherited steps, not the explicit Fable routes. The preset disables sync and
 permits no descendants until the parent supplies an authorized allowance. A
 separate context or model does not establish independent verification.
 
-PREPARE leaves a short current frontier and delta privately. Each detached
-adviser reads the repository guidance listed in `NODE.md` from its own worktree,
-then the commission, current artifacts, and relevant private continuation, then
-writes only
-`$NODE_DIR/tmp/plan.md` or `$NODE_DIR/tmp/challenge.md` and necessary private
-scratch. The header identifies `$ITER_REF`, question, relevant input identity
-(including dirty bytes where relevant), artifact paths, and complete or partial
+PREPARE leaves a short current frontier and delta privately. PLAN and CHALLENGE
+set `detached: false` and share one Claude context within each iteration,
+separate from Astra's. A new iteration starts fresh sessions, so retain needed
+continuity in private notes. On first entry Fable reads the repository guidance
+listed in `NODE.md` from its own worktree, then the commission, current
+artifacts, and relevant private continuation. CHALLENGE rereads actual artifacts
+after Astra's work; its conversation is not inherited. Both phases are advisory
+only and write `$NODE_DIR/tmp/plan.md` or `$NODE_DIR/tmp/challenge.md` and
+necessary private scratch. The header identifies `$ITER_REF`, question, relevant
+input identity (including dirty bytes where relevant), artifact paths, and complete or partial
 status. SURVEY or SYNTHESIZE checks applicability, accepts, repairs, or rejects
 material findings with reasons, and does the work. No obligatory new plan,
 criticism, or fixed report form is imposed.
@@ -63,7 +66,7 @@ recipes do not promise that arbitrary subsets work.
 | `steps/01-PLAN.md` | The question and next investigation are already sufficiently specified. |
 | `steps/03-PROBE.md` | Source reading and analytic development can answer the commission without a separate diagnostic. |
 | `steps/04-INTEGRATE.md` | There are no existing or allowed children and no outstanding return obligations. |
-| `steps/05-CHALLENGE.md` | Additional detached criticism is not useful for this bounded assignment; author checks remain. |
+| `steps/05-CHALLENGE.md` | Additional internal criticism is not useful for this bounded assignment; author checks remain. |
 
 A source-only leaf retains
 `PREPARE → SURVEY → SYNTHESIZE → COMMIT`:

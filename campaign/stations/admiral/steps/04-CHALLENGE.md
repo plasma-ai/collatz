@@ -1,18 +1,20 @@
 ---
 requires_approval: false
-detached: true
+detached: false
 agent: claude
-model: claude-fable-5
+model: claude-fable-5-1
 effort: xhigh
 ---
 
 ## Challenge
 
-You advise the owner from a separate context. Read the repository guidance
-required by this node's charter from your own worktree in this fresh context.
-Then read the current commission, target, current arguments and evidence, and
-relevant private continuation. Examine the combined route and the mathematical
-basis of consequential decisions. Bound the effort to a useful question: seek
+This phase is advisory only. Continue the Claude session within this iteration
+if one exists; it is separate from Astra's. On first entry, read the repository
+guidance required by this node's charter from your own worktree. Read the
+current commission, target, current arguments and evidence, and relevant private
+continuation. Reread the actual artifacts: intervening Astra
+work is not inherited through the conversation. Examine the combined route and
+the mathematical basis of consequential decisions. Bound the effort to a useful question: seek
 a failed interface, hidden assumption, circular dependency, unsupported
 implication, or mismatch between a claimed return and its artifact. Re-derive
 or check a fragile link where useful. Do not invent criticism or an

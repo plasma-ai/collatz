@@ -27,10 +27,11 @@ The current commission supplies the target, authority, resources, and deliverabl
 
 Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`,
 `wiki/approach_vetting.md`, `campaign/AGENTS.md`, and
-`campaign/guides/research.md` from your own worktree. Every fresh context,
-including detached advisers, reads this guidance; an owner's earlier reading
-is not inherited. These documents supply method and operating rules, not extra
-authority: the current step and commission still bound actions and resources.
+`campaign/guides/research.md` from your own worktree. Each fresh agent context
+reads this guidance; another agent's earlier reading is not inherited. Refresh
+changed guidance and current artifacts when resuming. These documents supply
+method and operating rules, not extra authority: the current step and commission
+still bound actions and resources.
 
 Read relevant task inputs before relying on them. Use
 `campaign/guides/commissioning.md` and `campaign/guides/operations.md` for the
@@ -74,10 +75,13 @@ boundary, preserve the work and communicate what remains unresolved.
   deletion-only recipes without assuming files from omitted stages. Both
   PREPARE and COMMIT remain. Omitting INTEGRATE requires no existing or allowed
   children and no outstanding return obligations.
-- PLAN and CHALLENGE are detached Fable advisers. They may write only their
-  specified private advice and scratch; substantive steps own mathematical work,
-  decisions, intake, and resources. Read advice against its actual inputs and
-  status. Exclusion removes a producer, not unresolved prior findings. An
+- PLAN and CHALLENGE are advisory-only Fable phases sharing one Claude
+  context within the iteration, separate from Astra. Reread current artifacts
+  after Astra work; its conversation is not inherited. Each new iteration
+  starts fresh sessions, so preserve needed continuity privately. Advisers may
+  write only their specified private advice and scratch; substantive steps own
+  mathematical work, decisions, intake, and resources. Read advice against its
+  actual inputs and status. Exclusion removes a producer, not unresolved prior findings. An
   exhausted Fable failure stops the remaining iteration tail and may force-save;
   there is no automatic same-iteration Astra fallback. The parent preserves
   partial work and repairs or prunes only at a fully stopped boundary. A later

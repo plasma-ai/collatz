@@ -25,7 +25,7 @@ grading an independent audit.
    boundary; nodes do not rewrite their steering files. Optional advice needs an
    actual owner to consume it. Bounded child probes require delegated resources,
    supervision, and integration; do not prune their intake step.
-4. **Keep scientific standing honest.** Author checks and the crew's fresh
+4. **Keep scientific standing honest.** Author checks and the crew's internal
    challenge are internal review. Commission independent verification when a
    pivotal uncertainty on a credible route plainly merits scrutiny to avoid
    substantial wasted work; reuse, gap closure, and run completion are not

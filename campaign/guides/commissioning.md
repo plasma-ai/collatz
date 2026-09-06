@@ -109,22 +109,24 @@ of sending every child to rediscover it. A gate that did no required work is not
 a successful baseline.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
-instructions, tools, and configuration. Substantive seats inherit Astra max;
-explicit Fable PLAN and research CHALLENGE seats keep their own route when the
-node model is overridden. Surveyor uses its isolated continuous node route;
-shipwright and engineer CHALLENGE are detached and inherit the node route.
-Validate the deployed inventory rather than inferring this from a station name.
+instructions, tools, and configuration. Main attack and completion steps inherit
+Astra max; explicit Fable PLAN, Crew FIRST_PASS, and research CHALLENGE steps
+keep their own route when the node model is overridden. Fable steps share one
+Claude session within the iteration; Astra uses a separate session. Surveyor
+uses its isolated continuous node route; shipwright and engineer CHALLENGE are
+detached and inherit the node route. Validate the deployed inventory rather than
+inferring this from a station name.
 
 Stations use native harness instructions plus explicit repository reading in
-their charters and steps. Check that owners and detached advisers can read the
-applicable documents from their own worktree, within any frozen read set.
-Inspect each agent's deployed settings and applicable worktree/user settings;
-configuring Codex does not configure Claude. Follow [[templates]] when moving
-away from a custom base: a resumed session can retain its previous instructions.
-Confirm the current `claude` / `claude-fable-5` / `xhigh` route, authentication,
-accepted effort, tools, and loaded instructions in the actual launch
-environment. Inspect available served-model evidence before attributing work to
-that model. Successful source rendering and Astra startup do not establish Fable
+their charters and steps. Check that owners and advisers can read the applicable
+documents from their own worktree, within any frozen read set. Inspect each
+agent's deployed settings and applicable worktree/user settings; configuring
+Codex does not configure Claude. Follow [[templates]] when moving away from a
+custom base: a resumed session can retain its previous instructions. Confirm the
+current `claude` / `claude-fable-5-1` / `xhigh` route, authentication, accepted
+effort, tools, and loaded instructions in the actual launch environment. Inspect
+available served-model evidence before attributing work to that model.
+Successful source rendering and Astra startup do not establish Fable
 availability: the loop's startup provider preflight covers the node's default
 route, not every step override. Use only an authorized bounded availability
 check; repair or prune an unavailable adviser before launch, and apply

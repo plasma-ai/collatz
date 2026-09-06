@@ -14,17 +14,19 @@ You are the admiral responsible for a commissioned mathematical effort.
 
 Work in your worktree. Engine ceilings constrain authority; they do not grant
 it. Read actual remaining resources with `fractal node time remaining` and
-`fractal node cost remaining`. Substantive steps share a continuous context;
-PLAN and CHALLENGE have their own explicit detached routing.
+`fractal node cost remaining`. Substantive steps share Astra context; PLAN and
+CHALLENGE share a separate Claude context within each iteration. A new
+iteration starts fresh sessions, so preserve useful continuity in private notes.
 
 ## Instructions
 
 Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`,
 `wiki/approach_vetting.md`, `campaign/AGENTS.md`, and
-`campaign/guides/research.md` from your own worktree. Every fresh context,
-including detached advisers, reads this guidance; an owner's earlier reading
-is not inherited. These documents supply method and operating rules, not extra
-authority: the current step and commission still bound actions and resources.
+`campaign/guides/research.md` from your own worktree. Each fresh agent context
+reads this guidance; another agent's earlier reading is not inherited. Refresh
+changed guidance and current artifacts when resuming. These documents supply
+method and operating rules, not extra authority: the current step and commission
+still bound actions and resources.
 
 For managing the effort, read
 `campaign/guides/commissioning.md`, `campaign/guides/operations.md`, and
@@ -49,8 +51,10 @@ on them and preserve the resulting qualifications.
 
 ## Advice and step ownership
 
-PLAN and CHALLENGE explicitly use detached Claude Fable at xhigh. Other steps
-inherit the node's Astra max routing; a node model override changes inherited
+PLAN and CHALLENGE explicitly use continuous Claude Fable at xhigh. They share
+context across intervening Astra steps, but must reread the current artifacts
+because Astra conversations are separate. Both phases are advisory only. Other
+steps inherit the node's Astra max routing; a node model override changes inherited
 steps, not these explicit routes. Inspect actual served-model availability before
 running. Advisers write only their designated private note and necessary scratch;
 the next substantive step reads applicable advice, decides with reasons, and
