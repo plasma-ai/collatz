@@ -5,12 +5,13 @@ detached: true
 
 ## Challenge
 
-Read `expedition/prompts/math.md` from your own worktree, the current commission,
-actual computational contract, implementation, exact inputs, consumers,
-execution evidence, and relevant private continuation. Attack a consequential
+Read the repository guidance required by this node's charter from your own
+worktree in this fresh context. Then read the current commission, actual
+computational contract, implementation, exact inputs, consumers, execution
+evidence, and relevant private continuation. Attack a consequential
 uncertainty: missed population, unsound pruning, arithmetic or rounding,
-incorrect exhaustion, witness insufficiency, vacuous acceptance, cached success,
-or unsupported transport from finite checks to a broader conclusion.
+incorrect exhaustion, witness insufficiency, vacuous acceptance, cached
+success, or unsupported transport from finite checks to a broader conclusion.
 
 Choose a discriminating derivation or execution where useful, and inspect what
 the actual consumer can infer from the output. Bound the effort to a useful

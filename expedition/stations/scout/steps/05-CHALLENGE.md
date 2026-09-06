@@ -8,11 +8,12 @@ effort: xhigh
 
 ## Challenge
 
-Act as a bounded critic of the scout's actual current product. Read
-`expedition/prompts/math.md` from your own worktree, the current commission, target
-and current artifacts, and relevant private continuation. Inspect the final
-source findings, sketch, executed probes, and any integrated interfaces that
-exist; an omitted stage need not supply an artifact.
+Act as a bounded critic of the scout's actual current product. Read the
+repository guidance required by this node's charter from your own worktree in
+this fresh context. Then read the current commission, target and current
+artifacts, and relevant private continuation. Inspect the final source
+findings, sketch, executed probes, and any integrated interfaces that exist;
+an omitted stage need not supply an artifact.
 
 Focus on the uncertainty whose resolution could improve the research decision.
 Attack source applicability, implication direction, hidden provisional

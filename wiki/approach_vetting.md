@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T15:00:00Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-09-06T00:00:00Z
 ---
 
 # approach_vetting
@@ -27,6 +27,12 @@ sustained development before its strongest formulation becomes clear.
 
 ## Develop the argument
 
+Establish the exact target: domain, quantifiers, hypotheses, conventions, and
+what would constitute a proof or disproof. Resolve routine ambiguity from
+context and reliable sources. If an ambiguity would change the assigned
+objective, expose it while continuing useful work that does not depend on the
+answer.
+
 Every sustained attack keeps an editable [[anatomy|proof sketch]]: the target,
 proposed implications, established inputs at their actual scope, provisional
 assumptions, and consequential gaps. The researcher may replace the intermediate
@@ -34,14 +40,30 @@ statements, decomposition, or whole route. Initial scouting can precede a
 sketch, and a sketch may have several major gaps. Update it when the argument
 changes, rather than turning every calculation into a filing task.
 
+Move between concrete examples and general arguments. Explore analogies,
+unfamiliar theories, counterexamples, and new representations; seek invariants,
+extremal cases, and transformations that make a route possible. Pursue distinct
+strategies when they offer different ways around an obstruction. Scouting and
+new ideas need no Lean encoding before investigation.
+
 Ask what makes the difficult step more tractable. A construction may expose a
 new invariant; an estimate may remove a hypothesis or supply missing uniformity;
 a counterexample may redirect a serious attack. An auxiliary lemma matters
 through what it enables. Counts of claim cards, verified statements, computed
-cases, or closed boxes do not measure progress toward the target. Persist when
-there is a credible mathematical move, including through failed calculations;
-redirect when the mechanism fails or a better route emerges. There is no quota
-of successful lemmas per interval.
+cases, or closed boxes do not measure progress toward the target. Continue while
+useful work remains within the actual assignment and resources. A failed idea, a
+preliminary result, or the fact that the target is open does not end the
+attempt. Locate the obstruction and try a materially different attack when the
+mechanism fails; avoid repeatedly polishing the same stalled argument. At an
+assignment boundary, preserve the unresolved gap and best next attempt. There is
+no quota of successful lemmas per interval.
+
+Integrate inexpensive checks into discovery where they can change the next move.
+Try to falsify pivotal conjectures; test boundary cases, quantifier order, and
+parameter dependence. Inspect uniformity, signs, strict descent, correlated
+quantities, and exchanges of limits or sums where the argument uses them. A
+short calculation can settle an uncertainty without another assignment. These
+author checks improve the argument but do not establish independent standing.
 
 Work may be shared and developed provisionally across researchers. State the
 working assumptions clearly in the shared argument so dependent conclusions
@@ -219,6 +241,12 @@ the strongest relevant alternative, rather than expanding a census merely
 because more cases can be computed.
 
 ## Use computations to decide something
+
+State what an experiment can distinguish and what it cannot prove. Before a
+large run, check its setup on small cases and consider whether a simpler test
+answers the research question. Use exact arithmetic or certified bounds where
+the conclusion requires them; justify numerical precision when it affects the
+inference. Exploratory numerics may suggest a route without certifying it.
 
 An inexpensive exact-arithmetic case can expose a false foothold before a large
 construction depends on it. Choose cases that distinguish the proposed

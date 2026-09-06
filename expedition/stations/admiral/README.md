@@ -32,8 +32,9 @@ override affects inherited steps, not these explicit routes. Every step sets
 `requires_approval: false`; the actual commission still controls authority.
 Being an admiral does not grant children, spending, or publication.
 
-Detached advisers first read this worktree's `expedition/prompts/math.md`, current
-commission, current artifacts, and relevant private continuation. Their only
+Detached advisers first read the repository guidance listed in `NODE.md` from
+their own worktree, then the current commission, current artifacts, and relevant
+private continuation. Their only
 writes are the named note and necessary private scratch. Each note identifies
 `$ITER_REF`, question, relevant input bytes or revision, artifact paths, and
 complete/partial status. The owner reads actual applicable advice and accepts,

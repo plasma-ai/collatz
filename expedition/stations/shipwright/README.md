@@ -39,9 +39,10 @@ required for that standing.
 
 PLAN writes `$NODE_DIR/tmp/plan.md`; CHALLENGE writes
 `$NODE_DIR/tmp/challenge.md`, with current `$ITER_REF`, question, input identity,
-paths, and complete/partial status. Each reads the shared math prompt from its
-own worktree. Both are limited to advice and necessary private scratch; they
-cannot mutate the product, steer, delegate, commit, or communicate for the owner.
+paths, and complete/partial status. Each reads the repository guidance listed
+in `NODE.md` from its own worktree. Both are limited to advice and necessary
+private scratch; they cannot mutate the product, steer, delegate, commit, or
+communicate for the owner.
 The next substantive owner assesses applicable advice and then works. Fable
 failure exhaustion may stop the iteration tail and force-save; there is no
 automatic same-iteration Astra fallback. Repair or prune at a fully stopped

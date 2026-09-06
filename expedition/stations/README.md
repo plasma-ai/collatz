@@ -81,20 +81,23 @@ a fresh node. See [template maintenance](../guides/templates.md).
 ## Check the deployed instructions
 
 Commit template changes before seeding. Inspect `fractal node diff <name>` and
-the actual deployed file inventory, including unexpected extras. The shared
-[math prompt](../prompts/math.md) is read from the node's own Collatz checkout:
-the deployed Codex configuration resolves it relative to
-`<worktree>/.fractal/<branch>/.codex`. These templates assume project `.`.
+the actual deployed file inventory, including unexpected extras. These templates
+keep the harness's native instructions. Each NODE explicitly requires the shared
+repository guidance from its own Collatz worktree; every detached advisory step
+reaffirms that reading in its fresh context. Neither automatic discovery of a
+nested AGENTS file nor an owner's earlier reading supplies that context. These
+templates assume project `.`.
 
-The shared prompt is outside the individual template bundle. Selecting a
-template at another revision does not select that revision's math prompt.
-Confirm the prompt exists and has the intended contents at the child's fork;
-record both repository and template revisions in private launch records.
-`node diff` alone does not validate this file. The Codex setting replaces its
-built-in base instructions; repository AGENTS instructions still apply.
+The shared documents live outside the individual template bundle. Selecting a
+template at another revision does not select that revision's repository guidance.
+Confirm the required files exist and have the intended contents at the child's
+fork; record both repository and template revisions in private launch records.
+`node diff` alone does not validate those files. Inspect effective provider
+settings for inherited instruction overrides as well as template configuration.
+When migrating from a replacement prompt, use fresh Codex sessions: a resumed
+session can retain its earlier base instructions.
 
-Fable steps explicitly read the same research prompt from their own worktree;
-Codex's configuration does not configure Claude. Inspect each provider's deployed
+Codex configuration does not configure Claude. Inspect each provider's deployed
 settings and full model/effort tuple. The advisory step restricts its actions to
 private advice and scratch; broad owner authority does not grant it merges,
 commits, delegation, or steering changes. Fable availability is a launch check,

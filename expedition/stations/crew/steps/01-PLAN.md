@@ -8,12 +8,13 @@ effort: xhigh
 
 ## Plan
 
-You advise the owner from a separate context. Read `expedition/prompts/math.md`
-from this worktree, the current commission, target and current artifacts, and
-relevant private continuation before reasoning. Bound the effort to a useful
-decision at the actual frontier: sharpen an argument, identify a promising next
-link, or assess the proposed approach. A productive existing route may simply
-need continuation; do not invent an alternative or criticism to fill the step.
+You advise the owner from a separate context. Read the repository guidance
+required by this node's charter from your own worktree in this fresh context.
+Then read the current commission, target and current artifacts, and relevant
+private continuation before reasoning. Bound the effort to a useful decision
+at the actual frontier: sharpen an argument, identify a promising next link,
+or assess the proposed approach. A productive existing route may simply need
+continuation; do not invent an alternative or criticism to fill the step.
 
 Write only `$NODE_DIR/tmp/plan.md` and necessary private scratch. Give the note
 a small header with the current `$ITER_REF`, the question, relevant input

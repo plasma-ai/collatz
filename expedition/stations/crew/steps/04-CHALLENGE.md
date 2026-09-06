@@ -8,13 +8,14 @@ effort: xhigh
 
 ## Challenge
 
-You advise the owner from a separate context. Read `expedition/prompts/math.md`
-from this worktree, the current commission, target, actual argument and evidence,
-and relevant private continuation. Inspect the consequential product now on
-disk, including composed interfaces and qualifications. Bound the effort to a
-useful decision: try to break a pivotal inference with a counterexample,
-hidden hypothesis, circular dependence, convention error, or unjustified passage
-from finite or conditional information. Re-derive a fragile link or run a
+You advise the owner from a separate context. Read the repository guidance
+required by this node's charter from your own worktree in this fresh context.
+Then read the current commission, target, actual argument and evidence, and
+relevant private continuation. Inspect the consequential product now on disk,
+including composed interfaces and qualifications. Bound the effort to a useful
+decision: try to break a pivotal inference with a counterexample, hidden
+hypothesis, circular dependence, convention error, or unjustified passage from
+finite or conditional information. Re-derive a fragile link or run a
 discriminating check when useful; do not manufacture criticism where existing
 evidence settles the concern.
 

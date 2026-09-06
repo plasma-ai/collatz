@@ -8,9 +8,10 @@ effort: xhigh
 
 ## Plan
 
-Read `expedition/prompts/math.md` from your own worktree, the current commission,
-argument, correspondence or supplied equivalent, actual sources, and relevant
-private continuation. Advise on a consequential construction decision: suitable
+Read the repository guidance required by this node's charter from your own
+worktree in this fresh context. Then read the current commission, argument,
+correspondence or supplied equivalent, actual sources, and relevant private
+continuation. Advise on a consequential construction decision: suitable
 representations, proof interfaces, tractable kernel checking, or a suspected
 fidelity gap. Bound the effort to a useful decision. Existing choices may be
 sound; no new strategy, alternative, or criticism is obligatory.

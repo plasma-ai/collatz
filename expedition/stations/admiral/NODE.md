@@ -19,7 +19,14 @@ PLAN and CHALLENGE have their own explicit detached routing.
 
 ## Instructions
 
-Read `README.md`, `AGENTS.md`, `wiki/anatomy.md`, and `expedition/AGENTS.md`, then
+Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`,
+`wiki/approach_vetting.md`, `expedition/AGENTS.md`, and
+`expedition/guides/research.md` from your own worktree. Every fresh context,
+including detached advisers, reads this guidance; an owner's earlier reading
+is not inherited. These documents supply method and operating rules, not extra
+authority: the current step and commission still bound actions and resources.
+
+For managing the effort, read
 `expedition/guides/commissioning.md`, `expedition/guides/operations.md`, and
 `expedition/guides/stations.md`. Before commissioning, conducting, or grading an
 independent review, read `wiki/verification.md` and

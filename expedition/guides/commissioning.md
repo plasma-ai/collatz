@@ -115,17 +115,20 @@ node model is overridden. Surveyor uses its isolated continuous node route;
 shipwright and engineer CHALLENGE are detached and inherit the node route.
 Validate the deployed inventory rather than inferring this from a station name.
 
-The Codex config's shared math-prompt pointer does not configure Claude. Inspect
-the deployed Claude settings and applicable worktree/user settings too; every
-advisory step explicitly reads `expedition/prompts/math.md` from its own
-worktree. Confirm the current `claude` / `claude-fable-5` / `xhigh` route,
-authentication, accepted effort, tools, and loaded instructions in the actual
-launch environment. Inspect available served-model evidence before attributing
-work to that model. Successful source rendering and Astra startup do not
-establish Fable availability: the loop's startup provider preflight covers the
-node's default route, not every step override. Use only an authorized bounded
-availability check; repair or prune an unavailable adviser before launch, and
-apply [[operations]] if it fails live.
+Stations use native harness instructions plus explicit repository reading in
+their charters and steps. Check that owners and detached advisers can read the
+applicable documents from their own worktree, within any frozen read set.
+Inspect each agent's deployed settings and applicable worktree/user settings;
+configuring Codex does not configure Claude. Follow [[templates]] when moving
+away from a custom base: a resumed session can retain its previous instructions.
+Confirm the current `claude` / `claude-fable-5` / `xhigh` route, authentication,
+accepted effort, tools, and loaded instructions in the actual launch
+environment. Inspect available served-model evidence before attributing work to
+that model. Successful source rendering and Astra startup do not establish Fable
+availability: the loop's startup provider preflight covers the node's default
+route, not every step override. Use only an authorized bounded availability
+check; repair or prune an unavailable adviser before launch, and apply
+[[operations]] if it fails live.
 
 ## Render and launch one leaf
 
@@ -184,11 +187,11 @@ estimates from actual provider billing.
 Use init's returned locations to inspect the node's `NODE.md`, `config.json`,
 `_template.toml`, complete `steps/` inventory, scripts, and agent instructions.
 Check the task against the user instruction, every input's reachability, actual
-caps and locality, the instruction file loaded by the agent, and the final
-product expected by the consumer. The shared [math prompt](../prompts/math.md)
-is read from the child's repository, which can differ from a template selected
-with `@REF`; inspect both source revisions. Run the station's real preflight and
-inspect:
+caps and locality, required repository reading, and the final product expected
+by the consumer. Reading material comes from the child's repository, which can
+differ from a template selected with `@REF`; inspect both source revisions and
+confirm that the effective agent config retains native instructions. Run the
+station's real preflight and inspect:
 
 ```sh
 fractal node diff NODE
@@ -196,7 +199,7 @@ fractal node diff NODE
 
 Exit 0 means the recorded template outputs match, 1 means drift, and 2 means a
 command error. Diff does not judge mission meaning, unexpected extra files, or
-changes to the shared repository prompt. Do not launch with unresolved scope
+changes to referenced repository guidance. Do not launch with unresolved scope
 conflicts, omitted inputs, an unavailable required skill, or gates that silently
 skip commissioned work. A full check is not implemented as `quick || full`: a
 successful quick run would skip the full one.

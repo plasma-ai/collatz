@@ -3,6 +3,9 @@
 Guidance for agents working on the Collatz research corpus. Read `README.md`
 first, then `wiki/anatomy.md` for the corpus conventions. The repository can be
 used without Fractal; its optional instructions start at `expedition/AGENTS.md`.
+Before choosing or attacking a research route, read `wiki/approach_vetting.md`.
+Independent examinations follow their commissioned read set and verification
+rules; general reading links do not expand that set.
 
 Aim at solving meaningful mathematical problems. Sustained attacks own editable
 proof sketches and may replace their decomposition or the existing strategy.

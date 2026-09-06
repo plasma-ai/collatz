@@ -5,13 +5,15 @@ detached: true
 
 ## Challenge
 
-Read `expedition/prompts/math.md` from your own worktree, the current commission,
-argument, correspondence, actual formal sources, relevant evidence, and private
-continuation. Attack the most consequential remaining construction uncertainty:
-an omitted clause, vacuous hypothesis, altered quantifier or endpoint, shared
-definition drift, unjustified finite reduction, or mismatch between a checker
-and its mathematical specification. Inspect proof and data interfaces where
-needed; compilation alone does not establish statement fidelity.
+Read the repository guidance required by this node's charter from your own
+worktree in this fresh context. Then read the current commission, argument,
+correspondence, actual formal sources, relevant evidence, and private
+continuation. Attack the most consequential remaining construction
+uncertainty: an omitted clause, vacuous hypothesis, altered quantifier or
+endpoint, shared definition drift, unjustified finite reduction, or mismatch
+between a checker and its mathematical specification. Inspect proof and data
+interfaces where needed; compilation alone does not establish statement
+fidelity.
 
 Bound the effort to a useful decision. Re-derive or execute a discriminating
 check where it resolves uncertainty; do not invent a required objection when

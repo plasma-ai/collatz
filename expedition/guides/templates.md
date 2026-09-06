@@ -61,16 +61,33 @@ selection, and all resolved values, including unused values. It is provenance,
 not a live connection to the source. Editing a values file does not update an
 existing node. Keep the resulting node history private under [[runtime]].
 
-The stations' Codex configuration loads the shared
-[math prompt](../prompts/math.md) from the node's own repository worktree. Its
-relative `model_instructions_file` resolves from the deployed agent config;
-check that the resolved file exists and contains the intended instructions.
-These stations assume the repository-root project `.`; a different project
-layout needs a validated instruction path. Selecting a station with `@REF` does
-not select the repository revision of that shared file. Inspect and record both
-template and child repository revisions privately; `node diff` checks the config
-pointer, not the target prompt's content. A compatible source refresh therefore
-includes any needed repository update at the stopped boundary.
+## Repository guidance and native instructions
+
+Stations retain the installed harness's native instructions. Shared guidance
+lives in root [AGENTS](../../AGENTS.md) and the
+[repository wiki](../../wiki/_index.md); [Expedition AGENTS](../AGENTS.md) and
+these guides own the optional workflow. Keep one canonical home for each rule
+and use reading links in station sources. Do not replace the native base through
+`model_instructions_file` or duplicate these documents in
+`developer_instructions`. Retain the minimal station agent configs: omitting a
+config can restore a parent's configuration instead.
+
+The shared `NODE.md` charter is supplied on every step, including detached
+advice. It explicitly names the required repository reading for that role;
+advisory steps reaffirm that reading and retain their own action boundaries.
+Nested AGENTS files are not assumed to load automatically from the worktree
+root. Root `CLAUDE.md` links to `AGENTS.md`, providing the same entry point for
+Claude; another harness needs an equivalent explicit reading instruction.
+Independent examinations follow their frozen mathematical read set. A general
+link to research or a corpus index does not enlarge it.
+
+These stations assume the repository-root project `.`. Read guidance from that
+node's own worktree, and check paths when using another project layout.
+Selecting a station with `@REF` does not select the repository revision of its
+reading material. Inspect and record both template and child repository
+revisions privately; `node diff` checks deployed template outputs, not the
+contents of every referenced guide. A compatible refresh includes any needed
+repository update at the stopped boundary.
 
 ## Complete default chains and opt-outs
 
@@ -154,11 +171,12 @@ The standard advisory returns are `$NODE_DIR/tmp/plan.md` and
 input identity, artifact paths, and complete or partial status. Bind meaningful
 uncommitted inputs to their actual bytes; a Git revision alone misses them.
 Astra reads current advice and adjudicates material findings before proceeding.
-Fable explicitly reads `expedition/prompts/math.md` from its own worktree;
-inspect its deployed settings separately from the Codex instruction pointer.
-Advisory steps restrict writes and actions to their stated private return and
-scratch. Those boundaries must be in the step itself, not inferred from
-whole-node DETACHED mode or from broad owner authority.
+Detached advisers explicitly read their charter's required repository guidance
+from their own worktree. Inspect each agent's deployed settings and reading
+instructions; a Codex setting does not configure Claude. Advisory steps restrict
+writes and actions to their stated private return and scratch. Those boundaries
+must be in the step itself, not inferred from whole-node DETACHED mode or from
+broad owner authority.
 
 The runtime can stop an iteration tail after an exhausted advisory failure; it
 does not automatically hand failed advice to the next Astra step. A partial
@@ -222,17 +240,27 @@ bypass the stopped-boundary policy. A subject change during independent review
 needs a reissued commission and fresh independence assessment, never a silent
 reseed.
 
+When changing instruction architecture, use fresh agent sessions. A resumed
+Codex thread can retain its previous custom base even after the override is
+removed from its config. Prefer a new node for this migration, with the useful
+mathematics and a private continuation brief supplied as inputs. Inspect the
+parent's effective config too: seeding can copy a relative instruction file
+named by an old parent even when the child's station config no longer uses it.
+At a stopped boundary, remove obsolete overrides from the parent before seeding
+and inspect the new child's config and file inventory. Source deletion alone
+does not migrate a deployed node or an existing session.
+
 ## Validate what will actually run
 
 Check source syntax, all includes, required inputs, output selections, rendered
-charter and step text, agent configuration and loaded instruction file, actual
-model/effort overrides, scripts, and inherited mode instructions (including
-CONTINUE and RESUME). Mode text must respect the same frozen subjects and read
-boundaries. A required unavailable skill is a preflight failure; inspect the
-installed tool before inventing an alternative interface. For maintained
-outputs, exercise the real consumer format and smallest valid input as well as
-the intended case. A declared gate must actually run its work and fail on
-relevant bad inputs; it cannot simply parse cached success output.
+charter and step text, agent configuration and required repository reading,
+actual model/effort overrides, scripts, and inherited mode instructions
+(including CONTINUE and RESUME). Mode text must respect the same frozen subjects
+and read boundaries. A required unavailable skill is a preflight failure;
+inspect the installed tool before inventing an alternative interface. For
+maintained outputs, exercise the real consumer format and smallest valid input
+as well as the intended case. A declared gate must actually run its work and
+fail on relevant bad inputs; it cannot simply parse cached success output.
 
 Keep movable scratch instruments rooted by explicit input paths. Check shared
 Python imports against the tree under test. A result described as a check of a

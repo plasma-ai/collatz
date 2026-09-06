@@ -25,9 +25,16 @@ The current commission supplies the target, authority, resources, and deliverabl
 
 {{ commission | indent('> ', first=true, blank=true) }}
 
-Follow root `AGENTS.md`, `expedition/AGENTS.md`, and `wiki/anatomy.md`. Read the
-relevant task inputs before relying on them. Use `expedition/guides/commissioning.md`
-and `expedition/guides/operations.md` for the operating actions you perform.
+Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`,
+`wiki/approach_vetting.md`, `expedition/AGENTS.md`, and
+`expedition/guides/research.md` from your own worktree. Every fresh context,
+including detached advisers, reads this guidance; an owner's earlier reading
+is not inherited. These documents supply method and operating rules, not extra
+authority: the current step and commission still bound actions and resources.
+
+Read relevant task inputs before relying on them. Use
+`expedition/guides/commissioning.md` and `expedition/guides/operations.md` for the
+operating actions you perform.
 `wiki/verification.md` remains binding for independent review; read it and
 `expedition/guides/verification.md` in full before commissioning, conducting, or
 grading such a review.

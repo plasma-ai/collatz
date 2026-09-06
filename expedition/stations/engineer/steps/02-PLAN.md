@@ -8,13 +8,14 @@ effort: xhigh
 
 ## Plan
 
-Read `expedition/prompts/math.md` from your own worktree, the current commission,
-contract or supplied equivalent, actual implementation and inputs, consumer,
-and relevant private continuation. Advise on a consequential design choice:
-algorithm, exact representation, discovery/checking split, coverage argument,
-failure control, or cost of the intended execution. Bound the effort to a
-useful decision. No alternative or objection is required when existing choices
-are suitable; do not turn an execution-only assignment into a redesign.
+Read the repository guidance required by this node's charter from your own
+worktree in this fresh context. Then read the current commission, contract or
+supplied equivalent, actual implementation and inputs, consumer, and relevant
+private continuation. Advise on a consequential design choice: algorithm,
+exact representation, discovery/checking split, coverage argument, failure
+control, or cost of the intended execution. Bound the effort to a useful
+decision. No alternative or objection is required when existing choices are
+suitable; do not turn an execution-only assignment into a redesign.
 
 Write only `$NODE_DIR/tmp/plan.md` and necessary private scratch. Include
 `$ITER_REF`, the question, relevant input identity including dirty bytes where

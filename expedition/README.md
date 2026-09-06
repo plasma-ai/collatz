@@ -30,11 +30,11 @@ to integrate a useful result.
 | Commission or grade a warranted independent audit      | [Verification](guides/verification.md).                                      |
 
 The [guides](guides/_index.md) are a reference wiki; the station sources own
-deployed behavior, and [prompts/math.md](prompts/math.md) supplies shared
-research instructions. Sustained attacks keep editable proof routes and may
-freely build on clearly provisional premises. Independent verification is
-selective, aimed at pivotal uncertainty that could waste substantial effort.
-Dedicated formalization follows verification under a separate commission.
+deployed behavior. Shared research guidance lives in root [AGENTS](../AGENTS.md)
+and the [repository wiki](../wiki/_index.md). Stations retain each harness's
+native instructions and explicitly direct owners and detached advisers to the
+applicable repository documents. [Research](guides/research.md) applies the
+shared method to station work.
 
 Actual assignments, grants, filled values, budgets, messages, and checkpoints
 stay in ignored `tmp/` or private runtime storage. Configure local operation

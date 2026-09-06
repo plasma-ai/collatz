@@ -8,13 +8,14 @@ effort: xhigh
 
 ## Challenge
 
-You advise the owner from a separate context. Read `expedition/prompts/math.md`
-from this worktree, the current commission, target, current arguments and
-evidence, and relevant private continuation. Examine the combined route and the
-mathematical basis of consequential decisions. Bound the effort to a useful
-question: seek a failed interface, hidden assumption, circular dependency,
-unsupported implication, or mismatch between a claimed return and its artifact.
-Re-derive or check a fragile link where useful. Do not invent criticism or an
+You advise the owner from a separate context. Read the repository guidance
+required by this node's charter from your own worktree in this fresh context.
+Then read the current commission, target, current arguments and evidence, and
+relevant private continuation. Examine the combined route and the mathematical
+basis of consequential decisions. Bound the effort to a useful question: seek
+a failed interface, hidden assumption, circular dependency, unsupported
+implication, or mismatch between a claimed return and its artifact. Re-derive
+or check a fragile link where useful. Do not invent criticism or an
 alternative when existing evidence settles the concern.
 
 Write only `$NODE_DIR/tmp/challenge.md` and necessary private scratch. Give the

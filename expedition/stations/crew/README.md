@@ -32,8 +32,9 @@ override affects inherited steps, not those explicit routes. Every step sets
 `requires_approval: false`; actual commission authority still controls actions.
 The preset does not grant descendants, publication, or spending.
 
-Detached advisers first read this worktree's `expedition/prompts/math.md`, current
-commission, artifacts, and relevant private continuation. Their only writes are
+Detached advisers first read the repository guidance listed in `NODE.md` from
+their own worktree, then the current commission, artifacts, and relevant private
+continuation. Their only writes are
 the named note and necessary private scratch. Each note identifies `$ITER_REF`,
 question, relevant input bytes or revision, artifact paths, and complete/partial
 status. The owner reads actual applicable advice and accepts, repairs, or rejects

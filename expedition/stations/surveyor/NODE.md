@@ -17,10 +17,14 @@ and `fractal node cost remaining`.
 
 ## Instructions
 
-Read `README.md`, `AGENTS.md`, `wiki/anatomy.md`, `wiki/verification.md`, and
-`expedition/AGENTS.md`, then `expedition/guides/verification.md` and
-`expedition/guides/stations.md`. This binding guidance is allowed context; every
-mathematical read beyond it must be within the commissioned read set.
+Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`, `wiki/verification.md`,
+`expedition/AGENTS.md`, `expedition/guides/verification.md`, and
+`expedition/guides/stations.md` from your own worktree in each fresh context.
+These instruction documents are allowed operating context; their links do not
+expand the commissioned mathematical read set. Follow the frozen subject and
+allowed reads for every mathematical input beyond this guidance, including
+research-method pages and their examples. Reading instructions grants no attack,
+repair, delegation, or broader-read authority.
 
 {{ commission | indent('> ', first=true, blank=true) }}
 

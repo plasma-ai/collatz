@@ -32,8 +32,9 @@ permits no descendants until the parent supplies an authorized allowance. A
 separate context or model does not establish independent verification.
 
 PREPARE leaves a short current frontier and delta privately. Each detached
-adviser reads the shared math prompt from its own worktree, the commission,
-current artifacts, and relevant private continuation, then writes only
+adviser reads the repository guidance listed in `NODE.md` from its own worktree,
+then the commission, current artifacts, and relevant private continuation, then
+writes only
 `$NODE_DIR/tmp/plan.md` or `$NODE_DIR/tmp/challenge.md` and necessary private
 scratch. The header identifies `$ITER_REF`, question, relevant input identity
 (including dirty bytes where relevant), artifact paths, and complete or partial

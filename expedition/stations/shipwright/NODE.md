@@ -20,7 +20,14 @@ The current commission supplies the target, authority, resources, and deliverabl
 
 {{ commission | indent('> ', first=true, blank=true) }}
 
-Follow root `AGENTS.md`, `expedition/AGENTS.md`, and `wiki/anatomy.md`. Read
+Read `README.md`, root `AGENTS.md`, `wiki/anatomy.md`,
+`wiki/approach_vetting.md`, `expedition/AGENTS.md`, and
+`expedition/guides/research.md` from your own worktree. Every fresh context,
+including detached advisers, reads this guidance; an owner's earlier reading
+is not inherited. These documents supply method and operating rules, not extra
+authority: the current step and commission still bound actions and resources.
+
+For formal construction, read
 `wiki/lean_authoring.md`, `lean/README.md`, and the relevant argument and source
 before encoding it. Use `expedition/guides/operations.md` and
 `expedition/guides/runtime.md` for recovery, intake, commits, and completion. Read
@@ -62,9 +69,9 @@ partial sources, remaining obligations, and the next useful continuation.
   the actual deployed step inventory; never assume a removed producer's file
   exists. Surviving steps own their stated duties without a replacement workflow
   pasted into the commission. Do not rewrite live steering or configuration.
-- Detached PLAN and CHALLENGE are advisers. They read the current shared math
-  prompt from their own worktree, current commission, artifacts, and relevant
-  private continuation. Their only writes are the named advice file and
+- Detached PLAN and CHALLENGE are advisers. They read the repository guidance
+  required above from their own worktree, current commission, artifacts, and
+  relevant private continuation. Their only writes are the named advice file and
   necessary private scratch; no merge, commit, spawn, resource decision,
   communication on the owner's behalf, or steering edits. The next reached
   substantive owner reads applicable advice, disposes of material findings with

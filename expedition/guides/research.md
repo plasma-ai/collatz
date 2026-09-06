@@ -11,73 +11,39 @@ updated: 2026-09-05T00:00:00Z
 
 # research
 
-The objective is progress toward resolving Collatz and its consequential
-subproblems. A station's steps support that work; completing steps, filing
-lemmas, and collecting verification tiers are not research objectives.
-[Corpus anatomy](../../wiki/anatomy.md) owns the mathematical record, and
-[approach vetting](../../wiki/approach_vetting.md) helps distinguish a real
-advance from a familiar failure. [[principles]] explains the working judgment.
+Read [corpus anatomy](../../wiki/anatomy.md) for proof sketches, provisional
+premises, evidence, and mathematical standing, and
+[approach vetting](../../wiki/approach_vetting.md) for research method. Those
+rules apply with any harness. This guide explains their use in station work;
+[[principles]] explains the judgment behind that workflow.
 
-## Keep a route that can change
+## Own the research, within the assignment
 
-Every sustained crew attack maintains an editable proof sketch. Prose with
-explicit statements and dependency gaps is the default; neither a Lean skeleton
-nor a new software system is an admission requirement. A scout can look for
-routes before any credible sketch exists.
+Crew owns a sustained attack and its editable proof sketch. Scout can discover
+routes before a sketch exists; Admiral integrates contributions and makes
+research decisions. Choose and revise the argument freely within the assigned
+objective. Station steps support consequential mathematical progress; completing
+a sequence or collecting tiers is not the objective.
 
-The sketch makes the end target, intermediate implications, and missing
-mathematics understandable to another researcher. For each consequential link,
-state its hypotheses and conclusion, the supporting argument or evidence, and
-whether it is established at its recorded standing, provisional, or a gap. Carry
-map conventions, quantifiers, and scope restrictions across the joins. A
-statement useful only under an assumption stays conditional throughout its
-downstream consequences.
+The commission and current step define authority, resources, and delivery. A
+planning, criticism, formalization, or computational assignment pursues its
+actual product. Research method does not turn an adviser into the attack's
+owner, grant additional work, or override a required stop or handoff.
 
-Explain what closing the selected gap would establish. A useful route can be
-incomplete, but a chain with an open implication does not prove its endpoint. An
-equivalent reformulation must earn its place by enabling a computation, theorem,
-construction, or sharper reduction; name that advantage. Distinguish equivalence
-from a stronger sufficient condition or a weaker diagnostic.
+Keep the evolving route in its research topic, linked to precise claims in
+theory. Teams can build on explicit provisional premises, with their
+qualifications carried through the integrated argument. When a premise changes,
+repair its consumers and owning pages under the corpus rules.
 
-Attackers may alter the decomposition, replace premises, or discover a wholly
-new route. The existing [frontiers](../../collatz/research/frontiers.md) and
-[wall results](../../collatz/theory/wall/_index.md) are prior knowledge, not an
-exhaustive strategy or a grant of special status to the current route. Read the
-scope of an obstruction, preserve its valid content, and look for constructions
-or hypotheses outside that scope. Challenge a mistaken barrier with evidence.
+A detached challenge brings a fresh context to the integrated argument to find
+fragile steps, alternatives, or a better next attack. It remains internal
+research review. The owner reads and adjudicates the advice, then pursues the
+mathematics it enables. The parent may prune redundant advice before launch or
+at a stopped boundary under [[templates]].
 
-Rewrite the route as understanding improves. Its durable home is the relevant
-research topic, linked to precise claims in theory. Keep live assignments,
-next-run queues, prices, and chronological checkpoints private. A working
-checkpoint may help resume an attack; the public sketch explains the current
-mathematics without that checkpoint.
-
-## Attack and collaborate provisionally
-
-Use the granted time for sustained mathematical work. Re-derive difficult steps,
-build examples and exact tests, attack exceptional cases, search for missing
-tools, and follow a productive argument far enough to learn whether it can work.
-A small failed implementation is evidence about that implementation; it need not
-dispose of the underlying idea. Identify the failure mechanism and what a
-stronger construction would have to change.
-
-Teams may freely share and build on provisional claims and assumptions.
-Downstream conclusions inherit their qualifications. Read the actual source
-before treating a cited result as available; a high tier on one clause does not
-support a different, unproved clause. New claims remain at their warranted
-standing, and author review never promotes them. Reuse, a candidate gap closure,
-or the end of a run does not automatically trigger independent verification.
-
-The crew's default fresh challenge brings another context to the current
-argument after child contributions have been integrated. Its job is to expose
-fragile steps, find alternatives, or make the next attack better. It remains
-internal research review. The parent can remove it before launch or at a stopped
-boundary when a sustained attack is the better use of resources.
-
-When a result is corrected or refuted, inspect consumers by what they actually
-use, including prose and consequence sentences. Repair the route and the owning
-pages together. Keep surviving useful mathematics; do not silently erase an
-obstruction or claim that a refuted argument still supports a downstream step.
+Use the private continuation procedure in [[templates]] across context changes;
+resume from the actual frontier and supporting artifacts. The public sketch
+explains the mathematics without a run's assignments, budget, or checkpoints.
 
 ## Scout and probe with a purpose
 

@@ -34,11 +34,15 @@ grading an independent audit.
    commission, without requiring a tier-promotion queue; Lean may help an attack
    earlier. Shipwright owns faithful kernel construction, including supporting
    generators; Engineer owns computational products and exact execution scope.
-5. **Inspect what will run.** `stations/` owns deployable station behavior and
-   `prompts/math.md` owns shared research instructions. Read the resolved
-   commission, config, complete step inventory, instruction file, and real
-   checks before launch. Template revision and child repository revision can
-   differ; inspect both. Template diff alone does not validate a shared prompt.
+5. **Inspect what will run.** `stations/` owns deployable behavior; root AGENTS
+   and `wiki/` own shared mathematical guidance, and `guides/` owns its Fractal
+   procedures. Retain the harness's native instructions. Every station charter
+   names its required reading, including for detached steps; do not rely on
+   automatic discovery of nested AGENTS files. Frozen read sets still govern
+   mathematical inputs. Inspect the resolved commission, config, complete step
+   inventory, required documents, and real checks before launch. Template and
+   child repository revisions can differ; template diff alone does not check the
+   repository guidance the worker will read.
 6. **Keep runtime private.** Latch local operation before spawning. Private node
    commits may retain continuity; public contributions contain durable work.
    Commissions, budgets, messages, queues, logs, and recovery notes stay ignored

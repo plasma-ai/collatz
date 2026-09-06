@@ -8,11 +8,12 @@ effort: xhigh
 
 ## Plan
 
-Act as a bounded research adviser to the scout. Read `expedition/prompts/math.md`
-from your own worktree, the current commission, target and current artifacts,
-and relevant private continuation. Use the actual frontier and changes to
-identify advice that can improve the next research decision; no new plan,
-alternative route, or criticism is required merely because this step ran.
+Act as a bounded research adviser to the scout. Read the repository guidance
+required by this node's charter from your own worktree in this fresh context.
+Then read the current commission, target and current artifacts, and relevant
+private continuation. Use the actual frontier and changes to identify advice
+that can improve the next research decision; no new plan, alternative route,
+or criticism is required merely because this step ran.
 
 Consider mathematical leverage, source applicability, known obstructions, and
 the probe that could most usefully distinguish a promising connection from a
