@@ -2,7 +2,7 @@
 
 Guidance for agents working on the Collatz research corpus. Read `README.md`
 first, then `wiki/anatomy.md` for the corpus conventions. The repository can be
-used without Fractal; its optional instructions start at `fractal/AGENTS.md`.
+used without Fractal; its optional instructions start at `expedition/AGENTS.md`.
 
 Aim at solving meaningful mathematical problems. Sustained attacks own editable
 proof sketches and may replace their decomposition or the existing strategy.
@@ -35,14 +35,14 @@ Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
 )
 ```
 
-The three wiki roots are `collatz/`, `wiki/`, and `fractal/guides/`. After
+The three wiki roots are `collatz/`, `wiki/`, and `expedition/guides/`. After
 changing claims, regenerate the ledger before updating the mathematics wiki:
 
 ```sh
 tools ledger
 wiki update --path collatz && wiki lint --path collatz
 wiki update --path wiki && wiki lint --path wiki
-wiki update --path fractal/guides && wiki lint --path fractal/guides
+wiki update --path expedition/guides && wiki lint --path expedition/guides
 tools gate --lean
 ```
 

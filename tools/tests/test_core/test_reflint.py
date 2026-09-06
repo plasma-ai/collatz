@@ -559,14 +559,14 @@ def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
     local = '/Use' + 'rs/someone/project'
     write_page(repo / 'scripts' / 'new.md', '# Helper', '', f'Read `{local}`.')
     write_page(
-        repo / 'fractal' / 'guides' / 'guide.md', '# Guide', '', 'See [[absent]].'
+        repo / 'expedition' / 'guides' / 'guide.md', '# Guide', '', 'See [[absent]].'
     )
     (repo / '.gitignore').write_text('tmp/\ncollatz/tmp/\n', encoding='utf-8')
     write_page(repo / 'tmp' / 'notes.md', '# Scratch', '', '[bad](absent.md)', local)
     report = lint_references(repo)
     assert any('scripts/new.md:3: machine-local home path' in i for i in report.issues)
     assert any(
-        'fractal/guides/guide.md:3: dangling wikilink' in i for i in report.issues
+        'expedition/guides/guide.md:3: dangling wikilink' in i for i in report.issues
     )
     assert any(
         'broken reference' in i and 'wiki/anatomy.md' in i for i in report.issues
@@ -580,7 +580,7 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_guides(
     """Test that estate trees are exempt, with the note said, and the guides are not."""
     node = '.frac' + 'tal/main.collatz.g1/memory/state.md'
     write_page(
-        repo / 'fractal' / 'guides' / 'operation.md',
+        repo / 'expedition' / 'guides' / 'operation.md',
         '# chart',
         '',
         f'The estate rides {node}.',
@@ -600,10 +600,10 @@ def test_machine_local_sweep_checks_station_skills_and_steps(
 ) -> None:
     """Test that all retained station instructions must be self-contained."""
     worktree = '.work' + 'trees/main.candidate'
-    mirror = repo / 'fractal' / 'stations' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
+    mirror = repo / 'expedition' / 'stations' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
     mirror.parent.mkdir(parents=True)
     mirror.write_text(f'cd <child worktree>  # {worktree}\n', encoding='utf-8')
-    step = repo / 'fractal' / 'stations' / 'scout' / 'steps' / '00-PREPARE.md'
+    step = repo / 'expedition' / 'stations' / 'scout' / 'steps' / '00-PREPARE.md'
     step.parent.mkdir(parents=True)
     step.write_text(f'read the sibling at {worktree}\n', encoding='utf-8')
     _init_git(repo)
@@ -616,7 +616,7 @@ def test_machine_local_sweep_checks_station_skills_and_steps(
 def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) -> None:
     """Bare runtime roots and parameterized paths do not name a prior run."""
     write_page(
-        repo / 'fractal' / 'guides' / 'runtime.md',
+        repo / 'expedition' / 'guides' / 'runtime.md',
         '# Runtime paths',
         '',
         'The runtime roots are `.fractal/` and `.worktrees/`.',

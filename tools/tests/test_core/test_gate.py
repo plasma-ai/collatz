@@ -61,7 +61,7 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     assert by_name['ledger --check'].state == 'PASS'
     assert by_name['wiki collatz'].state == 'PASS'
     assert by_name['wiki wiki'].state == 'PASS'
-    assert by_name['wiki fractal/guides'].state == 'SKIPPED'
+    assert by_name['wiki expedition/guides'].state == 'SKIPPED'
     assert by_name['reflint'].state == 'PASS'
     assert by_name['display-gate'].state == 'PASS'
     assert by_name['pytest tools'].state == 'SKIPPED'

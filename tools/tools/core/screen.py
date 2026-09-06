@@ -383,8 +383,8 @@ def run_screen(
         for _, p in changed:
             if p.startswith('wiki/'):
                 roots.add('wiki')
-            if p.startswith('fractal/guides/'):
-                roots.add('fractal/guides')
+            if p.startswith('expedition/guides/'):
+                roots.add('expedition/guides')
         c6_fail = []
         for root_name in sorted(roots):
             r1 = _run_tool('wiki', 'lint', '--path', root_name, cwd=wt)

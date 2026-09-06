@@ -3,8 +3,8 @@
 A research repository working toward a proof or disproof of the Collatz
 Conjecture: precise claims, proofs, refutations, research directions, and the
 evidence needed to check them. Humans and agents can contribute using their
-preferred tools. [Fractal](fractal/README.md) provides an optional workflow for
-agent campaigns.
+preferred tools. [Expedition](expedition/README.md) provides optional stations
+and guides for agent campaigns using Fractal.
 
 **The conjecture remains open.** The corpus includes a Lean-proved reduction of
 the conjecture to three named mathematical targets. Its other claims carry
@@ -55,7 +55,7 @@ Some central results and targets:
 | `lean/`             | The Lean project and universal axiom audit.                             |
 | `tools/`            | Shared mathematical code, generators, and repository checks.            |
 | `scripts/`          | Durable standalone helpers for repository work.                         |
-| `fractal/`          | Optional templates and the reference wiki in `fractal/guides/`.         |
+| `expedition/`       | Optional templates and the reference wiki in `expedition/guides/`.      |
 
 The mathematics is one wiki with three subject directories. An open or refuted
 claim still belongs in `theory/`; exploratory work belongs in `research/` and

@@ -28,7 +28,7 @@ commands, generators, and required checks. Repository-root `scripts/` holds
 durable standalone helpers that do not need the shared package. `wiki/` holds
 repository conventions and method; none of its rules requires an agent harness.
 Optional integration instructions and templates have their own home under
-`fractal/`.
+`expedition/`.
 
 The corpus on `main` and public contribution branches is timeless: it states
 what is known, why, and what remains unresolved. It carries no current
