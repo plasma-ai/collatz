@@ -1,5 +1,7 @@
 # collatz
 
+A campaign against the Collatz Conjecture.
+
 A research repository working toward a proof or disproof of the Collatz
 Conjecture: precise claims, proofs, refutations, research directions, and the
 evidence needed to check them. Humans and agents can contribute using their
