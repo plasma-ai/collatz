@@ -25,7 +25,7 @@ MATH_DIR = 'collatz'
 #: precise claims live in this child of the mathematics wiki
 THEORY_DIR = 'theory'
 #: wiki roots, including the optional Fractal reference manual
-WIKI_ROOTS = (MATH_DIR, 'wiki', 'expedition/guides')
+WIKI_ROOTS = (MATH_DIR, 'wiki', 'campaign/guides')
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
 #: claim index filename inside every claim folder

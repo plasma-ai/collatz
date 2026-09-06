@@ -4,7 +4,7 @@
 /tmp/
 /collatz/tmp/
 
-# Local Fractal runtime and worktrees; reusable integration lives in expedition/
+# Local Fractal runtime and worktrees; reusable integration lives in campaign/
 /.fractal/
 /.worktrees/
 

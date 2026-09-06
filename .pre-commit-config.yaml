@@ -17,16 +17,16 @@ repos:
       - id: check-toml
       - id: check-yaml
       - id: trailing-whitespace
-        exclude: ^expedition/stations/
+        exclude: ^campaign/stations/
       - id: end-of-file-fixer
-        exclude: ^expedition/stations/
+        exclude: ^campaign/stations/
       - id: check-merge-conflict
       - id: detect-private-key
   - repo: https://github.com/hukkin/mdformat
     rev: 1.0.0
     hooks:
       - id: mdformat
-        exclude: ^expedition/stations/
+        exclude: ^campaign/stations/
         additional_dependencies:
           - mdformat-gfm
           - mdformat-gfm-alerts

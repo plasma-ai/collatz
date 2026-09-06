@@ -15,7 +15,7 @@ Use these boundaries:
 - Code needed to reproduce a particular result belongs with its claim or
   research topic in `collatz/`.
 - Disposable experiments and temporary repairs belong in ignored scratch.
-- Helpers that require Fractal belong under `expedition/`.
+- Helpers that require Fractal belong under `campaign/`.
 
 Promote useful generated data into a claim's evidence deliberately when it is
 needed for verification. Keeping a script does not make its cached output a

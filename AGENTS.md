@@ -2,7 +2,7 @@
 
 Guidance for agents working on the Collatz research corpus. Read `README.md`
 first, then `wiki/anatomy.md` for the corpus conventions. The repository can be
-used without Fractal; its optional instructions start at `expedition/AGENTS.md`.
+used without Fractal; its optional instructions start at `campaign/AGENTS.md`.
 Before choosing or attacking a research route, read `wiki/approach_vetting.md`.
 Independent examinations follow their commissioned read set and verification
 rules; general reading links do not expand that set.
@@ -38,14 +38,14 @@ Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
 )
 ```
 
-The three wiki roots are `collatz/`, `wiki/`, and `expedition/guides/`. After
+The three wiki roots are `collatz/`, `wiki/`, and `campaign/guides/`. After
 changing claims, regenerate the ledger before updating the mathematics wiki:
 
 ```sh
 tools ledger
 wiki update --path collatz && wiki lint --path collatz
 wiki update --path wiki && wiki lint --path wiki
-wiki update --path expedition/guides && wiki lint --path expedition/guides
+wiki update --path campaign/guides && wiki lint --path campaign/guides
 tools gate --lean
 ```
 
