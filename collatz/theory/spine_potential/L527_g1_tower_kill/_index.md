@@ -138,6 +138,9 @@ mathematics lives in the tower-descent corpus it names]].
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_collapse_class/_index|unexplored_leads_collapse_class]],
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|unexplored_leads_realization]].
 
+L577, L578, and L579 have independent verification at tier 1. L428 remains
+open; the divergent-side composition is still a mathematical obligation.
+
 **Next:**
 
 1. Attack gap g1 — the demand rate law at its stated bar — through the
@@ -145,9 +148,7 @@ mathematics lives in the tower-descent corpus it names]].
    or the adaptive-coset anti-correlation posed on the `g ≡ 1` face (coprime
    consecutive mantissas, depths growing); either would establish the rate
    law on its branch.
-2. Independent verification of the supporting claims L577, L578, L579
-   and the repaired L428.
-3. Close the recycling funnel's composition, starting at its
+2. Close the recycling funnel's composition, starting at its
    fiber-threading residual; L579's sparse-recurrence complement is the
    shared frontier with gap g1.
 

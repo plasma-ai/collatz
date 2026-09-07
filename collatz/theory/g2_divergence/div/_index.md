@@ -238,13 +238,20 @@ whole-row verification owed before any promotion. Map: T.
 
 The div family carries the direct DIV-close program: exact crash tables with
 certified basin absorption (and its falsified negative mirror), the
-reciprocal-sum floor ladder, and the run-count laws that price what a divergent
-orbit must spend. The program's frontier: the hover residual is closed on
+reciprocal-sum floor ladder, and the run-count laws that constrain a divergent
+orbit. In the run-count approach, the hover residual is closed on
 distinct-values orbits by the dwell-cap theorem
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (per-run dwell <= 2
 L*(j) - 1, firing
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]]'s hover-kill
-criterion), leaving the spray count -- log-weighted entry-count convergence --
-as the floor program's sole surviving obstruction, attacked live at the
+criterion). The spray count -- log-weighted entry-count convergence -- is
+studied at the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
-door.
+door. It is no longer an obstruction to obtaining the reciprocal-sum floor:
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] supplies that floor
+at tier 2, and
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e),
+at tier 1, gives the finite-tame-set consequence NT. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor residual]]
+records their composition: PF-H2-minus remains open and is equivalent to
+L528. The floor and NT alone do not exclude every divergent orbit.

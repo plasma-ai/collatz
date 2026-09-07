@@ -123,6 +123,9 @@ corpus it names]].
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|unexplored_leads_div_carry]],
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|unexplored_leads_shallow_hover]].
 
+L581 remains author-recorded at tier 0; the anchor-clearance reduction L577
+has independent verification at tier 1.
+
 **Next:**
 
 1. The direct DIV-face kill in its reduced form: prove the H2 cap
@@ -131,20 +134,21 @@ corpus it names]].
    [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
    theorem, and the fences and record live on the
    [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|door]]. With the cap, {Div∧CT∧H2}=∅ follows.
-2. Fresh-context adversarial verification of L581 and of the relevant
-   anchor-clearance clauses supporting L527.
-3. State the post-floor residual as a claim card -- the L683 + L325(e)
-   composition closing the DIV face -- and pose the synchronized-collision
+2. State the
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor residual]]
+   as a claim card -- L683 and L325(e)
+   force (F) and NT on divergent orbits, leaving PF-H2-minus open and
+   equivalent to L528 -- and pose the synchronized-collision
    census against it in the CARRY regime; the kill(FD) cell rides the same
    floor through L393(a) and inherits L393(a)'s verification standing.
-4. Work the CARRY face's four gaps, the three bounded-branch gaps
+3. Work the CARRY face's four gaps, the three bounded-branch gaps
    first.
-5. Any increment on the coset-minimum center gate -- the hardest and
+4. Any increment on the coset-minimum center gate -- the hardest and
    highest-leverage single step on the front, measured against the
    non-finitary fence on
    [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the
    windowed_minimum_bound door]].
-6. Complete the zeta splice's closure: independently verify its spliced
+5. Complete the zeta splice's closure: independently verify its spliced
    pieces, bound the rotation constant, and close the open full-family leg.
 
 ## Research

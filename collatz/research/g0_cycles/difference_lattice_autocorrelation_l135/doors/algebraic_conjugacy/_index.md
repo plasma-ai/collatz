@@ -7,8 +7,8 @@ desc: |
   m-independent heights. Three implementations terminate: polynomial
   dynamics (2-adic contraction bars Z[X]), the gap-graded
   multi-Moebius system (the grading IS the word), the difference
-  lattice itself (per-pair bounds trivially true). No such reframing
-  exists; the residual is the ascent_control door.
+  lattice itself (per-pair bounds trivially true). None of these
+  implementations supplies the desired object; ascent control remains open.
 tags: []
 sources: []
 status: walled
@@ -94,9 +94,9 @@ implementations. The brick is partly theorem (the locality barrier is L118; the
 Z[X] exclusion is the inline polynomial-cycle theorem plus the 3/2-ratio
 witness) and partly the recorded termination of the implementations themselves
 -- a prose judgment, warranted by the analysis above, not by a walling claim.
-What remains live is exactly the
+The examined implementations leave the
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/ascent_control/_index|ascent_control]]
-door.
+door open. This analysis does not exclude other algebraic constructions.
 
 **Wall non-re-entry.** Implementations 1 and 2 involve no S-unit
 recast, no elimination of the unknown integer, and no

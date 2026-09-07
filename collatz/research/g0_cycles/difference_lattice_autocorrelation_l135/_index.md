@@ -11,18 +11,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:58:56Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/_index|doors/]]: Doors on L135: the algebraic-conjugacy reframing (walled -- no
-functional-equation or polynomial-dynamics structure with
-m-independent heights exists; three implementations terminate in
-mapped blind layers) and ascent control (open -- the exact missing
-inequality both ceiling mechanisms saturate at).
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/_index|doors/]]: Doors on L135: the three examined algebraic-conjugacy implementations
+are walled -- none supplies an object with m-independent heights --
+and ascent control is open, the exact missing inequality at which both
+ceiling mechanisms saturate.
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/_index|leads/]]: Leads of L135: two printed-source hunts for Part B's provenance
 rider -- the Terras run-start source (the rider is the Terras 1976
