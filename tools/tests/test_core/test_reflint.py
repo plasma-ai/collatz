@@ -21,7 +21,7 @@ __all__ = [
     'test_code_blocks_and_external_targets_never_count',
     'test_dangling_wikilinks_are_findings',
     'test_wikilink_code_and_placeholder_targets_never_count',
-    'test_generated_ledger_must_regenerate_to_an_empty_diff',
+    'test_generated_views_must_regenerate_to_an_empty_diff',
     'test_lean_manifest_and_tier_two_claims_name_each_other',
     'test_manifest_kernel_dependencies_must_be_disclosed',
     'test_manifest_surface_joins_coherently_with_claim_status',
@@ -225,22 +225,44 @@ def test_wikilinks_with_bracketed_and_wrapped_labels(
     )
 
 
-def test_generated_ledger_must_regenerate_to_an_empty_diff(
+def test_generated_views_must_regenerate_to_an_empty_diff(
     repo: pathlib.Path,
 ) -> None:
-    """Test that a missing or stale ledger is a finding until regenerated."""
-    # a stale ledger (corpus grew after generation) is a finding
+    """Test that a missing or stale view is a finding, by name, until regenerated."""
+    # a grown corpus leaves both views stale, each its own finding
     write_claim(repo / 'collatz', 'wall', 2, 'second')
     report = lint_references(repo)
-    assert any('stale generated ledger' in issue for issue in report.issues)
+    assert report.issues == (
+        'collatz/lemmas.md:1: stale generated ledger (run `tools ledger`)',
+        'collatz/standing.md:1: stale generated standing view (run `tools ledger`)',
+    )
     # a missing ledger is a finding too
     (repo / 'collatz' / 'lemmas.md').unlink()
     report = lint_references(repo)
-    assert any('missing generated ledger' in issue for issue in report.issues)
+    assert (
+        'collatz/lemmas.md:1: missing generated ledger (run `tools ledger`)'
+        in report.issues
+    )
     # regeneration clears both
     write_ledger(repo / 'collatz')
     report = lint_references(repo)
     assert report.clean is True, report.issues
+    # a hand edit to the standing view alone is its own finding
+    standing = repo / 'collatz' / 'standing.md'
+    standing.write_text(
+        standing.read_text(encoding='utf-8') + 'hand edit\n', encoding='utf-8'
+    )
+    report = lint_references(repo)
+    assert report.issues == (
+        'collatz/standing.md:1: stale generated standing view (run `tools ledger`)',
+    )
+    # so is a missing standing view
+    standing.unlink()
+    report = lint_references(repo)
+    assert report.issues == (
+        'collatz/standing.md:1: missing generated standing view (run `tools ledger`)',
+    )
+    write_ledger(repo / 'collatz')
     # a malformed claim surfaces as findings instead of a crash
     write_claim(repo / 'collatz', 'wall', 3, 'broken', status='wrong')
     report = lint_references(repo)
@@ -600,7 +622,9 @@ def test_machine_local_sweep_checks_station_skills_and_steps(
 ) -> None:
     """Test that all retained station instructions must be self-contained."""
     worktree = '.work' + 'trees/main.candidate'
-    mirror = repo / 'campaign' / 'stations' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
+    mirror = (
+        repo / 'campaign' / 'stations' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
+    )
     mirror.parent.mkdir(parents=True)
     mirror.write_text(f'cd <child worktree>  # {worktree}\n', encoding='utf-8')
     step = repo / 'campaign' / 'stations' / 'scout' / 'steps' / '00-PREPARE.md'

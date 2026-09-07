@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import os
 import pathlib
+import subprocess
 from typing import Optional
 
 from tools.constants import AREAS
@@ -10,6 +12,7 @@ from tools.constants import AREAS
 __all__ = [
     'write_claim',
     'write_page',
+    'run_git',
 ]
 
 
@@ -65,3 +68,29 @@ def write_page(path: pathlib.Path, *lines: str) -> pathlib.Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text('\n'.join(lines) + '\n', encoding='utf-8')
     return path
+
+
+def run_git(
+    root: pathlib.Path,
+    *args: str,
+    check: bool = True,
+) -> subprocess.CompletedProcess:
+    """Run ``git`` in ``root`` with a pinned identity, isolated from machine config.
+
+    A nonzero exit raises unless ``check`` is false, so scratch-repository
+    setup never fails silently while a test asserting on a refused
+    command reads its result.
+    """
+    # isolate the run from global and system configuration
+    env = dict(os.environ)
+    env['GIT_CONFIG_GLOBAL'] = os.devnull
+    env['GIT_CONFIG_SYSTEM'] = os.devnull
+    # run with a pinned committer identity
+    return subprocess.run(
+        ['git', '-c', 'user.name=tools', '-c', 'user.email=tools@collatz.test', *args],
+        cwd=root,
+        check=check,
+        capture_output=True,
+        text=True,
+        env=env,
+    )

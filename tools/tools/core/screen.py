@@ -26,7 +26,7 @@ import tempfile
 from pathlib import Path
 
 import tools.core.ledger
-from tools.constants import LEDGER_FILE, MATH_DIR
+from tools.constants import LEDGER_FILE, MATH_DIR, STANDING_FILE
 
 __all__ = [
     'Admission',
@@ -37,8 +37,8 @@ __all__ = [
 #: shared wiki roots every candidate is admitted to write
 _SHARED_PREFIXES = ('wiki/',)
 
-#: the generated claim ledger, screened by C5 and admitted in C1
-_GENERATED_LEDGER = f'{MATH_DIR}/{LEDGER_FILE}'
+#: the generated claim views, screened by C5 and admitted in C1
+_GENERATED_VIEWS = (f'{MATH_DIR}/{LEDGER_FILE}', f'{MATH_DIR}/{STANDING_FILE}')
 
 #: keep subprocess argument lists bounded without skipping changed files
 _PRECOMMIT_BATCH_SIZE = 200
@@ -178,13 +178,14 @@ def run_screen(
                 capture_output=True,
                 text=True,
             ).stdout.split()
-            if conflicted == [_GENERATED_LEDGER]:
+            if conflicted and set(conflicted) <= set(_GENERATED_VIEWS):
                 # mechanical recipe: take either side, THEN REGENERATE — a
                 # dual-mint conflict is no-fault and expected on every merge
                 # after the first; without the regenerate, C5 would blame the
                 # lane for drift it never caused (audit finding, fixed)
-                git('checkout', '--ours', _GENERATED_LEDGER, cwd=wt)
-                git('add', _GENERATED_LEDGER, cwd=wt)
+                for view in conflicted:
+                    git('checkout', '--ours', view, cwd=wt)
+                    git('add', view, cwd=wt)
                 try:
                     tools.core.ledger.write_ledger(wt / MATH_DIR)
                 except Exception as e:
@@ -196,7 +197,7 @@ def run_screen(
                     result.emit('FINAL: BLOCK')
                     result.exit_code = 1
                     return result
-                git('add', _GENERATED_LEDGER, cwd=wt)
+                git('add', *_GENERATED_VIEWS, cwd=wt)
                 notes.append(
                     'generated-view conflict resolved mechanically '
                     '(ours, regenerated, re-added; C5 screens the result)'
@@ -236,7 +237,7 @@ def run_screen(
         # ---- C1 scope containment ------------------------------------------
         viol = []
         for st, path in changed:
-            if path == _GENERATED_LEDGER:
+            if path in _GENERATED_VIEWS:
                 continue
             if any(path.startswith(p) for p in owned):
                 continue
@@ -478,19 +479,16 @@ def _frontmatter(blob_text: str) -> dict[str, str]:
 
 
 def _ledger_check(wt: Path) -> str:
-    """Check the worktree's generated ledger; return the drift, '' if current."""
+    """Check the worktree's generated views; return the drift, '' if current."""
     math_root = wt / MATH_DIR
     if not math_root.is_dir():
         return ''
     try:
-        content = tools.core.ledger.generate_ledger(math_root)
+        stale = tools.core.ledger.stale_views(math_root)
     except ValueError as e:
         return f'{e}'
-    ledger = math_root / LEDGER_FILE
-    if not ledger.is_file():
-        return 'missing generated ledger'
-    if ledger.read_text(encoding='utf-8') != content:
-        return 'stale generated ledger'
+    if stale:
+        return f'missing or stale generated view(s): {", ".join(stale)}'
     return ''
 
 

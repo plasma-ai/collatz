@@ -73,13 +73,21 @@ L531 and L337.
 
 ## Ledger contract
 
-`tools ledger [--path <corpus root>] [--check]` regenerates `collatz/lemmas.md`
-from claim `_index.md` frontmatter: one row per claim with columns id |
-statement | area | status | tier | lean | link, sorted by id. A
-`standing: stale` mark renders inside the status cell (`proved (stale)`). A
+`tools ledger [--path <corpus root>] [--check]` regenerates the two generated
+views at the math root from claim `_index.md` frontmatter in one scan.
+`collatz/lemmas.md`, the ledger, carries one row per claim with columns id |
+statement | area | status | tier | lean | link, sorted by id.
+`collatz/standing.md`, the compact standing table, carries the same rows with
+columns id | claim | area | status | tier | lean, where the claim cell links the
+claim's readable name — the folder slug with its underscores spaced,
+`L24_windowed_descent_schema` -> "windowed descent schema" — to its `_index.md`.
+Both views render the shared cells identically: a `standing: stale` mark renders
+inside the status cell (`proved (stale)`), the tier cell stays empty while open,
+and the lean cell is the backticked declaration or empty. The ledger carries the
+exact statements; look one row up with `grep '^| L527 |' collatz/lemmas.md`. A
 claim is any `L<id>_<slug>` folder holding an `_index.md` under
 `collatz/theory/` (research, library, and evidence subtrees are not claim
-homes); an empty corpus yields a valid empty ledger. Generation preserves the
+homes); an empty corpus yields valid empty views. Generation preserves each
 existing file's frontmatter byte-for-byte (the wiki sweep owns its stamps) and
 rewrites only the body, so the gate is regenerate-and-diff-empty. Malformed
 claim frontmatter (missing id or statement, id/folder mismatch, invalid status,
@@ -88,9 +96,10 @@ or a claim-shaped folder outside a legal claim home (outside theory or inside
 another claim) fails the run, naming every offending file.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `tools ledger`
-writes the view, `tools ledger --check` reports staleness without writing (exit
-1 when stale). Run the writer before `wiki update --path collatz` so a claim
-edit and its ledger row land together. The gate's ledger comparison and
+rewrites each stale view and names it (`Wrote standing.md.`),
+`tools ledger --check` names each stale view without writing (exit 1 when either
+is stale). Run the writer before `wiki update --path collatz` so a claim edit
+and its rows land together. The gate's ledger leg, the reference linter, and
 `wiki update --check` report stale generated views without rewriting them.
 
 **The stream convention, shared by every command:** findings/issues print to
@@ -111,7 +120,8 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    and optional integration manual) resolves to a page or asset -- `wiki lint`
    is blind to directory-form targets that never arrive, so this sweep owns
    them; code-masked and placeholder targets never count.
-3. Generated files regenerate to an empty diff (today: the ledger).
+3. Generated files regenerate to an empty diff: the ledger and the standing
+   view, each reported as missing or stale by name.
 4. Claim ids and claim directory shapes stay inside `collatz/theory/`. Research
    has no required lead/route/door taxonomy; its optional organizing labels do
    not create claims or verification tiers.
@@ -160,14 +170,51 @@ coverage and need separate justification.
 
 ## Gate battery contract
 
-`tools gate [--path <repo root>] [--lean] [--precommit/--no-precommit]` runs the
-whole binding convention-6 battery as one command with a per-leg summary line
-(`[PASS]`/`[FAIL]`/`[SKIPPED]`, failures on stdout, the rest on stderr) and a
-single exit code: the generated ledger current, `wiki update --check` +
-`wiki lint` clean per wiki root present, the reference linter clean, the display
-gate clean, the tools test suite green, and pre-commit clean. The Lean legs
-(`lake build` + `lake exe audit --check`) are heavy and opt-in via `--lean`;
-skipped legs print SKIPPED visibly — a skipped leg is never silently certified.
+`tools gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--precommit/--no-precommit]`
+runs the whole binding convention-6 battery as one command with a per-leg
+summary line (`[PASS]`/`[FAIL]`/`[SKIPPED]`, failures on stdout, the rest on
+stderr) and a single exit code: both generated views current,
+`wiki update --check` + `wiki lint` clean per wiki root present, the reference
+linter clean, the display gate clean, the tools test suite green, and pre-commit
+clean. The Lean legs (`lake build` + `lake exe audit --check`) are heavy and
+opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
+certified.
+
+- `--lean` always runs both Lean legs and, when they pass, refreshes the
+  validated-tree receipt.
+- `--lean-if-changed` (mutually exclusive with `--lean`) fingerprints the
+  prospective `lean/` tree — the tree id a commit made now would record for
+  `lean/`, computed in a scratch copy of the index so staged, unstaged,
+  untracked, deleted, renamed, and force-staged ignored files all count while
+  `lean/.lake` runtime content never does (it is kept out of the copy outright,
+  whether or not the ignore rules cover it, and is never hashed); the real index
+  is never touched. The fingerprint is taken at the Lean leg's position, after
+  pre-commit, so formatter rewrites are already applied. When the receipt names
+  that tree the leg reports
+  `[SKIPPED] unchanged inputs previously validated (receipt lean/.lake/validated.json)`;
+  a missing, malformed, or mismatching receipt runs both legs. Outside a Git
+  checkout, or when Git cannot produce the prospective tree (a `lean/` holding
+  no trackable content), the legs run, the leg's detail states the reason, and
+  no receipt is written.
+- The receipt `lean/.lake/validated.json` (`{"version": 1, "tree": "<sha>"}`,
+  relative paths only, so it travels between worktrees with identical `lean/`
+  content) is written only after both legs pass and the fingerprint recomputed
+  afterwards equals the one taken before. Inputs that changed during validation
+  fail the leg with
+  `inputs under lean/ changed during validation; rerun the gate (no receipt written)`,
+  since the validated bytes are not the bytes the commit would record; like any
+  failure, that writes nothing. A commit made without running the gate still
+  invalidates: the receipt names content, not a commit.
+- Cold cache: when the legs are due and the compiled mathlib root object is
+  missing (`lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean`, or
+  the older `lib/Mathlib.olean` layout; a source-only dependency checkout is not
+  a cache), the leg fails immediately with
+  `lean/.lake is cold: run 'lake exe cache get' in lean/ or provide a matching compiled cache before rerunning`
+  and never attempts a from-scratch build. A missing `lake` binary fails a
+  requested leg outright: the request cannot be met, so it is never a skip.
+- `--strict` turns a SKIPPED leg whose required tool is unavailable (wiki,
+  pre-commit) into FAIL; deliberate skips (no Lean flag, an absent wiki root, no
+  `tools/` package, no `lean/` project, a receipt match) stay SKIPPED.
 
 ## Merge screen contract
 

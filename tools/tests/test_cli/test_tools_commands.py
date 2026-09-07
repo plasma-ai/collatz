@@ -15,13 +15,14 @@ import tools
 import tools.core.screen
 from tools.cli.cmd.tools import screen
 
-from .._helpers import write_claim, write_page
-from .conftest import run_git, run_tools
+from .._helpers import run_git, write_claim, write_page
+from .conftest import run_tools
 
 __all__ = [
     'test_version_flag_reports_the_package_version',
     'test_ledger_command_writes_checks_and_converges',
     'test_ledger_command_fails_cleanly_off_a_math_root',
+    'test_gate_rejects_lean_with_lean_if_changed',
     'test_reflint_command_reports_findings_with_exit_codes',
     'test_display_gate_command_reports_every_hit_and_passes_live_tree',
     'test_screen_exclusions_are_optional_and_repeatable',
@@ -40,29 +41,48 @@ def test_version_flag_reports_the_package_version(tmp_path: pathlib.Path) -> Non
 
 
 def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> None:
-    """Test the ledger command's write, check, and convergence behavior."""
+    """Test the ledger command's write, check, and convergence over both views."""
     # generate over an empty corpus, defaulting to collatz/ under the cwd
     (tmp_path / 'collatz').mkdir()
     result = run_tools(tmp_path, 'ledger')
     assert result.returncode == 0, result.stderr
-    assert result.stdout == 'Wrote lemmas.md.\n'
+    assert result.stdout == 'Wrote lemmas.md.\nWrote standing.md.\n'
     assert (tmp_path / 'collatz' / 'lemmas.md').is_file()
-    # a fresh ledger checks current
+    assert (tmp_path / 'collatz' / 'standing.md').is_file()
+    # fresh views check current
     result = run_tools(tmp_path, 'ledger', '--check')
     assert result.returncode == 0, result.stderr
-    assert result.stdout == 'lemmas.md is up to date.\n'
-    # growing the corpus makes the check fail with exit 1
+    assert result.stdout == 'lemmas.md and standing.md are up to date.\n'
+    # growing the corpus makes the check fail with exit 1, naming both views
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     result = run_tools(tmp_path, 'ledger', '--check')
     assert result.returncode == 1, (result.stdout, result.stderr)
-    assert 'stale' in result.stdout
+    assert result.stdout == (
+        'lemmas.md is stale (run `tools ledger` to apply).\n'
+        'standing.md is stale (run `tools ledger` to apply).\n'
+    )
     # regenerating converges: write, then a no-op write
     result = run_tools(tmp_path, 'ledger', '--path', 'collatz')
-    assert result.stdout == 'Wrote lemmas.md.\n'
+    assert result.stdout == 'Wrote lemmas.md.\nWrote standing.md.\n'
     result = run_tools(tmp_path, 'ledger', '--path', 'collatz')
-    assert result.stdout == 'lemmas.md is up to date.\n'
+    assert result.stdout == 'lemmas.md and standing.md are up to date.\n'
     content = (tmp_path / 'collatz' / 'lemmas.md').read_text(encoding='utf-8')
     assert '| L1 |' in content
+    # a hand edit to one view alone is caught alone and rewritten alone
+    standing = tmp_path / 'collatz' / 'standing.md'
+    standing.write_text(
+        standing.read_text(encoding='utf-8') + 'hand edit\n', encoding='utf-8'
+    )
+    result = run_tools(tmp_path, 'ledger', '--check')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == 'standing.md is stale (run `tools ledger` to apply).\n'
+    result = run_tools(tmp_path, 'ledger')
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == 'Wrote standing.md.\n'
+    content = standing.read_text(encoding='utf-8')
+    assert '| L1 | [first](theory/wall/L1_first/_index.md) | wall | open |  |  |' in (
+        content
+    )
 
 
 def test_ledger_command_fails_cleanly_off_a_math_root(
@@ -72,6 +92,14 @@ def test_ledger_command_fails_cleanly_off_a_math_root(
     result = run_tools(tmp_path, 'ledger', '--path', 'nowhere')
     assert result.returncode == 1, result.stdout
     assert result.stderr.startswith('Error: No math root at:')
+    assert 'Traceback' not in result.stderr
+
+
+def test_gate_rejects_lean_with_lean_if_changed(tmp_path: pathlib.Path) -> None:
+    """Test that ``--lean`` and ``--lean-if-changed`` together are a usage error."""
+    result = run_tools(tmp_path, 'gate', '--lean', '--lean-if-changed')
+    assert result.returncode == 2, (result.stdout, result.stderr)
+    assert '--lean and --lean-if-changed are mutually exclusive.' in result.stderr
     assert 'Traceback' not in result.stderr
 
 
@@ -225,7 +253,7 @@ def test_install_hooks_plants_the_pre_push_backstop(
     record_path = str(record.relative_to(root))
     run_git(root, 'add', '-f', record_path)
     run_git(root, 'commit', '-m', 'local runtime record')
-    result = run_git(root, 'push', 'origin', 'HEAD')
+    result = run_git(root, 'push', 'origin', 'HEAD', check=False)
     assert result.returncode != 0, result.stdout
     assert 'runtime records in pushed tip' in result.stderr
     assert record_path in result.stderr
@@ -290,7 +318,7 @@ def test_install_hooks_checks_every_ref_and_skips_deletions(
     result = run_tools(clone, 'install-hooks')
     assert result.returncode == 0, result.stderr
     # Inspect all pushed refs, including ones other than the checked-out branch.
-    result = run_git(clone, 'push', 'origin', 'a-clean', 'z-runtime')
+    result = run_git(clone, 'push', 'origin', 'a-clean', 'z-runtime', check=False)
     assert result.returncode != 0, result.stdout
     assert 'runtime records in pushed tip refs/heads/z-runtime' in result.stderr
     assert not any((remote / 'refs' / 'heads').iterdir())
@@ -302,9 +330,14 @@ def test_install_hooks_checks_every_ref_and_skips_deletions(
     assert (
         run_git(remote, 'rev-parse', '--verify', 'refs/heads/a-clean').returncode == 0
     )
-    assert (
-        run_git(remote, 'rev-parse', '--verify', 'refs/heads/z-runtime').returncode != 0
+    deleted = run_git(
+        remote,
+        'rev-parse',
+        '--verify',
+        'refs/heads/z-runtime',
+        check=False,
     )
+    assert deleted.returncode != 0
 
 
 @pytest.mark.parametrize('layout', ['clone', 'worktree'])

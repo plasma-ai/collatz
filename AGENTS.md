@@ -57,10 +57,16 @@ repository battery does not certify every mathematical computation.
 ## Orientation
 
 - `collatz/lemmas.md` is the generated claim ledger.
+- Look up one claim's row with `grep '^| L527 |' collatz/lemmas.md`; pinned to a
+  revision, `git show REV:collatz/lemmas.md | grep '^| L527 |'`.
+  `collatz/standing.md` is the compact generated table of claim standing.
 - `collatz/theory/` holds precise claims, proofs, refutations, and evidence.
 - `collatz/research/frontiers.md` maps research directions and obstructions.
 - `collatz/library/` holds source documents, digests, and extracted results.
 - `wiki/` extends these instructions with repository conventions and context.
+- Read `wiki/math_authoring.md` (page mechanics and formatting) and
+  `wiki/weaving.md` (how labeled links between claims, research, and sources are
+  written) before writing corpus pages.
 - `scripts/` holds durable standalone helpers; `tools/` holds the shared
   package.
 
@@ -83,8 +89,8 @@ repository battery does not certify every mathematical computation.
    inputs, and independent verification records with the mathematical claim. A
    path change must not change a check or the statement it audited.
 5. **Generated views.** Never hand-edit `collatz/lemmas.md`,
-   `lean/Manifest.json`, or wiki index link rows. Fix their source and
-   regenerate.
+   `collatz/standing.md`, `lean/Manifest.json`, or wiki index link rows. Fix
+   their source and regenerate.
 6. **Gates before commits.** Wiki update and lint must be clean on all three
    roots; tools tests, ledger freshness, reference checks, display checks, and
    pre-commit must pass. Lean changes require build and axiom audit. Use

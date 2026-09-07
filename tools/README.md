@@ -24,7 +24,8 @@ primitives instead of restating them:
   sign of `a + b*log2(3)` and certified `log2` enclosures.
 - `tools.core.harness` -- the `Checker` pass/fail protocol and the standard
   `evidence/main.py` argument parser (`--quick`).
-- `tools.core.ledger` -- the generator behind `collatz/lemmas.md`.
+- `tools.core.ledger` -- the generator behind `collatz/lemmas.md` and
+  `collatz/standing.md`.
 - `tools.core.reflint` -- the repository reference linter.
 - `tools.core.display_extinction` -- the display-equality extinction gate behind
   `tools display-gate` (rational and registered irrational decimal displays
@@ -50,16 +51,18 @@ installing the package alone does not install development dependencies.
 
 ## Usage
 
-Regenerate the claim ledger (`collatz/lemmas.md`, one row per claim) from claim
-`_index.md` frontmatter under `collatz/theory/`. Library and research pages
+Regenerate the generated claim views from claim `_index.md` frontmatter under
+`collatz/theory/`: the ledger (`collatz/lemmas.md`, one row per claim with the
+exact statement) and the compact standing table (`collatz/standing.md`, the same
+rows with a readable name in place of the statement). Library and research pages
 never mint claim rows; research has no mandatory lead/route/door taxonomy:
 
 ```shell
 tools ledger --path collatz
-tools ledger --path collatz --check   # report staleness; exit 1 when stale
+tools ledger --path collatz --check   # report stale views; exit 1 when stale
 ```
 
-The ledger is regenerated explicitly, never as a side effect of a wiki sweep:
+The views are regenerated explicitly, never as a side effect of a wiki sweep:
 run `tools ledger` after any claim edit and before `wiki update --path collatz`,
 and let `--check` catch a stale view at the gate.
 
@@ -120,7 +123,14 @@ integration procedures belong to the optional
 `tools gate` checks the current working files without requiring staging. Its
 pre-commit leg includes non-ignored new files as well as tracked files. Lean's
 build and universal audit run with `tools gate --lean`; otherwise they are
-visibly marked skipped.
+visibly marked skipped. `tools gate --lean-if-changed` runs them only when the
+prospective `lean/` tree differs from the validated-tree receipt
+(`lean/.lake/validated.json`, written after a passing run whose inputs held
+still), inputs that change while the legs run fail the leg, a cold `lean/.lake`
+cache (no compiled mathlib objects) fails it instead of building from scratch,
+and a missing `lake` fails a requested Lean leg. `tools gate --strict` fails any
+leg whose required tool (wiki, pre-commit) is unavailable instead of skipping
+it.
 
 `tools screen` rehearses a candidate merge using ordinary Git and the corpus
 checks. It checks the entire contribution by default. An integration that

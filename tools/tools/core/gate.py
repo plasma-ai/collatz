@@ -1,28 +1,34 @@
 """Implements the convention-6 gate battery as one runnable.
 
 One command runs the binding pre-commit gates with a per-leg summary
-and a single exit code: the generated ledger current, `wiki update`
+and a single exit code: the generated views current, `wiki update`
 pending-free and `wiki lint` clean on every wiki root present, the
 reference linter clean, the display gate clean, the tools test suite
 green, and pre-commit clean outside ``collatz/`` and ``lean/``. The Lean
 legs (`lake build` + `lake exe audit --check`) are too heavy to run by
-default and are never silently certified: they run under ``--lean``
-and otherwise report SKIPPED, visibly.
+default and are never silently certified: they run under ``--lean``,
+run under ``--lean-if-changed`` unless the validated-tree receipt
+(``lean/.lake/validated.json``) already names the prospective ``lean/``
+tree, and otherwise report SKIPPED, visibly; a requested Lean leg fails
+when ``lake`` is missing. Under ``--strict`` a wiki or pre-commit leg
+whose tool is unavailable fails instead of skipping.
 """
 
 from __future__ import annotations
 
 import dataclasses
+import json
 import shutil
 import subprocess
 import sys
 from pathlib import Path
+from typing import Optional
 
 import tools.core.display_extinction
 import tools.core.files
 import tools.core.ledger
 import tools.core.reflint
-from tools.constants import LEDGER_FILE, MATH_DIR, WIKI_ROOTS
+from tools.constants import MATH_DIR, WIKI_ROOTS
 
 __all__ = [
     'LegResult',
@@ -35,6 +41,23 @@ _WIKI_ROOTS = WIKI_ROOTS
 #: keep subprocess argument lists bounded without skipping covered files
 _PRECOMMIT_BATCH_SIZE = 200
 
+#: validated-tree receipt the conditional Lean legs honor (root-relative)
+_LEAN_RECEIPT = 'lean/.lake/validated.json'
+
+#: schema version the receipt carries
+_LEAN_RECEIPT_VERSION = 1
+
+#: compiled mathlib root objects, one of which marks a warm lean/.lake cache
+#: (the current Lake layout first, the older one second); a source-only
+#: dependency checkout is not a cache
+_LEAN_MATHLIB_OBJECTS = (
+    'lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean',
+    'lean/.lake/packages/mathlib/.lake/build/lib/Mathlib.olean',
+)
+
+#: runtime content kept out of the lean/ fingerprint
+_LEAN_RUNTIME = ('lean/.lake',)
+
 
 @dataclasses.dataclass(frozen=True)
 class LegResult:
@@ -43,6 +66,9 @@ class LegResult:
     name: str
     state: str  # PASS | FAIL | SKIPPED
     detail: str = ''
+    # a SKIPPED leg whose required tool is missing, as opposed to a
+    # deliberate skip (strict mode fails it)
+    unavailable: bool = False
 
     @property
     def failed(self: LegResult) -> bool:
@@ -54,24 +80,31 @@ def run_gate(
     root: Path,
     *,
     lean: bool = False,
+    lean_if_changed: bool = False,
     precommit: bool = True,
+    strict: bool = False,
 ) -> list[LegResult]:
-    """Run the convention-6 battery at ``root``; return per-leg results."""
+    """Run the convention-6 battery at ``root``; return per-leg results.
+
+    ``lean`` runs the Lean legs unconditionally and refreshes their
+    receipt; ``lean_if_changed`` runs them only when the prospective
+    ``lean/`` tree differs from the receipt's; ``strict`` fails a leg
+    whose required tool is unavailable instead of skipping it.
+    """
     legs: list[LegResult] = []
 
-    # ledger freshness
+    # generated views current
     math_root = root / MATH_DIR
     if math_root.is_dir():
         try:
-            content = tools.core.ledger.generate_ledger(math_root)
-            ledger = math_root / LEDGER_FILE
-            current = ledger.is_file() and (
-                ledger.read_text(encoding='utf-8') == content
-            )
+            stale = tools.core.ledger.stale_views(math_root)
+            names = ', '.join(stale)
             legs.append(
                 LegResult('ledger --check', 'PASS')
-                if current
-                else LegResult('ledger --check', 'FAIL', 'stale (run `tools ledger`)')
+                if not stale
+                else LegResult(
+                    'ledger --check', 'FAIL', f'stale: {names} (run `tools ledger`)'
+                )
             )
         except ValueError as e:
             legs.append(LegResult('ledger --check', 'FAIL', f'{e}'))
@@ -85,7 +118,11 @@ def run_gate(
             continue
         update = _run_binary('wiki', 'update', '--path', name, '--check', cwd=root)
         if update.returncode == 127:
-            legs.append(LegResult(f'wiki {name}', 'SKIPPED', 'wiki unavailable'))
+            legs.append(
+                LegResult(
+                    f'wiki {name}', 'SKIPPED', 'wiki unavailable', unavailable=True
+                )
+            )
             continue
         if update.returncode:
             legs.append(
@@ -165,7 +202,11 @@ def run_gate(
             if pc.returncode:
                 failures.append(_tail(pc))
         if unavailable:
-            legs.append(LegResult('pre-commit', 'SKIPPED', 'pre-commit unavailable'))
+            legs.append(
+                LegResult(
+                    'pre-commit', 'SKIPPED', 'pre-commit unavailable', unavailable=True
+                )
+            )
         elif failures:
             legs.append(LegResult('pre-commit', 'FAIL', '; '.join(failures)))
         else:
@@ -182,30 +223,146 @@ def run_gate(
     # lean build + audit: opt-in, never silently certified
     if not (root / 'lean').is_dir():
         legs.append(LegResult('lean build+audit', 'SKIPPED', 'no lean/ project'))
-    elif not lean:
+    elif not (lean or lean_if_changed):
         legs.append(
             LegResult(
                 'lean build+audit',
                 'SKIPPED',
-                'heavy leg; run with --lean (skipped is never certified)',
+                'heavy leg; run with --lean or --lean-if-changed'
+                ' (skipped is never certified)',
             )
         )
     else:
-        build = _run_binary('lake', 'build', cwd=root / 'lean')
-        if build.returncode:
-            legs.append(LegResult('lean build+audit', 'FAIL', _tail(build)))
-        else:
-            audit = _run_binary('lake', 'exe', 'audit', '--check', cwd=root / 'lean')
-            legs.append(
-                LegResult('lean build+audit', 'PASS')
-                if audit.returncode == 0
-                else LegResult('lean build+audit', 'FAIL', _tail(audit))
-            )
+        legs.append(_lean_leg(root, conditional=lean_if_changed))
+
+    # strict mode: a missing required tool fails its leg instead of skipping
+    if strict:
+        legs = [_strict(leg) for leg in legs]
 
     return legs
 
 
 # ------ helper functions
+
+
+def _lean_leg(root: Path, *, conditional: bool) -> LegResult:
+    """Run the Lean legs at ``root/lean``, keeping the validated-tree receipt.
+
+    The prospective ``lean/`` tree is fingerprinted first; when there
+    is none (no Git checkout, or Git cannot produce the tree) the legs
+    simply run and the detail says why. When ``conditional`` and the
+    receipt already names that tree, the leg skips. A cold
+    ``lean/.lake`` cache (no compiled mathlib objects) fails before any
+    build starts. After both legs pass, the receipt is written only when
+    the fingerprint recomputed afterwards still matches -- inputs that
+    changed during validation fail the leg, since the validated bytes are
+    not the bytes a commit would record, and leave no receipt behind.
+    """
+    name = 'lean build+audit'
+    # fingerprint the prospective lean/ tree, runtime content excluded
+    before, reason = _fingerprint(root)
+    # honor a receipt naming exactly this tree
+    if conditional and (before is not None) and (before == _read_receipt(root)):
+        return LegResult(
+            name,
+            'SKIPPED',
+            f'unchanged inputs previously validated (receipt {_LEAN_RECEIPT})',
+        )
+    # a cold cache (a source-only mathlib checkout included) never starts a
+    # from-scratch build
+    if not any((root / path).is_file() for path in _LEAN_MATHLIB_OBJECTS):
+        return LegResult(
+            name,
+            'FAIL',
+            "lean/.lake is cold: run 'lake exe cache get' in lean/ or provide"
+            ' a matching compiled cache before rerunning',
+        )
+    # build, then audit
+    build = _run_binary('lake', 'build', cwd=root / 'lean')
+    # a requested Lean leg without lake cannot do what was asked: a failure
+    # of the request, never a skip (--strict governs the always-on legs)
+    if build.returncode == 127:
+        return LegResult(name, 'FAIL', 'lake unavailable')
+    if build.returncode:
+        return LegResult(name, 'FAIL', _tail(build))
+    audit = _run_binary('lake', 'exe', 'audit', '--check', cwd=root / 'lean')
+    if audit.returncode:
+        return LegResult(name, 'FAIL', _tail(audit))
+    # record the validated tree only when there is one and the inputs held still
+    if before is None:
+        return LegResult(name, 'PASS', f'{reason}; no receipt written')
+    after, _ = _fingerprint(root)
+    if after != before:
+        return LegResult(
+            name,
+            'FAIL',
+            'inputs under lean/ changed during validation; rerun the gate'
+            ' (no receipt written)',
+        )
+    _write_receipt(root, before)
+    return LegResult(name, 'PASS', f'receipt written ({_LEAN_RECEIPT})')
+
+
+def _fingerprint(root: Path) -> tuple[Optional[str], str]:
+    """Return the prospective ``lean/`` tree id and, when there is none, why.
+
+    Outside a Git checkout the reason is fixed; when Git cannot produce
+    the tree inside one (a ``lean/`` holding no trackable content, an
+    index Git refuses to read) the reason carries Git's message, so the
+    leg never mislabels a checkout as absent.
+    """
+    # fingerprint the prospective lean/ tree, runtime content excluded
+    try:
+        tree = tools.core.files.prospective_tree(root, 'lean', exclude=_LEAN_RUNTIME)
+    except RuntimeError as e:
+        return None, f'no prospective lean/ tree ({e})'
+    # outside a checkout there is no tree to record
+    if tree is None:
+        return None, 'not a git checkout'
+    return tree, ''
+
+
+def _read_receipt(root: Path) -> Optional[str]:
+    """Return the tree id the validated-tree receipt names, else ``None``.
+
+    A missing, unreadable, or malformed receipt reads as ``None``, so
+    the legs run again rather than trusting a broken record.
+    """
+    # a missing receipt certifies nothing
+    path = root / _LEAN_RECEIPT
+    if not path.is_file():
+        return None
+    # parse the record, treating any defect as absence
+    try:
+        data = json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return None
+    if not isinstance(data, dict):
+        return None
+    if data.get('version') != _LEAN_RECEIPT_VERSION:
+        return None
+    tree = data.get('tree')
+    if not isinstance(tree, str):
+        return None
+    return tree
+
+
+def _write_receipt(root: Path, tree: str) -> None:
+    """Record ``tree`` as the validated ``lean/`` tree in the receipt file."""
+    # write the record under the (ignored) lake cache directory
+    path = root / _LEAN_RECEIPT
+    path.parent.mkdir(parents=True, exist_ok=True)
+    data = {'version': _LEAN_RECEIPT_VERSION, 'tree': tree}
+    path.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
+
+
+def _strict(leg: LegResult) -> LegResult:
+    """Return ``leg`` failed when it skipped for a missing required tool."""
+    if leg.state == 'SKIPPED' and leg.unavailable:
+        return dataclasses.replace(
+            leg, state='FAIL', detail=f'{leg.detail} (required under --strict)'
+        )
+    return leg
 
 
 def _run_binary(name: str, *args: str, cwd: Path) -> subprocess.CompletedProcess:

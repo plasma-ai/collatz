@@ -14,7 +14,7 @@ import tools.core.hooks
 import tools.core.ledger
 import tools.core.reflint
 import tools.core.screen
-from tools.constants import LEDGER_FILE, MATH_DIR
+from tools.constants import LEDGER_FILE, MATH_DIR, STANDING_FILE
 
 from ..utils import command
 
@@ -61,7 +61,7 @@ def ledger(app: typer.Typer) -> typer.Typer:
     path_help = 'Corpus root holding theory/ claims (default: collatz/ under the cwd).'
     path = typer.Option(None, '--path', help=path_help)
     # check flag
-    check_help = 'Report staleness without writing (exit 1 when stale).'
+    check_help = 'Report staleness without writing (exit 1 when either view is stale).'
     check = typer.Option(False, '--check', help=check_help)
 
     @command(app, 'ledger')
@@ -69,34 +69,34 @@ def ledger(app: typer.Typer) -> typer.Typer:
         path: Optional[str] = path,
         check: bool = check,
     ) -> None:
-        """Regenerate the claim ledger from claim frontmatter.
+        """Regenerate the claim ledger and standing view from claim frontmatter.
 
-        Scans the corpus's theory/ tree for claim folders and rewrites its
-        `lemmas.md` (one row per claim), preserving the existing
-        file's frontmatter. An empty corpus yields a valid empty
-        ledger. With --check, reports staleness without writing;
-        scripts should branch on the exit code (0 current, 1 stale).
+        Scans the corpus's theory/ tree for claim folders once and
+        rewrites both generated views -- `lemmas.md` (one row per claim
+        with the exact statement) and `standing.md` (the compact
+        standing table) -- preserving each existing file's frontmatter
+        and naming each view written. An empty corpus yields valid
+        empty views. With --check, reports each stale view without
+        writing; scripts should branch on the exit code (0 current, 1
+        stale).
         """
         # resolve the math root
         root = _resolve_math_root(path)
         # check mode: report staleness without writing
         if check:
-            content = tools.core.ledger.generate_ledger(root)
-            target = root / LEDGER_FILE
-            current = target.is_file() and (
-                target.read_text(encoding='utf-8') == content
-            )
-            if not current:
-                typer.echo(f'{LEDGER_FILE} is stale (run `tools ledger` to apply).')
+            stale = tools.core.ledger.stale_views(root)
+            if stale:
+                for name in stale:
+                    typer.echo(f'{name} is stale (run `tools ledger` to apply).')
                 raise SystemExit(1)
-            typer.echo(f'{LEDGER_FILE} is up to date.')
+            typer.echo(f'{LEDGER_FILE} and {STANDING_FILE} are up to date.')
             return
-        # regenerate the ledger
-        changed = tools.core.ledger.write_ledger(root)
-        if changed:
-            typer.echo(f'Wrote {LEDGER_FILE}.')
-        else:
-            typer.echo(f'{LEDGER_FILE} is up to date.')
+        # regenerate the views, naming each one rewritten
+        written = tools.core.ledger.write_views(root)
+        for name in written:
+            typer.echo(f'Wrote {name}.')
+        if not written:
+            typer.echo(f'{LEDGER_FILE} and {STANDING_FILE} are up to date.')
 
     return app
 
@@ -198,27 +198,58 @@ def gate(app: typer.Typer) -> typer.Typer:
     path_help = 'Repository root to gate (default: the cwd).'
     path = typer.Option(None, '--path', help=path_help)
     # lean flag
-    lean_help = 'Run the heavy Lean legs (lake build + audit --check).'
+    lean_help = (
+        'Run the heavy Lean legs (lake build + audit --check) and refresh their'
+        ' validated-tree receipt (mutex with --lean-if-changed).'
+    )
     lean = typer.Option(False, '--lean', help=lean_help)
+    # lean-if-changed flag
+    lean_if_changed_help = (
+        'Run the Lean legs only when the prospective lean/ tree differs from the'
+        ' validated-tree receipt lean/.lake/validated.json (mutex with --lean).'
+    )
+    lean_if_changed = typer.Option(
+        False, '--lean-if-changed', help=lean_if_changed_help
+    )
     # pre-commit flag
     precommit_help = 'Run the pre-commit leg (on by default).'
     precommit = typer.Option(True, '--precommit/--no-precommit', help=precommit_help)
+    # strict flag
+    strict_help = (
+        'Fail a leg whose required tool (wiki, pre-commit) is unavailable'
+        ' instead of skipping it.'
+    )
+    strict = typer.Option(False, '--strict', help=strict_help)
 
     @command(app, 'gate')
     def _gate(
         path: Optional[str] = path,
         lean: bool = lean,
+        lean_if_changed: bool = lean_if_changed,
         precommit: bool = precommit,
+        strict: bool = strict,
     ) -> None:
         """Run the whole convention-6 gate battery as one command.
 
         Runs every binding pre-commit gate with a per-leg summary and
-        one exit code: ledger freshness, `wiki update`/`wiki lint` per
-        wiki root, the reference linter, the display gate, the tools
-        test suite, and pre-commit. The Lean legs are opt-in via
-        --lean and otherwise report SKIPPED — a skipped leg is
-        visible, never silently certified.
+        one exit code: generated-view freshness, `wiki update`/`wiki
+        lint` per wiki root, the reference linter, the display gate,
+        the tools test suite, and pre-commit. The Lean legs are opt-in:
+        --lean always runs them and refreshes the validated-tree
+        receipt (lean/.lake/validated.json); --lean-if-changed skips
+        them while the receipt names the prospective lean/ tree and
+        runs them otherwise; without either they report SKIPPED -- a
+        skipped leg is visible, never silently certified. A cold
+        lean/.lake cache or a missing lake fails a requested Lean leg
+        instead of building from scratch or skipping. With --strict, a
+        leg whose required tool (wiki, pre-commit) is unavailable fails
+        instead of skipping.
         """
+        # validate arguments
+        if lean and lean_if_changed:
+            raise typer.BadParameter(
+                '--lean and --lean-if-changed are mutually exclusive.'
+            )
         # resolve the repository root
         if path:
             root = pathlib.Path(path).expanduser().resolve()
@@ -227,7 +258,13 @@ def gate(app: typer.Typer) -> typer.Typer:
         if not root.is_dir():
             raise NotADirectoryError(f'No repository at: {root}')
         # run the battery and print the per-leg summary
-        legs = tools.core.gate.run_gate(root, lean=lean, precommit=precommit)
+        legs = tools.core.gate.run_gate(
+            root,
+            lean=lean,
+            lean_if_changed=lean_if_changed,
+            precommit=precommit,
+            strict=strict,
+        )
         failed = [leg for leg in legs if leg.failed]
         for leg in legs:
             detail = f'  {leg.detail}' if leg.detail else ''

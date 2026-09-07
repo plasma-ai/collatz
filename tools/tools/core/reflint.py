@@ -3,19 +3,19 @@
 Six surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
 links that cross the ``collatz/`` and ``wiki/`` roots), every wikilink
-under the three wiki roots resolves to a page or asset, generated files
-regenerate to an empty diff, and -- when
-``lean/`` exists -- the claim surface and ``lean/Manifest.json`` join
-coherently: tier-2 claims name manifest declarations, manifest
-claim-surface declarations belong to pinned claims whose status matches
-what was declared, and every kernel dependency the manifest records for
-a claim is disclosed in that claim's ``depends_on`` frontmatter, and
-every non-ignored working-tree text file is free of machine-local references (absolute
-home paths, the private temp root, cross-world node estate paths) —
-the convention-8 sweep, unmasked and repository-wide.
-Findings are ``path:line: message`` diagnostics; advisory notes (a
-skipped manifest check while ``lean/`` is absent, a proof landed ahead
-of its wiki promotion) travel separately.
+under the three wiki roots resolves to a page or asset, the generated
+views (the ledger and the standing table) regenerate to an empty diff,
+and -- when ``lean/`` exists -- the claim surface and
+``lean/Manifest.json`` join coherently: tier-2 claims name manifest
+declarations, manifest claim-surface declarations belong to pinned
+claims whose status matches what was declared, and every kernel
+dependency the manifest records for a claim is disclosed in that
+claim's ``depends_on`` frontmatter, and every non-ignored working-tree
+text file is free of machine-local references (absolute home paths, the
+private temp root, cross-world node estate paths) -- the convention-8
+sweep, unmasked and repository-wide. Findings are ``path:line: message``
+diagnostics; advisory notes (a skipped manifest check while ``lean/`` is
+absent, a proof landed ahead of its wiki promotion) travel separately.
 """
 
 from __future__ import annotations
@@ -31,6 +31,7 @@ from tools.constants import (
     LEAN_MANIFEST,
     LEDGER_FILE,
     MATH_DIR,
+    STANDING_FILE,
     WIKI_ROOTS,
 )
 from tools.core.files import repository_files
@@ -56,6 +57,9 @@ _SCHEME_PATTERN = re.compile(r'^[a-z][a-z0-9+.-]*:')
 #: claim-surface Lean declaration (``Collatz.L<id>.<leaf>``)
 _SURFACE_PATTERN = re.compile(r'^Collatz\.L(\d+)\.(statement|claim|refutation)$')
 
+#: generated views at the math root, each with the noun its findings name
+_GENERATED_VIEWS = ((LEDGER_FILE, 'ledger'), (STANDING_FILE, 'standing view'))
+
 
 @dataclasses.dataclass(frozen=True)
 class LintReport:
@@ -77,8 +81,8 @@ def lint_references(root: PathLike) -> LintReport:
 
     Walks all non-ignored working-tree markdown for relative path references that
     fail to resolve, resolves every wikilink under the wiki roots,
-    regenerates the ledger against ``collatz/`` to verify an empty diff,
-    and cross-checks the claim surface against
+    regenerates the ledger and the standing view against ``collatz/``
+    to verify an empty diff, and cross-checks the claim surface against
     ``lean/Manifest.json`` in both directions -- skipping that check
     with a note while ``lean/`` is absent.
     """
@@ -188,28 +192,32 @@ def _lint_wikilinks(root: pathlib.Path) -> list[str]:
 def _lint_generated(root: pathlib.Path) -> list[str]:
     """Check that generated files regenerate to an empty diff.
 
-    The one generated view is the claim ledger: when a ``collatz/`` tree
-    exists, its ``lemmas.md`` must exist and match regeneration
-    byte-for-byte; claim-frontmatter problems surface here as
-    per-file findings.
+    The generated views are the claim ledger and the standing table:
+    when a ``collatz/`` tree exists, its ``lemmas.md`` and
+    ``standing.md`` must each exist and match regeneration
+    byte-for-byte, reported as missing or stale by name;
+    claim-frontmatter problems surface here as per-file findings.
     """
     # a repository without a math tree has no generated views
     math_root = root / MATH_DIR
     if not math_root.is_dir():
         return []
-    # regenerate the ledger, converting scan failures to findings
-    ledger = math_root / LEDGER_FILE
-    where = f'{MATH_DIR}/{LEDGER_FILE}'
+    # regenerate the views, converting scan failures to findings
     try:
-        content = tools.core.ledger.generate_ledger(math_root)
+        views = tools.core.ledger.generate_views(math_root)
     except ValueError as e:
         return [f'{MATH_DIR}/{line}' for line in f'{e}'.split('\n')]
-    # require the on-disk ledger to match byte-for-byte
-    if not ledger.is_file():
-        return [f'{where}:1: missing generated ledger (run `tools ledger`)']
-    if ledger.read_text(encoding='utf-8') != content:
-        return [f'{where}:1: stale generated ledger (run `tools ledger`)']
-    return []
+    # require each on-disk view to match byte-for-byte
+    issues = []
+    for name, label in _GENERATED_VIEWS:
+        path = math_root / name
+        where = f'{MATH_DIR}/{name}'
+        if not path.is_file():
+            issues.append(f'{where}:1: missing generated {label} (run `tools ledger`)')
+        elif path.read_text(encoding='utf-8') != views[name]:
+            issues.append(f'{where}:1: stale generated {label} (run `tools ledger`)')
+    # return the findings
+    return issues
 
 
 def _lint_depends_on(root: pathlib.Path) -> list[str]:
@@ -439,8 +447,7 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
                     issues.append(f'{name}:{number}: {label} {match.group(0)!r}')
                     break
     notes.append(
-        'machine-local sweep exempts the node estate trees'
-        ' (private runtime state)'
+        'machine-local sweep exempts the node estate trees (private runtime state)'
     )
     return issues, notes
 

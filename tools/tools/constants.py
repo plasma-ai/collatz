@@ -20,6 +20,8 @@ LADDER_DIRS = ('leads', 'routes', 'doors')
 
 #: generated claim ledger filename, at the math root
 LEDGER_FILE = 'lemmas.md'
+#: generated claim standing view filename, at the math root
+STANDING_FILE = 'standing.md'
 #: math wiki root directory name, at the repository root
 MATH_DIR = 'collatz'
 #: precise claims live in this child of the mathematics wiki

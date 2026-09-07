@@ -62,12 +62,13 @@ before exploring an idea. Shared provisional work and editable arguments follow
   `<area>/L<id>_<slug>` -> `<area>/<theme>/L<id>_<slug>` across the math tree
   (match the prefix followed by `/`, `]`, `|`, or `)` to catch all link forms),
   then `wiki update` + `wiki lint` until silent.
-- **The claim ledger is generated -- resolve its merge conflicts by
-  regeneration.** `collatz/lemmas.md` is rebuilt from claim frontmatter by
-  `tools ledger`; hand edits are overwritten. When parallel branches both add
-  claims, a merge may conflict in `lemmas.md` -- never hand-merge the rows: take
-  either side (`git checkout --ours collatz/lemmas.md`), run `tools ledger` over
-  the merged filesystem, and commit the regenerated file.
+- **The claim views are generated -- resolve their merge conflicts by
+  regeneration.** `collatz/lemmas.md` and `collatz/standing.md` are rebuilt from
+  claim frontmatter by `tools ledger`; hand edits are overwritten. When parallel
+  branches both add claims, a merge may conflict in either file -- never
+  hand-merge the rows: take either side
+  (`git checkout --ours collatz/lemmas.md collatz/standing.md`), run
+  `tools ledger` over the merged filesystem, and commit the regenerated file.
 - **Committed conflict markers block `wiki update` -- for everyone.** A merge
   can land literal conflict markers inside a page body (prose markers read as
   authored page text), and once committed they make `wiki update` refuse the

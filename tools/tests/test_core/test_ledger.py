@@ -7,33 +7,48 @@ from typing import Optional
 
 import pytest
 
-from tools.core.ledger import generate_ledger, scan_claims, write_ledger
+from tools.core.ledger import (
+    generate_ledger,
+    generate_views,
+    scan_claims,
+    stale_views,
+    write_ledger,
+    write_views,
+)
 
 from .._helpers import write_claim
 
 __all__ = [
-    'test_empty_corpus_yields_a_valid_empty_ledger',
+    'test_empty_corpus_yields_valid_empty_views',
     'test_ledger_rows_render_claims_sorted_by_id',
+    'test_standing_rows_render_names_links_and_shared_cells',
     'test_standing_marks_the_status_cell',
     'test_generation_preserves_existing_frontmatter',
+    'test_stale_views_names_each_missing_or_stale_view',
     'test_scan_prunes_evidence_and_library_subtrees',
     'test_scan_rejects_claims_outside_legal_homes',
     'test_scan_aggregates_every_frontmatter_problem',
 ]
 
 
-def test_empty_corpus_yields_a_valid_empty_ledger(tmp_path: pathlib.Path) -> None:
-    """Test that a claimless math tree generates a header-only ledger."""
-    # write the ledger over an empty corpus
+def test_empty_corpus_yields_valid_empty_views(tmp_path: pathlib.Path) -> None:
+    """Test that a claimless math tree generates header-only views."""
+    # write the views over an empty corpus
     math_root = tmp_path / 'collatz'
     math_root.mkdir()
     changed = write_ledger(math_root)
     assert changed is True
-    # the file carries frontmatter, the heading, and an empty table
+    # the ledger carries frontmatter, the heading, and an empty table
     content = (math_root / 'lemmas.md').read_text(encoding='utf-8')
     assert content.startswith('---\nname: lemmas\n')
     assert '| id | statement | area | status | tier | lean | link |' in content
     assert '| L' not in content
+    # so does the standing view
+    standing = (math_root / 'standing.md').read_text(encoding='utf-8')
+    assert standing.startswith('---\nname: standing\n')
+    assert '| id | claim | area | status | tier | lean |' in standing
+    rows = [line for line in standing.split('\n') if line.startswith('| L')]
+    assert rows == []
     # regeneration converges: a second write is a no-op
     assert write_ledger(math_root) is False
 
@@ -86,6 +101,63 @@ def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
     assert '| g0_cycles | refuted | 0 |' in rows[2]
 
 
+def test_standing_rows_render_names_links_and_shared_cells(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test that standing rows link readable names and share the ledger's cells.
+
+    The standing table is the ledger without statements: the readable
+    name is the folder slug with its underscores spaced, and the
+    status, tier, and lean cells read exactly as the ledger's do, so
+    the two views never disagree about a claim's standing.
+    """
+    # build claims across the cell variations, a nested home included
+    math_root = tmp_path / 'collatz'
+    write_claim(
+        math_root,
+        'wall',
+        24,
+        'windowed_descent_schema',
+        status='proved',
+        standing='stale',
+        tier=1,
+        lean='Collatz.L24.claim',
+    )
+    write_claim(
+        math_root,
+        'g0_cycles',
+        3,
+        'no_small_cycles',
+        statement='No cycle has |min| below the verified bound.',
+    )
+    subgroup = math_root / 'theory' / 'g0_cycles' / 'algebraic'
+    write_claim(subgroup, 'product', 8, 'deep_product', status='refuted', tier=0)
+    # both views come from one scan, keyed by filename in view order
+    views = generate_views(math_root)
+    assert list(views) == ['lemmas.md', 'standing.md']
+    assert views['lemmas.md'] == generate_ledger(math_root)
+    # the standing view carries its frontmatter, heading, and lookup recipe
+    standing = views['standing.md']
+    assert standing.startswith('---\nname: standing\n')
+    assert '\n# standing\n' in standing
+    assert 'The ledger `lemmas.md` carries the exact statements' in standing
+    assert "`grep '^| L527 |' collatz/lemmas.md`" in standing
+    assert '| id | claim | area | status | tier | lean |' in standing
+    # rows sort by id, link readable names, and carry no statements
+    rows = [line for line in standing.split('\n') if line.startswith('| L')]
+    assert rows == [
+        '| L3 | [no small cycles](theory/g0_cycles/L3_no_small_cycles/_index.md)'
+        ' | g0_cycles | open |  |  |',
+        '| L8 | [deep product]'
+        '(theory/g0_cycles/algebraic/product/L8_deep_product/_index.md)'
+        ' | g0_cycles | refuted | 0 |  |',
+        '| L24 | [windowed descent schema]'
+        '(theory/wall/L24_windowed_descent_schema/_index.md)'
+        ' | wall | proved (stale) | 1 | `Collatz.L24.claim` |',
+    ]
+    assert 'No cycle has' not in standing
+
+
 @pytest.mark.parametrize(
     argnames=('standing', 'cells'),
     argvalues=[
@@ -98,45 +170,78 @@ def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
 def test_standing_marks_the_status_cell(
     tmp_path: pathlib.Path, standing: Optional[str], cells: str
 ) -> None:
-    """Test that a stale standing marks its row while absent stays normal."""
+    """Test that a stale standing marks its row in both views while absent stays normal."""
     # build one proved claim with the standing under test
     math_root = tmp_path / 'collatz'
     write_claim(
         math_root, 'wall', 1, 'marked', status='proved', standing=standing, tier=0
     )
-    # the row's status cell carries exactly the expected marking
-    content = generate_ledger(math_root)
-    row = next(line for line in content.split('\n') if line.startswith('| L1 |'))
-    assert cells in row
+    # each view's status cell carries exactly the expected marking
+    views = generate_views(math_root)
+    for content in views.values():
+        row = next(line for line in content.split('\n') if line.startswith('| L1 |'))
+        assert cells in row, row
 
 
-def test_generation_preserves_existing_frontmatter(tmp_path: pathlib.Path) -> None:
-    """Test that regeneration keeps a swept ledger's frontmatter byte-for-byte.
+@pytest.mark.parametrize('view', ['lemmas.md', 'standing.md'])
+def test_generation_preserves_existing_frontmatter(
+    tmp_path: pathlib.Path, view: str
+) -> None:
+    """Test that regeneration keeps a swept view's frontmatter byte-for-byte.
 
-    The wiki sweep owns the ledger's ``created:``/``updated:`` stamps;
+    The wiki sweep owns each view's ``created:``/``updated:`` stamps;
     regeneration rewriting them would make the
     regenerate-and-diff-empty gate flap.
     """
-    # write a ledger, then let a "sweep" stamp its frontmatter
+    # write the views, then let a "sweep" stamp one file's frontmatter
     math_root = tmp_path / 'collatz'
     write_claim(math_root, 'wall', 1, 'first')
     write_ledger(math_root)
-    ledger = math_root / 'lemmas.md'
-    stamped = ledger.read_text(encoding='utf-8').replace(
+    page = math_root / view
+    stamped = page.read_text(encoding='utf-8').replace(
         'sources: []\n',
         'sources: []\ncreated: 2026-01-01T00:00:00Z\nupdated: 2026-01-01T00:00:00Z\n',
     )
-    ledger.write_text(stamped, encoding='utf-8')
+    page.write_text(stamped, encoding='utf-8')
     # regeneration is now a no-op that keeps the stamps
     assert write_ledger(math_root) is False
-    content = ledger.read_text(encoding='utf-8')
+    content = page.read_text(encoding='utf-8')
     assert 'created: 2026-01-01T00:00:00Z' in content
     # a corpus change rewrites the body but still keeps the stamps
     write_claim(math_root, 'wall', 2, 'second')
     assert write_ledger(math_root) is True
-    content = ledger.read_text(encoding='utf-8')
+    content = page.read_text(encoding='utf-8')
     assert 'created: 2026-01-01T00:00:00Z' in content
     assert '| L2 |' in content
+
+
+def test_stale_views_names_each_missing_or_stale_view(tmp_path: pathlib.Path) -> None:
+    """Test that staleness is reported per view and repaired per view."""
+    # current views report nothing stale
+    math_root = tmp_path / 'collatz'
+    write_claim(math_root, 'wall', 1, 'first')
+    write_ledger(math_root)
+    assert stale_views(math_root) == []
+    # a hand edit to the standing view alone is caught alone
+    ledger = math_root / 'lemmas.md'
+    standing = math_root / 'standing.md'
+    edited = standing.read_text(encoding='utf-8') + 'hand edit\n'
+    standing.write_text(edited, encoding='utf-8')
+    assert stale_views(math_root) == ['standing.md']
+    # and repaired alone, by name: the current ledger keeps its modification time
+    ledger_mtime = ledger.stat().st_mtime_ns
+    assert write_views(math_root) == ['standing.md']
+    assert ledger.stat().st_mtime_ns == ledger_mtime
+    assert stale_views(math_root) == []
+    # a missing ledger is stale too, reported in view order beside a stale standing
+    ledger.unlink()
+    standing.write_text(edited, encoding='utf-8')
+    assert stale_views(math_root) == ['lemmas.md', 'standing.md']
+    # regeneration repairs both, in view order, and converges
+    assert write_views(math_root) == ['lemmas.md', 'standing.md']
+    assert stale_views(math_root) == []
+    assert write_views(math_root) == []
+    assert write_ledger(math_root) is False
 
 
 def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> None:

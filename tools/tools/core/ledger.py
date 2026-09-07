@@ -1,9 +1,10 @@
 """Implements the claim ledger generator.
 
-``collatz/lemmas.md`` is a generated view: one row per claim, read from
-each claim folder's ``_index.md`` frontmatter. Sources are
-hand-written, views are generated, and the gate is
-regenerate-and-diff-empty -- so generation preserves the existing
+``collatz/lemmas.md`` (the ledger) and ``collatz/standing.md`` (the
+compact standing table) are generated views: one row per claim, read
+from each claim folder's ``_index.md`` frontmatter in a single scan.
+Sources are hand-written, views are generated, and the gate is
+regenerate-and-diff-empty -- so generation preserves each existing
 file's wiki frontmatter and rewrites only the body below it.
 """
 
@@ -22,6 +23,7 @@ from tools.constants import (
     CLAIM_INDEX,
     LADDER_DIRS,
     LEDGER_FILE,
+    STANDING_FILE,
     STANDINGS,
     STATUSES,
     THEORY_DIR,
@@ -33,7 +35,11 @@ __all__ = [
     'Claim',
     'scan_claims',
     'render_ledger',
+    'render_standing',
+    'generate_views',
     'generate_ledger',
+    'stale_views',
+    'write_views',
     'write_ledger',
 ]
 
@@ -54,6 +60,28 @@ sources: []
 #: introduction paragraph rendered above the ledger table
 _LEDGER_INTRO = (
     'One row per claim, generated from claim `_index.md` frontmatter.'
+    ' Regenerate with `tools ledger`; hand edits are overwritten.'
+)
+
+#: frontmatter seeded onto a standing view generated from scratch
+#: (stampless; the next wiki update adds its wiki-owned stamps)
+_STANDING_FRONTMATTER = """\
+---
+name: standing
+desc: |
+  The compact claim standing table: one generated row per claim with a
+  readable name, area, status, tier and Lean declaration. Regenerated
+  only by `tools ledger`; hand edits are overwritten.
+tags: []
+sources: []
+---
+"""
+
+#: introduction paragraph rendered above the standing table
+_STANDING_INTRO = (
+    'One row per claim, generated from claim `_index.md` frontmatter.'
+    ' The ledger `lemmas.md` carries the exact statements; look up one'
+    " row with `grep '^| L527 |' collatz/lemmas.md`."
     ' Regenerate with `tools ledger`; hand edits are overwritten.'
 )
 
@@ -182,13 +210,7 @@ def render_ledger(claims: list[Claim]) -> str:
     # render one row per claim
     for claim in claims:
         statement = _cell(claim.statement)
-        status = (
-            claim.status
-            if claim.standing is None
-            else f'{claim.status} ({claim.standing})'
-        )
-        tier = '' if claim.tier is None else f'{claim.tier}'
-        lean = '' if claim.lean is None else f'`{claim.lean}`'
+        status, tier, lean = _standing_cells(claim)
         link = f'[{claim.name}]({claim.path}/{CLAIM_INDEX})'
         lines.append(
             f'| L{claim.id} | {statement} | {claim.area} | {status}'
@@ -198,39 +220,105 @@ def render_ledger(claims: list[Claim]) -> str:
     return '\n'.join(lines) + '\n'
 
 
-def generate_ledger(root: PathLike) -> str:
-    """Return the full ledger file content for the math tree at ``root``.
+def render_standing(claims: list[Claim]) -> str:
+    """Render the standing body (heading, intro, and one table row per claim).
 
-    The body is regenerated from the scanned claims; the frontmatter
-    of an existing ``lemmas.md`` is preserved byte-for-byte (its
-    ``created:``/``updated:`` stamps are wiki-owned), and a ledger
-    generated from scratch is seeded with stampless frontmatter for
-    the next wiki sweep to complete.
+    The claim cell links the claim's readable name -- its folder slug
+    with the underscores spaced -- to its ``_index.md``; the status,
+    tier, and lean cells render exactly as the ledger's do.
+    """
+    # render the fixed heading and table header
+    lines = [
+        '# standing',
+        '',
+        _STANDING_INTRO,
+        '',
+        '| id | claim | area | status | tier | lean |',
+        '| --- | --- | --- | --- | --- | --- |',
+    ]
+    # render one row per claim
+    for claim in claims:
+        title = claim.name.split('_', 1)[1].replace('_', ' ')
+        link = f'[{title}]({claim.path}/{CLAIM_INDEX})'
+        status, tier, lean = _standing_cells(claim)
+        lines.append(
+            f'| L{claim.id} | {link} | {claim.area} | {status} | {tier} | {lean} |'
+        )
+    # return the assembled body
+    return '\n'.join(lines) + '\n'
+
+
+def generate_views(root: PathLike) -> dict[str, str]:
+    """Return every generated view's file content, keyed by filename.
+
+    One scan feeds both views: the ledger (``lemmas.md``) and the
+    standing table (``standing.md``). Each body is regenerated from the
+    scanned claims; the frontmatter of an existing file is preserved
+    byte-for-byte (its ``created:``/``updated:`` stamps are wiki-owned),
+    and a view generated from scratch is seeded with stampless
+    frontmatter for the next wiki sweep to complete.
 
     Raises:
         ValueError: If any claim frontmatter is malformed (see
             :func:`scan_claims`).
 
     """
-    # scan the corpus
+    # scan the corpus once for both views
     root = pathlib.Path(root).expanduser().resolve()
     claims = scan_claims(root)
-    # preserve the existing frontmatter block, seeding one from scratch
-    path = root / LEDGER_FILE
-    frontmatter = _LEDGER_FRONTMATTER
-    if path.is_file():
-        existing, _ = format.extract_frontmatter(
-            path.read_text(encoding='utf-8').split('\n')
-        )
-        if existing:
-            frontmatter = existing + '\n'
-    # return frontmatter over the regenerated body
-    body = render_ledger(claims)
-    return f'{frontmatter}\n{body}'
+    # return each view's frontmatter over its regenerated body
+    ledger = _view_frontmatter(root / LEDGER_FILE, _LEDGER_FRONTMATTER)
+    standing = _view_frontmatter(root / STANDING_FILE, _STANDING_FRONTMATTER)
+    return {
+        LEDGER_FILE: f'{ledger}\n{render_ledger(claims)}',
+        STANDING_FILE: f'{standing}\n{render_standing(claims)}',
+    }
 
 
-def write_ledger(root: PathLike) -> bool:
-    """Regenerate ``lemmas.md`` at the math root; return whether it changed.
+def generate_ledger(root: PathLike) -> str:
+    """Return the full ledger file content for the math tree at ``root``.
+
+    The ledger view of :func:`generate_views`, which documents the
+    frontmatter preservation both views share.
+
+    Raises:
+        ValueError: If any claim frontmatter is malformed (see
+            :func:`scan_claims`).
+
+    """
+    views = generate_views(root)
+    return views[LEDGER_FILE]
+
+
+def stale_views(root: PathLike) -> list[str]:
+    """Return the generated views at the math root that are missing or stale.
+
+    A view is stale when its file differs from regeneration
+    byte-for-byte; a missing file counts as stale. An empty list means
+    every view is current.
+
+    Raises:
+        ValueError: If any claim frontmatter is malformed (see
+            :func:`scan_claims`).
+
+    """
+    # compare each view against its regeneration
+    root = pathlib.Path(root).expanduser().resolve()
+    result = []
+    for name, content in generate_views(root).items():
+        path = root / name
+        if not (path.is_file() and path.read_text(encoding='utf-8') == content):
+            result.append(name)
+    # return the stale filenames in view order
+    return result
+
+
+def write_views(root: PathLike) -> list[str]:
+    """Regenerate the views at the math root; return the names rewritten.
+
+    One scan feeds both views. Only a view whose content differs is
+    rewritten, so a current file keeps its modification time; an empty
+    list means every view was already current.
 
     Raises:
         ValueError: If any claim frontmatter is malformed (see
@@ -239,14 +327,31 @@ def write_ledger(root: PathLike) -> bool:
     """
     # generate the target content
     root = pathlib.Path(root).expanduser().resolve()
-    content = generate_ledger(root)
-    # skip the write when the ledger is already current
-    path = root / LEDGER_FILE
-    if path.is_file() and path.read_text(encoding='utf-8') == content:
-        return False
-    # rewrite the ledger
-    path.write_text(content, encoding='utf-8')
-    return True
+    result = []
+    for name, content in generate_views(root).items():
+        path = root / name
+        # skip the write when the view is already current
+        if path.is_file() and path.read_text(encoding='utf-8') == content:
+            continue
+        # rewrite the view
+        path.write_text(content, encoding='utf-8')
+        result.append(name)
+    # return the names rewritten, in view order
+    return result
+
+
+def write_ledger(root: PathLike) -> bool:
+    """Regenerate the views at the math root; return whether either changed.
+
+    The boolean form of :func:`write_views`.
+
+    Raises:
+        ValueError: If any claim frontmatter is malformed (see
+            :func:`scan_claims`).
+
+    """
+    written = write_views(root)
+    return bool(written)
 
 
 # ------ helper functions
@@ -329,6 +434,38 @@ def _read_claim(
         depends_on=depends_on,
     )
     return claim, []
+
+
+def _view_frontmatter(path: pathlib.Path, seed: str) -> str:
+    """Return the frontmatter block an existing view at ``path`` carries, else ``seed``.
+
+    Either form ends with the closing ``---`` line and its newline, so
+    the caller separates it from the body with one blank line.
+    """
+    # preserve the existing block byte-for-byte
+    if path.is_file():
+        existing, _ = format.extract_frontmatter(
+            path.read_text(encoding='utf-8').split('\n')
+        )
+        if existing:
+            return existing + '\n'
+    # seed a view generated from scratch
+    return seed
+
+
+def _standing_cells(claim: Claim) -> tuple[str, str, str]:
+    """Render the status, tier, and lean cells both views share.
+
+    A stale standing marks the status cell (``proved (stale)``), the
+    tier cell is empty while open, and the lean cell is the backticked
+    declaration or empty.
+    """
+    status = (
+        claim.status if claim.standing is None else f'{claim.status} ({claim.standing})'
+    )
+    tier = '' if claim.tier is None else f'{claim.tier}'
+    lean = '' if claim.lean is None else f'`{claim.lean}`'
+    return status, tier, lean
 
 
 def _fold(text: str) -> str:
