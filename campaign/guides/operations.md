@@ -273,6 +273,23 @@ limit can produce `completed` without a drain; a finish can be recorded as
 `completed` with a failed final iteration. Neither certifies checked
 integration.
 
+Build tools can be reparented and outlive their step and node loop. A completed
+status or exited supervisor alone does not prove that these writers have
+finished; a terminal receipt must contain actual closure evidence to establish
+that. Before freezing delivery, check known owned jobs and their task-private
+node and temporary paths for live writers. Revalidate each recorded PID and
+start time, using retained lineage and current parent, process group,
+executable, and working directory as supporting ownership evidence. Reparenting
+changes the parent, so an unchanged parent is not required. Stop only jobs
+positively attributed to the run under existing lifecycle authority. Leave
+uncertain ownership untouched; never clean up by process name or pattern.
+
+`lean/scripts/gate.sh --clean` normally removes its temporary archive on shell
+exit, but interruption can leave it behind. Processes can retain open handles
+after a directory is removed; its presence or absence alone proves neither live
+writers nor closure. An interrupted build remains incomplete regardless of its
+log tail. Keep these observations private.
+
 A surveyor's private delivery may finish before corpus adoption. A force-save is
 not a successful normal commit; inspect what it preserved. Report-only work
 stays inside its allowed private output boundary; a prohibition on all Git
