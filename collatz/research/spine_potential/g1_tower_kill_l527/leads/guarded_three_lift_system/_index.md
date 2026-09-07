@@ -568,7 +568,7 @@ by the brick \(1^d0^5 1^d0\).  L600 THEOREM 1 realizes each such *finite*
 composed word.  It does not realize one infinite grammar tail, and C1
 does not require that stronger assertion.
 
-### The three priced interfaces
+### The three interfaces and their standing
 
 **C1-a: V-uniform source — open.**  The source section proves a nonzero
 brick only at \(V=5\) and proves that its two-block and complete

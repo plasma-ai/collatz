@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/gf/rational_genfun_periodicity_l172
 desc: |
-  Approaches and exploratory material concerning L172:
-  rational genfun periodicity, with the precise claim and its warrants in theory.
+  Research around L172 (a rational orbit generating function forces
+  eventual periodicity): placing the proof's back half against
+  Lagarias 1990 (Cor. 2.1b and the p. 37 dichotomy; Cor. 2.1a as
+  prior art for L212) and refreshing the post-2015 sweep; whether the
+  biconditional upgrades to holonomic (published for the {0,1} parity
+  series, gated on Rubel's problem for F_n); dormant parity-series and
+  V-bridge probes; and the walled sign-detection door (the family
+  transports verbatim under negation).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172
@@ -21,7 +27,7 @@ and the holonomic upgrade target (Rubel's problem; wakes only if
 the literature moves); and the walled sign-detection door (closed,
 grades carried).
 
-[[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/_index|leads/]]: The claim's lead folder: graded observations, one directory per
+[[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/_index|leads/]]: The claim's lead folder: recorded observations, one directory per
 idea -- the Lagarias 1990 scan readings (the Cor. 2.1b + p. 37
 dichotomy behind the novelty fence, and Cor. 2.1a's fixed-k
 distinctness as published prior art for L212's rho-peeling core),

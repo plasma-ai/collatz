@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: closed as posed — a priced judgment with two named kill
-routes, NOT an impossibility theorem.**
+**Status: closed as posed — a judgment with two named kill routes,
+NOT an impossibility theorem.**
 
 The object: ONE FO(N, +, V_2) floor sentence uniform in r, where
 [[theory/models_computation/L274_per_r_buchi_definability/_index|L274]]
@@ -55,7 +55,7 @@ routes:
   form, the section bound kills every subexponential track
   encoding of r (binary, unary, anything with |encoding(r)| =
   o(3^r)); the /log r form closes the binary reading only. A
-  probe reading phi(2^r, X, rho) does not escape: it is priced by
+  probe reading phi(2^r, X, rho) does not escape: it is covered by
   the same subexponential-encoding note. Gap A is stated for
   Real, the canonical object; a uniform sentence for the mu-graph
   or V-table dies by the same mechanism once the analogous bound

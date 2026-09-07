@@ -49,14 +49,14 @@ fences overstates it:
   K-range is symbolic. At illustrative constants (η = 1/10, c_η = 1/100) the
   2^71 floor excludes K ≤ 406; at c_η = 10^{-100} the excluded range is
   empty. Only an EFFECTIVE abc surrogate (an explicit constant at one fixed
-  η) buys a numerical range.
+  η) yields a numerical range.
 - **Dominated asymptotically by held arithmetic.**
   [[theory/wall/foundations/_index|The wall's]] consumed Rhin measure (L328, tier 1
   read live) already gives the unconditional polynomial-loss bound
   T < 540 · K^{13.3}; every fixed-η abc bound is exponential in K and loses
   to it from some K on (K = 829 at the illustrative constants). The rider
   never strengthens the held carrier asymptotically; its only potential
-  purchase is a finite-range accelerator under an explicit constant.
+  gain is a finite-range accelerator under an explicit constant.
 - **Shrinkage-only; the sign is consumed elsewhere.** The twin M_{3,−1}
   inhabits the abc-permitted configuration: its realized cycle sits at the
   cell (K, A) = (2, 3) with |Δ| = 1, T = 9, minimum 5 — small minima at tiny

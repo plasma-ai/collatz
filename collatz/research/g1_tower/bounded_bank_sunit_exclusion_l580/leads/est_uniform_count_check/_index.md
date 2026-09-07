@@ -82,7 +82,7 @@ hypothetical solutions, an exhaustive proper-subsum census, Evertse
 1984 applied face by face, finitely many ratios recovered — the same
 instrument and consumption seam as the card's mechanism, on non-orbit
 data; any novelty language on the assembly must name it. Correction
-owed upstream (the owner's pen): the prior sweep's
+owed on the cycle-lineage pass's page: the prior sweep's
 "citation-extraction error" line is version drift — arXiv:2603.11066
 v1 carries Evertse 1984 as entry [6] with a proximity sentence; v6
 carries no Evertse entry; the sweep line should pin the arXiv id AND
@@ -92,17 +92,17 @@ echoes the counts-not-locates fence.
 
 ## What would sharpen this
 
-Shelf adoption of the two fetched 1988 primaries (hashes above) and of
-the re-fetched byte-identical Evertse constellation; the four-term
-exponential-Diophantine census named on the hop-ceiling route's referee
-list now has a concrete starting corpus (the 2026 four-term
-purely-exponential papers, arXiv:2503.00843 and 2508.17601).
+Adding the two fetched 1988 primaries (hashes above) and the re-fetched
+byte-identical Evertse constellation to the library shelf; the
+four-term exponential-Diophantine census named on the hop-ceiling
+route's referee list now has a concrete starting corpus (the 2026
+four-term purely-exponential papers, arXiv:2503.00843 and 2508.17601).
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED, instrument-shelf (facts-only lead).** The EST/EGST
-non-contact verdict clears L611's import as used (fixed dimension,
-rank, group — the blocked class-uniformity statement is one the corpus
-never makes), and the nine-row Evertse comparison leaves the card
-under-claiming — the safe direction. The version-drift correction is
-owed upstream (root's estate), not here.
+**A facts-only lead; its value is as reference material.** The
+EST/EGST non-contact verdict clears L611's import as used (fixed
+dimension, rank, group — the blocked class-uniformity statement is one
+the corpus never makes), and the nine-row Evertse comparison leaves
+the card under-claiming — the safe direction. The version-drift
+correction is owed on the cycle-lineage pass's page, not here.

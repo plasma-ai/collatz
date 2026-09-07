@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/survival_sturmian_cocycle_l47
 desc: |
-  Approaches and exploratory material concerning L47:
-  survival sturmian cocycle, with the precise claim and its warrants in theory.
+  Around the survival cocycle: verification designs beyond the semantic
+  sweep (the class sweep against the actual maps stops at k <= 18): a
+  from-definitions DP, raw-map sweeps at higher k, the (5,-1) corner,
+  per-level g_j(0) pinning; and the growth-rate question -- the rate of
+  N_m(k) is a Lyapunov quantity of an aperiodic cocycle, with
+  C-finiteness of N_3 open in both directions, an entropy-form rate
+  heuristic, and the periodic-vs-aperiodic comparison lacking an
+  effective Diophantine input.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

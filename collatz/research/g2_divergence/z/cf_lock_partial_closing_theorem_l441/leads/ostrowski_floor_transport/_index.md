@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** A navigation lead: the absolute-F0 clause the
-(R-b) residual asks for is priced twice in this lane, and the
+(R-b) residual asks for is named twice in this lane, and the
 certified arithmetic that would supply the constant already stands
 in g0_cycles and g1_tower, on exactly the rotation the clause reads.
 Nothing below asserts standing, and no lane consumes another through

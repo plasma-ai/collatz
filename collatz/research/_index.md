@@ -1,12 +1,17 @@
 ---
 name: research
 desc: |
-  Research approaches, exploratory experiments, useful partial results, and
-  precise obstructions, organized by mathematical subject and linked to theory.
+  Collatz research by subject: cycle exclusion (g0_cycles), the
+  deep-tower horn of divergence (g1_tower), the bounded-depth horn and
+  the bad-set structure (g2_divergence), machine models of the iteration
+  (models_computation), potential certificates and the three kill fronts
+  (spine_potential), and the sign wall of methods that cannot decide the
+  conjecture (wall). Approaches, experiments, obstructions, and open
+  gaps, each linked to the precise claim it concerns.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research
@@ -16,26 +21,62 @@ updated: 2026-09-05T00:54:50Z
 [[research/frontiers|frontiers]]: A mathematical map of the three open Collatz kills, their held
 reductions, approaches, obstructions, and kernel interfaces.
 
-[[research/g0_cycles/_index|g0_cycles/]]: Research on g0 cycles: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/g0_cycles/_index|g0_cycles/]]: Approaches to the cycle question G0 (no nontrivial T-cycle): the exact
+cycle equation x_0 (2^A - 3^K) = rho with its divisor-lattice and
+primitive-divisor obstructions, the Hercher and SdW per-m exclusion
+ladders and where they stall, the m = 92 corner window with its
+integrality and budget exclusions, and barrier theorems on what
+counting, real-relaxation, and phase-blind methods cannot see. Open: a
+uniform-in-m instrument consuming Delta = 2^A - 3^K > 0 above the
+corner.
 
-[[research/g1_tower/_index|g1_tower/]]: Research on g1 tower: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/g1_tower/_index|g1_tower/]]: Approaches to the tower horn G1 (no divergent orbit whose checkpoint
+depths v2(x_k + 1) tend to infinity along pd times): orbits read on
+the anchor stream in depth and mantissa coordinates, the
+anchor-clearance reduction restating H1 on the clearance, the
+effective irrationality measure for log2(3) and the horizons it
+fences, the recycling and bounded-bank exclusions, and the
+tape-infinitude form. Open: the divergent-side demand rate law and the
+recycling funnel's composition.
 
-[[research/g2_divergence/_index|g2_divergence/]]: Research on g2 divergence: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/g2_divergence/_index|g2_divergence/]]: Research on divergence and the floors it forces on the bad set B.
+Families: bad-set skeleton and predecessor floors (b1), the
+statistical no-go (b2), backward-tree growth and combinatorics (bx,
+c1), congruence and realization barriers (c2, realization), the cycle
+face of B (cyc), the DIV-close program (div), the generating-function,
+continued-fraction, and zeta lines (gf, z, zeta), and the KL counting
+interlock (kl). Other collections work the DIV/CARRY split of the G2'
+kill.
 
-[[research/models_computation/_index|models_computation/]]: Research on models computation: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/models_computation/_index|models_computation/]]: Approaches through machine models of the iteration: De Mol's tag
+system and transducer rederivations, exact regularity of the level-k
+dip sets against non-regular carry and Terras coding languages,
+annotation kills and Buchi definability limits for certificate
+languages, sign-blindness falsifiers on the 3n-1 cousin rig, and the
+survival spectra of cousin-map families. Open: the carry-atom
+converse, the bounded-excess window frontier, exact non-regularity
+tools.
 
-[[research/spine_potential/_index|spine_potential/]]: Research on spine potential: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/spine_potential/_index|spine_potential/]]: Research on potential certificates and the three kill fronts: the
+windowed-descent schemas and the impossibility theorems that closed
+symbol-reading gauges (trailing-ones chains, the excursion at 105 mod
+128), the entry-sequence line (germ-channel lock-in, the Syracuse
+wedge price, the negation mirror), the Garcia-Tal floor, and the
+attack collections for the open kills L526 (cycles), L527 (tower),
+L528 (top density), and L529 (divergence), jointly equivalent to the
+conjecture by L315.
 
 [[research/verification_obligations|verification_obligations]]: Mathematical verification, reconstruction, and statement-fidelity
 gaps, with exact target scopes and links to the owning records.
 
-[[research/wall/_index|wall/]]: Research on wall: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/_index|wall/]]: Research on the sign wall: which method classes cannot separate 3n+1
+from its 3n-1 twin, and what a resolving argument must consume of the
++1. Families: the adelic ledger, INTO-1 chain formats and value floors
+(chains, value_floors), drift floors, the windowed format, 2-adic
+foundations, the sign datum, smooth-flow rigidity, near-critical
+strips, the mixed-scale signed-functional program (wallb), and level-k
+counting engines (wallk). Open: the +1 strip floor, the uniform-in-r
+chain mechanism.
 
 ***
 
@@ -47,6 +88,13 @@ is required.
 The [[research/frontiers|research frontiers]] collect the main open directions.
 The [[research/verification_obligations|verification obligations]] distinguish
 mathematical progress from independent checks still needed for stronger standing.
+The research for the three open kill fronts sits under `spine_potential`:
+[[research/spine_potential/no_nontrivial_t_cycles_l526/_index|no_nontrivial_t_cycles_l526]]
+(G0, cycles),
+[[research/spine_potential/g1_tower_kill_l527/_index|g1_tower_kill_l527]] (G1, the
+tower horn), and
+[[research/spine_potential/g2_prime_top_density_kill_l528/_index|g2_prime_top_density_kill_l528]]
+(G2', the top-density horn).
 
 Subject and claim-associated folders organize existing material. Names such as
 `leads/`, `routes/`, and `doors/` remain useful descriptions of those collections;

@@ -96,7 +96,7 @@ a twin-odd, bounded-defect, nonzero-class instrument on the free
 word semigroup -- and this entry supplies the same gap's
 ingredients without posing it: the free non-amenable object (F_2
 inside CT_{2,3}(Z), via Bleak and Salazar-Diaz above) and the twin
-fence below, which prices any candidate read off the abstract group
+fence below, which marks any candidate read off the abstract group
 type alone as end-blind. One target, one amenability kill, one
 twin-blindness kill test, stated in two languages.
 
@@ -129,7 +129,7 @@ at that grade, not a theorem. Its reopening condition is a proof
 that some induced sub-action is contracting. Two consequences for
 this entry: the amenable pole is blocked in three registers, not one
 (mean-blindness, Sigma-theory's finite-place blindness in leg (a),
-and non-contraction in leg (c)); and a fresh campaign entering
+and non-contraction in leg (c)); and a fresh attack entering
 through the <x2, x3, +1> picture starts exactly where leg (c) sits,
 which is why the cross-link earns its line.
 
@@ -146,7 +146,7 @@ lie in the generated group; this, rather than finite-state alone,
 makes the subgroup section-closed. Finite-state additionally says
 each element has only finitely many sections. Hence every
 self-similar action of <x2, x3, +1> restricting to leg (c)'s
-BS(1, 3) automaton action is non-contracting, and a campaign cannot
+BS(1, 3) automaton action is non-contracting, and no attack can
 route around leg (c) by enlarging the generating set: contraction
 would descend to the sub-action that does not have it. The escape is
 downward or sideways, never upward -- precisely leg (c)'s recorded

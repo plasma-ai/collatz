@@ -28,7 +28,7 @@ mechanism's true boundary here -- the
 frontier door: two +-1 defects "reduce, by the same D_{j-1} unit
 collapse, to a 4-term S-unit equation" whose corner/straddle
 configurations are the exact residue after the single-unit regimes
-fire]] -- and the board's center gate --
+fire]] -- and the g2_divergence reduction's center gate --
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the
 windowed coset-minimum bound, the single missing object of the
 g2_divergence reduction]] -- live on the same family of S-unit
@@ -74,8 +74,8 @@ ranked new-arithmetic door, whose named next stratum is verbatim
 the "two-defect corner/straddle four-term S-unit word family"]]
 and [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528,
 the G2' front whose doors rank the coset-minimum center gate (one
-increment pays three programs)]] one funding decision: a repulsion
-instrument minted for either side is tested on both -- the
+increment advances three programs)]] one shared target: a repulsion
+instrument obtained for either side is tested on both -- the
 subspace/gcd road doored on this claim
 ([[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound]])
 and the Stewart two-base engine on L568's lead sheet

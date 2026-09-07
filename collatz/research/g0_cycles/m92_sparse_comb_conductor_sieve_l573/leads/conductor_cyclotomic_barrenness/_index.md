@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/conductor_cyclotomic_barrenness
 desc: |
-  Open lead, fence-grade: the corner conductor Delta = 2^A - 3^K has NO
+  Open lead (obstruction): the corner conductor Delta = 2^A - 3^K has NO
   prime in any accessible cyclotomic family -- exact modexp-gcd
   negatives close the 3-side family below 1.2e17, the 2-side families,
   and doubly-small-order pairs to 1200 -- the cheap half of the

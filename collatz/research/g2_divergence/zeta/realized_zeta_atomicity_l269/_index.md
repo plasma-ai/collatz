@@ -1,12 +1,17 @@
 ---
 name: research/g2_divergence/zeta/realized_zeta_atomicity_l269
 desc: |
-  Approaches and exploratory material concerning L269:
-  realized zeta atomicity, with the precise claim and its warrants in theory.
+  Approaches around L269's exact determinant packaging of the realization
+  zeta: promoting the finite det(I - B_c) to a transfer operator whose
+  Fredholm determinant carries truncation control (dormant: a build stalls
+  at the equidistribution of the branch fixed points or imports per-word
+  Diophantine input; three revival conditions are recorded), and auditing
+  the published Fredholm-index bound on cycle count, calibrated by the
+  twin: a sound reading must output at least 3 on 3n-1.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269
@@ -14,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/zeta/_index|..]]
 
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/_index|doors/]]: Doors on L269: the operator/Fredholm promotion of the finite
-determinant packaging (dormant -- priced against the
+determinant packaging (dormant -- assessed against the
 equidistribution gap and Diophantine-import risk, with three
 named checkable revival conditions).
 

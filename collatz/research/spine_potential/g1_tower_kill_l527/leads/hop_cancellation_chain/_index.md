@@ -91,8 +91,8 @@ finding is itself ammunition: truncation seeds die instantly at
 post-bitlength hops — sustaining even one complete hop past bitlength
 already demands the exact cancellation structure.
 
-Agent-inline support (exact machine checks recorded from the survey's
-own scripts, not yet a contract-grade leg — the re-run is the named
+Author-recorded support (exact machine checks from scripts not retained
+under `evidence/`, not yet a contract-grade leg — the re-run is the named
 upgrade): 692/692 post-bitlength anchor windows satisfy T1 and T2 over
 four seeds; 687/687 post-tape hops satisfy F4 with the exact-defect
 form, and the naive `mod 2^{g+d'+1}` strengthening fails everywhere with
@@ -105,7 +105,7 @@ The `g = 1` rail: bare `+1` deposits with pure 3-power blocks — the
 known free-funding rail (compare
 [[theory/g1_tower/L599_record_skeleton_package/flat_face_identity/_index|flat_face_bank_price]])
 reappearing as the degenerate-Mersenne corner. Any prosecution of this
-lead handles the all-`g=1` stream first; a mechanism that only prices
+lead handles the all-`g=1` stream first; a mechanism that only handles
 `g >= 2` deposits has not engaged the enemy.
 
 ## Lens
@@ -131,20 +131,21 @@ collapses on AP ramps, and the tape-injected hop law reached the same
 congruence from the S-unit side — two independent lanes onto one exact
 object.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — rank 3 of the 3.9 intake.** An exact re-coordinatization of
-TIF\* (zero bridge, honestly declared): tape termination as an infinite
-chain of exact binary block matches whose demanded lengths H1 drives to
-infinity — the sharpest exact localization of the sign-site this
-coordinate system offers, and the same object
+An exact re-coordinatization of TIF\* (zero bridge, honestly declared):
+tape termination as an infinite chain of exact binary block matches
+whose demanded lengths H1 drives to infinity — the sharpest exact
+localization of the sign-site this coordinate system offers, and the
+same object
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
-collapses on AP ramps (two independent lanes onto one congruence).
-Ranked below the ramp family because it navigates where the ramp
+collapses on AP ramps (two independent lanes onto one congruence). It
+ranks below the ramp family because it navigates where the ramp
 candidate proves: an equivalent formulation earns consumption only
-through an instrument that prices the match chain. Consumption
-condition: the named first probe (the template-defect census against
-the `2^{-(g+d')}` match-cost heuristic) before any mint; the F2/F3/F4
-mint follows a non-author walk of the three short proofs and a
-contract-grade evidence leg; the `g = 1` bare-`+1` rail is engaged
-first or the pose is rejected (the entry's own corner rule, adopted).
+through an instrument that quantifies the match chain's cost. Conditions
+for consumption: the named first probe (the template-defect census
+against the `2^{-(g+d')}` match-cost heuristic) before any claim is
+minted; the F2/F3/F4 mint follows a non-author walk of the three short
+proofs and a contract-grade evidence leg; and the `g = 1` bare-`+1` rail
+is engaged first or the approach is rejected (the entry's own corner
+rule).

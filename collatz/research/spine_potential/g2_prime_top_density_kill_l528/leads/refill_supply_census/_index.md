@@ -51,8 +51,8 @@ absorbs any single finite trace.
 
 **What survives elsewhere.** The obstruction does not touch a refill law
 quantified over ONE INFINITE orbit satisfying divergence + bounded
-odd-density + bounded-depth returns — that remains the DIV-face funding
-lane's theorem work, and the record-only telescoping identity is the
-structural note worth carrying there. Any future finite-prefix
+odd-density + bounded-depth returns — that remains theorem work for the DIV face's
+per-block funding approach (kill_w_welded_bar), and the record-only
+telescoping identity is the structural note worth carrying there. Any future finite-prefix
 "genuine versus CRT" census proposal at this seam re-walks exactly this
 stone and dies here.

@@ -25,8 +25,9 @@ candidate CEILINGS X_+(29..32) <= 54/55/56/58, and other branches may
 undercut them. Extending the floor law past l = 28 is AUTHOR work --
 a new census at budget B_cert(32), new witness structure, its own
 verification -- not a reopening of this page's verdicts: the census
-completeness of the committed ranges was verified adversarially and
-holds at the swept ranges. Whoever extends should carry this
-stratum's control discipline forward (planted in-window violators
-through the same predicate object at the NEW lengths, a bound
-re-cut, and a preds-independent second route).
+completeness of the committed ranges is checked by the suite's B_cert
+budget monotonicity and planted-violator controls and holds at the
+swept ranges. Whoever extends should carry this stratum's control
+discipline forward (planted in-window violators through the same
+predicate object at the NEW lengths, a bound re-cut, and a
+preds-independent second route).

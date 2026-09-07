@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_di
 desc: |
   End-to-end map (open): L528 through the face split at the
   cofinal-tameness clock. Post-FLOOR state: three held links
-  (L315 tier 2; the freeze adopted at tier 0 with its clearance
+  (L315 tier 2; the freeze held at tier 0 with its clearance
   contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
   both tier 1, its WITHOUT-FLOOR programme insurance only), one
   gap: entry 4, the CARRY face, owned by this front, is the whole
@@ -43,7 +43,7 @@ that datum or it is wall-blind.
    L527's module.
 
 2. HELD (route level, tier 0) -- the face split at the cofinal-tameness
-   clock, ADOPTED at the global reading from
+   clock, taken at the global reading from
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]:
    its (3) proves the boundary restriction lossless (same W, both
    directions, mutation-convicted), so anchor-reading = global-reading at

@@ -1,8 +1,13 @@
 ---
 name: research/wall/wallb/d4_d5/f1_bar_verdict_l256
 desc: |
-  Approaches and exploratory material concerning L256:
-  f1 bar verdict, with the precise claim and its warrants in theory.
+  The residual the f1 bar verdict leaves open: exact block-mechanism
+  observables outside the six named classes (or non-intrinsic in a way
+  that is not label hard-coding) are not foreclosed. Any candidate must
+  get past F1-COH -- no windowed refinement manufactures a second,
+  independent c-read on realized data -- and clear the BS-3 floor; a
+  fence-bounded not-found is a fence datum, never a non-existence datum.
+  The residual is specified jointly on L258's replacement spec.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

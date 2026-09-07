@@ -8,7 +8,7 @@ desc: |
   sparse-confinement decoupling (H1 confines only pd times, published
   needs every step), yielding an explicit O(x^gamma) count of
   H1-prefix realizers — finitisation currency, an instrument ceiling,
-  never the kill; bridge priced.
+  never the kill; bridge obligation stated.
 tags: []
 sources: []
 status: open
@@ -57,9 +57,9 @@ Flatto–Lagarias–Pollington all-points spread theorem
 (`limsup {ξ(3/2)^n} − liminf ≥ 1/3` for every real `ξ > 0`) does NOT
 transport — its conclusion is archimedean oscillation, the horn's need
 is 2-adic depth at sparse times — recorded so the direct transplant is
-not re-bought; the METHOD's sign-site (the odd-branch carry) does.
+not re-attempted; the METHOD's sign-site (the odd-branch carry) does.
 
-## The bridge, priced (reformulation contract)
+## The bridge: obligation, yield, and ceiling (reformulation contract)
 
 **Direction:** neither statement implies the other; the transplantable
 object is the method (decoupling + subshift-entropy counting + the
@@ -73,7 +73,7 @@ an `O(x^γ)`, `γ < 1` explicit, count of seeds realizing H1-prefixes to a
 horizon — the finitisation currency of
 [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]].
 **Ceiling, stated at entry:** an instrument, never the kill — finite
-seed cardinality is priced insufficient on the rank-1 door's dead list
+seed cardinality is recorded as insufficient on the rank-1 door's dead list
 (counting is not a decreasing budget), post-tape universality bars any
 finite-window positional version, and a bare count is family-covariant,
 so it cannot alone be sign-consuming. **Effectivity:** the Mahler/FLP

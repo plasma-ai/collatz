@@ -7,8 +7,8 @@ desc: |
   the 2-adic dual of the J auto-funding wall), the even-bank and
   clearance-budget injection walls, the conductor-room display
   exhausting the L596-to-L568 transport, and the missing resource
-  named once. Negative knowledge on gap g1; door-docket candidate
-  material at the owner's pen.
+  named once. Negative knowledge on gap g1; candidate wall-records for
+  the break_ledger_rate door.
 tags: []
 sources: []
 status: open
@@ -33,9 +33,9 @@ and the conductor-room extract.
 **Status: open (tier 0, author-recorded; negative knowledge — walls and
 exact displays, no mechanism claimed). Serves gap g1 of
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance_rate_path]]
-(link 5). Adoption of the closure rows into the rank-1 door's
-obstruction record is the door owner's decision; this entry carries the
-material at claim level.** Vocabulary: the pd-block chain dictionary
+(link 5). The closure rows are candidate entries for the rank-1 door's
+obstruction record; this entry carries the material at claim level.**
+Vocabulary: the pd-block chain dictionary
 ([[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary]],
 tier 0; terrain fence and eventually-always quantifier verbatim), THEOREM
 U and the run law on [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]
@@ -89,8 +89,9 @@ the lens price THE SAME CLOCK twice:
        per elapsed step by the elementary Archimedean cap.
 ```
 
-**Closure row (door-docket candidate).** Forced 2-adic digit count /
-coset thinness `2^{−J}` / pinned-prefix length is a CLOSED cost column:
+**Closure row (candidate for the door's obstruction inventory).** Forced
+2-adic digit count / coset thinness `2^{−J}` / pinned-prefix length is a
+CLOSED cost column:
 the pinned-prefix length is identically the elapsed step count, an
 account the orbit renews by existing. Any candidate whose cost side is a
 count of forced digits, at any aggregation (per event, per window, per
@@ -111,7 +112,7 @@ step count; (ii) taking `log2` of THEOREM U's
 `m'·2^{d'+g} = 3^d·m + (2^g − 1)` with `0 < 2^g − 1 < 3^d·m` gives the
 conductor-room display below with `0 < κ < 1` strictly. The pass
 confirms only the intended wall on forced-digit/prefix-length cost; it
-prices no digit values and no seed integrality.
+constrains no digit values and no seed integrality.
 
 ## The injection walls (the even-bank lower side and the clearance budget)
 
@@ -149,7 +150,7 @@ positive-demand chain segment,
 ```
 
 the suffix-max structure in closed form — it re-books free accounts and
-prices nothing by itself; a candidate contradicting it is wrong, a
+constrains nothing by itself; a candidate contradicting it is wrong, a
 candidate derivable from it is free.
 
 **No finite obstruction exists in the joint coset geometry.** Composing
@@ -161,7 +162,7 @@ boundedness hypotheses (recurring types, bounded inventories, bounded
 pairs) are exactly what H1 deletes on the surviving face — a structural
 incompatibility, not an unexplored corner.
 
-## The conductor-room display (the L596→L568 transport, priced exactly)
+## The conductor-room display (the L596→L568 transport, quantified exactly)
 
 From THEOREM U exactly, at every anchor hop:
 
@@ -179,7 +180,7 @@ bits of bank floor to deep landings. On the near-critical `g = 1`,
 `m' ≈ m` face — exactly where the demand stream lives and where the
 known closure witness families sit — the room is `≈ −κ < 1` bit: the
 transport is conductor-exhausted there IDENTICALLY. Negative knowledge:
-the L568 windowed-minimum purchase order, even granted in full, cannot
+the L568 windowed minimum, even granted in full, cannot
 floor the `g ≡ 1` demand stream's banks; its reach is exactly the
 big-gap face, and the correct residual use is single-sided low-RETURN
 repulsion (the map's link-5 residue (ii)) and nothing more. The
@@ -207,7 +208,7 @@ constants; the recipe is bookkeeping only.
 
 ## The missing resource, named once
 
-No composition of the current carriers prices the `J > 0` event's
+No composition of the current carriers bounds the `J > 0` event's
 2-adic coset hit in any surviving demand-law form, for the five reasons
 above. What is missing is a pd-history-conditional
 anti-concentration/repulsion theorem for the actual THEOREM U recursion:
@@ -233,11 +234,11 @@ identity (the flipped-carry mutation fails at every battery hop). The
 walls above are lawfully sign- and ghost-shared: they close instrument
 classes; nothing here claims a mechanism.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — wall-records on the
+**Wall-records for the
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
-door's obstruction inventory,** three records graded together: this
+door's obstruction inventory,** three records read together: this
 entry, as the exact coset dictionary and injection-wall inventory for
 the `J > 0` event; the clock-duality closure row (forced-digit count /
 coset thinness / pinned-prefix length is a closed cost column — the

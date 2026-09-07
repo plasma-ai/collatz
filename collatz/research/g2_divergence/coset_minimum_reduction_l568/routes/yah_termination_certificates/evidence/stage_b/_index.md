@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b
@@ -97,7 +97,7 @@ criteria.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verdict.json|verdict.json]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verify_lots/_index|verify_lots/]]: The adopted keeper harnesses from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_lot1.py for the quota-gap certificate leg, independent_lots23.py for the bridge and encoding legs) with their exact-arithmetic verification legs; no float enters a verdict.
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verify_lots/_index|verify_lots/]]: The independent keeper harnesses retained from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_lot1.py for the encoding-lemma leg, independent_lots23.py for the quota-gap certificate and door-bridge legs); no float enters a verdict.
 
 ***
 

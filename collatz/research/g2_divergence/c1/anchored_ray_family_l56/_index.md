@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c1/anchored_ray_family_l56
 desc: |
-  Approaches and exploratory material concerning L56:
-  anchored ray family, with the precise claim and its warrants in theory.
+  Two continuations of L56. Live: the missing ingredient clause (e)
+  states -- depth-uniform, value-pinned (+1-specific) control of
+  unit-anchor membership at depths growing like log x -- with why
+  cheaper substitutes fail (modulus closure, class-blind level data,
+  coefficient-only mechanisms, classical counting) and the barrier-side
+  fence posts. Dormant: sharpening the crude per-depth word bound (base
+  (L + d)/2 + 4, exponent d) to true asymptotics for #(A_d cap [1, x]),
+  which nothing yet needs.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

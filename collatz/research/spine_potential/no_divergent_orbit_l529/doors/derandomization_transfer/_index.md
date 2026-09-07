@@ -5,8 +5,8 @@ desc: |
   a.e.-to-everywhere compiler converting one external
   invariant-measure certificate into no-divergence through the
   kernel-proved equivalence. Not built; both
-  kill tests unrun. Build recipe, erratum rider, and priced
-  increments carried.
+  kill tests unrun. Build recipe, erratum rider, and ordered
+  build steps carried.
 tags: []
 sources: []
 status: dormant
@@ -20,19 +20,18 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: dormant.** A never-built instrument, graded promising
-twice (once at proposal, once at a reopening review) and never
-funded; neither of its kill tests has ever run. Recorded here
-with its build recipe so a future push starts from the corrected
-statement, not the refuted one.
+**Status: dormant.** A never-built instrument; neither of its
+kill tests has ever run. Recorded here with its build recipe so a
+future push starts from the corrected statement, not the refuted
+one.
 
 **The instrument.** A compiler theorem: from a hypothesis
 package whose key clause (iii) is a certificate that no
 invariant probability measure of the relevant symbolic model has
 nonnegative drift off the known cycles, compile the conclusion
-NO DIVERGENT ORBIT -- an a.e.-to-everywhere transfer, priced at
-proposal time as "the one theorem in the portfolio provable
-right now, kernel-able". Its fragment is exactly this claim: the
+NO DIVERGENT ORBIT -- an a.e.-to-everywhere transfer, judged at
+proposal to be provable right now and kernel-able. Its fragment
+is exactly this claim: the
 cycle half is NOT delivered (every positive cycle measure has
 mean drift strictly below 0 by the product identity, so clause
 (iii) cannot even see cycles; cycles must come from the cycle
@@ -42,7 +41,7 @@ no-divergence iff both horn kills --
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]),
 one external certificate of the (iii) shape converts into both
 divergence horns at once; that equivalence landing is what
-upgraded this door's value after its original bench.
+raised this door's value after it was first proposed.
 
 **Binding erratum rider** (carried from the proposal's audit;
 binding on any consumer). The proposal's compiler-theorem
@@ -57,7 +56,7 @@ the rider: for F nonempty, concentration-on-F does NOT imply
 entering F -- anti-shadowing content beyond the standard
 empirical-measure argument would be needed.
 
-**The priced build order** (each step gated on the last):
+**The build order** (each step gated on the last):
 (a) the compiler theorem in increment form, kernel-checked;
 (b) the clause-(iii) certificate format defined against the
 increment delta -- never the bare logarithm as potential;
@@ -72,7 +71,7 @@ kills. The exact-LP tooling this probe needs exists in this tree
 legs) up to moderate level; higher level is engineering, not
 research.
 
-**What would change this door.** Funding the build order above:
+**What would change this door.** Carrying out the build order above:
 step (a) alone is a mintable kernel theorem; the LP probe
 either kills the format cheaply or leaves a certificate target
 an external supplier could meet.

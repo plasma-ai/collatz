@@ -28,12 +28,12 @@ the order argument collapses the A === 1 (mod 2^j) fiber on nonzero
 inputs to the single all-odd class (ord | a and a <= l force
 a = l), whose reachability and u-residue decide the cell with no
 state enumeration — the same one-class collapse that settled the
-j = 7 twin at l = 32. The refutation campaign's first-opportunity
-probe ran this computation live: the first j = 8 cell sits at
-exactly l = 64, sign +1, fiber collapsed to a = 64 alone — the
-prediction confirmed — and the j = 9 twin at l = 128 shows the
-same shape. The outcome is recorded on the claim page beside the
-j = 7 paragraph.
+j = 7 twin at l = 32. The first-opportunity probe of the claim's
+independent fresh-context verification ran this computation: the
+first j = 8 cell sits at exactly l = 64, sign +1, fiber collapsed
+to a = 64 alone — the prediction confirmed — and the j = 9 twin at
+l = 128 shows the same shape. The outcome is recorded on the claim
+page beside the j = 7 paragraph.
 
 **What remains dormant.** The columns past j = 9: the same
 order-argument computation at l = 256 and beyond. Worth opening

@@ -58,11 +58,11 @@ The paper itself performs the value-window-to-weight conversion
 when it counts preimages of Korec's "bad elements": leaves at
 value ~ x below a root at value ~ x^beta correspond to weight
 fraction alpha >= 1/2, the count is bounded by the chi*_k data,
-and its footnote prices the rigor debt (light leaves creeping
+and its footnote states the rigor debt (light leaves creeping
 below the window are asymptotically negligible by a variant of
 (2.5)).
 
-**The paper prices its own fence, in the door's currency.** The
+**The paper quantifies its own fence, in the door's currency.** The
 section-1 remark states that this upper-bound approach improves
 Korec's beta_c = log 3/log 4 "only if a certain threshold is
 exceeded, and it is not reached by tree depth k = 30" -- made
@@ -78,7 +78,7 @@ bridge from stopping-time theorems to the bad set, and a
 within-window upper bound on alien trees is one of the two named
 pieces of the door's live re-aim toward density(B) = 0. The door's
 S3 wall -- excursion escape -- is untouched, exactly as the door
-already prices: piece (1) is known insufficient alone by S3 but
+already records: piece (1) is known insufficient alone by S3 but
 still unproven, and this lead supplies piece (1)'s missing
 machinery, never the whole closure; piece (2), the
 excursion-control invariant, gains nothing here. One map caution:

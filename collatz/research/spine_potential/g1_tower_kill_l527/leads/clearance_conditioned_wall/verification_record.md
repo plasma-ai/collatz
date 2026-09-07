@@ -1,13 +1,12 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/verification_record
 desc: |
-  Non-author adversarial disposition for this lead (pooled
-  demand-law-cluster docket, spare lot S4-CLEARWALL) —
+  Non-author adversarial disposition for this lead —
   refuted-as-stated on the mandatory dependency leg alone: the page
   expressly consumes the live author-only L600 and L601 rows. The
   restricted theorem, its two lemmas, the block-support limitation, and
   the BANK note survived independent mathematical attacks and fresh
-  evidence reruns. Graded accepted; no tier is asserted; the lead
+  evidence reruns. Verdict accepted; no tier is asserted; the lead
   remains tier 0.
 tags: []
 sources: []
@@ -17,15 +16,14 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/verification_record
 
-An isolated fresh-context non-author verify steward
-(`main.collatz.g1.verify_demand_cluster`, the pooled demand-law-cluster
-docket, spare lot S4-CLEARWALL) audited this lead's filed package frozen
+An isolated fresh-context non-author verifier
+(`main.collatz.g1.verify_demand_cluster`) audited this lead's package frozen
 at commit `879fe71bb18eb0f708ab72ddedf2da16f55613b9` and returned
 **refuted-as-stated**, verbatim: "The restricted theorem, its two
 lemmas, the block-support limitation, and the BANK note survived
 independent mathematical attacks and fresh evidence reruns. The package
 nevertheless fails mandatory dependency part (e) at L600/L601." The
-verdict was graded accepted.
+verdict was accepted.
 
 ## What survived
 

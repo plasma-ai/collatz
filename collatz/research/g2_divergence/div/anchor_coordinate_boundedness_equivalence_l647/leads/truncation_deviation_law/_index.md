@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/truncation_deviation_law
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 (d_i, g_i) = (2+eps_i, 1): every nonempty prefix through depth 24
 (33,554,430 codes, exact integer arithmetic, the lift recurrence
 audited at every node by an independent carry satisfying
-3^D n_min + c = 2^N y), reproducing every adopted exact minimum
+3^D n_min + c = 2^N y), reproducing every recorded exact minimum
 (log2 min Phi rising 47.42 to 57.94 from j = 20 to 24), zero
 codes with Phi <= 1024 at any j = 5..24, and the sign-flipped
 twin's exact bounded analogue 5(8/9)^j.
@@ -121,13 +121,13 @@ from the census (the compactness gap forbids it); no window-scale
 novelty beyond (J) (dedupe above); no twin statement (the twin control
 is a break exhibit, not a theorem); plus lane only.
 
-## Adversarial standing and grading record
+## Adversarial review record
 
 **Standing.**  This card has survived one hostile fresh-parameter
-grading cycle by the work's reviewer; the card stays **tier 0** (one
-grading cycle, not an independent steward cycle).
+review by the work's own reviewer; the card stays **tier 0** (an
+author-side review, not an independent fresh-context verification).
 
-**Grading facts of record.**  An independent implementation of the
+**Review facts of record.**  An independent implementation of the
 exact (D)/(J) truncation law at fresh digit parameters (66,628 cells,
 two discriminating mutation controls, both rejected) reproduced the
 law exactly; the filed evidence main re-ran green in place, its

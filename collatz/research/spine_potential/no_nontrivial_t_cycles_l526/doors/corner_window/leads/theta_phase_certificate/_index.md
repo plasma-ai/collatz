@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate
 desc: |
-  Closed lead (graded out): the discrete-Gaussian theta phase
+  Closed lead: the discrete-Gaussian theta phase
   certificate at the (7,5) exemplar — the genre has no reductive
   power. The exemplar is real (a census-free empty-window proof), but
   the aggregate satisfies Q(t) >= N(t) (F_s(0) = 1), so proving
@@ -31,7 +31,7 @@ parts pass.
 
 ***
 
-**Status: dead** (graded out; the exemplar instrument is proved at the rungs
+**Status: dead** (the genre is closed; the exemplar instrument is proved at the rungs
 below, and the genre it belongs to is closed by the identity `Q(t) >= N(t)` —
 the reopen condition is the amendment's: a kernel whose dual weight decays in
 `k` while its aggregate stays below 1). A **lead**, not a claim. **Tier: 0.**
@@ -43,17 +43,17 @@ RHS with `e(−kt/P)` is `Q(−t)`, witnessed at `t = 2147977` (one triple in
 `t+{1..W}`, none in `−t+{1..W}`, so `Q(t) ≥ 1` while the filed RHS is
 `≤ 0.9558… < 1` by the page's own majorant). Also: `h_3` counts triples with
 multiplicity (32,509) vs 31,998 distinct residues — the set-vs-multiset
-convention must be stated. The pooled report is adopted at
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the ladder/corner docket's verification lane]],
-and the witness is re-derivable there from the lot's keeper leg
+convention must be stated. The independent verification report is retained at
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report of record]],
+and the witness is re-derivable there from that pass's preserved leg
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot3_theta_phase_certificate/verify_lot3.py|verify_lot3.py]]
 — the only executable check of the sign refutation, since this page's own
 evidence never tests the dual sign. **Surviving under the stipulated attacks:** the
 57-state spacing certificate, the uniform `N(t) ≤ 1,653` bound, census-free
 `N(0) = 0`, every filed threshold endpoint, the safe upper decimals, and the
-zero-mode wall `Q(t) ≥ N(t)` — the genre-closing grading (the door's eighth
+zero-mode wall `Q(t) ≥ N(t)` — the genre-closing wall (the door's eighth
 amendment) STANDS; the page's dead status is unaffected. Repair shape
-(owner's pen, at merge intake): flip the dual sign, state the multiset
+(recorded, not yet executed): flip the dual sign, state the multiset
 convention; no phase-sensitive consequence is consumed from the dual
 subsection until then.
 
@@ -152,9 +152,10 @@ and coefficientwise tail majorants, exact rational summation gives
 \]
 
 and a coarser product majorant gives \(Q<0.955850174498398739<1\). Both are exact
-`Fraction` computations. See the grading below for why this adds nothing.
+`Fraction` computations. See the section 'Why the genre is closed' below for
+why this adds nothing.
 
-## Why the genre is graded out
+## Why the genre is closed
 
 ### The aggregate is a strengthening, never a relaxation — rung: proved statement
 
@@ -166,8 +167,8 @@ zero-difference pair contributes exactly 1 and
 \]
 
 Hence \(Q(t)<1\Rightarrow N(t)=0\) unconditionally: **any proof of \(Q<1\) is a
-proof of avoidance**, so the aggregate can only raise the price of emptiness,
-never lower it. And the swapped sum's \(v=0\) term is \(N(t)\) with weight
+proof of avoidance**, so the aggregate can only make emptiness harder to prove,
+never easier. And the swapped sum's \(v=0\) term is \(N(t)\) with weight
 \(x^0=1\), so with the non-diagonal mass below 1 the certificate is *equivalent*
 to the emptiness it certifies: at the exemplar \(Q<1\iff N(0)=0\). The overlap
 bound and the rational closure therefore contribute no logical content beyond the
@@ -229,8 +230,8 @@ Fourier inversion of \(N(t)\) to parts in \(10^3\), so there is nothing to trunc
 ## Exact limitation and what is left
 
 The lead is closed. It proves an exemplar-scale spacing certificate and a
-census-free emptiness proof at the \((7,5)\) cell, and it grades the genre out:
-no normalized-kernel aggregate reduces the price of emptiness at any parameter.
+census-free emptiness proof at the \((7,5)\) cell, and it closes the genre:
+no normalized-kernel aggregate makes emptiness easier to prove at any parameter.
 It says nothing about the corner's 91-block oriented push-forward, imports no
 corner-scale statement, and does not advance L526. The one forward object is the
 \(h_3\) closed form: reviving the analytic route requires first exhibiting a

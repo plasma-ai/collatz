@@ -24,8 +24,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The observation.** The corpus records the per-horn halves of one purchase
-separately —
+**The observation.** The corpus records the two horn-specific halves of one
+result, a single windowed coset-minimum increment, separately —
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
 coset-minimum center gate holds the G2' half]], with
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's CONSEQUENCE
@@ -35,7 +35,7 @@ G2' programs at once]], while this claim's shared ledger and
 break_ledger door — the coset minima of -1's <2>-coset mod 3^d realized as
 break targets — hold the G1 half]] — and no card asserts the synthesis: five
 links chain them so that ONE windowed repulsion increment at power-of-three
-conductors funds both horns of
+conductors pays both horns of
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529, the divergence target
 the two horn kills assemble]] at once, with general-cycle kills riding L379's
 fenced caps as the G0 bonus.
@@ -110,7 +110,7 @@ then state the rate law with the converted floors as its arithmetic leg
 card; the chain gives this claim its named missing object from three
 independent directions at once.
 
-**Where it points.** Both horns, one purchase. The G1 leg: this claim's
+**Where it points.** Both horns, one windowed increment. The G1 leg: this claim's
 [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|demand_rate_law
 door — the named missing object the chain's rate law fills]] and its spine
 routing
@@ -142,9 +142,10 @@ the F1 identity on L548, the dichotomy and carry duality on L561, the
 census instrument on L564, the window price and rate on L521 and L380, the
 recursion on L351, the routing on the L527/L528 doors. The index-3 factor-4
 mechanism is quoted as what it is on L567's identity_weld door —
-author-recorded candidate, not independently audited. Grades read off the
-live rows and nothing here moves them; this entry asserts navigation and
-possibility, never standing — tier-0 lead material. No link supplies the
+author-recorded candidate, not independently audited. Each cited result
+keeps the standing its own page records and nothing here moves it; this
+entry asserts navigation and possibility, never standing —
+author-recorded lead material. No link supplies the
 floor: the family framing names one object where the corpus holds two, and
 nothing here proves or implies anything about Collatz cycles or divergence.
 
@@ -158,5 +159,5 @@ witnesses x_0 = 3, 23, 39, 5631, whose break-coset congruences are already
 machine-checked in L379's evidence); then the rate law minted in this
 claim's slot with L521 and L380 as cited instruments — the sibling leads'
 own upgrade steps, inherited in chain order. The joint-family statement
-alone promotes this entry to a route; the purchase is unchanged — the
-windowed floor itself, priced at the demand_rate_law door.
+alone promotes this entry to a route; the object sought is unchanged — the
+windowed floor itself, as stated at the demand_rate_law door.

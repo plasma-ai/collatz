@@ -6,7 +6,7 @@ desc: |
   -- flat is P and spike is NOT-P, so the split's XOR is exhaustive
   under EVERY threshold and the required non-tunability control
   cannot fire; even the strengthened interior cap did not fail
-  (58,214 pairs, max ratio 3/6). Opt-in: independent arithmetic
+  (58,214 pairs, max ratio 3/6). Reopens on: independent arithmetic
   characterizations of flat and spike whose equivalence to the
   P/NOT-P split is a theorem.
 tags: []
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 measurement data.
 
 **The proposal.** Split the H2 event stream into FLAT and SPIKE
-classes and price the two classes separately, expecting the split to
+classes and bound the two classes separately, expecting the split to
 carry arithmetic content — a measurable gap the two classes' funding
 mechanisms would have to respect.
 
@@ -37,11 +37,11 @@ control that would distinguish an arithmetic dichotomy from a
 definitional one — cannot fire in principle. Even the strengthened
 `2C_0 → C_0` interior cap did not fail anywhere it was measured
 (58,214 pairs, maximal ratio 3/6). The split as advertised has no
-measurable arithmetic content beyond its definition; any re-pose that
-begins by choosing a threshold re-walks this stone.
+measurable arithmetic content beyond its definition; any later attempt
+that begins by choosing a threshold re-walks this stone.
 
-**Opt-in.** Independent arithmetic characterizations of "flat" and
+**Reopening condition.** Independent arithmetic characterizations of "flat" and
 "spike" — each defined by its own arithmetic predicate, neither by
 negation of the other — whose equivalence to the `P/¬P` split is a
 THEOREM. With that theorem the split acquires exactly the content the
-tautology lacks, and the pricing question reopens on its own merits.
+tautology lacks, and the question reopens on its own merits.

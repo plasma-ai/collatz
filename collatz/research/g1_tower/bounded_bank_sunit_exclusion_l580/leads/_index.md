@@ -2,7 +2,7 @@
 name: research/g1_tower/bounded_bank_sunit_exclusion_l580/leads
 desc: |
   The claim's lead folder: primary-source passes serving the claim's
-  citation honesty, and durable graded observations on the
+  citation honesty, and durable observations on the
   bounded-bank hop and bridge exclusions -- the two-completion pinch
   that makes the W=1 3-power-ratio cells effective, and the
   Evertse-Schlickewei-Schmidt uniform count that replaces the

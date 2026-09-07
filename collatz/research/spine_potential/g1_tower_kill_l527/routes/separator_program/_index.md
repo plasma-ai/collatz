@@ -103,7 +103,7 @@ exit event has the one-counter irrational-slope predicate
   with BS-satisfiability over (ω,<) decidable); WMSO+U =
   deterministic max-automata sits inside BC(Σ⁰₂) and cannot express
   TENDING at all (Bojańczyk's Lemma 5.3 with the Π⁰₃ address below).
-  The spawn-sized foreign question, in its repaired form, is the
+  The claim-sized foreign question, in its repaired form, is the
   join-decidability question of the normal-form section below.
   The one structural positive stands: covering monotonicity (a
   Q-witness for an anchor witnesses every intermediate anchor, so
@@ -188,7 +188,7 @@ probe record under
   shape = nondeterministic B-selection (Bojańczyk's own separating
   language verbatim); the complement of ωS is ωB exactly as the horns
   are negation-dual in the shell.
-- **The join-decidability question (spawn-sized, the repaired pose).**
+- **The join-decidability question (claim-sized, the repaired pose).**
   Is emptiness decidable for nondeterministic ω-automata with (a) a
   Büchi layer (pd-anchor recurrence, L577(F) — unconditional, no
   H1/H2 discrimination), (b) one window-reset sign-tested Z-counter,
@@ -233,12 +233,12 @@ composition partner is the ν(w)-integrality layer at (S2), where the
 3. The route consumes the threshold quantifier, never grammar shape
    (the CG collapse binds).
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — spawn-board candidate.** The route is claim-sized: one
-opening dichotomy — ω-regular inseparability of `W_{DIV*∧H1}` from INT
-(a permanent wall subsuming the finite-window and finite-V kills in one
-statement) versus separability (L527 in two lines through
+The route is claim-sized: one opening dichotomy — ω-regular
+inseparability of `W_{DIV*∧H1}` from INT (a permanent wall subsuming
+the finite-window and finite-V kills in one statement) versus
+separability (L527 in two lines through
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]) — and it carries a
 machine-testable criterion, the stated kill harness (accept the
 saturation word, the c-sweep words, the staircases; reject every word

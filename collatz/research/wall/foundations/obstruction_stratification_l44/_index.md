@@ -1,8 +1,14 @@
 ---
 name: research/wall/foundations/obstruction_stratification_l44
 desc: |
-  Approaches and exploratory material concerning L44:
-  obstruction stratification, with the precise claim and its warrants in theory.
+  L44 stratifies the divergence obstruction: expanding words are germs
+  of negative rational periodic points, window discrepancy sorts
+  itineraries into regime I, the crash stratum, and regime II, and
+  +1-specific content enters only at gap (v)(D). The one approach here
+  is that gap -- prove no divergent positive C-orbit has window
+  discrepancy bounded above -- which density hypotheses provably cannot
+  close (the marginal Sturmian stratum passes them all); a kill must
+  consume positivity or integrality.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

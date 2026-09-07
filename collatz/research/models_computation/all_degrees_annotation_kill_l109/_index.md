@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/all_degrees_annotation_kill_l109
 desc: |
-  Approaches and exploratory material concerning L109:
-  all degrees annotation kill, with the precise claim and its warrants in theory.
+  Approaches around L109, which extends the affine annotation kill to
+  fixed-modulus polynomial families of every degree. Open: killing
+  finite-modulus-keyed limit representations of N_p (an incomparable
+  class, with a recorded recipe via L108 pumping and Lemma E), and
+  enriching the signature with s_p mod M or richer inputs, where no
+  proof is on record. Also kept: the executed adversarial
+  re-verification program (certificate re-verification, engine
+  re-derivation, existence search).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

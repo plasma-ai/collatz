@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/excursion/consumption_battery_l333
 desc: |
-  Approaches and exploratory material concerning L333:
-  consumption battery, with the precise claim and its warrants in theory.
+  The consumption battery's flip criterion is one operationalization of
+  "the conclusion changes under the swap", so its confounder closure is
+  scoped to that detector shape. The flip_detector_shape door records
+  why the closure holds (planted cross-fed controls, verdicts re-derived
+  by disjoint routes) and what re-opens the question: a
+  differently-shaped criterion -- graded sensitivity, conclusion
+  distance, non-c swaps -- which should run the same six instances plus
+  its own planted controls first.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

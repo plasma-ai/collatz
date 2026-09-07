@@ -6,7 +6,7 @@ desc: |
   the tape face makes the kill a digit statement, the stratum
   trichotomy prices the archimedean channel out of two strata, and
   the confinement ledger is the instrument shelf on the canonical
-  cell. Gap docket g1-g4; g1 (pointwise non-stabilisation) is the
+  cell. Gaps g1-g4; g1 (pointwise non-stabilisation) is the
   posed sub-problem — first proved class and prior-art instance
   close on carry_nonstabilisation_principle. Tier 0.
 tags: []
@@ -48,15 +48,15 @@ stratum census (link 5), and the exact ledger on the canonical cell (link 6),
 landing on one named missing input (g1) plus census completion.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map/_index|band_coordinate_end_to_end_map]]
 splits by the band/height parameter c; its cells B/C (near-critical gap-one
-depth-{1,2}) are polynomial-height ground this map routes BACK to that map's
-docket (g2(c) below); conversely the confinement family — ρ linear in block
+depth-{1,2}) are polynomial-height ground this map routes BACK to that map
+(g2(c) below); conversely the confinement family — ρ linear in block
 count, hence exponential anchor height, with low-complexity codes giving
 linear factor complexity — sits inside that map's cell E on exactly its g4
 "polynomial complexity × exponential height" uncovered face (probe,
 `evidence/main.py` check A6): the two maps tile the bounded-depth stratum
 along complementary faces and meet at the sparse/super-critical periphery.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board_composition_path]]
-composes the g2 board's claim rows; orthogonal spine; its L568 lane is the
+composes the g2 divergence area's claim rows; orthogonal spine; its L568 lane is the
 adjacent digit-ledger carrier (the zero-run dictionary). The
 realizer-equivalence honesty of
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization]]
@@ -152,7 +152,7 @@ no importable engine below the kill's strength).
    strata (i)+(ii) carry the non-archimedean obligation — by link 3's
    coordinate, exactly the seed-support obligation. What the link buys: L528
    becomes three word-class kills, two of them pure Z_2 statements, with the
-   archimedean instrument priced OUT of both (no re-buy of deficit-sign
+   archimedean instrument priced OUT of both (no re-attempt of deficit-sign
    instruments on the immune strata).
 
 6. **HELD — the exact ledger on the canonical cell
@@ -223,7 +223,7 @@ no importable engine below the kill's strength).
    read clause-by-clause, author-recorded, its transcendence clause read
    against the held Wang–Xu [WX06] p. 464 Theorem and, independently, the
    held Wang 2006 Theorem 1 at `n_0 = 1`), and the successor door does not
-   re-arm.
+   reopen.
    Standing pre-filters, all
    binding: the principle must consume NT (digit geometry alone leaves a
    rich self-aligned class in Z_2); must couple unbounded rungs along ONE
@@ -265,7 +265,7 @@ no importable engine below the kill's strength).
    gap-one depth-{1,2} grammar): this is
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map/_index|band_coordinate_end_to_end_map]]'s
    cells B/C terrain, where its entropy pinch and three named arms are
-   already further along — owner: that map's docket; this map adds only the
+   already further along — owner: that map; this map adds only the
    observation that link 3's coordinate covers the face in principle, so a
    digit instrument landing g1 at that grammar would subsume — none is
    filed, and this map does not duplicate that ground. The exact
@@ -308,7 +308,7 @@ no importable engine below the kill's strength).
 tier 2, L683 tier 2, L325(e) tier 1). Links 3–6 are tier-0 links (link 3's
 equivalence kernel-held; links 4–6 compositions at their card-recorded
 states); link 5's stratum-(iii) clause additionally qualified by g4. The
-ordered gap docket g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is the
+ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is the
 posed sub-problem of record. A chain with open gaps warrants nothing about
 L528; this map entry is tier 0.
 
@@ -405,7 +405,7 @@ reopening condition is the stated obstruction failing, never a re-walk.
   equidistribution is a.e. (the enemy is exactly the exceptional point),
   and x2x3 rigidity needs the full semigroup. All external attributions
   unverified as citations; the structural correspondence is the recorded
-  content. Aim consequence: fund the tame layer (where the object is as
+  content. Aim consequence: concentrate on the tame layer (where the object is as
   clean as one Mahler value at one rational point) and treat the uniform
   statement as the shell's widest gap.
 - **Naive Cobham route, killed at ingredient level.** "Forecast stream
@@ -432,7 +432,7 @@ reopening condition is the stated obstruction failing, never a re-walk.
 
 ## What would sharpen this map
 
-The ordered gap docket is the sharpening program: g1's remaining ground
+The ordered gap list is the sharpening program: g1's remaining ground
 (bounded repetition demand minus the closed instance — the card's §7.3),
 then g2(a)/(b) census
 arithmetic, then g3's insertion-phase mechanism, with g4 riding the root's

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 directly as a per-run dwell cap. Shape-mismatch assessment: EIM
 is archimedean (arc lengths, three-distance structure) while the
 hover obstruction is 2-adic (does a residue representative land
-in its arc?); no coupling statement exists. Opt-in: an
+in its arc?); no coupling statement exists. Reopens on an
 archimedean-2-adic coupling lemma at depth E ~ (3/2)L.
 
 [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate/_index|realizability_miss_rate/]]: Dormant (demoted to sharpening-only): the integer-realizability

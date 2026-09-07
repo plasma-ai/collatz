@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/vt_transition_structure_l37
 desc: |
-  Approaches and exploratory material concerning L37:
-  vt transition structure, with the precise claim and its warrants in theory.
+  Approaches around L37's (v,t)-transition structure, both walled:
+  carrying the deterministic spine (ii) to general odd (a,b) Syracuse
+  maps or to the weaker scope v2(a-b) = 1 (the converse half of (ii)
+  characterizes a - b = 2, and explicit witness maps break every wider
+  scope), and refuting the congruence facts by independent
+  re-implementation and exhaustive scan (kept as the evidence legs).
+  Nothing remains open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

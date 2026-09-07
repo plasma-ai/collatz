@@ -4,8 +4,8 @@ desc: |
   Open route (lead): the DIV-face kill in reset-chain coordinates.
   An exact pd reset law recasts H2 as non-escape of a one-dimensional
   chain of reset seeds read at pd times; the face kill becomes chain
-  transience under Div and CT. ADOPTED by the owning front (its
-  standing pose runs here). Linear Lyapunov family dead (response-identity
+  transience under Div and CT; the standing pose runs in these
+  coordinates. Linear Lyapunov family dead (response-identity
   kill); seed-only excursion charges dead (L582 brick, obstruction iv);
   the missing object is a funding-stream-at-base-value liminf coupling.
 tags: []
@@ -26,8 +26,8 @@ prefix and a certified D3 horizon.
 
 ***
 
-**Status: open, ADOPTED by the owning front** (its standing pose runs in
-these coordinates). Lead language throughout — this route records navigation
+**Status: open** (the standing pose runs in these coordinates). Lead
+language throughout — this route records navigation
 and author-recorded derivations, never standing. It serves the live map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 at its entry 3 (the Psi bar object): it proposes the CANONICAL COORDINATES

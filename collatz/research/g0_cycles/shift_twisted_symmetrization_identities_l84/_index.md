@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/shift_twisted_symmetrization_identities_l84
 desc: |
-  Approaches and exploratory material concerning L84:
-  shift twisted symmetrization identities, with the precise claim and its warrants in theory.
+  Work around the shift-twisted symmetrization identities; open analytic
+  gap: cancellation bounds for the short window sums P_L(c), L <<
+  sqrt(p), below every completion threshold, or a non-analytic use of
+  the ray structure. Literature lead: Lagarias's ensemble
+  equidistribution bounds (Acta Arith. 56, 1990) on the Bohm-Sontacchi
+  numerator ensemble, the printed antecedent of this family; they bound
+  the whole ensemble only and do not reach the fixed-k slices and
+  sub-period windows L84/L85 need.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

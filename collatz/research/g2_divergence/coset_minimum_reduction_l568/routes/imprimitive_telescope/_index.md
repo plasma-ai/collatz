@@ -153,7 +153,7 @@ dlog-alignment predicate read off the committed transport-multiplier
 evidence -- raw membership demands are now known too coarse AND too
 rare simultaneously to carry genesis.
 
-**What landing buys.**  Either branch of the posed sub-problem caps
+**What landing would establish.**  Either branch of the posed sub-problem caps
 census failures at composite cells: (i) uniform control of the
 compatibility fiber on the doubled/multiples family turns the
 imprimitive failures into a counted, structured stratum -- the

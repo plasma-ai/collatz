@@ -8,7 +8,7 @@ desc: |-
   rational constants), L40's mod-9 fertility substrate, L130's
   windowed booking for the root-comparable regime the sporadic
   question lives in. The gaps are regime (fixed-root vs
-  root-comparable) and map (C vs T). Tier-0 lead material.
+  root-comparable) and map (C vs T). Author-recorded lead material.
 tags: []
 sources: []
 status: open
@@ -77,8 +77,8 @@ the 3x+1 Problem using Difference Inequalities*, Acta Arithmetica 109
 style, held as
 [[library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
 analytic shelf's Krasikov-Lagarias card — reference-only here: this
-entry spends the corpus rungs, not the paper's printed bounds]].
-Tier-0 context; it verifies nothing.
+entry uses the corpus rungs, not the paper's printed bounds]].
+Context only; it verifies nothing.
 
 **Chains toward.** The sporadic face is the one open flank of the
 c = 1 horizon kill: the parent corollary makes
@@ -86,7 +86,7 @@ c = 1 horizon kill: the parent corollary makes
 JUMP_X1/JUMP_X recession directions — the climb-entry jump that kills
 every MARF template]] class-unrealizable at the horizon schedule, and
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558, the
-horizon non-closure repair, holds the estate's standing statement
+horizon non-closure repair, holds the standing statement
 that the registered class-family closure does not transport to
 c = 1]]. Deciding the sporadic face either re-arms the jump
 directions sporadically against c = 1 or retires them at the horizon
@@ -98,8 +98,8 @@ root-comparable regime — the fixed-root form is vacuous at
 x/m = O(1), so the adaptation is a windowed booking in L130's format
 plus the explicit C-to-T dictionary; (2) run the door's calibration
 census at scales past n = 20 against the 2^(n-1-d) heuristic — the
-cheap probe pricing whether the count has the strength a re-arm
+cheap probe testing whether the count has the strength a re-arm
 needs. Either the adapted floor yields deep-enders at unbounded scale
-— the door's existence proof, and this entry promotes to a route — or
-the adaptation hits an obstruction, which files here so the door's
-named route carries its true price.
+— the door's existence proof — or the adaptation hits an obstruction,
+which is recorded here so the door's named route states what actually
+blocks it.

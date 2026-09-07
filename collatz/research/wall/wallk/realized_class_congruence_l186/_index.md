@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/realized_class_congruence_l186
 desc: |
-  Approaches and exploratory material concerning L186:
-  realized class congruence, with the precise claim and its warrants in theory.
+  The class-shift question that L186's congruence makes well-posed:
+  does the sign flip act on per-class census minima as the pure
+  exponent relabeling mu_c(r, E) = mu_{-c}(r, E + 3^(r-1)), using
+  2^(3^(r-1)) == -1 mod 3^r? Table evidence agrees on 60/60 in-range
+  pairs but is effective only at r <= 3 (at r = 4 the shift 27 leaves
+  the E <= 20 cap); later rows (L224, with L245) resolve r <= 6, and
+  the r >= 7 residual is open, where value-fenced enumeration cannot
+  reach the classes that matter.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

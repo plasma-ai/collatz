@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/bx/backward_tree_floor_l97
 desc: |
-  Approaches and exploratory material concerning L97:
-  backward tree floor, with the precise claim and its warrants in theory.
+  Sharpening the exponent of L97's x^(1/4) ancestry floor from the same
+  axiom subset: replace worst-case steering by a phase average over the
+  mod-9 doubling 6-cycle, certified by an integer transfer matrix with
+  an exact rational Perron-root vector, and refine mod 27, 81, .... The
+  first rungs are realized (L95, L103, a windowed variant above 7/16);
+  open are the deep-level limit of the certified class-wide exponent and
+  a package-level axiomatization of the windowed format's additive
+  advantage.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

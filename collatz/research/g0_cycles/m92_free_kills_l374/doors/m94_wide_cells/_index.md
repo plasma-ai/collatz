@@ -5,8 +5,8 @@ desc: |
   kills, the ladder, or the FIFO instrument -- three k <= 2 residual
   cells totaling ~1.56e21 points, with measured power-law
   certification tails (alpha ~ 0.31, five cells). Paths: return-time
-  mathematics at m >= 94, or the floor buy (X*_j(94) < 2^74 - 1,
-  exact).
+  mathematics at m >= 94, or a verified floor at 2^74 - 1 (every
+  X*_j(94) < 2^74 - 1, exact).
 tags: []
 sources: []
 status: open
@@ -39,9 +39,9 @@ alpha ~ 0.31 (measured at five cells), so certification-by-drain has
 unbounded marginal cost — kills continue branch-by-branch, never
 window-wide. Two known ways through: return-time mathematics at
 m >= 94 (new inequalities on the residual's orbit statistics), or
-the floor buy — every spine window top satisfies
+a verified floor — every spine window top satisfies
 X*_j(94) < 2^74 - 1 (exact), so a verified computational floor at
-2^74 - 1 would retire the whole m = 94 spine duty at once, exactly
-the multi-target purchase priced by
+2^74 - 1 would retire the whole m = 94 spine duty at once, the same
+multi-target floor that
 [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0's
-2^74-floor door]].
+2^74-floor door]] records.

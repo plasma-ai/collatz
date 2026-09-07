@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 `lot_a_components.py` is the verifier-authored, standard-library-only
-finite leg adopted with the repair; `common.py` is its local support module.
+finite leg added with the repair; `common.py` is its local support module.
 It checks the symbolic collision family at increasing depths, computes the
 three positive \(3n-1\) component run counts through \(10^3,10^4,10^5\),
 checks the one-run \(T_{+1}\) boundary through \(10^5\), and carries explicit

@@ -61,15 +61,14 @@ corpus it names]].
   axiom audit; the horn shape is deliberately qualitative (the density
   pinch is ammunition for a killer, not part of the target); no tier
   rides a statement shell.
-- [x] Tape-form face adopted:
-  [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L686]] (tier 0, read
-  live) states this horn's kernel-held tape-form equivalent
-  (`Collatz.L601.l528_iff_l528TapeForm`) — an alternate statement face
-  a killer may land through, maintained event-driven by this front as
-  the owning terrain; the statement module and its fidelity audit are
-  the root's. A future kill through the tape face must spend the +1 at
-  L601's carry recurrence; the equivalence alone licenses nothing
-  (L686's own roadmap note).
+- [x] Tape-form face recorded:
+  [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L686]] (tier 0) states
+  this horn's kernel-held tape-form equivalent
+  (`Collatz.L601.l528_iff_l528TapeForm`) — an alternate statement of the same
+  horn through which a proof may land; the statement module and its fidelity
+  audit are this claim's. A proof through the tape face must consume the +1
+  at L601's carry recurrence; the equivalence alone establishes nothing about
+  the horn (L686's own roadmap note).
 - [x] Walled:
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant]];
   dead with certificates:
@@ -78,68 +77,75 @@ corpus it names]].
   scale, anchor coincidence, realizability; reopening condition, three
   clauses on the route card: a non-finitary divergence-only family cut whose
   functional is neither value-comparable nor linear-corridor-triggered).
-- [ ] Map of record:
+- [ ] Primary end-to-end sketch:
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
-  (rank 0 — the front's live chain: L315 held → the face split HELD at the
-  adopted global freeze (clearance contingency named) → the direct DIV-face
-  kill {Div∧CT∧H2}=∅, reduced to the H2 cap SC_HIRC by
+  — the chain L315 (held, tier 2) → the face split at the cofinal-tameness
+  clock (held at route level, tier 0, through
+  [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]; its
+  clearance reading rides L577) → the direct DIV-face kill {Div∧CT∧H2}=∅,
+  reduced to the H2 cap SC_HIRC by
   [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
-  clause-(ii) theorem → the CARRY face), with the
+  clause (ii) → the CARRY face, with the
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary]]
   lead carrying its orientation (depth = commitment to the −1 core;
-  supercritical centers sign-repelled; the realizability fence). Second
-  live map, adopted with the scope repair:
+  supercritical centers sign-repelled; the realizability fence). Since the
+  floor L683 with L325(e) puts every divergent orbit on the not-tame side,
+  the live obligation is the unsplit {Div∧H2}=∅. Second sketch:
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board_composition_path]]
-  (FLOOR-priced DIV + the board's CARRY lanes; shares the CARRY face with
-  the map of record). The shelf ranking lives on
+  — the DIV side closed by the floor, the CARRY side composed from the
+  reductions L565 to L568 over L343, L393, and L396; it shares the CARRY face
+  with the primary sketch. The ranking of all sketches is on
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|routes/]].
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass/_index|div_ks_mass]]
-  (DIV face): DISCHARGED by another instrument -- the DIV face closes on the
-  recorded L683 (tier 2) + L325(e) (tier 1) composition at
+  (DIV face): superseded -- the DIV face closes on the composition of L683
+  (tier 2) with L325(e) (tier 1), recorded at
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]],
-  whose claim-card mint is the owed act; the KS-mass composite is superseded
-  as a purchase, its mathematics recorded on the door.
+  whose statement still owes a claim card; the KS-mass composite is no longer
+  needed for this face, and its mathematics stays recorded on the door.
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/carry_four_gaps/_index|carry_four_gaps]]
   (rank 1, CARRY face): kill(CARRY) reduced to four named gaps on the
-  depth-split carrier.
+  depth-split carrier -- three on the bounded branch, the fourth the whole
+  unbounded branch; closing all four empties the CARRY face.
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|coset_minimum_gate]]
-  (rank 3, the center gate): one repulsion increment pays three programs at
-  once.
+  (rank 3, the center gate): a lower bound on windowed coset minima at S-unit
+  conductors; the CARRY-DEEP residual, the kernel pointwise gap, and the deep
+  funnel are one object, so one repulsion increment advances all three.
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/zeta_splice/_index|zeta_splice]]
-  (rank 4, the G2'-Z lane): the priced composed closure over the proved
-  balanced-word kill.
-- [ ] Dormant backlogs:
+  (rank 4, the G2'-Z lane): composing the continued-fraction lock's per-face
+  verdicts into a closure over the proved balanced-word kill; the composition
+  still owes independent verification of its pieces, the rotation-constant
+  bound, and the open full-family leg.
+- [ ] Dormant:
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|unexplored_leads_div_carry]],
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|unexplored_leads_shallow_hover]].
 
 **Next:**
 
-1. The direct DIV-face kill on the map of record, at its reduced form: the
-   H2 cap SC_HIRC(V, W+1) — H2's cofinal depth-≤V pd resets bound the
-   supercritical mass S along the (W+1)-tame times of an escaping germ
-   (clause (ii) is
+1. The direct DIV-face kill in its reduced form: prove the H2 cap
+   SC_HIRC(V, W+1) — H2's cofinal depth-≤V pd resets bound the supercritical
+   mass S along the (W+1)-tame times of an escaping germ; clause (ii) is
    [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
-   theorem; the fences and program record live on the
-   [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|door]]).
+   theorem, and the fences and record live on the
+   [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|door]]. With the cap, {Div∧CT∧H2}=∅ follows.
 2. Fresh-context adversarial verification of L581 and of the relevant
    anchor-clearance clauses supporting L527.
-3. Mint the post-floor residual claim card -- the recorded L683 + L325(e)
+3. State the post-floor residual as a claim card -- the L683 + L325(e)
    composition closing the DIV face -- and pose the synchronized-collision
    census against it in the CARRY regime; the kill(FD) cell rides the same
-   floor through L393(a), licensed when L393(a) grades to tier >= 1.
+   floor through L393(a) and inherits L393(a)'s verification standing.
 4. Work the CARRY face's four gaps, the three bounded-branch gaps
    first.
 5. Any increment on the coset-minimum center gate -- the hardest and
-   highest-leverage single purchase on the front, now priced against the
+   highest-leverage single step on the front, measured against the
    non-finitary fence on
    [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the
    windowed_minimum_bound door]].
-6. Pay down the zeta splice's priced closure: the verification debt,
-   the rotation-constant budget, the open full-family leg.
+6. Complete the zeta splice's closure: independently verify its spliced
+   pieces, bound the rotation constant, and close the open full-family leg.
 
 ## Research
 

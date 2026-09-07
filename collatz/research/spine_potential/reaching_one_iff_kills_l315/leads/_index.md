@@ -1,12 +1,15 @@
 ---
 name: research/spine_potential/reaching_one_iff_kills_l315/leads
 desc: |
-  Leads on the L315 decomposition: cross-front instruments and
-  conditional inputs priced before adoption by an owning front.
+  Leads on the L315 decomposition: cross-front instruments --
+  orbit-free sufficiency conditions sharing one cycle clause, the
+  keyhole and tape coordinates, welds between fronts -- and
+  conditional external inputs, each with what it would establish
+  and what remains open.
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -81,8 +84,8 @@ door's no-integral-closure demand there — x_w = c_w/Delta is the
 composed shortcut fixed point, verified exactly through p <= 12. So
 G0's mechanism walls filter every universal K_C pose (the survivor
 spec transfers verbatim), and partial K_C theorems land at the
-one-defect novelty threshold: uniform in m, K unbounded. Pricing,
-not warrant.
+one-defect novelty threshold: uniform in m, K unbounded.
+Identification, not warrant.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/keyhole_coordinate_intrinsics/_index|keyhole_coordinate_intrinsics/]]: Tier-0 lead: what the tight keyhole coordinate is, intrinsically.
 Valid tight coordinate sequences are cut out of the raw product of
@@ -116,7 +119,7 @@ an unrestricted parity-word form, so
 CollatzConjectureC <-> L526TapeForm /\ DivStarTapeForm, the split
 form putting the G1 horn on H1 and the G2' horn on DIV*. Bridges
 are kernel-checked in Collatz.L601; no claim row moves. The 2-adic
-conjugacy is classical (attributed on L601's card); the fleet-new
+conjugacy is classical (attributed on L601's card); the new
 content is the kernel composition. Tier-0 author-recorded.
 
 ***
@@ -130,6 +133,7 @@ cell; the K_C/corner_window weld); the keyhole family
 bare-spine composition, the (LC)/(S) measure-discharge lead) develops
 the residue-reading coordinate; the tape
 coordinate spine restates the charter conjecture without an orbit
-quantifier; barrier unification and the conditional-routes market price
-no-go mechanisms and external bridge inputs. Everything here is tier-0
-material priced before adoption by an owning front.
+quantifier; barrier unification and the conditional-routes market classify
+no-go mechanisms and external bridge inputs by what each would supply and
+what bridge it still owes. Everything here is tier-0 material, stated with
+its own support and limits.

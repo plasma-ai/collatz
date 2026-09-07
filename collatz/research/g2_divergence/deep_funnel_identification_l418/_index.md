@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/deep_funnel_identification_l418
 desc: |
-  Approaches and exploratory material concerning L418:
-  deep funnel identification, with the precise claim and its warrants in theory.
+  The one item L418's funnel identification owes: welding L548's f = 1
+  kernel identity, proved only at the power-of-three conductor
+  3^{2k_1}, to L419's S-unit-conductor coset family. Until a
+  conductor-transport or index-3 descent claim is filed, the weld only
+  names the same residual and is not an identity. L418 itself is
+  refuted as written (its registry predicate is false) and the live
+  work continues under L567; this collection keeps the recorded door.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

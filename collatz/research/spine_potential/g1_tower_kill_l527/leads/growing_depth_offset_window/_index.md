@@ -7,7 +7,7 @@ desc: |
   2^{d+1}/3^d -> 0 turns the fixed [0,8/11]-mod-4 window into
   confinement to a shrinking 2-power window: near-integrality in the
   survivor's own Mahler-3/2 register. One effective external
-  statement would pay g2p's effective-avoidance question and this
+  statement would settle g2p's effective-avoidance question and this
   ray together. Tier 0; 20-block exact driver green.
 tags: []
 sources: []
@@ -34,15 +34,14 @@ claim-bearing decision, exit 0 = green.
 consumed object is cited at its exact recorded rung. Lemmas S, T, T′ and
 THEOREM W on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
-(§7 there) are tier-0 *candidate proofs awaiting adversarial audit* — that
-lead's two-steward pooled pass is posed in its own OPEN ITEM and
-commissioning is barred under 2E4E09B6. The schedule-general extension
+(§7 there) are tier-0 *candidate proofs awaiting independent adversarial
+audit*; that audit remains open. The schedule-general extension
 argued below is a **proposed derivation, not a held object**: no corpus
 row holds it, and the finite-prefix driver beside this page checks its
 identities on 20-block prefixes only. The ceil-3d/2 barrier flag consumed
 from
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]
-is a walling-brick **prose judgment**, not a theorem — do not price an
+is a **prose judgment**, not a theorem — it does not license an
 elementary kill on that ray. L527 and L528 are used only for their
 statements as pinned in `collatz/lemmas.md`. Nothing on this page implies
 L527, L528, P5, or the Collatz conjecture.
@@ -106,7 +105,7 @@ assigns the survivor. One effective avoidance/near-integrality statement
 for `×(3^d/2^{d+1})`-semigroup orbits at integer-plus-deposit-series
 points would pay the g2p door's object (b) **and** the ceil-3d/2 lane
 simultaneously; the window width being the deposit series makes this a
-currency of the relocation-surviving type — the `+1` priced as window
+currency of the relocation-surviving type — the `+1` enters as window
 width, surviving relocation along the germ.
 
 **Coordinate weld, stated rather than discovered.** The two fronts'
@@ -159,7 +158,7 @@ clauses 1, 3, 4, 5 on 20-block prefixes with an exact `S_∞` bracket.
 
 ## The two registers are dual, not identical
 
-Precision the composition must carry (and the posed memo must respect):
+Precision the composition must carry (and the proposed comparison must respect):
 
 - On `{2,3}`, realization demands **avoiding** a fixed window of relative
   measure `2/11` mod 4 forever. On the growing schedule it demands
@@ -173,7 +172,7 @@ Precision the composition must carry (and the posed memo must respect):
   the steady-drift lead's worth-clause (3) lumps Mahler Z-numbers,
   Flatto–Lagarias–Pollington, and the `⌊(3/2)^n⌋` literature as one body
   of technique. Whether one published statement family covers both doors
-  is exactly what the posed memo decides; it is not presumed here.
+  is exactly what the proposed comparison decides; it is not presumed here.
 
 ## What this adds on the G1 side — the deflation, carried openly
 
@@ -195,16 +194,16 @@ coordinates), and deposit-tail decay. That is consistent with
 own self-audit: the elementary route tops out at the LOCK. So the
 extension adds **no new constraint** on the G1 survivor. What it adds is
 navigational and real: the survivor's kill-shaped question and the g2p
-door's object (b) are one external conditional-market target, so any
-effective `×(3/2)`-orbit statement imported for either front is priced
-against both at once. The distinct L527-side transfer on
+door's object (b) are one shared external target, so any effective
+`×(3/2)`-orbit statement imported for either front bears on both at
+once. The distinct L527-side transfer on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
 (its §8: a Mahler-type ledger-collapse target, stated and not claimed) is
 a different object and is not re-claimed here.
 
-## Posed first act
+## Proposed first step
 
-One comparison memo — shape and estimate only — against the
+One written comparison — shape and estimate only — against the
 `pade_threshold_below_log2_3` lane's target statement on
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]:
 decide whether a single external effective avoidance/near-integrality
@@ -213,9 +212,9 @@ integer-plus-deposit-series points covers both fronts' named survivors —
 the g2p door's object (b) in its fixed-window avoidance form and the
 ceil-3d/2 ray in its shrinking-window confinement form — respecting the
 dual-register precision above and presuming nothing across the two doors
-into the Mahler-3/2 circle. If yes, the finding files as **one** shared
-conditional-market channel instead of two. The derivation half of the
-natural first act is already landed as the driver beside this page.
+into the Mahler-3/2 circle. If yes, the two fronts share **one**
+external conditional target instead of two. The derivation half of the
+natural first step is already landed as the driver beside this page.
 
 ## Machine verification
 

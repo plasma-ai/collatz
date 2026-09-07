@@ -95,7 +95,7 @@ whether the model's ~10% margins are real. The named foreign pricer
 for the uniform ask: Baker-effective two-log bounds on
 `|q·h − ν·2^{2S}|` in the restricted regime.
 
-**What a landing buys.** The periodic core's count-versus-order
+**What a landing would establish.** The periodic core's count-versus-order
 obligation on the decided hard classes ([T3]/[PC] disjunction) gets its
 upper-bound half at constant factor; conclusion-only import into the
 periodic core; nothing supplied to the out-of-scope lower half.

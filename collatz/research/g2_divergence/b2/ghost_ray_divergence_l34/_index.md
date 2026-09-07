@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b2/ghost_ray_divergence_l34
 desc: |
-  Approaches and exploratory material concerning L34:
-  ghost ray divergence, with the precise claim and its warrants in theory.
+  Repair history and scope of L34's no-go: a divergent ghost ray
+  adjoined to the shortcut map inside class A, so Ax1-Ax3 cannot exclude
+  divergence. One door records why part (d) is u-dependent: u = 0^7 1^12
+  puts 3,689 ray points below 10^4 against a uniform allowance of 1,000,
+  the constant p / log(3^a 2^(-p)) being unbounded as the expansion
+  ratio nears 1. The other asks which stronger axiom grade kills the
+  ghost: it survives the Tao-grade extension and dies at the
+  backward-tree grade.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

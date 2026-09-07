@@ -38,8 +38,8 @@ item 5 asks for -- a non-lift relation deciding which anchored events a word
 reads -- proves its local characterisation, exhibits an exact sublevel set that
 is not budget-reachable, and then records the exact boundary at which the
 relation stops being the residual-orbit reading L568's conditional clause
-needs.  Every result is elementary and author-recorded; the pricing of the
-sublevel escape is on
+needs.  Every result is elementary and author-recorded; the cost of the
+sublevel escape is recorded on
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach]].
 
 **Definitions.**  At spine rung `k` put `M = 2^A`, `D = |2^A - 3^K| > 1`,

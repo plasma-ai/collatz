@@ -1,8 +1,14 @@
 ---
 name: research/g1_tower/bounded_recycling_exclusion_l579
 desc: |
-  Approaches and exploratory material concerning L579:
-  bounded recycling exclusion, with the precise claim and its warrants in theory.
+  Approaches around L579's fence-free exclusion of bounded-gap,
+  bounded-mantissa anchor tails on divergent orbits: the effective
+  non-increasing-bank case (frozen hops land logarithmically shallow;
+  deep non-increasing runs are bounded in length by the bank),
+  and a Pillai-literature reading locating the novelty in the orbit
+  assembly. Open: extending the exclusion from consecutive stretches
+  to sparse recurrences, where correlated chains of Pillai equations
+  need new mathematics.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

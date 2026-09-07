@@ -44,7 +44,7 @@ battery over 4,000 real orbits, the 28,133 positive-clearance pd
 anchors and the explicit cell words, with two mutation controls; and a
 brute-force parity-vector audit that never uses the inverse-cylinder
 formula. main.py runs all three and exits 0 only when every leg prints
-its all-green line. verify/ carries the verdict of record of the pooled
-adversarial pass — refuted-as-stated on the evidence gate alone (an
-ungated instance count); the regating repair is the open item on the
-lead page.
+its all-green line. verify/ carries the verdict of record of the
+independent adversarial pass — refuted-as-stated on the evidence gate
+alone (an ungated instance count); the regating repair is the open item
+on the lead page.

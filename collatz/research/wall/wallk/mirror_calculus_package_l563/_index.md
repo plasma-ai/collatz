@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/mirror_calculus_package_l563
 desc: |
-  Approaches and exploratory material concerning L563:
-  mirror calculus package, with the precise claim and its warrants in theory.
+  Around L563's mirror-calculus package: two source components not
+  reconstructible as theorems, the SBC criterion (definitions
+  unrecovered, constants unsourced) and the departure chain behind
+  clause (e)'s kernel (filed as a self-contained 2-adic lemma); and a
+  route re-basing the package's classical clauses on published
+  theorems (Bernstein's 2-adic expansion, Daudin–Pierre's window
+  congruence, Krasikov/Wirsching counts), leaving L564(2)'s pruning
+  completeness the one clause found unpublished.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

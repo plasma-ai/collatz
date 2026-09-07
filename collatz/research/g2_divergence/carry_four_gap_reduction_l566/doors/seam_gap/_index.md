@@ -34,5 +34,5 @@ four gaps -- the first substantive move is to give G2/SEAM an
 owner statement (what exactly is asserted, on which orbit class,
 in which gauge), which is judgment work on the source chain's
 recorded material, not new mathematics. Only after that statement
-exists can routes be priced; the SAT design law (consume the
+exists can routes toward it be assessed; the SAT design law (consume the
 v_2(x+1) toll distributionally) applies to any eventual kill.

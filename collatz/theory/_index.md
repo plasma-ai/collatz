@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # theory
@@ -40,7 +40,9 @@ cousin-map families.
 [[theory/spine_potential/_index|spine_potential/]]: Monovariant certificates for the Collatz system: the windowed
 descent schema and map bridges, the certificate schemas and the
 impossibility theorems that closed the symbol-reading family, and
-the entry-sequence family line.
+the entry-sequence family line, together with the three-front
+decomposition L315 (the conjecture is equivalent to the kills G0,
+G1, and G2') and its open kill shells L526 to L529.
 
 [[theory/wall/_index|wall/]]: The sign/integrality wall: the corpus's theorem-backed map of
 which method classes cannot decide the conjecture — sign-blind

@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/sigma_chi_agreement_l22
 desc: |
-  Approaches and exploratory material concerning L22:
-  sigma chi agreement, with the precise claim and its warrants in theory.
+  Around the sigma = chi agreement through level 30: the walled
+  four-prong refutation program against the class audit (independent
+  re-enumeration pinned to the DP identity, exact recomputation of all
+  1,166,059 margins, a second-tight-point hunt, a whole-number scan),
+  and the boundary beyond chi <= 30 -- raising the bound is compute only
+  (about x2.5 classes per dip level), while the full coefficient
+  stopping conjecture needs a margin lower bound uniform in the class
+  that no known method gives.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T06:39:22Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors
@@ -36,35 +36,35 @@ cycle -- what remains must consume Delta > 0; the named next
 stratum is the two-defect corner/straddle four-term S-unit
 word family above the closed area-1 shell.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|recorded_ideation_kills_corner/]]: Walled door: graded ideation kills targeting the cycle corner --
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|recorded_ideation_kills_corner/]]: Walled door: recorded ideation kills targeting the cycle corner --
 the syllable sieve, uniform tail artillery, adelic capacity,
 and the Hochman bridge -- each with its kill mechanism, its
-reusable falsification fixture, and its opt-in. Negative
+reusable falsification fixture, and its reopen condition. Negative
 knowledge; all kills recorded-only (Tier-0 capped) except where
 a cited row carries its own tier.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement/]]: Dormant door: the graded backlog on the corner window's
-displacement/carry-language and conductor/MCLD-pricing fronts --
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement/]]: Dormant door: the recorded backlog on the corner window's
+displacement/carry-language and conductor/MCLD fronts --
 the forbidden-carry-pattern (FLP) cluster with its probe designs,
 counting and rate instruments, completion-side instruments with
 their bar-adjudicated re-aims, conductor and prime-assembly
-pricing, reformulation quarries, and recorded negatives.
-Survey-graded rows, never probed.
+estimates, reformulation quarries, and recorded negatives.
+Rows recorded from a survey, none yet probed.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|unexplored_leads_cycles/]]: Dormant door: the graded backlog of unexplored cycle-side
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|unexplored_leads_cycles/]]: Dormant door: the recorded backlog of unexplored cycle-side
 approaches -- ideation-sweep one-liners judged meritorious,
 never pushed past their first tests. Negative space with
 value: each entry names a mechanism, its wall answer, and a
-priced first test.
+stated first test.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_full_modulus/_index|unexplored_leads_full_modulus/]]: Dormant door: the graded backlog of full-modulus and
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_full_modulus/_index|unexplored_leads_full_modulus/]]: Dormant door: the recorded backlog of full-modulus and
 global-arithmetic instruments on the cycle kill -- symbol and
 order instruments mod Delta, quadratic/norm-form readings, digit
 and fractional-part couplings, reformulations, and the literature
-demand-gap inventories. Survey-graded rows with exact verified
-kernels, never pushed past their first tests.
+demand-gap inventories. Rows recorded from a survey, some with
+exact author-checked kernels, none pushed past their first tests.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_keyhole_coordinate/_index|unexplored_leads_keyhole_coordinate/]]: Dormant door: the graded backlog of the keyhole-coordinate
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_keyhole_coordinate/_index|unexplored_leads_keyhole_coordinate/]]: Dormant door: the recorded backlog of the keyhole-coordinate
 survey -- instrument, reformulation, and negative-structure
 rows on the keyhole coordinate shared by the three kill
 fronts, judged worth the record and developed only through their recorded

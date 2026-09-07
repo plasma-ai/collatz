@@ -6,7 +6,7 @@ desc: |
   functionals finer than positivity are priced out at the fifth
   wall W5. The sighted corridor is one object (a survey judgment):
   the kick-forcing principle on the kicked contraction, sign inlets
-  only the switch constants and eps_j > 0. I4/W5 core adopted; the
+  only the switch constants and eps_j > 0. I4/W5 core retained; the
   echo coordinates are CLOSED; the toll clause (1') is mandatory;
   the live ground is the switch renewal law R23/R32.
 tags: []
@@ -130,7 +130,7 @@ The only end-to-end path this survey sights that is not gravestoned:
 
 ## The fourth dead shape: normalized echo potentials
 
-Three monovariant shapes are graded dead at their stated scopes on the
+Three monovariant shapes are judged dead at their stated scopes on the
 survey record (mantissa equidistribution, commitment/entropy, bilinear
 resonance). Those are *mechanisms*. The fourth is a **regularity
 class**, so it excludes differently and transfers wherever the same
@@ -282,7 +282,7 @@ The live pose is **(1′)**: a functional `M` of the kicked contraction
 with a uniform per-edge toll `δ > 0` — or, more generally, a divergent
 cumulative toll — on forecast-agreeing edges, and bounded (below)
 along every in-alphabet germ realized by a positive integer. Four
-monovariant shapes are graded dead at their stated scopes on the
+monovariant shapes are judged dead at their stated scopes on the
 survey record: mantissa equidistribution, commitment/entropy, and
 bilinear resonance (mechanisms), and the normalized echo potentials
 above (a regularity class). By CSD no continuous finite-lag functional
@@ -312,22 +312,22 @@ E5 is the inhabited exhibit); the ghost exits at the first transition
 (the fence consumes word data only, no integer cylinders); executable
 = `evidence/verify_core.py` (9287 checks, exit 0).
 
-## Owning-front grading
+## Standing
 
-**Verdict: ADOPT the I4/W5 core; RE-SCOPE the exclusivity reading** —
-a placement verdict, not a tier promotion; tier-0 throughout. Graded
-first among the surviving scout arc, as a pricing/support card rather
-than a landed kill route.
+**Verdict: RETAIN the I4/W5 core; RE-SCOPE the exclusivity reading** —
+a placement verdict, not a tier promotion; tier-0 throughout. Ranked
+first among the routes reviewed in the same pass, as a pricing/support
+card rather than a landed kill route.
 
-**Rungs as graded.** I4 is a candidate proof: the equivalence
+**Rungs.** I4 is a candidate proof: the equivalence
 `v₂(z_j) = d_j ⟺ v₂(3^{D_j}m + B_j) = N_j + d_j` and its converse
-were checked on 9,287 exact instances with zero failures at ATTACK;
-the equivalence and the block recursion
+were checked on 9,287 exact instances with zero failures in the first
+review pass; the equivalence and the block recursion
 `z_{j+1} = (3^{d_j}z_j + 2^{d_j})/2^{d_j+1}` were independently
-re-derived at CONVERGE (where the coordinate note above was settled:
+re-derived in the second pass (where the coordinate note above was settled:
 the apparent mismatch against the raw block map is the `z = x + 1`
-coordinate, not an error); and the substrate was witnessed at RESOLVE
-on 5,025 blocks of real T-orbits — literal parity pattern `1^d 0` per
+coordinate, not an error); and the substrate was witnessed in the third
+pass on 5,025 blocks of real T-orbits — literal parity pattern `1^d 0` per
 block, the ledger identity `3^{D_j}m + B_j = 2^{N_j}z_j`, and the
 valuation equivalence exact at every block. W5's foreign-tool list is
 a pricing record — a prose judgment resting on I4 plus the graveyard
@@ -337,15 +337,15 @@ above: the only corridor PRESENTLY SIGHTED. The kick-forcing
 monovariant (link 6) remains the missing object.
 
 **Battery.** The route's own twin/ghost battery stands under the
-grading's scoping run: W5 prices instruments, not orbits; the minus
+review's scoping run: W5 prices instruments, not orbits; the minus
 twin's fixed point `z ≡ 4` (E5) is the required NO-arm; the
 deposit-free ghost has no transition/carry echo for the pose to read.
-No wall-blind exposure — the adopt-verdict adopts a corridor, not a
+No wall-blind exposure — the verdict retains a corridor, not a
 kill.
 
 **Evidence rerun.** `evidence/verify_core.py` re-ran exit 0 with its
-marker `VERIFY CORE PASS` at each of the three grading seats.
+marker `VERIFY CORE PASS` in each of the three review passes.
 
-**Provenance.** Scout-delivered route (155.1 drain grading); verdict
-produced at ATTACK, held at CONVERGE, confirmed at RESOLVE. The
-scout's own grades were attributed inputs, never conclusions.
+**Provenance.** The verdict was produced in a first review pass, held
+in an independent second pass, and confirmed in a third; the route
+author's own assessments were inputs, never conclusions.

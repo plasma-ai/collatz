@@ -336,11 +336,11 @@ measured to `3^2364` moduli across four families"); this is the same
 phenomenon in the 2-adic coordinate, independently measured, and it is
 filed as a second coordinate on that lane, never as a new one.
 
-**The next increment (priced, not run).** Force `v_2(q_{r_i})` from the
+**The next increment (stated, not run).** Force `v_2(q_{r_i})` from the
 word's arithmetic. The pin recursion is an explicit automaton (this face's
 five-row table), so `q_N mod 2^j` is a finite automaton state over the
 word; the obligation is to prove that state cannot sit in `2^{d_i} | q` at
-all but finitely many run starts of an H1 schedule. That is the fleet's
+all but finitely many run starts of an H1 schedule. That is the
 named successor branch (2-adic digit forcing), reached here with the
 archimedean leg proved insufficient — which is the only thing this route
 contributes to it.

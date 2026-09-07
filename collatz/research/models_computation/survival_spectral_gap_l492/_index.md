@@ -1,12 +1,18 @@
 ---
 name: research/models_computation/survival_spectral_gap_l492
 desc: |
-  Approaches and exploratory material concerning L492:
-  survival spectral gap, with the precise claim and its warrants in theory.
+  Around the m = 3 vs m = 5 survival gap: the reopened spectral program
+  -- a backward-tree transfer-operator gap test on the units mod 3^j
+  (certified k-step character-sum contraction enclosures to 3^12),
+  ordered kill-test first under binding riders including the
+  b-blindness value cap, resting on two stacked unproved conjectures --
+  and the observation that its operator is exactly Tao's Lemma 1.12
+  recursion (arXiv:1909.03562), whose Proposition 1.17 is a published
+  partial shadow for the kill test.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/models_computation/survival_spectral_gap_l492
@@ -14,14 +20,15 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/_index|..]]
 
 [[research/models_computation/survival_spectral_gap_l492/doors/_index|doors/]]: Doors of L492: the REOPENED reopened_spectral_program door -- the
-funded reopening of the spectral program on changed premises (a
-favorable post-closure non-degeneracy verdict; effective Diophantine
-control on the Sturmian slope), with its kill-test ordering and
-binding riders including the b-blindness value cap.
+spectral program around the survival line, reopened on changed
+premises (the shared non-degeneracy premise survived its first
+exact test, to 2^32; effective Diophantine control on the Sturmian
+slope from L328), with its kill-test ordering and binding riders
+including the b-blindness value cap.
 
-[[research/models_computation/survival_spectral_gap_l492/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[research/models_computation/survival_spectral_gap_l492/leads/_index|leads/]]: The claim's lead folder: durable observations on the
 survival spectral gap -- the Tao diagonal-decay shadow reading
-the reopened spectral program's priced sub-Markov operator as
+the reopened spectral program's sub-Markov operator as
 exactly the Lemma 1.12 recursion of Tao (arXiv:1909.03562), with
 Proposition 1.17's diagonal-regime decay as the published partial
 shadow both branches of the door's gap(j) kill test now read

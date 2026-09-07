@@ -112,8 +112,8 @@ tower demand, financed spikes recur within windows whose schedule budget is
 `o(the prime mass their mantissas must carry)`. That lemma is genuinely
 open and informative in either direction — its failure would itself be the
 sharp stone "the demand can be financed forever on schedule-cheap prime
-mass." It is demand-rate ground; adoption and prosecution are the owning
-front's.
+mass." It is demand-rate ground and belongs with the demand_rate_law
+door.
 
 **The saturation fence (sharpening; exact, with a written proof).** The
 law's bound is exactly attained on an unbounded family: for every `t ≥ 0`,

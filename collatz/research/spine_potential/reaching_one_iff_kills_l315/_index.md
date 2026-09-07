@@ -1,25 +1,34 @@
 ---
 name: research/spine_potential/reaching_one_iff_kills_l315
 desc: |
-  Approaches and exploratory material concerning L315:
-  reaching one iff kills, with the precise claim and its warrants in theory.
+  Approaches to the three-kill decomposition L315: the cycle, tower,
+  and top-density fronts as doors into L526, L527, and L528; three
+  orbit-free sufficiency conditions (anchor coordinate, coset-minimum
+  descent, integrality floor) sharing one cycle clause; keyhole and
+  tape-coordinate restatements of the conjecture; and leads that
+  classify no-go mechanisms and conditional external inputs. All of it
+  is tier-0 research that inherits nothing from the equivalence's
+  tier-2 standing.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315
 
 [[research/spine_potential/_index|..]]
 
-[[research/spine_potential/reaching_one_iff_kills_l315/doors/_index|doors/]]: The decomposition's three fronts as doors, ranked by the
-campaign's board: the top-density front (where the center gate
-and both face programs live), the cycle front, and the tower
-front. Each door routes to its shell's own ranked ways in.
+[[research/spine_potential/reaching_one_iff_kills_l315/doors/_index|doors/]]: The decomposition's three fronts as doors: the top-density front
+(where the coset-minimum center gate and both face programs live),
+the cycle front, and the tower front. Each door routes to the ways
+in on its shell's own doors.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/leads/_index|leads/]]: Leads on the L315 decomposition: cross-front instruments and
-conditional inputs priced before adoption by an owning front.
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/_index|leads/]]: Leads on the L315 decomposition: cross-front instruments --
+orbit-free sufficiency conditions sharing one cycle clause, the
+keyhole and tape coordinates, welds between fronts -- and
+conditional external inputs, each with what it would establish
+and what remains open.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/_index|routes/]]: Developed approaches to the three-kill reduction L315, with their
 mathematical scope, prerequisites, and unresolved obligations.

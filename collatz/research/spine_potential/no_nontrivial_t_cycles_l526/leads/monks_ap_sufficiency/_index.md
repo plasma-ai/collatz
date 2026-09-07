@@ -37,7 +37,7 @@ hypothesis-check of Monks' statement against the map convention in use;
 the result is stated for the 3x+1 map and transports to the shortcut
 form by the orbit inclusion).
 
-**What it is for (domain freedom, honestly priced).** Any future
+**What it is for (domain freedom, honestly scoped).** Any future
 positive argument — a cycle exclusion here, a divergence exclusion on
 L529 — may CHOOSE one arithmetic progression to its liking and prove the
 statement there only. An instrument that works only on a congruence

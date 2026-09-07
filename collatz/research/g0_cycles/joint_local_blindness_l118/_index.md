@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/joint_local_blindness_l118
 desc: |
-  Approaches and exploratory material concerning L118:
-  joint local blindness, with the precise claim and its warrants in theory.
+  Where a profile constraint on realizable minima can still live after
+  L118's blindness verdict: the Archimedean, identity, and
+  2-adic-positional layers are each profile-blind and couple only
+  through the closure congruence D | rho and the size window. The open
+  door asks what relates the cylinder class c(w) mod 2^n, a 2-adic
+  address, to the Archimedean size of the forced solution rho/D across
+  that single congruence; any spread bound R <= f(m) would feed L116's
+  ceiling family.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

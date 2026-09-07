@@ -2,12 +2,12 @@
 name: research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register
 desc: |
   Open lead (fence register): hardness-frontier verdicts and mapped
-  print absences that gate spend -- no complexity-class bridge in
-  print (structural reason mapped); the fast-growth independence
-  channel aims at a witness the truth-picture says does not exist;
-  the Goedelian residual per shell with its verification asymmetry;
-  universality frontier rows beyond the modulus band; and the print
-  absences (affine x2x3 at the wild places is virgin terrain).
+  print absences -- no complexity-class bridge in print (structural
+  reason mapped); the fast-growth independence channel aims at a
+  witness the truth-picture says does not exist; the Goedelian
+  residual per shell with its verification asymmetry; universality
+  frontier rows beyond the modulus band; and the print absences
+  (affine x2x3 at the wild places is virgin terrain).
 tags: []
 sources: []
 status: open
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open lead (tier 0, author-recorded).** A fence register:
-durable worthlessness verdicts and mapped print absences on the
+durable dead-end verdicts and mapped print absences on the
 hardness frontier, filed on this claim because L19 is the corpus's
 sharpest owned fact of the genre (immortal cycles force
 relativization). Rows facing the cycle and divergence shells name
@@ -37,7 +37,7 @@ their shells; nothing here kills a word or asserts a tier.
   observation, recorded as such): the published undecidability
   boundary runs exactly through the ADDITIVE CHANNEL's residue
   schedule — the family-level shadow of the wall's one port.
-- **Growth-rate independence fence (ZERO SPEND).** Fast-growth
+- **Growth-rate independence fence.** Fast-growth
   independence machinery attaches only through witness functions
   dominating sub-epsilon_0 recursion, while the believed excursion
   witness is Theta(log n) (Lagarias–Weiss; the constants are
@@ -45,8 +45,8 @@ their shells; nothing here kills a word or asserts a tier.
   channel aims at a function the truth-picture says does not exist.
   Closing the fence unconditionally would itself be an effective
   excursion bound strictly stronger than the divergence shell, so
-  the honest form is an equivalence of risks, never a purchase. L19
-  sharpens this in-corpus independently of growth: global
+  the honest form is an equivalence of risks, never an outright
+  result. L19 sharpens this in-corpus independently of growth: global
   termination-order technology is provably the wrong tool, since
   immortal cycles force relativization.
 - **Goedelian residual per shell, with the verification asymmetry.**
@@ -57,22 +57,22 @@ their shells; nothing here kills a word or asserts a tier.
   [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/certificate_uniformity_meter/_index|certificate_uniformity_meter]].
   The asymmetry: computation can refute the cycle shell, NEVER the
   divergence shell — all empirical confidence is cycle-side, and
-  sweeps are never priced as divergence evidence.
+  sweeps never count as divergence evidence.
 - **Universality frontier rows (beyond the modulus band).** The
   actual map sits inside every band the theorems leave unexamined
   and outside every class they decide. Sharpest theorem-grade line:
   one-dimensional integer PAM mortality flips decidable-to-universal
   exactly when order dispatch is exchanged for congruence dispatch
   (Ben-Amram). Mod-2 completeness is unexamined in both directions,
-  with the encoding priced as blocked. De Mol's D sits at TS(3,2),
+  with the encoding judged blocked. De Mol's D sits at TS(3,2),
   exactly on the Wang frontier; the mu-gap is 3..479 with the mu
   frontier unknown; Hooper's mortality question is answered for D by
   L19 itself — the conjecture is exactly RELATIVIZED mortality, with
   no published decidable fragment. Carelli (ICALP 2026): termination
   of 1-variable linear-constraint loops is decidable exactly up to
   Matthews-conjecture-class inputs — the sharpest published "Collatz
-  family = residual hardness of the simplest loops". Micro-mints on
-  offer: mod-2 Conway-linear decidability; WKL0-conservativity
+  family = residual hardness of the simplest loops". Small candidate
+  results: mod-2 Conway-linear decidability; WKL0-conservativity
   (compactness buys nothing on Pi02 shells — a first proof-theory
   brick); the ghost-ray-as-counter-abstraction sentence. The
   modulus-band boundary itself is richer ground already held at
@@ -84,11 +84,11 @@ their shells; nothing here kills a word or asserts a tier.
   precisely the `+1`-true home of the rigidity genre;
   Abram–Lagarias is the nearest bridgehead, with no dynamical
   consequence extracted. No reverse-mathematics placement of the
-  conjecture exists in print (a cheap external publication, not
-  campaign spend). No rigidity-implies-Collatz theorem and no
-  slicing-to-Collatz application exist in print. The Ellison 1970/71
-  constant is unpinned in print (and dominated anyway).
-- **Novelty deltas (owner-facing).** L371(ii)'s exact two-word
+  conjecture exists in print (a cheap external publication). No
+  rigidity-implies-Collatz theorem and no slicing-to-Collatz
+  application exist in print. The Ellison 1970/71 constant is unpinned
+  in print (and dominated anyway).
+- **Novelty deltas.** L371(ii)'s exact two-word
   bottom spectrum appears unpublished — adjacent to Tao 2011's
   Littlewood–Offord reduction, same channel, two ends; the datum
   belongs on L371's page when that page is next touched.
@@ -100,5 +100,6 @@ their shells; nothing here kills a word or asserts a tier.
 
 **What would upgrade this register.** Any row's absence being filled
 in print (the row then flips to a citation and its fence dissolves),
-or a micro-mint consumer naming itself — the mint then files on its
-own rung with this register as its prior-art set.
+or a consumer naming itself for one of the small candidate results —
+the result then gets its own page with this register as its prior-art
+set.

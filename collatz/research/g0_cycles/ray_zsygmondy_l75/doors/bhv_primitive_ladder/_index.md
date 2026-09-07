@@ -87,4 +87,4 @@ every p >= 5 and the power-product form must be consumed directly —
 Bugeaud-Laurent 1996 and the modern Yu-line tool, unconsumed]]);
 summing over p <= y against |D| ~ 3^k would force P(D) to grow
 window-wide, g = 1 included. Neither exit restores a primitive-divisor
-THEOREM on the ladder; both are open programs priced elsewhere.
+THEOREM on the ladder; both are open programs recorded elsewhere.

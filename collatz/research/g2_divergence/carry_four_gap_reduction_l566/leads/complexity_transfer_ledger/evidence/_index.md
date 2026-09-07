@@ -8,7 +8,7 @@ desc: |
   emptiness flips while the typing does not. Carries an independent
   re-derivation of the section identity, the predecessor lemma
   behind the run-closer census, and the parity bijection separating
-  the two censuses. Exit 0 confirms the docket.
+  the two censuses. Exit 0 confirms every check.
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py`. Standard library/_index.md only, exact integers, deterministic;
-the docket prints every check and the re-derived census table. Exit 0 confirms
+Run `python3 main.py`. Standard library only, exact integers, deterministic;
+the run prints every check and the re-derived census table. Exit 0 confirms
 every positive identity and both kills.
 
 It proves no windowed lower bound, no hardness, and no absence certificate. The

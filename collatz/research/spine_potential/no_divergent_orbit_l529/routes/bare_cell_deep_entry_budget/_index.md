@@ -27,13 +27,12 @@ is sharp with the +1 mutation refuted.
 
 ***
 
-**Status: open, ADOPTED on this shelf** (the ladder owner's read: the
-NT-free discharge is real, the evidence green, and the route serves the
-three-cell partition's one residual sub-problem directly — ranked as that
-reformulation's live continuation). Tier 0 throughout; every tier named
-below is a live ledger read at writing time. Custody note: the posed mint
-(the repaired F2 restatement) is first-claim offered to the front owning
-L396; until that claim or its lapse, the mint waits and the route stands.
+**Status: open** (author-recorded reading: the NT-free discharge is
+real, the evidence green, and the route serves the three-cell
+partition's one residual sub-problem directly, as that reformulation's
+live continuation). Tier 0 throughout; every tier named below is a
+live ledger read at writing time. The posed mint (the repaired F2
+restatement) remains to be made.
 Composition note: the three readings that share `1/(log2 3 − 1)` are not
 independent — they are one budget read three ways. The archimedean growth
 budget is exact and already held (L31(i)–(ii) log accounting, tier 1;

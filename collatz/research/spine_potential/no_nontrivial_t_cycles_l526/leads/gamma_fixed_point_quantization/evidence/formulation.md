@@ -55,7 +55,7 @@ This statement is sign-blind with respect to replacing (2^A-3^K>0) by
 exclusion: the inhabited twin must realize the nonzero branch.  The forward
 `+1` enters only in a future upper bound capable of beating the quantum.
 
-What it would buy at the corner (using the already recorded (D=20000)
+What it would yield at the corner (using the already recorded (D=20000)
 scan) is the exact free dichotomy (F(0)=0) or (F(0)>20000), and the
 admissible dichotomy (|W_0|=0) or (|W_0|\ge A).  It does not itself decide
 which branch holds.

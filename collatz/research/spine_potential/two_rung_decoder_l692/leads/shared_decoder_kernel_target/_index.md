@@ -7,8 +7,8 @@ desc: |
   numerators {0,7,14} vs threshold 5, converse res_zero_eq_res_one. One
   case-analysis core over N extending KeyholeRigidityCore.lean serves
   both kernel boxes (L692, L691(iv)) behind thin Z_2 wrappers;
-  Lemma D plus its fresh-parameter leg is auditor triangulation, not a
-  steward substitute. Tier 0.
+  Lemma D and its fresh-parameter leg inform, and do not replace,
+  independent verification. Tier 0.
 tags: []
 sources: []
 status: open
@@ -23,10 +23,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Dedup lead, tier 0 (author-recorded).** A cross-front coincidence with a
-purchasable consequence: two pages on two fronts carry the same finite proof
+usable consequence: two pages on two fronts carry the same finite proof
 and independently name the same kernel target, so one Lean artifact serves
 both kernel roadmap boxes, and the duplicate derivation is triangulation
-material for the queued card-pairing audits. No new mathematics is asserted
+material for the owed card-pairing audits. No new mathematics is asserted
 here and no tier motion is implied anywhere.
 
 ## One case analysis on two fronts
@@ -57,7 +57,7 @@ kill 5 and 10; the converse is the kernel-held universal collision
 (`3^{-1} = 11 mod 16`; `[11*5]_16 = 7`, `[11*10]_16 = 14`). Lemma D's page
 states the relation plainly — "the elementary content informed by
 L691–L692 (tier 0), re-derived here rather than consumed as
-outside-subtree warrant" — and carries a hostile fresh-parameter grading
+outside-subtree warrant" — and carries a hostile fresh-parameter refutation
 leg, preserved runnable at that lead's `evidence/verify/fresh_params.py`,
 that attacks the decoder exhaustively at height 17.
 
@@ -65,7 +65,7 @@ The exchange is exactly this wide and no wider: the K_cmd lead's
 coset-minimum clause and the rigidity stack's fiber law otherwise exchange
 nothing, and no math page outside L690–L692 reads `KeyholeRigidityCore`.
 
-## What one kernel artifact buys — and what it does not
+## What one kernel artifact serves — and what it does not
 
 Both cards' Next items independently name the identical extension: L692's
 "finite case analysis over `N` per height — a natural extension of
@@ -93,13 +93,13 @@ honestly:
   families the kernel extension hardens a rendering license, not a
   consumed leg.
 
-## The audit seam, priced exactly
+## The audit seam, stated exactly
 
 There is a quantifier delta between the two derivations: this card states
 its iff over `Z_2`, Lemma D over `Z/2^A`. The two are equivalent because
 `kappa_A` factors through reduction mod `2^A` (`r_{4,3}` depends on
 `z mod 16` and `16 | 2^A` for `A >= 4`; `r_{A,1}` on `z mod 2^A`). That
-delta sits **outside** this card's queued pairing audit: the audit is
+delta sits **outside** this card's owed pairing audit: the audit is
 card-to-lead, and the
 [[theory/spine_potential/L692_two_rung_decoder/derivation/_index|shell-rendering lead]]'s
 two-rung decoder theorem is stated over `Z_2`, verbatim identical to this
@@ -111,7 +111,7 @@ And the tier law bounds what Lemma D can be to that audit: it is not
 fresh-context material — its own page calls it re-derived, informed by
 L691–L692, and brands its verification cycle "author-side scrutiny under
 the tier law". The pairing audits cannot be commissioned against it in
-place of a fresh-context steward. Lemma D plus its fresh-parameter leg
+place of a fresh-context verifier. Lemma D plus its fresh-parameter leg
 *informs* the audit as an existing derivation to triangulate against; it
 substitutes for nothing.
 
@@ -121,10 +121,10 @@ Tier-0 composition throughout. The kernel-held clauses (`res_succ_iff`,
 `res_zero_eq_res_one`) carry kernel warrant with no tier row of their own;
 everything composed around them is tier-0 prose on both sides — L692 and
 L691 are author-recorded candidate content with unaudited card pairings,
-and the K_cmd chain carries one author-side hostile grading cycle, which
+and the K_cmd chain carries one author-side hostile refutation pass, which
 under the tier law leaves it tier 0. This lead asserts no tier motion: its
 deliverable is deduplication — one kernel artifact where the roadmaps
-budget two — plus triangulation material for the audits, not warrant.
+list two — plus triangulation material for the audits, not warrant.
 
 ## First act (posed)
 

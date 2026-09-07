@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/dk_machine_rederivation_l129
 desc: |
-  Approaches and exploratory material concerning L129:
-  dk machine rederivation, with the precise claim and its warrants in theory.
+  Approaches around L129's independent re-derivation of the D_k automata
+  and its per-class descent trichotomy for both signs. The open question
+  is algebra-free anchoring: the transducer route (composition and
+  projection from the one-step bit transducer) certifies isomorphism
+  with the automata only at k <= 6 for the m = 3 rigs and k <= 5 for
+  (5, +1), so every larger k rests on the parity-prefix algebra plus
+  exhaustive and adversarial semantics. Also kept: the executed
+  adversarial program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

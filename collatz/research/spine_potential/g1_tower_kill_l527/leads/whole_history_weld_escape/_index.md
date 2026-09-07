@@ -8,12 +8,12 @@ desc: |
   ~1.5-1.6 bits/V cost law predicted. The staircase route is dead;
   PROPOSITION Delta makes the deficit law exact (candidate proof) — only
   the Delta-vs-grammar correlation stays open, the named claim-sized
-  spawn target.
+  question.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape
@@ -22,17 +22,17 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/evidence/_index|evidence/]]: Three exact-integer legs behind the escape -- the bounded whole-history compliant-prefix sweep over all odd seeds below 20000 reproducing the recorded census, direct full-orbit verification of the three named witnesses, and Proposition Delta's exact deficit law (a bijection onto odd residues, checked at N = 12 and 14) with the value-enumeration deviation reconciled as last-letter conditioning; main.py exits 0 iff every check is green.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/verification_record|verification_record]]: Non-author adversarial disposition for this lead (pooled
-demand-law-cluster docket, spare lot S5-WELDESCAPE, PROPOSITION Δ
-only) — refuted-as-stated on the mandatory dependency leg alone: the
+[[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/verification_record|verification_record]]: Non-author adversarial disposition for this lead (an isolated
+fresh-context verification scoped to PROPOSITION Δ only) —
+refuted-as-stated on the mandatory dependency leg alone: the
 filed proof consumes the live author-only L600 dictionary row.
 PROPOSITION Δ itself survived every direct attack, including all
-boundary and sample-space checks. Graded accepted; no tier is
-asserted; the lead remains tier 0.
+boundary and sample-space checks. The verdict stands as recorded; no
+tier is asserted; the lead remains tier 0.
 
 ***
 
-**Status: open; tier 0 throughout — author-recorded, this front. Rung:
+**Status: open; tier 0 throughout — author-recorded. Rung:
 `Computational evidence` for the sweeps (extrapolations labelled as such);
 `candidate proof` for Proposition Δ; one open question sized as a claim.**
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
@@ -46,7 +46,7 @@ The
 [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance-conditioned
 post-tape wall]] is cofinal only in finite sub-demands of `DIV* ∧ CG`
 **supported on one late consecutive block of pd anchors**. Its witnesses
-buy post-tape placement with a transplantation prelude, and every prelude
+obtain post-tape placement with a transplantation prelude, and every prelude
 anchor has depth exactly **1** (that lead's Lemma 1), so by L578(a) a pd
 one carries `Q ≤ 5` and the threshold clause dies there. Measured (the
 wall's prelude census): of its own 89-block witness, **87 prelude anchors
@@ -171,7 +171,7 @@ exact.
 
 **Consequence.** The "uniformly random odd residue" model for `R_N`'s
 leading zeros is not a heuristic — it is exactly right marginally. What
-remains genuinely open in the whole-history pricing is therefore **only
+remains genuinely open in the whole-history cost analysis is therefore **only
 the correlation between `Δ` and the grammar shape** — the conditional
 distribution of `Δ` given a compliant-chain prefix (§2's competition:
 post-tape placement vs the depth floor `δ ≥ ⌈Q/5⌉`), not the marginal.
@@ -189,7 +189,7 @@ evidence either way.
   must be read with the block-support restriction until the repair below
   lands.
 
-> **The repair, sized as a claim (spawn material, named).** For every
+> **The repair, sized as a claim.** For every
 > `V ≥ 1` there is a positive integer with at least two post-tape
 > compliant pd anchors at threshold `V` — a positive integer `n` whose
 > pd-anchor clearance prefix stays above `V` through two anchors at clock
@@ -258,7 +258,7 @@ census slice and the named witnesses this page's claims lean on.
   surviving target is finite-flavoured — the whole-history demand's one
   open link — rather than "consume the eventually-always quantifier" in
   the abstract.
-- The demand this page prices is certified and measured on
+- The demand this page quantifies is certified and measured on
   [[research/spine_potential/g1_tower_kill_l527/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
   (THEOREM FC, the placement and density laws, the exhaustive frontier —
   Proposition Δ's marginal law is consumed there at tier 0) and carried

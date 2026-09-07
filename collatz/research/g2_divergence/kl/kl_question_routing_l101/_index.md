@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/kl/kl_question_routing_l101
 desc: |
-  Approaches and exploratory material concerning L101:
-  kl question routing, with the precise claim and its warrants in theory.
+  Research around L101's open remainder, the routing problem R(K):
+  can a class-A member with BX(eps, K) carry two disjoint cycles, one
+  with an off-cycle unit-label entry point and the other with a basin
+  of positive upper density? Open: the word-balance and density core
+  at finite K >= 2, the exponent-1 question R(infinity), full level-1
+  realizability, and the level-2 phase-matrix Perron certificate for
+  the forced live-live-dead ray pattern's class exponent and R(2)'s
+  feasibility boundary.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

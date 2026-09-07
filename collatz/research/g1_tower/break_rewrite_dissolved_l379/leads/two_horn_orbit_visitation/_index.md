@@ -61,8 +61,8 @@ break_ledger_rate door]]. On the G2 side it is the kernel-pointwise
 gap, priced into
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
 coset_minimum_gate]]. The corpus currently prices these horn-by-horn;
-this lead records that at power-of-three conductors they are one
-purchase. The same purchase pays past the horns: the claim's
+this lead records that at power-of-three conductors one visitation
+law serves both. The same law pays past the horns: the claim's
 break-ledger routing transfers coset-minimum progress to
 general-cycle kills through the fenced caps -- a G0 bonus riding
 whatever the visitation law delivers.
@@ -118,7 +118,7 @@ clause (e) dyadic-triadic carry duality]]
 sign. Two cheaper checks sharpen the record either way:
 machine-check that the realizable (d, v) break windows and F1's
 k_2 segments land in overlapping window regimes (disjoint regimes
-would split the purchase back into two), and transport the
+would split the problem back into two), and transport the
 full-period no-go to the break_ledger door as a rider, so the
 approach carries its scope constraint where it enters. A verified
 identification makes the index-3 descent the single seam between

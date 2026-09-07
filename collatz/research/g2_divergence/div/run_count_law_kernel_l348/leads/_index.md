@@ -1,8 +1,11 @@
 ---
 name: research/g2_divergence/div/run_count_law_kernel_l348/leads
 desc: |
-  The claim's lead folder: durable graded observations on the run-count
-  law kernel. One directory per idea; tier-0 by construction.
+  The claim's lead folder: durable author-recorded observations on the
+  run-count law kernel -- the discrete-rotation engine it shares with
+  L368, and the two-binade letter calculus that would serve corridor
+  closure, multi-block cycle exclusion, and L536's caveat at once. One
+  directory per idea; tier-0 by construction.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z

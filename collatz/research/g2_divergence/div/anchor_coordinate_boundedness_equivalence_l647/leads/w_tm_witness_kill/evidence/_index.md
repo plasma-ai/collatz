@@ -8,7 +8,7 @@ desc: |
   functional equation through coefficient 511, and the Bugeaud-Yao
   import's numerical hypotheses at (p,w,r,s) = (2,7,1,243); the
   preserved primary-source audit and the paper's digest receipt ride
-  as adopted assets.
+  as recorded assets.
 tags: []
 sources: []
 created: 2026-08-01T06:00:00Z

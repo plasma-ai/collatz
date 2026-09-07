@@ -1,8 +1,13 @@
 ---
 name: research/models_computation/denominator_realization_l108
 desc: |
-  Approaches and exploratory material concerning L108:
-  denominator realization, with the precise claim and its warrants in theory.
+  Approaches around L108's realization of denominator residues
+  d(j, a) = 2^j - 3^a mod M by infinitely many valid certificate pairs
+  along linear families. Live questions: an exact characterization of
+  the boundary strip (j < s or a < t), where a residue class can be met
+  only finitely often, and the interface watch on clause (iv-b), owed a
+  re-derivation if a consumer generalizes the certificate-word class.
+  Also kept: the executed adversarial re-verification program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -46,8 +46,8 @@ uniformity: the axioms budget N^(1/2) slack, the ray needs
 Theta_u(log N) with an unbounded constant, and for any proposed
 uniform constant C there is a word whose ray breaches C N^(1/2) at
 explicitly computable N. The repaired, u-dependent form is what the
-claim asserts, with the u = (1, 1, 0) instance priced explicitly at
-(60, 1, 60).
+claim asserts, with the u = (1, 1, 0) instance carrying the explicit
+constants (60, 1, 60).
 
 **What survives the wall.** The construction itself: every expanding
 periodic itinerary is realized by a divergent ghost ray inside class

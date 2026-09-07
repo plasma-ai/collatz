@@ -1,9 +1,9 @@
 ---
 name: research/spine_potential/garcia_tal_floor_l683/leads
 desc: |
-  Leads of L683: the priced super-linear growth corollary of the
-  landed kernel terms -- a counting-function statement, with the
-  pointwise-form mispricing warning carried on its face.
+  Leads of L683: the super-linear growth corollary of the kernel-held
+  terms -- a counting-function statement, with the warning that the
+  pointwise form does not follow carried on its face.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
@@ -24,5 +24,5 @@ the pointwise form will misprice. Tier 0.
 
 ***
 
-The claim's lead folder: durable observations aimed at what the
-landed floor buys cheaply, each carrying its own upgrade condition.
+The claim's lead folder: durable observations on what the proved floor
+yields cheaply, each carrying its own upgrade condition.

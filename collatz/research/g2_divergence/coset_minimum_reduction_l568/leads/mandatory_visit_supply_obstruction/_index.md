@@ -31,7 +31,7 @@ dispatches all five.
 
 ***
 
-**Status: open.**  This lead prices the finite-local form of the supply
+**Status: open.**  This lead addresses the finite-local form of the supply
 question that
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|window_zone_localization]]
 leaves open on this ladder: whether mandatory rung-scale visits can be
@@ -125,20 +125,20 @@ records with an exact terminating witness.
 ## Adversarial standing and dependency classification
 
 **Standing.**  This card (whole) has survived one independent blind
-refutation cycle: an isolated fresh-context steward, charged to refute,
+refutation cycle: an isolated fresh-context verifier, charged to refute,
 recomputed every count, filter, split, and witness on its own
 exact-arithmetic engine — the 100/92/83 two-quantifier split, the nine-head
 delta, the 296 joint rows, and both terminating witnesses walked
-end-to-end — and the refutation failed on every component.  The steward's
+end-to-end — and the refutation failed on every component.  The verifier's
 harness is preserved runnable at `evidence/verify/` (four exit-bound legs,
 covering this card and clauses 1–4 of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]).
-These are component verdicts under the charter, not tier assertions: the
-card stays **tier 0** — one survived independent steward cycle is recorded
-standing, and a tier move belongs only to the promotion machinery.
+These are component verdicts, not tier assertions: the card stays
+**tier 0** — one survived independent refutation cycle is recorded
+standing, not a tier.
 
-**Dependency classification (the independent verifier's part-(e) finding,
-accepted by the report reviewer).**  The components consume the L568 coset dictionary and
+**Dependency classification (the independent verifier's part-(e)
+finding).**  The components consume the L568 coset dictionary and
 reading-coordinate semantics at their live tier-0 standing.  The
 classification of record: this conditionality rides in-statement on the
 leads — the components' claims cite the dictionary at its filed standing

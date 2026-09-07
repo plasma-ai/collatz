@@ -20,15 +20,16 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**The record.** The u = 1 polynomial collapse was priced early
+**The record.** The u = 1 polynomial collapse was first assessed
 against an effective irrationality measure that did not yet exist;
 when the depth law landed (L328's genre), the route was reopened
-from the dead-route record with the finding that no obituary had
-ever existed — the route was budget-abandoned, not judgment-killed:
-the prior effort had purchased and verified the input and ended
-without writing the theorem the purchase paid for.
+from the dead-route record with the finding that no obstruction had
+ever been recorded — the route had been abandoned unfinished, not
+killed by a mathematical judgment: the earlier work had obtained and
+verified the required input and ended without writing the theorem
+that input enables.
 
-**What the gate demanded.** Five moves under a discipline block:
+**What the gate demanded.** Five moves under a strict discipline:
 (1) mint the no-return theorem with the dictionary re-derived
 on-page and the measure consumed only from the depth law; (2)
 restate the collapsed reduction machine with fresh certified N*
@@ -42,9 +43,9 @@ as baselines.
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] is the mint (theorem,
 collapse table, harness, typed kill), and this claim collapsed the
 residual the mint named. Move 5 rides
-[[theory/g1_tower/L381_u2_collar/_index|L381]]. The gate's process items
-(primary-source procurement for the far-clause measure citation;
-the independent verification ceremony) ride the depth-law claim's
-estate and the corpus tier ceremony respectively — not this door.
-Dormant: the gate has nothing further to demand; it is kept as the
-record that the reopening verdict was sound.
+[[theory/g1_tower/L381_u2_collar/_index|L381]]. Two items are not this
+door's: the primary-source reading behind the far-clause measure
+citation belongs with the depth-law claim, and independent
+verification of the results belongs to the claim cards, where their
+standing is recorded. Dormant: the gate has nothing further to demand;
+it is kept as the record that reopening was justified.

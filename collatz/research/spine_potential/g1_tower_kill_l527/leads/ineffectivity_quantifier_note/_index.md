@@ -4,10 +4,10 @@ desc: |
   Quantifier bookkeeping (standing note): the tower horn is an
   infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
   suffices for this shell even where effective rate-law programs
-  rightly price such statements dead; the height-darkness opt-in
-  (alpha) is the single gate now guarding the Baker, subspace, and
-  zero-multiplicity corners, and its discharge would buy this shell
-  more than a rate law.
+  rightly judge such statements dead; the missing height datum on
+  demand events (alpha) is the single gate now guarding the Baker,
+  subspace, and zero-multiplicity corners, and its discharge would
+  give this shell more than a rate law.
 tags: []
 sources: []
 status: open
@@ -27,19 +27,19 @@ updated: 2026-09-05T00:54:50Z
 tending to infinity along pd times), so ANY per-orbit finiteness statement
 — fully ineffective, no rate, no bound — suffices at this shell's level:
 "only finitely many pd depth records" needs no effective content to kill
-the horn on that orbit. Effective-rate programs price ineffective
+the horn on that orbit. Effective-rate programs judge ineffective
 finiteness dead for THEIR object (a rate law), and rightly; this shell's
-quantifier is weaker, and the two prices must not be conflated when
-grading imports (Baker-type, subspace, zero-multiplicity finiteness all
+quantifier is weaker, and the two judgments must not be conflated when
+assessing imports (Baker-type, subspace, zero-multiplicity finiteness all
 return ineffective finiteness natively).
 
 **The gate.** All three import corners currently die at one recorded
 stone — demand events carry no positive valuation/height exponent — whose
-single opt-in (a height-datum discharge) therefore guards the whole
-corner. This note records what a future discharge BUYS at this shell:
+single missing input (a height-datum discharge) therefore guards the whole
+corner. This note records what a future discharge YIELDS at this shell:
 per-orbit ineffective finiteness, i.e. the horn itself, not merely a rate
-fragment. Currently uninhabited; the note changes consumers' pricing, not
-the shelf's status.
+fragment. Currently uninhabited; the note changes how consumers weigh
+imports, not the shelf's status.
 
 **Lens.** Bookkeeping (no exclusion claimed): the sign enters only through
 whatever instrument inhabits the note; an instrument that cannot name its

@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/schedule_cycle_bridge_l307
 desc: |
-  Approaches and exploratory material concerning L307:
-  schedule cycle bridge, with the precise claim and its warrants in theory.
+  The fence L307's bridge leaves open. The subcritical pinch kills the
+  tight ladder's one subcritical cell, (17, 27), O-uniformly
+  (9^O > 8^(O+1) iff O >= 18) but runs the non-tight branch per word
+  only over L298's N <= 45 census, so non-tight subcritical funded
+  cells beyond the fence stay unenumerated and unkilled. Routes:
+  extend the census and pinch per word (near-fence margins suggest the
+  deaths are not close), or an O-uniform worst-case pinch, fed by a
+  slack-s word characterization.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

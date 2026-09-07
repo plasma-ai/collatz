@@ -249,7 +249,7 @@ this sub-problem must therefore inject a **non-pointwise** clearance budget
 (prosecuted — the aggregate is ledger-visible; reopens only through the other
 lanes: see `aggregate_clearance_is_ledger_visible`),
 ~~a **lower** bound on the even-step bank beyond `P > 1`~~ (CLOSED — the
-docket movement below), a mantissa
+progress recorded below), a mantissa
 constraint from the cofactor lane, a Diophantine finiteness on the
 unrolled hop equation (the g1 front's live S-unit candidate), or
 **word-arithmetic rigidity** (`repetition_length_rigidity` — the only lane
@@ -258,7 +258,7 @@ machine-checked on the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset_toll_ceiling]]
 lead's evidence.
 
-**Fence 3 docket movement — injection 2 (the even-bank floor): CLOSED, in
+**Fence 3 progress — injection 2 (the even-bank floor): CLOSED, in
 both directions at the ledger level.** The floor law is true and its lower
 comparison is L379's f-bracket, already filed (tier 1, L379's own row;
 L579(vi) carries it) and sharper at `g = 1`; the bank it bounds is
@@ -386,10 +386,10 @@ converse is fenced by L393(c), and L565 carries its slate of open debts
 source scope, threshold pinning, allocation, tail, domination), while an
 H2-restricted DIV argument is subject to neither.
 
-A corollary for the owning front's ranking, not for this entry's: if FLOOR does
-land, then `{divergent and cofinally tame}` is empty by (2), `kill(FaceDIV)` comes
-free, and the whole of L528 rests on the CARRY face. The two frozen faces are not
-two comparable halves.
+A corollary for the ranking of the L528 routes, not for this entry's: if FLOOR
+does land, then `{divergent and cofinally tame}` is empty by (2), `kill(FaceDIV)`
+comes free, and the whole of L528 rests on the CARRY face. The two frozen faces
+are not two comparable halves.
 
 ## First cheap probe
 
@@ -429,8 +429,8 @@ tier-0 survey verdict, not a claim of record.
 
 ## What this entry deliberately does not do
 
-It files no claim and mints no id. It does not rank — the owning front's roadmap
-owns ranking. It grants L393(b) no tier and does not touch L393's own doors. It
+It files no claim and mints no id. It does not rank — the L528 routes index owns
+ranking. It grants L393(b) no tier and does not touch L393's own doors. It
 does not repair the area chapter's working-decomposition wording, though it
 supplies what a repair needs: the recorded phrase splits on "bounded-depth
 anchor times cofinally tame", and (3) is the statement that makes the anchor

@@ -29,8 +29,7 @@ the 2^j/j^{2+eps} count shape and FLOOR follows through
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a).
 These are the same two bands the kill(S) composite
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
-finances, so a band closure is bought once and spent twice -- do
-not fund the two cells separately.
+finances, so one band closure serves both cells.
 
 **Obstruction inventory (recorded for whoever pushes).**
 

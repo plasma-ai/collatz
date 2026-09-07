@@ -58,7 +58,7 @@ measured orbit-equivalence class of the natural extension is
 therefore the unique hyperfinite class -- the class of an
 irrational rotation, of a Bernoulli shift, of every ergodic pmp
 transformation -- and carries zero invariant information. Both citations are tier-0
-context: published mathematics graded for navigation, never
+context: published mathematics cited for navigation, never
 verification of any corpus row.
 
 **Level 4, stated.** Every instrument factoring through measured

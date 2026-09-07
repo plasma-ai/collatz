@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction
 desc: |
-  Lead (fence-grade): the structural omission lemma posed as reopening
+  Lead (obstruction): the structural omission lemma posed as reopening
   condition 1 is closed in both frames. Word frame: refuted by witness
   -- a 2^28-word family passing every word-grade predicate surjects
   onto Z/p. Point frame: on candidate-realizable corner-window orbits
@@ -95,7 +95,7 @@ and the exact integer inequality `X* + 1 < 2 t_0`; so
 `p | b_A <=> nu in {0} u p Z_{>0}`.
 
 The `+1` is load-bearing at exactly one place — the window ratio
-`(X*+1)/t_0 = 1.5339... < 2` is what buys the floor `nu >= -1`, and both the
+`(X*+1)/t_0 = 1.5339... < 2` is what yields the floor `nu >= -1`, and both the
 `b_A` telescope and that ratio are written in `x+1`. The cleanest proof of the
 telescope is in the `+1` coordinate: with `u = x+1`, an even step gives
 `2u_{i+1} = u_i + 1` and an odd step `2u_{i+1} = 3u_i` — the two branches swap
@@ -157,16 +157,16 @@ point lies in `(X_0*, T]` are covered too. The ladder label in N1a is the other
 addition: "equivalent formulation" rather than "reduction" is a grading that
 must be stated, not left to prose.
 
-**Corollary N1c — the walling brick, upgraded from economics to structure.** The
-walled lead prices every ENUMERATIVE fixed-conductor certificate out by counting
-dominance — a cost verdict, and itself candidate-grade lead content, never a
+**Corollary N1c — the walling brick, upgraded from cost to structure.** The
+walled lead rules every ENUMERATIVE fixed-conductor certificate out by counting
+dominance — a cost verdict, and itself author-recorded lead content, never a
 theorem. N1 adds a structural ceiling: once intersected with
 candidate-realizability, the demand is *equivalent* to closure, so no
 fixed-conductor instrument at any depth, with any completion accounting, can be
 strictly weaker than the kill. The route's entire residual power is word-level
-counting, which is exactly what the lead's brick prices out. The lead's reading
+counting, which is exactly what the lead's brick rules out. The lead's reading
 — "the x-freeness is a soundness PASS for the instrument and a power ceiling for
-the route" — is now a theorem on the point side, not only a price.
+the route" — is now a theorem on the point side, not only a cost verdict.
 
 ### 2.3 The narrow-window sharpening (candidate; a by-product worth its own row)
 
@@ -185,7 +185,7 @@ restricted admissible class loses no cycle.
 
 Both inequalities are exact integer comparisons. The floor `T` is licensed by
 L371(iii)/(iv) (tier 1): no cycle element lies in `[F, T + H*]` at the corner.
-**Novelty, honestly graded:** the mechanism is L221's rigidity (proved|0) and
+**Novelty, honestly assessed:** the mechanism is L221's rigidity (proved|0) and
 the arithmetic is L240's (tier 1); the increment is only the floor substitution,
 and it is elementary. It is recorded because the `p' + 0` threshold is not on
 L240's page, its one (dormant) door, or `collatz/theory/g2_divergence/cyc/_index.md` —
@@ -371,10 +371,10 @@ find is automatically large enough to close the depth-20 margin.
 ## 7. Sign story
 
 The `+1` enters through the `(x+1)`-carry telescope (L619's mechanism, seeded by
-`v_2(x+1) = s_1`, L45's drop identity in L575's word form) and is priced at
-exactly one place: the window ratio `(X*+1)/t_0 = 1.5339... < 2` is what forces
-the defect floor `nu >= -1`. An instrument that lost the `+1` would lose that
-floor, and with it §2.1's elimination of the negative multiples of `p`.
+`v_2(x+1) = s_1`, L45's drop identity in L575's word form) and is load-bearing
+at exactly one place: the window ratio `(X*+1)/t_0 = 1.5339... < 2` is what
+forces the defect floor `nu >= -1`. An instrument that lost the `+1` would lose
+that floor, and with it §2.1's elimination of the negative multiples of `p`.
 Covariance: the demand reads `d | c b_A` and evaporates at the transport target
 `c* = Delta`, where every word gains an integer fixed point — already recorded on
 the walled lead; this lead inherits that pass.
@@ -388,4 +388,4 @@ The surviving shapes are the walled lead's reopening conditions 2 (a larger
 conductor — one more prime, per N2b, none below `1e11` per N3) and 3 (anything
 modulo `Delta` itself, the full integrality condition, which is `g1`'s real
 target). The composition finding for the front's map — that the residue half is
-not separable — is radioed up, not filed into the map from here.
+not separable — is recorded here, not entered into the map from this page.

@@ -67,7 +67,7 @@ cofinality clause; nothing here is a divergence statement or H1 progress.
    (x + 2)/2, not (x + 1)/2. The corrected law is LEMMA B-tail on
    [[research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]:
    H = D3(x_e) ≤ max(0, 3·log2(x_e + 2^L) − 5L), and against the odd
-   part y = x_e/2^L the tail buys exactly 2 bits per letter, never 5.
+   part y = x_e/2^L the tail gains exactly 2 bits per letter, never 5.
    What survives, exactly (THEOREM H there): (HC2)
    (x_e + 2^L)^3 ≤ 2^{R2+2+5L} with R2 = 5D + (m−2)(2D+2) makes the
    FIRST TWO designed anchors pd with clearance ≥ 3D−2 (the all-anchor
@@ -210,7 +210,7 @@ exactly
 
 > **Obstruction.** The tail is part of the post-tape word, and the
 > address book makes post-tape words of length \(H\) correspond
-> bijectively to \(q\bmod2^H\).  Each tail letter therefore buys about
+> bijectively to \(q\bmod2^H\).  Each tail letter therefore gains about
 > \(0.53\) of tolerance while costing one bit of address — doubling
 > \(q\).  The gain is linear in \(L\) and the cost is exponential in
 > \(L\), so the device cannot fire.
@@ -252,7 +252,7 @@ book's pricing — another family with cheaper post-tape word realization
 would need the computation redone); no divergence statement, no H1
 progress, L527 untouched, the TENDING horn untouched.
 
-## The rigid terminal chain is priced out (failed approach, named obstruction)
+## The rigid terminal chain is ruled out (failed approach, named obstruction)
 
 A second construction ansatz forces the whole word to terminate:
 \((1^D0)^B0^L\to1\), so the seed is determined by exact affine algebra
@@ -274,7 +274,7 @@ the tape bound \(n<2^h\) caps the admissible window of \(L\)-values
 linearly in \(DB\).  The window-to-modulus ratio
 \(\sim DB\cdot3^{-(DB-1)}\) vanishes so fast that the expected number of
 hits over the entire scanned range is far below one, and no extension of
-the ansatz can escape the ratio — the construction is priced out, not
+the ansatz can escape the ratio — the construction is ruled out, not
 merely unfound.  An exact scan (positive fixture and divisibility
 mutation included) over \(2\le D\le10\), \(4\le B\le60\), \(m=3\) checks
 144,571 triples to the exact real-valued tape boundary: zero instances.
@@ -283,12 +283,12 @@ mutation included) over \(2\le D\le10\), \(4\le B\le60\), \(m=3\) checks
 timeout 900 python3 evidence/terminal_chain_scan.py
 ```
 
-The congruence is exact algebra (candidate proof, tier 0); the pricing
+The congruence is exact algebra (candidate proof, tier 0); the ruling-out
 is a prose judgment riding an exact window/modulus computation, not a
 theorem.  Reopening condition: a family with \(u_0\) NOT determined by
 the full word — i.e. a terminal ansatz with residual freedom (partial
 tails, non-terminal welds) — is outside this kill; only the rigid
-fully-terminated word is priced out.  No claim of pivot nonexistence is
+fully-terminated word is ruled out.  No claim of pivot nonexistence is
 made or implied.
 
 ## The open statement, instruments, and first probe
@@ -473,22 +473,22 @@ the letters decouple and re-gluing is a fresh geometric event (the
 diagonal-excursion pressure stays below its bulk pressure throughout
 the wedge — one more countable-state pressure-comparison problem for
 the same machinery stack, with no per-character object anywhere (the
-sup-form route is priced out: `J` bits of sup-form flatness cost
+sup-form route is ruled out by cost: `J` bits of sup-form flatness cost
 `N ≥ J·2^{0.9V}` — rigid excursions carry no twist decay). Coherence:
 the free pair chain reproduces the mean-square scaling; the diagonal
 excursion family is the measured variance carrier (0.81–0.97, the
 cycle fiber its extreme member); the bulk-vs-diagonal crossover
 reproduces the phase boundary at the drift line `θ*`. The residue
-supply this funds composes with the size-coordinate local CLT below
+supply this provides composes with the size-coordinate local CLT below
 into the two-coordinate statement (size marginal Gaussian-local; word
 layer pinned two-sided; residue-given-size flat in mean square) that
 pays Paley–Zygmund supply and the aggregate exponent at once — the
-per-instance tail stays the named unfunded hard core. Supply-side
-funding note for the residue tower: Korobov's mod-`p^k` exponential
+per-instance tail stays the named unsupplied hard core. Supply-side
+note for the residue tower: Korobov's mod-`p^k` exponential
 sums (Mat. Sb. 89 (1972); Math. USSR-Sb. 18 (1972) 659–676) give
 effective power-saving cancellation for `{a·2^j mod 3^k}` in ranges
 `N ≥ exp(c(k·log 3)^{2/3})` — the one effective printed survivor on
-the residue-ring axis; funds only `k ≤ (log N)^{3/2−ε}` faces.
+the residue-ring axis; covers only `k ≤ (log N)^{3/2−ε}` faces.
 
 ## Kill tests / sign story
 
@@ -530,26 +530,24 @@ merely-unbounded depths.
   re-pose its growth demand as a positive pass-density demand: the
   guarded rooted reverse tree provably freezes at the first probed root.
 
-## Owner's grade (the owning front)
+## Assessment
 
-**ADOPTED (owner's pass) — pivot-serving.** The fusion is the route's
-value: with the no-hijack event a theorem of the word on descent tails,
-the whole-history pivot's k ≥ 2 repair concentrates in ONE arithmetic
+A pivot-serving route. The fusion is the route's value: with the
+no-hijack event a theorem of the word on descent tails, the
+whole-history pivot's k ≥ 2 repair concentrates in ONE arithmetic
 statement (conditional-deficit non-vanishing on designed words), and the
 constructed k = 2 witnesses at V = 5 and V = 7 move the frontier past
-the entry theorem's k = 1 floor. Routing of record: the pivot statement
-itself is the pivot-weld leaf's charge, so construction-facing
-increments here route to that leaf through the owning front's pen —
-this page's ground informs the leaf's poses, never a parallel attack.
-The exact conditional law + rigidity package (the dictionary/atom
-cluster) is one independent adversarial cycle from mint maturity; that
-cycle is staged in the owning front's verify pool, and the mint waits
-on it — no rung above lead language is asserted meanwhile. Instrument
-discipline: any demand object graduating from this route prices against
-the door's Ψ-form bar on
+the entry theorem's k = 1 floor. The pivot statement itself belongs to
+the whole-history weld lead, so construction-facing increments here
+feed that lead's poses rather than opening a parallel attack. The exact
+conditional law + rigidity package (the dictionary/atom cluster) still
+needs one independent adversarial verification before it can be minted
+as a claim — no rung above lead language is asserted meanwhile.
+Instrument discipline: any demand object graduating from this route is
+measured against the door's Ψ-form bar on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
 (clause (ii) on the residual cell — the height-arrival diagnosis) before
-any spawn.
+it is posed as its own attack.
 
 ## The pd decision horizon, exact integer form (3.17; discharges the pd half of the first proof obligation)
 
@@ -632,5 +630,5 @@ rate law is the same certificate family as forward existence
 (seed-dependent budget); this is a decision law with a seed-free
 site-local budget. Kernel: `d3Term_le_bound` is the global bound; this
 is its localization. Verification state: 3.17 chain (RESOLVE-authored;
-attached-audit SURVIVED per the owning front's audits.md — a rung
-confirmation, never a tier).
+attached-audit SURVIVED — a rung confirmation, never a tier; the audit
+record itself is not retained in the repository).

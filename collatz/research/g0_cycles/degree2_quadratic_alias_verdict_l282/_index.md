@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/degree2_quadratic_alias_verdict_l282
 desc: |
-  Approaches and exploratory material concerning L282:
-  degree2 quadratic alias verdict, with the precise claim and its warrants in theory.
+  The one open direction past L282's verdict: its death of degree-2
+  certificates holds only relative to the pre-registered recession
+  family basis. Making it absolute needs either a completeness theorem
+  for the registered rows (every bar-beating degree-2 candidate violates
+  some registered family) or a candidate that beats the linear Farkas
+  bar on all registered rows yet fails on a realized window, which would
+  name the missing family. Dormant until a consumer needs absolute
+  death.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

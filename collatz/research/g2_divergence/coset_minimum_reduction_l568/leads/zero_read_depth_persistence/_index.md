@@ -313,7 +313,7 @@ the surviving question is that lead's orbit-global gate obligation.
 
 **Lens.**  Completion pair: the archimedean side is the tape (bit positions and
 the 7-bit block), the 2-adic side the carry `B_h`; clause 1's inequality is
-where the two prices meet, since `x' < 2^{A-v}` is archimedean and
+where the two bounds meet, since `x' < 2^{A-v}` is archimedean and
 `B = jD - x'` is 2-adic.  Sign-site: the `+1` enters through the carry, and the
 sheet is computed separately on `H` and `-H` throughout — `(46,29)` is retained
 as `merged` and never silently called `twin`.  Kill tests: nothing here
@@ -350,20 +350,20 @@ induces.
 ## Adversarial standing and dependency classification
 
 **Standing.**  Clauses 1–4 of this card have survived one independent blind
-refutation cycle: an isolated fresh-context steward, charged to refute,
+refutation cycle: an isolated fresh-context verifier, charged to refute,
 recomputed the lowest-endpoint pinch and its sharpness (including the
 \((233,147)\) re-witness), the 1968-head tape family, and the depth rows on
 its own exact-arithmetic engine, and the refutation failed on every
-component.  The steward's harness is preserved runnable at the sibling
+component.  The verifier's harness is preserved runnable at the sibling
 card's
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify/_index|evidence/verify/]]
 leg (one coupled four-leg harness covers both cards).  Clauses 2a/2b, the
 measured-converse paragraph, and the clause-4 closing cross-link were
-outside that docket and carry no such standing.  These are component
-verdicts under the charter, not tier assertions: the card stays **tier 0**.
+outside that cycle's scope and carry no such standing.  These are component
+verdicts, not tier assertions: the card stays **tier 0**.
 
-**Dependency classification (the independent verifier's part-(e) finding,
-accepted by the report reviewer).**  The components consume the L568 coset dictionary and
+**Dependency classification (the independent verifier's part-(e)
+finding).**  The components consume the L568 coset dictionary and
 reading-coordinate semantics at their live tier-0 standing; the
 conditionality rides in-statement on the leads (no sentence asserts above
 the dictionary's filed standing), so the verdicts stand as component

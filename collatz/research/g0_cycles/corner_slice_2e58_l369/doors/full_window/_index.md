@@ -5,9 +5,9 @@ desc: |
   m = 92 outright. The window top is ~2^74 above the cell floor, census
   ~5.6 * 10^20 -- beyond rung-by-rung enumeration; needs the class-tree
   DP at scale or a bottom-slice mechanism killing whole bands. Both
-  routes priced: (i)'s exchange rate measured (L620); (ii)'s crossing
-  sector collapsed to one interval-avoidance obligation for the
-  moving-modulus tail target at the corner (mcld_program bar, open).
+  routes are quantified: (i)'s exchange rate measured (L620); (ii)'s
+  crossing sector collapsed to one interval-avoidance obligation for
+  the moving-modulus tail target at the corner (mcld_program, open).
 tags: []
 sources: []
 status: open
@@ -95,7 +95,7 @@ sharper forms:
   ([[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/two_crossing_band_kill|two_crossing_band_kill]])
   captures 77.09% of what the second crossing actually kills — so
   a route (ii) candidate must be checked against 1 - sigma_nu
-  before it is credited with anything new. The certificate at
+  before it counts as anything new. The certificate at
   bounded depth is exactly alpha_nu > 1: no per-row K - r threshold
   table is load-bearing (L620 (B)).
 - *Census precision.* The 5.63 * 10^20 first-order census to the
@@ -151,9 +151,9 @@ formally saturated on every deep first-crossing stratum, every
 finite same-tail collection below the saturation bar is walled
 with it, and the whole rotated vector of moving-cofactor
 congruences collapses to the single divisibility lcm_nu c_nu | D
-of one scalar defect, so no method in this family buys independent
+of one scalar defect, so no method in this family yields independent
 fibres. The surviving crossing-language obligation is the moving-conductor
-decay program, now stated with a fixed bar on its own page
+decay program, now stated, with what would close it, on its own page
 ([[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|mcld_program]],
 open): the completion-side multiplicity clause it used to carry is
 false as posed (an occupied fibre forces C >= L/M, and the repair
@@ -170,15 +170,14 @@ kills every corner cycle with lambda < K/r_2 = 3.686763... A successor instrumen
 minimum order through that lcm's growth, or in some genuinely
 different way; for this sector the gap is no longer only scale.
 
-**Program bar for route (i) — the census program (fixed; stated at
-the funding of its first priced work).** Route (i) is the mechanism
-of
+**What would close route (i) — the census program.** Route (i) is
+the mechanism of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/_index|the
-return_time_census_path map]]; its approach passes this door in
-two planks, credited separately and only as follows:
+return_time_census_path map]]; it passes this door only through two
+separate steps, as follows:
 
-1. **Word-faithfulness (gap r1; the soundness plank).** A minted
-   claim proving the following. Put X_w = 8320000000000000000000 and
+1. **Word-faithfulness (gap r1; the soundness step).** A claim
+   proving the following. Put X_w = 8320000000000000000000 and
    J = 137528045312. For every odd x in the explicit corner window
    11235001691093021257303 <= x <= 17233559145553948757361 and every
    1 <= j < J, word ascent implies x_j > x unconditionally from
@@ -190,21 +189,20 @@ two planks, credited separately and only as follows:
    word-descent index, the claim carries runnable exact-arithmetic
    evidence for the certified NORMALIZED threshold envelope
    (mu_j/x) rho_j/(2^{c_j}-3^j) <= Theta* < 8.3185621513e21 < X_w,
-   mu_j = min_{0<=i<j} x_i, through the strict horizon. Partial
-   credit only as an exactly scoped sub-horizon or sub-window
-   version of this framed statement, or of the unframed statement,
-   with the obstruction to the rest named. No tier is asserted by
-   the author; the claim enters the verify pool like any survivor.
-2. **The class-level computation (gap r2; the scale plank).**
-   Credited only against a validated port: first an
+   mu_j = min_{0<=i<j} x_i, through the strict horizon. An exactly
+   scoped sub-horizon or sub-window version of this framed
+   statement, or of the unframed statement, counts as a partial
+   result only when the obstruction to the rest is named. Such a
+   claim is author-recorded until independently verified.
+2. **The class-level computation (gap r2; the scale step).** It
+   counts only against a validated port: first an
    interval-restricted run on a 2^30 sub-band of the window with
    exact soundness data reproduced (maximum descent threshold,
-   budget ceiling bracket), then the measured full-window price
-   re-quoted from the port before any at-scale commitment.
+   budget ceiling bracket), then the full-window cost measured
+   from the port before any run at scale.
 
-**Program bar for route (ii) — the band-kill program (fixed at the
-funding of its first priced work).** Route (ii) work passes this
-door only as: (1) a minted claim proving, unconditionally at the
+**What would close route (ii) — the band-kill program.** Route (ii)
+passes this door only as: (1) a claim proving, unconditionally at the
 corner cell, a band-kill theorem — an explicitly characterized
 family of congruence-size bands, each excluded whole by a
 closed-form exact-integer certificate consuming the closure
@@ -212,12 +210,12 @@ congruence x·Δ = S(w) beyond its first crossing, evaluated on band
 data alone with no per-candidate scan — with runnable
 exact-arithmetic evidence at demonstration rungs and the excluded
 first-order-census fraction stated exactly against this door's
-recorded growth law; partial credit only as an exactly scoped
-sub-family version with the obstruction to the rest named. And
-(2) the program's cost curve stated with it: the certified
+recorded growth law; an exactly scoped sub-family version counts
+as a partial result only when the obstruction to the rest is named.
+And (2) the program's cost curve stated with it: the certified
 per-rung cost of the surviving residual after band kills, with the
 crossover height (if any) where the residual re-enters enumeration
-scale. No tier is self-asserted; claims enter the verify pool like
-any survivor. A no-go product passes only as the route (ii) wall:
+scale. Such claims are author-recorded until independently
+verified. A negative result passes only as the route (ii) wall:
 a proved obstruction with witness bands, closing the route and
-re-pricing the door to route (i) alone.
+leaving route (i) as the door's only route.

@@ -60,7 +60,7 @@ the carry's odd part is trivial and the law correctly degenerates to
 ghost-satisfiable; the law claims NO floor — it is vocabulary in L577's
 sense (bounds nothing), so the L34 ghost evades it transparently. Any
 consumer claiming a floor must show its own integrality or magnitude
-input at the closure wall's opt-ins (see
+input at the closure wall's reopening conditions (see
 [[research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall/_index|finite_modulus_closure_wall]]).
 
 **Walled-lane honesty.** Used alone as a ledger this is

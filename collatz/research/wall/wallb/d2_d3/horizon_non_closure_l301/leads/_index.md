@@ -2,8 +2,8 @@
 name: research/wall/wallb/d2_d3/horizon_non_closure_l301/leads
 desc: |
   Leads on L301: durable observations serving the successor repair
-  of this refuted row. One directory per lead, graded on filing,
-  tier 0 by construction.
+  of this refuted claim. One directory per lead, each
+  author-recorded.
 tags: []
 sources: []
 created: 2026-07-27T12:21:19Z
@@ -28,7 +28,7 @@ requires odd t >= 3 (at t = 1 the x-1 endpoint read vanishes).
 
 ***
 
-The approach ladder's first rung for this claim: one directory per
-observation, most entries a lone card, probes under each entry's
-`evidence/` per the corpus law. Ranking lives in the claim's roadmap;
-this folder is the complete unranked record.
+Observations about this claim that are not part of its proposition:
+one directory per observation, most entries a lone page, probes under
+each entry's `evidence/` per the corpus law. Each entry states its own
+support and what remains open; this folder is the complete record.

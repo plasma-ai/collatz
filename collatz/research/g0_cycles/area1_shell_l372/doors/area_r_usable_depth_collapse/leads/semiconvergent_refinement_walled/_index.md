@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Ladder label:** candidate proof awaiting adversarial audit.
+**Standing:** candidate proof awaiting adversarial audit.
 
 **Verdict:** the precisely defined consecutive-refinement variant does not
 shrink the corrected demand set.  Refining the inner depth ladder adds no
@@ -33,7 +33,7 @@ sign-uniformly to semiconvergent cells is false at the real \(3n-1\)
 \(\Delta>0\)-scoped or exception-classifying, which is the already filed
 semiconvergent shell route rather than a new DE(b) demand shrink.
 
-## The priced variant
+## The variant, precisely
 
 Replace each convergent interval by its ordered intermediate fractions and
 apply the same consecutive-pair activation architecture: for consecutive
@@ -71,7 +71,7 @@ P'-3S-21&=-P-2P_--21<0.
 \]
 
 Both negative budgets follow from \(P_-<P\) alone — the symbolic form,
-verified numerically at every \(r\le117\) (2.10 chain, RESOLVE [V7f]).
+verified numerically at every \(r\le117\).
 Thus a refined ladder creates no active depth anywhere inside a
 \(\{1,2\}\)-run.  On the beta all-\(2\) tail it leaves only finitely many
 prefix activations, and all their (W) intervals still expire.  The

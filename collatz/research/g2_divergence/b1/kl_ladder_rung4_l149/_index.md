@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b1/kl_ladder_rung4_l149
 desc: |
-  Approaches and exploratory material concerning L149:
-  kl ladder rung4, with the precise claim and its warrants in theory.
+  Open questions on L149's k = 4 predecessor floor exponent 41/64. One
+  door seeks an empirical control exercising Lemma F activations at
+  shifts s > 21 of smax = 54, the rung's one stated verification
+  limitation. The other weighs a k = 5 rung: mechanical from the k = 4
+  template, but certified increments decay x0.366 per rung while the
+  truncation gap grows ~x1.7 per level, so the truncated format may have
+  a finite supremum -- measure the k = 5 and k = 6 frontiers in floats
+  before building.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

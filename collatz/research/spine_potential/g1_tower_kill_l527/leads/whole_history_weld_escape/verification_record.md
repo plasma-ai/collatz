@@ -1,13 +1,13 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/verification_record
 desc: |
-  Non-author adversarial disposition for this lead (pooled
-  demand-law-cluster docket, spare lot S5-WELDESCAPE, PROPOSITION Δ
-  only) — refuted-as-stated on the mandatory dependency leg alone: the
+  Non-author adversarial disposition for this lead (an isolated
+  fresh-context verification scoped to PROPOSITION Δ only) —
+  refuted-as-stated on the mandatory dependency leg alone: the
   filed proof consumes the live author-only L600 dictionary row.
   PROPOSITION Δ itself survived every direct attack, including all
-  boundary and sample-space checks. Graded accepted; no tier is
-  asserted; the lead remains tier 0.
+  boundary and sample-space checks. The verdict stands as recorded; no
+  tier is asserted; the lead remains tier 0.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
@@ -16,15 +16,14 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/verification_record
 
-An isolated fresh-context non-author verify steward
-(`main.collatz.g1.verify_demand_cluster`, the pooled demand-law-cluster
-docket, spare lot S5-WELDESCAPE — scoped to PROPOSITION Δ only) audited
-this lead's filed package frozen at commit
+An isolated fresh-context non-author verifier
+(`main.collatz.g1.verify_demand_cluster`, scoped to PROPOSITION Δ only)
+audited this lead's filed package frozen at commit
 `879fe71bb18eb0f708ab72ddedf2da16f55613b9` and returned
 **refuted-as-stated**, verbatim: "PROPOSITION Δ itself survived every
 direct attack, including all boundary and sample-space checks. Its
 filed proof, however, consumes the live author-only L600 dictionary
-row, so part (e) fails." The verdict was graded accepted.
+row, so part (e) fails." The verdict stands as recorded.
 
 ## What survived
 

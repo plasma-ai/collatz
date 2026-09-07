@@ -23,13 +23,13 @@ updated: 2026-09-05T00:54:50Z
 
 **The cone lemma.** +1-cycles approach log2 3 from above the
 continued-fraction fan, the twin's from below (checked on all four
-known cycles of both twins in the door's source campaign).
-Minimality plus a verified floor F force the minimum element's
-halving word into the one-sided Christoffel cone, so the floor
-becomes an approximation demand delta = A - m alpha < ~ m 2e-22 —
-against the naive m ~ 118 the cone is the whole game. The source
-campaign's recorded (not re-run) sweep found no +1-cycle with
-<= 10^6 odd steps from cone + floor alone; the residual rung ladder
+known cycles of both twins; that check is not retained in this
+repository). Minimality plus a verified floor F force the minimum
+element's halving word into the one-sided Christoffel cone, so the
+floor becomes an approximation demand delta = A - m alpha < ~ m 2e-22
+— against the naive m ~ 118 the cone is the whole game. An earlier
+sweep, not retained or re-run here, found no +1-cycle with <= 10^6
+odd steps from cone + floor alone; the residual rung ladder
 is the above-side semiconvergents, whose first certified member is
 the convergent denominator 137,528,045,312 — the same K-threshold
 rung this area's

@@ -1,8 +1,14 @@
 ---
 name: research/g1_tower/recycling_funnel_l427
 desc: |
-  Approaches and exploratory material concerning L427:
-  recycling funnel, with the precise claim and its warrants in theory.
+  Approaches around L427's reduction of G1's return side to
+  fiber-threading: its own gap (leg (b)'s discreteness glue and the
+  hypothesis reconciliation), what survives above the fences, and four
+  routes into L427(b)'s sparse-recurrence territory -- depth ceilings
+  for bounded-bank hops, the equal-mantissa face, a threshold moving
+  with the clearance, and Rozier–Terracol's paradoxical windows --
+  three of them converging on one open step, the churn conversion into
+  the demand law's currency.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

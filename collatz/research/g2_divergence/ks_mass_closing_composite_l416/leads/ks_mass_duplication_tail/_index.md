@@ -69,7 +69,7 @@ uniform legs:
 3. preserve the window threshold and the sign gate through the induction, so a
    finite base certificate propagates to **all** \(j\ge100000\).
 
-The second leg is the main price: preimage counts below \(x\) weight a tube by
+The second leg is the main difficulty: preimage counts below \(x\) weight a tube by
 how many representatives it contributes below a height cutoff, whereas the
 KS-mass target gives every level-\(j\) tube the same mass \(2^{-j}\).
 Neither an injection nor a bounded-multiplicity comparison is recorded here.
@@ -145,7 +145,7 @@ is slowly varying and summable yet has gated factors below 2 at sparse
 scales (exactly 1.9533623761... at its n = 8 scale). The no-go above is
 unaffected: it rests on the limit 2, not on a universal sign.
 
-**What the floor buys: every bare-sub-duplication witness is irregular.**
+**What the floor yields: every bare-sub-duplication witness is irregular.**
 The resolvent weight recorded above -- w = sum_k lambda^{-k} P^k mu for the
 shortcut map, any positive summable mu and any lambda in (1,2) -- is
 positive, summable (sum w = ||mu|| lambda/(lambda - 1)) and satisfies
@@ -203,7 +203,7 @@ minimum decays at 2^{-41/40} per level = 0.49141..., while the clause
 demands lambda/2^theta per level (0.92530... at theta = 24/25, 0.93165...
 at the analytic theta = 0.9502); on the unpinned beyond-Theta subfamily the
 floor is untested, which changes nothing here -- the clauses this witness
-satisfies are what the sentence prices. Neither global disjoint
+satisfies are what the sentence assesses. Neither global disjoint
 superadditivity nor a regularly-varying-comparable height gauge is excluded
 by anything recorded here. Indeed satisfiability is not merely possible but
 cheap at every lambda > 1: for the shortcut map the pushforward P preserves
@@ -273,9 +273,9 @@ sufficiency is the explicit gauge S(u) = sup of normalized antichain sums
 below u, which satisfies S(u) = max(1, 2^{-theta} sum over Ch of S)). Three
 consequences are exact. Conservation of difficulty: level slices are
 antichains, so the clause-(6) route is available iff the antichain-uniform
-strengthening of the target count already holds -- the route buys
-#P_j <= 2^{theta j} at the price of the same bound on every antichain,
-never cheaper; the instrument question has no capacity content left.
+strengthening of the target count already holds -- the route yields
+#P_j <= 2^{theta j} at the cost of the same bound on every antichain,
+never more cheaply; the instrument question has no capacity content left.
 Strictness: families exist meeting #P_j <= 2^{theta j} at every level whose
 mixed antichains exceed 1 (exact witness at theta = log_2(3/2): level
 counts 1,1,2,3,5,6 with a violating antichain of mass 316/243), and the
@@ -324,7 +324,7 @@ j = 11 yet content-feasible at theta = log_2(15/8)).
   lambda < 2^theta budget is necessary but never binding, so it is not a
   kill test.
 - **Sign story:** every statement here is twin-blind instrument-space
-  pricing -- the floor, the escape witness and the lambda budget all
+  analysis -- the floor, the escape witness and the lambda budget all
   survive the twin gate unchanged. A live capacity must consume the
   x == 2 (mod 3) gate and the v_2(x+1) threshold; nothing recorded here
   does.
@@ -351,11 +351,11 @@ recurrence must retain that gate together with the \(v_2(x+1)\) threshold.
 Erasing either while passing from tubes to height counts produces a
 sign-blind density certificate and cannot carry the KS window conclusion.
 
-**Registers.** Volume/duplication register native. State-machine price:
+**Registers.** Volume/duplication register native. State-machine form:
 the backward-tree automaton whose (2x-1)/3 branch is the +1 site.
 
 **Sign-site.** Depth events are v_2(x+1) events -- the +1 sits inside
-the window definition itself; the duplication reading prices how much
+the window definition itself; the duplication reading quantifies how much
 backward mass the +1 branch feeds per level.
 
 **Fences.** DIV-face only by construction; no Fourier object; nothing

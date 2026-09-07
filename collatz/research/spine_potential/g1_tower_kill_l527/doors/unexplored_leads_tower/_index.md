@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower
 desc: |
-  Dormant door: the graded backlog of unexplored tower-side
+  Dormant door: the recorded backlog of unexplored tower-side
   approaches -- ideation-sweep one-liners judged meritorious,
   never pushed past their first tests. Each entry names a
-  mechanism, its wall answer, and a priced first test.
+  mechanism, its wall answer, and a concrete first test.
 tags: []
 sources: []
 status: dormant
@@ -18,11 +18,11 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: dormant.** The tower front's graded negative space:
-approaches named and graded meritorious (novel, wall-plausible)
+**Status: dormant.** The tower front's recorded negative space:
+approaches named and judged meritorious (novel, wall-plausible)
 by a systematic ideation sweep and never pushed past their first
 tests. No entry is a claim or asserts a tier; each carries
-exactly one mechanism, one wall answer, and one priced first
+exactly one mechanism, one wall answer, and one concrete first
 test. Every entry quantifies against the repaired H1 form --
 depths TENDING to infinity along pd times -- per the shell's
 do-not-weaken warning. A push that produces independent value
@@ -65,8 +65,8 @@ graduates to its own claim.
   3^{v_j} m_j + 1 at the +1's fixed point. First test: fix the
   exact quantifier of the recorded mantissa-escape kill; tabulate
   almost-unit deficits per stratum.
-- **The bridge ledger + LTE coset-ladder.** Mech: graded with
-  wave-phase recorded-only planks -- a structure lemma (bridge
+- **The bridge ledger + LTE coset-ladder.** Mech: built from
+  author-recorded planks -- a structure lemma (bridge
   words can never finance re-entry depth), an exact census
   N(m,D) = 2^{m-D} + 1, a near-cycle identity, and LTE-exact
   mantissa pinning into one coset of <3> mod 2^K whose pinning
@@ -161,4 +161,4 @@ graduates to its own claim.
 recorded (here or as its own walled door -- the
 [[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|Kesten
 timetable discrepancy]] is the worked example of that fate) or graduates to a
-claim. Until then: named and graded, never pushed.
+claim. Until then: named and assessed, never pushed.

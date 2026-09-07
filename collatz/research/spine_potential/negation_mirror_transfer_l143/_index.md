@@ -1,8 +1,14 @@
 ---
 name: research/spine_potential/negation_mirror_transfer_l143
 desc: |
-  Approaches and exploratory material concerning L143:
-  negation mirror transfer, with the precise claim and its warrants in theory.
+  Work around L143's mirror fixed-point theorem: every valid descent
+  certificate over the ingredient dialect carries a check the mirror
+  substitution mu moves. The refutation program ran to ground. Open: a
+  component-wise blindness statement for the loci the whole-certificate
+  argument cannot reach (sign-absence inside mirror-breaking
+  certificates; non-descent conclusions with no realized falsifier), and
+  locating which channel an obligation family's mu-break must use, as a
+  lemma, not an observation.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -7,12 +7,11 @@ desc: |
   supply census). The open ground spans coordinate frames and
   dictionaries, band/tape transfer and complexity instruments,
   reformulations and routing laws, conditional riders, and fences,
-  censuses, imports, and anti-re-buy baselines, with
-  informative-failure and stub records kept beside them.
+  censuses, imports, and baselines recorded against re-derivation.
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -88,7 +87,7 @@ repeat-excess theorem are one face. The conversion lemma makes the
 kappa_* depth floor formal from B2; the firing functional E names
 the exact reach {E = infinity}, Bernoulli-a.e. finite, so it cannot
 close P5 at any sharpening; a pair-balanced germ proves silence;
-RC1 collapses the block-power board (A, E, Z, Z', V) into it,
+RC1 collapses the block-power family (A, E, Z, Z', V) into it,
 strictly. Tier 0; prior-art reading owed.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/complexity_lane_closure/_index|complexity_lane_closure/]]: Candidate pricing theorem (routing brick): a complexity cap on realized residual words below the firing threshold is equivalent to the stratum kill itself — vacuous-or-exclusion through the filed firing condition — so no complexity upper-bound engine serves the stabilization door's out-(ii) lane below the kill's own strength; quantifier audit clean, independent adversarial audit owed.
@@ -119,7 +118,7 @@ emptiness survive exhaustively; the crude rule "degeneracy implies
 planted" is false with witness; open refinement = monomial-equality
 stratification.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/esteady_coset_minimum/_index|esteady_coset_minimum/]]: Dead lead (anti-re-buy record): transposing the windowed
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/esteady_coset_minimum/_index|esteady_coset_minimum/]]: Dead lead (recorded against re-derivation): transposing the windowed
 coset-minimum geometry of the center gate to the E-steady anchors
 dies at the one-coset collapse — the <2>-coset space mod 3^D is a
 SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
@@ -155,7 +154,7 @@ every finite index, eventually periodic corner words dead. Tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
 directly (through the sign-datum consumption and the pinch),
-so a center-gate purchase would pay both horn branches at once.
+so a center-gate result would settle both horn branches at once.
 The affine/class identity is exact at scale with the negated-class
 mutation refuted and smallness-alone confirmed universal; the
 discriminatory content -- near-critical density and the cofinal
@@ -166,9 +165,9 @@ non-divergent iff it is eventually periodic iff shallow-pd
 recurrence is cofinal at bounded depth -- the rigidity dress of
 the divergence dichotomy, absorbing the pole into the conclusion
 and opening the rigidity toolbox on the bounded-depth horn. Both
-implications close propositionally; the priced upgrade is the
-mint plus a bounded-length realizer census, which awaits a
-finite-word pd cylinder convention.
+implications close propositionally; the next step is to mint the
+equivalence and run a bounded-length realizer census, which awaits
+a finite-word pd cylinder convention.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR — every divergent positive
 shortcut orbit has convergent odd-point reciprocal sum, via
@@ -192,7 +191,7 @@ events has no measurable arithmetic content beyond its definition
 -- flat is P and spike is NOT-P, so the split's XOR is exhaustive
 under EVERY threshold and the required non-tunability control
 cannot fire; even the strengthened interior cap did not fail
-(58,214 pairs, max ratio 3/6). Opt-in: independent arithmetic
+(58,214 pairs, max ratio 3/6). Reopens on: independent arithmetic
 characterizations of flat and spike whose equivalence to the
 P/NOT-P split is a theorem.
 
@@ -268,7 +267,7 @@ the height envelope), so K_0 >= 3 for every admissible pair and
 the categorical residual fence cannot be recovered by
 strengthening rates. With the filed envelope Phi = M*H*_w + 1,
 every firing index lies in (log2(M*h_1 - 1), K_0(gamma,h)): the
-mechanism reaches only realizers of bounded scale, K_0 priced at
+mechanism reaches only realizers of bounded scale, K_0 bounded by
 O(h^-2 + h^-1 log(1/gamma)). Tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/near_critical_sparse_selection_fence/_index|near_critical_sparse_selection_fence/]]: Lead: the near-critical corner admits zero-density H2 selection. An
@@ -330,8 +329,8 @@ distinguished (not proved sole) datum. NT does not separate the
 L34 ghost; the twin duty is non-transport; the transfer
 consumption leaves one firing statement, one named gap (G-W1).
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): six published-frontier facts
-for grading divergence-side leads. (a) Reciprocal sums on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead: six published-frontier facts divergence-side leads
+are read against. (a) Reciprocal sums on
 divergent trajectories: unposed before Garcia–Tal. (b)
 Krasikov–Lagarias systems: global x^0.84 starter-density only.
 (c) Backward-tree exponents [1.302053, 1.358386], no refinement
@@ -372,7 +371,7 @@ independently re-enumerated (593 window pairs; 559/593 shallow at
 BOTH endpoints). The asymptotic Div-only exclusion instantiation is
 dead — no L326 consumption, and its o(1) slope needs unproved
 q = o(n). Surviving object: the exact finite tail-minimum bound,
-the sharpest priced form of the reset-chain funding-cap question.
+the sharpest quantitative form of the reset-chain funding-cap question.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill/]]: Lead (Tier 0, author-recorded): the 2-adic shift coordinate
 u_N = -A_N/P_{N+1} rewrites the parity transfer law as one exact
@@ -423,7 +422,7 @@ the equivalence-grade reformulations and routing laws (g2p_rig,
 g2p_rep_routing, IFS finiteness, USS-J0), the conditional
 coefficient-uniform S-unit rider (ess_rider, alive exactly while its
 consumer seam can still resolve anchored), and the fences, censuses,
-imports, and anti-re-buy baselines -- among them the occupancy-vacuity
-currency, an informative-failure record, and the height-complexity
-stub folded into band_to_digit_transfer. Adoption and ranking are the
-owning front's.
+imports, and baselines recorded against re-derivation -- among them the
+occupancy-vacuity currency, an informative-failure record, and the
+height-complexity stub folded into band_to_digit_transfer. The ranking
+of the end-to-end sketches is on the collection's routes page.

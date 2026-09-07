@@ -27,10 +27,10 @@ is a diagonal lattice element, and any abelian recipient of both expansions
 makes the receiving subgroup a Z[1/6]-module that swallows it. A NON-ABELIAN
 home -- a noncommutative dynamical system or operator-algebraic object carrying
 both expansions in which the sign term survives as genuine cohomology rather
-than a coboundary -- is not priced by this claim. This is the same boundary L66
+than a coboundary -- is not excluded by this claim. This is the same boundary L66
 records for the cocycle annihilation (its nonabelian_home door,
 [[research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|there]]
-priced far-fetched, not impossible); for this claim's per-word, sign-parametric
+judged far-fetched, not impossible); for this claim's per-word, sign-parametric
 form no candidate object, no rigidity mechanism, and no analogue of the
 blindness identity is known on the non-abelian side. The door wakes if such a
 home is exhibited in which the per-letter dynamics of the two signs genuinely

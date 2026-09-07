@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/primitive_part_effectivity_l80
 desc: |
-  Approaches and exploratory material concerning L80:
-  primitive part effectivity, with the precise claim and its warrants in theory.
+  The gap L80 leaves at the g = 1 base points: clause (ii) is silent
+  at coprime window pairs, and by clause (iii) every window pair below
+  k = q1 at the real floors is one, so the band's primitive-part
+  machinery starts only at k = 2 q0. The open door asks for an
+  effective primitive-mass statement for D(1) = 2^n - 3^k itself -- a
+  definite share of ln D(1) in prescribed prime classes, or a
+  superpolynomial largest-prime-factor bound with extracted constants;
+  the known tools do not close it.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

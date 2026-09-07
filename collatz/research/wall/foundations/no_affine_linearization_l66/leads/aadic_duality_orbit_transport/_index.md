@@ -76,14 +76,14 @@ enjoys.
 
 **The external-index reading is closed at this interface, and the closure
 has a capacity form.** Everything in this section is author-recorded
-(tier 0). A fresh-context refutation campaign returned
+(tier 0). A fresh-context refutation attempt returned
 `refutation-failed` on the first three capacity statements below and on the
 fifth conditional statement, and `refuted-as-stated` on the
 component-defect and run-count statements; the latter two are repaired on
-this face. This is a candidate-verdict record, not a tier move. No lot-A
-finite corroboration is claimed: the former window-6144, sixty-word, and
-period-8 sentences had no committed rerun artifact and are withdrawn rather
-than cited.
+this face. This is a candidate-verdict record, not a tier move. Beyond the
+retained `lot_a_components.py` run counts (below), no finite corroboration
+is claimed: the former window-6144, sixty-word, and period-8 sentences had
+no committed rerun artifact and are withdrawn rather than cited.
 
 Call a substitution operator S: delta_n -> delta_{f(n)} CUT-PRESERVING when
 1_{f(n) > 0} = 1_{n > 0} for every integer n. Both twin operators V_+- are
@@ -110,7 +110,7 @@ of P_+ must be kept apart. EXTERNALITY: P_+ is not in C(Z_2 x Z_3) — true,
 and it is what discontinuity on the profinite spectrum gives.
 NON-COMMUTATION: [P_+, a] != 0 for some a in the algebra — what an index
 pairing actually consumes. The profinite diagonal is diagonal, so
-externality never buys non-commutation: every diagonal projection,
+externality never yields non-commutation: every diagonal projection,
 continuous or not, commutes with it. Any instrument whose sign resource is
 "P_+ is external to the C*-diagonal" is pre-killed unless it also exhibits a
 generator with nonzero net flux across the positivity cut (below).
@@ -298,7 +298,7 @@ amenability side does not: the translation-only capacity is exactly one
 integer.
 
 **Instrument record — the five-clause external class, recorded so it is not
-re-bought.**
+proposed again.**
 
 - **Would-deliver:** a component-resolved, externally computed integer
   received through a-adic duality, constraining which primitive cycle words
@@ -321,16 +321,16 @@ re-bought.**
   class-construction time, and whether the interface data suffice for that
   is the D1-D3 obstruction question, conditional as recorded there.
 
-**The priced import shelf,** honest grades attached -- pointers to
+**The import shelf,** with each entry's standing attached -- pointers to
 check, never facts, until re-derived or re-verified:
 
 - Bratteli-Jorgensen permutative-representation theory
-  (memory-grade, unverified): the canonical branching system is
+  (recalled from memory, unverified): the canonical branching system is
   computed to live on the tail-saturation of Z in Z_2, exactly
   Z[1/3] intersect Z_2 -- an elementary computation to re-derive
   from scratch, never to assume as recorded here.
 - Kennedy's wandering-vector dichotomy for free semigroup algebras
-  (memory-grade, unverified).
+  (recalled from memory, unverified).
 - Laca-Raeburn KMS structure on the Toeplitz algebra of
   N semidirect N^x (the paper stands; whether its hypotheses apply
   here is unaudited).
@@ -338,7 +338,7 @@ check, never facts, until re-derived or re-verified:
 **Instrument import, not a reformulation.** Constructing or citing
 the bimodule alone implies nothing about Collatz; the bridge
 obligation is the transport theorem itself, and the door's wake
-condition prices it.
+condition states what it must deliver.
 
 **Upgrade condition.** Meet all five clauses: (1) a defined transport of the
 external P_+ Fredholm/KK datum, not merely the algebra; (2) component/word

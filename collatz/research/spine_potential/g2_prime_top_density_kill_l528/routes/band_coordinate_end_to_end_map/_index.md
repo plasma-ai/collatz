@@ -49,7 +49,7 @@ residual there and this map's gap g2 is one instrument menu for it.
 1. **HELD —
    [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2).** The charter
    conjecture is equivalent to the conjunction of the three kills; L528 is
-   the top-density horn. The link buys the frame: a proof of everything
+   the top-density horn. The link supplies the frame: a proof of everything
    below lands one of the three conjuncts.
 
 2. **HELD —
@@ -75,7 +75,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    with L10(a')/L115(i) tier 1 and L577 tier 1 cross-front).** On a residual
    orbit: finite even bank `P^ev_∞ < ∞`, convergent ledger
    `Σ_j 2^{−ρ_j} < ∞`, convergent carry mass, and the exact identity
-   `x_{r_j} + 1 = (x_{r_0} + 1)·2^{ρ_j}·P^ev_j`. What the link buys: anchor
+   `x_{r_j} + 1 = (x_{r_0} + 1)·2^{ρ_j}·P^ev_j`. What the link gives: anchor
    height IS the ledger exponent up to a convergent factor, at EVERY anchor
    grammar — the band coordinate is a height coordinate, so the partition in
    link 4 partitions orbits, not merely words.
@@ -97,7 +97,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    word of no divergent positive orbit: FLOOR takes `c ≤ 1`, with NO grammar
    restriction and NO band lock. Scope carried: the sieve is sharp — the
    band family reaches arbitrarily close to the convergence boundary — so
-   this link buys no margin for its successors.
+   this link leaves no margin for its successors.
 
 6. **HELD at card-recorded state — cell B dies: chain (I) of
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
@@ -147,8 +147,8 @@ residual there and this map's gap g2 is one instrument menu for it.
    flagship, all of C, non-band D, and E untouched.
 
 7. **GAP g1 (live audit link; owner: the pinch card's posed sub-problem;
-   the first pooled cycle's verdict of record is at the pinch's
-   `evidence/verify/` home).** The independent fresh-context audit of
+   the first independent verification cycle's verdict of record is at the
+   pinch's `evidence/verify/` home).** The independent fresh-context audit of
    chain (I) as one statement and chain (II)'s boundary-order lemma: the
    cycle's verdict is REFUTED-AS-STATED on the c-uniform `O_c(N)` ramp
    count (exact de Bruijn counterexample family) and the
@@ -157,8 +157,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    surviving the same pass. Cell B's kill rides the repaired per-word
    form; it and the forced-entropy floor on cell C (whose jaws — the
    telescope/T-clock and the escape-time injection — are re-derived
-   surviving in the same pass) stay candidate-strength, grading pending
-   at the root. Jaw split,
+   surviving in the same pass) stay candidate-strength. Jaw split,
    recorded: the LOWER jaw (distinct states + cylinder bijection forcing
    `p_w(N) ≥ τ(N)`) is double-derived — the same two-row mechanism is
    independently derived on
@@ -212,36 +211,36 @@ residual there and this map's gap g2 is one instrument menu for it.
    is the corner grammar, where the branch quantity `b_N` is TOTAL (gap
    one: last gap odd always holds), so the landed criticality card's
    branch criterion (mod 8) and parity criterion (mod 2) are defined at
-   every hop. The parity criterion prices one bit per hop — measured
+   every hop. The parity criterion costs one bit per hop — measured
    pass rate 0.48–0.52 on band ensembles with an adversary floor 0.3886
    — so the face's kill demand along this arm is POINTWISE mod-2
    non-avoidance of even `b_N`, a second closure coordinate beside the
    D-fire edge (either closes its half alone). Fences carried: L545(d)
-   (tier 0, read live) prices aggregate-vs-pointwise, and the
+   (tier 0, read live) governs the aggregate-vs-pointwise distinction, and the
    semiconvergent brick (E″) fences the naive density argument.
    **Arm M (Mahler/holonomic).**
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer]]
    cell (a): bounded-depth alphabet is exactly this face's grammar; the jaw
-   is priced at CDT fuel exactly Polya–Carlson-critical. Tier 0.
+   costs CDT fuel exactly Polya–Carlson-critical. Tier 0.
    **Arm R (positive-entropy rigidity).** The face's forced entropy
    `h_w ≥ 1/c_* > 0.3208` (or `≥ 7861/27095`-adjacent under link 6's
    extension) is exactly the hypothesis positive-entropy two-prime
-   rigidity needs. The previously boarded homogeneous frame on
+   rigidity needs. The previously proposed homogeneous frame on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity]]
-   is DEAD as recorded by its filing front (killed under all four
+   is DEAD as recorded on that page (killed under all four
    conventions its text offered); what stands there is the
    asymmetric-receiver reopening condition and the G1-A interface
    draft with three named gaps, plus one reusable dictionary any
-   reboarded frame must answer to (the receiver's cusp coordinate
+   revived frame must answer to (the receiver's cusp coordinate
    equals the Diophantine quality of x_k mod 3^{a_k}). This arm's
    entropy-floor transport observation is untouched by that death —
    only the frame pointer was stale. Creature-safe by
    the face's own entropy floor (bounded integer orbits are periodic,
    hence zero-entropy).
-   **Adopted subclass kill (tier-0 candidate, conditional below its
+   **Subclass kill (tier-0 candidate, conditional below its
    firing card; independent of gap g1).**
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/corner_complexity_slope_kill/_index|corner_complexity_slope_kill]]
-   is ADOPTED on this grammar at exactly that standing: arm D-fire's
+   applies on this grammar at exactly that standing: arm D-fire's
    firing condition composed with Theorem H's R-side height law yields
    the tail law `p_w(K) ≥ (3/α)(K − log₂(z₀+S_∞) − 1.585)`,
    `α = log₂(9/8)` — every corner word with
@@ -253,7 +252,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    realization data (the seed series' R-evaluation), exactly what the
    face demands. Held rows consumed at live tiers: L260(T1) tier 2,
    L29(i) tier 1; the shared-risk link is the firing-condition card
-   (tier 0, under audit, unwalked at adoption — the adoption verdict
+   (tier 0, under audit, not independently walked — the subclass kill
    stands on it and says so). The positive-entropy bulk is untouched by
    construction; the residual refinement below survives unchanged.
    **Residual refinement (tier 0, riding the moved-corner pincer's
@@ -366,12 +365,12 @@ residual there and this map's gap g2 is one instrument menu for it.
     deposits other than through `0 < z_t - z_s` -- and the first
     instrument of that shape is on that lead (Theorem W, reformulation
     standing).  The instrument space on this steady face is further
-    priced, three ways.  (i) The block-power repetition family
+    delimited, three ways.  (i) The block-power repetition family
     collapses whole into the collision face: every block-power witness
     is identically a collision witness, so
     `reach(A) ⊆ reach(E) ⊆ reach(Z) ⊆ reach(Z′) ⊆ reach(V) ⊆
     reach(CF) = {d : E(d) = ∞}`, a μ-null set (Theorem CG; the
-    collapse and its weld line are priced on
+    collapse and its weld line are recorded on
     [[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|collision_face_ceiling]]
     and
     [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]],
@@ -383,10 +382,10 @@ residual there and this map's gap g2 is one instrument menu for it.
     candidate proof on the ceiling lead). So no repetition/block-power
     instrument, at any sharpening of its constants, can close this
     cell — CG′ extended from one instrument to the whole A/E/Z/Z′/V
-    board; a wall, not a loss: it names what a new instrument here
+    family; a wall, not a loss: it names what a new instrument here
     must avoid (routing through an equal-factor collision). Whether CF
     is terminal for every equal-factor instrument not yet built is the
-    open board question.  (ii) The NSP instrument family on
+    open question.  (ii) The NSP instrument family on
     [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
     is placed against the steady lead's wall inventory (verdict
     standing): OUTSIDE walls FOUR/FIVE/SIX — no fixed-modulus 3-adic
@@ -400,14 +399,14 @@ residual there and this map's gap g2 is one instrument menu for it.
     `T_pf(128/243)` rides `ε*`, which Theorem CF already excludes).
     The door's frontier is unchanged: the off-positivity multi-context
     carry functional and Theorem W's effective-avoidance question.
-    (iii) The one corridor presently sighted is ADOPTED:
+    (iii) The one corridor presently sighted:
     [[research/spine_potential/g2_prime_top_density_kill_l528/routes/fifth_wall_kick_forcing/_index|fifth_wall_kick_forcing]]'s
     I4/W5 core — identity I4 makes the E-steady realizer condition
     exactly the pointwise ×3-digit-window statement, and the W5
-    pricing collapses the window-reading instrument space on this cell
+    fence collapses the window-reading instrument space on this cell
     to ONE named missing object, the kick-forcing monovariant (gap
-    owner: this front's steady seam; exclusivity scoped honestly as
-    the only corridor presently sighted). PRICING UPDATE at the gap:
+    owner: the steady seam; exclusivity scoped honestly as
+    the only corridor presently sighted). Update at the gap:
     the monovariant pose carries the mandatory quantitative toll
     clause (1′) — bare strict-decay-plus-boundedness is vacuous by
     monotone convergence — and the normalized echo coordinates
@@ -431,7 +430,7 @@ residual there and this map's gap g2 is one instrument menu for it.
     THEOREM D adds its rho-dependent sparsity threshold only on the
     super-critical subface; sparse sub-critical E-deep words exist, so D is
     not universal here.  The live g4 task must therefore split steady/deep:
-    on E-steady, the kick-forcing monovariant hunt (the adopted corridor
+    on E-steady, the kick-forcing monovariant hunt (the corridor
     above), prosecuted beside the door's two live objects; on E-deep,
     burst positions or memberwise complexity.  No
     family-cardinality statement supplies individual complexity.  Boundary
@@ -439,14 +438,14 @@ residual there and this map's gap g2 is one instrument menu for it.
     EXPONENTIAL height — the witness word sits on
     [[research/spine_potential/g1_tower_kill_l527/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction]]
     (L614's saturation word, height at complexity index `2^{Θ(K²)}`) —
-    and no filed cap or floor reaches it; instruments priced against
-    cell E must say which side of that face they price.
+    and no filed cap or floor reaches it; instruments aimed at
+    cell E must say which side of that face they address.
 
 **Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
 tier 2, L683 tier 2, and L325(e) tier 1). Links 3–6 are tier-0
 compositions at their card-recorded states; link 6 additionally
 conditional on gap g1. The
-ordered gap docket g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is
+ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is
 the posed sub-problem of record — the cheapest link to move, gating two
 cells at once.
 
@@ -488,23 +487,23 @@ passes through distinctness (L29(i)) or aperiodicity; arm R is
 creature-safe by theorem (positive word entropy of an integer orbit
 already implies unboundedness).
 
-## Adoption note (owning front)
+## Standing among the maps
 
-ADOPTED as the front's THIRD live map, graded on merits: a genuinely
-distinct split axis (the band parameter c, a height coordinate), the
-map form followed whole, held links read at live tiers. Rank:
+The third live map beside the other two: a genuinely distinct split
+axis (the band parameter c, a height coordinate), the map form followed
+whole, held links read at live tiers.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
-stays the map of record (hypothesis economy),
+is the map of record (hypothesis economy),
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board_composition_path]]
 second, this map third: its held prefix leans on card-recorded states
 at links 3/5/6, and link 6's kill mechanism (chain (I) of
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]])
-carries a fresh-context refutation-as-stated report pending grading —
-a soft link in the held prefix until gap g1's pooled audit resolves.
-**The weakest-joint seam, the owner's call**: link 6/g1 — the
+carries a fresh-context refutation-as-stated report — a soft link in
+the held prefix until gap g1's audit resolves.
+**The weakest-joint seam**: link 6/g1 — the
 chain-(I) dependency — ahead of the map's own links-3/5 probe; the g1
-audit gates cells B and C's floor at once. Two products wired at
-adoption: the gamma = p* composition refutation (the entropy cap and
+audit gates cells B and C's floor at once. Two further products: the
+gamma = p* composition refutation (the entropy cap and
 the parity budget face the SAME way — no composed two-sided pinch
 shortcuts across cells B/C; the dictionary gamma = p* itself is exact
 and held), and ground gained inside cells C/D — the
@@ -516,14 +515,14 @@ and the aperiodic bulk stands.
 
 ## What would sharpen this
 
-The gap docket in order: g1 (the pooled audit — gates cells B and C's
-floor at once); g2's three arms plus the adopted corner slope kill's
+The gaps in order: g1 (the independent audit — gates cells B and C's
+floor at once); g2's three arms plus the corner slope kill's
 firing-card audit (its shared-risk link, simultaneously the cheapest
 adversarial pass over arm D-fire's carrying card); g3(a)'s three-letter
-entropy computation (one bounded session); g3(b)'s census witness; g4's
+entropy computation (one bounded computation); g3(b)'s census witness; g4's
 E-steady half is one named object — the kick-forcing monovariant hunt
-under the quantitative toll clause (1′), now priced OUT of the
+under the quantitative toll clause (1′), now ruled OUT of the
 normalized echo coordinates (the fourth dead shape) and onto the
 switch renewal gates R23/R32 — and its E-deep half the burst-word
 census against the routed lever's consumer side. The weakest-joint probe above is one exact-arithmetic
-session and would harden links 3/5 out of the seam list.
+computation and would harden links 3/5 out of the seam list.

@@ -1,19 +1,19 @@
 ---
 name: research/wall/wallb/d2_d3/growth_amortization_l248/leads
 desc: |
-  Leads on L248: durable observations about this row, one directory
-  per lead, graded on filing, tier 0 by construction.
+  Leads on L248: durable observations about this claim, one directory
+  per lead, each author-recorded.
 tags: []
 sources: []
 created: 2026-07-27T16:35:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d2_d3/growth_amortization_l248/leads
 
 [[research/wall/wallb/d2_d3/growth_amortization_l248/_index|..]]
 
-[[research/wall/wallb/d2_d3/growth_amortization_l248/leads/chain_supply_entropy_budget/_index|chain_supply_entropy_budget/]]: A priced supply obstruction against the correction corridor's
+[[research/wall/wallb/d2_d3/growth_amortization_l248/leads/chain_supply_entropy_budget/_index|chain_supply_entropy_budget/]]: A quantified supply obstruction against the correction corridor's
 chain half: the horizon hop's bitlen law bitlen(hop x) = L3*d +
 O(1) (exact, machine-checked) plus an entropy count of hop-word
 densities heuristically predicts a Theta(log bitlen) cap for
@@ -33,7 +33,7 @@ a refutation coupling, not independence.
 
 ***
 
-The approach ladder's first rung for this claim: one directory per
-observation, most entries a lone card, probes under each entry's
-`evidence/` per the corpus law. Ranking lives in the claim's roadmap;
-this folder is the complete unranked record.
+Observations about this claim that are not part of its proposition:
+one directory per observation, most entries a lone page, probes under
+each entry's `evidence/` per the corpus law. Each entry states its own
+support and what remains open; this folder is the complete record.

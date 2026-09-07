@@ -42,13 +42,13 @@ the in-corpus prototype of a provable-nonuniformity theorem: a
 statement whose certificate class is provably non-uniform across its
 family.
 
-**Dual use.** The meter pays in both directions: uniformity progress
+**Dual use.** The meter is informative in both directions: uniformity progress
 IS proof progress (a uniform schema over all cells is the skeleton of
 a closure argument), and provable fragmentation is honest evidence
 for the independence branch — either reading changes how the
-cycle-side frontier is priced.
+cycle-side frontier is assessed.
 
-**First probe.** A bookkeeping pass, fundable cheap: extract schema
+**First probe.** A cheap bookkeeping pass: extract schema
 descriptors from the existing L369/L371 certificates, tabulate by
 cell, and compute the meter. No new mathematics is consumed; the
 probe's output is the meter's first calibration.

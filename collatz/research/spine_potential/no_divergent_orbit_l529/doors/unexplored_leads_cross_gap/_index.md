@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/doors/unexplored_leads_cross_gap
 desc: |
-  Dormant door: the graded backlog of unexplored cross-gap and
+  Dormant door: the recorded backlog of unexplored cross-gap and
   meta approaches -- unified atlases, wall meta-theorems,
   certificate-synthesis pipelines -- ideation-sweep one-liners
   judged meritorious, never pushed past their first tests.
@@ -18,10 +18,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: dormant.** The campaign-wide graded negative space:
-approaches that cut across the fronts -- unified chart atlases,
+**Status: dormant.** The recorded negative space across the
+fronts: approaches that cut across them -- unified chart atlases,
 wall meta-theorems, certificate-synthesis pipelines, and
-moonshots -- named and graded meritorious by a systematic
+moonshots -- named and judged meritorious by a systematic
 ideation sweep and never pushed past their first tests. They
 land on this claim because their target is the assembled
 divergence question (or the wall around every front at once)
@@ -34,7 +34,7 @@ claim.
 
 - **The negative-orbit chart atlas: valuation-transport calculus
   with exact shadowing prices.** Mech: the chart y = x+1
-  linearizes the odd branch at -1; graded with wave-phase proved
+  linearizes the odd branch at -1; supported by wave-phase proved
   and machine-checked planks (recorded-only): prefix-integrality
   soundness, the coast/refuel law, cylinder-equals-chart-center
   (all supercritical centers negative at c = +1), episode
@@ -46,11 +46,11 @@ claim.
   depth-unit but prices 1) whose survivor is exactly the
   aperiodic word-switching face -- now priced. Wall: reads the +1
   as the sign and exact digits of the chart constants (negated
-  on the twin, verified); meets the periodic-shadow opt-in.
-  First test: a unification audit -- re-derive the recorded
-  pins, repulsion, and toll shapes as 2-3-line corollaries
-  (kill: nothing shortens) -- plus a kernel pack of the
-  transport lemmas.
+  on the twin, verified); meets the periodic-shadow reopening
+  condition. First test: a unification audit -- re-derive the
+  recorded pins, repulsion, and toll shapes as 2-3-line
+  corollaries (kill: nothing shortens) -- plus a kernel pack of
+  the transport lemmas.
 - **Arithmetic Rauzy-Veech induction for the adelic interval
   exchange.** Mech: renormalize the skew product by inducing on
   convergent-scale circle cells while the fiber return map
@@ -62,7 +62,7 @@ claim.
   ([[theory/wall/wallb/d1/L322_reentry_toll/_index|L322]]). Wall: the
   fiber cocycle IS the exact affine carry; the twin composes
   different carries from the first induced return. First test:
-  the self-induction computation (1-2 sessions, exact
+  the self-induction computation (short, in exact
   rationals): does the induced carry family stabilize? (No is a
   theorem about why the map is not self-similar.)
 - **Max-plus Martin boundary of the depth-weighted Syracuse
@@ -96,13 +96,13 @@ claim.
 - **The conductor-sharpness principle.** Mech: cycle-side fiber
   undercounts and hover-side dwell death at the pinning
   conductor are the same law on two faces; the principle
-  (recorded at idea grade, no row): integral-realization counts
+  (recorded as an idea only, no row): integral-realization counts
   match the CRT-times-window heuristic within an absolute factor
   once the constraint modulus passes the candidate count -- the
   organizing target making the composed-transfer, family-average,
-  renormalization, and cocycle-class lemmas separately fundable;
+  renormalization, and cocycle-class lemmas separately attackable;
   plausibly conjecture-complete as a whole, and stated as such
-  at grading. Wall: inherits each constituent's answer; nothing
+  when recorded. Wall: inherits each constituent's answer; nothing
   stateable in a diagonal-annihilated recipient. First test:
   push the modulus-ascent fence past its recorded scan to higher
   rank (a single anomalous cell breaks the constant --
@@ -132,7 +132,7 @@ claim.
   POSITIVE price schedule for growing-carry programs
   (submultiplicativity checked, 0 violations in 561 pairs,
   recorded-only). Wall: the states ARE the sign datum; fence
-  carried from grading: do not attempt to compute the growth
+  carried on the record: do not attempt to compute the growth
   constant exactly. First test: prove submultiplicativity
   structurally (one paragraph expected); then the per-level DFA
   lower bound.
@@ -194,10 +194,10 @@ claim.
 ## Certificate-synthesis pipelines
 
 - **Sign-gated certificate synthesis in functor space.** Mech:
-  execute the standing opt-in as an automated hunt: enumerate
-  template functors, generate per-level certificate families,
-  gate each level through three DECIDABLE gates -- validity,
-  budget growth, and SIGN SEPARATION (decidable product
+  execute the standing reopening condition as an automated hunt:
+  enumerate template functors, generate per-level certificate
+  families, gate each level through three DECIDABLE gates --
+  validity, budget growth, and SIGN SEPARATION (decidable product
   emptiness; sign-blind families discarded a priori): the wall
   theorems become the search's fitness function instead of its
   executioner. Wall: the sign gate is mandatory and decidable.
@@ -211,7 +211,7 @@ claim.
   exact over Z); the synthesis loop: solve the descent LP, read
   the Farkas dual as an adversary ghost, check it for integer
   realizability -- realized means the class is dead (an
-  auto-emitted graded atlas entry); unrealizable means a new
+  auto-emitted atlas entry); unrealizable means a new
   mintable lemma and LP row; a ratchet either way,
   industrializing what was once hand-built. Wall: the reads are
   swappable against the recorded consumption tests; built-in
@@ -222,7 +222,7 @@ claim.
   census (prediction: the ghost contains a known adversarial
   shadow segment).
 - **The amortization design LP: exponent-polytope theory for
-  adelic clocked potentials.** Triage rank 8 of the sweep. Mech:
+  adelic clocked potentials.** Mech:
   treat the descent potential's exponents as LP decision
   variables over the recorded plank constraints, each with an
   exact integer power-comparison certificate; computed
@@ -233,8 +233,8 @@ claim.
   boundary regularity; optimal vertices either certify the known
   potential optimal (a design-optimality lemma) or mint a
   strictly better one re-certified by re-running the original
-  proofs; duality converts infeasibility into machine-graded
-  impossibility theorems; queued extension: multi-clock
+  proofs; duality converts infeasibility into machine-checked
+  impossibility theorems; possible extension: multi-clock
   templates v_2(x+t), the signed-depth pair forced to weight
   asymmetrically (consuming the sign). Wall: the template's
   coordinate system IS the separator (the exact clock law); twin
@@ -254,7 +254,7 @@ claim.
   +1-reading obligation rides the compiled template. First test: compile a toy instance into a descent-schema instance
   in scratch plus axiom audit.
 - **UNSAT-core mining: solvers restate committed kills as their
-  strongest true generalization.** Triage rank 10 of the sweep.
+  strongest true generalization.**
   Mech: encode each committed kill as bit-vector SMT with NAMED
   assumption literals per plank; the minimal unsat core then
   STATES the strongest theorem the computation actually proves
@@ -267,7 +267,7 @@ claim.
   up: dozens of verified cell kills become a mined lattice of
   strictly-wider fence theorems, and the complement of the mined
   cores is literally the residual cycle-class object the cycle
-  docket's first probe asks for. Wall: encodings carry the exact
+  side's first probe asks for. Wall: encodings carry the exact
   letter/carry semantics bit-precisely; cores are subsets of
   value-reading sign-variant planks. First test: core-mine the
   recorded word cells; emit proof certificates. The sweep can extend to a full atlas.
@@ -289,7 +289,7 @@ claim.
 ## Moonshots and audits
 
 - **2-3 Mahler rigidity: the generating identity as a mixed
-  Mahler system.** Graded moonshot, hard-capped. Mech: a
+  Mahler system.** A speculative moonshot. Mech: a
   substitution turns the classical generating identity into ONE
   equation coupling w -> w^2, w^3, w^6 -- one door from mixed
   Mahler rigidity (series satisfying separate 2- and 3-Mahler
@@ -306,9 +306,9 @@ claim.
   recorded entailment methodology to the twin-flow receipts --
   audit which wall receipts are ENTAILED at port depth zero (one
   repair from the check: the not-entailed branch overstates and
-  needs regrading). A cheap audit session, still unrun.
+  needs correcting). A cheap audit, still unrun.
 
 **What would change this door.** A pushed entry either dies with
-its kill recorded or graduates to its own claim. The grades are
-the sweep's own -- named and graded, never pushed -- and nothing
-deeper is asserted.
+its kill recorded or graduates to its own claim. The entries are
+the sweep's own -- named, never pushed -- and nothing deeper is
+asserted.

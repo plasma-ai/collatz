@@ -74,8 +74,8 @@ the center gate owns — reached here from a third, carry-native lane
 (compare
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]],
 whose descent/dock machinery approaches that object from the transport
-side). This entry is input material to the front's residual-separation
-work, not a route re-grade; adoption and ranking are the owning front's.
+side). This entry is input material for the residual-separation work,
+not a route in itself.
 
 ## Evidence
 
@@ -102,5 +102,5 @@ integer values twice, which the ghost ray does not supply.
 Consumption by the G2' front's residual instrument: a band-value read
 sharp enough to separate the corridor's two walls. The open technical
 edge is a dip-rate law — the exact bounds above convert "how often do
-dips complete at value v" into `log Q` growth, so any front-owned dip
-census feeds the corridor directly.
+dips complete at value v" into `log Q` growth, so any dip census
+feeds the corridor directly.

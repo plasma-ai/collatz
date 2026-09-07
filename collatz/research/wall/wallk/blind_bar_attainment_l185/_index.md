@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/blind_bar_attainment_l185
 desc: |
-  Approaches and exploratory material concerning L185:
-  blind bar attainment, with the precise claim and its warrants in theory.
+  The general-q side of L185: at odd q the bar (q^r - 2^r)/(q - 2) is
+  attained by the all-ones-prefix mechanism exactly where a
+  power-residue condition on 2 at q-power moduli is solvable (proved
+  instances q = 9, 17 at r = 2), so the open question is to classify
+  the (q, r) where the condition fails and whether a genuine gap
+  between bar and realized chains opens there. A pointer door sends
+  the class-shift question mu_c(r, E) = mu_{-c}(r, E + 3^(r-1)) to
+  L186's door, resolved at r <= 6 by L224.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

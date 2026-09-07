@@ -1,8 +1,13 @@
 ---
 name: research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332
 desc: |
-  Approaches and exploratory material concerning L332:
-  theorem aw anchored depth law, with the precise claim and its warrants in theory.
+  The two horns of L332's anchored dichotomy. Shallow horn: at anchors
+  of depth d <= 1 the entry read carries no germ discount and probe
+  data shows premium mass, but no positive premium RATE per window is
+  proved. Deep horn: realized anchor batteries reach only d in {2, 3},
+  so the deep-d regime rests on the analytic proof alone; the Terras
+  parity-word lift would realize K-local anchors at d >= 4, where any
+  law failure refutes the theorem and an all-pass maps its sharpness.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

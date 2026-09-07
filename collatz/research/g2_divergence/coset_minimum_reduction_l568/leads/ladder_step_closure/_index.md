@@ -61,7 +61,7 @@ records one independent adversarial cycle. The lead remains tier 0; no
 promotion is asserted here.
 
 **Second-cycle verification status (candidate; frozen pin `481aa091`, merged
-report adopted at `evidence/verify/report.md`).** Two
+report preserved at `evidence/verify/report.md`).** Two
 surfaces are distinguished. The frozen all-parts package was
 **refuted-as-stated** because the external transport theorem was counted as an
 internal component, the stated 10-turn/6-straight run had only a 3+3 carrier,
@@ -252,7 +252,7 @@ obstruction is the window restriction 3^{beta'} 2^{r+T} < D_p on the
 index — DL-POSITION on
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count]],
 nothing else; its Fourier fence rides with it (character-sum
-equidistribution of the dlogs is priced closed at L545(c)/L568).
+equidistribution of the dlogs is ruled out at L545(c)/L568).
 
 **Closed-form transport shift (rung: proved; the finite runs corroborate).**
 Keep the notation of the fan closed form above, with `v = (A,K)` the predecessor
@@ -301,7 +301,7 @@ log and no factorization. Corollary: the orientation after a run of steps
 is the recorded eps/eta product times the parity of the number of straight
 steps — a parity count, the shape an attachment argument can consume.
 
-**Route price after this pass** (for the transport route this lead
+**Route obligations after this pass** (for the transport route this lead
 serves): (1) generic-offset phase repulsion — the whole remaining load,
 = DL-POSITION, already filed and Fourier-fenced; (2) turn-quotient
 q <= 2 — dissolved, false (C1/C2) and unnecessary (BETA-CL); (3)
@@ -342,7 +342,7 @@ aggregate entry point gates, but does not absorb into its own 19 core checks,
 the census driver's six additional C1 witnesses and the phase-order leg's seven
 factorization/minimality certificates.
 
-**Stride-increment collapse (merged offer, premise-scoped).** At
+**Stride-increment collapse (premise-scoped).** At
 conductor D = |2^A - 3^K|, one has 2^A == 3^K (mod D); if additionally
 3 == 2^s (mod D) for some s (i.e. 3 in <2>), then Ks == A modulo
 ord_D(2). Under the premise **gcd(K, phi(D)) = 1** the K-power map is a
@@ -353,9 +353,9 @@ discrete-log search; the stride is determined by the exponent data).
 The premise is load-bearing: the unpremised reading is FALSE at
 (A, K, D) = (1, 2, 7), where gcd(2, phi(7)) = 2, <2> = {1, 2, 4}
 excludes 3, yet 3^2 == 2 (mod 7) -- 3^K enters <2> without 3 doing so.
-Both directions re-derived by hand at adoption (the bijection argument
-and the (1,2,7) witness); origin: a scout-probed proof draft offered to
-this ladder, adopted here at tier 0 with the premise stated on the
+Both directions re-derived by hand (the bijection argument
+and the (1,2,7) witness); origin: a proof draft offered to
+this ladder, recorded here at tier 0 with the premise stated on the
 entry. Consumers: this lead's transported-twist criteria and the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/stabilization_index_import/_index|stabilization_index_import]]
 interface -- any rung where gcd(K, phi(D)) = 1 holds gets its

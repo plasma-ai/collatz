@@ -6,7 +6,7 @@ desc: |
   realized-word counting. Constrained-prefix and tail-fed approaches
   remain open; the band-to-digit transfer supplies one tail-complexity
   mechanism. Tier 0, with L614's disputed routing corollaries carried
-  at their recorded ungraded standing.
+  at their recorded unreviewed standing.
 tags: []
 sources: []
 status: open
@@ -25,7 +25,7 @@ obstructions and one candidate mechanism relevant to L529. The sources do
 not establish a common no-go law for every prefix, finite-window, or
 coordinate approach. In particular, the weld source has refuted its former
 exhaustive dichotomy, and L614's broader routing inference carries an
-ungraded adverse verdict. The comparison inherits those qualifications.
+unreviewed adverse verdict. The comparison inherits those qualifications.
 
 ## The three legs and their scopes
 
@@ -56,10 +56,11 @@ ungraded adverse verdict. The comparison inherits those qualifications.
    [[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address]]:
    mere finite-prefix realizability does not reduce the positional word
    count in its stated class. Its broader routing conclusion depends on
-   L614's corollaries, scoped to the enumerated displays and carrying a
-   steward-filed, ungraded refuted-as-stated verdict. A tail-coherent
-   integrality theorem is a proposed continuation; the comparison does
-   not adjudicate the disputed corollaries or exclude new inputs.
+   L614's corollaries, scoped to the enumerated displays and carrying an
+   independently filed, unreviewed refuted-as-stated verdict. A
+   tail-coherent integrality theorem is a proposed continuation; the
+   comparison does not adjudicate the disputed corollaries or exclude
+   new inputs.
 
 **Leg 4 (one filed mechanism).**
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:

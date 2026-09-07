@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/tao_mechanism_l302
 desc: |
-  Approaches and exploratory material concerning L302:
-  tao mechanism, with the precise claim and its warrants in theory.
+  The sigma-variant question left open by the M1-M5 classification of
+  the Tao-2019 mechanism: whether the full argument's exceptional-set
+  structure -- value barriers, f(N)-thresholds, fine 3-adic offset
+  statistics -- admits a refinement that distinguishes the 3x-1 twin,
+  undecided by mechanism-level blindness. A sigma reader could live in
+  mod-3 value data coupled to nu-parity; any candidate must read
+  order-coupled value data outside the cylinder + v_2 + |n| grammar and
+  survive the affine collapse.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

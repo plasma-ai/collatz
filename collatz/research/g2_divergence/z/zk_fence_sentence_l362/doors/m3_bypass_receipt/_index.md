@@ -28,7 +28,7 @@ zero-defect run form never yet measured. The composition here
 never meets that fork: the plus side's supplier kill and the minus
 side's cap are both uniform in the intercept, so the sentence
 covers all gamma with no per-intercept availability arithmetic at
-all. M3-a's growth clause therefore remains exactly as priced --
+all. M3-a's growth clause therefore remains exactly as stated --
 open Diophantine terrain -- but it no longer gates the SENTENCE,
 only the effective face.
 

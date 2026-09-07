@@ -1,8 +1,15 @@
 ---
 name: research/g2_divergence/div/circle_pinning_run_count_law_l335
 desc: |
-  Approaches and exploratory material concerning L335:
-  circle pinning run count law, with the precise claim and its warrants in theory.
+  Doors into L335's hover-kill criterion (f). The open
+  saturation/occupancy route seeks per-run dwell caps of the shape
+  2^{beta j}, beta < 1, from the depth dial, with two named gaps
+  (Cesaro-to-density and the seam-collapse pinch). Two dormant halves
+  of an integer-realizability attack -- the
+  effective-irrationality-measure hover cap, blocked on an
+  archimedean-2-adic coupling lemma, and the residue miss-rate probe
+  -- survive only as sharpening routes since L343 closed the hover
+  channel.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

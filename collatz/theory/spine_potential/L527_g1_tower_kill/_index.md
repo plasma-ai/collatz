@@ -93,50 +93,58 @@ mathematics lives in the tower-descent corpus it names]].
   do-not-weaken warning is load-bearing.
 - [x] Walled:
   [[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy]].
-- [x] The reduction realized as a claim of record: the
+- [x] The reduction is a claim: the
   [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction]]
-  route's content is minted as
-  [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier read live) —
-  H1 iff the clearance tends to infinity along pd anchors; the rank-1 door's
-  demand law is stated on the clearance, never the depths.
-- [x] The financing price board and the first demand fragment are claims:
-  [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]] (the even-step budget
-  `E < (3/5)(log2 x_e + 1)` is the door bar's currency) and
+  route's content is stated and proved as
+  [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] — H1 iff the
+  clearance tends to infinity along pd anchors; the rank-1 door's demand law
+  is stated on the clearance, never the depths.
+- [x] The clearance cap and the first demand fragment are claims:
+  [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]] (the clearance
+  financing cap: Q <= 5d at pd anchors and, on a divergent tail, the even-step
+  bound `E < (3/5)(log2 x_e + 1)`, the quantity in which the rank-1 door's
+  demand is measured) and
   [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (the
-  bounded-recycling exclusion, fence-free; the rank-1 door's fragment F-1).
-- [ ] Map of record:
+  bounded-recycling exclusion, fence-free; the first fragment of the demand
+  law).
+- [ ] Primary end-to-end sketch:
   [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance_rate_path]]
-  — held through the reduction, the price board, and the demand fragments;
-  ordered gaps g1 (the demand rate law) and g2 (the recycling composition);
-  adopts the G1 leg of L529's cross-horn live board.
+  — held through L315, the reduction L577, the cap L578, and the demand
+  fragments L579 and L580; its gaps, in order, are g1 (the divergent-side
+  demand rate law) and g2 (the recycling composition). It restates the G1
+  branch of L529's cross-horn sketch in clearance coordinates.
 - [ ]
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
-  (rank 1): the divergent-side rate law, the g1 area's named missing object —
-  bar FIXED in the door's prose (clearance currency along canonical next-pd
-  witness windows, denominated in even steps and bank churn, never window
-  length; mechanical H2-overlap check; three-schedule sanity harness).
+  (rank 1): the divergent-side demand rate law, the g1 area's named missing
+  object — a lower bound on the clearance a divergent orbit must produce along
+  canonical next-pd witness windows, measured in even steps and bank churn
+  rather than window length, that no H2 orbit can meet (checked mechanically
+  against H2 overlap and on three test schedules). Proving it closes gap g1.
 - [ ]
   [[research/spine_potential/g1_tower_kill_l527/doors/recycling_funnel/_index|recycling_funnel]]
-  (rank 2): the composed no-bounded-recycling law, open at the composition with
-  the fiber-threading residual primary; L579 closes its consecutive-stretch
-  corner fence-free.
-- [x] Walled lane recorded:
+  (rank 2): the composed no-bounded-recycling law — a tower orbit cannot
+  sustain itself by recycling — open at the composition of the sqrt-height
+  cost law with the proved collar leg, the fiber-threading residual its
+  primary object; L579 closes its consecutive-stretch corner fence-free.
+  Closing the composition discharges gap g2.
+- [x] Walled:
   [[research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|cut_criterion_wall]]
   — type-(19) two-completion cut criteria are unsatisfiable on positive orbits
   (the vanishing quantity is the archimedean deficit times the funding mass,
   and the `+1` forbids it); the criterion's reach is the density-deficient
   regime L63(iii) already excludes.
-- [ ] Dormant backlog:
+- [ ] Dormant:
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|unexplored_leads_tower]],
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_collapse_class/_index|unexplored_leads_collapse_class]],
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|unexplored_leads_realization]].
 
 **Next:**
 
-1. Prosecute the map's gap g1 — the demand rate law against the door's fixed
-   bar: the sparse-recurrence extension of L579 (its named growth-control
-   obstruction), or the adaptive-coset anti-correlation posed on the
-   `g ≡ 1` face (coprime consecutive mantissas, depths growing).
+1. Attack gap g1 — the demand rate law at its stated bar — through the
+   sparse-recurrence extension of L579 (its named growth-control obstruction)
+   or the adaptive-coset anti-correlation posed on the `g ≡ 1` face (coprime
+   consecutive mantissas, depths growing); either would establish the rate
+   law on its branch.
 2. Independent verification of the supporting claims L577, L578, L579
    and the repaired L428.
 3. Close the recycling funnel's composition, starting at its

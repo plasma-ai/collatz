@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565
 desc: |
-  Approaches and exploratory material concerning L565:
-  ks mass closing composite, with the precise claim and its warrants in theory.
+  Research around L565, the conditional KS-mass cashing lemma: what
+  would discharge its five hypotheses. Doors keep gaps G1--G4: composed
+  write-up, up-window tail past j = 100000, Lemma ST's scope (no
+  reachable statement; constants decode into Terras's word count),
+  threshold pin. Routes attack the ST-free charge (three-way chain split
+  with graved census leg, (DECAY) via carry flatness, within-budget walk
+  bound) or reformulate the strip face (plus-side cone occupancy); all
+  author-recorded, tier 0.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565
@@ -18,15 +24,20 @@ updated: 2026-09-05T00:54:50Z
 the Lemma ST statement import (G3), and the threshold/convention
 pin (G4).
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
-KS-mass composite and its up-window tail -- the volume-register
-duplication reading of the G2 door. Tier-0 by construction; one
-directory per idea.
+[[research/g2_divergence/ks_mass_closing_composite_l565/leads/_index|leads/]]: Leads on the KS-mass composite, one directory per idea: the
+volume-register duplication reading of the up-window tail (G2),
+and two readings of the Lemma-ST gap (G3) -- that no ST statement
+is reachable anywhere, and the import verdict decoding the
+displayed constants into Terras's admissible-word count. Tier-0
+by construction.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches to
-the composite's open doors -- currently the strip-face occupancy
-reformulation purchased from the lambda ledger's linear cone.
-Tier-0 by construction; one directory per idea.
+[[research/g2_divergence/ks_mass_closing_composite_l565/routes/_index|routes/]]: Routes on the KS-mass composite's open doors, one directory per
+idea: the ST-free charge financing (the ST/low-chain/high-chain
+split forced by a gap-weighted census, its graved census leg, and
+the sufficient (DECAY) target), the carry-flatness instrument
+attacking (DECAY) through L568's zero-run dictionary, the
+within-budget confined-walk bound for the exit-side census, and the
+plus-side linear-cone occupancy reformulation. Tier-0 by construction.
 
 ***
 

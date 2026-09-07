@@ -1,18 +1,18 @@
 ---
 name: research/g0_cycles/area1_shell_l372/leads
 desc: |
-  The claim's lead folder: durable graded observations past the
+  The claim's lead folder: durable observations past the
   proved shell -- the four-term window bridge, reading the
   two-defect corner/straddle residue and the g2_divergence
   windowed coset-minimum center gate as one 4-term S-unit family
-  on the shared conductors |2^A - 3^K|, and the one-purchase
+  on the shared conductors |2^A - 3^K|, and the one-instrument
   composition making G0's first two ranked doors and the G2'
-  center gate a single procurement on that family. Tier-0 by
+  center gate one shared target on that family. Tier-0 by
   construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads
@@ -41,7 +41,7 @@ confinement). Tier-0 lead material.
 four-term window bridge, L568's rho-coset identification,
 L184's proper-subsum sign floor against the two-defect fence,
 the L229/L239 M92 corner instance) make G0's first two ranked
-doors and the G2' center gate one funding decision: one
+doors and the G2' center gate one shared target: one
 repulsion instrument on the joint 4-term S-unit family, L337's
 N1/N5/N5-general the transport law, L184 the sign leg, tested
 on three doors at once. Tier-0 lead material.
@@ -62,8 +62,8 @@ one 4-term S-unit family on the shared conductors, with the
 fence-posts transported both ways (the sign wall against the twin
 split, shape uniqueness against corner confinement) and the
 recorded upgrade an exact dictionary at j = 7/8 checked against
-the windowed table. The one-purchase composition consumes the
+the windowed table. The one-instrument composition consumes the
 bridge as one of four recorded links -- with L337's transport law,
 L184's proper-subsum sign floor, and the L229/L239 M92 corner
 instance -- making G0's first two ranked doors and the G2' center
-gate a single funding decision on the joint family.
+gate one shared target on the joint family.

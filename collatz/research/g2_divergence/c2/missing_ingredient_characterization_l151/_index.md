@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c2/missing_ingredient_characterization_l151
 desc: |
-  Approaches and exploratory material concerning L151:
-  missing ingredient characterization, with the precise claim and its warrants in theory.
+  What L151's Hypothesis MI leaves to decide. Open: MI-1 in the pinned
+  grammar G_k (G3 factor proved conditionally on L162's graft-stable
+  fragment; three-part residual exact); the affine-refinement case of
+  MI-b's necessity (can a finite affine refinement at fixed depth evade
+  L152's straggler obstruction?); and sufficiency's cover half (residual
+  emptiness, L56's depth-uniformity gap). Walled: closing the falsifier
+  leg outright, equivalent to the no-nontrivial-3n+1-cycles half of the
+  conjecture.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

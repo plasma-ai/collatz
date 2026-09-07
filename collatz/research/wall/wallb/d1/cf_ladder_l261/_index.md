@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/cf_ladder_l261
 desc: |
-  Approaches and exploratory material concerning L261:
-  cf ladder, with the precise claim and its warrants in theory.
+  What survives of G2' after L261's floors, which read only
+  supercritical near-periodic terrain: F1, the subcritical
+  sign-asymmetry face (the critical line and unbounded-discrepancy
+  words); F2, the positive-entropy supercritical bulk, many defects
+  against every fixed profile; and F3 = G2'-Z, the all-scale kill of
+  slope-1/L3 mechanical words, whose values form L583 (author-recorded)
+  now carries, leaving only refinement here. A Kraft/incompressibility
+  route is walled.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

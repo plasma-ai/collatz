@@ -125,7 +125,7 @@ decorrelation, all CV1-allowed: direct counting in the Han Yu style,
 BGK-class composite-modulus subgroup equidistribution at the k-ladder
 level, and the conditioned transfer operator of the carry ledger.
 
-**The map (numbered; held links at live tiers, gaps with owners).**
+**The map (numbered; held links at live tiers, gaps with their home pages).**
 
 1. HELD -- L568 clause (1), the zero-run dictionary (ledger row, tier
    0, proof on the claim page) implies the parity-itinerary identity
@@ -145,9 +145,9 @@ level, and the conditioned transfer operator of the carry ledger.
    statement as a hypothesis, supplied row-wise by order data.
 4. GAP (the breakthrough link) -- the decorrelation mint:
    `|W meet 3^Delta W| <= C|W|^2/q` under the fence, now known to need
-   only its GENERIC shape (j = Delta generic, measured above).  Owner:
+   only its GENERIC shape (j = Delta generic, measured above).  Home:
    this ladder (the mint is this lead's posed sub-problem); donors as
-   named above, each with a priced bridge; first increment the
+   named above, each with its bridge cost stated; first increment the
    single-gap-comb toy theorem at prime q.
 5. HELD (consumers, cited not relied) -- the mint at the fourteen
    decided rows implies the displayed k=2 constant-factor bound of

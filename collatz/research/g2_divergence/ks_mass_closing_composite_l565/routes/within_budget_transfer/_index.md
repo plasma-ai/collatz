@@ -29,7 +29,7 @@ up to `±1` per word, and the budget edge sits at `t* = j/log2 3 = 0.631 j`.
 On that exact iid frame a supermartingale tilt at the confined walk's drift
 (`I(0) = 0.079319` bits/step, tilt parameter `theta* = 0.43803`) gives the
 unconditional class bound `N_class(j) <= 2^{0.94996 j + O(log j)}`, the dip
-channel priced by L341(vii). Any positive per-step cost suffices against the
+channel handled by L341(vii). Any positive per-step cost suffices against the
 `j^{-4}` target at large `j`, and `0.94996 < 1` is exponential room.
 
 **Scope, exactly.** The bound is `g`-constant: by the financing route's own

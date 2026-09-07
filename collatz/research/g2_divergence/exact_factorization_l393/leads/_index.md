@@ -1,10 +1,12 @@
 ---
 name: research/g2_divergence/exact_factorization_l393/leads
 desc: |
-  The factorization claim's lead folder: durable graded observations
-  on its ladder — the short (b) derivation (clause (b) in two lines
-  from L325's transfer identity plus L325(c), with the dual
-  (x+1)-clock form). Tier-0 by construction; one directory per idea.
+  The factorization claim's lead folder: durable author-recorded
+  observations on its ladder — the two-line clause-(b) derivation from
+  L325's transfer identity, the band sub-family of Family-N words
+  unrealizable by divergent orbits, and the conditional S-unit
+  checkpoint mechanism whose run-count bridge is missing. Tier-0 by
+  construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-29T17:30:00Z
@@ -40,7 +42,7 @@ count-shape programs; no longer a FLOOR route after L683.
 
 ***
 
-Durable graded observations orbiting the factorization claim, one
+Durable author-recorded observations orbiting the factorization claim, one
 directory per idea: the two-line clause-(b) derivation from L325, the
 band sub-family unrealizability fence, and the conditional S-unit
 checkpoint mechanism. Each lead records its warrant chain and what it

@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/connector/s5_bar_verdict_l323
 desc: |
-  Approaches and exploratory material concerning L323:
-  s5 bar verdict, with the precise claim and its warrants in theory.
+  What the admission of s5 = R_A1 + beta_7 D3_7 (L323) leaves to
+  build. Admission settles only non-constancy and absorption, so
+  descent, delta-validity, and whether the shift-7 channel reads the
+  corridor's realized cells remain open (the first result is L331's
+  pre-payment ledger). Between TQ7's two faces, the classes
+  m == -3^{-(t-2)} + 2^d mod 2^{d+1} have response lower bounds
+  strictly inside (0, 2K): a graded staircase whose tail slots are
+  unpinned, so no full-spectrum statement exists.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

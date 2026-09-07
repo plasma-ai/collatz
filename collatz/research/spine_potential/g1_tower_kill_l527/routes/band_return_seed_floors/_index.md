@@ -100,7 +100,7 @@ in closed form, no series needed.
 Taking `log₂` of the block identity and telescoping:
 `log₂M_i = log₂M_0 + (L_i − L_0) − (D_i − D_0) + Σ_{j<i} ε_j` with
 `0 < ε_j < 2^{2.21−D_j}/M_j` — the bank pays one bit per unit of
-schedule depth and the carry income cannot fund it unless the schedule
+schedule depth and the carry income cannot cover it unless the schedule
 lingers. One line further, realizer-free apart from `M_i ≥ 1`: at block
 head `r_i` the anchor value is `x_{r_i} = 2^{D_i}M_i − 1`, and the
 closed form `x_{r_i}·2^{r_i} = 3^{O_i}·M + T_{r_i}` (`T_n` computable
@@ -140,7 +140,7 @@ door-bar residual concentrates onto (i) the lingering face
 word is not band-locked and is untouched). This route is NOT a
 collision-mechanism refinement (no complexity address, no envelope
 comparison) — the
-positional_height_complexity_fence reading is flagged for graders, not
+positional_height_complexity_fence reading is flagged for reviewers, not
 ruled.
 
 ## The lingering face (the surviving territory and its instrument)
@@ -160,7 +160,7 @@ candidate (H2-OVERLAP: demand-side only, no H1/TENDING content): for
 every `ε > 0`, every realizer of an admissible rigid word has only
 finitely many blocks with `(1+ε)log₂M_i + ε·a_i < D_{i+1}` — eventually
 the bank exceeds `2^{(1−o(1))D_i}` at every block; feeding back through
-the telescope, funding such banks needs `≥ 2^{(2−o(1))Λ}` blocks per
+the telescope, supplying such banks needs `≥ 2^{(2−o(1))Λ}` blocks per
 depth level `Λ`. All Subspace-descended inputs are ineffective with no
 exceptional-set bound; the target is nonexistence, so the quantifier
 hygiene of the standing ineffectivity note applies.
@@ -198,13 +198,13 @@ constants explicit — candidate only until the sieve's derivation
 adversarial audit discipline as the fast-face law; its non-claims are
 recorded with the audit surface below.
 
-The rotation-coding pincer, priced as a reformulation: the statement is
+The rotation-coding pincer, stated as a reformulation: the statement is
 an above-linear supply-side complexity floor on band-locked lingering
 realized words (`p_w(K)/K → ∞`); the implication chain is floor +
 rotation coding (lingering rigid words have `p_w(K) = O(K)`) ⟹ the
 lingering face is empty of realizers ⟹ with the fast-face law the
-whole rigid band family dies. The bridge obligation — unpaid, the
-route's standing price on this pincer — is connecting the published
+whole rigid band family dies. The bridge obligation — undischarged, the
+route's standing obligation on this pincer — is connecting the published
 steering-word method's complexity coordinate to the band's rotation
 coordinate: on this face the bounded-remainder hypothesis holds exactly
 (the band is a bounded remainder set) and the Lyapunov mismatch that
@@ -240,19 +240,19 @@ display).
 No kill of L527 is claimed. The fast-face law, even audited, kills the
 BLOCK-BAND class only; the non-band supply class is untouched and the
 lingering face is open — L527 stays exactly as open as this route found
-it. Nothing here re-prices factor entropy (the currency is
+it. Nothing here re-assesses factor entropy (the currency is
 carry/deficit/bank), enters a walled lane, or refines the collision
 mechanism.
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — an unconditional, entropy-blind family-kill instrument.**
-The per-block floors `F_i` are a realizability test of the same class
-as [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]'s
+An unconditional, entropy-blind family-kill instrument. The per-block
+floors `F_i` are a realizability test of the same class as
+[[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]'s
 `Φ_J` (firing certifies non-realizability; silence proves nothing), by
 a different mechanism (THEOREM U + band data against the seed, no
 height sum), with unconditional reach on every schedule with
 `limsup(D_i − log₂ r_i) = ∞`. The lingering face `D_i ≲ log₂ r_i` is
-the honest residual and stays open. Staged for the verify pool
-(docket #9) as a promotion candidate — the audit surface is named on
-this page.
+the honest residual and stays open. The candidate law remains
+author-recorded (tier 0) until it is independently verified; the audit
+surface for that verification is named on this page.

@@ -1,8 +1,13 @@
 ---
 name: research/models_computation/transducer_dk_rederivation_l67
 desc: |
-  Approaches and exploratory material concerning L67:
-  transducer dk rederivation, with the precise claim and its warrants in theory.
+  Around the algebra-free D_k re-derivation: extending the certified
+  anchor from k <= 6/6/5 to the algebra route's k <= 18 horizon, blocked
+  by the subset-construction blow-up of the compose ladder at 400,000
+  states while minimal |R_j| stays near m^j (reversed composition order
+  is worse; per-class affine decomposition reintroduces the algebra),
+  and the exhausted refutation program over the claim's four failure
+  modes: padding closure, shared error, data rows, oracle coverage.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

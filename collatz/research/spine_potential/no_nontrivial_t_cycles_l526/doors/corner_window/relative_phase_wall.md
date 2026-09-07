@@ -29,29 +29,29 @@ whole page — the determinant/containment argument, the strengthened
 epsilon certificate Delta > 2^(A-74) + 2^(A-100) with
 w < A - 100 closing the W6 non-wrapping crack, the Fourier
 normalization, and the (7,5) exemplar figures — survived an isolated
-verify steward's refutation attempt whole (refutation-failed; the
+fresh-context verifier's refutation attempt whole (refutation-failed; the
 report re-established the load-bearing inequalities with a fourth log
 decomposition and exact rational tails, reproduced the 32,444
 signed-state triples / 31,939 residues / zero in-window residue count
 directly modulo the quoted prime by a different algorithm, and
-confirmed the modulus-fidelity sensitivity leg). The steward noted the
+confirmed the modulus-fidelity sensitivity leg). The verifier noted the
 older W6f evidence leg is insufficient IN ISOLATION — the strengthened
 certificate, separately stated on this page, is the load-bearing leg.
-The two graders, named: (1) the isolated verify steward
-`main.collatz.g0.verify_pool9` (Lot 2 of its pooled docket — the
+The two verification acts, named: (1) the isolated fresh-context verifier
+`main.collatz.g0.verify_pool9` (Lot 2 of its report — the
 refutation-failed-whole verdict above); (2) the countersigning parent
 `main.collatz`, whose non-author countersign (its audits ledger,
 "Countersign — g0's relative_phase_wall tier-1 booking (pool9 Lot 2)")
 is the act the tier-1 assertion rests on — the assertion is never the
 author's. Durable attribution: the verified page state is frozen pin
 `fcd08fb40b8834aa267eda51b37269f495dc6fba`; the verification vehicle is
-`main.collatz.g0.verify_pool9` (report adopted at
-`evidence/verify/report.md`, Lot 2; decisive harness adopted at
+`main.collatz.g0.verify_pool9` (report retained at
+`evidence/verify/report.md`, Lot 2; decisive harness retained at
 `evidence/verify/relative_phase_wall/audit.py`).
-Evidence-coverage note, per the countersign: the steward harness's only
-negative control acts on the hit side and never exercises the
-avoid-side epsilon leg the booking leans on; the countersign's disjoint
-epsilon re-derivation is adopted as the keeper leg
+Evidence-coverage note, per the countersign: the verifier's harness has only
+one negative control, acting on the hit side, and never exercises the
+avoid-side epsilon leg the tier-1 standing leans on; the countersign's disjoint
+epsilon re-derivation is retained as the keeper leg
 `evidence/verify/relative_phase_wall_epsilon_keeper.py` (terminal
 `RPW_EPSILON_KEEPER_OK`, exit 0; discriminating control
 `--control eps73` exits 1).

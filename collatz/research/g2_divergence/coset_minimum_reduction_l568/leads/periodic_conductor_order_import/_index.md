@@ -36,8 +36,7 @@ the import yields all-pattern PP-COS-ESC — is a candidate proof
 awaiting adversarial audit, carried with its evidence by the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
 lead on L528's ladder; the import itself is an **open obligation** —
-missing mathematics in the designed-lead form, a gap statement, never
-a result. Everything on this page is tier 0: candidate proofs
+missing mathematics stated as a gap, never a result. Everything on this page is tier 0: candidate proofs
 awaiting adversarial audit, or exact-integer computational evidence
 (re-runnable; committed outputs carry no weight).
 
@@ -99,7 +98,7 @@ that slack by the quantity it is slack for (`M^{Δ/S} ≈ 2^Δ` when
 `2^Δ`. Machine-checked: over all 61,003 primitive supercritical
 patterns of periods 2–20 with `M_π > 1` the power form's right side
 exceeds `M_π` every time, zero exceptions, by two independent
-enumerators — independently corroborated by the node's scout census.
+enumerators and a third independent census.
 The gate below re-proves the inequality exactly through period 12.
 
 **The repaired display is false as stated.** The exact census over all
@@ -150,7 +149,7 @@ in `0 ≤ r < 292`; at `m = 8`, `log₂ ord − D = 23.3` with no failing
 dependency-free checker; probe and certificates under the re-pose
 route's `evidence/`). No known infinite falsification family exists:
 on every family computed so far the failure set is finite and
-windowed — exactly the shape the two-clause re-pose prices.
+windowed — exactly the shape the two-clause re-pose addresses.
 
 **Twin-paragraph audit, resolved.** The
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
@@ -182,10 +181,10 @@ it when `-1` is absent from `⟨2^S⟩` (the first such pattern is
 needed is an order lower bound / index upper bound, not a
 minimum-representative bound.
 
-**The ⟨3⟩-coset clause, priced.** The reduced numerator of the digit
+**The ⟨3⟩-coset clause, and what it yields.** The reduced numerator of the digit
 stream lies in the single ⟨3⟩-coset `(C_π/(2G))⟨3⟩` of `(Z/M_π)^*`
 (orbit-invariant, since `2^S ≡ 3^Δ mod 3^Δ - 2^S`), and a
-coset-restricted count is available as a sharpener — but it buys only
+coset-restricted count is available as a sharpener — but it reaches only
 the **top of the r-tail** at residual classes, never `r = 0`: at the
 period-11 residual class `ord_M(3) = ord_M(2^S) = 146768` exactly
 (the two subgroups coincide) and the coset-restricted count kills
@@ -287,7 +286,7 @@ allowed words `a = a_0 + a_1·B + … + a_{k-1}·B^{k-1}` (`a_j ∈ Q_π`),
     P_{π,r}(D, k)  =  | ∪_{a ∈ A_k} { (r_a + t·N) mod D : 0 < r_a + t·N < q } |,
 
 since the `k`-digit condition on `n` is exactly `n ≡ -q·a (mod B^k)`.
-The formula prices both losses that a naive CRT split suppresses:
+The formula accounts for both losses that a naive CRT split suppresses:
 collisions between allowed words, and collisions among the
 arithmetic-progression fibres after projection.
 
@@ -616,12 +615,12 @@ corrections, each checkable).** (1) Two exemptions to "hence
 witness: `3^7 + 2^11 = 4235 = 5·7·11²`, so `v_11 = 2`), and the
 tail atom `p = 3` of `q = M_π·3^r` feeds `ℓ = 2` legs at `r ≥ 1`.
 The fingerprint rides only the `ℓ ∤ Δ`, `p ∤ 3ℓ` legs; these two
-channels bypass it. (2) The thin-class pricing above inherits the
+channels bypass it. (2) The thin-class density estimate above inherits the
 conditioning correction recorded beside Lemma P1 on the L528 ladder
 (the criterion lead): among prime factors of the conductor the
 resonance rate is `~1/φ(ℓ^e)` per `ln ln`, one factor `ℓ^e` fatter
 than the class density suggests — the fence is real but the rarity
-it buys is linear, not quadratic, in the class thinning. (3) The
+it yields is linear, not quadratic, in the class thinning. (3) The
 enemy-family clause is not hypothetical: resonant `h = 1` members
 are constructible by stacking P1-class feeder primes with CRT along
 the residue lattice — least such conductors carrying feeders whose
@@ -634,7 +633,7 @@ sub-family the whole demand rests on the global order recovering
 `ord_{M_π}(2)` computation on the least constructed members. A
 two-sided companion fact, same shelf: a parity/quadratic-residue
 law depresses `v₂(ord_p(2))` on half the feeder cells while
-thinning the feeders themselves — it cuts both ways and prices
+thinning the feeders themselves — it cuts both ways and decides
 neither door alone.
 
 **Two consequences for what to hunt.**
@@ -661,7 +660,7 @@ neither door alone.
 
 **Scope.** This is a periodic-core boundary statement. Even a full
 proof of all-pattern PP-COS-ESC — a complete discharge of the
-disjunction — would not price L260/L261's aperiodic bulk, would not
+disjunction — would not touch L260/L261's aperiodic bulk, would not
 discharge L321, and would not be L528.
 
 **What would sharpen this.** The universal import is refuted (above);
@@ -673,7 +672,7 @@ posed, calibrated, and carried with its open arithmetic content on
 beside this page's per-(π, r) disjunction. The lattice reformulation
 of the dominant case and its exact limits are recorded on
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/relation_desert_reformulation/_index|relation_desert_reformulation]].
-What a landed re-pose delivers is unchanged: all-pattern PP-COS-ESC,
+What a completed re-pose delivers is unchanged: all-pattern PP-COS-ESC,
 closing the periodic-core boundary of the mod-2 parity program —
 with the order-hopeless classes routed to decisions or a shape-aware
 count, never to an order bound.

@@ -58,7 +58,7 @@ throughout; no claim of record is made here.
    off as a least-representative repulsion leg on L568 coordinates
    (display-level bound on the periodic subfamily recorded in evidence).
    An equivalent completion-form split: Fourier completion on `Z/2^{E+1}`
-   prices the count as fair share (= (DECAY) with the full constant) plus an
+   expresses the count as fair share (= (DECAY) with the full constant) plus an
    error carried by two pair statistics — 2-adic depth collisions and
    archimedean near-collisions — the completion pair at instrument level.
 
@@ -83,11 +83,11 @@ mechanism is a carry-digit bias, scanned absent to conspiracy exponent `~0.03`
 fire — and symmetrically, any proof must be valid for the convergent bulk:
 orbit-layer machinery (H2 depth caps, tameness) cannot finance it.
 
-**Sign-site and wall pricing.** The `+1` enters through the self-affine carry
+**Sign-site and wall check.** The `+1` enters through the self-affine carry
 recursion `r(vw) = (2^v r(w) - 1)/3`; the twin analogue is not fatal
-(census-layer divergence financing — priced by the ghost, not the twin), and
-the ghost answer is that the instrument consumes the actual 2-adic digit law
-of the carry rationals, which L34's ghost class (tier 1) lacks.
+(census-layer divergence financing — the wall to check is the ghost, not the
+twin), and the ghost answer is that the instrument consumes the actual 2-adic
+digit law of the carry rationals, which L34's ghost class (tier 1) lacks.
 
 **Probe verdicts (exact arithmetic; the record lives in `evidence/`).**
 
@@ -163,26 +163,25 @@ uniform all-weight 2-adic form of the flatness input is refuted, so the
 finite target is the weight-tilted completion inequality above, with the
 archimedean/moment leg untouched.
 
-**Owning-front grading.** ADOPT AS REWRITTEN — a placement verdict, not a
-tier promotion; tier-0 throughout. Rungs as graded: the uniform all-weight
-(F-2adic) flatness input is dead at its stated strength — the recorded
-prefix-code/Hamming obstruction forces collision excess
-`2^{(0.052824...+o(1))g}`, and that obstruction refutes neither (DECAY) nor
-the archimedean/moment leg (computational evidence plus the machine-audited
-candidate obstruction memo); the fixed-weight lemma is a candidate proof; the
-weight-tilted completion inequality is the live load-bearing remainder — a
-genuine new obligation, not something the old obstruction refutes. The route
-stays live as L565's repaired completion route, with no claim that (DECAY)
-has landed. What was and wasn't checked, exactly: the grading audited the
-rewrite against its own stated proof chain, lens (the completion pair —
-2-adic depth collision versus archimedean near-collision — and the `+1` in
-the self-affine carry recursion, which the ghost's digit law lacks) and
-fresh evidence, and re-ran the gate at all three grading seats
-(`evidence/main.py` exit 0, marker `OK: all five recorded verdicts
-reproduce`); the fixed-weight lemma's proof content — the cyclic-minimum
-bound `F >= binom(d-2,k)/(d-1-k)` and the Rényi-2 mixture step — was re-run,
-never proof-walked, at any seat. This placement verdict stands on an
-unwalked proof and is filed saying so. Provenance: scout-delivered rewrite
-(155.1 drain grading); verdict produced at ATTACK, held at CONVERGE,
-confirmed at RESOLVE — the scout's own grades were attributed inputs, never
-conclusions.
+**Review of the rewrite (tier 0 throughout, no tier promotion; not an
+independent verification).** The rewrite stands as the route's current
+form. Its standing, rung by rung: the uniform all-weight (F-2adic) flatness
+input is dead at its stated strength — the recorded prefix-code/Hamming
+obstruction forces collision excess `2^{(0.052824...+o(1))g}`, and that
+obstruction refutes neither (DECAY) nor the archimedean/moment leg
+(computational evidence plus the machine-audited candidate obstruction
+memo); the fixed-weight lemma is a candidate proof; the weight-tilted
+completion inequality is the live load-bearing remainder — a genuine new
+obligation, not something the old obstruction refutes. The route stays live
+as L565's repaired completion route, with no claim that (DECAY) has landed.
+What was and wasn't checked, exactly: the review audited the rewrite against
+its own stated proof chain, its lens (the completion pair — 2-adic depth
+collision versus archimedean near-collision — and the `+1` in the
+self-affine carry recursion, which the ghost's digit law lacks) and fresh
+evidence, and re-ran the gate three times (`evidence/main.py` exit 0, marker
+`OK: all five recorded verdicts reproduce`); the fixed-weight lemma's proof
+content — the cyclic-minimum bound `F >= binom(d-2,k)/(d-1-k)` and the
+Rényi-2 mixture step — was re-run, never proof-walked. This assessment
+stands on an unwalked proof and is recorded saying so. The review was made
+by a reader other than the rewrite's author; the author's own assessments
+were treated as inputs, never conclusions.

@@ -35,7 +35,7 @@ re-derivations on disjoint bands), run by a thin exit-0 driver.
 carries its own rung — candidate proof, conjecture, or computational
 evidence, exactly as marked — and nothing here is a claim of record.
 The instrument is SUFFICIENT for L527, never claimed equivalent: the
-sandwich below prices it exactly, and the finitisation step is its
+sandwich below places it exactly, and the finitisation step is its
 entire open content.**
 
 ## The instrument, exactly
@@ -153,7 +153,7 @@ every `V`. ∎
 *Proof of (b).* `SUST_pd(B,V) < ∞` forbids arbitrarily long finite
 sustainable intervals, so a fortiori an infinite one. The converse —
 bounding the finite horizons uniformly given only that no infinite
-tail exists — is not supplied by anything on this front, and the dual
+tail exists — is not supplied by anything on this page, and the dual
 witness below shows it is not free. ∎
 
 *Proof of (c).* Assume L529: no positive orbit diverges. Then every
@@ -165,9 +165,9 @@ bounds `3A_n` over odd `n < 2^B`. Then no pd anchor of any such seed
 has `Q > V`, so `SUST_pd(B,V) = 0 < ∞`. ∎
 
 **Consequences.** (1) **(S) is not a reduction**: `(S_tail)` is L527
-unpacked, so the only thing (S) buys is a finite handle, and it buys
-it by assuming exactly the step nobody can prove. Every filing must
-say "sufficient condition, strictly stronger unless finitised" — never
+unpacked, so the only thing (S) gains is a finite handle, and it gains
+it by assuming exactly the step nobody can prove. Every record of it
+must say "sufficient condition, strictly stronger unless finitised" — never
 "reduction". (2) **(S) is nevertheless a bona fide intermediate**: by
 (c) it is no stronger than
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]], so it is not
@@ -242,7 +242,7 @@ Two calibration notes of record, carried verbatim:
   never that anything is proven.
 - **Reduction.** To L527 by the conditional above — a SUFFICIENT
   condition, not claimed equivalent and not yet proved; the sandwich
-  prices it between L529 and L527.
+  places it between L529 and L527.
 - **First increment.** The exact tape-bit dictionary (the
   [[research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary/_index|companion
   lead]]), the definition above, its closure lemma, and the
@@ -355,7 +355,7 @@ verbatim: L331 is an **open, untiered** row in the wall chapter, under
 a `q = 3` committed-domain fence and an `N ≤ 45` census fence; FS and
 TG are machine-run at the (19,30) ladder only; the ladder is a
 corridor/cycle-core object and transfer to divergent orbits needs its
-own argument; consuming L331 prices its own verification.
+own argument; consuming L331 requires its own verification.
 
 **The steer is answered — negatively, and the answer is general.** The
 countdown is a phase-return law (a full-period matched-phase law, never
@@ -438,7 +438,7 @@ in the steer above, ride here unchanged.)
   This does **not** make the observable sign-consuming: under `3x + c`
   both centre and carries scale by `c` and the reads are untouched.
 
-*The verdict.* The fixed `(19,30)` germ is a valid, value-funded
+*The verdict.* The fixed `(19,30)` germ is a valid
 **periodic-phase residency diagnostic** and is **not admitted** as the
 rank-1 door's global sign-bearing prepayment instrument. The exact
 breaking term is `q = a − 4b` with `v2(q) = 3`: at any anchor
@@ -523,10 +523,10 @@ established). This lead BOUNDS NOTHING: it is a strength calibration
 and an instrument record, not a step toward L527; the witness is an
 abstract sequence with no claimed integral realisation.
 
-## Steering verdict of record on (S) (the owning front's adoption)
+## Where effort on (S) should go
 
-**De-prioritize (S)-direct effort — ADOPTED, with the reason on the
-record.** The scout's finitisation-gap grading and the burst-cooldown
+**Direct work on (S) is de-prioritized, with the reason on the
+record.** The finitisation-gap analysis and the burst-cooldown
 witness `w*`
 ([[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]])
 locate the whole difficulty of (S) in its finitisation step and prove

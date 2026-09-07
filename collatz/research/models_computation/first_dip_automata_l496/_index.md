@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/first_dip_automata_l496
 desc: |
-  Approaches and exploratory material concerning L496:
-  first dip automata, with the precise claim and its warrants in theory.
+  Approaches around L496's certified minimal automata for the exact
+  stopping-level sets F_j at levels up to the horizons 18/18/12. The
+  live question is a uniform-in-j characterization, a single object or
+  theorem deciding F_j for every j, obstructed because level-j data
+  lives mod 2^j so no fixed-modulus automaton family covers all levels.
+  Also kept: the four-layer attack surface (sweep thresholds,
+  minimization, the acceptance bridge, the survivor-table identity) a
+  fresh verifier should re-derive.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

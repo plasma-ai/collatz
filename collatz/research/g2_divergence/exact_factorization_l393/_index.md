@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/exact_factorization_l393
 desc: |
-  Approaches and exploratory material concerning L393:
-  exact factorization, with the precise claim and its warrants in theory.
+  Approaches around L393, which factors FLOOR as kill(DIV) and
+  kill(FD) and, conditionally on the L535 weld, reduces kill(FD) to
+  the corridor middle and far bands at count shape 2^j/j^{2+eps}. The
+  one door attacks those bands, shared with L565, past obstructions
+  O0-O4. The leads get clause (b) in two lines from L325, show a
+  Family-N band sub-family unrealizable by divergent orbits, and give
+  a conditional S-unit exclusion at bounded-depth checkpoints,
+  run-count bridge missing.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/exact_factorization_l393
@@ -17,10 +23,12 @@ updated: 2026-09-05T00:54:50Z
 residual clause (d) reduces kill(FD) to, with the O0-O4
 obstruction inventory for whoever attacks it.
 
-[[research/g2_divergence/exact_factorization_l393/leads/_index|leads/]]: The factorization claim's lead folder: durable graded observations
-on its ladder — the short (b) derivation (clause (b) in two lines
-from L325's transfer identity plus L325(c), with the dual
-(x+1)-clock form). Tier-0 by construction; one directory per idea.
+[[research/g2_divergence/exact_factorization_l393/leads/_index|leads/]]: The factorization claim's lead folder: durable author-recorded
+observations on its ladder — the two-line clause-(b) derivation from
+L325's transfer identity, the band sub-family of Family-N words
+unrealizable by divergent orbits, and the conditional S-unit
+checkpoint mechanism whose run-count bridge is missing. Tier-0 by
+construction; one directory per idea.
 
 ***
 

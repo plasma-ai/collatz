@@ -52,7 +52,7 @@ tiling bound WITHOUT the dip factor c_W is false, refuted by an explicit
 admissible word with p = 20, sigma = 29, c_W = 3/2^10 < 1/R;
 [_proof.md](../../../../../theory/spine_potential/L62_t_gauge_capstone/_proof.md) states the dip-corrected bound, the conclusion does
 not consume the naive form, and the phase-cycle form does not use the bound at
-all. This wall is the record of a failed adversarial campaign, not a
+all. This wall is the record of a failed adversarial battery, not a
 theorem-brick: it warrants no tier by itself.
 
 **What survives.** The battery designs are preserved as evidence

@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/kl/kl_count_interlock_l100
 desc: |
-  Approaches and exploratory material concerning L100:
-  kl count interlock, with the precise claim and its warrants in theory.
+  Research around L100's interlock verdict (counting floors at the
+  L40 grade cannot alone empty the exceptional set): the one open
+  question is whether that floor is jointly satisfiable with bad-set
+  density arbitrarily close to 1, beyond the 1/5 of the S_W witness.
+  S_W(m)'s constant C1 = 11m breaks Lemma GT's C1 <= 7 self-witness
+  bound, so the two candidate routes are a large-C1 grade transfer
+  or a witness family whose constants stay small as the bad set
+  fattens.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

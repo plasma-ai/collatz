@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/div/entry_crossing_run_ledger_l330
 desc: |
-  Approaches and exploratory material concerning L330:
-  entry crossing run ledger, with the precise claim and its warrants in theory.
+  Routes that tried to close the reciprocal-sum floor from L330's run
+  ledger alone, all walled or dormant, obstructions recorded:
+  single-step transport (exactly conservative), LP composition of
+  counting capacities (only the sign-blind pigeonhole binds; a flow
+  with 1.78x headroom), dwell-blind pricing (pinning exponent constant
+  in j, not (2+eps) log2 j), and the drift dwell cap (capacity order
+  only, mooted by L343). The LP harness closes once both bands' entry
+  caps are proved.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

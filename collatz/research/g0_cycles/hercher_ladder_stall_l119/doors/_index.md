@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:39:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/hercher_ladder_stall_l119/doors
@@ -21,11 +21,11 @@ updated: 2026-09-05T00:54:50Z
 [[research/g0_cycles/hercher_ladder_stall_l119/doors/conditional_ladder_formalization/_index|conditional_ladder_formalization/]]: Door (open): mint the Hercher ladder as a conditional kernel
 theorem -- "(verified floor >= 2^71 - 1) -> no m-cycles with
 m <= 91" plus per-m conditionals for m = 92.. keyed to their
-certified floor prices -- so every future floor purchase drops
-into a waiting kernel theorem instead of a paper argument. The
-kernel eats the continued-fraction and reciprocal-sum
-inequalities cheaply; weeks of formalization labor, no research
-risk.
+certified floor prices -- so every future raise of the verified
+floor drops into a waiting kernel theorem instead of a paper
+argument. The kernel eats the continued-fraction and
+reciprocal-sum inequalities cheaply; formalization work only, no
+research risk.
 
 [[research/g0_cycles/hercher_ladder_stall_l119/doors/integrality_at_witnessed_convergents/_index|integrality_at_witnessed_convergents/]]: Door (open): the surviving amplifier route past the stall. For
 each m, exclude the witness pairs (K, K+L) = (q_n, p_n) at the

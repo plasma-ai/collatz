@@ -1,27 +1,31 @@
 ---
 name: research/g2_divergence/b1/bs4_excursion_profile_l192
 desc: |
-  Approaches and exploratory material concerning L192:
-  bs4 excursion profile, with the precise claim and its warrants in theory.
+  Inputs for running L192's excursion demand -- every divergent Syracuse
+  orbit needs max_{j<p} R_j > p^(5/6)/(4.947 x_0) for all p -- against
+  described divergence candidates. Two leads supply candidate profiles:
+  the published excursion record tables (Oliveira e Silva, Roosendaal)
+  to calibrate the bar and probe the corridor band, and the
+  repeated-random-walk extremal laws (Lagarias-Weiss,
+  Kontorovich-Lagarias, Sinai) as model profiles. The demand is
+  necessary only; passing it admits nothing.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/b1/bs4_excursion_profile_l192
 
 [[research/g2_divergence/b1/_index|..]]
 
-[[research/g2_divergence/b1/bs4_excursion_profile_l192/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
-excursion-demand instrument. Two leads stand: the published
-excursion record ladders (Oliveira e Silva, extended by
-Roosendaal) as calibration lanes for the kill-only bar and a
-first empirical probe of the corridor band; and the
-repeated-random-walk extremal-shape laws (Lagarias-Weiss,
-Kontorovich-Lagarias, Sinai) as theorem-grade described
-profiles for the demand gate. Tier-0 by construction; one
-directory per idea.
+[[research/g2_divergence/b1/bs4_excursion_profile_l192/leads/_index|leads/]]: Observations on the excursion-demand instrument. Two leads stand: the
+published excursion record ladders (Oliveira e Silva, extended by
+Roosendaal) as calibration inputs for the kill-only bar and a first
+empirical probe of the corridor band; and the repeated-random-walk
+extremal-shape laws (Lagarias-Weiss, Kontorovich-Lagarias, Sinai) as
+theorem-grade described profiles for the demand gate. Author-recorded;
+one directory per idea.
 
 ***
 

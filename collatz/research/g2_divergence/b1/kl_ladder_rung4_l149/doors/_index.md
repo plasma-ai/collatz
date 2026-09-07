@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:29:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/b1/kl_ladder_rung4_l149/doors
@@ -30,7 +30,7 @@ open design problem.
 
 [[research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fence/_index|rung_five_and_the_fence/]]: Dormant door: the k = 5 system (classes mod 243, min-over-lifts
 at mod 729, 162 classes, smax = 162) is mechanical from the k = 4
-template but deliberately unbuilt. The pricing analysis that
+template but deliberately unbuilt. The increment analysis that
 fences it: the certified-vs-untruncated gap grows ~x1.7 per level
 while the untruncated ladder's own increments shrink; if both
 trends persist, the net certified increment turns negative around

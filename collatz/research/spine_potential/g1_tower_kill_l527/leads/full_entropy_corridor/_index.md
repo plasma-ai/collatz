@@ -11,7 +11,7 @@ desc: |
   owed. Positional only: closes nothing.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor
@@ -20,13 +20,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/evidence/_index|evidence/]]: Exact drivers for the full-entropy corridor — main.py (construction and pd-verification battery), full_shift_check.py (the w_FS companion's band, pd and depth-floor checks), deep_checks.py (independent hostile battery with rebuild-and-break mutations, pushed to deep plateaus), named_exclusion_driver.py (exact growth certificates for the integer-slice exclusion corollary) and full_entropy_tools.py (the shared exact-word library). No floating-point value decides a verdict.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/verification_record|verification_record]]: Non-author adversarial disposition (corridor-packages docket, lots
-1-2) — both refuted-as-stated on artifact surfaces: false
-rerun/proof-location pointers, a float-tolerance density gate that
-silently accepted counterexamples, and an overbroad
+[[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/verification_record|verification_record]]: Non-author adversarial disposition of the two corridor packages (w_FE
+floor, w_FS ceiling) — both refuted-as-stated on artifact surfaces:
+false rerun/proof-location pointers, a float-tolerance density gate
+that silently accepted counterexamples, and an overbroad
 factor-statistics consequence; the mathematical cores survived by
-name. The adjudicated repairs are live in evidence/; the steward's
-disjoint legs are adopted under evidence/verify/. No tier is
+name. The adjudicated repairs are live in evidence/; the verifier's
+disjoint legs are retained under evidence/verify/. No tier is
 asserted; the lead remains tier 0.
 
 ***
@@ -37,11 +37,11 @@ ceiling, the appearance-stabilization lemma, the cap consequence, and the
 full-shift ceiling (`w_FS`) are *candidate proofs awaiting independent
 adversarial audit*. The finite tables are *computational evidence* at exactly
 their stated ranges. The literature pass is a *partial result*: novelty is
-owed, not asserted. A first-cycle non-author pass returned
-refuted-as-stated on this lead's artifact surfaces with the mathematical
-constructions and named analytic conclusions surviving by name; the
-adjudicated artifact repairs are live in `evidence/`, and the disposition
-with its adopted verifier legs is recorded at
+owed, not asserted. A first-cycle independent non-author adversarial
+pass returned refuted-as-stated on this lead's artifact surfaces with
+the mathematical constructions and named analytic conclusions surviving
+by name; the adjudicated artifact repairs are live in `evidence/`, and
+the disposition with its retained verifier legs is recorded at
 [verification_record.md](verification_record.md).
 
 Conventions are `positional_height_complexity_fence`'s and
@@ -56,7 +56,7 @@ re-parameterised, not a new construction: the same anchor / separator /
 equal-composition-cell block shape, the same greedy height band, the same pd
 grammar. The marginal content against that filing is exactly (1) the
 complexity exponent — `2^{Θ(√K)} → 2^{Θ(K)}`, zero to positive topological
-entropy — bought by presenting all `2^q` controls on plateau `q` instead of a
+entropy — obtained by presenting all `2^q` controls on plateau `q` instead of a
 de Bruijn cycle on constant-depth stretches; (2) the closed-form pd δ-identity
 (7)/(9) below, which replaces per-position verification with an exact
 anchor-drop formula; and (3) the `288K·4^K` stabilization bound (14).
@@ -361,7 +361,7 @@ a word carrying exactly the two properties that corollary consumes
 (positional H1 in the tending form; every finite word occurring infinitely
 often) with a self-contained four-inequality proof — no dependence on this
 lead's construction. `w_FS` remains the stronger object (`DIV* ∩ H1`,
-polynomial height, controlled appearance, entropy `1`); `w*` prices the
+polynomial height, controlled appearance, entropy `1`); `w*` reaches the
 finite-level wall at elementary cost. Neither supersedes the other.
 
 ## Measured
@@ -431,9 +431,9 @@ is the standard genre of **disjunctive words**; the potentially reportable
 content is not disjunctivity but its coexistence with polynomial positional
 height and `DIV* ∩ H1` on this tape, and a targeted sweep of the disjunctive
 / rich-words literature is owed before any novelty language is used. For
-`w_FE`, the mechanism-honesty block above already prices the filing against
-`equal_composition_debruijn_class`, whose recorded prior-art table (six
-primary contacts plus the nearest de Bruijn/Collatz precedent) covers the
+`w_FE`, the mechanism-honesty block above already sets the construction
+against `equal_composition_debruijn_class`, whose recorded prior-art table
+(six primary contacts plus the nearest de Bruijn/Collatz precedent) covers the
 shared mechanism; no pass has run on the full-exponential re-parameterisation
 itself. Novelty owed, never asserted.
 
@@ -525,23 +525,23 @@ it makes no new factor-language claim.
 (exact, stdlib only; output-report path as argument). Printed headline:
 `PASS named_exclusion_driver families=2 depth_mutations=1 CHECKS=4 FAILURES=0`.
 
-## Owner's adoption (the G1 front; the root's dichotomy cross-note of record)
+## Assessment (the G1 front's dichotomy cross-note)
 
-Adopted as filed, tier 0 as labeled. This lead and
+Tier 0 as labeled. This lead and
 [[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/_index|corridor_family_dimension]]
-jointly close the fatness program (the chart's TERMINAL FORM law for
-this area): the corridor class reaches the full shift, so
+jointly close the fatness program (the TERMINAL FORM law for this
+area): the corridor class reaches the full shift, so
 factor-language-only instruments are provably blind on the residual
-cell, and the design consequence binds every future pose on this
-ladder — only the realization layer
+cell, and the design consequence binds every future construction on
+this ladder — only the realization layer
 ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s integrality of
 `ν(w)`) distinguishes the enemy class, with positive structural H1
-laws composed against it as the named forward exception. The owning
-front's grade: obstruction record of the first rank — it prices
-instrument classes before they are built, exactly what the door
-program needs — and its `w_FS` ceiling makes the strata map's third
-row exact. Consumed at its own rungs; the positional-only scope line
-is load-bearing and every citation from this estate carries it.
+laws composed against it as the named forward exception. As an
+obstruction record it is of the first rank — it shows which instrument
+classes are blind before they are built, exactly what the door program
+needs — and its `w_FS` ceiling makes the strata map's third row exact.
+Consumed at its own rungs; the positional-only scope line is
+load-bearing and every citation of this lead carries it.
 
 ## Stratum confinement (candidate derivation; generalizes the named exclusion)
 
@@ -560,5 +560,5 @@ CONFINED to the exponential-height stratum (positional height
 itself (it consumes integrality through the cylinder identity); the law
 is a statement about words and realizers, not an instrument, so no
 ghost transport arises. What would sharpen it: a one-paragraph write-up
-graded fresh by the owning front, then citation from the corridor pages
-in place of the per-witness drivers where the stratum form suffices.
+assessed afresh, then citation from the corridor pages in place of the
+per-witness drivers where the stratum form suffices.

@@ -3,7 +3,7 @@ name: research/g2_divergence/div/mod3_sieved_packing_cap_l326/doors/mod9_27_succ
 desc: |
   Dormant door: deepen the mod-3 sieve to mod-9/27 successor-pair
   constraints (the congruence classes of consecutive odd points are
-  linked, not free). Never explored beyond the pricing note, and
+  linked, not free). Never explored beyond this record, and
   pre-capped by L327's structural localization: any yield is
   constants-only -- sharper prices, never closure of the floor.
 tags: []
@@ -32,9 +32,8 @@ thin the extremal packing further and cut the cap's constants -- and
 possibly the 1/9 exponent's coefficient -- below what any
 value-multiset argument can see.
 
-**Why it is dormant, not open-and-live.** The route was recorded and
-priced but never explored, and it is pre-capped: the structural
-localization of
+**Why it is dormant, not open-and-live.** The route was recorded but
+never explored, and it is pre-capped: the structural localization of
 [[theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index|L327]]
 proves that packing/sieve density arguments at ANY fixed modulus cap
 per-block occupancy density at a constant, while closing the floor

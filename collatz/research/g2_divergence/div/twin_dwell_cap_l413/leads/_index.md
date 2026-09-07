@@ -1,15 +1,14 @@
 ---
 name: research/g2_divergence/div/twin_dwell_cap_l413/leads
 desc: |
-  The claim's lead folder: durable graded observations on the twin
-  dwell cap -- the two-log second measure: a Rhin-independent
-  second cover of the j >= 4500 leg's demand; the board supply
-  hardening chain: five links clearing every recorded warrant
-  rider on the G2' live board's supply lines; and the composed
-  rider closure: three candidates closing the open rider and
-  wiring the settled inventory, sharing chain infrastructure with
-  G0's lock frontier. Tier-0 by construction; one directory per
-  idea.
+  The claim's lead folder: durable author-recorded observations on the
+  twin dwell cap -- the two-log second measure: a Rhin-independent
+  second cover of the j >= 4500 leg's demand; the supply-hardening
+  chain: five links clearing every recorded warrant rider on the
+  supply lines of the G2' reductions; and the composed rider
+  closure: three candidates closing the open rider and wiring the
+  settled inventory, sharing chain infrastructure with G0's lock
+  frontier. Tier-0 by construction.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
@@ -61,12 +60,12 @@ What would sharpen it to a route is the recorded upgrade: derive
 the certified (2, 3) specialization of Gouillon's Corollary 2.3
 with a computed crossover q0, and weld the strip between the
 import-free table and q0 by best approximation over L188's
-certified CF ladder. The board supply hardening chain is a
-supply-chain observation across the G2' live board: five links --
+certified CF ladder. The supply-hardening chain is a dependency
+observation across the G2' reductions: five links --
 the L368(vi) twin-inventory wiring, the sibling second measure,
 L536's bracket-engine weld, an in-tree Lemma-T proof of L542's
 quoted occupancy cap, and the amazing-matrix carry null against
-L566's G1 gap -- each hardening one supplier the board's composites
+L566's G1 gap -- each hardening one supplier their closing composites
 consume, with no link waiting on another. The composed rider closure
 reads three candidates inward at this claim's own face -- the
 L368(vi) inventory, the sibling second measure, and L368's

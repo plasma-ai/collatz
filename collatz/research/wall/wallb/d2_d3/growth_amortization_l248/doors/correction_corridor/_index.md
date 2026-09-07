@@ -63,7 +63,7 @@ even one member of the named `C=omega(log bitlen)` band, not sufficient
 to close the whole band. This is the
 constructive twin of the sporadic-deep-ender front on
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]]; nothing
-is proved either way, but the chain half now has a priced supply
+is proved either way, but the chain half now has a quantified supply
 obstruction — see
 [[research/wall/wallb/d2_d3/growth_amortization_l248/leads/chain_supply_entropy_budget/_index|chain_supply_entropy_budget]]:
 its explicitly heuristic odd-step-entropy model predicts

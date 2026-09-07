@@ -40,7 +40,7 @@ Following L527, \(k\) is **pd** when
 \[
 3d_k\ge 3d_{k+t}-2t\qquad\text{for every }t\ge0.
 \]
-The bounded-depth pd-recurrence condition (the negation face priced by L528)
+The bounded-depth pd-recurrence condition (the face L528 negates)
 is
 \[
 (\mathrm{PD}_V)\qquad

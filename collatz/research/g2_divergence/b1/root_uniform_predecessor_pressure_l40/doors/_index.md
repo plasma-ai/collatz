@@ -38,7 +38,7 @@ Two dormant doors, no walls. The slack-inventory door records the
 three deliberate undercounts of the 9/40 proof and notes that its
 class-tracked branch graduated to the ladder claims (L52, L148, L149);
 what remains there is constant-level, except the two-dimensional
-ray-mass idea, which nobody has priced. The literature-transfer door
+ray-mass idea, which nobody has estimated. The literature-transfer door
 records the route through the shortcut-map bounds of Krasikov-Lagarias
 2003 and why the claim did not take it: effectivity, the T-cycle
 exclusion, and certificate provenance.

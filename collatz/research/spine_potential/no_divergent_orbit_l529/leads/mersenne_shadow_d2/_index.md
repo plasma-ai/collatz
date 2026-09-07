@@ -44,11 +44,11 @@ kills `c=2`). Exit of a full stretch maps `2^{3L}s − 5 ↦ 9^L s − 5`
 exactly: pure stretching is self-liquidating (an all-climbing orbit forces
 `x = −5`, not positive), and a stretch of `r` blocks forces
 `x >= 2^{3r+1} − 5`, the top-boundary cap `r <= log2(x)/3 + O(1)` — the
-nonlocal archimedean input named as the recorded opt-in on the
-saturation-defect ground. The shadow target −5 is L45(iv)'s witness and is
-an integer precisely because its cell denominator is the Catalan unit
-`2^3 − 3^2 = 1`; the structure degrades at depth 3 (denominator −11) and
-beyond.
+nonlocal archimedean input named as the recorded reopening condition on
+the saturation-defect ground. The shadow target −5 is L45(iv)'s witness
+and is an integer precisely because its cell denominator is the Catalan
+unit `2^3 − 3^2 = 1`; the structure degrades at depth 3 (denominator −11)
+and beyond.
 
 **The open question (the bridge), with its enemy.** The recharge demand —
 fresh Mersenne windows recurring in ×9-manufactured digits at density

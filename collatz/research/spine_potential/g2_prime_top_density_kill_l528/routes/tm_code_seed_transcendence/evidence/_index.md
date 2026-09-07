@@ -4,11 +4,11 @@ desc: |
   Exact drivers for the TM seed-transcendence route: main.py (the
   16-check seed-identity driver at 2^700 with mutation teeth),
   padic_mahler_instance.py (the [W1]-[W10] instance suite, 26 exact
-  checks), the adopted probe legs (seed-convention bridge, corner
+  checks), the retained probe legs (seed-convention bridge, corner
   collapse, series-definition witness, two finite-shadow audits), the
   all-k corner proof and same-function criterion memos (byte-exact),
   and run_suite.py — the byte-stable re-run of the five probe legs.
-  Everything exit 0 at adoption.
+  Exit 0 on every driver is the pass.
 created: 2026-08-01T04:27:20Z
 updated: 2026-09-05T00:54:50Z
 ---

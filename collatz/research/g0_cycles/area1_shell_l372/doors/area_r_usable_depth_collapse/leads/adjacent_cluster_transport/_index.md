@@ -8,12 +8,12 @@ desc: |
   three-consecutive-unit width (all 32 coefficient cases nonzero,
   certificates green at j = 7,8, envelopes exact at j = 7..13, uniform
   for j >= 14 via L328); arbitrary width is unproved, not refuted.
-  Needs a root claim id before promotion.
+  Needs a claim id before filing in theory.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/_index|evidence/]]: Evidence for the adjacent-cluster transport lead -- new_adjacent_cluster.py derives the cluster coalescence identity and runs the per-site exact certificate at j = 7,8; new_cluster_envelope.py closes j = 7..13 by widened T/H envelopes; the two logs are their captured transcripts (re-run to regenerate).
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]]: Non-author adversarial disposition for this lead's re-scoped page
-(pool 8, lot 4, frozen pin 5204a79c) — refuted-as-stated on page
+(frozen pin 5204a79c) — refuted-as-stated on page
 surfaces and one strict dependency failure (a spliced wider-witness
 row, residual present-tense arbitrary-width transport prose, the
 ungraded mixed_rung delegation), with the expressly width-three
@@ -32,8 +32,8 @@ executed here. No tier is asserted.
 
 ***
 
-**Standing: RE-SCOPED after pooled adversarial verification (tier 0).**
-The pooled DE-docket verification returned **refuted-as-stated** on the
+**Standing: RE-SCOPED after independent adversarial verification (tier 0).**
+That independent verification returned **refuted-as-stated** on the
 arbitrary-width candidate proof: it silently retains the three-move
 identities q − B = r + 3 and V ≤ E_r + 2, and exact wider letter-valid
 clusters satisfying every stated hypothesis violate both — at j = 8,
@@ -49,16 +49,15 @@ all 1,960 fixed-cut interior coalescence identities, both j = 7, 8
 certificate populations, all seven finite envelopes). The statement
 below is re-scoped to that surviving width; a width-dependent
 hypothesis controlling k from c' is the named missing lemma for any
-wider claim. Needs a claim id before any shell promotion. The
-non-author audit has run (pool 8, lot 4 — see
+wider claim. Needs a claim id before any shell-level filing in theory.
+The non-author audit has run (see
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]]:
 refuted-as-stated on the spliced wider-witness row, the residual
 arbitrary-width transport prose, and the ungraded mixed_rung
 delegation, with the width-three k = 2 computation surviving whole);
-before any tier motion the three recorded repair shapes are owed at
-the owner's pen — restore one internally consistent four-seam witness
-row, restrict every transport claim to k = 2 retaining only
-arbitrary-width coalescence, and inline or independently grade the
+before any tier motion the three recorded repairs remain to be made —
+restore one internally consistent four-seam witness row, restrict every transport claim to k = 2 retaining only
+arbitrary-width coalescence, and inline or independently verify the
 mixed_rung carrier.
 
 ## The observation

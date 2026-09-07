@@ -5,7 +5,7 @@ desc: |
   square root of 2 mod Delta exposes a factor" has a TRUE computable
   branch — gcd(s -+ r, Delta) splits Delta, witnessed at (8,13),
   Delta = 1631 = 7 * 233 — but the branch is the elementary
-  root-splitting lemma. The whole burden is the unpriced bridge:
+  root-splitting lemma. The whole burden is the open bridge:
   produce an inequivalent root FROM a closure stratum without
   factor-equivalent information; no positive toy closure exists to
   calibrate such a map.
@@ -36,15 +36,15 @@ to 2 mod Delta, and gcd(s - r, Delta) = 7, gcd(s + r, Delta) = 233.
 The probe's reduction: this branch is the standard square-root
 splitting lemma, one line, carrying no Collatz content of its own.
 
-**The unpriced bridge (the lead's entire substance).** What must
+**The open bridge (the lead's entire substance).** What must
 exist: a map from a closure stratum — a word class of the corner's
 congruence demand — to an inequivalent square root of 2 mod Delta,
 constructed WITHOUT factor-equivalent information. No tested
 mechanism does this, and no positive toy cell contains a closing word
 to calibrate a candidate map against (the exhaustive toy censuses on
-the corner ground contain no closing profile). Until the bridge is
-priced, the dichotomy is two open problems, and any grade prices the
-bridge, not the splitting lemma.
+the corner ground contain no closing profile). Until a candidate bridge
+exists, the dichotomy is two open problems, and any standing the lead
+earns attaches to the bridge, not the splitting lemma.
 
 **What would upgrade it.** Any candidate word-to-root map that
 survives a toy-cell check on planted composites — the check shape is

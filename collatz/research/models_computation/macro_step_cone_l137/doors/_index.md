@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:01:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors
@@ -28,8 +28,8 @@ certificates against the LP-decided cell set on every run.
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals/]]: Door, mostly closed: verifying Farkas duals for both j%16 grid
 cells live in this tree — a fresh-context verifier's independent
 encoder and exact simplex, committed verbatim under
-evidence/verify/ as a frozen verify leg, re-run at the ceremonies
-that touch this claim.
+evidence/verify/ as a frozen verify leg, re-run whenever this
+claim's verification is reassessed.
 The pair's decision of record stays by-theorem. Remaining delta:
 the statement-level recount of the grid as 32 certificate-backed
 cells, which amends the verified statement and so waits on a
@@ -37,11 +37,11 @@ fresh verdict.
 
 [[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone/]]: Walled attack brief against L137: table re-derivation, sub-cone
 split probe, independent dual verification, independent
-re-decision, and normalization presses. The program was run by
-the independent fresh-context campaign with zero breaches; its
+re-decision, and normalization presses. The program was run by an
+independent fresh-context verifier with zero breaches; its
 encoder/simplex and j%16 duals are preserved verbatim under
-evidence/verify/ as the frozen verify leg, re-run at the
-ceremonies that touch this claim. The wall reopens on a failing
+evidence/verify/ as the frozen verify leg, re-run whenever this
+claim's verification is reassessed. The wall reopens on a failing
 dual, a SAT cell, or a demonstrated missing D-side table row.
 
 ***

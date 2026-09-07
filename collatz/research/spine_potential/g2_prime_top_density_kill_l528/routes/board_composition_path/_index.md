@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path
 desc: |
-  Open end-to-end map, adopted by the owning front as its second
-  live map: the live g2 board (L565/L566/L567/L568 with
+  Open end-to-end map, the second live map beside
+  div_face_direct_kill: the live g2 board (L565/L566/L567/L568 with
   L343/L393/L396 beneath) composed to the G2' kill. The board
   reaches L528, not L529 (the survivor is the H1 horn, cross-front,
   no discount); the sufficiency seam is HELD at this target's
@@ -23,26 +23,23 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** Adopted by the owning front (custody note: the framing
-and seam entries below carry the root-verified scope repair — the board
-reaches L528, not L529; the repair's grounds are the area chapter's
-H2-realization frame, L396's setting clause, L566's dichotomy clause, and
-the face-freeze route's frozen face theorem; the map contradicted itself on
-the point before the repair, its entry 17 already pricing the widest gap at
-the H2-scoped weakening). Adoption and ranking are the owning front's;
-this map ranks as the front's second live map, complementary to the direct
-DIV-face kill (`div_face_direct_kill`, the map of record) — the two share
+**Status: open.** The framing and seam entries below carry the scope
+repair — the board reaches L528, not L529; the repair's grounds are the
+area chapter's H2-realization frame, L396's setting clause, L566's
+dichotomy clause, and the face-freeze route's frozen face theorem; the map
+contradicted itself on the point before the repair, its entry 17 already
+stating the widest gap at the H2-scoped weakening. This map is the second
+live map, complementary to the direct DIV-face kill (`div_face_direct_kill`, the map of record) — the two share
 the CARRY face as their common hard core and differ on the DIV side (FLOOR
 here; the H2-spending strict candidate there).
 
-**Two-lane wedge, adjudicated; and the post-FLOOR convergence.** The
-standing ranking question (the two maps named different last DIV objects)
-is settled: `div_face_direct_kill` stays the map of record, on hypothesis
-economy — its DIV side never priced FLOOR — and this map ranks second, not
-as a loser but as the value-side supply chain. Post-FLOOR the discriminating
-fact is moot in substance: FLOOR is minted
+**Two-lane wedge, and the post-FLOOR convergence.** The two maps named
+different last DIV objects: `div_face_direct_kill` is the map of record, on
+hypothesis economy — its DIV side never needed FLOOR — and this map is the
+value-side supply chain. Post-FLOOR the discriminating fact is moot in
+substance: FLOOR is minted
 ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 1), this map's
-DIV half is bought at corpus price, and BOTH maps converge on the same
+DIV half is already held through it, and BOTH maps converge on the same
 single residual — the CARRY face, PF-H2-minus on the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
 lead. This map's board composition (the g1–g9 gap chain below) is the
@@ -51,24 +48,24 @@ standing inventory of value-side mechanisms that residual can consume.
 **The recomposed board composite (spine dependency list).** The board rows'
 honest conditional recomposition — the strongest composite the tree
 warrants, every unwarranted clause converted to a named hypothesis, twin
-and ghost answered, separator pricing stated — is graded at
+and ghost answered, separator qualifications stated — stands at
 conditional/candidate-proof rung, with its consistency layer independently
 witnessed twice (a full verification pass and a second disjoint
-re-implementation at a later resolution seat). Its hypothesis normal form
+re-implementation by a separate verifier). Its hypothesis normal form
 IS this spine's dependency list: the composite stands exactly on the
 re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
 their pages) plus the tier-1 band it cites; nothing in it leans on a
 refuted-as-stated clause.
 
-An end-to-end map on the G2' kill per the map form of `wiki/anatomy.md`; the
-map asserts navigation, never standing, and its composed warrant prices the
-contiguous held prefix only (entries 1–3: minimum tier 0, scope-qualified).
+An end-to-end map on the G2' kill (a proof sketch in the sense of
+`wiki/anatomy.md`); the map asserts navigation, never standing, and its
+composed warrant covers the contiguous held prefix only (entries 1–3: minimum tier 0, scope-qualified).
 
 Two facts frame the chain. First, the DIV and CARRY objects sit at different
 scopes, and the difference is the whole of this map's relation to its target.
 The DIV kill object is FLOOR (L393's reciprocal-sum floor, killing cofinal
-tameness on ALL divergent orbits), so the DIV half is bought at a strictly
-higher price than this target needs — the H2 conjunct is unspent there, as the
+tameness on ALL divergent orbits), so the DIV half is obtained at a strictly
+higher cost than this target needs — the H2 conjunct is unspent there, as the
 face-freeze route's second posed sub-problem records. L396's CARRY face, by
 contrast, is the never-cofinally-tame branch of the working decomposition
 **of an H2 realization** (the area chapter's frame, which L396's "Setting as
@@ -79,7 +76,8 @@ horn — L527's target, at full strength (see entry 4). Second, the assembly of
 the two faces into the shell is not this map's missing mathematics: it is the
 kernel-held `Collatz.L315.noDivergentOrbit_iff_kills`
 (`L529.statement ↔ (L527.statement ∧ L528.statement)`, standard axiom trio),
-which the root's `cross_horn_live_board` map carries as its entry 1.
+which the `cross_horn_live_board` map on L529's ladder carries as its
+entry 1.
 
 ## The chain
 
@@ -112,13 +110,13 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    depth is `≤ D` realizes H2 with witness `V = D`, since pd times recur
    beyond every index — so the bounded-depth SAT branch is inside H2 at
    either scoping, and no scope repair is owed on the SAT lane. What this
-   link does NOT buy is a reduction: under FLOOR the `NT` conjunct is free,
+   link does NOT give is a reduction: under FLOOR the `NT` conjunct is free,
    so `kill(FaceCARRY)` and L528 are the same statement. The link certifies
    scope coverage — no divergent H2 orbit escapes the face the CARRY
    program attacks — and the whole of L528 then rests on that face.
-   **Semantic adoption is the owning front's** (the global-reading adoption
-   the face-freeze route names — made on this shelf: the freeze is adopted
-   on the front's map of record with its clearance contingency named). The
+   **The global reading is the convention used on this shelf** (the
+   reading choice the face-freeze route names; the freeze is used on the
+   map of record with its clearance contingency named). The
    L529 overshoot this board's rows suggest is NOT available here: it needs
    L527, cross-front, and admits no discount, since H1 forces unbounded
    checkpoint depth and the survivor cell is all of L527's target. The
@@ -133,12 +131,12 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    census core proved, analytic clauses at source standing — scope carried.
    L683 SUPERSESSION (entries 4–6, reconciled): FLOOR itself is minted and
    kernel-certified ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]],
-   tier 1, `Collatz.L683.claim`) — the financing chain's payoff re-prices
-   to the level-resolved KS ledger (the clause-(iii) count itself), never
-   the floor; entries 4–6 are consumed at that re-priced target, and any
-   reading of the L565 financing as "buying FLOOR" is superseded.
-   KS-LEDGER DISCHARGE (135.1, re-reconciled): the re-priced payoff is now
-   PAID — the per-window census discharges L565's conclusion
+   tier 1, `Collatz.L683.claim`) — the financing chain's payoff becomes
+   the level-resolved KS ledger (the clause-(iii) count itself), never
+   the floor; entries 4–6 are consumed at that revised target, and any
+   reading of the L565 financing as "yielding FLOOR" is superseded.
+   KS-LEDGER DISCHARGE (re-reconciled): the revised payoff is now
+   obtained — the per-window census discharges L565's conclusion
    `Σ_j j·R_j·2^{-j} < ∞` unconditionally and orbit-uniformly (runs inject
    into block values by maximality; tier 0, candidate proof:
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]),
@@ -157,9 +155,9 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
 8. **GAP g2 — the up-window tail past j = 100000 (owner: L565's
    `up_window_tail` door).** The only financing segment with no
    exact-integer certificate; any exponent c < 1 with polynomial headroom
-   suffices. The sharpest single DIV purchase.
+   suffices. The sharpest single DIV target.
 9. **GAP g3 — the Lemma ST candidate mint (owner: L565's `lemma_st_scope`
-   door, re-priced).** The import act is DEAD as posed: no reachable ST
+   door, re-scoped).** The import act is DEAD as posed: no reachable ST
    statement exists in repo, git history, or the published record, and the
    L358/L383 fork settles as "no source statement on either row"
    ([[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]).
@@ -178,7 +176,7 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    normalized count coefficients rising throughout the enumerable range
    (no onset of the hypothesized decay), proving no asymptotic either
    way; the live replacement object is (DECAY)/the exit-side confinement
-   estimate. Two ungraded scout candidates now ride this seam
+   estimate. Two unverified candidates now ride this seam
    (provisional premises; dependent conclusions inherit their unresolved
    verification standing): the
    Terras-partition transfer posing the LOW j^-4 count closed AS WRITTEN
@@ -221,7 +219,7 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
     recomputation leg (`windowed_table_pass`, ruled reading on the door);
     the 13-recurrence is data, dying at the (149,94) rung.
 17. **GAP g8 — the windowed coset-minimum bound (owner: L568's
-    `windowed_minimum_bound` door).** The widest gap. Re-price record:
+    `windowed_minimum_bound` door).** The widest gap. Re-scoping record:
     the quantified object is now RULED (the windowed_table_pass door's
     pinned reading) and the rung-to-rung transfer structure is MEASURED
     (the `rung_transfer_break` lead on L568: the probe family is
@@ -229,8 +227,8 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
     the transported carry, the natural repairs are circular by exact
     identity, and the pinned-window membership interface is 0-hit dead
     at two rungs; the surviving interface is the dominance form, a
-    position species at O(log D) offsets). The three-sided re-price of
-    this gap is sequenced behind the successor pose that structure
+    position species at O(log D) offsets). The three-sided re-scoping of
+    this gap waits on the successor pose that structure
     forces; no margin is spent on g8 until then. The H2-scoped
     weakening is legitimate for this target by entry 4's held seam: a pd
     time of depth
@@ -250,10 +248,10 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
     link (entry 4) composes them into this target — L528, not L529 (see the
     framing).
 
-Ordered gap docket: g1–g4 (DIV), g5–g7 (SAT), g8–g10 (DEEP); g1 is the posed
+Ordered gaps: g1–g4 (DIV), g5–g7 (SAT), g8–g10 (DEEP); g1 is the posed
 sub-problem of record as the first break in chain order. This map targets
-L528; L529 additionally requires L527 (cross-front, g1's — the front, not
-this docket's gap g1), and the assembly is
+L528; L529 additionally requires L527 (cross-front — the g1 tower front, not
+this map's gap g1), and the assembly is
 `Collatz.L315.noDivergentOrbit_iff_kills`.
 
 ## The weakest joint and its probe

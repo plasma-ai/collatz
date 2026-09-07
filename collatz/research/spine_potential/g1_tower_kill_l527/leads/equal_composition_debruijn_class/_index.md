@@ -51,7 +51,7 @@ classification gives `R_w(K) ≤ (12K+121)·2^{3K+10}` with
 **Why this is the only possible shape (composition with
 `h1_appearance_floor`):** COROLLARY C1 there proves `(H∞)` forces
 `p_w(K)` past every polynomial on `DIV* ∩ H1`; the de Bruijn coding is
-the move that buys exactly that, at unchanged height, DIV*, H1, and
+the move that delivers exactly that, at unchanged height, DIV*, H1, and
 appearance. Horn A of the (H) dichotomy holds as a theorem in every
 usable universal reading (COROLLARY C3 there); this class is Horn B —
 the cap lives exactly on forced superpolynomial-complexity strata.
@@ -60,7 +60,7 @@ the cap lives exactly on forced superpolynomial-complexity strata.
 already had:** under the posed (H)'s weak reading — one fixed
 polynomial — W★ itself already meets the cap (the `≤2`-segment templates
 force `p_{W★}(K) ≥ 2K+1` against `log₂H*(h_K) = Θ(K)`; measured prefix
-lower bounds reach `p/K² ≈ 0.205` at `K = 78`). The purchase is the
+lower bounds reach `p/K² ≈ 0.205` at `K = 78`). The gain is the
 arbitrary-polynomial margin. (The `Θ(K²)` LOWER bound on `p_{W★}` is a
 named gap — proof sketch via the Sturmian m-word count, measurement to
 `K = 78` — and nothing filed here leans on it.)
@@ -139,10 +139,9 @@ combination remains owed.
 | Cassaigne–Gheeraert–Restivo–Romana–Sciortino–Stipulanti, JCTA 208 (2024) (string-attractor complexities) | attractor geometry, not weighted discrepancy — no (H)-shape implication |
 | Laarhoven–de Weger, arXiv:1209.3495, Indag. Math. 24 (2013) (Collatz and de Bruijn graphs) | nearest de Bruijn ∩ Collatz precedent: there the de Bruijn graph IS the mod-2^k dynamics; here a de Bruijn cycle is a coding device pumping factor complexity of a positional word — not a collision |
 
-## Owner's grade (the front that owns this ladder)
+## Standing on the front
 
-**ADOPTED — onto the ladder as the settled (H)-gap record, class-local
-horn.** `W_dB` inhabits the (H) cap exactly where
+**The settled (H)-gap record, class-local horn.** `W_dB` inhabits the (H) cap exactly where
 [[research/spine_potential/g1_tower_kill_l527/leads/h1_appearance_floor/_index|h1_appearance_floor]]'s
 COROLLARY C1 says survival is possible at all — forced
 superpolynomial complexity — at candidate-proof rung, one hostile walk
@@ -155,7 +154,6 @@ forced superpolynomial complexity. Consequence, binding on every
 future pose: the storage/height lane on this shell prices construction
 data NECESSARILY — the design law of record — so the
 polynomial-complexity stratum can never carry an (H)-shape cap, and
-poses there are pre-killed. Verification wake: this `W_dB` candidate
-and the F″/C1/C3 chain stand staged for the pooled verify docket,
-under the audit-ceiling law — no self-promotion; rungs move only by
-that docket's pass.
+poses there are pre-killed. Verification standing: this `W_dB` candidate
+and the F″/C1/C3 chain await independent verification — no
+self-promotion; their rungs move only by an independent pass.

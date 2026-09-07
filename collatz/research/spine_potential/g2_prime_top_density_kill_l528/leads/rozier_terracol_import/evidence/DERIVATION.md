@@ -96,7 +96,7 @@ At a tail minimum the elementary bound is instead
 \]
 
 More decisively, the exact implication above contains no use of L326 at all.
-Deleting L326 therefore cannot break it.  The docket's required drop-L326
-mutation control fails.  This kills the *upgrade/load-bearing
+Deleting L326 therefore cannot break it.  The required drop-L326 mutation
+control fails.  This kills the *upgrade/load-bearing
 instantiation*, not the published bracket or the finite tail-minimum
 specialization.

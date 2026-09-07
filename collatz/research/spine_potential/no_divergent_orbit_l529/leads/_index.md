@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T07:10:46Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -51,8 +51,8 @@ crossing); pure-2-power coset repulsion is provably absent
 (Terras saturation: the center gate never gets cheaper at
 2-power conductors); word-level/statistical closure at D >= 2 is
 total by inhabited witnesses; and the three-wall resistance
-statement any surviving cell-(a) kill must thread. Opt-ins
-recorded per stone.
+statement any surviving cell-(a) kill must thread. Reopening
+conditions recorded per stone.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/chi_finiteness_reformulation/_index|chi_finiteness_reformulation/]]: Reformulation (equivalent as posed; bridge owed): L529 iff
 chi(n) < infinity for every n >= 1, chi the coefficient stopping
@@ -115,16 +115,16 @@ divergence shells' integrality contents (weaker-but-informative vs
 L529); the integer slice of Bernstein–Lagarias Periodicity on
 expanding words, no published partial. MI: L568's named-missing
 windowed coset-minimum bound, its three window regimes the three
-shells' filters. Bridges priced. Tier 0.
+shells' filters. Bridge obligations stated. Tier 0.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder/_index|ghost_model_strength_ladder/]]: Open lead: semantic independence pricing by the ghost-model
+[[research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder/_index|ghost_model_strength_ladder/]]: Open lead: semantic independence testing by the ghost-model
 method run UP the carrier ladder -- locate the first carrier
 (axioms, statistics, pd-depth laws, the coset dictionary, T=F)
 whose statement-shadow admits no divergent abstract model; below
 it a carrier provably cannot kill L529 alone, above it is where
 genuine wild-place input enters. First task: axiomatize the
 zero-run dictionary as an abstract depth-sequence law and attempt
-the ghost construction -- either outcome is a purchase.
+the ghost construction -- either outcome is informative.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/l529_eff_family/_index|l529_eff_family/]]: Reformulation lead (stronger direction): the effective family
 L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01
@@ -132,7 +132,7 @@ decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
 L529 yields a provably-total excursion bound. Axiom-level proofs of
 any L529-eff(f) are impossible by the ghost family; any bound's
 proof must consume carry data. The converse bridge is
-conjecture-shaped; a shelf lead, never a funding target.
+conjecture-shaped; a shelf lead, not itself an attack target.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/maxplus_bellman_form/_index|maxplus_bellman_form/]]: Open reformulation lead, equivalent direction: no divergent orbit
 iff V = max(id, V o T) has a pointwise-finite solution (minimal
@@ -189,7 +189,7 @@ the two weld shapes, the CARRY normal form, and finite-window
 realized-word counting. Constrained-prefix and tail-fed approaches
 remain open; the band-to-digit transfer supplies one tail-complexity
 mechanism. Tier 0, with L614's disputed routing corollaries carried
-at their recorded ungraded standing.
+at their recorded unreviewed standing.
 
 ***
 

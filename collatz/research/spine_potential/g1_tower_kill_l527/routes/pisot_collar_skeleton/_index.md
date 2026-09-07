@@ -22,9 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** Route candidate, tier-0 throughout, filed for the
-owning front to adopt, rank, or grade dead. Nothing here supports
-anything until the posed sub-problems land and are audited. Natural
+**Status: open.** Route candidate, tier-0 throughout. Nothing here
+supports anything until the posed sub-problems land and are audited. Natural
 sibling of [[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/_index|sturmian_corridor_annex]],
 one degree of numeration up: the corridor annexes the slope-irrational
 (CF-driven) stratum; this route targets the ray skeleton (geometric-type
@@ -109,14 +108,14 @@ the same finite family, and whichever lands first kills it.
   recorded either way).
 - **P2.** 2-adic admissibility at the schedule's own point, plus the
   recorded P-5 obstruction datum checked against any Mahler-method
-  variant before pricing -- carried verbatim from the corridor route's
+  variant before use -- carried verbatim from the corridor route's
   fence.
 - **P3 (the research-grade span).** The 2-adic value statement for the
   system's point value (p-adic Mahler variants are the candidate body;
-  their print status at 2-adic points must be verified before pricing
+  their print status at 2-adic points must be verified before use
   -- the corridor route carries the same verification-owed flag).
 
-**Q1, the Pisot-ray seed statement (what landing buys, stated as the
+**Q1, the Pisot-ray seed statement (what landing gives, stated as the
 family kill).** For each Pisot root rho in (1, L3) with its recursion
 family, nu(w_rho) is not a nonnegative integer -- a finite list of
 one-parameter families. Direction: WEAKER-but-informative for L527
@@ -183,7 +182,7 @@ Lane-A generality.
 
 ## Lens
 
-Completion pair: Z_2-side integrality of nu(w) priced over an R-side
+Completion pair: Z_2-side integrality of nu(w) set against an R-side
 (ray-ratio) stratum. Sign-site: the deposit 1 - 2^{g_r} is literally
 the additive part of the forced residue (Lane B), and the
 (2^{g_i} - 1) telescope weights are the normalized deposits of the

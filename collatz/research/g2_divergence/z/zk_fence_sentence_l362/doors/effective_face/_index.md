@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**What the sentence does not buy.** The theorem excludes orbit
+**What the sentence does not deliver.** The theorem excludes orbit
 TAILS equal to mechanical words -- a qualitative exclusion at
 infinity. The surrounding program wants strictly more: per-scale,
 values-form kills (for every value scale b0, an explicit finite
@@ -30,7 +30,7 @@ the composition here produces windows or floors; boundedness via
 the cap (minus side) and the supplier's divergence kill (plus
 side) are both scale-free.
 
-**Where the effective program stands.** Its three legs were priced exactly: M1
+**Where the effective program stands.** Its three legs are named exactly: M1
 (verification debt: the general-consecutive-pair zero-window and demand
 package), M2 (the rotation-constant budget), M3 (the full mechanical family). M2
 is PROVED at [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]]
@@ -42,9 +42,9 @@ for exactly what M1 states and where its proofs already live. That package's
 carrier,
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441, records a
 tier-1 warrant covering the M1 lemmas -- Lemma S and Lemma D, re-derived along
-with Theorem L by an independent fresh-context campaign]], so what the canonical
-core still lacks is the composed statement of record, not verification of the
-package. The full family
+with Theorem L by an independent fresh-context verification]], so what the
+canonical core still lacks is the composed statement of record, not
+verification of the package. The full family
 additionally needs M3 (growth clause or run form) -- see
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|m3_full_family]]
 for both branches and the certified-dead quadratic-supply sub-route.

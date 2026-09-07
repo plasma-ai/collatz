@@ -103,7 +103,7 @@ shape (block spans 32, 62, 152, 335, 709, 1466 with `L = 32 * 2^i`), so
 the tower word is the natural carrier. No claim is made which way the
 run lands.
 
-**What either verdict buys.** A genuine one-word falsifier proves that
+**What either verdict establishes.** A genuine one-word falsifier proves that
 any proof of G1 valid verbatim over `F_2[T]` is dead: a G1 proof must
 then consume a named char-0 input — the archimedean place inside the
 ineffective subspace/Ridout conclusions the bridge already names
@@ -118,15 +118,14 @@ word's alignment set, transcribed ND, the explicit nonvanishing clause,
 the fixed coefficient — block every Frobenius family shows G1 strictly
 weaker than generic growing-`n` function-field S-unit finiteness, so an
 elementary or ineffective route is NOT fence-excluded. Either verdict
-reprices the bridge's adopt decision, which remains the front's (the
-route's own maturation verdict: sailable as posed, not adopted — the
-adopt decision and the bridge core's verification are priced where such
-decisions live, never on this page).
+changes the assessment of the bridge route (viable as posed, not yet
+pursued); the bridge core's verification is a separate obligation, not
+settled on this page.
 
 **Honest rung.** The fence is tier 0, route-local, with machine-verified
 exact GF(2)[T] evidence that re-runs; the bridge is tier 0,
 author-recorded throughout — THEOREM ND discharged route-locally, the
-route sailable as posed — consuming L146(P3) and L611 at tier 1 read
+route viable as posed — consuming L146(P3) and L611 at tier 1 read
 live. The transport is a proposed filter run with no claim which way it
 lands: it composes tier-0 objects and says so.
 
@@ -138,7 +137,7 @@ falsifier that only rides identical vanishing re-names that known
 sign-site rather than wounding G1's arithmetic core, and the verdict
 says so by naming its clause.
 
-**First act (posed; shape and estimate).** Transcribe `U_t(m)` with the
+**Proposed first step (shape and estimate).** Transcribe `U_t(m)` with the
 pins above into GF(2)[T], reusing the fence's committed evidence code;
 decide transcribed ND by the bridge's exact meet-in-the-middle
 machinery; then search Frobenius-self-similar run structures — `w^*`

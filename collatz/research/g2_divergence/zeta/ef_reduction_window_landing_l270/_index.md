@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/zeta/ef_reduction_window_landing_l270
 desc: |
-  Approaches and exploratory material concerning L270:
-  ef reduction window landing, with the precise claim and its warrants in theory.
+  Approaches to the two bounds L270's window-landing decomposition leaves
+  unproved: the sharp collapse of the near term G -- measured to reach the
+  atom count by j ~ A + L against the proved cutoff j ~ L + A log2 3, an
+  equidistribution question with power savings for x_d(V) mod 2^j -- and
+  any bound on the far term F when A >> L, where the near-critical cells
+  |2^A - 3^k| < 3^k 2^{A-L-1} activate and a Diophantine convergent-gap
+  bound would enter through L270's interface.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

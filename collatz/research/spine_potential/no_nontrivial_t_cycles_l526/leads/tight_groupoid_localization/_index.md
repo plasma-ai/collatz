@@ -78,8 +78,8 @@ mean or paradoxical decomposition, never both, never neither. So
 it stands, domains intact: the question the sibling
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side
 lead poses for Kohl's three-involution group G_T]], asked one grade
-lower -- and at pseudogroup grade the twin fence's purchase is
-automatic. The end-swap W: n -> -n conjugates the Collatz germs to
+lower -- and at pseudogroup grade the twin fence comes
+automatically. The end-swap W: n -> -n conjugates the Collatz germs to
 the 3n - 1 germs with the domain calculus intact -- residue classes
 to residue classes, the parity idempotents fixed (WeW = e for e the
 even or the odd class), W((3x + 1)/2 on odds)W = (3x - 1)/2 on

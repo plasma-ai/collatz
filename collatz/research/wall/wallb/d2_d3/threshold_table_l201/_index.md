@@ -1,24 +1,30 @@
 ---
 name: research/wall/wallb/d2_d3/threshold_table_l201
 desc: |
-  Approaches and exploratory material concerning L201:
-  threshold table, with the precise claim and its warrants in theory.
+  Approaches around L201, the anchor-family threshold table: every
+  rate c/t(x)^p contradicts MARF schedule-validity on the anchor
+  family, and the anchor face's exact survival boundary is the
+  correction scale Theta(1/x). The door is that sliver, walled:
+  L202 kills it inside the fixed-atom MARF format, and for it to
+  matter divergent orbits would also have to be maximally-lingering
+  sub-geometric. The lead notes that the G2 endpoint
+  2^247 + 2^186 - 1 is stated in prose but unchecked by the evidence.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d2_d3/threshold_table_l201
 
 [[research/wall/wallb/d2_d3/_index|..]]
 
-[[research/wall/wallb/d2_d3/threshold_table_l201/doors/_index|doors/]]: Doors on the threshold table: the priced Theta(1/x) anchor-face
-sliver (walled inside the format by L202; its residue points
-outside door 3).
+[[research/wall/wallb/d2_d3/threshold_table_l201/doors/_index|doors/]]: Doors on the threshold table: the Theta(1/x) anchor-face sliver
+(walled inside the format by L202; what it would still require
+points outside door 3).
 
-[[research/wall/wallb/d2_d3/threshold_table_l201/leads/_index|leads/]]: Leads on L201: durable observations below the route rung. One
-directory per lead, graded on filing, tier 0 by construction.
+[[research/wall/wallb/d2_d3/threshold_table_l201/leads/_index|leads/]]: Leads on L201: durable observations that are not part of the
+claim's proposition. One directory per lead, each author-recorded.
 
 ***
 

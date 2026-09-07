@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/distinct_chain_refinement_l165
 desc: |
-  Approaches and exploratory material concerning L165:
-  distinct chain refinement, with the precise claim and its warrants in theory.
+  L165's one open question: does the odd-root distinct-chain window
+  2^E v_0 > q^r hold at every q = 2^m + 1 in {3, 5, 9, 17, 33, ...},
+  the set where the one-step witness family refuting it elsewhere
+  degenerates? Searches at q = 3 (exhaustive per seed range), q = 5
+  (cap-bounded, weaker), q = 9, 17 (depth-capped) find no violation,
+  and any violation must have v_r PROD(1 - 1/(q v_j)) < 1. Next: a
+  bound-shaped search at q = 5, or a depth-uniform handle extending
+  the q = 9 depth <= 2 argument.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

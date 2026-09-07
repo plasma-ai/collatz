@@ -5,7 +5,7 @@ desc: |
   costume at D = 5, 13, 7153: no-walk/walk agreement at every
   offset and cyclic window, witness-count correctness, run-closer
   census correctness, and refutation of the proposed equality
-  between those two distinct counts.  Exit 0 confirms the docket.
+  between those two distinct counts.  Exit 0 confirms every check.
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` for the full docket or `python3 main.py --quick` to omit
+Run `python3 main.py` for the full battery or `python3 main.py --quick` to omit
 only the quadratic all-window enumeration.  Pass `--output-dir PATH` to keep a
 verification rerun separate; the default is `output/` beside the driver.
 Expected full runtime is below ten seconds.  The script uses only Python's

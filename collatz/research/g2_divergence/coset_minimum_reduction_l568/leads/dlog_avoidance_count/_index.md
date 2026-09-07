@@ -6,7 +6,7 @@ desc: |
   equivalently as discrete-log avoidance -- the dlogs of the few
   small elements avoid the wall-relevant windows. Relocates the
   mystery from minimum size to dlog position. Tier-0 lead
-  material, not probed; adoption reads the live probed copy on
+  material, not probed here; the probed copy with its evidence is on
   L419's ladder (L419 itself is refuted-as-written terrain:
   citable, never relied on).
 tags: []
@@ -32,15 +32,15 @@ refinements -- upper bounds on the number of coset elements below y,
 nontrivial once the order of 2 mod D is a power of D (author-recorded
 at computed rungs: ord ~ D^0.84 and D^0.90, subgroup index 4).
 
-**Pre-probe copy.** This copy predates the lead's bridge-pricing
+**Pre-probe copy.** This copy predates the lead's bridge-cost
 probe: the live probed material — the transcribed anchor, the named
 obligations (DL-DOMAIN, DL-POSITION, DL-ANCHOR), the (PRUNE)
 incidence sieve with its census, and the evidence leg — is
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|the probed copy]],
-and adoption reads that probed material, never this one. Its host
-claim L419 is refuted-as-written terrain: citable, never relied on —
+and any use of this lead reads that probed material, never this one. Its
+host claim L419 is refuted-as-written terrain: citable, never relied on —
 the probed copy is consumed as the lead's own record, and nothing
-adopted from it consumes L419's claim surface.
+taken from it consumes L419's claim surface.
 
 **The reformulation (equivalent).** Given |C ∩ [1, y]| <= E, the
 windowed statement becomes: the window violates the bound only if the
@@ -55,13 +55,14 @@ shows it lives.
 
 **Escape statement (Fourier fence).** Stepanov and energy methods are
 polynomial-method and divisor-counting arguments, not the
-completion/moment detour the fence prices; equidistributing the dlogs
-themselves by character sums IS priced terrain and is not proposed --
+completion/moment detour the fence closes; equidistributing the dlogs
+themselves by character sums is terrain the Fourier fence closes and is not
+proposed --
 the avoidance clause stays the honest residual.
 
 **Bridge obligation.** Per-rung certified order/index data (order
 lower bounds are free; index caps need factoring -- data-starved past
-the factoring wall, priced honestly) plus a genuinely new
+the factoring wall, a stated limitation) plus a genuinely new
 zero-density statement for dlogs in short anchored windows.
 **Upgrade:** persistent index caps make E explicit. **Kill:** if
 ord/D^theta degrades along rungs, the counts trivialize.

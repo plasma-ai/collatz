@@ -52,7 +52,7 @@ root size 907, exact Perron certificate rho <= 191/250) and the bracket
 exhaustive stationary-schedule sweeps with exact Perron certificates at
 k = 3]]. A matching pair of rational values closes the value question.
 
-**What closing buys.** Value equality gamma-model_k = gamma*_k is the
+**What closing yields.** Value equality gamma-model_k = gamma*_k is the
 named door on this claim and on L89, and the barrier values gate what
 congruence-counting derivations can ever certify on the divergence
 front: equality converts the level-k density barriers from brackets
@@ -63,6 +63,6 @@ computable attack from above.
 **Upgrade.** Construct the dual pair at k = 2 against L89's bracket:
 one rational tilt witness in the L563(f)/L498 format certifying the
 upper value, one stationary schedule certifying the lower, with
-exact-rational arithmetic end to end. A probe, if funded, files under
+exact-rational arithmetic end to end. A probe would file under
 this entry's `evidence/` with the standard contract; nothing is probed
 yet.

@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/bx/bx2_ancestry_structure_l98
 desc: |
-  Approaches and exploratory material concerning L98:
-  bx2 ancestry structure, with the precise claim and its warrants in theory.
+  What L98 frames but does not settle: does any class-A member with the
+  backward package BX(eps, infinity) have a divergent point? Repairing
+  an S*-style witness means attaching a backward forest to its divergent
+  ray, floored at x^(1/4) by the unit branch, capped near x^(1/2) by
+  Ax1's mass bound, with every label forced by one 3-adic root label
+  (BX2). A worst-phase Perron lower bound above 1/2 at any level,
+  uniform in that label, closes the question negatively; no construction
+  is recorded.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -78,11 +78,11 @@ rung)
   airtight (fiber-invariant strictly increasing 3-exponents,
   eventually-constant partial differences, no infinite-sum interchange,
   complete rationality case split).
-- Anti-re-buy kill-shape recorded: mixed-gap slot designs collide
+- Kill-shape recorded so nobody re-walks it: mixed-gap slot designs collide
   valuations exactly (1 + 8 = 9); uniform-gap enlargements survive with a
   constant shift.
 
-## Map sketch (for the front to adopt, rank, or grade dead)
+## Map sketch
 
 1. **Tape coordinates (HELD —
    [[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]] proved tier 0,
@@ -120,10 +120,10 @@ strictly increasing 3-exponents and 2-exponents growing ~3x faster is
 3-integral only if the sign sequence is eventually zero-flip" — is
 EQUIVALENT to the family-terrain statement (same series, both directions by
 the finite-flip dictionary above), and analogous to but strictly short of
-Mahler's Z-number problem (no proved bridge either way; bridge price: relate
-base-8/3 sign expansions to `(3/2)^n mod 1` orbits, unpaid). Implication
-direction: proving the reformulation proves B2 on the terrain; nothing
-published implies it.
+Mahler's Z-number problem (no proved bridge either way; bridge obligation:
+relate base-8/3 sign expansions to `(3/2)^n mod 1` orbits, undischarged).
+Implication direction: proving the reformulation proves B2 on the terrain;
+nothing published implies it.
 
 ## Lens accounting
 

@@ -245,7 +245,7 @@ crossover `L_134 > R - R_{134,134}`, `L_133 <= R - R_{133,133}`) and its
 two-terminal-cell enumeration (`(5,10)` and `(15,26)` the only survivors
 of 131) are correct implications with a **refuted premise** — vacuous at
 the corner for all but the λ-sliver; they are recorded here so no later
-pass spends a swing on them. Driver: `evidence/band_strip_count.py`
+attempt is wasted on them. Driver: `evidence/band_strip_count.py`
 (23/23, exit 0; planted shift control exits 1 failing exactly the
 identity rows).
 
@@ -281,7 +281,8 @@ terminal crossings):
   `3^53 > 2^84`), `δ_{r_2} <= -3.2998·10^19` bits (the tighter
   certificate `log₂3 > 1054/665`, from `3^665 > 2^1054`, warrants
   `-3.3007·10^19`); residual `k_{r_2} = 53856407268967928696`; odd rate
-  `λ_{r_2} = 2.7211…`, inside the priced bite range;
+  `λ_{r_2} = 2.7211…`, inside the admissible range `[1.7095, 3.6868]`
+  where the exclusion bites;
 - **exactly two strip crossings in all**: `ν = 1` (below `r_2`) and the
   last-but-one (residual `k_r = 1 < 3`) — neither usable by the
   reduction, so `W*` refutes every quantifier version of the obligation
@@ -360,7 +361,7 @@ the whole necklace. The "bounded-remainder condition / L367 Christoffel
 family" framing describes (TC-∀), an empty condition under the band —
 dead, on the do-not-reopen list.
 
-## What it buys, and what it does not
+## What it yields, and what it does not
 
 - **Automatic regime.** Every crossing block contributes at least one
   halving, so `n_r >= f_r + r` and `δ_r >= r - 0.5849625 f_r`. Hence (TC)

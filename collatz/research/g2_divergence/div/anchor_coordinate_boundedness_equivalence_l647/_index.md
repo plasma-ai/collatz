@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647
 desc: |
-  Approaches and exploratory material concerning L647:
-  anchor coordinate boundedness equivalence, with the precise claim and its warrants in theory.
+  Approaches to the question L647 leaves open: whether the anchor
+  coordinate Phi_j is unbounded on every corner word. Four
+  author-recorded leads with exact finite evidence and author-side
+  review only: Phi-boundedness read as finiteness of the 2-adic seed
+  nu(w)'s binary support, eventually periodic corner words killed
+  through L260's sign law, the Thue-Morse word W_TM killed through
+  Bugeaud-Yao transcendence, and a letter-level truncation digit law
+  whose run-exit density mechanism is unproved.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

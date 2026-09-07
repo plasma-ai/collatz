@@ -111,7 +111,7 @@ Three consequences worth stating.
   true clearance is at most \(5D\)**.  This is the no-hijack event of
   [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]'s
   COROLLARY C written as one numerical inequality on one quantity.
-- On the Mersenne carrier the calculus prices the seed anchor exactly: the
+- On the Mersenne carrier the calculus computes the seed anchor exactly: the
   seed run exits at clock \(2q\) and THEOREM W's (W2) puts the first
   designed anchor at \(2q+3\), so the gap is \(3\) and
   \(Q_0=\max(0,3D-6)=3D-6\).  Seed compliance \(Q_0>V\) is therefore
@@ -295,7 +295,7 @@ Run `python3 evidence/util/attenuation.py`; every printed row must read
 **Fences.**  THEOREM A and LEMMA B are statements about the designed
 chain and its tail.  They say nothing about which seeds realize the chain
 at a clock past their own bitlength — the tape inequality is untouched,
-and by PROPOSITION C the attenuation mechanism does not buy it.  No
+and by PROPOSITION C the attenuation mechanism does not supply it.  No
 uniform-in-\(V\) statement, no positive density, no divergence claim.
 
 ## The forced-tail certificate: the no-hijack event as one integer comparison
@@ -344,7 +344,7 @@ In fact the tail step is exact: for \(L\ge1\) with \(2^L\mid x_e\),
 is this identity followed by LEMMA B at \(y\).
 
 The additive \(2^L\) is not cosmetic and cannot be replaced by \(1\): the naive
-form \(H\le\max(0,3\log_2(x_e+1)-5L)\) — "the tail buys five per letter" — is
+form \(H\le\max(0,3\log_2(x_e+1)-5L)\) — "the tail gains five per letter" — is
 **false**, at \(x_e=2,L=1\), where \(D_3(2)=1\) while
 \(3\log_2 3-5<0\) because \(27<32\). The even branch of the \(x+1\)
 coordinate is \((x+2)/2\), not \((x+1)/2\); that is the whole correction, and
@@ -461,8 +461,8 @@ demand's raw expected count is \(2^{\beta-W}\) per pool of \(\beta\)-bit seeds
 (the pinned word costs \(2^{-W}\)), multiplied by the unproved earlier-guard
 survival fraction — a heuristic counting law only (L600 informs it, tier 0,
 load-bearing where cited); any cover-and-exclude instrument aimed at this
-non-emptiness is priced first by the cover-pricing kill test of the
-approach-vetting page.
+non-emptiness is assessed first by the certificate-cost test of the
+approach-vetting page (its information and certificate cost section).
 
 **Relation to THEOREM FC.** FC is a complete finite certificate language: it
 displays every needed finite suffix record and clearance attainer and seals the
@@ -850,7 +850,7 @@ anchor's clearance is \(D_3\) at its own even exit, which lies at a clock
 \(\le s\), so the same bound applies to it; the criterion is then the
 calculus's. \(\square\)
 
-So one deep run buys a **shielded window** of roughly
+So one deep run earns a **shielded window** of roughly
 \(t<\tfrac32\Delta\) clocks in which anchors are harmless *without being
 compliant* — they are non-pd, which the guard accepts on its first
 alternative.  This is exactly the \(V=27\) witness's structure: a
@@ -933,7 +933,7 @@ compliant designed rows, and the only failing quantity is the guard-legal
 tape gap, whose best recorded value is a \(+2\)-bit deficit at \(D=12\) —
 a near miss, not a wall.
 
-The obstruction is the *search*, priced exactly as follows.  The parity
+The obstruction is the *search*, quantified exactly as follows.  The parity
 word of the first \(k\) shortcut steps determines \(n\) modulo \(2^k\),
 one bit per letter.  So the tape condition \(n<2^h\) says: **\(n\) is
 determined by the first \(h\) letters alone**, i.e. by the pre-history
@@ -1195,7 +1195,7 @@ Hence every anchor-creating edge is rejected, which is item 1; item 3 follows fr
 The mechanism is dissipation. The \(D_3\) field on the retained tree decays by \(2\)
 per doubling and is floored at \(0\); the only channel that can inject fresh \(D_3\)
 mass into the even class is an anchor-creating edge, and the guard blocks that edge
-unless mass is already present. Once the mass is spent the tree cannot buy more, so
+unless mass is already present. Once the mass is spent the tree cannot regain any, so
 the frozen regime is absorbing.
 
 The absorbing regime is reached in practice, at the exact root the designed
@@ -1243,7 +1243,7 @@ the count-to-tape inequality and the closure obstruction.
 
 ## Evidence
 
-[`evidence/main.py`](evidence/main.py) is a deterministic, standard-library/_index.md
+[`evidence/main.py`](evidence/main.py) is a deterministic, standard-library-only
 checker with no required arguments.  It:
 
 - checks seven exact finite certificates and both rooted paths;

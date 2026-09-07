@@ -42,8 +42,8 @@ rule has moved it into the section coordinate, never killed it.
 Compass rule for the quarry: judge a machine reformulation by WHERE it
 puts the +1 and what tools become available at that placement --
 undecidability of the general family means no reformulation wins by
-generality; it wins only by placing the +1 where a specific priced
-instrument reaches it. This endorses the statement-work route
+generality; it wins only by placing the +1 where a specific instrument
+with a stated bridge reaches it. This endorses the statement-work route
 [[research/g2_divergence/carry_four_gap_reduction_l417/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma]]:
 placement questions are decided at the consumer clauses.
 
@@ -51,7 +51,7 @@ placement questions are decided at the consumer clauses.
 
 | Costume | Where the \(+1\) sits | Tool class opened by that placement | Placement/encoding verdict |
 |---|---|---|---|
-| FRACTRAN / register-machine encoding | An auxiliary counter or control register is needed to represent the affine increment inside a multiplicative instruction language. | Register-machine simulation and computability reductions. | **Reject as a CARRY instrument unless the auxiliary register has a Collatz-specific invariant.** It hides the same carry that the direct machines expose, at greater encoding cost; generalized power buys the undecidability fence, not leverage on the four gaps. |
+| FRACTRAN / register-machine encoding | An auxiliary counter or control register is needed to represent the affine increment inside a multiplicative instruction language. | Register-machine simulation and computability reductions. | **Reject as a CARRY instrument unless the auxiliary register has a Collatz-specific invariant.** It hides the same carry that the direct machines expose, at greater encoding cost; generalized power yields the undecidability fence, not leverage on the four gaps. |
 | 2-tag costume | The odd-case production emits the extra symbol block implementing the affine increment. | Combinatorics on words, production matrices, and symbolic simulation. | **Retain only if a production-level invariant reads those extra symbols.** A tag encoding that subsequently forgets the distinguished production duplicates a transducer at higher encoding cost and is sign-blind. |
 | Finite transducer | The increment is the carry state/output delay on the odd transition. | Automata, regular languages, transfer matrices, and finite-state cocycles. | **Baseline finite-state costume.** Reject any version whose observable factors through the input parity word or coefficient layer: that placement has erased the carry and duplicates the b-blind survival machine. |
 | Conductor borrow machine \(B_D\) | The odd register update \(b\mapsto(b+D)/2\); every emitted \(1\)-bit is one \(+D\) consumption. | Finite section dynamics, exact coset-orbit visitation, and quiet-window/run questions. | **Preferred direct costume for the L419 window object.** The target is equivalent to a section visitation statement. Quotient-only variants are rejected because mod \(D\) the carry vanishes and only the rotation remains. |

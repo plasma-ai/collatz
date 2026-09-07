@@ -42,7 +42,7 @@ re-proved).
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
 *construction* is used as a witness; none of L614's own clauses is
 consumed — the two membership clauses are re-proved inline below, so this
-page does not inherit L614's tier or its open docket items.
+page does not inherit L614's tier or its open verification obligations.
 
 ## What this lead settles
 
@@ -128,8 +128,8 @@ computable" is immediate, and "computable sequences have zero effective
 dimension" is textbook algorithmic information theory — the assembly is new
 to this corpus only. The wall reading (no effective-dimension/randomness
 criterion can exclude a divergent integer orbit — the algorithmic-information
-analogue of the almost-all/all wall) is graded *known in spirit, unlocated in
-print*; the scout's literature docket settles the print question before any
+analogue of the almost-all/all wall) is judged *known in spirit, unlocated in
+print*; a literature search must settle the print question before any
 mint from this page.
 
 ## (W3) The wall

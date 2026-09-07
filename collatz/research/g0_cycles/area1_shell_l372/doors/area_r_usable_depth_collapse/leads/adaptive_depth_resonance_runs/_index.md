@@ -6,9 +6,9 @@ desc: |
   primes across consecutive depths, certified at length 3 (j = 171)
   and length 5 (j = 3357). Salvage: the reuse law (common divisors
   of H_u, H_v divide the intervening CF transfer continuant). The
-  covering re-pose is priced unprovable — exponential distinct-prime
-  budget against linear per-run supply — so pose docket item 2 must
-  not be priced as a covering problem.
+  covering re-pose is argued unprovable — exponential distinct-prime
+  budget against linear per-run supply — so posed sub-problem 2 must
+  not be cast as a covering problem.
 tags: []
 sources: []
 status: open
@@ -31,7 +31,7 @@ exit 0 iff all pass.
 
 ***
 
-**Standing: falsifier of record on pose docket item 2's design space
+**Standing: falsifier of record on posed sub-problem 2's design space
 (tier 0).** What died is the fixed-small-window IMPLEMENTATION class —
 every selector lemma of the shape "every Cond_r-failing level admits a
 conductor-coprime depth within a fixed window W <= 2". The adaptive-depth
@@ -100,9 +100,9 @@ continuant is the single digit a_2504). The lemma is the depth-selector
 companion of L372(iii) Theorem CG's uniqueness instance and
 [[theory/g0_cycles/L618_depth_m_collapse_identity/_index|L618]](iii)'s gcd
 law — it constrains which primes can recur along the H-sequence, and
-once graded it is fileable as a small lemma beside L618(iii).
+it is fileable as a small author-recorded lemma beside L618(iii).
 
-## Covering-bound unprovability (the pricing fence)
+## Covering-bound unprovability (the fence)
 
 The natural re-pose — bound the resonance-run length by the
 distinct-prime budget of the divisor law — can never close: a length-L
@@ -112,7 +112,7 @@ budget 8 sqrt(alpha q_j) + j that is exponential in j — runs of every
 length <= j - 1 are sustainable at every level. By the reuse law, any
 actual bound must come from non-divisibility of CF-tail continuants of
 log2 3 — out of reach for any current tool. Consequence, binding on the
-door's pricing: **pose docket item 2 must not be priced as a covering
+door: **posed sub-problem 2 must not be attacked as a covering
 problem.**
 
 ## Scope and honesty
@@ -124,8 +124,8 @@ problem.**
   with a fixed window, not that the gcds are nontrivial.
 - The falsifier consumes divisibility structure jointly with the
   ladder; it is L5/L118-compliant and asserts nothing about cycles.
-- Upgrade path: none needed for consumption — the door's docket item 2
-  reads this lead as its pricing ground; a proved run-length bound (per
+- Upgrade path: none needed for consumption — the door's posed
+  sub-problem 2 reads this lead as its ground; a proved run-length bound (per
   the fence above, necessarily a CF-tail continuant non-divisibility
   statement) would reopen the covering pose.
 

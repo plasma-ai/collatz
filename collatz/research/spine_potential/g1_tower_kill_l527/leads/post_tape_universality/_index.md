@@ -27,10 +27,10 @@ statement, proofs and evidence live on the row.
 
 ## The obstruction class (as the door consumes it)
 
-L600's COROLLARY (as repaired on the row — its docket pass refuted the
-pd-flag/clearance constancy clause of THEOREM 2(3), and the card
-carries the clearance fence with the exact witness family): no theorem
-of the form
+L600's COROLLARY (as repaired on the row — an independent verification
+pass refuted the pd-flag/clearance constancy clause of THEOREM 2(3),
+and the card carries the clearance fence with the exact witness
+family): no theorem of the form
 
     [any finite window of parity-letter anchor-stream data — parity
      word, depths, gaps, stretch lengths, and the window quantities

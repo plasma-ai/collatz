@@ -64,7 +64,7 @@ claim's lemma package). The pre-budget form of the door (genuine
 recurring-growth condition) is retained above because this claim's
 own proof consumes only the crude bound.
 
-**What closing buys.** C_canon(all b0) plus Theorem L extends the
+**What closing yields.** C_canon(all b0) plus Theorem L extends the
 canonical kill to every value scale: the zero-entropy face of the
 divergence problem closes for the canonical intercept
 unconditionally. The full family (all intercepts) additionally

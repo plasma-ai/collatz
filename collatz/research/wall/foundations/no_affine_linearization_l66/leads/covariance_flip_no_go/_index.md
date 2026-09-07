@@ -49,12 +49,12 @@ fence, not a risk estimate: it upgrades the on-record "weaker risk" of
 the
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces
 lead]] (generic Cuntz/K-theoretic invariants forget range position) to
-a sweep of the whole functorial layer, and it prices the K_*(O_2) = 0
+a sweep of the whole functorial layer, and it makes precise the K_*(O_2) = 0
 risk line recorded beside the index-theorem proposal on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|L526's
 unexplored-leads door]].
 
-That sweep remains author-recorded pending the corpus-grade check of
+That sweep remains author-recorded pending the verification of
 the Kirchberg-Phillips hypotheses named below. It therefore does not
 supersede the sibling Mori lead's present fence: that card explicitly
 declines the sign no-go as a theorem and records only the weaker risk
@@ -80,13 +80,13 @@ three orthogonal reducing subspaces (the cycle classes of 1; 5, 7, 10;
 door]]'s question sharpens exactly: the home exists (u is a faithful
 generator there and the abelian kill constructively fails), but norm-
 and algebra-level invariants and every functorial proposal are
-pre-priced dead by this sweep, so the wanted rigidity theorem is
+ruled out in advance by this sweep, so the wanted rigidity theorem is
 representation-relative -- about the pair (rep, P_+), never about the
 algebra.
 
 **Upgrade condition.** A half-page flip-conjugacy proof per
-completion; the Kirchberg-Phillips application hypotheses verified at
-corpus grade (they stand author-recorded); the V_pm identity checked
+completion; the Kirchberg-Phillips application hypotheses verified
+(they stand author-recorded); the V_pm identity checked
 on basis vectors and P_+ shown outside the C*-diagonal by the
 elementary profinite-discontinuity argument; the twin's three reducing
 subspaces exhibited as explicit orbit-class projections with a machine

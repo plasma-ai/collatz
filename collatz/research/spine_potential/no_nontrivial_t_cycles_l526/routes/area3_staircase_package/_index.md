@@ -53,7 +53,7 @@ measured tractability shape:
   claim row — the letters of `s_j` lie in `{1, 2}`, so every single-seam
   move of magnitude `>= 2` drives a letter to `<= 0`: the whole partition
   is letter-invalid, hence cycle-vacuous. The "fastest publishable rung"
-  below buys FORMAL-shell ground only, never cycle ground; it stays
+  below yields FORMAL-shell ground only, never cycle ground; it stays
   recorded for its formal content and is not a remaining obligation of
   the area-3 cycle statement. The collapse
   is the area-1 two-monomial object of
@@ -111,7 +111,7 @@ combinatorially harder along exactly the dimension Theorem M (inside
 [[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 1) already fences. This
 quantifies WHY bounded-area shells never reach arbitrary words: the
 staircase instrument's room is a CF-local resource, spent linearly in
-area. Any plan that budgets staircase rungs against area should carry
+area. Any argument that spends staircase rungs against area should carry
 this law as its feasibility check.
 
 ## The semiconvergent extension (the stratum's sharpening)

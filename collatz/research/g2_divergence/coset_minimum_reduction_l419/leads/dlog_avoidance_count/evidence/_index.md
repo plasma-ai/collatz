@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/evidence
 desc: |
-  The DL-DOMAIN pricing check: certifies the prime/composite
+  The DL-DOMAIN applicability check: certifies the prime/composite
   applicability seam at the listed rungs, verifies the (LOC)
   divisibility locus exhaustively over a stated box, and
   re-derives the ladder and off-ladder index censuses with graded
@@ -23,5 +23,5 @@ updated: 2026-09-05T00:54:50Z
 Primality labelling is graded: a Miller-Rabin composite verdict is a
 certificate at any size, a prime verdict only below the proved
 Sorenson-Webster bound, and indices print NOT COMPUTED past the
-order-walk cap rather than being guessed. The leg prices the domain
+order-walk cap rather than being guessed. The leg assesses the domain
 horn; it discharges no bridge obligation.

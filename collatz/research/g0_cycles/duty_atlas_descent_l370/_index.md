@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/duty_atlas_descent_l370
 desc: |
-  Approaches and exploratory material concerning L370:
-  duty atlas descent, with the precise claim and its warrants in theory.
+  Three open doors past L370. Pushing the descent-emptiness boundary
+  past m = 184 is provably equivalent to killing the m = 92 corner
+  window W92*, whose shadow the 184 sector is. Closing the hover branch
+  needs a norm floor about 66 bits stronger than the unconditional one
+  at the corner; hover content persists only at doubled corners (T = F).
+  Extending the certified atlas past m = 112 is compute with named
+  hazards (per-rung v-box, >= 256 fractional bits, real-window versus
+  integer-live counts).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

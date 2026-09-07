@@ -37,9 +37,9 @@ strengthened, scope-qualified), gap links naming their owners. Lead
 language throughout — the map asserts navigation, never standing. It is
 genuinely distinct from
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path/_index|corner_integrality_path]]:
-it does not pin cycles to m = 92, buy the corner window, or iterate
-Hercher's band — it ascends from exact Bohm-Sontacchi divisibility
-toward a global moving-target gcd bound.
+it does not pin cycles to m = 92, close the corner window by
+computation, or iterate Hercher's band — it ascends from exact
+Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
 
 ## The chain
 
@@ -100,17 +100,17 @@ toward a global moving-target gcd bound.
    [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/straddle_class_frontier/_index|the
    lead]]. Both halves of this link now hold candidate uniform
    proofs at tier 0. The link flips to held when the repaired L576
-   and L587 both hold verified tiers. Verification state: the pooled
-   channel's report is ADJUDICATED — L576's repaired dossier survived
-   its refutation pass whole (keeper harness adopted at its
+   and L587 both hold verified tiers. Verification state: the
+   independent report is ADJUDICATED — L576's repaired dossier survived
+   its refutation pass whole (keeper harness preserved at its
    `evidence/verify/`); L587's three statement-surface refutations
    are repaired in place with the wrap nu = -1 size estimate the
    named open proof obligation (its analytic warrant at wrap seams is
    the verifier's exhaustive 922-row scan until that estimate is
-   written) — pool #4 re-verification of the repaired L587 statement
-   is the remaining verify debt, and the link stays a gap until both
-   rows hold verified tiers. Instrument note (amended): the
-   endpoint-uniformity mechanism "margins grow with j" is FALSE —
+   written) — independent re-verification of the repaired L587
+   statement is the remaining verification debt, and the link stays a
+   gap until both rows hold verified tiers. Instrument note (amended):
+   the endpoint-uniformity mechanism "margins grow with j" is FALSE —
    exhausted at j = 15 (10,590,715 inner-edge rows + 8 terminals,
    factor-4 certificate passing at floor ratio 14 < the 24.99 of
    j = 13) — so uniformity must ride the fixed coefficient
@@ -198,7 +198,7 @@ toward a global moving-target gcd bound.
     positivity, rotation, the trivial-necklace exceptions, and every
     threshold inequality before this final link can flip to held.
 
-## Ordered gap docket
+## Ordered gap list
 
 The posed sub-problem of record is link 5's residue (the audit + the
 magnitude-2 leg). Dependency order: 5 -> 6 -> 7 -> 8 -> 9 -> 10; link 8
@@ -223,16 +223,16 @@ concrete falsifier of the shortcut (the moving quotient and the generic
 five-monomial count), so link 7 is mandatory — without it this is a
 bare arrow-chain, not an end-to-end map.
 
-## Conditional pricing (the Vojta/moving-gcd overlay)
+## Conditional hypotheses (the Vojta/moving-gcd overlay)
 
-What the strongest conditional hypotheses would and would not buy at
-links 7–9, priced so nobody re-buys the survey. The subspace-school
+What the strongest conditional hypotheses would and would not yield at
+links 7–9, recorded so nobody repeats the survey. The subspace-school
 moving-gcd family (Bugeaud–Corvaja–Zannier, Corvaja–Zannier, Levin;
 conditional completion = Vojta for blowups, Silverman 2005) is the ONLY
 conditional family in the published record aimed at this route's
 integrality channel `gcd(ρ, Δ)` — the channel that size estimates cannot
 fake. Even granting Vojta IN FULL: link 7 stands (the entire conditional
-inventory is RANK-BLIND — it prices fixed-rank families, and
+inventory is RANK-BLIND — it covers fixed-rank families, and
 unbounded-rank decomposition is exactly what link 7 must supply — the
 lane's hardest mapped fact), and link 9 stands (there is no explicit
 Vojta; the BCZ genre's ineffectivity — its own Remark 5 — is inherited
@@ -243,7 +243,7 @@ violates every `o(h)` moving-target hypothesis, and the anchor-zone
 windowed form is conditional and covers only the planted stratum.
 Direction of the overlay: weaker-but-informative; its bridge obligation
 is links 7 and 9 exactly — a conditional-hypothesis attack on this route
-that does not first pose those two links is pre-priced dead here.
+that does not first pose those two links is already ruled dead here.
 
 ## The function-field fence at link 8
 
@@ -268,12 +268,12 @@ large. The mechanism is the char-2 Frobenius
 `(1+t)^{2^k} = t^{2^k} + 1`, which has no integer analogue; `evidence/`
 re-verifies all of it in exact GF(2) arithmetic.
 
-What the fence buys (a standing negative-space instrument on the gcd
+What the fence yields (a standing negative-space instrument on the gcd
 channel): every RING-GENERIC link-8 mechanism — any argument that would
 be valid verbatim over F_2[t] — is pre-killed by these witnesses, so an
 attack on link 8 must explicitly consume the archimedean place, char-0
 p-adic analyticity, or BCZ-torsion smallness, and a proposed mechanism
-that cannot name which of the three it consumes is pre-priced dead here.
+that cannot name which of the three it consumes is already ruled dead here.
 The fence is twin-safe (a statement about mechanism shape, never about
 the sign of Delta), and it is itself a lens instrument: it names the
 required +1/archimedean consumption. Upgrade path: transcribe the

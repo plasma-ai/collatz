@@ -3,7 +3,7 @@ name: research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fen
 desc: |
   Dormant door: the k = 5 system (classes mod 243, min-over-lifts
   at mod 729, 162 classes, smax = 162) is mechanical from the k = 4
-  template but deliberately unbuilt. The pricing analysis that
+  template but deliberately unbuilt. The increment analysis that
   fences it: the certified-vs-untruncated gap grows ~x1.7 per level
   while the untruncated ladder's own increments shrink; if both
   trends persist, the net certified increment turns negative around
@@ -34,10 +34,10 @@ breaks; the certificate search is a larger but routine
 power-iteration-plus-bisection.
 
 **The fence (why it is dormant, not open).** Three compounding
-prices, measured across the built rungs k = 2, 3, 4:
+costs, measured across the built rungs k = 2, 3, 4:
 
 - The certified increment decays x0.366 per rung (0.16016 ->
-  0.05859); a k = 5 rung would buy roughly +0.02 of exponent.
+  0.05859); a k = 5 rung would add roughly +0.02 of exponent.
 - The constant collapses with the base interval:
   Delta = lambda^{-smax}/c_max at smax = 162 puts c_5 near 1e-33
   (the k = 4 value is already ~1e-12).
@@ -60,6 +60,6 @@ deeper rung is worth certifying.
 **Scope note.** Deeper-residue window counting at k >= 5 is an
 area-level program beyond this claim (window counts at those levels
 interact with other engines); this door records only what the
-ladder's own data says about the price. The k = 4 rung stands
+ladder's own data says about the cost. The k = 4 rung stands
 regardless: its value is the certified 41/64 floor, not the
 prospect of a k = 5 sequel.

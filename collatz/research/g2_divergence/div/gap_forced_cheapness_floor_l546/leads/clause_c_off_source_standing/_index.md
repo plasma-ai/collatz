@@ -5,7 +5,7 @@ desc: |
   and L341(vi), and L341(vi) is one of L341's analytic clauses,
   recorded at source standing rather than re-derived in-tree.  So no
   promotion of L341's row puts in-tree warrant under that sentence,
-  and this row's tier ceiling is structural, not a queue position.
+  and this row's tier ceiling is structural.
   What must exist: either an in-tree derivation of the entrance-scale
   comparison, or a clause (c) that stands on this row's own clause
   (d) plus D < 2 alone.
@@ -40,14 +40,14 @@ itself.
 L341, read side by side, and the report contract's dependency rule
 that a load-bearing tier-0 citation fails a row's audit outright.
 The independent verification of this whole row succeeded -- the
-verdict is refutation-failed and the report graded pass -- so the
+verdict is refutation-failed and the report passed -- so the
 obstruction is standing, not correctness.  The verifier also showed
 the confinement half is recoverable in one line from this row's own
 clause (d) together with `D < 2`; that derivation is not what the
 displayed clause says.
 
-**What would upgrade it.**  Either of two constructions, each a
-separate deliverable:
+**What would upgrade it.**  Either of two constructions, each
+standing on its own:
 
 1. An in-tree derivation of the entrance scale that clause (c)
    compares against -- a proved statement, at any conductor, that the
@@ -57,9 +57,9 @@ separate deliverable:
 2. A restatement of clause (c) that reaches its own conclusions from
    this row's clause (d) and `D < 2` alone, quoting L341 for nothing
    but vocabulary, with the entrance comparison either dropped or
-   re-expressed against an in-tree scale.  Cheaper, but it edits a
-   statement span that has already been independently verified, so it
-   costs this row a fresh verification pass.
+   re-expressed against an in-tree scale.  Easier, but it edits a
+   statement span that has already been independently verified, so
+   the row would need a fresh verification pass.
 
 **Fence.**  Neither construction touches the mathematics of clauses
 (a), (b), (d), (e) or (f), and neither says anything about Collatz

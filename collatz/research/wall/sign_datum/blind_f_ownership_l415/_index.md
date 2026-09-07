@@ -1,19 +1,25 @@
 ---
 name: research/wall/sign_datum/blind_f_ownership_l415
 desc: |
-  Approaches and exploratory material concerning L415:
-  blind f ownership, with the precise claim and its warrants in theory.
+  L415 closes L159's below-induction model construction at Port_inf
+  strength and replaces the smuggling criterion by checkable syntactic
+  criteria, author-recorded (tier 0). The one record here is negative:
+  six proposals claiming sign consumption on the mu-/V-table terrain
+  (compilers, amortizers, rule escalation, membership kernels,
+  anti-invariants) -- five killed as relabel-equivariant at the
+  claimed consumption point, one parked as an already-closed shape --
+  each with its reopening condition.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/sign_datum/blind_f_ownership_l415
 
 [[research/wall/sign_datum/_index|..]]
 
-[[research/wall/sign_datum/blind_f_ownership_l415/doors/_index|doors/]]: One walled record: the graded ideation kills of proposals
+[[research/wall/sign_datum/blind_f_ownership_l415/doors/_index|doors/]]: One walled record: the recorded kills of proposals
 claiming sign consumption on the mu-table / V-table terrain --
 negative knowledge enforcing the ownership discipline the
 claim above adjudicates.

@@ -188,7 +188,7 @@ cannot serve the generic-offset zone -- reaching a generic Zone-II offset needs
 enumerating the coset, the cost `zone_ii_statement` records as prohibitive
 (3.6e10 states per coset already at `(46,29)`).  Four hatches are open and are
 named rather than dismissed: a target-indexed budget `B(m)` (legitimate, but by
-the exact conversion it is the collar parameterisation rewritten, so it buys no
+the exact conversion it is the collar parameterisation rewritten, so it gains no
 offsets); a richer anchor lattice (reach is linear in `|Lambda|`, so it must
 grow to the size of the coset -- the same degeneration); a statement serving
 Zone I only (sound, but that zone is already covered unconditionally); and a
@@ -199,9 +199,9 @@ should look.  Read beside
 the class-side no-go on this ladder (full-class inventory killed, the
 lattice-born-subclass rescue posed with its cover-pricing obligation):
 complementary shapes, never duplicates — that route shrinks the class, this
-item prices the lift budget, and
+item bounds what a lift budget reaches, and
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach]]
-prices the fourth hatch in the height coordinate.
+measures the fourth hatch's cost in the height coordinate.
 
 **Lens.**  Completion pair `R x Z_2` with `Z_3` entering through the two-prime
 cap; the transfer identity is L568's zero-run/coset dictionary at its live
@@ -214,7 +214,7 @@ creature's conductor is admitted by the dictionary layer like any odd `D` --
 so no kill is claimed that a creature could survive vacuously.
 
 **What is not claimed.**  No refutation of L568's inventory clause -- item 5
-prices what a *budgeted anchored* rendering of that clause can reach, and names
+bounds what a *budgeted anchored* rendering of that clause can reach, and names
 the open hatch (a non-lift selection functional); no inventory theorem; no exhaustiveness or
 bidirectionality of any *orbit-relevant* family (item 1's bijection is a
 statement about anchors, not about which anchors the orbit reads); no

@@ -51,7 +51,7 @@ of
 full-fibre lead, whose executed probe already calibrates window
 length against conductor computationally and names a proved
 two-sided bound for B(n,L) as its upgrade]] -- the upper bound
-being exactly what prices any segment-based approach.
+being exactly what limits any segment-based approach.
 
 **What the paper supplies.** Effective unconditional technology
 on exactly this orbit family. The headline Theorem
@@ -93,15 +93,15 @@ Cilleruelo-Garaev, Bourgain-Konyagin-Shparlinski,
 Heath-Brown-Konyagin, Shkredov)]] are mod-p/residue-ring native
 and do not name the prime-power x2,x3 effective results.
 
-**Where it chains.** Zone localization at the board's center
-gate: the calibration pins the quantifiers any repulsion
+**Where it chains.** Zone localization at the center gate (the
+windowed-minimum bound): the calibration pins the quantifiers any repulsion
 statement can carry -- which window lengths are consistent with
 the proved fill-in rates -- for
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the
 windowed-minimum-bound door, THE object]] and for the repulsion
 increment
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-coset-minimum gate prices as one purchase advancing three
+coset-minimum gate names as one increment advancing three
 programs]], on the terrain
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|the
 zone-localization lead splits into an anchor-local zone and a
@@ -111,8 +111,8 @@ generic-offset zone where the repulsion actually lives]].
 supplied directly by Gayfulin-Moshchevitin's 1/8 - eps and
 (log Q)^{-0.243+eps} statements, where BLMV's headline excluded
 the conductor -- and check consistency against this claim's
-windowed table (18/18 rung/sign points, author-recorded only,
-the table pass owed) and
+windowed table (18/18 rung/sign points at recorded standing,
+independently recomputed as an evidence leg on the claim) and
 against L561's proper-segment fence plus the executed B(n,L)
 table: any window length above the effective-density threshold is
 provably repulsion-dead, and the surviving statement designs
@@ -122,5 +122,5 @@ sharpen accordingly.
 -b/D at the conductor -- the +1's carry ledger; on the 3-power
 side every position carries L561's exact identity
 2^e M_n(k) = 1 + 3^n t with the +1 retained. The calibration
-prices how long such a ledger window can stay clear of small
+measures how long such a ledger window can stay clear of small
 representatives -- position data, squarely on the named sites.

@@ -102,7 +102,7 @@ the all-ones case accompanied the probe run).
 Mint the corollary and the trichotomy as claims (finite counting plus
 one integer inequality — kernel-friendly; the attainment argument for
 stratum 3 is elementary), and add the vacuity-convention paragraph to
-L601's card. What the landing buys: lane 4's live enemy class shrinks to
+L601's card. What the landing gives: lane 4's live enemy class shrinks to
 the score-bounded stratum, where the pd ladder, the density floor, and
 the clearance demand laws operate with total machinery, and no assembled
 TIF* proof can silently omit the pd-free stratum.
@@ -118,13 +118,12 @@ consumes realized integrality, so it is ghost-separating by design
 divergence-side non-realizability; the `3x−1` analogue rides `x − 1`
 identically, and no cycles-side claim is made.
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — root-scout authored; the owning front adopts.** The
-trichotomy and the score-unbounded corollary discharge TIF\* on the
+The trichotomy and the score-unbounded corollary discharge TIF\* on the
 first two strata for free, narrowing lane 4's live enemy class to the
 score-bounded stratum where the pd machinery is total; the staged
-probes are exact and exit-determining. Roadmap note: the route's
-Lean-shaped statement (the corollary and the trichotomy, with L601's
-vacuity-convention paragraph) is a mint candidate BLOCKED on a
-claim-id grant — the debt rides this note until an id lands.
+probes are exact and exit-determining. The route's Lean-shaped
+statement (the corollary and the trichotomy, with L601's
+vacuity-convention paragraph) is a mint candidate awaiting a claim-id
+allocation.

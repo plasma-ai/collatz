@@ -7,7 +7,7 @@ desc: |
   the categorical residual fence cannot be recovered by
   strengthening rates. With the filed envelope Phi = M*H*_w + 1,
   every firing index lies in (log2(M*h_1 - 1), K_0(gamma,h)): the
-  mechanism reaches only realizers of bounded scale, K_0 priced at
+  mechanism reaches only realizers of bounded scale, K_0 bounded by
   O(h^-2 + h^-1 log(1/gamma)). Tier 0.
 tags: []
 sources: []
@@ -37,17 +37,16 @@ floor/pinch transfer whose corrected cap law is carried by
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]].
 Nothing here closes L527, L528, or L529, and no tier motion is proposed.
 
-**Adoption (owning front).** Adopted onto this ladder after an
-owning-front read: both theorems walked (the K = 1, 2 propagation
-failures anchored at 9 < 16; the Morse–Hedlund lower edge and the
-window crossing at M·h_1 = 2^{K_0} + 1), and the evidence leg re-run
-green from home (19 legs, exit 0). Consumed as the reach fence on the
+**Consumption.** Both theorems were re-walked by a second reader (the
+K = 1, 2 propagation failures anchored at 9 < 16; the Morse–Hedlund
+lower edge and the window crossing at M·h_1 = 2^{K_0} + 1), and the
+evidence leg re-run green (19 legs, exit 0). Consumed as the reach fence
+on the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
 demand-law flank: any post-FLOOR residual discharge on this mechanism
 owes an absolute realizer-scale bound M < (2^{K_0(gamma,h)} + 1)/h_1 —
 the numerical bar the corrected (eventual-only) cap law leaves
-standing. Tier unchanged; the adoption is a ranking act, never a
-warrant.
+standing. Tier unchanged; the re-reading is not a warrant.
 
 ## Setting
 
@@ -90,10 +89,10 @@ be recovered by strengthening the rate hypotheses. No admissible `(gamma, h)`
 makes the every-`K` conclusion available, so the fence is not merely unproven on
 this mechanism but unreachable by it.
 
-**Pricing.** `K_0` is bounded by `O(h^{-2} + h^{-1} log(1/gamma))`. At
+**The bound on `K_0`.** `K_0` is bounded by `O(h^{-2} + h^{-1} log(1/gamma))`. At
 `gamma = 1/2` and `h = 1, 1/2, 1/8, 1/32` the exact values are
 `K_0 = 4, 9, 55, 295`. The residual's finite range is therefore a few hundred
-indices at realistic rates, not an unpriced remainder.
+indices at realistic rates, not an unquantified remainder.
 
 ## THEOREM 2 (firing window)
 

@@ -275,7 +275,7 @@ is
 \(2{:}4,\;3{:}1042,\;4{:}2979,\;5{:}4659,\;6{:}5251,\;7{:}3305,\;8{:}1648,\;9{:}722,\;10{:}319,\;11{:}145,\;12{:}70,\;13{:}40,\;14{:}28,\;15{:}15,\;16{:}1\).
 
 **Consequence for the route.** Redistributing which links sit before and after
-the seed horizon buys nothing: the deficit price of moving the record past the
+the seed horizon gains nothing: the deficit price of moving the record past the
 tape equals the compliance price of the pre-tape links it removes. The demand is
 therefore not an artefact of where the horizon falls, and closing it requires the
 deficit/compliance correlation itself — the open core stated below. This walls
@@ -500,7 +500,7 @@ not on the non-complete all-anchors-pd subgrammar.
   (tier 0, an author-recorded lead with no ledger claim row): THEOREM W's
   placement at \(2q+3\) is imported by the companion
   [[research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]'s
-  Mersenne-carrier pricing; the next-pd identity used by THEOREM DL-U is
+  Mersenne-carrier computation; the next-pd identity used by THEOREM DL-U is
   re-derived inline above, not imported.
 
 ## Evidence and fences
@@ -538,11 +538,11 @@ Every statement here is finite/positional. No divergence statement, no H1
 progress, no use of the weak unbounded horn, and no novelty claim against the
 classical parity-vector literature.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — a finite-construction instrument record.** The page
+**A finite-construction instrument record.** The page
 self-fences correctly — it proves nothing about H1, kills nothing, and
-leaves L527 open — and the adopted assets are THEOREM FC's complete
+leaves L527 open — and its retained content is THEOREM FC's complete
 finite certificate language, the exact special-subgrammar demand, and
 the replayed witness frontier. It serves the pivot lane: the correct
 correlation question it isolates is the finite grammar behind

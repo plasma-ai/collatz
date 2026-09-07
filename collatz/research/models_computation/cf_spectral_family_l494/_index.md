@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/cf_spectral_family_l494
 desc: |
-  Approaches and exploratory material concerning L494:
-  cf spectral family, with the precise claim and its warrants in theory.
+  Approaches around L494's periodic spectral family: Perron roots and
+  rational envelopes of truncated survival matrix products along the
+  continued-fraction convergents of log_m 2. The live question is the
+  missing comparison mechanism between this periodic data and the
+  aperiodic m = 3 survival growth rate, a Lyapunov-type quantity; routes
+  are slope continuity, Sturmian renormalization, and common window
+  refinement. A second door asks for factorization of the characteristic
+  polynomials.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

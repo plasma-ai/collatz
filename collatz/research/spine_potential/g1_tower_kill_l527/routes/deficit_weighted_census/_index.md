@@ -153,7 +153,7 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
    at any fixed `3^k` is precisely the provably-dead finite-modulus
    part, and the Haar model gives the decay for free (the content is
    purely arithmetic, invisible to the invariant measure — the recorded
-   a.e.-only kills are respected, not re-bought). Empirical shadow: the
+   a.e.-only kills are respected, not repeated). Empirical shadow: the
    per-scale extinction clock `N(J)` (first level with `a_N(J) = 0`) is
    exactly computed through `J = 30` —
    `N(21..30) = 29, 29, 31, 33, 33, 34, 39, 39, 44, 44`, every value
@@ -171,7 +171,7 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
    the window/chain structure is not), with the H2-overlap walk carried
    explicitly.
 
-## Dead sub-poses (recorded so nobody re-buys them)
+## Dead sub-poses (recorded so nobody re-walks them)
 
 - **Density of irrational fibers.** `ν` is a homeomorphism onto `Z_2`,
   so a dense proved-irrational fiber family says nothing about any
@@ -189,7 +189,7 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
   quantifier. The chain law is the correct substitute because it is an
   integrality statement, not a cancellation statement.
 
-## What landing would buy
+## What landing would give
 
 `W_N(θ) → 0` in any form closes link 2's equivalence — the gap-1 face
 falls; composed with the terrain fence, that is the named remaining
@@ -219,14 +219,14 @@ the minrep sequence eventually locking onto THEOREM U with equality in
 exit rate / spectral subcriticality / minrep non-locking); an
 equivalent restatement, never a new reduction.
 
-## Owner's grade (the owning front)
+## Assessment
 
-**ADOPTED (owner's pass).** The census equivalence — the gap-1 face
-holds iff `W_N(θ) → 0` for every `θ ∈ (0, 1/2)` — is instrument-grade
-on the counting face. Its posed missing input (the θ-weighted
-recurrent-exit law on class survivors; `Σ η_N = ∞` suffices) is
-genuinely distinct currency from the collision instrument's
-entropy-indexed residual: the census weight is the seed's bitlength at
-the same integrality address, so the two attack the address from
-different sides. No subsumption is claimed in either direction — per
-the duplicate-disposition rule, incomparability is recorded explicitly.
+The census equivalence — the gap-1 face holds iff `W_N(θ) → 0` for
+every `θ ∈ (0, 1/2)` — is instrument-grade on the counting face. Its
+posed missing input (the θ-weighted recurrent-exit law on class
+survivors; `Σ η_N = ∞` suffices) is genuinely distinct currency from
+the collision instrument's entropy-indexed residual: the census weight
+is the seed's bitlength at the same integrality address, so the two
+attack the address from different sides. No subsumption is claimed in
+either direction — per the duplicate-disposition rule, incomparability
+is recorded explicitly.

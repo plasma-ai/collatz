@@ -4,8 +4,8 @@ desc: |
   Open route (tier-0 lead material): the center gate reduced to
   per-rung arc repulsion by an exact zero-loss descent equivalence (no
   discrete log), feeding the rung-transfer induction toward (RES) on
-  h2_cap_div. Two mint-ready specs stand for the owning front's pen:
-  the guarded descent law (boundary-hardened) and the
+  h2_cap_div. Two mint-ready specs stand: the guarded descent law
+  (boundary-hardened) and the
   monomial-window floor (twelve-rung leg plus two-sign argument).
   The census-level
   sign-sensitive dock appendages are dead as probed; the open joints
@@ -84,8 +84,8 @@ to a per-rung statement at one explicit arc per rung:
    admissible width T_∂ = ⌊log2(D_{k−1}−1)⌋ per pair, every offset,
    both directed transport inequalities recorded separately) passes
    with zero identity, transport, or normalized-minimum failures.
-   **Mint spec (mint-ready; the owning front holds the minting pen —
-   this route supplies).** Statement to mint, on the guarded form only:
+   **Mint spec (mint-ready; this route supplies the statement, not yet
+   minted).** Statement to mint, on the guarded form only:
    for consecutive expanded spine rungs with conductors D_k, D_{k−1}
    and semiconvergent error e′_k, and any window width T with
    2^T < D_{k−1} — the admissibility guard is PART OF THE STATEMENT,
@@ -108,7 +108,7 @@ to a per-rung statement at one explicit arc per rung:
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break]])
    nor the lost lift λ; (c) steps with e′_k = ±e_{k−2} are self-welds
    (zero twist). Evidence seed: the admissible-window and
-   guard-boundary legs in `evidence/` (driver exit 0). Adoption slot:
+   guard-boundary legs in `evidence/` (driver exit 0). Where it lands:
    the recorded central as-stated defect of
    [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] is an
    explicitly unwritten transport corollary — this spec is that
@@ -135,8 +135,8 @@ to a per-rung statement at one explicit arc per rung:
    at c_w = 139m; and exhaustively on the twelve-current-rung expanded
    chain (19,12) through the 1040-bit conductor at (1054,665) — 616,240
    monomials, both signs and labels, ZERO failures (the exhaustive leg
-   in `evidence/`). **Mint spec (mint-ready; the owning front holds the
-   minting pen).** The finite scans are not the reason the floor holds
+   in `evidence/`). **Mint spec (mint-ready; not yet minted).** The
+   finite scans are not the reason the floor holds
    — the two-sign elementary argument is the mint: for integers
    0 < M < D, gcd(D,u) = 1, u > 1, gcd(u,6) = 1 (so u ∤ M for the
    monomial M = 3^b·2^i), and z ∈ {1,…,D−1} the least positive
@@ -161,7 +161,7 @@ to a per-rung statement at one explicit arc per rung:
    (exact sample TV 85450/1000000 ≤ 1/5), and saturate the twin map
    identically — the compression carries no information
    (word-statistics-saturated and twin-blind). Any replacement dock
-   must condition on data strictly stronger than that state AND price
+   must condition on data strictly stronger than that state AND account for
    the identical twin saturation — a sign-sensitive state, per the
    sign-site. **The three census-level sign-sensitive appendages are
    dead as probed** (the null-audit and seam-fibre legs in
@@ -229,7 +229,7 @@ to a per-rung statement at one explicit arc per rung:
    covering the f = 1 stratum of L557's factored representatives
    verbatim (L557 tier 1 per the ledger), reaching exp(cn/log S) past
    the Korobov equidistribution ceiling; one fresh two-term S-unit per
-   rung through the step identity, so composition pays two-log prices
+   rung through the step identity, so composition pays two-log costs
    per rung, never n-log per reset. The isolated remainder: the Λ = 0
    branch lands in
    [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]'s
@@ -294,7 +294,7 @@ on the pre-committed null-calibrated and fibre rules; the strengthened
 fence and the rare-fibre loophole are recorded in the mechanism-A
 block and gap (v).
 
-**What landing buys.** The center gate stops being a family of unposed
+**What landing gives.** The center gate stops being a family of unposed
 window statements at every rung and becomes: one finite factoring-free
 base computation plus one per-rung arc-repulsion statement — the exact
 shape the rung-transfer induction consumes, with the (RES) crossing

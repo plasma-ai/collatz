@@ -34,7 +34,7 @@ forces deep-or-excess events recurring at every size S with explicit
 gaps — the critical-line and run-unbounded terrain surviving L265's
 cap kill. R2 forces unbounded sub-critical mass, the
 cascade-or-descend zone where checkpoint depths are forced to grow
-at linear rate; its deferral mechanism is priced exactly by the
+at linear rate; its deferral mechanism is quantified exactly by the
 ledger identity 3 dep = 2 g + carried-D3-head (L305), and its
 zero-deferral coast mechanism is worked at L293 and onward. R3
 forces deep arrivals directly — the germ(-1) consumption question of

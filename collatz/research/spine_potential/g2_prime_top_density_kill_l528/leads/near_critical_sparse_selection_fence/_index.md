@@ -27,9 +27,8 @@ mutations. Standard library only; no floating point in any decision.
 
 ***
 
-**Adopted by the owning front as a standing design fence** beside the
-cofinal-clearance fence; both bind every pose against the post-FLOOR
-residual.
+**A standing design fence** beside the cofinal-clearance fence; both bind
+every pose against the post-FLOOR residual.
 
 **Lead, tier 0 (author-recorded).** THEOREM N and its closed forms are a
 **candidate proof awaiting adversarial audit**; the finite replay is
@@ -69,7 +68,7 @@ alone.
 
 This is a ledger-level obstruction, not a positive-orbit construction. It does
 not refute a law consuming THEOREM U's mantissas, global integrality, or word
-arithmetic — and §*Realization is priced* names exactly what such a law must
+arithmetic — and §*Realization has a cost* names exactly what such a law must
 spend.
 
 ## The exact ledger
@@ -139,7 +138,7 @@ So the pd set is exactly the deep anchors — one per block — and for **every*
 when the Cesàro mean `(1/N) Σ_{n≤N} (G_n + L_n) → ∞` (pointwise
 `G_n + L_n → ∞` suffices but is not necessary: blocks with
 `L_{2k+1} = 2k + 2` against `G_n = 0, L_{2k} = 1` drive the density to zero
-while `G_n + L_n = 1` on a subsequence — the docket countermodel) — and the
+while `G_n + L_n = 1` on a subsequence — the recorded countermodel) — and the
 band construction's growth invariant below forces the pointwise form
 (`Δ_n ≥ n + 7`, and cone-tightness returns `4L_n ≥ 3Δ_{n+1} − 7` at
 `G_n = 0`); a member with bounded `G_n, L_n` keeps positive selected density
@@ -148,7 +147,7 @@ carry `Q ≤ 5`. The skipped clearances are
 unbounded, with mass `Σ_j [(5 − σ_n) + 2(e_j − e_n)] ≍ (len_n)²/2` — quadratic,
 the same order the CARRY-face families attain.
 
-**Cone-tightness is what buys the sparsity, and the block order is forced.**
+**Cone-tightness is what produces the sparsity, and the block order is forced.**
 Give the cone slack instead and the early shallow anchors walk back into the pd
 set; put the depth-twos at the block's end instead and `R`'s in-block minimum
 falls `G_n·α` below the block's exit value, so the pointwise runaway below
@@ -242,7 +241,7 @@ and stays in `[−1, 0)` along the way. Hence
 |ρ_n − τ_n| < 1   for every n ≥ 1,     with e_0 = −1 exactly.
 ```
 
-The two sides buy the two conclusions separately:
+The two sides give the two conclusions separately:
 
 - **upper**, `ρ_n < τ_n + 1`, gives `2^{−ρ_n} > 1/(2(n+2))`, hence
   `Σ_i 2^{−R_i} ≥ Σ_n 2^{−ρ_n} > (1/2)·Σ_n (n+2)^{−1} = ∞`;
@@ -284,7 +283,7 @@ must spend. The live FLOOR-compatible ledger corner is the `NT AND H2` word
 with convergent ledger series constructed on `floor_forced_word_law`; it again
 assigns no mantissa and asserts no orbit.
 
-## Realization is priced, and the price names the escape lane
+## Realization has a cost, and the cost names the escape lane
 
 Every gap in Family N equals one. So by
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](iv)–(v), any divergent
@@ -303,7 +302,7 @@ Family N assigns no `A`, no mantissa, and no bank, so it is sign-blind; the `+1`
 enters the pinch only through THEOREM U's positive carry `2^g − 1` and the
 even-bank factors `1 + (2^g − 1)/A`, which reverse on the `3x−1` twin. The
 construction survives verbatim on the twin — the honest reading of a fence that
-prices exactly sign-blind depth/gap arguments, the same shape as the
+covers exactly sign-blind depth/gap arguments, the same shape as the
 constant-stride ghost ([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]).
 
 The near-critical lane reopens only on an argument that names where it leaves
@@ -313,7 +312,7 @@ stand unchanged — cofactor, S-unit/Diophantine, word-arithmetic rigidity — a
 this page sharpens the third: the rigidity law must handle sparse
 unbounded-depth separators **with all gaps equal to one and an unbounded bank**,
 which is the corner L579 leaves open and the even-bank cap's restrictive side
-prices. A proposed density or skipped-mass law that consumes none of these is a
+delimits. A proposed density or skipped-mass law that consumes none of these is a
 rephrasing of the consecutive-tail error.
 
 ## Scope

@@ -1,8 +1,14 @@
 ---
 name: research/wall/smooth_flow/stage2_annihilation_test_l178
 desc: |
-  Approaches and exploratory material concerning L178:
-  stage2 annihilation test, with the precise claim and its warrants in theory.
+  L178 exhibits a slope-faithful deformation f_h* with connection
+  modulus osc(E_h*) <= 0.000249547, below L171's certified floor, so
+  the modulus is annihilable (interpolation decoration, not integer
+  data). The one door asks if the infimum of osc(E[f_h]) over the
+  slope-faithful family is exactly 0: the exact annihilator's Chebyshev
+  truncations have geometrically decaying moduli; missing is a
+  continuity lemma for the Koenigs linearizers along the family, or a
+  certified rung ladder with bounds -> 0.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

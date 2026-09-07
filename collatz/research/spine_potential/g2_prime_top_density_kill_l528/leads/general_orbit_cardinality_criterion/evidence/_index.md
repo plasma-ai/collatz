@@ -39,8 +39,8 @@ criterion (T3) with the finite tail (T4) as a census over all
 primitive supercritical patterns through period 8; **(4)** the exact
 decision (T5) on every residual (pattern, r) pair inside the gate's
 word fuse (`2^22` words), asserting no surviving orbit — pairs beyond
-the fuse are recorded as fused, decided by the wider campaign sweeps,
-not silently passed; **(5)** three teeth: freeing two separator bits
+the fuse are recorded as fused, decided by the wider author-recorded
+sweeps, not silently passed; **(5)** three teeth: freeing two separator bits
 must break the criterion at `(1,2,2,2,2)` while freeing one must not,
 the traveling identity must fail at the wrong exponent pair, and
 honest shift-coordinate forward iteration must agree with the digit
@@ -120,6 +120,6 @@ t7 evidence: ALL GATES GREEN (3 legs)
 Exit code 0 for all three. The full decision sweeps behind the
 theorem's §1 accounting (3084 + 901 + 168 pairs and 327,083,139,247
 states for periods ≤ 14; the period-15–32 table and the twin-coset
-re-runs) are the campaign scratch records' — heavy-compute
-verification chains awaiting the independent verify cycle — and are
+re-runs) are author-recorded computations not retained in this tree —
+heavy computations awaiting independent verification — and are
 not re-run by these gates.

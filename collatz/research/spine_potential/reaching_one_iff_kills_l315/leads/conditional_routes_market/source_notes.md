@@ -84,7 +84,7 @@ of the left-hand side vanishes.  The theorem is uniform in the coefficients.
 This exact statement, not an effectiveness claim about the heights of those
 solutions, is what `market_proofs.md` consumes.
 
-## Simons--de Weger, the actual Archimedean purchase
+## Simons--de Weger, the actual Archimedean result
 
 - J. Simons and B. de Weger, *Theoretical and computational bounds for
   \(m\)-cycles of the \(3n+1\) problem*, Acta Arithmetica 117 (2005),
@@ -98,7 +98,7 @@ an Archimedean upper bound for
 \(\Lambda=(K+L)\log2-K\log3\), a transcendence-theoretic lower bound, and
 computational Diophantine approximation.  This is recorded to prevent the
 market's uniform-wedge worthlessness verdict from being misread as saying
-that Archimedean forms bought nothing.  The figure \(75\) is the held
+that Archimedean forms achieved nothing.  The figure \(75\) is the held
 source's, cited as such; the published \(m\)-cycle exclusion range has moved
 since that update, and no statement here depends on which figure is
 current.

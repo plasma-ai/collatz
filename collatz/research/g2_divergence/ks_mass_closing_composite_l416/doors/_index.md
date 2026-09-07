@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/doors
@@ -40,12 +40,12 @@ UP-exit windows ride only analytic ~2^{0.9502 j} derivations --
 the one segment of the financing not on an exact-integer
 certificate. Extending the exact far-band certificate past
 100000, or proving the analytic law as a theorem, is the
-sharpest single purchase left on the DIV face.
+sharpest single advance left on the DIV face.
 
 ***
 
 The four doors are the claim's gap inventory G1-G4, carried
 exactly as the composition names them; G5 (what the composite does
-not buy) is scope prose on the claim page, not an approach. The
+not establish) is scope prose on the claim page, not an approach. The
 write-up door is the gate: G3 and G4 close with it, and G2 is the
 one leg that needs new mathematics or new certificates.

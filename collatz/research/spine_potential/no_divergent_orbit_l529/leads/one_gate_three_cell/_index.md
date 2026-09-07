@@ -30,10 +30,10 @@ shift, and the carry duality holds on every tabulated minimum.
 **Status: open.** Tier 0 throughout; tiers below are live ledger reads at
 writing time.
 
-**The composition.** Fuse the L428 one-purchase observation (the shared
+**The composition.** Fuse the L428 one-object observation (the shared
 arithmetic of the tower demand and the deep-cell gate) with the
 [[research/spine_potential/no_divergent_orbit_l529/routes/three_cell_partition/_index|three-cell partition]]'s
-coordinates: ONE purchased object — a divergence-conditioned certified
+coordinates: ONE object — a divergence-conditioned certified
 windowed coset floor at power-of-three conductors, built from
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] (t1),
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e) (t1), and L564's
@@ -46,8 +46,9 @@ the bounded-depth cell prosecuted bare (F1 free via
 [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) t1; the F2
 piece on the
 [[research/spine_potential/no_divergent_orbit_l529/routes/bare_cell_deep_entry_budget/_index|bare-cell budget route]]).
-FLOOR, the face freeze, adoption semantics, and the analytic tail are then
-off the path entirely; the two-horn AND-gate is re-sited, never evaded.
+FLOOR, the face freeze with its choice of reading, and the analytic tail
+are then off the path entirely; the two-horn AND-gate is re-sited, never
+evaded.
 
 **Why this is a lead and not a map.** Two exact findings hold it below the
 map bar:

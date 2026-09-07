@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/negation_pairing_law_l70
 desc: |
-  Approaches and exploratory material concerning L70:
-  negation pairing law, with the precise claim and its warrants in theory.
+  Around the negation pairing law: the open program for one joint
+  theorem unifying the four recorded presentations of the conjugation
+  (extension-state rig, prefix-relation transducer, tag-system pivot
+  reversal, spine certificate mirror), which must carry the affine
+  prefix identity and explain the exceptional-point asymmetry; and the
+  walled attack surface at the exceptional-class boundary, where a prose
+  clause once fell and the repaired law survived a full independent
+  attack.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

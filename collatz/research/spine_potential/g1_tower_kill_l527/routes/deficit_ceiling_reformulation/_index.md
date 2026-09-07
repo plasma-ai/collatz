@@ -193,7 +193,7 @@ makes richness invisible at every finite level, so the law lives at the
 bitlength-horizon crossing; its weakest useful finite form is the
 novelty-clock statement — richness production within a window forces a
 shallow pd anchor in that window — whose word-side shadow is the
-pd-guard exchange rate `Q = 3D − 2(F+1)`. A foreign-lane sweep priced
+pd-guard exchange rate `Q = 3D − 2(F+1)`. A foreign-lane sweep checked
 every published import against this object and found the home empty
 (the rigidity–entropy seesaw: instruments rigid enough to be
 per-instance read zero entropy; instruments reading entropy are
@@ -258,16 +258,16 @@ provable-by-transplant shaped — no printed source crosses the
 bitlength horizon (Tao's Remark 1.10 declines the 2-adic side), and it
 would resolve the posed one-bit-past-horizon minimal instance at all
 window widths. DS2: the grammar twist is a twisted Perron–Frobenius
-gap — real at every tested dyadic frequency, but funding only
+gap — real at every tested dyadic frequency, but covering only
 logarithmic-width windows per stretch (the twist gap decays like the
 cosine curvature), so DS2 works per-window inside DS3's renewal, never
 in one sweep. DS3 = Q_AGG-S, the hard core. Rate honesty: polynomial
-rates (Tao's printed shape) fund a polynomial aggregate law only; the
+rates (Tao's printed shape) yield a polynomial aggregate law only; the
 `2^{−(2/5)N}` dividend needs the exponential upgrade (open even on the
 printed 3-adic side, his Remark 1.15) or the second-moment bypass
 (SM-G on deficit_correlation_closure — mean-square over `ξ` suffices
 for Paley–Zygmund, a strictly weaker demand than the sup-form).
-Printed-machinery verdicts, priced at exact statements: the
+Printed-machinery verdicts, at exact statements: the
 Mauduit–Rivat carry-truncation method has an exact Collatz counterpart
 below the boundary (the affine shift law, EMPTY exceptional set) and
 NOTHING LEFT TO TRUNCATE above it (all seed digits consumed at

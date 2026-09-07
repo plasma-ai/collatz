@@ -7,7 +7,7 @@ desc: |
   sharp in-tree exponent delta2 = 138/139. Composed with the
   realized height law through MASTER it empties every growth
   exponent in (1, 139/138) and every eventual envelope (little-o) —
-  graded and adopted as a census instrument, not a kill; it
+  a census instrument, not a kill; it
   discharges L565's conclusion (ledger_census_power_saving).
 tags: []
 sources: []
@@ -22,12 +22,11 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: GRADED AND ADOPTED by the owning front as a census instrument — a
-forced-law supplier, not a kill and not a map (tier 0 throughout,
-author-recorded; the grading chain's records are the 135.1 audit trail).
-Owner: the g2p/L528 front consumes; the mint of WINDOW-FLOOR as its own claim
-row is the ROOT's pen — this entry poses, it does not mint. Not an
-end-to-end map: L528's map shelf remains empty.**
+**Status: a census instrument — a forced-law supplier, not a kill and not a
+map (tier 0 throughout, author-recorded). The L528 program consumes it; the
+mint of WINDOW-FLOOR as its own claim row is a separate decision — this entry
+poses, it does not mint. Not an end-to-end map: L528's map shelf remains
+empty.**
 
 ## WINDOW-FLOOR (the unminted theorem inside L683)
 
@@ -51,8 +50,7 @@ collapse is one inequality, A ≤ B ⟹ 2(A+3B) ≤ 8B). Mutation control:
 coefficient 6 fails (subtracting 6B leaves 2A > 0). Warrant note: the
 collapse's machine warrant is the same-rounding integer sweep in
 `../../leads/ledger_census_power_saving/evidence/converge_independent.py`
-(section B, J = 29..400) plus the hand walk — the 135.1 attack's
-`window_floor_audit.py` driver restates its premises and is NOT a warrant.
+(section B, J = 29..400) plus the hand walk.
 Related import ground:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]].
 
@@ -64,13 +62,13 @@ certificates), with a conservative `139/140` variant needing only b2's two
 printed certificates. Full derivation, downstream-consumer closure, and the
 owed source-level re-read (named, not assumed away) are on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]].
-No edit to L683's dossier is proposed — its constants are the root's pen
-(the finding was radioed up, 135.1).
+No edit to L683's dossier is proposed here — its constants belong to that
+claim's own record.
 
 ## The strip kill (the composition this route poses)
 
 Compose WINDOW-FLOOR with the realized height law of the post-FLOOR corner
-(NT ∧ H2 ∧ convergent ledger). **Height carrier (repaired 135.1):** MASTER —
+(NT ∧ H2 ∧ convergent ledger). **Height carrier (repaired):** MASTER —
 `2^{N_j}x_{r_j} = 3^{D_j}n + c_j`, hence `x_{r_j} = 2^{ρ_j}(n + Γ_j)` with
 `Γ_j = c_j/3^{D_j}` and `Γ_∞ < ∞` by discrete Gronwall over FLOOR — carried
 by L10(a′)/L115(i), both tier 1, so the composition rests on tier-1 ground
@@ -88,7 +86,7 @@ only.
 The composition EMPTIES every growth exponent in (1, 139/138) and every
 eventual anchor-height envelope `H(n)` with
 `(1 + log H(n))·H(n)^{δ2} = o(n)` from the corner — regular variation is
-unnecessary (135.1 grading: the envelope criterion subsumes the RV
+unnecessary (the envelope criterion subsumes the RV
 index-1 statement), REVERSING the recorded verdict of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
 ("the sieve buys no margin": that verdict priced FLOOR-only
@@ -119,16 +117,16 @@ currency-blind past exponent 139/138, with a hard ceiling at 20/19 while
 calibration: the ghost satisfies FLOOR and WINDOW-FLOOR — floor-only kill
 readings are dead, and the tower is mass-cheap (the reciprocal tail GT-TAIL
 Σ_{x_p ≥ 2^J} 1/x_p ≤ 3200(J+400)(399/400)^J is a CEILING, no pinch —
-obstruction named, not hidden). Two scope facts (135.1 grading): the
+obstruction named, not hidden). Two scope facts: the
 per-window bound first beats the trivial N_J ≤ 2^J at J = 2801 (recorded
 exponent) / J = 1808 (sharp exponent) — the crossing probes need large J
 by design, at no cost to the census (the head is paid with an absolute
 constant); and window-splitting is a DEAD END (covering a block by windows
 of length 2^{αJ} gives exponent 1 − α(1−δ2), minimized at α = 1 — the
 full-block choice is already optimal within GT(6); recorded so it is not
-re-bought).
+re-derived).
 
-## L565 and the financing program (re-adjudicated 135.1)
+## L565 and the financing program (re-adjudicated)
 
 L683 supersedes L565 only as a route to FLOOR on divergent orbits — and the
 census now discharges L565's conclusion itself (`Σ_j j R_j 2^{-j} < ∞`,
@@ -156,9 +154,9 @@ spends ≤ C(1+log₂X)X^{δ2} steps below X, C absolute); eventual count
 hypotheses for g2p window classes supplied free for occupancy-dominated
 classes.
 
-## Board placement (ranking, 135.1)
+## Placement among the L528 routes
 
-Graded as a census instrument, ranked below the H2 pinch,
+A census instrument, ranked below the H2 pinch,
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board_composition_path]],
 the F3 all-scale lock, and DIV-CLOSE; above D2 slow-renewal. In the band
 coordinate (the same `c` as
@@ -169,7 +167,7 @@ B's much longer reach to c* ≈ 3.1167 is restricted to the gap-one
 depth-{1,2} grammar behind live audit gap g1, and cell D is a structured
 open gap; `band_escape_entropy_pinch` and `complexity_deficiency_band_kill`
 sit on the same band family. The routes index's maps-of-record ordering is
-unchanged. `event_stream_reload_floor` remains OPEN, UNADOPTED, ranked
+unchanged. `event_stream_reload_floor` remains OPEN, ranked
 below this route until its inter-event cluster charge law is posed
 theoremically, above D2.
 
@@ -184,15 +182,15 @@ filed; the composition is +1-lane only and honestly un-taxed there.
 
 ## What would sharpen it
 
-(i) The root's mint decision on WINDOW-FLOOR (J ≥ 29 and constants
+(i) The mint decision on WINDOW-FLOOR (J ≥ 29 and constants
 fences; evidence = the existing legs re-scoped plus the crossing
 certificates — the fidelity re-read above is the prerequisite, green; the
 exponent question — filed 199/200 vs sharp 138/139 vs conservative
 139/140 — rides the mint decision with the owed source re-read named);
 (ii) with the row minted, this composition tightens from pose to
-held-link chain and should be re-graded by the owning front;
+held-link chain and should be re-assessed;
 (iii) the threshold re-optimization toward the 20/19 ceiling (needs the
-source's δ1(θ) dependence — a priced source-read task, see
+source's δ1(θ) dependence — a source-read task, see
 ledger_census_power_saving); (iv) the scale-aligned bounded-multiplicity
 window-to-value bridge that would make the census a count supplier for
 L565's clauses (2)(i)/(ii) as written.

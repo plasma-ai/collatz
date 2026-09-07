@@ -5,7 +5,7 @@ desc: |
   equidistributed bijective image of the parity prefix. The existential
   weld is vacuous, the canonical weld is false, and the lift-freedom
   theorem closes the prefix-determined rule axis (every predicate
-  realizable; H < D the priced reopening). The band-run obstruction
+  realizable; H < D the stated reopening condition). The band-run obstruction
   survives, sheets re-attributed by the zero-run sign lemma, and band
   vacuity reclassifies the band route as L527 restated on the integer
   slice.
@@ -34,14 +34,13 @@ a seven-mutation scratch-copy audit.
 the tree can warrant beyond author-recorded standing. It records an
 obstruction with its kill tests, not a promotion.
 
-## Independent grading fold
+## Independent verification record
 
 **Candidate verdict: refuted-as-stated on the frozen surface at pin
-`89da162e`.** The fresh-context ruling is folded at report commit
-`1703e424`; the adopted verifier leg and its candidate record are
-preserved at `evidence/verify/`. The verifier's subscription table was
-empty, its inbox remained sealed at 0/0, and it read committed-byte
-archives.
+`89da162e`.** The fresh-context ruling is recorded at report commit
+`1703e424`; the verifier's leg and its candidate record are
+preserved at `evidence/verify/`. The verifier worked in isolation from
+the author, with no shared channel, and read committed bytes only.
 
 The report retained Lemma 0 on the classical-import reading, Lemma 1,
 clauses (a)--(d), the exact 249,944/524,288 census, the coherence identity
@@ -57,7 +56,7 @@ premise. Clause (g) is conditional on L601's named positionality inventory
 and does not treat that tier-0 row as independently warranted.
 
 Two post-report corrections are disclosed. The FLOOR obituary
-cross-reference inside clause (f) postdates the graded surface at pin
+cross-reference inside clause (f) postdates the assessed surface at pin
 `89da162e` (the report never saw that sentence); its narrowed restatement
 below is author judgment, not report authority. And the report retained
 the band-run obstruction within its stated fence, but a later transport
@@ -67,7 +66,7 @@ attribution, with the zero-run sign lemma and the exhaustive `(19,12)`
 census as its warrant. This fold and the repairs below are author-side
 adjudication and assert no verification tier.
 
-**Second independent grading fold (candidate; frozen pin `22514317`).**
+**Second independent verification (candidate; frozen pin `22514317`).**
 The disjoint verifier retained Lemmas 0--2 with their qualifiers, clauses
 (a)--(g), the `(19,12)` `249,944` and `0/182/74` inventories, lift freedom,
 the `H≥D` boundary, band vacuity, the integer-slice restatement, and the
@@ -299,7 +298,7 @@ words by the carry recurrence:
 the word with `ν mod 2^{19} = 349525` has `X̂ ∈ ⟨2⟩` and band digits
 `10101010101`; the word with `ν mod 2^{19} = 217` has `X̂ ∈ −⟨2⟩` and an
 all-zero band — each observed band agreeing with the orbit(`−X̂`) reading
-and contradicting the orbit(`X̂`) reading. Consequence for pricing
+and contradicting the orbit(`X̂`) reading. Consequence for the value of
 L568's `(MISSING)` bound: closing it serves its transport consumer (the
 drifted-transport reduction on
 [[research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/_index|transport_window_induction]])
@@ -338,14 +337,15 @@ over prefix-determined rules had to fail. Verified exhaustively at
 adversarial hash and the seed-1 indicator) and on six random `(S,F)`
 pairs.
 
-**The height axis is where the freedom is bought.** Restrict to
+**The height axis is where the freedom comes from.** Restrict to
 *height-`H`* rules, `Λ(w) = X̂(w) + 2^Am(w)` with `0 ≤ m(w) < H`. Then
 the residues reachable from a fixed prefix are
 `{X̂ + 2^Aj mod D : 0 ≤ j < H}`, of size exactly `min(H,D)` (verified at
 `(8,5)` and `(19,12)` including the boundary cells `H = D−1, D, D+5`): a
 bounded-height rule steers a `min(H,D)/D` fraction of `Z/D`, and the
-freedom switches on precisely at `H ≥ D`. **This is the priced reopening
-condition:** a route hoping to read word data out of a lift rule's
+freedom switches on precisely at `H ≥ D`. **This is the reopening
+condition, with its cost:** a route hoping to read word data out of a
+lift rule's
 `D`-residue must constrain the rule beyond prefix-determinism — a height
 budget `H < D`, cross-rung coherence, or canonicality — and must say
 which, because with no constraint the residue carries exactly the
@@ -358,7 +358,7 @@ canonical lift `b = X̂_j < 2^{A_j}` that holds from the fifth rung on
 (the measured margins above) and fails only at the `(19,12)` band, where
 the census closes the gap. But a *high-height* lift pushes the
 pre-period past every fixed band, where the law is silent, while (b)
-guarantees the band digits are the same for every lift. So height buys
+guarantees the band digits are the same for every lift. So height supplies
 the steering freedom of the theorem and simultaneously destroys the law
 the steering was for; the canonical-lift side is the one where the law
 applies — and it is also the side (d) already refutes.
@@ -482,7 +482,7 @@ the bridge does not see. No “zero yield” consequence is asserted.
   existential/canonical weld subprogram, in the negative and with an exact
   density; the remaining prefix-functional axis is closed by THEOREM
   (lift freedom) — realizability is total, so residue detection carries
-  author information only, with the height budget `H < D` as the priced
+  author information only, with the height budget `H < D` as the stated
   reopening condition.
 - `eventually_periodic_tif`: its exact-rational consequence is conditional
   on the open Periodicity Conjecture half, as that entry now states. This
@@ -493,8 +493,8 @@ the bridge does not see. No “zero yield” consequence is asserted.
 - `tape_infinitude_form` (L601): (g) is a statement about L601's own word
   class and uses its positionality inventory; it asserts no second
   equivalence.
-- L568: (c) prices L568's family as a density, not a structure, when read
-  through the bridge, and the band-run kill prices its `(MISSING)` bound
+- L568: (c) reads L568's family as a density, not a structure, when read
+  through the bridge, and the band-run kill assesses its `(MISSING)` bound
   for the tape side. The import consumes both of L568's dictionary
   clauses — the zero-run law and the twin clause that governs its sign;
   Lemma 2 is an independent proof of the form used here, so the citation
@@ -517,10 +517,10 @@ the bridge does not see. No “zero yield” consequence is asserted.
    `D`; THEOREM (band vacuity) is one line from Lemma 0 plus the digit
    criterion; the null-set fence is classical folklore, disclosed as
    such. The load-bearing content is corpus-local: the closed rule axis
-   with its priced reopening, the corrected sheet attribution, and the
+   with its stated reopening condition, the corrected sheet attribution, and the
    reclassification of the band route as a restatement.
 4. **Sign site:** the `+1` enters through `C_{N+1} = 3^{ω_N}C_N + ω_N2^N`,
-   as on the bridge lead; the dichotomy consumes no sign force and prices
+   as on the bridge lead; the dichotomy consumes no sign force and claims
    none. Nothing on this page is a transfer instrument, so the
    two-completion pinch has no sign site to name here; that is recorded,
    not evaded.
@@ -555,25 +555,24 @@ finite-prefix coefficient, the governing-orbit sign swap, and the
 freedom construction's inverse) and requires each to exit nonzero at its
 named check.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — rank 1 of this intake.** The dichotomy names this front's
+**What the dichotomy identifies for L527.** The dichotomy names the
 anchor-data branch as the sole surviving weld-(f) input: prefix-determined
 lift rules are vacuous-or-false by the theorem, and the surviving input
 class is tail-fed and non-positional — mutually confirming with
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]]'s obstruction
-corollary, each verdict reached independently. The front's
+corollary, each verdict reached independently. The sibling leads
 [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],
 [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]
 and
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
-leads beside this page give the (f) input its finest-grain specification:
-the surviving demand is H1's ONE tail. Adopter's note, recorded here on
-the grade block because the entry's prose is its author's pen: DIV\* is
+beside this page give the (f) input its finest-grain specification:
+the surviving demand is H1's ONE tail. A note added by a reader other
+than the entry's author: DIV\* is
 redundant on the integer slice
 ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s card — H1 alone
 forces DIV\* there), so the dichotomy's pair-form input specification
 `DIV* ∧ H1` inherits that redundancy wherever the (f) input is consumed
-against integer realizations. Consumption condition: an outside-subtree
-tier-0 record — it informs this front's aim and fences, never supports a
-proof step here.
+against integer realizations. Standing: a tier-0 record — it informs aim
+and fences, never supports a proof step.

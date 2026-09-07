@@ -52,7 +52,7 @@ full-decision reproduction is specified exactly by the per-(π, r)
 decision procedure below, which any auditor can re-implement and run
 to the stated totals.
 
-POOL-7 ADJUDICATION (pin 9b36b5b9). Verdict: refuted-as-stated on the
+INDEPENDENT ADJUDICATION (pin 9b36b5b9). Verdict: refuted-as-stated on the
 dependency clause, not on the conditional cancellation/coset algebra. The
 verifier independently cancelled denominators and rebuilt bridge blocks, and
 found no conditional-algebra counterexample; nevertheless the actual bridge
@@ -197,11 +197,11 @@ Equivalently: the Hermite normal form of
 particular `g·d = A·E/ord_q(B)` is a corollary, not an assumption.
 
 AUTHOR-RECORDED EXTENSION, NOT PART OF THE THEOREM. The following
-period-16--32 totals are frozen computation reports. Pool 7 reproduced the
-procedure and full period-15 row but refuted the period-32 theorem as an
-evidentiary product: no committed driver, certificate, or transcript covers
-the load-bearing period-16--32 decisions. A fresh pricing probe independently
-reproduced the workload totals at periods 16, 24 and 30, but did not decide
+period-16--32 totals are frozen computation reports. The independent verifier
+reproduced the procedure and full period-15 row but refuted the period-32
+theorem as an evidentiary product: no committed driver, certificate, or
+transcript covers the load-bearing period-16--32 decisions. A fresh independent
+probe reproduced the workload totals at periods 16, 24 and 30, but did not decide
 survivors; period 30 alone contains 233,539,848 candidate orbits. None of
 these rows may be cited as a theorem until a committed full-range evidence
 leg survives verification.
@@ -265,7 +265,7 @@ tautology. The periods with no exact pairs are lane-symmetric for
 free: (T7) is sign-blind and the criterion does not see `c`. So the
 period-15–26 boundary computation is lane-symmetric outright. Periods
 30 and 32 (975,915 and 1,341 exact pairs) were not re-run on the twin
-coset and remain the twin-side gap — budget, not obstruction.
+coset and remain the twin-side gap — a matter of compute, not an obstruction.
 
 **Enumeration note (why the `2^L` ceiling is not a boundary).**
 Supercriticality `3^{L+K} > 2^{2L+K}` forces `K > 0.7095·L` depth-2
@@ -283,12 +283,12 @@ share `F` and differ only through `G = gcd(C_π, F)`.
 per-pattern agreement on all 92,671 classes and 7,939,101 orbits
 second-anchor re-walked; 27–29: two implementations; 30–32: one
 implementation with internal checks. The heavy periods' full runs are
-recorded as heavy-compute verification chains awaiting the
-independent verify cycle; the bounded re-derivation filed here is
+recorded as heavy computations awaiting independent
+verification; the bounded re-derivation filed here is
 `evidence/t7_main.py` (the period-15 row in full and the (T7) census
 at periods 15–16).
 
-**Period 33 is not claimed.** Its pricing is recorded: all ten of its
+**Period 33 is not claimed.** Its cost assessment is recorded: all ten of its
 `K`-layers have been factored with certified `ord_p(2)`, and the
 arithmetic-side residual (`g > L`, §9b) is possible at only three of
 them — `K = 24` (`S = 90`, the `gcd(Δ, S) = 3` algebraic layer,
@@ -353,7 +353,7 @@ prime-wise complete, so that residue is a unit; finally
 Since `B = 2^S ≡ 3^Δ (mod F)`, `⟨B⟩ ⊆ ⟨3⟩ (mod M_π)`: the coset
 clause is orbit-invariant, so it restricts which orbits are
 *reachable* without changing any orbit's size. It is not consumed by
-the criterion below; it is recorded as available sharpening, priced in
+the criterion below; it is recorded as available sharpening, assessed in
 §12.
 
 THE REDUCTION IS ESSENTIAL. For
@@ -596,14 +596,14 @@ every `r ≥ 1` and `3 | ord_{3^r}(2)` for `r ≥ 2`.
 35,592** — the entire prime-`S` part of the range dies from the
 residues of `M_π`'s prime factors, with no order magnitude used.
 
-**What it buys the roadmap.** For these patterns the arithmetic input
+**What it gives the roadmap.** For these patterns the arithmetic input
 is a *splitting* condition on `M_π` (no prime factor in the class
 `1 mod S`), not an order-*size* condition. That is a different class
 of arithmetic question from the order import's exponential lower
 bound, and it is the second door the periodic core has. No claim is
 made that the hypothesis holds at every period; at a pattern where it
 fails, the size door (T3, §5's count) is what remains — and Lemma P1
-below prices how rare such failures are.
+below quantifies how rare such failures are.
 
 **Lemma P1 (the Kummer obstruction; candidate proof).** Let `ℓ` be a
 prime with `ℓ | S` and `ℓ ∤ Δ`, let `ℓ^e | S`, and let `p` be a prime
@@ -618,10 +618,10 @@ Since `ℓ^e | S` and `ℓ^e | p-1`, reduction mod `ℓ^e` gives
 `bΔ ≡ 0 (mod ℓ^e)`, and `ℓ ∤ Δ` makes `Δ` invertible mod `ℓ^e`, so
 `ℓ^e | b`. ∎
 
-INDEPENDENT SURVIVED CYCLE. Pool 7, frozen at pin 9b36b5b9, charged a
-fresh-context refutation of T7, its stabilized-r reduction and structural
-ceiling, T7-prime, Lemma P1, the T7 columns through period 32, and the four
-zero-exact rows. Verdict: refutation-failed. The verifier independently
+INDEPENDENT SURVIVED CYCLE. An independent fresh-context cycle at frozen pin
+9b36b5b9 was charged with refuting T7, its stabilized-r reduction and
+structural ceiling, T7-prime, Lemma P1, the T7 columns through period 32, and
+the four zero-exact rows. Verdict: refutation-failed. The verifier independently
 rederived the phase-cover and Kummer arguments and exact tables. This is a
 survived-cycle record on these clauses at their existing candidate rung; it
 does not promote this ladder entry into a claim and does not revive the
@@ -638,7 +638,7 @@ factor `p` of every `3^Δ - 2^S`, and every prime power `ℓ^e ‖ S` with
 failures (`evidence/t7_main.py` re-verifies three instances and the
 prime-`S` layer hypothesis at period 15's `K = 11` layer).
 
-**The corollary's reach, re-priced by P1.** A hypothesis-breaking
+**The corollary's reach, re-assessed by P1.** A hypothesis-breaking
 prime — some `p ≡ 1 (mod S)` dividing `M_π`, `S` prime — must by P1
 also have `3` an `S`-th power residue mod `p` (`S ∤ Δ` always:
 `Δ < S`), i.e. it must split completely in `Q(ζ_S, 3^{1/S})` — a
@@ -649,10 +649,10 @@ corollary's scales — so the exhaustive census above and the trial
 sweep (no `p ≡ 1 (mod S)` with `p ≤ 2·10⁶` divides any
 prime-`S` layer's conductor through period 36) are the expected behaviour, not
 luck: the first failure of the prime-`S` hypothesis is heuristically
-far beyond any computationally reachable period. (Heuristic, priced
+far beyond any computationally reachable period. (Heuristic, quantified
 by the lemma; no claim that failures never occur.)
 
-**Re-pricing corrected (tier 0; conditioning).** The rate above
+**Re-assessment corrected (tier 0; conditioning).** The rate above
 mis-conditions by a factor `S`: P1 makes complete splitting a
 CONSEQUENCE of `p | 3^Δ − 2^S ∧ p ≡ 1 (mod S)`, so the splitting
 condition is not an independent `1/S` thinning of the breaking
@@ -678,7 +678,7 @@ forces to split completely in `Q(ζ_S, 3^{1/S})` — a free
 consistency check, and the first live prime-`S` residual layer to
 route through the size door) or, at zero through ~75 (corrected
 expectation ≳ 3), evidences a non-random index model on this
-family. (Tier 0 throughout; the correction re-prices the heuristic
+family. (Tier 0 throughout; the correction re-assesses the heuristic
 only — Lemma P1 itself and the census stand as recorded.)
 
 ## 10. Census facts worth the page (tier 0)
@@ -777,7 +777,7 @@ scout census). The statement is posed in the coset-minimum program's
 own vocabulary as the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import]]
 lead on L568's ladder, where its sharpenings (the ⟨3⟩-coset clause,
-priced; the algebraic-factor sub-family, named; the display repair's
+assessed; the algebraic-factor sub-family, named; the display repair's
 exact impossibility proof; the projection-capacity refinement and
 the calibration data) are recorded. The hard cases sit on the
 critical density: the residual layers are the near-critical ones,
@@ -846,8 +846,8 @@ green): the §3 closed forms and the `θ` interval on every pattern
 scanned; the §4 denominator law and coset clause against honest
 `Fraction` reduction on reachable plus-lane states; the §6/§7 census
 through period 8; the §8 exact decision on every residual pair inside
-its word fuse (pairs beyond the fuse are the campaign scratch
-records'); and three teeth — freeing two separator bits must break
+its word fuse (pairs beyond the fuse are author-recorded
+computations not retained in this tree); and three teeth — freeing two separator bits must break
 the criterion at `(1,2,2,2,2)` while freeing one must not, the
 traveling identity must fail at the wrong exponent pair, and honest
 forward iteration must agree with the digit prediction on 400
@@ -864,7 +864,8 @@ freed separator bit keeps `2^10 < 1649`, two break `2^11 > 1649`);
 and a 600-state honest-forward-map bridge agreement at the period-11
 class. The full sweeps — 3084 (pattern, r) pairs for periods ≤ 11,
 all 901 period-12/13 pairs, and all 168 period-14 pairs, every one
-killed with zero survivors — are the campaign scratch records'.
+killed with zero survivors — are author-recorded computations not retained in
+this tree.
 
 `evidence/t7_main.py` (standard library, exact integers, <1 s, exit 0
 = green): the bounded re-derivation behind §1's period-15–32
@@ -889,12 +890,11 @@ Heavy unexecuted lower-period totals and the 16--32 runs are author-recorded
 extension reports carrying zero theorem warrant until committed legs
 reproduce them.
 
-POOL-7 ADJUDICATION (pin 9b36b5b9). Verdict: refuted-as-stated as a
+INDEPENDENT ADJUDICATION (pin 9b36b5b9). Verdict: refuted-as-stated as a
 period-32 evidentiary theorem. The combinatorial procedure, HNF transversal,
-and period-15 row survived; the missing heavy evidence did not. Lot 3's
-independent refutation-failed verdict preserves T7/P1 at their existing
-candidate rung and expressly does not revive this stronger boundary.
-Custody freeze 508A54BD is lifted by this filing.
+and period-15 row survived; the missing heavy evidence did not. The
+independent refutation-failed verdict on T7/P1 preserves them at their
+existing candidate rung and expressly does not revive this stronger boundary.
 
 ## Verification debt
 

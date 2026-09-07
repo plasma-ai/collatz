@@ -1,8 +1,14 @@
 ---
 name: research/g1_tower/anchor_clearance_reduction_l577
 desc: |
-  Approaches and exploratory material concerning L577:
-  anchor clearance reduction, with the precise claim and its warrants in theory.
+  Approaches around L577's restatement of H1 on the anchor stream:
+  whether the assembled reduction (the positional pd criterion, the
+  clearance carry/reset recursion, the H1 iff) has prior art, and
+  what its recursion yields. The leads hold the primary-source
+  reading of the two flagged preprints (both orthogonal; two further
+  sources remain unread) and a carry-chain length bound forcing the
+  reset branch to recur with logarithmic gap on clearance > V
+  stretches.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -30,7 +30,7 @@ Delta > 1/(57 o) inside the continued fraction fence (see
 [fenced_quantum.md](../../../../../theory/g1_tower/L378_consecutive_germ_empty/fenced_quantum.md)), and the genre cannot
 do better — by the three-distance structure of the multiples of
 log2(3) mod 1, no per-o floor beats c/o, so the fence already
-realizes the endpoint of what bounded partial quotients can buy.
+realizes the endpoint of what bounded partial quotients can give.
 (The three-distance structure invoked here has its printed base in
 the Alessandri-Berthe survey on
 [[library/dynamics_symbolic|the dynamics/symbolic shelf]] —

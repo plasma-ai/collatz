@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/prepayment_ledger_l241
 desc: |
-  Approaches and exploratory material concerning L241:
-  prepayment ledger, with the precise claim and its warrants in theory.
+  Two open faces of L241's prepayment ledger, both stated non-claims.
+  The checkpoint-depth tower: an orbit persistently failing
+  R_A1-descent must (L242) run its checkpoint depths v_2(x + 1) to
+  infinity linearly through the two OL7 channels, and the C-step
+  budget holds with slack (1101 <= 9384), so a kill must read arrival
+  depth at the expanding germ (e2_8(iii)) and beat delta*_B, the 5/3
+  escalation and the 2/3 checkpoint budget. The density band at and
+  above delta*_B, where OL3 certifies nothing.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

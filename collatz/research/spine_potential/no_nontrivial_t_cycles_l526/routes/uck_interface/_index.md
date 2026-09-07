@@ -55,8 +55,9 @@ with minimum above `X0`" into "no live cell holds one"; the held Hercher
 prefix ([[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]] with
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]/[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]],
 and [[theory/g0_cycles/L227_w92_cor5_population/_index|L227]]--[[theory/g0_cycles/L230_w92_closing_price/_index|L230]],
-tier 1, conditional as stated) plus the corner leg's purchases own
-everything at and below the corner; UCK(43) owns everything above. `m`
+tier 1, conditional as stated) plus the corner leg's closing
+computations own everything at and below the corner; UCK(43) owns
+everything above. `m`
 never appears: each m-cycle above the floor lives at SOME live cell, so
 cell-emptiness for all live cells is "every `m > 92` at once." The live
 cells are the Ostrowski ladder
@@ -67,7 +68,7 @@ their certified ranges -- scope qualification carried), with growth fenced
 to power-spaced corners by
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1).
 
-## Bridge obligation (the grade prices this, not just the reformulation)
+## Bridge obligation (the route's standing rests on this, not just the reformulation)
 
 Two elementary mints, both cheap by design and neither yet on the record:
 
@@ -100,7 +101,7 @@ one-defect rung]] its first member and the full UCK the residual gap.
 Mint the two bridge legs (the width bound; the live-cell reduction) as
 statements of record, then write the UCK statement of record against
 them. First cheap probe: verify the width-bound constant `0.49` against
-exact minima over all cells with `K <= 40` -- a failure re-prices the
+exact minima over all cells with `K <= 40` -- a failure revises the
 bridge before anything composes.
 
 ## Lens

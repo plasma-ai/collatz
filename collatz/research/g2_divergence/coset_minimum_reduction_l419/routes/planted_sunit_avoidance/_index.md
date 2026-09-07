@@ -30,7 +30,7 @@ gate passes and the obstruction reproduces exactly.
 
 ***
 
-**Status: dead — graved at the owning front's adoption pass.** The route's
+**Status: dead.** The route's
 own declared kill condition fired and reproduces exactly on a fresh run of
 the evidence leg (exit 0; 77 checks; the obstruction re-verified): at
 A,K <= 12, 317 of 1126 coset minima below D/(8I) are unplanted, with the
@@ -110,9 +110,10 @@ be small unless CF-rung-separated, with the spacing supplied by
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]'s certified rungs
 (tier 2), and cross-rung coincidences gapped by effective S-unit gap
 theorems (Tijdeman-class) whose per-prime transfer must be stated
-honestly (the joint <2,3> lane is priced).
+honestly (the joint <2,3> counting lane is L545's, whose aggregate
+calculus bounds no pointwise minimum).
 
-**The (B)-clause bridge, priced.** The published engine: for the
+**The (B)-clause bridge and its obligations.** The published engine: for the
 integers 1 = n_1 < n_2 < ... composed of a fixed set of primes,
 Tijdeman's 1974 paper (Compos. Math. 28, 159-162) RECORDS the
 effective lower gap n_{i+1} - n_i > n_i/(log n_i)^{C_1} by
@@ -171,7 +172,7 @@ exponents far below the conductor scale. The named obligations:
 These obligations sit beside, and do not replace, the route's posed
 sweeps below.
 
-**Posed sub-problem (what a child attacks).** (i) Membership sweep:
+**Posed sub-problem.** (i) Membership sweep:
 which planted values land in the hover cosets at (46,29) and (65,41),
 and at which offsets. (ii) Derive the two-log gap principle: no
 planted value below D/2^z enters the first-W offsets -- equivalently
@@ -197,5 +198,5 @@ found none through window 2e5, four seeds per rung, rungs through
 (149,94)) -- either kills the reduction-to-avoidance and materializes
 the counterexample silhouette instead. The first condition HAS fired
 at the probed range: the evidence leg records the unplanted minima at
-A,K <= 12, leaving A,K <= 8 as the surviving terrain -- disposition
-belongs to the g2p front's adoption docket.
+A,K <= 12, leaving A,K <= 8 as the surviving terrain -- a small-sample
+fact, as the status paragraph above records.

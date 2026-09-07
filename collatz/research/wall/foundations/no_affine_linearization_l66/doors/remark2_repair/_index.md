@@ -5,7 +5,7 @@ desc: |
   golden-mean/C dynamics, a SECOND genuinely independent expanding
   direction, and the retained +1-cocycle (not a coboundary), with a
   rigidity mechanism whose conclusion is pointwise on a countable
-  dense special set. L66 prices why no abelian-algebraic object can
+  dense special set. L66 shows why no abelian-algebraic object can
   satisfy all three at once.
 tags: []
 sources: []
@@ -46,7 +46,7 @@ any abelian-algebraic home (L66(4)'s general-recipient remark: any compact
 abelian group receiving both expansions trivializes the cocycle). A satisfying
 object must therefore break the category -- see the
 [[research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|nonabelian_home
-door]] for the one direction not yet priced. Discharging this door means either
+door]] for the one direction not yet excluded. Discharging this door means either
 constructing such an object with a working rigidity mechanism (reopening the
 lane) or proving the three requirements jointly unsatisfiable in some wider
 category (extending the wall).

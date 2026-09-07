@@ -5,8 +5,8 @@ desc: |
   iff, the anchor-clearance reduction, the financing price board,
   and the demand fragments as held links; the demand rate law
   (rank-1 door) and the recycling composition (rank-2 door) as the
-  ordered gap docket. Adopts the G1 leg of the root's cross-horn
-  live board onto L527's own ladder. Lead language throughout.
+  ordered gap list. Restates the G1 leg of L529's cross-horn map in
+  L527's own coordinates. Lead language throughout.
 tags: []
 sources: []
 status: open
@@ -29,12 +29,11 @@ controls.
 ***
 
 **Status: open. An end-to-end map in the sense of `wiki/anatomy.md`: it
-asserts navigation, never standing.** Adoption note, discharging
-adopt-or-challenge on the root's cross-horn live board
+asserts navigation, never standing.** Relation to L529's cross-horn map
 ([[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/_index|L529's
-ladder]]): this map ADOPTS that board's G1 leg (its entry 3) and restates it
-on L527's own ladder in the clearance currency; the board's pricing of this
-front's kill as its first gap in chain order is accepted as accurate.
+cross-horn map]]): this map takes that map's G1 leg (its entry 3) and
+restates it in L527's own clearance currency; that map's placement of
+this kill as its first gap in chain order is accurate.
 
 ## The chain
 
@@ -47,8 +46,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    no tier rides the open shells.
 
 2. **HELD — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]], the
-   anchor-clearance reduction (tier 1, read live; adopted from the root's
-   opening swing, minted this front).** H1 holds iff the clearance
+   anchor-clearance reduction (tier 1, read live).** H1 holds iff the clearance
    `Q_r → ∞` along pd anchors (TENDING); pd is positional on the anchor
    stream; the clearance obeys the one-block carry/reset recursion; the
    stream is THEOREM U's
@@ -83,14 +81,14 @@ front's kill as its first gap in chain order is accepted as accurate.
    [[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone]])
    — clearance supply is at most linear in the odd-step count, slope
    `< 2.925`, so any demand rate law requiring super-linear clearance
-   growth in `O_r` is refuted before pricing; and every effective
+   growth in `O_r` is refuted outright; and every effective
    irrationality measure for `log₂3` is silent at every late anchor
    (the anchor ratio `d_r/O_r` is bounded away from `log₂3` with margin
    tending to 1 — the free zone's dead-route certificate; walling brick
    L308(TL3) + L521's LOCK, both tier 1).
 
-4. **HELD — the demand fragments (tier 0, read live).** Freshness is
-   priced, never free: `gcd(m, m') | 2^g − 1` per hop
+4. **HELD — the demand fragments (tier 0, read live).** Freshness has
+   a cost, never free: `gcd(m, m') | 2^g − 1` per hop
    ([[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/_index|the
    cofactor lead]]; the general form inside L381's proof) — freezing costs
    gap, gap-1 hops are coprime; and the bounded-recycling exclusion
@@ -123,7 +121,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    so the alternation "bank vs. record-drop" is not a fork — the drop is
    universal, and only the bank side carries demand content. The composed
    warrant through links 2–4 is the minimum over the held links — tier 0,
-   author-recorded, the pooled verify docket's business — and warrants
+   author-recorded, pending independent verification — and warrants
    NOTHING about the target while the gaps below stand open.
 
 5. **GAP g1 — THE demand rate law (owner: this shell's rank-1 door
@@ -150,7 +148,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    extension (the door's wall-extension block: the pd-block chain
    identity makes `ΣJ` the record-drop account ÷ 5, which the
    Archimedean cap supplies free), and the `J > 0` event's 2-adic coset
-   cost — the dictionary lead's successor re-aim — is PRICED CLOSED
+   cost — the dictionary lead's successor re-aim — is CLOSED
    (both records on the rank-1 door): the event is positional
    (`pd(r+t) ⟺ t ≤ J`; zero coset codimension beyond the word cylinder,
    with near-critical staircase witnesses at `maxJ = 77` and
@@ -174,7 +172,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    measurement
    ([[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]]):
    the positive-entropy wall witnesses match the proved-killed rigid
-   family in every currency this map prices — clearance ladder, depth
+   family in every currency this map tracks — clearance ladder, depth
    floor, gap, bank profile, record drop — differing only in subword
    entropy, so a candidate rate law that spends nothing on entropy is
    pre-refuted by the pair, and height/envelope-admitting forms are
@@ -219,7 +217,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    `dlog_linear_forms_trichotomy`, burst-gap residual) — the ONE
    source-carried import row both were gated on is MINTED
    ([[theory/g1_tower/L591_linear_forms_import_row/_index|L591]], fidelity audit
-   with the pooled steward). What remains between the strongest staged
+   on record). What remains between the strongest staged
    fragment and the bar is exactly: (i) the import row's mint — DONE
    (L591); (ii) single-sided low returns; (iii) the localization
    from pair-max/density-1/2 (or per-block ratchet) to per-window
@@ -249,7 +247,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|theta_reach_boundary]],
    tier 0, candidate proof), a new executable kill test for door
    poses: a candidate demand law that cannot reproduce σ*-positivity
-   on that class is pre-refuted at pricing; and
+   on that class is pre-refuted; and
    the quantifier's finite slices are walled or realizable except at
    exactly one localized link
    ([[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],
@@ -272,14 +270,14 @@ front's kill as its first gap in chain order is accepted as accurate.
    globally-additive-currency face is now dead for the kill (the
    rate-class slack record above); what survives of (4) is its
    equidistribution-gap use (L595's pair-max lane, unchanged) and the
-   effective tight-face spin-off (claim-sized spawn material, gated on
-   L591's docket standing) — and the burst localization on the
+   effective tight-face spin-off (a claim-sized separable sub-problem,
+   gated on L591's verification standing) — and the burst localization on the
    `g ≡ 1` face. The
    sparse-recurrence extension of L579 is CLOSED as a construction step:
    every reachable form of the reset-toll instrument reduces to L577(C)
    summed, identity up to the even-bank slack (the
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset-toll
-   ceiling]], machine-checked; adopted here from the root's repricing).
+   ceiling]], machine-checked; carried here from L529's reassessment).
    The adaptive-coset anti-correlation on the `g ≡ 1` face survives as
    the other first step. Sharpest local form of the remaining gap: at
    fixed `(d, g)` the landing depth is exactly geometric over the
@@ -289,7 +287,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    and the divergent side must EXIT the near-critical gap-1
    non-increasing-bank regime infinitely often (L579(iv) applied to the
    witness mechanism), so the law may target the exit price alone.
-   Instrument ledger (the gap's priced candidates, updated at each
+   Instrument ledger (the gap's candidate instruments, updated at each
    reconciliation): (i) the SUST instrument
    ([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]])
    — sufficient, sandwiched `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`, open
@@ -302,8 +300,8 @@ front's kill as its first gap in chain order is accepted as accurate.
    named missing object has an open corpus row — L331's prepayment
    ledger (CP2 value ceiling; THEOREM FS fixed-shift blindness fences
    SUST's own currency; COROLLARY TG names the rational-shift escape;
-   fences on the door's routing block — open/untiered, consumption
-   prices its own verification). (iv) The one-injection normal form:
+   fences on the door's routing block — open/untiered, consuming it
+   requires its own verification). (iv) The one-injection normal form:
    any candidate in either bank currency transfers to the other at cost
    one bit, and H1 supplies NO bank floor — candidates are
    dress-independent and the common supplier is refuted (the discharge
@@ -319,7 +317,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    Fragments land on the rank-1 door's ledger per its partial-credit
    clause.
 
-The ordered gap docket — entries 5 and 6 — is the map's posed sub-problem
+The ordered gap list — entries 5 and 6 — is the map's posed sub-problem
 set; g1 is the posed sub-problem of record.
 
 **The α-family narrowing (routing note, discharged).** The "held link or
@@ -332,8 +330,8 @@ own page — every word in the criterion's reach is already excluded from
 divergent positive orbits by L63(iii) (linear `H_n` beats the criterion's
 reach), so the genuinely new content is irrationality over Q, which the
 horn does not need. The narrowing therefore annotates the held prefix (a
-walled instrument family, priced exactly) and does NOT shorten the gap
-docket: gap g1 is untouched by it. Runnable checks live in L578's
+walled instrument family, exactly delimited) and does NOT shorten the gap
+list: gap g1 is untouched by it. Runnable checks live in L578's
 evidence (S5/S6/S8).
 
 ## The weakest joint and its probe
@@ -358,25 +356,26 @@ L579 lives on exactly this carry); and in L521(e)'s `(3x_j + 1)` window
 factors (the η mass the budget charges). A drift or word-count statement
 that never reads one of these sites has not engaged this map.
 
-## Full-pass board note (the toll landing)
+## Note on the toll-selected family (the toll landing)
 
 The toll-selected family theorem
 ([[theory/g1_tower/L605_toll_selected_subcritical_family/_index|L605]],
 candidate proof, tier 0 read live) is a clearance-currency asset on
-this board: it MANUFACTURES designed words whose clearances are exactly
+this map: it MANUFACTURES designed words whose clearances are exactly
 computed and tend to infinity (`Q_i = 3d_{i+1} − 2g_i`, matching
 L577(B)'s brute maximum at every measured exit and L577(C)'s
 recursion), with the positional H1 predicate in the TENDING form —
 enemy-class inhabitants with fully transparent clearance ledgers, where
-this board previously priced clearances only on realized orbits. No
-entry of this map moves (the rate-law gap is a demand on REALIZED
+this map previously carried clearances measured only on realized orbits.
+No entry of this map moves (the rate-law gap is a demand on REALIZED
 divergent orbits; L605's words have no realizer — that is its
 conclusion); the asset is calibration supply for any candidate upper
 law. Checked entry by entry at this pass: no other movement.
 
 ## Composed-warrant honesty
 
-The pooled verify passes have landed and the repaired rows are booked:
+The independent verification passes have landed and the repaired rows are
+on the ledger:
 L577, L578, L579, L580 hold at tier 1 (whole repaired statements,
 refutation-failed at isolated blind passes), L428's repaired
 equivalence survived at its row, and the load-bearing fragments this

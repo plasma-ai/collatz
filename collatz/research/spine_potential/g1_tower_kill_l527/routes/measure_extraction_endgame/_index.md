@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endg
 desc: |
   The measure-extraction endgame: the verified AP-ramp construction
   upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
-  standard two-consecutive-forms refinement, buying the sub-par
+  standard two-consecutive-forms refinement, yielding the sub-par
   deficit ceiling (1 - 1/mu)K ~ 0.98K on explicit fibers — the
   census route's currency — and the sparse-edit transport ring
   (edit-position ratio kappa > mu(1+L3)+1 ~ 127), the first covered
@@ -39,7 +39,7 @@ covered ramp fibers: constants C, H_0 > 0 with
 for all integer (A_0, A_1) ≠ 0, with μ ≈ P/(P − H) = 49.01 at the filed
 window (P = 72e/25, H = 89·L3·e/50); independent cross-check via the
 Rochev linear-independence law transposed to the 2-adic place gives
-μ = 47.91 — two conventions, same ballpark, finite. What it buys:
+μ = 47.91 — two conventions, same ballpark, finite. What it yields:
 
 1. **The sub-par deficit ceiling** δ_2(w, K) ≤ (1 − 1/μ)·K + O(1)
    ≈ 0.9796·K on the covered fibers, through the entry's
@@ -78,17 +78,16 @@ q-difference fence is honored by inheritance: the lane operates through
 the filed entry, no direct horn use of q-machinery. Standing kill test:
 if the base construction's non-author audit falls, the measure falls
 with it; if the two-form nonvanishing fails on the machine leg, the
-endgame needs the per-n alternative form before any pricing use.
+endgame needs the per-n alternative form before any use as an instrument.
 
-## Owner's grade (the owning front)
+## Assessment
 
-**ADOPTED, GATED (owner's pass).** The gate is the page's own: the
-tschakaloff base construction's non-author audit — until it returns,
-this route informs and nothing prices on it. Owner's addition, binding
-at graduation: a finite 2-adic irrationality measure is (i)-shaped in
-the door's Ψ-form vocabulary
+Gated, on the page's own gate: the tschakaloff base construction's
+non-author audit — until it returns, this route informs and nothing is
+built on it. Binding at graduation: a finite 2-adic irrationality
+measure is (i)-shaped in the door's Ψ-form vocabulary
 ([[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]],
-the bar's ledger) — before any instrument use or spawn, its (ii) must be
+the bar's ledger) — before any instrument use, its (ii) must be
 computed: whether sup of the supplied obstruction on the residual cell
 survives the height-arrival diagnosis (bind at scale K before the
 orbit's height reaches 2^K). A measure whose reach is capped by the

@@ -32,7 +32,7 @@ fenced at the source registry's recorded tier. The gaps are
 carried as L566's doors; the cheapest motion on the whole face
 is the carrier's forced-structure pass (L396's door).
 
-**Shape caution.** The reduction is a target map, NOT a kill -- funding it means
+**Shape caution.** The reduction is a target map, NOT a kill -- working it means
 attacking a named gap, and the fourth gap is not independent work: it is the
 center gate
 ([[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|coset_minimum_gate]]).

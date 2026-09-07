@@ -2,9 +2,9 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/twisted_continuant_invariant
 desc: |
   Walled door: the twisted continuant -- one invariant meant to
-  price both corridor cycles and hover dwell. Killed by corridor
+  bound both corridor cycles and hover dwell. Killed by corridor
   telescoping: realized in-block words self-cancel their own
-  Archimedean drift, so the valuation pricing can never bind.
+  Archimedean drift, so the valuation bound can never bind.
   Kill recorded-only; salvage and retry fences named.
 tags: []
 sources: []
@@ -22,16 +22,16 @@ updated: 2026-09-05T00:54:50Z
 **Status: walled** (prose judgment, recorded-only instrument --
 no kernel brick; split by leg below).
 
-**The route.** A single twisted-continuant invariant priced two
+**The route.** A single twisted-continuant invariant bounded two
 targets at once: corridor-side cycle exclusion and hover dwell
 caps -- if in-block words paid enough net Archimedean contraction
-per dwell letter, the valuation pricing (distance of the pinned
+per dwell letter, the valuation bound (distance of the pinned
 candidate to Z) would bind both.
 
 **The wall.** Corridor telescoping: realized in-block words
 carry less than 1.25 bits of net Archimedean contraction total
 -- any dwell, any block length -- against the >= j + 2 bits the
-valuation pricing needs; the letters self-cancel the drift, and
+valuation bound needs; the letters self-cancel the drift, and
 the cancellation is exact. The dwell leg's kill is a
 self-contained short proof (corridor telescoping makes the
 idea's own dwell inequality vacuous by ~j bits for every
@@ -42,8 +42,8 @@ The cycle leg is redundancy, not refutation: its exclusion
 content reduces to the corpus's recorded systole squeeze --
 correct, and carried elsewhere.
 
-**Scope boundary.** The kill covers valuation-alone pricing.
-Pricing the POSITION of the pinned candidate inside its
+**Scope boundary.** The kill covers valuation-alone bounds.
+Bounding the POSITION of the pinned candidate inside its
 realizing arc (the rep-vs-arc frame) is outside the kill and is
 the honest successor object; its pilot's honest negative -- the
 shallow dwell residual is genuine anti-equidistribution -- is
@@ -57,7 +57,7 @@ no-one-block-cycle reach certificate (period <= 10^7,
 conditional on the standard convergence floor); and the
 rep-vs-arc pilot negative above.
 
-**Reopens if** an instrument prices in-block words by something
+**Reopens if** an instrument bounds in-block words by something
 other than net Archimedean contraction (the self-cancellation is
 exact, so nothing less will do). Cycle-leg retry triggers,
 fence-bounded: a primitive integral hit (valuation zero outside

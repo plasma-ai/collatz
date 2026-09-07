@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:05:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes
@@ -124,11 +124,11 @@ leg is deleted by a rung-local epsilon lemma.
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient form
 onto SAT-searched exact-string rewriting termination certificates
 (Yolcu-Aaronson-Heule). Stage (a) machine-checked and audited;
-stage (b) deepened to a 223-rule typed local system with quota
-tape and conditional one-way bridge, blind-steward verified
-(bridge one-way, conditional; the encoding-lemma lot refuted on
-ARTIFACT FIDELITY only, provenance debt open). Stage
-(c)'s SAT gate pends the quantified macro-step encoding lemma.
+stage (b), a 223-rule typed local system with quota tape and
+one-way bridge, survived an independent fresh-context cycle
+(bridge one-way and conditional; encoding-lemma leg refuted on
+ARTIFACT FIDELITY only, provenance debt open). Stage (c)'s SAT
+gate awaits the quantified macro-step encoding lemma.
 
 ***
 

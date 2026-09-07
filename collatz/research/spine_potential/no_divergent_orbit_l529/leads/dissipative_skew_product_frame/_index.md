@@ -155,7 +155,7 @@ negation conjugacy on
 (which closes every nonsingular invariant), no filtered Krieger rate on
 this group separates the twins: the invariant part is conjugacy-closed,
 the non-invariant part has no uniform rate. The probe's outcome is a
-consumer note on L261 with the blindness priced on its face, and the
+consumer note on L261 with the blindness stated on its face, and the
 III_1-rate route to a divergence instrument is walled.
 
 **Adjacent recorded ideation, distinct objects.** The anti-diagonal
@@ -166,7 +166,7 @@ arithmetic Rauzy–Veech entry on
 [[research/spine_potential/no_divergent_orbit_l529/doors/unexplored_leads_cross_gap/_index|this
 claim's cross-gap door]] live in the same neighborhood; here the fiber is
 the archimedean log-size coordinate, a different object from both.
-Neither is graded by this entry's death.
+Neither is affected by this entry's death.
 
 **Reopening condition.** This entry reopens only for a statement or
 instrument posed in the frame's coordinates that (a) does not factor

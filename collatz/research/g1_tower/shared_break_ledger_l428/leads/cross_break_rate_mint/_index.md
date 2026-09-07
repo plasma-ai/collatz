@@ -113,9 +113,10 @@ needs and the routing on L527 and its break_ledger_rate door, the
 mint slot on this claim's demand_rate_law door, the window price on
 L521, the rate and atlas on L380, the wall filings on L242 and L304,
 the no-crossing record and the Mersenne carry on L379, the defect
-recursion and master identity on L351. Grades read off the live rows
-and nothing here moves them; this entry asserts navigation and
-possibility, never standing — tier-0 lead material. The honesty
+recursion and master identity on L351. Each cited result keeps the
+standing its own page records and nothing here moves it; this entry
+asserts navigation and possibility, never standing — author-recorded
+lead material. The honesty
 fence: L351's flow is proved on the pair orbit (x_r, y_r) with root
 offset N — a candidate shape for the transport, not a proved bridge
 to the anchor stream (m_k, d_k); and any candidate law must be

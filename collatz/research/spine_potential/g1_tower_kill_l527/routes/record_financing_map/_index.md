@@ -28,16 +28,16 @@ collatz/theory/g1_tower/L593_first_attainer_financing_law/.
 **Status: open.**
 
 **Form: map-lead.** A numbered path from held rows to the L527 kill, gaps
-named with owners, for the owning front to adopt, rank, or grade dead. Held
-tiers are read from [[lemmas|the claim ledger]] at filing time; the ledger
-row always wins. Nothing here is a claim of record: the held entries hold at
-their cited rows' tiers, and every unproved entry is a gap.
+named with owners. Held tiers are read from [[lemmas|the claim ledger]] at
+filing time; the ledger row always wins. Nothing here is a claim of record:
+the held entries hold at their cited rows' tiers, and every unproved entry
+is a gap.
 
 1. **HELD — the kernel two-horn assembly** (
    [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], tier 2; the
    row certifies its own statement, no tier transfer): land L527 and L528
    and G0, and every positive C-orbit reaches 1. This entry is carried
-   verbatim from the cross-horn board; the map below prosecutes the L527
+   verbatim from L529's cross-horn map; the map below prosecutes the L527
    conjunct only.
 
 2. **HELD — the anchor-clearance equivalence** (
@@ -48,9 +48,9 @@ their cited rows' tiers, and every unproved entry is a gap.
    ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to
    hop identities — its dagger set and E1 are cycle statements).
 
-3. **HELD at tier 0 (adopted by the owning front; minted as
+3. **HELD at tier 0 (minted as
    [[theory/g1_tower/L593_first_attainer_financing_law/_index|L593]], tier read
-   live; steward-staged) — the first-attainer financing law.**
+   live) — the first-attainer financing law.**
    For every anchor, the clearance is financed exactly by the FIRST pd
    anchor after it, so the entry-2 demand is equivalent to
    `2δ_k + 3δ_{k+1} − 2(ρ_{k+1} − ρ_k) → ∞` over CONSECUTIVE pd anchors — a
@@ -71,12 +71,11 @@ their cited rows' tiers, and every unproved entry is a gap.
    collatz/theory/g1_tower/L593_first_attainer_financing_law/evidence/); the
    record-ledger face separately green on
    453,676 maximal stretches over all seeds below 10^5 with the 5↦4
-   mutation failing everywhere. OWNER: this front (custody transferred at
-   adoption — the verdict block below). The formerly outstanding work is
+   mutation failing everywhere. The formerly outstanding work is
    done: the fresh-context adversarial pass over the first-attainer
    argument and its horizon convention, and the
    [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] join (a join, never
-   a rename), both landed with the adoption verdict below.
+   a rename), both landed with the verdict below.
 
 4. **HELD — the exact hop telescope** (
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U and LEMMA
@@ -104,7 +103,7 @@ their cited rows' tiers, and every unproved entry is a gap.
    harness (including every `Q = 0` anchor in the first-attainer scan).
    The blanket "twin-symmetric throughout" reading is FALSE — the
    card carries the exact `3x−1` counterexample (5→7→10→5, telescope
-   factor 8/9) from its pooled docket pass; the plus-lane components
+   factor 8/9) from its independent verification pass; the plus-lane components
    (a)–(h) survived, and this map consumes only those. The (★)
    score/bank identity rides by citation to the flat-face lead.
    Consumers cite L599 from here on; interim citations ("entry 6", the
@@ -131,7 +130,7 @@ their cited rows' tiers, and every unproved entry is a gap.
    ([[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]]);
    (iii) **entropy-blindness** — the collision measurement
    ([[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]])
-   exhibits word pairs identical in every currency this map prices
+   exhibits word pairs identical in every currency this map tracks
    (clearance ladder, depth floor, gap, bank profile, record drop) of
    which one side is proved-TIF* and the other defeats universal
    exclusion — so an upper law reading only the owned record/financing
@@ -144,8 +143,8 @@ their cited rows' tiers, and every unproved entry is a gap.
    walling brick L308(TL3) + L521's LOCK, both tier 1) empties every
    upward-closed depth-demand region with a finite window once the
    odd-step count clears `O(log M)` — an upper-law candidate whose
-   demand region has a finite free-zone window is subsumed before
-   pricing and must exhibit an infinite window to be priced at all.
+   demand region has a finite free-zone window is subsumed outright
+   and must exhibit an infinite window to be a candidate at all.
    Candidate arithmetic teeth, in order of cheapness: the mod-8 gate
    composition (a finite computation); the freshness rows
    ([[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]],
@@ -175,14 +174,14 @@ where it always did — at the rate law — but the gap is now one induced hop
 wide instead of one future-envelope wide.
 
 **Parallel organizer (off the critical path).** The singular max-plus
-Martin-boundary lane (classification-only re-grade, corridor-cone Busemann
+Martin-boundary lane (classification-only, corridor-cone Busemann
 computation, exact-tower S-unit stratum) is the one measure-class lane not
 killed by the almost-all/all gravestones; it organizes but does not gate
 entries 3–7.
 
 ## Full-pass reconciliation note (the toll landing)
 
-Checked entry by entry at the owning front's full pass: **no entry
+Checked entry by entry after the toll landing: **no entry
 moves** — verified, not assumed. The gap remains the upper financing
 law on consecutive pd anchors of a REALIZED orbit; the toll-transfer
 seed-lift law ([[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]])
@@ -191,16 +190,13 @@ supplies calibration ground (transparent-ledger enemy-class words via
 [[theory/g1_tower/L605_toll_selected_subcritical_family/_index|L605]]) and no
 entry.
 
-## Entry-3 adoption verdict (the owning front's grade; custody transferred)
+## Entry-3 verdict (two stated repairs and one scope correction)
 
-**ADOPTED, with two stated repairs and one scope correction.** Entry 3's
-first-attainer financing law survived an independent fresh-context
-adversarial pass on this front's deck (a full re-derivation in this front's
+Entry 3's first-attainer financing law survived an independent
+fresh-context adversarial pass (a full re-derivation in this shell's anchor
 coordinates, then a second, detached pass that re-walked every step and
 re-ran every check from a clean destination; both non-author with respect to
-the map). Row citations read the repaired rows of the verify wave now on the
-ledger. Custody: entry 3 and this map page transfer to this front's pen at
-this filing.
+the map). Row citations read the repaired rows now on the ledger.
 
 What holds, exactly: for every anchor `i`, with `M = max_{h>i} B_{ρ_h}`
 (attained — L527's kernel-held `d3_isGreatest` plus L577(A)'s anchor-only
@@ -248,13 +244,13 @@ negative raw margin and L305 does not recover it without the source exit;
 consecutive pd times inside a cluster degenerate L305(b) to the definition
 of pd. L305 carries NO second bound; the join smuggles none.
 
-Machine face, re-run from clean state at the adopting pass (byte-identical
+Machine face, re-run from clean state at that pass (byte-identical
 outputs): 100,003 seeds — 2,381,300 anchor/hop checks, 4,287,291 L305
 pairs, 453,676 ledger stretches, 1,624,692 terminal localizations, zero
 failures, four mutation controls firing; an independent implementation
 over 10,003 seeds with five mutation controls firing, zero failures.
 
-**Entry 5 and entry 7 after this adoption.** Entry 5's forced-payment
+**Entry 5 and entry 7 after this verdict.** Entry 5's forced-payment
 lower laws hold at their stated restricted scopes and are rewrites of
 standing accounts — partial credit, no door movement. Entry 7's upper-law
 slot is narrowed by the proved no-gos on the door's repaired clause 1, and

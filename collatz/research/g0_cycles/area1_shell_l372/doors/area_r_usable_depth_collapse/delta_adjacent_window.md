@@ -19,12 +19,12 @@ updated: 2026-07-30T17:33:52Z
 # The adjacent-depth analytic window: DE(a)
 
 **Standing: tier 0; one independent fresh-context adversarial verification
-cycle survived.** The pooled DE-docket verification returned
+cycle survived.** That independent verification returned
 **refutation-failed** for the page's explicitly conditional theorem
 (conditioning on candidate Corollary D but using only L328's denominator
 interface and the page's self-contained S2 proof, the disjoint exact
 reproduction confirmed the displayed inequality chain; the verdict report
-lives with the verifying steward's records). Candidate proof, conditional
+is not retained in this repository). Candidate proof, conditional
 on its stated imports; composable at that standing.
 
 ## Statement

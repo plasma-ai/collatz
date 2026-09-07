@@ -40,5 +40,4 @@ the species.
 **What would upgrade it.** The event-level census probe (designed,
 never run): tabulate the two event types on genuine orbits and
 adversarial schedules and confirm the coincidence species' two-locus
-reading before the mint is priced. Filing of any mint waits on that
-census.
+reading before any mint is attempted. Any mint waits on that census.

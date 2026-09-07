@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/flat_return_ledger_l295
 desc: |
-  Approaches and exploratory material concerning L295:
-  flat return ledger, with the precise claim and its warrants in theory.
+  Two open faces of L295's segment ledger on a pure-(III) divergent
+  tail. The nested quiet cone: every coast is a global certificate
+  3 v(x_{s+k}) <= 2k for all k >= 0, re-issued at cofinally many
+  anchors while the value diverges; no committed wall reads it; the
+  cumulative re-certification cost is open. The M >= 2 corridor:
+  M = 1 dies by 124 < 164, M = 2 is alive by 15376 > 13448 with
+  engineered witnesses at (19, 30), natural batteries funded-empty;
+  whether a divergent tail can walk it is open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

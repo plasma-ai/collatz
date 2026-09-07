@@ -1,12 +1,18 @@
 ---
 name: research/models_computation/negation_conjugation_transducer_l491
 desc: |
-  Approaches and exploratory material concerning L491:
-  negation conjugation transducer, with the precise claim and its warrants in theory.
+  Around the negation conjugation transducer: making the sufficient-only
+  fusion principle decide something where no fixed-point boundary
+  analysis exists (weighted or automatic-class state spaces, beyond
+  L70's exact law); a catalogue of where to probe the argument (the s =
+  0 corner, the all-integers quantifier on t, the class-track-only
+  tensor, one-sided fusion bookkeeping); and a walled map of instrument
+  classes that cannot read the sign of b, each kill author-recorded with
+  its scope.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/models_computation/negation_conjugation_transducer_l491
@@ -16,9 +22,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/negation_conjugation_transducer_l491/doors/_index|doors/]]: Doors of L491: the open program to make the sufficient-only fusion
 principle earn its keep on state notions with no fixed-point
 boundary analysis, the standing attack catalogue (its opening
-moves executed by the tier-1 campaign), and the walled
-sign-instrument null map -- the graded map of instrument classes
-that cannot read the sign on the transducer/valuation terrain.
+moves executed by the independent tier-1 verification), and the
+walled sign-instrument null map -- the graded map of instrument
+classes that cannot read the sign on the transducer/valuation
+terrain.
 
 ***
 

@@ -35,10 +35,10 @@ h_J -> h_target, which together with osc(E[f_flow]) = 0 would give
 inf = 0 (indeed lim along the ladder = 0). Alternatively, a
 certified-per-rung ladder (a kill certificate at a sequence of J
 with bounds -> 0) would give inf = 0 without any continuity lemma,
-at the price of one adaptive-cover certificate per rung with
+at the cost of one adaptive-cover certificate per rung with
 tolerance shrinking alongside the target.
 
-**What it would buy.** Sharpening of the family verdict from "the
+**What it would give.** Sharpening of the family verdict from "the
 modulus is deformable below the certified floor" to "the modulus
 is deformable to arbitrarily small size": the annihilability
 reading of the kill (interpolation decoration, not integer-data

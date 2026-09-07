@@ -32,8 +32,8 @@ TM-square counter-finding). All drivers exit 0.
 
 ***
 
-**Standing.** Every theorem on this page is at **tier 0, candidate**, on this
-tree's own chain. The finite batteries are **computational evidence** at finite
+**Standing.** Every theorem on this page is at **tier 0, candidate**,
+author-recorded. The finite batteries are **computational evidence** at finite
 horizons only. Nothing here proves L528. The class of THEOREM 3 is reachable by
 an already-filed mechanism (§5) — for that class the contribution is the
 instrument and the statement, not new ground; the ground that is genuinely
@@ -247,7 +247,7 @@ whose 2-adic error criterion `LIOU(I) = a_{I+1} − b_I log_2 3` differs from
 THEOREM E's sharpened zero-window excess at the same run by the **constant**
 `3 log_2 3`: on lacunary codes the rational-approximation route and the
 defect floor are the same instrument in two languages, so lacunary ground is
-already covered and buys no new reach. Reopening condition: approximants that
+already covered and adds no new reach. Reopening condition: approximants that
 are not ledger truncations, with odd height `2^{o(3 n_I·(…))}` — genuine
 cancellation in the cleared numerator.
 
@@ -491,7 +491,7 @@ and `v_2(R_d(α)) = 7R + v_2(r_R)` exactly; `v_2(q) = 0`. Finite valuation
 forces `m_d ≠ 0`, so `|m_d| ≥ 2^{v_2(m_d)}`; the size bound is the triangle
 inequality. ∎
 
-Two consequences recalibrate the pose. **(i) Pointwise nonvanishing is a
+Two consequences recalibrate the formulation. **(i) Pointwise nonvanishing is a
 needed input and is now certified, not argued from rationality-of-`T`:** the
 paragraph's earlier form observed only that `B·T − A ≢ 0` as a series (else
 `T_{pf}` is a rational function, contradicting THEOREM W(a)) — which says
@@ -595,19 +595,19 @@ nonvanishing hypothesis supplied by `B·C·D ≠ 0` along the orbit) — and the
 same leg is covered independently by the DISTINCT held Wang 2006 paper
 (Acta Math. Sin. Engl. Ser. 22 (2006) 187–194), whose Theorem 1 takes the
 Remark's first-order equation as its `n_0 = 1` case; both reads are
-author-recorded, on the library/_index.md cards — and its μ clause is stated with
+author-recorded, on the library cards — and its μ clause is stated with
 verification omitted ("slightly technical, but direct and routine"), the
 same conditional standing `moved_corner_residue_pincer` records for its own
 instance.
 
-**The door-shaped pose, discharged:** step (i) — read the Remark and
+**The two-step check, discharged:** step (i) — read the Remark and
 check its hypotheses admit `(2, 7, 1, 243)` for `G_{0,2}` — has run and
 passed (the clause-by-clause record above), so step (ii) — prove
 `log_2 S(d) < 6.0752·d` for the paperfolding Padé denominators as a
 theorem (measured `≤ d` here) via the mod-2 Hankel-determinant
 nonvanishing route — is not needed for the instance and stays recorded
 only as the citation-independent alternative should the Remark's reading
-ever be refuted. The successor door does not re-arm.
+ever be refuted. No successor door is opened.
 
 **Dead micro-route, recorded (the naive automatic-source construction).**
 Coding a square-free source word through a block code does NOT bound image
@@ -696,8 +696,8 @@ height-beating auxiliary pair.
   squares only of periods `{1,3,5}` (Allouche's line) — THEOREM W(a) proves
   the weaker `≤ 7` bound self-contained and the battery observes exactly
   `{1,3,5}`; the corpus consumes only the self-contained bound. These
-  attributions are from this seat's knowledge; an independent literature
-  sweep is owed at the next external pass and none of them is load-bearing.
+  attributions are from the author's knowledge; an independent literature
+  sweep is owed, and none of them is load-bearing.
 
 ## 10. Evidence
 
@@ -709,7 +709,7 @@ throughout; output committed beside it as
 
     python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/resolve_battery.py /tmp/carry_nsp_report.txt
 
-The attack-side drivers (`thue_morse_nsp_driver.py`, 64,530 checks;
+The two earlier drivers (`thue_morse_nsp_driver.py`, 64,530 checks;
 `independent_audit.py`, 14,888 checks, shared-nothing) and the convergence
 battery (`converge_independent_check.py`, 2,656 checks) were each re-run
 from byte-identical copies (SHA-256 verified) and reproduced their recorded
@@ -734,4 +734,4 @@ legality, LEMMA M(1) even-period counting, THEOREM W's odd-K alternating
 factor, U2(iii) |u|-growth, and the truncation-height telescope. §7.3's
 citation read has run and passed (recorded there); its clause-by-clause
 record is inside this pass's audit scope like any other page content, but
-no successor-door pose waits on the pass.
+no further step waits on the pass.

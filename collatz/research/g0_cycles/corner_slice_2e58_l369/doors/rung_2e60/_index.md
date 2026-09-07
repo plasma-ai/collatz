@@ -37,5 +37,4 @@ analysis (n <= K - 172), and the constants all transfer verbatim.
 by a factor 4 in habitable height. The full habitable window is
 about 2^73.9 above the floor (the closing price of L230), so rungs
 alone do not close the cell — see the sibling full_window door —
-but 2^60 is the next fully-priced step and its completion cost is
-known.
+but 2^60 is the next step and its computational cost is known.

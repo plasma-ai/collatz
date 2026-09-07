@@ -1,13 +1,13 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement
 desc: |
-  Dormant door: the graded backlog on the corner window's
-  displacement/carry-language and conductor/MCLD-pricing fronts --
+  Dormant door: the recorded backlog on the corner window's
+  displacement/carry-language and conductor/MCLD fronts --
   the forbidden-carry-pattern (FLP) cluster with its probe designs,
   counting and rate instruments, completion-side instruments with
   their bar-adjudicated re-aims, conductor and prime-assembly
-  pricing, reformulation quarries, and recorded negatives.
-  Survey-graded rows, never probed.
+  estimates, reformulation quarries, and recorded negatives.
+  Rows recorded from a survey, none yet probed.
 tags: []
 sources: []
 status: dormant
@@ -22,10 +22,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: dormant.** Nothing here is wrong; nobody has pushed. This
-door is the corner front's graded negative space on the
-displacement-language and conductor-pricing ground: rows graded
-worth-a-note by systematic grading passes, consolidated here so the
-grades, the exact data, the probe designs, and the re-aims
+door is the corner front's recorded negative space on the
+displacement-language and conductor ground: rows judged worth a
+note in systematic survey passes, consolidated here so the
+judgments, the exact data, the probe designs, and the re-aims
 adjudicated against the MCLD program's bar survive. The ground held in
 corpus is
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|the
@@ -41,7 +41,7 @@ claim per the anatomy.
 
 **How to read an entry.** *Mech* is the idea with its exact kernel;
 *sign* is where the +1 is spent and what the inhabited 3n-1 twin
-says; *first test* is the priced cheapest kill-or-continue
+says; *first test* is the cheapest stated kill-or-continue
 experiment, unrun unless marked; *re-aim* records the standing
 adjudication against the program's bar, so no probe runs at a dead
 pose.
@@ -54,7 +54,7 @@ pose.
   coordinates) and the corner window progression, with the
   forbidden factor built from INDEPENDENT structure (t_0's leading
   base-3/2 digits, step 4*Delta, x = 3 mod 4) -- exactly what the
-  order-gap route's displacement-tautology fence demands. Graded
+  order-gap route's displacement-tautology fence demands. Judged
   the sole x2x3 genus surviving the sum-vs-orbit and count-ceiling
   obstructions. Sign: the carry monomials of S(w) via the ladder's
   digits; twin control verified exactly: exhibit 19 = Phi((1,1,1))
@@ -106,13 +106,13 @@ pose.
   budget pair (f, b) from x+1. Not probed.
 - **The one-rung window threshold (exact structural note).** Mech:
   X*/t_0 = 1.53391... = (3/2) * 1.02261...; a verified-floor raise
-  past (2/3) X* = 11489039430369299171574 buys the strict one-rung
+  past (2/3) X* = 11489039430369299171574 yields the strict one-rung
   property -- one fewer free coordinate in the FLP machine. The
   interval (t_0, (2/3) X*] holds 254,037,739,276,277,914,273
   integers (~2.54e20, about 1/23.6 of the corner window), exact
   from the corpus constants X* (L230/L370) and t_0. The raise is
-  operator-owned and door-priced; this entry only names the
-  threshold. No further probe needed.
+  an external computation whose cost the corner-window door records;
+  this entry only names the threshold. No further probe needed.
 - **Deficit-class peel gap production (second-ranked probe
   candidate).** Mech: produce near-target upper gaps as
   bottom-ladder gaps of the nu-times-peeled coordinate -- exact
@@ -153,13 +153,13 @@ pose.
   theta < 1/46 -- the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/alpha_survivor_cylinder_floor/_index|survivor
   cylinder floor]]'s base >= 1/8 rules out closing by counting
-  alone -- so the technology re-aims at the rate/pricing lemma and
+  alone -- so the technology re-aims at the rate lemma and
   at counting WITH the conductor-divisibility layer attached,
   never at closing alone. Sign: crossing phase x+1; twin-controlled
   as recorded. Not probed.
 - **The BRS variance pin (support only).** Mech:
   bounded-remainder-set rigidity (Kesten; Grepstad-Lev) to pin the
-  O(1) in L620's band counts. Double-fenced at grading for any
+  O(1) in L620's band counts. Double-fenced at the survey for any
   deciding use: it never decides, it tightens. Not probed.
 - **The backward-itinerary carry-ratio pin (exact restatement).**
   Mech: a cycle read backward is a legal itinerary of the wall
@@ -229,10 +229,10 @@ pose.
   standing re-scope recorded here: above r_2 there is NO
   multiplicity to bound (0/1 indicator), so the smooth-moduli
   multiplicity question retains content only for the r < r_2
-  statewise fallback -- re-price at probe time against the
+  statewise fallback -- reassess at probe time against the
   program's bar.
 
-## Conductor and prime-assembly pricing
+## Conductor and prime-assembly estimates
 
 - **Thin-block recycling caps (surviving half) and the p-adic-LFL
   regrade.** Mech: at thin intervening blocks N(U) collapses to
@@ -244,7 +244,7 @@ pose.
   POSED -- the Bugeaud-Laurent two-log hypothesis
   log A_i >= log p loses to N2's size cap (the collision page) by
   3-10 orders everywhere on the stratum, so the p-adic-LFL import
-  cannot fire there. Opt-in: a p-adic two-log bound free of the
+  cannot fire there. Reopen condition: a p-adic two-log bound free of the
   log A_i >= log p hypothesis. Sign: N(U) (the image of -1). Not
   probed on the surviving half.
 - **The prime-support union bound.** Mech: a union bound over
@@ -262,8 +262,8 @@ pose.
   cross-prime decoupler with the N1 short-range zero as its own
   free carrier; Mertens-thin exceptional primes by elementary 2-3
   covolume counting, Baker-free. Sign: the conductor source
-  (N(U)); the assembly claims pricing at both signs (licensed
-  reduction mode -- pricing, never exclusion). Decoupler and
+  (N(U)); the assembly claims an estimate at both signs (licensed
+  reduction mode -- an estimate, never exclusion). Decoupler and
   exceptional-prime legs not probed.
 - **The smooth fibre law and the escape cascade.** Mech: (a) an
   exact DP (state = residue x ones-used) computes full fibre
@@ -277,7 +277,7 @@ pose.
   (4/3)-orbit escape per CRT component (Sum 32 b_i^2 <= s),
   extending the two-sided fibre law ~3e7-fold in modulus bits
   exactly on the annealed-floor stratum; named toy verification:
-  the cascade identity at L = 341*127. Grade: strong recorded
+  the cascade identity at L = 341*127. Standing: strong recorded
   evidence, not independently re-run. First test: re-run the DP
   battery on REALIZED conductor data; toy-verify the cascade
   identity. Sign: two-sided density law, sign-blind BY DESIGN as a
@@ -289,18 +289,18 @@ pose.
   Testable by a minutes-scale integer-exact extension of the
   consecutive-chain lead's chain_probe.py at the three filed cells
   (5,8)/(7,12)/(12,20). Standing adjudication: the 1.5-1.9
-  bits/crossing margin this row was priced against is an
+  bits/crossing margin this row was assessed against is an
   INSTRUMENT ARTIFACT (support-mean vs modulus-mean); the 0.326
   figure keeps its stratum-level meaning (the prime-power layer of
   the lcm growth -- feeds clause 2's log2 L'_r distribution), but
-  any "inside the margin" landing claim is void; re-price at probe
+  any "inside the margin" landing claim is void; reassess at probe
   time. Sign: the conductor source; twin verified on the inhabited
   (7,11) cycle per the parent reduction. Not probed.
 - **Ladder Riesz phase sums.** Mech: the ladder DECOUPLES rank from
   position -- a partition-product generating structure
   (Riesz-product-like, frequencies 3^j 2^{K-1-j}); import SIGNED
-  phase estimates (Zygmund school, Katznelson; citations flagged
-  from-memory at grading, verify before use) on the surviving arg
+  phase estimates (Zygmund school, Katznelson; citations recalled
+  from memory at the survey, verify before use) on the surviving arg
   surface. Sign: arg reads at the actual phase. Not probed.
 
 ## Reformulation quarries and calibration models
@@ -314,7 +314,7 @@ pose.
   entry.
 - **The no-smooth-conductor pose.** Mech: "no corner cycle has all
   conductors 2^62-smooth" -- stronger than the stratified count
-  needs; bridge honestly priced UNPAYABLE today (S-unit counting is
+  needs; bridge honestly judged out of reach today (S-unit counting is
   |S|-exponential; it needs subspace-strength uniform in |S|, which
   does not exist). Recorded because it NAMES the missing
   uniformity. Sign: the conductor source.
@@ -331,7 +331,7 @@ pose.
   points against 2^{2.26e20} residues; effective orbit theory is
   provably vacuous at the cell (BLMV/KL-type rates are
   (logloglog Delta)^{-c} = 3.85^{-c}). No bite on L526; sharp,
-  quotable, saves future spend.
+  quotable, saves future effort.
 - **The below-cap saturation check (cheap kill-test).** Mech: does
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the
   p-adic depth wall]]'s saturation persist restricted to the
@@ -340,7 +340,7 @@ pose.
   new congruence obstruction below the cap. Queue behind the top
   probes.
 
-## Recorded negatives and opt-in checks (so nobody re-walks them)
+## Recorded negatives and reopen-condition checks (so nobody re-walks them)
 
 - **The conductor depth dial (negative).** The depth dial's dense
   end IS charted MCLD and its sparse end is diagonal-walled (the
@@ -351,14 +351,14 @@ pose.
 - **Survivor-conditioning identity (dedupe record).** The
   assembly re-derives the charted program; recorded so the
   re-derivation is not mistaken for a new path.
-- **The structure-purchase price fence.** A pricing rule for
-  future assemblies: any structure purchase must beat its own
-  price; the assembly that motivated it was price-dominated.
+- **The structure-cost fence.** A cost rule for future
+  assemblies: any added structure must save more than it costs;
+  the assembly that motivated it was dominated by its own cost.
 - **The full-period degeneracy note.** Moving-cofactor full-period
   degeneracy closes that flank.
-- **The S-adic three-gap opt-in: UNMET.** The dead
+- **The S-adic three-gap reopen condition: UNMET.** The dead
   [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three-gap
-  rotation port]]'s opt-in -- a published S-adic three-gap/Slater
+  rotation port]]'s reopen condition -- a published S-adic three-gap/Slater
   theorem for expanding alphabets -- was re-checked against
   current literature and remains unmet; the dead row stands.
   Recorded to prevent a third re-check.
@@ -368,7 +368,7 @@ pose.
   magnitude instrument
   ([[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative
   phase wall]], tier 1); the defect cocycle D -> 3D/2^a has no
-  affine carrier site. Opt-in: none (fence-level kill).
+  affine carrier site. Reopen condition: none (fence-level kill).
 
 **What would change this door.** The FLP automaton probe at A <= 18
 is the standing top candidate: tame-side output upgrades the
@@ -376,5 +376,5 @@ two-walk assembly and the displacement-layer map candidacy on the
 order-gap route; wild-side output kills the crude version and the
 support rows record the fallback designs. Any other entry pushed
 past its first test either dies here or graduates. Until then the
-door stays dormant: the grades above are the grading passes', and
+door stays dormant: the judgments above are the survey passes', and
 no deeper standing is asserted.

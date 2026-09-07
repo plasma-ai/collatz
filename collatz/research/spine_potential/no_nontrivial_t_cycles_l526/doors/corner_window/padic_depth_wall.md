@@ -5,7 +5,7 @@ desc: |
   The carry target's local structure is exactly the dynamics: mod 2^h
   the carry set decodes to the forward orbit (Terras-Everett), mod
   3^m to the branching backward orbit. Both are closed — the 2-adic
-  one priced (deficit >= 9.8e19 bits), the 3-adic one empty by
+  one by a certified deficit >= 9.8e19 bits, the 3-adic one empty by
   theorem below depth A/6 — and every invertible modulus up to
   ~1.2e20 is blind. Every local direction is thus dynamics, fenced or
   walled; the survivor is a global oriented comparison at the full
@@ -25,28 +25,29 @@ updated: 2026-08-01T06:00:00Z
 **Tier: 0 (author-recorded).** Rungs are stated per result; no verification
 tier is asserted anywhere on this page.
 
-**Pooled verification, verdict of record (merged bytes,
-`verify_pool10` lot 2): REFUTED-AS-STATED at Theorem 5(iii) ONLY.** The
-least depth at which (ii) pins a corner cycle minimum is **46, not 47**:
+**Independent fresh-context verification of the merged page bytes, verdict of
+record (`verify_pool10`, Lot 2 of its report): REFUTED-AS-STATED at
+Theorem 5(iii) ONLY.** The least depth at which (ii) pins a corner cycle
+minimum is **46, not 47**:
 the canonical form is the endpoint pinning
 `3^46 < t_0 < X* < 2·3^46` (window length
 `X* − t_0 = 5998557454460927500060 < 3^46 = 8862938119652501095929`),
 and the old clause compared `3^m` against `X*` absolutely; the odd
-depth-45 witness pair is on the steward's report, adopted at
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the pooled report of record]]
-beside the lot's keeper leg
+depth-45 witness pair is on the verifier's report, retained at
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report of record]]
+beside that pass's preserved leg
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot2_padic_depth_wall/verify_lot2.py|verify_lot2.py]],
 which prints the pair and re-derives the corrected least depth. Everything else on
 the page survived the stipulated attacks, with the SAFE Theorem-4
 constants pinned as `9.8155e19` / `28.70` (the previously displayed
 `9.8156e19` / `28.71` are not safe lower bounds). The (iii) repair is
-EXECUTED below at the owner's pen; the wall's conclusions never leaned
+EXECUTED below; the wall's conclusions never leaned
 on the 47. Results 1–2 are the 2.16 attack's,
 re-derived independently at its convergence pass; results 3–6 are that pass's
 own; result 7 and the exact-constant corrections are the resolution pass's. Every
 result is *elementary* — the value is that the whole local instrument family
 at the corner is closed exactly, at the corner's own constants, and that its
-best member is priced rather than guessed.
+best member is bounded rather than guessed.
 
 ## Setting
 
@@ -194,7 +195,7 @@ the same datum as
 budget, which is strictly sharper because it also consumes the size window
 \((T,X^*]\).
 
-## 4. The price of the whole 2-adic family — rung: proved (elementary)
+## 4. The deficit of the whole 2-adic family — rung: proved (elementary)
 
 > **Theorem 4.** At the pivot cell the depth-\(h\) criterion's strength
 > (in bits, \(-\log_2\) of the allowed density) obeys
@@ -217,7 +218,7 @@ Read plainly: sieving one block \(2\)-adically captures at most that block's
 
 ### 4a. The family's endpoints — rung: prose judgment over Theorems 3–4
 
-Theorem 4 prices the *one-block* sieve. The all-blocks version is not a
+Theorem 4 bounds the *one-block* sieve. The all-blocks version is not a
 different instrument: reading every block's carry \(2\)-adically at once is
 reading the whole exponent set, i.e. Theorem 3 at \(N=A\), whose criterion
 ("the peel of \(-x\) has length exactly \(K\)") applied across the whole
@@ -257,8 +258,8 @@ the floor-raise door does not already own.
 > **least** depth at which (ii) pins a corner cycle minimum uniquely
 > inside the window, from the top 46 exponents alone: uniqueness needs
 > only \(3^m\) to exceed the window LENGTH, never \(X^*\) absolutely (the
-> pooled verification's correction; the odd depth-45 witness pair on the
-> steward's report shows \(m=45\) does not suffice).
+> independent verification's correction; the odd depth-45 witness pair on the
+> verifier's report shows \(m=45\) does not suffice).
 > **(iv)** But the relation is **saturated at every feasible depth** — see
 > Theorem 6 — so (iii) determines \(x\) from the tail without excluding any
 > \(x\); it is a reformulation, not a sieve. The decode branches: a residue determines each \(d_i\) only modulo
@@ -306,7 +307,7 @@ so \(R_K=\{\sum_{i<K}3^i2^{-d_i}\bmod 3^K\}\) carries an explicit
 digit-by-digit generation rule, where \(\Delta\) has unknown factorization and
 no digit structure. Whether \(R_K\) is equidistributed — or decidable below
 enumeration — is the open question, and it is the same missing ingredient the
-census purchase has always had.
+census route has always had.
 
 ## 6. Saturation: the 3-adic relation is empty below depth A/6 — rung: proved (elementary)
 
@@ -332,7 +333,7 @@ the modulus is \(3\) and only the mod-3 condition remains. Unrolling
 At the corner \(A/6=54319892642403661394\), so every depth up to
 \(5.4\times10^{19}\) — including the pinning depth \(m=46\) of Theorem
 5(iii) — is empty as a sieve. Since \(K>A/6\), only depths near \(K\) itself
-can bite, and there §5a prices evaluation as a backward tree of cost
+can bite, and there §5a shows evaluation is a backward tree of cost
 \(\approx\binom AK\). The 3-adic direction is therefore closed by theorem at
 every feasible depth, and by cost at the only depth that is not feasible.
 
@@ -386,7 +387,7 @@ locating the census margin is the whole problem.
 
 ## 8. The local census — rung: prose judgment over cited results
 
-- \(\bmod\ 2^h\): the forward orbit (Theorem 3); priced by Theorem 4.
+- \(\bmod\ 2^h\): the forward orbit (Theorem 3); its deficit bounded by Theorem 4.
 - \(\bmod\ 3^m\): the backward orbit tree (Theorem 5); **empty as a sieve at
   every feasible depth** (Theorem 6, \(m\le A/6\)), and a
   \(\binom AK\)-cost tree at the only depth that bites (§5a).
@@ -444,7 +445,7 @@ the six directions listed; this is a census, not a classification theorem.
   literal integer \(\bar\phi(p)\). No new \(\mathbb Z\)-linear carry functional
   (the laws are nonlinear multiplicity statements), so the carry_collapse
   one-sided pre-filter is respected. No interval cover is constructed, so the
-  cover-pricing test is inapplicable. Being a wall plus exact laws, this page
+  interval-cover certificate floor is inapplicable. Being a wall plus exact laws, this page
   excludes no word and owes no twin exclusion: L5, L118, L167 are untouched.
 
 ## 10. Evidence

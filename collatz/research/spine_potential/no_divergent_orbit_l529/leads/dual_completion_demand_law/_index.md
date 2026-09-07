@@ -31,11 +31,11 @@ all-ones certificate. Eight firing mutations.
 
 ***
 
-**Lead, tier 0 (author-recorded); one survived independent cycle on the
-in-scope surface.** The page (its already-survived fourth-lane section
-excluded by commission) survived a fresh-context adversarial pass of the
-pooled repair-regrade steward WHOLE — verdict refutation-failed: every
-in-scope exact identity, fence, conditionality boundary, consequence
+**Lead, tier 0 (author-recorded); one independent adversarial pass
+survived on the in-scope surface.** The page (its already-survived
+fourth-lane section excluded from the scope) survived a fresh-context
+adversarial pass WHOLE — verdict refutation-failed: every in-scope
+exact identity, fence, conditionality boundary, consequence
 sentence, evidence mutation, and disjoint reproduction leg held (exact
 affine exhaustion 4,072 cases / 16,288 lift checks; carry local-lift
 prefixes 160 with flipped-carry rejection; both red inputs firing).

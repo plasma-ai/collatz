@@ -942,7 +942,7 @@ and [Berg--Meinardus DOI](https://doi.org/10.1007/BF03323136).
 - keyhole_coordinate_intrinsics and L690--L692 describe fidelity of the
   coordinate. Here they provide only the optional reading of KH2 in keyhole
   coordinates.
-- conditional_routes_market prices possible theorem suppliers. KH1 is the
+- conditional_routes_market assesses possible theorem suppliers. KH1 is the
   deliverable a subgroup-coset truth theorem would have to decide, not an
   import of any market channel.
 - L568's orbit_selection_functional and endpoint_height_reach concern
@@ -1031,10 +1031,10 @@ candidate-proof standing. \(\square\)
 This is an iff-component; \(K^s\Rightarrow K\) remains a strictly stronger
 *proposed* premise whose truth is open.
 
-## 14. Adversarial standing and grading record
+## 14. Adversarial standing and fresh-parameter pass record
 
 **Standing.**  This card's chain has survived one hostile fresh-parameter
-grading cycle at the commissioning pen: an independent implementation of
+refutation pass: an independent implementation of
 the displayed definitions (imports no filed evidence code) attacked the
 rotation identity at fresh periods (25, 29, 31), the full period-25
 necklace census (the first unfiled period — 1,188,151 eligible words, 0
@@ -1044,10 +1044,10 @@ necklace formula), repetition scaling with the exact \(15/37\) attainment
 at \((001101)^{37}\) and \((001101)^{41}\), and the KH1-to-\(K_0\) seam —
 and refuted nothing.  The leg is preserved runnable at
 `evidence/verify/fresh_params.py`.  Author-side scrutiny under the tier
-law — one grading cycle, not an independent steward cycle — and the card
-stays **tier 0**.
+law — one refutation pass, not independent fresh-context verification — and
+the card stays **tier 0**.
 
-**Grading facts of record.**
+**Facts of record.**
 
 1. **Cell grades:** \(K_0\Longleftrightarrow\) L526's cycle kill
    (iff-component, via L260 T1–T2 at tier 2, kernel-shaped now);

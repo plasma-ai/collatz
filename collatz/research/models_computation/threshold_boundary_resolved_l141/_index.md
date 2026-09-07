@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/threshold_boundary_resolved_l141
 desc: |
-  Approaches and exploratory material concerning L141:
-  threshold boundary resolved, with the precise claim and its warrants in theory.
+  Around the threshold resolution: the (GM) frontier where every
+  surviving MS boundary must live (not eventually per-residue polynomial
+  for any fixed modulus), with two candidate routes in -- orbit-local
+  tie-forcing and L69's automata-side coverage structure; an attack
+  brief on the (c-finite) kill; walled presentation escapes; and two
+  leads: four monovariant-impossibility results meeting at the same (GM)
+  frontier, and Kohl's tame/wild dichotomy for rcwa mappings as the
+  published toolbox there.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

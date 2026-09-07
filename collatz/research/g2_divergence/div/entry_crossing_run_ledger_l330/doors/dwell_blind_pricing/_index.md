@@ -8,7 +8,7 @@ desc: |
   program's kill pair (plain text): the realized pinning exponent
   is constant in j against a required (2+eps) log2 j, and the
   change-of-measure program provably cannot contract on the
-  corridor middle-band wedge. Graded reopen opt-ins in body.
+  corridor middle-band wedge. Reopening conditions in body.
 tags: []
 sources: []
 status: walled
@@ -58,7 +58,7 @@ ledger's capacities as a linear-programming cut) is walled separately at
 with an exact fence of the same flavor: the only binding constraint family is
 sign-blind, and explicit feasible flows have headroom.
 
-**Reopen opt-ins (graded, recorded with the kills).** (1) Local
+**What reopens this (recorded with the kills).** (1) Local
 data of density o(1/j^2) that is NOT residue-class information —
 anything residue-shaped is already priced into the baseline.
 (2) A pinning exponent genuinely growing with j (the kill measures

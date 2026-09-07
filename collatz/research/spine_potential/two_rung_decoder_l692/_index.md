@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/two_rung_decoder_l692
 desc: |
-  Approaches and exploratory material concerning L692:
-  two rung decoder, with the precise claim and its warrants in theory.
+  Approaches around L692's two-rung decoder: the shared kernel target.
+  L692's proof and the coset-minimum descent lead's Lemma D are one
+  finite case analysis (a tight-rung collision forces [-3z]_{2^A} in
+  {0,1,2}, mod 16 leaves {0,5,10}, the (4,3) anchor kills 5 and 10),
+  so one case-analysis core over N extending KeyholeRigidityCore.lean
+  would serve both L692's and L691(iv)'s kernelization behind thin Z_2
+  wrappers. Author-recorded; the wrappers and audits remain owed.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l419
 desc: |
-  Approaches and exploratory material concerning L419:
-  coset minimum reduction, with the precise claim and its warrants in theory.
+  Approaches to the object L419 reduces to (refuted as written; L568
+  succeeds it): a lower bound on windowed <2>-coset minima at S-unit
+  conductors |2^A - 3^K|, which nothing yet supplies. Doors hold the
+  bound, the owed 18-point windowed-table recomputation, and the
+  scope-fence seam. Leads localize the missing repulsion to generic
+  offsets, recast it as quiet windows or discrete-log avoidance, and
+  test published engines; routes carry the transport induction and the
+  dead planted-S-unit reduction.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419
@@ -15,11 +21,12 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/coset_minimum_reduction_l419/doors/_index|doors/]]: The reduction's owed items as doors: the windowed
 coset-minimum lower bound (the single missing object -- the
-board's center gate), the windowed-table verification pass
-(cheapest promotion), and the scope-fence overlap.
+center gate of the funnel programs), the windowed-table
+verification pass (cheapest promotion), and the scope-fence
+overlap.
 
-[[research/g2_divergence/coset_minimum_reduction_l419/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
-windowed coset-minimum object -- zone localization of the missing
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/_index|leads/]]: The claim's lead folder: durable author-recorded observations on
+the windowed coset-minimum object -- zone localization of the missing
 repulsion, the ladder step identity, published-engine transfers
 (Stewart two-base, subgroup-interval counts, number-wall
 certificates), and the recorded dead ground. Tier-0 by

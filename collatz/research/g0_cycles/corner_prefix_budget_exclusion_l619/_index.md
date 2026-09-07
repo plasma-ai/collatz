@@ -1,20 +1,26 @@
 ---
 name: research/g0_cycles/corner_prefix_budget_exclusion_l619
 desc: |
-  Approaches and exploratory material concerning L619:
-  corner prefix budget exclusion, with the precise claim and its warrants in theory.
+  Exploratory material around L619's corner-prefix budget cap at the m =
+  92 corner cell. The one lead derives the residue x == 3 (mod 4) for
+  every odd window element of an orbit closing at the cell from clause
+  (i) at k = 2 alone, with no minimality hypothesis, so the class
+  enumeration over x == 3 (mod 4) prefixes loses no cycle element, not
+  only no minimum. Its novelty against the literature is unassessed;
+  author-recorded only.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/corner_prefix_budget_exclusion_l619
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/corner_prefix_budget_exclusion_l619/leads/_index|leads/]]: Leads attached to the corner-prefix budget exclusion claim — one
-directory per idea, filed at the rung its artifacts support.
+[[research/g0_cycles/corner_prefix_budget_exclusion_l619/leads/_index|leads/]]: Leads attached to L619's corner-prefix budget exclusion — one
+directory per idea, each stating what supports it and what would
+advance it.
 
 ***
 

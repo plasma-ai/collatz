@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/valuation_windows_l303
 desc: |
-  Approaches and exploratory material concerning L303:
-  valuation windows, with the precise claim and its warrants in theory.
+  The density question the valuation-window bar verdict does not need:
+  the natural density of the liminf validity set O_theta, the increasing
+  union of onset layers. Every layer has upper density <= 1/2 (exact
+  census shares ~p^-j at computed depths), but per-layer bounds below 1
+  do not transfer to an increasing union and no lower bound is known, so
+  it is undecided in both directions. A proof that d(O_theta) = 0 would
+  make the liminf recast a literal duty-1 fail too; the shape stays dead
+  either way.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

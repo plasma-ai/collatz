@@ -5,7 +5,7 @@ desc: |
   four-term window bridge, L568's rho-coset identification,
   L184's proper-subsum sign floor against the two-defect fence,
   the L229/L239 M92 corner instance) make G0's first two ranked
-  doors and the G2' center gate one funding decision: one
+  doors and the G2' center gate one shared target: one
   repulsion instrument on the joint 4-term S-unit family, L337's
   N1/N5/N5-general the transport law, L184 the sign leg, tested
   on three doors at once. Tier-0 lead material.
@@ -22,11 +22,11 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** One purchase, three doors. Four links, each
+**Status: open.** One instrument, three doors. Four links, each
 already recorded and each connecting only two cards on its own
 entry, compose: G0's first two ranked doors -- the M92+ residue
 and genuinely new arithmetic consuming Delta > 0 -- and the G2'
-center gate become a single funding decision on one 4-term S-unit
+center gate become one shared target on one 4-term S-unit
 family. The composition, not any single link, is this observation.
 
 **Link 1 -- the transport law.**
@@ -71,14 +71,14 @@ area 3 consume a sign input "which no S-unit size argument
 supplies by itself."
 [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184's
 proper-subsum floor (proved, tier 1): the minimum modulus of a
-proper nonempty subsum equals min_i T_i >= 2^(k-1), bought by the
+proper nonempty subsum equals min_i T_i >= 2^(k-1), forced by the
 equation's single-positive-term sign structure, not by cycle
 shape]] -- on this claim's ladder consulted elsewhere only by the
 bcz_gcd_upper_bound staircase, never by the two-defect frontier
 door itself -- is exactly that input: a balancing corner/straddle
 configuration, two window monomials cancelling against each other,
 is a proper-subsum-degeneracy event on the cycle equation, the
-object the floor prices. An instrument consuming the floor
+object the floor bounds. An instrument consuming the floor
 consumes solutionhood/sign, precisely what L184's boundary-sharp
 clause says cycle shape alone never supplies.
 
@@ -98,13 +98,13 @@ overshoot bank already touches its conductor (17218217 | D_43, the
 first known prime). G0's first ranked door is an instance of the
 object the G2' center gate quantifies over.
 
-**Composed -- one procurement.** One repulsion instrument -- the
-two-log engine both areas independently price,
+**Composed -- one instrument.** One repulsion instrument -- the
+two-log engine both areas independently name,
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|the
 Stewart two-base engine on L568's lead sheet (tier-0 context,
 cited there as literature)]] and
 [[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|the
-subspace/gcd road doored on this claim]] -- is minted once on the
+subspace/gcd road doored on this claim]] -- is built once on the
 joint family, with L337's N1/N5/N5-general as its transport law
 and L184 as its named sign-consuming leg, then tested
 simultaneously on
@@ -115,7 +115,7 @@ corner instance, and
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|L568's
 18-point windowed table (author-recorded only; the verification
 pass is owed before any consumer leans on its constants)]]. Three
-ranked doors, one purchase -- and through the center gate the same
+ranked doors, one instrument -- and through the center gate the same
 increment advances
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the
 G2' front]].

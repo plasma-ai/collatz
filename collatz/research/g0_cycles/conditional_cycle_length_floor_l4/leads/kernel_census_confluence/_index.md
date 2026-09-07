@@ -2,7 +2,7 @@
 name: research/g0_cycles/conditional_cycle_length_floor_l4/leads/kernel_census_confluence
 desc: |-
   Open lead: three areas name one missing build, two at the same
-  constants. This claim's kernel-verified-floor door prices the
+  constants. This claim's kernel-verified-floor door estimates the
   chunked kernel-decide ladder at H(2^32)/H(2^40)/H(2^48); L271's
   only machine-certified basin bounds at c = +1 are exactly
   V = 2^32 and V = 2^40 (128-bit C sweeps, program reliance); L19's
@@ -24,15 +24,15 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Recorded by its author; tier 0. Everything here is
 navigation and possibility: three recorded surfaces are read as they stand,
-the identification is stated at the object level, and nothing is promoted
-above the rung that reading earns. Every endpoint is in-tree; literature
+the identification is stated at the object level, and nothing is asserted
+above the standing that reading earns. Every endpoint is in-tree; literature
 plays no role.
 
 **Three names for one build.** Three areas name the same missing build, and
 two of them name the same constants.
 
 - [[research/g0_cycles/conditional_cycle_length_floor_l4/doors/kernel_verified_floor/_index|This
-  claim's kernel-verified-floor door]] prices the chunked kernel-decide
+  claim's kernel-verified-floor door]] estimates the chunked kernel-decide
   ladder — census checker plus proved soundness chain plus strong-induction
   wrapper, no mathlib, no native_decide — with H(N) = "every 1 <= n < N
   reaches 1" as a genuine kernel theorem: H(2^32) at roughly two core-days,
@@ -63,7 +63,7 @@ ranges over all n while L271's V reads odd u under the full-extraction map,
 and odd reaches-1 must be bridged between the conventions — and the pin has
 a recorded precedent: L271 already notes, against
 [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0's 2^74 - 1
-verification-purchase door, the corpus's one procurement line for larger V
+verification-floor door, the corpus's one route to larger V
 inputs]], that falls-below-start semantics composing to converges-to-1
 below the floor is exactly the reaches-1 reading a certified basin bound
 requires. For L19 the shared object is the machinery, not the theorem: the
@@ -76,19 +76,19 @@ the Lean phase needs for any census-shaped plank," read literally.
 **Where it chains.** G0, via floor provenance. This claim is the length
 floor every window and barrier computation downstream consumes (its area
 frame), so raising the floor's warrant grade hardens the warrant root under the
-whole m = 92 endgame. The honest gap is the door's own: the priced ladder
+whole m = 92 endgame. The honest gap is the door's own: the estimated ladder
 tops near 2^48, below the 2^71 premise, so no rung discharges this claim's
-floor premise outright — each rung buys the kernel-conditional variant —
-and the purchase door raises the floor's height at program reliance while the
+floor premise outright — each rung raises the kernel-conditional variant —
+and the 2^74 verification door raises the floor's height at program reliance while the
 ladder raises its grade: complementary lines, not competitors. What the
 confluence adds is that the ladder's first two rungs land exactly on L271's
 two recorded constants — the one place in the corpus where the kernel build
 replaces program reliance entirely rather than partially.
 
 **What would upgrade it.** Three steps, in order. (i) Build once: package
-the landed H(2^20) chunk pattern as one importable module and fund the
+the landed H(2^20) chunk pattern as one importable module and build the
 first rung — acceptance exactly the door's bar, a kernel theorem H(2^32) at
-roughly the two-core-day price. (ii) Re-point L271's constants: verify the
+roughly two core-days. (ii) Re-point L271's constants: verify the
 map-convention pin (shortcut-map H versus full-extraction reaches-1 on odd
 values, a one-lemma bridge), then record the kernel theorem as the
 higher-grade warrant for V = 2^32, and for V = 2^40 at the next rung

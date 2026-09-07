@@ -4,10 +4,11 @@ desc: |
   Structural narrowing of the rank-1 door's injection (b): L610's bank
   escape kills its two-sided face from divergence alone (bounded-bank
   pairs stop, after an explicit count); the sole surviving channel — a
-  low landing from a high source — is priced by the kappa = 1
-  share-of-bit-length floor. Not a density law; the frequency question
-  is the open object — answered negatively for the display currency by
-  L614, whose surviving address is the integrality lead.
+  low landing from a high source — carries the kappa = 1
+  share-of-bit-length floor as its cost. Not a density law; the
+  frequency question is the open object — answered negatively for the
+  display currency by L614, whose surviving address is the integrality
+  lead.
 tags: []
 sources: []
 status: open
@@ -27,8 +28,9 @@ tier 0, author-recorded). It consumes
 
 **What it is.** Not a density law. It is the structural narrowing of
 injection (b) that L610 forces, plus the honest measurement of how far the
-surviving channel is from carrying the injection. Filed so the next pose on
-this lane starts in the right place instead of re-deriving the elimination.
+surviving channel is from carrying the injection. Recorded so the next
+attempt on this lane starts in the right place instead of re-deriving the
+elimination.
 
 ## 1. Bank escape (corollary of L610 §4; divergence only, no H1)
 
@@ -110,7 +112,7 @@ is astronomical: the share floor is about `1/(1.7e12 log log x)`. Composing
 it with the door's exit accounting will not pay an additive global exit price
 at that size — the door's no-go 1 (pairwise-Diophantine, height-degrading)
 applies to (3.1) exactly as it applies to every linear-forms floor. What
-(3.1) does buy is a **shape**: the surviving channel is priced, and the price
+(3.1) does give is a **shape**: the surviving channel has a cost, and the cost
 is a share of bit length rather than a magnitude, which is the first
 supply-side quantity on this lane that is not immediately killed by the
 height-degradation no-go.
@@ -128,7 +130,7 @@ Two honest negatives to carry with it:
 
 ## 5. Where the next pose on this lane should sit
 
-1. **The frequency question for single-sided low landings**, priced by (3.1):
+1. **The frequency question for single-sided low landings**, quantified by (3.1):
    does the share floor, summed over the low landings inside one `H_0^M(Q)`
    window, exceed what L578's height budgets allow? This is the one
    composition that (3.1) makes newly askable, and it is a counting question,
@@ -143,7 +145,7 @@ Two honest negatives to carry with it:
    ([[theory/g1_tower/L597_saturated_flat_family/_index|L597]]'s wall), and not a
    finite-window positional bar (post-tape universality).
 
-The census currency's answer to item 1 is priced on
+The census currency's answer to item 1 is given on
 [[theory/g1_tower/L613_pair_uniform_census_rate/_index|L613]]: a square-root
 window bank-record rate, provably nothing faster and no onset index from
 any multiplicity bound — the frequency law needs a currency that is not
@@ -163,5 +165,4 @@ integrality of `ν(w)` — whose finite-window no-go and routing live on
 [[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|the
 integrality-sole-address lead]].
 
-No novelty is claimed (standing embargo pending the scout's prior-art
-verdict); the components are classical and named as such.
+No novelty is claimed; the components are classical and named as such.

@@ -7,7 +7,7 @@ desc: |
   [1,2) after every block — witnesses that every word-level lemma
   "H1 implies archimedean growth beyond limsup" is FALSE. The bounded
   sub-cell is empty (candidate: H_K forces limsup P_N(1+S_N) =
-  infinity). Counterexample mine; the row-graded depth/H1-reading
+  infinity). Counterexample mine; the depth-profile and H1-reading
   clauses are reconstruction-owing.
 tags: []
 sources: []
@@ -33,9 +33,9 @@ report lines only.
 **Lead, tier 0 (author-recorded). The cell `H_K ∧ ¬DIV*` is INHABITED,
 and the inhabitant is a standing counterexample mine.** The witness
 construction is machine-verified by the committed probe
-([evidence/main.py](evidence/main.py)); the graded row's depth-profile
-and H1-reading clauses are carried at row grade, reconstruction-owing
-(below).
+([evidence/main.py](evidence/main.py)); the depth-profile and
+H1-reading clauses rest on an unpreserved scratch check and are
+reconstruction-owing (below).
 
 ## The witness (the H1 oscillator)
 
@@ -51,9 +51,9 @@ ramp tends to infinity while the orbit value oscillates in a bounded
 band at every block boundary; the bare multiplier `3^{O_N} 2^{-N}` sits
 below 2 at every return, so the word is not DIV*.
 
-Row-graded clauses, **reconstruction-owing** (the grading harness was
-scratch and is not preserved; no committed leg re-derives them — the
-obligation is visible before any lane budgets on carriage): pd depths
+Clauses **reconstruction-owing** (the scratch check that recorded them
+is not preserved; no committed leg re-derives them — the obligation is
+stated here so that nothing builds on them unawares): pd depths
 tend to infinity with the minimum depth per run strictly increasing
 from 4 to 1,978 over the twelve runs; the score is bounded; H1 holds in
 BOTH readings.
@@ -82,14 +82,14 @@ on the oscillator witness's first nine blocks).
 Any word-level lemma of the shape **"H1 ⟹ archimedean growth beyond
 limsup" is FALSE, witnessed** — the oscillator satisfies the depth-ramp
 hypothesis and returns to `[1, 2)` cofinally. Word-level strengthenings
-of the recorded instruments price themselves against this witness
-before any lane funds them.
+of the recorded instruments must be tested against this witness before
+they are pursued.
 
 ## Lens
 
 The R-leg split made exact: the limsup half is word-free (run-ramp plus
 deposit positivity — the `+1` spent at `x̂ > 0`); the liminf half is
-Z2-priced (integer pigeonhole). That split is the census's organizing
+2-adic (integer pigeonhole). That split is the census's organizing
 fact for this cell.
 
 ## Machine verification
@@ -107,6 +107,6 @@ report lines only — no float decides a check.
 
 A committed exact leg re-deriving the reconstruction-owing clauses (the
 per-run pd-depth minima 4..1,978, the bounded score, and H1 in both
-readings); the one-paragraph `H_K` patch on the F'' surface (owner:
-g1); and the empty-sub-cell candidate proof clearing the
-chain-discharge audit it rides.
+readings); the one-paragraph `H_K` patch on the F'' surface; and the
+empty-sub-cell candidate proof clearing the chain-discharge audit it
+rides.

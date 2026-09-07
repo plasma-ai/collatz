@@ -2,11 +2,11 @@
 name: research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program
 desc: |
   Dormant door recording the source program's 3-adic kernel (K) estate at
-  recorded grades: mirror slack calculus (L339), exact aggregate (L404),
+  source standing: mirror slack calculus (L339), exact aggregate (L404),
   pointwise strata floors (L403, refuted-as-worded), census certificates
   (L405). The calculus and census cores refile as L563/L564; L404 as L545;
-  L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, transferring
-  no source grade and supplying no windowed coset-minimum lower bound. SBC
+  L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, importing no
+  source standing and supplying no windowed coset-minimum lower bound. SBC
   and NK stay source-only leads; the pointwise gap is the residual.
 status: dormant
 created: 2026-07-24T12:20:00Z
@@ -28,7 +28,7 @@ have fresh in-tree reconstructions: the mirror calculus at
 [[theory/wall/wallk/L563_mirror_calculus_package/_index|L563]] and the
 backward-walk census certificates at
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]],
-both proved at tier 0 without importing a source grade. Source ids
+both proved at tier 0 without importing the source's standing. Source ids
 L404 and L403 now have the qualified filings
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
 (tier 0) and narrow
@@ -104,7 +104,7 @@ exception clause and scoped finite census, the expanding K-TAIL
 transport, the DIV run-fraction fence, and the f=1 identity at a
 power-of-three conductor -- supplying no windowed lower bound and
 no S-unit conductor weld. (4) THE CENSUS CERTIFICATES
-(source id L405, author-grade): repaired backward-walk-duality
+(source id L405, author-recorded there): repaired backward-walk-duality
 certificates -- tau >= 55 forces minpos(gamma_w) > 10^9 for every
 w in {1,2}^tau except two explicit stems; exact odd-object minima
 at every tau <= 52; certificate completeness a theorem via the

@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/anchor_product_law_l250
 desc: |
-  Approaches and exploratory material concerning L250:
-  anchor product law, with the precise claim and its warrants in theory.
+  Questions left by the anchor-product law, under which every inventory
+  and attainment datum of a cell (q, r, c, a) depends only on s = c*a.
+  The anchor_relative_labeling door records why reading the
+  (3511^2, 2, -1) emptiness as "c = -1 is special" is walled: the label
+  is anchor-relative bookkeeping and s is the invariant. The dormant
+  sign_consumption_adjudication door asks whether the surviving
+  fixed-anchor flip instantiates the sign-consuming schema, which rests
+  with L253/L254 and L234.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

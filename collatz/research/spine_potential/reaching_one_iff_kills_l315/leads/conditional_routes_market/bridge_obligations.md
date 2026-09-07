@@ -2,11 +2,11 @@
 name: research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations
 title: Priced bridge obligations for the live market rows
 desc: |
-  Tier-0 priced obligations for the market's live rows (ABC-RAD,
+  Tier-0 bridge obligations for the market's live rows (ABC-RAD,
   PADIC-PREFIX, GRH-ARTIN, ESS-EFFECTIVE): each names its target ladder,
-  the input actually bought, the open bridges with their sign-sites, a
-  first increment, and the kill condition. Future obligations only; they
-  inform and support no current claim.
+  the input the hypothesis actually supplies, the open bridges with their
+  sign-sites, a first increment, and the kill condition. Future
+  obligations only; they inform and support no current claim.
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
@@ -21,15 +21,15 @@ kill condition.
 
 **Target-ladder note (ABC-RAD, GRH-ARTIN).**  The named L568
 `dlog_avoidance_count` lead is, by its own face, a pre-probe copy that
-routes adoption to the probed copy on L419's ladder — and L419 reads
-refuted in the live ledger.  These obligations are priced against the L568
+points to the probed copy on L419's ladder — and L419 reads
+refuted in the live ledger.  These obligations are stated against the L568
 copy's statement (the reformulation itself, which is conductor-side and
-does not consume L419's reduction); wherever the stale adoption pointer is
+does not consume L419's reduction); wherever that stale pointer is
 repaired to, the obligations follow the live probed copy.
 
 ## ABC-RAD — target: L568 `dlog_avoidance_count`
 
-**Input actually bought.**  Under abc, every positive conductor
+**Input actually supplied.**  Under abc, every positive conductor
 \(D=2^E-3^k\) satisfies
 
 \[
@@ -77,7 +77,7 @@ Collatz reduction.
 
 ## PADIC-PREFIX — target: L568 `gap_cost_dlog_law`
 
-**Input actually bought.**  For every internal zero run and its exact moving
+**Input actually supplied.**  For every internal zero run and its exact moving
 prefix \(m\), Bugeaud--Laurent Theorem 3 (or LTE in the dependent case)
 gives the explicit cap (4) in `market_proofs.md` on
 \(j+r=v_2(3^dm-1)\).
@@ -115,10 +115,10 @@ front transfer remains before L315.
 
 ## GRH-ARTIN — target: L568 `dlog_avoidance_count`
 
-**Input actually bought.**  Dedekind-zeta GRH in Hooley's family gives a
+**Input actually supplied.**  Dedekind-zeta GRH in Hooley's family gives a
 positive-density set \(\mathcal A_2\) of primes with
 \(\operatorname{ord}_p(2)=p-1\).  Ordinary RH alone supplies no such
-statement and buys nothing on this row.
+statement and contributes nothing on this row.
 
 **Bridge 1: THIN-ARTIN.**  Prove that every sufficiently advanced
 wall-relevant conductor, or at least a specified infinite subsequence

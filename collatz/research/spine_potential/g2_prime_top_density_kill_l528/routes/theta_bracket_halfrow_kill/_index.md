@@ -80,7 +80,7 @@ kill itself (vacuous-or-exclusion through the filed firing condition,
 consuming L260(T1) tier 2 with distinctness from L29(i) tier 1), so no
 complexity upper-bound engine serves out (ii) below the kill's own
 strength — the complexity-coordinate twin of the door's anchored-engine
-brick. The door-brick adoption is the door owner's pen. The supplier's
+brick. Whether the door records this brick is decided on the door page. The supplier's
 delivered lever is exactly the door frontier's named item —
 p_w(q) = O(q^γ), γ < 1/θ, at γ = max(2, 1/(1−θ)) for every θ < 1/2 —
 delivered at its intrinsic ceiling (1/(1−θ) < 1/θ iff θ < 1/2).

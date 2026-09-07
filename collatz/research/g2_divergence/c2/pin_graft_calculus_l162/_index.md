@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c2/pin_graft_calculus_l162
 desc: |
-  Approaches and exploratory material concerning L162:
-  pin graft calculus, with the precise claim and its warrants in theory.
+  Approaches to the band L162 leaves open: for A in [8, ~894) the
+  value-pin (vii''_{2,A}) is satisfiable in-class but no
+  certified-exponent witness model is known. The door asks either for a
+  certified-exponent R1 model with a class-1 element below the cap
+  constant -- a sharper Perron vector, or a certified-cap component
+  grafted under the composition law -- or for a proof that the pin must
+  cost exponent in the band; either outcome sharpens the
+  missing-ingredient characterization.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

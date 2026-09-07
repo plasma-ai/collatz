@@ -34,6 +34,6 @@ chain) choose the hypothesis they
 can actually discharge.
 
 **Why dormant, not open-and-urgent.** Every present consumer of (ii) in
-the family line uses the prefix form; the sharper constants buy nothing
+the family line uses the prefix form; the sharper constants gain nothing
 until a budget argument is constant-limited. If one becomes so, this door
 is the first place to push.

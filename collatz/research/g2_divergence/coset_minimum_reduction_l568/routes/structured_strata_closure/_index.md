@@ -178,7 +178,7 @@ util/spot_19_12.py).  The stratum this route caps misses all of the
 recorded deep witnesses at the base rung; the stratum may inhabit
 deeper rungs, but the calibration burden now sits on the route.
 
-**What landing buys.**  The smooth-cofactor stratum of the Zone-II
+**What landing would establish.**  The smooth-cofactor stratum of the Zone-II
 census capped rung-uniformly by a published counting theorem, purifying
 the surviving head-count question to the rough-rough core: the missing
 repulsion statement gets a strictly smaller target with all S-unit

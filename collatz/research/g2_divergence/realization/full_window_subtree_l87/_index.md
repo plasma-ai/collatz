@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/realization/full_window_subtree_l87
 desc: |
-  Approaches and exploratory material concerning L87:
-  full window subtree, with the precise claim and its warrants in theory.
+  Research around L87's stationary full-window subtree W_h: the open
+  question is the certified exponent bracket at deeper windows -- run
+  the h = 1 certification scheme (per-window weighted domination
+  above, max-k comparison rows below) at h = 2, 3 and test whether
+  theta(W_h) stays boundedly below 1. The t >= 0 window variant is
+  walled: complete pruned enumeration is equivalent to excluding the
+  contracting branch, a documented verification trap.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

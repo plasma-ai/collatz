@@ -1,8 +1,13 @@
 ---
 name: research/models_computation/carry_language_nonregular_l114
 desc: |
-  Approaches and exploratory material concerning L114:
-  carry language nonregular, with the precise claim and its warrants in theory.
+  Approaches around L114's non-regularity of every fixed-C carry-bounded
+  language W^(C). With regular tools closed at every fixed carry bound,
+  the open program asks for an exact decidable formalism above regular
+  (visibly-pushdown languages, algebraic or holonomic series, weighted
+  automata over an exact semiring) carrying level-j first-dip coverage
+  data at carry bounds growing with depth; nothing places W^(C) in any
+  such class yet. Also kept: the executed refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

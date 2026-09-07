@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/bs4_corridor_bar_l225
 desc: |
-  Approaches and exploratory material concerning L225:
-  bs4 corridor bar, with the precise claim and its warrants in theory.
+  The corridor band, L225's open face: the regime (delta*_3, ~1/L3] x
+  Theta(log p) cadence outside the cascade horn, where a divergent
+  orbit consistent with the corridor demand would have to live.
+  Neither realizability nor emptiness is decided. A literature lead
+  reads the band against the Kontorovich-Lagarias repeated-random-walk
+  rate function: the model count x^{1 - c g(a) + o(1)} keeps a
+  positive exponent throughout the band, so an emptiness proof must
+  consume integrality the model lacks.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

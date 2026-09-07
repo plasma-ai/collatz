@@ -38,8 +38,8 @@ rows read at tier 1 —
 by [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) — and the
 composition below is elementary algebra with an executed check. Nothing
 here is claimed as new mathematics: the value is the assembled decision
-procedure and the dead-route record it certifies. Mint gated on the
-standing outward-novelty docket.**
+procedure and the dead-route record it certifies. A claim of its own
+waits on the open novelty question against the literature.**
 
 ## The free zone
 
@@ -154,7 +154,7 @@ clearance itself:
 > linearly in the odd-step count, with slope `5(L3 - 1) < 2.925`.
 
 Any proposed demand rate law on `Q` must live under this cap; a rate law
-requiring super-linear clearance growth in `O_r` is refuted before pricing.
+requiring super-linear clearance growth in `O_r` is refuted before it is assessed.
 
 ## FENCES, stated loud
 

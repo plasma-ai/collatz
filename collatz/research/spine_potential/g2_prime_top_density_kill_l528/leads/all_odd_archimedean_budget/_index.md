@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/all_odd_archimedean_budget
@@ -26,7 +26,7 @@ at depth exactly 465, the realized density's headroom above (M2)'s
 floor, and the contrapositive length bound; exit 0 = green.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/all_odd_archimedean_budget/verification_record|verification_record]]: Non-author adversarial disposition for the all-odd Archimedean
-budget on the sealed four-lot G2-prime docket: (M1)
+budget from an isolated fresh-context pass: (M1)
 REFUTED-AS-STATED on its consequence sentences with the finite
 census surviving whole; (M2) REFUTATION-FAILED — shifted ledger,
 margin accounting, p* formula and decimal, strict inequality,
@@ -35,10 +35,8 @@ remains tier 0.
 
 ***
 
-**Tier 0 (author-recorded).** Produced at 4.11 CONVERGE from the
-ATTACK leg's artifacts (the 4.11 detached chain records). Rungs are
-stated per clause below and differ; nothing here is asserted above the
-rung its evidence supports.
+**Tier 0 (author-recorded).** Rungs are stated per clause below and
+differ; nothing here is asserted above the rung its evidence supports.
 
 Notation and the parity law are the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/_index|parity_transfer_law]]
@@ -243,12 +241,12 @@ many onsets on one grammar.
 `evidence/main.py`: (M1)'s exhaustion, the pinned onset's exact
 integer margin, extinction at depth 465, the realized density and its
 headroom above (M2)'s floor, and the length bound. Exit 0 with every
-figure printed. Standard library/_index.md, integers only. The wider
+figure printed. Standard library, integers only. The wider
 measurements quoted above — the 2683-depth constraint-free tree, the
 112-onset horizon sweep, the 450-hop certificate's margin trace — are
-the 4.11 detached chain records', reproduced there by pinned drivers.
+author-recorded computations not reproduced by the in-tree evidence.
 
-## Failed approaches to (H), with bricks (do not re-buy)
+## Failed approaches to (H), with bricks (do not re-attempt)
 
 **1. The mod-`2^k` relaxed automaton.** Build an automaton on
 `(d_N, D_N mod 2^{k-2}, b_N mod 2^k)`, tracking the conductor phase
@@ -299,8 +297,8 @@ Consequence for (H): real words from the pinned onset realize
 consecutive-2 runs of length **18** (identically with and without the
 Archimedean constraint) while their density stays near 0.50. **(H) is
 genuinely a density statement and does not reduce to any local run
-constraint** — a future pose at this door should not spend on local
-combinatorics of the depth word.
+constraint** — a future attempt at this door should not go into
+local combinatorics of the depth word.
 
 **3. The entropy-cap x parity-budget two-sided pinch at the shared
 constant.** Dead as a source of new kill content. The

@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/certificate_validity_decidable_l91
 desc: |
-  Approaches and exploratory material concerning L91:
-  certificate validity decidable, with the precise claim and its warrants in theory.
+  Approaches around L91's decision procedure for validity of regular
+  certificate-word families under the exponent test m^a < 2^|p|. All
+  three doors are terminal: the closure one-liner is impossible because
+  neither the valid words nor the violating set is regular; the
+  Parikh/semilinear route is sound in outline but superseded by the
+  cycle-reduction proof; and the refutation program against the
+  procedure (independent deciders, exact-length sweeps, adversarial edge
+  families) found only agreement.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

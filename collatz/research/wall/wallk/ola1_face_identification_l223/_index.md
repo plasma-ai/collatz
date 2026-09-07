@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/ola1_face_identification_l223
 desc: |
-  Approaches and exploratory material concerning L223:
-  ola1 face identification, with the precise claim and its warrants in theory.
+  Residual questions on L223's identification of the per-step
+  annotation v_2(v_t + 1) with a 2-adic read of c rho_t against 3^m:
+  the tie case S_t = d is proved but has zero occurrences under the
+  census caps, so exhibiting realized tie steps or proving their
+  scarcity is unbuilt; the FROM-1, any-root, and other-q analogs are
+  unbuilt; and any consumer of the face must read the value
+  distribution of the >= 2 branch, where genuine sign content could
+  live, rather than the forced one-bit skeleton.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

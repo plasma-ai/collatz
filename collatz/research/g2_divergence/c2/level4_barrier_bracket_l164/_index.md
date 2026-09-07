@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c2/level4_barrier_bracket_l164
 desc: |
-  Approaches and exploratory material concerning L164:
-  level4 barrier bracket, with the precise claim and its warrants in theory.
+  Moving the endpoints of L164's bracket 321/500 <= gamma*_4 <= 1 +
+  log2(44769/50000). Floor: deeper odd-depth window ladders past o = 18
+  (the staged search gained +0.004 to +0.005 per odd-depth step and
+  stopped at a compute limit, not a wall) and the partial-retirement
+  certificate family, untried at level 4. Ceiling: a better steering
+  schedule than the searched sigma_4 -- single- and pair-move local
+  search is exhausted; triples, annealing-style walks, and lifted
+  level-3 runners-up are untried.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

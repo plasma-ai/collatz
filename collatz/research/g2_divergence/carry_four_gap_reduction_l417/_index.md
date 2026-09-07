@@ -1,12 +1,17 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l417
 desc: |
-  Approaches and exploratory material concerning L417:
-  carry four gap reduction, with the precise claim and its warrants in theory.
+  Approaches to the CARRY face's four-gap target map as L417 stated it
+  (refuted as written; L566 succeeds it). Doors on the four residual
+  gaps -- G1 Cesaro-to-positive-density, the G2/SEAM seam, the deep-run
+  spray rate price(DRS), and the coset-coherence inequality that is the
+  DEEP residual -- and on a complexity-theoretic equivalent of a Collatz
+  fragment; leads on where machine reformulations must place the +1; a
+  route fixing which rung quantifier the coset inequality needs.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417
@@ -18,9 +23,9 @@ Cesaro-to-positive-density upgrade (G1), the saturation chain's
 seam (G2/SEAM), the deep-run spray pricing (price(DRS)), and the
 coset-coherence inequality that is the DEEP residual.
 
-[[research/g2_divergence/carry_four_gap_reduction_l417/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
-carry-face reduction -- the undecidability compass pricing where
-machine reformulations place the +1, and its geometric sibling
+[[research/g2_divergence/carry_four_gap_reduction_l417/leads/_index|leads/]]: The claim's lead folder: durable author-recorded observations on
+the carry-face reduction -- the undecidability compass reading
+where machine reformulations place the +1, and its geometric sibling
 fence: no vertex-transitive, purely 2-3-symbolic machine exists
 (Eskin-Fisher-Whyte), so every good machine must carry the
 archimedean seat. Tier-0 by construction; one directory per

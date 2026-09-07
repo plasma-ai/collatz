@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/schema_v2_reduction_l38
 desc: |
-  Approaches and exploratory material concerning L38:
-  schema v2 reduction, with the precise claim and its warrants in theory.
+  Approaches around L38's schema-v2 reduction: the open firing wall --
+  discharge the firing obligation (O1) for a concrete symbol-reading
+  rule and partition, where congruence discharges are killed within the
+  finite-residue fragment (L39), the parametric give-back case closes at
+  L62, and a density route is conditional on L31 -- plus two walled
+  doors, the attempted embedding of schema v1 (two exact witnesses) and
+  the finite-model refutation search (designs kept for re-attack).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

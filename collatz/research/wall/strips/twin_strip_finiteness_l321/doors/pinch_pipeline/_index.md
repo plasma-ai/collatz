@@ -50,12 +50,12 @@ aperiodic, and untouched by any periodic-core argument. Rigidifying
 THAT stratum at all scales is the surviving formalization target,
 and it needs an effective irrationality measure for L3 (a certified
 lower bound on |o L3 - m| decaying polynomially in m); with one,
-the per-scale near-periodicity pricing of the CF-ladder kind
-([[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]) extends to the
+the per-scale near-periodicity bounds of the CF-ladder kind
+([[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]) extend to the
 all-scale statement. That target carries no claim weight here; it
 is named so the walled route's residue is not lost.
 
-**The ask, met in-corpus.** The named measure exists on this tree:
+**The needed measure, available in the corpus.** The named measure exists on this tree:
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 records exactly
 the asked-for object at tier 1 — EIM(14.3, 360, 1), the two-sided
 strict certified bound |L3 - m/o| > 1/(360 o^14.3) for every m and
@@ -63,7 +63,7 @@ o >= 1, i.e. |o L3 - m| > 1/(360 o^13.3), no exceptional
 denominator, with the CF-denominator control
 q_(k+1) < 360 q_k^13.3 as its consumption interface]]. The
 reopening condition is therefore not an unmet external want, and
-the surviving target is already under attack in the lane spending
+the surviving target is already under attack in the lane consuming
 that measure — the z lane:
 [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362 closes the
 width-L3 stratum at TAIL level (no integral orbit tail realizes any
@@ -75,9 +75,9 @@ every value scale b0 <= 23683 on the certified ladder]]; and
 [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363
 discharges the rotation-constant budget at A = 3 strict, consuming
 L328 as the budget's effectivity companion]]. One correction must
-travel with the re-pricing: the sentence above ("with one, the
-per-scale pricing extends to the all-scale statement") prices the
-extension too cheaply. A measure upper-bounds partial-quotient
+travel with this reassessment: the sentence above ("with one, the
+per-scale bounds extend to the all-scale statement") understates
+what the extension costs. A measure upper-bounds partial-quotient
 growth, so it serves the availability arithmetic (taming monster
 partial quotients, keeping the rung search computably bounded) and
 never supplies the recurring CF-growth lower-bound clause — the

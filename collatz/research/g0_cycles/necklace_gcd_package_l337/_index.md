@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/necklace_gcd_package_l337
 desc: |
-  Approaches and exploratory material concerning L337:
-  necklace gcd package, with the precise claim and its warrants in theory.
+  L337's (rho, D) package has one open direction: the fair shortcut
+  recursion is a Kesten perpetuity at E[A] = 1 with twin primitive
+  -X, which pushes sign-seeing instruments into bounded cohomology
+  with the ladder Wronskian as reciprocity data; Fukuhara symbols and
+  Rolli weights are literature leads for it. The Hecke-Mahler cocycle
+  route is dead: its content is a corollary of L363's deviation-block
+  machinery, and L261's open legs need rung availability and
+  intercept timing, not coefficient size.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

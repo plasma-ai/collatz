@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/uniform_area2_exclusion_l576
 desc: |
-  Approaches and exploratory material concerning L576:
-  uniform area2 exclusion, with the precise claim and its warrants in theory.
+  Exploratory material around the uniform area-2 exclusion (open
+  claim, candidate proof awaiting audit: no two-defect word at
+  convergent level j >= 4 has D_j | rho). Leads here ride the claim's
+  staircase machinery (exact integer predicates and finite-level scans)
+  as generalization candidates, each with its own runnable evidence.
+  None is currently filed: the area_r staircase-cover lead was promoted
+  into L372's area_r_usable_depth_collapse door, which keeps its
+  research record whole.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

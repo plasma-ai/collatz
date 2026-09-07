@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/cyc/theorem_ba_repaired_pin_l235
 desc: |
-  Approaches and exploratory material concerning L235:
-  theorem ba repaired pin, with the precise claim and its warrants in theory.
+  Two questions around L235's all-upper-block exclusion: whether the
+  strong best-approximation step (Theorem BA) that repairs the
+  per-block chaining can be refuted or weakened to q <= q_n (the gap is
+  real, since the chaining applies the inequality at k_b anywhere in
+  [q_n, q_{n+1}); dormant), and whether the chaining extends to
+  sign-mixed block words (walled: blocks with Lambda_1 ~ -Lambda_2 can
+  share the approximation depth while each k_b stays small, so no
+  per-block bound follows from the sum).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

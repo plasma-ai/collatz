@@ -53,16 +53,18 @@ the exponent inventory. For the committed families' data as filed
 (finite tables plus per-word schemas) it visibly does not, but
 "visibly" is not a proof. The natural discharge is per family,
 against each family's pinned fragment (the port program's fragment
-table: L157, L158 territory). An executed discharge now exists as
+table: L157, L158 territory). A recorded discharge now exists as
 the sibling claim
-[[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] (tier 0,
-adopted from the source program's verified row): the model
+[[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] (tier 0
+here: carried over from the source program's row of record, which was
+independently verified there -- standing this tree records but cannot
+warrant): the model
 construction of this door's sketch, closed at Port_inf strength
 (deviant-exponential models with v2(3^N + 1) cofinal in the
 model's own order), and the smuggling criterion replaced by
 checkable syntactic criteria discharged per family. Whether that
-filing upgrades this door's status and the A0 verdict row is the
-claim owner's ruling to make, against L415's recorded grade.
+result upgrades this door's status and the A0 verdict row remains
+to be ruled on against L415's author-recorded (tier 0) standing.
 
 **Interaction.** The same open shape -- a countermodel construction over a
 realized-inventory language -- is placement 1 of

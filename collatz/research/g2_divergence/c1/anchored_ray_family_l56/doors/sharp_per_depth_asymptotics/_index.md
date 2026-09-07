@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: dormant** (a refinement program, not a gap; nothing on the
 claim page depends on opening it).
 
-**The approach.** Clause (d)(ii) ships the weakest per-depth bound the
+**The approach.** Clause (d)(ii) supplies the weakest per-depth bound the
 forcing (e) needs: every depth-d member is encoded by a word of d
 coordinates, each with at most floor((d + log_2 x)/2) + 4 values, and
 the bound is the crude product. The encoding is exact -- the word
@@ -41,5 +41,5 @@ the
 [[research/g2_divergence/c1/anchored_ray_family_l56/doors/depth_uniform_anchor_control/_index|depth_uniform_anchor_control]]
 program whose constants matter. Until one exists, the crude bound is preferred
 exactly because its d-dependence is explicit and its proof is a five-line
-encoding argument -- sharpness would buy constants in (e)'s c, and nothing
-downstream is priced in c.
+encoding argument -- sharpness would only improve the constant c in (e), and
+nothing downstream depends on c.

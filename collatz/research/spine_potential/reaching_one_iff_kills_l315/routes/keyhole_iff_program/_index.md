@@ -5,7 +5,7 @@ desc: |
   every spread ladder, to three open conjuncts written in the keyhole
   bit of Delta = 2^A - 3^K read at the wild place 2 -- (G0-K), (G1-K),
   (G2P-K), with (DIV-K) their horn partition. Pose, tier 0: no conjunct
-  asserted, no kill licensed, nothing arms off it. Deliverable: the
+  asserted, no kill licensed, no attack launched from it. Deliverable: the
   equivalence held at kernel strength, one declaration
   Collatz.Keyhole.claim, the spread ladder a hypothesis-carrying
   parameter.
@@ -29,9 +29,9 @@ sign/integrality bit of `Delta = 2^A - 3^K` read at the wild place 2. The
 pose asserts no conjunct's truth, licenses no kill, and moves no tier; its
 deliverable is the equivalence held at kernel strength, with the conjuncts
 left open by design. Every consumed object is cited at its recorded rung.
-This page is a statement, not a lane: nothing arms off it. Its claim of
-record — the equivalence as one ledger row, open at tier 0, the bridge to
-L315 filed as an open obligation — is
+This page is a statement, not a plan of attack: nothing launches from it.
+Its claim of record — the equivalence as one ledger row, open at tier 0,
+the bridge to L315 filed as an open obligation — is
 [[theory/spine_potential/L714_keyhole_form_conjecture/_index|L714]].
 
 ## Conventions
@@ -186,11 +186,12 @@ is carried exactly, never waived.
 
 ## Decomposition
 
-Grading: **kernel-held** — the declaration exists in `lean/` and passes the
-universal axiom audit. **kernel-liftable-now** — a tier-0 candidate proof
-is recorded with runnable evidence and the kernel statement is writable
-today in a kernel-held vocabulary (finite case analysis, per-rung integer
-arithmetic, or elementary induction over kernel-held cores).
+Status legend: **kernel-held** — the declaration exists in `lean/` and
+passes the universal axiom audit. **kernel-liftable-now** — a tier-0
+candidate proof is recorded with runnable evidence and the kernel
+statement is writable today in a kernel-held vocabulary (finite case
+analysis, per-rung integer arithmetic, or elementary induction over
+kernel-held cores).
 **needs-theorem** — the candidate or its kernel statement still requires
 infrastructure or standing not in the tree. **open** — acts owed, or the
 post-pose fight.
@@ -205,16 +206,16 @@ post-pose fight.
 | P5 | Propositional glue: `EZ_Lambda <=> HasFiniteBinarySupport(nu(w))` (P3+P4 plus `finiteBinarySupport_iff_exists_nat`); each conjunct is then its kernel form verbatim — (G0-K) from `L526SeedForm`, (G1-K) from `TIFStarMinimal`, (G2P-K) from `L528TapeForm`, (DIV-K) from `DivStarTapeForm`, the horn mirror from L688; no Koenig argument anywhere in stage 1 | both | kernel-liftable-now |
 | P6 | Stage 2 — two-rung decoder faithfulness: `kappa_A = (r_{4,3}, r_{A,1})` cuts `Z/2^A` into singletons plus the sole pair `{0,1}`, every `A >= 5` (L692 with L691(iv)); one finite case-analysis core over `N` serves both kernel boxes (`shared_decoder_kernel_target`, first act at `A = 5`); core clauses `res_succ_iff`, `res_zero_eq_res_one` kernel-held; `Z_2` wrappers owed | both (intrinsic form) | kernel-liftable-now |
 | P7 | Stage 2 — tight renderings: `KPER/Phi_DIV/Phi_H1 <=> Per/DIV*/H1` through the decoder, constant on the `{0,1}` fiber, with the eventually-periodic sharpenings; candidates recorded; decoded-word kernel infrastructure not in the tree | both (intrinsic form) | needs-theorem |
-| P8 | Stage 2 — fiber composition: lift-filter exactness, Koenig validity = realizability, (LC)-injective bonding, support constancy, empty straddling census (L693(i)–(iii); L694 on the explicit L(6) spine); the L690 Theorem 2 interval extension is L690's open kernel box; pairing audits gated on the pooled keyhole estate pass | both (intrinsic form) | needs-theorem |
+| P8 | Stage 2 — fiber composition: lift-filter exactness, Koenig validity = realizability, (LC)-injective bonding, support constancy, empty straddling census (L693(i)–(iii); L694 on the explicit L(6) spine); the L690 Theorem 2 interval extension is L690's open kernel box; the L693/L694 pairing audits are owed | both (intrinsic form) | needs-theorem |
 | P9 | The three conjuncts themselves — the kills, in keyhole coordinates; outside the iff; a proof of any conjunct must spend the `+1` at a named carrier | neither (post-pose) | open |
-| P10 | Warrant ledger (acts, not theorems): the L601 non-author re-audit gating the bridge class's tier motion and the L695 mint; the L684–L689 fidelity countersign class; the pooled keyhole estate pass for the L693/L694 pairings; the terminal declaration's own non-author whole-statement fidelity | both (warrant) | open |
+| P10 | Warrant ledger (acts, not theorems): the L601 non-author re-audit gating the bridge class's tier motion and the L695 mint; the L684–L689 fidelity countersign class; the independent pairing audits for L693/L694; the terminal declaration's own non-author whole-statement fidelity | both (warrant) | open |
 
 Stage 1 — the deliverable — is P0+P1 (held) plus P2, P3, P4, P5: over the
 kernel-held estate the entire iff reduces to two new lemmas (P3+P4, the
 `NatKR` rendering) and ladder existence, plus propositional rewriting. That
 is the smallest new-mathematics footprint of any Collatz-keyhole
 equivalence shape in the corpus, and it is why the statement is posed
-before any lane arms.
+before any attack on the conjuncts begins.
 
 ## Binding design constraint 1 — the consolidation frame
 
@@ -233,7 +234,7 @@ transfers data between distinct odd conductors.
 and only that direction.** Every forward leg factors through exactly one
 non-propositional step, P4: eventually-vanishing readings must reconstitute
 one natural number. Its proof consolidates the per-rung lift indices
-`i_j` — each confined to its own cylinder, `r_j = 0` buying only
+`i_j` — each confined to its own cylinder, `r_j = 0` yielding only
 `nu == i_j (mod 2^{A_j})` with unknown `i_j <= Q_j`, a divided budget —
 through the nested even-modulus tower into a single integer; the license is
 (S), and (S) alone at stage 1 ((LC) binds only in the stage-2/L694 estate).
@@ -242,8 +243,8 @@ keyhole-side theorem must cross to pay the conjecture — spends no
 consolidation: its only coordinate step is P3's per-rung lock
 (`D_j n < 2^{A_j}` once `Q_j >= n`, one integer inequality at a time),
 after which it rides the kernel-held P0/P1 trunk. That polarity is the
-priced asset: no hidden 2-versus-3-adic budget transfer can be called due
-at cash-out.
+design's guarantee: no hidden 2-versus-3-adic budget transfer is ever
+demanded of a keyhole-side theorem.
 
 Counting convention, declared: cross-scale transfer between rungs is the
 counted consolidation spend; per-height finite rigidity is not. Under this
@@ -265,7 +266,7 @@ finite-reading impossibility theorem); the H1 depth is not a class function
 of the odd-conductor coset (five-conductor witnesses
 `(13, 1), (5, 1), (7, 1), (11, 3), (25, 9)`); and the would-be odd-side
 consolidation license — L568's bidirectional inventory — is refuted as
-stated, with a defect record pricing exactly the per-fibre lift-and-anchor
+stated, with a defect record identifying exactly the per-fibre lift-and-anchor
 haulage. Fence (ii) of
 [[research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography/_index|merged_immune_geography]]
 is respected by construction: consolidation is spent only on coordinate
@@ -275,16 +276,17 @@ obstruction; both sides of the iff leave all three kills open.
 
 The asymmetry is why an iff should exist at all, and where: an equivalence
 between orbit dynamics and a static reading needs the reading faithful with
-a computable inverse, and faithfulness-with-one-defect is purchasable only
+a computable inverse, and faithfulness-with-one-defect is available only
 at the unique consolidation prime 2 — where the dynamics' own wild datum,
 the `+1`, is spent at the same place (`v2(x+1)`), so orbit predicates
 re-encode losslessly there.
 
 ## Binding design constraint 2 — integral currency
 
-Corroborated independently by two campaigns: no measure-currency argument
-closes the towers; the missing instrument prices reuse and phase
-compatibility in an integral, relocation-surviving currency. Binding
+Corroborated independently by two separate lines of attack: no
+measure-currency argument closes the towers; the missing instrument must
+account for reuse and phase compatibility in an integral,
+relocation-surviving currency. Binding
 consequence for this page: neither direction of the iff may demand, quietly
 or otherwise, a measure-currency proof.
 
@@ -296,7 +298,7 @@ argument (L693(ii)). The only density input anywhere is Kronecker density
 of `{K log2 3}` — topological pigeonhole from the irrationality of
 `log2 3` — confined to clause (a), outside the iff proper. The CV1-gated
 transport-spine discharge stays unconsumed (fences above). And the
-consolidation reading prices the post-pose fight consistently with the
+consolidation reading describes the post-pose fight consistently with the
 constraint: the open conjuncts demand per-odd-conductor nonvanishing
 exactly where no consolidation license exists, so no consolidable room is
 available there to carry a measure argument — a measure statement cannot
@@ -351,13 +353,13 @@ repairable by drafting:
    kernel-pinned rigid only for H1 in hypothesis position
    (`tifStar_iff_recurrent`, covering (G1-K)); (G2P-K) carries H1 in
    conclusion position, where the convention is inherited-and-disclosed,
-   not pinned. A consumer of (G2P-K) on arbitrary words prices the
-   convention.
+   not pinned. A consumer of (G2P-K) on arbitrary words must handle the
+   convention itself.
 3. **The warrant gap.** The strength clause's tier 2 is unreachable until
    acts run: the L601 non-author re-audit gates the bridge class's tier
    motion and the L695 mint; `l526_iff_l526SeedForm` is kernel-held but
    uncarded, its fidelity riding that re-audit entirely; the L693/L694
-   pairings are gated on the pooled keyhole estate pass. Only the recorded
+   pairings await their independent audits. Only the recorded
    audit acts close this.
 4. **Ladder existence at candidate standing.** Clause (a) is a tier-0
    candidate; until it lands at kernel strength, non-vacuity of the outer
@@ -396,6 +398,6 @@ unminted, for the `NatKR` rendering and must not be reused.
 
 These targets assert no conjunct and do not use a CV1-gated discharge.
 The independent adversarial audit of the
-`keyhole_shell_rendering` docket (the integrality Proposition, the spread
+`keyhole_shell_rendering` lead (the integrality Proposition, the spread
 construction, the renderings) and the warrant obligations of P10 remain
 separate requirements.

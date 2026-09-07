@@ -1,19 +1,20 @@
 ---
 name: research/g0_cycles/corner_prefix_budget_exclusion_l619/leads
 desc: |
-  Leads attached to the corner-prefix budget exclusion claim — one
-  directory per idea, filed at the rung its artifacts support.
+  Leads attached to L619's corner-prefix budget exclusion — one
+  directory per idea, each stating what supports it and what would
+  advance it.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/corner_prefix_budget_exclusion_l619/leads
 
 [[research/g0_cycles/corner_prefix_budget_exclusion_l619/_index|..]]
 
-[[research/g0_cycles/corner_prefix_budget_exclusion_l619/leads/minimality_free_mod_four_residue/_index|minimality_free_mod_four_residue/]]: Lead (worth a note, tier 0): the corner-window mod-4 residue without
+[[research/g0_cycles/corner_prefix_budget_exclusion_l619/leads/minimality_free_mod_four_residue/_index|minimality_free_mod_four_residue/]]: Lead (tier 0): the corner-window mod-4 residue without
 minimality — every odd x in (T, X*] whose T-orbit closes at the
 corner cell satisfies x == 3 (mod 4), from clause (i) at k = 2 alone,
 because an even step at time 1 contributes 2/3 to the budget and

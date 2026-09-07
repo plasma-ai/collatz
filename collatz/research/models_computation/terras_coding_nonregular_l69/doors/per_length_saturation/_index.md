@@ -27,7 +27,7 @@ arithmetic progression), so it says nothing about any single length.
 The machine data shows the caps 2, 8, 16, 64, 256, 1024 (j = 1..6)
 are attained by the states of length exactly 22 already, and the
 per-length counts are monotone in the observed range. An
-independent verification campaign re-verified attainment for
+independent fresh-context verification re-verified attainment for
 j <= 6 by its own lookahead-graded BFS — the same counts at
 first-attainment lengths 2, 6, 8, 9, 13, 22 — and confirmed
 SINGLE-length saturation at those same lengths, so the observation

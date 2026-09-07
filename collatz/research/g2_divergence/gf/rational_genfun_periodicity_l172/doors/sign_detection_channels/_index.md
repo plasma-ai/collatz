@@ -6,8 +6,8 @@ desc: |
   probes see pathology as smoother than health), the cycle
   channel's closure as a separator re-encoding (with the exact
   minus-side pole inventory), and the negation-transport verdict
-  (the family transports verbatim under negation). Grades
-  carried; recorded-only, Tier-0 capped.
+  (the family transports verbatim under negation).
+  Author-recorded only, Tier-0 capped.
 tags: []
 sources: []
 status: walled
@@ -35,8 +35,8 @@ integrality dichotomy available -- pathology is analytically
 SMOOTHER than health (demonstrated on a 5x+1 orbit). One
 value-compactified object cannot see both failure modes. Scope:
 value-compactification (n -> 1/n and kin) as a probe design for
-either half. Opt-in: none within value-compactified designs; the
-sanctioned successor is the two-probe split below.
+either half. Reopening condition: none within value-compactified
+designs; the successor design is the two-probe split below.
 
 **The cycle channel, closed as separator re-encoding.** On the
 rational stratum: pole set contained in the cube roots of unity
@@ -52,8 +52,9 @@ computed minimum of 0.002088, the constant reproduced in-tree.
 Silent on divergence by construction. The channel is the
 separator/cycle inventory re-housed in residues -- closed as a
 re-encoding, not as a loss. Scope: the cycle channel as a route
-to NEW cycle information. Opt-in: none as a cycles route; cite
-it as calibration when building divergence-half instruments.
+to NEW cycle information. Reopening condition: none as a cycles
+route; cite it as calibration when building divergence-half
+instruments.
 
 **The negation-transport verdict.** The twin's orbit generating
 function equals minus the plus-map's at the negated seed,
@@ -69,11 +70,12 @@ double-checked against the minus-side ground truth. Honesty
 rider carried: the valuation channel is equally sign-readable
 and equally zero-compression -- scoped, not exempted. Scope: the
 orbit-GF family as a SIGN-detector (residues, positivity, Pade,
-pole arguments, valuations). Opt-in: exhibit a non-transporting
-GF functional -- the audit predicts none exists, and refuting it
-means refuting the transport identity's coefficientwise proof.
+pole arguments, valuations). Reopening condition: exhibit a
+non-transporting GF functional -- the audit predicts none exists,
+and refuting it means refuting the transport identity's
+coefficientwise proof.
 
-**Reopens if** an entry's own opt-in is met. The divergence-half instruments of
+**Reopens if** an entry's own reopening condition is met. The divergence-half instruments of
 this lane (including the dormant
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/v_bridge_variation_family/_index|V-bridge]])
 are outside every scope above.

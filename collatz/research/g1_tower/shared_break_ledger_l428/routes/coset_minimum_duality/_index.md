@@ -1,7 +1,7 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality
 desc: |
-  One purchase, both horns: THEOREM U's g ≡ 1 face is L561(e) with
+  One object for both horns: THEOREM U's g ≡ 1 face is L561(e) with
   orbit slots (two-sign form), so the G1 demand stream and the
   coset-minimum estate sample ONE object rep_M(u·s^{−j}) with shared
   extremal realizers; one mint — bad-set law, proper-segment floor,
@@ -30,9 +30,9 @@ on the incidence subtest (four contract slots missing on the route).
 The duality lemma is minted as L596 — see
 collatz/theory/g1_tower/L596_coset_minimum_duality_lemma/.
 
-**Status: open route (tier-0 throughout; a reformulation entry per the
-contract — every implication direction below is stated with its bridge
-priced, and an unproved bridge is a standing obligation, never an
+**Status: open route (tier-0 throughout; a reformulation entry — every
+implication direction below is stated with what its bridge requires,
+and an unproved bridge is a standing obligation, never an
 assumption). Serves gap g1 of
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|the
 map of record]] as its arithmetic leg.**
@@ -72,7 +72,7 @@ conductor, never across families. Raw converse dies on disjoint
 quantifier domains (orbit-conditional windows vs all-window conductor
 arithmetic). The surviving object is a common core ranging over the
 conductor CLASS — three faces, never transported across them: `2^K`
-with `s = 3` (this front), `3^n` with `s = 8` (the kernel stratum,
+with `s = 3` (this claim's face), `3^n` with `s = 8` (the kernel stratum,
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] f = 1), and
 the S-unit rungs with `s = 2`
 ([[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]).
@@ -102,7 +102,7 @@ above, with `Bad_M(H) = {j : ρ(j) <= 2^H}`:
    cross-block content is that dlogs of distinct S-unit constants do
    not resonate with the walk's period lattice. No statement in the
    effective + cross-constant + adaptive-scale intersection surfaced in
-   the scout's fetched sweep — a sweep fact only, NOT a novelty claim:
+   the fetched literature sweep — a sweep fact only, NOT a novelty claim:
    S-unit-scope novelty language rides the standing embargo until the
    BLOCKING primary-source pass lands (L580/R2 scope); below the ladder
    exponents' own scale the rigidity is exact congruence arithmetic
@@ -193,7 +193,7 @@ against a published constant-2 census; deviation localizes the one
 remaining piece of new mathematics. Nearest secondary spur: Nathanson
 heights (a published minimum-over-a-multiplicative-orbit functional;
 Nathanson, Huicochea) merit one spot-check for segment-minimum
-techniques at prime-power conductors before funded clause-1 work.
+techniques at prime-power conductors before further clause-1 work.
 
 ## First probe (go/no-go, script-sized)
 
@@ -271,20 +271,16 @@ the L34 ghost carries none of it; the inhabited-pole discipline binds
 per-block solvability alone can never carry the law — the discriminator
 is the `+1` leaving every conductor unabsorbed beyond the unit rungs).
 
-## Grade (the owning front)
+## Standing
 
-**ADOPTED onto L428's ladder as a reformulation entry** (the page's own
-contract language), after a challenge pass of record: the duality
-identity (THEOREM U at `g = 1` against L561(e), the same integer
-identity under the stated slot renaming), both shared-realizer exhibits
-(`2^13·59 = 3^6·663 + 1`; `2^28·1768513 = 3^16·11028287 + 1`), and
-two-sign completeness were each machine-walked and hold. The
-novelty-language embargo repair in clause 3 above landed at adoption
-(the standing S-unit embargo, not a new rule). The mint gate stands:
-the duality lemma is claim-sized and mint-queued behind the linear-forms
-import row, whose named pre-mint seams carry a no-defect pre-audit of
-record. Bridge-pricing honesty on this page (the mint shrinks g1 to
-burst-gap + composition and closes nothing) is load-bearing — keep it
-loud. The go/no-go probe (`Bad_M(H)` at `M = 3^6..3^16`) is script-sized
-and rides the financing crew's seed, not a solo dip on this front's own
-seats.
+**A reformulation entry on L428's ladder, author-recorded.** The
+duality identity (THEOREM U at `g = 1` against L561(e), the same
+integer identity under the stated slot renaming), both shared-realizer
+exhibits (`2^13·59 = 3^6·663 + 1`; `2^28·1768513 = 3^16·11028287 + 1`),
+and two-sign completeness were each machine-walked and hold. Clause 3
+withholds S-unit-scope novelty language until the primary-source pass
+lands. The duality lemma is minted as L596; the linear-forms import
+row is L591. The mint shrinks g1 to burst-gap + composition and closes
+nothing — that qualification is load-bearing. The go/no-go probe
+(`Bad_M(H)` at `M = 3^6..3^16`) has run; its NO-GO verdict on clause 1
+is recorded above.

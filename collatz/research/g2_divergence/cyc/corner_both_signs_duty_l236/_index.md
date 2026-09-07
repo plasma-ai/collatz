@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/cyc/corner_both_signs_duty_l236
 desc: |
-  Approaches and exploratory material concerning L236:
-  corner both signs duty, with the precise claim and its warrants in theory.
+  Probes of L236's hypotheses at the m = 92 corner cell
+  (K, A) = (q_43, p_43): whether the m >= 2 fence is genuinely
+  necessary and whether the l_b >= 0 composition domain is sound for
+  cycle words. Both are answered on the recorded door -- the m = 1
+  single all-upper block realizes the failure, and l_b >= 0 covers the
+  cycle-word case l_b >= 1 a fortiori -- so no question stays open; the
+  door records where a hostile reading of the fence would push.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

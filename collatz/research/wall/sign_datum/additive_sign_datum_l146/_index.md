@@ -1,8 +1,14 @@
 ---
 name: research/wall/sign_datum/additive_sign_datum_l146
 desc: |
-  Approaches and exploratory material concerning L146:
-  additive sign datum, with the precise claim and its warrants in theory.
+  L146 defines the additive sign datum -c/q through three presentations,
+  the sigma-flip consumption criterion, and the port-depth grades. Two
+  open questions test it: the port-depth separation conjectures (does
+  finite port depth entail the universal window schema? a countermodel
+  construction is needed) and the non-affine Z_2 absorber risk (a
+  coordinate change on Z_2 absorbing c on the window, cycle-side, and
+  class-label channels would reduce the datum to bookkeeping; L66
+  excludes affine ones).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

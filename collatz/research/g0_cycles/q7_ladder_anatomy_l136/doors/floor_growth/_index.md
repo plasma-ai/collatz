@@ -2,7 +2,7 @@
 name: research/g0_cycles/q7_ladder_anatomy_l136/doors/floor_growth
 desc: |
   Door (dormant): escape (N1) -- grow the verification floor X_0
-  with m. Works in principle and is exactly priced by Part F': the
+  with m. Works in principle, and Part F' gives its exact cost: the
   certified Rhin-chain requirement is X_0(m) = delta^(m/176.89)
   -scale, and the exact stall runs show the true need is
   delta^m-scale, i.e. verification cost 2^(0.66 m) per unit of
@@ -32,9 +32,9 @@ evicts the witnesses (their Lambda no longer fits under the shrunken
 Cor-5 and B1 thresholds), and the per-m family F regains traction at
 that m.
 
-**The price.**
+**The cost.**
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136 Part F' certifies the
-floor-growth price]] exactly: excluding m within F demands
+floor-growth cost]] exactly: excluding m within F demands
 X_0(m) > (73/(162 ln 2))
 (T_flip(m)/C^14.3)^(1/176.89), i.e. delta^(m/176.89 (1+o(1))) with
 effective constants -- already exponential in m from the Rhin
@@ -47,8 +47,8 @@ X_0 ~ 2^69.4). Every known verification-floor technology pays that
 cost in computation.
 
 **Why dormant, not walled.** No theorem forbids floor growth; the
-door is priced, not bricked. It remains the correct account of what
-finite computation buys (each floor raise moves the stall boundary a
+door carries a cost law, not a wall. It remains the correct account of
+what finite computation yields (each floor raise moves the stall boundary a
 few cells of the continued fraction of delta) and would become live
 if the per-unit cost dropped below exponential -- which no method in
 the family offers. As a route to all m it is a non-starter by the

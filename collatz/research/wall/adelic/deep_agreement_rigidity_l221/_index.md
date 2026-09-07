@@ -1,8 +1,14 @@
 ---
 name: research/wall/adelic/deep_agreement_rigidity_l221
 desc: |
-  Approaches and exploratory material concerning L221:
-  deep agreement rigidity, with the precise claim and its warrants in theory.
+  L221's rigidity threshold, past which itinerary agreement with a
+  candidate word forces an exact cycle. Open: what an exclusion
+  argument at the corner cell Delta = 2^{p'} - 3^{q'} must overcome --
+  four obstructions (places 2 and 3 spent per word, no wild
+  word-statistic law, counting far below cancellation technology, the
+  sign duty), the sufficient Form C variants, and the g(A)
+  bit-position target. Dormant: sharpening the corner slack from
+  ~26.55 to ~6.53 bits via L239's certified window row.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

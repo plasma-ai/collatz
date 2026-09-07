@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
 desc: |
-  Open door (bar fixed before pricing): extend the shell mechanism to
+  Open door (bar fixed before any attack): extend the shell mechanism to
   r distinct signed unit seams via the r-free staircase cover (Cond_r)
   plus a usable depth collapse UC_mS at Cond_r-failing levels; the
   open content is purely Archimedean. First rung r = 3. Depth-free
@@ -27,7 +27,7 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -112,7 +112,7 @@ inverse-free unit chain. Discharges bar item 3's j = 8 leg. Checker:
 evidence/depth_free/rule_certify_j8.py.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/_index|leads/]]: Leads attached to the area_r_usable_depth_collapse door — one
-directory per idea, filed at the rung its artifacts support.
+directory per idea, filed at the standing its evidence supports.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]: Candidate Theorem M21-X: at every level j >= 3, every rotation of the
 standard word, and every letter-valid mixed magnitude-2 + magnitude-1
@@ -155,7 +155,7 @@ race in the ladder data. (S1) is proved on s1_size_lemma; the
 selector built on this reduction is selector_theorem. Driver:
 evidence/depth_free/selector_reduction.py.
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]]: Bar item 4's selector theorem at candidate rung: one exact integer A
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]]: Bar item 4's selector theorem at candidate standing: one exact integer A
 (thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
 three UC_mS(j,3) clauses at every depth passing the exact ladder
 window (W), the coefficient gap (G), and cross-conductor coprimality
@@ -165,13 +165,13 @@ depth at every level is not claimed.
 
 ***
 
-**Status: open — bar fixed below BEFORE any cell pricing (the door
-law's order). Bar item 3's close-or-kill probe cell
-(`wms_depth_collapse`) has returned: the frame rule is proved at the
-whole horizon (j8_frame_rule, horizon_frame_rule — candidate, tier 0).
+**Status: open — bar fixed below BEFORE any of it was attacked. Bar
+item 3's close-or-kill question is answered: the frame rule is proved
+at the whole horizon (j8_frame_rule, horizon_frame_rule — candidate,
+tier 0).
 Bar item 6 is met at candidate (mixed_rung). Bar item 4's residue has
-moved (the 2.9 wave, all candidate tier 0): the selector's hypotheses
-are reduced to (W)/(G)/coprimality (H4 deleted — proved false in its
+moved (the follow-up results, all candidate tier 0): the selector's
+hypotheses are reduced to (W)/(G)/coprimality (H4 deleted — proved false in its
 one exceptional pattern with the conclusion automatic there:
 h4_level_free), the analytic window is closed at the adjacent depth
 conditionally on the S1/S2 package (delta_adjacent_window,
@@ -186,7 +186,7 @@ bar 7's non-author audits and the residue in its sharp form: a
 1-heavy-run bound on the CF of log₂3 against the (G) ceiling, plus
 the tail-continuant gcd leg (bar 5 binds: no universal gcd claim).**
 
-**Frontier (kept current per the door law).** Ground held: the exact
+**Frontier.** Ground held: the exact
 depth-m determinant identity and its gcd law
 ([[theory/g0_cycles/L618_depth_m_collapse_identity/_index|L618]], candidate
 proof, tier 0, audit open — verified by three independent
@@ -215,8 +215,8 @@ and no theorem yet proves every Cond_3-failing level admits a depth
 passing them with coprime conductor.
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/depth_reach|depth_reach]]
 reduces the residue exactly (level-free invariant
-N_r = p_{r+1} − 3p_r − 21, admissibility ⟺ a_{r+1} >= 3) and the 2.9
-wave prices it sharply: existence is DECIDED at 8 <= j <= 117
+N_r = p_{r+1} − 3p_r − 21, admissibility ⟺ a_{r+1} >= 3) and the
+follow-up results sharpen it: existence is DECIDED at 8 <= j <= 117
 (evidence/depth_free/de_b_certificate.py — exact brackets both
 directions, all 68 Cond_3-failing levels certified, 120 certified
 digits), renewal behind a digit a_{r+1} >= 3 reaches every fixed
@@ -306,10 +306,9 @@ circuit conductor D(C) on periodic-comb words (six-monomial collapse,
 m-free at fixed cell) where this door instantiates it against D_{j−1}
 on Christoffel words. Neither statement subsumes the other (the route's
 own distinctness argument); the cross-reading is navigation, not a
-claim, and any uck-side mint waits on the door's audit debt (pool #6
-horizon).
+claim, and any uck-side claim waits on the door's outstanding audit.
 
-## The bar (fixed; stated before any pricing)
+## The bar (fixed; stated before any attack)
 
 The first rung passes only when all of the following hold
 mechanically.
@@ -365,8 +364,8 @@ mechanically.
    symbolic selector whose hypotheses imply the same three UC_mS
    clauses for every Cond_3-failing convergent level above the exact
    base. A selector that assumes the desired coefficient bound is a
-   failed bar; the 2.9 wave's packages derive from ladder data only
-   (checked at CONVERGE against this tripwire, explicitly).
+   failed bar; the selector packages derive from ladder data only
+   (checked against this tripwire explicitly).
 5. **Cross-conductor honesty.** Gcd is tested only after a depth
    survives the size rule, using gcd(K_{j-m,j}, D_j) = gcd(D_{j-m},
    D_j) — the clause is conductor coprimality and carries no other
@@ -459,9 +458,9 @@ mechanically.
   j = 7, 9, 14 and the cover formally applies there, but the fence
   sits at exactly that radius until the convention is pinned.
 
-## Pose docket
+## Posed sub-problems
 
-1. **The frame rule at j = 8 (cell A's charge).** Derive the exact
+1. **The frame rule at j = 8.** Derive the exact
    finite frame rule behind the depth-free certificates — depth
    selection m >= 2, base-term normalization governed by
    min(b_r, E_{S_1} - 1) (b_r = p_{r+1}+p_r-2), gap frames
@@ -485,12 +484,12 @@ mechanically.
    (certified length 3 at j = 171, length 5 at j = 3357), so every
    fixed-window adaptive-depth bound W <= 2 is false and no fixed W
    is safe; and the covering re-pose — bound the run length by the
-   distinct-prime budget — is priced unprovable (<= 1.585 L bits of
+   distinct-prime budget — is argued unprovable (<= 1.585 L bits of
    prime supply per length-L run against an exponential budget), so
-   this item must NOT be priced as a covering problem. Certificates,
+   this item must NOT be posed as a covering problem. Certificates,
    the generalized reuse law (any common divisor of H_u, H_v divides
-   the intervening continuant K(a_{u+2}..a_v)), and the pricing fence
-   are on
+   the intervening continuant K(a_{u+2}..a_v)), and the covering-bound
+   fence are on
    [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adaptive_depth_resonance_runs/_index|adaptive_depth_resonance_runs]].
 3. **Mixed 13-coefficient rung.** ANSWERED at candidate by
    [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]
@@ -502,7 +501,7 @@ mechanically.
    selector for arbitrary r — under the unpinned twin-area convention
    this stays a formulation task, not a theorem task.
 
-## Research record (the promoted lead, kept whole)
+## Research record (the original lead, kept whole)
 
 **Standing: candidate derivation awaiting adversarial audit;
 author-recorded, tier 0.** Imports: L372 (tier 1) for (S), (V), θ and
@@ -584,8 +583,8 @@ the latter being L587's ground.
   statement above cannot reach it). The statement is fenced to convergent cells.
   **No area-4 claim is made**: Cond₄ holds at j = 7,9,14 and this derivation
   formally applies there, but the door's fence sits at exactly that radius with
-  an unpinned area convention, so r ≥ 4 is a question for the door (pose
-  docket item 4).
+  an unpinned area convention, so r ≥ 4 is a question for the door (posed
+  sub-problem 4).
 - **Bajpai–Bennett obituary.** Untouched: the moving quotient C = tD is never
   bounded or factored: the argument constructs a congruent nonzero
   representative in (−|D|, |D|). This is why r ≥ 3 is not a four-term S-unit
@@ -601,9 +600,9 @@ the latter being L587's ground.
 already records the two facts that r moved seams give r+1 collapse monomials and
 that r is the difficulty ladder. But it classified r ≥ 3 as "the four-term
 S-unit frontier". That classification is wrong: the staircase cover reaches it
-with unchanged constants — the r ≥ 3 family is priced against Cond_r and the
+with unchanged constants — the r ≥ 3 family is measured against Cond_r and the
 usable depth collapse, never against S-unit theory. The amendment the lead
-demanded was executed; this door is the re-priced program.
+demanded was executed; this door is the re-formulated program.
 
 ## The reduction of record (replaces the lead's "one named obligation")
 
@@ -623,7 +622,7 @@ the low-V_1 branch multiplies the two gap failures to
 split at p'-1 is exhaustive. The conversion of a fired frame into
 0 < |C'| < |D_j| rests on the generalized L576 size/witness lemma
 (W3 for the three noninitial shifts, W2/W4 for T_3) — tier 0,
-unverified, in the verify pool's dependency chain — so U_3 under
+unverified — so U_3 under
 Cond_3 is a candidate, and the whole area-3 remaining list is exactly
 two items: UC_mS(j,3) at the Cond_3-failing levels above the base
 (the depth-existence residue — the selector is conditional), and the

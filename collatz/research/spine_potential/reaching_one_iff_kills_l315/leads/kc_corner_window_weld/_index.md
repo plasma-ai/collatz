@@ -7,8 +7,8 @@ desc: |
   composed shortcut fixed point, verified exactly through p <= 12. So
   G0's mechanism walls filter every universal K_C pose (the survivor
   spec transfers verbatim), and partial K_C theorems land at the
-  one-defect novelty threshold: uniform in m, K unbounded. Pricing,
-  not warrant.
+  one-defect novelty threshold: uniform in m, K unbounded.
+  Identification, not warrant.
 tags: []
 sources: []
 status: open
@@ -33,7 +33,8 @@ T-iteration; and the twin sign control at deposit -1 realizes
 coordinate identification, exact on its finite support (evidence
 below) — and everything it transfers is consumed at its recorded
 rung. No tier motion is implied for \(K_C\) itself in either
-direction: the deliverable is pricing, not warrant, and not a kill.
+direction: the deliverable is the identification and the
+obstructions it transfers, not warrant, and not a kill.
 
 ## 1. The weld: one predicate on two fronts
 
@@ -41,7 +42,7 @@ direction: the deliverable is pricing, not warrant, and not a kill.
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor
 card]] (§2) and, character for character, the
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality
-card]]'s \(K_0\) (§2 there; both cards' grading records state the
+card]]'s \(K_0\) (§2 there; both cards' facts of record state the
 identification: one condition under two names, the sufficiency
 ladder's ONE shared cycle clause) — asserts \(\Delta\nmid c_w\) for
 every nontrivial word \(w\) of length \(p\) with \(k\ge1\) ones and
@@ -50,7 +51,7 @@ proof over L260(T1)/(T2), tier 2) makes it exactly equivalent to
 L526's cycle kill.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner_window]]
-is a door on L526 — the G0 coordinate of the fleet's shared one-bit
+is a door on L526 — the G0 coordinate of the corpus's shared one-bit
 port — and its closure demand at a cell is the same predicate read in
 the negative: an integral closure at \((K,A)\) is \(\Delta\mid S(w)\)
 with seed \(S(w)/\Delta\) (the
@@ -71,7 +72,7 @@ lead]]'s block congruence
 corner cell itself (\(A-K=120287136981023372109\),
 \(\log_2\Delta\approx3.26\times10^{20}\)) is one specific cell
 inside \(K_C\)'s quantifier domain — the cell where the corpus's
-pricing is densest.
+recorded obstructions are densest.
 
 The weld's finite support is checked exactly (`evidence/main.py`):
 on all 6,411 subcritical words through \(p\le12\) — the anchor
@@ -105,7 +106,7 @@ consumed at its recorded rung:
   tier 0, carried with its own scope: a **no-free-lunch wall, not an
   impossibility theorem** — any proof that the aggregate sits below 1
   is already a proof the cell is empty, so the family's parameter
-  freedom buys nothing at the diagonal; it removes the family's
+  freedom gains nothing at the diagonal; it removes the family's
   motivation, it does not prove the bound unprovable.
 - **\(S\)-degree \(\le1\) carry forms** —
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/carry_collapse|carry_collapse]]'s
@@ -131,18 +132,19 @@ closure divisibility \(K_C\) quantifies), and
 MARF decrease certificate).
 
 The surviving spec transfers verbatim with the walls: what remains
-for any universal \(K_C\) instrument at the priced cell is a
+for any universal \(K_C\) instrument at the corner cell is a
 **global oriented comparison at the full modulus, phase-sensitive by
 theorem**, with \(S\)-degree \(\ge2\) on unreduced magnitudes
 \(\ge\Delta\).
 
-What does **not** transfer: the door's economy pricings — the
+What does **not** transfer: the door's cost comparisons — the
 finishing-price bar and its first two amendments, the interval-cover
 floor (third amendment), the counting saturation (fourth amendment)
-— price the corner *purchase* against a sweep in odd steps. They say
-nothing about the validity of a universal mechanism, so a \(K_C\)
-pose is filtered by the mechanism walls above and by nothing else
-here.
+— compare the cost of any corner-cell exclusion (a residue theorem,
+sieve, or floor raise) against the whole-window sweep in odd steps.
+They say nothing about the validity of a universal mechanism, so a
+\(K_C\) pose is filtered by the mechanism walls above and by nothing
+else here.
 
 ## 3. Transfer, second direction: where partial \(K_C\) results land
 
@@ -160,7 +162,7 @@ and consumed in-tree through the
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]]/[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]
 chain (L119 tier 1). So \(K_C\) stands proved on every cell with
 \(k\le91\), and a bounded-\(k\) scan filed as a \(K_C\) partial is a
-false-novelty defect in exactly the grading of the
+false-novelty defect in exactly the sense defined by the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/_index|one_defect_uck_rung
 route]].
 
@@ -178,16 +180,16 @@ ladder's shared clause.
 
 ## 4. The need this serves, and the honest rung
 
-The sufficiency ladder grades \(K_C\)'s truth cell as exactly the
+The sufficiency ladder identifies \(K_C\)'s truth cell as exactly the
 original cycle problem and names its foreign domain: exponential
 Diophantine arithmetic and cyclic carry residues modulo
 \(2^p-3^k\), a finite-word divisibility problem at each \((p,k)\)
 (anchor card §7, §10 cost item 2, §11 fact 4). An attack on
 \(K_C\) mounted in that domain without this weld enters ground G0
-has already priced: the natural first poses are provably dead and
-the novelty floor is unstated. The weld makes the pricing free at
-pose time and the landing site named — a commissioning-economy
-connection that prevents provably dead poses, in both directions.
+has already mapped: the natural first poses are provably dead and
+the novelty floor is unstated. The weld supplies those obstructions
+and the landing site before a pose is made — a connection that
+prevents provably dead poses, in both directions.
 
 **Rung, stated plainly.** The weld is definitional, exact on its
 committed finite support. Transferred fences at their recorded
@@ -196,11 +198,12 @@ amendments, carry_collapse's kill test, the full-modulus
 reformulation, and the function-field fence tier 0, author-recorded
 with runnable witnesses. Lemma H rides L260(T1)/(T2) (tier 2) at
 the anchor card's candidate standing. No tier motion is implied for
-\(K_C\) itself — the deliverable is pricing, not warrant.
+\(K_C\) itself — the deliverable is the identification and its
+transferred obstructions, not warrant.
 
 ## Posed first act
 
-A two-part filter run, priced here as shape and estimate only.
+A two-part filter run, described here as shape and estimate only.
 (i) Classify the \(K_C\)-natural naive poses — the divisibility read
 as a \(\mathbb Z\)-linear carry functional in window-bounded
 quantities — against carry_collapse's \(S\)-degree test, confirming

@@ -1,8 +1,14 @@
 ---
 name: research/wall/sign_datum/sign_datum_fragment_entailment_l159
 desc: |
-  Approaches and exploratory material concerning L159:
-  sign datum fragment entailment, with the precise claim and its warrants in theory.
+  L159 shows the 2-adic sign datum is entailed by exponent arithmetic:
+  S_att is provable with zero port instances given exponent-inventory
+  induction (A1), while over A0 it is conditional on an open model
+  construction. The approaches are that construction -- whether
+  finite port depth can substitute for induction, a compactness sketch
+  whose gap L415 records closing at tier 0 -- and the surviving
+  inclusion of Conjecture 5.1: whether window-interior affine-cut
+  transcripts determine c R(w) mod 2^K.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

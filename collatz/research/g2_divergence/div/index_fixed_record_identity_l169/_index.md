@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/div/index_fixed_record_identity_l169
 desc: |
-  Approaches and exploratory material concerning L169:
-  index fixed record identity, with the precise claim and its warrants in theory.
+  Approaches around L169's window identity for mod p^j records of the
+  odd-step map: a Lean formalization by induction in ZMod (p^j), whose
+  scaffolding would also cover L170; a pair-collision refinement of
+  the long-orbit tail decomposition, testing whether block-length >= 2
+  letter correlations explain the ~0.30 conditional concentration gap;
+  and mass-scale record columns for the 3n-1 and 5x+1 drivers (the
+  3n-1 column first needs its own stop-set and cycle semantics). Only
+  the Lean port is open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

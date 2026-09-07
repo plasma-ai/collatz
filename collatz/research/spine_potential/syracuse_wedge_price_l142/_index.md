@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/syracuse_wedge_price_l142
 desc: |
-  Approaches and exploratory material concerning L142:
-  syracuse wedge price, with the precise claim and its warrants in theory.
+  Approaches around L142's quarter-bit halving deficit: the dormant
+  refinement of the 7/4 rate toward the off-base constant log2(10/3),
+  or log2(3 + 1/m) at value floor m, one integer comparison per
+  certified draw; and two walled doors -- transporting the deficit to
+  cousin maps (5x+1 flips the natural line; 3n-1 inherits the deficit
+  but no convergence reading) and hunting spans that hug the per-factor
+  bound or leak the trivial cycle through the off-base fence.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/germ_channel_lockin_l112
 desc: |
-  Approaches and exploratory material concerning L112:
-  germ channel lockin, with the precise claim and its warrants in theory.
+  Attempts to break or extend L112's germ channel lock-in: refuting the
+  lock-in identities and tie dichotomy by independent recomputation,
+  barring deep cross-germ handoffs by a congruence obstruction, and
+  extending the episode-budget cap 2^{e(K)} <= 4^p n_0 from orbit
+  prefixes to mid-orbit windows. All three are closed: the identities are
+  exact ultrametrics, the true handoff obstruction is the halvings
+  ledger, and the mid-orbit cap fails on the tail window of 27's orbit.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

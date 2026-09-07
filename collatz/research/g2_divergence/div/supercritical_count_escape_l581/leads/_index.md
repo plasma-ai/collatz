@@ -5,11 +5,11 @@ desc: |
   diagonal-exposure wall (Statement A the brick; the pinch scoped to
   depth >= 3), the anchored cost's plus/mirror sign separation — and
   the dead christoffel-cell extremal record (Cell(V,W,N) undefined
-  as posed; opt-in re-pose named).
+  as posed; reopening re-pose named).
 tags: []
 sources: []
 created: 2026-07-30T11:48:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads
@@ -30,7 +30,7 @@ distinction a kill consuming L321's plus-only obstruction needs.
 cells over all 33,554,430 words of length <= 24, and the primary
 model has non-mechanical extrema in 112 cells including all six
 (V,W) cells at N = 24 (unique, non-Christoffel). Neither payoff
-collectable; the infinite-width question NOT decided. Opt-in: a
+collectable; the infinite-width question NOT decided. Reopening: a
 canonical cell from L581's actual quantifiers plus a swap lemma.
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/leads/diagonal_exposure_wall/_index|diagonal_exposure_wall/]]: Lead (wall): the diagonal-exposure species is walled by theorem.
@@ -51,5 +51,5 @@ the Z-FLOOR plus-only — the wall itself is sign-blind, so the
 plus/minus distinction a kill needs must come from elsewhere. Beside
 them sits the dead christoffel-cell extremal record: Cell(V,W,N) is
 undefined as posed — three defensible finite models disagree on the
-extremum — with the opt-in re-pose (a canonical cell from L581's
-actual quantifiers plus a swap lemma) named on the record.
+extremum — with the re-pose that would reopen it (a canonical cell
+from L581's actual quantifiers plus a swap lemma) named on the record.

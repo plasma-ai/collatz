@@ -44,8 +44,8 @@ twin side.
 
 **What an attack needs.** A twin-specific replacement for LEMMA
 ND-B: some resource other than eps positivity that a Dd >= 3,
-small-k twin pair must spend. Candidates named by the source
-campaign: the quantized dwell obligation (the s1-door genre on
+small-k twin pair must spend. Candidates already identified: the
+quantized dwell obligation (the s1-door genre on
 [[theory/g1_tower/L377_u1_residual_collapse/_index|L377]], transported to
 the twin), or per-pair depth-tax rigidity. Chain forms already
 cover the corner cumulatively — only the per-pair statement is

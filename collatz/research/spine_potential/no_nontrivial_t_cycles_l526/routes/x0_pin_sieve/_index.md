@@ -99,7 +99,7 @@ on the ladder, owned by no door.
    reachable transition, or a special theorem for that digit stream.
    A finite table mod D_r remains legitimate for any fixed bounded-j
    horizon. Gap owner: this route (nothing published does this step);
-   any claimant prices it before consuming the sieve uniformly.
+   any claimant accounts for it before consuming the sieve uniformly.
 
 ## First probe (posed, and first leg run)
 
@@ -123,7 +123,7 @@ q_r >~ log_3(q_j q_{j+1}) genuinely binds, exactly as stated above. At
 the window: 100% measured exclusion on the tested families. The twin
 control is inhabited exactly as the sign law demands: the twin's pin
 class is 17 at both conductors -- its realized x_0 = 17. What this
-buys: evidence-grade support for the sieve mechanism at correctly
+yields: evidence-grade support for the sieve mechanism at correctly
 sized conductors, on a finite connected sharpening.
 
 **Cell-sign fence (exact; sign_preflight evidence below).** The cells
@@ -173,13 +173,13 @@ and the other area-3 shapes; survivor structure at further plus-side
 cells that leave in-window survivors (the (5, 4) table is the
 exemplar); and the all-j uniformity step above, unchanged.
 
-## Honest scope and what a landing buys
+## Honest scope and what a landing yields
 
 Scope: strata only, never a full cell fiber (pigeonhole); a
 REALIZED-CYCLE statement, weaker than formal divisibility -- stated
-plainly. A landing buys realized-cycle exclusion for Cond_r-failing
-levels at doubly-logarithmically small moduli, where the campaign's
-missing repulsion becomes finite per conductor -- relocated, not
+plainly. A landing yields realized-cycle exclusion for Cond_r-failing
+levels at doubly-logarithmically small moduli, where the missing
+repulsion statement becomes finite per conductor -- relocated, not
 evaded.
 
 ## Lens, twin, fences
@@ -193,6 +193,7 @@ nothing there (demo 4 above). Fences: L5 (the window is never consumed
 alone -- always jointly with the pin congruence); L118 (the closure
 congruence is coupled to the conductor-size window by construction);
 L167 (per-cell exclusion, no descent language); the moving-quotient
-obituary honored (pinning is not bounding); saturation pricing does not
-apply verbatim -- the pin conductor is coprime to D_j, not a divisor
-of it.
+obituary honored (pinning is not bounding); the bar of
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/moving_cofactor_saturation_wall|the
+moving-cofactor saturation wall]] does not apply verbatim -- the pin
+conductor is coprime to D_j, not a divisor of it.

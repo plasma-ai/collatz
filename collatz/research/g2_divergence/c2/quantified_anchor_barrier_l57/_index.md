@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c2/quantified_anchor_barrier_l57
 desc: |
-  Approaches and exploratory material concerning L57:
-  quantified anchor barrier, with the precise claim and its warrants in theory.
+  Approaches to what L57 leaves open: whether the co-completeness
+  barrier survives value-pinned anchors below the pullback floor
+  3^k - 1, where no pullback or union-of-pullbacks countermodel
+  exists. The open door asks three questions -- a synthetic
+  below-floor model at k >= 2, the dilation band A in [2, 3^k - 1),
+  and the k = 1 band A in [2, 8) -- while the walled door records
+  that dilating a pullback model to meet a sub-floor threshold is
+  refuted by dilation rigidity for every threshold A < 2.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

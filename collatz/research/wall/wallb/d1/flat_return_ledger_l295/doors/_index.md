@@ -29,4 +29,4 @@ a windowed demand; no committed wall reads it. Named, not killed.
 ***
 
 Two doors, both open: the residual the wall statement names, and
-the corridor face the chain's next round narrows.
+the corridor face that the re-certification quantum (L296) narrows.

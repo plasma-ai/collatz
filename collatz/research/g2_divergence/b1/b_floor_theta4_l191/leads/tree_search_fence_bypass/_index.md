@@ -4,10 +4,10 @@ desc: |-
   Open lead: the tree-search fence bypass -- Applegate-Lagarias I's
   minorant-vector format (pruned depth-k trees, weight ledger,
   Chernoff bound) carries no advanced-term truncation toll, so
-  L149's rung-five fence prices a format this mechanism never
+  L149's rung-five fence measures a format this mechanism never
   enters; its printed depth-30 exponent 0.654717 beats the
   certified 41/64 = 0.640625, and L191's pre-authorized two-line
-  Step 4' consumes any re-certified rung with zero interface work.
+  Step 4' consumes any re-certified rung with no interface work.
   Tier-0 printed floats; exact re-derivation to upgrade. Not
   probed.
 tags: []
@@ -31,12 +31,12 @@ and nothing here asserts standing.
 **Where it points.** The claim's roadmap pins the counting ladder's
 k >= 5 tail at
 [[research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fence/_index|L149's
-rung_five_and_the_fence door, whose pricing analysis measures the
+rung_five_and_the_fence door, whose increment analysis measures the
 congruence-cover ladder against itself: the advanced-term truncation
 toll grew 0.0147 -> 0.0292 -> 0.0485 per level while the untruncated
 increments shrink, so the truncated format plausibly has a finite
 supremum, the net certified increment turning negative around
-k ~ 6-7]]. That pricing is format-specific: it prices the truncated,
+k ~ 6-7]]. That analysis is format-specific: it measures the truncated,
 K = 1, fixed-modulus-3^k congruence-cover format, and only that.
 Applegate-Lagarias I's tree-search method is a different rung
 mechanism with no advanced-term truncation anywhere in it -- minorant
@@ -51,7 +51,7 @@ strictly above the corpus's best certified counting rung,
 41/64 = 0.640625, the consumed rung whose interface fixes what any
 successor must deliver: C-native predecessor counting, root-uniform
 explicit rational constants, K = 1, even roots covered]]. And the
-consumption side is already paid for: the join is the two-line
+consumption side is already in place: the join is the two-line
 Step 4' that
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104's Remark 1
 pre-authorizes for every new rung]], with
@@ -66,7 +66,7 @@ this paper records only generic adjacency -- "the same backward-tree
 counting mathematics" with the b1 program as nearest live front, hook
 prospective]]; it does not record that the paper's printed exponent
 strictly beats the corpus's certified frontier through a format the
-rung-five fence never priced. This lead is that missing edge.
+rung-five fence never measured. This lead is that missing edge.
 
 **What it rests on.** The literature side, tier-0 context throughout:
 David Applegate and Jeffrey C. Lagarias, "Density bounds for the 3x+1
@@ -109,11 +109,11 @@ of the minorant vector w^-(k) and the optimization at that depth --
 the tree enumeration and weight ledger are integer combinatorics,
 and the Chernoff step needs only a certified evaluation at one
 rational cutoff alpha -- filed as a new counting-rung claim at the
-L149 interface; that executed probe is the promotion to route. Then
-this claim's Step 4' fires exactly as its standing prose
+L149 interface; that executed probe would make this a developed route.
+Then this claim's Step 4' fires exactly as its standing prose
 pre-authorizes.
 
 **Fences.** Navigation and possibility only: nothing consumed, no
 statement touched, no probe run; the rung-five fence stands untouched
 in its own format -- this lead claims the fence does not extend to a
-format it never priced, never that the fence is wrong.
+format it never measured, never that the fence is wrong.

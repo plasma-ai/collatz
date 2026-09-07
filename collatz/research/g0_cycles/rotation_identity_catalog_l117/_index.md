@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/rotation_identity_catalog_l117
 desc: |
-  Approaches and exploratory material concerning L117:
-  rotation identity catalog, with the precise claim and its warrants in theory.
+  Ways to extract exclusion from the rotation identity catalog, which
+  on its own is profile-blind. Open: a functional equation making the
+  rotations y_j -- dynamical images of one another, not Galois
+  conjugates -- conjugates of one quantity, so resultants and norms
+  carry content beyond the product identity. Walled: the naive
+  norm-form reading (resultants collapse to the product identity) and
+  the joint-local profile constraint (L118: the joint local system is
+  one parity cylinder).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

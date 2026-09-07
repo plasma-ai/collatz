@@ -1,8 +1,13 @@
 ---
 name: research/models_computation/ms_localization_theorem_l138
 desc: |
-  Approaches and exploratory material concerning L138:
-  ms localization theorem, with the precise claim and its warrants in theory.
+  Two lines of work around the MS localization theorem: a refutation
+  program that rebuilds both tag-system steppers from the 2-tag rule and
+  stress-tests the segment inventory, nextpure totality, the
+  construction's row conditions, and the D' E(5) cycle (every probe
+  agrees with the proof); and the uncharted gap where a Q_{>=0}-valued
+  certificate whose boundary image has no common denominator escapes the
+  margin/Q corollary's converse, which nothing downstream needs yet.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

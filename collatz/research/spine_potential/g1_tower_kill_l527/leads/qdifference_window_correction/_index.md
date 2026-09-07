@@ -26,8 +26,8 @@ updated: 2026-09-05T00:54:50Z
 recall). Independence: fence maintenance on
 [[research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|the
 cut-criterion wall]]'s scope clause — serves neither map gap directly;
-the wall lead itself is untouched (its owner adopts or declines the
-correction).**
+the wall lead itself is untouched (the correction is offered to that
+lead, not applied there).**
 
 ## The dictionary
 
@@ -74,28 +74,28 @@ fence's certificate, empirically) and positive at β = 3/5 and 55/89
 fails hugely; the below-3/2 pair (5,4) passes at β = 0; dropping the
 `q1^{m(m−1)/2}` clearing factor leaves denominator exactly `3^36` at
 `(n, m) = (16, 9)` — the clearing is sharp. (The transposition is a
-~10-line mint over the fetched algebra, not a citation, until D2/D3 or a
+~10-line derivation over the fetched algebra, not a citation, until D2/D3 or a
 fresh verification lands.)
 
 ## What still holds the lane shut (the faithful fence)
 
 Not the exponent arithmetic. Two reasons, both lens-grade: (i)
 **ladder-exactness** — every transcribed theorem concerns values of FIXED
-q-difference solutions on exact q-power ladders (the Padé multiplier buys
+q-difference solutions on exact q-power ladders (the Padé multiplier earns
 its `n²` gain by vanishing at geometric nodes), and an exactly-linear
 Collatz exponent stream is an eventually periodic word, i.e. no divergent
 orbit; (ii) **no +1 site** — the machinery's arithmetic sites are the
 q-factorial carries `3^i − 2^i` (2-adic UNITS), never `v_2(x+1)`,
 `2^g − 1`, or a `(3x_j + 1)` window factor; nothing in it distinguishes
-genuine T from the L34 ghost. Reopening events, restated for the wall's
-owner: R1 (citation — D2/D3 contain a p-adic window covering
-`ω_2 = L3`); R2 (mint — fresh verification of the 2-adic transposition);
+genuine T from the L34 ghost. Reopening events, restated for the wall
+lead: R1 (citation — D2/D3 contain a p-adic window covering
+`ω_2 = L3`); R2 (fresh independent verification of the 2-adic transposition);
 R3 (use — a NON-STATIONARY construction, Hecke–Mahler shape
 `Σ x^j·2^{⌊L3·j⌋}` attacked by Loxton–van der Poorten-style chains at
 the 2-adic place with window above L3: the only event that makes the
 lane an instrument).
 
-## Debt and reopening-event status (retrieval update; the wall's owner adopts or declines)
+## Debt and reopening-event status (retrieval update; offered to the wall lead, not applied there)
 
 **D2 is RETIRED, negative.** The AMV primary (Amou–Matala-aho–Väänänen,
 Acta Arith. 127 (2007), 309–335, DOI 10.4064/aa127-4-2) is opened
@@ -128,6 +128,7 @@ precedent that this genre's two-form construction clears `log₂3` at a
 ladder — Bundschuh–Väänänen, Compositio Math. 91 (1994), Theorem 2 at
 `α = −1`, window `(1/2 + π⁻²)⁻¹ = 1.6630`, exponent `≈ 21.31` at
 exactly `(3,2)` (q-product class, no `+1` site — precedent only, never
-a consumption path). R2 (the mint's fresh verification) is re-priced
-ordinary by these anchors: the transposed window fact is no longer the
-only p-adic instance of the genre at this pair.
+a consumption path). R2 (a fresh independent verification of the 2-adic
+transposition) now carries ordinary weight given these anchors: the
+transposed window fact is no longer the only p-adic instance of the
+genre at this pair.

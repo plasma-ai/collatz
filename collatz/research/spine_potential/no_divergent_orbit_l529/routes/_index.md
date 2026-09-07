@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes
@@ -33,7 +33,7 @@ break-ledger rate law; the G2' branch runs through the DIV KS-mass
 composite and the CARRY four-gap/coset-minimum board.  Every live
 tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
 narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
-with semantic adoption and the lanes' scope debts remaining.
+with the choice of face reading and the lanes' scope debts remaining.
 
 [[research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder/_index|entry_ceiling_ladder/]]: Route candidate: kill the sub-linear score band from the bottom up
 by an occupancy-ceiling ladder. Through the occupancy dictionary

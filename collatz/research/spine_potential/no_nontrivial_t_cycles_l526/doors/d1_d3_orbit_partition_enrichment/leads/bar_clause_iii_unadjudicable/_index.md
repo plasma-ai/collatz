@@ -7,8 +7,8 @@ desc: |
   holds, the tautological and harmless presentations are pointwise
   equal, while if it fails the CLOSED branch is vacuous. The
   admissibility theorem the clause seems to demand cannot exist as
-  posed. Two amendments priced; the call is the owning front's. Tier
-  0 (candidate proof awaiting adversarial audit).
+  posed. Two amendments proposed for the owning front. Tier 0
+  (candidate proof awaiting adversarial audit).
 tags: []
 sources: []
 status: open
@@ -65,7 +65,7 @@ sharp enough) is disjoint from clause (iii), and the pair-form record with
 its corollaries is such an obstruction on the whole line; whether it is
 “sharp enough” is the owning front's judgment.
 
-**Two amendments, priced (the front's call, never this ladder's).**
+**Two amendments, proposed (the front's call, never this lead's).**
 
 - **Amendment A (one sentence; recommended).** Strike “non-tautologically”
   from clause (1)(iii) and let clause (3)'s “no target instrument inserted
@@ -73,7 +73,7 @@ its corollaries is such an obstruction on the whole line; whether it is
   the translation, already stated in the correct form.  Effect: clause (1)
   becomes adjudicable, and the CLOSED branch stops inviting a hunt that
   cannot terminate.
-- **Amendment B (a trap; recorded so nobody prices it again).** Re-pose
+- **Amendment B (a trap; recorded so nobody proposes it again).** Re-pose
   clause (1) over presentations in a fixed language \(\mathcal L\).  Any
   \(\mathcal L\) rich enough to express \(n_w=c\rho_w/(2^E-3^k)\) and a
   bounded itinerary check makes realization \(\mathcal L\)-definable, so
@@ -92,4 +92,4 @@ clause still quantifies extensionally.  The \(\mathcal K\)-fails leg is a
 case split, not a suggestion that \(\mathcal K\) fails; the corpus records
 \(\mathcal K\) as open.  Nothing here proves or refutes L526, L529, or
 L586, nothing walls the door or the cell, and no tier above 0 is asserted.
-No literature claim attaches: the bar is this campaign's own object.
+No literature claim attaches: the bar is this door's own object.

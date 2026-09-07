@@ -25,9 +25,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open (verdict recorded; the mint is the upgrade path).**
 Lead language throughout; nothing here moves L565's row — the
 composite already consumes ST only as a named hypothesis, and this
-entry prices the resolution path of its
+entry sets out the resolution path of its
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope]]
-door (the door page itself is not this entry's pen).
+door.
 
 **The verdict.** No statement of "Lemma ST" is reachable: not in-repo
 (the complete in-tree trace is a one-sentence charge quote whose own
@@ -36,8 +36,7 @@ enter at repo init; no pre-init carrier exists on any branch), not in
 the workspace, and not in the published literature — every distinctive
 string of the corridor vocabulary (the lemma name, "non-dipping",
 the corridor band terms, the constant 1.5056439, the 0.664j dwell
-charge) returns empty; the hunt log with every check and outcome is
-recorded with the graded evidence. The source-registry rows behind the
+charge) returns empty. The source-registry rows behind the
 provenance fork (the entrance-band package row and the far-band row)
 are therefore UNVERIFIED-AT-SOURCE and unreachable from this
 environment: the fork cannot be settled by source lookup, and the
@@ -83,10 +82,10 @@ chain total and is NOT decidable by this probe), against
 `(g*(j)+1, 2L*(j)−1]` kills the plain-reading mint at small j; zero
 violations mints a stated, small-j-verified ST candidate whose proof
 obligation — not an import — becomes the residual. Either outcome is a
-priced sharpening; neither touches any tier or asserts anything about
+useful sharpening; neither touches any tier or asserts anything about
 any orbit.
 
-**Consequence, priced.** The fallback financing is load-bearing
+**Consequence.** The fallback financing is load-bearing
 exactly as the retyped door says, and its own first probe has already
 fired its demotion branch (recorded on the st_free_charge_financing
 route: the j = 10 exit-1029 witness, both proxies violated at j = 14)

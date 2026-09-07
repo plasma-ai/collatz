@@ -5,7 +5,7 @@ desc: |
   directly as a per-run dwell cap. Shape-mismatch assessment: EIM
   is archimedean (arc lengths, three-distance structure) while the
   hover obstruction is 2-adic (does a residue representative land
-  in its arc?); no coupling statement exists. Opt-in: an
+  in its arc?); no coupling statement exists. Reopens on an
   archimedean-2-adic coupling lemma at depth E ~ (3/2)L.
 tags: []
 sources: []
@@ -44,7 +44,7 @@ source lane found no route that manufactures one from the EIM
 alone. This is a judgment kill -- an instrument-shape assessment --
 not a walling theorem; nothing proves the coupling impossible.
 
-**Opt-in (what reopens this).** A quantitative archimedean-2-adic coupling
+**What reopens this.** A quantitative archimedean-2-adic coupling
 lemma. Sufficient shapes: "arc lengths bounded below at EIM strength force the
 mod-2^E representatives of word classes to miss their arcs at positive rate," or
 any residue-equidistribution-vs-arc statement at depth E ~ (3/2)L (the E_min

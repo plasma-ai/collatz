@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/b2/periodic_itinerary_rigidity_l35
 desc: |
-  Approaches and exploratory material concerning L35:
-  periodic itinerary rigidity, with the precise claim and its warrants in theory.
+  Two open questions left by L35's rigidity theorem (divergence in a
+  Level-M system needs an aperiodic refined itinerary): whether any
+  Level-M mixed-offset system has a provably divergent orbit, and
+  whether any has a provably positive-density bad set. Both are open in
+  both directions; the density question is sign-sensitive, since a proof
+  for the +1 offset must fail for the 3n-1 system if its density
+  conjecture is right.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

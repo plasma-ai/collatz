@@ -95,9 +95,9 @@ that export runs in.
    constraint read from the covering side — remove 2 from the frame and
    the aperiodicity forcing goes with the consolidation license. The same
    route's second constraint already carries the towers' negative result
-   (no measure-currency argument closes them; the missing instrument prices
-   reuse and phase compatibility in an integral, relocation-surviving
-   currency); neither constraint is repeated here.
+   (no measure-currency argument closes them; the missing instrument must
+   account for reuse and phase compatibility in an integral,
+   relocation-surviving currency); neither constraint is repeated here.
 3. **The arena trio as the currency of a commensurability check.** The
    `3/16` per-block thinness recorded on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation]]
@@ -251,7 +251,7 @@ recorded as open rather than resolved:
   binding design constraints of
   [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|keyhole_iff_program]],
   consumed from there.
-- The corpus-side per-block currency the arena trio would be priced
+- The corpus-side per-block currency the arena trio would be compared
   against: the `3/16` per-block thinness of
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation]]
   (advantage (i) on its foreign shelf).
@@ -299,8 +299,8 @@ recorded as open rather than resolved:
    reconstruction is tested first, and the test settles the two open
    points recorded above.
 4. **Run the commensurability check** of item 3 at the arena frame; the
-   result files under `ifs_finiteness_reformulation`, the front that owns
-   the thinness, and cross-points here.
+   result files under `ifs_finiteness_reformulation`, where the thinness
+   is recorded, and cross-points here.
 
 ## Evidence
 

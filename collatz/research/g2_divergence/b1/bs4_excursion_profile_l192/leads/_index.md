@@ -1,15 +1,13 @@
 ---
 name: research/g2_divergence/b1/bs4_excursion_profile_l192/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  excursion-demand instrument. Two leads stand: the published
-  excursion record ladders (Oliveira e Silva, extended by
-  Roosendaal) as calibration lanes for the kill-only bar and a
-  first empirical probe of the corridor band; and the
-  repeated-random-walk extremal-shape laws (Lagarias-Weiss,
-  Kontorovich-Lagarias, Sinai) as theorem-grade described
-  profiles for the demand gate. Tier-0 by construction; one
-  directory per idea.
+  Observations on the excursion-demand instrument. Two leads stand: the
+  published excursion record ladders (Oliveira e Silva, extended by
+  Roosendaal) as calibration inputs for the kill-only bar and a first
+  empirical probe of the corridor band; and the repeated-random-walk
+  extremal-shape laws (Lagarias-Weiss, Kontorovich-Lagarias, Sinai) as
+  theorem-grade described profiles for the demand gate. Author-recorded;
+  one directory per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z

@@ -1,14 +1,14 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import/evidence
 desc: |
-  Machine support for the lead's priced bridge: the L47 survivor
+  Machine support for the lead's quantified bridge: the L47 survivor
   recursion cross-checked against literal word enumeration and
   L498's integer anchor hinges, the L497 and L498 bounds on the
   rebuilt counts at every level, exhaustive both-sign fidelity of
   the threshold-window chain at low starts and just above the
   floor, the exact rational reciprocal bound as a function of the
   floor with its toll floors, and the T_{3,-1} basin census
-  pricing the twin.
+  measuring the twin.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
@@ -33,7 +33,7 @@ both-sign threshold-chain checks are finite fidelity over stated
 start windows and corroborate the symbolic chain rather than
 establishing it; the twin figures are proportions measured over a
 finite census, exact as a partition of that segment only, and
-assert nothing about minus starts above it. Ladder-grade support for
+assert nothing about minus starts above it. Supporting computation for
 an open lead, not a claim of record. Nothing here bears on the
 quenched per-root estimate or the +1-specific excursion bound that
 the dead annealed route's reopening condition names.

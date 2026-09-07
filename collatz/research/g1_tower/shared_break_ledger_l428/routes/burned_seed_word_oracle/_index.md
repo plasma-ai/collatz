@@ -103,16 +103,16 @@ L579(i)'s subtraction consumes exact type equality; whether the valuation
 step absorbs the congruence-only error against heights `2^A` is the
 claim-sized work. First probe: fix `j <= 12`, enumerate blocks on long
 orbits, test the separation display in exact integers — a clean toy-scale
-law funds the proof attempt; a violated display routes the program to the
-mod-8 gate chain instead.
+law motivates the proof attempt; a violated display routes the program to
+the mod-8 gate chain instead.
 
-What a landing buys: with the blocks priced `~3^j` apart in `A`-mass at
+What a landing yields: with the blocks spaced `~3^j` apart in `A`-mass at
 depth budget `j ~ Q/5` inside disjoint canonical windows, the per-window
 cost lands in the door's own currency — the φ(Q) shape of gap g1.
 
 ## Standing debts
 
-Novelty (checked against the docketed preprints — neither anticipates the
+Novelty (checked against the preprints already examined — neither anticipates the
 anchor-clearance frame — but not yet against the Bernstein 1994 /
 Wirsching 3-adic lineage or Chang's companion arXiv 2603.11066): the pin
 is the N-term truncation of the classical 2-adic/3-adic conjugacy; the

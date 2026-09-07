@@ -4,14 +4,14 @@ desc: |-
   Leads of L19: the immortality-tradition citation pin -- Hooper
   1966, Kari-Ollinger 2008, and Wang 1963, the three lineages the
   novelty door names, pinned as the attribution baseline and
-  candidate census techniques for its charged, still-unexecuted
-  search -- and the minimal-gap object, the first pass at the
+  candidate census techniques for its still-unexecuted search -- and
+  the minimal-gap object, the first pass at the
   minimal_programmable_extension door's bar, with the compiler probe,
-  three fences, and the priced bridge.
+  three fences, and the itemized bridge obligation.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads
@@ -19,12 +19,12 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/immortal_tag_configurations_l19/_index|..]]
 
 [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|hardness_frontier_register/]]: Open lead (fence register): hardness-frontier verdicts and mapped
-print absences that gate spend -- no complexity-class bridge in
-print (structural reason mapped); the fast-growth independence
-channel aims at a witness the truth-picture says does not exist;
-the Goedelian residual per shell with its verification asymmetry;
-universality frontier rows beyond the modulus band; and the print
-absences (affine x2x3 at the wild places is virgin terrain).
+print absences -- no complexity-class bridge in print (structural
+reason mapped); the fast-growth independence channel aims at a
+witness the truth-picture says does not exist; the Goedelian
+residual per shell with its verification asymmetry; universality
+frontier rows beyond the modulus band; and the print absences
+(affine x2x3 at the wild places is virgin terrain).
 
 [[research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|immortality_tradition_citations/]]: Open lead: the novelty door's charged search pinned to three
 verified citations. Hooper 1966 founds the mortality tradition --
@@ -35,14 +35,14 @@ tag/lag-system frame the door names. Attribution baseline plus
 candidate census techniques past start length 14; extends the
 shelf's held De Mol 2009 input to the tradition.
 
-[[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|minimal_gap_object/]]: Open lead: the minimal-gap object for the commissioning door. The
-mechanism is residue-decoded prime-exponent simulation, with the
-six-axis card and the priced bridge obligation. Three fences:
-single-completion, the modulus axis (Kascak's 396 only a qualified
-benchmark), and state sharing as bisimulation reduction (least
-coupled modulus 6 b(P)). Ivanov's route is dead (1620 > 396);
-residual window b(P) in [6, 65], candidate-proof both sides; one
-completion enterable at orbit grade. Tier 0.
+[[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|minimal_gap_object/]]: Open lead: the minimal-gap object for the
+minimal_programmable_extension door: residue-decoded prime-exponent
+simulation, with the six-axis card and the itemized bridge
+obligation. Three fences: single-completion, the modulus axis
+(Kascak's 396 only a qualified benchmark), and state sharing as
+bisimulation reduction (least coupled modulus 6 b(P)). Ivanov's route
+is dead (1620 > 396); residual window b(P) in [6, 65], candidate-proof
+both sides; one completion enterable at orbit grade. Tier 0.
 
 ***
 
@@ -50,10 +50,10 @@ Two leads stand on this claim. The immortality-tradition citation
 pin -- the three verified citations (Hooper 1966, Kari-Ollinger 2008,
 Wang 1963) pinning the lineages the novelty_against_the_literature
 door names, carried as the attribution baseline and candidate census
-techniques for the door's charged search, with the shelf's held
+techniques for the door's still-unexecuted search, with the shelf's held
 De Mol 2009 survey as the stack they extend. And the minimal-gap
 object -- the first pass at the minimal_programmable_extension
 door's bar (a): the mechanism, the six-axis card with the +1's
-placement on each axis, the priced bridge obligation, the compiler
+placement on each axis, the itemized bridge obligation, the compiler
 probe green at modulus 6Q, and the three fences, single-completion
 first among them.

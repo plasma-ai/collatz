@@ -1,11 +1,11 @@
 ---
 name: research/g2_divergence/any_defect_pointwise_identity_l557/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  any-defect pointwise object -- currently the off-stem census
-  weld, identifying this claim's end class with the wallk census
-  terrain and transporting its certified floors into the
-  coset-segment coordinates. Tier-0 by construction; one
+  Observations on the any-defect pointwise object, currently the
+  off-stem census weld: it identifies this claim's end class gamma_w
+  with the wallk census object of L564, notes that every defect word
+  begins with letter 1 and so lies off both census stems, and transports
+  the census floors into coset-segment coordinates. Author-recorded; one
   directory per idea.
 tags: []
 sources: []

@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/carry_bounded_atoms_l128
 desc: |
-  Approaches and exploratory material concerning L128:
-  carry bounded atoms, with the precise claim and its warrants in theory.
+  Approaches around L128's lemma bundle on the carry-bounded languages
+  W^(C): Nerode classes as unions of binding-endpoint atoms, endpoint
+  arithmetic, sign symmetry, the two-sided-margin separation criterion,
+  certified class lower bounds, and the periodic-word carry law. The one
+  open question is the A1' converse: are the live Nerode classes exactly
+  the binding-endpoint atoms? Machine-corroborated at every feasible
+  cell, consumed by nothing. Also kept: the executed fresh-context
+  refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

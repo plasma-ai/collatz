@@ -48,7 +48,7 @@ run to ground, including the one that SUCCEEDED against a prose
 justification and forced the repaired two-pattern criterion now in
 the statement. The literature-novelty question is open: nothing in
 the claim depends on its answer, but nobody has looked. The
-minimal-programmable-extension door is open under funded work: the
-boundary between the exact instance and the Conway-programmable
-family posed as an object, its bar on its face, its first pass filed
-on the lead of the same ladder.
+minimal-programmable-extension door is open: the boundary between
+the exact instance and the Conway-programmable family is posed as an
+object, its bar stated on its face, and its first pass recorded on
+the lead of the same ladder.

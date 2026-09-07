@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem
@@ -29,18 +29,17 @@ independently verifies the constructed Mersenne k=2 witnesses and
 the hijack window bound. Exact integers throughout, no third-party
 imports.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/verification_record|verification_record]]: Non-author adversarial disposition for this lead (pooled
-demand-law-cluster docket, spare lot S3-POSTTAPE) — refuted-as-stated
-on the mandatory dependency leg alone: the filed package consumes the
-live author-only L600 row. Lemma S, W1–W6, the conditional no-hijack
-chain, and the constructed q = 1183 witness all survived fresh
-disjoint attacks. Graded accepted; no tier is asserted; the lead
-remains tier 0.
+[[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/verification_record|verification_record]]: Non-author adversarial disposition for this lead (the
+demand-law-cluster verifier) — refuted-as-stated on the mandatory
+dependency leg alone: the filed package consumes the live author-only
+L600 row. Lemma S, W1–W6, the conditional no-hijack chain, and the
+constructed q = 1183 witness all survived fresh disjoint attacks.
+Graded accepted; no tier is asserted; the lead remains tier 0.
 
 ***
 
 **Status: open. First-link compliance is manufacturable at every
-threshold. Tier-0 by construction; author: this front. All labels tier 0;
+threshold. Tier-0 by construction, author-recorded. All labels tier 0;
 rungs as stated per item.** Runnable check:
 [evidence/main.py](evidence/main.py) — exact integers, mutation controls
 firing, no third-party imports.
@@ -142,7 +141,7 @@ Via L600 THEOREM 1 (every finite odd-start word is realized post-tape on
 the Mersenne family — cited, tier 0): take w = (1^D 0)^m, giving designed
 anchors A_1..A_m at relative clocks 3, 3+(D+1), ..., each of depth D with
 gap 1. IF no post-window anchor's contribution exceeds the designed ones
-(the "no-hijack" event — exactly what L578(b)'s ceiling prices), THEN
+(the "no-hijack" event — exactly what L578(b)'s ceiling bounds), THEN
 A_1..A_{m−1} are consecutive pd anchors, each with Q ≥ 3D − 2 > V, all
 post-tape: the seed is a whole-history witness of length m − 1.
 
@@ -265,9 +264,9 @@ residues `ν_N = −(C_N + 2^N)·3^{−O_N}` satisfy `depth_N = v₂(n − ν_N)
 N` with the same rigidity. Consequence for gauge questions on this
 family: `q mod 2^H ⟷ post-tape words of length H` is a bijection (the
 `9^q` subgroup structure composed with the Terras level bijection), so
-depth is priced at one seed-length doubling per bit — the
+depth costs one seed-length doubling per bit — the
 [[research/spine_potential/g1_tower_kill_l527/leads/compactified_sag_gauge/_index|sag gauge]]
-carries the closure this buys.
+carries the closure this yields.
 
 ## Relation to standing objects
 
@@ -281,7 +280,7 @@ carries the closure this buys.
   re-proved beyond the fresh elementary ceiling derivation noted at (W1).
 - Door:
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
-  — the entry theorem plus the localization price the door's forcing
+  — the entry theorem plus the localization delimit the door's forcing
   branch: the grammar's only leverage is its quantifier (the CG threshold
   collapse recorded there: CG(V) ⟺ threshold clause), and the
   quantifier's finite slices are realizable link-by-link except at

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law
@@ -27,7 +27,7 @@ brute-enumeration re-verification of every transition on a disjoint
 code path; exit 0 = green.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/verification_record|verification_record]]: Non-author adversarial disposition for the parity transfer law —
-REFUTATION-FAILED whole on the sealed four-lot G2-prime docket:
+REFUTATION-FAILED whole:
 the transfer identity, lift uniqueness, 160-row compressed
 carrier, exact one-hop state, twin/dead-cylinder consequences,
 and the fixed-carrier nonclosure clause all survived the
@@ -36,11 +36,11 @@ tier is asserted; the lead remains tier 0.
 
 ***
 
-**Tier 0 (author-recorded). Ladder rung: candidate proof awaiting
-adversarial audit.** Derived at 4.11 ATTACK; the derivation was
-independently re-walked line by line and re-implemented on a disjoint
-code path at 4.11 CONVERGE, no gap found. Neither pass is a non-author
-audit, so no tier above 0 is asserted.
+**Tier 0 (author-recorded). Standing: candidate proof awaiting
+adversarial audit.** The derivation was re-walked line by line and
+re-implemented on a disjoint code path in a second author-side pass, no
+gap found. Neither pass is a non-author audit, so no tier above 0 is
+asserted.
 
 ## Statement
 
@@ -136,5 +136,5 @@ re-verified transition by transition through the independent
 brute-enumeration checker (`evidence/util/independent_check.py`, a
 disjoint code path finding each correction lift by exhaustive
 search). Integer arithmetic only. The checker's second leg consumes
-the all-odd enemy dossier of the 4.11 detached chain records, which
-is not part of this tree, and is not exercised here.
+an all-odd enemy dossier from development records not retained in this
+tree, and is not exercised here.

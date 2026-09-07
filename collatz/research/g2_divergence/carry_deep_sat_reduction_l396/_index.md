@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/carry_deep_sat_reduction_l396
 desc: |
-  Approaches and exploratory material concerning L396:
-  carry deep sat reduction, with the precise claim and its warrants in theory.
+  Approaches to the two items L396's depth split leaves open. The
+  forced-structure door seeks an independent pass on the carrier's
+  three-line arguments: (F1) ramp density is carried by citation to L45,
+  while (F2) the deep-entry floor remains open, and closing it puts a
+  fully recorded-tier chain under the SAT half. The survivor-gate door
+  designs the gate lemma and the sigma-indexed census statement against
+  the whole survivor class (R_S, Q_S, and {s_2(x+1) <= S} all pass both
+  fences).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

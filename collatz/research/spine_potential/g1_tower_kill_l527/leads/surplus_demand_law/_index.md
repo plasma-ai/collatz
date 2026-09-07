@@ -37,9 +37,8 @@ tier). The surplus demand law consumes the block-height criterion below at
 its own tier-0 candidate rung and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) at ledger
 tier 1; the barrier flag is a failed approach with its obstruction, and
-its walling-brick candidate is prose judgment, not a theorem. Mint gated:
-any mint waits on the standing outward literature docket — this entry is
-a lead and mints no id.** Runnable check:
+its walling-brick candidate is prose judgment, not a theorem. This entry
+is a lead and carries no claim id.** Runnable check:
 [evidence/main.py](evidence/main.py). The surplus-demand comparison, the
 mantissa identity, and the virtual-lock legs decide by exact
 integer/rational arithmetic (the surplus comparison by the exact integer
@@ -49,11 +48,12 @@ seven `log 2`/`log 3` comparisons under a **certified rational bracket**
 `log₂3 ∈ (158496/100000, 158497/100000)` — proved by the exact integer
 comparisons `3^100000 > 2^158496` and `3^100000 < 2^158497` — evaluated
 in `Fraction` interval arithmetic; every one of those seven gates is
-linear in `log₂3` and every one is decided by that bracket. Docket #9's
+linear in `log₂3` and every one is decided by that bracket. This page's
 earlier unqualified "exact integer/rational arithmetic on every
-claim-bearing decision" was false for this leg and is repaired here, not
-retracted: the leg's verdicts are unchanged. Mutation controls firing,
-no third-party imports.
+claim-bearing decision" (its wording at the time of an earlier
+independent verification pass) was false for this leg and is repaired
+here, not retracted: the leg's verdicts are unchanged. Mutation controls
+firing, no third-party imports.
 
 ## The block-height criterion (the foundation)
 
@@ -82,18 +82,18 @@ followed by the least run restoring the endpoint multiplier to `≥ 1`):
 `sup_i 3^{g_i}/(1 + Σ_{h≤i} 2^{g_h}) = ∞ ⟹ ν ∉ Q`; this permits unbounded
 gaps and arbitrary gap ordering.
 
-Deduplication of record (the root's 1560D580): the root scout's 24.12
-block-boundary lacunarity candidate (its verification is on record at
+Deduplication of record: an earlier block-boundary lacunarity candidate
+(its verification is on record at
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/evidence/verify/ratio_corridor_record|evidence/verify/ratio_corridor_record]]
 — two independent fresh-context cycles, both refutation-failed, both
-keeper legs adopted runnable beside the record) proves the same
+verifier legs kept runnable beside the record) proves the same
 two-completion truncation-tail mechanism for positive-coefficient series
 with condition limsup(l_n − lambda·e_{n−1}) = infinity, killing the
 bounded-gap ratio corridor log2(3) < lim d_{i+1}/d_i < 5/3. The criterion
 here and that candidate are one mechanism family in two packagings; this
-page is the family-kill record of record, and the fold-in of the corridor
-instance into this family-kill record remains the owner's act — two
-mechanisms on one class is corroboration, not duplication.
+page is the family-kill record of record, and the corridor instance has
+not yet been folded into it — two mechanisms on one class is
+corroboration, not duplication.
 
 **Consequences.**
 
@@ -229,7 +229,7 @@ bound. (3) H1 enters only in the TENDING form, through L577(E)'s iff.
 **The law's headline must not be read unqualified.** On a REALIZED word,
 `Δ_J = log₂ x_{r_J} − log₂(M+S_{r_J})`, so the law's demand follows from
 the LOCK `2^{d_J} ≤ x_{r_J}+1` (L521's LOCK primitive, as cited by
-L578(a)) alone. **The law therefore adds no purchase on realized
+L578(a)) alone. **The law therefore adds no leverage on realized
 divergent orbits.** What it does add: it is strictly tighter than
 lift_bit_law_of_record (E) **as a word-side necessary condition** — the
 side the tape program needs, since a word carries no `x_{r_J}` to lock —
@@ -256,8 +256,8 @@ than the block-height criterion, weaker conclusion).** With
 Non-integrality, not irrationality — which is exactly what TIF\* needs
 ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]). On the four named
 words the two quotients agree to within 1 bit of `log₂`, so **the
-strengthening buys nothing on the named survivor**; do not price a lane
-on it.
+strengthening gains nothing on the named survivor**; no lane should be
+built on it.
 
 **Orientation consequence, for the roadmap (judgment, not a theorem):**
 the block-height criterion's kills are LOCK kills — the block telescope's
@@ -312,7 +312,7 @@ linear ray. Therefore:
    classical Mahler 3/2 problem.
    **Walling-brick candidate (PROSE JUDGMENT, not a theorem):** the
    ceil-3d/2 ray's seed lies in the `⌊c(3/2)^j⌋`-exponent lacunary family,
-   where no general irrationality machinery is available. Do not price an
+   where no general irrationality machinery is available. Do not expect an
    elementary kill there.
 4. **The lane this leaves, claim-sized:** `pade_threshold_below_log2_3` —
    determine the least `λ₀` for which a Hermite–Perron linear form in
@@ -336,8 +336,8 @@ it would have to fire on EVERY word of the residual cell. It does not:
 both of L614's rays are silence witnesses — their residual-cell
 membership is INFORMED by L614(b),(c) (tier 0, read live — below
 dependency standing; the schedule inequalities were independently
-re-derived at the docket-#9 verify pass, but the citation supports
-nothing until L614 clears its verify cycle, a standing docket row) — and
+re-derived at an independent verification pass, but the citation
+supports nothing until L614 is itself independently verified) — and
 on both `Φ_J → 0` exponentially — `ceil(3d/2)`: `log₂Φ_J = −87, −146, −235` at
 `J = 9,10,11`; `L614 linear`: `−514, −539, −564` at `J = 42,43,44`. The
 stronger virtual-LOCK quotient tracks these to within 1 bit, so it is
@@ -357,7 +357,7 @@ transcendence side of
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]],
 widened.
 
-**Two widening dead ends, recorded so no seat prices them blind.**
+**Two widening dead ends, recorded so no one attempts them blind.**
 
 - **Periodic gaps do NOT widen the theta kill.** Grouping blocks by
   `j ≡ s (mod p)` turns `Σ_j E_j` into `p` values of `f_{q^{p²}}` at
@@ -366,7 +366,7 @@ widened.
   escape is the `ξ_s` lying in ONE `q^{p²ℤ}` coset, where
   `f_q(qx) = xf_q(x)+1` collapses them to one value and `ℓ = 1` suffices
   — a non-generic arithmetic coincidence that must be TESTED before any
-  such lane is priced.
+  such lane is attempted.
 - **Super-linear sub-geometric depth growth** (e.g. `d_j` quadratic in
   `j`) is covered by neither the theta kill (not arithmetic) nor the
   block-height criterion (`λ = 1 < log₂3`), and cannot be: on a DIV\*

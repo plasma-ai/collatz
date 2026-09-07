@@ -1,15 +1,14 @@
 ---
 name: research/models_computation/tie_forcing_theorem_l139/doors/refute_tie_forcing
 desc: |
-  Attack program against L139 and its Corollary S: structural
-  re-verification of the proof's objects at moduli off the author
-  grid, and a complete disjunct-enumeration LP search for a
-  strictly T-monotone per-residue-affine survivor at P = 4 and
-  P = 8 with honest eventually-semantics. Both designs executed
-  by the fresh-context campaign: every probe agrees (the evidence
-  folds these moduli in); the LP search is empty at P = 4 and
-  P = 8. Walled; reopens on a SAT pattern or an off-grid probe
-  failure.
+  Attack program against L139 and its Corollary S: re-verification
+  of the proof's objects at moduli off the author grid, and a
+  complete disjunct-enumeration LP search for a strictly T-monotone
+  per-residue-affine survivor at P = 4 and P = 8 with honest
+  eventually-semantics. Both designs executed by the independent
+  fresh-context verification: every probe agrees (the evidence folds
+  them in); the LP search is empty at P = 4 and P = 8. Walled;
+  reopens on a SAT pattern or an off-grid probe failure.
 tags: []
 sources: []
 status: walled
@@ -57,8 +56,8 @@ A weak variant runs the same machinery with weak margins plus a
 demanded strict eventual drop on one forced halving-cycle edge —
 the theorem predicts UNSAT on every such edge.
 
-**Standing.** Walled: both designs were executed by the
-fresh-context campaign recorded in the claim's Standing —
+**Standing.** Walled: both designs were executed by the independent
+fresh-context verification recorded in the claim's Standing —
 Design 1's moduli are folded into the committed 20-modulus
 evidence grid with every probe agreeing, and Design 2 ran
 exhaustively with all disjunct patterns UNSAT at P = 4 and

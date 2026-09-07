@@ -43,5 +43,5 @@ appears already at rung 94 (spine-3). Persistent content
 concentrates on the small-eps even-d cells — each continued-fraction
 generation's doubled corner, exactly where the T = F threshold
 identity holds ([[theory/g0_cycles/L371_t_equals_f/_index|L371]]). Any
-quantitative attack should therefore be priced at doubled corners,
+quantitative attack should therefore be evaluated at doubled corners,
 not generic cells.

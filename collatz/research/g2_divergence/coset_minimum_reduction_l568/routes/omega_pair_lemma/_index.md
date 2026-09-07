@@ -93,7 +93,7 @@ emptiness does not follow.
 - OB-3, ineffective location: the ESS/E-G count bounds the NUMBER of
   nondegenerate solutions, never their location -- no onset or gap
   position follows (the recorded statement-shape audit of the ess-route
-  ladder rules the same way; owner-side, cited not adopted).
+  ladder rules the same way; cited from its own page, not re-derived).
 - OB-4, normalization: the import is applied in L611's normalization
   (solutions counted projectively per coefficient tuple); the wrap w
   rides in the coefficients, which is why the count is per cutoff.
@@ -110,7 +110,7 @@ times the rough-far residual -- the pair equation prices the first
 factor, and the residual is exactly the purified object of the
 rough-far record.
 
-**What landing buys.**  A claim-grade Omega-PAIR lemma with OB-1..OB-4
+**What landing would establish.**  A claim-grade Omega-PAIR lemma with OB-1..OB-4
 discharged turns pairwise census structure at every rung into a
 finitely-counted object, capping the near-gap and smooth species of
 N^II per coset through L568's fenced conditional clause and leaving

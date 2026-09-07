@@ -65,7 +65,7 @@ retain ord_D(2) and the subgroup index -- L419's surviving shape.
 
 **Implication direction: stronger per rung** (a certificate proves
 the bound at its rung outright). **Bridge obligations (named,
-priced):**
+with what each requires):**
 
 - **NW-CARRY-FRAME (a local rule over a carry-sensitive ring).**
   Find a fixed radius R, a finite state alphabet retaining enough

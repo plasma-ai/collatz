@@ -1,19 +1,18 @@
 ---
 name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  record-exponent floor -- the certificate nexus reading one
-  exact-rational K-L LP feasible point as the finite object three
-  cards wait on, the ccchallenge pipeline tracking that
-  certificate's external kernel-grade venue, the tree-search
-  precedent reading the cycle-root door's routes out of a held 1995
-  PDF, and the composed floor program binding four leads into one
-  density-clash program. Tier-0 by construction; one directory per
-  idea.
+  Observations on the record-exponent floor: the certificate nexus
+  reading one exact-rational Krasikov-Lagarias LP feasible point as the
+  finite object three claims wait on, the ccchallenge pipeline tracking
+  where that certificate may first be mechanized externally, the
+  tree-search precedent reading the cycle-root door's routes out of
+  Applegate-Lagarias 1995, and the composed floor program binding four
+  leads into one density-clash program. Author-recorded; one directory
+  per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads
@@ -40,7 +39,7 @@ tracking. Not probed.
 
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus/_index|kl_certificate_nexus/]]: Open lead: the certificate nexus -- one exact-rational feasible
 point for the Krasikov-Lagarias LP at k = 3 (27 residue classes)
-pays three cards at once: it discharges part (c)'s provenance
+settles three debts at once: it discharges part (c)'s provenance
 flag at the certified-variant grade, supplies the certified lower
 bound L175's dormant kl_separation door waits on (modulo L148's
 identity door), and hands that identity a certified anchor. The
@@ -86,5 +85,5 @@ L191's tree-search fence bypass and L9's alien-tree majorant -- as
 one program serving L81's density_clash door: a certified floor
 family at 0.6547-grade exponent covering all of B, with the harness,
 the format, and the coverage each named in a different candidate;
-what would sharpen it is any one link executed, each link's own
-promotion to route.
+what would sharpen it is any one link executed and developed into
+a route of its own.

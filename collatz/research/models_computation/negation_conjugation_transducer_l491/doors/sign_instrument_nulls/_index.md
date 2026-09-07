@@ -6,8 +6,9 @@ desc: |
   lawlessness, ANF and Mahler-decay nulls, the Delta fiber-code
   transducer kill, the pure-map dlog closure with its certified
   transport catalogue, the Mahler-Newton clean negative, and the
-  synchronous-product decoupling. Negative knowledge, grades
-  carried; all kills recorded-only (Tier-0 capped).
+  synchronous-product decoupling. Negative knowledge, each kill
+  graded by its scope; all kills author-recorded only (Tier-0
+  capped).
 tags: []
 sources: []
 status: walled
@@ -24,14 +25,14 @@ updated: 2026-09-05T00:54:50Z
 **Status: walled** (prose judgment; every kill below is a
 recorded computation or derivation, capped loud at Tier 0 --
 none is a verified theorem). This door is the corpus's map of
-where not to sail on the sign-machine terrain: probe classes
+where not to look on the sign-machine terrain: probe classes
 run against the sign structure this claim's conjugation
-transports, each killed within a stated fence. Grades use the
-four-field convention of their source records: killing
-instrument, scope, grade class (SCOPE-BOUNDED = a recorded
-derivation covering its stated class; FENCE-BOUNDED = exhaustive
-within stated ranges, retriable beyond; CENSUS-KILLED = sampled,
-mechanism-explained), and the opt-in that would reopen it.
+transports, each killed within a stated fence. Each entry records
+four fields: killing instrument, scope, grade class (SCOPE-BOUNDED
+= a recorded derivation covering its stated class; FENCE-BOUNDED =
+exhaustive within stated ranges, retriable beyond; CENSUS-KILLED =
+sampled, mechanism-explained), and the condition that would reopen
+it.
 
 **The pure-map dlog closure (Theorem C, the stratum-closing
 theorem).** For
@@ -46,8 +47,8 @@ the pure-map valuation tensors, both signs, all p, all N, is a
 closed-form function of order towers and dlog data -- any
 pipeline reporting pure-map DIFF "structure" is rediscovering
 this theorem (audited exhaustively, 13/13 blocks). Grade:
-SCOPE-BOUNDED. Opt-in: refute the two-line-provable closure (a
-bug find, itself valuable).
+SCOPE-BOUNDED. Reopening condition: refute the two-line-provable
+closure (a bug find, itself valuable).
 
 **The certified transport catalogue (kill-on-sight list).**
 Proved forced-equal between the signs by the transportability
@@ -91,8 +92,9 @@ numerators equidistribute over units mod 3 and mod 9; the
 J-graph over 200 rational periodic points admits no algebraic
 relation of degree <= 2 (exact nullspace dimension 0); the only
 exact law is word-side. The residual is an equidistribution
-question of the known-hard genre. Grade: FENCE-BOUNDED. Opt-in:
-a candidate law beating the equidistribution null out of sample.
+question of the known-hard genre. Grade: FENCE-BOUNDED. Reopening
+condition: a candidate law beating the equidistribution null out of
+sample.
 
 **ANF and Mahler-decay instrument nulls.** Both classical 2-adic
 bases are blind in practice to the machine structure of the sign
@@ -101,9 +103,9 @@ and Mahler coefficient valuations sit at the generic 1-Lipschitz
 floor with Haar-median excess, for all three canonical machines.
 Stops any future probe proposing ANF/Boolean-degree or
 Mahler-decay read-outs as sign instruments. Grade: FENCE-BOUNDED
-at the stated depths. Opt-in: a basis or chart argued IN ADVANCE
-to couple to the machine state (the van-der-Put unit already
-does -- start there).
+at the stated depths. Reopening condition: a basis or chart argued
+IN ADVANCE to couple to the machine state (the van-der-Put unit
+already does -- start there).
 
 **The Delta fiber-code transducer kill (pre-registered, fired).**
 ANF at the isometry ceiling; exhaustive fiber anatomy at K = 16:
@@ -116,12 +118,12 @@ size for any set); the kill stands on the surviving instruments,
 and only an independent re-derivation found out. Grade:
 FENCE-BOUNDED (exhaustive within K; the parent machine's
 non-automaticity makes revival above the fence implausible).
-Opt-in: refute the non-automaticity induction -- nothing less
-reopens a finite-state Delta.
+Reopening condition: refute the non-automaticity induction --
+nothing less reopens a finite-state Delta.
 
 **The Mahler-Newton clean negative (calibration record).** The
-flagship pre-registered kill of the sign-asymmetry hunt, run
-kill-first with timestamps verified: Newton-polygon hulls of the
+pre-registered kill of the sign-asymmetry hunt, run kill-first
+with timestamps verified: Newton-polygon hulls of the
 v2-mass functionals differ between signs and move under basin
 remap (the two success gates pass), but the polygon distance
 sits inside the reflection-paired null band (the third gate
@@ -146,10 +148,10 @@ the two signs are already conjugate by negation (this claim), so
 the informative comparisons are the conjugacy-transported
 machines, not memoryless residue products. Grade: CENSUS-KILLED
 at the tested range, mechanism-explained; SCOPE-BOUNDED as a
-general-M statement. Opt-in: a coupling statistic provably not a
-function of the marginals, stated before running.
+general-M statement. Reopening condition: a coupling statistic
+provably not a function of the marginals, stated before running.
 
-**Reopens if** any listed opt-in is met. Each entry names its
+**Reopens if** any listed reopening condition is met. Each entry names its
 own; nothing here bars the conjugacy-transported machines
 themselves, which are this claim's proved content and remain the
 correct tool.

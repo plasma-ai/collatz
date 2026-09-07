@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/m92_sparse_comb_conductor_sieve_l573
 desc: |
-  Approaches and exploratory material concerning L573:
-  m92 sparse comb conductor sieve, with the precise claim and its warrants in theory.
+  Obstructions to extending L573's conductor-sieve kill (prime
+  p = 17218217) within the m = 92 corner cell. Delta = 2^A - 3^K has
+  no prime in any accessible cyclotomic family and no other prime
+  factor below 1e11; every fixed-divisor closure demand is x-free
+  (b_A - S = Delta) and reduces to counting against admissible
+  completions, which fails at every depth; and the posed structural
+  omission lemma is refuted by a 2^28-word witness family in the word
+  frame and is the corner kill in the point frame.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

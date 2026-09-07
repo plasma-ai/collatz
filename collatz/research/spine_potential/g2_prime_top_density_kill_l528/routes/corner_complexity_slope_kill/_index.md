@@ -125,32 +125,27 @@ route's use of it is simultaneously the cheapest adversarial pass over
 that card. Scope honesty throughout: this is a subclass exclusion on
 the corner grammar — the positive-entropy bulk is untouched by
 construction, and the general PF-H2-minus face inherits only after the
-corner grammar's reach is priced.
+corner grammar's reach is quantified.
 
-**Owning-front grading.** ADOPT AS FILED, conditional on its tier-0
-firing card — a placement verdict, not a tier promotion; tier-0
-throughout. Graded second among the surviving scout arc: a genuine
-low-complexity corner-subclass route below a general seam, not a bulk
-kill — the positive-entropy bulk is untouched by construction. Rung as
-graded: conditional — given the firing-condition card and the corner
-height law, the displayed algebra is coherent (the firing supplies 2^K
-below the envelope, the absolute return clock supplies the factor 1/3,
-and rearrangement yields the slope 3/α), and the exclusion is
-seed-uniform exactly when the complexity deficit tends to −∞. What was
-and wasn't checked, exactly: the grading re-ran the gate at all three
-grading seats (`evidence/main.py` exit 0, marker
+**Standing.** Conditional on its tier-0 firing card; tier-0
+throughout. A genuine low-complexity corner-subclass route below a
+general seam, not a bulk kill — the positive-entropy bulk is untouched
+by construction. Rung: conditional — given the firing-condition card
+and the corner height law, the displayed algebra is coherent (the
+firing supplies 2^K below the envelope, the absolute return clock
+supplies the factor 1/3, and rearrangement yields the slope 3/α), and
+the exclusion is seed-uniform exactly when the complexity deficit tends
+to −∞. What was and wasn't checked, exactly: the gate was re-run three
+times (`evidence/main.py` exit 0, marker
 `corner_complexity_slope_kill evidence: all decisive markers present`;
 the driver reproduces the envelope fixtures and the exclusion indices
-21/39/74/145 at budgets 2^16/2^32/2^64/2^128) and audited the chain's
-internal consistency and lens; the firing-condition card (link 1, the
-shared-risk link) was NOT independently audited or proof-walked at any
-seat — this placement verdict stands on that unwalked card and is
-filed saying so. The battery above stands under the grading's scoping
-run: the tail-law kill reads value data the ghost lacks and carries
-the registered +1 mutation tooth (not twin-transportable as written);
-the creature's non-integer rational center is outside the
-integer-realizer conclusions; and finite convergent completions are
-correctly not excluded (the L582 brick respected). Provenance:
-scout-delivered route (155.1 drain grading); verdict produced at
-ATTACK, held at CONVERGE, confirmed at RESOLVE — the scout's own
-grades were attributed inputs, never conclusions.
+21/39/74/145 at budgets 2^16/2^32/2^64/2^128) and the same re-reading
+checked the chain's internal consistency and lens; the firing-condition
+card (link 1, the shared-risk link) was NOT independently audited or
+proof-walked — this standing rests on that unwalked card and is filed saying
+so. The battery above stands under that scoping run: the tail-law kill reads
+value data the ghost lacks and carries the registered +1 mutation tooth
+(not twin-transportable as written); the creature's non-integer
+rational center is outside the integer-realizer conclusions; and finite
+convergent completions are correctly not excluded (the L582 brick
+respected).

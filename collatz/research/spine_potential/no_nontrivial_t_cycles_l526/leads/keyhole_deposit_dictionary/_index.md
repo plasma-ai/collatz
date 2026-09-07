@@ -5,7 +5,7 @@ desc: |
   numerator of the periodic seed IS the deposit mod 2^E, oriented by
   c*eps (L147(c) side selection); integral cycle iff D | rho, seed
   rho/D; residue = [-3^r k] mod D, overflow k < (3/2)^r -- a
-  rung-uniform deficit of ~E - 0.585 r bits. Priced dead as a
+  rung-uniform deficit of ~E - 0.585 r bits. Dead as a
   corner-cell exclusion; the value is the dictionary row plus two
   fences: the D = 1 stratum is keyhole-invisible, and per-height
   ladders are identically raw LOCK (no early pruning). Tier 0.
@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Instrument lead, tier 0 (author-recorded), for the cycle front's
-adoption.** Exact laws, machine-verified (16,354 oriented-deposit
+**Instrument lead, tier 0 (author-recorded), for use on the cycle
+front.** Exact laws, machine-verified (16,354 oriented-deposit
 instances over all 8,177 words of lengths 2-12 at both signs, with an
 independent realization cross-check; exhaustive integral-cycle criterion
 both directions on the same box; deterministic mutation controls fail
@@ -67,13 +67,13 @@ c-free, L146 P3), den = 2^E - 3^r, eps = sgn(den), D = |den|.
   own conductor's division automaton) is EQUIVALENT to the cycle
   equation -- rendering only.
 
-## Honest pricing and fences
+## Honest assessment and fences
 
-- As a corner-cell exclusion instrument this buys nothing beyond the
-  priced endpoint: reading the pivot mod 2^h IS the forward orbit, and
+- As a corner-cell exclusion instrument this adds nothing beyond the
+  known endpoint: reading the pivot mod 2^h IS the forward orbit, and
   h = E is the recorded wall's endpoint. The value is the exact
   vocabulary bridge (deposit <-> bridge-numerator/residue/lift), which
-  neither the corner docket nor the keyhole docket previously spoke,
+  neither the corner pages nor the keyhole pages previously spoke,
   plus the rung-uniform deficit framing.
 - **No early pruning exists (identity, not evidence).** Writing
   rho = low + 2^m high, the per-height congruence
@@ -94,7 +94,7 @@ c-free, L146 P3), den = 2^E - 3^r, eps = sgn(den), D = |den|.
   universal {0,1} collision); it is keyhole-invisible in the strongest
   sense.
 
-## Rendering map (navigation only; the front adopts, ranks, or grades dead)
+## Rendering map (navigation only)
 
 1. L147(c) (tier 1) -- the side law: the cycle conductor is a keyhole
    conductor, D | rho, x_0 = rho/D.
@@ -105,7 +105,7 @@ c-free, L146 P3), den = 2^E - 3^r, eps = sgn(den), D = |den|.
 4. Two-rung decoding at tight heights (tier 0, cited as lead) -- the
    fixed-point equation w = parity(rho(w)/D(w)) expressible in keyhole
    readings of word data.
-5. GAP (owner: the cycle front) -- a word-combinatorial obstruction to
+5. GAP (open on the cycle front) -- a word-combinatorial obstruction to
    the synchronized loop STRICTLY stronger than integrality of rho/D.
    That gap is L526's open core; this map contributes rendering and the
    finite-state framing only.

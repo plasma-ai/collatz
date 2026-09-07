@@ -76,9 +76,9 @@ finite-state construction plus the corpus's exact word arithmetic -- no
 new theory is required to ASK the question.
 
 **Why dormant.** Nothing is wrong with the idea; it has simply never
-been pushed: it was catalogued in a triage that ranked it below the
-funding cut, at a time when the automaton and census layers it assumes
-had not been built. The obstruction-map channels it composes with
+been pushed: it was set aside at a time when the automaton and census
+layers it assumes had not been built. The obstruction-map channels it
+composes with
 (the local extraction at places 2 and 3, the per-word void) are proved
 spent, which is precisely why a reformulation that consumes the wild
 primes p >= 5 -- the one channel with no known handle -- is the

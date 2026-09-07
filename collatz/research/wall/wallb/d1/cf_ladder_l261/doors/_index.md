@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:56:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d1/cf_ladder_l261/doors
@@ -35,12 +35,12 @@ half (h2_cap_div) and the entropic bulk.
 
 [[research/wall/wallb/d1/cf_ladder_l261/doors/incompressibility_ledger/_index|incompressibility_ledger/]]: Walled door: the incompressibility/Kraft ledger route -- the
 halo law as a prefix code, the orbit as its own decoder --
-killed before any spend by three pre-registered legs:
+killed before any attempt by three pre-registered legs:
 redundancy (its target inequalities are this claim's and the
 schedule-rigidity claim's committed content), a witnessed
 circularity pincer (the twin 17-cycle beats every
 word-computable surplus), and an ultrametric scope fence.
-Negative knowledge; grade carried (scope-bounded).
+Negative knowledge, author-recorded and scope-bounded.
 
 [[research/wall/wallb/d1/cf_ladder_l261/doors/subcritical_face/_index|subcritical_face/]]: F1, the sign-asymmetry face: near-critical SUBCRITICAL
 near-periodic words. The positivity floor reads only

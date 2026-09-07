@@ -34,14 +34,14 @@ digit stream of the negated deposit sum satisfies
 
 p_{bits(nu(w))}(n) ≥ n + 1 for all n.
 
-BRIDGE OBLIGATION (priced, elementary): by Morse–Hedlund, complexity
+BRIDGE OBLIGATION (stated, elementary): by Morse–Hedlund, complexity
 < n+1 at any n forces the stream eventually periodic, hence nu(w)
 rational — so the floor implies the tracked-integrality frontier's
 minimal form (TIF*_min) and MORE: it also kills rational seeds, which
 TIF*_min does not need. The floor is strictly stronger than the
 consumer requires; a proof of the floor discharges the frontier through
 one elementary lemma. Until the bridge lands as its own claim, this is
-two open problems — the grade prices both.
+two open problems, and both are recorded as open.
 
 ## The machine datum (maximal complexity amplification)
 

@@ -64,8 +64,8 @@ reduction is invoked. That statement is the corner containment demand
 verbatim (the corner_window door's standing object), so no
 Baker–Davenport-specific reopening exists: the reduction machinery
 adds nothing to the demand it was meant to discharge. Per-instance
-reduction over the family is the enumeration class the door has
-priced.
+reduction over the family is the enumeration class whose cost the door
+has already recorded.
 
 ## Lens, twin, fences
 

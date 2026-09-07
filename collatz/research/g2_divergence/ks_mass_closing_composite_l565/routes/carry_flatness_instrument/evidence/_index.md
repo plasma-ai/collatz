@@ -74,6 +74,6 @@ falsified-as-probed probe exits 1 by design, so the driver asserts the
 JSON verdict fields, never exit codes. Wider-run provenance: the g=18..23
 full-address enumerations (up to 250,945,398 words at (23,37)) ran on the
 compiled enumerator recorded in the probe pass; the DP reproduces their
-every P_d exactly, so the adopted DP carries the record.
+every P_d exactly, so the DP carries the record.
 
 Re-run: `python3 main.py` (runs all five legs in a temp copy, ~30 s).

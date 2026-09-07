@@ -193,12 +193,12 @@ occupies the fibre at `t_x(r)` by construction. Pointwise emptiness across a ban
 logically identical to "no corner cycle with a start in that band", and cannot
 serve as an intermediate lemma. Only the aggregate count is a genuine step.
 
-## I — why the door's measured price did not see this
+## I — why the door's measured constant did not see this
 
 *Rung: candidate proof awaiting adversarial audit (elementary), with an exact
 demonstration.*
 
-N5 demands `C_dem = max_t N_L(t)·L/M`. N8 prices it by exhaustive enumeration
+N5 demands `C_dem = max_t N_L(t)·L/M`. N8 measures it by exhaustive enumeration
 and reports `max/mean`, with the mean taken on the support, i.e.
 `C_emp = max_t N_L(t)·|support|/M`. These agree **iff the carry set saturates
 `Z/L`**. On the wall family `(a,k,L) = (12,7,2^17−1)`: support `792` of
@@ -370,8 +370,8 @@ is consistent with equidistribution at every depth measured, on both
 populations.**
 
 *Scope.* This supports the census's main term and says the obstruction is not a
-visible arithmetic bias in the phase — worth knowing before a crew is priced to
-hunt one. It is not evidence about section C's regime (`r ≤ 8` against
+visible arithmetic bias in the phase — worth knowing before anyone hunts
+for one. It is not evidence about section C's regime (`r ≤ 8` against
 `r_2 ≈ 5.6e19`), the starts are ordinary window odds rather than cycle minima,
 and no extrapolation is claimed.
 
@@ -429,7 +429,7 @@ proves the following, in this order.
    reached.
 
 **No-go form.** The program fails the bar if its completion clause is any
-unrestricted `max_t N_L(t) ≤ C M/L` or `Σ_t N_L(t)^2 ≤ C M^2/L`; if it prices
+unrestricted `max_t N_L(t) ≤ C M/L` or `Σ_t N_L(t)^2 ≤ C M^2/L`; if it measures
 the completion constant with a support-normalised measurement (I); if it
 supplies a pointwise emptiness lemma in place of the aggregate count (X, the
 vacuous-alternative clause); or if it proves a decay law across bands that
@@ -437,8 +437,8 @@ never reaches an empty band — decay is how a program reaches an empty band,
 never itself the kill. These are mechanical failures, not open-ended requests
 for better constants.
 
-The bar is fixed before any crew is priced. Altering it requires a deliberate
-grade correction preserving W, D, X and I verbatim.
+The bar is fixed in advance. Altering it requires a deliberate, recorded
+correction preserving W, D, X and I verbatim.
 
 ## Frontier
 
@@ -592,8 +592,8 @@ standing and does not itself trigger review. The collapse-to-interval-membership
 result, the tail-target transport identity,
 and the pointwise clause-2 universality statement owe the same verification.
 
-The program also owes the full primary-source literature audit. A chartered
-partial pass is on the record at
+The program also owes the full primary-source literature audit. A partial
+pass is on the record at
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/universal_crossing_collision|the
 crossing-collision page]] (Literature standing): the adjacent case of the
 collision law is verbatim in Simons–de Weger 2005 §2.1 with the gcd
@@ -606,7 +606,7 @@ it.
 
 ## Roadmap
 
-- [x] State the bar before commissioning.
+- [x] State the bar in advance.
 - [x] Make the rank-weighted transfer operator exact.
 - [x] Wall the unrestricted relative completion clause and remove the
       order-hypothesis repair.

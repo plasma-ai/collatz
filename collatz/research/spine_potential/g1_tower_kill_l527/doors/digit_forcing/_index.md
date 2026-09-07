@@ -29,7 +29,7 @@ whose frontier prose they serve.
 
 **Status: open.** The program concerns the ratio-corridor two-cycle event.
 
-**The bar (fixed before pricing; edited only as a deliberate grade
+**The bar (fixed in advance of any candidate; edited only as a deliberate
 correction).** Prove that H1's cofinal alignment windows force unbounded
 `ν(w)` digit support on a stated sub-class — or establish the exact
 obstruction. Full-strength reading, pinned at filing: the stated sub-class
@@ -164,9 +164,9 @@ reads the same wound as its link-5 gap.
   `5D2^{n−1}` / `11D2^{n−1}` and their tightness, and the Padé
   existence-and-nonvanishing step at general auxiliary degree. The
   forced-collar family `R > √L3`, with its seed quantifier eliminated, is a
-  candidate concentrated digit-forcing instance: it has no filing at this
-  pen, and its `Q2`-equivalence one-pager is the admission test before
-  adoption or ranking by the door's next tenant. In parallel,
+  candidate concentrated digit-forcing instance: it has no page of its
+  own yet, and its `Q2`-equivalence one-pager is the admission test before
+  it is taken up or ranked on this door. In parallel,
   the **collapse frontier**, not the margin: decide whether the tower word
   `w*`'s zero-exponent grammar closes under a finite integer Mahler grammar
   `H = P + cH(x^s)`, and if it does not, state the exact grammar
@@ -194,14 +194,14 @@ reads the same wound as its link-5 gap.
   by the periodic-gap reach lead: the grammar survives exactly the
   eventually-periodic gap sequences, and every bounded gap sequence keeps
   the standing hypotheses.
-- *Routed approaches, graded on this ladder (own-chain judgment; no
-  verification tier asserted).* Three tier-0 routes filed on L527's ladder
-  are graded here. The complexity-amplification floor ranks first, and only
+- *Related routes, assessed on this ladder (own-chain judgment; no
+  verification tier asserted).* Three tier-0 routes on L527's ladder
+  are assessed here. The complexity-amplification floor ranks first, and only
   in its `w*`-scoped form: it is an independent combinatorial/2-adic route
   to seed irrationality — strictly stronger than the bar it would clear —
   parallel to rather than an answer to the Mahler grammar-collapse
   question, and it awaits both an explicit completion-pair transfer and an
-  audit of its Adamczewski–Bugeaud attribution before adoption. The unified
+  audit of its Adamczewski–Bugeaud attribution before it is relied on. The unified
   pullback ranks last: its congruence family is the banked alignment
   dictionary, and its one genuinely non-archimedean face — 3-adic
   cancellation in the reduced pullback centre, measured by
@@ -222,12 +222,12 @@ reads the same wound as its link-5 gap.
   to zero exactly — while no gap-length price can be charged for `h`, the
   coincidence branch `v₃(3^{d_i}G^{(i)}) = v₃(2^{g_i}−1)` lifting it
   without one — and only then prove the cofinal `v₃` law. M-transport is
-  graded dead at this door as a forcing mechanism: its advertised one-step
+  judged dead at this door as a forcing mechanism: its advertised one-step
   closed form is THEOREM N2's one-step valuation in new notation, and its
   remaining anti-concentration demand is the forbidden measure-to-pointwise
   upgrade absent a deterministic schedule invariant — its machine-refuted
   neighbours and its refutation of the `E ≤ 1` excess cap remain the
-  corpus's record of that ground and are unaffected by the grade.
+  corpus's record of that ground and are unaffected by this judgment.
 
 **Program scope.** The bar above is the program's fixed test. Results of
 independent value belong in their own claims, linked here.
@@ -238,7 +238,7 @@ door's Mahler package, in dependency order, with the grammar/COLLAPSE
 joint fixed before any evidence read. No consumer reads the package
 above tier 0 before this verification. THEOREM G (tier-0 candidate on
 `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index.md`)
-prices the named quasi-affine/Mahler grammar as reaching exactly the
+finds that the named quasi-affine/Mahler grammar reaches exactly the
 eventually-periodic codes — ground L260 already kills — while the
 aperiodic bulk escapes the named syntax; the package's grammar crux is
-read against that scope at intake.
+read against that scope when the package is assessed.

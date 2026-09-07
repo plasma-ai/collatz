@@ -4,8 +4,8 @@ desc: |
   Door, mostly closed: verifying Farkas duals for both j%16 grid
   cells live in this tree — a fresh-context verifier's independent
   encoder and exact simplex, committed verbatim under
-  evidence/verify/ as a frozen verify leg, re-run at the ceremonies
-  that touch this claim.
+  evidence/verify/ as a frozen verify leg, re-run whenever this
+  claim's verification is reassessed.
   The pair's decision of record stays by-theorem. Remaining delta:
   the statement-level recount of the grid as 32 certificate-backed
   cells, which amends the verified statement and so waits on a
@@ -30,10 +30,10 @@ Corollary S through
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]'s
 localization — rather than on a committed Farkas dual. The
 author-side exact simplex on that pair was abandoned after repeated
-attempts ran past their compute budget and were killed mid-run: the
-j%16 systems are the largest in the grid (the sub-cone split
-multiplies rows by the modulus, and Bland's rule on the resulting
-system is slow in exact arithmetic).
+attempts did not finish in the time allowed: the j%16 systems are the
+largest in the grid (the sub-cone split multiplies rows by the
+modulus, and Bland's rule on the resulting system is slow in exact
+arithmetic).
 
 **Why the by-theorem route is sound but weaker in kind.** The
 theorem decision is unconditional and needs no LP; but it makes the
@@ -51,8 +51,8 @@ artifacts are committed verbatim in this tree under
 regenerates both 212-row systems from the preserved encoder, diffs
 labels and shapes against the pinned records, re-checks the three
 dual conditions in exact arithmetic, and rejects a corrupted dual
-— a frozen verify leg, re-run at the ceremonies that touch this
-claim. The pair is therefore certificate-backed by an independent
+— a frozen verify leg, re-run whenever this claim's verification is
+reassessed. The pair is therefore certificate-backed by an independent
 committed route.
 
 **What separates this from fully closed.** The statement of
@@ -61,7 +61,7 @@ pair" ABOUT THE COMMITTED AUTHOR PIPELINE, whose cert inventory is
 30 by design and whose evidence asserts exactly that. Upgrading
 the statement to a uniformly certificate-backed 32-cell grid —
 either by finishing an author-pipeline solve (better pivot rule,
-warm start from the j%12 support pattern) or by adopting the
+warm start from the j%12 support pattern) or by incorporating the
 independent duals into `assets/certs/` with the inventory and
 prose recounted — amends the verified statement, so it waits on a
 fresh verdict for the amended wording. Until then the by-theorem

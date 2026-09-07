@@ -87,10 +87,10 @@ clock ≤ 18, none undecided). Twin one-liner: the realized 3x−1 cycle
 5 → 7 → 10 → 5 (NT word, convergent ledger, bank (8/9)^j, t = 0
 eventually, everything bounded) — the schema is false on the minus
 lane with an exhibited witness; the flip site is the P0 positivity
-`c_P > 0` and the bank's side of one. Dead siblings recorded on the
-graded record so no pass re-walks them: entropy/commitment-rate and
-solenoid-receiver functionals die on the creature at selector level
-(wall-blind selectors, no +1 site); lim-inf density over-demands;
+`c_P > 0` and the bank's side of one. Dead siblings recorded here so
+no pass re-walks them: entropy/commitment-rate and solenoid-receiver
+functionals die on the creature at selector level (wall-blind
+selectors, no +1 site); lim-inf density over-demands;
 eventually-always-hitting hits the countable-exception brick.
 
 **Sign-site (three named consumptions).** `t_j` is defined through
@@ -121,7 +121,7 @@ intersection frequency can NOT carry the tail condition. The witness is
 not a Ψ2 counterexample: `log2 Z` on its own H2 indices already runs
 `33.30` to `142.01` — the functional must be read through `Z` itself or
 the infinite ledger/dodge budget. (iii) The theorem target this route
-isolates for the owning front — the unbounded-depth dodge-profile budget
+isolates for the L528 program — the unbounded-depth dodge-profile budget
 inequality (H2-indexed depth/gap growth against the ledger) — is stated
 and priced above, not claimed, and is now the WHOLE open leg. Its
 finite-witness calibration: at the beam witness's three non-H2 shift

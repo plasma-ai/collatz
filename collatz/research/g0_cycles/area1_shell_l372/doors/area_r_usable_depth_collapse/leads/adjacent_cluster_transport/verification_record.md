@@ -2,7 +2,7 @@
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record
 desc: |
   Non-author adversarial disposition for this lead's re-scoped page
-  (pool 8, lot 4, frozen pin 5204a79c) — refuted-as-stated on page
+  (frozen pin 5204a79c) — refuted-as-stated on page
   surfaces and one strict dependency failure (a spliced wider-witness
   row, residual present-tense arbitrary-width transport prose, the
   ungraded mixed_rung delegation), with the expressly width-three
@@ -16,8 +16,8 @@ updated: 2026-08-05T00:00:00Z
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record
 
-An isolated fresh-context non-author pass (verify pool 8, lot 4;
-vehicle `main.collatz.g0.verify_pool8`, frozen pin
+An isolated fresh-context non-author pass (verifier
+`main.collatz.g0.verify_pool8`, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) audited this lead's
 re-scoped page and returned **refuted-as-stated** on page surfaces and
 a strict dependency failure, with the intended core surviving whole:
@@ -41,16 +41,16 @@ The deciding surfaces:
 - **Ungraded delegation.** The proof delegates its load-bearing
   transport sections to the
   [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]
-  candidate, which carries no admissible independent grade (the door's
+  candidate, which carries no accepted independent verification (the door's
   bar item 7 audit is still the open act).
 
 **Repair shapes (recorded, not executed):** restore one internally
 consistent four-seam witness row, restrict every transport claim to
 k = 2 while retaining only arbitrary-width coalescence, and inline or
-independently grade the cited mixed-rung carrier.
+independently verify the cited mixed-rung carrier.
 
-The executable carrier for these findings is the lot's preserved
-harness, adopted runnable at
+The executable carrier for these findings is the preserved
+verification harness, kept runnable at
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/pool8_lot4/_index|the full-modulus lead's evidence/verify/pool8_lot4/]]
 (this lead's two author engines rerun from the frozen pin, the page
 audit with its witness-numerator, envelope, guard, and scope-sentence
@@ -58,8 +58,8 @@ controls).
 
 ## Standing (no tier asserted)
 
-No grade moves on this record: the width-three statement keeps its
-candidate rung and the walled wider-width witnesses of the Standing
-block keep their standing. The repairs are the owner's pen; until they
+No standing moves on this record: the width-three statement keeps its
+candidate standing and the walled wider-width witnesses of the Standing
+block keep their standing. The repairs have not been made; until they
 land, the spliced witness row and the arbitrary-width transport prose
 stand refuted as stated above.

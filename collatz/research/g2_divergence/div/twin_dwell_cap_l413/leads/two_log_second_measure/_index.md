@@ -56,7 +56,7 @@ two-log bounds are therefore of the right shape for exactly this
 leg -- and their derivation (interpolation determinants) shares no
 method, no authorship, and no primary text with Rhin's Pade-approximant
 chain: an independent second measure of precisely the kind the
-claim's roadmap names. The claim's significance prose prices the
+claim's roadmap names. The claim's significance prose measures the
 same gap from the polynomial side -- the trivial |3^q - 2^p| >= 1
 bound reaches only q <~ 0.63 j against the law's ~(2/3) j, and any
 polynomial measure with exponent below ~26 closes it; the two-log
@@ -103,13 +103,13 @@ page records the primary Rhin 1987 text held on the shelf and read
 directly, so the transcription risk the grade once named is closed
 there; what the leg still rides is a single chain -- one method
 (Pade approximants), one primary, one derivation. The claim's
-roadmap prices the de-risk as improving L328's provenance or landing
+roadmap names the de-risk as improving L328's provenance or landing
 a second measure; the first half is delivered on L328's page at its
 recorded standing, and this lead is the second half: a bound whose
 failure modes are uncorrelated with Rhin's.
 
-**Adjacent, distinct.** The corpus prices the two-log genre at two
-other sites, and both price it away:
+**Adjacent, distinct.** The corpus assesses the two-log genre at two
+other sites, and both set it aside:
 [[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116's
 m-aware-margin-bound door records that the genre's shape, whatever
 the constants, cannot close the m-cycle residual window]], and
@@ -136,7 +136,7 @@ into each of their certificates -- the claim's significance names
 DIV consumers as the leaning weight, and its Next list puts
 adversarial verification first. A second measure removes the
 single-source rider from the j >= 4500 leg ahead of that pass, so
-the verification prices a two-chain leg instead of inheriting a
+the verification meets a two-chain leg instead of inheriting a
 one-chain rider.
 
 **What it rests on.** The endpoint pages as they stand: the claim's
@@ -169,10 +169,9 @@ floor to q0, Gouillon constant floor beyond -- files as its own
 claim beside L328 with its own provenance chain and wires into this
 claim as the leg's second supplier, turning the single-source rider
 into a two-chain conjunction; fresh-context verification of that
-derivation upgrades the leg. Acquisition rides the weaving rule:
-this edge demands sources the shelves lack, so held copies of LMN
-1995 and Gouillon 2006 file on the linear-forms shelf beside
-Rhin 1987.
+derivation upgrades the leg. The derivation needs sources the
+shelves lack, so held copies of LMN 1995 and Gouillon 2006 would
+file on the linear-forms shelf beside Rhin 1987.
 
 **Fence.** Navigation and possibility only: literature is tier-0
 context, never verification; nothing here moves this claim's tier,

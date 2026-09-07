@@ -4,8 +4,8 @@ desc: |
   Exact driver for the f1 end-class two-log floor route: main.py
   evaluates the composed windowed floor at the 8 pre-registered grid
   cells (BL96 Cor. 1 instantiation at (3;2,m) with explicit
-  constants) and checks the demand inequality at each. Exit 0 at
-  adoption.
+  constants) and checks the demand inequality at each. Exit 0 is
+  the pass.
 created: 2026-08-01T04:27:20Z
 updated: 2026-09-05T00:54:50Z
 ---

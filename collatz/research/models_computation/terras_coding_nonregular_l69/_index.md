@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/terras_coding_nonregular_l69
 desc: |
-  Approaches and exploratory material concerning L69:
-  terras coding nonregular, with the precise claim and its warrants in theory.
+  Around the Terras coding nonregularity: the walled adversarial program
+  (constructive falsification of the C2 assembly at every target,
+  recomputation of the min-DFA table and saturation lengths, an
+  exhaustive tightness hunt on Lemmas A and B); the open per-length
+  saturation question (caps 2, 8, ..., 1024 attained at length 22 for j
+  <= 6 by two independent codepaths, the length-uniform proof missing);
+  and the bounded-carry route around the wall, whose fragments are
+  studied on L114 and L115.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

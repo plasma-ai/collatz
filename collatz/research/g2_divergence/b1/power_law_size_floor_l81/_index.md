@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b1/power_law_size_floor_l81
 desc: |
-  Approaches and exploratory material concerning L81:
-  power law size floor, with the precise claim and its warrants in theory.
+  Strengthening L81's bad-set size floor N_B(x) >= (1/4)
+  (x/(3m+1))^(9/40), which any root-uniform predecessor floor lifts
+  through the same floor-agnostic mod-3 bridge. The theta_ladder door
+  consumes sharper rungs (L104 at 27/64, up to L191 at 41/64); the
+  density_clash door aims at theta -> 1, where a size floor would
+  contradict the zero-density inventory, and is fenced by the covariance
+  obstruction and the two-track witness, with excursion control the
+  named +1-specific candidate input.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

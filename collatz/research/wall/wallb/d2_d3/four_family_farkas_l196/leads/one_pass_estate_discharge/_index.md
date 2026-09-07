@@ -1,14 +1,14 @@
 ---
 name: research/wall/wallb/d2_d3/four_family_farkas_l196/leads/one_pass_estate_discharge
 desc: |-
-  Lead: the verification pass this claim owes jointly with L200 —
-  the tier-0 root pair every schedule-kill lift above L559 consumes
-  — composes with one lemma into an estate-wide discharge. The
-  sibling re-basing lead un-hypothesizes L202/L203's general-U
-  proviso; L199's tier-1 bijection at (k, d) = (K, m) makes L203's
-  s3 closure template-universal; the same bijection re-bases
-  L543(d)/(e), cleaning the L566/L567 DEEP supply chain; the
-  kl_ladder_transfer machinery closes the last open flank.
+  Four obligations across the d2_d3 schedule-kill claims share one
+  hinge — the unproved re-basing lemma plus L199's tier-1 window
+  bijection — above the author-recorded root pair L196 and L200 that
+  every schedule-kill lift past L559 consumes. The lemma would turn
+  L202/L203's general-U proviso into a theorem; the bijection at
+  (k, d) = (K, m) makes L203's s3 closure template-universal and
+  re-bases L543(d)/(e), cleaning the L566/L567 supply chain;
+  kl_ladder_transfer addresses the last open flank.
 tags: []
 sources: []
 status: open
@@ -22,12 +22,14 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Where it points.** One verification pass, carrying one lemma, discharges
-the whole d2_d3 schedule-kill estate — four links, each already recorded at
-its own site; this entry records their composition and the single occasion
-they share. This claim and
+**Where it points.** One lemma, together with one re-reading of L199's
+window bijection, discharges four obligations across the d2_d3
+schedule-kill claims — four links, each already recorded at its own site;
+this entry records their composition through the hinge they share. This
+claim and
 [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200, the beyond-horizon
-vacuity verdict]] both stand tier 0, and every schedule-kill lift above
+vacuity verdict]] both stand at tier 0 (author-recorded), and every
+schedule-kill lift above
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559, the tier-1
 chain-ledger repair]] consumes the pair —
 [[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198's coupled sweep]],
@@ -37,8 +39,8 @@ kill]], and
 amortization]] all declare both, and
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558, the horizon
 non-closure repair, whose premise chain reaches the pair through L198]] — so
-the pair's verification pass sits under every promotion in the estate.
-Composed at that pass:
+independent verification of the pair is a prerequisite for raising the tier
+of any claim downstream. Composed through that hinge:
 
 - LINK 1 (this claim, L167, L202, L203).
   [[research/wall/wallb/d2_d3/four_family_farkas_l196/leads/rebasing_proviso_bridge/_index|The
@@ -51,10 +53,10 @@ Composed at that pass:
   [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167, the mechanized
   fixed-K exclusion]], and the proviso
   [[theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202's fence F4
-  prices as a hypothesis]] and
+  carries as a hypothesis]] and
   [[theory/wall/wallb/d2_d3/L203_s3_confrontation/_index|L203 inherits verbatim]].
-  Proved during the pass, the lemma discharges the door and converts the
-  estate's general-U hypothesis to theorem.
+  Once proved, the lemma discharges the door and converts the general-U
+  hypothesis on L202 and L203 to a theorem.
 
 - LINK 2 (L203, L199, L118, L30).
   [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's tier-1 window
@@ -87,8 +89,8 @@ Composed at that pass:
   mod-9 fertility substrate]], with
   [[theory/g2_divergence/bx/L130_windowed_level3_engine/_index|L130's windowed
   ray-block booking]] as the candidate format for the root-comparable
-  regime the sporadic question lives in. This is the estate's one open
-  flank after the horizon corollary; only the adaptation remains.
+  regime the sporadic question lives in. This is the schedule-kill claims'
+  one open flank after the horizon corollary; only the adaptation remains.
 
 - LINK 4 (L543, L199, L118, L10). The same L199 re-read re-bases
   [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543's clauses
@@ -102,18 +104,18 @@ Composed at that pass:
   [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566's DEEP
   branch]] and
   [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567's witness
-  (i)]]. The bijection is spent twice, across areas, in one reading.
+  (i)]]. The bijection is used twice, across areas, in one reading.
 
 **What it rests on.** Every endpoint is committed surface, and every link is
 already recorded at its own site — the sibling lead here, the recorded-route
 paragraph on L203's door, the lead folder on L199, the cross-area alias and
 roadmap on L543. Nothing here is a new mechanism. What this entry adds is
 the composition: the four sites share one hinge — L199's bijection plus the
-unproved re-basing lemma — and one occasion — the verification pass this
-claim owes jointly with L200 — so the work schedules as a single pass with
-estate-wide yield rather than four independent errands.
+unproved re-basing lemma — so proving the lemma and re-reading the bijection
+resolves the four obligations together rather than as four independent
+tasks.
 
-**What would upgrade it.** In order, within the pass: (1) prove the
+**What would upgrade it.** In order: (1) prove the
 re-basing/per-form-augmentation lemma once, stated uniformly in the window
 schedule — fixed K and s1: k(x) = floor(c log2 x) together; this claim's
 committed j >= 2 machine probe and L167's mechanized scale-tuned-form
@@ -122,12 +124,12 @@ exclusion are the two green harnesses the proof must bridge. (2) File the
 digraph definition with its own evidence, citing L199 at (k, d) = (K, m).
 (3) Re-base L543(d)/(e) through the word dictionary, cleaning the L566/L567
 supply chain. (4) Run the sporadic-census adaptation in the order the
-kl_ladder_transfer lead states, closing or retiring the estate's last open
-flank.
+kl_ladder_transfer lead states, closing or retiring the schedule-kill
+claims' last open flank.
 
 **What it does not say.** Nothing here moves standing. This claim and L200
-stand tier 0 as filed; the door stays open; the proviso stays priced as a
+stand at tier 0 as recorded; the door stays open; the proviso stays a
 hypothesis on L202 and L203 exactly as written; L543's warrant stays outside
-the tree until the re-basing is actually filed; the sporadic face stays open
-in both directions. Navigation and composition only: where one pass would
-land, and what it would buy.
+the tree until the re-basing is actually recorded; the sporadic face stays
+open in both directions. Navigation and composition only: where one proof
+of the hinge would land, and what it would yield.

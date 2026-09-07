@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall
@@ -29,13 +29,12 @@ completion of 1^4 0 1^5 0 with plus-lane replay, pd/clearance/bank
 checks and a minus-carry mutation (13 checks, 0 failures). Exit 0 =
 green.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/verification_record|verification_record]]: Non-author adversarial disposition for this lead (pooled
-demand-law-cluster docket, spare lot S4-CLEARWALL) —
+[[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/verification_record|verification_record]]: Non-author adversarial disposition for this lead —
 refuted-as-stated on the mandatory dependency leg alone: the page
 expressly consumes the live author-only L600 and L601 rows. The
 restricted theorem, its two lemmas, the block-support limitation, and
 the BANK note survived independent mathematical attacks and fresh
-evidence reruns. Graded accepted; no tier is asserted; the lead
+evidence reruns. Verdict accepted; no tier is asserted; the lead
 remains tier 0.
 
 ***
@@ -229,7 +228,7 @@ place of the Mersenne embedding, hardcoded `True` fields in the results,
 collision-prone field labels, an executed witness built by cylinder lift
 rather than as an instance of the stated completion lemma, executed
 instances outside the stated (loose) `d_0` hypothesis, and a quantifier
-control that is a sequence rather than an orbit. **They were not adopted as
+control that is a sequence rather than an orbit. **They were not retained as
 evidence.** The evidence directory beside this page is an independent
 reconstruction from the card statements; the Mersenne embedding is executed
 here, the census is computed, and no field is asserted without its
@@ -243,7 +242,7 @@ computation.
   content.
 - [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]:
   the wall is the anchor-data branch's finite-weld obstruction — grammar
-  conditioning supported on one late block buys no tape bit.
+  conditioning supported on one late block forces no tape bit.
 - The
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
   door consumes the corollary through the CG threshold collapse recorded
@@ -253,7 +252,7 @@ computation.
 ## What would sharpen this
 
 - The claim-sized repair named above (the `whole_history_weld_escape`
-  lead's spawn target): it would extend the corollary from block-supported
+  lead's proposed claim): it would extend the corollary from block-supported
   to whole-history finite demands.
 - A post-tape prelude with **deep** anchors carrying the threshold clause.
   A depth-`d` backward extension exists for every `d` (solve
@@ -272,7 +271,7 @@ The wall's currency table extends by an explicit BANK clause. On the
 schedule — `m_{i+1} > m_i` at every hop, and `m_{i+1} > m_i > B` is
 achievable for any bound `B` (take the completion large enough). A bank
 floor added to the finite conditioning is therefore satisfiable by
-terminating witnesses too: the bank column buys the demand no new
+terminating witnesses too: the bank column gives the demand no new
 leverage.
 
 And a cheaper completion device exists: `2` is primitive mod `3^O`

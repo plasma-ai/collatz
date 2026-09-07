@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/div/taut_crash_absorption_l271
 desc: |
-  Approaches and exploratory material concerning L271:
-  taut crash absorption, with the precise claim and its warrants in theory.
+  Approaches around L271's taut-crash absorption (an odd point n of a
+  basin-avoiding T-orbit at c = +1 has 3n >= V 2^D at pole depth D for
+  a certified basin bound V) and its LP program. Its doors are the
+  next rows: run-cap rows and finer occupation bookkeeping are walled
+  by a realization argument (they clean the ghost's representation,
+  never force infeasibility); corridor anchoring, the one shape using
+  whole-orbit structure, first bites near w ~ 2^40.5 at V = 2^32; BS-4
+  cadence is named only.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

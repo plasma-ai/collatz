@@ -5,7 +5,8 @@ desc: |
   RC-0 leaves standing between the dead Hercher end (all
   generalized circuits, m <= 91) and the dead Christoffel end (all
   1-balanced necklaces, every slope). The claim maps this war and
-  prices its fronts; no uniform all-m mechanism is known.
+  fixes each front's closing condition; no uniform all-m mechanism
+  is known.
 tags: []
 sources: []
 status: open
@@ -33,8 +34,8 @@ circuit-like nor balanced. Closing that class closes the positive cycle
 face.
 
 **What is open.** No uniform mechanism covers all m at once. The
-recorded fronts, each priced by a clause of the statement: the
-m = 92 corner cell is
+recorded fronts, each with its closing condition fixed by a clause
+of the statement: the m = 92 corner cell is
 [[theory/g0_cycles/L229_w92_window/_index|L229's 0.617-bit window]] ((C3))
 that dies by a floor raise to
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230's exact closing
@@ -42,11 +43,11 @@ price]], by the recorded minimal missing
 inequality, or by the corner-reduction realization statement
 failing; the 92 <= m <= 105 band is
 [[theory/g0_cycles/L238_wedge_census_pin/_index|L238's finite census]]
-((C4)), with its all-upper rows priced by
+((C4)), with its all-upper rows' kill thresholds given by
 [[theory/g2_divergence/cyc/L237_exact_firing_map/_index|L237's firing map]],
 against
 which the recorded root-window kills slot as free moves ((R2),
-one fundable residue job outstanding); above the census shell only
+one residue computation outstanding); above the census shell only
 the length floors ((C5)) and the per-rung induction mountain
 remain. The conductor sieve law ((U7)), carried by
 [[theory/g0_cycles/L337_necklace_gcd_package/_index|L337's conductor

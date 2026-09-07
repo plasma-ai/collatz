@@ -7,8 +7,9 @@ desc: |-
   non-Wieferich prime powers, L147's 2-power fiber inside the
   symmetric side -- with most pairings unwired. Deciding it at
   composite D is the CRT move L251's habitat door names; the
-  per-rung verdict prices the windowed table's twin rows before
-  repulsion is funded. Tier-0 lead material.
+  per-rung verdict decides whether the table's twin rows are
+  independent data before any repulsion attempt. Tier-0 lead
+  material.
 tags: []
 sources: []
 status: open
@@ -82,9 +83,9 @@ conductor ladder across the fence tells the coset-minimum program at
 which rungs the 3n-1 twin rows of the windowed table -- half of the
 18 rung/sign points the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|windowed_table_pass
-door owes]] -- are independent ammunition (the constraint family
+door records]] -- are independent ammunition (the constraint family
 doubles) versus a relabeling of the plus rows, before any repulsion
-mechanism is funded.
+mechanism is attempted.
 
 **Upgrade.** Land the CRT fence criterion at composite D -- the open
 item of L251's door -- and run it down the nine certified ladder rungs
@@ -92,4 +93,4 @@ item of L251's door -- and run it down the nine certified ladder rungs
 claim-grade companion to the windowed table: an evidence-grade probe
 under this entry, exact integer arithmetic from the rungs' factoring
 data, exit 0 = green. The factoring wall fences the rungs beyond, as
-the dlog lead prices.
+the dlog lead records.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/entry_crossing_run_ledger_l330/doors
@@ -43,7 +43,7 @@ ledger's certified capacities. Walled by judgment on the source
 program's kill pair (plain text): the realized pinning exponent
 is constant in j against a required (2+eps) log2 j, and the
 change-of-measure program provably cannot contract on the
-corridor middle-band wedge. Graded reopen opt-ins in body.
+corridor middle-band wedge. Reopening conditions in body.
 
 [[research/g2_divergence/div/entry_crossing_run_ledger_l330/doors/single_step_transport/_index|single_step_transport/]]: Walled door: bound the run mass by transporting reciprocal weight
 along single steps of the ledger. Walled by an exact

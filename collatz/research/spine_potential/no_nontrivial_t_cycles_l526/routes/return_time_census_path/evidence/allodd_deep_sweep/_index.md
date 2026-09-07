@@ -38,9 +38,9 @@ whose orbit peaks at 127 bits before descending after 325 odd steps
 -- ANY fixed-width re-implementation MUST carry an overflow guard; an
 unguarded 128-bit sweep silently wraps on that integer (Python
 big-ints are immune). Independent re-verification of the full floor-44
-exhaustion by a fresh implementation is the named verify-docket item;
-until it rides a pooled pass, consume the h >= 44 kill at this
-provenance. Priced against the corner_window door's bar the sweep is
-price-negative (the wall holds the window's most expensive integers);
-its value is structural -- it closes a named wall's deep end and
+exhaustion by a fresh implementation remains open; until it exists,
+consume the h >= 44 kill at this provenance. Measured against the
+corner_window door's bar the sweep costs more than it saves (the wall
+holds the window's most expensive integers); its value is structural
+-- it closes a named wall's deep end and
 sharpens L575's strip to [1,43] x [2,141] at this provenance.

@@ -4,10 +4,10 @@ desc: |
   Open lead: Stewart's effective two-base digit-sum
   theorem is the only published unconditional repulsion in exactly
   this arithmetic (one rational cannot be digit-simple in base 2
-  and base 3 at once, by Baker at the conductor). Bridge priced:
+  and base 3 at once, by Baker at the conductor). Bridge assessed:
   the executed crossover shows valid swept floors never exceed one
-  nonzero digit against 18-bit window demands -- nothing priced at
-  computed scales; the asymptotic value sits behind ST-ALIGN,
+  nonzero digit against 18-bit window demands -- the engine yields
+  nothing at computed scales; the asymptotic value sits behind ST-ALIGN,
   ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 tags: []
 sources: []
@@ -57,7 +57,7 @@ is the frontier.
 ledger of -b/D locally sparse (a zero-run of length ~log2(D/y)); if
 the 3-side ledger of the SAME rational is simultaneously sparse in an
 aligned window, the anchored-window identities expand the event into
-a five-term 2-3 form with two bounded coefficients, priced by
+a five-term 2-3 form with two bounded coefficients, controlled by
 two-log Baker (Laurent-Mignotte-Nesterenko class), anchored at the
 conductor. This supplies only the recorded doubly logarithmic bound,
 not the required polylogarithmic window estimate. It is survey context
@@ -85,7 +85,8 @@ functional read the same ledgers -- but locally versus globally.
 
 **Implication direction: weaker-but-informative.** Strength delivered
 is doubly-logarithmic in the value scale -- real but far below the
-polylog occupancy targets. **Bridge obligations (named, priced):**
+polylog occupancy targets. **Bridge obligations (named, with what each
+requires):**
 
 - **ST-ALIGN (local-to-one-integer alignment).** Uniformly in the
   rung, sign, prime side, and J in Omega_k, construct from every
@@ -111,7 +112,7 @@ polylog occupancy targets. **Bridge obligations (named, priced):**
   reach the windowed threshold. The recorded window W = 200000 asks
   for ceil(log2 W) = 18 bits at Poisson scale y = D/W.
 
-**Priced crossover (the kill clause, executed at computable
+**The crossover (the kill clause, executed at computable
 scales).** The executed check recomputes both signed full-period
 coset minima at the rungs in L419's live evidence (through
 D = 5077565), and evaluates Stewart's floor across the disclosed
@@ -124,7 +125,7 @@ sweep (C > 0, n > 25) is exactly "at least ONE nonzero digit" -- vacuous
 for every positive integer -- and even the formally optimistic C = 0
 floor stays below 2.013 through (149,94), against window demands of
 18 bits. The window anchors being unidentified, the Poisson-scale
-demand is the executed proxy; on it the engine prices NOTHING at
+demand is the executed proxy; on it the engine yields NOTHING at
 computed scales -- its entire value is asymptotic, conditional on
 ST-SCALE. Check: `evidence/main.py` (deterministic, parses the rung
 list from L419's live evidence rather than hand-copying it, exits
@@ -133,7 +134,7 @@ nonzero if the crossover verdict changes; runtime under 2 s).
 **Upgrade.** Any improvement of loglog to a log-power for the special
 rationals -b/D at S-unit conductors (the general theorem ignores the
 family's CF-ladder structure). **Kill:** if wall-relevant windowed
-events carry zero-runs shorter than the Baker loss, the engine prices
+events carry zero-runs shorter than the Baker loss, the engine yields
 nothing -- compute the crossover once the window anchors are
 identified (the executed Poisson-scale sweep above is the strongest
 anchor-free form; the anchored form stays owed).

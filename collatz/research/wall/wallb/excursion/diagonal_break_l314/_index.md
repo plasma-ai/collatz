@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/excursion/diagonal_break_l314
 desc: |
-  Approaches and exploratory material concerning L314:
-  diagonal break, with the precise claim and its warrants in theory.
+  Porting the diagonal break's mechanism beyond the anchor 1: the
+  mechanism_template door proposes running the refutable template --
+  letter-1 ray segments, ray deaths mod 3, stem families, toll
+  re-entries -- at the eleven frontier rungs. Portability is bounded:
+  rung trees have no loop edge, so only the ray arithmetic ports
+  verbatim, and "peaks" and "toll re-entry" need rung-side redefinition
+  before any run is read; the DP feasibility leg is recorded on L324's
+  frontier_rung_dp door.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

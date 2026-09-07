@@ -3,7 +3,7 @@ name: research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_c
 desc: |
   Open lead: the windowed bound restates as discrete-log avoidance
   of a short list -- named obligations DL-DOMAIN, DL-POSITION,
-  DL-ANCHOR, priced against the prime-modulus count theorem. The
+  DL-ANCHOR, assessed against the prime-modulus count theorem. The
   (PRUNE) incidence sieve confines the transport route's re-entry
   lanes by any known divisor at any depth (sign-swap lane empty at
   21 of 38 pairs), so DL-POSITION is needed only in the surviving
@@ -13,14 +13,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/evidence/_index|evidence/]]: The DL-DOMAIN pricing check: certifies the prime/composite
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/evidence/_index|evidence/]]: The DL-DOMAIN applicability check: certifies the prime/composite
 applicability seam at the listed rungs, verifies the (LOC)
 divisibility locus exhaustively over a stated box, and
 re-derives the ladder and off-ladder index censuses with graded
@@ -64,11 +64,11 @@ shows it lives.
 
 **Escape statement (Fourier fence).** Stepanov and energy methods are
 polynomial-method and divisor-counting arguments, not the
-completion/moment detour the fence prices; equidistributing the dlogs
-themselves by character sums IS priced terrain and is not proposed --
+completion/moment detour the fence closes; equidistributing the dlogs
+themselves by character sums IS fenced terrain and is not proposed --
 the avoidance clause stays the honest residual.
 
-**Bridge obligations (named, priced).**
+**Bridge obligations (named, with what each requires).**
 
 - **DL-DOMAIN (prime supply or composite transfer).** Either prove
   that an infinite wall-relevant subsequence has prime D_k with
@@ -208,7 +208,7 @@ above.
 computable rungs: ord ~ D^0.84 at (19,12) and D^0.90 at (27,17),
 index 4 at both, by exact division of phi(D) from the certified
 factorizations. Order lower bounds are free; index caps need
-factoring -- data-starved past the factoring wall, priced honestly.
+factoring -- data-starved past the factoring wall, stated honestly.
 **Upgrade:** persistent index caps make E explicit. **Kill:** if
 ord/D^theta degrades along rungs, the counts trivialize.
 

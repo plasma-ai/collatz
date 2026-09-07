@@ -3,14 +3,14 @@ name: research/g0_cycles/marf_no_decrease_certificate_l167/doors
 desc: |
   Doors on L167: the two survivor axes of the MARF kill --
   richer_observables (open: atoms reading unboundedly many 2-adic
-  digits with cancellation, priced at a +K(L3-1) log-gain on
+  digits with cancellation, which must absorb a +K(L3-1) log-gain on
   all-ones windows) and relaxed_schedules (open: unbounded window
   schedules, vanishing thresholds, measure-relaxed decrease --
   descent semantics outside the killed quantifier shape).
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/marf_no_decrease_certificate_l167/doors
@@ -30,7 +30,7 @@ schedule axis.
 scale-mixing potentials -- or non-linear-form observables with
 unbounded orbit nu2 but no entry jump. The climb-entry jump is
 finite in any FIXED linear form, so such atoms leave the killed
-class; the margin data prices the entry fee: a survivor must
+class; the margin data fixes the entry requirement: a survivor must
 absorb a +K(L3-1) log-gain on all-ones windows.
 
 [[research/g0_cycles/marf_no_decrease_certificate_l167/doors/state_gated_jsr/_index|state_gated_jsr/]]: Door (walled): the state-gated JSR / adelic Barabanov program -- in
@@ -48,5 +48,7 @@ change the atoms (richer_observables) or change the descent demand
 (relaxed_schedules). Everything in between -- cutoffs, monotone
 rescalings, lexicographic stacks, adaptive schedules up to a fixed
 K_max, the coercivity conjunction, the 3n-1 twin -- is killed on the
-claim page and its _proof.md. Both doors are open: neither escape is
-certified viable, and each carries its price in its own page.
+claim page and its _proof.md. The two escape doors are open: neither
+escape is certified viable, and each page states the obstacle its
+escape must clear; the third door, state_gated_jsr, is walled by an
+exact conjugation witness.

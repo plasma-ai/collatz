@@ -149,7 +149,7 @@ within O(log D) of t = 0; an inventory landing at unbounded anchors
 cannot be repaired into this route, and a door-side reading that pins
 the window family at a translated anchor would kill the route outright.
 This bar is the route's own scope statement; the door's window clauses
-are the owning front's pen.
+are decided on the door page.
 
 ## Machine evidence
 
@@ -262,7 +262,7 @@ this bridge.
    carry — and, by the anchor barrier above, it must land at the
    initial anchor.
 
-**The anchor read (ruling of record, the owning front's pen).** L568's
+**The anchor read (ruling of record).** L568's
 reduction pins no anchor: its conditional clause is anchor-generic —
 the supposed inventory theorem must itself "carry the integer lift and
 window anchor across every rung" — and the only pinned window data on

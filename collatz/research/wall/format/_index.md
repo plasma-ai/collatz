@@ -1,20 +1,30 @@
 ---
 name: research/wall/format
 desc: |
-  Research on format: approaches, experiments, and obstructions
-  linked to the corresponding precise claims and verification record.
+  The format family: the audit of the windowed level-3 counting format
+  -- the exact recomputation of the bracket pins with the C1 = 0
+  additive-channel control, and the infeasibility theorem closing the
+  upward transfer gap by transfer-operator certificates, which bounds
+  the additive budget two-sidedly. The family fixes exactly what the
+  windowed format certifies and what it cannot.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/format
 
 [[research/wall/_index|..]]
 
-[[research/wall/format/windowed_format_infeasibility_l175/_index|windowed_format_infeasibility_l175/]]: Approaches and exploratory material concerning L175:
-windowed format infeasibility, with the precise claim and its warrants in theory.
+[[research/wall/format/windowed_format_infeasibility_l175/_index|windowed_format_infeasibility_l175/]]: Turning L175's separation from the published Krasikov-Lagarias
+level-3 value (>= 0.001062 below the quoted 0.6112620) into a
+tree-internal certificate. The dormant kl_separation door needs a
+certified lower bound on the untruncated level-3 Perron value
+exceeding 0.6102; the lead: a single exact-rational feasible point
+of the K-L level-3 linear program would supply it (modulo L148's
+identity door) and serve L83's exact_lp_certification door and
+L148's gamma_3 identity. Not yet computed.
 
 ***
 

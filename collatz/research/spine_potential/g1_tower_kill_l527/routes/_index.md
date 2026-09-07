@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -85,15 +85,15 @@ coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
 the L614 schedule's integer slice; carries the exact-law kit (3-adic
 residue forcing, Mersenne-carry reset, two-hop congruence), the
 obstruction perimeter proving the lane exactly one theorem deep, and
-the priced print gap (slowly-moving vs fully-coupled subspace
-technology).
+the exactly stated print gap (slowly-moving vs fully-coupled
+subspace technology).
 
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
 iff, the anchor-clearance reduction, the financing price board,
 and the demand fragments as held links; the demand rate law
 (rank-1 door) and the recycling composition (rank-2 door) as the
-ordered gap docket. Adopts the G1 leg of the root's cross-horn
-live board onto L527's own ladder. Lead language throughout.
+ordered gap list. Restates the G1 leg of L529's cross-horn map in
+L527's own coordinates. Lead language throughout.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor/_index|complexity_amplification_floor/]]: Reformulation entry (direction: STRONGER; bridge: Morse-Hedlund,
 elementary). The complexity floor p_{bits(nu(w))}(n) >= n+1 for every
@@ -104,7 +104,7 @@ bits(nu(w*)) — full p(n) = 2^n through n = 9. The regularity lane's
 polarity inverts; identification lanes are dead; the floor is the
 live pose.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map/]]: Map: the per-stratum exclusion campaign over the tower kill's
+[[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map/]]: Map: the per-stratum exclusion program over the tower kill's
 explicit enemy inventory, in tape coordinates. Seven links: the L601
 address; the pd-free-strata free discharge; the structured-collapse
 classification; three gaps (the Tschakaloff base audit with its
@@ -178,7 +178,7 @@ excess census (E <= 1 at 2^24) is the gap statement's finite shadow.
 [[research/spine_potential/g1_tower_kill_l527/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often
 escape from ONE fixed residue class per depth bound — factoring
-along the map's own docket (Fork B, the pd-anchor fixed-target
+along the map's own gap list (Fork B, the pd-anchor fixed-target
 face, sufficient with zero bridge; Fork C, the sparse-excursion
 complement, gap g2's territory). Serves g1. Posed: the
 word-functional truncated system with integer realizability.
@@ -203,7 +203,7 @@ that class at higher moduli.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame/]]: The measure-extraction endgame: the verified AP-ramp construction
 upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
-standard two-consecutive-forms refinement, buying the sub-par
+standard two-consecutive-forms refinement, yielding the sub-par
 deficit ceiling (1 - 1/mu)K ~ 0.98K on explicit fibers — the
 census route's currency — and the sparse-edit transport ring
 (edit-position ratio kappa > mu(1+L3)+1 ~ 127), the first covered
@@ -312,7 +312,7 @@ term 4), leaving variable-Q, multi-value, and Mahler methods open.
 [[research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure/]]: Strip closure at zero entropy: would deliver that no DIV*-and-H1
 word with O(log N) margin and zero factor entropy has a
 positive-integer realization, upgrading the W-star kill to a
-class statement; residual: the entropy cell h(1+c) >= 1. GRADE
+class statement; residual: the entropy cell h(1+c) >= 1. VERDICT
 OF RECORD: the displayed proof shape is REFUTED (S_N <= N/3
 lacks a P-floor; the defect is inhabited), but the route stays
 open and the would-deliver is not withdrawn: the repair restates
@@ -341,7 +341,7 @@ L527 whole.
 the tape-infinitude equivalence (L601), the finite-window
 obstruction theorem (L600), the tape-bit dictionary, and the SUST
 instrument as held links; proving (S) — any sustainable-horizon
-bound F(B) — and the finitisation step as the ordered gap docket.
+bound F(B) — and the finitisation step as the ordered gap list.
 The kill portfolio's second map, distinct from the clearance
 path: it drops the block/window/ledger machinery and fights on
 integrality of the 2-adic seed. Lead language.
@@ -395,7 +395,7 @@ The shelf holds a reformulation and a map built on it. The
 anchor-clearance reduction moves the whole H1 quantifier onto the anchor
 stream, which is where the rank-1 door's ledger already lives; it charts
 the transport the cross-horn map on
-[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] prices as its
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] names as its
 first gap, proves no rate law, and leaves the front's ranked door order
 unchanged. The record-financing map reads that reduction to the kill: a
 held prefix through the kernel two-horn assembly, the hop telescope, and

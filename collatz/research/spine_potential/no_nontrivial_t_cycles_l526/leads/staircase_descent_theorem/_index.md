@@ -45,7 +45,7 @@ shape decomposes into (i) applications of the cell relation
 2^A <-> 3^K and (ii) relations drawn from an explicitly bounded family
 (bounded determinant strip, bounded order, or bounded height).
 
-## What it delivers, and why it is priced as new mathematics
+## What it delivers, and why it counts as new mathematics
 
 Delivered, the hit event at the distinguished phase t = 0 routes into
 enumerable strata — and both flanks already stand in-tree: the
@@ -59,7 +59,7 @@ constraint itself. No published parent exists — the
 Mann/Conway-Jones/Lam-Leung/Dvornicich-Zannier classification is
 char-0 cyclotomic at small length (dozens of terms), against a
 staircase demand of length ~2·10^20 — so the gap is genuinely new
-mathematics, priced as the mountain of its chain.
+mathematics, the hardest step of its chain.
 
 ## First construction step — done, with a decisive output
 
@@ -140,7 +140,7 @@ D1 — every D1-equivalent state has l1 norm at least K. The only
 cosets the canonical rewrite cancels are the zero-mass high pairs
 (A+b, 0) / (b, K). Cell rewrites alone therefore can never descend
 below K terms or merge two staircase terms; iterating 2^A <-> 3^K
-buys census after census under the same move and shrinks nothing.
+produces census after census under the same move and shrinks nothing.
 The earliest unsupported joint moves accordingly: what must exist is
 a SECOND exact relation or invariant that crosses the D1 cosets and
 shrinks the cell-normal family without evaluating its members — that,

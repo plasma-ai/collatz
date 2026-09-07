@@ -33,7 +33,7 @@ N = 2^10 .. 2^16, exact kernel/cokernel ranks where integral) and to
 verify its sign separation on the known 3n - 1 cycles. The
 index-theorem entry on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|L526's
-unexplored-leads door]] poses the same probe as its priced first test
+unexplored-leads door]] poses the same probe as its first test
 (truncations N <= 10^6, dim ker/coker of the defect operator, both
 signs) with the design criterion that the index contribution must
 equal the atom-count difference. Those two cards cite each other only
@@ -68,7 +68,7 @@ appears on no card: the probe posers never name the target, and the
 target's own lead scopes itself away from the probe.
 
 **Why the target evades the fence.** The covariance-flip lead's
-sweep prices Ruelle-zeta data blind: the archimedean potential
+sweep classifies Ruelle-zeta data as blind: the archimedean potential
 log|T'| is sign-identical. The realized zeta is not that object --
 realization consumes
 [[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]]'s
@@ -98,7 +98,7 @@ feeding it the census, and file the result where the probe is posed
 test. A stable match is the range-sensitive quantity the Mori lead's
 upgrade demands and a wake candidate for the nonabelian-home door's
 pointwise requirement; a stable mismatch or no stable integer is the
-recorded kill the L526 entry's first test prices. Either way the
+kill the L526 entry's first test would record. Either way the
 twin acceptance test (at least 3 on 3n - 1) is decided by data
 already on L269's card.
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|L269's

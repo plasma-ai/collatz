@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach
@@ -30,7 +30,7 @@ certificate walks five exact schedule-family members with mutation
 controls. Exit 0 = green on every driver.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/verification_record|verification_record]]: Non-author adversarial disposition for the schedule-family section
-(repair-regrade steward, lot 1) — refutation-failed: the family
+(independent post-repair verifier) — refutation-failed: the family
 theorem over the whole inventory Π (DIV* and H1 for every W(D), the
 memberwise polynomial multiplier bound, the uniform quadratic factor
 ceiling, the realizer exclusion, and the continuum injective
@@ -45,7 +45,7 @@ density floor, and the **complexity lemma** are *Proved* (own chain,
 elementary); W★'s class membership and height are a *candidate proof*; the
 **exclusion of W★ is a candidate proof** (the chain composed and executed;
 the repaired schedule-family section survived one fresh-context independent
-adversarial cycle — refutation-failed, recorded with its adopted keeper leg
+adversarial cycle — refutation-failed, recorded with its retained keeper leg
 at [verification_record.md](verification_record.md)); every table is
 *computational evidence* at exactly its stated range.
 
@@ -275,7 +275,7 @@ meets `DIV* ∧ H1`. It does not touch
 [[research/spine_potential/g1_tower_kill_l527/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction]]'s
 obstruction (L614's saturation word still defeats this instrument at every
 `K`), and it makes no class-level claim. The structural lesson for instrument
-design: the firing data here was bought by *structure* — the greedy band is an
+design: the firing data here was obtained by *structure* — the greedy band is an
 exact rotation coding, giving quadratic complexity — not by entropy; this is
 precisely the height/complexity composition that `H1` alone cannot furnish
 class-uniformly.

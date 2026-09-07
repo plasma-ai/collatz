@@ -1,9 +1,9 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l417/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  carry-face reduction -- the undecidability compass pricing where
-  machine reformulations place the +1, and its geometric sibling
+  The claim's lead folder: durable author-recorded observations on
+  the carry-face reduction -- the undecidability compass reading
+  where machine reformulations place the +1, and its geometric sibling
   fence: no vertex-transitive, purely 2-3-symbolic machine exists
   (Eskin-Fisher-Whyte), so every good machine must carry the
   archimedean seat. Tier-0 by construction; one directory per
@@ -48,7 +48,7 @@ section, never killed it; its value is calibration -- judge machine
 reformulations by where they place the +1 and what tools that
 placement opens. The Eskin-Fisher-Whyte fence is the geometric half:
 no vertex-transitive, purely 2-3-symbolic machine exists at all, so
-every costume the compass grades must also carry the archimedean
+every costume the compass judges must also carry the archimedean
 seat. What would sharpen the pair is the compass's recorded upgrade --
 the costume table (FRACTRAN, tag, transducer, borrow machine, affine
 walk) against +1 placement and the tool class each placement opens,

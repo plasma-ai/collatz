@@ -2,12 +2,12 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/bieri_groves_sigma_closure
 desc: |
   Open literature lead: Bieri-Strebel/Bieri-Groves valuation theory
-  prices the graves ledger's leg (a) at citation grade -- Sigma^c of
-  Z[1/6] over Z^2 (acting by x2, x3) is exactly the two finite-place
+  would place the graves ledger's leg (a) at citation grade -- Sigma^c
+  of Z[1/6] over Z^2 (acting by x2, x3) is exactly the two finite-place
   directions, and the archimedean line (the drift character of L48's
   mean-blindness brick) lies inside Sigma because integer
-  coefficients absorb expansion. The reopening condition is priced
-  as impossibility inside the valuation framework. Tier-0 context.
+  coefficients absorb expansion. The reopening condition is identified
+  as an impossibility inside the valuation framework. Tier-0 context.
 tags: []
 sources: []
 status: open
@@ -31,8 +31,8 @@ groups sees only the tree places and is structurally blind at the
 size/sign site, with reopening condition a Sigma-type invariant
 demonstrated to consume archimedean or sign data. Published
 Bieri-Strebel/Bieri-Groves theory settles exactly that question for
-exactly this group, and the answer both confirms the kill and prices
-the reopening condition.
+exactly this group, and the answer both confirms the kill and shows
+what the reopening condition would require.
 
 **The published theorem -- tier-0 context.** R. Bieri and R. Strebel,
 "Valuations and finitely presented metabelian groups", Proc. London
@@ -72,31 +72,31 @@ finite places exhaust the criticality, and the size/sign site where
 the cycle content lives is regular for the invariant. Leg (a)'s kill
 and the brick's Level 2 clause are one wall seen from two toolboxes.
 
-**What it buys.** Two consequences, navigation and pricing only.
+**What it yields.** Two consequences, navigation and assessment only.
 First, leg (a)'s kill is upgradeable from author-recorded to citation
 grade: the published computation is the entry's own named probe, run
-in the literature. Second, the reopening condition is priced: within
+in the literature. Second, the reopening condition is characterized: within
 the valuation framework Bieri-Groves proves Sigma^c is exhausted by
 the finite places here, so any archimedean- or sign-consuming
 "Sigma-type" invariant must leave that framework entirely -- the
 reopening condition is not a gap in the record but an impossibility
 inside the published theory. This hardens the wall honesty of
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]]'s
-instrument graves so cycle-front campaigns do not re-spend on
+instrument graves so later attacks on the cycle front do not return to
 Sigma-theoretic instruments.
 
-**Not a reformulation.** A literature pricing of a recorded dead
+**Not a reformulation.** A literature assessment of a recorded dead
 entry: no implication toward the conjecture or toward
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] is
 asserted, so no bridge obligation arises, and the graves entry's
-recorded obstruction and grade are untouched by this filing -- a
-grade correction there is its own deliberate change.
+recorded obstruction and standing are untouched by this filing -- a
+standing correction there is its own deliberate change.
 
 **Upgrade condition.** Run the half-page Bieri-Strebel
 monoid-finite-generation computation for Z[1/6] over Z^2 in-tree as
 an evidence leg under this entry, including the BS(1, 2) calibration
 the graves entry names for leg (a) -- there Sigma^c is the single
-2-adic point -- then re-grade leg (a) from author-recorded to
-citation grade as a deliberate grade correction on the graves entry,
+2-adic point -- then move leg (a) from author-recorded to
+citation grade as a deliberate standing correction on the graves entry,
 with the reopening condition restated as an impossibility inside the
 valuation framework.

@@ -65,7 +65,7 @@ No tier-0 row is used in either direction.
 
 ## The (PACKAGE) filing rule
 
-The root-filed forced package — the convergent anchor/even-bank/carry
+The forced package — the convergent anchor/even-bank/carry
 ledger formulas of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
 — stays OUT of this statement: conjoining it into the excluded
@@ -74,7 +74,7 @@ L528 only through that tier-0 composition. (PACKAGE) is a hypothesis a
 prover MAY assume while attacking PF-H2-minus (it is a consequence of
 divergence at tier 0), but the residual's own statement stays at tier-1
 warrant, and a proof consuming (PACKAGE) yields L528 only modulo that
-row and must say so. The conjunct also buys nothing against the word
+row and must say so. The conjunct also gains nothing against the word
 enemies: the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
 witnesses satisfy (PACKAGE) as well.
@@ -164,7 +164,7 @@ bounded mantissa ratio against a fixed anchor" and "infinitely many
 fixed-width tame times" are the same statement up to a width shift of
 V + 1 + log2 P_∞ — and NT (a theorem here) says the second is false.
 The fixed anchor is load-bearing: with both pair endpoints moving,
-NT's fixed-tail-base quantifier does not follow. What the bound buys,
+NT's fixed-tail-base quantifier does not follow. What the bound gives,
 exactly: quantitative bounds on fixed-anchor bounded-depth mantissa
 RATIOS are clock data, closed by NT. It does not erase the absolute
 orbit value — x_{k_1}/x_{k_0} = AP is a ratio identity, and distinct
@@ -217,11 +217,11 @@ twin's cycles refute only the unrestricted mirror FLOOR analogue, which
 is not the statement. Any mechanism proposed against PF-H2-minus still
 owes the twin test at its own site.
 
-## Verification record (4.11)
+## Verification record
 
-Adjudicated **refuted-as-stated** at the 4.11 REVIEW on the report of
-verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7); this page
-is repaired to the surviving core. Defects found:
+Adjudicated **refuted-as-stated** on the report of an independent
+fresh-context verifier (report at commit 2ea1eea7); this page is
+repaired to the surviving core. Defects found:
 
 - the instrument-shape theorem's equivalences were false — currency
   domination is not necessary (block-regrouping countermodel),
@@ -240,7 +240,7 @@ Survives: the PF-H2-minus ⟺ L528 equivalence on L683 + L325(e); the
 exact two-sided mantissa/clock bound and its fixed-anchor NT
 consequence; the (PACKAGE) filing rule; the ghost's finiteness and
 positive-width boundary law. All three frozen evidence legs reran
-byte-identically for the steward — the defects were in asserted
+byte-identically for the verifier — the defects were in asserted
 inference and wording, not stale output.
 
 ## The transfer consumption: the residual as one firing statement
@@ -276,7 +276,7 @@ SOME K. Any strengthening to "infinitely many K" (e.g. from
 unboundedness of (r_bar_N) across scales) is a separate one-line
 obligation, not carried here.
 
-**What the closure does NOT buy, on its face.** There is no categorical
+**What the closure does NOT give, on its face.** There is no categorical
 cap fence.  For one fixed word with the two *memberwise* lower bounds
 `Phi(n) >= 2^(gamma n)` and `p_w(K) >= 2^(hK)`, the corrected calculation
 gives `Phi(p_w(K)) > 2^K + 2` only for all sufficiently large `K`.
@@ -298,7 +298,7 @@ reformulation lens: it converts PF-H2-minus into one named gap.
 > bijection is exact — the demand-law lane closure); the R side is where
 > the whole residual now sits.
 
-**Positionality contact (pre-registered for this card's grading).**
+**Positionality contact (pre-registered for any audit of this card).**
 The requirement list above ("What any proof must do", item 2) demands
 retention of absolute positions of the bounded-depth pd cells; the
 transfer's p_w(K) forgets absolute positions, while the closure's

@@ -1,8 +1,14 @@
 ---
 name: research/wall/drift/quantified_drift_floor_l63
 desc: |
-  Approaches and exploratory material concerning L63:
-  quantified drift floor, with the precise claim and its warrants in theory.
+  Sharpening L63's floor. Open: the threshold residual of the
+  crash-stratum squeeze -- L111 carries the full super-logarithmic
+  exclusion at the liminf threshold -1/(6 log 6); words at or beyond
+  it need an input this floor lacks (a value floor, a
+  window-discrepancy statement, or an upper bound on D_p). Dormant:
+  the packing cap is tight unconditionally (the orbit of 3 attains
+  C(3) = 128/81) and improves to E_p <= (1/3) log(1 + k_p/V) only with
+  a verified value floor V as a named conditional input.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

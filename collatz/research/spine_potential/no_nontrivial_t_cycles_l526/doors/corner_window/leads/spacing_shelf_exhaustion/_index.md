@@ -32,7 +32,7 @@ an unsearched shelf; the reopen condition is stated in the Warrant
 section and is the only one). **Tier: 0; the exhaustion is prose
 judgment over a surveyed published frontier, declared as such.**
 
-## The demand this lead prices
+## The demand this lead surveys
 
 The displacement framing of the door's residue half asks for a ONE-SIDED
 GAP AT A SPECIFIED ELEMENT of a structured spectrum: the carry spectrum
@@ -55,16 +55,16 @@ committed fence has already annihilated:
 
 The pattern is the four-currency precedent again, at a different shelf:
 it is not that no one has studied spacings of structured sequences, it
-is that every published purchase is in a currency — rotation structure,
+is that every published theorem pays in a currency — rotation structure,
 metric averaging, averaged moduli, representation-level description —
-that a committed fence has already priced off this demand.
+that a committed fence has already removed from this demand.
 
 ## Exact scope
 
 - An exhaustion of the PUBLISHED shelf at the stated demand — prose
   judgment warranted by a survey pass, never a theorem. It cannot wall a
-  future bespoke construction; it prices the borrow market at zero at
-  this framing.
+  future bespoke construction; it leaves nothing on the published shelf to
+  borrow at this framing.
 - The survey's per-result frontier map (named authors and results with
   per-result fence answers) is not carried by this entry — flagged
   reconstruction-owing if per-result granularity is ever needed; what is
@@ -90,5 +90,5 @@ exponential-image multiset. Reopen exactly by: a published
 specified-element gap theorem for ANY exponential-image multiset, or a
 failure of the spectrum's doubling law at depth (the measured
 near-linear doubling carried on merge_renorm_gap_functional is the
-structural premise under which the shelf's genres were priced). That is
+structural premise under which the shelf's genres were assessed). That is
 the reopen condition, and it is the only one.

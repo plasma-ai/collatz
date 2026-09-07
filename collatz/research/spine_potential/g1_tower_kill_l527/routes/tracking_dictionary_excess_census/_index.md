@@ -67,7 +67,7 @@ any tracked stretch; `R` changes exactly at non-tracked letters, by
 EVENTUALLY-tracking continuations of a length-`ℓ` prefix form exactly the
 fibre `{orbit word of R_ℓ + t·2^ℓ : t ∈ Z_{≥0}}` — choosing a continuation
 that eventually tracks is choosing the representative, every unit of `t`
-paid in seed bits above the read prefix (buying pd depth beyond the
+paid in seed bits above the read prefix (gaining pd depth beyond the
 representative's budget IS spending seed bits above the read prefix).
 
 ## The census (exhaustive, exact; machine-checked twice independently)
@@ -108,7 +108,7 @@ consumable pointwise against a divergent enemy (a divergent orbit
 pre-finances altitude — that is DIV*): the bridge from the census to H1's
 demand must run through the bit-level alignment cost, never through size.
 
-## Posed sub-problems (the route's docket)
+## Posed sub-problems
 
 1. One-page fresh-context adversarial walk of the three-line derivation —
    EXECUTED once (status block above; walk survived whole, one repair: the
@@ -148,7 +148,7 @@ demand must run through the bit-level alignment cost, never through size.
    published XOR conjugacy — the discrete derivative on word bits);
    Rozier 2019 Thm 1 (the printed `(x+1)`-clock conjugation — the
    depth/LOCK ledger's citation); López–Stoll 2009 (empirical digit
-   reading of Phi-images, no law). Design fences bought by the check:
+   reading of Phi-images, no law). Design fences established by the check:
    the forecast automaton is infinite-state (exact prefix split
    `Φ(p + 2^N y) = Φ(p) + 2^N 3^{−O(p)} Φ(y)` + the van der Put
    finiteness criterion) — finite-state instrument proposals are dead;
@@ -274,11 +274,11 @@ assertions and six named mutation controls must fire, including a
 doubled-boundary-count mutation, a zero-least-representative mutation,
 and omission of the corrected nested length factor. Verification state:
 the pre-repair bytes carried attack chain 3.17 (two detached
-fresh-context passes + attached audit, audits.md 3.17 in the owning
-front's memory — a rung confirmation, never a tier); that chain did not
-catch the nested-subcase defect recorded above, so it does **not**
-transfer. The repaired clause and the repaired evidence surface are
-author-recorded (tier 0) pending a fresh non-author pass.
+fresh-context passes plus an attached audit whose record is not
+retained in the repository — a rung confirmation, never a tier); that
+chain did not catch the nested-subcase defect recorded above, so it
+does **not** transfer. The repaired clause and the repaired evidence
+surface are author-recorded (tier 0) pending a fresh non-author pass.
 
 ## The toll-transfer seed-lift law and its reach
 
@@ -434,7 +434,7 @@ measured tails is `≥ 0.9995` on ATS0/ATS2 and in `[0.9955, 0.9990]` on
 The one open input, claim-sized: the **saturation demand** — prove
 `ρ_i ≥ g_i + c·d_{i+1}` for some fixed `c > 0` at infinitely many `i`
 on a designed schedule (the adjacent-gap lemma is the `c = 0` case).
-Its pricing — which instrument class can and cannot supply it — is a
+Its assessment — which instrument class can and cannot supply it — is a
 door matter and lives on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]'s
 saturation-demand record.

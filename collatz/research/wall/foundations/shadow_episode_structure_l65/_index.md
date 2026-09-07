@@ -1,8 +1,14 @@
 ---
 name: research/wall/foundations/shadow_episode_structure_l65
 desc: |
-  Approaches and exploratory material concerning L65:
-  shadow episode structure, with the precise claim and its warrants in theory.
+  L65's episode theorem, linear depth budget, and depth bridge force
+  unboundedly deep 2-adic arrivals near expanding periodic points along
+  any regime-I orbit. The approach here is the claim's open clause
+  (iii), the entry-tracking problem: rule out infinitely many arrivals
+  at depths d_i -> infinity inside a two-sided window, under a
+  constraint stack any mechanism must clear -- consume the 6-specific
+  overshoot, read arrival positions, carry a germ-inventory bound, track
+  the actual entry sequence.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

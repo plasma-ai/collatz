@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c2/rd_entailment_elimination_l132
 desc: |
-  Approaches and exploratory material concerning L132:
-  rd entailment elimination, with the precise claim and its warrants in theory.
+  Approaches to the residual L132 leaves after eliminating the parity
+  candidate: the improved class ceiling's per-depth base still exceeds
+  the true tree's by an O(d) term from the per-O slot budget
+  (d-coefficient 1 against 1/2). The door asks whether that delta is
+  accounting slack -- redo the slot bound with the telescoped size
+  product along the word -- or a genuine enrichment axis realized by a
+  worst-case schedule, which would then face the entailment check that
+  killed the parity candidate.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

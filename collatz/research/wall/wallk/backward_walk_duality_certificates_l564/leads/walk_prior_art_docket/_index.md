@@ -1,13 +1,13 @@
 ---
 name: research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket
 desc: |
-  Open lead: the prior-art docket for the census clauses, read at
+  Open lead: the prior-art record for the census clauses, read at
   theorem level. No published theorem in the Applegate–Lagarias,
   Rozier, or Bernstein/Bernstein–Lagarias/Wirsching complexes states
   or one-step-implies clauses (2)–(5); the walk map and its death
   question ARE published (Banerji 1996). Citation obligations minted:
   walk system, minima law, class-tree measure, stall trace (Rozier
-  §5(ii)). Neighbour checks A–L MC64-I and arXiv:1204.3904 paid;
+  §5(ii)). Neighbour checks A–L MC64-I and arXiv:1204.3904 done;
   Wirsching DM148 remains owed.
 tags: []
 sources: []
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Recorded by its author; tier 0. A completed theorem-level
-reading, recorded so novelty claims on this estate are priced against the
+reading, recorded so novelty claims on this estate are checked against the
 published record rather than recollection.
 
 **Verdicts, clause by clause.** Across Applegate–Lagarias I and II (Math.
@@ -49,7 +49,7 @@ On the Bernstein/Wirsching half, clauses L563(a)/(c) and L564(1)
 reduce to published statements plus one-step bridges — carried with
 their named homes on the mirror package's published-rebase route —
 while clause (2) came back unpublished there too. Of the three
-completeness-neighbour checks once owed, two are now paid from
+completeness-neighbour checks once owed, two are now done from
 primary text (both papers' full texts read at theorem level; the
 corpus library/_index.md holds the A–L PDFs): **A–L MC64-I** contains
 tree-leaf counting with Chernoff bounds (Theorems 1.1/1.2/2.1,
@@ -91,7 +91,7 @@ published name for the one-prescribed-orbit wall this estate keeps
 meeting (Mahler 1968, held on the corpus's diophantine shelf), and the
 Bernstein–Lagarias sentence that their results "are not related to the
 3x+1 Conjecture in any immediate way" is a quotable fence for
-conjugacy-flavoured attack pricing.
+weighing conjugacy-flavoured attacks.
 
 **What would sharpen it.** The Banerji primary (interlibrary/T&F); the
 Wirsching DM148 primary (the one completeness-neighbour check still

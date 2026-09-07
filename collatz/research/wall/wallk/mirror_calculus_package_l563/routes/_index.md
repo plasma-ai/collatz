@@ -32,6 +32,5 @@ package's classical clauses — the follower-class closed form and the
 end-class congruence re-based on their published theorem-level homes
 (Bernstein's non-iterative 2-adic expansion; the Daudin–Pierre window
 coordinates), concentrating the estate's novelty weight on the one
-clause the docket reading found unpublished. Adoption and ranking
-belong to the front that owns the claim; the ladder holds the
-researched candidate, tier-0 by construction.
+clause the prior-art reading found unpublished. The route stands as a
+researched candidate, author-recorded (tier 0).

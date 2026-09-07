@@ -138,8 +138,8 @@ continuants are literally those tail continuants (the same integers;
 `evidence/` checks window-continuant equality and the reuse-law
 decomposition on the certified range). The fence therefore binds the
 transducer arm's ladder verbatim: a covering-style pose against arm
-1's pass-gap ladder is pre-priced by the same out-of-reach
-non-divisibility input, and must not be priced as a covering problem
+1's pass-gap ladder is already fenced by the same out-of-reach
+non-divisibility input, and must not be posed as a covering problem
 on the g1 side either.
 
 ## Front 3 (recorded dormant demand site): the keyhole (S) hole
@@ -234,7 +234,7 @@ the exact algebra of the matrix identity, the certified splice (this
 leg's E4, extendable to any range the L526 digit factory funds), and
 the two-line transport statement with its explicit constants — and
 cross-point it from the three consumer pages (the derivation's N20
-block, the resonance-runs fence, the keyhole (S) note), so the fleet
+block, the resonance-runs fence, the keyhole (S) note), so the corpus
 carries one Diophantine hole instead of two. Shape and estimate only:
 the evidence already runs green here; the remaining work is an id, a
 statement, and three labeled edges.

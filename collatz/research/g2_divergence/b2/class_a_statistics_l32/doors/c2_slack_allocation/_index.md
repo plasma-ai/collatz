@@ -50,4 +50,4 @@ inside the budget) and exactly too small to fake bulk statistics. The
 door's design also shows where a REAL boundary lies: a class defined
 with Ax3 slack o(N^(1/2)) replaced by O(1) is strictly smaller, and its
 divergence question is open -- that question lives as a door on L49
-(two-track witness), whose family prices the slack.
+(two-track witness), whose family quantifies the slack.

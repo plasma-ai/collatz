@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/div/supercritical_count_escape_l581
 desc: |
-  Approaches and exploratory material concerning L581:
-  supercritical count escape, with the precise claim and its warrants in theory.
+  Approaches around L581's supercritical-count escape on cofinally
+  W-tame divergent tails. The band-form route sharpens the limsup to a
+  full limit on the increment band T_{W+1} \ T_W with L326(iii) used
+  once, pending an independent pass. The H2-cap door (the DIV face
+  without FLOOR) is retired: its object family is empty once L683 and
+  L325(e) hold. The leads wall the diagonal-exposure cost species,
+  prove the anchored Z-floor plus-only at depth >= 3, and find the
+  Christoffel-cell pose undefined.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581
@@ -19,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 diagonal-exposure wall (Statement A the brick; the pinch scoped to
 depth >= 3), the anchored cost's plus/mirror sign separation — and
 the dead christoffel-cell extremal record (Cell(V,W,N) undefined
-as posed; opt-in re-pose named).
+as posed; reopening re-pose named).
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/routes/_index|routes/]]: Route shelf of the supercritical count escape: sharpenings and
 successor statements of L581's escape mechanism.

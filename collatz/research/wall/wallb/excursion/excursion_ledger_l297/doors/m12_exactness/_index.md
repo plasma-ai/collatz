@@ -6,8 +6,8 @@ desc: |
   smaller deep end at higher letter sum; an unbounded-budget
   forward sweep over odd u < 105 (checking no u has plus-side
   forward-depth 12) decides it. The row keeps the conservative
-  flag deliberately; adoption requires a committed evidence leg,
-  not a rerun claim.
+  flag deliberately; upgrading to equality requires a committed
+  evidence leg, not a rerun claim.
 tags: []
 sources: []
 status: dormant
@@ -33,7 +33,7 @@ the certified conclusion (all twelve windows empty, hence both
 floors, hence B_1^+(r) = 2r for r <= 12) is independent of whether
 105 is exact — the value-floor data are reported as data, and the
 margin table's no-decay-trend reading survives either way. The
-conservative flag was kept deliberately rather than adopting an
+conservative flag was kept deliberately rather than asserting an
 exactness strengthening without a committed leg; this door records
 that posture and the closing move.
 

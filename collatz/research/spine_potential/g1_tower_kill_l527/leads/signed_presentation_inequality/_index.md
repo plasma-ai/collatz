@@ -179,7 +179,7 @@ not to L527.
 
 ### 6. Reopening condition — replacing the three originally staged
 
-The three conditions ATTACK staged (derive efficient appearance from H1;
+The three conditions originally staged (derive efficient appearance from H1;
 localize past a charged H1 onset; add an `R_w(K)`-growing price) are **not
 sufficient**: none of them supplies a height ceiling, so clause 2 leaves the
 route inert with all three in hand. This entry reopens on **one** condition:
@@ -199,7 +199,7 @@ route inert with all three in hand. This entry reopens on **one** condition:
 Anyone producing that theorem reopens this entry; nobody should re-walk the
 inequality without it.
 
-**The reopening condition is now priced from both sides, and the route stays
+**The reopening condition is now assessed from both sides, and the route stays
 dead.** (i) It is **unmeetable as a universal theorem in every usable
 reading**: by COROLLARY C3 of `h1_appearance_floor` (Proved-rung carriers:
 F″ + the `W_{5/3}` lemmas), every denominator with
@@ -216,7 +216,7 @@ form**: on the named class `W_dB ⊂ DIV* ∩ H1`
 `K^A log₂H*_w(R_w(K)+K)/p_w(K) → 0` for every fixed `A ≥ 0` — equivalently,
 by THEOREM D′, the same for maximum supercritical window excess. By
 COROLLARY C1 this is only possible at superpolynomial complexity, which is
-exactly what that class's de Bruijn coding buys (`p = 2^{Θ(√K)}` at
+exactly what that class's de Bruijn coding provides (`p = 2^{Θ(√K)}` at
 polynomial height). This does not resurrect universal SPI (clauses 1–3
 remain dead); it localizes the height/storage instrument to explicit
 superpolynomial-complexity strata, and the **universal reopening condition

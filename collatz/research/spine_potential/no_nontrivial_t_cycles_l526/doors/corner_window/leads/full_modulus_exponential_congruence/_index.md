@@ -3,17 +3,17 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/l
 desc: |
   Open lead: the corner closure demand restated as an m-term
   two-parameter exponential congruence in (Z/Delta)^*, with the cell
-  relation u^K 2^(A-K) = 1. Reaches neither the fixed-conductor
-  pricing nor the cover-pricing wall; m = 1 dies by the size
+  relation u^K 2^(A-K) = 1. Lies outside both the fixed-conductor
+  wall and the interval-cover certificate floor; m = 1 dies by the size
   relation, m = 2 at candidate rung by the two-block complement
-  identity. Carries the exact m-term integer lift on the (x+1) side
-  (92 terms at the corner) as the working form. The successor object
-  for map gap g1's mod-Delta residue half. Tier 0.
+  identity. Working form: the exact m-term integer lift on the (x+1)
+  side (92 terms at the corner). The successor object for map gap g1's
+  mod-Delta residue half. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T00:38:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence
@@ -26,7 +26,8 @@ evidence/full_modulus_m2/; this tree holds the lead's verification
 legs under verify/.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record|verification_record]]: Non-author adversarial disposition for this lead's m = 2 kill
-(pool 8, lot 4, frozen pin 5204a79c) — refuted-as-stated on one
+(harness preserved at evidence/verify/pool8_lot4/, frozen pin
+5204a79c) — refuted-as-stated on one
 prose surface (largest start vs largest valuation), with the exact
 m = 2 complement identity, oddpart reading, valuation cap, exponent
 envelope, small-cell census, and twin fence all surviving
@@ -102,9 +103,9 @@ and by the run-length count of
 [[research/g0_cycles/hercher_ladder_stall_l119/leads/unconditional_corner_m_floor/_index|the
 unconditional_corner_m_floor lead]], which kills every \(m\le91\) at the
 cell with no complement machinery and stops at exactly \(m=92\) for the
-measured reason priced on the door's fourth amendment. It excludes no live
-window minimum and lowers no finishing price: a lead-level conditional
-theorem, not a door purchase.
+measured reason recorded on the door's fourth amendment. It excludes no live
+window minimum and lowers no finishing cost: a lead-level conditional
+theorem, not a reduction of the door's demand.
 
 **Residual identities worth keeping** (bespoke to this decomposition;
 machine-checked): the tail-defect family — \(D(Q)=S(Q)-(3^b-2^b)\ge0\)
@@ -153,9 +154,9 @@ by **184 exponents in one multiplicative group** \((\mathbb Z/\Delta)^\times\),
 coupled only through \(u^{K}2^{A-K}\equiv1\).
 
 - It is **not** a fixed-conductor statement — no proper divisor of \(\Delta\)
-  appears — so the door's fixed-conductor pricing (second amendment, part 3)
+  appears — so the door's fixed-conductor wall (second amendment, part 3)
   does not reach it.
-- It is **not** a covering statement, so the interval-closure pricing (Lemma
+- It is **not** a covering statement, so the interval-closure certificate floor (Lemma
   C+D of
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression|block_compression]])
   does not reach it either.
@@ -205,8 +206,8 @@ bracket; it does not consume \(\Delta\): the \(\Delta\)-cancelled quotient
 is exactly a local endpoint gap, and the surviving divisibility
 \(3^{rK(P)}\mid dx-s\) is the terminal 3-adic parity cylinder — a
 fixed-conductor enumeration (conductor \(3^{rK(P)}\)), the class the door's
-second amendment already prices out. Proof, generalization to every
-\(\mathbb Z\)-linear carry functional, the \(n_0=46\) pricing, and the
+second amendment already walls. Proof, generalization to every
+\(\mathbb Z\)-linear carry functional, the \(n_0=46\) cost bound, and the
 \(r=1\) HIT exhibit: the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/carry_collapse|carry_collapse]]
 wall page (2.11 terminal 3-adic, the 2.12 \(m=2\) complement, and this
@@ -225,7 +226,7 @@ numerator 245875282659861121781 over \(q_{42}\), normalized sums in
 rational inequalities, computational evidence for the profiles). The
 exclusion is measure-zero (it fixes the last \(rK(P)\) odd letters exactly)
 and its mechanism is the enumeration above — a shape lesson, not a
-purchase. A standalone in-corpus checker for the profile invariants is an
+cost reduction. A standalone in-corpus checker for the profile invariants is an
 open evidence debt of this lead.
 
 **The walling bar for this lead is corrected (2.13).** A wall of the form
@@ -239,7 +240,7 @@ functional (collapse wall); every small-expression route — any instrument
 whose mod-\(\Delta\) content routes through magnitudes \(<\Delta\), in
 particular any polynomial of degree \(<c^*=4404315619654350922\) in
 window-bounded quantities (size wall); per-word cylinder enumerations
-(\(n_0=46\) pricing). **Pre-filter for every future pose here: the
+(\(n_0=46\) cost bound). **Pre-filter for every future pose here: the
 carry_collapse kill test** (\(S\)-degree \(\le1\) ⟹ pre-killed; one-sided).
 The surviving demand is arithmetic on unreduced exponential magnitudes
 \(\ge\Delta\); smallest named open object: carry forms of \(S\)-degree

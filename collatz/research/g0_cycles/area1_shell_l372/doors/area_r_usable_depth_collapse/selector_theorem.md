@@ -2,7 +2,7 @@
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_theorem
 title: Symbolic finite-frame selector for the usable depth collapse
 desc: |
-  Bar item 4's selector theorem at candidate rung: one exact integer A
+  Bar item 4's selector theorem at candidate standing: one exact integer A
   (thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
   three UC_mS(j,3) clauses at every depth passing the exact ladder
   window (W), the coefficient gap (G), and cross-conductor coprimality
@@ -347,7 +347,7 @@ The seam ranges are exactly those specified by (F). Thus (E) is the
 eleven-family endpoint list: two families in \(F_0\), two in \(F_3\),
 three in \(F_2\), and four in \(F_1\).
 
-### 2. What the ladder-only hypotheses buy
+### 2. What the ladder-only hypotheses give
 
 For \(r\ge3\),
 \[
@@ -656,10 +656,10 @@ the pass condition.
 
 ## Limitations
 
-This is the bar-item-4 conditional skeleton promised by the plan. It does not
+This is the bar-item-4 conditional skeleton. It does not
 prove that (W) and (G) admit a coprime depth at every future
 Cond\(_3\)-failing level. The \(q_{j+1}\) dependence is displayed in (W), not
 hidden: a giant next partial quotient can destroy a fixed depth. L328's
 effective irrationality measure is relevant to any future all-level
 depth-existence theorem, but no stronger consequence of L328 is claimed here.
-The mixed \(2+1\) rung remains outside this cell's charge.
+The mixed \(2+1\) rung remains outside this page's scope.

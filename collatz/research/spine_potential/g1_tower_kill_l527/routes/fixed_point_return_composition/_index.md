@@ -21,8 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open map (tier 0 throughout, author-recorded). Owner: the L527
-front — adoption, ranking, or a dead grade is the front's. Coordinate
+**Status: open map (tier 0 throughout, author-recorded). Coordinate
 statement: depth D at time t is |x_t + 1|_2 ≤ 2^{-D}, and −1 is the fixed
 point of T's odd branch (T(−1) = −1, the all-ones tape) — so H1's demand of
 pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.**
@@ -48,7 +47,7 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
    ν(w) = M ∈ Z_{≥1} realizes w in full — the map's spine survives on
    L601; the dictionary adds the local bit mechanism (the forecast stream)
    that link 5's alignment analysis consumes. Owner: the L527 front (mint
-   decision; the dictionary route's docket).
+   decision; see the dictionary route's posed sub-problems).
 
 4. **The collision coordinate (elementary; this entry's contribution).**
    For a realized H1 orbit, pd depths → ∞
@@ -87,8 +86,8 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
    stream must satisfy the D-bit self-referential alignment
    C_t + 2^t ≡ −3^{O_t}·M (mod 2^{t+D}) — recurring at every scale on
    link 4's schedule. The named local tool is the exit-law Strassmann
-   companion (the dictionary route's docket: the affine scalar channel is
-   machine-confirmed; the multi-slot system scalarizes exactly at
+   companion (the dictionary route's posed sub-problem 2: the affine scalar
+   channel is machine-confirmed; the multi-slot system scalarizes exactly at
    candidate level with collaboration transparent — so the alignment cost
    is one forced residue class of index 2^{D−O(1)} per window, against
    grammar-legal supply linear in position). Gap owner: the L527 front,
@@ -121,18 +120,18 @@ spent on it); the dictionary mint with the identification note; the
 Strassmann companion's fresh-context walk; and any composition making the
 4^{-D} price fire pointwise along one realized schedule.
 
-## Owner's adoption and the link-5 instrument grade (3.17, the owning front's pen)
+## Link-by-link assessment and the link-5 instrument (3.17)
 
-**ADOPTED as this shell's fourth live map** (owner: the L527 front;
-tier 0 throughout, links read live at adoption). Link 1 held (L315,
-tier 2, read live); link 2 held at its stated rung (L601's card with
-its owed re-verification travelling); link 3's fallback structure
-confirmed (the map's spine survives on L601's PROPOSITION if the
-dictionary mint dies); link 4's collision coordinate re-derived at
-this front's 3.17 pass (the elementary chain holds; the
-formally-stronger-than-L527 honesty note is correct and stays).
+The map is one of this shell's live end-to-end maps (tier 0
+throughout, links read live). Link 1 held (L315, tier 2, read live);
+link 2 held at its stated rung (L601's card with its owed
+re-verification travelling); link 3's fallback structure confirmed
+(the map's spine survives on L601's PROPOSITION if the dictionary mint
+dies); link 4's collision coordinate re-derived at the 3.17 pass (the
+elementary chain holds; the formally-stronger-than-L527 honesty note
+is correct and stays).
 
-**Link 5 instrument grade.** Link 5 is NOT dead — it remains the map's
+**The link-5 instrument.** Link 5 is NOT dead — it remains the map's
 one open leg with its `4^{−D}` measure-level price intact. **One
 proposed instrument for it is DEAD (3.17): the alignment recurrence
 read as an independent per-window cost.** The recurrence was derived
@@ -145,7 +144,7 @@ per-window index is never a consumed budget. The pointwise instrument
 slot is now EMPTY — and the demand has an exact pointwise statement in
 hit-quotient coordinates
 (`v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞`, the horn's valuation form),
-with the linear-forms vacuity pricing and the sharpened walling brick
+with the linear-forms vacuity finding and the sharpened walling brick
 on [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]'s
 3.17 obstruction record. The map's own spacing note ("every zero
 re-anchored within 3/2 of the next run's length") was re-derived and
@@ -201,12 +200,12 @@ within reach of a named instrument.
 ([[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]):**
 no toll of look-ahead bounded independently of the block reaches `w*`
 (the ceiling wall — `w*` pays `g_i = 1` and out-grows the modulus at
-every fixed `m`), and the unbounded-look-ahead escape re-buys the cylinder
-identity (the PRE-KILL brick, horizon clause the only exception); no
+every fixed `m`), and the unbounded-look-ahead escape collapses back into the
+cylinder identity (the PRE-KILL brick, horizon clause the only exception); no
 size-of-solution argument extends the kill anywhere sub-critical (the
 size wall — the wedge is exactly the region where the `j = 0` toll
 already pays). And the standing escape list's "(L328's role)" is
-CORRECTED by the escape-(ii) pricing wall: the saturation demand is
+CORRECTED by the escape-(ii) wall: the saturation demand is
 outside every published linear-forms shape at `β > 0` — its true class
 is 2-adic digit-correlation input for `3^{−d}` or Lang-quality bounds,
 never L328-shaped.
@@ -214,7 +213,7 @@ never L328-shaped.
 **What would sharpen link 5 now:** the saturation lemma at ANY fixed
 fraction — `ρ_i ≥ g_i + c·d_i` for a fixed `c > 0` at infinitely many
 blocks of a named schedule (`w_R` needs `c = 0.125` against a measured
-`≈ 1.2` — an order of magnitude of slack; the priced ledger is on the
+`≈ 1.2` — an order of magnitude of slack; the ledger is on the
 door). That single digit-level input upgrades the `w_R` firing to a
 proof and moves link 5's frontier off engineered families onto the
 corpus's own calibration schedule.

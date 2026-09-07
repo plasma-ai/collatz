@@ -43,8 +43,8 @@ at the limit itself; note that f(600) ~ 0.17603 already bounds the
 limit above by monotonicity, so the gap between c5 (~0.17319) and
 the limit is under 0.3 percent of mass -- the mechanism is close to
 the truth at the base point, and nearly all remaining error is the
-census slack in D. An independent verification campaign corroborated
-the placement with its own machinery: f(600) = 0.1760302... computed
+census slack in D. Independent verification corroborated the
+placement with its own machinery: f(600) = 0.1760302... computed
 exactly from a from-scratch g-recursion, deep-k estimates putting the
 limit near 0.176026, and c5 = 0.173192... -- so the constant is
 conservative by about 1.6 percent in relative terms, with the slack

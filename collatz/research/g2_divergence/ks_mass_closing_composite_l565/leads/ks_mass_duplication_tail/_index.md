@@ -8,7 +8,7 @@ desc: |
   sub-duplication-rate statements for the inverse branching; the
   published engine of this shape is the Krasikov-Lagarias
   difference-inequality method. Tier-0 lead material, not probed;
-  adoption reads the sharpened copy on L416's ladder.
+  the sharpened copy under L416 is the one to consume.
 tags: []
 sources: []
 status: open
@@ -41,22 +41,22 @@ author-recorded).
 
 **Pre-sharpening copy.** This copy predates the lead's sharpening: the
 sharpened copy -- the transfer-certificate-first probe, the three-leg
-density-to-window bridge, and the vacuity clause -- rides L416's ladder at
-[[research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|L416's copy]],
-and adoption reads the sharpened copy, never this one.
+density-to-window bridge, and the vacuity clause -- lives under L416 at
+[[research/g2_divergence/ks_mass_closing_composite_l416/leads/ks_mass_duplication_tail/_index|L416's copy]];
+consume the sharpened copy, never this one.
 
 **Cheapest decisive probe.** A bounded difference-inequality run
 targeting: per-level beyond-Theta window count <= 2^(0.96 j) for all
 j >= 100000, unconditionally. If the recorded analytic cap is real this
 is known-technology; if the run fails, the tail is softer than recorded
--- a priced output either way. No probe has been run; the bounded run
+-- informative either way. No probe has been run; the bounded run
 above would be the first.
 
-**Registers.** Volume/duplication register native. State-machine price:
+**Registers.** Volume/duplication register native. State-machine form:
 the backward-tree automaton whose (2x-1)/3 branch is the +1 site.
 
 **Sign-site.** Depth events are v_2(x+1) events -- the +1 sits inside
-the window definition itself; the duplication reading prices how much
+the window definition itself; the duplication reading quantifies how much
 backward mass the +1 branch feeds per level.
 
 **Fences.** DIV-face only by construction; no Fourier object; nothing

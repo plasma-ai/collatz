@@ -30,7 +30,7 @@ hunt space is exactly 3^|T|: search it for a composite move whose
 residue |rho mod D|/D collapses far below generic scale -- a
 concentration phenomenon would be a new instrument against the rung.
 
-**The campaign (exact, certified).** Meet-in-the-middle over
+**The search (exact, certified).** Meet-in-the-middle over
 ternary-Gray partial-sum enumeration with a two-phase key-radius
 coverage guarantee: every reported window value is the certified
 window optimum, not a heuristic best, re-certified end-to-end
@@ -55,12 +55,12 @@ box-shaped target rows, and repaired ternary-integral embeddings
 with exact LLL + Schnorr-Euchner enumeration yield zero box-feasible
 hits at |T| in {16, 40, 48} -- the hunt is a far-CVP problem (box
 optimum ~ D 3^-|T| far above lambda_1), so reduction-based methods
-are structurally out and MITM's 3^{|T|/2} cost is the honest price
+are structurally out and MITM's 3^{|T|/2} cost is the honest cost
 of the search class.
 
 **What would reopen it.** A structural (non-search) mechanism
 forcing residue concentration on a named sub-family of composite
 moves -- anything that beats the D/3^|T| floor class by argument
-rather than enumeration. Absent that, deeper |T| pays 3^{|T|/2}
+rather than enumeration. Absent that, deeper |T| costs 3^{|T|/2}
 per window against a target that recedes at 3^-|T|: the search
-class itself is priced out.
+class itself is out of reach.

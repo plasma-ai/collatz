@@ -44,8 +44,8 @@ S(N) > nu(N)/3 for all sufficiently late N ∈ B_W (B_W = T_{W+1} \ T_W),
 J = { odd j : A(j) <= 2^W } (infinite by the word-only counting lemma).
 ```
 
-The sufficiently-late qualifier is the pooled verify steward's product-pin
-from its independent route pass (label `main.collatz.g2p.verify_g2p_pool2`):
+The sufficiently-late qualifier was pinned by an independent fresh-context
+verification pass over the route (label `main.collatz.g2p.verify_g2p_pool2`):
 an early band time with nu(N) = 0 has S(N) = 0, so the strict clause holds
 exactly from the first positive prefix count on.
 
@@ -58,15 +58,15 @@ past is strictly supercritical with term > 1/3. No convergence-case
 analysis of the tame multipliers is needed — the case split of L581's
 proof collapses to one case at the same value consumption.
 
-**What its landing buys.** (i) The sharper escape row: full-limit on the
+**What its landing yields.** (i) The sharper escape row: full-limit on the
 increment band with the multiplier pinned two-sidedly — the degenerate
 corner `A(N) → 0` cannot occur there, so cap obligations may be read on
-the band alone. (ii) The honest re-price it forces: with the band form
+the band alone. (ii) The reassessment it forces: with the band form
 held, the H2-side cap obligation (the SC_HIRC shape) is equivalent to the
 DIV-face kill itself — S escapes on every qualifying germ with the H2
 input idle, so no true cap statement about face inhabitants exists short
-of emptiness; consumers should price clause-(iii) attacks as the face,
-never as a partial step. (iii) The residual in these coordinates: no
+of emptiness; consumers should treat clause-(iii) attacks as attacks on
+the face itself, never as a partial step. (iii) The residual in these coordinates: no
 divergent orbit carries both the forced band renewal (values, depths, and
 mantissas poly/log-capped at band times) and the bounded-clearance pd cone
 — an incompatibility to be found at integer realizability.

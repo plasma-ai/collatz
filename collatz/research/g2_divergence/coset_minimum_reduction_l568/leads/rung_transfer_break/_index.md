@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break
@@ -26,7 +26,7 @@ circularity identities (exit 0 = green); adversarial.py asserts only
 its four guarded-fragment R2 rows (membership, scalar, anchor-lift,
 and onset outputs are printed reports); window_census.py prints the
 census with no expected-value predicate. The asserting reproduction
-of the report-only data is the verify steward's independent legs.
+of the report-only data is the independent verifier's legs.
 
 ***
 
@@ -56,9 +56,9 @@ anchor-lift, and onset quantities are printed reports), and
 as a report with no expected-value predicate).
 
 **Verification and repair record.** Independent fresh-context
-adjudication by the verify steward node
-`main.collatz.g2p.verify_g2p_pool3` (commit 50226448) is
-**refuted-as-stated at lot level**, with 12 of 14 asserted results
+adjudication by the verifier
+`main.collatz.g2p.verify_g2p_pool3` (commit 50226448) returned
+**refuted-as-stated for the package as a whole**, with 12 of 14 asserted results
 surviving on structurally disjoint legs: the three refutations, both
 circularity identities and the pinned cocycle, the zero-hit membership
 censuses and single-shift laws, the anchor-perfect lifts, the guarded
@@ -71,7 +71,7 @@ witness; the CIRC-2 consequence sentence is reworded to the equivalence
 the identity proves, not an impossibility; and the two author evidence
 legs with no failing input (`window_census.py`, and all but the R2 rows
 of `adversarial.py`) are relabelled as printed reports here and on the
-evidence index — their assertion-bearing reproduction is the steward's
+evidence index — their assertion-bearing reproduction is the verifier's
 independent legs. No surviving formula changes. The lead remains
 author-recorded.
 

@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/marf_checker_benchmarks_l179
 desc: |
-  Approaches and exploratory material concerning L179:
-  marf checker benchmarks, with the precise claim and its warrants in theory.
+  What L179's benchmark verdicts leave open for the exact-arithmetic
+  certificate checker. Positive: the binary GCD pass needed tuple-mode
+  state and order guards carried by an ad-hoc polynomial route; the
+  open question is a guard-complete tuple-mode prover for the
+  shift-and-add family under the same exactness contract. Negative:
+  certifying basin descent for the 3n-1 twin or for T is walled by
+  L167 transported to the twin -- the class cannot express basin
+  descent even where it is true.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

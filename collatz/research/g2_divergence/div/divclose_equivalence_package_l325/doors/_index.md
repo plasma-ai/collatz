@@ -3,14 +3,14 @@ name: research/g2_divergence/div/divclose_equivalence_package_l325/doors
 desc: |
   Program-level doors of the reciprocal-sum floor, carried here by
   the five-way equivalence: the live spray/chain-pinning attack on
-  the sole surviving residual, the dormant recorded author-grade
+  the sole surviving residual, the dormant author-recorded
   chain-pin/entrance-band pass with its middle-band residual, and
   the dormant face-internal contradiction route blocked on a
   sweeper instrument.
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors
@@ -23,7 +23,7 @@ L357/L358, recorded standing): the chain-pin weld lemmas D1-D5,
 the tilt-survival theorem closing the entrance band uniformly in
 width, the ceiling theorem killing per-letter Collatz-Wielandt
 certificates, and exact-rational CW brackets h_2..h_6 at n = 1200
--- residual: the middle-band wedge. Author-grade; caveats stated.
+-- residual: the middle-band wedge. Author-recorded; caveats stated.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction/_index|face_internal_contradiction/]]: Dormant program door (R4): derive a contradiction from the DIV
 face's own forced structure -- cofinal W-tame times + infinite

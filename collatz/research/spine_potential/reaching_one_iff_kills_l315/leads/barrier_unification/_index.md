@@ -55,13 +55,13 @@ boundary at its stated classification grade. This records one independent
 adversarial cycle. The lead remains tier 0; no promotion is asserted here.
 
 **Second-cycle verification status (candidate; frozen pin `481aa091`, merged
-report adopted at `evidence/verify/report.md`).** Two
+report recorded at `evidence/verify/report.md`).** Two
 surfaces are distinguished. The frozen all-parts package was
-**refuted-as-stated**: its docketed arithmetical-hierarchy preamble was absent
-and its exact census was not exit-determining. The mathematical core at that
-same pin was **refutation-failed** under a structurally disjoint scaling
-reproduction. The present preamble and census gate are author repairs; later
-bytes inherit neither verdict and no promotion is asserted.
+**refuted-as-stated**: the arithmetical-hierarchy preamble specified for it
+was absent and its exact census was not exit-determining. The mathematical
+core at that same pin was **refutation-failed** under a structurally disjoint
+scaling reproduction. The present preamble and census gate are author
+repairs; later bytes inherit neither verdict and no promotion is asserted.
 
 **Dependency fence.** L568 and L580 are condition-setting rows only. The core
 direction-law correction, five-row classification, and Type-M derivation do
@@ -260,8 +260,8 @@ direction is used.
   completeness fails there.
 
 Both upgrades are one trivial step past their rows' recorded conclusions. That
-is precisely the finding: the step is free, so the "nine bridge maps" price is
-the wrong price for these two.
+is precisely the finding: the step is free, so the "nine bridge maps" cost does
+not apply to these two.
 
 ### 2b. The Type-M route is exhausted at L34's own named residual
 
@@ -438,7 +438,7 @@ This lead is false or overstated if any of the following holds.
 4. The exempt instrument is claimed to establish one of the nine targets rather
    than to read outside the interfaces.
 5. The typed statement is rewritten as a common-target theorem without the
-   bridges §5(6) prices.
+   bridges §5(6) names.
 6. The `×2, ×3` rigidity market row is called an L5 instance or a proved
    false-companion instance.
 7. A §1 carrying row's tier moves, or any cited row is refuted: the evidence
@@ -472,5 +472,5 @@ This lead is false or overstated if any of the following holds.
   and the collapse is discontinuous at `2^k ≈ C1`). All three are recorded with
   their bricks or constructions; a re-surfacing means this page's prose was too
   vague, and the fix is sharpening it here.
-- **Not owned here.** Adoption, ranking, and door walling belong to the fronts
-  that own the rows.
+- **Not settled here.** Whether a front consumes these results, and whether
+  its doors are walled by them, is decided on the pages that own the rows.

@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound
 desc: |
-  Door (open, route N2, priced): replace the two-log margin bound by
+  Door (open, route N2): replace the two-log margin bound by
   one whose strength grows with m. Any polynomial-type bound
   Lambda > (cK)^{-A} reproduces the A log_2 K term in the crossing
   -- a better Baker-grade constant cannot close the residual window;
@@ -28,7 +28,7 @@ crossing the margin lower bound Lambda > e^{-13.3(0.46057 + ln K)}
 (A = 13.3, Rhin's two-log estimate) with Lambda < K/(3 z_min).
 Route N2 asks for a margin bound that removes the log_2 K term.
 
-**The pricing (why constants cannot do it).** Every bound of the
+**Why constants cannot do it.** Every bound of the
 polynomial type Lambda > (cK)^{-A} -- the shape of all current
 linear-forms-in-two-logs technology, whatever the constants --
 yields z_min < (1/3) c^A K^{A+1} in the crossing and hence

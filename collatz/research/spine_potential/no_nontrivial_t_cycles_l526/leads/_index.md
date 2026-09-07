@@ -1,18 +1,18 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads
 desc: |
-  Leads of L526: the ambient class-transposition sandwich; the
-  Banach-Tarski gating protocol; the Tarski side of G_T; the germ
-  groupoid isotropy lead; the odometer full-group boundary; the
-  one-object reduction; the Schreier spectral measure; the signed
-  Schreier geometry; the dead geometric-group-theory instrument
-  ledger; the Bieri-Groves sigma closure, the literature pricing
-  of that ledger's leg (a); and the tight groupoid localization,
-  the literature pricing of that ledger's Ore leg (d).
+  Leads of L526: measured costs of the finite checks at the m = 92
+  corner cell; reformulations of the closure demand at the full
+  modulus Delta = 2^A - 3^K; survivor and tail statistics on residual
+  cells; the group-theoretic reading in Kohl's class-transposition
+  group and its Banach-Tarski instruments; and dead instruments kept
+  with reopening conditions. Live questions: the cheapest computation
+  clearing the corner cell, and a uniform-in-m instrument consuming
+  Delta > 0 above it.
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -30,7 +30,7 @@ refereed abc-to-Collatz conditional.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/adverse_selection_wald_mechanism/_index|adverse_selection_wald_mechanism/]]: Open lead: the corner census's adverse-selection correction has a
 mechanism — descent+budget survivors are Cramer-tilted meanders,
-kill price obeys a Wald first-passage identity, and five production
+kill cost obeys a Wald first-passage identity, and five production
 numbers reproduce with zero fitted constants. The (v,B)-grid half
 is adjudicated: no multiplicative bridge exists, and the growth
 exponent has a candidate determination H_2(log_3 2), certified
@@ -67,18 +67,18 @@ with Delta without naming it.
 one gated protocol -- L269's certified atom counts as D1's
 acceptance test, L153(d) as D3's tier-2 anchored target, the
 Schreier spectral measure as the first fence-evading construction,
-the Tarski side as advance admissibility pricing, the
+the Tarski side as an advance admissibility filter, the
 sandwich/quasimorphism split as one design law, L333's battery as
 the vetting gate -- sharing one calibration set: the three
 negative cycle components.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/bieri_groves_sigma_closure/_index|bieri_groves_sigma_closure/]]: Open literature lead: Bieri-Strebel/Bieri-Groves valuation theory
-prices the graves ledger's leg (a) at citation grade -- Sigma^c of
-Z[1/6] over Z^2 (acting by x2, x3) is exactly the two finite-place
+would place the graves ledger's leg (a) at citation grade -- Sigma^c
+of Z[1/6] over Z^2 (acting by x2, x3) is exactly the two finite-place
 directions, and the archimedean line (the drift character of L48's
 mean-blindness brick) lies inside Sigma because integer
-coefficients absorb expansion. The reopening condition is priced
-as impossibility inside the valuation framework. Tier-0 context.
+coefficients absorb expansion. The reopening condition is identified
+as an impossibility inside the valuation framework. Tier-0 context.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/certificate_admission_price/_index|certificate_admission_price/]]: The one-prime certificate that closes the (7, 5) census is
 cell-specific, with an exact price: a prime ell | D_r admits a
@@ -189,7 +189,7 @@ named machinery on both sides.
 numerator of the periodic seed IS the deposit mod 2^E, oriented by
 c*eps (L147(c) side selection); integral cycle iff D | rho, seed
 rho/D; residue = [-3^r k] mod D, overflow k < (3/2)^r -- a
-rung-uniform deficit of ~E - 0.585 r bits. Priced dead as a
+rung-uniform deficit of ~E - 0.585 r bits. Dead as a
 corner-cell exclusion; the value is the dictionary row plus two
 fences: the D = 1 stratum is keyhole-invisible, and per-height
 ladders are identically raw LOCK (no early pruning). Tier 0.
@@ -270,7 +270,7 @@ Its instrument obligations type as four carrier demands -- operator,
 S-arithmetic boundary, Schreier, mass/capacity -- each with its own
 additive sign-site, and under recorded clause-complete translations
 the demands stay singletons: no cell merges two. Three partial
-translations and two impossibility checkpoints price the gap; "one
+translations and two impossibility checkpoints measure the gap; "one
 Banach-Tarski invariant" becomes four typed constructions plus three
 bridge theorems.
 
@@ -282,7 +282,7 @@ committed two-layer aggregates. The continued-fraction addressing
 hypothesis is unprobed and ill-posed as stated: the needed
 CF-convergent-to-merge-comparison map is the refinement obligation.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/polynomial_value_divisibility_at_two/_index|polynomial_value_divisibility_at_two/]]: Open lead (reformulation, equivalent, zero-cost bridge): with
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/polynomial_value_divisibility_at_two/_index|polynomial_value_divisibility_at_two/]]: Open lead (reformulation, equivalent, trivial bridge): with
 f(x) = x^A - (x+1)^K and F_w(x) = sum_j (x+1)^(K-j) x^(q_j), the
 corner closure demand is exactly "f(2) | F_w(2) for some admissible
 w" — divisibility of one polynomial value by another at the single
@@ -291,13 +291,14 @@ published theorem forces structure from divisibility at one point;
 filed as the clean frame and natural home for any future
 polynomial-abc-at-a-point progress.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/purchase_band_ladder/_index|purchase_band_ladder/]]: Open lead: the purchase economics of the corner ground as measured law
--- the three purchase artifacts (class census, window sweep, floor
-raise) nest strictly in strength in the reverse order of price, the
-band ladder above the corner is a measured sequence of single purchases
-that never terminates, and the engine rather than any artifact is the
-tower's real currency. Consumable by the purchase docket of the maps of
-record. Lead language throughout.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/purchase_band_ladder/_index|purchase_band_ladder/]]: Open lead: the measured computational costs of the corner ground's
+three finite checks (class census, window sweep, floor raise), whose
+artifacts nest strictly in strength in the reverse order of cost; the
+band ladder above the corner is a measured sequence of single
+computations that never terminates, and the re-aimable engine, not
+any one artifact, is what the tower needs. Informs the choice of
+computation in the corner integrality and return-time census paths.
+Lead language throughout.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure/]]: Open lead: Kohl's generators are involutions, so M = a + b + c is
 bounded self-adjoint on l^2(Z), reduced by every G_T-orbit, and
@@ -312,7 +313,7 @@ cycle components and the G_5 control M_5.
 square root of 2 mod Delta exposes a factor" has a TRUE computable
 branch — gcd(s -+ r, Delta) splits Delta, witnessed at (8,13),
 Delta = 1631 = 7 * 233 — but the branch is the elementary
-root-splitting lemma. The whole burden is the unpriced bridge:
+root-splitting lemma. The whole burden is the open bridge:
 produce an inequivalent root FROM a closure stratum without
 factor-equivalent information; no positive toy closure exists to
 calibrate such a map.
@@ -421,18 +422,27 @@ phase is in the family — the containment question itself. Reopening
 requires a family-level inequality proving zero-phase absence
 before reduction — the demand verbatim.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/window_minimum_sweep/_index|window_minimum_sweep/]]: Lead (pricing, measured): g1's cheapest known purchase is the
-window-restricted minimum sweep -- the 2999134612042387894158
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/window_minimum_sweep/_index|window_minimum_sweep/]]: Lead (cost estimate, measured): g1's cheapest known computation is
+the window-restricted minimum sweep -- the 2999134612042387894158
 live odd corner minima at a measured mean 3.4956 odd steps to
 death, ~2^73.2 odd steps total, ~2.5x under the full floor raise
-to X*, though the raise buys a strictly stronger artifact. Rides
+to X*, though the raise yields a strictly stronger artifact. Rides
 s_1 = v_2(n+1) (L575), which shows the floor-adic decoder IS the
-census (rename self-kill). Carries the corner_window door's
-numeric pre-pricing bar. Tier 0; computational evidence.
+census (rename self-kill). Carries the corner_window door's cost
+bar. Tier 0; computational evidence.
 
 ***
 
-Eleven leads stand on this claim, ten open and one dead. The
+The leads on this claim, one directory per idea, work on the measured
+costs of the finite checks at the m = 92 corner cell, on
+reformulations of the closure demand at the full modulus, on survivor
+and tail statistics over the residual cells, on the group-theoretic
+reading in Kohl's class-transposition group, and on dead instruments
+kept with their reopening conditions; each entry states its own
+support and what would advance it.
+
+The group-theoretic family (the class-transposition and Banach-Tarski
+leads) reads as follows. The
 ambient class-transposition sandwich is open: it places Kohl's
 group in its ambient CT_{2,3}(Z), records the amenable/paradoxical
 sandwich with parity as the separating piece structure, and states
@@ -471,10 +481,10 @@ criticality, word-language growth, non-contracting self-similar
 machinery, and the failed right-Ore localization of the forward
 germ monoid -- retained so their obstructions are not re-walked.
 The Bieri-Groves sigma closure is open: published
-Bieri-Strebel/Bieri-Groves valuation theory prices the graves
+Bieri-Strebel/Bieri-Groves valuation theory would place the graves
 ledger's leg (a) at citation grade -- Sigma^c of Z[1/6] over Z^2 is
 the two finite places only, the archimedean drift line absorbed --
-welds it to L48's mean-blindness brick, and prices the leg's
+welds it to L48's mean-blindness brick, and identifies the leg's
 reopening condition as an impossibility inside the valuation
 framework. The tight groupoid localization literature lead is
 open: the Paterson/Exel tight groupoid supplies the Ore grave's

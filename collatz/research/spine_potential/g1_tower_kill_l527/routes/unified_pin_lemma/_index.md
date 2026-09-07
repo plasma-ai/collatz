@@ -72,7 +72,7 @@ words. Calibration, not refutation.
 ## The posed sub-problem (the CHARGE LAW)
 
 The un-spent completion of the family is the Z_3 denominator ladder of
-the centers: pose the two-prime functional — depth per cluster priced
+the centers: pose the two-prime functional — depth per cluster measured
 against (clock, 3-denominator) jointly — in COFINAL form only (the
 deficient-chain witness m = 31911, summed deficient depth 30 = 2× seed
 bits, refutes every per-cluster cap). The probed defect census says the

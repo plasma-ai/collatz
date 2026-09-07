@@ -48,7 +48,7 @@ route honestly labeled. A candidate survives triage only if every
 predicate it uses is B-classified under the mirror lemma's atom
 inventory.
 
-**What passing through would buy.** Not just a repair: a B-only
+**What passing through would establish.** Not just a repair: a B-only
 refutation in a witness cell would falsify the fiber B-isomorphism
 or the atom classification itself, and either failure would
 restructure the wall program's consumption semantics at every

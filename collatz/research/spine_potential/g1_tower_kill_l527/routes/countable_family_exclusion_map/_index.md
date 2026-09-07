@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map
 desc: |
-  Map: the per-stratum exclusion campaign over the tower kill's
+  Map: the per-stratum exclusion program over the tower kill's
   explicit enemy inventory, in tape coordinates. Seven links: the L601
   address; the pd-free-strata free discharge; the structured-collapse
   classification; three gaps (the Tschakaloff base audit with its
@@ -50,7 +50,7 @@ record.
    score-bounded) discharges TIF* on the first two strata for free —
    the score-unbounded corollary of the pd ladder's realizer bound
    retires the whole super-5/3 growth cone, exact probes staged — so
-   the campaign narrows to score-bounded words, where the pd machinery
+   the exclusion program narrows to score-bounded words, where the pd machinery
    is total. Gap inside the link: the mint (owner: this shell's front,
    with the L601 vacuity-convention paragraph the root's).
 
@@ -78,12 +78,12 @@ record.
    standing routing). 2-adic linear independence of same-`q` Tschakaloff
    values in distinct `Q^Z`-cosets (the q-Siegel–Shidlovskii genre,
    Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007); companion
-   Matala-aho, PRSE A 132 (2002)) — the one purchase the J ≥ 2 wall
+   Matala-aho, PRSE A 132 (2002)) — the one input the J ≥ 2 wall
    waits on, with the canonical minimal test pairs already minted
    (gap-split pairs with argument ratio a pure 2-power; half-coset
    pairs one square root from the degenerate locus). On landing, the
    entire quasi-linear stratum inherits candidate non-integrality
-   through the collapse identities; the priced failure mode (a
+   through the collapse identities; the anticipated failure mode (a
    large-|q|-only window) still kills all but finitely many `c`.
 
 6. **GAP — the ratio-corridor lacunarity candidate** (owner: this
@@ -117,8 +117,8 @@ record.
    seed's steering budget rather than the value's structure (the
    steering-capacity gap on
    [[research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/_index|pin_deficit_ledger]]
-   is the named contact). Pricing that principle is the map's
-   highest-value unowned work.
+   is the named contact). Making that principle precise is the map's
+   highest-value open work.
 
 ## Lens
 
@@ -131,13 +131,12 @@ ghost-admitting by design and say so; kill links are ghost-separating
 ([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 1 read live). All conclusions
 are divergence-side; twin transport is `ν ↦ −ν`, verbatim.
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — root-scout authored; the owning front adopts, as a
-map-grade exclusion survey.** One integrality address read in several
+A map-level exclusion survey. One integrality address read in several
 coordinate charts is the right organizing fact, and the seven links
-route the per-stratum campaign without asserting standing: held links
-stay on their own chains, gaps carry named owners, and the hard core
-is stated loudly with the realization-side principle as the terminal
-open pose. Pricing that principle is the map's highest-value unowned
-work, as the map itself records.
+route the per-stratum exclusion program without asserting standing:
+held links stay on their own chains, gaps carry named owners, and the
+hard core is stated loudly with the realization-side principle as the
+terminal open pose. Making that principle precise is the map's
+highest-value open work, as the map itself records.

@@ -1,12 +1,18 @@
 ---
 name: research/g0_cycles/m92_free_kills_l374
 desc: |
-  Approaches and exploratory material concerning L374:
-  m92 free kills, with the precise claim and its warrants in theory.
+  What L374's kills, ladders, and FIFO instrument leave open. The
+  m = 94 wide cells at spine 2 do not close: three k <= 2 residual
+  cells (~1.56e21 points) with measured power-law certification tails
+  (alpha ~ 0.31); the two known ways through are return-time
+  inequalities at m >= 94 or a verified floor at 2^74 - 1 (every
+  X*_j(94) < 2^74 - 1, exact). The negative-sector classification is
+  measured for k <= 30 but unproved k-uniformly: step-2 states with
+  s = 0, u >= 3 at k >= 15 remain unclassified.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/m92_free_kills_l374
@@ -14,9 +20,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/g0_cycles/_index|..]]
 
 [[research/g0_cycles/m92_free_kills_l374/doors/_index|doors/]]: Doors of L374: the m = 94 wide-cell residual (open -- the honest
-boundary; alpha ~ 0.31 tails, return-time program or the 2^74 - 1
-floor buy) and the negative-sector k-uniform classification
-residual (open -- s = 0, u >= 3, k >= 15 unclassified).
+boundary; alpha ~ 0.31 tails; the two known ways through are
+return-time mathematics or a verified floor at 2^74 - 1) and the
+negative-sector k-uniform classification residual (open -- s = 0,
+u >= 3, k >= 15 unclassified).
 
 ***
 

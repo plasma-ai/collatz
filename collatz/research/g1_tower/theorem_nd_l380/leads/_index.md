@@ -1,14 +1,13 @@
 ---
 name: research/g1_tower/theorem_nd_l380/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  deep-top pricing band. One open entry -- the twin-cycle sign
-  site, identifying the saturator of d1's tight-cell corridor
-  (W*(O), entry price anchored at the transported {5, 7, 10}
+  Leads on L380's deep-top pricing band. One open entry -- the
+  twin-cycle sign site, identifying the saturator of d1's tight-cell
+  corridor (W*(O), entry price anchored at the transported {5, 7, 10}
   cycle; L298/L307, behind L260's sign theorem) with the equality
   cell of this claim's twin all-tight rigidity, one integer
-  compare 3^d m + sigma vs 2^{d+1} m at (d, m) = (2, 1). Tier-0
-  by construction; one directory per idea.
+  compare 3^d m + sigma vs 2^{d+1} m at (d, m) = (2, 1).
+  Author-recorded observations; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
@@ -38,10 +37,10 @@ with the equality cell of this claim's twin all-tight rigidity,
 the single integer compare 3^d m + sigma vs 2^{d+1} m at
 (d, m) = (2, 1), behind L260's law that supercritical schedule
 realizers are exactly the 3n-1 cycles. The entry records the
-shared falsifier bench this buys: a sign-blind strict-inequality
+shared falsifier bench this provides: a sign-blind strict-inequality
 candidate at tight configurations is provably non-closing (the
 twin cycle saturates it), and a closing candidate must consume
-sigma = +1 exactly at the equality cell. Its recorded upgrade is
+sigma = +1 exactly at the equality cell. What would advance it is
 the machine-checked identification of the three ledgers' saturator
 plus the bench stated as a named test on the corridor-closure and
 deep-top faces.

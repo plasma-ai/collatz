@@ -1,8 +1,14 @@
 ---
 name: research/wall/smooth_flow/connection_cocycle_nonconstant_l171
 desc: |
-  Approaches and exploratory material concerning L171:
-  connection cocycle nonconstant, with the precise claim and its warrants in theory.
+  L171 certifies, by interval arithmetic at two dyadic pins, that the
+  connection cocycle E = s0 - s1 of Chamberland's extension f_C on
+  [-1, 0] is not constant: osc(E) >= 0.00398479854300, with the dip
+  chain taking both signs. The one approach here is dormant: replace
+  the two-pin floor by a two-sided enclosure of osc(E) itself, using
+  the adaptive interval cover that certifies L178's upper bound. The
+  machinery exists; no consumer yet needs the upper side for the
+  undeformed map.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

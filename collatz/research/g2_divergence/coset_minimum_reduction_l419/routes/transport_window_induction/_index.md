@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction
@@ -26,10 +26,10 @@ conductor-step, descent-carry, Bezout-walk, anchored-floor,
 collapse-rung, prediction, and telescoped-loss checks through
 (149,94), both signs, plus legs for the loss law, the
 seven-pair denominator census, the two-sheet floor closed form,
-the drifted-family identification and workshop kills, the
-3-twist form, and the cap-relative beta-reentry inventory.
-Route evidence only: no claim, tier, adoption, or missing
-minimum bound.
+the drifted-family identification and its obstruction records,
+the 3-twist form, and the cap-relative beta-reentry inventory.
+Route evidence only: no claim, no tier, and no missing minimum
+bound.
 
 ***
 
@@ -68,7 +68,8 @@ turn equality and its claimed checker coverage — both repaired on this page
 turn before the combined carry). The drifted-family identification,
 no-certificate drift, conditional actual-μ floors, corrected combined
 3-power low-window form, identification of L568's missing quantitative
-input, and four workshop kills survived that pass at their stated scopes.
+input, and the four exact obstruction records survived that pass at their
+stated scopes.
 The corrected separate equality and coverage check are author repairs and
 assert no verification tier; re-verification is owed.
 
@@ -139,7 +140,7 @@ index-preserving recursion, whose hypotheses the argument names; an
 iteration that re-indexes the transported carry to a shifted offset is
 a different object outside these hypotheses, and owes its own family
 identification (the POSITION/COHERENCE clause of the consolidated
-price below) together with whatever drift the re-indexing accumulates.
+obligations below) together with whatever drift the re-indexing accumulates.
 This brick is the general form of the anchored-Zone-I brick below,
 which records the same conclusion as a seven-pair census.
 
@@ -166,7 +167,7 @@ The spine keeps the unit anchor (3,2), omits the lower intermediate (11,7),
 and is the list carrying the step-error sequence.  Every statement below uses
 the spine.
 
-**Exact descent lemma and its price.** For a consecutive spine pair, put
+**Exact descent lemma and its limits.** For a consecutive spine pair, put
 e_j=2^A_j-3^K_j, D_j=|e_j|, a=A_k-A_(k-1), c=K_k-K_(k-1), and
 e'=2^a-3^c.  Assume D_(k-1)>1 is odd and
 gcd(D_k,D_(k-1))=gcd(e',D_(k-1))=1.  If 1<=y<D_k represents
@@ -238,7 +239,7 @@ gcd(e', D_p) = 1 enter only in clause 1's closed form for the residue.
 proof).** gcd(e', D_p) = 1 follows from gcd(D, D_p) = 1: if a prime
 p | D_p divided e', then p | 2^a e_p and p | 3^{K_p} e', so the step
 identity gives p | e, i.e. p | gcd(D, D_p). It is retained in the
-hypothesis list only as a reader's convenience and must not be priced
+hypothesis list only as a reader's convenience and must not be counted
 as an assumption.
 
 **Reconciliation with the rung-transfer dossier (author-recorded,
@@ -260,12 +261,11 @@ and (65,41)->(84,53), recorded there) shows the membership interface is
 dead as data, not merely unproved. Witness instantiations:
 `evidence/loss_law.py`.
 
-**The drifted-family identification (the workshop package;
-author-recorded, candidate proof; floors conditional on the drifted
-minimum).** The strengthened lemma's transported carry is the
+**The drifted-family identification (author-recorded, candidate
+proof; floors conditional on the drifted minimum).** The strengthened lemma's transported carry is the
 predecessor's OWN hover element at a computable drifted offset — the
 exact drifted-family identification whose absence the scalar bricks
-below price. In fan notation r, v = (A_p, K_p), u = current − v, under
+below expose. In fan notation r, v = (A_p, K_p), u = current − v, under
 |det(v,r)| = |det(v,u)| = 1, D_p > 1, current = v + u: on a straight
 step (u = r + n·v) the guarded carry equals the predecessor family
 member [σ' 3^{β'} D_pp^{−1} 2^{t−Δ}]_{D_p} with σ' = −σεη, β' = β,
@@ -290,7 +290,7 @@ M_− ≥ max(1, ⌈(Dμ−2^{N−1})/D_p⌉), verified on all 704 nontrivial
 windows (N = 2..bitlength D, both signs, seven pairs); the minus sheet
 realizes y = 1 TIGHTLY at (5,3)→(8,5), t = 3 (y = s = μ = 1) — the
 twin's cycle shadow. The package is twin-stable as an unordered pair
-and cannot purchase the consumer's +1 orientation per step; everything
+and cannot supply the consumer's +1 orientation per step; everything
 is proved GIVEN μ, and μ is exactly what the package does not control.
 
 **The 3-power twist: the drifted window is the SAME low window, and the
@@ -323,7 +323,7 @@ minimum at the predecessor conductor, shift bounded by a ladder
 exponent: [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
 (MISSING) clause verbatim (*"the bound itself — no row here or in the
 source registry lower-bounds any windowed coset minimum"*). The
-identification prices that bound's consumers honestly: closing
+identification assesses that bound's consumers honestly: closing
 (MISSING) closes this package's Zone-II gap, and does NOT yield TIF*
 through the tape bands — the family-uniform band-forcing route is dead
 ([[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]'s
@@ -368,9 +368,8 @@ band-run kill): the same bound, two consumers, opposite verdicts.
   substantive beta-re-entry. Thus **beta is a state variable**, neither a
   universal repair nor a universal obstruction.
 
-**Workshop kills — four more exact obstruction records
-(author-recorded; witnesses re-verified in
-`evidence/drifted_transport.py`).**
+**Four more exact obstruction records (author-recorded; witnesses
+re-verified in `evidence/drifted_transport.py`).**
 
 - **Naive anchored recursion (pinned-for-drifted substitution) is
   FALSE.** Replacing the actual drifted carry minimum μ in the
@@ -404,8 +403,8 @@ band-run kill): the same bound, two consumers, opposite verdicts.
   the offset is low and the erased-phase witnesses show the discrete
   log is solvable at these conductors, so the obstruction is
   admissibility, not factoring. This folds into the
-  anti-telescope/canonical-range brick above. The workshop's own
-  differently normalized composite was not supplied; this entry claims
+  anti-telescope/canonical-range brick above. A differently normalized
+  composite was proposed but not supplied; this entry claims
   identity only with the canonical-carry composite displayed here, and
   transcription is required before asserting identity with any other
   normalization.
@@ -529,7 +528,7 @@ ROUTE_EVIDENCE_ALL_CHECKS_PASS); the exhaustive denominator census:
 two-sheet closed form: `evidence/floor_closed_form.py`
 (FLOOR_CLOSED_FORM_PASS).
 
-**Consolidated route price.** The route's residual obligations map onto
+**Consolidated route obligations.** The route's residual obligations map onto
 already-filed objects, no longer one-for-one: (1) the generic-offset phase
 repulsion — the whole remaining quantitative load — is DL-POSITION on
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count]]
@@ -570,7 +569,7 @@ proved or implied. Relative to DL-ANCHOR + SIDE the dominance form is a
 are statements of three different types, and no filed theorem discharges
 more than its own clause. The dominance form is twin-symmetric at every
 recorded cell and so cannot supply the side bit. Read against the
-previous wording, this route's residual price is larger, not smaller.
+previous wording, this route's residual obligations are larger, not smaller.
 
 **Sign-site.** The +1 enters twice: D_k is the realizer denominator
 |2^A - 3^K| (the +1's shadow), and the descent integer / Bezout ledger
@@ -590,14 +589,14 @@ proved bookkeeping. At the 21 (PRUNE)-dead pairs no re-entry can swap
 sides, so re-entry events cannot silently re-anchor the orientation along
 those stretches.
 
-**Double-pricing fence (posing language).** Per L146(IV): this
+**Double-counting fence (posing language).** Per L146(IV): this
 instrument's genuine Archimedean bank is the residue-size floor B and the
 canonical sections — magnitude data on residues, not recoverable from
 exponents; sign is consumed against that bank at the ordered equality
 y_t D_p - sigma 3^beta 2^t = D s_t. The Zone-I window 3^beta 2^t < D is,
 after taking logs, a linear inequality in the exponent lattice (beta, t) —
 tape-side data in Archimedean costume. A pose that counts the Zone-I
-inequality as the Archimedean consumption double-prices the exponent
+inequality as the Archimedean consumption double-counts the exponent
 data; the genuine R side of this instrument is residue smallness in
 anchored windows — DL-POSITION — never the window inequality.
 
@@ -609,7 +608,7 @@ integer lift lambda_t is nonzero — the minimal recorded witness is
 necessary: unguarded cells with lambda = 0 exist (24 of 398 sampled
 cells at (19,12)->(27,17), t in (22, 222)), so the correct reading is
 "the guard forces lambda = 0", never "lambda = 0 exactly on the guarded
-zone". A consumer proxy window must therefore buy guard coverage
+zone". A consumer proxy window must therefore establish guard coverage
 explicitly or an unguarded lift theorem; the fixed 200000-offset window
 of the rung-transfer dossier is outside the guard at every recorded
 spine conductor — every recorded conductor is below 2^{149} while that

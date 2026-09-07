@@ -36,7 +36,7 @@ pins give on the order of 2^{j-cg} admissible classes at gap g
 (c = log2 3 - 1 in the exponent shape), but summing the geometric
 series over g >= 1 returns order 2^j -- capacity order with a WORSE
 constant than the trivial count. Short gaps dominate the sum, and
-short gaps are exactly where the pin is weakest; the mechanism buys
+short gaps are exactly where the pin is weakest; the mechanism gains
 nothing at the aggregate level. (2) THE CEILING: return-word counting
 is a counting argument over value/word classes, so the parent's
 structural localization (clause (c), see [_proof.md](../../../../../../theory/g2_divergence/div/L327_occupancy_criterion_capacity/_proof.md))
@@ -53,7 +53,7 @@ pairs would grow strictly slower than the product of single counts.
 That is precisely the live chain-pinning question carried as the
 spray_chain_pinning program door on
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
--- this door's opt-in and that door's open question are the same
-object viewed from the two claims. A reopening here must convert
+-- this door's reopening condition and that door's open question are
+the same object viewed from the two claims. A reopening here must convert
 per-gap pins into a summable-density OCCUPANCY bound (the shape
 clause (a) of the parent consumes), not a class count.

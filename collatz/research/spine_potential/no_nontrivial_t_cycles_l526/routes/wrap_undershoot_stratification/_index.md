@@ -29,8 +29,8 @@ m3_corner_pin directory carries the executable m = 3 corner-rung pin
 **Status: open.** Tier-0 throughout; tiers below are read live from
 `collatz/lemmas.md`.
 
-**Verification standing (independent steward, refuted-as-stated;
-surviving fragments named).** An isolated verify steward's
+**Verification standing (independent verifier, refuted-as-stated;
+surviving fragments named).** An isolated verifier's
 fresh-context attack SURVIVED: the three-profile-block deficit
 inequality, the narrow statement that universal corner undershoot at
 m = 92 is false, and both 184-profile walk classifications (368/368
@@ -64,7 +64,7 @@ form read at ONE block start, while this route quantifies over ALL m
 rotations — the per-rotation quantifier is what makes undershoot a
 kill test and the stratifier below well-defined.
 
-## What the exhaustive censuses bought
+## What the exhaustive censuses established
 
 Undershoot counts over all positive profiles at toy cells (exact
 integer arithmetic): (5,8): 0/6 profiles undershot; (8,13): 117/126;
@@ -104,7 +104,7 @@ diversity only.
    their cycle-equation stratum). Any nontrivial cycle presents as an
    admissible word with the exact closure demand; the per-rotation
    grouped forms are algebraic rearrangements of that demand, one per
-   block start. The link buys the object this route's kill test
+   block start. The link supplies the object this route's kill test
    evaluates.
 2. HELD — L371 (tier 1, read live; scope: every cycle cell, both
    signs). The T = F identity pins each rotation's minimum to the
@@ -113,7 +113,7 @@ diversity only.
 3. HELD — L119 (tier 1, read live; scope: its own stated Hercher
    floor), with the corner window's recorded m = 92 sharpening
    carried as tier-0 context (door page authoritative). The link
-   buys: only m >= 92 strata remain for the bulk instrument.
+   delivers: only m >= 92 strata remain for the bulk instrument.
 4. GAP — the grouped-form identity as a minted claim (owner: the g0
    front; ids from its block). What must exist: the per-rotation
    grouped-form identity and the undershoot kill test stated and
@@ -134,7 +134,7 @@ diversity only.
 
 ## Lens, twin, fences
 
-Completion pair R x Z/Delta priced exactly: the undershoot IS the
+Completion pair R x Z/Delta identified exactly: the undershoot IS the
 pinch 0 < Sigma_r < Delta. Sign-site: the budget arithmetic K >> 2W
 consumes Delta > 0. Twin answer verified: at (K,A) = (7,11),
 Delta = -139, both real closures exist and no negative-cell word is
@@ -151,7 +151,7 @@ The m = 3 instance of sub-problem (a) is subsumed at the corner:
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] (tier 1, read live)
 carries m <= 91 there, and its `unconditional_corner_m_floor` lead
 (tier 0) reaches m >= 92 X*-free from L2 + the run law + Theta alone —
-so an elementary m = 3 undershoot kill purchases no live window minimum
+so an elementary m = 3 undershoot kill removes no live window minimum
 (the full_modulus lead's m = 2 precedent applies verbatim); its residual
 value is mechanism diversity: an exact-rational size argument independent
 of both the Hercher computation and the counting family. The candidate

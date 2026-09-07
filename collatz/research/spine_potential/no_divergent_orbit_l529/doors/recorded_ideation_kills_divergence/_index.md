@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/doors/recorded_ideation_kills_divergence
 desc: |
-  Walled door: graded ideation kills targeting divergence
+  Walled door: recorded ideation kills targeting divergence
   directly -- pole repulsion and two-pole horoball geometry --
   each carrying its kill mechanism and a reusable falsification
   fixture (the constant-blindness lemma-shape; the
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: walled** (prose judgments over recorded computations;
-gauntlet grades carried and Tier-0 capped). Two
+author-recorded and Tier-0 capped). Two
 divergence-facing proposals whose kills left behind
 general-purpose fixtures -- cheap first tests any new
 divergence-facing proposal must pass.
@@ -39,7 +39,7 @@ asymptotically constant-blind -- window drift is
 is O(1) against terms growing with x, so spacing,
 drift-inventory, and quantization laws mirror verbatim to the
 twin map. Scope: spacing / drift-inventory divergence closers
-whose c-consumption is O(1). Opt-in: a mechanism consuming c at
+whose c-consumption is O(1). Reopens for: a mechanism consuming c at
 a scale growing with x.
 
 **Two-pole horoball geometry.** The war compressed to two
@@ -55,11 +55,11 @@ cycles (failing only at x = 1) and holds identically at c = +5
 despite that map's extra cycles; all genuine separation was
 delegated to a conjectured uniform conductance never derived.
 Scope: ghost-cap prepayment programs whose only deterministic
-consumption is the order cap. Opt-in: a DERIVED (not
+consumption is the order cap. Reopens for: a DERIVED (not
 conjectured) conductance floor that fails on the twin by
 computation.
 
-**Reopens if** an entry's own opt-in is met. The fixtures
+**Reopens if** an entry's own reopening condition is met. The fixtures
 outlive the kills: run the constant-blindness check and the
 twin-cycle order-cap check before pricing any divergence-facing
 mechanism's sign story.

@@ -42,8 +42,9 @@ example (fixed-point coordinate scalars reduce to nu_2 of affine
 forms and fail with the standard potentials).
 
 **What would close it.** Either a completion-reader build that
-passes the bar (the door's live hope, priced at
-[[theory/wall/wallb/d4_d5/L210_wieferich_collapse/_index|L210]]'s ledger),
+passes the bar (the door's live hope, which
+[[theory/wall/wallb/d4_d5/L210_wieferich_collapse/_index|L210]]'s door-verdict
+row weighs against the decided Wieferich terrain),
 or a reduction theorem showing every word-state/value coupling
 factors through standard potentials plus a word-only part -- which
 would extend the wholesale kill to the full lane.

@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/achievable_set_parametrization_l120
 desc: |
-  Approaches and exploratory material concerning L120:
-  achievable set parametrization, with the precise claim and its warrants in theory.
+  Exploratory work on the achievable rho-set that L120 parametrizes:
+  whether some composite move over a window of pairwise non-adjacent
+  double-2 sites forces |rho mod D|/D far below generic scale. The
+  one search, an exact meet-in-the-middle window optimization at
+  rungs k = 971, 15601, 190537, found the window optima tracking the
+  information floor D/3^|T| with no onset of concentration, and
+  lattice reduction structurally out; only a structural, non-search
+  concentration mechanism would reopen it.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

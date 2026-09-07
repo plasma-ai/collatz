@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T23:02:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/_index|evidence/]]: Primary-source citation audits for the gcd and continued-fraction
 frontier rows (p1_gcd_citations.md, p2_cf_sunit_citations.md: every
-graded row with author, title, venue, year, statement locator, and
+assessed row with author, title, venue, year, statement locator, and
 its verification status; UNVERIFIED rows quarantined), and
 levy_measure_obstruction.md: the exact all-1-completion argument
 showing an effective irrationality measure plus any finite prefix
@@ -35,7 +35,7 @@ exact scope obstruction; author-recorded, no tier.** Consumers: the
 demand-set clauses HR and CP and the tail-gcd legs DE(c) and the
 moving-rho gcd object on this claim's doors (the door pages are
 authoritative for what each clause demands; this entry maps what print
-sells against them and is consumed at claim level -- it edits no door).
+supplies against them and is consumed at claim level -- it edits no door).
 Tiers below are read live from `collatz/lemmas.md`.
 
 ## The HR horn: specific-number denominator growth
@@ -124,7 +124,7 @@ weaker-but-informative forms:
   for every fixed delta > 0 once delta(j + 3) > 2. The coefficient-gap
   statement is strictly stronger than the surplus; a coefficient-1
   additive record bound remains the candidate corrected form, its
-  bridge unpriced.
+  bridge unassessed.
 
 ## The CP clause: bounded-determinant gcds
 
@@ -174,12 +174,12 @@ face.
 
 1. A published theorem giving Levy-type growth for log_2 3 itself (or
    a class provably containing it), or denying geometric thinning of
-   its digits >= 3 -- either collapses the HR horn; escalation-grade.
+   its digits >= 3 -- either collapses the HR horn.
    Short of that: explicit kappa/c for the quadratic-separation
    instrument above (computable escape depths from every periodic
    pattern), or any instrument reaching aperiodic {1,2} tails.
 2. An effectivization of the BCZ bound (computable threshold), or a
-   proof of the integer Ailon-Rudnick statement -- reprices DE(c).
+   proof of the integer Ailon-Rudnick statement -- reshapes the DE(c) leg.
 3. Independent verification of the order-support formula -- promotes
    the CP re-indexing row from UNVERIFIED.
 4. A moving-target gcd theorem whose hypotheses the Collatz staircase

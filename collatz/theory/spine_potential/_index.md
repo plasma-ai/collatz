@@ -4,7 +4,9 @@ desc: |
   Monovariant certificates for the Collatz system: the windowed
   descent schema and map bridges, the certificate schemas and the
   impossibility theorems that closed the symbol-reading family, and
-  the entry-sequence family line.
+  the entry-sequence family line, together with the three-front
+  decomposition L315 (the conjecture is equivalent to the kills G0,
+  G1, and G2') and its open kill shells L526 to L529.
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z

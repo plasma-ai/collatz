@@ -82,7 +82,7 @@ Exit 0 iff every check passes; output under `output/`. The drivers in
 samplers are deterministic (fixed LCG seeds), so reproduction is
 exact, not statistical. The horizon rows are computational evidence
 at a sample, never a theorem — the bar's rule obligation is the
-door's pose docket item 1.
+door's posed sub-problem 1.
 
 The DE-dossier checkers (run each from the door directory; see each
 page's runnable check). `de_b_certificate.py` prints JSON to stdout

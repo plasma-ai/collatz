@@ -246,7 +246,7 @@ a census of 613K+ low-bracketed episode ledgers over exhaustive odd seeds
 only, all analysed orbits terminate): a deep episode entry is forced far
 from a dip (entry gap `≥ d₀ + (3d₁ − V)/2`); after a dip the clearance
 rebuilds at most 2 per elapsed clock step (`Q_i ≤ V + 2(e_i − e₀)` — the
-cap's currency is clock); R-A prices the episode's clock and depth mass;
+cap's currency is clock); R-A bounds the episode's clock and depth mass;
 the next dip arrives depth-bounded-close to the episode's last anchor.
 All four laws coexist with unbounded episodes — they convert demand into
 clock and depth, both supplied free by a divergent tail. The refill
@@ -281,10 +281,10 @@ on L601's card, RDX-TIF is a second slice of the open half of the
 Bernstein–Lagarias Periodicity Conjecture, disjoint from TIF\*'s slice
 (TIF\* lives on DIV\* ∧ H1 words; RDX-TIF on DIV\* ∧ ¬H1 words) — and its
 word class is provably nonempty (w\*), unlike anything exhibited for
-TIF\*'s. Bridge obligation, priced: consuming the BL open half imports a
-full open problem.
+TIF\*'s. Bridge obligation, with its cost stated: consuming the BL open
+half imports a full open problem.
 
-**The floor instance, graded (a pair, replacing the bare instance).**
+**The floor instance, assessed (a pair, replacing the bare instance).**
 The first mandatory consequence of any finitisation proof splits into:
 
 - **The proved rung**: (S2) steered irrationality — explicit
@@ -296,14 +296,14 @@ The first mandatory consequence of any finitisation proof splits into:
   original `ν(w*) = −lim C_N·3^{−O_N}` (fixed-`L` periodic-burst
   variants are e.p. with rational `ν` and bounded episodes — no enemy).
 
-The rigid instance is reclassified as **Erdős-digit genre** — priced
-at-or-beyond the current frontier on three independent grounds: (i) the
+The rigid instance is reclassified as **Erdős-digit genre** — placed
+at or beyond the current frontier on three independent grounds: (i) the
 anchor-block series has approximation quality `1/log₂3 < 1`, below the
 Liouville threshold (the cut_criterion_wall identity in 2-adic
 clothes; the density of w\*'s ones tends to 1 along bursts); (ii) the
 schedule's carry orbit lives in the powers-of-(3/2) Mahler Z-number
-neighborhood (open since 1968) — pre-priced beyond reach; (iii) the
-digits are coin-like in every measured sense (ones-density 0.4989 at
+neighborhood (open since 1968) — already assessed as beyond reach; (iii)
+the digits are coin-like in every measured sense (ones-density 0.4989 at
 N = 60,000 by two independent algorithms; 2-adic span at the N/2
 random ceiling at every checkpoint N = 200..12800 by Gauss lattice
 reduction, with e.p. controls recovered exactly). The circularity wall
@@ -344,18 +344,19 @@ lead BOUNDS NOTHING about integer orbits: it walls a mechanism class and
 names the surviving carrier; the witness is a word whose integral
 realizability is not asserted.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment and dependency exposure
 
-**ADOPTED — rank 1 of the finitisation-gap intake.** The burst–cooldown
-witness `w*` is a genuine refutation product: word-level RDX is FALSE,
-so the finitisation step cannot be closed positionally — any proof must
-consume `ν(w)`-integrality on the `DIV* ∧ ¬H1(episode-unbounded)` word
-class. This repriced the tape-path map's GAP t2 (the repricing note
-rides the map). Dependency exposure, named: this lead consumes L599,
-L600, and L601 fragments whose cards' pooled docket pass returned
-refuted-as-stated on card-surface/dependency defects with exactly the
-consumed fragments (L599's plus-lane, L600's LEMMA A, L601's core
-ν/TIF* proposition) reported SURVIVING the pass's independent routes —
-the fragment-level survival must be confirmed against the docket
-reports when the cards repair, and the lead's grade is conditional on
-that confirmation in precisely this sense.
+**The lead's main product is a refutation.** The burst–cooldown
+witness `w*` shows that word-level RDX is FALSE, so the finitisation
+step cannot be closed positionally — any proof must consume
+`ν(w)`-integrality on the `DIV* ∧ ¬H1(episode-unbounded)` word class.
+This changed the assessment of the tape-path map's GAP t2 (the note
+recording that change rides the map). Dependency exposure, named: this
+lead consumes L599, L600, and L601 fragments whose cards' independent
+verification pass returned refuted-as-stated on card-surface/dependency
+defects, with exactly the consumed fragments (L599's plus-lane, L600's
+LEMMA A, L601's core ν/TIF* proposition) reported SURVIVING the pass's
+independent routes — the fragment-level survival must be confirmed
+against the verification reports when the cards are repaired, and this
+lead's standing is conditional on that confirmation in precisely this
+sense.

@@ -27,14 +27,14 @@ conversion arithmetic; no floating point in the verdict path.
 ***
 
 **Status: open route (tier 0; author-recorded). Map-gap service:
-independent of g1/g2 — it feeds the adopted deficit route (the
-deficit-weighted census's high-deficit sector) with per-fiber
-currency. Consumption discipline: the theta family pages
+independent of g1/g2 — it feeds the deficit-weighted census route (its
+high-deficit sector) with per-fiber currency. Consumption discipline:
+the theta family pages
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]],
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]])
-are mint-gated on the standing outward literature docket; this route
-consumes their displays and the published theorems, and mints
-nothing.**
+await outstanding literature retrievals before anything is minted from
+them; this route consumes their displays and the published theorems,
+and mints nothing.**
 
 ## The dividend
 
@@ -67,7 +67,7 @@ roots; denominator positivity is exactly the already-certified
 linear form, `|ν − a/b|₂ = |L|₂/|b|₂ ≥ Λ'·max(|a|,|b|)^{−1−θ−ε}`
 (division by `|b·3^{d₀}|₂ ≤ 1` only helps).
 
-## The consumption (what it buys the kill)
+## The consumption (what it gives the kill)
 
 The ramp lead's exchange display prices exactly this currency: a
 finite 2-adic irrationality measure μ on a fiber family forces the
@@ -85,9 +85,9 @@ Extend the ramp lead's closure from the qualitative corollary to the
 printed measure form — a lead-level extension under the same import
 discipline (VW theorems imported, not re-proved; hypothesis fidelity
 for 1989 already checked at page-image level on the ramp lead) —
-then hand the per-fiber ceiling to the deficit-weighted census owner
-to price consumption. The remaining audit obligation is the transport
-constant on the R1(a) form (coefficient height of the collapse
+then hand the per-fiber ceiling to the deficit-weighted census route,
+where its consumption is assessed. The remaining audit obligation is the
+transport constant on the R1(a) form (coefficient height of the collapse
 identity's linear form in terms of a, b), an algebra check, not new
 mathematics.
 
@@ -129,14 +129,14 @@ The fiber-currency path this route carries, end to end: the tape
 form fixes ν(w)-integrality as the single non-positional input
 ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], proved, tier 0);
 this route converts printed theta measures into per-fiber deficit
-ceilings; the surcharge bit fixes the exponent; the census owner
-prices consumption; the honest residual is the general-word transfer
+ceilings; the surcharge bit fixes the exponent; the census route
+assesses consumption; the honest residual is the general-word transfer
 — no print covers exponent words constrained only by growth/density
 of the DIV\*∧H1 type with linear coefficient heights (six nearest
 misses, each failing exactly one hypothesis: sub-lacunarity with
 heights, integer-q with place and band, S-unit streams, ladder-only
 windows, geometric exponents, unit weights at the archimedean
-place) — priced as genuinely new mathematics, never assumed.
+place) — recorded as genuinely new mathematics, never assumed.
 
 **The bit, answered at derivation-audit level: YES — δ(p) = 1 is
 structural at finite places** for the whole integer-form endgame
@@ -149,11 +149,12 @@ proof of Thm 1) carries the `(H_w(L)·H(A))^{−1}` factor verbatim;
 (c) the p-adic Dirichlet floor is `H^{−(m+1)}` against `H^{−m}`
 archimedean. Consequently μ = 1 + θ at finite places; at the corridor
 flagship μ ∈ (5.7143, 5.7144) — the mirror of the certified θ
-enclosure above — the 0.825K ceiling stands, and the docket-B door
-closes confirmatory; the sharpening branch (δ₂ ≤ 0.7879K + O(1))
-would need an endgame that never pays the A-row's archimedean height,
-against the product formula. Scope: a derivation-audit verdict on the
-method family (VW 1991's Stihl–Padé proof is one member), not a
+enclosure above — the 0.825K ceiling stands, and the surcharge
+question closes in the confirmatory direction; the sharpening branch
+(δ₂ ≤ 0.7879K + O(1)) would need an endgame that never pays the A-row's
+archimedean height, against the product formula. Scope: a
+derivation-audit verdict on the method family (VW 1991's Stihl–Padé
+proof is one member), not a
 page-image of the Satz — the one-fetch confirmation target stays
 SV 2007. Companion mechanism law, machine-checked at the flagship
 modulus (exact 2-adic Hankel valuations `3n²(n+1)/2`; ultrametric
@@ -173,14 +174,14 @@ currency only — nothing here states a law on the whole residual
 cell; sign-site as on the ramp lead (the q-inhomogeneity constant 1
 and the Mersenne prefactor), ghost-opaque (integrality-consuming).
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — fiber currency for the deficit-weighted census's
-high-deficit sector.** The dividend is exactly what the adopted
-deficit route can consume: per-fiber effective measures with the
-ceiling conversion already priced, and no new mathematics between the
-print and the ceiling. Relation to the reach boundary, pinned: the
-measures μ ≈ 49 and μ ≈ 5.71 price NAMED fibers, while
+Fiber currency for the deficit-weighted census's high-deficit sector.
+The dividend is exactly what the deficit route can consume: per-fiber
+effective measures with the ceiling conversion already worked out, and
+no new mathematics between the print and the ceiling. Relation to the
+reach boundary, pinned: the measures μ ≈ 49 and μ ≈ 5.71 bound NAMED
+fibers, while
 [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|theta_reach_boundary]]
-prices the whole mechanism's perimeter — the two compose, and neither
+measures the whole mechanism's perimeter — the two compose, and neither
 substitutes for the other.

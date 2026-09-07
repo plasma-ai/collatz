@@ -11,7 +11,7 @@ desc: |
   nothing here closes L527.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension
@@ -27,13 +27,13 @@ h1_density.py (THEOREM E on both filed witnesses); deep_checks.py
 (hostile w_FE checks, real mutation battery); full_entropy_tools.py
 (shared exact toolkit).
 
-[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/verification_record|verification_record]]: Non-author adversarial disposition (corridor-packages docket, lots
+[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/verification_record|verification_record]]: Non-author adversarial disposition of the corridor packages (lots
 3-5) — all three lots refuted-as-stated on artifact surfaces:
 nonexistent usage executables and proof-location pointers. LEMMA A,
 THEOREM B, COROLLARY C, the density law, THEOREM D's formulas and
 table, THEOREM E and both optimality constants all survived by
-name. The adjudicated repairs are live in evidence/; the steward's
-disjoint legs are adopted under evidence/verify/. No tier is
+name. The adjudicated repairs are live in evidence/; the verifier's
+disjoint legs are retained under evidence/verify/. No tier is
 asserted; the lead remains tier 0.
 
 ***
@@ -54,7 +54,7 @@ evidence* at exactly their stated ranges. A first-cycle non-author pass
 returned refuted-as-stated on this lead's artifact surfaces with the
 mathematical constructions and named analytic conclusions surviving by
 name; the adjudicated artifact repairs are live in `evidence/`, and the
-disposition with its adopted verifier legs is recorded at
+disposition with its retained verifier legs is recorded at
 [verification_record.md](verification_record.md).
 
 Conventions are `positional_height_complexity_fence`'s and
@@ -310,7 +310,7 @@ maxima exactly at anchor ends and minima at desert ends; with
 monotone, since `n_i = (3/2)d_i(1 + O(1/d_{i−1}))` and
 `Σ_{j≤i}d_j = d_i(1 + O(1/d_{i−1}))`. ∎
 
-**What it buys.** THEOREM E is a complete law — floor proved, floor attained,
+**What it gives.** THEOREM E is a complete law — floor proved, floor attained,
 constant unimprovable, no liminf version exists. Any instrument design hoping
 to tax `H1` words below upper-density `2/5`, or to force recurrent (liminf)
 density on `H1` alone, is pre-refuted by this witness. The pair (`w_D` at the
@@ -418,9 +418,9 @@ committed outputs carry no evidentiary weight.
 2. **Obstruction facts, not steps.** Every dimension and density row above
    says what an instrument cannot read, not what a proof can use.
 
-## Owner's adoption (the G1 front; the root's dichotomy cross-note of record)
+## Standing on the G1 front (the dichotomy cross-note of record)
 
-Adopted as filed, tier 0 as labeled, rungs per clause as the status
+Taken as filed, tier 0 as labeled, rungs per clause as the status
 block states them. Three clauses are working capital for this front:
 COROLLARY C (`ν` is a bijective isometry `{0,1}^ℕ → ℤ₂`) is the exact
 transfer law between word structure and 2-adic seed structure — the
@@ -432,7 +432,7 @@ forward exception, Proved on this lead's own chain from the L527 row's
 definitions alone; and the desert word's no-liminf-floor dichotomy is
 the mandatory caveat every re-anchor citation carries. The dimension
 and density rows are obstruction facts (what an instrument cannot
-read), adopted as such — the DIMENSION channel closes exactly where
+read), taken as such — the DIMENSION channel closes exactly where
 L66(5d)'s MEASURE channel does. Consistency note from this front's own
 chain: the R1 family's H1 boundary `3c > 2h` (P6 on
 [[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]])

@@ -65,8 +65,8 @@ is the integral of past increments, the certificate converts to cost:
   `>= d_n/15,835 − O(1)` (no polylog on the absorbed regime; the O(1)
   is the start bank). It fires off a SINGLE deep arrival, so it
   survives merely-unbounded clearance verbatim — it registers on the
-  cross-horn side and does NOT open this front's door; it files as
-  shared credit only, never as door progress.
+  cross-horn side and does NOT open this claim's demand_rate_law door;
+  it files as shared credit only, never as door progress.
 - **Target B (per-block ratchet; H2 flag riding, now fully
   displayable).** Under the TENDING form the required bank level
   ratchets by `L3` per cheap hop (depth multiplies by `L3` per cheap
@@ -188,7 +188,7 @@ Exact-integer scan over 163,540 + 34,650 anchor hops (odd seeds to
 never exceeded `0.61·(1 + log2 m)(1 + g)(1 + log2 d)` — the cap's SHAPE
 with room.
 
-The two-log constants stand at claim grade:
+The two-log constants are carried by a claim:
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (C.1)–(C.3) carries
 Bugeaud–Laurent 1996 Thm 3 as a hashed primary (the Pink–Ziegler
 verbatim quote — their eq. (8) is the published log isometry
@@ -291,7 +291,7 @@ the computed horizon the theorem legs (L328 unconditionally; the
 Ellison leg where its constants win) still cover all `D`. Wall honesty
 unchanged: Ellison's second printed theorem, part (1), makes "`F(D)`
 dips like `1/D` infinitely often" a published wall — no floor of this
-family can be flattened to a constant, so the instrument funds
+family can be flattened to a constant, so the instrument supplies
 rigidity, never `φ(Q)` growth.
 
 **Published-slice boundary (novelty perimeter of the floor).** The
@@ -306,7 +306,7 @@ Not found published under any coordinate substitution: the bank term
 (the L579(vi) telescope), the anchor clock, and consumption inside a
 divergence demand-rate frame — the floor's novelty rests exactly there.
 Honest limits: every such floor DECAYS in the block parameters — this
-machinery funds rigidity (nonzero per-block cost, resonance exclusion,
+machinery supplies rigidity (nonzero per-block cost, resonance exclusion,
 recycling depth floors), never the GROWTH of `φ(Q)`, which must come
 from the demand structure (Target B's ratchet); and archimedean measures
 are blind to residues of dlogs mod the torus period — the dlog-residue
@@ -335,8 +335,8 @@ pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills 
 2. The dictionary mint (the ruler route's business).
 3. The composition lemma (cap + telescope ⟹ trichotomy, Fragment A
    flagged, Target B) — claim-sized.
-4. The burst gap — the door-opening work; owner: the rank-1 door's
-   executor with the adaptive-coset lane.
+4. The burst gap — the door-opening work, to be attacked together with
+   the adaptive-coset lane.
 
 ## Lens
 
@@ -361,8 +361,8 @@ composition, no anchor clock, no demand-rate frame).
 
 ## Direct-source witnesses for the 2-adic caps, and the theta-side boundary (retrieval update)
 
-**Report of facts (tier 0; retrieval, not verification; the route's
-owner reconciles against L591's carriers).** The p-adic cap family this
+**Report of facts (tier 0; retrieval, not verification; to be
+reconciled against L591's carriers).** The p-adic cap family this
 route consumes now has direct-source citable statements, located and
 cross-checked: (i) Yu's 2007 Main Theorem (Forum Math. 19, 187–280;
 primary paywalled) in rational form via two independently published
@@ -392,7 +392,7 @@ height is FORCED two-sidedly to `h(a_{N−1}) ~ (log 3 − log 2)·D_{N−1}`
 by positivity of the truncation integers plus the size bound — every
 located cap then exceeds the forced demand at every stratum, uniformly
 in `(d₀, M)`, and the failure survives even a conjecturally optimal
-constant. Consequence, fence-grade: a "global cofactor law" on
+constant. Consequence, as a fence: a "global cofactor law" on
 TRUNCATION approximants (`h(a_N) = o(N/log N)`) is REFUTED — any
 future lead claiming one is dead on arrival; a lead must first change
 the approximant family. The lane's marginal value is exactly the

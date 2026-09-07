@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/excursion_obstruction_105_l28
 desc: |
-  Approaches and exploratory material concerning L28:
-  excursion obstruction 105, with the precise claim and its warrants in theory.
+  Approaches around L28's excursion obstruction on 105 mod 128: three
+  refutation attempts, each walled by the class algebra -- refining into
+  deeper subclasses (the window is decided at depth 7), hunting an early
+  return to t = 1 (the intermediate classes are 3 mod 4), and bribing
+  the gauge (both endpoints have t = 1, so every gauge cancels) -- and
+  the open joint design of gauge with stopping rule, live because
+  windows that straddle the excursion can pass.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

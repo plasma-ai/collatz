@@ -51,7 +51,7 @@ visitation statement: the machine, started at the anchor register value,
 does not visit registers below the window's floor during the window.
 
 Implication direction: equivalent. Bridge obligation: **discharged, and
-priced at zero.** The identifications (i)-(iii) are verified by the entry's
+it costs nothing.** The identifications (i)-(iii) are verified by the entry's
 evidence leg (`evidence/main.py`) at the (19,12) conductor (D = 7153, anchor
 b_0 = 13^(-1) = 2201, one complete orbit of period 1705 carrying 843
 carries), and the verification establishes something sharper than the
@@ -73,21 +73,21 @@ elementary:
   "every element of L is >= F". The equivalence cannot fail, at any
   conductor and for any window or floor.
 
-**Consequence, and the reason to record the pricing rather than the pass.**
+**Consequence, and the reason to record this assessment rather than the pass.**
 This lead carried two obligations: the bridge, and the quantitative bound.
 The bridge is now known to cost nothing. Therefore **the whole of this
 lead's difficulty is the quantitative bound**, and no amount of work on the
 machine reformulation can approach it -- the reformulation is free because
 it is a restatement. Reading the equivalence as evidence of quantitative
-repulsion is the specific error this pricing forecloses: the equivalence
+repulsion is the specific error this assessment forecloses: the equivalence
 transports the question into the section coordinate and does not constrain
 the minimum there by so much as one unit.
 
 This sharpens rather than weakens the entry's existing triage rule. The
-recorded rule prices dead any instrument factoring through the quotient
-rotation. The pricing above adds its companion: an instrument that only
+recorded rule rules out any instrument factoring through the quotient
+rotation. The assessment above adds its companion: an instrument that only
 re-expresses the section event -- the quiet-window reading included -- is
-likewise pre-priced dead, for the same reason at one remove.
+likewise ruled out in advance, for the same reason at one remove.
 
 **The quotient/section law.**
 Mod D the transition is b -> b * 2^(-1) mod D: the carry is INVISIBLE in
@@ -96,9 +96,9 @@ entire content of the windowed object lives in the SECTION coordinate
 (the representative in (0, D)); the +D carry is the section's reduction
 map. Every instrument stated purely in coset-class terms is blind to the
 object -- the conductor-level echo of the corpus law that value-grade,
-integer-side inputs are the surviving channel. Triage rule this buys: a
+integer-side inputs are the surviving channel. Triage rule this yields: a
 proposed instrument that factors through the quotient rotation is
-pre-priced dead here.
+ruled out in advance here.
 
 **Upgrade.** Run the sign separator's general-(q, s) ledger machinery AT
 q = 1, s = +D on the section -- the twin-strip apparatus applied to the
@@ -115,7 +115,7 @@ across the full period. The run is deterministic and byte-reproducible.
 
 **What the leg does not do,** stated so no later reader mistakes its scope:
 it is one conductor and the concrete windows named in it; it establishes no
-bound at any other conductor and, per the pricing above, its (iii) legs
+bound at any other conductor and, per the assessment above, its (iii) legs
 could not have failed anywhere. The quantitative floor is the open work --
 see the window-floor material on
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization/_index|window_zone_localization]].
@@ -127,7 +127,7 @@ a cusp-excursion reading gives the same
 picture on the modular surface.
 
 **Sign-site.** The carry transition IS the sign-site: every 1-bit of the
-output stream is one +D consumption, and the window statement prices how
+output stream is one +D consumption, and the window statement asks how
 long the machine can run carry-free.
 
 **Fences.** Offset-windowed and index-carrying by construction; no

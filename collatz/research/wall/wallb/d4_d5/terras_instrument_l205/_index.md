@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/terras_instrument_l205
 desc: |
-  Approaches and exploratory material concerning L205:
-  terras instrument, with the precise claim and its warrants in theory.
+  The refinement the Terras family's K1 kill deliberately leaves
+  unasserted: whether the infinite-time never-descend set at q in {5, 9}
+  has positive lower density. The finite-k cap D_k < 87/100 does not
+  decide it: such caps do not transfer through increasing unions below
+  density 1. The m5_survival_supply lead finds the candidate refinement
+  standing word-level in models_computation (L47, L493's floor f(k) >=
+  c5); its gaps are the carry boundary correction and the
+  infinite-horizon transfer.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

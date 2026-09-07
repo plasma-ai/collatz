@@ -28,14 +28,14 @@ interval isolates it, which is exactly what dependent claims
 consume. The minimal polynomial -- the unique irreducible factor of
 chi with a root in the isolating interval -- is not computed, so
 the exact algebraic degree of r_E is open data. One structural fact
-is now machine-settled from an independent verification campaign:
+is now machine-settled by independent verification:
 chi is squarefree (gcd(chi, chi') = 1, exact arithmetic) at every
 statement cell, so all roots are simple and the minimal polynomial
 of r_E is a genuine irreducible factor with multiplicity one --
 factoring, not root-multiplicity bookkeeping, is the whole of the
 remaining work.
 
-**What passing through would buy.** Certified irreducible factors (with an
+**What passing through would yield.** Certified irreducible factors (with an
 exact-arithmetic irreducibility certificate, not a CAS verdict) would give the
 true degree of each r_E, the positions of its algebraic conjugates, and hence
 sharper tools for any future interlacing or continuity-in-slope argument at the

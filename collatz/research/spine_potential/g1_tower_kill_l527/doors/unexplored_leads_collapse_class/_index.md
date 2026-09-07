@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_collapse_class
 desc: |
-  Dormant door: the graded backlog of collapse-class complement
+  Dormant door: the recorded backlog of collapse-class complement
   cartography -- the four walls of the eventually-quasi-affine
   class, the rational-base numeration frame and its open-problem
   floor, the three-rung drift-tower grading of the word-indexed
@@ -22,10 +22,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: dormant.** Nothing here is wrong; nobody has pushed. This
-door is the graded backlog of a survey of the collapse class — the
+door is the recorded backlog of a survey of the collapse class — the
 eventually-quasi-affine word stratum (L602's class) whose complement
-is where the tower kill's hardest words live. Every entry was graded
-worth the record and developed only through its recorded first test; no entry is a
+is where the tower kill's hardest words live. Every entry was judged
+worth recording and developed only through its recorded first test; no entry is a
 claim, no entry asserts a tier, and none carries depth beyond what is
 written. The Sturmian stratum itself is researched ground
 ([[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/_index|sturmian
@@ -34,10 +34,10 @@ this door holds the cartography and format rows that never reached a
 rung. A push on any entry that produces independent value graduates
 to its own claim per the anatomy.
 
-**How to read an entry.** Each entry states the observation and its
-survey grade; *filed* is what already reached the corpus; *upgrade*
-or *probe* is the cheapest recorded move that would change the grade
-— unrun unless marked otherwise.
+**How to read an entry.** Each entry states the observation and the
+survey's assessment of it; *filed* is what already reached the corpus;
+*upgrade* or *probe* is the cheapest recorded move that would change
+that assessment — unrun unless marked otherwise.
 
 ## Cartography rows
 
@@ -61,7 +61,7 @@ or *probe* is the cheapest recorded move that would change the grade
   numeration — has an *open-problem floor*: Mahler's Z-number
   problem. This calibrates any "find the right q-theory" proposal
   against the drift-tower word w*: a proposal that would incidentally
-  settle a Z-number-hard question is priced accordingly. Probe
+  settle a Z-number-hard question is weighed accordingly. Probe
   candidate: recognizability of w**'s exponent stream.
 
 ## The drift-tower grading of the word-indexed Mahler hole
@@ -73,8 +73,8 @@ theorem wide with an exact test object; a vanishing theory at rung k
 prices strictly more complement than rung k−1:
 
 1. **Sparse insertions.** The twist identity (2/3)^{D(i)} is exact
-   algebra today (machine-checked to modulus 2^300 at the survey's
-   grading); the rung is missing only a VW-type vanishing statement
+   algebra today (machine-checked to modulus 2^300 at the time of the
+   survey); the rung is missing only a VW-type vanishing statement
    robust to one geometric tail twist — the minimal well-posed
    q-Padé demand, and the hole's cheapest rung.
 2. **Monotone staircase drift** (the F3 family of parameter-drift
@@ -105,5 +105,5 @@ entry's.
 **What would change this door.** Any entry pushed past its first test
 either dies (record the kill on this door or as its own walled door)
 or produces an object that graduates to its own claim. Until then the
-door stays dormant: the grades above are the survey's, and no deeper
+door stays dormant: the assessments above are the survey's, and no deeper
 standing is asserted.

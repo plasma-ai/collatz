@@ -34,14 +34,14 @@ without enumeration"]] — the completed record beneath it
 ([[theory/g0_cycles/L369_corner_slice_2e58/_index|L369, the certified 2^58
 bottom slice: 1,042,488,102 first-order candidates, each excluded by an
 exact-integer DIP or BUDGET certificate]]) kills candidates one at a
-time, and the door prices enumeration to the window top out by a factor
-of about 10^11. This claim's Lemma T is a per-family kill law awaiting
-exactly that population: any classification of bottom-slice words into
-two-block translate directions applies the survivor law as-is — every
-family's survivor set mod a ledger prime p not in {2, 3} is EMPTY,
-EVERYTHING, or exactly one class mod ord_p(2/3), with the corner prime
-17218217 banked in the ledger. And the classification instrument
-already exists:
+time, and the door puts enumeration to the window top out of reach by
+a factor of about 10^11. This claim's Lemma T is a per-family kill law
+awaiting exactly that population: any classification of bottom-slice
+words into two-block translate directions applies the survivor law
+as-is — every family's survivor set mod a ledger prime p not in {2, 3}
+is EMPTY, EVERYTHING, or exactly one class mod ord_p(2/3), with the
+corner prime 17218217 banked in the ledger. And the classification
+instrument already exists:
 [[theory/g0_cycles/L120_achievable_set_parametrization/_index|L120's
 achievable-set parametrization — a single block-move transfers one even
 step between two blocks, the prefix-sum shift algebra (+S / -S/2), and
@@ -58,8 +58,8 @@ bands instead of points.
 whole habitable window closes m = 92 outright — the single window
 [[theory/g0_cycles/L229_w92_window/_index|L229 (W92*) confines every 92-cycle
 minimum to, at the one surviving corner cell]], equivalently
-[[theory/g0_cycles/L230_w92_closing_price/_index|the floor raise to X* that
-L230 prices as the closing price]] — and a family-level kill mechanism
+[[theory/g0_cycles/L230_w92_closing_price/_index|the floor raise to X*,
+L230's closing price]] — and a family-level kill mechanism
 is the named alternative to the 10^11-scale enumeration gap recorded
 on the full_window door.
 
@@ -82,7 +82,7 @@ yield is an output of the accounting, not an input.
 into L120 translate directions and execute a worked Lemma-T family kill
 on it: exact arithmetic, per-family survivor accounting (which branch
 fired; what the band surrenders), reconciled against the band's
-recorded DIP/BUDGET kill totals. A worked band is the route promotion.
+recorded DIP/BUDGET kill totals; a worked band makes this lead a route.
 Prerequisite for any load-bearing use: this claim's own tier 0 -> 1
 adversarial pass, named by its standing as the one step outstanding.
 **Kill:** if the per-zero-run geometry does not factor — census bands

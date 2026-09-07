@@ -16,6 +16,8 @@ research approaches and records the gaps that prevent their composition into a
 proof. It is a navigation aid: the owning claim or research page carries the
 statement, evidence, qualifications, and verification standing. Read
 [[lemmas|the generated claim ledger]] before relying on a tier quoted here.
+One claim's row is `grep '^| L527 |' collatz/lemmas.md`; pinned to a revision,
+`git show REV:collatz/lemmas.md | grep '^| L527 |'`.
 [[research/verification_obligations|Verification obligations]] separates
 unverified mathematics and incomplete statement audits from established results.
 

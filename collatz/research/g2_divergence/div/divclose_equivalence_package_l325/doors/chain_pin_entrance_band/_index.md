@@ -7,7 +7,7 @@ desc: |
   the tilt-survival theorem closing the entrance band uniformly in
   width, the ceiling theorem killing per-letter Collatz-Wielandt
   certificates, and exact-rational CW brackets h_2..h_6 at n = 1200
-  -- residual: the middle-band wedge. Author-grade; caveats stated.
+  -- residual: the middle-band wedge. Author-recorded; caveats stated.
 status: dormant
 created: 2026-07-24T11:58:00Z
 updated: 2026-09-05T00:54:50Z
@@ -24,8 +24,8 @@ updated: 2026-09-05T00:54:50Z
 the block-run entry-count cap, through the corridor channel. This door records
 that the source program already RAN one full pass at the sibling's contraction
 question and at the corridor entrance band, so that nobody re-derives it blind
-or relies on it beyond its grade. Everything below is the source program's
-rows of record (its registry ids L357 and L358) at author-grade (its Tier 0):
+or relies on it beyond its standing. Everything below is the source program's
+rows of record (its registry ids L357 and L358), author-recorded (its Tier 0):
 recorded here, warranted nowhere in this tree.
 
 **What the pass established (recorded standing).** (1) CHAIN-PIN
@@ -78,17 +78,17 @@ This is relocation, not graduation: their warrant remains outside the
 tree, and this door remains dormant pending the fresh-context push
 described below.
 
-**Grade and caveats (why dormant, not open-and-consumed).** All of
-it is author-grade at the source: no fresh-context adversarial
+**Standing and caveats (why dormant, not open-and-consumed).** All of
+it is author-recorded at the source: no fresh-context adversarial
 pass ever touched D1-D5, the tilt-survival theorem, or the ceiling
 theorem; the bracket certification asserts its factor-enumeration
 complexity ("complexity == n+1") rather than proving it; and the
 weld's dependency cone includes the now-filed tier-0 dwell-cap theorem
 L343, whose standing supplies no independent verification of the
 source weld. Nothing is known to be wrong -- nobody in this corpus has
-pushed. Pushing this door means: adopt the source pass and re-verify it
-fresh-context (the source names the attack surface: D1-D5, S_j, the
-tilt boundary bookkeeping, the Paley-Zygmund constants, the
+pushed. Pushing this door means: take the source pass as written and
+re-verify it fresh-context (the source names the attack surface: D1-D5,
+S_j, the tilt boundary bookkeeping, the Paley-Zygmund constants, the
 j^{3+eps} occupancy point), or re-derive the entrance-band closure
 independently. A push that survives graduates the relocated weld and
 entrance-band claims beyond their author-recorded standing and leaves

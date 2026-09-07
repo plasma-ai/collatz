@@ -26,7 +26,7 @@ corridor chain's own closure, verbatim from the committed rows
 coast/segment corridor forever. After the chain's last committed
 state: coast walks are confined to funded M = 2 segments at
 corridor cells (O >= 17, N >= 27) plus the OPEN M >= 3 ramps
-(priced exactly at M = 3: 4O <= 3N - 6 except N = 3, floor (9, 14)
+(determined exactly at M = 3: 4O <= 3N - 6 except N = 3, floor (9, 14)
 ramp-tight -- registry ids [[theory/wall/wallb/d1/L299_m3_ramp/_index|L299]],
 [[theory/wall/wallb/d1/L300_m3_corridor/_index|L300]]), and the residual mechanism
 is the RE-CERTIFICATION of the nested quiet cone (the honest-wall
@@ -59,6 +59,6 @@ to this door's owners.
 
 **What would close the door.** The wall lane's coast-walk closure
 (nested quiet cone re-certification defeated or completed, M >= 3
-ramps priced to extinction), joint with the score-horn resolution;
+ramps eliminated), joint with the score-horn resolution;
 any such closure discharges the (S-ii) and (X) routes of L313's
 partition on their corridor components.

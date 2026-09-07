@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/conditional_cycle_length_floor_l4
 desc: |
-  Approaches and exploratory material concerning L4:
-  conditional cycle length floor, with the precise claim and its warrants in theory.
+  Approaches to L4's two computational hypotheses and its m-vs-K
+  correction: re-running Hercher's Corollary-29 computation; a
+  kernel-verified convergence floor H(N) from a kernel-decide
+  ladder (H(2^20) recorded, projected to about 2^48: higher
+  warrant than the 2^71 sweep but below it, so a kernel-conditional
+  variant, not a replacement); the walled m >= 93 push (stalls at
+  m = 92, L119); and a lead: one verified-reflection census build
+  also serving L271's basin bounds and an L19 census clause.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

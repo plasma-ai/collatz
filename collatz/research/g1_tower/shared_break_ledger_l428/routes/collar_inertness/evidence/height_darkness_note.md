@@ -16,7 +16,7 @@ updated: 2026-07-29T15:45:30Z
 
 # research/g1_tower/shared_break_ledger_l428/routes/collar_inertness/evidence/height_darkness_note
 
-## 7. Lead D — height_darkness_pricing (why the machinery cannot reach the bulk; the obstruction stated to be sharpened)
+## Height-darkness pricing (why the machinery cannot reach the bulk; the obstruction stated to be sharpened)
 
 **The theorem-shape, own voice.** Let (d, m) be an anchor with h = h(m).
 The trivial cap (free, archimedean): g <= log2(3^d m - 1) < L3 d + h/log 2.
@@ -45,8 +45,8 @@ linearly:
   is disqualifying for a demand law that must contradict a quantitative
   recurrence.
 
-**The mandated pricing of special-form supply — what orbit input would
-un-darken the machinery, and its cost. These gaps ARE the leads:**
+**The cost of special-form supply — what orbit input would un-darken
+the machinery, and what it would cost. These gaps ARE the leads:**
 
 1. **Bounded/sub-collar height at the financing spikes.** Needed: a
    positional theorem "H1 forces cofinally many financing spikes with
@@ -63,9 +63,9 @@ un-darken the machinery, and its cost. These gaps ARE the leads:**
    9 + 64 = 73 = 8 * 9 + 1 from 3^2(2^3 - 1) = 2^6 - 1). Effective
    treatment is plausibly in reach as a self-contained Pillai problem
    (Bennett 2001 held; mixed archimedean/2-adic/3-adic two-logs), and would
-   prove "the tube is effectively transient" — but it buys only the S-unit
-   corner, which no live route needs. Priced: fundable as a curiosity, not
-   as demand-law progress.
+   prove "the tube is effectively transient" — but it yields only the
+   S-unit corner, which no live route needs. Its value: a curiosity, not
+   demand-law progress.
 3. **A non-height effective input.** The only instrument classes the fences
    leave alive for the bulk: (i) the max-plus/tropical Martin boundary
    (explicitly NOT killed, per the dead-rows fence — outside this angle);

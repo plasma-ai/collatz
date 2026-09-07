@@ -29,12 +29,12 @@ counts pinned.
 ***
 
 **Status: open (tier 0, author-recorded; candidate proof, verified
-within this front's chain — not tier 1). Prior-art verdict of record
-(the fleet scout's pass): the ν series is verbatim in Bernstein 1994,
+within the author's own chain — not tier 1). Prior-art verdict of
+record: the ν series is verbatim in Bernstein 1994,
 Bernstein–Lagarias 1996, and Rozier 2019 — no novelty is claimed for
-any component; the fleet-new content is exactly the DIV*/H1 positional
-cut and the access-zero composition. See the classical-contact note
-below.**
+any component; the content new to this corpus is exactly the DIV*/H1
+positional cut and the access-zero composition. See the
+classical-contact note below.**
 
 ## Vocabulary and statement
 
@@ -124,7 +124,7 @@ The XOR form and the anchor-block closed form are corpus assembly on top
 of that classical fact. **No novelty is claimed for any component**; the
 prior-art pass is discharged with attribution — the ν series appears
 verbatim in Bernstein 1994, Bernstein–Lagarias 1996, and Rozier 2019;
-what is fleet-new here is the DIV*/H1 positional cut and the
+what is new to this corpus here is the DIV*/H1 positional cut and the
 access-zero composition, and nothing else.
 
 ## The tape-exhaustion statement
@@ -134,13 +134,13 @@ For an **integer** seed of bitlength `B`: `R_N = n mod 2^N`, so for
 exactly `B` bits, all written at positions in `[0, B)`. Past exhaustion
 `T^N(n) = y_N`, and (D) degenerates to the tautology
 `ω_N = parity(x_N)`: **the tape is content-free exactly where the tail
-lives.** Consequence, priced on
+lives.** Consequence, recorded on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|the
 rank-1 door]]: branch (i) — consuming the infinite tail *through the
 tape* — is dead as posed; any instrument that consumes the tail must
 read something other than fresh tape bits there.
 
-## The growth-rail record (task-B subsection)
+## The growth-rail record
 
 **The exact G/DIV decomposition (candidate proof).** For a positive
 integer orbit `x_k = T^k(n)`, with `A_j := O_j·log₂3 − j` and

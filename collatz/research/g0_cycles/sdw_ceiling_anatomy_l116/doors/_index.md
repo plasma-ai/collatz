@@ -5,13 +5,13 @@ desc: |
   minima towers and collapse the family ceiling to m log m; must
   consume closure, per L118), floor growth N1 (open -- a superlinear
   m-growing cycle-length floor), and the m-aware margin bound N2
-  (open, priced -- polynomial-type linear-forms bounds structurally
+  (open -- polynomial-type linear-forms bounds structurally
   reproduce the log; an m-aware margin bound is beyond current
   technology).
 tags: []
 sources: []
 created: 2026-07-23T17:12:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors
@@ -25,7 +25,7 @@ without an m-aware margin bound. All known m-growing floors are
 linear (L >= m plus the run condition); every stronger printed
 floor is an m-free constant from verified computation.
 
-[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|m_aware_margin_bound/]]: Door (open, route N2, priced): replace the two-log margin bound by
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|m_aware_margin_bound/]]: Door (open, route N2): replace the two-log margin bound by
 one whose strength grows with m. Any polynomial-type bound
 Lambda > (cK)^{-A} reproduces the A log_2 K term in the crossing
 -- a better Baker-grade constant cannot close the residual window;
@@ -48,5 +48,5 @@ the closure congruence, per
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]), while floor
 growth (N1) and the m-aware margin bound (N2) are the only two
 inequality shapes that close the residual window a total kill
-leaves behind. All three are open; N2 carries an explicit pricing
-of why better linear-forms constants cannot help.
+leaves behind. All three are open; N2 carries an explicit argument
+for why better linear-forms constants cannot help.

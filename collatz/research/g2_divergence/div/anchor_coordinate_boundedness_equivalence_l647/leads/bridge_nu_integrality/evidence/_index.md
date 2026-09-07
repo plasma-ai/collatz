@@ -5,7 +5,7 @@ desc: |
   all 7,380 block words of length <= 4 (carry weld, odd cylinder
   residue, prefix realization, A1, monotonicity, calibrations); the
   complete 2^14 rep-clock census; and the rung-shadow cargo
-  validator (all 376 adopted strict-deadline anchors, abstract
+  validator (all 376 recorded strict-deadline anchors, abstract
   strictness edges, the corrected carry bound exhaustive through
   length 12).  Beside them, the standalone verify leg for the
   unconditional A1 discharge (524,286 parity words).
@@ -30,9 +30,9 @@ real-orbit cells.
 ***
 
 Three exact legs behind main.py — the bridge-identity battery, the
-rep-clock census recomputed from scratch against the adopted record,
+rep-clock census recomputed from scratch against the recorded asset,
 and the strict-deadline cargo validator — plus the standalone
 verify/ leg exhausting the unconditional A1 discharge. Courtesy
 transcripts are driver-written and never committed; the historical
-completeness enumeration is adopted asset scope, not re-enumerated
+completeness enumeration is recorded asset scope, not re-enumerated
 here.

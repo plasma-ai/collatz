@@ -58,7 +58,7 @@ algebra, meeting the recorded singular-lane exemption on this shelf's
 [[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/_index|dead measure frame]]
 by name.
 
-**The obstruction, stated so it is not re-bought.** The natural
+**The obstruction, stated so it is not rediscovered.** The natural
 homogeneous kernel (stop state `†`, reward 0 on `n -> T(n)`, reward `log n`
 on `n -> †`) makes finite harmonic vectors exactly the solutions above —
 and its Green entry `A*_{n,†}` IS `u*(n) = sup_k log T^k(n)`: constructing
@@ -67,7 +67,7 @@ representation theorem supplies no alternative from nonexistence of a
 finite vector to a calibrated ray. Martin leverage is therefore CIRCULAR
 as posed. What would unlock it: a depth-weighted operator together with a
 non-circular comparison theorem against the stop kernel — that pair is
-this lead's open question and its only funding-worthy increment.
+this lead's open question and its only worthwhile increment.
 
 **Sign-site.** Finiteness of `V` is archimedean; the descent T owns is
 carry exhaustion, so any candidate majorant must read residue/digit data:

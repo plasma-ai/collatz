@@ -1,11 +1,12 @@
 ---
 name: research/g1_tower/u1_residual_collapse_l377/doors
 desc: |
-  Doors of L377 — the successor charge of the u = 1 lane: the free
-  resonances (open; dwell rigidity at exact targets), the depth-taxed
-  rows (open; reachability of forced-depth anchors), giant O (open;
-  the exponent-2 quality is the honest wall), and the road5 gate
-  reopening record (dormant; discharged in substance).
+  Doors of L377 — what stays open on the u = 1 face after the residual
+  collapse: the free resonances (open; dwell rigidity at exact
+  targets), the depth-taxed rows (open; reachability of forced-depth
+  anchors), giant O (open; the exponent-2 quality is the honest wall),
+  and the road5 gate reopening record (dormant; discharged in
+  substance).
 tags: []
 sources: []
 created: 2026-07-23T20:48:04Z
@@ -44,6 +45,6 @@ unbounded O, and no uniform instrument beats the envelopes.
 ***
 
 The three open doors state exactly what survives the collapse below
-any census cutoff; the dormant door preserves the funding-gate
-record that produced L376 and this claim. The u >= 2 face and (t1)
-are inherited scope, riding L381, not doors here.
+any census cutoff; the dormant door preserves the record of the
+reopened route that produced L376 and this claim. The u >= 2 face
+and (t1) are inherited scope, riding L381, not doors here.

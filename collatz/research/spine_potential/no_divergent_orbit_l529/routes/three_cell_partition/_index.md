@@ -158,7 +158,7 @@ between the H2-scoped and global never-tame cells lives on (b) alone. Nothing
 here has to name a clock, so the L325(e)-to-L393 two-clock transport is off
 this statement's path entirely.
 
-**Costs, stated plainly — and priced against the ledger.** Cells (a) and (b)
+**Costs, stated plainly — and checked against the ledger.** Cells (a) and (b)
 drop the `NT` conjunct, and L396's forced-structure legs — (F1) ascent-step
 density `>= 2 - log2 3` cofinally and (F2) the deep-entry floor — are stated
 for a CARRY realization, i.e. under `NT`. The F1 half of that cost turns out

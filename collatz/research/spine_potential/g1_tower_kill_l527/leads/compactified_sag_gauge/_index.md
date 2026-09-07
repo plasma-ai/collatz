@@ -147,7 +147,7 @@ intervening even letter, so correlation can multiply the count of deep
 anchors inside one 2-adic ball, never the rate. The level bijection:
 `q mod 2^H ⟷ post-tape words of length H` exactly (the subgroup
 structure of `9^q mod 2^{H+3}` composed with the Terras level
-bijection), so the ball that buys depth `d` at clock `k` floors the
+bijection), so the ball that secures depth `d` at clock `k` floors the
 seed at its own residue — one seed-length DOUBLING per depth bit, while
 the height (the gauge's denominator) grows linearly in seed bits; every
 designed anchor has `θ ≲ (log₂q)/(2·log₂3·q) → 0`, and reset-cycle
@@ -185,8 +185,8 @@ payment) on maximal `Q > V` stretches over the exit census, the
 asymptotic staircase family, the saturated flat family, and the
 post-tape Mersenne windows; a family sustaining `θ ≥ 1 − ε` over
 unboundedly many reset cycles with bounded payment kills clause (ii) —
-and that obstruction record would itself be door-grade (the compactified
-gauge proved as blind as the fixed-shift one).
+and that obstruction record would itself merit a door of its own (the
+compactified gauge proved as blind as the fixed-shift one).
 
 ## Reformulation entries carried (contract form, corrected bridge prices)
 
@@ -220,14 +220,15 @@ sharpened form of the missing compact ceiling, whose landing would
 complete the three-input transport and put the eventually-always
 upgrade within the frame's reach.
 
-## Owner's grade (the front that owns this ladder)
+## Standing on the front
 
-**ADOPTED — rank 3 of the finitisation-gap intake (a transport frame,
-not yet an instrument).** The decomposition of the one per-orbit
+**A transport frame, not yet an instrument.** The decomposition of the
+one per-orbit
 eventually-always exclusion in print into record duality (held
 in-corpus) + bounded deferral (held) + a COMPACT gauge ceiling
 (missing, provably not free) is a correct map of what the
 foreign-field mechanism needs, and the shelf verdict — no per-orbit
 EAH variant exists in print; the a.e. statements are un-upgradeable by
 theorem — is standing negative terrain that fences future foreign-field
-poses. The posed sag probe is worth one bounded swing before any spawn.
+poses. The posed sag probe is worth one bounded attempt before any
+further work builds on it.

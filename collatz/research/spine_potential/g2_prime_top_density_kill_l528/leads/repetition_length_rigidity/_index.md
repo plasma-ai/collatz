@@ -324,8 +324,8 @@ ranking with 33 near-binding exact checks, family membership, and the
 
 `evidence/main.py` (stdlib only, exact `int`/`Fraction`, exit 0) runs four
 legs, each printing its own numbers (count corrected of record: the page
-previously advertised three — the pooled repair-regrade steward's fresh run
-prints four headers and `EVIDENCE PASS: all four legs passed`):
+previously advertised three — an independent fresh run prints four headers
+and `EVIDENCE PASS: all four legs passed`):
 
 1. `repetition_law.py` — every odd seed `< 4000`, all block lengths `L ≤ 6`:
    **97,337 consecutive repetitions, zero law violations**, the affine
@@ -338,7 +338,7 @@ prints four headers and `EVIDENCE PASS: all four legs passed`):
 3. `sharpened.py` — the inequality-free `8^j | x_t + 5` form, the saturation
    measurement to `n = 512`, and the crossover computed twice (decimal constant
    and pure integer comparison) as a mutual control.
-4. `repair_controls.py` — the repair-wave controls (each rebuilt object
+4. `repair_controls.py` — the repair controls (each rebuilt object
    failing its named predicate), run as the aggregate's fourth leg.
 
 The reach-and-limits section is carried by two further standalone drivers
@@ -456,4 +456,4 @@ repetitions**. It says nothing about non-consecutive recurrences — L579/L580's
 territory, whose surviving face is explicitly *sparse non-consecutive
 recurrence* — and it does not bound clearances, does not constrain the mantissa
 stream, and is not a G2′ kill. It removes one enemy family from the H2 design
-space and names the currency the survivors must be priced in.
+space and names the currency in which the survivors must be measured.

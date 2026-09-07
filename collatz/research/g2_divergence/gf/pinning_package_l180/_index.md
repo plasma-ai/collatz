@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/gf/pinning_package_l180
 desc: |
-  Approaches and exploratory material concerning L180:
-  pinning package, with the precise claim and its warrants in theory.
+  Research around L180's radius-pinning walls for orbit generating
+  functions: whether any rationality criterion below radius 1 can
+  still be true (the MT1 target, fenced by five proven constraints,
+  with the odd-prime valuation-growth crossing shape and its 5x+1
+  kill test), and whether the Remark-I arithmetic-progression
+  dichotomy for the value-set indicator series resolves. The AP
+  branch is narrowed 3-adically (3 | d, offset prime to 3) but not
+  closed, and resolving it yields no D2 leverage.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

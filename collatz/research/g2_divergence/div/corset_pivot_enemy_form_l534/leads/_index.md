@@ -1,13 +1,12 @@
 ---
 name: research/g2_divergence/div/corset_pivot_enemy_form_l534/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  corset-pivot enemy form -- currently the entropy-decrement lead,
-  matching the capacity-honesty leg's demand for a non-counting
-  cross-scale sparsity mechanism to Tao's published entropy
-  decrement argument, with the return-gap pin as the candidate
-  per-entry information cost. Tier-0 by construction; one
-  directory per idea.
+  Leads on the corset-pivot enemy form: currently the
+  entropy-decrement lead, matching the capacity-honesty leg's demand
+  for a non-counting cross-scale sparsity mechanism to Tao's
+  published entropy decrement argument, with the return-gap pin as
+  the candidate per-entry information cost. Author-recorded
+  (tier 0); one directory per idea.
 tags: []
 sources: []
 created: 2026-07-28T10:50:23Z

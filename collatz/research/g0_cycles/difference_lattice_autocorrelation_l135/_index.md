@@ -1,8 +1,13 @@
 ---
 name: research/g0_cycles/difference_lattice_autocorrelation_l135
 desc: |
-  Approaches and exploratory material concerning L135:
-  difference lattice autocorrelation, with the precise claim and its warrants in theory.
+  Where L135's dictionary stops. Ascent control is the open door: a
+  bound log_2 A <= f(m, K), f sublinear in K/m, would collapse the
+  ceiling family, but it is provably closure-global and even granted
+  still needs floor growth or an m-aware margin bound. The
+  algebraic-conjugacy reframing is walled: its three examined
+  constructions provide no m-independent-height object. Two leads hunt printed sources (Terras
+  1976; Sinai's structure theorem) for Part B's run-start separation.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

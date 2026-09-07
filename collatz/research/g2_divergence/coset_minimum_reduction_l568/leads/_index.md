@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
+  The claim's lead folder: observations on the
   windowed coset-minimum object -- zone localization of the missing
   repulsion, the ladder step identity, published-engine transfers
   (Stewart two-base, subgroup-interval counts, number walls, BLMV
@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:05:31Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -35,7 +35,7 @@ growing lifts and a moving-coefficient diagonal law no
 fixed-coefficient count sees.  Any composed window theorem must
 carry an anchor-lift budget as an explicit hypothesis, in the
 exact budget-law form B(k,t) = ceil(2^t/(D_k D_{k-1})).  Design
-input for the window-demand owner; lead language throughout.
+input for composed window theorems on this ladder.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/_index|anchor_transport_inventory/]]: The anchored-event carriage layer of the missing inventory
 clause, settled both ways: the four-field record
@@ -58,7 +58,7 @@ Tier-0 lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/_index|defect_word_supply_classification/]]: Dead lead (dead at creation, obstruction on its face): the
 bounded-defect word supply was to be the "supply classification
-predicting the unplanted minima" the planted grave's reopening
+predicting the unplanted minima" the dead planted route's reopening
 condition asks for. It is not: the coverage predicate is vacuous
 — the pooled depth-<=3 formal supply is <2>-surjective at all 27
 witness conductors of the A,K <= 12 grid and at every rung of
@@ -67,13 +67,12 @@ reopening clause does not rebuild it.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate/]]: Open lead: the periodic core's one remaining opening is a
 CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
-|V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Two
-equivalent formulations; three-door convergence: L393's two-band
-residual and L565's up-window tail want the hard lower-bound
-half of the same Maynard-template instrument, this lead the easy
-upper-bound half. The folding fence |F_2 mod ord_q(2)| = 2L is
-mandatory beyond the conductor family. Claim-sized spawn
-material.
+|V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Three-door
+convergence: L393's two-band residual and L565's up-window tail
+want the hard lower-bound half of the same Maynard-template
+instrument, this lead the easy upper-bound half. The folding
+fence |F_2 mod ord_q(2)| = 2L is mandatory beyond the conductor
+family. Claim-sized: one estimate, three consumers.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]: Open lead: the borrow machine B_D -- odd b emits 1 and
 maps to (b+D)/2, even b emits 0 and maps to b/2 -- IS the claim's
@@ -89,7 +88,7 @@ NUMBER of small coset elements, so the windowed bound restates
 equivalently as discrete-log avoidance -- the dlogs of the few
 small elements avoid the wall-relevant windows. Relocates the
 mystery from minimum size to dlog position. Tier-0 lead
-material, not probed; adoption reads the live probed copy on
+material, not probed here; the probed copy with its evidence is on
 L419's ladder (L419 itself is refuted-as-written terrain:
 citable, never relied on).
 
@@ -102,7 +101,7 @@ outright, covering Q=3^n with explicit exponents. Fill-in lower
 bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach/]]: The non-lift selection hatch is priced, not opened: reading a
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach/]]: The non-lift selection hatch is bounded, not opened: reading a
 v-zero-run closer at inverse endpoint h forces a one bit at
 position h, so each word reads only inside ONE one-sided collar
 at its own dlog phase.  Height and lift budgets are provably
@@ -185,7 +184,7 @@ law needs an orbit-global gate, now sieved: R1-R3 are jointly
 satisfiable yet carry zero R4 mass; every natural globalization
 collapses onto divergence; the surviving obligation R4-U is
 capped — lowest-endpoint read density below 2^-13, so
-near-criticality buys no mass.  Beside these, the exact (h, B, j)
+near-criticality yields no mass.  Beside these, the exact (h, B, j)
 lowest-endpoint read classification.  Tier 0.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/_index|number_wall_certificates/]]: Open lead: the refuted t-adic Littlewood conjecture over
@@ -293,7 +292,7 @@ windowed-minimum door's named terrain -- the transport-recursion
 opener (L337 N1/N5), per-rung twin-split verdicts (the four-name
 fence + Hasse, CRT at composite conductors), the d4_d5
 order/index ledger, a certified 3-power floor family
-(L564/L548/L561), and the weld's priced descent half -- isolating
+(L564/L548/L561), and the weld's bounded descent half -- isolating
 the composition's residual to one seam: conductor transport
 across L557(c)'s fence. Tier-0 lead material.
 
@@ -319,9 +318,9 @@ both areas. Tier-0 lead material.
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-sum
 theorem is the only published unconditional repulsion in exactly
 this arithmetic (one rational cannot be digit-simple in base 2
-and base 3 at once, by Baker at the conductor). Bridge priced:
+and base 3 at once, by Baker at the conductor). Bridge assessed:
 the executed crossover shows valid swept floors never exceed one
-nonzero digit against 18-bit window demands -- nothing priced at
+nonzero digit against 18-bit window demands -- no gain at
 computed scales; the asymptotic value sits behind ST-ALIGN,
 ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 
@@ -341,8 +340,8 @@ bound is exactly emptiness of that counterexample language.
 Primary brick: the shape barrier on the L566 compass lead -- the
 typing is shape-determined and transfers nothing. Secondary
 bricks: the live MISSING object pins no family/floor predicate,
-and the proposed maximal-run counting collapse is false on the
-toy docket.
+and the proposed maximal-run counting collapse is false at
+D = 5, 13, 7153.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/three_tau_floors/_index|three_tau_floors/]]: Open lead, two floors on the 3^tau minima: (a) a rate-free
 fixed-window divergence of the minima, a two-line mint whose
@@ -367,8 +366,9 @@ mod D), L273's transport fence, L207's ord-parity law at
 non-Wieferich prime powers, L147's 2-power fiber inside the
 symmetric side -- with most pairings unwired. Deciding it at
 composite D is the CRT move L251's habitat door names; the
-per-rung verdict prices the windowed table's twin rows before
-repulsion is funded. Tier-0 lead material.
+per-rung verdict decides whether the table's twin rows are
+independent data before any repulsion attempt. Tier-0 lead
+material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
 period-deep, far from the anchored windows -- the center gate
@@ -406,7 +406,7 @@ replaces the observed 13-recurrence with the exact conductor step
 identity and its family closure. Two recast it: the
 borrow-machine entry makes the windowed bound a quiet-window
 visitation statement and derives the quotient/section law that
-pre-prices quotient-blind instruments dead, while the affine-walk
+rules quotient-blind instruments dead in advance, while the affine-walk
 entry offers the two-register master frame in which strips,
 ledgers, and realizers are one walk's height, horocycle, and
 boundary datum. Five transfer published engines at honestly

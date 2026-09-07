@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/word_only_kill_l209
 desc: |
-  Approaches and exploratory material concerning L209:
-  word only kill, with the precise claim and its warrants in theory.
+  What survives the s2 word-only kill: machines whose word state couples
+  to value or realization data, the shape Theorem A leaves standing. The
+  value_coupled_residue door routes such couplings to L206's s1
+  completion-reader frame and its classification duty, requires a bare
+  value coupling to pass the reduction test, and names the closing
+  moves: a completion-reader build that passes the bar, or a reduction
+  theorem factoring every coupling through standard potentials plus a
+  word-only part.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

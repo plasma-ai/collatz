@@ -7,7 +7,7 @@ desc: |
   L529 yields a provably-total excursion bound. Axiom-level proofs of
   any L529-eff(f) are impossible by the ghost family; any bound's
   proof must consume carry data. The converse bridge is
-  conjecture-shaped; a shelf lead, never a funding target.
+  conjecture-shaped; a shelf lead, not itself an attack target.
 tags: []
 sources: []
 status: open

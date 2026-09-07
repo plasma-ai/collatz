@@ -2,9 +2,10 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/zeta_splice
 desc: |
   Open door (rank 4, the G2'-Z lane): the generating-function
-  splice's composed closure is priced -- verification debt, the
-  rotation-constant budget, and the open full-family leg -- with
-  the balanced-word kill proved beneath it.
+  splice's composed closure has three named remaining obligations
+  -- verification debt on the fence sentence, the rotation-constant
+  budget, and the open full-family leg -- with the balanced-word
+  kill proved beneath it.
 tags: []
 sources: []
 status: open
@@ -25,8 +26,8 @@ generating-function line attacks G2' through word combinatorics
 and the realization-zeta bookkeeping. Its proved base is the
 balanced-word kill
 ([[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]]); the
-composed G2'-Z closure is priced by the splice verdict carried in
-the z lane -- verification debt on the fence sentence
+composed G2'-Z closure owes three things, per the splice verdict
+carried in the z lane -- verification debt on the fence sentence
 ([[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]]), the
 rotation-constant budget
 ([[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]]),
@@ -36,20 +37,20 @@ explicit formula) is the same sentence restated as 2-adic
 bookkeeping.
 
 **Where the debt stands.** The verification-debt leg is the
-splice's M1 package, priced at
+splice's M1 package, itemized at
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|L363's
 m1_general_pair_debt door]] and carried at
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441,
 whose page records a tier-1 warrant: an independent fresh-context
-campaign re-derived Lemma S, Lemma D, and Theorem L in full]]. The
+verification re-derived Lemma S, Lemma D, and Theorem L in full]]. The
 canonical-core composed closure therefore owes a statement of
 record rather than verification of its parts -- and minted, that
-composed row would still owe its own grade, the caveat rank 4
-carries below. The full mechanical family stays behind the open
-full-family leg.
+composed row would still owe its own independent verification, the
+caveat rank 4 carries below. The full mechanical family stays behind the
+open full-family leg.
 
 **Why rank 4.** The lane is self-contained and cheap to verify
-forward, but its closure pays only this front -- unlike the
+forward, but its closure advances only this front -- unlike the
 center gate -- and its composed sentence still owes independent
 verification. Provisional use retains that unresolved obligation; commission
 review only when pivotal uncertainty threatens substantial wasted effort on a

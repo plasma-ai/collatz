@@ -1,13 +1,14 @@
 ---
 name: research/wall/value_floors/blindness_boundary_l310/doors/column_verdict_pricing
 desc: |
-  Independent pricing of the two consumed column-blindness
+  Independent re-derivation of the two consumed column-blindness
   verdicts scoping L310's class-C kill: (1) coast rows are
   column-invisible in the committed table shape; (2) the
-  committed small-r column buys exactly zero climb debt,
+  committed small-r column covers exactly zero of the climb debt,
   sign-blind. Both stated in full, mechanically corroborated,
-  never independently re-derived. Open -- the pricing is untried,
-  not failed; discharge and refutation conditions recorded.
+  never independently re-derived. Open -- the re-derivation has not
+  been attempted, not failed; discharge and refutation conditions
+  recorded.
 tags: []
 sources: []
 status: open
@@ -29,32 +30,32 @@ column apparatus, cited and never re-derived here:
 1. **Column invisibility in the committed shape:** no column
    extension of the committed INTO-1 table shape -- per-point
    functions g(cls(odd part)) of the chain class of a point's odd
-   part -- prices the coast currency. The structural core
+   part -- accounts for the coast currency. The structural core
    (halving runs share one odd part, so per-point column reads
    are constant across coast rows) is proved on L310's own proof
    page; what is consumed is the claim that the committed table
    shape admits no work-around within its own design.
 2. **The recession-limit verdict:** the committed small-r
-   (r <= 6) column buys exactly zero of the climb debt -- the
-   priced fraction is 0, sign-blind, across the full committed
+   (r <= 6) column covers exactly zero of the climb debt -- the
+   covered fraction is 0, sign-blind, across the full committed
    cell inventory.
 
 Both verdicts are stated in full in their source records and are
 mechanically corroborated (the underlying exact ledger has been
 independently inspected, with the dual-table equalities and sign
-pairs clean), but neither was ever priced by a fresh, independent
+pairs clean), but neither was ever checked by a fresh, independent
 re-derivation: the verification that closed L310's original
 record excluded those surfaces by the shape of its manifest, not
-by mathematical failure. The pricing opt-in is therefore untried,
-not failed.
+by mathematical failure. The independent re-derivation has therefore
+not been attempted; it has not failed.
 
-**What a pricer decides.** The decisive question is whether
+**What an independent re-derivation decides.** The decisive question is whether
 L310's class-C definition needs the SHAPE-GENERAL reading (per
 verdict 1, which covers every per-point column functional and is
 nearly structural) or the COMMITTED-COLUMN-SPECIFIC reading (per
 verdict 2, which is a computation about one finite table). The
 class-C kill as stated leans on both: constancy makes columns
-blind to anchor structure, the zero-pricing makes them worthless
+blind to anchor structure, the zero coverage makes them worthless
 even as value ledgers.
 
 **On discharge** (both verdicts re-derived green): the scope

@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/bounded_excess_fragments_l115
 desc: |
-  Approaches and exploratory material concerning L115:
-  bounded excess fragments, with the precise claim and its warrants in theory.
+  Approaches around L115's bounded-excess fragments of the m = 3 and
+  m = 5 survival cocycle. Open: how sup_E of the certified fragment
+  rates compares with the full family's rate; whether the uniform-in-E
+  anti-coverage statement, blocked at the E0 = 12 crossing with E = 7
+  the only undecided value, reopens under a stronger full-family lower
+  constant; and how the excess ceiling E relates to the carry bound C of
+  the carry-bounded languages. Also kept: the executed refutation
+  program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

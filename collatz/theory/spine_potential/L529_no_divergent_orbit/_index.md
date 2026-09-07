@@ -68,24 +68,28 @@ two-horn form]].
   partition.
 - [ ]
   [[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/_index|cross_horn_live_board]]
-  -- the draft cross-horn end-to-end map through the kernel-held partition:
-  five held links, five gaps, the G1 rate law its first gap; maintained on the
-  root deck until the owning fronts adopt its horn legs.
+  -- the draft cross-horn end-to-end sketch through the kernel-held partition:
+  five held links and five gaps, the G1 demand rate law its first gap; its G1
+  branch is restated on L527's clearance_rate_path and its G2' branch on
+  L528's sketches, and it stays here as the assembled view of both.
 - [ ] Dormant:
   [[research/spine_potential/no_divergent_orbit_l529/doors/derandomization_transfer/_index|derandomization_transfer]]
-  -- the never-built a.e.-to-everywhere compiler, both kill tests unrun, build
-  recipe and erratum rider carried.
-- [ ] Dormant backlog:
+  -- the a.e.-to-everywhere compiler, not yet built: it would convert one
+  external invariant-measure certificate into no-divergence through the
+  kernel-proved equivalence; both kill tests unrun, build recipe and erratum
+  rider carried.
+- [ ] Dormant:
   [[research/spine_potential/no_divergent_orbit_l529/doors/unexplored_leads_cross_gap/_index|unexplored_leads_cross_gap]].
 
 **Next:**
 
-1. Advance the horns where their own boards point --
+1. Advance the horns along their own roadmaps --
    [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and
    [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] --
    and assemble this claim from the partition.
-2. Fund the derandomization-transfer build from its carried recipe and
-   run its two kill tests.
+2. Build the derandomization transfer from its carried recipe and run its
+   two kill tests; a survivor would turn one external invariant-measure
+   certificate into no-divergence.
 
 ## Research
 

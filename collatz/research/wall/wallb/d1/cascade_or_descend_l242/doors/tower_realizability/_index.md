@@ -4,9 +4,9 @@ desc: |
   Open door: is the linear checkpoint-depth tower realizable? The
   theorem forces every persistent escape from R_A1-descent into
   the tower shape but does not build or exclude one. The object
-  lives in the named gap e2_8(iii); the in-house budgets cannot
-  kill it, and the anchored reading confines it to moving funded
-  windows and nontrivial-cycle orbits.
+  lives in the named gap e2_8(iii); the L65(ii)-form C-step budget
+  cannot kill it, and the anchored reading confines it to moving
+  funded windows and nontrivial-cycle orbits.
 tags: []
 sources: []
 status: open

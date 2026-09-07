@@ -7,7 +7,7 @@ desc: |
   generators, byte-identical, convention pins audited, mutation
   controls firing). Residual: the anchored-window reading's five
   disclosed convention choices are the ruled ones; consumers cite
-  the leg, not the recorded lane.
+  the leg, not the table as originally recorded.
 tags: []
 sources: []
 status: open
@@ -27,9 +27,9 @@ scope is stated below.**
 **The gap, and what closed it.** The reduction's full-period minima (nine
 rungs) were verified within the source program, but the windowed table —
 18 rung/sign points of offset-windowed minima, the form the missing bound
-actually quantifies over — was originally verified only by the lane that
-produced it. The independent pass has now run: an independence-held
-adversarial session recomputed all 18 rows with two structurally disjoint
+actually quantifies over — was originally verified only by the computation
+that produced it. An independent adversarial recomputation has since
+reproduced all 18 rows with two structurally disjoint
 exact-integer generators (forward doubling from the anchor; far-end
 reverse halving), byte-identical to each other and to the recorded table,
 with a convention ledger, dual-reading alternatives (halving-oriented and
@@ -51,7 +51,7 @@ lead]]'s evidence).
 **The ruled reading.** The statement's pinned form fixes the shape
 (offset-windowed, chain-deduped, per-prime family, index-carrying, least
 chain heads); within it, the five convention choices disclosed by the
-independent session's ledger are RULED as the pinned reading: the
+independent recomputation's convention ledger are RULED as the pinned reading: the
 anchored b = 0 slice, the doubling orientation (offsets t in [0,200000)),
 the window [0, 200000), chain heads as odd y with 2y < D, and the
 ⟨2⟩-side prime family on the nine-rung spine from (3,2). The b = 1

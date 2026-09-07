@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:28:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence
@@ -30,8 +30,8 @@ slope-floor plateau above kappa; slope_floor_probe.py: the 19/10
 floor. Mutation controls fire; exit 0 = green per driver.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/verification_record|verification_record]]: Non-author adversarial disposition for the carrier-weld/strata
-surfaces reading this fence (demand-law-cluster docket, FIDELITY
-lot) — refutation-failed: the carrier note and strata section
+surfaces reading this fence (the demand-law-cluster verifier's
+fidelity pass) — refutation-failed: the carrier note and strata section
 preserve the narrow subsumption scope, withdraw the obsolete CAP
 consequence, transcribe the corrected firing window, and reserve
 "partition" for B1. Surface-only scope: the carrier's own soundness
@@ -527,7 +527,7 @@ Every constant is a ratio of `2, 3, 5` from the score `A_k = 3v_k − 2k`: the
 `9/10 = (3/2)·(3/5)`; the leading `1` is the single-zero boundary family.
 
 > **EXTREMAL (candidate proof + computational evidence; approach clause
-> repaired at the regrade steward's exact finding).** `d_0 = 21`,
+> repaired at the independent verifier's exact finding).** `d_0 = 21`,
 > `d_{i+1} = ⌊(5d_i+2)/3⌋`: the word `W₅/₃ ∈ 𝒮` is `DIV* ∧ H1` (anchor drops
 > in `{0,1,2}`, all anchors pd, depths `d_i → ∞`; ones-density `→ 1`), its
 > factor count is **exactly** `1 + K + Σ_{i≥1, d_i≤K−2}(min(d_{i−1},
@@ -535,14 +535,14 @@ Every constant is a ratio of `2, 3, 5` from the score `A_k = 3v_k − 2k`: the
 > `K_i = d_i+2`, with interior-phase maximum `1 + 15/16`. So `19/10` is
 > attained as that limit: the floor is exact on `𝒮`. The exact ratios at
 > `K_i = d_i+2` do **not** approach the limit from below: they are strictly
-> above `19/10` from `i = 58` onward — the independent repair-regrade
-> steward (`main.collatz.verify_fence_regrade`) exhibited the exact
+> above `19/10` from `i = 58` onward — the independent post-repair
+> verifier (`main.collatz.verify_fence_regrade`) exhibited the exact
 > counterexample at `i = 58`, refuting this page's earlier "approached
 > from below" clause and its `≈ (9/10)(3/5)^m` deficit gloss (the author
 > evidence leg had checked indices `i < 30` only, and the observed
 > below-and-ascending behavior does not persist; the limit value and the
-> floor are unaffected — the steward's keeper leg carrying the exact
-> computation is adopted runnable at
+> floor are unaffected — the verifier's keeper leg carrying the exact
+> computation is retained runnable at
 > [evidence/verify/disjoint_lp_and_automaton.py](evidence/verify/disjoint_lp_and_automaton.py)).
 > The same phase
 > analysis at general
@@ -562,10 +562,10 @@ Every constant is a ratio of `2, 3, 5` from the score `A_k = 3v_k − 2k`: the
 with `O(Ḡ/K)` degradation (gap mass is `o(run mass)`; measured: the `g ≡ 2`
 extremal variant tracks the single-zero count at equal `K` within `0.006`) —
 rung candidate proof, stated as a remark. Unbounded gaps are the open
-boundary: they relieve the mass floor (position bought with zeros) at the
-price of a second boundary family and `DIV*` height pressure (a gap of
-length `g` needs banked `log₂`-height `≥ g`, and height buys at most `λ` per
-letter — where `κ` re-enters). Probed shapes stay well above: staircase
+boundary: they relieve the mass floor (position gained with zeros) at the
+cost of a second boundary family and `DIV*` height pressure (a gap of
+length `g` needs banked `log₂`-height `≥ g`, and height gains at most `λ`
+per letter — where `κ` re-enters). Probed shapes stay well above: staircase
 repetitions at `c = 5/3` measure `2.38…2.74`, a gap-financed shape
 (`ρ = 1.9`, `μ = 1/2`) measures `3.49…3.82`. **No general-`κ_{H1}` claim is
 made.** No realizer, no L260, no firing condition, and no Bernstein–Lagarias
@@ -588,8 +588,8 @@ of the same pigeonhole and may be folklore or published. A targeted
 web sweep was run (three queries): it confirms Dubickas' linear slope as the
 published frontier on Collatz-word complexity and surfaced no statement of the
 polynomial-height exponential floor, nor of any H1-conditional slope floor.
-Folklore risk remains until a full literature pass, so novelty grading stays
-owed. The
+Folklore risk remains until a full literature pass, so novelty assessment
+stays owed. The
 corpus-internal rename check WAS run: no door claims this object, and no page
 under `collatz/` states the polynomial-height/subexponential-complexity fence
 (the zero-entropy work at

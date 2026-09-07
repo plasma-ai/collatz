@@ -1,15 +1,18 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/routes
 desc: |
-  The claim's route shelf, serving the demand rate law (gap g1 of
-  L527's clearance_rate_path map): the collar-inertness consumption
-  design, the bounded-bank pd-pair three-log exclusion, the
-  burned-seed word oracle, the depth–dlog ruler, and the linear-forms
-  trichotomy. Tier-0 by construction; one directory per route.
+  Routes to the demand rate law (gap g1 of L527's clearance_rate_path
+  map), one per directory: the burned-seed word oracle, the depth-dlog
+  ruler and the linear-forms trichotomy built on it, the linear-forms
+  import row and the pd-pair three-log exclusion it gates, the
+  S-unit-lattice bank exclusion, the coset-minimum duality with the
+  3-adic kernel, and four instruments (collar inertness, the reset/pd
+  dictionary, the stretch+exit block form, the burst-energy floor).
+  Author-recorded (tier 0).
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes
@@ -42,7 +45,7 @@ the tower horn every financing spike must convert already-held
 mantissa height. The posed sub-problem is the constant
 instantiation; bounds nothing until it lands.
 
-[[research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset_minimum_duality/]]: One purchase, both horns: THEOREM U's g ≡ 1 face is L561(e) with
+[[research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset_minimum_duality/]]: One object for both horns: THEOREM U's g ≡ 1 face is L561(e) with
 orbit slots (two-sign form), so the G1 demand stream and the
 coset-minimum estate sample ONE object rep_M(u·s^{−j}) with shared
 extremal realizers; one mint — bad-set law, proper-segment floor,
@@ -111,16 +114,31 @@ lemma and enlarged-group re-run. Lead language throughout.
 
 ***
 
-Five routes stand on this claim, all serving its named missing object —
-the demand rate law. The collar-inertness consumption design is the
-lane the height-darkness pricing leaves effective machinery at this
-site — the thin collar where two-log and n-log bounds cap gap and next
-depth, so the 2-power skeleton can never finance clearance; its posed
-sub-problem is the constant instantiation. The pd-pair three-log
-exclusion is its archimedean sibling: a candidate proof of the pair-max
-bank law along pd anchors, gated on the linear-forms import row plus an
-independent re-derivation. The scout's survey filed the remaining
-three: the burned-seed word oracle (H1 realizability as a pure word
-problem), the depth–dlog ruler (depth pinned to the discrete log of the
-carry phase), and the linear-forms trichotomy (pay-or-certify at every
-deep hop, gated on the same import row).
+Eleven routes stand on this claim, all serving its named missing object
+— the demand rate law. Three recast the g ≡ 1 coset demand: the
+burned-seed word oracle (past an explicit horizon the mantissa stream
+is a word functional, so H1 realizability is a pure word problem), the
+depth–dlog ruler (depth pinned to the discrete log of the carry phase),
+and the linear-forms trichotomy built on the ruler (every hop of a deep
+tail pays bank churn, or even steps, or certifies bank level, through
+the 2-adic caps of the import row). The linear-forms import row is the
+draft of that archimedean and 2-adic import, which L591 now carries; it
+gates the trichotomy and the pd-pair three-log exclusion (realized as
+L595: no two consecutive low-bank pd anchors past an explicit depth,
+conditional on the import). The S-unit-lattice bank exclusion extends
+the bounded-bank exclusions to any-size banks in a fixed finitely
+generated multiplicative lattice. The coset-minimum duality identifies
+the G1 demand stream with the 3-adic kernel's coset-minimum object (the
+duality lemma is L596) and records by exact census that its proposed
+bad-set law is false in kind. The remaining four are instruments:
+collar inertness (the thin collar where two-log and n-log bounds cap
+gap and next depth, so the 2-power skeleton can never finance
+clearance; the height-darkness record beside it says why the machinery
+cannot reach the bulk), the reset/pd dictionary (at positive clearance,
+L577's reset branch attains exactly at hops into pd anchors), the
+stretch+exit block form (the exit hop as a block's unique
+arithmetic-injection site), and the cumulative burst-energy floor (a
+quadratic-in-N floor on summed per-block demand). The live questions
+are the burst gap — localizing per-block and cumulative floors to
+per-window, eventually-always growth of φ(Q) — and the cross-block
+rigidity no published import supplies.

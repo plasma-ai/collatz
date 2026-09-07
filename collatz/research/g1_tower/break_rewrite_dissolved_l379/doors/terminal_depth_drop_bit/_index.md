@@ -5,8 +5,8 @@ desc: |
   extra per-return bit of forced terminal depth drop that was an
   x-currency decomposition artifact; the m-currency cap already
   closes the fenced side boundary-free on the d_W < d_0 stratum, so
-  there is no residual bit to mint. Retracted in the source
-  campaign by its own lane; recorded here so it is not re-derived.
+  there is no residual bit to mint. Retracted by its original
+  authors; recorded here so it is not re-derived.
 tags: []
 sources: []
 status: walled
@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: walled.** This cannot work, and here is why.
 
-**The claimed object.** A residual claim from the source campaign's
-cascade lane: that mantissa returns with a terminal depth drop
+**The claimed object.** A residual claim from the predecessor cascade
+work: that mantissa returns with a terminal depth drop
 (d_W < d_0) carry one further forced bit beyond the K-dagger
 ledger, read in x-currency (anchor values rather than mantissas).
 
@@ -36,9 +36,9 @@ exactly the bookkeeping error family THEOREM U exists to kill. The
 m-currency form of the cap (K-dagger with its exact index identity)
 already closes the fenced side boundary-free on the d_W < d_0
 stratum; re-checked exactly on all first returns under 2^18 in the
-source campaign, and this claim's evidence re-verifies the
+predecessor work, and this claim's evidence re-verifies the
 K-dagger ledger on every first return it censuses.
 
-**Verdict.** Retracted by the source campaign in-lane; do not mint, do not
+**Verdict.** Retracted by its original authors; do not mint, do not
 re-derive. The real surviving residual is
 [[research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|break_ledger]].

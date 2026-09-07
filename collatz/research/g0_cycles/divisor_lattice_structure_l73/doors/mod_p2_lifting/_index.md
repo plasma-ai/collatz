@@ -3,7 +3,7 @@ name: research/g0_cycles/divisor_lattice_structure_l73/doors/mod_p2_lifting
 desc: |
   Door (dormant): refine the relation lattice mod p^2. L_{p^2} is a
   sublattice of L_p of index 1 or p (a Wieferich-type dichotomy per
-  prime); which primes lift and what the refined lattice buys against
+  prime); which primes lift and what the refined lattice yields against
   window pairs is unexplored.
 tags: []
 sources: []
@@ -30,7 +30,7 @@ by p^2 costs nothing beyond divisibility by p (the whole lattice lifts);
 in the index-p case, p^2-divisibility carves out a proper sublattice and
 every p^2-divisible member is rarer by a factor p in lattice density.
 
-**What it might buy.** The valuation statements of
+**What it might yield.** The valuation statements of
 [[theory/g0_cycles/L76_ray_padic_rigidity/_index|L76]] control v_p along a single
 ray; a mod-p^2 lattice controls v_p >= 2 across the whole family at once.
 A consumer wanting "most window members are p^2-free" (squarefree-type

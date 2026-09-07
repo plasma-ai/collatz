@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/nonaffine_boundary_empty_l140
 desc: |
-  Approaches and exploratory material concerning L140:
-  nonaffine boundary empty, with the precise claim and its warrants in theory.
+  Around the two seeded non-affine MS boundary kills: the undecided
+  shapes beyond them (uncapped v_2 keying, non-polynomial primaries,
+  secondaries on unbounded aperiodic data, ordinal-valued primaries),
+  each with the hypothesis of the kill machinery it evades; a designed
+  but unbuilt program of per-cutoff boundary-only cone LPs with Farkas
+  duals for shape (b); and an attack brief against both kills
+  (localization hand-off, flat-tie families off-grid, key periodicity,
+  the verbatim-refinement step).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

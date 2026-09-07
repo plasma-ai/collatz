@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/affine_annotation_kill_l127
 desc: |
-  Approaches and exploratory material concerning L127:
-  affine annotation kill, with the precise claim and its warrants in theory.
+  Approaches around L127, which rules out fixed-modulus affine
+  representations of the class map s_p and threshold map N_p on dip
+  words. Open: whether the one-bit rebound indicator t = [N > s] is
+  representable per residue class of the word data, and whether the
+  defeat extends to finite-modulus-keyed limit representations of N_p
+  through the L108 denominator-realization engine. Also kept: the
+  executed refutation program and the superseded Pillai-conditional
+  route to the global level-set form.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

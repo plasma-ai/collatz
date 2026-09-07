@@ -59,7 +59,7 @@ finite-level word statistic.
 contracting, and the non-contraction is the geometric face of
 log2 3's irrationality -- so Nekrashevych limit-space technology
 does not apply as-is. This is the subtle kill, sitting exactly
-where a fresh campaign in this style would start, and the expensive
+where a fresh attack in this style would start, and the expensive
 one to rediscover. Reopening condition: a proof that some induced
 sub-action is contracting.
 

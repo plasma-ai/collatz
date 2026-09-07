@@ -30,7 +30,7 @@ histogram/transition verifier re-runs from util/.
 **Status: open.**  A route on the INTEGER-LIFT leg of
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
 conditional-inventory clause: on the deep stratum the lift clause is a
-theorem-shaped statement, not a hypothesis to be purchased.
+theorem-shaped statement, not a hypothesis that must be assumed.
 
 **The self-lift mechanism.**  Fix a rung (A, K) with D = |2^A - 3^K|
 and Q = floor(2^A / D).  The keyhole reading fibers the 2^A residue
@@ -82,7 +82,7 @@ within any such run, so 2^v >= Q + 1 forces multiplicity <= 1 — the
 candidate argument is elementary; what is owed is the general-rung
 statement of the reading map itself, stated and checked beyond the
 probed prefix, and its composition with the two-stratum split into a
-partial-inventory hypothesis the windowed demand's owner can consume
+partial-inventory hypothesis the windowed-demand door can consume
 (the shallow half's master-ladder obligation stated, never absorbed).
 
 **Lens.**  The +1 enters through the decoder's carry (the reading

@@ -1,8 +1,13 @@
 ---
 name: research/wall/wallb/value_law/margin_collatz_comparison_l253
 desc: |
-  Approaches and exploratory material concerning L253:
-  margin collatz comparison, with the precise claim and its warrants in theory.
+  Approaches to sharpening L253's ends-complementarity verdict, that
+  the target-anchored 3-adic last-letter read and the source-anchored
+  2-adic corner read are not exhibited to force each other, into a
+  theorem that neither can. The named instrument is a separation
+  model: a family on which one read's verdict varies while the other
+  is pinned, and conversely, on the blocked-corner family. Named, with
+  no attempt recorded.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

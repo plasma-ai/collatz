@@ -26,6 +26,6 @@ per-stretch meter.
 ***
 
 The single door of the shared break ledger: the rate law the
-divergent side is missing. The equivalence itself needs only a
-cheap fresh pass; the demand law is the successor charge and the
-real war.
+divergent side is missing. The equivalence itself is a composition
+of proved one-line legs still awaiting a clean independent pass on
+the full package; the demand law is the substantive open problem.

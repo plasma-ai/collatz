@@ -3,10 +3,10 @@ name: research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_minimum
 desc: |
   Open door (THE object): a lower-bound mechanism for windowed
   coset minima at S-unit conductors -- the single missing object
-  of the reduction and the board's center gate; one increment
-  advances the deep horn, the kernel-pointwise program, and the
-  funnel at once. Extreme-value terrain with no precedent of a
-  win; fund repulsion, not more structure.
+  of the reduction and its center gate; one increment advances
+  the deep horn, the kernel-pointwise program, and the funnel at
+  once. Extreme-value terrain with no precedent of a win; what is
+  missing is repulsion, not more structure.
 tags: []
 sources: []
 status: open
@@ -34,7 +34,7 @@ and [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s
 coset-coherence gap. What is missing is a repulsion mechanism:
 any theorem forcing windowed minima to grow.
 
-**Ways in (the source board's openers, at recorded standing).**
+**Ways in (the source program's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}
 through the general +-3^b (D_{k-1})^{-1}<2> transport form -- and
 NOT through the observed 13-recurrence, which is data, not law,

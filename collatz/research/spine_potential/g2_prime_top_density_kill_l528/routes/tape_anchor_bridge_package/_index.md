@@ -120,8 +120,8 @@ both proofs are short (the bridge is run-length decoding plus the anchor
 recursion; the congruences are the telescope read modulo each prime
 power) — carrying the repaired approximant semantics in the statement,
 with a fresh-context non-author audit of the two congruence proofs at
-minting. Adoption, ranking, and the mint decision belong to the owning
-front. **First cheap probe:** `evidence/main.py` re-certifies the whole
+minting; the mint decision is not made on this page. **First cheap
+probe:** `evidence/main.py` re-certifies the whole
 finite record from this directory (affine bridge on all 340
 boundary-compatible periodic words of period ≤ 4, including the twin
 constant word `(m, ν) = (−1, −5)`; both ladder congruences and nesting on
@@ -129,12 +129,11 @@ constant word `(m, ν) = (−1, −5)`; both ladder congruences and nesting on
 bridge-constant and `2^H−3^D → 2^H+3^D` denominator mutations both
 firing).
 
-## Adoption note (owning front, 4.11)
+## Standing note
 
-ADOPTED as transport vocabulary at the rung the page itself states —
+Retained as transport vocabulary at the rung the page itself states —
 an identity package with repaired approximant semantics, not an
 instrument; nothing here is consumed as standing. The posed
-mint-plus-audit rides this front's 4.12 mint docket (the 4.11
-no-mint rule bound this iteration). Its load-bearing consumption
-(the demand-law lead) sits on L529's ladder at the root's pen — any
-strengthening of that lead re-grades this package from there.
+mint-plus-audit remains open. Its load-bearing consumption (the
+demand-law lead) sits on L529's ladder — any strengthening of that
+lead changes this package's standing from there.

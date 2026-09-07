@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33
 desc: |
-  Approaches and exploratory material concerning L33:
-  tminus cycle exclusion kill, with the precise claim and its warrants in theory.
+  The one recorded attack on L33's Lemma M, and why it is walled:
+  hunting a word-count failure at depths or levels beyond the
+  machine-checked range (large k, j >= 2 with exotic offset tables,
+  offsets colliding mod 2^j). The 2^j count is an induction uniform in k
+  and j whose only hypothesis is nondegeneracy (Nd), and the degenerate
+  control with offsets colliding mod 4 breaks exactly where (Nd) fails,
+  so the hypothesis is sharp rather than slack.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

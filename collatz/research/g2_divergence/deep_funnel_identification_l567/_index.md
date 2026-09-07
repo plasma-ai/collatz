@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/deep_funnel_identification_l567
 desc: |
-  Approaches and exploratory material concerning L567:
-  deep funnel identification, with the precise claim and its warrants in theory.
+  Approaches to the inventory map L567's conditional transfer assumes:
+  matching kernel-pointwise events at 3-power conductors to L568
+  windows. The index-3 descent from <8> to <2> is statement work (2 is
+  a primitive root mod 3^n, so <8>-coset minima are stride-3 <2>-coset
+  events); conductor transport from 3^{2k_1} is structurally empty, and
+  the suffix-tail exchange identity supplies an exact bijection onto
+  reduced S-unit conductors. Author-recorded; the windowed lower bound
+  stays open on L568.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567
@@ -19,7 +25,7 @@ stops at conductor 3^{2k_1}; the funnel weld to L568 remains
 citable only as residual NAMING until a conductor-transport or
 index-3 descent claim is filed.
 
-[[research/g2_divergence/deep_funnel_identification_l567/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[research/g2_divergence/deep_funnel_identification_l567/leads/_index|leads/]]: The claim's lead folder: durable observations on the
 funnel's owed identity weld -- the stride-window descent that
 reduces the door's index-3 half to statement work in L568's
 window grammar, the d4_d5 descent template that names the

@@ -2,7 +2,7 @@
 name: research/wall/wallb/d4_d5/exclusion_ledger_l204/doors/minimal_budget
 desc: |
   Open door: the minimal budget of a VALID relaxed MARF decrease
-  certificate at fixed window K. The ledger floor prices what an
+  certificate at fixed window K. The ledger floor quantifies what an
   escaping exceptional set must contain (positive, no uniform
   floor); the Terras family realizes validity at eps_3(K). The
   true minimum lies somewhere in (0, eps_3(K)] and is not claimed
@@ -42,9 +42,9 @@ and nothing in the corpus decides where.
 **What opening it would take.** Either a construction: a valid
 certificate at budget strictly below eps_3(K) at some K (candidate
 direction: heavier-tailed exceptional classes than the o-count cut
-H_3(K), priced by the same squared-inequality validity test); or a
+H_3(K), checked by the same squared-inequality validity test); or a
 lower-bound theorem: a proof that validity -- not merely escape --
 forces budget >= f(K) for some explicit positive f. The second
 direction must engage the validity structure itself (which classes a
 MARF can afford to keep), not the killer families alone: the ledger
-already shows family-containment pricing bottoms out at 0.
+already shows the family-containment floor bottoms out at 0.

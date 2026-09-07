@@ -3,7 +3,7 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/adverse_selecti
 desc: |
   Open lead: the corner census's adverse-selection correction has a
   mechanism — descent+budget survivors are Cramer-tilted meanders,
-  kill price obeys a Wald first-passage identity, and five production
+  kill cost obeys a Wald first-passage identity, and five production
   numbers reproduce with zero fitted constants. The (v,B)-grid half
   is adjudicated: no multiplicative bridge exists, and the growth
   exponent has a candidate determination H_2(log_3 2), certified
@@ -32,22 +32,23 @@ deliver a finite-to-asymptotic bridge.
 
 **Status: open.**
 
-The mechanism behind the conditional remainder pricing of
+The mechanism behind the conditional remainder cost estimate of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/_index|the
-return-time census path]], filed as a LEAD beside the funded route --
+return-time census path]], filed as a LEAD beside that route --
 deliberately not a route of its own: its chain to the kill is the census
-path's chain, and what is distinct here is the pricing mechanism, not a
-mechanism of exclusion. An instrument offer to the census route's owner.
+path's chain, and what is distinct here is the cost mechanism, not a
+mechanism of exclusion. An instrument for the census route.
 Tier-0 throughout.
 
-The bar this serves, verbatim from the routes shelf: the whole-window
-kill is "a PURCHASE rigorously priced in [2^56.15, 2^64.44] class
-operations, never a finite-horizon theorem (the all-odd class walls
-every horizon h <= 72)". The bracket's endpoints are exact DPs; the
-remainder trajectory between them is MEASURED. This lead's content is
-that the measured law has a mechanism with an exact identity at its
-center, so the whole conditional price curve can become theorem-grade --
-the operator's purchase decision currently leans on sampling.
+The bar this serves, as the routes shelf states it: the whole-window
+kill is a finite computation with a rigorous cost bracket of
+[2^56.15, 2^64.44] class operations, never a finite-horizon theorem
+(the all-odd class walls every horizon h <= 72). The bracket's
+endpoints are exact DPs; the remainder trajectory between them is
+MEASURED. This lead's content is that the measured law has a mechanism
+with an exact identity at its center, so the whole conditional cost
+curve can become theorem-grade -- the decision whether to run the
+whole-window computation currently leans on sampling.
 
 ## The mechanism
 
@@ -70,8 +71,8 @@ integer recursion and threshold (D+1)/t_0 = 0.533916916026502614...
   sigma*^2 = p*(1 - p*) (log2 3)^2 = 0.585: exact at h = 25,
   increasingly suppressed by the budget conditioning at larger h (the
   budget cut penalizes paths that linger low). The suppression is why
-  measured remainder prices grow slower than sqrt(h).
-- **The kill price is an EXACT Wald identity.** For a uniform member of
+  measured remainder costs grow slower than sqrt(h).
+- **The kill cost is an EXACT Wald identity.** For a uniform member of
   a surviving depth-h class the continuation is free fair bits, and
   optional stopping gives, with no approximation:
   E[post-h odd steps to descent | survive] =
@@ -88,7 +89,7 @@ recorded per-2^25-block count; per-level survivor ratios drift
 1.801 -> 1.817 (h = 25 -> 30), reproducing the recorded growth
 1.8113 -> 1.82306; the flat mean reproduces as a first-passage constant
 (3.4918 +- 0.003 word-level vs the recorded window-measured 3.4956);
-the conditional remainder prices land 12.85 +- 0.16 / 14.89 +- 0.34 /
+the conditional remainder costs land 12.85 +- 0.16 / 14.89 +- 0.34 /
 17.22 +- 0.63 at h = 25/40/70 against the route's recorded
 12.63 / 14.84 / 17.20 (within Monte-Carlo error at all three anchors);
 and the budget-RACE continuation (kill = descent OR budget-fire) costs
@@ -99,18 +100,18 @@ survivor" rate.
 with the exact descent+budget cuts: (i) survivors are Doob-conditioned
 walks whose letter law tilts to 1/log2(3); (ii) their height is a
 budget-reweighted meander, Theta(sqrt h), upper-bounded by the free
-meander; (iii) the conditional remainder price equals
+meander; (iii) the conditional remainder cost equals
 (height + overshoot)/(2(1 - log2(3)/2)) exactly (Wald); (iv) hence
-remainder prices grow ~ C sqrt(h), are never O(1), and the census must
+remainder costs grow ~ C sqrt(h), are never O(1), and the census must
 run to class degeneracy -- no finite horizon closes it, and the flat
 mean understates remainders by exactly the meander factor. Clause (iii)
 is proof-grade now; (i)/(ii) are standard-technique candidates (Cramer
 tilt + conditioned-walk limit theory, with the budget reweighting the
 new ingredient); (iv) is their corollary. This converts the
-corner_window door's second-amendment conditional-pricing rule from a
-measured correction into a mechanism with an exact pricing formula.
+corner_window door's second-amendment conditional-cost rule from a
+measured correction into a mechanism with an exact cost formula.
 
-## What it buys, and the posed sub-problem
+## What it yields, and the posed sub-problem
 
 (i) **The one-page optional-stopping note**: the Wald clause (iii) at
 proof grade, unconditional. (ii) **The monotone (v,B)-grid sandwich
@@ -141,7 +142,7 @@ exactly 2^k/3^{f_k} = 2^{-v_k}, a function of the current height alone
 -- so the state order v >= v', B <= B' monotonically enlarges every
 continuation set. Scalar submultiplicativity fails: exact enumeration
 gives M_4 = 5 and M_8 = 31 > 25 = M_4^2 -- the all-odd four-letter
-endpoint alone buys 14 of the 31 continuations against 5 from the
+endpoint alone supplies 14 of the 31 continuations against 5 from the
 start state; accumulated height is continuation credit a scalar
 product discards. Supermultiplicativity fails too: M_2 = 3 < 4 =
 M_1^2; and it must fail, since M_1 = 2 under a supermultiplicative law
@@ -185,9 +186,9 @@ C(n,f) >= 2^{n H_2(f/n)}/(n+1) cost only polynomial factors. The
 classical ingredients (cycle-lemma rotation, exact finite-n type
 bounds, Chernoff-tilt shape at the zero-drift density p*) are
 re-derived in exact form, none of them new; the load-bearing new step
-is the climb's rate-transparency, which prices the budget cut -- the
+is the climb's rate-transparency, which shows the budget cut -- the
 constraint that made this census look asymptotically intractable --
-at a subexponential factor.
+costs only a subexponential factor.
 
 **The corrected band (CERTIFIED), replacing the dead 1.84 proposal.**
 Exact rational interval arithmetic certifies
@@ -262,61 +263,61 @@ cell-dependent weights). The recorded drift-width failure therefore
 stays an implementation-level negative; no structural-void conclusion
 is drawn.
 
-**What the adjudication buys, priced.** Candidate-theorem-grade
+**What the adjudication yields, measured.** Candidate-theorem-grade
 control of the survivor-count exponent, an all-depth ceiling, and the
 death of every sub-mu target -- and an honest measure of what it does
-NOT buy at production depth: log2 of the certified enclosure on N_h
+NOT yield at production depth: log2 of the certified enclosure on N_h
 against the ceiling log2((h+1) mu^h) runs [29.7796, 29.7800] vs
 43.3558 / [58.7209, 58.7241] vs 74.5866 / [103.1091, 103.1147] vs
 120.9135 at h = 40 (R = 65536) / 72 / 120 (R = 16384) -- slack
 +13.58 / +15.86 / +17.80 bits, where the grid pins log2 N_72 to a
-0.0032-bit window. The census route's purchase bracket is
+0.0032-bit window. The census route's cost bracket is
 growth-rate-free by construction (both ends exact word-DPs, its
 optimum horizon set by the window width independently of the growth
 rate), so this adjudication moves that bracket in neither direction.
 What died is the hope that a sub-mu asymptotic ceiling could certify
-the price curve; what the instrument offer still needs is unchanged
+the cost curve; what the instrument still needs is unchanged
 and now isolated: clause (i)'s Wald note -- uniform conditional
-height/overshoot pricing. The grid stays the exact local enclosure
+height/overshoot cost law. The grid stays the exact local enclosure
 engine; it is no longer asked to supply a bridge that cannot exist.
 
 **Companion measurement riding the filing**: racing the exact
 per-integer budget certificate (sound for excluding cycle elements by
 L619, which consumes closure) against descent cuts the depth-70
-remainder sweep 17.22 -> 9.39 odd steps, a ~45% discount at the
+remainder sweep 17.22 -> 9.39 odd steps, a ~45% reduction at the
 census's optimum horizon; whether the degenerate-phase (h > 72,
 singleton classes) accounting already races the budget is the checkable
-question for the route's owner.
+question for the census route.
 
-## Caveat (carried verbatim, parent adjudicates)
+## Caveat (the census route adjudicates)
 
 The grid certificate dies if the DEAD transfer_matrix_import ledger row
 is read broadly. Checked against the grave as recorded: that row buried
 the import of transfer-matrix SPECTRAL machinery as a KILL instrument;
 this certificate is a two-sided numerical enclosure of a count the
-funded program already consumes -- instrument economics, not a kill --
-and it opts in through the census route's own named sharpening ("verify
-the uniformity certificate at deeper horizons"). If the graders read
-the grave more broadly, the grid mechanism dies with it; the Wald note
+census program already consumes -- cost accounting, not a kill --
+and it falls under the census route's own named sharpening ("verify
+the uniformity certificate at deeper horizons"). If the grave is read
+more broadly, the grid mechanism dies with it; the Wald note
 (i) survives either reading.
 
 ## Lens
 
-Sign-site: the pricing statement is word-level and sign-blind AS A COST
+Sign-site: the cost statement is word-level and sign-blind AS A COST
 MODEL -- it kills nothing, so twin cycles falsify nothing. The +1
 enters where the model touches integers: the budget carrier
 b_A = (x+1) Delta (alpha-rigidity: the only affine telescoping
 invariant offset is the map's own +1 -- offset alpha = c is forced at
 the odd step), Delta > 0 cell selection, and term positivity of the
 budget increments. Twin answer: the cost model transports to 3n-1 by
-design (it prices the twin's census identically); at c = -1 the
+design (it assigns the twin's census the identical cost); at c = -1 the
 telescoping offset flips to x - 1 and the even-step budget increments
 change sign, so the EXCLUSION half breaks on the twin exactly at
-rho > 0, as it must. Fences: L5 untouched (a price, never a counting
+rho > 0, as it must. Fences: L5 untouched (a cost estimate, never a counting
 closer); L118 untouched (no fixed-modulus predicate claimed decisive);
 L167 untouched (no decrease certificate); no word family designed
 (L575(iii) not triggered); no census re-pose (it explains and sharpens
-the funded program's pricing; the pathmerge/mod-9 fence respected -- no
+the census program's cost law; the pathmerge/mod-9 fence respected -- no
 merged-orbit or predecessor cut used anywhere); all remainder numbers
 conditional-on-survival by construction, per the door's second
 amendment.
@@ -328,7 +329,7 @@ the candidate rate theorem (its evidence is landed and re-runnable:
 evidence/main.py, evidence/bridge_horns.py, evidence/uniform_c.py,
 each exit 0 with a planted control exiting nonzero); the two fugacity
 gaps (the cocycle weight-identification theorem; the z > 1 ordering
-theorem); the route owner's adjudication of the
+theorem); the census route's adjudication of the
 transfer_matrix_import reading. Literature anchors: tilt + meander
 theory is known (Iglehart; Bolthausen; Bertoin-Doney); the rate
 proof's rotation step is the classical cycle lemma (Dvoretzky-Motzkin;
@@ -336,6 +337,6 @@ Spitzer) and its type bounds are the standard exact finite-n forms --
 the load-bearing new step is the budget cut's rate-transparency under
 an O(log h) all-odd climb; the published Collatz stochastic
 literature (Terras; Everett; Lagarias-Weiss; Kontorovich-Sinai)
-prices stopping times of random inputs, never the conditional
-remainder of a class census -- the exact Wald pricing identity in
-census currency appears new.
+estimates stopping times of random inputs, never the conditional
+remainder of a class census -- the exact Wald cost identity in
+census units appears new.

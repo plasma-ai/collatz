@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/coast_pin_l294
 desc: |
-  Approaches and exploratory material concerning L294:
-  coast pin, with the precise claim and its warrants in theory.
+  CP4's residual (III), the coast face L294 leaves open: a divergent
+  tail with cofinally many coasts whose maximal-chain odd parts have
+  storage D3(y) <= D0. Deep coasting self-defeats (a chain over large
+  D3(y) manufactures an exit arrival of depth >= floor(D3(y)/3),
+  feeding the score horn), so the surviving face is flat:
+  bounded-storage states revisited cofinally as log2 x diverges. (III)
+  does not bound chain entry depth; a closure must read something
+  else, such as flat-return costs (L295).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

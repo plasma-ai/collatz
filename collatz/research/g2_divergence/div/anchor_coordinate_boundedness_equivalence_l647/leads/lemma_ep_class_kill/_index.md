@@ -117,29 +117,28 @@ integrality is consumed at the cylinder ladder and again at the
 rational-versus-integer step.
 
 **What would sharpen this.**  Author the candidate proof at claim
-grade (the assembly above written out, junction bookkeeping included);
+standard (the assembly above written out, junction bookkeeping included);
 run the battery over a catalogue of EP profiles beyond the two
 representatives — including at least one cell with `m >= 1` AND
 `d > 1`, the parameter region where a wrong profile constant is
 visible (the two filed profiles have `m = 0` or `d = 1`, where the
 corrected and any `2^{N_m}`-inflated constants coincide); and pose the
 successor question the mint exposes — the aperiodic sub-critical
-residue class — to the obligation's owner.
+residue class — against the obligation on band_deficit_partition.
 
 **What is not claimed.**  No proof of the universal statement here (the
 battery is two profiles plus twin); no aperiodic content whatsoever; no
 shell consequence; plus lane only; the L260 dependency is cited at its
 ledger tier, never re-proved.
 
-## Adversarial standing and grading record
+## Adversarial review record
 
 **Standing.**  This card has survived one hostile fresh-parameter
-grading cycle by the work's reviewer, with two statement defects
-found by that cycle and repaired in place; the card stays **tier 0**
-(one grading cycle by the work's reviewer, not an independent
-steward cycle).
+review by the work's own reviewer, with two statement defects found
+by that review and repaired in place; the card stays **tier 0** (an
+author-side review, not an independent fresh-context verification).
 
-**Grading facts of record.**
+**Review facts of record.**
 
 1. **The qualitative kill survived every implementation.**  The
    L260/T2 sign assembly (supercritical tail seed negative, realizer
@@ -148,7 +147,7 @@ steward cycle).
    rung `(3,2)`, and the `(2,1)^inf` figures (`n_min(j) = 2^{N_j} - 5` at
    every `j`) were reproduced by three independent implementations at
    fresh parameters, zero mismatches.
-2. **Repaired at grading — the general-`m` profile constants.**  The
+2. **Repaired at review — the general-`m` profile constants.**  The
    originally filed `C_1 = 2^{N_m}/(d 3^{D_m})`,
    `C_2 = (a 2^{N_m} + c_m)/3^{D_m}` are false for `m >= 1`: on this
    card's own `(1,2) + (2,1)^inf` profile the printed floor fails at
@@ -160,12 +159,12 @@ steward cycle).
    cell and are attained infinitely often (`j = 2, 4, 6` on that
    profile).  The filed battery stayed green because its two profiles
    sit exactly where the two forms coincide (`m = 0`, or `d = 1`).
-3. **Repaired at grading — the junction formula.**  The originally
+3. **Repaired at review — the junction formula.**  The originally
    filed "maximum over the period's junctions" contradicted the same
    sentence's "reduces to ONE junction": under the H2_V definition in
    force (L647's row: cofinally, an unbounded index set), one clearing
    junction recurring infinitely often suffices, so the minimal `V` is
-   the MINIMUM over junctions.  Ruling of record at the grading pen:
+   the MINIMUM over junctions.  Ruling of record from that review:
    the cofinal reading per L647's row is the reading in force; the
    `V = 0` witness `[(30,2),(1,1)]` is correct as written (junction
    values 0 and 18; supercritical `3^31 > 2^34`; ledger convergent)

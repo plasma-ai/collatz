@@ -24,8 +24,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** A design unification: three doors in two areas name one
-missing object, an existing identification funds its compute, and two recorded
-fences fix the shapes it can take before any of the work is priced.
+missing object, an existing identification supplies its computational
+machinery, and two recorded fences fix the shapes it can take before any of the
+work begins.
 
 **The observation.** Three links compose.
 
@@ -59,13 +60,13 @@ built in the same map at the same cut]], walked in certified exact-integer form
 by [[theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413's chain-avoidance
 evidence, exact to j = 4499 and all j >= 95 via]]
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328, the effective
-irrationality measure whose provenance grade travels with that leg]]. So the
-missing calculus arrives with its data machine already built: L413's harness is
-the stepping machine
+irrationality measure whose provenance qualification travels with that leg]]. So
+the missing calculus arrives with its data machine already built: L413's harness
+is the stepping machine
 [[research/g0_cycles/locked_block_exclusion_l368/doors/lock_frontier/_index|the
-lock_frontier door prices for discovery past the j = 25 negative (no death
-within the recorded 2.5e8-step cap; the next cap priced ~4e8 steps)]], and this
-claim's lock = death census -- exact death depths j = 2..13, frontier locks
+lock_frontier door proposes for discovery past the j = 25 negative (no death
+within the recorded 2.5e8-step cap; the next cap estimated at ~4e8 steps)]], and
+this claim's lock = death census -- exact death depths j = 2..13, frontier locks
 j = 17-20/23 -- is chain data the counting side never consults.
 
 *Design fence.*
@@ -78,7 +79,7 @@ read -- value growth, cross-word handoff, or the infinite horizon]] together
 fence finite-word mechanisms off BEFORE developing the two-window calculus further.
 Whatever the calculus proves must read position/value coupling across the seam
 -- exactly the cross-word handoff the contract leaves readable -- never word
-combinatorics alone; the fences price any other shape as already failed.
+combinatorics alone; the fences mark any other shape as already failed.
 
 Composed: one identification lemma (the f_j conventions fixed once, the cut,
 backchain = cut-set chain, the sign of the seam shift) makes the three doors
@@ -88,12 +89,12 @@ contract gates its design.
 **Where it points.** Two fronts at once. On the cycle face, this claim's
 residual class -- cycles meeting two or more binades, the exclusion front
 beyond the W92* crown -- is exactly what the multi_block_cycles door works. On
-the divergence face, a global corridor-complexity bound is the counting
-currency of the corridor-closure door ranked on the G2' front, squeezing the
-spray residual -- the DIV face's sole remainder, carried on
+the divergence face, a global corridor-complexity bound is the counting input
+of the corridor-closure door on the G2' front, squeezing the spray residual --
+the DIV face's sole remainder, carried on
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325, the
 reciprocal-sum floor program both extension doors feed]]. One two-binade
-calculus, built once, pays both.
+calculus, built once, serves both.
 
 **What it rests on.** The three door cards as written -- each names its ask,
 none cites the others; the cut-backchain identity lead's convention-checking
@@ -106,7 +107,7 @@ standing; nothing here consumes any row beyond what its own page states.
 cut-backchain identity lead asks for -- it is the prerequisite here too, fixing
 the conventions the calculus will be stated in; (2) re-aim L413's chain-walk
 harness at the lock_frontier door's blocks (deep in depth at fixed j: the
-j = 17-20/23 locks as controls, then past j = 25 under the priced cap); (3)
+j = 17-20/23 locks as controls, then past j = 25 under the estimated cap); (3)
 build the two-binade exit/entry letter calculus with the L329(f)/L93 contract
 as the design gate. Either deliverable transports: linear factor-complexity
 across the seam (L348's ask) or the two-binade rank-rotation counting lemma
@@ -117,6 +118,6 @@ door passes that door's binding normalization guard first.
 **Fence.** Navigation and possibility only: nothing here moves standing,
 asserts a tier, or weakens any cited fence. The frontier grades stay exactly as
 this claim records them (j = 21/22 uncredited pending a PASS record; j = 25 a
-negative, not a claim either way); L328's provenance grade travels with any leg
-that rides it; multiblock_pinning's H_ub(D) gate and normalization guard bind
-any transported count as written.
+negative, not a claim either way); L328's provenance qualification travels with
+any leg that rides it; multiblock_pinning's H_ub(D) gate and normalization guard
+bind any transported count as written.

@@ -5,14 +5,14 @@ desc: |
   deviation-multiset regularity through L120's displacement ball),
   the block residue automaton (the product automaton's residue half
   exists as L59(c) + L531's Lemma T), the zero-bin census layers
-  (the door's missing estate now filed, the first test at
-  p = 17218217 funded), the m92 windowed event (one repulsion
-  purchase pays both dockets), and the assembly of those entries
-  into one finite, gated, per-prime program.
+  (the door's missing layers now exist in the corpus; first test at
+  p = 17218217), the m92 windowed event (one repulsion mechanism
+  serves both (M92) and L568's center gate), and the assembly of
+  those entries into one finite, gated, per-prime program.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads
@@ -52,17 +52,17 @@ L239's form (d) makes the corner a pure windowed
 small-representative test on the word family V_92, L568 pins the
 same offset-windowed event class at S-unit conductors, the corner
 Delta = 2^{p'} - 3^{q'} is the level-43 convergent conductor, and
-the twin duty is the BOTH SIGNS split. One repulsion purchase pays
-both dockets. Tier-0 lead material.
+the twin duty is the BOTH SIGNS split. One repulsion mechanism
+advances both. Tier-0 lead material.
 
-[[research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers/_index|zero_bin_census_layers/]]: Open lead: the zero_bin_automaton door was shelved because the
-automaton and census layers it assumes had not been built -- those
-layers now exist. L59's group-ring DP is the door's per-prime
+[[research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers/_index|zero_bin_census_layers/]]: Open lead: the automaton and census layers the zero_bin_automaton
+door lacked now exist. L59's group-ring DP is the door's per-prime
 zero-bin machine, L85's coset itinerary a free product-automaton
 factor, L91 the decider discipline for NFA-presented families, L69
-the standing price on the door's regularity question. The door's
-first test at p = 17218217 is funded, not hypothetical. Tier-0
-lead.
+the exact rate at which the full Terras coding relation resists
+regularity -- the benchmark for the door's regularity question. The
+door's first test at p = 17218217 needs only construction over
+existing machinery. Tier-0 lead.
 
 ***
 
@@ -80,12 +80,15 @@ so the door's hinge reduces to the word-class half alone -- and the
 zero-bin census layers -- the observation that every layer the door
 was shelved for lacking is now a filed card (L59's per-prime census
 DP, L85's coset itinerary as a free product factor, L91's decider
-discipline, L69's price on the regularity question), so the door's
-concrete first test at p = 17218217 is funded, not hypothetical. The
+discipline, and L69's exact rate at which the full Terras coding
+relation resists regularity -- the benchmark for the door's
+regularity question), so the door's concrete first test at
+p = 17218217 needs only construction over existing machinery, not
+new theory. The
 fourth, the m92 windowed event, aims at the residue target from the
 event side: G0's (M92)/(M92+) and G2''s windowed coset-minimum center
 gate are instances of one windowed small-representative object class,
-so one repulsion purchase pays both dockets. The assembly
+so one repulsion mechanism advances both. The assembly
 observation composes the first three with an amplifier and a
 soundness gate: the residue and word-class components jointly supply
 what the door's regularity hinge needs, the filed estate makes

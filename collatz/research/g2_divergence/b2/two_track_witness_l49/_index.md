@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b2/two_track_witness_l49
 desc: |
-  Approaches and exploratory material concerning L49:
-  two track witness, with the precise claim and its warrants in theory.
+  What remains of the uniform-O(1) discrepancy boundary after L49: does
+  the subclass with |count(w, N) - N 2^(-k)| <= C2 for all N, k, w admit
+  a divergent member with aperiodic itinerary? The positive-density
+  component is settled (fat bad sets exist at C2 = 2), L34's ghost ray
+  costs Theta(log N) discrepancy so it does not enter, and
+  periodic-itinerary divergence is excluded under o(log N)-tight
+  counting; the aperiodic divergent case has neither construction nor
+  impossibility argument.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

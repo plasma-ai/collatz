@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c2/negation_transfer_isomorphism_l16
 desc: |
-  Approaches and exploratory material concerning L16:
-  negation transfer isomorphism, with the precise claim and its warrants in theory.
+  Two open extensions of L16's negation transport. Strengthen the
+  co-completeness barrier to a density barrier by proving a
+  positive-density lower bound for tree_{-1}(5) or tree_{-1}(17): the
+  census suggests about 1/3, while nothing proved exceeds exponent
+  6887/10000 (the windowed k = 9 rung, L58). And restate the anchor
+  axiom via odd-step elements so growth soundness extends to mixed
+  moduli 2^j 3^k, where transfer holds but the doubling orbit reaches
+  only (0 mod 2^j) x (unit mod 3^k).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/purchase_band_ladder/evidence
 desc: |
-  Evidence for the purchase-band ladder lead: the certified band-93
+  Evidence for the band ladder lead: the certified band-93
   computation discharging the re-derivation bar.
 tags: []
 sources: []

@@ -5,10 +5,10 @@ desc: |
   an exact linear value cone by the lambda ledger alone, so the
   in-strip-forever adversary of the +1-only pinch face is exactly
   the density-one dyadic-occupancy adversary -- plus-side in-strip
-  finiteness is purchased by NO-PERSISTENT-DENSITY, a statement far
-  weaker than the KS-mass close, priced in occupancy mass rather
-  than ledger positivity. Tier-0 lead material, not probed;
-  adoption reads the probed copy on L416's ladder.
+  finiteness follows from NO-PERSISTENT-DENSITY, a statement far
+  weaker than the KS-mass close, measured in occupancy mass rather
+  than ledger positivity. Tier-0 lead material, not probed; the
+  probed copy under L416 is the one to consume.
 tags: []
 sources: []
 status: open
@@ -23,14 +23,14 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Reformulation route on the strip
-face, built on the twin-side pricing of the sign separator
+face, built on the twin-side treatment of the sign separator
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1 per the live
 ledger row).
 
 **Pre-probe copy.** This copy predates the route's first probe: the probed
-copy, with its evidence leg, rides L416's ladder at
-[[research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy/_index|L416's copy]],
-and adoption reads the probed copy, never this one.
+copy, with its evidence leg, lives under L416 at
+[[research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy/_index|L416's copy]];
+consume the probed copy, never this one.
 
 **The linear cone (author-recorded derivation, four displayed lines from
 L321(i) alone).** Let a T-orbit from x_0 have its parity word in STRIP(B)
@@ -45,32 +45,32 @@ cone holds exactly on the recorded 52-step in-strip exhibit and on a
 106-step champion (author-recorded computation; the first probe below
 re-verifies both by exact integer arithmetic).
 
-**The purchase.** Via the source program's dyadic-block occupancy clause
+**The implication.** Via the source program's dyadic-block occupancy clause
 (registry row L325(c), quoted at its recorded standing -- re-cite the live
 ledger row before consuming), linear value growth confined to a strip
 window forces density-one occupancy of dyadic blocks at infinitely many
 scales. So the in-strip-forever adversary of L321(iv)'s +1-only pinch face
 is exactly the **density-one dyadic-occupancy adversary**, and plus-side
-in-strip finiteness is purchased by:
+in-strip finiteness follows from:
 
 > **NO-PERSISTENT-DENSITY**: no divergent T-orbit occupies a positive
 > fraction of a dyadic block at infinitely many scales.
 
 Implication direction: NO-PERSISTENT-DENSITY implies plus-side in-strip
-finiteness (bridge = the cone plus the L325(c) consumption; priced at a
-one-page write-up, no new instruments). Relative to the DIV-face close the
+finiteness (bridge = the cone plus the L325(c) consumption; a one-page
+write-up, no new instruments). Relative to the DIV-face close the
 statement is weaker-but-informative -- the KS-mass composite implies far
 more; the value is that the twin theorem becomes the easy bounded-box sign
-of one two-sided ledger pinch while the plus side is priced in a genuinely
-different currency (occupancy mass, not ledger positivity).
+of one two-sided ledger pinch while the plus side is controlled by a genuinely
+different quantity (occupancy mass, not ledger positivity).
 
-**Posed sub-problem (what a child attacks).** Attempt NO-PERSISTENT-DENSITY
+**Posed sub-problem.** Attempt NO-PERSISTENT-DENSITY
 from in-tree rows at their recorded standing -- the dwell caps of registry
 row L343(b) and the entry/landing caps of registry row L330(b)/(d) -- plus
 at most one new counting lemma. If it composes, a corner of the strip face
 closes at composable tier; if it visibly cannot, the failure isolates which
 entry class (down-entries at density) carries the remaining strip
-difficulty -- a priced output for the DIV-face program either way.
+difficulty -- informative for the DIV-face program either way.
 
 **First probe.** Adversarial one-page write-up of cone + pigeonhole;
 re-verify the cone on the two exhibits by exact integer arithmetic.
@@ -80,11 +80,11 @@ Neither has been run.
 the +1 entering as the Lambda increment at each odd transition. Geometric:
 the cone is the horocyclic shadow of the affine walk at bounded height
 (see the affine walk lead under
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/affine_iwasawa_walk_home/_index|L568's ladder]]).
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/affine_iwasawa_walk_home/_index|L568]]).
 
 **Sign-site.** The +1's own Lambda stream finances exactly the linear
-growth that the occupancy currency kills -- the pinch is priced where the
-stream feeds.
+growth that the occupancy argument kills -- the pinch is accounted for where
+the stream feeds.
 
 **Fences.** Consumes the strip hypothesis only; no Fourier object (the
 L404 pricing is not touched); no Baker input; the L566 RIDER is not spent.

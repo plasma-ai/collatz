@@ -7,7 +7,7 @@ desc: |
   kappa_* depth floor formal from B2; the firing functional E names
   the exact reach {E = infinity}, Bernoulli-a.e. finite, so it cannot
   close P5 at any sharpening; a pair-balanced germ proves silence;
-  RC1 collapses the block-power board (A, E, Z, Z', V) into it,
+  RC1 collapses the block-power family (A, E, Z, Z', V) into it,
   strictly. Tier 0; prior-art reading owed.
 tags: []
 sources: []
@@ -41,7 +41,7 @@ awaiting adversarial audit**; PB1–PB3 and the weld identity RC1 are **proved
 machine-certified computation); Corollaries RC2–RC4 are consequences of
 tier-0 candidate inputs (`Z ⊊ Z′ ⊊ V`, THEOREM W(b), CG′) and are never
 stronger than their weakest input; the `E_T` measurements are **computational
-evidence** at their stated ranges; the board reading is **prose judgment**,
+evidence** at their stated ranges; the inventory reading is **prose judgment**,
 labelled where it appears. No tier is asserted; nothing here has been through
 an independent pass.
 
@@ -135,7 +135,7 @@ second prime channel.** Per-letter: a future letter is worth `3` at zero time
 cost, a past letter `2log₂3 = 3.169925` at time cost `δ = 0.754888`, net
 `2.415037 < 3`, so `K = 0` is strictly optimal — which is why the two-sided
 route yields slope `3.5` and the one-sided route `κ_* = 3.974`. In
-particular, multiplying the 2-power difference by the 3-power difference buys
+particular, multiplying the 2-power difference by the 3-power difference gains
 nothing — not as an accident of a balanced product, but because the 3-adic
 past datum *is* the 2-adic past datum.
 
@@ -164,7 +164,7 @@ finite floor criterion on
 > `35 − 22log₂3 > 0` by `2^{35} > 3^{22}`), and
 > `liminf_n p_d(n)/n ≥ κ_*` (LC2; immediate from Corollary RT).
 
-This floor adds no new bound to the board:
+This floor adds no new bound to the inventory:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]
 already carries it in parity coordinates as Corollary B2 at depth ceiling
 `A = 3`, with the exact constant identity
@@ -296,8 +296,8 @@ supremum is attained on a finite range. ∎
 have realizers form a countable, hence `μ`-null, set. CG does **not** say the
 enemy escapes. It says the instrument's positive reach is `μ`-null, so the
 instrument returns no information about a `μ`-generic germ — which is exactly
-where a high-complexity enemy would sit. The face prices out; it does not
-decide.
+where a high-complexity enemy would sit. The face has an exactly bounded
+reach; it does not decide.
 
 **Measured firing and silence (computational evidence, stated ranges).** The
 truncated functional `E_T` (repeats inside `[0, T]`, factor length capped)
@@ -343,7 +343,7 @@ Substitute. ∎
 > `(7.5690814, 7.5691223)` from `⌊10⁶·log₂3⌋ = 1584962`).
 
 This is a **recurrence** slope, distinct from the complexity slope `κ_*` of
-section 3: it prices the pair-balanced stratum directly.
+section 3: it quantifies the pair-balanced stratum directly.
 
 > **Proposition PB3 (source-side sufficient condition).** If for some
 > `γ ≤ 2c/7` and `C₀ ≥ 0` the runs
@@ -412,10 +412,10 @@ the exhibited collision's exact score is slack in PB3's constants; whether the
 sup `E(d*)` is attained at `(208,240,60)` is evidence (the argmax freezes over
 a `3000`-position scan), not proof. The exact recurrence threshold for the
 general unit-gap `{2,3}` class — the analogue of PB2's `2c/7` slope — is open
-(PB2 prices the pair-balanced stratum only). Whether `d*` has a realizer is
+(PB2 quantifies the pair-balanced stratum only). Whether `d*` has a realizer is
 open: off-face says nothing — Theorem CF is silent there.
 
-## 4c. The repetition board collapses into the collision face
+## 4c. The repetition family collapses into the collision face
 
 **Standing: tier 0.** RC1 is proved (elementary); RC2–RC4 are consequences of
 tier-0 candidate inputs (`Z ⊊ Z′ ⊊ V`, THEOREM W(b), CG′) and are never
@@ -457,7 +457,7 @@ RC1's quantity stays bounded above and `V` never fires: the witnessing
 collision is a **nonconsecutive** repeat across a gap of length `M`, not a
 block power. ∎
 
-> **Corollary RC4 (board-wide pricing).** The block-power repetition family —
+> **Corollary RC4 (family-wide reach).** The block-power repetition family —
 > `A`, `E`, `Z`, `Z′`, `V`, and every sharpening of their constants — has
 > positive reach inside `{E = ∞}`. By Theorem CG that set is `μ`-null, and by
 > Theorem PB4 it omits an explicitly named pair-balanced germ. Hence **no
@@ -482,21 +482,21 @@ and the per-`R` excess is `5.612781` at every scale
 already excluded by the complexity floor alone (Corollary TM's subsumption,
 section 2); the context constructions are not needed for the conclusion, only
 to make the exclusion *effective* at a stated scale, which is what this
-constant buys.
+constant provides.
 
-## 6. Board effect (prose judgment, labelled)
+## 6. Effect on the instrument inventory (prose judgment, labelled)
 
 1. The
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
-   instrument board gains a wall distinct from the deficit-sign,
+   instrument inventory gains a wall distinct from the deficit-sign,
    fixed-horizon, measure/dimension and 3-adic finite-memory walls it carries,
    and from the fixed-prime congruence wall beside them: the **equal-factor
-   collision wall** (CF/CG′), which prices out the whole
-   recurrence/complexity instrument family at once.
+   collision wall** (CF/CG′), which rules out the whole
+   recurrence/complexity instrument family at once as a P5 closer.
 2. Filing
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]],
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
-   and Theorem R as three mechanisms overstates the board; they are one face.
+   and Theorem R as three mechanisms overstates the inventory; they are one face.
 3. Why it cannot be pushed: (F)'s two inputs are both drift data, and the `+1`
    enters only through the single positivity step `0 < z_t − z_s`. The face is
    ghost-adjacent by construction — it fails to kill the deposit-free ghost
@@ -550,18 +550,18 @@ exhibited collision's exact clocks `(N₃₀₀, D₂₄₀) = (1050, 600)`.
   family.
 - **The subsumption changes what LC is** (a coordinate change of a shelf
   bound), not whether it is correct.
-- **Nothing is minted** and no route is adopted or ranked.
+- **No claim id is minted**, and this page selects or ranks no route.
 
 ## Open verification obligations
 
 **Two-stage independent verification.** Everything here is
-tier-0/candidate. Verification reads the steady-drift lead's wall-steward
-verdicts (the OPEN ITEM docket on
+tier-0/candidate. Verification reads the steady-drift lead's wall
+verdicts (the open-item list on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]])
 where the SEVENTH-wall identification is consumed; it does not wait on
 the carry page's separately filed three-package pass.
 
-**Steward one — the face and its calculus (5 lots).**
+**First stage — the face and its calculus (five items).**
 (1) Proposition F (the ledger inequality
 `N_{t+M} ≤ log₂((n+1)e²) + D_t·log₂3`); (2) the two-sided
 repeat-excess theorem and its collapse into the face (§2 — the
@@ -569,20 +569,20 @@ no-second-prime-channel identity); (3) Lemma C (the parity↔depth
 conversion, §3); (4) Proposition C2 (B2 at `A = 3` implies LC2);
 (5) the Thue–Morse optimum (§5) with the κ* floor.
 
-**Steward two — reach, ceiling, and the survivor packages (after
-steward one; 6 lots).** (1) Theorem R with Corollaries RT/LC;
+**Second stage — reach, ceiling, and the survivor packages (after
+the first; six items).** (1) Theorem R with Corollaries RT/LC;
 (2) Theorem CF (the reach formula, both directions); (3) Theorem CG
 and Corollary CG′ (the ceiling: the face closes P5 at no sharpening),
 audited jointly with the V/CG′ quantifier weld against
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]];
 (4) PB1–PB4, the pair-balanced stratum's exact threshold with its
-explicit silent germ (§4b); (5) RC1–RC4, the repetition-board
-collapse into the face (§4c, jointly with lot 3's V/CG′ weld reading
+explicit silent germ (§4b); (5) RC1–RC4, the repetition-family
+collapse into the face (§4c, jointly with item 3's V/CG′ weld reading
 since RC2–RC4 consume THEOREM W(b) and CG′); (6) the
 ghost/twin scoping of every ceiling clause (the face vanishes on the
 deposit-free class — each verdict states its own ghost behavior).
 
-The López–Stoll grave brick is NOT pooled here: its verification line
-lives with the owning route page
+The López–Stoll grave brick is not included here: its verification line
+lives with the route page
 ([[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]]),
 where the grave verdict and brick are filed.

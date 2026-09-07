@@ -30,5 +30,5 @@ L42-style rig.
 ***
 
 One lead stands on this claim, open: the published-search
-complement, filed so the five-class boundary is never priced
+complement, filed so the five-class boundary is never assessed
 without the printed program that searched part of it.

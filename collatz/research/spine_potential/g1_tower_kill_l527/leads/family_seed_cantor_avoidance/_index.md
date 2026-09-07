@@ -8,7 +8,7 @@ desc: |
   avoids the nonnegative integers. The choice-tree embedding is
   isometric; the seed map is the address map of the IFS
   {2x, (2x-1)/3}; the Lopez-Stoll series is the only printed handle
-  for exact seeds. A graded test program is posed.
+  for exact seeds. A staged test program is proposed.
 tags: []
 sources:
   - "J. Lopez, P. Stoll, The 3x+1 conjugacy map over a Sturmian word, INTEGERS 9 (2009), #A13, 141-162; Theorem 1 + Corollary 2 pp. 144-145"
@@ -56,7 +56,7 @@ carry-differential addresses. Ghost-killer: the branching differential
 siblings. Non-collision (no envelope-vs-complexity read); H1 in the
 TENDING form throughout.
 
-## Test program (graded steps; steps 1–2 largely discharged in closed form)
+## Test program (staged steps; steps 1–2 largely discharged in closed form)
 
 The census-and-series halves of this program are now obtained as law on
 [[research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|band_return_seed_floors]]:
@@ -91,12 +91,12 @@ without the series.
    the value is the minimal terrain, the printed handle, and the new
    data axis, never a claimed shortcut.
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED.** The IFS/address framing is the set-level home for the
-family-kill records now accumulating: the theta-family and block-height
+The IFS/address framing is the set-level home for the family-kill
+records now accumulating: the theta-family and block-height
 kills ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]],
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]])
 are proved seed-irrationality instances on schedule slices of exactly
 this Cantor set — first entries for the census step of the three-step
-program posed here. The census itself stays scout/spawn material.
+program posed here. The census itself remains to be carried out.

@@ -2,10 +2,10 @@
 name: research/wall/wallb/d2_d3/threshold_table_l201/doors/theta_1x_sliver
 desc: |
   The Theta(1/x) anchor-face survival — the door's one live
-  sliver, priced: for it to matter, the certificate class must
-  leave the fixed-atom linear format AND divergent orbits must be
-  maximally-lingering sub-geometric. Both conditions point outside
-  door 3. Fence, not hope.
+  sliver, with its requirements stated: for it to matter, the
+  certificate class must leave the fixed-atom linear format AND
+  divergent orbits must be maximally-lingering sub-geometric. Both
+  conditions point outside door 3. Fence, not hope.
 tags: []
 sources: []
 status: walled
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 Walled by
 [[theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202]]
 inside the MARF format, a theorem; what remains of it lives outside
-the format and is priced here rather than pursued.
+the format, and its requirements are stated here rather than pursued.
 
 **The approach.** Theorem (ii) exhibits a genuine survival: at the
 cone boundary (E_C = 0, alpha < 0) the schedule
@@ -46,6 +46,6 @@ infinite only on maximally-lingering sub-geometric profiles (the
 level-visit cap ~2^L/K from value distinctness) — so divergent
 orbits would additionally have to be sub-geometric, an
 orbit-structure input no certificate in this program supplies.
-Price: (i) is a format change, (ii) is new knowledge about orbit
+In sum: (i) is a format change, (ii) is new knowledge about orbit
 profiles, not about schedules. The sliver is real, bounded, and
 worthless to this door: fence, not hope.

@@ -5,7 +5,7 @@ desc: |
   the tape-infinitude equivalence (L601), the finite-window
   obstruction theorem (L600), the tape-bit dictionary, and the SUST
   instrument as held links; proving (S) — any sustainable-horizon
-  bound F(B) — and the finitisation step as the ordered gap docket.
+  bound F(B) — and the finitisation step as the ordered gap list.
   The kill portfolio's second map, distinct from the clearance
   path: it drops the block/window/ledger machinery and fights on
   integrality of the 2-adic seed. Lead language.
@@ -43,8 +43,8 @@ the two meet only at the war statement itself.
    tier rides the open shells.
 
 2. **HELD — [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], the
-   tape-infinitude form (tier 0, read live; its pooled docket pass
-   returned refuted-as-stated on card-surface defects with the core
+   tape-infinitude form (tier 0, read live; its independent verification
+   pass returned refuted-as-stated on card-surface defects with the core
    ν/TIF\* content and the H1⇒DIV\* note independently re-derived
    SOUND — the card carries the repairs).** **L527 ⟺ TIF\***: every parity
    word with DIV\*(w) ∧ H1(w) has 2-adic seed `ν(w)` with infinitely
@@ -53,7 +53,7 @@ the two meet only at the war statement itself.
    `ν` is Bernstein's Φ by the machine-checked identification cited on
    the card, so TIF\* is a slice of the open half of the
    Bernstein–Lagarias Periodicity Conjecture). An equivalence, never a
-   reduction — the link buys the vocabulary, not distance. The DIV\*
+   reduction — the link supplies the vocabulary, not distance. The DIV\*
    conjunct is redundant on the integer slice (the card's own note:
    H1 implies DIV\* on positive integers), so the demand this map must
    ultimately consume is ONE tail — H1's eventually-always quantifier —
@@ -65,7 +65,7 @@ the two meet only at the war statement itself.
    a ledger row of its own.
 
 3. **HELD — [[theory/g1_tower/L600_post_tape_universality/_index|L600]],
-   post-tape universality (tier 0, read live; its docket pass refuted
+   post-tape universality (tier 0, read live; its verification pass refuted
    the THEOREM 2(3) clearance-stability clause — excised on the card —
    while T1, LEMMA A, and the zero-access components survived; this
    link rides only the survivors).** No
@@ -81,7 +81,7 @@ the two meet only at the war statement itself.
    the anchor-block closed form — bit production is an exact function
    of word and read-prefix state — and the tape-exhaustion statement:
    `η_N = 0` for `N ≥ bitlength(n)`, so the dictionary is content-free
-   exactly where the tail lives. The link buys the honest wall (branch
+   exactly where the tail lives. The link supplies the honest wall (branch
    (i)-via-the-tape is dead as posed) and the exact bookkeeping any
    branch-(ii) instrument consumes.
 
@@ -93,7 +93,7 @@ the two meet only at the war statement itself.
    sufficient, strictly between the no-divergence horn and the kill
    unless the finitisation step is supplied; the zero-threshold
    obstruction `SUST(B,0) = ∞` fixes the quantifier order. The link
-   buys the exact pricing of what remains.
+   supplies the exact statement of what remains.
 
 6. **GAP t1 — prove (S) (owner: the rank-1 door
    [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]];
@@ -105,7 +105,7 @@ the two meet only at the war statement itself.
    (link 3); the fixed-shift blindness of L331's THEOREM FS (SUST's
    currency is a fixed-shift germ; the named escape is the
    rational-shift menu — fences on the door's routing block; the L331
-   row is open/untiered and consuming it prices its own verification);
+   row is open/untiered and consuming it requires its own verification);
    the no-word-uniform-prepayment fence (constants 40 → 58); the
    H2-overlap weakening must break any proof as written (door clause
    2); and finite seed cardinality alone is NOT a proof — one seed
@@ -126,7 +126,7 @@ the two meet only at the war statement itself.
    structure — any t2 proof must consume pd-anchor structure (the
    Q-recursion and financing laws), never sequence combinatorics
    alone; this is the door's clause-2 discipline applied to the
-   finitisation itself. REPRICED by the burst-cooldown witness `w*`
+   finitisation itself. REASSESSED by the burst-cooldown witness `w*`
    ([[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]]):
    word-level RDX is FALSE, so t2 cannot be closed positionally at
    all — any t2 proof must consume `ν(w)`-integrality on the
@@ -157,7 +157,7 @@ the two meet only at the war statement itself.
    gap, bank growth, or record drop (the wall witnesses and the killed
    family agree in every one of those currencies). The surviving
    finite conditioning class — whole-history/positive-density demands —
-   is REAL and priced
+   is REAL and delimited
    ([[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]),
    and its provability pivot is localized to exactly ONE
    consecutive-pd link past the seed horizon
@@ -240,12 +240,12 @@ the two meet only at the war statement itself.
    slope data
    ([[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|theta_reach_boundary]],
    tier 0, candidate proof, conditional on VW 1989) — so GAP t2's
-   demand now has a price: any general-word instrument must either
+   demand now has a stated cost: any general-word instrument must either
    leave the named move grammar (variable modulus / infinite points /
    higher-dimensional Mahler) or strengthen the approximation theorem
-   below Γ(ℓ,0). PRICED EXACTLY — the threshold lever is now spent:
+   below Γ(ℓ,0). MEASURED EXACTLY — the threshold lever is now spent:
    the strongest located print (Rochev 2011 Thm 1.1, p-adic m-point
-   cyclotomic-Hankel, statement primary-verified) buys exactly the
+   cyclotomic-Hankel, statement primary-verified) reaches exactly the
    period-1 (two-point) quasi-affine fibers — whole-corridor, indeed
    whole-quadrant — and no more in ANY encoding; each further period
    costs a measured factor in the cyclotomic-dividend exponent
@@ -270,11 +270,11 @@ The composed warrant of the contiguous held prefix is tier 0 (links
 2–5 are tier-0 rows and leads; link 1 alone is tier 2) — the map
 asserts navigation, never standing.
 
-**First inhabitant asset on the gap docket (navigational, tier 0):**
+**First inhabitant asset on the gap list (navigational, tier 0):**
 the AP-ramp family
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]],
-candidate proof, non-author audit pooled at the fleet level, graded
-rank 1 on this shell's ladder) is the first explicit infinite
+candidate proof, with a non-author audit on record) is the first
+explicit infinite
 DIV\*∧H1 family with `ν(w)` proved-candidate irrational — the first
 object of the exact kind t2's strengthened wall demands (consuming
 `ν(w)`-integrality). It kills a slice, never L527: the transfer gap
@@ -305,7 +305,7 @@ collision firing boundary
 ([[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]],
 candidate proofs, exclusions conditional on the filed exclusion law's
 rung) holds an UNCOUNTABLE proved-TIF\* family inside DIV\*∧H1
-covering every height row `θ ∈ (0, 1]` — where this docket previously
+covering every height row `θ ∈ (0, 1]` — where this gap list previously
 held one word — together with the exact ceiling: positive-entropy
 words defeat universal exclusion at every row, so the residual
 between the collision instrument and the class-uniform demand is the
@@ -317,23 +317,23 @@ link.
 ## The shorten answer of record
 
 This map was charted at the reconciliation that walled the tape lane
-and priced the SUST instrument, and re-reconciled after the
+and delimited the SUST instrument, and re-reconciled after the
 clearance-side coset closure: the gap has NOT shortened — the
 instrument space narrowed again (branch (i)-via-tape dead; fixed-shift
 blindness named; the common-supplier hope refuted; and the clearance
-map's coset/S-unit injection faces priced closed, so the surviving
+map's coset/S-unit injection faces closed, so the surviving
 demand load concentrates on exactly this map's currency — integrality
 of `ν(w)`), and the first candidate inhabitant family stands on the
-docket. The weld pass narrowed it once more: the demand is one tail
+gap list. The weld pass narrowed it once more: the demand is one tail
 (H1's), its finite slices are walled or realizable except at exactly
 one localized link, and two inhabitant assets now stand on the gap
-docket. The collision measurement narrowed it a third time, both ways
+list. The collision measurement narrowed it a third time, both ways
 at once: the proved-TIF\* territory expanded from one word to an
 uncountable all-rows family, and the whole envelope/complexity
 instrument class closed as a class-wide route — the surviving demand
 is exactly entropy-side integrality plus the pivot's second link.
 The corridor closure narrowed it a fourth time: the theta flank's
-threshold lever is SPENT (the strongest located print buys period 1
+threshold lever is SPENT (the strongest located print reaches period 1
 in any encoding, and the whole R1 slice is closed at candidate rung
 wherever it meets the tape form's hypothesis), the corridor frame is
 corrected to the DIV\*-free tape frame, and the uncovered ground is a

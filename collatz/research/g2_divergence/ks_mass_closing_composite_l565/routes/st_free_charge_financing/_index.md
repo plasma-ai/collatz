@@ -23,18 +23,19 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Recorded by its author; tier 0. Lead language throughout:
-navigation for the front that owns the claim, never standing.
+navigation, never standing.
 
-**Independent verification lane.** The sealed six-lot cycle that adjudicated
-this route — three of its lots do — is adopted at
+**Independent verification.** The independent verification cycle that
+adjudicated this route (three of its six verdicts concern this route) is
+preserved at
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/_index|evidence/verify/]]:
-the report of record, the docket record, and the runnable legs behind the
-corrections this page carries (the exact slope gap, the corrected scopes, and
-the `j = 100000` crossing cell). Every lot verdict there is
+the report of record, the README recording all six verdicts, and the runnable
+legs behind the corrections this page carries (the exact slope gap, the
+corrected scopes, and the `j = 100000` crossing cell). Every verdict there is
 refuted-as-stated, and the record moves no tier.
 
 **The defect this route repairs.** The composite's ST-free charge route
-(hypothesis (2)(ii): O(j^2) per window) prices each window as the tier-1
+(hypothesis (2)(ii): O(j^2) per window) charges each window the tier-1
 per-run cap 2L\*(j)-1
 ([[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)) times a
 "chain factor ~0.66j" — and that factor is UNSOURCED: it occurs only inside
@@ -84,7 +85,7 @@ finite probe. Separately,
 the Lemma-ST source statement and window quantifier remain the entry-6
 scope debt.
 
-**What landing buys.** The weighted cap discharges L565(2)(iii), while the
+**What landing establishes.** The weighted cap discharges L565(2)(iii), while the
 j^-4 count discharges (2)(ii); together with the source-scoped ST class they
 form an exhaustive conditional charge leg. With the remaining count/routing
 hypotheses at their recorded standing, each class contributes O(j^-2), and
@@ -99,8 +100,8 @@ Sigma_g g W_j(g) over gap > Theta_eps(j), against the 0.66j display and the
 2^j/j^3 shape. Shape-consistent output validates the mint and re-poses
 hypothesis (2)(ii) on it; a small-j window chaining more than ~0.66j runs
 forces the citable form to demote the ST-free route to the
-sliver-plus-corridor classes. Either outcome is a priced, filed-form
-sharpening of this claim's charge financing.
+sliver-plus-corridor classes. Either outcome sharpens this claim's
+charge financing in citable form.
 
 **Delivered-form note (the sentence above is the pre-registered wording,
 kept in place; superseded as delivered, citable never relied on — the
@@ -170,7 +171,7 @@ ST gives `O(j)*O(2^j/j^3)*2^-j=O(j^-2)`; LOW gives
 does not establish any of the three asymptotic hypotheses. The Lemma-ST
 source-level scope check remains cross-horn entry 6's explicit debt.
 
-**The counting board is spent on this class (leg (i) GRAVED; tier 0; evidence/census_horizon + evidence/extended_levels).**
+**The available counting bounds are exhausted on this class (leg (i) GRAVED; tier 0; evidence/census_horizon + evidence/extended_levels).**
 
 The class this route must finance is
 `C_j = { non-dipping, cheap, gap g > Theta_eps(j) }` with
@@ -267,7 +268,7 @@ is exactly `2` once `E >= j`. On this class the cap is saturated everywhere:
 The class begins at `Theta_eps(j) ~ 0.6638 j`, above the saturation point
 `j/log2 3 ~ 0.6309 j`, by the fixed ratio `log2 3 / 1.50658 = 1.0520...`
 (rational proxy `79248/75329`) — a 5.2% margin at every level, not an
-asymptotic accident. What saturation buys, exactly: the exits-per-word factor
+asymptotic accident. What saturation yields, exactly: the exits-per-word factor
 contributes a constant `2` throughout the class, so any decay a census of the
 shape *(admissible words) x (exits per word)* delivers must come entirely from
 the admissible-word factor. Saturation does NOT make that factor nondecreasing
@@ -339,7 +340,7 @@ satisfies `g > C_j`. The condition `c(W) > C_j` therefore carries **no** gap
 information: it is purely a level-oscillation-count condition. A gap-weighted
 census leg must read it as a gap condition, and there is none to read.
 
-**Correction owed to the split text as first staged.** The board-map line "LOW
+**Correction owed to the split text as first written.** The line "LOW
 (`100c<=66j+100`) is conditionally financed by an O(j^2) charge plus a j^-4
 count" should not read as though a filed row carries the `j^-4` count: by (A)'s
 `j^-4` row, L341(iii) cannot supply it on this class, and no other filed row
@@ -385,7 +386,7 @@ consequences, stated two-sidedly:
 The shape data at the same levels: LOW's normalized count
 (`|LOW| j^4/2^j`) rises monotonically 78 → 1326 over j = 10…30, and HIGH's
 normalized weighted sum (`(Σ_W c(W)) j^3/2^j`) rises 163 → 404 over
-j = 20…30 (the 26–30 aggregates adopted from the same instrument's
+j = 20…30 (the 26–30 aggregates taken from the same instrument's
 completed run). The clause-(ii)/(iii) count hypotheses are eventual and remain
 uncontradicted, but no onset of the hypothesized decay is visible in the
 enumerable range.
@@ -407,7 +408,7 @@ positivity). No kill is claimed anywhere on this route: it finances a
 CONDITIONAL cashing schema (this claim's own scoping), never an
 unconditional DIV closure.
 
-**Fences.** The graded dead terrain beside the kill shell
+**Fences.** The recorded dead terrain beside the kill shell
 (forced_window_reduction) is not consumed or contradicted here; the
 L585 regular-variation fence stands as the prosecution check on any
 weight-design shortcut attempted in place of the mint.

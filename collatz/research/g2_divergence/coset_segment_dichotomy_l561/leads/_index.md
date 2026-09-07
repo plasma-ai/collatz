@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_segment_dichotomy_l561/leads
 desc: |
-  The claim's lead folder: durable graded observations on the cube
+  The claim's lead folder: durable observations on the cube
   coset modulo 3^n -- the mod-9 localisation is an equality, not an
   inclusion, so a full period's value set is completely pinned and
   conductor-free, and what stays open for proper segments is the

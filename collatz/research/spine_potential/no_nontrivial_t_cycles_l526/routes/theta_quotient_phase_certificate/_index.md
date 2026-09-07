@@ -54,8 +54,8 @@ question — carried there by the theta_phase_certificate record):
    per-translate overlap lemma (each of the 92 signed coordinate
    translates contains at most 1,730 source residues) is provable at
    the (7,5) exemplar without importing the exhaustive source-residue
-   census -- so the lemma the non-enumerative form was priced on
-   lands, but by (1) what it buys is an emptiness proof in theta
+   census -- so the lemma the non-enumerative form depended on
+   lands, but by (1) what it yields is an emptiness proof in theta
    language, not a decider with independent reach.
 3. **The dual route dies on the T(k) squeeze.** Expanding the quotient
    on the dual side does not escape (1): the dual expansion's terms
@@ -70,7 +70,7 @@ family whose deciding quantity is NOT identically bounded below by the
 hit count N(t) -- i.e., a form that escapes the normalization identity
 in (1) while still consuming the literal coset -- demonstrated first
 on the same toy battery (planted hits flagged, twin phase HIT, avoiding
-phase certified) before any depth is priced.
+phase certified) before any depth is spent.
 
 ## Mechanism
 
@@ -87,8 +87,8 @@ quantitative family the relative_phase_wall
 (the corner_window door's sixth amendment) leaves live: the deciding
 quantity consumes the coset t itself, never |f(xi)| data. Against the
 carry_collapse pre-filter the quotient is not an S-degree-<= 2 carry
-form; against cover-pricing it currently pays the census price honestly
-(see the gap below).
+form; against the door's cost comparison it currently carries the full
+census cost honestly (see the gap below).
 
 ## What is probed at toy scale (evidence/, re-run from this location)
 
@@ -119,7 +119,7 @@ that each of the 92 signed coordinate translates contains at most 1,730
 source residues, converting the toy certificate into a non-enumerative
 one. The lemma is resolved -- proved census-free at the (7,5) exemplar
 (closure section, item 2) -- but the normalization identity (closure
-section, item 1) shows what it buys: a census-free emptiness proof in
+section, item 1) shows what it yields: a census-free emptiness proof in
 theta language, never a decider whose reach exceeds the emptiness it
 presupposes.
 

@@ -30,24 +30,24 @@ successor.
 
 ***
 
-**Status: open (probed). Graded by the owning front: ADOPTED, live.**
-Everything here is Tier 0; the central statement is a **candidate
-proof refutation-failed in the commissioned fresh-context docket,
-conditional on L580's stated anchor coordinates and THEOREM U** — a
-candidate verdict, not a tier move; L580 remains the named
-condition, consumed at the tier the live ledger row carries. The verifier independently supplied the implicit
+**Status: open (probed).** Everything here is Tier 0; the central
+statement is a **candidate proof that an independent fresh-context
+verification pass failed to refute, conditional on L580's stated
+anchor coordinates and THEOREM U** — a candidate verdict, not a tier
+move; L580 remains the named condition, consumed at the tier the live
+ledger row carries. The verifier independently supplied the implicit
 `q = d − k ≥ 1` seam, audited the Bugeaud–Laurent specialization and
 propagated cutoff, reproduced the six-hop census by a disjoint reverse
-enumeration, and checked that all six sources reach 1. Owner's grade
-record: the evidence re-run from the corpus home is green and
+enumeration, and checked that all six sources reach 1. Author-side
+assessment: the evidence re-run from the corpus home is green and
 byte-identical (16 cells settled, 6 hops, every source reaches 1, the
 ceiling-inflation mutation fires); the marginal-content claim holds
 against the standing rows (the only effective-and-exhaustive result on
 the bank square, on its declared slice); the twin-blind admission is
 the honest reading of the lens — the sign-site is named and its
 non-consumption recorded as a limit, lawful for a demand-side fragment
-with no H1 input. Verify debt: queues on the L580 estate behind the
-spine rows' pooled pass.
+with no H1 input. Independent whole-statement verification of this
+lead remains open.
 
 **What it is.** L580(a)'s bounded-endpoint hop exclusion is ineffective by
 construction — the claim's own scope clause says so loud: *"Ineffective
@@ -137,7 +137,7 @@ solution list, and it does so on a strict slice of the square.
   bound — the shelf holds
   [[library/diophantine_linear_forms|Mignotte–Voutier's 2022 three-log
   kit]] — but no constants have been extracted here, so the general case is
-  a priced obligation, not a result.
+  a stated obligation, not a result.
 - **Fixed banks, not moving ones.** The cutoff is per cell. Making it usable
   when the bank bound moves with the contemporaneous clearance is L580's
   MOVING-BANK obligation, untouched.

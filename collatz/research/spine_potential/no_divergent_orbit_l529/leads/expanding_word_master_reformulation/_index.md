@@ -8,7 +8,7 @@ desc: |
   L529); the integer slice of Bernstein–Lagarias Periodicity on
   expanding words, no published partial. MI: L568's named-missing
   windowed coset-minimum bound, its three window regimes the three
-  shells' filters. Bridges priced. Tier 0.
+  shells' filters. Bridge obligations stated. Tier 0.
 tags: []
 sources: []
 status: open
@@ -70,13 +70,13 @@ layer (the drift-regime split between expanding and periodic words is
 exact; a periodic word's functional is the cycle rational, a different
 regime, not a limit case).
 
-**Bridge obligation (priced).** Two cheap bridges, both already carried:
+**Bridge obligation.** Two cheap bridges, both already carried:
 L601's tape identity (tier 0, proved on its row) and the bridge package
 route above, whose posed sub-problem — the mint with non-author audit of
 the two congruence proofs — is exactly this lead's outstanding bridge
 debt. Until that mint lands, M2's two-shell equivalence is a tier-0
-composition, and any grade of M2 prices the bridge, not just the
-reformulation.
+composition, and any assessment of M2 must include the bridge, not just
+the reformulation.
 
 **Published coordinates.** M2 is the integer slice of the open half of
 the Bernstein–Lagarias Periodicity Conjecture restricted to expanding
@@ -105,8 +105,8 @@ impossible. What one statement could serve is the
 
 The three shells consume three window regimes — three instances of one
 bound, not one theorem: **L526** needs the window-0 / one-cell form at
-the single pinned `m = 92` conductor (finite, priced by the corner
-door's own bar); **L528's corner** needs polylog(`D`)-window escape
+the single pinned `m = 92` conductor (finite; the corner door's own bar
+sets its cost); **L528's corner** needs polylog(`D`)-window escape
 infinitely often along log-band ladders (the band pins
 `Δ_N/2^{H_N} = Θ(N²)`, so tape termination at offset `t` needs
 `m(coset_N) ≤ N²·2^t` forever). The filed tier-0 band-to-digit page records
@@ -144,7 +144,7 @@ periodic, outside M2's class), and MI's carry cosets negate exactly
 
 The bridge mint (the named obligation), then the M2 mint as a claim of
 record; independently, any proved MI instance in any of the three window
-regimes — the window-0 cell instance is finite and purchasable now, the
+regimes — the window-0 cell instance is finite and within reach now, the
 quadratic-drift instance may already have a proved-candidate cousin in
 the corpus's q-difference lane (a downstream check owed at consumption,
 not asserted here), and the polylog middle band is the war.

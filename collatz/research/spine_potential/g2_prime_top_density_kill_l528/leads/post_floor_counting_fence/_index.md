@@ -89,12 +89,12 @@ anchors are pd: later anchors have depth 2 at T-distances t >= 2, and
 
 ## The fence also covers the forced package
 
-The witnesses satisfy the root-filed forced package
+The witnesses satisfy the forced package
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]])
 as well, provably: gamma_j is identically 1 and rho_j grows linearly
 (per-period rate 7 log2(3) - 11 at m = 3), so all four ledger series
 have geometrically decaying terms along any realized prefix.
-Consequence for the residual's statement: conjoining (PACKAGE) buys
+Consequence for the residual's statement: conjoining (PACKAGE) gains
 nothing against word enemies — this settles the residual's filing shape
 (the (PACKAGE) filing rule on the residual page).
 
@@ -110,7 +110,7 @@ them; the entropy core rests on the certificate, not on them. The
 fence is not one lucky word, so
 "measure-zero artefact of a periodic construction" does not retire it.
 Behind it sits the Terras parity-vector bijection (residues mod 2^N to
-length-N words — the front's cylinder congruence,
+length-N words — the cylinder congruence,
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) terrain):
 each integer n <= B realises exactly ONE length-N word, so word-level
 enemies are exponentially abundant while small realizers are linearly
@@ -214,8 +214,8 @@ Applied to this page's own positive-entropy witness sets, that law:
   law-affordability — and no law-affordable fraction or entropy rate
   for the surviving set is proved.
 
-**The fixed-length {P,Q} sub-family, placed.** The 4.9 witness family
-(P = B_3B_4, Q = B_4B_3, B_m = 10(110)^m: fixed length 25q, fixed
+**The fixed-length {P,Q} sub-family, placed.** The fixed-length witness
+family (P = B_3B_4, Q = B_4B_3, B_m = 10(110)^m: fixed length 25q, fixed
 one-count 16q, depth-1 pd cells at density 9/25, exact local
 residues, clock multiplier 3^16/2^25 per macroletter) is a SUB-FAMILY
 of the recorded
@@ -243,8 +243,9 @@ m = 3 and m = 5, N <= 400). The value-side arm holds on natural
 word-level enemies with enormous margin; what the center gate must
 prove is UNIFORMITY over an adaptively chosen word from the NT-and-H2
 class, not a sharper bound at fixed data — the shape any
-least-representative / S-unit import must have (the cross-horn entry-9
-survey scope, sharpened). No-free-lunch, so no seat re-walks it: the
+least-representative / S-unit import must have (the scope of the
+cross-horn map's entry 9, sharpened). No-free-lunch, so nobody need
+re-walk it: the
 height-minimising extension of a word prefix follows the actual orbit
 of the current least representative, so a bounded-height word is
 eventually a fixed integer's orbit word — and that restatement is
@@ -261,11 +262,11 @@ new: the fence re-established against the POST-FLOOR hypothesis set
 to satisfy), with an explicit minimal witness, a negative control, and
 the positive-density upgrade killed.
 
-## Verification record (4.11)
+## Verification record
 
-Adjudicated **refuted-as-stated** at the 4.11 REVIEW on the report of
-verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7); this page
-is repaired to the surviving core. Defects found:
+Adjudicated **refuted-as-stated** on the report of an independent
+fresh-context verifier (report at commit 2ea1eea7); this page is
+repaired to the surviving core. Defects found:
 
 - the family-wide occupancy certificate V_j ≤ 47 (N = 600) was false:
   the 24-macroletter code P^5Q^3P^16 attains V_3 = 48, and per-bin
@@ -295,7 +296,7 @@ does not test it, and the leg has no failing input for the advertised
 witness claim. The mathematical clauses are unaffected: the periodic
 witness has the direct uniform bound V_j ≤ 77 (at most 11 period
 indices per dyadic bin at each of the seven odd offsets), independent
-of any horizon, and the steward's reruns matched the committed JSON
+of any horizon, and the verifier's reruns matched the committed JSON
 byte for byte — the defect is in what the leg tests, not stale
 output.
 

@@ -6,8 +6,8 @@ desc: |
   divergent reciprocal sum (bridge proved in-entry, no H2 input), so
   MASS-TaoCC -- some B has finite reciprocal S_B-sum -- empties FaceDIV
   for every W and reduces L528 to FaceCARRY. Deliberately unwindowed:
-  the exceptional-set shape counting methods natively produce; priced
-  one named exponent beyond Tao 2019's log-density zero.
+  the exceptional-set shape counting methods natively produce, one
+  named exponent beyond Tao 2019's log-density zero.
 tags: []
 sources: []
 status: open
@@ -36,10 +36,10 @@ propagates (exit 0 = green).
 **Status: open route (tier 0 throughout; a map — it asserts navigation,
 never standing).**
 
-## Standing after the relocation (owner grading, the G2′ front)
+## Standing after the relocation
 
-Graded at the shell owner's pen against the live ledger; the route
-stays filed as an import-lane program, ranked below the map of record.
+Assessed against the live ledger; the route stays filed as an
+import-lane program, ranked below the map of record.
 
 1. **Link 1 carries a wording defect.** As written ("on every
    divergent orbit the selected odd tail points are pairwise distinct
@@ -66,7 +66,7 @@ stays filed as an import-lane program, ranked below the map of record.
    SECOND emptying of FaceDIV (insurance-class corroboration; the
    h2_cap_div reopening scenario is the one consumer that would make
    it load-bearing again). It currently serves no charted gap on the
-   shell's live maps, and no seat should price it as L528 progress
+   shell's live maps, and it should not be counted as L528 progress
    while the relocation stands.
 
 ## The reformulation
@@ -114,7 +114,7 @@ foreign counting tools fire on the shell).
    held prefix at the lowest tier on the chain; with the bridge still a
    gap, the map warrants nothing about L528 — it navigates.
 4. GAP — MASS-TaoCC itself (owner: this front, with the import lane;
-   the posed sub-problem of record). Priced honestly against the
+   the posed sub-problem of record). Measured honestly against the
    literature:
    [[theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]] T3
    (proved, tier 1 read live) shows Tao 2019 proves LOG-DENSITY ZERO

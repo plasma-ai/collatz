@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/ray_zsygmondy_l75
 desc: |
-  Approaches and exploratory material concerning L75:
-  ray zsygmondy, with the precise claim and its warrants in theory.
+  The g = 1 residual of L75: the coprime directions, including every
+  principal convergent of log2 3, lie outside the ray mechanism.
+  Transporting Lucas/Lehmer primitive-divisor machinery
+  (Bilu-Hanrot-Voutier) to that ladder is walled: every pair-based
+  theorem quantifies over a rank-1 index whose divisor lattice supplies
+  cyclotomic levels, while x^a - y^b is irreducible for gcd(a, b) = 1.
+  Reopening needs a replacement for cyclotomic levels on a
+  Sturmian-indexed family.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

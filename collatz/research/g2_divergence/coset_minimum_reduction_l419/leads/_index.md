@@ -1,8 +1,8 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l419/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  windowed coset-minimum object -- zone localization of the missing
+  The claim's lead folder: durable author-recorded observations on
+  the windowed coset-minimum object -- zone localization of the missing
   repulsion, the ladder step identity, published-engine transfers
   (Stewart two-base, subgroup-interval counts, number-wall
   certificates), and the recorded dead ground. Tier-0 by
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads
@@ -36,7 +36,7 @@ quotient statement. Tier-0 lead material; identifications
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]: Open lead: the windowed bound restates as discrete-log avoidance
 of a short list -- named obligations DL-DOMAIN, DL-POSITION,
-DL-ANCHOR, priced against the prime-modulus count theorem. The
+DL-ANCHOR, assessed against the prime-modulus count theorem. The
 (PRUNE) incidence sieve confines the transport route's re-entry
 lanes by any known divisor at any depth (sign-swap lane empty at
 21 of 38 pairs), so DL-POSITION is needed only in the surviving
@@ -67,10 +67,10 @@ lead material.
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-sum
 theorem is the only published unconditional repulsion in exactly
 this arithmetic (one rational cannot be digit-simple in base 2
-and base 3 at once, by Baker at the conductor). Bridge priced:
+and base 3 at once, by Baker at the conductor). Bridge assessed:
 the executed crossover shows valid swept floors never exceed one
-nonzero digit against 18-bit window demands -- nothing priced at
-computed scales; the asymptotic value sits behind ST-ALIGN,
+nonzero digit against 18-bit window demands -- the engine yields
+nothing at computed scales; the asymptotic value sits behind ST-ALIGN,
 ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
@@ -89,8 +89,8 @@ repulsion actually lives, and the step-closure entry replaces the
 observed 13-recurrence with the exact conductor step identity and
 its family closure. Two recast it: the borrow-machine entry makes
 the windowed bound a quiet-window visitation statement and
-derives the quotient/section law that pre-prices quotient-blind
-instruments dead, while the affine-walk entry offers the
+derives the quotient/section law that rules quotient-blind
+instruments out in advance, while the affine-walk entry offers the
 two-register master frame in which strips, ledgers, and realizers
 are one walk's height, horocycle, and boundary datum. Three
 transfer published engines at honestly stated strength: Stewart's

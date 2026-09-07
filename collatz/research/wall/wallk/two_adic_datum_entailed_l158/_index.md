@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/two_adic_datum_entailed_l158
 desc: |
-  Approaches and exploratory material concerning L158:
-  two adic datum entailed, with the precise claim and its warrants in theory.
+  Two kill routes against L158's verdicts on the pair's 2-adic datum.
+  One would derive the mod-4/8 dichotomy in a pure word-statistics
+  grammar (parity-measure data only, no value-residue atoms), breaking
+  the F1 inexpressibility row; the other would exhibit a grammar
+  containing exponent arithmetic mod 2^k in which the datum is
+  provably not derivable, breaking the port-depth-zero entailment V2
+  and restoring the datum as a candidate wall input. Neither candidate
+  is recorded.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

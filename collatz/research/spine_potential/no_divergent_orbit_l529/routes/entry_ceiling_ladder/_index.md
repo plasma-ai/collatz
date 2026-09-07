@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** Route candidate, tier-0 throughout, filed for the
-owning front to adopt, rank, or grade dead. The target stratum is the
+**Status: open.** Route candidate, tier-0 throughout. The target
+stratum is the
 sub-linear score band: E-words (theta -> +infinity, summable deficit)
 whose odd-point count below the p-th odd time grows like p^beta,
 beta < 1 -- the residual enemy ground after the score dichotomy
@@ -41,7 +41,7 @@ band's profile into cumulative dyadic occupancy Sigma_{j<=y} V_j of
 the blocks B_j = [2^j, 2^{j+1}): a band realizer at profile
 f(p) = p^beta forces return counts R_j >~ j^{1/beta - 2}.
 
-## The ladder (each rung a fundable increment with named prey)
+## The ladder (each rung an increment with named prey)
 
 - **Rung A.** (X-SUB-A): every divergent positive T-orbit has
   R_j <= j^A for all sufficiently large j (equivalently, with L343's
@@ -74,7 +74,7 @@ sequence; the posed question is the induced map's deposit product.
 2^e x' = 3^a x + rho exactly (L146(P3), tier 1) with e ~ a log2 3 on
 near-critical excursions, so R_j large means many near-solutions of
 2^e x' - 3^a x = rho with x, x' in B_j -- a per-scale rigidity
-question to be priced WITHOUT anchored linear-forms input (the
+question to be posed WITHOUT anchored linear-forms input (the
 non-anchored lane is the 2-adic digit/coset geometry).
 
 ## Posed sub-problems (in order)
@@ -89,7 +89,7 @@ non-anchored lane is the 2-adic digit/coset geometry).
    profile already violates -- a free fence.
 2. **The epsilon-ceiling demonstration.** The weakest nontrivial rung
    (any A) proved by either coupling candidate -- the proof-of-concept
-   that scale coupling is purchasable.
+   that scale coupling is achievable.
 3. **The rung ladder to the full ceiling**, with the strengthened-GT
    statement (see
    [[research/spine_potential/no_divergent_orbit_l529/leads/strengthened_gt_ceiling/_index|strengthened_gt_ceiling]])
@@ -103,7 +103,7 @@ non-anchored lane is the 2-adic digit/coset geometry).
    T-orbit.
 3. HELD -- L146(P3)/L147(c) (tier 1, read live): the affine channel and
    the side law.
-4. GAP (small; owner: the score dichotomy's graders) -- mint the
+4. GAP (small) -- mint the
    realized score dichotomy as a claim of record: L529 iff no E-word is
    seeded; E isolated, everything below the band dead. (Absorbs the
    greedy block-band family's kill target; the mutual-redundancy flag
@@ -132,7 +132,7 @@ does not shorten the war, it names where the war is in one coordinate
 Fixed-modulus sieves are dead for the closer (L327's localization
 fence, tier 1) -- do not re-walk. No anchored effective engine: no
 linear-forms lower bounds on |2^e - 3^a| anywhere in the route; the
-rigidity question of coupling candidate (2) must be priced in the
+rigidity question of coupling candidate (2) must be posed in the
 2-adic digit/coset lane. The band is not the integer slice of any
 fixed-rotation coding statement (band words are unbalanced), so
 Sturmian/rotation-theoretic bridges to the band are pre-killed at

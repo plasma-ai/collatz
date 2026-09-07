@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 ## Outcome
 
 **Computational evidence with one reproducible obstruction.** Both modes run all
-eleven docket checks and exit 0 with all 77 checker rows passing. The two
+eleven checks and exit 0 with all 77 checker rows passing. The two
 `A,K<=12` rows verify that the recorded obstruction reproduces exactly — counts,
 conductor spread, and smallest witness — rather than gating on its absence: the
 route page locates its kill clause "at larger conductors", beyond its disclosed
@@ -159,8 +159,8 @@ against a `D` of 143 bits at the top pair.
   `|2^a - 3^b|` over `41 <= a <= 399` is `342842572777`, far above the largest
   grid conductor `531439`.
 - Ladder sweeps retain planted values with `8P < D` and offsets `0 <= t < 20000`
-  in quick mode, `0 <= t < 200000` in full mode. Both modes are docket-complete
-  and run the entire `A,K <= 12` grid; only the period-bulk control cap differs,
+  in quick mode, `0 <= t < 200000` in full mode. Both modes run every check
+  and the entire `A,K <= 12` grid; only the period-bulk control cap differs,
   and truncation is printed.
 - Thresholds are decided only by integer cross multiplication `m * c * I < D`
   for `c` in `{2, 8, 32}`; no division, no float.
@@ -210,8 +210,8 @@ signs it is the sum form. All eight ladder pairs straddle.
 ## What this cannot establish
 
 A passing grid proves no asymptotic two-log gap principle, no windowed minimum
-lower bound, no L419 upgrade, no Collatz statement, and no route
-adoption or ranking. The failing grid is a finite fact about `1 <= A,K <= 12`:
+lower bound, no L419 upgrade, and no Collatz statement; it settles
+nothing about the route's status. The failing grid is a finite fact about `1 <= A,K <= 12`:
 it fires the route page's declared kill condition and the implication is written
 above, but filing a route dead is not this program's act. `A,K <= 12` cannot
 establish any asymptotic statement in either direction, and the heuristic that
@@ -221,7 +221,7 @@ a verdict.
 ## Invocation
 
 ```sh
-python3 main.py --quick   # docket-complete, period-control cap 20,000
+python3 main.py --quick   # every check, period-control cap 20,000
 python3 main.py --full    # period-control cap 200,000
 ```
 

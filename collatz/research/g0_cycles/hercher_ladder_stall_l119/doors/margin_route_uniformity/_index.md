@@ -59,13 +59,14 @@ Matveev, or any future f) changes it.
 
 **What survives.** The only K-range a margin bound could still act on (the
 top <= 10 percent of the window, where the continued-fraction gap itself exceeds
-the cycle-equation bound) is reachable only by the ladder climb, whose stall is
-floor-priced by the parent claim. The surviving inputs are floor growth (priced
-as brute force in the parent's part E) and non-margin input at the witnessed
+the cycle-equation bound) is reachable only by the ladder climb, whose stall the
+parent claim prices in verification floor (clearing threshold
+(2^73 - 1, 2^74 - 1]). The surviving inputs are floor growth (shown to be brute
+force in the parent's part E) and non-margin input at the witnessed
 convergents --
 [[research/g0_cycles/hercher_ladder_stall_l119/doors/integrality_at_witnessed_convergents/_index|the
 open Form-C door]]. The m-aware margin shape (an f growing with m) is a
 different ask -- that is
 [[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index|L116's N2
-door]], priced there as beyond current linear-forms technology; this door walls
+door]], judged there to be beyond current linear-forms technology; this door walls
 the m-UNIFORM version outright.

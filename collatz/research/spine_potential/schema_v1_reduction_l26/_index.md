@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/schema_v1_reduction_l26
 desc: |
-  Approaches and exploratory material concerning L26:
-  schema v1 reduction, with the precise claim and its warrants in theory.
+  Refutation approaches to L26's schema-v1 reduction, both walled:
+  stalling the descent at potential floor Psi = 0 by driving a wedge
+  between the obligation thresholds and the gauge spread (blocked by
+  the stall-guard term N** in (C5)), and hunting for slack at the
+  obligation threshold boundary (blocked by the two-directional (C4)
+  equivalence). Nothing remains open; the designs are kept to prevent
+  rediscovery.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

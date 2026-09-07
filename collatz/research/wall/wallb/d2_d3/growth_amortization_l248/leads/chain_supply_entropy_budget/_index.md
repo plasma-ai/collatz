@@ -1,7 +1,7 @@
 ---
 name: research/wall/wallb/d2_d3/growth_amortization_l248/leads/chain_supply_entropy_budget
 desc: |
-  A priced supply obstruction against the correction corridor's
+  A quantified supply obstruction against the correction corridor's
   chain half: the horizon hop's bitlen law bitlen(hop x) = L3*d +
   O(1) (exact, machine-checked) plus an entropy count of hop-word
   densities heuristically predicts a Theta(log bitlen) cap for
@@ -39,7 +39,7 @@ closing the whole band requires correspondingly stronger, target-uniform
 control. L247's `margin_events` door records that nothing of this kind is
 committed. This lead commits something: a
 supply budget that says such chains should **not** exist, at any shrink
-schedule. It is a heuristic barrier, not a kill — but it is a priced one, and it
+schedule. It is a heuristic barrier, not a kill — but it is a quantified one, and it
 redirects the door toward the atom half.
 
 **The exact structural law it rides.** A horizon hop from `x` runs
@@ -107,7 +107,7 @@ the model predicts `r = Theta(log bitlen x) = Theta(log log x)`. An 11x better c
 `r` by 11 and leaves it `Theta(log log x)`, which still loses to any
 `C(x) = omega(log log x)`. So the honest reading is:
 
-- **the chain half is not merely unachieved, it is priced against** — the
+- **the chain half is not merely unachieved, the count runs against it** — the
   supply budget forbids the growth rate the corridor needs, at every schedule;
 - **the constant is nonetheless badly suboptimal**, which is a separate, cheaper
   win if anyone wants stronger finite exhibits (longer `r` at the same bitlen
@@ -116,13 +116,14 @@ the model predicts `r = Theta(log bitlen x) = Theta(log log x)`. An 11x better c
 - **effort on closing the corridor belongs on the atom half** — a reader of
   beyond-budget orbit data, the wall program's hunted value-reading object.
 
-**Rung and fences.** `(*)` is exact bookkeeping and machine-checked. The entropy
+**Standing and fences.** `(*)` is exact bookkeeping and machine-checked. The entropy
 count is a **heuristic supply model**: it treats successive hop-words as
 independent and reads an entropy count as a supply estimate. Neither the
 independence nor the counting is proved here, and the deterministic
 backward constructor is not a random search — it may exploit structure the
 count does not see. **Nothing in this lead is a proof, and it must not be cited
-as one; it is a priced obstruction that tells the door where not to spend.**
+as one; it is a quantified obstruction that tells the door where not to direct
+effort.**
 Turning it into a theorem would need a genuine large-deviation statement for
 hop-word densities along horizon orbits, which is at least as hard as the
 equidistribution statement L247's `margin_events` door already asks for — worth

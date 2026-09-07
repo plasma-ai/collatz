@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The ask.** With the ladder stalled (parent claim), floor growth priced as
+**The ask.** With the ladder stalled (parent claim), floor growth shown to be
 brute force (parent part E), and every uniform margin bound walled
 ([[research/g0_cycles/hercher_ladder_stall_l119/doors/margin_route_uniformity/_index|margin_route_uniformity]]),
 exactly one input shape survives along the published route: for each m, exclude
@@ -54,7 +54,7 @@ only through terminal exact integrality, never through analytic
 margin alone. The degeneracy side door is closed: every solution of
 the cycle equation is nondegenerate (no proper subsum of its
 signed power terms vanishes -- L184, the cycle-subsum
-nondegeneracy), and that nondegeneracy is itself bought by the
+nondegeneracy), and that nondegeneracy is itself supplied by the
 equation's single-positive-term sign structure, so the sign duty
 reappears at the degeneracy level rather than being evaded there.
 

@@ -1,13 +1,13 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/transfer_reach_fence
 desc: |
-  Open route (lead), re-scoped by the owning front to the exact
-  finite/profile fence; unranked as a theorem route. Certified
-  content is the finite profile (291-bit reach ceiling near K = 320,
-  negative by K = 500; L567 refinement, 408 collision pairs, 0
-  violations). The bulk form — almost every {P,Q} residual word has
-  finite reach via the 010-junction decoder transport — is a named
-  proof obligation, not established here.
+  Open route (lead), re-scoped to the exact finite/profile fence;
+  unranked as a theorem route. Certified content is the finite
+  profile (291-bit reach ceiling near K = 320, negative by K = 500;
+  L567 refinement, 408 collision pairs, 0 violations). The bulk
+  form — almost every {P,Q} residual word has finite reach via the
+  010-junction decoder transport — is a named proof obligation, not
+  established here.
 tags: []
 sources: []
 status: open
@@ -75,10 +75,10 @@ the fence's consequence follows: on the bulk, no
 (envelope, complexity/collision) pair supplies the G-W1 index —
 complexity-floor imports (effective Cobham/automaticity,
 algebraic-number complexity, linear forms in logarithms, repetition
-thresholds) are dead for this gap as a family, each with its
-obstruction recorded in the graded record; the index supply lives in
-the positional/digit disjunct (the mod-2 digit-layer law and the H2
-hitting-rate law) — exactly where
+thresholds) are dead for this gap as a family (a recorded judgment;
+the per-import obstructions are not filed in the corpus); the index
+supply lives in the positional/digit disjunct (the mod-2 digit-layer
+law and the H2 hitting-rate law) — exactly where
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]'s
 demand-law flank and the depth-equality refinement of L567 (tier 0 —
 ledger row) already sit. The L567 depth-equality refinement check
@@ -106,23 +106,23 @@ Hardy-field sequences x^θ + linear (degree < 1/θ; the generalised
 polynomial case is covered in the literature but the Hardy-field case
 is not — checked at theorem level against the published statements).
 
-**Owning-front grading.** RE-SCOPE — a placement verdict, not a tier
+**Standing.** RE-SCOPE — a placement verdict, not a tier
 promotion; tier-0 throughout. The route stands as a supporting
-finite/profile fence and is UNRANKED as a theorem route. Rung as
-graded: computational evidence — the exact profile on the filed {P,Q}
+finite/profile fence and is UNRANKED as a theorem route. Rung:
+computational evidence — the exact profile on the filed {P,Q}
 word (the 291-bit ceiling near K = 320, negative by K = 500) and the
 L567 depth-equality refinement (408 checked collision pairs, no
 violation) are useful negative fixtures. What was and wasn't checked,
-exactly: the grading re-ran the gate at all three grading seats
+exactly: the review re-ran the gate in all three passes
 (`evidence/main.py` exit 0, marker `transfer_reach_fence evidence:
 all decisive markers present`) and audited the page's stated chain
 for internal consistency; the almost-every decoder transport was NOT
-proof-walked at any seat, is not certified by the finite driver, and
+proof-walked in any pass, is not certified by the finite driver, and
 stands above as a named proof obligation — this placement verdict
 stands on that unwalked gap and is filed saying so. The Lens
 exemption is legitimate as declared: a mechanism boundary, not a
 kill, needs no sign-site — and the fence must not later be consumed
 as an orbit exclusion without a sign-bearing consumer. Provenance:
-scout-delivered route (155.1 drain grading); verdict produced at
-ATTACK, held at CONVERGE, confirmed at RESOLVE — the scout's own
-grades were attributed inputs, never conclusions.
+the verdict was produced in a first review pass, held in a second,
+independent pass, and confirmed in a third — the route author's own
+assessments were inputs, never conclusions.

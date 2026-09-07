@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/bx/level3_phase_engine_l103
 desc: |
-  Approaches and exploratory material concerning L103:
-  level3 phase engine, with the precise claim and its warrants in theory.
+  The one recorded sharpness attack on L103's level-3 engine, and why it
+  fails: a class-A member whose odd backward steps saturate Lemma S's
+  2-Lipschitz bound s~(O(x)) = 2 s~(x) would make the one-step format's
+  booking sharp, but the saturation is Ax2-infeasible for every s and C1
+  (algebraic gap (4/3)(s + C1) > 0), and the relaxed corner s = C1 = 0
+  would pin an infinite backward orbit at size 0. The surviving witness
+  shape, saturating Ax2's own window, is carried at L156.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

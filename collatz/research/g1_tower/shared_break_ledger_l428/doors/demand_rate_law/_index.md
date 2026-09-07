@@ -63,6 +63,6 @@ face stand regardless; this door asks only for a rate. The
 cross-completion (3-adic) pin is recorded on the claim page as
 prose; a demand law here would give it a second, 2-adic leg.
 
-**Status.** Open — G1's divergence-side successor charge as this
-area frames it; the successor task after any fresh pass on the
-claim's equivalence is minting this law.
+**Status.** Open — the divergence-side object the g1_tower area
+names as its missing ingredient; beyond the claim's equivalence,
+the mathematics that remains is minting this law.

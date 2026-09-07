@@ -40,5 +40,5 @@ fact is that the naive tiling bound without the dip factor is false.
 
 Two doors are the theorem's own honest boundary -- the residual gaps
 its statement names rather than claims. The third is the record of
-the adversarial campaign against the dichotomy's edges, walled, with
+the adversarial battery against the dichotomy's edges, walled, with
 every design preserved as a machine leg.

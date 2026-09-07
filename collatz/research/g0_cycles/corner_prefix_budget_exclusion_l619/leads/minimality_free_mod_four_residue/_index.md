@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/corner_prefix_budget_exclusion_l619/leads/minimality_free_mod_four_residue
 desc: |
-  Lead (worth a note, tier 0): the corner-window mod-4 residue without
+  Lead (tier 0): the corner-window mod-4 residue without
   minimality — every odd x in (T, X*] whose T-orbit closes at the
   corner cell satisfies x == 3 (mod 4), from clause (i) at k = 2 alone,
   because an even step at time 1 contributes 2/3 to the budget and
@@ -29,7 +29,7 @@ exit 0 iff all pass.
 
 ***
 
-**Standing: worth-a-note lead, tier 0.** L619's clause (ii) proves
+**Standing: lead, author-recorded (tier 0).** L619's clause (ii) proves
 `x == 3 (mod 4)` for a nontrivial T-cycle MINIMUM, and the card's
 enumeration remark rides that minimality. This lead records that at the
 corner cell the same residue holds with NO minimality hypothesis — the
@@ -69,7 +69,7 @@ packaged partB at `k = 2` exactly as above); the probe bytes are NOT in
 the tree — this record and the cheap re-derivation are the standing
 warrant, and no kernel warrant is asserted.
 
-## What it would buy
+## What it would establish
 
 - The card's clause-(ii) enumeration remark ("the class enumeration
   over `x == 3 (mod 4)` prefixes loses no corner-cell cycle minimum")
@@ -83,8 +83,8 @@ warrant, and no kernel warrant is asserted.
 
 Land it as a tracked kernel consequence beside the L619 triple (a
 `Consequences.lean` deriving it from `partB` at `k = 2`), or fold it
-into the card's clause-(ii) remark at the owner's discretion — either
-lands the strengthened enumeration sentence on the card. Novelty is
+into the card's clause-(ii) remark — either lands the strengthened
+enumeration sentence on the card. Novelty is
 unassessed against the literature and very likely known in general
 form; scope is exactly the filed corner window and cell, nothing wider.
 

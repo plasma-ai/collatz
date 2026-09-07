@@ -70,30 +70,38 @@ corpus it names]].
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|recorded_ideation_kills_corner]].
 - [ ]
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner_window]]
-  (rank 1, purchase-shaped): the named one-bit-slack integrality residue, the
-  operator-owned floor raise, the band-scale gaps above m = 92.
+  (rank 1): the corner cell at m = 92 -- where the cycle equation and the
+  Hercher ladder pin the band frontier's cycles -- is excluded either by its
+  one-bit-slack integrality residue or by raising the verification floor,
+  both finite certified computations; beyond the cell lie the band-scale gaps
+  above m = 92.
 - [ ]
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic/_index|new_arithmetic]]
-  (rank 2, research): instruments consuming Delta = 2^A - 3^K > 0 past the
-  proved barriers.
+  (rank 2): a uniform-in-m instrument consuming Delta = 2^A - 3^K > 0 past the
+  proved barrier theorems, which show that whole method families can never
+  exclude a nontrivial cycle.
 - [ ]
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/wild_primes/_index|wild_primes]]
-  (rank 3, no handle): the p >= 5 isometry wall, recorded so silence is not
-  mistaken for coverage.
-- [ ] Dormant backlog:
+  (rank 3, no handle): the p >= 5 isometry wall -- the word map is a p-adic
+  isometry at those primes and no instrument in the corpus reads it --
+  recorded so silence is not mistaken for coverage.
+- [ ] Dormant:
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|unexplored_leads_cycles]]
-  -- graded leads, each with a priced first test.
+  -- cycle-side mechanisms recorded with their wall answer and a stated first
+  test, none yet pushed past that test.
 
 **Next:**
 
-1. Buy the corner window's priced purchases: the one-bit-slack
-   residue, then the floor raise, then the band-scale checks above
-   m = 92.
-2. Open the named next stratum of new arithmetic: the two-defect
-   corner/straddle four-term S-unit word family above the closed
-   area-1 shell.
-3. Fund one graded lead from the dormant backlog through its priced
-   first test.
+1. Work the corner window in order: exclude the one-bit-slack integrality
+   residue, then raise the verification floor, then close the band-scale gaps
+   above m = 92; each step removes the corner cell, or the band it names,
+   from the candidate set.
+2. Open the next stratum of new arithmetic: the two-defect corner/straddle
+   four-term S-unit word family above the closed area-1 shell, whose
+   exclusion would be the first uniform-in-m result on a primitive word
+   family.
+3. Run one dormant lead's stated first test; a mechanism that survives its
+   wall answer becomes a route.
 
 ## Research
 

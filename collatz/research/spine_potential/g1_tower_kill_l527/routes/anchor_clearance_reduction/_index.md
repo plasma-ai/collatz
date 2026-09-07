@@ -44,10 +44,10 @@ Unchanged in substance from the rank-1 door, now stated where THEOREM U lives:
 Concretely, on the autonomous stream of (D) with clock
 `rho_{i+1} = rho_i + d_i + g_i`, show that the positional pd condition of (B)
 together with the carry/reset dichotomy of (C) cannot sustain `Q → ∞` along pd
-anchors. Two priced handles the corpus owns: the cofactor law — the anchor
-stream's freshness is priced, never free: L378's zero law covers consecutive
-DEEP points only (the anchor stream freezes mantissas at the exact witnesses
-`3 → 1` and `23 → 5`, recorded on
+anchors. Two handles the corpus owns, each with its cost stated: the
+cofactor law — the anchor stream's freshness has a cost, never free: L378's
+zero law covers consecutive DEEP points only (the anchor stream freezes
+mantissas at the exact witnesses `3 → 1` and `23 → 5`, recorded on
 [[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/_index|L428's
 cofactor lead]]), and the exact price is `gcd(m, m') | 2^g − 1` per hop, with
 [[theory/g1_tower/L381_u2_collar/_index|L381]]'s LEMMA LOCK zero-carry-freedom in its

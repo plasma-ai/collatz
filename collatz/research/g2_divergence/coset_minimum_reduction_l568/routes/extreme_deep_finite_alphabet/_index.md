@@ -107,7 +107,7 @@ theorem on this route must carry both hypotheses.
   negative.  A structured invariant below the tested axes is not
   excluded; naming one is the leg's only open form.
 
-**What landing buys.**  A proved finite-alphabet law with its fiber
+**What landing would establish.**  A proved finite-alphabet law with its fiber
 statement caps N^II at the deepest cells of every inventoried coset --
 exactly the surviving question's target in the regime where dyadic
 equidistribution is unavailable and where the posed statement shapes

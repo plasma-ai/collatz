@@ -1,8 +1,13 @@
 ---
 name: research/g0_cycles/c1_kernel_l375
 desc: |
-  Approaches and exploratory material concerning L375:
-  c1 kernel, with the precise claim and its warrants in theory.
+  L375 is closed at tier 2, so this collection holds no open
+  question: its one entry, the dormant kernel_port door, records the
+  executed Lean port path -- the floor-defined Christoffel words, the
+  coprimality law at every rotation, the loophole cells, and the
+  composed cycle word classification, kernel-checked within the
+  standard axiom trio -- and the port shape it respected (one
+  statement of record per declaration name).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -1,8 +1,14 @@
 ---
 name: research/spine_potential/negative_cycle_shadows_l39
 desc: |
-  Approaches and exploratory material concerning L39:
-  negative cycle shadows, with the precise claim and its warrants in theory.
+  Around L39, the negative-cycle shadow kill of the give-back rule's
+  firing obligation. The open question is a pointwise exit theorem: an
+  integer orbit tracking a negative cycle's word to depth d must exit
+  fast enough to beat the shadows' geometric growth; congruence input
+  cannot, nor density input under L31. Closed: discharge from prefix
+  density (rests on L31's envelope), escape through parametric class
+  families (outside the claim's scope), and the refutation probes (kept
+  as evidence legs).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

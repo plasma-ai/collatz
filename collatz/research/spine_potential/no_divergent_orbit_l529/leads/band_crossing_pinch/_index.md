@@ -22,9 +22,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Lead, tier 0 (author-recorded; graded worth-a-node at filing). This
-page is the sole carrier of the graded row; its audit-shaped increment
-(below) has not run, and the row's carrier definitions — the quantity
+**Lead, tier 0 (author-recorded). This page is the sole carrier of
+the row; its audit-shaped increment (below) has not run, and the
+row's carrier definitions — the quantity
 `H*` and the clause bodies of C1–C4 — are flagged reconstruction-owing
 on sight: they cannot be carried as warrant, only reconstructed.**
 
@@ -39,9 +39,9 @@ supplies the posed upper instrument.
 
 - **C1–C4 (exact word-side crossing law, candidate):** descents are
   PRE-PAID by ascents. This corrects a dead aside; the certifying
-  mutation (MA) fired at grading. The four clause bodies are
-  reconstruction-owing — the row names the law without exhibiting the
-  clauses.
+  mutation (MA) fired in the recorded harness run. The four clause
+  bodies are reconstruction-owing — the row names the law without
+  exhibiting the clauses.
 - **Two-sided pinch:** `2.7095·H* − 1 <= N* <= 32·S_inf·2^{H*} +
   lower order.` The upper bound is the **first exact UPPER instrument
   on the escape clock** — every recorded result on `N*` is a lower
@@ -60,13 +60,13 @@ middle-band emptiness). On divergent orbits the total corridor time is
 `<= 64·S_inf + 4`. This is the `S_inf` supply line the pinch's upper
 bound spends.
 
-## Receipts of record (row grade)
+## Receipts of record
 
-The grading harness was pre-registered and exited 0: order-tight at
+The recorded harness was pre-registered and exited 0: order-tight at
 `V ∈ {6, 10}`, five mutations fire, one pre-registration miss (MC at
 `V = 6`) honestly amended. The harness lived in scratch and is not
-preserved — the receipts are carried at row grade, and re-running them
-is part of the posed increment. The twin receipt is exact and small:
+preserved — the receipts are carried as author-recorded, and re-running
+them is part of the posed increment. The twin receipt is exact and small:
 the twin transport of the upper direction (U1's `⟹`) is **falsified at
 the `3n − 1` seeds 1, 5, 17** (verified) — the pinch dies on the twin
 at the missing twin floor and the reversed m-drift.

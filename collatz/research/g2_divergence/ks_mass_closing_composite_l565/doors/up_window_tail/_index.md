@@ -6,7 +6,7 @@ desc: |
   the one segment of the financing not on an exact-integer
   certificate. Extending the exact far-band certificate past
   100000, or proving the analytic law as a theorem, is the
-  sharpest single purchase left on the DIV face.
+  sharpest single advance left on the DIV face.
 tags: []
 sources: []
 status: open
@@ -30,8 +30,8 @@ the analytic per-level law ~2^{0.9502 j} (independently derived
 four ways in the source program, but never an exact certificate).
 The composite's mass sum needs any exponent strictly below 1 there,
 with polynomial headroom to spare -- the demand is far weaker than
-what the analytic law asserts, which is exactly why this is priced
-as a purchase, not a rebuild.
+what the analytic law asserts, which is exactly why closing this
+gap is a bounded extension, not a rebuild.
 
 **Ways in.** Extend the exact-integer far-band certificate past 100000
 (compute-bound, mechanical from the source construction now filed as

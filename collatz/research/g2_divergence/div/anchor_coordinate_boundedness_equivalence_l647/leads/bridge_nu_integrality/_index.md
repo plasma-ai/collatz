@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 all 7,380 block words of length <= 4 (carry weld, odd cylinder
 residue, prefix realization, A1, monotonicity, calibrations); the
 complete 2^14 rep-clock census; and the rung-shadow cargo
-validator (all 376 adopted strict-deadline anchors, abstract
+validator (all 376 recorded strict-deadline anchors, abstract
 strictness edges, the corrected carry bound exhaustive through
 length 12).  Beside them, the standalone verify leg for the
 unconditional A1 discharge (524,286 parity words).
@@ -58,7 +58,7 @@ Since `Phi_j` is strictly increasing on every word (part of L647's
 row), bounded-infinitely-often and bounded-eventually coincide; the
 bridge therefore composes with L647's realization mechanism to present
 both statements as ONE invariant in one chart.  Candidate corollaries,
-priced as part of the mint: the corner-word restriction of L601's TIF*
+recorded alongside the bridge: the corner-word restriction of L601's TIF*
 is equivalent to L647's criterion; the checkpoint-row reading passes to
 L527 through
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]
@@ -111,15 +111,16 @@ minima fluctuate in `0.61`–`0.81` across depths — no "exponent tends to
 
 **The strict-deadline cargo (repaired form, preserved here).**  The
 rung-shadow jump-pricing idea survives only in repaired form: the
-literal ceiling deadline is falsified (killing artifact figures inlined
-on the node's graded ledger; the deadline-edge witness list is the
-`assets/` JSON), and what stands is the qualitative unbounded-score
-stratum lemma with the STRICT deadline `2^{pR} > D_0 x + c_0` and the
-corrected carry bound `c_w <= 3^p - 2^p`.  The evidence tree
+literal ceiling deadline is falsified (the exact falsifier is recorded
+in `evidence/assets/rung_shadow_PROOF_AUDIT.md`; the deadline-edge
+witness list is the `assets/` JSON), and what stands is the qualitative
+unbounded-score stratum lemma with the STRICT deadline
+`2^{pR} > D_0 x + c_0` and the corrected carry bound
+`c_w <= 3^p - 2^p`.  The evidence tree
 revalidates all 376 recorded equality anchors with their appended
 no-jump ladders, checks the eight abstract strictness edges, and
 validates the corrected carry bound exhaustively through length 12; the
-historical 4,073,007-prefix completeness enumeration is adopted asset
+historical 4,073,007-prefix completeness enumeration is recorded asset
 scope, not re-enumerated here.
 
 **Lens.**  The `+1` enters twice, both sites named: strictly positive
@@ -146,25 +147,25 @@ corner words to visit shadows — an immune family avoids them provably).
 
 **What is not claimed.**  No proof of either universal quantifier of
 the equivalence (the battery is finite); A1's general discharge stands
-at tier-0 candidate standing (the pincer page's argument, one grading
-cycle by the work's reviewer, no non-author audit); no
+at tier-0 candidate standing (the pincer page's argument, reviewed only
+by the work's own reviewer, no non-author audit); no
 exponent-growth law from the census (the 0.61–0.81 fluctuation forbids
 it); no shell is closed and no Collatz implication is asserted; plus
 lane only, as L647's row fences it.
 
-## Adversarial standing and grading record
+## Adversarial review record
 
 **Standing.**  This card has survived one hostile fresh-parameter
-grading cycle by the work's reviewer; the card stays **tier 0** (one
-grading cycle, not an independent steward cycle).
+review by the work's own reviewer; the card stays **tier 0** (an
+author-side review, not an independent fresh-context verification).
 
-**Grading facts of record.**
+**Review facts of record.**
 
 1. **Convergence corroboration.**  This bridge and the confinement
    digit ledger
    ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]],
    tier 0, read live) state ONE Phi-bounded <=> nu-integrality bridge:
-   walked clause by clause at grading, the two pages share the letter
+   walked clause by clause at review, the two pages share the letter
    word, the carry (B0 is definitional by algebra once both pages are
    read), the cylinder residue (B1), the 2-adic seed (B2), the real
    bank (`S_N = C_N/3^D`, the same rational), and the anchor
@@ -188,7 +189,7 @@ grading cycle, not an independent steward cycle).
    deep-census asset are genuine exhaustive VALIDATORS (the mains
    recompute and compare); `assets/rung_shadow_deadline_edge.json` is
    a partial validator whose 4,073,007-prefix completeness metadata is
-   adopted asset scope — echoed, and disclosed as such on this card
+   recorded asset scope — echoed, and disclosed as such on this card
    and in the evidence index (a stated scope limit, not a
    concealment).
 4. **Open, exactly as stated:** the two universal quantifiers of the

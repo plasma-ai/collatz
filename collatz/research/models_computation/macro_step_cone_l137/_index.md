@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/macro_step_cone_l137
 desc: |
-  Approaches and exploratory material concerning L137:
-  macro step cone, with the precise claim and its warrants in theory.
+  Approaches around L137's emptiness of the keyed affine macro-step
+  certificate cone for De Mol's D and the 3n-1 rig D' across the modulus
+  grid. The live question is the j%16 pair, decided by theorem rather
+  than an author-pipeline Farkas dual: independent verifying duals exist
+  in this tree, and recounting the grid as 32 certificate-backed cells
+  would amend the verified statement. Also kept: the grid-count
+  incident, enforced by the inventory check, and the attack brief
+  against the cone.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

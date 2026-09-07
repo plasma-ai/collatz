@@ -1,50 +1,114 @@
 ---
 name: research/wall
 desc: |
-  Research on wall: approaches, experiments, and obstructions
-  linked to the corresponding precise claims and verification record.
+  Research on the sign wall: which method classes cannot separate 3n+1
+  from its 3n-1 twin, and what a resolving argument must consume of the
+  +1. Families: the adelic ledger, INTO-1 chain formats and value floors
+  (chains, value_floors), drift floors, the windowed format, 2-adic
+  foundations, the sign datum, smooth-flow rigidity, near-critical
+  strips, the mixed-scale signed-functional program (wallb), and level-k
+  counting engines (wallk). Open: the +1 strip floor, the uniform-in-r
+  chain mechanism.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall
 
 [[research/_index|..]]
 
-[[research/wall/adelic/_index|adelic/]]: Research on adelic: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/adelic/_index|adelic/]]: The adelic family: the wall stated place by place -- the ledger of R =
+2^N 3^{-K} - 1 spends the places 2 and 3 exactly once per word, the
+dichotomy theorem with its certified void and the halo law tie 2-adic
+valuation to word agreement, anti-collision at the place 2 makes the
+ultrametric half exact, and deep agreement forces genuine cycles.
+Consequence: irrationality-measure improvements and linear forms in
+logarithms cannot supply, for the wedge, what the spent places already
+fix.
 
-[[research/wall/chains/_index|chains/]]: Research on chains: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/chains/_index|chains/]]: The chains family: what a value-reading floor on INTO-1 odd chains can
+say. A realized chain is its margin data (r, E, rho, c), so every
+floor in the VR hierarchy factors through per-class rho-floors mu_c(r,
+E); the VR1 kill, Direction-B confinement with its closure at r <= 5,
+the C2'b theorem at r <= 6, the congruence-skeleton-forced corner, and
+the wall-datum point theorem make that precise. Open: the uniform-in-r
+mechanism behind the r <= 6 closures (the r = 7 frontier).
 
-[[research/wall/drift/_index|drift/]]: Research on drift: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/drift/_index|drift/]]: The drift family: exact prefix-discrepancy floors on positive orbits
+and what they forbid -- the quantified drift floor with its window
+identity, packing cap, and crash-stratum squeeze, the zero-state carry
+defect as the calibration datum the floor does not supply, and the
+depth-capacity ledger relating span transport to packing consumption.
+The +1 is consumed in exactly one place, the mirror direction of the
+floor; open is any floor that reads more of the sign than that.
 
-[[research/wall/format/_index|format/]]: Research on format: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/format/_index|format/]]: The format family: the audit of the windowed level-3 counting format
+-- the exact recomputation of the bracket pins with the C1 = 0
+additive-channel control, and the infeasibility theorem closing the
+upward transfer gap by transfer-operator certificates, which bounds
+the additive budget two-sidedly. The family fixes exactly what the
+windowed format certifies and what it cannot.
 
-[[research/wall/foundations/_index|foundations/]]: Research on foundations: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/foundations/_index|foundations/]]: The foundations family: the 2-adic dynamical substrate of the wall --
+the divergence dichotomy and what a divergent orbit carries, the
+golden-mean conjugacy, the obstruction stratification with depth-2
+re-entry forcing, the shadow-episode and entry-chaining structure of
+deep visits, no affine linearization, and the exact Mahler/Fourier
+data on Z_2 with the level-blindness and solenoid-grade blindness
+kills fixing what finite-window functionals can never separate.
 
-[[research/wall/sign_datum/_index|sign_datum/]]: Research on sign datum: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/sign_datum/_index|sign_datum/]]: The sign_datum family: what the sign of the +1 is worth as an additive
+datum -- the datum as the single coupled value delta_F = -c/q, the
+consumption witnesses (the first schemas that read it), the
+signed-term stress test refuting its universal reading, the
+fragment-entailment theorem locating which fragments each instrument
+gets for free, and the tower identity behind the 2-adic entailments.
+It fixes what consuming the sign means before any such claim carries
+content.
 
-[[research/wall/smooth_flow/_index|smooth_flow/]]: Research on smooth flow: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/smooth_flow/_index|smooth_flow/]]: The smooth_flow family: the analytic-rigidity kill on Chamberland's
+real extension -- the Koenigs connection cocycle is non-constant, so
+the map embeds in no multiplier-faithful flow and admits no
+interpolating semiflow, and the stage-2 annihilation test shows the
+connection modulus is interpolation decoration rather than integer
+data. What survives of any smooth-rigidity route is exactly the sign
+of 2^A - 3^m.
 
-[[research/wall/strips/_index|strips/]]: Research on strips: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/strips/_index|strips/]]: The strips family: the two-sided near-critical face -- parity words
+pinned within a fixed width of the critical line O_k log2(3) - k, the
+centered strips of the pinch hierarchy. On the 3n-1 twin, positivity
+of the orbit ledger forces every orbit out of every centered strip
+within a horizon linear in the start; on 3n+1 the same ledger aids the
+value and no cap mechanism exists. The live question is the missing +1
+floor: how long an integer's 3n+1 word can ride a strip.
 
-[[research/wall/value_floors/_index|value_floors/]]: Research on value floors: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/value_floors/_index|value_floors/]]: The value_floors family: exact lower bounds on the chain quantity rho
+read from entry data (the 2-adic germ of the start) and from window or
+band data, each with a blind bar 3^r - 2^r, an exact premium formula,
+and constructive attainment. Sign split: the entry-germ law is
+sign-covariant, the band floor one-sided (the 3n-1 diagonal rides the
+blind bar in-band). The cone side collapses reader data to the lag
+sequence and leaves a mean-lag floor; open is any reader above that
+ledger.
 
-[[research/wall/wallb/_index|wallb/]]: Research on wallb: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/wallb/_index|wallb/]]: The wallb family: the mixed-scale signed-functional program --
+order-reading functionals over future 2-adic depth reads at
+sign-dependent shift sets, built to escape the kills binding
+fixed-finite-atom certificates. Its strata record the candidates
+admitted through the kill-first bar and their verdicts (d1, the engine
+on R_A1 = log2 x + (5/24) D3(x); d2_d3 and d4_d5, closed) and, in
+connector, excursion, and value_law, the anchored theorem chain and
+INTO-1 census laws.
 
-[[research/wall/wallk/_index|wallk/]]: Research on wallk: approaches, experiments, and obstructions
-linked to the corresponding precise claims and verification record.
+[[research/wall/wallk/_index|wallk/]]: The wallk family: what level-k counting engines and backward censuses
+can read of the sign -- per-sign ancestry-rate equality at every fixed
+level with exact Perron brackets, the repaired attribution guard, the
+slack-frontier law and its threshold criterion, blind-bar attainment,
+the consumption-necessity cells, the OLA-1 face identification,
+anchored census transport across signs, backward-walk duality and the
+mirror calculus, and the diagonal exact-mu form.
 
 ***
 

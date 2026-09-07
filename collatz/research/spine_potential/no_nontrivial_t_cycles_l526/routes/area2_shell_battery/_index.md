@@ -58,7 +58,7 @@ where `n + 1 < 2^74 << 2^A`) -- cited through that repair language, never
 through the original unconditional form. A family whose first block
 position violates the surviving caps is dead at design time.
 
-## Honest fences (what the template does not buy)
+## Honest fences (what the template does not establish)
 
 The template is the uniformity TEMPLATE, not the closer: the sign wall
 sits at area 4 (wrap-pair collapse changes shape), the stratum is
@@ -66,7 +66,7 @@ confined to the top m-band (Theorem M inside
 [[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 1, confines area `<= 2`
 to `m >= L - 2`, while candidate minima sit at `m = 92` -- the recorded
 obstruction to any literal two-defect g3), and the staircase-span law
-prices area in CF-local room. The battery transports; the stratum does
+measures area in CF-local room. The battery transports; the stratum does
 not reach the corner accounting.
 
 ## Posed sub-problem
@@ -79,8 +79,9 @@ straddles resist the one-shift cover) -- battery steps re-derived for
 straddle geometry (the seam crosses the fold, so the CRT join at step 4
 is the step that changes). First cheap probe: run steps 1-3 verbatim on
 the 2,514 resisting straddles at `j = 7` and tabulate the survivors per
-step -- if the pins already clear a large fraction, the lift is priced;
-if not, the straddle class needs new arithmetic and says so.
+step -- if the pins already clear a large fraction, the lift's
+remaining cost is known; if not, the straddle class needs new
+arithmetic and says so.
 
 ## Lens
 

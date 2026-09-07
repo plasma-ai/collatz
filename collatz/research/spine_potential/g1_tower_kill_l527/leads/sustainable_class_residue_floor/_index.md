@@ -6,8 +6,9 @@ desc: |
   growing G_V finitises (S) with explicit F(B). The fixed-t rung is
   candidate-proved; no printed antecedent. Obstructions: (a) CLOSED by
   the relaxation wall; (b) closes as a question (the pin-floor transfer
-  is an identity); the counting face must fund G_V, re-priced to the
-  dip-survival frontier; its rateless form is termination-strength.
+  is an identity); the counting face must supply G_V, whose problem now
+  sits at the dip-survival frontier; its rateless form is
+  termination-strength.
 tags: []
 sources: []
 status: open
@@ -142,20 +143,20 @@ from `t = 1` to every fixed `t`.
    currency, never "every unnamed aggregation"; and it is sign-blind
    as a wall (method-class kill, not a kill leg) — the residual
    carrier is the sign and phase of the accumulated carry `C_N`, never
-   its size. **Verdict: the counting face below must fund `G_V`.**
+   its size. **Verdict: the counting face below must supply `G_V`.**
 2. **The factor-vs-prefix bridge.** The floor charges the window's
    prefix; deep sustainable windows of a small seed are word-factors,
    and a residue floor for a factor constrains only `x_k mod 2^L` —
    content-free against a divergent value. The prefix-through-window
    selection avoids this only if the sustainable class is thin enough
-   that prefix freedom is not free — the entropy pricing
+   that prefix freedom is not free — the entropy estimate
    (`G_V(L) ≈ 2^{(1−H_V)L}`, the C-SUST linear-`F(B)` shape; observed
    SUST data run smaller) is heuristic, not proof. And the entropy
    route to thinness is itself DEAD: R-A's zero-density cap is
    `t < 3W/5` with `3/5 > 1/2`, so the binomial class count contains
    the whole lower half — `2^{W−1} ≤ Σ ≤ 2^W`, normalized exponent
    `→ 1` exactly (computed `0.9999999999998` at `W = 1000`): ZERO
-   asymptotic entropy headroom. Any thinness pricing must come from an
+   asymptotic entropy headroom. Any thinness bound must come from an
    ordered-residue mechanism, not letter counting.
 
    **The bridge closed as a question (reflexivity).** The pin-ledger
@@ -230,7 +231,7 @@ tight). Any consumer quotes the defined-`c` form only.
 
 ## The counting face (the census surrogate and the growth signal)
 
-The obstruction-(a) verdict routes all funding here. The outer
+The obstruction-(a) verdict routes all effort here. The outer
 predicate `ACCEPT(C; N, V, F)` (read off the cylinder tree, carry
 inverses `2^{−l} mod 3^k` building the branching — the `+1` site) with
 the candidate proof that it OVER-counts (the safe direction): the
@@ -293,7 +294,7 @@ populated allowances and can have slack at `F ≥ 14` — the two controls
 separate the two load-bearing mechanisms without overclaiming
 per-cell sensitivity.
 
-## The frontier re-priced (inertness, the dichotomy, and the loss column)
+## The frontier re-assessed (inertness, the dichotomy, and the loss column)
 
 **Windows are inert at the minimum — and, where tested, everywhere.**
 With `DIP(r)` = no V-dip in `(F, N]` and `ALIGN(r)` = a G-candidate pd
@@ -310,8 +311,8 @@ carries zero window rows through `N = 64`. The problem of the
 fixed-`F` ordered residue is therefore a DIP-SURVIVAL frontier with an
 O(1) alignment overlay — one inequality family
 `3^{O_k} + C_k > V·2^k` against the orbit itself — and any thinning
-pose priced in window scores is graded against this inertness face
-first.
+attempt expressed in window scores is measured against this inertness
+face first.
 
 **The dichotomy, in honest coordinates.** Dips are monotone (a V-dip
 at `k_0 > F` rejects `r` at every `N ≥ k_0`), and dip-freeness past `F`
@@ -364,7 +365,7 @@ relaxation wall's flat construction (each one page, elementary); the
 `t = 2` closed-form parametrization through the Lemma 6.1 mechanism as
 a sharper base; an adversarial walk of the nonemptiness-threshold
 candidate argument (`evidence/threshold_lemma.md`, one page); and the
-ordered-residue MECHANISM at fixed `F = r_V`, in its re-priced form:
+ordered-residue MECHANISM at fixed `F = r_V`, in its re-assessed form:
 the dip-survival frontier's growth (windows inert; entropy at zero
 headroom; the pin telescope reflexive — the mechanism must be
 multi-hop phase rigidity on a class strictly containing the pin
@@ -374,14 +375,13 @@ window-decided minimum (finding one kills the reduction); and the loss
 columns `LOSS(N, 8)` beyond `N = 24` — divergence would mean the outer
 census forfeits the mechanism's real strength.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — rank 2 of the finitisation-gap intake.** A growing `G_V`
+**What the lead offers.** A growing `G_V`
 would finitise (S) with an explicit `F(B)` — this is a real instrument
 design on the counting face, with the fixed-t rung candidate-proved and
 an exhaustive machine face. The two named obstructions (t growing
 linearly on sustainable intervals; the factor-vs-prefix bridge) are the
-lead's honest open content and are claim-sized: spawn material for a
-leaf if either resists two poses. Composes with the relaxation-wall
-verdict (every size-aggregation floor caps at `d_V` bits — the counting
-face must fund `G_V`, not a size floor).
+lead's honest open content, and each is the size of a claim. Composes
+with the relaxation-wall verdict (every size-aggregation floor caps at
+`d_V` bits — the counting face must supply `G_V`, not a size floor).

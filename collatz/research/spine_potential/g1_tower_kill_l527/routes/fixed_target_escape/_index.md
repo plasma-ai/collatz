@@ -4,7 +4,7 @@ desc: |
   The per-V reformulation of the kill: H1 is 2-adic convergence of
   the pd-time trace to −1, so the kill is per-orbit infinitely-often
   escape from ONE fixed residue class per depth bound — factoring
-  along the map's own docket (Fork B, the pd-anchor fixed-target
+  along the map's own gap list (Fork B, the pd-anchor fixed-target
   face, sufficient with zero bridge; Fork C, the sparse-excursion
   complement, gap g2's territory). Serves g1. Posed: the
   word-functional truncated system with integer realizability.
@@ -56,7 +56,7 @@ general — `t` can carry odd factors; the display is 2-adic. For even
 `t`, LTE gives `v_2(3^t − 1) = 2 + v_2(t)`, so `λ(t)` has `v_2 = 2` and
 `λ(t)/4` is a 2-adic unit whose `dlog_3` is defined.)
 
-## The factorization along the docket
+## The factorization along the map's gaps
 
 **Fork B (this route's program): every divergent orbit has some V with
 infinitely many pd ANCHORS of depth `<= V`.** Sufficient for the kill
@@ -69,7 +69,7 @@ clearances not tending** — forces inter-pd elapsed time
 separated by long excursions, exactly
 [[theory/g1_tower/L427_recycling_funnel/_index|L427]](b)'s named territory (gap
 g2's face). The kill's prosecution factors: Fork B is g1's fixed-target
-face; Fork C's residue is priced at g2, never silently absorbed.
+face; Fork C's residue is assigned to g2, never silently absorbed.
 Unconditioned-anchor variants are INCOMPARABLE with the kill (both
 failure directions witnessed by the margin schedules) — any candidate
 posed on unconditioned anchors registers false progress.
@@ -89,7 +89,7 @@ local survivors occupy every target state through `V = 8` (one
 exceptional-rung witness plus one stable witness per state). The
 survivor is NOT integer-realizable — a constant-depth-4 anchor return
 would force `m·(2^5 − 3^4) = 1`, coefficient `−49` — which localizes the
-missing purchase exactly: **the program's obstruction must encode
+missing ingredient exactly: **the program's obstruction must encode
 intervening-hop composition and the burned-seed/integrality constraint
 (the word functionals with their effective mismatch floors), not only
 the fixed-level dlog state.** A bare fixed-level graph re-run reproduces
@@ -112,7 +112,7 @@ per composed word) prunes survivors. No pinned realizable cycle at some
 level = an obstruction candidate to prove by LTE; realizable survivors =
 the exact objects the cross-block rigidity must exclude. Done-condition
 sketch: either a proved level obstruction (Fork B at that V_0 up to the
-pd-window truncation, the one remaining bridge priced), or the survivor
+pd-window truncation, the one remaining bridge stated), or the survivor
 census with its growth logged against the criticality reference.
 
 ## Lens
@@ -122,29 +122,29 @@ height slot the escape MUST consume (the Z_2 counterexample above is
 the proof). The `+1` enters at the run law (`v_2(x+1)` — no `+1`, no
 cylinder at `−1`), the negated-Mersenne target stack `1 − 2^g`, and
 `λ(t)/4`'s analytic correction. Fixed-per-V target with a height slot —
-not a shrinking target (that lane's recorded opt-in stands unmet); no
-counting slack consumed anywhere (escape needs a theorem-shaped
+not a shrinking target (that lane's recorded reopening condition stands
+unmet); no counting slack consumed anywhere (escape needs a theorem-shaped
 exception per suffix, never density). The whole frame transports to
 `3n + c` with pole `−c`; as a divergence-only statement it declares its
 integrality consumption rather than claiming sign magic.
 
-## Grade (the owning front)
+## Assessment
 
-**ADOPTED onto L527's ladder**, after a challenge pass of record: the
-cylinder identity, the up-set step, Fork B's zero-bridge sufficiency,
-and `λ(t)`'s 2-adic coherence were each walked and hold; the two page
-repairs above (quantifier honesty; the `λ(t)/4` display convention)
-landed at adoption. The falsification honesty on this page (the `V = 3`
-pinned self-loop; the survivor's non-realizability with coefficient
-`−49`) is load-bearing — preserve it verbatim in any revision.
+A challenge pass of record walked the cylinder identity, the up-set
+step, Fork B's zero-bridge sufficiency, and `λ(t)`'s 2-adic coherence;
+each holds, and the two page repairs above (quantifier honesty; the
+`λ(t)/4` display convention) landed with it. The falsification honesty
+on this page (the `V = 3` pinned self-loop; the survivor's
+non-realizability with coefficient `−49`) is load-bearing — preserve it
+verbatim in any revision.
 
-**Portfolio flag: this route is the seed of the second end-to-end map**
-on L527's ladder — a genuinely distinct frame from
+**This route is the seed of a second end-to-end map** for L527 — a
+genuinely distinct frame from
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance_rate_path]]
 (fixed-target 2-adic escape vs. financing rate); its factorization
 section above is already map-shaped (Fork B = g1's fixed-target face,
-Fork C priced at g2). Promotion to the map form rides the next
-reconciliation pass.
+Fork C assigned to g2). Writing it out in map form is the natural next
+reconciliation step.
 
 **Cross-pointer (the frozen stratum).** The one place per-hop L328 acts
 (the frozen-hop crash on

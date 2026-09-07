@@ -56,22 +56,22 @@ reduces at both ends to the single pin UCc1, and every headroom
 bound on the lane cites exactly the committed certificate set (UCc1,
 UCc3, UCc4, with UCc7 = UCc1 cubed). What is assessed, not proved:
 that no committed family forces a deeper convergent of L3 — the
-ledger calculus transports the pin exactly, and repeated rounds of
-it produced no successor pin; the next continued-fraction convergent
+ledger calculus transports the pin exactly, and repeated applications
+of it produced no successor pin; the next continued-fraction convergent
 of L3 lives at depths outside every committed certificate grid. This
 paragraph claims no reduction to or from any transcendence
 statement; it records why the residual resists the calculus that
 produced it.
 
 **Recorded frontier (source-program standing; consult before fresh
-work here).** The source program's cross-face armada moved this
-residual substantially; its typing theorem is now filed as the
+work here).** The source program's work across the faces of this
+residual moved it substantially; its typing theorem is now filed as the
 sibling claim
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] (AM-3:
 past an explicit threshold every arrival mantissa is the CANONICAL
 representative of its word-determined 3-adic class -- the residual
 is x2-x3 coset equidistribution, not irrationality measure and not
-word statistics). The rest stands at recorded grade, not refiled:
+word statistics). The rest stands at recorded standing, not refiled:
 (1) the SELF-FUNDING-WORD PIN (its deep-horn demand-ledger row,
 registry id L345, verified there): the twin 17-cycle's parity word
 W = 11110111000 is self-funding with only 96/41 bits (~2.4%)
@@ -95,7 +95,7 @@ four-decimal floor of 1/(L3 - 1) -- 1.7095 < 1/(L3 - 1) < 1.7096
 canonicalization threshold; used here inside a lower bound, where
 the floor is the safe rounding). (3) The NR+/NR- closure attempt
 (registry id L401) is REFUTED AS WORDED in the source program's
-own record and is not adopted; its surviving observation -- the
+own record and is not refiled here; its surviving observation -- the
 deciding constant is the tax gap 123 = 3 x 41, the +1's arrival
 premium -- is carried by the funding law's constants above.
 

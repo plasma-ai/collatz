@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Where it points.** L559 prices each committed exhibit at the minimum of its
+**Where it points.** L559 pins each committed exhibit at the minimum of its
 \(r\) validity points, and records that the seven committed chains all stop
 below \(2^{85}\). That inventory bound is a property of the *committed fixture*,
 not of the construction: the constructor's ladder wrapper seeds its chain end at
@@ -71,7 +71,7 @@ degrade while that happens. The start bit lengths above grow steeply
 (\(161\to225551\) by \(r=20\)), so the first real obstruction to probe is
 whether that growth stays finite-but-fast or jams at some length.
 
-**What it does not say.** Nothing here changes what L559 states. L559 prices the
+**What it does not say.** Nothing here changes what L559 states. L559 pins the
 seven committed exhibits at their actual thresholds, and those thresholds are
 what they are. A per-floor probe at finitely many lengths is not an
 all-\(n_0\) conclusion, and this lead asserts none.

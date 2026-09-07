@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/exclusion_ledger_l204
 desc: |
-  Approaches and exploratory material concerning L204:
-  exclusion ledger, with the precise claim and its warrants in theory.
+  The minimal-budget question the exclusion ledger leaves open: at fixed
+  window K, the least density of the exceptional set of a VALID relaxed
+  MARF certificate. The ledger's escape floor is positive with infimum 0
+  (no uniform floor) and L205's Terras family realizes validity at
+  eps_3(K), so the minimum lies in (0, eps_3(K)] and nothing in the
+  corpus decides where. The door is untouched by the row's refutation
+  (the defect is the compound EVEN3X1 member figure) and routes through
+  the successor L572.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

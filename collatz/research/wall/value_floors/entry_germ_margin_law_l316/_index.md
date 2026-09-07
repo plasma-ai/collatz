@@ -1,8 +1,14 @@
 ---
 name: research/wall/value_floors/entry_germ_margin_law_l316
 desc: |
-  Approaches and exploratory material concerning L316:
-  entry germ margin law, with the precise claim and its warrants in theory.
+  L316 gives the entry-germ margin law: with d = v_2(v_0 + c),
+  rho = bar_3(r) iff d >= r, otherwise rho >= bar_3(r) + 2^d bar_3(r -
+  d), attained INTO-1 in every cell, on both signs. Neither door is
+  live: strengthening any entry-read floor past the envelope is
+  walled (attainers falsify every pointwise improvement, bar-riders
+  every germ-blind one), and classifying the class solutions below the
+  attainment truncation is dormant (two algebraic families, the only
+  ones known to r = 20; unconsumed).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

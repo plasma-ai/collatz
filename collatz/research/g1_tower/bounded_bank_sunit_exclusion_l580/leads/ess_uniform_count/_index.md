@@ -13,19 +13,19 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:52:24Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/_index|..]]
 
-[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/evidence/_index|evidence/]]: The preserved fresh-context reproduction leg for the ESSCOUNT
-docket: 5,000 real parity-run chains for each W = 1..4 (20,000
-total), bridge/nondegeneracy/recovery checks, the exponent
-lattice compiled independently with symbolic ranks 3,5,7,9,
-constant-offset and bridge-sign mutations rejected, and the
-exact sentinel — under an exit-determining wrapper with a
+[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/evidence/_index|evidence/]]: The preserved fresh-context reproduction leg from the lead's
+independent verification pass: 5,000 real parity-run chains for
+each W = 1..4 (20,000 total), bridge/nondegeneracy/recovery
+checks, the exponent lattice compiled independently with symbolic
+ranks 3,5,7,9, constant-offset and bridge-sign mutations rejected,
+and the exact sentinel — under an exit-determining wrapper with a
 two-mutation scratch-copy audit.
 
 ***
@@ -36,25 +36,25 @@ refereed, both nondegeneracy pullback directions proved, window-density
 and return-gap displays included), on the import row
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]].
 
-**Status: open (probed). Graded by the owning front: ADOPTED, live.**
-Tier 0; **candidate proof refutation-failed in the commissioned
-fresh-context docket, conditional on L580(b)'s endpoint-only bridge
-identity, nondegeneracy, and recovery** — a candidate verdict, not a
-tier move; L580 remains the named condition, consumed at the tier
-the live ledger row carries. A disjoint checker
+**Status: open (probed).** Tier 0; **candidate proof that an
+independent fresh-context verification pass failed to refute,
+conditional on L580(b)'s endpoint-only bridge identity,
+nondegeneracy, and recovery** — a candidate verdict, not a tier
+move; L580 remains the named condition, consumed at the tier the
+live ledger row carries. A disjoint checker
 generated real parity-run chains, checked
 bridge/nondegeneracy/recovery, compiled the exponent lattice
 independently, and obtained ranks 3, 5, 7, 9 for W = 1, 2, 3, 4. The
 reproduction leg is preserved byte-exact at `evidence/` (the wrapper
 adds fixed bounds, output read-back, and exit-determining aggregate
-checks). Owner's grade record: the normalization (steps 1–2), the
+checks). Author-side assessment: the normalization (steps 1–2), the
 nondegeneracy transfer (step 3, riding L580's parity/valuation
-exclusion), and the word recovery (step 4) were walked at grading and
-hold at the stated rung; the counts-not-locates fence and the
-astronomical-constant honesty are exactly right; steps 3–4 discharging
-L528 ess_rider's two standing obligations for this object shape is a
-cross-estate fact the rider's owner prices, not this card. Verify
-debt: queues on the L580 estate behind the spine rows' pooled pass.
+exclusion), and the word recovery (step 4) were walked and hold at
+the stated rung; the counts-not-locates fence and the
+astronomical-constant honesty are exactly right; that steps 3–4
+discharge L528 ess_rider's two standing obligations for this object
+shape is a fact for that lead's page to weigh, not this one.
+Independent whole-statement verification of this lead remains open.
 
 **The statement.** With `B_W = exp((6(2W+1))^(3(2W+1))·(2W+2))`, for all
 integers `M, K >= 1` every divergent positive `T`-orbit carries at most

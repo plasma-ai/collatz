@@ -61,7 +61,7 @@ door -- that door carries the composition-side pricing (what the composed
 closure needs from M3), this one carries the lock-side mathematics (the exact
 lemma shape Theorem L would consume); cross-linked, not duplicated.
 
-**What closing buys.** With (R-b) at an absolute F0, the chained
+**What closing yields.** With (R-b) at an absolute F0, the chained
 defect floor at d <= F0 (the same wall supplier, pinned on the
 claim page) kills EVERY slope-beta mechanical word -- all
 intercepts, hence all orbit tails -- at every scale served by

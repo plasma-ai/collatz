@@ -28,7 +28,7 @@ only, exit 0 = green.
 
 ***
 
-**Status: open. Tier 0 — a graded scout lead (worth a node), not a
+**Status: open. Tier 0 — an author-recorded exploratory lead, not a
 claim of record. Consumes at live tiers:
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]] (tier 0,
 candidate proof — the least toll residue, the seed lift, and the
@@ -122,7 +122,7 @@ shape's algebra fails) stands untouched.
 ## Published-shelf context (the demand's field sweep, recorded)
 
 The saturation demand's published shelf was swept field by field and
-confirms the door's pricing; the durable verdicts: Stewart-class digit
+confirms the door's assessment; the durable verdicts: Stewart-class digit
 bounds die three ways (count-vs-run shortfall by a factor
 `C·log d/(1−c) → ∞`; no bottom-window transfer — the positive-power
 representative of `3^{−d} mod 2^k` has exponent exponential in the

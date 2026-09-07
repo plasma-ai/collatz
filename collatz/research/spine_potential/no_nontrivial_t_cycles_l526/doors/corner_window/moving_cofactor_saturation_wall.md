@@ -183,7 +183,7 @@ nonemptiness. The surviving obligation:
 > `N_r/|R_r| ≤ Cθ^r` with `θ < 1/46`, preserving the minimum-order
 > inequalities.
 
-Only growth and distribution of the actual moving lcm can buy exponential decay;
+Only growth and distribution of the actual moving lcm can yield exponential decay;
 see the companion page on the universal crossing-collision law for the exact
 reduction of that growth question.
 

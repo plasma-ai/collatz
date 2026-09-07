@@ -68,7 +68,7 @@ The path, one link per entry:
    [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] (tier 0, read
    live; its closed forms carry an owed adversarial pass, which caps this
    whole path's warrant at tier 0 until that pass lands).** What the link
-   buys: the bounded-depth residual is EXACTLY an offset-windowed
+   gives: the bounded-depth residual is EXACTLY an offset-windowed
    small-representative event for one recursive ⟨2⟩-coset family at S-unit
    conductors (hover coset at rung k is ±3^b·(D_{k−1})^{-1}·⟨2⟩), with the
    zero-run dictionary converting minima to 2-adic digit runs and the
@@ -88,8 +88,9 @@ The path, one link per entry:
    L^q inverse-theorem line; Wu's CP-chain proof; Yu's counting refinement,
    which strengthens the bound to box dimension zero of the intersection when
    the dimensions sum past 1, uniformly over bounded (u, v)). An import claim
-   must be minted and graded before this link carries warrant; as filed it is
-   a named source, not a row. What it would buy: dimension/counting caps on
+   must be minted, with its standing established, before this link carries
+   warrant; as it stands it is a named source, not a row. What it would give:
+   dimension/counting caps on
    intersections of ×2-structured sets with ALL affine copies of
    ×3-structured sets — the uniformity absorbing the transport units and
    offsets without further argument.
@@ -106,9 +107,9 @@ The path, one link per entry:
    aggregation across the family and the ladder must carry the dimension, or
    the finite-scale counting form (link 6) must be used instead. The numeric
    regime gate: the covering profiles' dimension sum s decides what link 6
-   delivers — s < 1/27 buys the gauge-measure kill, s < 1/2 the effective
+   delivers — s < 1/27 gives the gauge-measure kill, s < 1/2 the effective
    N^{27s} band-count, and s ≥ 1/2 only the ineffective compactness currency
-   link 5 already prices. One concrete instantiation is executed and refuted
+   link 5 already names. One concrete instantiation is executed and refuted
    (`evidence/`): with digit sets read as chain-head values among the first
    2·10^5 powers of 2 (resp. 3-coprime multiples among powers of 3) of the
    b = 0 anchor and 12-level two-prime covering profiles at all sixteen
@@ -141,8 +142,8 @@ The path, one link per entry:
    horn is an infinitude along a subsequence, so family-density currency is
    what the gate must certify it accepts.
 
-6. **Gap — the finite-scale import mint** (owner: whoever prosecutes; a new
-   claim). The import is now specified: Yu's Theorem 1.5 (arXiv:1811.11073,
+6. **Gap — the finite-scale import mint** (home: a new import claim, not yet
+   minted). The import is now specified: Yu's Theorem 1.5 (arXiv:1811.11073,
    Trans. AMS 2021) in its windowed band-count form — for closed
    ×2,×3-invariant sets with dimension sum s < 1/2, the occupied dyadic
    scales W of the intersection's distance set satisfy
@@ -154,8 +155,8 @@ The path, one link per entry:
    distance-set fit (favorable — the digit ledger is natively a
    distance-to-0 set); constants (traceable to the discrepancy of the
    log₂3 rotation at finite depth — computable through the continued
-   fraction of log₂3 at m ~ 140, no linear-forms input, so the wall's
-   immunity is not re-bought). Below s = 1/27 the paper's gauge-measure
+   fraction of log₂3 at m ~ 140, no linear-forms input, so the constants,
+   too, escape the wall's immunity). Below s = 1/27 the paper's gauge-measure
    kill applies; on 1/2 ≤ s < 1 only an ineffective o(N) (weak-*
    compactness) survives, and the conclusion weakens to the ineffective
    family kill — still the currency link 5 names.
@@ -167,6 +168,6 @@ digit-set definition, not of the pump); the link-6 constants extraction at
 m ~ 140; the link-5 fence transcription (a bounded audit, not research). The published record contains no application
 of any slicing statement to any object of this problem family, and the
 completion-pair reading is exact: the archimedean smallness of the enemy's
-windows against the wild-place depth of its digit ledgers is priced by a
+windows against the wild-place depth of its digit ledgers is controlled by a
 theorem family whose only inputs are dimension and base-invariance — no
 heights, no measures, no logarithmic forms.

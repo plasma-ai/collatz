@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:19:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/value_floors/blindness_boundary_l310/doors
@@ -26,13 +26,14 @@ everything above the lag multiset -- so the hunt space above
 the ledger is closed and the live question moved to L312's
 integral upper wall. Walled.
 
-[[research/wall/value_floors/blindness_boundary_l310/doors/column_verdict_pricing/_index|column_verdict_pricing/]]: Independent pricing of the two consumed column-blindness
+[[research/wall/value_floors/blindness_boundary_l310/doors/column_verdict_pricing/_index|column_verdict_pricing/]]: Independent re-derivation of the two consumed column-blindness
 verdicts scoping L310's class-C kill: (1) coast rows are
 column-invisible in the committed table shape; (2) the
-committed small-r column buys exactly zero climb debt,
+committed small-r column covers exactly zero of the climb debt,
 sign-blind. Both stated in full, mechanically corroborated,
-never independently re-derived. Open -- the pricing is untried,
-not failed; discharge and refutation conditions recorded.
+never independently re-derived. Open -- the re-derivation has not
+been attempted, not failed; discharge and refutation conditions
+recorded.
 
 ***
 

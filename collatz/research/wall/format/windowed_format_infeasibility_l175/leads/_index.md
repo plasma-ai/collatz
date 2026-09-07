@@ -1,12 +1,12 @@
 ---
 name: research/wall/format/windowed_format_infeasibility_l175/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  windowed-format ceiling theorem -- the level-3 Perron certificate
-  nexus reading one exact-rational Krasikov-Lagarias feasible point
-  as the certificate three doors in two areas wait on, with the
-  exact-rational certificate genre proven elsewhere in the tree.
-  Tier-0 by construction; one directory per idea.
+  Leads of L175: the level-3 Perron certificate nexus -- one
+  exact-rational feasible point of the Krasikov-Lagarias level-3
+  linear program is the certificate three doors in two areas wait
+  on, and exact-rational certificate harnesses of that genre already
+  exist in the tree (L58, L162). Author-recorded observations; one
+  directory per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z

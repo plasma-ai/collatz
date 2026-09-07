@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/schema_v1_impossibility_l27
 desc: |
-  Approaches and exploratory material concerning L27:
-  schema v1 impossibility, with the precise claim and its warrants in theory.
+  Approaches around L27's emptiness theorem for schema-v1 certificates:
+  two walled refutation attempts (an adaptive evading-certificate search
+  with attacker-chosen windows and bribed gauges; reading the emptiness
+  assertion as overstated away from alpha = 1) and the open front it leaves
+  alive -- gauges reading unbounded trailing-ones statistics such as
+  theta^{t(n)}, parametric obligation families, and history-dependent
+  windows.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

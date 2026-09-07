@@ -36,12 +36,12 @@ no interlacing, no continuity-in-slope, and no convergence of
 r_E^(1/q) to the aperiodic rate. Whoever opens this door must
 supply the comparison mechanism itself.
 
-**What passing through would buy.** A certified two-sided squeeze
+**What passing through would yield.** A certified two-sided squeeze
 of the aperiodic rate by exactly algebraic periodic data at
 arbitrary CF depth -- replacing the window's fixed rational
 endpoints with a convergent family of algebraic brackets, and
 turning the spectral family from a failure-mode writeup into the
-computing arm of the survival economics.
+computing arm of the survival growth-rate bounds.
 
 **Routes left standing.**
 

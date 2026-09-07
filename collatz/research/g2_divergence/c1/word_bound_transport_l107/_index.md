@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c1/word_bound_transport_l107
 desc: |
-  Approaches and exploratory material concerning L107:
-  word bound transport, with the precise claim and its warrants in theory.
+  What L107 leaves open: the tight per-depth skeleton ceiling inside the
+  R1 class. L107(b) is non-tight by about 2^d; the entailed parity of
+  pre-O E-runs (L132) improves the class-internal base to roughly d +
+  floor(log2 x)/2, while a free-word device outside R1 reaches the
+  word-combinatorial count only up to constants at fixed d. The gap to
+  the true tree's base is an O(d) slot-budget term: construct an R1
+  member attaining the improved base, or prove a class entailment
+  shrinking the ceiling.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

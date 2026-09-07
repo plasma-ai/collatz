@@ -27,12 +27,12 @@ are tier-0 context, and nothing here asserts standing.
 
 **The observation.**
 [[research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|The
-reopened_spectral_program door funds certified enclosures of uniform
+reopened_spectral_program door proposes certified enclosures of uniform
 k-step character-sum contraction restricted to conductors
 3^j <= 3^12 on the live-tree sub-Markov operator, with a kill-test
 ordering under which a decaying gap(j) trend kills the theorem
 face]], and [[library/collatz_analytic|the analytic shelf's
-Tao card records that this door prices Tao-adjacent character-sum
+Tao card records that this door pursues Tao-adjacent character-sum
 contraction without citing the paper]]. The citation is exact, not
 adjacent. In Terence Tao, *Almost all orbits of the Collatz map
 attain almost bounded values*, Forum of Mathematics, Pi 10 (2022),
@@ -45,7 +45,7 @@ the Syracuse random variables,
       = sum over a >= 1 with 2^a x = 1 mod 3 of
         2^{-a} P(Syrac(Z/3^nZ) = (2^a x - 1)/3),
 
-IS the transition operator the door prices -- the move
+IS the transition operator the door targets -- the move
 x -> (3x+1)/2^a carrying weight 2^{-a}, which Remark 1.13 reads as a
 Markov process on Z_3 -- and Proposition 1.17 proves superpolynomial
 characteristic-function decay for its n-step law along the diagonal
@@ -74,7 +74,7 @@ G2' chain: the door's value channel, capped by its own riders at a
 counting exponent below one, feeds the divergence-side survival-line
 and counting programs.
 
-**What it rests on.** Corpus side: the door's funded-increment and
+**What it rests on.** Corpus side: the door's first-increment and
 kill-test prose, and the analytic shelf's Tao card, both quoted as
 they stand. Literature side, tier-0 context: the paper cited above
 in full -- Lemma 1.12 (recursive formula for the Syracuse random
@@ -100,4 +100,4 @@ the same pin-before-load-bearing-use discipline
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|L434's
 character_sum_import door mandates for this paper's character-sum
 quantifiers on the divergence side]]. The bridge note filed and the
-pin recorded is the promotion to route.
+pin recorded would turn this observation into a developed route.

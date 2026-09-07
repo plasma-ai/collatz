@@ -7,8 +7,8 @@ desc: |
   landing in the rank-1 door's open column where level floors are
   H1-compatible. Import policy: the axis yields fragments and
   calibrations, never the kill; the missing foreign object is a
-  single-orbit recurrence statement no published field prices. Carries
-  the graded foreign-sweep record.
+  single-orbit recurrence statement no published field addresses.
+  Carries the foreign-sweep record.
 tags: []
 sources: []
 status: open
@@ -24,8 +24,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open (tier 0, author-recorded; a calibration and an
 import-policy record, never a bound). Serves gap g1 as negative
-terrain: it prices what an entire import axis can deliver at its
-conjectural endpoint, so future poses stop shopping it for the kill.**
+terrain: it bounds what an entire import axis can deliver at its
+conjectural endpoint, so future attempts stop looking there for the kill.**
 
 ## The abc ceiling (three lines of exact algebra)
 
@@ -65,7 +65,7 @@ lawful yields are fragments (the S-unit-lattice exclusion,
 and calibrations — never the kill. The missing foreign object is a
 single-orbit RECURRENCE / increment-supply statement (force low-bank
 recurrence, or a global additive exit payment), and the sweep below
-found NO published field that prices single-orbit recurrence of a
+found NO published field that addresses single-orbit recurrence of a
 deterministic multiplicative map: the almost-all/all gap is
 category-wide. The only all-points rigidity families found in print:
 carry rigidity (Mahler/Flatto–Lagarias–Pollington — the
@@ -85,7 +85,7 @@ equations in `≥ 3` variables are a named open problem of the field
 exactly); the ineffective counting route is the lattice-exclusion
 family's reach.
 
-## The graded sweep record (kills with reasons; anti-re-buy)
+## The sweep record (kills with reasons; against repeated searches)
 
 - **Shrinking targets / dynamical Borel–Cantelli** (Philipp;
   Chernov–Kleinbock; Kleinbock–Margulis; Kurzweil): almost-every-point
@@ -98,10 +98,11 @@ family's reach.
   exactly solvable and maximally homogeneous, so there is NO
   anti-concentration content in the pure multiplicative structure; all
   hardness is the archimedean coupling (the two-completion lens
-  confirmed from the foreign side). Cancellation estimates price counts
+  confirmed from the foreign side). Cancellation estimates bound counts
   of cheap deep opportunities only (seed-cardinality lane).
 - **Tao (2019/2022, Forum Math. Pi)**: almost-all in logarithmic
-  density by construction; ghost-admitting; named to prevent re-buying.
+  density by construction; ghost-admitting; named to prevent a repeated
+  search.
 - **gcd machinery** (Bugeaud–Corvaja–Zannier 2003; Corvaja–Zannier
   2005): reach is exactly the multiplicatively-parametrized case — the
   lattice exclusion — and beyond it dead (the churning bank is not
@@ -113,7 +114,7 @@ family's reach.
   complexity of `3^D·m + (2^g − 1)` in base 2 against `m`'s in base 3)
   — nothing published found.
 - **Zsygmondy / Bilu–Hanrot–Voutier**: primes into the carries, not the
-  banks; the ord-lattice memory channel is graded bookkeeping; the CGN
+  banks; the ord-lattice memory channel amounts to bookkeeping; the CGN
   obstruction stands.
 - **Furstenberg ×2×3 rigidity, effective forms
   (Bourgain–Lindenstrauss–Michel–Venkatesh)**: dead as a cost source —
@@ -121,7 +122,7 @@ family's reach.
   the constructions, not the kill).
 - **Mixed Littlewood (de Mathan–Teulié lineage)**: wrong quantifier and
   shape. **p-adic ergodic theory (Anashin lineage)**: measure-side,
-  isometric frame, no purchase on the shift-exact map.
+  isometric frame, no grip on the shift-exact map.
   **Krasikov–Lagarias / Applegate–Lagarias**: convergent-side counting.
 - **Pillai gaps / Stroeker–Tijdeman / Ellison**: held ground on the
   linear-forms trichotomy route; the recorded 1/D-dip wall is the

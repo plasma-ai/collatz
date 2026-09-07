@@ -31,15 +31,15 @@ with a three-mutation scratch-copy audit.
 **Status: open; tier 0 throughout.** The mathematics below is classical;
 what is recorded here is its consequence for this corpus's tape route.
 
-## Independent grading fold
+## Independent verifier ruling, folded in
 
 This repair folds the independent verifier ruling at frozen pin
 `89da162e0e860cd1f33198fa0d9eb0bb927b322a` (report commit `1703e424`);
-the adopted verifier leg and its candidate record are preserved at
+the retained verifier leg and its candidate record are preserved at
 `evidence/verify/`. The audit independently reconstructed the
 periodic formulas and the structured-weld consequence rather than trusting
-the package's evidence output; its subscription table was empty, its inbox
-remained sealed at 0/0, and it read committed-byte archives. It preserved
+the package's evidence output; it ran isolated from the author, received
+no messages, and read committed-byte archives. It preserved
 (1)--(3), the eventual-periodic
 TIF* theorem, and the aperiodicity of every TIF* counterexample. It refuted
 the advertised exact-rational disjointness: only eventual periodicity
@@ -161,15 +161,15 @@ the exact `1110` overlap witness. `evidence/mutation_audit.py` plants a
 wrong-sign conductor, reverses the implication, and corrupts `C_p` on
 scratch copies; each must exit nonzero at its named check.
 
-## Owner's grade (the front that owns this ladder)
+## Standing on the front
 
-**ADOPTED — note grade, rank 4 of this intake.** TIF\* on the
+**A note-level record.** TIF\* on the
 eventually-periodic class is classical and holds outright; the record's
-scope clause is carried into this grade verbatim: the record excludes
+scope clause is carried here verbatim: the record excludes
 eventually periodic words from the TIF\* counterexample class — the
 `1110` witness is eventually periodic and satisfies TIF\* — "It does
 **not** bound anything on the aperiodic class, and it must never be
-cited as progress toward TIF\* itself." The value adopted is exactly
+cited as progress toward TIF\* itself." Its value is exactly
 the novelty framing the record fixes: any TIF\* fragment on a named
 word class must be beyond eventually-periodic to count — the framing the
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]

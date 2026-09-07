@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** Tier-0 throughout; a lead in reformulation-entry
 form. Rung 1 of the drift tower (rung 2 is the telescoping-Pade shelf,
 rung 3 the census word), stated as the minimal instance so the demand
-is well-posed before the harder rungs are priced.
+is well-posed before the harder rungs are assessed.
 
 ## The demand (rung 1, minimal well-posed form)
 
@@ -43,7 +43,7 @@ transport as on the ramp ground). The TIF*-consumable weakening is
 per-word non-integrality; irrationality is the legal overshoot, uniform
 in the multiplier.
 
-## Regime split (the pricing that makes this the minimal fold)
+## Regime split (the cost analysis that makes this the minimal fold)
 
 - **1a -- measure-covered regime.** If liminf s_{K+1}/s_K >
   sqrt(mu L3), where mu = 1 + theta is any 2-adic
@@ -82,11 +82,12 @@ in the multiplier.
   (irrationality => non-integrality => tape-infinite via L601 + L687,
   both tier 0); toward L527 as a whole, weaker-but-informative -- a
   family kill inside the residual cell, never the cell. The
-  general-word transfer is the standing honest residual, priced as
+  general-word transfer is the standing honest residual, assessed as
   genuinely new mathematics elsewhere and unchanged here.
-- *Bridge obligation, priced:* (i) the twisted collapse identity at
-  general (c, b, g, S) -- exact algebra, machine leg, about one
-  detached session (the defect-split instance is verified on the
+- *Bridge obligation, with its cost stated:* (i) the twisted collapse
+  identity at general (c, b, g, S) -- exact algebra, machine leg, a
+  modest self-contained computation (the defect-split instance is
+  verified on the
   sparse-insertion ramp family: tail valuations exact, race exponents
   convergent, verdicts split at mu = 48.93, mutation control fires);
   (ii) DIV*-and-H1 membership of the twisted family -- L577(B)/(C)/(E)
@@ -121,16 +122,17 @@ residual named.
    criteria placing the twisted ramp families inside the quarry; the
    (B)/(C)/(E) forms are finite exact computations per family.
 3. GAP -- the general twisted collapse identity as an evidence-backed
-   corpus statement (owner: the L527 front; one detached session). What
-   must exist: the (c, b, g, S)-general identity + defect-split + exact
+   corpus statement (a self-contained exact computation, not yet
+   recorded). What must exist: the (c, b, g, S)-general identity +
+   defect-split + exact
    tail-valuation law with mutation-controlled machine legs. Delivered:
    the exact-algebra floor under both regimes.
-4. GAP -- the pairing lemma as a corpus claim (owner: the L527 front).
+4. GAP -- the pairing lemma as a corpus claim (not yet recorded).
    What must exist: the cleared-form bookkeeping (heights, valuations,
    the race) written as a precise argument, the VW
    import carried as the same conditionality the theta flank already
-   holds, plus the transport-no-go positioning check run by the
-   fold-program route's owner. Delivered: every insertion family of
+   holds, plus the transport-no-go positioning check on the
+   fold-program route. Delivered: every insertion family of
    eventual ratio >= 9 on every covered ramp base dies -- the first
    family kill outside the quasi-affine class.
 5. GAP -- rung 1b, the sparse-twist fold lemma, posed by this entry as
@@ -160,7 +162,7 @@ the Mersenne weights 2^{g_i} - 1 are the normalized deposits; (b) the
 q-inhomogeneity constant 1 of T_Q(z) = 1 + z T_Q(z/Q), which seeds
 every approximant construction and every partial-sum/tail split the
 pairing uses; (c) the twist ratio itself: u = 2/3 is the per-defect
-deposit re-pricing -- one added depth unit routes one more halving
+deposit rescaling -- one added depth unit routes one more halving
 through the (3x+1)/2 branch, multiplying every later deposit by exactly
 2/3. Twin: at 3n - 1 the node identity runs verbatim with re-signed
 deposits (nu^- = -nu, linear in the telescope); the twist factor is

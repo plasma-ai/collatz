@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/b_blindness_theorem_l48
 desc: |
-  Approaches and exploratory material concerning L48:
-  b blindness theorem, with the precise claim and its warrants in theory.
+  Approaches around L48's sign-blindness of the survival counting
+  structure. The doors map the scope boundary against the spine-side
+  certificate-level kill and hold the hidden-sign audit design for the
+  threshold layer, where the additive constant enters. The leads push
+  the blindness up the amenable-analytic toolbox (invariant means,
+  characters, twisted spectra, measured orbit equivalence via Dye and
+  Connes-Feldman-Weiss), arguing that only cone data and pointwise
+  integrality can carry the sign.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

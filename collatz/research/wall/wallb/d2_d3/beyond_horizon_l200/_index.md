@@ -1,8 +1,13 @@
 ---
 name: research/wall/wallb/d2_d3/beyond_horizon_l200
 desc: |
-  Approaches and exploratory material concerning L200:
-  beyond horizon, with the precise claim and its warrants in theory.
+  Approaches around L200, the beyond-horizon vacuity verdict: at c = 2
+  the scheduled window exceeds every guaranteed-population residue
+  class's pinnable bit budget. The one recorded face is the
+  intermediate-growth band k(x) = floor(log2 x) + h(x) with h
+  unbounded and sub-linear, dormant: no schedule in the band has been
+  analyzed, and any candidate must first say which of its conclusions
+  survive on the pinnable prefix and which ride the unpinnable excess.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

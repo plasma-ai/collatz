@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d2_d3/schedule_uniform_kill_l202
 desc: |
-  Approaches and exploratory material concerning L202:
-  schedule uniform kill, with the precise claim and its warrants in theory.
+  Approaches around L202, the schedule-uniform kill: no MARF over a
+  K >= 2 template with {x, x+1} in U is valid for any
+  pointwise-positive schedule. Both recorded faces are scope
+  boundaries of the proved theorem: the K = 1 case, expected to die
+  through the fixed-template kill's five-family compound but
+  unclaimed; and schedules with zeros, which are region-restricted
+  validity by definition and leave door 3 through L203's case map to
+  the region door.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

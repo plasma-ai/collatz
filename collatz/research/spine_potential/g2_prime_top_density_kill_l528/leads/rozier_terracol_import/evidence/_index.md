@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence
@@ -17,7 +17,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/DERIVATION|DERIVATION]]: The boxed exact finite tail-minimum bound and the two-part obstruction to the asymptotic instantiation.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/FORMULATION|FORMULATION]]: The P1 formulation frozen before execution.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/FORMULATION|FORMULATION]]: The formulation frozen before probing, quoted verbatim.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/output.json|output.json]]: ...
 

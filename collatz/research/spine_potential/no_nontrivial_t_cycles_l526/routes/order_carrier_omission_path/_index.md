@@ -131,7 +131,7 @@ homes under this entry's evidence/ when the carrier mints).
   cells (least defect 10 at (19,31)). The attainable "unit-defect
   spectrum" is a sharper object than hit counts; its first structured
   model is now measured and dead (below).
-- Norm-size pinch priced and dead (recorded so nobody re-prices it):
+- Norm-size pinch measured and dead (recorded so nobody re-measures it):
   |N(beta_w)| is astronomically LARGER than Delta at every cell (real
   place ~ x Delta, complex places ~ 3^{K-1}-scale, no cancellation); the
   route's content is the quotient structure, never bare size.
@@ -194,7 +194,7 @@ are exhausted ground.
 
 Genuinely distinct mechanism from
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path/_index|corner_integrality_path]]:
-no residue sweep, no floor buy -- the kill lives in one algebraic
+no residue sweep, no floor raise -- the kill lives in one algebraic
 omission statement in a fixed order. The chain, in map grammar (held
 tiers read live; the map asserts navigation, never standing):
 
@@ -203,22 +203,22 @@ tiers read live; the map asserts navigation, never standing):
    the frontier's normal form. Sanctions every T-side statement below.
 2. HELD -- [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]
    (tier 2). The cycle equation and x = S/Delta: every object on this
-   route is arithmetic on this row. What the link buys: the kill
+   route is arithmetic on this row. What the link yields: the kill
    reduces to word-level integrality, the demand Delta | S(w).
 3. HELD -- [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] /
    [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] with
    [[theory/g0_cycles/L227_w92_cor5_population/_index|L227]]--[[theory/g0_cycles/L230_w92_closing_price/_index|L230]]
    (tier 1, conditional as stated: C2/C7/C8 + Theorem 21'). The band
-   frontier pinned to the m = 92 corner cell with the priced window --
-   the same pinning stack the map of record consumes; every conditional
-   carried verbatim, none discharged here.
+   frontier pinned to the m = 92 corner cell with its window and
+   closing price -- the same pinning stack the map of record consumes;
+   every conditional carried verbatim, none discharged here.
 4. GAP -- mint the order carrier (owner: the g0_cycles front). The
    designed lead: one claim carrying the master form, the norm identity
    N(3 - 2 alpha^L) = 3^K - 2^A, the demand equivalence, the
    witness/sign law, and corner principality. It delivers the demand as
    an ideal-lattice membership problem with a 2-sparse circulant basis,
    index Delta, plus K - 1 new Archimedean places (the complex
-   embeddings of Q(2^{1/K})) that the R x Z_2 x Z_3 lens does not price.
+   embeddings of Q(2^{1/K})) that the R x Z_2 x Z_3 lens does not see.
    First construction step: the statement page over the recorded
    evidence pack; the risk is statement-surface only.
 5. GAP -- the omission theorem at the full modulus (owner: the
@@ -240,7 +240,7 @@ tiers read live; the map asserts navigation, never standing):
    constants -- extends over j by the same one-line norm identity. This
    link matures only through link 5.
 
-The composed warrant prices the held prefix only (links 1-3, minimum
+The composed warrant covers the held prefix only (links 1-3, minimum
 tier 1, conditional as stated); the map entry itself is tier-0 and a
 chain with open gaps warrants nothing about the target.
 
@@ -266,7 +266,7 @@ Answered by name; the wall and door grammar per the corpus law.
   shape meeting that door's stated reopening clause ("integrality
   filtering entering the deciding inequality itself") -- it does NOT
   reopen the door; meeting the full reopening condition remains to be shown.
-- Fixed conductors stay priced out (the corner_window door's F4c): the
+- Fixed conductors stay fenced off (the corner_window door's F4c): the
   order carrier does not rescue them -- verified: the all-odd prefix sum
   collapses mod (h) to the same x-free degeneration the
   fixed_conductor_class_demands lead recorded.

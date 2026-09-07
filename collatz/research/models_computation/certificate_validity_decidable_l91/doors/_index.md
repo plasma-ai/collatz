@@ -49,5 +49,5 @@ theorem.
 
 Three doors, all terminal in different senses: an impossibility
 (the closure shortcut), a superseded sound route (Parikh), and an
-executed refutation program (the adversarial campaign) — see each
-door for the honest judgment.
+executed refutation program (the refute_validity_decision door) — see
+each door for the honest judgment.

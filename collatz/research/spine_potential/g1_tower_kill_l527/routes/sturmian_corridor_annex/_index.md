@@ -56,7 +56,7 @@ Geometry: linear runs at super-linearly growing positions give rent
 slope L/t -> 0 -- deep sub-critical, where the archimedean
 surplus-vs-rent channel is provably empty. The stratum is therefore
 invisible to growth-rate walls AND to the archimedean kill; it is
-un-priced enemy ground inside the H1-candidate wedge.
+unassessed enemy ground inside the H1-candidate wedge.
 
 ## The instrument
 
@@ -98,13 +98,13 @@ not apply here. Library check precedes any web fetch
   balanced Sturmian words.
 - **B2.** 2-adic admissibility of the system at the schedule's point
   (convergence domain, regularity), and the recorded P-5 obstruction
-  datum checked against any Mahler-method variant before pricing.
-  VERIFICATION OWED before B2 is priced: the candidate p-adic Mahler
+  datum checked against any Mahler-method variant before use.
+  VERIFICATION OWED before B2 is assessed: the candidate p-adic Mahler
   body must be checked at the 2-adic point in print — the named p-adic
   Mahler treatment appears to live in positive characteristic, and no
   2-adic-point analogue of the Nishioka-type value statement has been
   confirmed in print; a citation that does not survive this check
-  re-prices B2 from library/_index.md work to new mathematics.
+  moves B2 from library/_index.md work to new mathematics.
 
 ## B3: the candidate witness (tier 0; verification owed)
 
@@ -190,10 +190,10 @@ the dichotomy).
 S(M) >= (M - 3)/64, so infinite-corridor words have S_inf = infinity —
 a quantitative form of middle-band emptiness on this ground — and a
 divergent orbit spends total corridor time <= 64 S_inf + 4. Useful as
-a cheap fence when pricing which words the annex's cells can even
+a cheap fence when determining which words the annex's cells can even
 contain.
 
-## What landing buys
+## What landing gives
 
 The first annexed stratum of the H1 AND DIV\* class beyond the
 quasi-affine skeleton -- and the rehearsal, one drift rung below, for
@@ -206,7 +206,7 @@ bar's ground and is not annexed by this route.
 ## Fences
 
 The sub-critical digit-support bar itself is owned ground
-(digit-forcing program); this route prices the Sturmian stratum only
+(digit-forcing program); this route addresses the Sturmian stratum only
 and routes anything landing on that bar to its owner. No anchored
 effective engine anywhere (the CF/Ostrowski/three-distance and
 Mahler/q-difference bodies are the non-anchored lanes); every log2(3)
@@ -215,7 +215,7 @@ finite-cylinder exclusion.
 
 ## Lens
 
-Completion pair: Z_2-side integrality of nu(w) priced over an R-side
+Completion pair: Z_2-side integrality of nu(w) set against an R-side
 (density/rent) stratum. The +1 enters as the deposit stream of the
 carry recursion -- the telescope's leading 1 and the (2^g - 1) weights
 are the normalized deposits. Ghost: the conclusion is realizer

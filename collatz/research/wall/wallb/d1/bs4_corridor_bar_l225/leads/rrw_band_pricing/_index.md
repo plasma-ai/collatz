@@ -7,7 +7,7 @@ desc: |-
   costs a length-L window at tilted drift a at e^{-g(a)L} per
   seed, so band strata sustained for L = c log x carry model
   count x^{1 - c g(a) + o(1)} -- positive exponent throughout
-  the band. Verdict: inhabited at model grade; an emptiness
+  the band. Verdict: inhabited in the model; an emptiness
   proof must consume input the model lacks. Tier-0 context.
 tags: []
 sources: []
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** A literature lead: the claim's one open face asks
 for corridor band realizability or emptiness, and the printed
 large-deviations apparatus of the Kontorovich-Lagarias
-stochastic-models paper prices exactly that regime — at model grade
+stochastic-models paper prices exactly that regime — in the model
 the band is inhabited. Literature is tier-0 context throughout;
 nothing below asserts standing, and the band's face closes only under
 the door's own law, never by this lead existing.
@@ -56,7 +56,7 @@ gamma_RRW (their eq. 4.5); attributed there to J. C. Lagarias and A.
 Weiss, "The 3x+1 problem: two stochastic models", Ann. Appl. Probab.
 2 (1992), Theorem 2.2) is the stopping-time instance of
 exactly this pricing — the multifractal bound. Model verdict: the band
-is inhabited at model grade.
+is inhabited, as a model count.
 
 **Why that redirects the confrontation.** A model-inhabited band
 cannot be emptied by arguments the model satisfies: any emptiness
@@ -80,10 +80,10 @@ would have to shadow.
 Theorem AF dichotomy sends persistent funded escape — its H2
 top-density horn names the same confrontation from the amortization
 side]], and the claim's roadmap already reads the band against that
-horn. The lead's yield is a direction call on that shared face: spend
-the next work on realization-consuming instruments, because further
-analytic sharpening inside the model class is priced here as unable to
-empty the band.
+horn. The lead's yield is a direction call on that shared face: direct
+the next work at realization-consuming instruments, because further
+analytic sharpening inside the model class is assessed here as unable
+to empty the band.
 
 **What it rests on.** The endpoint pages as they stand: the
 corridor_band door's open face with the claim index's band constants —
@@ -103,9 +103,10 @@ at 1/L3 — via certified rational enclosures in the house style of
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142's integer
 wedge certificates (10^4 < 3^4 2^7 certifying log2(10/3) < 7/4)]], and
 file the per-cell model-count exponents as evidence under this lead.
-With those constants on record the fork binds either way: a
-corpus-grade band kill must name its model-breaking input explicitly,
-or a realizability hunt targets the model-optimal tilted profile.
+With those constants on record the fork binds either way: a band
+kill proved in the corpus must name its model-breaking input
+explicitly, or a realizability hunt targets the model-optimal tilted
+profile.
 
 **Fence.** Navigation and possibility only: literature is tier-0
 context, never verification; nothing here moves standing, asserts a

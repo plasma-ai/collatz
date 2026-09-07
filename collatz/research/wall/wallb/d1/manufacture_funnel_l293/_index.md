@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/manufacture_funnel_l293
 desc: |
-  Approaches and exploratory material concerning L293:
-  manufacture funnel, with the precise claim and its warrants in theory.
+  The two horns of L293's manufacture funnel, each an open
+  realizability question. Coast horn: cofinally many D3 = 0 pd times,
+  each capping the forward arrival profile at slope 2/3, with depth in
+  the second currency v_2(x), unread by SigV. Score horn: manufacture
+  score > M for every M on one of the three per-road windows, against
+  the per-scale walls. Walled: one window size for all roads, since an
+  engineered orbit defers a depth-300 head across a 100-step pd-free
+  stretch.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

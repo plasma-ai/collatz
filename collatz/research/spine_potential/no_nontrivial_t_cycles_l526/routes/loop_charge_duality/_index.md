@@ -66,16 +66,17 @@ certify), and census `E_R` -- the falsifiable design premise is that
 certifying cores (`{5, 7, 10}` and its 17-cycle) run as infeasibility
 controls: `W` exists for the twin ABOVE its cycles, never through them,
 so a sound census shows the controls obstructed at every `R` while the
-plus side drains. The margin economics are priced on the d2/d3 ground
-(the wall's recorded design law: margins `O(1/x)` -- read live at
-`collatz/theory/wall/wallb/d2_d3/`), so the census's numeric floor is known before
-it runs.
+plus side drains. The margin magnitudes are already fixed on the d2/d3
+ground (the wall's recorded design law: margins `O(1/x)` -- read live
+at `collatz/theory/wall/wallb/d2_d3/`), so the census's numeric floor is
+known before it runs.
 
 ## Bridge obligation
 
 The equivalence itself is unminted: the mint (statement + the two-way
 argument + the forest evidence leg) is the owning front's pen, and until
-it lands the route is two open problems -- the grade prices the bridge.
+it lands the route is two open problems -- its standing rests on the
+bridge.
 After the mint, the route's product is the re-opened certificate search
 in the stated quantifier shape, with the six-fence design package
 recorded in the survey provenance as the search's pre-registered kill

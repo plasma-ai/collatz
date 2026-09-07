@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/wieferich_collapse_l210
 desc: |
-  Approaches and exploratory material concerning L210:
-  wieferich collapse, with the precise claim and its warrants in theory.
+  The confined gap terrain above the cells decided by the Wieferich
+  collapse and the W4 level-2 sweep: q = p^k (p Wieferich) at r >= 3
+  when k = 2 and at every k >= 3, where ord_{p^4}(2) = d p^2 resumes
+  the level lift. The wieferich_power_remainder door records that
+  L251's stabilization theorem closes it (attain-or-empty at all
+  (p^k, r) at both known primes) while two fences outlive the closure --
+  the known-primes bound and W4's super-Wieferich exclusion -- so the
+  unfenced statement stays open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

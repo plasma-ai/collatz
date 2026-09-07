@@ -29,10 +29,9 @@ the driver writes structured JSON to a caller-selected directory.
 
 ***
 
-**Adopted by the owning front as a standing design fence**: candidate
-suppliers reading density/mass/run/slope laws aggregated from H2's
-cofinal inventory at ledger level are pre-killed at PLAN; the fence is
-cited by the front's pose vetting and now composes with the
+**A standing design fence**: candidate arguments reading density, mass,
+run, or slope laws aggregated from H2's cofinal inventory at ledger level
+are excluded before any attempt; the fence composes with the
 post_floor_counting_fence (the counting route is closed against the full
 post-FLOOR hypothesis set by explicit witness).
 
@@ -42,8 +41,8 @@ post-FLOOR hypothesis set by explicit witness).
 the obstruction it revealed**. No verification tier is asserted.
 
 **Verification record.** This fence survived an independent fresh-context
-refutation cycle run by the root's verify steward node
-`main.collatz.verify_carry_shelf` (root commit 026d9233): the refutation
+refutation cycle run by an independent verifier
+(`main.collatz.verify_carry_shelf`, at commit 026d9233): the refutation
 failed, and the cycle's structurally disjoint keeper leg is preserved verbatim
 at `evidence/verify/` — it attacks the Families P/Z inventory statements with
 independent exact-integer constructions, enumerating every two-macro parameter
@@ -73,7 +72,7 @@ The relevant surviving cross-block ledger control is the already-filed closed
 cone:
 from a selected exit `e_n`, every later anchor `p` obeys
 `3d_p≤2(p−e_n)+Q_{s_n}`. The families below satisfy that cone exactly and
-make each docket variable independently large or sparse.
+make each of the named quantities independently large or sparse.
 
 This is a ledger-level obstruction, not a positive-orbit construction. It
 does not refute a law that consumes THEOREM U's mantissas, global integrality,

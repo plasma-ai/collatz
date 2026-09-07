@@ -1,20 +1,26 @@
 ---
 name: research/wall/wallb/d2_d3/coupled_perk_sweep_l198
 desc: |
-  Approaches and exploratory material concerning L198:
-  coupled perk sweep, with the precise claim and its warrants in theory.
+  Approaches around L198, the coupled per-K sweep of the anchor
+  family against each traversed K's kill cone (c = 1/2 fails, c = 1
+  survives only as satisfiability inside the forced alpha = 0 cone,
+  c = 2 admits no coupled instantiation). The one observation here
+  concerns the survival clause's citation: it locates the cone at
+  the refuted L301, while L558 re-derives alpha = 0 on a fixed
+  JUMP_X1 constancy class, so the cone stands and only the pointer
+  is at issue.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d2_d3/coupled_perk_sweep_l198
 
 [[research/wall/wallb/d2_d3/_index|..]]
 
-[[research/wall/wallb/d2_d3/coupled_perk_sweep_l198/leads/_index|leads/]]: Leads on L198: durable observations about this row, one directory
-per lead, graded on filing, tier 0 by construction.
+[[research/wall/wallb/d2_d3/coupled_perk_sweep_l198/leads/_index|leads/]]: Leads on L198: durable observations about this claim, one directory
+per lead, each author-recorded.
 
 ***
 

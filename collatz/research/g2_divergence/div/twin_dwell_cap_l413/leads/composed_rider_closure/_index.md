@@ -27,7 +27,7 @@ updated: 2026-09-05T00:54:50Z
 on its own page, clear this claim's standing riders -- one open, one
 settled but unwired -- and share its chain infrastructure with G0 in one
 move. The filings hold the links; this entry holds what the composition
-buys -- an outcome no single link delivers. Literature is tier-0 context
+yields -- an outcome no single link delivers. Literature is tier-0 context
 throughout; nothing below asserts standing.
 
 **The observation.** This claim's standing carries one open rider -- the
@@ -89,7 +89,7 @@ every block 3 <= j <= 4499) and L368's lock = death census cite each
 other by citation rather than re-derivation, and re-aims the walk
 harness at
 [[research/g0_cycles/locked_block_exclusion_l368/doors/lock_frontier/_index|the
-lock_frontier door's discovery blocks past the j = 25 negative, priced
+lock_frontier door's discovery blocks past the j = 25 negative, estimated
 there at a ~4e8-step backchain cap in compiled arithmetic]].
 
 **Composed.** The three candidates are independent to file but compound
@@ -109,12 +109,12 @@ Diophantine leg is a two-chain conjunction instead of a single-source
 rider; after candidate 3 the chain certificates behind it are one
 infrastructure read by two areas, with G0's exclusion front advancing on
 the same stepper the dwell side already certifies. The sibling
-[[research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board-supply-hardening
+[[research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|supply-hardening
 lead files the first two candidates among its five links, read outward
-at the G2' board's supply lines]]; this entry reads them inward,
+along the supply lines of the G2' reductions]]; this entry reads them inward,
 composed with the identification, at this claim's own face.
 
-**Where it points.** The G2' live board's closing composites, whose twin
+**Where it points.** The G2' closing composites L565 and L566, whose twin
 gate the pair prices, and G0's exclusion front, whose lock frontier the
 shared walk infrastructure advances. One rung up the same share extends
 to the second binade: L368's multi-block residual and the
@@ -145,7 +145,7 @@ upgrade); and file the one-page f_j identification lemma -- conventions,
 cut point, sign of the shift -- so each area consumes the other's chain
 certificates by citation, then re-aim the walk harness at the frontier
 blocks. The identification is what makes the closure shared rather than
-parallel; the first two alone reproduce the board-facing chain.
+parallel; the first two alone reproduce the outward-facing supply chain.
 
 **Fence.** Navigation and possibility only: literature is tier-0
 context, never verification; nothing here moves the tier or standing of

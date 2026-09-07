@@ -1,12 +1,18 @@
 ---
 name: research/wall/wallb/d2_d3/growth_amortization_l248
 desc: |
-  Approaches and exploratory material concerning L248:
-  growth amortization, with the precise claim and its warrants in theory.
+  Approaches around L248, the amortization kills. The open corridor
+  is reading A'': x-dependent corrections C(x) in the band
+  omega(log log x) and o(log x) keep their cone forced yet outrun
+  every committed both-ends-shallow chain. Recorded here: an entropy
+  count of hop-word densities that heuristically predicts a
+  Theta(log bitlen) ceiling on chain length at every shrink schedule
+  (not a proof), and that the c in (0, 1) kill subsumes the
+  single-hop plain bar at every real c and every m.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d2_d3/growth_amortization_l248
@@ -18,8 +24,8 @@ correction corridor (open) — the growing-window door's residual
 band of x-dependent correction budgets that keep their cone
 forced yet evade every committed chain.
 
-[[research/wall/wallb/d2_d3/growth_amortization_l248/leads/_index|leads/]]: Leads on L248: durable observations about this row, one directory
-per lead, graded on filing, tier 0 by construction.
+[[research/wall/wallb/d2_d3/growth_amortization_l248/leads/_index|leads/]]: Leads on L248: durable observations about this claim, one directory
+per lead, each author-recorded.
 
 ***
 

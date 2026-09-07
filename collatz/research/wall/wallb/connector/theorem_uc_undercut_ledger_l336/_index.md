@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/connector/theorem_uc_undercut_ledger_l336
 desc: |
-  Approaches and exploratory material concerning L336:
-  theorem uc undercut ledger, with the precise claim and its warrants in theory.
+  The residual of L336's undercut ledger: post-repay stretches wash
+  to under 3 bits (UC-4), so all net anchor-ladder funding sits on the
+  pre-repay legs (p, k*), and the open question is whether a
+  deep-cofinal orbit can recur pre-repay arrival mass matching DL-1's
+  escalation demand (rate 5/3 per hop) forever. Every constant is
+  pinned on the proved rows and the realized 61-member cascade family
+  is the test bench; a closing lemma must be quantitative, not
+  structural.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

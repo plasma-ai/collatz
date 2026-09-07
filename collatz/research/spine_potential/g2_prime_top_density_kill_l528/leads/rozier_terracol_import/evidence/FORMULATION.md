@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/FORMULATION
 title: Formulation fixed before probing
-desc: The P1 formulation frozen before execution.
+desc: The formulation frozen before probing, quoted verbatim.
 tags: []
 sources: []
 created: 2026-07-29T22:21:23Z
@@ -10,7 +10,7 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation fixed before probing
 
-Original docket formulation (verbatim):
+Original formulation, fixed before probing (verbatim):
 
 > **P1 rozier_terracol_import** — the strategic head; filing is gated on
 > exactly this. Input: `tmp/experiment_inputs/rozier_terracol_2502.00948.pdf`

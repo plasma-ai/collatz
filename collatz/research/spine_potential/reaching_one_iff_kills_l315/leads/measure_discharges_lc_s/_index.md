@@ -69,7 +69,7 @@ finite application."
 
 Stated plainly: none of this is currently broken. The shell-rendering
 density construction "needs neither side", and C3(d) is not a premise of
-anything. What the discharge buys is the named transport-relevant program —
+anything. What the discharge supplies is the named transport-relevant program —
 the convergent/near-critical rungs usable as a spread subsequence, the
 bare-spine composition on a transport-relevant spine instead of only
 \(L(6)\), and the C3(d) sentence its verbatim citation — not a repair.
@@ -239,7 +239,7 @@ The scope of the admissible instrument class must therefore be resolved
 before any consumer uses this discharge. Engine-wise reading: the composition stands and the two
 holes close. Route-shape-wise reading: this lead dies at the ruling — and
 that ruling would be worth having in its own right, since it would also
-re-price the recorded L372/L376/L379/L528 consumptions. Until the ruling
+re-assess the recorded L372/L376/L379/L528 consumptions. Until the ruling
 lands, nothing downstream consumes this page.
 
 ## Honest rung
@@ -275,8 +275,8 @@ threshold \(q^*=1223\) with persistence and the six-pair prefix census; the
 1. Resolve the CV1 instrument-scope question above before consumption;
    record which interpretation applies and why.
 2. Independent fresh-context adversarial audit of the Q-cap lemma and both
-   threshold theorems (the standing verify-docket path).
-3. Adoption on the paying surfaces: the bare-spine lead's upgrade item 3
+   threshold theorems.
+3. Consumption on the paying surfaces: the bare-spine lead's upgrade item 3
    and L694's roadmap item flip to held citing this discharge; the
    shell-rendering lead's (S) passage cites it; the C3(d) citation is
    consumed wherever a successor leg wants the denominator-growth sentence

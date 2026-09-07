@@ -55,10 +55,10 @@ predicate at S-unit conductors is
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568's
 twin-split criterion (BOTH SIGNS: twin and plus data split iff -1 is
 not in <2> mod D)]], so the fence there becomes a per-rung decidable
-datum priced by data the board already buys: the same per-rung
+datum computed from data already needed elsewhere: the same per-rung
 factoring that
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|the
-dlog-avoidance lead prices for its index caps]] evaluates the fence
+dlog-avoidance lead needs for its index caps]] evaluates the fence
 outright, and Hasse's valuation densities calibrate how often the
 matching should hold along the conductor family -- the null model
 behind the windowed-minimum door's sign-economy preference for
@@ -74,4 +74,5 @@ evaluate the fence at L568's nine certified ladder rungs from their
 factoring data -- an evidence-grade probe under this entry, exact
 integer arithmetic, exit 0 = green. A recorded per-conductor fence
 table with the observed match rate against the Hasse calibration
-upgrades this entry to a route on the classification.
+would turn this observation into a developed approach to the
+classification.

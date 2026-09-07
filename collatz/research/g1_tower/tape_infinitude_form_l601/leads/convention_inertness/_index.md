@@ -98,7 +98,8 @@ sides of every equivalence, and no unbounded form appears anywhere.
     φ(m) = 3·runDepth(w, m) − 2m
 
 attains its forward supremum at `k`. Two immediate consequences, stated in
-the anchor-stream coordinates the G1 front prices its demand law in:
+the anchor-stream coordinates in which the `break_ledger_rate` door states
+its demand law:
 
 - **Antitonicity.** For pd `k₁ ≤ k₂` (only `k₁` need be pd),
   `φ(k₂) ≤ φ(k₁)`, i.e. `3d(k₂) + 2k₁ ≤ 3d(k₁) + 2k₂`.
@@ -133,7 +134,7 @@ minimiser `m₀` satisfies `φ(m) ≤ φ(m₀)` for every `m ≥ m₀`, so `m₀
 `m₀ ≥ K₀`. ∎
 
 The content is that a bounded-above set of integers attains its maximum. The
-consequence is that the `∃ K₀` in `Fidelity.lean`'s boundary `example` buys
+consequence is that the `∃ K₀` in `Fidelity.lean`'s boundary `example` adds
 nothing: **the class on which `WordH1` is vacuous is exactly the pd-free
 class**, and it is exactly `{w : φ_w unbounded above}`. That is a clean
 characterisation of the boundary the whole convention question is about.
@@ -155,14 +156,14 @@ per step inside an odd run. Hence:
 
 Consequence: the anchor rate ceiling's supply bound may be read **along the
 anchor stream** — every pd position lies in a block whose start is itself pd
-— which is the coordinate the G1 front requires its demand law to be stated
-in.
+— which is the coordinate in which the `break_ledger_rate` demand law must
+be stated.
 
 **Fence.** This is a word-coordinate companion to L577, *not* a kernel lift of
-it. L577's lift is the kernel lane's Phase-2 target; nothing here reproduces
-its block tiling, its initial-segment fence, or its hop autonomy, and L577's
-tier-1 row is neither consumed as a premise nor re-proved. Offered to that lane
-as reusable machinery.
+it. L577's kernel lift remains an open formalization target; nothing here
+reproduces its block tiling, its initial-segment fence, or its hop autonomy,
+and L577's tier-1 row is neither consumed as a premise nor re-proved. The run
+law and backward propagation are offered as reusable machinery for that lift.
 
 ## Sign-site
 

@@ -8,14 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence/FORMULATION|FORMULATION]]: The S1 formulation frozen before execution; currency probe vs KILL-W boundary.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence/FORMULATION|FORMULATION]]: The formulation frozen before execution — the block-capacity currency probe against the KILL-W boundary.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence/output.json|output.json]]: ...
 

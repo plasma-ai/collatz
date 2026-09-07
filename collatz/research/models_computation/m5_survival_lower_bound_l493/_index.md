@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/m5_survival_lower_bound_l493
 desc: |
-  Approaches and exploratory material concerning L493:
-  m5 survival lower bound, with the precise claim and its warrants in theory.
+  Approaches around L493's all-k positive floor c5 (about 0.17319) on
+  the never-dipped class fraction at m = 5. The single door records
+  where the slack in the constant lives (the worst-case jump census, the
+  weight c = 17/13 chosen for clean arithmetic, and the discarded jump
+  boundary term), what a sharp bound would mean (the monotone limit,
+  estimated near 0.176026, so c5 is conservative by roughly 1.6
+  percent), and that no consumer needs sharpness, since the gap claim
+  uses only positivity.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

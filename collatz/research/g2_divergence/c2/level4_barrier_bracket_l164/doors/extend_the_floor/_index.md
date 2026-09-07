@@ -5,7 +5,7 @@ desc: |
   richer window certificates. The staged search's own growth data
   (~+0.004 per odd-depth step in the fixed-game band, +0.0049 at the
   windowed top edge o = 16 -> 18) shows the engine stopped at its
-  budget, not at a wall; the partial-retirement certificate family
+  compute limit, not at a wall; the partial-retirement certificate family
   is unexplored at level 4. Open.
 tags: []
 sources: []
@@ -31,7 +31,7 @@ the fixed-game band gains roughly +0.004 per odd-depth step, and the
 windowed tops gained +0.0049 across the last certified edge step
 (o = 16 to o = 18). The certified certificate retires at 28 cells
 with window depth D = 78; nothing in the data suggests saturation --
-the search stopped at its compute budget.
+the search stopped at its compute limit.
 
 **Routes.**
 
@@ -43,13 +43,13 @@ the search stopped at its compute budget.
   on the window-schedule schema's
   [[research/g2_divergence/c2/window_schedule_certificates_l58/doors/partial_retirement_policies/_index|partial-retirement
   door]] ([[theory/g2_divergence/c2/L58_window_schedule_certificates/_index|L58]], this
-  theme) -- is unexplored by any level-4 engine, and is the natural way to price
-  the band's interior cells that full retirement wastes.
+  theme) -- is unexplored by any level-4 engine, and is the natural way to
+  account for the band's interior cells that full retirement wastes.
 
 **Why it matters.** The floor is the strict-rise endpoint: every gain
 here widens the certified k = 2 to k = 4 rise and tightens the
 bracket that the missing-ingredient analysis (L151, this theme)
-prices against.
+is measured against.
 
 **Status.** Open: the growth data is recorded, the deeper ladder and
 the partial-retirement family are untried at level 4.

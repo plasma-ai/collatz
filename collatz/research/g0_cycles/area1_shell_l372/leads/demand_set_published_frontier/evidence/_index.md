@@ -3,7 +3,7 @@ name: research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/ev
 desc: |
   Primary-source citation audits for the gcd and continued-fraction
   frontier rows (p1_gcd_citations.md, p2_cf_sunit_citations.md: every
-  graded row with author, title, venue, year, statement locator, and
+  assessed row with author, title, venue, year, statement locator, and
   its verification status; UNVERIFIED rows quarantined), and
   levy_measure_obstruction.md: the exact all-1-completion argument
   showing an effective irrationality measure plus any finite prefix
@@ -39,7 +39,7 @@ effectivity, and verification status.
 ***
 
 `p1_gcd_citations.md` and `p2_cf_sunit_citations.md` are the
-primary-source citation audits behind the entry's tables: every graded
+primary-source citation audits behind the entry's tables: every assessed
 row carries author, title, venue, year, and statement locator, with
 rows whose sources could not be re-opened quarantined as UNVERIFIED.
 `levy_measure_obstruction.md` is the exact all-1-completion argument

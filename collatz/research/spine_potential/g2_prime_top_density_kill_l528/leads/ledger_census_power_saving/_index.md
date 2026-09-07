@@ -31,9 +31,9 @@ Stdlib only; every verdict printed.
 
 ***
 
-**Lead, tier 0 throughout (author-recorded, this front's pen). No claim id
-is minted here: WINDOW-FLOOR's own row is the ROOT's pen, and this lead
-consumes the dossier instantiation without minting it. Not a kill: the
+**Lead, tier 0 throughout (author-recorded). No claim id is minted here:
+WINDOW-FLOOR's own row belongs to L683's dossier, and this lead consumes
+the dossier instantiation without minting it. Not a kill: the
 `c = 2` flagship survives and no kill sentence appears anywhere below.**
 
 ## The statement
@@ -51,8 +51,8 @@ exact, odd anchors `x_{r_j}`.
 
 with `δ2 = 138/139` (see the exponent section). FLOOR gives this at `s = 1`
 only — that is the FORCED PACKAGE's convergent ledger. The per-window form of
-the census buys exactly the exponent `1 → δ2`, and that is the whole content
-of "the per-window form buys the margin."
+the census gives exactly the exponent `1 → δ2`, and that is the whole content
+of "the per-window form supplies the margin."
 
 **Band-coordinate form.** No divergent positive `T`-orbit is band-locked at
 any `c < 1/δ2 = 139/138`, in ANY grammar. (Band-locked at `c` means
@@ -133,11 +133,11 @@ Exactly checked (`evidence/exponent_sharpening.py`):
 **Owed source check, stated as owed.** The improvement is a strict tightening
 of one inequality inside the corpus's instantiation, valid for any derivation
 in which the exception exponent enters monotonically through that conversion —
-the shape b2 prints. The custody-frozen source PDF is not on this worktree's
-reachable surface, so if the source pins `199/200` in another role the
+the shape b2 prints. The source PDF is not retained in this repository, so if
+the source pins `199/200` in another role the
 transfer needs a source-level re-read. The `139/140` variant is immune to this
-residual. **No edit to L683's dossier is proposed here**; the dossier's own
-constants are the root's pen, and this lead reports the finding to it.
+residual. **No edit to L683's dossier is proposed here**; the dossier's constants
+are L683's to change, and this lead records the finding beside it.
 
 ## Reach, stated sharply in both directions
 
@@ -167,10 +167,10 @@ The instrument sees exactly the **non-summable** ledger words at some
   interface, or `L528`. It is a forced-law instrument, not a face kill.
 - Plus lane only: FLOOR's calibration is plus-lane, and no twin counterpart is
   filed. The twin gap is recorded, not closed.
-- The wall separators are priced by citation only
+- The wall separators enter by citation only
   ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/L261 tier 2,
-  L321 tier 1): this lead consumes no separator budget because it excludes no
-  divergent orbit outright — it constrains every divergent orbit's ledger.
+  L321 tier 1): this lead consumes none of their exclusion content because it
+  excludes no divergent orbit outright — it constrains every divergent orbit's ledger.
 - The ghost calibration is unchanged: a constant-stride ghost satisfies FLOOR
   and the census. What this lead adds is a *forced law on realized integer
   orbits* through MASTER, which is exactly the datum the ghost lacks.
@@ -186,12 +186,12 @@ The instrument sees exactly the **non-summable** ledger words at some
    `1−δ1(θ) = θ log₂3`, `θ* ≈ 0.609`, `δ2* ≈ 0.965`, strip `≈ (1, 1.036)`) is
    recorded as CONJECTURE only: it predicts `δ1 = 0.128` where the dossier
    records `1/20`, so in-tree data does not determine it. The source read is
-   the priced task.
-2. **Window-splitting is a dead end, recorded so it is not re-bought:**
+   the required task.
+2. **Window-splitting is a dead end, recorded so it is not re-attempted:**
    covering `[2^J,2^{J+1})` by windows of length `2^{αJ}` gives exponent
    `1 − α(1−δ2)`, monotone in `α` and minimized at `α = 1`. The full-block
    choice `a = k = 2^J` is already optimal within GT(6).
-3. **The bridge that would make this pay on the board:** a scale-aligned
+3. **The bridge that would make this supply L565's clauses:** a scale-aligned
    bounded-multiplicity injection from level-`j` windows to distinct block
    values. With it, the census becomes a count supplier for L565's clauses
    (2)(i)/(ii); without it, it supplies none of them.
@@ -208,7 +208,7 @@ crossing rows, witness occupancy),
 `evidence/ks_ledger_discharge.py` (the KS-LEDGER bound, below), and
 `evidence/resolve_independent.py` with
 `evidence/resolve_verification_appendix.md` (a second, independent
-verification pass from the detached RESOLVE seat: the exponent certificates,
+verification pass by a separate verifier: the exponent certificates,
 an independent closed-form bound `685045781/2 ≈ 3.4252e8`, two fresh
 crossing-table points at true-integer depth, and the crossover correction
 below). Standard library/_index.md only.
@@ -246,11 +246,11 @@ hypothesis clauses. It is here obtained with **no L565 hypothesis at all**.
    form from `sum_{j>=0} j(j+1)r^j = 2r/(1-r)^3`. Only `δ2 < 1` is used, so
    every polynomial moment converges. ∎
 
-**Why FLOOR alone cannot do this, and what the per-window form buys.** FLOOR is
+**Why FLOOR alone cannot do this, and what the per-window form gives.** FLOOR is
 equivalent to `Σ_j V_j 2^{-j} < ∞` (L325(c)(5)). The profile `V_j = 2^j/j^2`
 satisfies it (`Σ 1/j^2 = 0.6449…`) while `Σ_j j V_j 2^{-j} = Σ 1/j` **diverges**.
-The factor `j` is exactly what L565's five clauses were assembled to buy, and
-exactly what the per-window power saving buys for free; the census cap beats
+The factor `j` is exactly what L565's five clauses were assembled to obtain, and
+exactly what the per-window power saving gives for free; the census cap beats
 that control profile from `J = 5611` (exact real exponent:
 `(8(J+1)J²)^{139} < 2^J` first holds at `J = 5611`, with `J = 5610` failing;
 the evidence driver's floored-exponent variant crosses at 5561).
@@ -273,12 +273,11 @@ closed-form self-check against `2r/(1-r)^3` and a 400-term brute force; the
 absolute bounds at both exponents; the polynomial moments; the FLOOR-admissible
 negative control).
 
-**Filing question for the owning front, not for a detached seat:** this
-discharges a named conditional target of a live tier-0 row, so it may warrant
-its own claim row. No id is minted on this draft.
+**Open filing question:** this discharges a named conditional target of a
+live tier-0 row, so it may warrant its own claim row. No id is minted here.
 
-**Ruling of record (pool9 pooled verification, lot a) — read before
-consuming the sharp exponent.** The sharp-vs-conservative question is
+**Ruling of record from independent verification — read before consuming
+the sharp exponent.** The sharp-vs-conservative question is
 ruled CONSERVATIVE at the consumer: the `138/139` route above is an
 internally correct integer certificate that no frozen, auditable source
 statement transfers to the source theorem, so
@@ -287,4 +286,4 @@ this census only at the source-custody-safe exponent `139/140` (its
 displayed constant recomputed at that exponent; the tail majorant
 `277/278` re-certifies at `q = 140`). The sharp presentation above
 stands as candidate material at its stated rung; its evidence-gate
-repairs are named in L651's pooled-verification OPEN ITEM.
+repairs are named in L651's open item.

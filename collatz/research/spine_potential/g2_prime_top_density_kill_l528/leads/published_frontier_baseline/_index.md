@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline
 desc: |
-  Baseline lead (anti-re-buy record): six published-frontier facts
-  for grading divergence-side leads. (a) Reciprocal sums on
+  Baseline lead: six published-frontier facts divergence-side leads
+  are read against. (a) Reciprocal sums on
   divergent trajectories: unposed before Garcia–Tal. (b)
   Krasikov–Lagarias systems: global x^0.84 starter-density only.
   (c) Backward-tree exponents [1.302053, 1.358386], no refinement
@@ -22,10 +22,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Baseline lead, tier 0 (literature-survey record).** Four frontier
-facts, recorded so that no future lead on this shelf re-buys the survey
-or mistakes a published result for new ground — the grading baseline any
-lead touching these objects is read against.
+**Baseline lead, tier 0 (literature-survey record).** Six frontier
+facts, recorded so that no future lead on this shelf repeats the survey
+or mistakes a published result for new ground — the baseline any lead
+touching these objects is read against.
 
 - **(a) Reciprocal sums along divergent trajectories.** The statement
   "the reciprocal sum of a divergent trajectory converges/diverges" is
@@ -34,7 +34,7 @@ lead touching these objects is read against.
   is applied, and the corollary is unpublished as a statement (its
   elementary derivability is confirmed in this corpus's probe record).
   A lead claiming novelty here is claiming statement-novelty, not
-  technique-novelty — grade accordingly.
+  technique-novelty — assess it accordingly.
 - **(b) Krasikov–Lagarias inequality systems.** The published yield is
   the global starter-density floor `x^0.84` — density over starting
   values only. No per-orbit content exists in the genre: nothing about
@@ -74,7 +74,7 @@ lead touching these objects is read against.
   the lim inf bound.
 
 **Scope.** A baseline is a negative-space record: each clause states
-what is absent from the published record at its recording, for grading
-purposes — none asserts the absence is permanent, and a published row
+what is absent from the published record at its recording, for the
+assessment of novelty — none asserts the absence is permanent, and a published row
 landing in any clause supersedes that clause on sight (sharpen this
 entry with the citation when one lands).

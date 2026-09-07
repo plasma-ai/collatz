@@ -39,5 +39,5 @@ consume advanced arguments; an ineffective-threshold format could.
 
 Two doors, and they compound: the untruncated-advance route removes
 the per-rung truncation tax that the deeper-residue route keeps
-paying, so a success there re-prices the whole ladder -- read
-untruncated_advance first.
+paying, so a success there changes the tradeoff for the whole ladder --
+read untruncated_advance first.

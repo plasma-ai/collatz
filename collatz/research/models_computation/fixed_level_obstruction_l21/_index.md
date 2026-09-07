@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/fixed_level_obstruction_l21
 desc: |
-  Approaches and exploratory material concerning L21:
-  fixed level obstruction, with the precise claim and its warrants in theory.
+  Approaches around L21's fixed-level obstruction: never-dipped classes
+  exist at every level, first dips occur only at the Beatty levels, and
+  the exact survivor counts N3(k) run to k = 40. Live questions: a
+  self-contained quantified proof that N3(k)/2^k tends to 0 with an
+  explicit rate (classical via Terras 1976, cited but not derived here),
+  and the multiplier-3 versus multiplier-5 survivor contrast, whose
+  asymptotic statement lives in L493 and L492. Also kept: the executed
+  refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

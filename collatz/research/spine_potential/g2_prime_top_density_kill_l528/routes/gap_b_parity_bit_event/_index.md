@@ -405,7 +405,7 @@ the endpoint law with the all-low bound; four mutations firing
 weld, and the parity criterion survived a structurally disjoint 6,152-row
 reverse enumeration, including the discriminating attack on the bit at
 `L_N+d_N` versus either adjacent bit and both sign mutations.  That
-enumeration is adopted and runnable at
+enumeration is retained and runnable at
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|evidence/verify/pool8/]],
 beside the symbolic ledger leg that produced the successor-capital
 counterexample below.  The original
@@ -415,7 +415,7 @@ the filed code paths is corroboration, not N-fold bug-class independence,
 because several share band/cylinder/endpoint kernels.  The repaired rung is
 therefore custody-conditional at the rung of those inputs; every displayed
 identity that survived is retained.  The door page's banked-ground paragraph
-carries the corresponding correction at the parent's pen.
+carries the corresponding correction.
 
 ## (T6b) The zero-gain family is domain-decoupled from the seed coordinate
 
@@ -491,7 +491,7 @@ not proved by this witness: a different normalization is the reopening condition
 
 **Evidence.** `evidence/util/c_cage_transport_probe.py`, exit 0; all five exact
 facts above independently recomputed with `Fraction` arithmetic on a second code
-path at CONVERGE.
+path.
 
 ## (T8) What GAP B's target costs, measured against what the kill needs
 
@@ -586,7 +586,7 @@ density `≈ 0.369`.
 equivalence is an identity in `lambda`, so the check exercises both ends
 of the certified bracket `1054/665 < log2 3 < 485/306`.)
 
-### Door-edit proposal (the parent's pen; staged here, radioed with this filing)
+### Door-edit proposal (staged here)
 
 1. **Retune the door's posed target to the seed-support criterion with its two
    window disjuncts.** Replace "prove `b_N` is even infinitely often on every
@@ -594,7 +594,7 @@ of the certified bracket `1054/665 < log2 3 < 485/306`.)
    on every residual enemy word — sufficient by DICT's realizability IFF — of
    which the GAP-window disjunct is GAP B (`b_N` even i.o., by the seed-window
    identity) and the odd-run-window disjunct is the pincer's `t_j != 0` i.o.
-   lead." Both current lanes remain fundable; the disjunction becomes the bar's
+   lead." Both current lanes remain open; the disjunction becomes the bar's
    quantifier target, and a candidate proving either window passes clause 1.
 2. **Fix the class reading in the bar.** State whether "residual enemy word"
    ranges over words (2-adic seeds included) or over realizable words only. In the
@@ -1719,7 +1719,7 @@ Three independent code paths agree on the identity chain, the window law
 (T14-LAW) table (21,982 transitions at 120 blocks, zero disagreements), the
 (T14-DEAD) cells, and the (T14-DEF) reset law: the attack's deposit-recursion
 driver, a per-letter-series checker, and a MASTER-as-definition verifier —
-plus a fourth audit path (pure orbit-parity simulation) at the review seat.
+plus a fourth audit path (pure orbit-parity simulation) added in review.
 Filed probes (each takes `--output`; point it at scratch, never into this
 tree):
 
@@ -2097,15 +2097,15 @@ spaced `2/B` apart in `y`-space, so the union over `B` is dense in
   family as a barrier, the `v₂`-descent aperiodicity criterion, and the (CC)
   constraint.
 
-### Door-edit proposal (the parent's pen; staged here)
+### Door-edit proposal (staged here)
 
 One new brick for the door's never-re-walk list, plus one literature-status
 line. The brick is not specific to GAP B's parity-bit pose: it forecloses an
 attack family for both lanes and any future pose on this door.
 
-**SUPERSEDED by parent adjudication (T15 ADOPT with scope corrections).**
+**SUPERSEDED (T15 retained with scope corrections).**
 The brick below is retained as the staged proposal of record but is NOT
-filed: the adopted result is the route-local corroboration and extension
+filed: the retained result is the route-local corroboration and extension
 cross-cite on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]]
 (the T15 paragraph and the Lemma-24 statement adjudication beside it),
@@ -2646,10 +2646,10 @@ of those bespoke formulations has yet been performed.
 remains open: (16.20)'s nonstabilization proposition is exactly the unresolved
 adaptive aperiodic obligation.
 
-## Terminal handoff — GAP B remains open
+## Where the lane stands — GAP B remains open
 
-**Outcome: partial result at candidate-proof rung; the lane is retired under
-the campaign stop order, not because GAP B closed or became theorem-walled.**
+**Outcome: partial result at candidate-proof rung; work on the lane stopped
+here, not because GAP B closed or became theorem-walled.**
 The sharpest surviving statement is the forecast-site nonstabilization
 proposition in (T16-C4).  On the strictly supercritical gap-one class, allowing
 disagreements at both tape types is equivalent to the restricted L528 kill;
@@ -2729,9 +2729,9 @@ restricting them to gap sites is literal GAP B.
 * Earlier route coordinates and barriers: `(T6)`, `(T8)`, `(T14)`, `(T15)` on
   this page; banked T6 custody standing is that of its weakest tier-0 inputs.
 
-No door edit is made from this route.  The parent’s door pen should retain GAP
-B as open, record the successor-capital correction, and treat (T16) as ground
-gained with no movement at bar clause 1.
+No door edit is made from this route.  The door page should retain GAP B as
+open, record the successor-capital correction, and treat (T16) as ground gained
+with no movement at bar clause 1.
 
 ## Residual theorem at retirement
 

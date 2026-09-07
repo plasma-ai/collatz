@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach
 desc: |
-  The non-lift selection hatch is priced, not opened: reading a
+  The non-lift selection hatch is bounded, not opened: reading a
   v-zero-run closer at inverse endpoint h forces a one bit at
   position h, so each word reads only inside ONE one-sided collar
   at its own dlog phase.  Height and lift budgets are provably
@@ -32,14 +32,14 @@ die.
 
 ***
 
-**Status: open.**  This lead prices the fourth hatch of
+**Status: open.**  This lead bounds the fourth hatch of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
 item 5 -- "a non-lift selection functional deciding which anchors are
 licensed".  Such a functional exists, and its licensing is confined by a
 budget after all: not the integer lift, but the **archimedean height of the
 reading word**.  The confinement has exactly the shape item 5's budget-reach
 lemma records, with a single anchor and radius equal to the height, and its
-price at the enumerated rungs is worse than the lift budget's at the rung's
+cost at the enumerated rungs is worse than the lift budget's at the rung's
 own dyadic scale.  Two further facts close the loop onto orbits: dyadic-scale
 visits are **mandatory** for every divergent orbit (clause 9), and at those
 visits the read set carries **no freedom at all** -- it is a function of the
@@ -114,7 +114,7 @@ at `v = 6`, every cataloged endpoint above the rung scale) the reach is
 
 -- nothing at all at the rung's own scale, and the deepest closer
 (`y = 72269` at offset `345`) has inverse endpoint `1000795`, so no word of
-height below that reads it.  The pricing therefore bites at the same rung
+height below that reads it.  The height bound therefore bites at the same rung
 where item 5's lift bound starts to bite, and for the same structural reason.
 
 **4. The two budgets are incomparable.**  The height budget is not the collar
@@ -127,9 +127,9 @@ budget `B(m)` would be.  At `(19,12)`, over all 36 licensed labels:
 | `47@1690` | 29 bits |   15 |
 
 The orders disagree, so neither budget dominates: the cheapest closer in lift
-is the dearest in height and vice versa.  Reading is thus priced on the
-**archimedean** side of the completion pair, while the lift is priced on the
-2-adic/lattice side -- the two prices are independent data about the same
+is the dearest in height and vice versa.  Reading is thus bounded on the
+**archimedean** side of the completion pair, while the lift is bounded on the
+2-adic/lattice side -- the two bounds are independent data about the same
 event.
 
 **5. Forced and free bands.**  A base does not determine the rung residue: the
@@ -322,7 +322,7 @@ at `(19,12)` a read at scale is a `~5.8%`-of-coset-points event
 (`14591/249944` measured, both sheets), so a divergent orbit reads at the
 base rung's scale only if its mandatory visits land in that census slice;
 everything else must be supplied by its taller points through the free
-band, at the height prices of clauses 3-4.
+band, at the height costs of clauses 3-4.
 
 **12. The all-endpoint head coordinate.**  This clause moves the read
 coordinate off the lowest endpoint.  Notation as above: `A >= 1`, `D >= 3`
@@ -448,7 +448,7 @@ the weighted mass of small odd heads `B in H u -H` over actual nonlocal
 admissible visits, not the unrestricted rung residue census; (ii) a supply
 law for the free band: how many closers the taller
 points of a divergent orbit must read, given that its rung-scale reads are
-census-rare -- this is where the reach prices of clause 3 become a demand
+census-rare -- this is where the reach bounds of clause 3 become a demand
 obligation; (iii) the same census at `(27,17)` exhaustively and beyond,
 where the mediant translates enter the anchor cover; (iv) whether the
 forced band's determined reading, being residue-driven, is the germ of a

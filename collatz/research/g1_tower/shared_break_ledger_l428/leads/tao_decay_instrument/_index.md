@@ -6,9 +6,9 @@ desc: |
   Dirac mass, worst-case squared Fourier coefficient exactly 1 at
   every 3^n tested (witness: the all-ones word), while bounded
   ensembles have collision probability < 1 -- so the
-  average-to-worst-case gap is total. Opt-in: a nontrivial family
-  remaining random AFTER conditioning (a different instrument, not
-  a repair).
+  average-to-worst-case gap is total. Reopening condition: a
+  nontrivial family remaining random AFTER conditioning (a different
+  instrument, not a repair).
 tags: []
 sources: []
 status: dead
@@ -43,7 +43,7 @@ worst case. Probe values are author-recorded measurement data; the
 Dirac-mass statement at fixed word is one line from the offset law
 itself.
 
-**Opt-in.** A nontrivial family that remains random AFTER the
+**Reopening condition.** A nontrivial family that remains random AFTER the
 conditioning — a different instrument, not a repair of this one.
 Averaged statements remain available to averaged consumers; nothing
 pointwise passes through this site.

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads
@@ -33,12 +33,12 @@ small-order trichotomy repair. Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus_exponential_congruence/]]: Open lead: the corner closure demand restated as an m-term
 two-parameter exponential congruence in (Z/Delta)^*, with the cell
-relation u^K 2^(A-K) = 1. Reaches neither the fixed-conductor
-pricing nor the cover-pricing wall; m = 1 dies by the size
+relation u^K 2^(A-K) = 1. Lies outside both the fixed-conductor
+wall and the interval-cover certificate floor; m = 1 dies by the size
 relation, m = 2 at candidate rung by the two-block complement
-identity. Carries the exact m-term integer lift on the (x+1) side
-(92 terms at the corner) as the working form. The successor object
-for map gap g1's mod-Delta residue half. Tier 0.
+identity. Working form: the exact m-term integer lift on the (x+1)
+side (92 terms at the corner). The successor object for map gap g1's
+mod-Delta residue half. Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/g_deviation_jump_filtration/_index|g_deviation_jump_filtration/]]: Open lead: an exact full-modulus normal form for corner carries —
 rho(w) = 2^(A-2) sum 2^(d_m) G^m mod Delta, (d_m) the deviation
@@ -67,7 +67,7 @@ four_currency precedent again). Reopen: a published
 specified-element gap theorem for any exponential-image multiset,
 or a failure of the spectrum's doubling law at depth. Tier 0.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate/]]: Closed lead (graded out): the discrete-Gaussian theta phase
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate/]]: Closed lead: the discrete-Gaussian theta phase
 certificate at the (7,5) exemplar — the genre has no reductive
 power. The exemplar is real (a census-free empty-window proof), but
 the aggregate satisfies Q(t) >= N(t) (F_s(0) = 1), so proving

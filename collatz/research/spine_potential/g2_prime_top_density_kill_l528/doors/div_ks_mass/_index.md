@@ -4,7 +4,7 @@ desc: |
   Open door (rank 1, DIV face): the KS-mass closing composite is
   kill(S)'s single remaining object -- landing it closes the DIV
   face on all divergent orbits, and through the exact
-  factorization the same purchase pays the kill(FD) cell.
+  factorization the same closure also closes the kill(FD) cell.
 tags: []
 sources: []
 status: open
@@ -29,15 +29,15 @@ floor program's single remaining object is the KS-mass composite
 a charged mass bound on beyond-threshold windows that delivers
 the floor through the run-mass ledger. Its four honest gaps are
 carried as L565's doors -- the composed write-up is the gate, the
-up-window tail is the sharpest single purchase. Through the
+up-window tail is the sharpest single step. Through the
 exact factorization
 ([[theory/g2_divergence/L393_exact_factorization/_index|L393]]) the same
-two-band closure simultaneously pays the kill(FD) cell -- one
-purchase, both cells of FLOOR.
+two-band closure simultaneously closes the kill(FD) cell -- one
+closure, both cells of FLOOR.
 
 **Standing caution.** The composite's financing legs now stand as
 the live tier-0 filings L536--L539, with source provenance retained and no
-source grade transferred. Kill(S) still stands at recorded strength: the
+standing inherited from the source. Kill(S) still stands at recorded strength: the
 door's real work is consuming those rows at their re-earned tiers inside
 L565's composed_write_up and submitting the whole composition to an
 adversarial pass, not inventing new mathematics.

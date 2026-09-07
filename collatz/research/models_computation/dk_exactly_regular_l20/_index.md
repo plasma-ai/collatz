@@ -1,8 +1,13 @@
 ---
 name: research/models_computation/dk_exactly_regular_l20
 desc: |
-  Approaches and exploratory material concerning L20:
-  dk exactly regular, with the precise claim and its warrants in theory.
+  Approaches around L20's exact regularity of the stopping-time sets D_k
+  in base 2 and their minimal DFA sizes. Live questions: the growth of
+  the minimal state counts (odd k, beyond k = 18, a structural account
+  of the roughly x1.8 rate per two levels through L21's dip levels), and
+  what a cousin-rig D_k page for general (m, b) would need from L129's
+  threshold trichotomy, where b = -1 admits finite pieces instead of
+  rays. Also kept: the executed refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

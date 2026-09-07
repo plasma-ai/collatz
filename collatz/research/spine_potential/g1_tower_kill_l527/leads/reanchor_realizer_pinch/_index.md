@@ -82,8 +82,8 @@ numerical sign reduces to `3³ < 2⁵`, `3⁵ < 2⁸`, `3²⁷ < 2⁴³`.
 **Consequence worth stating plainly.** (5) quantified over all `V` says a
 positive-integer orbit satisfying strong H1 has `x_j → ∞`. H1 is therefore a
 divergence-forcing hypothesis on the integer slice, and THEOREM P is a
-conditional law about a class whose non-emptiness is what the campaign is
-attacking. Nothing here asserts that class is inhabited.
+conditional law about a class whose non-emptiness is the very question
+this research attacks. Nothing here asserts that class is inhabited.
 
 **Composition-essentiality.** The named predicate is not the tautological
 conjunction of its hypotheses: one and the same future index must be both a deep
@@ -303,11 +303,11 @@ structure and integrality. The measured shadow of digit-forcing, on the finite
 cascades and now on the tower, is `β(N)/N → 1`. No Hausdorff-dimension saving
 follows from any clause above.
 
-## Owner's adoption + independent reproduction of the β table (3.17, the owning front's pen)
+## Assessment and independent reproduction of the β table
 
-**Adoption grade (owner):** ADOPTED as filed — candidate-rung clauses
-(THEOREM P, L1–L4, T, LEMMA R) with the successor re-aim (the 2-adic
-digit-forcing branch) taken as this front's pose ground at 3.17. The
+**Assessment.** The candidate-rung clauses (THEOREM P, L1–L4, T,
+LEMMA R) stand as recorded, and the successor re-aim (the 2-adic
+digit-forcing branch) is the ground for the next attack. The
 digit-forcing branch's first construction step is executed: the
 carry-seed alignment recurrence is exact and total on
 [[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]],
@@ -321,9 +321,9 @@ window is exactly the recurrence's window law.
 **Independent reproduction of THEOREM T's β table (Computational
 evidence, no extrapolation).** The nine-block standing instance
 (`L_i = 2^{i+4}`, `κ_i = 25(i+1)`) was rebuilt twice independently of
-the tracked evidence driver — once at ATTACK 3.17 (two residue
-algorithms) and once at CONVERGE 3.17 from a fresh transcription of
-`W(L,κ)`'s displayed text, with the least representative certified by
+the tracked evidence driver — once with two residue algorithms and once
+from a fresh transcription of `W(L,κ)`'s displayed text, with the least
+representative certified by
 ORBIT REPLAY (iterate `T` from the candidate and match all parities —
 no `C_N`, no modular inverse). All routes agree exactly: word length
 40,302; block endpoints 64, 190, 470, 1061, 2282, 4772, 9807, 19945,
@@ -340,6 +340,6 @@ suffix-maxima and block 9 reports minimum pd depth 1, against
 14…50 in blocks 1–8 — a finite run corroborates T1's selected-anchor
 pd-ness but verifies NO T1/T2 depth floor in the last block; any future
 finite check must pad past the block or argue the tail analytically.
-(iii) The 3.17 recurrence holds on the eight consecutive
+(iii) The carry-seed alignment recurrence holds on the eight consecutive
 selected-anchor transfers of `w*` (verified) — a consistency check on
 the construction, not evidence about realizability.

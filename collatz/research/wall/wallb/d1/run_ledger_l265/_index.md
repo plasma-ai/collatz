@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/run_ledger_l265
 desc: |
-  Approaches and exploratory material concerning L265:
-  run ledger, with the precise claim and its warrants in theory.
+  The two survivors of L265's anchored discrepancy kill (no divergent
+  tail word is (alpha, D)-upper-capped at any rational
+  alpha < 39168/62539). The critical line: ones-density tending to
+  1/log2(3) from below beats every fixed subcritical alpha, the
+  vanishing collar reaching the line only asymptotically, so a closure
+  must control the second-order approach. The run-unbounded residue:
+  1-runs beyond every cap, deferral priced at rate 2/3, but no
+  frequency floor -- pursued by L266, L291, L292, L293.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

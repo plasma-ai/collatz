@@ -6,7 +6,7 @@ desc: |
   S-arithmetic boundary, Schreier, mass/capacity -- each with its own
   additive sign-site, and under recorded clause-complete translations
   the demands stay singletons: no cell merges two. Three partial
-  translations and two impossibility checkpoints price the gap; "one
+  translations and two impossibility checkpoints measure the gap; "one
   Banach-Tarski invariant" becomes four typed constructions plus three
   bridge theorems.
 tags: []
@@ -80,7 +80,7 @@ cross-fed controls, and its cleaning-shift table shows the sign
 datum cannot be normalized away -- and the battery's roadmap asks
 for exactly this candidate stream: any proposed replacement
 sign-read runs both harnesses and controls before it earns theory
-investment. The docket's other vetting wire,
+investment. The other recorded vetting wire,
 [[research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|covariance_flip_no_go]]'s
 upgrade clause sending candidate pairings through
 [[theory/wall/sign_datum/L154_signed_term_stress_test/_index|L154's trap
@@ -139,9 +139,9 @@ nothing on the other three.
   exhausted by the classification itself being maximal); the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/bar_clause_iii_unadjudicable/_index|clause-(iii)
   lead]] records that the door bar's word "non-tautologically" is not
-  adjudicable as an extensional condition, so the residual call there
-  is the owning front's; and genuinely external non-factoring class
-  constructions lie outside L586's scope.
+  adjudicable as an extensional condition, so the residual judgment
+  there is left to the cycle front; and genuinely external
+  non-factoring class constructions lie outside L586's scope.
 - *Schreier to boundary (D3 -> D2).* Each of Kohl's three class
   transpositions acts on its interchanged classes by a partial affine
   map, and the three forward germs are exactly the affine alphabet
@@ -150,7 +150,7 @@ nothing on the other three.
   Missing: the global equivariant instrument, the regularity class,
   and the pointwise theorem -- the whole upper half of D2.
 
-**Two impossibility checkpoints price the cells that remain.**
+**Two impossibility checkpoints measure the cells that remain.**
 
 *The finite-place sign loss (against D1 -> D2, scoped).* The
 positivity projection's diagonal function has no continuous extension
@@ -253,14 +253,14 @@ and
 **Not a reformulation.** A composition note over recorded instrument
 demands: it asserts no implication toward the conjecture or toward
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]], so no
-bridge obligation arises; each demand's grade lives on its own card,
+bridge obligation arises; each demand's standing lives on its own card,
 and the singleton partition is a fact about the recorded corpus that
 moves nothing by itself.
 
 **Upgrade condition.** Two ways up. Close a cell: complete one of the
 three partial translations to clause-completeness with the sign-site
 carried -- a closed cell merges two demands and shortens the list; the
-D2-D3 cell is priced hardest (the amenable-shadow checkpoint plus the
+D2-D3 cell is judged hardest (the amenable-shadow checkpoint plus the
 Ore leg), and the D2 -> D1 pull waits on any operator-rigidity clause.
 Or pose the intrinsic question: fix categories and morphisms for
 "stable quantity", "equivariant instrument", "graph invariant", and

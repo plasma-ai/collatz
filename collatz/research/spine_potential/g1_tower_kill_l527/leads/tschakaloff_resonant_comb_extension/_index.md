@@ -6,7 +6,7 @@ desc: |
   larger non-AP DIV*-and-H1 family -- the resonant combs (one AP deep
   track, constant fillers, periodic gaps), whose seed collapses to one
   Tschakaloff value; includes the deep/shallow witness shape. A companion
-  rigidity dichotomy prices the collapse boundary: one value iff
+  rigidity dichotomy locates the collapse boundary: one value iff
   eventually a resonant comb; finite form iff quasi-linear depths +
   periodic gaps; otherwise impossible. Tier 0.
 tags: []
@@ -94,15 +94,16 @@ non-constant gap schedules). Value-level coincidences outside structured
 regrouping are not excluded -- and are useless to the approximant
 machine, which needs the structure.
 
-## What this buys L527
+## What this gives L527
 
 The integrality address's inhabited family widens before the family is
-even minted: the quasi-linear stratum's price is named (2-adic linear
-independence of same-q Tschakaloff values in distinct Q^Z-cosets -- the
-Amou/Matala-aho/Vaananen retrieval, upgraded from novelty debt to
-load-bearing purchase), the geometric stratum's price is the 2-adic
-Hecke-Mahler program, and spend on making Tschakaloff algebra cross
-stratum 3 is fenced off with the two failure axes exhibited. Ghost/twin:
+even recorded as a claim: the quasi-linear stratum's missing input is
+named (2-adic linear independence of same-q Tschakaloff values in
+distinct Q^Z-cosets -- the Amou/Matala-aho/Vaananen retrieval, now a
+load-bearing dependency rather than a novelty question), the geometric
+stratum's missing input is the 2-adic Hecke-Mahler program, and effort
+on making Tschakaloff algebra cross stratum 3 is fenced off with the two
+failure axes exhibited. Ghost/twin:
 leg A quantifies over integer realizations (ghost-immune) and transports
 verbatim to the twin (nu^- = -nu, linear in (N)); its conclusion is
 divergence-side. Leg B is supply-class classification, ghost-admitting
@@ -136,6 +137,6 @@ term-split at arithmetic gap schedules is a different move that crosses
 that boundary legally — two theta ladders at the same modulus
 3^c/2^{c+h} — and the growing-gap corridor result
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the ramp lead's growing-gap two-value extension]])
-is the witness that the "spend on crossing stratum 3 is priced off"
-practical fence was too wide. Leg B's "(iii) impossible" verdict about
+is the witness that the "crossing stratum 3 is fenced off" practical
+fence was too wide. Leg B's "(iii) impossible" verdict about
 its own collapse notion is NOT contradicted.

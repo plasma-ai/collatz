@@ -3,12 +3,13 @@ name: research/g2_divergence/coset_minimum_reduction_l419/doors
 desc: |
   The reduction's owed items as doors: the windowed
   coset-minimum lower bound (the single missing object -- the
-  board's center gate), the windowed-table verification pass
-  (cheapest promotion), and the scope-fence overlap.
+  center gate of the funnel programs), the windowed-table
+  verification pass (cheapest promotion), and the scope-fence
+  overlap.
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/doors
@@ -23,15 +24,16 @@ statement work the bound will eventually require.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_minimum_bound/_index|windowed_minimum_bound/]]: Open door (THE object): a lower-bound mechanism for windowed
 coset minima at S-unit conductors -- the single missing object
-of the reduction and the board's center gate; one increment
-advances the deep horn, the kernel-pointwise program, and the
-funnel at once. Extreme-value terrain with no precedent of a
-win; fund repulsion, not more structure.
+of the reduction and its center gate; one increment advances
+the deep horn, the kernel-pointwise program, and the funnel at
+once. Extreme-value terrain with no precedent of a win; what is
+missing is repulsion, not more structure.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_table_pass/_index|windowed_table_pass/]]: Open door (cheapest promotion): the 18/18 windowed rung/sign
 table is author-recorded only -- one independent adversarial
-session, owed before any consumer leans on the windowed
-constants; it is the form the flagship needs.
+verification pass is owed before any consumer leans on the
+windowed constants; the table is the form the missing bound
+quantifies over.
 
 ***
 

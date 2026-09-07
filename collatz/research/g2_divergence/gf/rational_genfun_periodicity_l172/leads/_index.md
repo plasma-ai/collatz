@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
 desc: |-
-  The claim's lead folder: graded observations, one directory per
+  The claim's lead folder: recorded observations, one directory per
   idea -- the Lagarias 1990 scan readings (the Cor. 2.1b + p. 37
   dichotomy behind the novelty fence, and Cor. 2.1a's fixed-k
   distinctness as published prior art for L212's rho-peeling core),

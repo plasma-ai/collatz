@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/verification_record
 desc: |
   Non-author adversarial disposition for the parity transfer law —
-  REFUTATION-FAILED whole on the sealed four-lot G2-prime docket:
+  REFUTATION-FAILED whole:
   the transfer identity, lift uniqueness, 160-row compressed
   carrier, exact one-hop state, twin/dead-cylinder consequences,
   and the fixed-carrier nonclosure clause all survived the
@@ -16,9 +16,9 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/verification_record
 
-An isolated fresh-context non-author pass (the sealed four-lot G2-prime
-docket, steward vehicle `main.collatz.g2p.verify_g2p_pool6`, lot 1) audited
-this lead frozen at pinned commit
+An isolated fresh-context non-author pass (verifier
+`main.collatz.g2p.verify_g2p_pool6`) audited this lead frozen at
+pinned commit
 `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` and returned
 **REFUTATION-FAILED**. Survived by name: the transfer identity
 (`b_{N+1} = (A + jP')/2^e`, `b_{N+1} mod 2 = (ĵ − j)/2^e`), the lift
@@ -43,4 +43,5 @@ not a premise. No load-bearing citation sat below tier 1.
 The pass asserts no tier move; this record makes none either. The lead
 remains tier 0, author-recorded, at its stated candidate-proof rung. The
 survived standing recorded here is one independent adversarial cycle — a
-tier assertion belongs to the grading chain, never to this record.
+tier assertion belongs to the lead's own standing under the tier rules,
+never to this record.

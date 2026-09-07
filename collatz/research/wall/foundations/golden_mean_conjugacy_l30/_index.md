@@ -1,8 +1,14 @@
 ---
 name: research/wall/foundations/golden_mean_conjugacy_l30
 desc: |
-  Approaches and exploratory material concerning L30:
-  golden mean conjugacy, with the precise claim and its warrants in theory.
+  L30's quarantine of the shift-side Markov measure, which may support
+  no pointwise integer claim. The one lead pins the cousin falsifiers
+  to citations: Matthews-Watts 1984 (the a.e. model on Z_d,
+  conditional growth under uniform distribution mod d) and
+  Matthews-Leigh 1987 (provably divergent F_q[x] trajectories whose
+  regular behavior violates the expected uniformity) -- a
+  theorem-grade fence against a.e.-to-pointwise transfer, sharper
+  than the conjectural 5x+1 display. The papers are not held.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

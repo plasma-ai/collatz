@@ -1,8 +1,13 @@
 ---
 name: research/wall/wallk/ancestry_rate_recomputation_l144
 desc: |
-  Approaches and exploratory material concerning L144:
-  ancestry rate recomputation, with the precise claim and its warrants in theory.
+  Approaches to the regime L144's fixed-level brackets cannot reach:
+  mechanisms composing ancestry data across unboundedly many levels
+  mod 3^k. Every fixed-level one-step engine at k <= 5 is sign-blind
+  and certified below 7/16, so the questions are whether a delimited
+  class of level-unbounded compositions is provably sign-blind or
+  capped, and whether some concrete level-unbounded format provably
+  beats every fixed-level value, reopening the sign attribution there.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

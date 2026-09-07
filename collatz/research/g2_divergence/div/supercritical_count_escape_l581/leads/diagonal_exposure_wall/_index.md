@@ -81,7 +81,7 @@ scope defect touches no consequence below.
 1. **BW-EXPOSE is a walled route**: it asks for Delta+ >= 1 at
    cofinally late anchors, and Delta+ = 0 there at every depth — its
    only possible proof would require the very theorem it is meant to supply.
-2. **BW-FRESH's count mode is not funded by A alone**: a positive
+2. **BW-FRESH's count mode does not follow from A alone**: a positive
    diagonal charge forces the interval to contain a set bit of n —
    that much A gives — but bounded multiplicity does NOT follow: for
    n = 1 every interval [0, b) has positive charge through the same
@@ -108,17 +108,17 @@ scope defect touches no consequence below.
 No divergence kill; no progress on PF-H2-minus or L528; the separators
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/L261 (tier 2) and
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1) are
-untouched and remain the price. Prior art: the y = x + 1 coordinate and
+untouched and remain the obstacle to be met. Prior art: the y = x + 1 coordinate and
 the per-odd-step depth decrement are L334 DL-2 / L265 RL1 / L310 /
 L338 F2 on this tree; new here is only the count identity
 Z+[a, a+d_a) = d_a - popcount(3^{-O_a} mod 2^{d_a}), its positivity at
 depth >= 3, and the exposure-inertness consequences.
 
-## Verification record (4.11)
+## Verification record
 
-Adjudicated **refuted-as-stated** at the 4.11 REVIEW on the report of
-verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7), jointly
-with
+Adjudicated **refuted-as-stated** on the report of an independent
+fresh-context verification (label main.collatz.g2p.verify_g2p_pool4,
+commit 2ea1eea7), jointly with
 [[research/g2_divergence/div/supercritical_count_escape_l581/leads/anchored_cost_sign_separation/_index|anchored_cost_sign_separation]];
 this page is repaired to the surviving core. Defects found here:
 
@@ -136,4 +136,4 @@ Survives: the exposure identity e_N = bit_N(n) and the popcount(n)
 cap under the now-stated operational definition; BW-EXPOSE's wall;
 the deep Z-floor, its tightness, and the shallow counterexamples; and
 the depth->=3 scoped pinch. Both frozen evidence legs reran
-byte-identically for the steward on a supported interpreter.
+byte-identically for the verifier on a supported interpreter.

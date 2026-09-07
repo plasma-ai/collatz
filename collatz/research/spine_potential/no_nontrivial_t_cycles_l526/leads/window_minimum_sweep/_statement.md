@@ -1,9 +1,9 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/window_minimum_sweep/_statement
 desc: |
-  The full pricing argument: the identity that collapses g1's residue
+  The full cost argument: the identity that collapses g1's residue
   branch into the census, the measured first-descent statistics on
-  the live window, the exact price comparison against the floor
+  the live window, the exact cost comparison against the floor
   raise, and the bar a successor residue theorem must clear.
 tags: []
 sources: []
@@ -23,8 +23,8 @@ map T / odd Syracuse map, letters = 2-adic exponents.
 
 ## The identity that collapses the branches
 
-The corner_integrality_path map's g1 offers two purchases: the
-in-tree residue statement, or the operator-owned floor raise to X*.
+The corner_integrality_path map's g1 offers two ways to close: the
+in-tree residue statement, or the external floor raise to X*.
 Completing the residue route needs a census of candidate low
 patterns, and the identity
 [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]](i) says
@@ -41,8 +41,8 @@ n.** The floor-adic decoder is not a new instrument beside the census
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]] already runs on the
 bottom 2^58 slice (1042488102 first-order candidates there). The
 residue branch and the sweep branch are one computation seen from two
-sides; this is recorded as a rename self-kill so it is not bought
-twice.
+sides; this is recorded as a rename self-kill so the one computation
+is not counted twice.
 
 ## The measurement
 
@@ -69,7 +69,7 @@ cap is reported as a survivor for the next instrument, never silently
 dropped; a true cycle minimum would run at the cycle's own length
 scale before returning.
 
-## The price, exactly
+## The cost, exactly
 
 Live population: 2999134612042387894158 odd minima -- L370's
 corner-interval count 2999278727230463750030 (which includes the
@@ -93,19 +93,20 @@ same measured mean that is ~2.6e22 ~ 2^74.5 odd steps.
 floor raise** (2999134612042387894158 / 7436187952059563075257 =
 0.403...), needs no new mathematics, and reaches the same conclusion
 for m = 92 under the same hypotheses (L229's C2/C7/C8 + Theorem
-21'). Two honest riders: (a) the raise buys a strictly stronger
+21'). Two honest riders: (a) the raise yields a strictly stronger
 artifact -- a blanket no-cycle floor at X*, the object
 [[theory/g0_cycles/L367_rc0_statement/_index|RC-0]]'s h_2e74_purchase
-ledger consumes -- while the sweep buys exactly g1; (b) the
+door consumes -- while the sweep yields exactly g1; (b) the
 recorded_ideation_kills_corner door's rough scale for "the brute
-sweep" (2^73.87) sits between the two measured prices and is
+sweep" (2^73.87) sits between the two measured costs and is
 superseded by this measurement on both sides.
 
 ## What this does to the residue branch
 
-It re-prices it rather than killing it. A residue statement is worth
-building exactly to the extent that it removes integers cheaper than
-3.5 odd steps each. The bar, in the door's own currency:
+It resets the branch's cost target rather than killing it. A residue
+statement is worth building exactly to the extent that it removes
+integers cheaper than 3.5 odd steps each. The bar, in the door's own
+units:
 
 > A corner residue theorem earns its keep iff it excludes a positive
 > fraction of the 2999134612042387894158 live odd minima at a cost
@@ -124,4 +125,4 @@ fence first, then against this bar.
 `python3 evidence/main.py` (~40 s, standard library only; fixed seed
 20260729, byte-identical rerun). Its printed output is the result:
 the histogram, the mean, the deepest deaths, the exact live
-population, and the price arithmetic.
+population, and the cost arithmetic.

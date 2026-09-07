@@ -1,8 +1,14 @@
 ---
 name: research/g1_tower/rhin87_effective_measure_l328
 desc: |
-  Approaches and exploratory material concerning L328:
-  rhin87 effective measure, with the precise claim and its warrants in theory.
+  Approaches to sharpening the effective irrationality measure
+  |log2(3) - p/q| > 1/(360 q^14.3) that L328 derives from Rhin's 1987
+  Proposition; a smaller exponent would lower the u = 1 kill threshold
+  below 2^295. The one lead watches the Calegari-Dimitrov-Tang
+  holonomy program: its published ICM installment gives
+  polynomial-shape effective measures with printed exponents but no
+  (mu, kappa, q0) for the (ln 2, ln 3) plane, so the re-check of the
+  held full development for such a triple stays open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

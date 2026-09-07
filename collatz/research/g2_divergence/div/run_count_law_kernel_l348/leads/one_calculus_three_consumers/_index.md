@@ -74,7 +74,7 @@ corpus has already certified, and the cycle-face composition of legs 1-3 is
 recorded from L368's side by
 [[research/g0_cycles/locked_block_exclusion_l368/leads/two_binade_calculus/_index|the
 two_binade_calculus lead, whose identification lemma and re-aimed harness are
-the same prerequisites this ledger prices]].
+the same prerequisites this ledger names]].
 
 *Leg 4 -- the financing weld.*
 [[research/g2_divergence/div/corridor_entrance_band_package_l536/leads/bracket_engine_weld/_index|The
@@ -104,7 +104,7 @@ approach by squeezing the spray residual --
 the DIV face's sole remainder under L343's single-residual reduction, carried
 on [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325, the
 reciprocal-sum floor program both extension doors feed]]. On the same front
-one level up, a discharged L536 caveat is priced directly into
+one level up, a discharged L536 caveat feeds directly into
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the G2'
 top-density target served by the KS-mass closing composite]].
 On the cycle face, cycles meeting two or more binades are the entire residual
@@ -129,7 +129,7 @@ itself: the three-letter interval-exchange coding of a two-binade corridor
 [P, 4P), proved to either linear factor-complexity across the seam (this
 claim's ask) or the two-binade rank-rotation counting lemma (L368's ask),
 checked against leg 2's integer-grade fence -- the output must read
-position/value coupling across the seam, or it is priced as already failed.
+position/value coupling across the seam, or it is already ruled out.
 (2) The financing half: the corridor cocycle matrices specified in-tree, the
 h_2..h_6 brackets re-run on the L494/L495 engine with its full guard suite,
 and an L348-style left-special-uniqueness proof that the factor enumeration

@@ -1,8 +1,12 @@
 ---
 name: research/wall/adelic/halo_law_l219/leads
 desc: |
-  The claim's lead folder: durable graded observations on the halo
-  law. One directory per idea; tier-0 by construction.
+  Leads of L219: the Chim wild-prime cap -- a published two-logarithm
+  bound (Chim 2025) whose (2, 3) specialization is an effective
+  per-prime cap v_p(2^A - 3^K) <= C(p) log max(A, K) at every wild
+  prime p >= 5, the terrain where no word-statistic law is known to
+  compute v_p. Author-recorded navigation observations; one directory
+  per idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z

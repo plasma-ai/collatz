@@ -1,8 +1,10 @@
 ---
 name: research/g2_divergence/div/dwell_cap_theorem_l343/leads
 desc: |
-  The claim's lead folder: durable graded observations on the dwell-cap
-  theorem. One directory per idea; tier-0 by construction.
+  Leads on the dwell-cap theorem: currently the corset-chain
+  dependency hub, a citation-graph observation that L533, L547, and
+  L534 consume L343's clauses (a)-(c) and so rest on its verification
+  standing. One directory per idea; author-recorded (tier 0).
 tags: []
 sources: []
 created: 2026-07-27T14:17:39Z

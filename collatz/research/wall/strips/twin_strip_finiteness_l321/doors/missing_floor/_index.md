@@ -74,10 +74,10 @@ characterization)]] and
 [[library/grepstad_lev_2014_bounded_discrepancy_rotation/grepstad_lev_2014_bounded_discrepancy_rotation.pdf|its
 held Grepstad-Lev extension to the d-torus]] characterize which address sets
 admit uniform drift control under the log2(3)-rotation — reference-only: they
-chart the rotation-discrepancy terrain the obligation prices, and no leg of this
+chart the rotation-discrepancy terrain of the obligation, and no leg of this
 door consumes them.
 
 **What consuming this door looks like.** An instrument reading
-sign-indexed germ data at unbounded scales, priced against the
-counting-rate calibration; anything sign-blind is spent before it
+sign-indexed germ data at unbounded scales, measured against the
+counting-rate calibration; anything sign-blind is ruled out before it
 starts, by obligation 3.

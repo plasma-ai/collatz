@@ -33,6 +33,6 @@ existence-hard, not merely arithmetic. The consistent pair stands:
 natural batteries realize no funded M_seg <= 2 segment at 10^7
 segments — engineered-only at accessible scales. The quantum pricing
 of this face — funded M = 2 segments need O >= 17 and N >= 27 — is
-the next round's terrain
+the terrain of the re-certification quantum
 ([[theory/wall/wallb/d1/L296_recert_quantum/_index|L296]]), which narrows
 the corridor without closing it.

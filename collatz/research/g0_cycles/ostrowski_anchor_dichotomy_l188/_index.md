@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/ostrowski_anchor_dichotomy_l188
 desc: |
-  Approaches and exploratory material concerning L188:
-  ostrowski anchor dichotomy, with the precise claim and its warrants in theory.
+  The open Christoffel-cone door uses L188's digit-band confinement as
+  coordinates for the residual +1-cycle class: minimality plus a
+  verified floor force the minimum's halving word into the one-sided
+  cone, so the class is a finite union of odd-band digit cells, each a
+  kill target. Two dormant programs extend floors past the certified
+  202-term ladder and write the below-side mirror theory (even
+  anchors); a lead finds that mirror's empirical skeleton in L217's
+  geography data.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

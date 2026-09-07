@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads
@@ -56,8 +56,8 @@ effective Diophantine control and Furstenberg-transversality
 dimension arguments. The Collatz translation: a slicing statement for
 the never-dip class against the finite-support filtration of
 Z+; the bridge obligation is invariance transport; the
-summability leg of the toll is priced -- reciprocal sum below
-0.034 above the floor, either sign.
+summability leg of the toll is bounded by an exact rational --
+reciprocal sum below 0.034 above the floor, either sign.
 
 ***
 

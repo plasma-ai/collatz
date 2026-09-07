@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l416
 desc: |
-  Approaches and exploratory material concerning L416:
-  ks mass closing composite, with the precise claim and its warrants in theory.
+  Research around L416, the KS-mass closing composite (refuted as
+  written on a bookkeeping predicate; its core continues as L565).
+  Its gaps G1--G4 are kept as doors: the composed write-up, the
+  up-window tail past j = 100000, Lemma ST's scope, and the threshold
+  pin. The volume-register reading of the tail (window classes as
+  Haar tubes, per-level caps as sub-duplication statements) and the
+  plus-side linear-cone occupancy reformulation are recorded with
+  their probes, author-recorded at tier 0.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416
@@ -17,14 +23,14 @@ updated: 2026-09-05T00:54:50Z
 (G1), the up-window tail past the exact-certificate range (G2),
 Lemma ST's scope (G3), and the threshold/convention pin (G4).
 
-[[research/g2_divergence/ks_mass_closing_composite_l416/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[research/g2_divergence/ks_mass_closing_composite_l416/leads/_index|leads/]]: The claim's lead folder: durable recorded observations on the
 KS-mass composite and its up-window tail -- the volume-register
 duplication reading of the G2 door. Tier-0 by construction; one
 directory per idea.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches to
 the composite's open doors -- currently the strip-face occupancy
-reformulation purchased from the lambda ledger's linear cone.
+reformulation derived from the lambda ledger's linear cone.
 Tier-0 by construction; one directory per idea.
 
 ***

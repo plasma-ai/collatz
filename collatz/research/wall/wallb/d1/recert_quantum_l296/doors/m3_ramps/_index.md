@@ -34,7 +34,7 @@ the funded form).
 into FR1(b) forces a 27-step minimum on funded segments. At M >= 3
 the corridor [1/log2(124/41), M/(M+1)] is wide: a bounded per-segment
 deficit shifts the funded floor by a bounded amount and cannot empty
-the corridor. The honest deliverable on this face is a per-M
+the corridor. The honest expectation on this face is a per-M
 minimum-N gauge — the analogue of "O >= 17 and N >= 27" for each M —
 not a kill. A kill would need a mechanism that grows with the
 segment, not a fixed quantum.

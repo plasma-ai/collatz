@@ -7,7 +7,7 @@ desc: |
   CollatzConjectureC <-> L526TapeForm /\ DivStarTapeForm, the split
   form putting the G1 horn on H1 and the G2' horn on DIV*. Bridges
   are kernel-checked in Collatz.L601; no claim row moves. The 2-adic
-  conjugacy is classical (attributed on L601's card); the fleet-new
+  conjugacy is classical (attributed on L601's card); the new
   content is the kernel composition. Tier-0 author-recorded.
 tags: []
 sources: []
@@ -72,7 +72,7 @@ orbit, a divergence premise, or a positivity premise.
   `exists_isPd_iterate_ge` (pd recurrence) and `h1_iff_not_h2` (the horn
   partition).
 
-The kernel bridges are priced at their statement rungs by six
+The kernel bridges are recorded at their statement rungs as six
 author-recorded claims of record:
 [[theory/spine_potential/L684_tape_form_cycle_shell/_index|L684]] (L526 tape iff),
 [[theory/spine_potential/L685_tape_form_divergence_shell/_index|L685]] (L529 tape

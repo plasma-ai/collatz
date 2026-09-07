@@ -1,15 +1,16 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads
 desc: |
-  The kill shell's lead folder: durable graded observations on the
-  tower horn — the cut-criterion wall (type-(19) two-completion cut
-  criteria are unsatisfiable on positive orbits; their reach is the
+  The kill shell's lead folder: durable observations on the tower
+  horn, each at its own recorded standing — for example the
+  cut-criterion wall (type-(19) two-completion cut criteria are
+  unsatisfiable on positive orbits; their reach is the
   density-deficient regime the corpus already excludes). Tier-0 by
   construction; one directory per idea.
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-05T07:10:46Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -138,7 +139,7 @@ schedule, IS the digit-avoidance statement that the family seed set
 avoids the nonnegative integers. The choice-tree embedding is
 isometric; the seed map is the address map of the IFS
 {2x, (2x-1)/3}; the Lopez-Stoll series is the only printed handle
-for exact seeds. A graded test program is posed.
+for exact seeds. A staged test program is proposed.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/_index|full_entropy_corridor/]]: The full-entropy balanced corridor w_FE: an explicit positional word
 in DIV* cap H1, non-vacuous, with p_w(K) >= 2^(floor(K/3)) --
@@ -172,7 +173,7 @@ words with all depths >= 2. On the ceil-3d/2 ray the tail factor
 2^{d+1}/3^d -> 0 turns the fixed [0,8/11]-mod-4 window into
 confinement to a shrinking 2-power window: near-integrality in the
 survivor's own Mahler-3/2 register. One effective external
-statement would pay g2p's effective-avoidance question and this
+statement would settle g2p's effective-avoidance question and this
 ray together. Tier 0; 20-block exact driver green.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/guarded_three_lift_system/_index|guarded_three_lift_system/]]: A finite pass-density lower operator for guarded reverse Collatz
@@ -199,7 +200,7 @@ over 12 blocks, exact rational orbit from x_0 = 1 returning to
 [1,2) after every block — witnesses that every word-level lemma
 "H1 implies archimedean growth beyond limsup" is FALSE. The bounded
 sub-cell is empty (candidate: H_K forces limsup P_N(1+S_N) =
-infinity). Counterexample mine; the row-graded depth/H1-reading
+infinity). Counterexample mine; the depth-profile and H1-reading
 clauses are reconstruction-owing.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter/]]: The measured perimeter of the 2-adic cyclotomic-Hankel window,
@@ -209,7 +210,7 @@ period-graded reach shrinks monotonically, and the wall survives
 re-encoding and the DIV*-free tape-form target; the R1 family's H1
 boundary is 3c > 2h (unconditional), completing family-restricted
 TIF*_min conditional on the Rochev import and R1(a); the period-2
-successor demand is priced.
+successor demand is quantified.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
@@ -222,15 +223,15 @@ drives demanded match lengths to infinity.
 [[research/spine_potential/g1_tower_kill_l527/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note/]]: Quantifier bookkeeping (standing note): the tower horn is an
 infinitude, so a PER-ORBIT INEFFECTIVE finiteness statement
 suffices for this shell even where effective rate-law programs
-rightly price such statements dead; the height-darkness opt-in
-(alpha) is the single gate now guarding the Baker, subspace, and
-zero-multiplicity corners, and its discharge would buy this shell
-more than a rate law.
+rightly judge such statements dead; the missing height datum on
+demand events (alpha) is the single gate now guarding the Baker,
+subspace, and zero-multiplicity corners, and its discharge would
+give this shell more than a rate law.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address/]]: Finite-window realized-word counting equals positional counting
 on the stated depth-word class. A candidate supply-side routing
-conclusion through L614's corollaries carries their scoped,
-ungraded adverse verdict. The forest pincer's raw-count stall
+conclusion through L614's corollaries carries their scoped adverse
+verdict, not yet adjudicated. The forest pincer's raw-count stall
 motivates a weighted transfer-operator approach; it does not
 exclude new constraints or other inputs.
 
@@ -240,8 +241,8 @@ coset thinness / pinned-prefix length as one closed cost column,
 the 2-adic dual of the J auto-funding wall), the even-bank and
 clearance-budget injection walls, the conductor-room display
 exhausting the L596-to-L568 transport, and the missing resource
-named once. Negative knowledge on gap g1; door-docket candidate
-material at the owner's pen.
+named once. Negative knowledge on gap g1; candidate wall-records for
+the break_ledger_rate door.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/keyhole_depth_gauge/_index|keyhole_depth_gauge/]]: Instrument lead: depth v2(x+1) >= Lambda reads at every admissible
 rung of height A <= Lambda as one forced residue S = 3^K mod D,
@@ -249,8 +250,8 @@ fiber exactly the top-Q interval -- depth converts with no estimate
 loss into conductor-calibrated near-miss below 2-power multiples
 (blur exactly Q; tight rungs make the gauge exact; spine
 tolerances Q in [6,478]). Twin x-1 events land at residue 0, as
-smallness does -- the sign spend is which end. Consumption routed
-to the digit-forcing bar's owner. Tier 0.
+smallness does -- the sign spend is which end. Consumption belongs
+to the digit-forcing program. Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record/]]: The lift-bit law of record (candidate proof; tier 0): the exact
 lift-bit/endpoint/parity dictionary; the grammar windows pinning
@@ -268,7 +269,7 @@ ghost-killing instrument class; the transplant obligation is a
 sparse-confinement decoupling (H1 confines only pd times, published
 needs every step), yielding an explicit O(x^gamma) count of
 H1-prefix realizers — finitisation currency, an instrument ceiling,
-never the kill; bridge priced.
+never the kill; bridge obligation stated.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography/_index|merged_immune_geography/]]: The wall's silence and the bridge's sub-critical immunity are one
 geography: delta-hat(r_J,d_J) + log2 Phi_J + log2 H_J lies in (-1,0]
@@ -382,9 +383,9 @@ universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census/]]: The graded census of foreign reformulation candidates for the tower
-kill: what each printed family offers, why it transports or not,
-and the standing empties — the Erdos-ternary difficulty bar, the
+[[research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census/]]: A census, with verdicts, of foreign reformulation candidates for the
+tower kill: what each printed family offers, why it transports or
+not, and the standing empties — the Erdos-ternary difficulty bar, the
 conjugacy inventory pinned to primaries, the Furstenberg
 times-2-times-3 category void on Z_2 with its reopening condition
 unfilled, the wrong-completion genres, the tape-form voids, the
@@ -429,10 +430,11 @@ class-local satisfaction costs superpolynomial complexity. Tier 0.
 [[research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: Structural narrowing of the rank-1 door's injection (b): L610's bank
 escape kills its two-sided face from divergence alone (bounded-bank
 pairs stop, after an explicit count); the sole surviving channel — a
-low landing from a high source — is priced by the kappa = 1
-share-of-bit-length floor. Not a density law; the frequency question
-is the open object — answered negatively for the display currency by
-L614, whose surviving address is the integrality lead.
+low landing from a high source — carries the kappa = 1
+share-of-bit-length floor as its cost. Not a density law; the
+frequency question is the open object — answered negatively for the
+display currency by L614, whose surviving address is the integrality
+lead.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold/]]: Lead: the minimal q-Pade vanishing demand of the drift tower's first
 rung -- 2-adic irrationality of the twisted ramp series F_S for every
@@ -477,8 +479,9 @@ odd seed realizing a V-sustainable pd-interval of clock length L — any
 growing G_V finitises (S) with explicit F(B). The fixed-t rung is
 candidate-proved; no printed antecedent. Obstructions: (a) CLOSED by
 the relaxation wall; (b) closes as a question (the pin-floor transfer
-is an identity); the counting face must fund G_V, re-priced to the
-dip-survival frontier; its rateless form is termination-strength.
+is an identity); the counting face must supply G_V, whose problem now
+sits at the dip-survival frontier; its rateless form is
+termination-strength.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
 dichotomy's surviving shape (f): FLOOR's word law is Archimedean
@@ -520,7 +523,7 @@ is integrality itself.
 equidistributed bijective image of the parity prefix. The existential
 weld is vacuous, the canonical weld is false, and the lift-freedom
 theorem closes the prefix-determined rule axis (every predicate
-realizable; H < D the priced reopening). The band-run obstruction
+realizable; H < D the stated reopening condition). The band-run obstruction
 survives, sheets re-attributed by the zero-run sign lemma, and band
 vacuity reclassifies the band route as L527 restated on the integer
 slice.
@@ -546,7 +549,7 @@ firing data. Tier 0.
 [[research/spine_potential/g1_tower_kill_l527/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy crossed
 with increment periodicity and factor entropy covers every DIV*-and-H1
 word except two inhabited cells (strip entropy cell, deep void) plus
-two priced walls; the L614 saturation word is placed
+two assessed walls; the L614 saturation word is placed
 (Tschakaloff-reached, band-to-digit-invisible, no third mechanism
 needed); two enemy words with exact failure coordinates calibrate every
 instrument; ring-1 elimination closed to bookkeeping. Lead language
@@ -565,7 +568,7 @@ tschakaloff_ramp_seed_irrationality applies verbatim to a strictly
 larger non-AP DIV*-and-H1 family -- the resonant combs (one AP deep
 track, constant fillers, periodic gaps), whose seed collapses to one
 Tschakaloff value; includes the deep/shallow witness shape. A companion
-rigidity dichotomy prices the collapse boundary: one value iff
+rigidity dichotomy locates the collapse boundary: one value iff
 eventually a resonant comb; finite form iff quasi-linear depths +
 periodic gaps; otherwise impossible. Tier 0.
 
@@ -593,8 +596,8 @@ the conjectural endpoint of the Baker/Yu/S-unit/subspace/gcd axis,
 landing in the rank-1 door's open column where level floors are
 H1-compatible. Import policy: the axis yields fragments and
 calibrations, never the kill; the missing foreign object is a
-single-orbit recurrence statement no published field prices. Carries
-the graded foreign-sweep record.
+single-orbit recurrence statement no published field addresses.
+Carries the foreign-sweep record.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/virtual_lock_delta_dedup/_index|virtual_lock_delta_dedup/]]: The demand law's virtual LOCK criterion and THEOREM R2's exact-delta
 kill are one theorem: x-hat_J = P_{r_J}(1+S_{r_J}) = Lambda_{r_J}/2^{r_J},
@@ -634,7 +637,7 @@ carry post-tape compliant pd anchors at V up to 12, where the measured
 ~1.5-1.6 bits/V cost law predicted. The staircase route is dead;
 PROPOSITION Delta makes the deficit law exact (candidate proof) — only
 the Delta-vs-grammar correlation stays open, the named claim-sized
-spawn target.
+question.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor/_index|wide_gap_ratio_corridor/]]: The geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot
 that does not exist. DEAD (candidate disproof, two agreeing

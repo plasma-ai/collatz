@@ -8,7 +8,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d1/bs4_corridor_bar_l225/leads
@@ -21,7 +21,7 @@ function g(a), M_RRW(theta) = (1/2)(2^theta + (2/3)^theta),
 costs a length-L window at tilted drift a at e^{-g(a)L} per
 seed, so band strata sustained for L = c log x carry model
 count x^{1 - c g(a) + o(1)} -- positive exponent throughout
-the band. Verdict: inhabited at model grade; an emptiness
+the band. Verdict: inhabited in the model; an emptiness
 proof must consume input the model lacks. Tier-0 context.
 
 ***

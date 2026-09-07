@@ -5,9 +5,9 @@ desc: |
   run_count / Sturmian / Lemma T theorem stack, dwell bridged to
   the honest T-orbit) into the repository lean tree and its audit
   gate, registering the supersedes-by-improvement relation against
-  the L335(c)/(d)/(e) constants. Execution belongs to the lean
-  lane; until it lands, L348's kernel standing is provenance prose
-  and tiers here rest on _proof.md.
+  the L335(c)/(d)/(e) constants. Until the port lands, L348's kernel
+  standing is provenance prose and its tier rests on _proof.md and
+  the evidence suite.
 tags: []
 sources: []
 status: open
@@ -32,20 +32,20 @@ run_count_linear / run_count_dyadic_linear, word_convex / step_zone
 class_cover / word_cover, and the dwell predicate bridged in-file
 to the honest T-orbit odd-successor dwell. Independent source-only
 rebuilds on two toolchains and independent axiom audits were
-recorded in the source estate. The artifact was never ported into
+recorded in the source workspace. The artifact was never ported into
 this repository's lean/ tree or its audit gate.
 
 The door is the port itself: relocation, toolchain re-pin,
 audit-gate registration, and the registration of the
 supersedes-by-improvement relation against the L335(c)/(d)/(e)
-constants (minimum-citation below the balanced threshold). The
-lean lane owns execution -- this area only records the target.
+constants (minimum-citation below the balanced threshold). This
+page records the target; the port itself is Lean formalization work.
 Until it lands, the claim's kernel history is provenance prose on
 the index and every tier earned here is earned by _proof.md and the
 evidence suite alone. The same door exists on
 [[theory/g2_divergence/div/L338_two_sided_cylinder_calculus/_index|L338]]
 (its Theorem F artifact, same workspace provenance class); a single
-port campaign would clear both.
+port would clear both.
 
 The port's payoff is larger than this claim alone: the source
 registry records a downstream workspace-kernel stack (id L392,
@@ -63,4 +63,4 @@ bookkeeping of
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]]
 (bookkeeping, not new mathematics). Landing the port therefore
 clears this claim, L338's twin door, and the recorded dwell-cap
-stack above it in one campaign.
+stack above it in one step.

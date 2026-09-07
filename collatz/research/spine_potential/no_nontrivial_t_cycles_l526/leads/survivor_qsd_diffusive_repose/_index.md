@@ -74,7 +74,7 @@ the smooth-moduli multiplicity input (the sibling's named hole) and the
 divisor-sum assembly. Citations verified at statement level:
 Champagnat-Villemonais, PTRF 164 (2016) and EJP 28 (2023);
 Eberhard-Varju, PTRF 179 (2021). The bridge obligation is named and
-priced: block-Doeblin for random UNBOUNDED multipliers has no published
+stated: block-Doeblin for random UNBOUNDED multipliers has no published
 citation — it must be proved, never cited.
 
 ## First act: the exact triple probe, decision criteria stated
@@ -98,13 +98,13 @@ statewise fallback (the bar's paired zero-mode + signed nonzero-mode
 partition — the QSD state machinery is a candidate `O(poly(r))`
 partition), and (b) clause 2's distribution question
 (`log2 L'_r(x) + SUM d_nu + SUM s_nu log2 3` against `2A - K` at one
-band), which this law PRICES but cannot alone close: tail bounds do not
+band), which this law ESTIMATES but cannot alone close: tail bounds do not
 deliver emptiness. Any survey question posed from this lead aims at
 those two consumers, never at the retired moment clause.
 
 ## Lens
 
 Sign-site: `N(U)`, the image of -1 (the hole at x = -1 verbatim). Twin:
-the algebra is symmetric at x - 1 — a pricing layer, licensed: the
+the algebra is symmetric at x - 1 — an estimation layer, licensed: the
 assembly consumes T, and no exclusion is claimed by this flank alone.
 Conditionality: none — nothing here rides the universal ladder.

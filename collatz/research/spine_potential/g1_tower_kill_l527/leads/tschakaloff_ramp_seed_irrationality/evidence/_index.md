@@ -42,4 +42,4 @@ and the growing-gap two-value theta battery carried by
 growing_gap_theta_check.py. The independently coded legs live under
 util/, the fetched Zudilin and Vaananen sources under assets/, and the
 verify/ lane keeps the second independent cycle's survival record with
-its adopted steward instrument.
+the verifier's retained runnable instrument.

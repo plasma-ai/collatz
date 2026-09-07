@@ -52,7 +52,7 @@ unresolved in the hard-SAT regime — consistent with the
 wall.
 
 **The live search.** N = 6..16 tails with r = 2..4, at thresholds 2^16 and 2^64.
-Rationale for the size budget: the searched tail must swallow the single-step
+Rationale for the tail-size range: the searched tail must swallow the single-step
 seed D itself with ARBITRARY tops (the 16-state family machine fails exactly
 there — see
 [[research/models_computation/automatic_certificate_kills_l347/doors/third_obligation_class/_index|third_obligation_class]])

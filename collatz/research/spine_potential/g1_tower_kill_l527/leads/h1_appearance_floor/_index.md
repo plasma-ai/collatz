@@ -79,7 +79,7 @@ appearance horizon, and the floor is linear in `K`.**
 
 `signed_presentation_inequality` §6 reopens on one condition — a theorem
 bounding `log₂H*_w(R_w(K)+K)` by `p_w(K)/poly(K)` on `DIV* ∩ H1` words. F″
-prices that condition from below.
+bounds that condition from below.
 
 > **COROLLARY C1 (the `(H)` complexity floor).** If `w ∈ DIV* ∩ H1` satisfies
 > `log₂H*_w(h_K) ≤ p_w(K)/poly(K)` for all large `K`, then
@@ -230,26 +230,27 @@ plus run identity `v_k = v_2(x_k+1)` inherited from the pd predicate; the
 denominator-1..4 regime on `W_{5/3}` is computational evidence at exactly its
 probed range, nothing more.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — onto the ladder as the settled (H)-gap record, universal
-horn.** The universal (H) cap is dead in every usable reading, on this
-page's own chain: COROLLARY C3 (carriers F″ + W53-M + W53-C, all
-Proved-rung here) refutes every denominator with `liminf ≥ 5` — every
-unbounded denominator, every nonconstant monotone polynomial —
-witnessed by `W_{5/3}`; COROLLARY C2 independently refutes superlinear
-denominators (conditional on the schedule-family theorem's rung); and
-the denominator-1 reading fails at every probe (computational evidence
-at its stated range). The chain carries two independent countersigns
-on the authoring node's own verification chain, recorded as data,
-never as a tier — the entry stays tier 0, and rung language above is
-exactly what its carriers warrant. Consequence, binding on every future pose: the
-storage/height lane on this shell prices construction data
-NECESSARILY — the design law of record — because by COROLLARY C1
-class-local (H)-survival forces superpolynomial language supply, so
-the polynomial-complexity stratum can never carry an (H)-shape cap and
-poses there are pre-killed. Verification wake: the `W_dB` candidate
+**The settled (H)-gap record on this ladder, universal horn.** The
+universal (H) cap is dead in every usable reading, on this page's own
+chain: COROLLARY C3 (carriers F″ + W53-M + W53-C, all Proved-rung here)
+refutes every denominator with `liminf ≥ 5` — every unbounded
+denominator, every nonconstant monotone polynomial — witnessed by
+`W_{5/3}`; COROLLARY C2 independently refutes superlinear denominators
+(conditional on the schedule-family theorem's rung); and the
+denominator-1 reading fails at every probe (computational evidence at
+its stated range). The chain carries two independent countersigns from
+within the author's own verification chain, recorded as data, never as
+a tier — the entry stays tier 0, and rung language above is exactly
+what its carriers warrant. Design consequence, binding on every future
+construction: the storage/height lane on this shell necessarily
+consumes construction data — the design law of record — because by
+COROLLARY C1 class-local (H)-survival forces superpolynomial language
+supply, so the polynomial-complexity stratum can never carry an
+(H)-shape cap and constructions there are pre-killed. Verification
+standing: the `W_dB` candidate
 ([[research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class]],
-the class-local horn) and this page's F″/C1/C3 chain stand staged for
-the pooled verify docket, under the audit-ceiling law — no
-self-promotion; tiers move only by that docket's pass.
+the class-local horn) and this page's F″/C1/C3 chain await independent
+adversarial verification — no self-promotion; tiers move only by such a
+pass.

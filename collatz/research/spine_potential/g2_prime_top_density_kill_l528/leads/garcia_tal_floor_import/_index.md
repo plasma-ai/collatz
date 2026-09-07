@@ -27,19 +27,20 @@ only; each leg documents a failing input.
 
 ***
 
-**Adopted and graded by the owning front.** The import row is minted
+**Standing.** The import row is minted
 ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], proved, tier 2 on
 the live ledger — kernel-held with non-author fidelity) and is consumed by the
-front's map of record (the
+primary sketch (the
 div_face_direct_kill entry-3 closure) and the post_floor_residual lead;
 the kill(DIV)/kill(FD) consequence sentence stays dependency-held at
-L393(a) exactly as this page fences it (L393 is refuted-as-stated on
-(a)+(b) pending its upstream grading; nothing on this front leans on it).
+L393(a) exactly as this page fences it (L393's (a)+(b) verdict, in-place
+repair, and current standing are recorded on its card; nothing on this front
+leans on it).
 
 **Lead, tier 0 (author-recorded page); the imported statement carries a
-verification record below.** No ledger row exists yet; no tier is asserted on
-this page. A standalone claim would require a coordinated ID allocation
-and a statement carrying every prose fence.
+verification record below.** The imported statement's ledger row is L683;
+this page asserts no tier of its own. A standalone claim would require a
+coordinated ID allocation and a statement carrying every prose fence.
 
 ## Statement (the import's product)
 
@@ -57,7 +58,7 @@ exactly as [[theory/g2_divergence/L393_exact_factorization/_index|L393]] defines
 
 Source: Garcia–Tal (1999), the six-page published proof of the
 collision-free-transversal density theorem for generalized `3n+1` maps
-(frozen source custody: official PDF SHA-256 `dc2ab0a006bd…d5c51dd8`,
+(source pinned: official PDF SHA-256 `dc2ab0a006bd…d5c51dd8`,
 13/13 manifest payloads verified at adjudication).
 
 1. For the Hasse-map family with parameters `(M, d)`, `M < d^{d/(d-1)}`,
@@ -79,19 +80,19 @@ collision-free-transversal density theorem for generalized `3n+1` maps
 
 ## Verification record
 
-The composition survived an independent, sealed, fresh-context verification
-pass commissioned on a custody-frozen dossier: all six rungs held (source
+The composition survived an independent, isolated, fresh-context verification
+pass on a frozen dossier: all six rungs held (source
 fidelity against the published glyphs; the theorem-to-orbit bridge; both
 convention seams; removal of the unread Heppner dependency by a full-strength
 in-pass proof of the needed census; the fence duty including the ghost
 transport check; fixture consistency), the sixteen-item canonical checklist
 closed with no hit and no silence, and the verdict was refutation-failed with
-no self-promotion. The commissioning grading then re-ran the structurally
+no self-promotion. A non-author grader then re-ran the structurally
 disjoint reproduction leg and the dyadic-summation leg fresh (byte-matching
-verdict lines), confirmed the sealed-inbox/no-merge independence record from
-its command output, and asserted the grading. The independent pass and the
-non-author grading together warrant tier 1 for the boxed statement; the tier
-is asserted only at a ledger row, which does not yet exist.
+verdict lines), confirmed the pass's independence record from its command
+output, and recorded the grade. The independent pass and the non-author
+grade together warrant tier 1 for the boxed statement; the tier is asserted
+at the ledger row (L683), as the ledger records it.
 
 ## The dependency-held consequence (the dual reading)
 
@@ -105,7 +106,7 @@ is asserted only at a ledger row, which does not yet exist.
   both divergent-reciprocal-sum cells, yielding kill(DIV) and kill(FD) — the
   DIV face of [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]
   and the cofinally-tame cell with it. L393(a)'s independent verification is
-  therefore the critical docket this import creates.
+  therefore the critical open item this import creates.
 
 Adjacent repair consumed: the L393(b) sentence overstating the
 tameness/reciprocal-sum equivalence was already repaired on the live row to
@@ -149,8 +150,8 @@ mean, not in GT(6).
 - The [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] assembly:
   under the pending reading, the divergence horns reduce to kill(CARRY-side)
   content plus this import — the assembly-level accounting belongs to the
-  cross-horn board.
-- The seam docket on this ladder (the
+  L529 assembly itself.
+- The seam instruments on this ladder (the
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset-toll]]
   / [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even-bank]]
   instruments and the two fence leads) is crossed, not contradicted: those

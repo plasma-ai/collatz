@@ -40,7 +40,7 @@ The pose this page answers: the successor demand of
 1-digits of `ν(w)` unboundedly high on a stated sub-class) and the single open
 leg of `routes/fixed_point_return_composition` (link 5) are the same wound in two
 coordinate systems. This page derives the dictionary between them, and rules on
-what the dictionary can and cannot buy.
+what the dictionary can and cannot deliver.
 
 ## Setting
 
@@ -180,8 +180,8 @@ gap). `δ ≥ δ̂` always, and the difference is UNBOUNDED with SIGN CHANGE on
 N1(4)'s own maximal zero-flanked domain: for the strict past `0^{t−8}1^7 0`
 followed by the maximal window `11` and exit `0`, `O_t = 7`,
 `C_t = 2059·2^{t−8}`, so `δ(t,2) = 1` while `δ̂(t,2) = 9 − t` — opposite
-signs, gap `t − 8 → ∞` (the verify cycle's exhibit, re-verified at the
-grading seat; `evidence/verify/lot3_reproduce.py`, `OPPOSITE_SIGN_BAD=0`).
+signs, gap `t − 8 → ∞` (the verification cycle's exhibit, re-verified at
+adjudication; `evidence/verify/lot3_reproduce.py`, `OPPOSITE_SIGN_BAD=0`).
 Consequently no class-wide "every archimedean argument reduces to the sign of
 one scalar" ruling holds, and ANY transfer between the two channels requires
 an explicit hypothesis bounding `δ − δ̂`. What SURVIVES at full strength: by

@@ -1,7 +1,7 @@
 ---
 name: research/models_computation/per_r_buchi_definability_l274/doors/untaken_roads
 desc: |
-  OPEN, recorded not planned: two roads never taken against the
+  OPEN, recorded only: two roads never taken against the
   uniform-in-r wall. (a) r-as-input parameterized or regular-cost
   automata — narrowed by Reading A's section bound: any reopening
   needs a mechanism that evades it, not more instances. (b)
@@ -21,8 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open — registry material if the uniform wall is ever
-reopened; recorded, not planned.**
+**Status: open — recorded for any reopening of the uniform wall;
+neither road has been worked.**
 
 Two roads were identified but never taken when the uniform-in-r sentence was
 killed as posed (see
@@ -50,5 +50,5 @@ killed as posed (see
   mixed-base uniform object would have to negotiate
   Cobham-Semenov head-on.
 
-Neither road is priced beyond these notes; both start from the
+Neither road is developed beyond these notes; both start from the
 kill door's routes as the bar to clear.

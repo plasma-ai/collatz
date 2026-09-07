@@ -1,14 +1,14 @@
 ---
 name: research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition
 desc: |
-  The 2-adic Tschakaloff transposition, filed durably as a candidate:
+  The 2-adic Tschakaloff transposition, recorded as a candidate:
   Zudilin's completion-agnostic approximants transpose to Q_2 with the
   same golden window, and the Collatz pair (3,2) sits INSIDE it
   (ω₂ = log₂3 < 144/89 at shift β = 3/5; 30/30 exact valuation
   identities and the controls machine-checked). Candidate only: the
-  cut_criterion_wall fence stands (ladder-exactness; no +1 site); the
-  fresh-context verification of the transposition is the R2 event, its
-  audit commissioning the front's.
+  cut_criterion_wall fence stands (ladder-exactness; no +1 site), and
+  the transposition awaits fresh-context verification (the R2
+  reopening event).
 tags: []
 sources: []
 status: open
@@ -30,13 +30,10 @@ with denominator exactly 3^36, and the window certificates
 
 ***
 
-**Status: open lead (tier 0, author-recorded; scout filing by routing
-confirmation — the front grades at intake, and the non-author audit of
-the candidate proof is the front's to commission after this filing
-merges). The routing docket's designation for this item ("p8") is
-carried for reconciliation; this page records the candidate exactly as
-the scout's transcription scratch warrants it, and the router's fuller
-statement, if any, supersedes at grading.**
+**Status: open lead (tier 0, author-recorded). The candidate proof has
+had no non-author audit; this page records the candidate exactly as
+its transcription of the published algebra and the attached exact
+checks warrant it.**
 
 ## The candidate (the transposed criterion)
 
@@ -84,7 +81,8 @@ L601's tape-infinitude form prices `ν(w) ∉ Z_{≥0}` questions; for
 DESIGNED word families whose exponent streams are exact geometric-node
 ladders, `ν(w)` is a value of a fixed q-difference solution — exactly
 the object class this criterion covers. Two structural reasons to hold
-the candidate here rather than discard it with the lane:
+the candidate here rather than discard it with the walled q-difference
+route:
 
 1. **The criterion shape is the unique on-file survivor of the
    cut_criterion_wall's unwalling clause**: its archimedean side prices
@@ -101,7 +99,7 @@ the candidate here rather than discard it with the lane:
 
 ## Fence discipline (nothing entered)
 
-This filing does not reopen the q-difference lane. The
+This page does not reopen the q-difference route. The
 [[research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|cut_criterion_wall]]
 fence stands on its corrected grounds: every theorem in the class is
 about values of FIXED q-difference solutions on exact q-power ladders
@@ -110,9 +108,9 @@ word — no enemy), and none reads a Collatz sign site. Reopening events
 as recorded there: R1 (a published p-adic-place window covering
 `ω₂ = log₂3` — the named candidates are the two unread sources below),
 R2 (fresh-context verification of THIS transposition — the audit this
-filing stages), R3 (a non-stationary-ladder construction — the
-Hecke–Mahler genre at the 2-adic place, priced separately as a research
-program; the 2022 Bugeaud–Laurent Hecke–Mahler transcendence is
+candidate awaits), R3 (a non-stationary-ladder construction — the
+Hecke–Mahler genre at the 2-adic place, a separate research program in
+its own right; the 2022 Bugeaud–Laurent Hecke–Mahler transcendence is
 archimedean-only, and the genre's linear schedules are e.p. words in
 any case). Lens honesty: the machinery's arithmetic sites are the
 q-factorial carries `q^i − 1` (2-adic UNITS at `(3,2)`), geometric
@@ -150,30 +148,30 @@ window; their retrieval is the R1 event's whole content.
 ## What would sharpen this
 
 The R2 fresh-context adversarial verification of the transposition
-(the staged audit — the criterion display, the clearing integrality,
+(the awaited audit — the criterion display, the clearing integrality,
 and the ultrametric nonvanishing argument, against T1's algebra as
 printed); D2/D3 retrieval; and any bridge object carrying a +1 site
 into the construction-owned-heights criterion shape — the one use this
 candidate is held for.
 
-## Owner's grade (the front that owns this ladder)
+## Role as an instrument (the ramp family's engine)
 
-**ADOPTED — rank 4 of the 3.9 intake, instrument-shelf.** The engine
-under the intake's rank-1 entry: the ramp family's derivation
-specializes exactly this transposed criterion, and the ramp lead's
-placement note shows the family supplies the two gaps the
+**An instrument candidate, never a route.** The derivation of the ramp
+family on
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
+ramp lead]] specializes exactly this transposed criterion, and the ramp
+lead's placement note shows the family supplies the two gaps the
 cut_criterion_wall fence names (ladder-exactness by the collapse
 identity; the +1 site as the Mersenne weight and the inhomogeneity
-constant). Graded as an instrument candidate, never a route: the fence
-stands for general words, and the entry's own scoping (held for the
-construction-owned-heights criterion shape) is adopted unchanged.
-Consumption condition: the R2 fresh-context verification of the
-transposition rides the same fleet-pool audit as the ramp derivation —
-one commissioning, two documents, since refuting either refutes the
-shared mechanism; D2/D3 retrieval stays on the scout docket. No G1
-chain consumes the criterion before that pass survives.
+constant). The fence stands for general words, and this entry's own
+scoping (held for the construction-owned-heights criterion shape) is
+unchanged. The transposition and the ramp derivation share one
+mechanism, so refuting either refutes the shared mechanism; their
+fresh-context verification belongs in a single pass, and no G1 chain
+consumes the criterion before that pass survives. D2/D3 retrieval
+remains open.
 
-## Published-anchor re-pricing (retrieval update)
+## Published anchors at the pair (3,2)
 
 **Report of facts (tier 0).** The transposed window fact is no longer
 the only p-adic instance of its genre at `(3,2)`: (i)
@@ -188,9 +186,9 @@ Compositio Math. 91 (1994), Theorem 2 (`α = −1`) is a published
 in-window 2-adic exponent at exactly `(3,2)` with window
 `(1/2 + π⁻²)⁻¹ = 1.6630` WIDER than this mint's `φ` (neighboring
 q-product ladder; no `+1` site — precedent, not a consumption path).
-Consequences, stated for the owner: the R2 fresh-context audit is
-re-priced ORDINARY (the mechanism class is published at this pair, at
-both qualitative and measure strength); and any consumer wanting only
+Consequences: the R2 fresh-context audit is no longer pivotal (the
+mechanism class is published at this pair, at both qualitative and
+measure strength); and any consumer wanting only
 per-value exclusion on exact rays can now cite the published pair
 directly, bypassing this mint — the mint's remaining marginal value is
 its corpus-shaped explicit form (Zudilin's finite algebra at shift

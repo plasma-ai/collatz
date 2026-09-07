@@ -1,12 +1,12 @@
 ---
 name: research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/evidence
 desc: |
-  The preserved fresh-context reproduction leg for the ESSCOUNT
-  docket: 5,000 real parity-run chains for each W = 1..4 (20,000
-  total), bridge/nondegeneracy/recovery checks, the exponent
-  lattice compiled independently with symbolic ranks 3,5,7,9,
-  constant-offset and bridge-sign mutations rejected, and the
-  exact sentinel — under an exit-determining wrapper with a
+  The preserved fresh-context reproduction leg from the lead's
+  independent verification pass: 5,000 real parity-run chains for
+  each W = 1..4 (20,000 total), bridge/nondegeneracy/recovery
+  checks, the exponent lattice compiled independently with symbolic
+  ranks 3,5,7,9, constant-offset and bridge-sign mutations rejected,
+  and the exact sentinel — under an exit-determining wrapper with a
   two-mutation scratch-copy audit.
 tags: []
 sources: []
@@ -43,4 +43,4 @@ python3 mutation_audit.py  # both planted mutants must die at their checks
 
 Nothing here moves a tier: the lead's verdict remains conditional on
 L580, read live at its row, and this directory is the reproduction leg
-the docket named, preserved byte-exact.
+that verification pass named, preserved byte-exact.

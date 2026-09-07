@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/value_law/letter_residue_shift_invariance_l254
 desc: |
-  Approaches and exploratory material concerning L254:
-  letter residue shift invariance, with the precise claim and its warrants in theory.
+  Approaches to the general-E structure of the equality locus left
+  open by L254: whether EQ_c(r, .) is eventually periodic with period
+  dividing D_{r+1}, the observed constant-FALSE tails being the
+  period-1 case. The missing lemma is residue-pattern stability of the
+  rho-minimizing word past the strip, since P1 shifts single realized
+  words while EQ compares census minima; the recorded routes are a
+  growth law for cheapest INTO-u budgets (L264's question) and a
+  direct r = 1 pattern argument.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

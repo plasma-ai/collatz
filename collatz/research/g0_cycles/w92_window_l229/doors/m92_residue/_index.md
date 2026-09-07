@@ -109,7 +109,7 @@ without excluding anything:
   X* = 17233559145553948757361 = 2^73.8676 empties the window outright
   -- the closing price, stated exactly in
   [[theory/g0_cycles/L230_w92_closing_price/_index|L230]]. This is a
-  computational procurement (7.30x the floor of record), not
+  computation (a verified floor at 7.30x the floor of record), not
   mathematics.
 - **Form-C integrality arithmetic.** Genuinely new arithmetic at the
   wild primes of Delta: any candidate residue construction inherits the

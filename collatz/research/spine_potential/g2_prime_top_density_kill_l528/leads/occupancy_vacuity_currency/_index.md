@@ -72,7 +72,7 @@ a theorem may move wall text, and none is moved here.
 The g2p front's standing obligation on its sub-critical families is
 non-archimedean. The RULING on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band_deficit_partition]]
-(consumed for exactly this) prices it: every route through the corner-word
+(consumed for exactly this) quantifies it: every route through the corner-word
 partition carries a non-archimedean obligation on a non-empty word class,
 named there as `Φ_j → ∞`. On `U` the free dictionary of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/uss_j0_unified_join/_index|uss_j0_unified_join]]
@@ -139,7 +139,7 @@ orbit with unbounded slack:
 Every budget is consumed at measured rate zero. ∎
 
 **Reading.** The failure is structural, not a constants deficit. The
-occupancy calculus prices *slow* divergence — heavy low-class occupancy is
+occupancy calculus constrains *slow* divergence — heavy low-class occupancy is
 what its pincer and bootstrap tax, and its own fences keep critical slowness
 unexcluded and the boundary-hit arm untouched — while the `Φ`-obligation
 families force uniformly *fast* divergence. The instruments
@@ -223,7 +223,7 @@ is, must first move one of those walls, and only a theorem moves wall text.
 
 Like the RULING it serves, this closes a lane; it does not wall the kill.
 The g2p obligation is untouched in content — it is now also known not to be
-purchasable from the AFS occupancy shelf as stocked.
+obtainable from the AFS occupancy shelf as stocked.
 
 ## 5. Posed first act
 
@@ -252,9 +252,9 @@ lands the currency identity's driver.
    candidate-without-driver to candidate-with-driver.
 2. A word-forced boundary-hit-schedule law — the named missing object; it
    would simultaneously re-open the occupancy import here and move one of
-   the two walls of §4, so it is priced at wall-moving cost, not lead cost.
-3. Verification of `w*`'s membership in §2's uncovered cell, and coverage
-   pricing for the flagged non-unit-gap stratum (the cell's known extent is
+   the two walls of §4, so its cost is that of moving a wall, not of a lead.
+3. Verification of `w*`'s membership in §2's uncovered cell, and a coverage
+   assessment for the flagged non-unit-gap stratum (the cell's known extent is
    currently "includes", not "equals").
 
 ## Lens

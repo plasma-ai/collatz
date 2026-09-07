@@ -8,7 +8,7 @@ desc: |
   through an orbit-level law; word data, local residues, mantissa
   and absolute-value bounds, the depth-1 carry-correction product,
   and consecutive-repetition arithmetic are fence-crossed with
-  bricks. Bar fixed before pricing.
+  bricks. The bar is fixed in advance.
 tags: []
 sources: []
 status: open
@@ -22,10 +22,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: OPEN. Sole ownership: the G2′ front. The bar below is fixed
-BEFORE any pose is priced against it; poses through this door are
-sized to 90-minute-plus turns. A candidate's death is recorded on this
-door with its brick, never re-walked.**
+**Status: OPEN. The bar below is fixed before any candidate is
+assessed against it. A candidate's death is recorded on this door
+with its brick, never re-walked.**
 
 ## The program
 
@@ -43,7 +42,7 @@ retirement's bar-3 note). The residual's rank currently places out
 (iii) (force non-divergence) FIRST and this door second — this door's
 opening is a single named mechanism, not a space to search.
 
-## The bar (fixed before pricing)
+## The bar
 
 A candidate out-(ii) instrument passes this door only if ALL of:
 
@@ -67,7 +66,7 @@ A candidate out-(ii) instrument passes this door only if ALL of:
    consequences derived, and says loud that L683 has no twin
    counterpart — an out-(ii) bridge does NOT transport to a twin kill;
    silence on the twin is a fail.
-4. **It prices L260/L261's adaptive aperiodic bulk** — uniformity over
+4. **It accounts for L260/L261's adaptive aperiodic bulk** — uniformity over
    adaptively chosen words from the NT∧H2 class, never finitely many
    profiles (the separators' honesty clauses; the counting fence's
    height-calibration shape).
@@ -78,8 +77,8 @@ A candidate out-(ii) instrument passes this door only if ALL of:
 The working model for the orbit-level law leg is the O(log N / N)
 density pinch on bounded-depth pd times — the one non-word-level law
 that provably cuts every fence-family word — coupled to the
-stabilization datum. A pose that cannot say where the +1 enters its
-pinch is pre-killed at PLAN per the vetting lens.
+stabilization datum. A candidate that cannot say where the +1 enters
+its pinch is excluded before any attempt, per the vetting lens.
 
 ## Fence-crossed instruments (bricks; never re-walk)
 
@@ -94,7 +93,7 @@ pinch is pre-killed at PLAN per the vetting lens.
   floored by 1/(2P_∞)).
 - Word-level consecutive-repetition arithmetic alone — brick: the
   law-affordable member c (every repetition affordable past seed 906
-  bits); the demand-minus-supply-relative re-pose of the pinch
+  bits); the demand-minus-supply-relative restatement of the pinch
   conjecture is the surviving open form, with c its first mandatory
   test case.
 - The naive signed zero-run weld — brick: a theorem (the lifted
@@ -106,23 +105,23 @@ pinch is pre-killed at PLAN per the vetting lens.
   interface identity, band_to_digit_transfer (D)): the anchored-floor
   hypothesis is equivalent to the kill on the class, so no engine
   blind to realizability — Stewart/Yu/Bugeaud-type included — can
-  supply it below the kill's own strength. Do not fund an engine
-  hunt as a separate leg. The unanchored full-coset variant dies
+  supply it below the kill's own strength. An engine hunt is not a
+  separate leg worth pursuing. The unanchored full-coset variant dies
   separately (L582(ii), tier 1: the full-coset minimum is
   identically 1).
 
 ## Candidate deaths (with bricks)
 
-- **The greedy branch-violating construction** (posed and killed
-  in-chain, 4.10): choosing the next depth to violate branch
-  exactness degenerates — b_N is even at every hop, both choices
-  violate, the rule never binds, and the word drifts into the
-  constant depth-two neighbourhood the periodic dichotomy closes.
+- **The greedy branch-violating construction** (posed and killed):
+  choosing the next depth to violate branch exactness degenerates —
+  b_N is even at every hop, both choices violate, the rule never
+  binds, and the word drifts into the constant depth-two
+  neighbourhood the periodic dichotomy closes.
   Brick: the closed form b_N = 3^{D_N} − 1 on that word, plus
   L268(a)/L440(c). Never re-walk without a mechanism controlling the
   parity of b_N.
 - **The bounded-horizon local forcing lemma at a fixed onset**
-  (posed and settled in-chain, 4.11): at the pinned onset
+  (posed and settled): at the pinned onset
   (N,D,H,d) = (1287,2288,3575,1) the full unbeamed all-odd +
   exactly-supercritical tree admits 450 hops of the conjunction (odd
   b, upper lift, low lift, exact 3^{D} > 2^{H}) — so no forcing
@@ -133,13 +132,13 @@ pinch is pre-killed at PLAN per the vetting lens.
   survival to all horizons unsustainable. Do not re-walk short local
   forcing lemmas; the length is set by the Archimedean margin budget,
   not by any local rule — at that onset the enemy spends 49 of 51
-  margin bits to buy 450 hops and dies with under +0.0074 of density
+  margin bits to sustain 450 hops and dies with under +0.0074 of density
   headroom above its own floor.
 
 ## Frontier
 
 The door opens on the surviving pair (stabilization datum,
-orbit-level law). The first priced pose (the band-to-digit transfer,
+orbit-level law). The first attempt (the band-to-digit transfer,
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]])
 built the instrument's exact algebra and did NOT open the door; its
 conditional criterion answers bars 2, 3, and 5, states bar 4's
@@ -151,7 +150,7 @@ pass bars 1 or 4. The frontier after it:
    identity, a theorem): F_N → ∞ ⟺ r̄_N → ∞ ⟺ non-realization, and on
    any realizable word the floor is false. Continuation (iii) as
    originally charted — import a least-representative lower bound —
-   is retired; the cross-horn entry-9 survey scope prices context,
+   is retired; the cross-horn entry-9 survey supplies context,
    never a discharging engine.
 2. **The datum's cheapest known coordinates.** The branch criterion
    makes realization equivalent (up to the pullback clause) to a
@@ -161,7 +160,7 @@ pass bars 1 or 4. The frontier after it:
    is pointwise avoidance-failure at a fixed small modulus on the
    adaptive class — not an exponential lower bound. Standing fence:
    aggregate/Weyl machinery is walled for pointwise minima (L545(d)).
-3. **The minimal-modulus form (aim the next pose here).** b_N even
+3. **The minimal-modulus form (aim the next attempt here).** b_N even
    infinitely often is SUFFICIENT for non-realization, one parity bit
    per hop, certificate m_0 + S_N >= 2^{H_N} per even index; measured
    even-density 0.48–0.52 on every live corner word. Adversarial
@@ -195,7 +194,7 @@ pass bars 1 or 4. The frontier after it:
    deep-letter bias). The exhaustive measured all-odd ceiling is
    ~0.50 asymptotically (0.68 at horizon 50, decaying; 112 onsets,
    no onset reaching p* at any horizon — computational evidence).
-   **The pose to aim here is no longer a renewal law but the density
+   **The statement to aim for here is no longer a renewal law but the density
    inequality "an all-odd low-lift tail cannot sustain depth-2
    density p*" — strictly weaker, with ~0.18 of measured slack, and
    needing no recurrence statement.** Standing fence unchanged: the
@@ -217,8 +216,8 @@ pass bars 1 or 4. The frontier after it:
    (tier 0, candidate-proof rung): no all-odd tail is eventually
    constant depth 2 — density-1 tails are dead, densities in
    (p*, 1) remain open, and the periodic-pattern bridge to the
-   composite conductors 3^Δ − 2^E is staged there as the successor
-   pose.
+   composite conductors 3^Δ − 2^E is staged there as the next
+   attempt.
 4. **The sign lives in the lift dichotomy** (a sharper bar-3 answer
    than the carry flip): m_* ∈ Z_{<0} ⟺ eventual high lift;
    m_* ∈ Z_{>0} ⟺ eventual low lift with branch exactness; the twin

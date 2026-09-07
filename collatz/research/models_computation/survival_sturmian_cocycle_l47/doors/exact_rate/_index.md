@@ -21,9 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Dormant** (nothing wrong; the honest algebraic deliverables
-live in sibling claims, and the questions below have no owner
-pushing them).
+**Dormant** (nothing wrong; the honest algebraic results live in
+sibling claims, and nobody is pushing the questions below).
 
 **The obstruction.** The driving word s is the characteristic
 Sturmian word of slope log_m 2, which is irrational -- so the
@@ -71,5 +70,5 @@ any single matrix's Perron root.
 
 **What opening it would take.** Either a proof or refutation of
 C-finiteness for N_3 (pure combinatorics on words is the likely
-terrain), or an effective comparison mechanism consuming L328 --
-priced and gated on L492's reopening record before any spend.
+terrain), or an effective comparison mechanism consuming L328, which
+L492's reopening record gates behind its own cheap kill computation.

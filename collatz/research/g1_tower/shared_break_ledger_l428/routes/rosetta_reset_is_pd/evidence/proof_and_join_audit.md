@@ -47,7 +47,7 @@ reset event.
 The biconditional applies whether or not the *current* anchor is pd.  To
 join it to L305/L241 one must additionally assume that the current block
 contains a pd time (equivalently, its anchor \(r\) is pd).  This scope is
-load-bearing and was implicit in the survey prose.
+load-bearing and was implicit in the route's originating prose.
 
 Assume now that \(r\) and \(r'\) are pd anchors, \(Q_r>0\), and the reset
 identity holds.  Put
@@ -78,7 +78,7 @@ Eliminating the profile and \(h\) yields
 3d'=2h+\operatorname{prof}[s+1]=2g+Q_r,
 \]
 exactly the L577 reset identity.  Thus the anchor reset, L305 strict-gap
-meter, and L241 checkpoint interval are not three purchases: they are the
+meter, and L241 checkpoint interval are not three independent inputs: they are the
 same account under the explicit index conversion \(s=e-a_0\).
 
 There is a useful exact residue statement for L241(OL1).  Its interval

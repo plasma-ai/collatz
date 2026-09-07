@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:28:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/doors
@@ -45,8 +45,8 @@ sweep fresh. Correctness of L172 is unaffected either way.
 probes see pathology as smoother than health), the cycle
 channel's closure as a separator re-encoding (with the exact
 minus-side pole inventory), and the negation-transport verdict
-(the family transports verbatim under negation). Grades
-carried; recorded-only, Tier-0 capped.
+(the family transports verbatim under negation).
+Author-recorded only, Tier-0 capped.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/v_bridge_variation_family/_index|v_bridge_variation_family/]]: Dormant door: the V-bridge -- the variation family V_n (the
 derivative-cocycle generating function), the V(1)-form of the

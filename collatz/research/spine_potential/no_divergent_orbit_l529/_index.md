@@ -1,8 +1,14 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529
 desc: |
-  Approaches and exploratory material concerning L529:
-  no divergent orbit, with the precise claim and its warrants in theory.
+  Attacks on L529, the open no-divergence target. Every known route
+  splits divergence at the kernel-proved horn partition and kills the
+  tower horn (L527) and the bounded-depth horn (L528) separately; the
+  cross-horn map records that chain's held links and five gaps, and the
+  three-cell partition restates the target without tameness vocabulary.
+  Plus equivalent reformulations (score dichotomy, Bellman and
+  record-jump forms, strengthened Garcia-Tal), floors on the divergence
+  cells, and dead ends.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

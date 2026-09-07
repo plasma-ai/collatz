@@ -30,8 +30,8 @@ W-SAT fails Ax1's lower counting half by construction (the
 Ratio-Floor Lemma inflates sizes by at least min(S0/u0, 2 C1) over
 distinct integer labels, so count(N) <= 4N/5 plus off-tree mass at
 the canonical instance, and no additive constant repairs a linear
-deficit) and its sizes are non-integral where the frozen interface
-demands integers.
+deficit) and its sizes are non-integral where the class-A interface
+demands integer sizes.
 
 **The surgery shape.** What is needed is a size assignment that
 keeps the violation (O-children above the (2/3)-face by a fixed

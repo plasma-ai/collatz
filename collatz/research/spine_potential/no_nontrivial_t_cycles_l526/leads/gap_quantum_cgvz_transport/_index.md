@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Tier-0 throughout; the probe below has NOT been
 run — this entry preserves a specified test with its transport
-obligation priced. The published companion result to the
+obligation stated. The published companion result to the
 box-Kronecker gap literature (Cobeli–Groza–Vâjâitu–Zaharescu,
 "Generalization of a theorem of Steinhaus" genre) proves difference
 sets of box-Kronecker sequences are sums of at most 2^k gap quanta —
@@ -42,7 +42,7 @@ would file as a clean wall: "no bounded quantum law", killing every
 fixed-template gap-arithmetic proposal at this front (a genre that
 recurs), and itself worth the record.
 
-## The transport obligation (priced, standing)
+## The transport obligation (stated, standing)
 
 The published law lives on box-Kronecker difference sets; the carry
 spectrum is a two-scale affine object, not a Kronecker image. Any
@@ -58,7 +58,7 @@ summary).
 ## Lens, twin, fences
 
 Pure measurement at this stage — no decision claim, so the walls are
-engaged only by a later positive transport, as priced above.
+engaged only by a later positive transport, as stated above.
 Sign-site: gaps are differences of carry sums, so the +1 sits in
 every quantum candidate 3^a·2^b through the carry monomials; a
 bounded law's decision-relevant use would still have to consume the

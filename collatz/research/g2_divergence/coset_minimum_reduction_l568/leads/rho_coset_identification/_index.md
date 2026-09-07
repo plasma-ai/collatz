@@ -30,14 +30,13 @@ control, the S_a single-step boundary, the N5 crosscheck, and the
 
 ***
 
-**Status: open, ADOPTED by the owning front** (4.4 adoption pass: the
-(UW)/(UT) unimodular-Wronskian-transport upgrade graded and its
-evidence re-run bare by the adopter — "ALL ASSERTED IDENTITIES HOLD",
-with the honest unfactored-modulus NOT-VERIFIED row and the (149,94)
-I >= 1920 certification both reproduced. No mint decision rides this
-adoption: candidate ids L585/L586 are not this front's block, and the
-upgrade stands as lead content until an id question is settled with
-the root.) The claim's nine-rung ladder and G0's necklace
+**Status: open** (the (UW)/(UT) unimodular-Wronskian-transport
+upgrade below has been reviewed and its evidence re-run on bare
+python3 by a second reader — "ALL ASSERTED IDENTITIES HOLD", with the
+unfactored-modulus NOT-VERIFIED row and the (149,94) I >= 1920
+certification both reproduced; the upgrade stands as tier-0 lead
+content and has no claim page of its own). The claim's nine-rung
+ladder and G0's necklace
 ladder are two different ladders sharing five rungs -- and at the
 shared rungs the hover coset is the <2>-coset of the cycle
 equation's own numerator. Reconstructed exactly from the
@@ -109,8 +108,8 @@ chain structure behind the pinned statement's chain-deduped pooled
 null.
 
 **Upgrade DELIVERED: the unimodular Wronskian transport (UW)/(UT),
-proved (tier 0, author-recorded; the tier move is the verify
-channel's).** The extension this entry asked for — the
+proved (tier 0, author-recorded; a tier move requires independent
+verification).** The extension this entry asked for — the
 identification across the semiconvergent rungs — holds in full
 generality, with the sign resolved and the 3-power translate in
 closed form. Fix the lower mechanical word
@@ -197,10 +196,9 @@ no Wronskian, no mediant transport, no conductor congruences
 (full-text scan). The composite here was not found in that bounded
 search; that wording, never "novel, period", is the claim.
 
-**Mint note (the next consumer's call, not this entry's):** the
-statement is word-universal and citable by anything transporting
-along the ladder; the authoring iteration's fence deferred the
-claim mint, and the owning front may claim it on adoption.
+**Claim-page note:** the statement is word-universal and citable by
+anything transporting along the ladder; it has no claim page in
+theory yet, and a consumer that needs it as a claim may make one.
 
 **Kill:** the shared-pair identification is checked arithmetic (N5
 plus the recorded 3-collapse), and the semiconvergent extension is

@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/two_charge_census_l350/leads
 desc: |
-  The claim's lead folder: durable graded observations past the
+  The claim's lead folder: durable observations past the
   proved census identity -- currently the d-family embedding gate,
   reading the corpus's d-family algebra as the in-tree half of the
   published Belaga-Mignotte 3x+d embedding and extracting a
@@ -38,4 +38,4 @@ embedding, whose realization theorem turns d = 1 integrality into
 a general-d falsifier gate over (M92)/(M92+) residue candidates,
 with the recorded upgrade a shelf acquisition of the printed paper
 and a d-family control leg wired into every candidate before it is
-spent.
+pursued.

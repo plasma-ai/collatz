@@ -33,7 +33,7 @@ orbit/component correspondence
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|the
 signed Schreier geometry]] records. Its spectral measure and density
 of states are Schreier-graph invariants of precisely the type the
-recorded fences leave open, so M is a priced first construction for
+recorded fences leave open, so M is a candidate first construction for
 the four-clause Schreier demand D3 -- the demand whose closing
 clause is that the invariant implies
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|the L526 cycle
@@ -92,7 +92,7 @@ orbit partition. Decorating each reducing subspace with the spectral
 measure of M restricted to it is therefore a candidate for the D1-D3
 bridge cell
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|the
-one-object reduction]] prices as "an orbit-partition enrichment that
+one-object reduction]] describes as "an orbit-partition enrichment that
 outruns the component-partition exclusion": spectral where the
 recorded D1 -> D3 translation output was merely partitional.
 

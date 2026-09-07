@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill
@@ -28,9 +28,8 @@ ledger refutation datum, and the (2,2,2,1) bridge probe; exit 0 =
 green.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/verification_record|verification_record]]: Non-author adversarial disposition for the shift-coordinate
-constant-2 kill (frozen sections 1-3) on the sealed four-lot
-G2-prime docket: REFUTED-AS-STATED on the twin-coordinate display
-alone — the plus-lane core (shift coordinate, renewal, exact
+constant-2 kill (frozen sections 1-3): REFUTED-AS-STATED on the
+twin-coordinate display alone — the plus-lane core (shift coordinate, renewal, exact
 sustaining set, capital formula, and the theorem excluding
 eventually constant depth 2) survived every refutation attempt.
 No tier is asserted; the lead remains tier 0.
@@ -42,9 +41,9 @@ lead consumes (PT) from the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/_index|parity_transfer_law]]
 lead and feeds the
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge]]
-door's Frontier item 3. The full development artifacts are the 4.11
-detached chain records'; the runnable legs cited below are re-run by
-the filed evidence gate.
+door's Frontier item 3. The full development artifacts are not retained
+in this tree; the runnable legs cited below are re-run by the filed
+evidence gate.
 
 Standing hypotheses: the filed gap-one depth-{1,2} corner grammar and the
 canonical representative of the parity-transfer law (PT): conventions
@@ -95,8 +94,9 @@ and sends
     (u, M)  ↦  ((u >> (1+d')) - 3^{-(M+d')},  M + d').
 
 Machine leg: 1,985 renewal checks and 1,990 parity reads at 2048-bit
-precision across five fresh words, zero failures (4.11 detached chain
-records); the filed gate re-runs 298 hops at 1536-bit precision.
+precision across five fresh words, zero failures (development records not
+retained in this tree); the filed gate re-runs 298 hops at 1536-bit
+precision.
 
 ## 2. The pure-depth-2 sustaining set (candidate proof awaiting adversarial audit)
 
@@ -137,7 +137,8 @@ move lands on `u'`. Induct and sum the geometric series; digits `σ_k = r_k/2`.
 `u*' = 9·3^{-(M+2)} - 3^{-(M+2)} = 8·3^{-(M+2)}`. (C3): restate (C1) at
 depth `s`. ∎
 
-Machine leg (4.11 detached chain records, all assertions held): the fixed
+Machine leg (development records not retained in this tree, all assertions
+held): the fixed
 point sustained 1,000 hops (precision-limited) with self-similarity at
 every hop; 20/20 random elements of `C(M)` sustained 300 hops; the capital
 formula agreed with honest iteration on 400 random states and 232
@@ -251,13 +252,14 @@ contains, together with `c'_0 = c'`, also `3^v - c'`. Both lie in
 The natural successor — a potential argument "each depth-1 move gains at
 most γ capital, each depth-2 move spends 1, so depth-2 density
 `≤ γ/(1+γ) < p*` for `γ ≤ 2`" — is **dead as stated**: on the measured
-ledger (4.11 detached chain records), a depth-1 move jumps κ by up to
+ledger (development records not retained in this tree), a depth-1 move
+jumps κ by up to
 **+9** in a 312-state sample (histogram mass: Δκ ≤ 0: 226, +1: 58, +2: 32,
 ≥+3: 27), and
 the jump size is structurally unbounded (a depth-1 shift can align `u` with
 a deep `C(M)` cylinder). **Brick:** any (H)-mechanism on this coordinate
 must bound the *frequency* of large capital injections, not their size —
-i.e. it must price how often the depth-1 map can land in the exponentially
+i.e. it must bound how often the depth-1 map can land in the exponentially
 thin sets `{κ ≥ k}` (measure `2^{-k}` per (C1)), which is a recurrence
 statement, not a one-step bound.
 
@@ -347,7 +349,7 @@ evidence for the whole-pattern theorem.
 Audit debt carried: the phase-rational/canonical-representative
 bridge, the sufficiently-large-`D` step, and the boundary-parameter
 gap with its full `M_π·3^M` quantifiers are the named attack points
-for the pooled fresh-context audit.
+for an independent fresh-context audit.
 
 ## Evidence
 

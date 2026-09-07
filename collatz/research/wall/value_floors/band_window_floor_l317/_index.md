@@ -1,8 +1,14 @@
 ---
 name: research/wall/value_floors/band_window_floor_l317
 desc: |
-  Approaches and exploratory material concerning L317:
-  band window floor, with the precise claim and its warrants in theory.
+  L317 gives +1 INTO-1 chains in the band 2^E <= 2^B 3^r the floor
+  rho >= bar_3(r) + 2^B bar_3(r - B), a premium above the blind bar
+  that the 3n-1 diagonal chain violates at every r >= B + 1. The
+  doors: transport to divergent orbits -- read the accumulated entry
+  premium over inter-anchor windows: either premiums accumulate at
+  positive rate or arrival depths dominate window lengths cofinally
+  (twin pole, anchor proxy, and zero-premium split open) -- and
+  dormant per-width sharpness above B = 1.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -6,8 +6,8 @@ desc: |-
   restores a constant D_{x+2} read and any finite U spoils only
   finitely many j — whose fixed-K cure L167's statement already
   carries (per-form family augmentation restores the kill), and
-  whose absence L202's fence F4 and L203 price as an inherited
-  hypothesis: the schedule-kill estate is certificate-grounded only
+  whose absence L202's fence F4 and L203 carry as an inherited
+  hypothesis: the schedule-kill claims are certificate-grounded only
   at U_PRIMARY. One proof discharges all three.
 tags: []
 sources: []
@@ -35,12 +35,12 @@ recorded on L167 (F-D1-BN1). The statement of
 carries the fixed-K form of the cure]] reads: window-length-tuned forms
 u = c(x + 2^K) need a per-form family augmentation, which restores the kill.
 And the cost of the lemma's absence is booked twice downstream:
-[[theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202's fence F4 prices
-the inheritance]] — "general finite U inherits the genericity proviso of
-L167's Blocks note VERBATIM, priced as a hypothesis" — and
+[[theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202's fence F4 states
+the inheritance]] — general finite U inherits the genericity proviso of
+L167's Blocks note verbatim, as a hypothesis — and
 [[theory/wall/wallb/d2_d3/L203_s3_confrontation/_index|L203 takes general finite U
-under the same proviso, inherited exactly as on L202]]. The entire d2_d3
-schedule-kill estate is therefore certificate-grounded only at U_PRIMARY: in
+under the same proviso, inherited exactly as on L202]]. The d2_d3
+schedule-kill claims are therefore certificate-grounded only at U_PRIMARY: in
 L202's own words, "only the U_PRIMARY class is certificate-grounded."
 
 **What it rests on.** Every endpoint is committed surface. The
@@ -63,10 +63,10 @@ many spoiled j never intersect the directions the Farkas closure needs.
 Landed, the proof discharges this claim's sole door (the unrestricted-U
 kill) and in the same stroke converts the genericity proviso — L202's fence
 F4, inherited by L203 — from hypothesis to theorem across the schedule-kill
-estate, leaving it certificate-grounded at every finite U rather than at
+claims, leaving them certificate-grounded at every finite U rather than at
 U_PRIMARY alone.
 
 **What it does not say.** Nothing here moves standing. The door stays open,
-the proviso stays priced as a hypothesis on L202 and L203 exactly as
+the proviso stays a hypothesis on L202 and L203 exactly as
 written, and this lead asserts navigation only: where one proof would land
-and what it would buy.
+and what it would yield.

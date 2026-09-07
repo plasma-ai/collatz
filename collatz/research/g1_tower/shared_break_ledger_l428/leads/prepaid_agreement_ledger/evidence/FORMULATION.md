@@ -10,7 +10,7 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation fixed before probing
 
-Original docket formulation (verbatim):
+Original formulation, fixed before the probe ran (verbatim):
 
 > **P2 prepaid_agreement_ledger** — exact script mod 2^16 over all hop
 > windows in range: center law m*_w = C_w/(2^A − 3^D); ALL supercritical

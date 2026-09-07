@@ -88,7 +88,7 @@ clause of Phi_aff (G1–G3) is touched by any finite computation.
 
 **What would upgrade this lead.** The carried probes, in order: P2 —
 the genuine-anchor control (certified pd anchors on convergent
-controls: the profile must be absent or realizer-priced there, else it
+controls: the profile must be absent or realizer-dependent there, else it
 is word-level and fence-dead); P3 — the H2-legal finite-type pressure
 computation (the Kesten–Goldie pressure of the type-alphabet cocycle as
 a computable invariant). A comparator lemma (one page) pinning the

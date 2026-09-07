@@ -1,44 +1,98 @@
 ---
 name: research/g2_divergence/b2
 desc: |
-  Research on b2: approaches, experiments, and obstructions
-  linked to the corresponding precise claims and verification record.
+  The b2 family, the statistical stratum of the bad set B: orbit
+  statistics -- the class-A axioms, the T-minus cycle-exclusion kill,
+  periodic-itinerary rigidity, the ghost-ray divergence, the two-track
+  witness, the forced-phase procedure -- and the Tao consumption map,
+  axiom compliance, and grade boundary locating what almost-all results
+  consume. Obstruction: the statistical channel is sign-blind, so no
+  purely statistical input bounds B.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/b2
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/b2/class_a_statistics_l32/_index|class_a_statistics_l32/]]: Approaches and exploratory material concerning L32:
-class a statistics, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/class_a_statistics_l32/_index|class_a_statistics_l32/]]: Attacks on and refinements of L32, deriving Terras-type stopping (rate
+exp(-k/200)) and Korec-type dips (theta = 0.97) for every (2,3) parity
+system from Ax1-Ax3 alone. The walled door spent Ax3's full C2 N^(1/2)
+slack on heavy itinerary words; the proof's own counting kills it
+(o(N) at fixed depth, O(N^0.85) under the depth cap k <= (1/2) log2
+N). The dormant door would sharpen constants toward the binomial rate
+D(11/20 || 1/2) and the Korec exponent log 3 / log 4; no consumer
+needs it.
 
-[[research/g2_divergence/b2/forced_phase_procedure_l436/_index|forced_phase_procedure_l436/]]: Approaches and exploratory material concerning L436:
-forced phase procedure, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/forced_phase_procedure_l436/_index|forced_phase_procedure_l436/]]: L436's forced-phase procedure leaves open which mixed-offset Level-M
+systems admit any Ax4 phase (theta, beta). The procedure forces one
+3-adic value per backward-tree point and rules out every phase
+whenever some genuine odd edge has 2q(z) - 1 != 0 with
+v3(2q(z) - 1) <= 0; the j = 2 instances (1, 5) and (1, 7) admit none,
+and conjecturally no mixed-offset system does. The door names three
+missing pieces: an infinite-tree escape argument, non-anchor cycles,
+and cycle-free components.
 
-[[research/g2_divergence/b2/ghost_ray_divergence_l34/_index|ghost_ray_divergence_l34/]]: Approaches and exploratory material concerning L34:
-ghost ray divergence, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/ghost_ray_divergence_l34/_index|ghost_ray_divergence_l34/]]: Repair history and scope of L34's no-go: a divergent ghost ray
+adjoined to the shortcut map inside class A, so Ax1-Ax3 cannot exclude
+divergence. One door records why part (d) is u-dependent: u = 0^7 1^12
+puts 3,689 ray points below 10^4 against a uniform allowance of 1,000,
+the constant p / log(3^a 2^(-p)) being unbounded as the expansion
+ratio nears 1. The other asks which stronger axiom grade kills the
+ghost: it survives the Tao-grade extension and dies at the
+backward-tree grade.
 
-[[research/g2_divergence/b2/periodic_itinerary_rigidity_l35/_index|periodic_itinerary_rigidity_l35/]]: Approaches and exploratory material concerning L35:
-periodic itinerary rigidity, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/periodic_itinerary_rigidity_l35/_index|periodic_itinerary_rigidity_l35/]]: Two open questions left by L35's rigidity theorem (divergence in a
+Level-M system needs an aperiodic refined itinerary): whether any
+Level-M mixed-offset system has a provably divergent orbit, and
+whether any has a provably positive-density bad set. Both are open in
+both directions; the density question is sign-sensitive, since a proof
+for the +1 offset must fail for the 3n-1 system if its density
+conjecture is right.
 
-[[research/g2_divergence/b2/tao_axiom_compliance_l435/_index|tao_axiom_compliance_l435/]]: Approaches and exploratory material concerning L435:
-tao axiom compliance, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/tao_axiom_compliance_l435/_index|tao_axiom_compliance_l435/]]: One open gap left by L435's compliance verdicts: character-sum decay
+for the inhomogeneous offset-word functionals that replace F_m^beta
+under the all-unit-menu relaxation Ax4^M ([GAP-J2b]). The cited decay
+result covers constant offsets only, so decay for offset words
+selected by the 2-adic co-itinerary is unproved; closing it would
+extend Tao's mechanism to mixed-offset Level-M systems.
 
-[[research/g2_divergence/b2/tao_consumption_map_l434/_index|tao_consumption_map_l434/]]: Approaches and exploratory material concerning L434:
-tao consumption map, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/tao_consumption_map_l434/_index|tao_consumption_map_l434/]]: The two gaps between Ax1-Ax5 and Tao's conclusion left open by L434's
+consumption map: the first-passage/restart implication ([GAP-FP]),
+with no class-level proof, and the character-sum decay import
+([IMPORT-CS]), whose quantifiers and beta != 1 transfer rider are
+unpinned. Two unverified literature leads bear on the import: Tao
+2022's Proposition 1.17, whose decay statement has no digit-block
+condition and would dissolve the rider, and Wegner's constant-offset
+3x+k relation.
 
-[[research/g2_divergence/b2/tao_grade_boundary_l437/_index|tao_grade_boundary_l437/]]: Approaches and exploratory material concerning L437:
-tao grade boundary, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/tao_grade_boundary_l437/_index|tao_grade_boundary_l437/]]: The remainder of L437's boundary: does the O(1)-slack tight counting
+class admit any divergent member at all? Neither kill lemma covers its
+two faces -- an aperiodic-itinerary divergent family spreading its
+log-excess across many depth-k words, and periodic-itinerary
+divergence inside a non-split O(1)-tight member at Ax5-supplied depth
+k <= (1/2) log2 N. No construction or impossibility argument is on
+record for either face.
 
-[[research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/_index|tminus_cycle_exclusion_kill_l33/]]: Approaches and exploratory material concerning L33:
-tminus cycle exclusion kill, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/_index|tminus_cycle_exclusion_kill_l33/]]: The one recorded attack on L33's Lemma M, and why it is walled:
+hunting a word-count failure at depths or levels beyond the
+machine-checked range (large k, j >= 2 with exotic offset tables,
+offsets colliding mod 2^j). The 2^j count is an induction uniform in k
+and j whose only hypothesis is nondegeneracy (Nd), and the degenerate
+control with offsets colliding mod 4 breaks exactly where (Nd) fails,
+so the hypothesis is sharp rather than slack.
 
-[[research/g2_divergence/b2/two_track_witness_l49/_index|two_track_witness_l49/]]: Approaches and exploratory material concerning L49:
-two track witness, with the precise claim and its warrants in theory.
+[[research/g2_divergence/b2/two_track_witness_l49/_index|two_track_witness_l49/]]: What remains of the uniform-O(1) discrepancy boundary after L49: does
+the subclass with |count(w, N) - N 2^(-k)| <= C2 for all N, k, w admit
+a divergent member with aperiodic itinerary? The positive-density
+component is settled (fat bad sets exist at C2 = 2), L34's ghost ray
+costs Theta(log N) discrepancy so it does not enter, and
+periodic-itinerary divergence is excluded under o(log N)-tight
+counting; the aperiodic divergent case has neither construction nor
+impossibility argument.
 
 ***
 

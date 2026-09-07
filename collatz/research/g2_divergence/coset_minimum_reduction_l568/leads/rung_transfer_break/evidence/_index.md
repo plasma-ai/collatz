@@ -7,7 +7,7 @@ desc: |
   its four guarded-fragment R2 rows (membership, scalar, anchor-lift,
   and onset outputs are printed reports); window_census.py prints the
   census with no expected-value predicate. The asserting reproduction
-  of the report-only data is the verify steward's independent legs.
+  of the report-only data is the independent verifier's legs.
 tags: []
 sources: []
 created: 2026-07-30T04:42:27Z
@@ -41,5 +41,5 @@ updated: 2026-09-05T00:54:50Z
   predicate.
 
 The assertion-bearing, structurally disjoint reproduction of the
-report-only quantities is the verify steward's independent legs,
+report-only quantities is the independent verifier's legs,
 recorded in the verification record on the lead page.

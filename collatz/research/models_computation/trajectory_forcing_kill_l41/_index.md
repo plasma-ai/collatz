@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/trajectory_forcing_kill_l41
 desc: |
-  Approaches and exploratory material concerning L41:
-  trajectory forcing kill, with the precise claim and its warrants in theory.
+  Around the trajectory forcing kill: what the five kills leave open --
+  matrix shapes without the standard-form convention, targets not
+  embedding in Q_{>=0}, and non-per-step certificate methods, each still
+  forced to non-monotone, non-periodic, segment-descending trajectories;
+  the single-rate route to the arctic/tropical kills, refuted by a
+  reducible dim-3 witness and repaired by Lemma N; and the
+  Yolcu-Aaronson-Heule SAT-search program, whose mixed-base encodings
+  the kills do not yet cover.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -2,7 +2,7 @@
 name: research/wall/wallb/d1/recert_quantum_l296/doors
 desc: |
   Doors of L296: the open M >= 3 ramps (recorded as they stand at
-  this claim's arithmetic; the gauge is delivered on L299/L300, the
+  this claim's arithmetic; the gauge lives on L299/L300, the
   saturation on L532) and the open corridor floor cell (17, 27),
   which survives this claim's exact arithmetic.
 tags: []

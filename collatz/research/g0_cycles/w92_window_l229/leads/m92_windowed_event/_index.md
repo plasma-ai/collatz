@@ -7,8 +7,8 @@ desc: |-
   small-representative test on the word family V_92, L568 pins the
   same offset-windowed event class at S-unit conductors, the corner
   Delta = 2^{p'} - 3^{q'} is the level-43 convergent conductor, and
-  the twin duty is the BOTH SIGNS split. One repulsion purchase pays
-  both dockets. Tier-0 lead material.
+  the twin duty is the BOTH SIGNS split. One repulsion mechanism
+  advances both. Tier-0 lead material.
 tags: []
 sources: []
 status: open
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** One object class, two dockets. The
+**Status: open.** One object class, two targets. The
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue
 door -- the (M92)/(M92+) target, the one statement whose truth
 closes m = 92 below the brute-force floor]] and
@@ -31,8 +31,8 @@ windowed_minimum_bound door -- the single missing object of the G2'
 reduction, a repulsion mechanism forcing windowed coset minima to
 grow]] are instances of one statement shape: windowed
 small-representative avoidance for a word-indexed class family at
-an S-unit conductor. A repulsion increment minted for either
-advances both -- the corpus should buy this technology once, not
+an S-unit conductor. A repulsion increment established for either
+advances both -- the technology need be developed once, not
 twice.
 
 **What it rests on.** Four reads, each at its own page's strength:
@@ -84,16 +84,17 @@ the rational c(V)/Delta all vanish, a zero-run of length ~ p' - 73
 at a fixed offset -- and L568's EXACTNESS clause is the general
 duality between exactly that geometry and coset smallness: zero-run
 at offset t of length exactly v_2(b_t), full-period longest run
-floor(log2(D/m(C))). Both dockets already price the engine this
+floor(log2(D/m(C))). Both targets already name the engine this
 shape wants:
 [[theory/g0_cycles/L372_area1_shell/_index|L372's certificate saturation
 law needs a Stewart-grade rank supply, and its named boundary is
 the two-defect corner/straddle 4-term S-unit family]], while
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568's
-Stewart two-base lead prices windowed smallness by Stewart's
-effective digit-sum theorem via two-log Baker -- the one published
-unconditional repulsion in exactly this arithmetic, tier-0 context,
-cited there as literature]]. The shell-side instance of this
+Stewart two-base lead assesses Stewart's effective digit-sum theorem
+(via two-log Baker) as the repulsion engine for windowed smallness --
+the one published unconditional repulsion in exactly this arithmetic,
+with no gain at computed scales; tier-0 context, cited there as
+literature]]. The shell-side instance of this
 identification is already recorded as
 [[research/g0_cycles/area1_shell_l372/leads/four_term_window_bridge/_index|L372's
 four-term window bridge, reading the two-defect frontier and the
@@ -129,7 +130,7 @@ rung (a shared rung with exact arithmetic already on record,
 (19,12) or (84,53)). Then either area's repulsion progress
 transports by statement, not analogy: one increment on windowed
 small-representative events at S-unit conductors advances the
-m92_residue docket and the center gate at once. **Kill:** if the
+m92_residue target and the center gate at once. **Kill:** if the
 toy-rung specialization fails -- the family's windowed event cannot
 be written to produce the corner's form-(d) test at any shared rung
 -- the match is a coincidence of shape, not of object, and this

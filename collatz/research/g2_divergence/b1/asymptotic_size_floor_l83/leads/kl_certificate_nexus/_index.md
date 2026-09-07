@@ -3,7 +3,7 @@ name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_n
 desc: |
   Open lead: the certificate nexus -- one exact-rational feasible
   point for the Krasikov-Lagarias LP at k = 3 (27 residue classes)
-  pays three cards at once: it discharges part (c)'s provenance
+  settles three debts at once: it discharges part (c)'s provenance
   flag at the certified-variant grade, supplies the certified lower
   bound L175's dormant kl_separation door waits on (modulo L148's
   identity door), and hands that identity a certified anchor. The
@@ -113,8 +113,8 @@ killer can consume without inheriting the provenance flag.
 LP seeds, rational perturbation, exact Fraction verification -- on
 the reconstructed K-L inequality system at k = 3, and commit the
 rational feasible point as an evidence asset under the
-exact_lp_certification door: that executed probe is the promotion to
-route. Then decide k = 9/11: 3^11 = 177147 residue classes at
+exact_lp_certification door: that executed probe would make this a
+developed route. Then decide k = 9/11: 3^11 = 177147 residue classes at
 k = 11 -- "this is work, not a wall" per the door -- recovers the
 record 0.84 exponent at certified grade.
 

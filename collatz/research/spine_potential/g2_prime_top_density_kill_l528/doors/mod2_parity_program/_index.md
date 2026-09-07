@@ -7,7 +7,7 @@ desc: |
   quantitative density form at p*). One parity bit per hop refutes
   realization; the banked ground is PT, the exact criticality and
   budget theorems, the constant-2 kill, and the periodic-pattern
-  kill through period 14. Bar fixed before pricing.
+  kill through period 14. The bar is fixed in advance.
 tags: []
 sources: []
 status: open
@@ -21,10 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: OPEN. Sole ownership: the G2′ front. The bar below is fixed
-BEFORE any pose is priced against it; poses through this door are
-sized to 90-minute-plus turns. A candidate's death is recorded on this
-door with its brick, never re-walked.**
+**Status: OPEN. The bar below is fixed before any candidate is
+assessed against it. A candidate's death is recorded on this door
+with its brick, never re-walked.**
 
 ## The program
 
@@ -42,7 +41,7 @@ account). The exact one-bit instrument is banked:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/_index|parity_transfer_law]]
 (b_{N+1} mod 2 = the top bit of the one-modulus-further lifted
 correction, the 160-row carrier — NOT a closed dynamics: each hop
-costs e extra input bits, exactly). The Archimedean side is priced:
+costs e extra input bits, exactly). The Archimedean side is quantified:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
 — the mod-16 carrier is EXACTLY critical and depth-symmetric (it
 supplies no deep-letter bias for free), while supercriticality
@@ -81,10 +80,10 @@ necessary.) So GAP A cannot be false while the kill holds and cannot
 be closed more cheaply than the kill. GAP B is recorded on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
 (E′) as SUFFICIENT, not claimed necessary — it could be cheaper if
-true, or unprovable because false. The OR race prices this
-asymmetry, not just mechanism.
+true, or unprovable because false. The choice between the two gaps
+must weigh this asymmetry, not just mechanism.
 
-**GAP B's minimal sufficient form (the (T8) pricing, adopted after
+**GAP B's minimal sufficient form (the (T8) form, retained after
 independent verification of its carrier).** The parity event is one
 of two window disjuncts of the cheapest true target — `supp(ν)`
 infinite: GAP B reads the GAP-window positions of the seed's 2-adic
@@ -108,11 +107,11 @@ words, GAP B is a priori strictly stronger than the kill, the excess
 being exactly the self-aligned non-integral class (inhabitedness at
 density ≥ p* open, no witness in the exhaustive census); read over
 realizable words it is provable only by proving the class empty.
-The OR race prices this reading split alongside the risk asymmetry
-above.
+The choice between the two gaps must weigh this reading split
+alongside the risk asymmetry above.
 
-**The two-lane composition question (open; unpriced — the door's
-first pose).** (16.20)'s unrestricted non-stabilization proposition
+**The two-lane composition question (open — the door's first
+sub-problem).** (16.20)'s unrestricted non-stabilization proposition
 — the forecast site on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]],
 y_t ≢ ω_t (mod 2) infinitely often — and the NSP target on
@@ -130,9 +129,9 @@ on
 and the forecast-site frontier ((T16)'s raw-carry forecast site
 (16.20), the transferred depth-2 window subclass kill, the (T15)
 barrier — all on gap_b_parity_bit_event). Proving or refuting the
-correspondence is the door's first pose.
+correspondence is the door's first sub-problem.
 
-## The bar (fixed before pricing)
+## The bar
 
 A candidate passes this door only if ALL of:
 
@@ -157,7 +156,7 @@ A candidate passes this door only if ALL of:
    the cleared 3x+1 relation at roughly half its labels — exact
    arithmetic, not word statistics), and states what its twin
    analogue does at the twin's own site.
-4. **Wall duties**: prices
+4. **Wall duties**: accounts for
    [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]'s
    adaptive aperiodic bulk honestly — a periodic-core or
    fixed-profile argument does not pass — and survives the creature
@@ -166,7 +165,7 @@ A candidate passes this door only if ALL of:
 5. **Runnable evidence**: exact-arithmetic machine legs with mutation
    teeth, exit 0, filed with the claim.
 
-**Bar-reading clarification (recorded 135.1, gap_a's adjudicated
+**Bar-reading clarification (recorded with gap_a's adjudicated
 proposal).** On the eventually-exact branch of GAP A there is no
 adaptive adversary: by (FORCE) (value-coordinate form LET) the depth
 letters are determined by the onset state, so bar clause 1's
@@ -199,7 +198,7 @@ continuation at capital exactly 2 (b ≡ 3, 5, 11, 13 mod 16), with
 exact successor capital, localizing GAP B to one cell of a finite
 exact table
 ([[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]]).
-GAP-A additions (adjudicated ACCEPT and banked 135.1; full statements,
+GAP-A additions (accepted at adjudication and banked; full statements,
 proofs, and evidence on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]]):
 the exact-subclass periodic kill at ALL periods (eventual branch
@@ -218,10 +217,10 @@ depth-2 return system with its mod-8 face and reset price (the exact
 return recurrence 1 + 3^{r_k+2}u_k = 2^{2r_{k+1}+3}u_{k+1}; the
 demand's ENTIRE fixed-modulus content is one admitting class of four,
 u ≡ −3^{−(r+2)} mod 8, with the residual odd-valuation face a
-congruence at NO fixed modulus; divergence prices the reset mean at
+congruence at NO fixed modulus; divergence fixes the reset mean at
 (1−p*)/p* exactly, unconditionally ≤ 0.4975 with zero resets
 recurring; DICT welds the corner's GAP-A obligation to Φ_j → ∞ on
-every corner NT word — pricing and re-coordinating the adaptive bulk,
+every corner NT word — quantifying and re-coordinating the adaptive bulk,
 not killing it).
 
 **EVENT-FLOOR — logarithmic inter-event reset floor (tier-0 candidate;
@@ -247,10 +246,10 @@ this event clock.  Full statement, proof, and evidence:
 recurrence, its extremal multiplicative ratio still tends to `q_star`;
 inversion of that recurrence retains the leading logarithmic coefficient
 `1/log2(q_star)`, although its lower-order correction may be unbounded.
-This prices only refinements of the same value-cap/event-charge recurrence:
+This constrains only refinements of the same value-cap/event-charge recurrence:
 it does not cap direct use of `phi` itself (a floor such as `sqrt(K)` already
 dominates the logarithmic conclusion), and no claim that total improvement
-requires `Omega(K)` is adopted.  This is banked subclass ground, not a bar
+requires `Omega(K)` is made.  This is banked subclass ground, not a bar
 clause, not the separate
 quotient-coordinate `RC-floor`, and not a change to the door status.
 

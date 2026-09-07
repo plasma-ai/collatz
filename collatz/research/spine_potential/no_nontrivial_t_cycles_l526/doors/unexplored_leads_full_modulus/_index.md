@@ -1,12 +1,12 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_full_modulus
 desc: |
-  Dormant door: the graded backlog of full-modulus and
+  Dormant door: the recorded backlog of full-modulus and
   global-arithmetic instruments on the cycle kill -- symbol and
   order instruments mod Delta, quadratic/norm-form readings, digit
   and fractional-part couplings, reformulations, and the literature
-  demand-gap inventories. Survey-graded rows with exact verified
-  kernels, never pushed past their first tests.
+  demand-gap inventories. Rows recorded from a survey, some with
+  exact author-checked kernels, none pushed past their first tests.
 tags: []
 sources: []
 status: dormant
@@ -21,10 +21,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: dormant.** Nothing here is wrong; nobody has pushed. This
-door is the cycle front's graded negative space on the full-modulus
-and global-arithmetic ground -- rows graded worth-a-note by
-systematic grading passes, consolidated here so the grades, the
-exact verified kernels, and the priced first tests survive. It
+door is the cycle front's recorded negative space on the full-modulus
+and global-arithmetic ground -- rows judged worth a note in
+systematic survey passes, consolidated here so the judgments, the
+exact author-checked kernels, and the stated first tests survive. It
 complements
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|unexplored_leads_cycles]]
 (the ideation-sweep backlog): the entries here ride the closure
@@ -36,7 +36,7 @@ value graduates to its own claim per the anatomy.
 
 **How to read an entry.** *Mech* is the idea with its exact kernel;
 *sign* is where the +1 (or Delta > 0) is spent and what the
-inhabited 3n-1 twin says; *first test* is the priced cheapest
+inhabited 3n-1 twin says; *first test* is the cheapest stated
 kill-or-continue experiment, unrun unless marked.
 
 ## Symbol and order instruments
@@ -101,7 +101,7 @@ kill-or-continue experiment, unrun unless marked.
   strata, naming the subfamilies where two-exponent machinery
   becomes available. Not probed.
 - **Form-class prime location.** Mech: form-class prime location at
-  parity-typed cells (a sieve repricing; boundary row). Not probed.
+  parity-typed cells (a sieve reassessment; boundary row). Not probed.
 
 ## Quadratic and norm-form instruments
 
@@ -128,7 +128,7 @@ kill-or-continue experiment, unrun unless marked.
   defect). On it: the norm-form reading of the cell relation
   (corner-exact, proved in place per its source, reconstruction of
   the writeup owed); the candidate sign-consuming statement
-  "-1 not in <2,3> mod Delta"; the Rabin/QRP wall priced both ways
+  "-1 not in <2,3> mod Delta"; the Rabin/QRP wall assessed both ways
   (a QR-decider mod Delta would factor Delta -- a wall for
   algorithmic shapes, a non-wall for existence proofs); and a
   square-discriminant dictionary needing no class-group data. Not
@@ -186,7 +186,7 @@ kill-or-continue experiment, unrun unless marked.
   [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/loop_charge_duality/_index|loop_charge_duality]]
   route's search. Not probed.
 - **The logic/definability bridge.** Mech: mostly OWNED territory
-  (rename-fenced at grading); one bridge was priced in a source no
+  (fenced as a rename); one bridge was assessed in a source no
   longer carried -- reconstruction-owing. Recorded to prevent a
   fresh survey of ground already judged owned.
 
@@ -215,7 +215,7 @@ kill-or-continue experiment, unrun unless marked.
 - **The two-base digit inventory.** Per-method digest at full
   magnitude: Senge-Straus / Stewart effective digit-sum bounds
   (position-consuming -- partially outside L5's fence; the exact
-  pricing is reconstruction-owing); the Erdos ternary-digits line
+  assessment is reconstruction-owing); the Erdos ternary-digits line
   and its effective fragments; the double-base minimal-term-count
   frontier against the m >= 92 floor read digitally; Kummer-type
   carry theorems; the four-part corner-as-digit-object dictionary
@@ -226,25 +226,25 @@ kill-or-continue experiment, unrun unless marked.
   floor; the lattice-decomposition part of that literature is
   training-grade only. Companion datum: Simons-de Weger's m-cycle
   exclusion frontier is m <= 68 in the journal version and m <= 75
-  in web version v1.44 (the border pricing lives on
+  in web version v1.44 (the border analysis lives on
   [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]]; the corpus
   frontier m <= 91 is Hercher's, carried at L4/L119). Recorded so
-  the frontier values are not re-bought.
+  the frontier values are not re-derived.
 
-## Routing records (so nobody re-mints)
+## Routing records (so nobody re-proposes)
 
 - **Clearing cascade.** A per-word positional demand from
   positivity (V(w) >= Delta), iterated after subtracting the
   dominant share -- recognizably
   [[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]]'s
-  budget language under a rename. Adjudicated at grading: route to
-  the corner owner as an instrument observation, never standalone
-  work. Recorded here so the rename is not re-proposed as new.
+  budget language under a rename. Adjudicated as an instrument
+  observation for the corner-window door, never standalone work.
+  Recorded here so the rename is not re-proposed as new.
 
 **What would change this door.** Any entry pushed past its first
 test either dies (record the kill here or as its own walled door)
 or produces an object that graduates to its own claim -- the
 split-symbol law and the arity ladder are the two entries carrying
-exact verified kernels ready for a probe. Until then the door stays
-dormant: the grades above are the grading passes', and no deeper
+exact author-checked kernels ready for a probe. Until then the door stays
+dormant: the judgments above are the survey passes', and no deeper
 standing is asserted.

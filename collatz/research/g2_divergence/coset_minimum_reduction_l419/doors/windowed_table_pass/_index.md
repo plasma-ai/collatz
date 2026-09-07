@@ -3,8 +3,9 @@ name: research/g2_divergence/coset_minimum_reduction_l419/doors/windowed_table_p
 desc: |
   Open door (cheapest promotion): the 18/18 windowed rung/sign
   table is author-recorded only -- one independent adversarial
-  session, owed before any consumer leans on the windowed
-  constants; it is the form the flagship needs.
+  verification pass is owed before any consumer leans on the
+  windowed constants; the table is the form the missing bound
+  quantifies over.
 tags: []
 sources: []
 status: open
@@ -23,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 **The gap.** The reduction's full-period minima (nine rungs) were
 verified within the source program, but the windowed table -- 18
 rung/sign points of offset-windowed minima, the form the missing
-bound actually quantifies over -- was verified only by the lane
+bound actually quantifies over -- was verified only by the computation
 that produced it. No independent pass ever ran. Until one does,
 no consumer may lean on the windowed constants: the identity
 clauses transfer (see `evidence/`), the table's numbers do not.

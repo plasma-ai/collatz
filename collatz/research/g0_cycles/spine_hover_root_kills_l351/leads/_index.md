@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/spine_hover_root_kills_l351/leads
 desc: |-
-  The claim's lead folder: durable graded observations on the
+  The claim's lead folder: durable observations on the
   hover-root arithmetic. One open entry — the twin-flow
   break-crossing transport, reading this claim's break-free defect
   recursion as the cross-map mechanism the g1 break ledger lacks.

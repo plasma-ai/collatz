@@ -185,7 +185,7 @@ actual crossing conductors running a further ≈ 1–1.6 bits *below* the random
 populations (less waste — favourable). **The yield of this instrument degrades
 like `log_2 r`.**
 
-(iv) *Corner pricing.* With `log_2 c̄ ≈ log_2 t_0 − λ = 73.25 − λ` from N3, the
+(iv) *Corner estimate.* With `log_2 c̄ ≈ log_2 t_0 − λ = 73.25 − λ` from N3, the
 yield is `(73.25 − λ) − log_2 r + 2.5` bits per crossing against the `5.52` that
 `θ < 1/46` requires. The crossing count is bounded by `r ≤ H` (N3's run
 partition; `log_2 H = 66.70`), and the corner's own statistics give `λ ≈ 2`,
@@ -229,9 +229,9 @@ and diverge by the factor `L/|support|` otherwise. All ten cells here are deeply
 dense (`binom(18,9) = 48620` against `L ≤ 127`), so they lie entirely inside the
 agreeing regime. On the sparse family `(a,k,L) = (12,7,2^17−1)` the same
 instrument reads `1.0000` while the demanded constant is `165.4937`. This
-measurement therefore prices the completion side only where `L ≤ M`; see the
+measurement therefore covers the completion side only where `L ≤ M`; see the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|mcld_program]]
-page, sections D and I. Above that page's `r_2` the quantity being priced is a
+page, sections D and I. Above that page's `r_2` the quantity being measured is a
 0/1 indicator, so the constant is 1 and the periodicity floor below is vacuous
 (`ord_L(2) > a − k` is forced).
 
@@ -259,7 +259,7 @@ is what puts the instrument on the good side of this dichotomy.
 
     N_r = Σ_x (1/L) Σ_{j mod L} Σ_W e( j (S(W) − xΔ)/L ),
 
-whose `j = 0` term is `|{W}|·E_x[1/L_r(x)]` (the moment priced in N7) and whose
+whose `j = 0` term is `|{W}|·E_x[1/L_r(x)]` (the moment estimated in N7) and whose
 `j ≠ 0` terms are twisted carry sums with an exact transfer-operator form (state:
 partial carry mod `L` and ones used). **The decay obligation is exactly a
 main-term moment bound plus a bound on the `j ≠ 0` sum — but at the corner
@@ -287,9 +287,9 @@ verification before tier promotion. Provisional reuse retains their tier-0
 standing and does not itself trigger review. The heuristic and conditional
 yield estimates retain their explicitly weaker standing.
 
-## Literature standing (chartered primary-source pass, partial)
+## Literature standing (primary-source pass, partial)
 
-A chartered primary-source literature pass over N1–N8 returned partial
+A primary-source literature pass over N1–N8 returned partial
 verdicts; it does **not** discharge the full literature/novelty audit these
 pages owe, and every N keeps its rung. Verbatim findings:
 
@@ -307,7 +307,7 @@ pages owe, and every N keeps its rung. Verbatim findings:
 
 Citation consequence: any novelty prose on the adjacent-sourced results
 names the sources above; the remaining novelty surfaces are unaffected by
-this pass (its NOT-FOUND grades aim, and do not discharge, the audit). The
+this pass (its NOT-FOUND verdicts aim, and do not discharge, the audit). The
 full current primary-source audit remains the open act.
 
 ## Evidence
@@ -337,7 +337,7 @@ harness), exit 0 required: N1 and N6 on 250,075 fresh crossing pairs (44,107
 sharing a factor), N3's run-length identity, the `v_3(L_r) = max_ν(b_ν−f_ν)^+`
 formula of N8's correction on 400 trajectories, an independent implementation
 of the lcm-waste measurement (random conductors track `log_2 r − 2.5` from
-`r = 1000`; actual conductors run below it), and the corner pricing arithmetic
+`r = 1000`; actual conductors run below it), and the corner yield arithmetic
 of N7(iv) recomputed exactly (`log_2 t_0 = 73.250`, `log_2 H = 66.705`, yield
 at `λ = 2` between 7.05 and 7.27 bits per crossing, λ-threshold 5.10 under the
 `r = K/λ` coupling). Expected terminal line: `RESULT: PASS`.

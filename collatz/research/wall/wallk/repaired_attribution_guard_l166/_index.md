@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/repaired_attribution_guard_l166
 desc: |
-  Approaches and exploratory material concerning L166:
-  repaired attribution guard, with the precise claim and its warrants in theory.
+  The open question on L166's guard theorem is membership: whether any
+  concrete engine of interest, in particular the windowed level-3
+  engine, satisfies the nu-equivariance clause that puts it in D'_3, a
+  hypothesis to establish engine by engine and never inherited from
+  the class definition. Two kill routes are recorded: a D'_k member
+  with certified unequal per-sign rates would refute the theorem, and
+  the windowed engine provably outside D'_3 would void its
+  applicability there.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

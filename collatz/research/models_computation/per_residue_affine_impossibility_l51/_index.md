@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/per_residue_affine_impossibility_l51
 desc: |
-  Approaches and exploratory material concerning L51:
-  per residue affine impossibility, with the precise claim and its warrants in theory.
+  Around the per-residue affine impossibility: the shapes it does not
+  cover -- non-polynomial magnitude, growing-modulus keys, targets not
+  factoring through Q_{>=0} (lexicographic pairs, ordinals), and
+  non-per-step macro-step or amortized schemes -- each still facing
+  L41's forcings and the D' mirror filter; and the walled existence
+  attack (cone sweeps at moduli 1..8 on D and D', a trajectory-level LP,
+  hostile re-derivation of the weakest steps), every instance UNSAT with
+  verified Farkas duals.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

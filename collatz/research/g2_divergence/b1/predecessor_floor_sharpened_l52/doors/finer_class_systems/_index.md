@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: dormant** (its main branch graduated to claims; the
-unbuilt tail is priced but unattempted).
+unbuilt tail is estimated but unattempted).
 
 **The approach.** The single structural loss in this page's k = 2
 system is min-over-lifts: the child u_i's class mod 9 is determined
@@ -50,7 +50,7 @@ with it, and the certified exponent increment DECAYS by roughly
 tabulate this). Extrapolating the certified increments against the
 growing truncation cost, the net certified gain plausibly turns
 negative around k = 6-7 — the certified route flattens well below
-the untruncated ladder's own limit. This door is therefore priced as
+the untruncated ladder's own limit. This door therefore offers
 diminishing returns for the FLOOR EXPONENT program; it stays dormant
 rather than walled because each further rung is still a finite,
 mechanical build with positive (if shrinking) certified gain at

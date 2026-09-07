@@ -6,7 +6,7 @@ desc: |
   106 at B=3 below 2^17, each attained uniquely), prefixwise checks
   of the Lambda ledger and certified rational checks of the
   displayed linear cone, and the windowed-pigeonhole and syndetic
-  checks behind the purchase paragraph, on four real in-strip
+  checks behind the implication paragraph, on four real in-strip
   rides. Integer/Fraction arithmetic only.
 tags: []
 sources: []
@@ -48,7 +48,7 @@ For each named witness, at every in-strip prefix the verifier checks
 and a mutation control confirms the prefix certifier rejects a tampered
 witness state.
 
-For the purchase paragraph, on four real in-strip rides — the two box
+For the implication paragraph, on four real in-strip rides — the two box
 witnesses plus `(B, x_0) = (3, 4143031)` (ride 142) and `(2, 1971707)`
 (ride 90) — the verifier checks, at every window endpoint `K`: the two-sided
 affine cone `L(k) <= x_k <= U(k)` with safe rational bracket directions, the
@@ -64,7 +64,7 @@ seeds, so the verified density bounds are numerically tiny and the asymptotic
 constant `3/(4 4^B)` is not exhibited by any known ride — the checks certify
 the inequality chain at concrete `K`, and the floor's divergence is a fact
 about the endpoint formula, not about any finite ride.  No infinite in-strip
-ride is known; the purchase paragraph's argument is a conditional structure
+ride is known; the implication paragraph's argument is a conditional structure
 statement about a hypothetical one.
 
 The per-odd-step check identifies the sign-site: the `+1` is the positive

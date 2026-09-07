@@ -1,9 +1,9 @@
 ---
 name: research/g0_cycles/deficit_ledger_trichotomy_l531/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  deficit ledger and survivor trichotomy. One directory per idea;
-  tier-0 by construction.
+  Leads on L531's deficit ledger and survivor trichotomy — one
+  directory per idea, each an author-recorded (tier 0) observation
+  stating its own support and what would advance it.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z

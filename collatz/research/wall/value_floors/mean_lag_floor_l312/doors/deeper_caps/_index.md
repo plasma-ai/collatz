@@ -45,8 +45,8 @@ re-certification becomes affordable as depth budget grows.
 General caps are open, recorded on L472's
 [[research/wall/value_floors/mean_lag_floor_cap3_l472/doors/general_caps/_index|general_caps]]
 door: the toll shape deficit_M/(M+1) x c is a coordinated conjecture pending the
-general-cap ramp, and no cap-3 witness-stream round (the sup-lag analogue)
-exists -- the cap-3 clause inventory beyond the ramp is sibling terrain. This
-door stays dormant because nothing downstream consumes the per-cap program: the
-reader-lane reduction already runs through the cap-2 floor, and the extensions'
-value is coverage, not necessity.
+general-cap ramp, and the cap-3 sup-lag question (a bounded-lag witness stream
+against the cap-3 clauses) is unworked -- the cap-3 clause inventory beyond
+the ramp is sibling terrain. This door stays dormant because nothing downstream
+consumes the per-cap program: the reader-lane reduction already runs through
+the cap-2 floor, and the extensions' value is coverage, not necessity.

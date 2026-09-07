@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b1/faces_only_pessimal_exponent_l150
 desc: |
-  Approaches and exploratory material concerning L150:
-  faces only pessimal exponent, with the precise claim and its warrants in theory.
+  Attempts against L150's faces-only pessimal exponent theta* in
+  (407/1024, 51/128), the bar showing that parity menus, the 2-of-3
+  sterility rule, and upper-face counting alone cannot certify a
+  predecessor floor above 51/128. The one door tried to reread the
+  displayed generating function f as the friendliest placement and
+  rebracket a lower pessimal floor; exact certificates refute it and its
+  f_min successor recipe, leaving a closed attack. Successor questions
+  live at L161 and L173.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

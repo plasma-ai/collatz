@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/f2_bar_verdict_l255
 desc: |
-  Approaches and exploratory material concerning L255:
-  f2 bar verdict, with the precise claim and its warrants in theory.
+  The residual the f2 bar verdict leaves open: exact observables outside
+  the six named classes (or non-intrinsic short of label hard-coding)
+  are not foreclosed. Because the pole choice c is a coordinate of
+  realized data (F2-D), a surviving flip is forced onto non-realized
+  evaluations and must clear the BS-3 floor (more than (shell, phase)
+  resolution); a fence-bounded not-found is a fence datum, never a
+  non-existence datum. The residual is specified jointly on L258's
+  replacement spec.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

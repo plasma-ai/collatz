@@ -36,7 +36,7 @@ adversarial acceptance is open.**
 Claim-level filing by design: this is rung material for the
 area-r depth-collapse door's bar on
 [[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 1, read live), whose
-own ladder is the door owner's pen; the door-resident sibling covering
+own ladder is maintained on the door itself; the door-resident sibling covering
 CONNECTED support is
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index|adjacent_cluster_transport]]
 (tier 0). That lead's honest boundary — no coalescence for
@@ -142,7 +142,7 @@ coverage; samples only probe the boundary where the corridor is false.
 
 ## Rotation transport and the wrap normal form
 
-The fixed-cut qualifier is removed at the price of constant 20. For a
+The fixed-cut qualifier is removed at the cost of constant 20. For a
 split u v of a q-letter word with |u| = i letters and letter sum h in
 u, the concatenation identity gives the rotation-unit transport
 

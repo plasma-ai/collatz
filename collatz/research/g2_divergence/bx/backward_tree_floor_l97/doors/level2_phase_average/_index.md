@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open** (live way in; first rungs already realized
 elsewhere).
 
-**The idea.** The engine's gamma = 1/4 prices every split at the
+**The idea.** The engine's gamma = 1/4 charges every split at the
 worst-case steering distance 3. But the six unit classes form ONE
 doubling 6-cycle with two live-branching phases: a vertex's future
 splits depend only on its phase, so the tree's growth is governed by

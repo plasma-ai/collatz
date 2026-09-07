@@ -66,7 +66,7 @@ recorded 3.33e8 corner threshold. The recorded working bracket spans
 2.8e8-2.0e9 — the audit's job is to collapse it to one side. Exact
 rational arithmetic end to end; days-scale; no new mathematics
 consumed. Success feeds the corner's one-more-prime consumer AND the
-orbit route's bridge; failure prices the gap honestly (the bracket's
+orbit route's bridge; failure quantifies the gap honestly (the bracket's
 low side names the deficit).
 
 ## The existence/identity wall (carried on this route)
@@ -80,9 +80,9 @@ carried on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|the
 small-order strata sieve route]]). The corner's residue consumers need
 a NAMED prime — explicitness, a modulus one can compute in — so the
-route's landing buys the threshold crossing, and the consumer sentence
+route's landing yields the threshold crossing, and the consumer sentence
 reads: the composition names the SCALE the corner demands, and the
-named-prime step remains a separate obligation any consumer prices on
+named-prime step remains a separate obligation each consumer carries on
 its own face. A landing that proves P(Delta) > 3.33e8 without naming
 the prime upgrades the frontier; it does not by itself execute the
 residue kill.
@@ -114,14 +114,15 @@ window miss (zero in-window signed-state triples; least positive pin
 conductor-discrepancy orbit route. This is an exact one-cell instance
 of the large-prime consumer: a uniform theorem forcing such a divisor
 of later conductors, with its signed orbit sumset avoiding the window,
-is precisely what the shelf does not sell.
+is precisely what the shelf does not supply.
 
 ## What would upgrade this map
 
 1. The mechanism section above IS this row, moved: the two-variable
    p-adic composition states the uniform-in-both-exponents bound; what
    remains is its constants audit (the posed sub-problem). An audit
-   landing above 3.33e8 is escalation-grade.
+   landing above 3.33e8 would upgrade this map (the named-prime step
+   stays a separate obligation).
 2. A uniform quotient reduction that fixes the moving coefficient --
    it would put the Bajpai-Bennett row in play beyond bounded slices.
 3. A divisibility mechanism (order conditions, primitive-divisor kin)

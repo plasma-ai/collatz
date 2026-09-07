@@ -7,8 +7,8 @@ desc: |
   the L614 schedule's integer slice; carries the exact-law kit (3-adic
   residue forcing, Mersenne-carry reset, two-hop congruence), the
   obstruction perimeter proving the lane exactly one theorem deep, and
-  the priced print gap (slowly-moving vs fully-coupled subspace
-  technology).
+  the exactly stated print gap (slowly-moving vs fully-coupled
+  subspace technology).
 tags: []
 sources: []
 status: open
@@ -27,9 +27,7 @@ trailing-ones/floor-height ratios on the L614 deep ray.
 
 ***
 
-**Naming.** Filed by the scout under the obstruction record's own name
-and renamed at the ladder owner's pen (one slug per ladder). Distinct
-from that record,
+**Naming.** Distinct from the same-named obstruction record,
 [[research/spine_potential/g1_tower_kill_l527/leads/clearance_carry_transport_obstruction/_index|leads/clearance_carry_transport_obstruction]]:
 that page is the settled record of the exact lift-aware transport —
 THEOREM U on the enemy class, no new exclusion — which this route
@@ -80,13 +78,13 @@ THEOREM U anchor chain keeps `Q_r → ∞` along its pd anchors — the
 correct TENDING negation is "infinitely many pd anchors of bounded
 depth" (never "not unbounded"; no H2 overlap). Honesty, load-bearing:
 WBCZ in full is L527 itself in anchor currency (L577(E)'s iff, zero
-bridge) — the route's value is the SHAPE, the schedule, and the priced
-bridge, and the rung above is the claim-sized restriction: killing the
+bridge) — the route's value is the SHAPE, the schedule, and the exactly
+stated bridge, and the rung above is the claim-sized restriction: killing the
 single L614 schedule on the integer slice inhabits the residual face,
 and composed with the conductor-before-depth forcing and L577(E) it
 forces infinitely many nonzero lift bits on an explicit sub-cell.
 
-## Shape ancestry and the priced print gap
+## Shape ancestry and the print gap, stated exactly
 
 Bugeaud–Corvaja–Zannier (Math. Z. 243 (2003) 79–84:
 `log gcd(a^n−1, b^n−1) ≤ εn + O_ε(1)` for multiplicatively independent
@@ -173,7 +171,7 @@ laws beside it:
   consuming carries kills the ghost sign-blind and is pre-killed.
 - **Rigidity shelf.** Gottschalk–Hedlund is the one printed genre with
   a single-orbit hypothesis and a global conclusion — a FINISHER for a
-  bounded-discrepancy identity distilled from the demand (priced
+  bounded-discrepancy identity distilled from the demand (named
   defects: minimality of the orbit closure, continuity of the
   functional, and H1 supplies growth, not boundedness); the
   Furstenberg ×2×3 reopening (a genuinely 2-adic rigidity statement
@@ -196,13 +194,13 @@ pd-sub-schedule killed on the integer slice) is claim-sized progress.
 Sanity anchor for candidate exact laws: they must degenerate to
 lifting-the-exponent (`v_2(3^n−1) = 2 + v_2(n)`, n even) at m = 1.
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — a perimeter route, ranked below the theta flank
-([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]).**
+A perimeter route, secondary to the theta flank
+([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]).
 Consumption conditions, both binding: any exclusion this route
 proposes must exhibit an infinite free-zone window before it is
-priced (the standing fence-shape law on
+assessed (the standing fence-shape law on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]),
 and it must not re-derive the settled transport of the same-named
 obstruction record

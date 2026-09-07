@@ -3,7 +3,7 @@ name: research/g2_divergence/ks_mass_closing_composite_l416/routes
 desc: |
   The claim's route folder: researched, actionable approaches to
   the composite's open doors -- currently the strip-face occupancy
-  reformulation purchased from the lambda ledger's linear cone.
+  reformulation derived from the lambda ledger's linear cone.
   Tier-0 by construction; one directory per idea.
 tags: []
 sources: []
@@ -30,11 +30,11 @@ occupancy reformulation, whose mechanism is the lambda ledger's
 exact value cone -- an in-strip plus-side ride is pinched into
 linear growth, so the in-strip-forever adversary is exactly the
 density-one dyadic-occupancy adversary and plus-side in-strip
-finiteness is purchased by NO-PERSISTENT-DENSITY, a statement far
-weaker than the KS-mass close, priced in occupancy mass rather
+finiteness follows from NO-PERSISTENT-DENSITY, a statement far
+weaker than the KS-mass close, measured in occupancy mass rather
 than ledger positivity. It carries its posed sub-problem (attempt
 NO-PERSISTENT-DENSITY from the in-tree dwell and entry caps plus
 at most one new counting lemma) and its first probe (the
-adversarial one-page cone-plus-pigeonhole write-up). Adoption and
-ranking belong to the front that owns the claim; the ladder holds
-the researched candidate, tier-0 by construction.
+adversarial one-page cone-plus-pigeonhole write-up, run, with its
+evidence leg). The route is an author-recorded candidate, tier 0
+by construction.

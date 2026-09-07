@@ -3,12 +3,12 @@ name: research/wall/wallb/d1/cf_ladder_l261/doors/incompressibility_ledger
 desc: |
   Walled door: the incompressibility/Kraft ledger route -- the
   halo law as a prefix code, the orbit as its own decoder --
-  killed before any spend by three pre-registered legs:
+  killed before any attempt by three pre-registered legs:
   redundancy (its target inequalities are this claim's and the
   schedule-rigidity claim's committed content), a witnessed
   circularity pincer (the twin 17-cycle beats every
   word-computable surplus), and an ultrametric scope fence.
-  Negative knowledge; grade carried (scope-bounded).
+  Negative knowledge, author-recorded and scope-bounded.
 tags: []
 sources: []
 status: walled
@@ -22,10 +22,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: walled** (a route killed pre-spawn by exact-arithmetic
-legs; recorded at author grade, scope-bounded, so nobody funds a
-duplicate). The proposal: treat the halo law as a Kraft/prefix
-code with the orbit as its own decoder, and derive a
+**Status: walled** (a route killed before any attempt by
+exact-arithmetic legs; author-recorded and scope-bounded, so the
+route is not attempted again). The proposal: treat the halo law as
+a Kraft/prefix code with the orbit as its own decoder, and derive a
 source-coding contradiction — a uniform positive "surplus" —
 against realized cycle words.
 
@@ -61,7 +61,7 @@ calibration target lives; the pre-registered calibration gate
 ("derive the archimedean bound from the halo law as a Kraft
 inequality alone") either imports the committed archimedean
 proof renamed or fails. A scope kill, not an impossibility
-theorem, and graded so.
+theorem, and recorded as such.
 
 **Post-closure reinforcements (carried, one line each).** The
 word-level no-cap fence on the divergence side — greedy in-block
@@ -74,6 +74,6 @@ which are counting arguments.
 
 **Reopens if** a non-circular surplus definition beats the
 17-cycle witness AND evades the ultrametric fence AND consumes
-something the committed rows do not — which prices the reopening
-at exactly "an attainment-type theorem", the corpus's central
-open face, better bought directly.
+something the committed rows do not — so reopening requires
+exactly "an attainment-type theorem", the corpus's central open
+face, better attacked directly.

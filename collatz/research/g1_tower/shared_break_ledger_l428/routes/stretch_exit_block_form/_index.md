@@ -124,7 +124,7 @@ record-increment law (the door's next pose: a lower bound on
 Σ_exits [(g_exit − 1) + v_3-writes + access-deficit] ≥ φ(Q_n) under
 suffix-record × first-failure × moving-threshold conditioning — a
 dependence structure no published record-process, renewal, excursion,
-or equidistribution theorem possesses) before any import is bought.
+or equidistribution theorem possesses) before any import is made.
 Supporting designed lemma, separately testable: no orbit of
 `d ↦ ⌈d·L3⌉` stays in the cheap window `{d : {d·L3} > 1 − δ}` more than
 N(δ) steps (toy: N(1/2) ≤ 12, N(1/4) ≤ 6, N(1/10) ≤ 3) — proved, it
@@ -150,5 +150,5 @@ flagged shared-credit; nothing here is the rate law (the accumulation
 question — does the payment accumulate along H1 — is exactly the
 door's remaining object). Import obligations named: the order-sieve
 statements and Kesten's bounded-remainder theorem are consumed at
-statement level pending transcription; mints are gated on the
-exhausted claim-id block.
+statement level pending transcription; mints wait on a coordinated
+claim-id allocation.

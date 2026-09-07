@@ -5,7 +5,7 @@ desc: |
   from only L2's cycle equation, the +1 run law, and Theta at the cell
   -- no verification floor, no Hercher Thm 21/21', no printed SdW 3(d),
   no X* (circular). The instrument saturates at m = 92: it cannot
-  output m >= 93 at any admissible floor. Awaiting adversarial audit;
+  output m >= 93 at any admissible floor. Not independently verified;
   the conclusion is published (Hercher) and in-tree (L119, L4) -- the
   contribution is the hypothesis list at the one cell the corner map
   needs. Tier 0.
@@ -24,10 +24,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** A **lead**, not a claim: the statement is at candidate
-rung, un-audited. **Tier: 0.**
+**Status: open.** A **lead**, not a claim: the statement is a candidate
+proof, not independently verified. **Tier: 0.**
 
-## Statement — rung: candidate proof awaiting adversarial audit
+## Statement — candidate proof, not independently verified
 
 Map convention: the shortcut map \(T(x) = x/2\) (x even), \((3x+1)/2\)
 (x odd). Corner cell \(K = 205632218873398596256\),
@@ -186,7 +186,7 @@ evaluation.
 
 ## Saturation — the same instrument cannot reach m ≥ 93
 
-Rung: candidate proof (the floor leg) plus measurement. The family's
+Standing: candidate proof (the floor leg) plus measurement. The family's
 inequality is \(K \le \mathrm{cap}_\varepsilon(W_1, m)\), and by (R0)
 every admissible \(W_1 \ge \log_2(t_0+1) = 73.2504\); but already the
 slack-free \(\mathrm{cap}_0\) — a lower bound on every
@@ -200,9 +200,9 @@ bits below the forced floor (24.46 bits below the window top
 increasing in \(W_1\), so this row alone excludes nothing; the \(m \le 91\)
 exclusion is the full \(\nu\)-split scan above): the family's output is
 pinned at exactly \(m \ge 92\). The
-consequences for the corner door are priced on
+consequences for the corner door are recorded on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|the
-corner_window door]]'s bar block.
+corner_window door]].
 
 ## Sign-site and twin
 

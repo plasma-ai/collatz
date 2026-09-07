@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/carry_four_gap_reduction_l566/routes/_index|..]]
 
 [[research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma/evidence/_index|evidence/]]: Machine evidence for the rung-quantifier determination: exact
-arithmetic pricing the three quantifier readings, all-exponent
+arithmetic comparing the three quantifier readings, all-exponent
 certificates for the two RIDER fence facts, typed weld-interface
 specimens, a complete finite pivot-word census probing
 conductor-reduction stability (label lifts, ladder-gcd overlap,
@@ -37,7 +37,7 @@ the DEEP residual, fix WHAT must be bounded. Clause readings
 
 - [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
   (MISSING) sets an existential bar for the first increment: any
-  theorem forcing any windowed minimum to grow is the named purchase.
+  theorem forcing any windowed minimum to grow is the named target.
 - L566's (DEEP) clause states the residual as ONE coset-coherence
   inequality with no per-conductor universal quantifier in the clause
   text; the live tier-0 filings L543--L545 preserve the source
@@ -56,16 +56,16 @@ the DEEP residual, fix WHAT must be bounded. Clause readings
   coset -- pooled-over-cosets forms are calibration instruments,
   never consumer feeds.
 
-**The price sheet.** (Q1) every-rung bound: sufficient, strongest, no
-bridge owed. (Q2) all-but-finitely-many rungs with slack summable
-over the exceptional set: weaker-but-plausibly-sufficient; bridge =
-one lemma that a deep orbit cannot spend its forced depth-a hits only
-at exceptional rungs -- stateable now, but certifiable only after the
-L401 repair and the conductor weld land (RIDER). (Q3) single-deep-rung with
-orbit-uniform constants: the radical weakening;
-weaker-but-informative; bridge = L567's still-open identity-weld
-door, with L548 consumed only at its narrowed scope. Each direction and bridge is priced; none
-is assumed.
+**The three readings and their bridges.** (Q1) every-rung bound:
+sufficient, strongest, no bridge owed. (Q2) all-but-finitely-many rungs
+with slack summable over the exceptional set:
+weaker-but-plausibly-sufficient; bridge = one lemma that a deep orbit
+cannot spend its forced depth-a hits only at exceptional rungs --
+stateable now, but certifiable only after the L401 repair and the
+conductor weld land (RIDER). (Q3) single-deep-rung with orbit-uniform
+constants: the radical weakening; weaker-but-informative; bridge =
+L567's still-open identity-weld door, with L548 consumed only at its
+narrowed scope. Each direction and bridge is stated; none is assumed.
 
 ## The determination (lead, tier-0)
 
@@ -79,10 +79,10 @@ lower-bound inequality on the appropriate offset window of `C_{k,s}`
 with constants `T` -- a predicate NAME only; this route must not
 invent the bound. Its shape is fixed by L568 (SHAPE UNIQUENESS):
 offset-windowed, chain-deduped, per-prime family, index-carrying.
-The pricing domain is the two-prime coset family: L568 (BOTH PRIMES,
-source row L408) reads the 2-side and 3-side residual geometries as
-digit ledgers of one rational and directs consumers to price the
-coset FAMILY.
+The domain of the readings is the two-prime coset family: L568 (BOTH
+PRIMES, source row L408) reads the 2-side and 3-side residual
+geometries as digit ledgers of one rational and directs consumers to
+work over the coset FAMILY.
 L568 (BOTH SIGNS) splits twin from plus data exactly when `-1` is not
 in `<2>` mod D, and the readings below keep the signs separate on
 either side of that condition, so no minimum pooled over signs or
@@ -116,7 +116,7 @@ clause demands Q1".**
   registry lower-bounds any windowed coset minimum" -- and a bound
   on ONE member of the surviving family falsifies it. Reading Q1
   into (MISSING) would strengthen the row. Read with (SHAPE
-  UNIQUENESS), (RECURSIVE DOMAIN), and (BOTH SIGNS), the purchase is
+  UNIQUENESS), (RECURSIVE DOMAIN), and (BOTH SIGNS), what is needed is
   a single valid instance in the unique surviving shape. The
   [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|L568-side
   windowed-minimum program record]] likewise states its remaining bar
@@ -144,11 +144,11 @@ clause demands Q1".**
 
 So the first-increment consumers are satisfied by the weakest
 reading, and the kill consumer is quantifier-UNDERDETERMINED. The
-re-pricing the route advertised is real, and it is a re-pricing of
-what the consumers demand -- not a discount on what a kill costs.
+re-assessment the route advertised is real, and it is a re-assessment of
+what the consumers demand -- not a reduction of what a kill requires.
 
 **Q2's "summable slack" is two different statements.** With E
-finite, summability over E is automatic, so the price sheet's phrase
+finite, summability over E is automatic, so the Q2 reading's phrase
 carries content only if E may be infinite -- and then
 "all-but-finitely-many" is the wrong words for it. Split them:
 
@@ -161,12 +161,12 @@ carries content only if E may be infinite -- and then
   an infinite summable set, so this reading owes a demand-weighted
   avoidance hypothesis, not merely an unboundedness lemma.
 
-**The exact price, base first.** Every reading pays the same four
+**The exact obligations, base first.** Every reading owes the same four
 base debts, and no reading escapes one by weakening the quantifier:
 
 1. Prove `P` in L568's unique shape on the single transported coset
    per rung and sign (L568 (SHAPE UNIQUENESS), (RECURSIVE DOMAIN),
-   (BOTH SIGNS)). L545(c) names the pointwise family as the fundable
+   (BOTH SIGNS)). L545(c) names the pointwise family as the open
    residual; L545(d) records that the aggregate calculus bounds no
    pointwise or windowed minimum.
 2. Supply the depth/conductor consumption map. L543(e) gives a
@@ -188,7 +188,7 @@ base debts, and no reading escapes one by weakening the quantifier:
 **The quantifier surcharge on top.**
 
 - **Q1** owes no rung-selection lemma -- every consumer-selected rung
-  is covered. It buys that by proving the strongest arithmetic
+  is covered. It achieves that by proving the strongest arithmetic
   theorem, and it still owes all four base debts.
 - **Q2F** owes the all-orbits cofinite-incidence lemma above, plus an
   aggregation lemma that places exceptional slack in the same
@@ -313,7 +313,7 @@ they are calibration, not a pooled consumer statistic or a bound.  Thus
 existence of a lift does not select the raw coset, much less identify it with
 L568 (RECURSIVE DOMAIN)'s predecessor-bearing class.
 
-**The widening arm's corrected price.**  A widened (W-DOM) must state an
+**The widening arm's corrected obligations.**  A widened (W-DOM) must state an
 admissibility predicate for reduced-pivot data, not merely replace \(D_k\) by
 an arbitrary odd modulus.  At minimum it must carry: a positive-letter pivot
 \(P\) with \(d_P\ge3\); the run index \(m\); the single label
@@ -325,7 +325,7 @@ offset, chain-deduplication, prime-family, and index data required by L568
 predecessor rule: L568 (RECURSIVE DOMAIN)'s \(D_{k-1}^{-1}\) law is stated
 only on the unreduced ladder and supplies none for these data.
 
-**The reduction-step arm's corrected price.**  It must relate a reduced
+**The reduction-step arm's corrected obligations.**  It must relate a reduced
 pivot datum to an admissible L568 rung and select a raw coset lift compatible
 with \(C_{k,s}\), its predecessor, and its sign.  Surjectivity supplies only
 existence of some raw avatar; the four pivot avatars show that it supplies no
@@ -388,7 +388,7 @@ one-period data \(V_k,U_k\) likewise do not depend on the pivot-run
 multiplicity; the statement here is its exchange-side counterpart and is
 cited, not derived, from that row.
 
-Three consequences price the arms more sharply than the raw census does.
+Three consequences constrain the arms more sharply than the raw census does.
 
 *The exchange datum is well defined on words.* The identity is indexed by a
 pair (period, multiplicity), so applying it to a given word requires choosing
@@ -418,9 +418,9 @@ positive word of budget 19 and length 12 — for instance
 \(d_P=7153\) exactly. A genuinely reduced exact-equality witness at the
 (19,12) specimen therefore exists and sits just outside the declared grid, so
 the zero count at 7153 records the grid's size and not a structural
-separation. The reduction-step arm's price is unchanged by this: existence of
-a conductor match still selects no coset, and the finite census constructs no
-bridge.
+separation. The reduction-step arm's obligations are unchanged by this:
+existence of a conductor match still selects no coset, and the finite census
+constructs no bridge.
 
 *Sign consequence.* Along a repetition orbit the L568 (BOTH SIGNS) flag read
 at \(d_P\) is constant, while the raw conductor
@@ -559,7 +559,7 @@ DEEP-side kill -- arithmetic input the constant-itinerary ghost
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] lacks, so a
 counting-only replacement fails the ghost test. Q2F additionally
 sits on the almost-all/all seam and closes it only with its
-all-orbits incidence lemma. Any matured kill must also price the
+all-orbits incidence lemma. Any matured kill must also account for the
 standing wall separators
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] and
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]], and
@@ -574,7 +574,7 @@ stays open because the missing lemma and the weld construction are
 still missing -- what changed is that their interfaces and required
 strength classes are now written down.
 
-**Sign-site.** This route prices where the conductor object (the
+**Sign-site.** This route fixes where the conductor object (the
 +1's shadow) is consumed by the funnel; its lens content is the
 consumer-side placement, and the RIDER fence is carried explicitly
 rather than spent.

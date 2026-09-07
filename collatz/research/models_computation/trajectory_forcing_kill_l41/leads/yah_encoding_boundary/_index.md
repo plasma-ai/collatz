@@ -96,7 +96,7 @@ per-residue-affine trajectory forcing, naming a genuinely live
 certificate door and a new rig for
 [[theory/models_computation/L42_cousin_kill_rig/_index|L42's cousin-rig
 family, the house genre for imported kill rigs with sign gates]].
-Either verdict is citable inventory; the boundary stands unpriced
+Either verdict is citable inventory; the boundary stands undecided
 on both sides.
 
 **Upgrade condition.** Import the paper's rewriting systems as

@@ -32,14 +32,14 @@ mutation.
 
 ***
 
-**Adopted and graded by the owning front, with a fence.** The forced
-package (PACKAGE) is a tier-0 composition: the front's residual of record
+**Standing, with a fence.** The forced
+package (PACKAGE) is a tier-0 composition: the residual of record
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]])
 keeps it OUT of the residual's statement (conjoining it weakens the
 negation onto tier-0 warrant) and admits it only as an optional prover
 hypothesis; and the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
-witnesses satisfy (PACKAGE) too, so the conjunct buys no word-level
+witnesses satisfy (PACKAGE) too, so the conjunct yields no word-level
 separation.
 
 **Lead, tier 0 (author-recorded).** The forced package, the cofinal-tameness
@@ -175,7 +175,7 @@ the dictionary is derived here and machine-checked in the evidence.
 orbits, the import empties the divergent-reciprocal-sum column and this clause
 empties the **cofinally-tame row**, both cells of it. The single surviving
 cell is `NT` together with a convergent reciprocal sum — which is exactly the
-corner the rest of this page prices.
+corner the rest of this page analyzes.
 
 **A second, independent route to `NT`.** The forced package above already
 gives `sum_j 2^{-rho_j} < infinity`, hence `rho_j -> infinity` along anchors;
@@ -320,7 +320,7 @@ error stays above `-1` and below `alpha < 1`. If the error is in `[0,1)` the
 step subtracts `beta + Delta_j < beta + alpha < 1`, so the error stays above
 `-1`. ∎
 
-**Scope repair of record (pooled repair-regrade steward, verdict
+**Scope repair of record (independent re-check, verdict
 refuted-as-stated on the unfenced form; mathematical core surviving).** The
 lemma as previously displayed omitted the initial-error fence and is FALSE
 without it — exact witness: `alpha = log_2(9/8)`, `J_0 = 10`,
@@ -352,7 +352,7 @@ for **every** `c > 0`, and `2^{-rho_j}` is within a factor two of
 Slowly varying targets sit in the same lemma —
 `tau_j = log_2((j+2)(log_2(j+3))^{1+eps})` still converges — so the
 FLOOR-compatible corner reaches **arbitrarily close to the convergence
-boundary**. The sieve is sharp and buys no margin: there is no ledger-level
+boundary**. The sieve is sharp and leaves no margin: there is no ledger-level
 distance between the surviving corner and the excluded region for a successor
 argument to spend.
 
@@ -407,7 +407,7 @@ dependence on `N`. The same identity read the other way is this page's
 factorisation: `sum_{n<N}(L3 d_n - d_{n+1} - g_n) = rho_N + d_0 - d_N`, so the
 two displays are one identity in two coordinates.
 
-This is a statement about L579's row and belongs to the front that owns it;
+This is a statement about L579's row and belongs with that claim;
 it is recorded here as a consequence of the forced package, not filed there.
 
 ## The witness word at the mantissa layer
@@ -469,8 +469,8 @@ L579(iv)–(v) conditionally requires on a divergent gap-one tail, while
 `u_N = 1/(3^{d_N} m_N) = O(N^{-2})` keeps the even-factor bank finite. And it
 is orbit-honest: `x_{r_N} = 2^{d_N} m_N - 1 = Theta(N^2)` with block-interior
 values a bounded fraction of their anchors, so a realization would be a
-genuinely divergent positive orbit. The Archimedean read prices the word; it
-does not exclude it.
+genuinely divergent positive orbit. The Archimedean read quantifies the word;
+it does not exclude it.
 
 **Sign site.** The `+1` enters twice: the completion
 `x_{r_j} + 1 = 2^{d_j} m_j` (anchor depth is a commitment at the `-1`
@@ -533,7 +533,7 @@ witness word's unique point is
 precisely the statement that this point is a positive rational integer. Real
 convergence of the same positive partial sums to `S_inf > 0` does not
 identify the two completions' limits; the quadratic factor `3^{D_N}/2^{H_N}`
-is exactly what balances them. Two instruments price the obligation:
+is exactly what balances them. Two instruments quantify the obligation:
 
 - *Seed floor.* A positive realization lies in every cylinder, so
   `m_0 >= r_N` for every `N`, where `r_N` is the least positive
@@ -575,13 +575,13 @@ is exactly what balances them. Two instruments price the obligation:
   small-least-representative shape of Mahler's Z-number and `floor((3/2)^n)`
   problems, where the individual direction is open and the direction a kill
   needs is the hard one. That reference-class reading is prose judgment, not
-  a theorem; it prices the word-arithmetic escape rather than closing it.
+  a theorem; it gauges the word-arithmetic escape rather than closing it.
 
 **Design-law confirmation.** All of this is what
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]'s
 design law predicts: the H2 conjunct must be spent at the mantissa layer at
 unbounded precision, never residue-locally. A full residue-local injection
-priced in this route's own coordinates reproduces the lifting fence exactly
+worked out in this route's own coordinates reproduces the lifting fence exactly
 and stalls at the fence's named obligation. The corner's content demand is
 unchanged: Archimedean/global integrality at unbounded precision, clearance
 beyond L577's max-plus projection, or word-arithmetic rigidity.
@@ -618,12 +618,12 @@ an orbit.
 FLOOR removes the divergent-ledger CARRY cell but does not empty the CARRY
 face. The new enemy is the convergent-ledger corner above — and by the band
 family, that corner reaches arbitrarily close to the convergence boundary:
-the sieve buys no ledger-level margin for a successor to spend. Any further
+the sieve leaves no ledger-level margin for a successor to spend. Any further
 kill must consume unbounded-precision mantissa/global-integrality content,
 clearance structure beyond the L577 max-plus projection, or word-arithmetic
 rigidity. L393(d)'s two-band residual targets the divergent-series cell and
 has no direct purchase on this moved corner. The mantissa-layer section above
-is the residue-local version of the first content priced to its fence: the
+is the residue-local version of the first content worked to its fence: the
 periodic sub-case is closed, the seed floor is effective, and the surviving
 obligation is exactly the integrality of one 2-adic point per aperiodic word.
 
@@ -634,7 +634,7 @@ equivalence between the conductor and endpoint coordinates, conditional on
 this page's explicit growth band. It is not a held proof edge. This page's own
 cylinder equivalence already identifies its exact target as unboundedness of
 the least seed representatives; conditionally on the dual page, the conductor
-coordinate loses no information and a further coordinate change buys nothing.
+coordinate loses no information and a further coordinate change gains nothing.
 
 The tier-0
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:

@@ -2,9 +2,8 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/verification_record
 desc: |
   Non-author adversarial disposition for the shift-coordinate
-  constant-2 kill (frozen sections 1-3) on the sealed four-lot
-  G2-prime docket: REFUTED-AS-STATED on the twin-coordinate display
-  alone — the plus-lane core (shift coordinate, renewal, exact
+  constant-2 kill (frozen sections 1-3): REFUTED-AS-STATED on the
+  twin-coordinate display alone — the plus-lane core (shift coordinate, renewal, exact
   sustaining set, capital formula, and the theorem excluding
   eventually constant depth 2) survived every refutation attempt.
   No tier is asserted; the lead remains tier 0.
@@ -16,9 +15,9 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/verification_record
 
-An isolated fresh-context non-author pass (the sealed four-lot G2-prime
-docket, steward vehicle `main.collatz.g2p.verify_g2p_pool6`, lot 4) audited
-this lead's sections 1–3 frozen at pinned commit
+An isolated fresh-context non-author pass (verifier
+`main.collatz.g2p.verify_g2p_pool6`) audited this lead's sections 1–3
+frozen at pinned commit
 `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` and returned
 **REFUTED-AS-STATED**, the defect confined to one display. Survived by
 name, against the exhibited attacks: the plus-lane shift coordinate
@@ -42,5 +41,5 @@ bullet; nothing else on the card consumes a twin coordinate.
 The pass asserts no tier move; this record makes none either. The lead
 remains tier 0, author-recorded, its per-clause rungs exactly as the card
 states them. The plus-lane core's survival recorded here is one independent
-adversarial cycle — a tier assertion belongs to the grading chain, never to
-this record.
+adversarial cycle — a tier assertion belongs to the lead's own standing under
+the tier rules, never to this record.

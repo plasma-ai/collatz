@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # collatz
@@ -19,8 +19,17 @@ hand edits are overwritten.
 citation, digest, reading status, and individually addressable extracted
 results. Subject guides connect related sources.
 
-[[research/_index|research/]]: Research approaches, exploratory experiments, useful partial results, and
-precise obstructions, organized by mathematical subject and linked to theory.
+[[research/_index|research/]]: Collatz research by subject: cycle exclusion (g0_cycles), the
+deep-tower horn of divergence (g1_tower), the bounded-depth horn and
+the bad-set structure (g2_divergence), machine models of the iteration
+(models_computation), potential certificates and the three kill fronts
+(spine_potential), and the sign wall of methods that cannot decide the
+conjecture (wall). Approaches, experiments, obstructions, and open
+gaps, each linked to the precise claim it concerns.
+
+[[standing|standing]]: The compact claim standing table: one generated row per claim with a
+readable name, area, status, tier and Lean declaration. Regenerated
+only by `tools ledger`; hand edits are overwritten.
 
 [[theory/_index|theory/]]: Precise Collatz claims across six mathematical areas, retaining immutable
 claim identities, statements, proofs, refutations, evidence, and verification standing.

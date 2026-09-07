@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence/FORMULATION
 title: Formulation frozen before probe
-desc: The S1 formulation frozen before execution; currency probe vs KILL-W boundary.
+desc: The formulation frozen before execution — the block-capacity currency probe against the KILL-W boundary.
 tags: []
 sources: []
 created: 2026-07-29T22:21:23Z
@@ -10,7 +10,7 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation frozen before probe
 
-## Survey lead
+## Lead as posed
 
 `kill_w_welded_bar`: measure the per-dyadic-block funding
 

@@ -1,12 +1,18 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527
 desc: |
-  Approaches and exploratory material concerning L527:
-  g1 tower kill, with the precise claim and its warrants in theory.
+  Approaches to L527, the tower horn of divergence: pd checkpoint depths
+  tending to infinity. Doors hold the divergent-side demand rate law on
+  the clearance currency (the named missing object), the
+  no-bounded-recycling funnel, and 2-adic digit forcing of the seed,
+  beside walled and dormant records; routes restate H1 on the
+  anchor-clearance stream and map the kill through the clearance and
+  tape currencies; leads record walls, witness families, and
+  obstructions. Nothing here closes the claim.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -18,9 +24,10 @@ updated: 2026-09-05T00:54:50Z
 a cascade cannot pay) and the recycling funnel (the composed
 no-bounded-recycling law with its fiber-threading residual).
 
-[[research/spine_potential/g1_tower_kill_l527/leads/_index|leads/]]: The kill shell's lead folder: durable graded observations on the
-tower horn — the cut-criterion wall (type-(19) two-completion cut
-criteria are unsatisfiable on positive orbits; their reach is the
+[[research/spine_potential/g1_tower_kill_l527/leads/_index|leads/]]: The kill shell's lead folder: durable observations on the tower
+horn, each at its own recorded standing — for example the
+cut-criterion wall (type-(19) two-completion cut criteria are
+unsatisfiable on positive orbits; their reach is the
 density-deficient regime the corpus already excludes). Tier-0 by
 construction; one directory per idea.
 
@@ -39,3 +46,6 @@ These approaches concern [[theory/spine_potential/L527_g1_tower_kill/_index|L527
 The claim card owns its precise statement, proof or refutation, evidence, and
 verification standing. This collection retains useful observations, candidate
 constructions, and obstructions; each entry states its own support and limits.
+The area's own research collections sit in
+[[research/g1_tower/_index|research/g1_tower]] and its precise claims in the
+[[theory/g1_tower/_index|g1_tower theory chapter]].

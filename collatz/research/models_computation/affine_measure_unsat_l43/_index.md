@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/affine_measure_unsat_l43
 desc: |
-  Approaches and exploratory material concerning L43:
-  affine measure unsat, with the precise claim and its warrants in theory.
+  Approaches around L43's UNSAT verdicts for affine and mod-2-refined
+  affine termination measures of De Mol's tag system on its regular
+  invariant. Live questions: which non-affine certificate classes
+  (growth terms, matrix products with rotation blocks, lexicographic
+  orders, weak-decrease variants) could survive, and whether the
+  location of the minimal infeasible core can serve as a sign-seeing
+  diagnostic across the (m, b) rig family. Also kept: the executed
+  adversarial program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

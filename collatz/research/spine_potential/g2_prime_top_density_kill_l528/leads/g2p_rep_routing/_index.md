@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/leads/g2p_rep_rout
 desc: |
   Open lead: the shallow horn reaches the kernel-pointwise object
   directly (through the sign-datum consumption and the pinch),
-  so a center-gate purchase would pay both horn branches at once.
+  so a center-gate result would settle both horn branches at once.
   The affine/class identity is exact at scale with the negated-class
   mutation refuted and smallness-alone confirmed universal; the
   discriminatory content -- near-critical density and the cofinal
@@ -26,8 +26,8 @@ updated: 2026-09-05T00:54:50Z
 **The routing observation.** The shallow (bounded-depth) horn reaches the
 kernel-pointwise object DIRECTLY — through
 [[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]'s P3 consumption
-and the pinch — so a single center-gate purchase pays both horn branches;
-the deep horn's payment is not a separate object.
+and the pinch — so a single center-gate result settles both horn branches;
+the deep horn's obligation is not a separate object.
 
 **Exact evidence.** The affine/class identity behind the routing holds
 with zero failures on 159,920 exact checks; the negated-class mutation
@@ -41,5 +41,5 @@ least-POSITIVE-representative is order-coupled (positivity-consuming). A
 joint profile is mandatory: smallness alone is universal, so any consumer
 must read the joint (position, size) datum.
 
-**Custody.** Routes to the kernel-lane owner; adoption and ranking are the
-owning front's.
+**Where it points.** The kernel-pointwise object is the center gate of the
+coset-minimum reduction (L568).

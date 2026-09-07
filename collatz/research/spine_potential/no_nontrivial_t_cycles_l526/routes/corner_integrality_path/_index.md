@@ -4,10 +4,10 @@ desc: |
   Open end-to-end map: the corner-window path to the G0 kill --
   the cycle equation and the Hercher ladder pin the band
   frontier's cycles to the m = 92 corner cell, the corner dies by
-  the integrality residue or the priced floor buy, and the
-  remaining distance is the program-reliance leg plus a
-  uniform-in-m instrument consuming Delta > 0. Lead language
-  throughout.
+  the integrality residue or the floor raise to L230's closing
+  price, and the remaining distance is the program-reliance leg
+  plus a uniform-in-m instrument consuming Delta > 0. Lead
+  language throughout.
 tags: []
 sources: []
 status: open
@@ -73,45 +73,47 @@ navigation, never standing.
    [[theory/g0_cycles/L228_w92_width_kill/_index|L228]],
    [[theory/g0_cycles/L229_w92_window/_index|L229]], and
    [[theory/g0_cycles/L230_w92_closing_price/_index|L230]], the m = 92
-   corner pinned and priced (tier 1, conditional on C2/C7/C8 +
-   Theorem 21' as stated hypotheses).** Every nontrivial positive
-   cycle at the band frontier is pinned to the corner cell
+   corner pinned and its closing price computed (tier 1, conditional
+   on C2/C7/C8 + Theorem 21' as stated hypotheses).** Every nontrivial
+   positive cycle at the band frontier is pinned to the corner cell
    (q', p') = (205632218873398596256, 325919355854421968365) with
-   minimal element in L229's single window, and L230 prices the
-   cell's death exactly: the least floor X* whose width test excludes
-   it. The composed warrant through this held prefix is the minimum
-   of its links -- tier 1, conditional -- and warrants nothing about
-   the target while the gaps below stand open.
+   minimal element in L229's single window, and L230 gives the
+   cell's closing price exactly: the least floor X* whose width test
+   excludes it. The composed warrant through this held prefix is the
+   minimum of its links -- tier 1, conditional -- and warrants nothing
+   about the target while the gaps below stand open.
 5. **Gap g1 -- kill the corner cell (owner:
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|the
    corner_window door]]).** The posed sub-problem of record -- the G0
-   coordinate of the fleet's shared one-bit port: the sign/integrality
+   coordinate of the one-bit port the fronts share: the sign/integrality
    bit of Delta = 2^A - 3^K at the band frontier's one-bit slack. The
-   priced purchases: the named integrality residue M92+ at the corner
-   cell (arithmetic, in-tree -- the statements of record,
+   ways to close the cell, each with its cost assessed: the named
+   integrality residue M92+ at the corner cell (arithmetic, in-tree --
+   the statements of record,
    [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]] with
    [[theory/g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
    the prime-free generalisation and
    [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
-   design fence, stand as RE-SCOPED tier-0 successors per pool4's
-   licensed repairs — the pooled verification returned
-   refuted-as-stated on narrow prose/provenance surfaces on all of
-   L573/L574/L575 and
+   design fence, stand as RE-SCOPED tier-0 successors per the repairs
+   their independent verification licensed — that verification
+   returned refuted-as-stated on narrow prose/provenance surfaces on
+   all of L573/L574/L575 and
    [[theory/g0_cycles/L618_depth_m_collapse_identity/_index|L618]] while
    every math core survived exact reproduction; the rows' roadmaps
    carry the verdicts and the re-scope provenance, and the residue
-   purchase prices from the re-scoped rows at their provisional
+   option is assessed from the re-scoped rows at their provisional
    standing). Those rows' honesty clauses were never the exposure:
    every pattern-family exclusion subtracts zero of the
    2999134612042387894158 live odd minima. The first instrument that
    DOES bite window integers is filed:
    [[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]]'s
    class-level budget exclusion (proved|0), whose census consumption
-   and rigorous purchase bracket [2^56.15, 2^64.44] live on the
+   and rigorous cost bracket [2^56.15, 2^64.44] live on the
    sibling
    [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/_index|return_time_census_path]]
-   (no finite horizon closes it -- the census kill is a purchase, so
-   the residue remains this map's in-tree theorem swing). The
+   (no finite horizon closes it -- the census kill is a finite
+   computation, so the residue remains this map's in-tree theorem
+   swing). The
    residue half is now FENCED at fixed conductor: the class-level
    demand any fixed prime p | Delta forces is x-free
    (b_A - S = Delta identically), its whole power is counting
@@ -128,12 +130,12 @@ navigation, never standing.
    half's surviving shapes are exactly: one more prime of Delta
    (threshold 3.33e8; sieve clean to 1e11) and mod-Delta
    integrality, which is therefore g1's posed residue
-   sub-problem. The mod-Delta residue shape was DESIGNED at 2.11
+   sub-problem. The mod-Delta residue shape has a design on record
    (the signed residual-carry collider on
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/signed_residual_carry|the
    door's signed_residual_carry page]]: the design survived all four
    pre-kill gates, first lemma at candidate proof). Its interval-closure
-   mechanism is priced out at the door's bar CONDITIONAL on the open
+   mechanism costs more than the door's bar CONDITIONAL on the open
    absorbing-tail finite-net transfer (Lemma C + Lemma D on
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression|block_compression]]:
    >= 2^67.09 intervals against the 2^64.44 census ceiling once the
@@ -148,15 +150,15 @@ navigation, never standing.
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus
    lead]]; m = 1 killed outright there by the size relation
    1 < 2^{A-K} < Delta, and m = 2 killed at candidate rung by the
-   two-block complement identity -- zero live-minima purchase, the
+   two-block complement identity -- zero live minima removed, the
    mechanism is the +1 run law re-encoded) -- no covering statement,
    no fixed conductor, therefore neither wall reaches it. The
    size-window side of the residue half is now MEASURED OUT at the
    cell (the door's fourth amendment: the counting family is pinned
    at exactly m >= 92, deficit 23.85 bits to m >= 93 against the
    L2(c)-forced floor), so the congruence itself -- not the sizes of
-   the block starts -- is where g1's remaining budget lives. The
-   residue half was RE-PRICED at 2.13: the closure-congruence x
+   the block starts -- is where g1's remaining room lies. On
+   re-assessment of the residue half, the closure-congruence x
    size-window coupling is FAITHFUL at exact resolution (the
    congruence residue is the fixed unit -3^{-K} S mod Delta and S is
    injective on the cell), so no inseparability wall exists and
@@ -164,9 +166,9 @@ navigation, never standing.
    classes are Z-linear carry functionals (the collapse wall), all
    small-expression routes (the size wall -- everything below
    (X*)^{4404315619654350922}), per-word cylinder enumerations
-   (the n_0 = 46 pricing, the fixed-conductor fence's class), and --
-   the 2.15 landing -- every phase-blind summary at the full
-   modulus: CVP/covering-radius/transference certificates and the
+   (the n_0 = 46 cost estimate, the fixed-conductor fence's class),
+   and every phase-blind summary at the full modulus:
+   CVP/covering-radius/transference certificates and the
    absolute-value circle method (|S mod Delta| <= C(A,K) <
    2^{A-74} < Delta, so a hit phase and an avoiding phase coexist
    with all translation-invariant lattice/box/Fourier-magnitude
@@ -182,11 +184,11 @@ navigation, never standing.
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/degree_two_carry_forms|degree-two
    decision page]]: no conditioning granularity yields a mechanism,
    and closure is consumable once, linearly, at every S-degree), so
-   the surviving demand re-prices to a proved small-residue
+   the surviving demand reduces to a proved small-residue
    containment for the LINEAR closure form -- the
    linear_form_kernel lead's closest-vector object -- with
    S-degree->=3 forms formally open but already bound by the same
-   residue factorization; the 2.15 wall makes that containment
+   residue factorization; the relative-phase wall makes that containment
    demand phase-sensitive by theorem -- any instrument deciding it
    must read the literal carry values at the actual phase t = 0
    (in the Fourier basis: arg f(xi), never |f(xi)|), and metric
@@ -195,13 +197,13 @@ navigation, never standing.
    linearly (Theorem F), and any decider of that spend must read the
    actual phase (the wall) -- so g1's instrument space is exactly the
    phase-reading constructions on the pivot congruence's inhomogeneous
-   data. The 2.16 landing removes that space's most natural
-   inhabitants at the corner's own constants (the door's
+   data. That space's most natural inhabitants are removed at the
+   corner's own constants (the door's
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall
    page]]): reading the pivot value mod 2^h IS the forward orbit (the
    classical Terras-Everett parity-vector bijection in carry
    coordinates -- exact support/multiplicity law at every depth), and
-   the one-block sieve is priced with a certified union-bound deficit
+   the one-block sieve carries a certified union-bound deficit
    of at least 9.8155e19 bits at every depth h <= a, the family's
    endpoints already on the chart (small h vacuous; h = A across all
    blocks IS the floor raise); mod 3^m is the branching backward
@@ -213,32 +215,35 @@ navigation, never standing.
    survives for g1 is a GLOBAL oriented comparison at the full
    modulus between the pivot target's Fourier coefficient and the
    91-block source push-forward, with no absolute values (the wall's
-   exact constant forbids estimates), no p-adic decode, and -- the
-   2.17 landing -- no normalized-kernel aggregate (the door's eighth
-   amendment: any kernel with K(0) = 1 prices the diagonal at exactly
+   exact constant forbids estimates), no p-adic decode, and no
+   normalized-kernel aggregate (the door's eighth amendment: any
+   kernel with K(0) = 1 weights the diagonal at exactly
    1, so certifying its aggregate below 1 is never cheaper than the
    emptiness itself; both Gaussian expansions degenerate inside the
    valid parameter range, and the
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate
-   lead]] is the graded-out exemplar, its census-free emptiness proof
-   and dual-expansion squeeze recorded there). The door's
-   ranked purchase branches (floor buy / census bracket) move up
-   accordingly against any further covering-mechanism construction. The second
-   purchase is the floor buy to X* = 17233559145553948757361 (a
-   computation owned by the operator, not this tree; L230 certifies
-   the price both ways). A third purchase is priced by measurement:
-   the window-restricted minimum sweep
+   lead]] is the exemplar ruled out this way, its census-free
+   emptiness proof and dual-expansion squeeze recorded there). The
+   door's ranked computational branches (floor raise / census
+   bracket) move up accordingly against any further
+   covering-mechanism construction. The second closing computation
+   is the floor raise to X* = 17233559145553948757361 (a computation
+   outside this tree; L230 certifies the closing price both ways). A
+   third closing computation has its cost measured: the
+   window-restricted minimum sweep
    ([[research/spine_potential/no_nontrivial_t_cycles_l526/leads/window_minimum_sweep/_index|the
    window_minimum_sweep lead]]) -- the live population at a measured
    mean 3.4956 odd steps each, ~2^73.2 odd steps total, ~2.5x under
-   the floor raise, same hypotheses, though the raise buys a
+   the floor raise, same hypotheses, though the raise yields a
    strictly stronger artifact; the census bracket undercuts both
    (its accounting on the sibling map and the door's amended bar).
    The from-below branch of the window kill is now governed by an
    exact law and a narrowed sector: L620's survival-density law
-   prices every bounded-depth cylinder cut (sigma_1/sigma_2 as
+   quantifies every bounded-depth cylinder cut (sigma_1/sigma_2 as
    certified brackets and sigma_3 one-sided with exact tail 5/2^51
-   per the row's pool-verified repairs; 46 sigma_2 ~ 7.2 and
+   per the row's author-executed repairs after its independent
+   verification (the repaired statement has not received a
+   non-author audit); 46 sigma_2 ~ 7.2 and
    46 sigma_3 <= 3.05 both survive via the brackets' outer ends,
    no crossover at the computed depths, and the killed density —
    now read as the alpha-test pass mass, an upper bound for the
@@ -268,9 +273,10 @@ navigation, never standing.
    after the moment was adjudicated under-quantified as posed and
    measured lossy by up to 3.89e11x against the criterion population
    on exact toy cells.
-   Any purchase closes m = 92 outright; the residue is the in-tree
-   theorem swing. The residue thread is also ROUTE-UNIQUE: the
-   moving-modulus geometric-sumset OR-route beside it (the
+   Any of the closing computations (floor raise, minimum sweep,
+   census) closes m = 92 outright; the residue is the in-tree
+   theorem swing. The residue thread is also ROUTE-UNIQUE:
+   the moving-modulus geometric-sumset OR-route beside it (the
    [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit
    route]]) is dead by exact obstruction — fixed-divisor orbit/order
    data cannot force the corner miss (the
@@ -281,7 +287,7 @@ navigation, never standing.
    [[research/g0_cycles/conditional_cycle_length_floor_l4/doors/kernel_verified_floor/_index|L4's
    kernel_verified_floor door]]).** C2's floor provenance is the one
    program-reliance leg the pinned rows consume, and the owning
-   door's priced kernel-decide ladder is what must exist: the
+   door's kernel-decide ladder is what must exist: the
    convergence floor re-established at kernel grade. C7 (the SdW
    printed ceiling band) is printed mathematics, consumed from the
    library/_index.md shelf at printed strength like any literature citation;
@@ -303,7 +309,7 @@ navigation, never standing.
    door]]), and the single-seam ray is closed at EVERY magnitude by
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
    (candidate proof, tier-1 inputs only) and shown cycle-vacuous
-   above magnitude 1. The straddle residual this gap priced is
+   above magnitude 1. The straddle residual this gap named is
    closed per-configuration by the repaired bridge (7357/7357 at
    j = 7, all 2514 resisting straddles included; the instrument is
    the mixed X2 shift already in the cover), pending the same audit.
@@ -316,24 +322,24 @@ navigation, never standing.
    r >= 3 door question is where this gap's "every m > 92 at
    once" pressure goes next. The area-3 side's engine (the depth-m
    collapse identity L618 + the UC_mS pose) now holds, all candidate
-   tier 0 with bar-7 audits pending on the pooled channel: the frame
-   rule at the whole close-or-kill horizon, the mixed 2+1 rung
+   tier 0 with the door's bar-item-7 non-author audits pending: the
+   frame rule at the whole close-or-kill horizon, the mixed 2+1 rung
    (Theorem M21-X, the door's bar item 6), the size-law addendum on
-   L618's cofactor, and -- the 2.9 wave -- the selector package at
-   reduced hypotheses (W)/(G)/coprimality (H4 deleted), the
+   L618's cofactor, and the selector package at reduced hypotheses
+   (W)/(G)/coprimality (H4 deleted), the
    adjacent-depth analytic window (Delta > 20000, j >= 28,
    conditional on the S1/S2 package), depth existence DECIDED at
    8 <= j <= 117 (all 68 uncovered levels), and renewal theorems at
    every fixed horizon and along low-digit runs to the intrinsic (G)
    ceiling. The adjacent-support stratum falls to the coalescence
    mechanism (adjacent_cluster_transport, candidate RE-SCOPED to
-   width three after pooled verification — wider clusters walled by
+   width three after independent verification — wider clusters walled by
    exact four- and nine-seam witnesses; a width-dependent hypothesis
    is the named missing lemma); the j = 8
    area-3 branch of the sibling quotient pipeline is closed by exact
    census (zero survivors in 390,339,040). What remains open on this
    engine is exactly: the asymptotic depth-existence residue,
-   restated 2.10 at its sharpest -- the exact three-clause demand set
+   restated at its sharpest -- the exact three-clause demand set
    HR ∧ WR ∧ CP (the demand_set page), with HR a ladder-GROWTH
    demand (Lévy-type: more than one bit of q-growth per index, or a
    geometric gap with sharp ratio c_phi = 3.2706 between large-digit
@@ -349,7 +355,7 @@ navigation, never standing.
    obstruction recorded on the door's
    demand_set_published_frontier lead) -- and the
    non-adjacent three-unit stratum; the Delta-consumption side's
-   first uniform-in-m probe (one_defect_uck_rung) is at sea as a
+   first uniform-in-m probe (one_defect_uck_rung) is open as a
    second probe cell. The surviving frontier re-aims at the
    area-3 NON-adjacent three-unit stratum, the ladder-growth
    residue,
@@ -367,7 +373,7 @@ navigation, never standing.
    whole method families never close it, so a candidate instrument is
    tested against the barriers before anything builds on it.
 
-The ordered gap docket -- entries 5 through 7 -- is the map's posed
+The ordered gap list -- entries 5 through 7 -- is the map's posed
 sub-problem set, g1 its posed sub-problem of record.
 
 ## The weakest joint and its probe
@@ -378,9 +384,9 @@ speaks the shortcut map T on the nonzero integers in exponent pair
 first cheap probe (evidence/main.py) checks in exact arithmetic that
 the fence conditions actually compose: the two displayed maps are the
 same function, the exponent dictionary q' + L = p' holds to the last
-digit, L230's price sits inside two of its printed brackets (the
-2^73.8676 enclosure and the 7.30x floor ratio), the L229 window's
-printed upper end outward-rounds the price, and L2's cycle equation
+digit, L230's closing price sits inside two of its printed brackets
+(the 2^73.8676 enclosure and the 7.30x floor ratio), the L229 window's
+printed upper end outward-rounds the closing price, and L2's cycle equation
 reproduces the trivial cycle the kill statement keeps. Exit 0 = the
 seams compose; any failure is a defect in this map, never in the
 cited rows.
@@ -388,10 +394,10 @@ cited rows.
 ## Sign-site
 
 The route's sign shows first at the corner cell: g1 landing by the
-integrality residue closes m = 92 without the floor buy -- the first
+integrality residue closes m = 92 without the floor raise -- the first
 observable win, and the cheapest test of whether the corner-window
-reading of the frontier is right. On the floor-buy branch the sign is
-the operator's verification crossing X*; on g2 the sign is the
-kernel-decide ladder climbing its priced rungs toward the published
+reading of the frontier is right. On the floor-raise branch the sign is
+an external verification crossing X*; on g2 the sign is the
+kernel-decide ladder climbing its rungs toward the published
 floor; on g3 the sign is a Delta-consuming statement surviving the
 barrier test at the first S-unit stratum.

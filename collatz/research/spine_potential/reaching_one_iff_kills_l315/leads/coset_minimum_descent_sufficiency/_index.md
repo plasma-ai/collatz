@@ -701,20 +701,20 @@ minimal in its coset) are exhibited and confirmed exactly, the smallest being
 evidence about which rungs *can* carry the clause; it is not evidence for
 \(K_{\rm cmd}\).
 
-## 13. Adversarial standing and grading record
+## 13. Adversarial standing and fresh-parameter pass record
 
 **Standing.**  This card's chain has survived one hostile fresh-parameter
-grading cycle at the commissioning pen: an independent implementation of the
+refutation pass: an independent implementation of the
 displayed definitions (imports no filed evidence code) attacked the
 section-10 equivalence in both directions, the two-rung decoder at height
 17, the normal form at \((13,8,1631)\), Lemma M at fresh odd conductors,
 Lemma C at fresh seeds, the \(z=3\) \(K_B\) obstruction, and the congruence
 ghost — and refuted nothing.  The leg is preserved runnable at
 `evidence/verify/fresh_params.py`.  This is author-side scrutiny under the
-tier law — one grading cycle, not an independent steward cycle — and the
-card stays **tier 0**.
+tier law — one refutation pass, not independent fresh-context verification
+— and the card stays **tier 0**.
 
-**Grading facts of record.**
+**Facts of record.**
 
 1. **The implication engine of (14) is published.**  §8 already cites
    Terras (1976), and Corollary B shows \(K_{\rm desc}\), the classical

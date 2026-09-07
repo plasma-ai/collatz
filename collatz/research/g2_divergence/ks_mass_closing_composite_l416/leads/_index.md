@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l416/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
+  The claim's lead folder: durable recorded observations on the
   KS-mass composite and its up-window tail -- the volume-register
   duplication reading of the G2 door. Tier-0 by construction; one
   directory per idea.
@@ -35,6 +35,6 @@ the Krasikov-Lagarias difference-inequality method as the
 published engine of that shape. What would sharpen it is its own
 recorded probe: a bounded difference-inequality run at an
 unconditional per-level cap past the exact-certificate range,
-priced either way, since a failure would show the tail softer
+informative either way, since a failure would show the tail softer
 than recorded. The lead is DIV-face only by construction, and the
 composite spends none of it.

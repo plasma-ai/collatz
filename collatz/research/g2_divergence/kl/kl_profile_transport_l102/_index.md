@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/kl/kl_profile_transport_l102
 desc: |
-  Approaches and exploratory material concerning L102:
-  kl profile transport, with the precise claim and its warrants in theory.
+  Research around L102's exponent-complete wall (every uniform-theta
+  backward-counting floor transports verbatim into the dense-bad-set
+  witness S_W(m), so raising the exponent never separates it from the
+  genuine system): which inputs break conjugation-covariance and could
+  separate them. Candidate families recorded: 2-adic affine
+  integrality / rho-positivity, class-naming anchoring, positional
+  structure, and the loophole for a mechanism sensitive to the
+  constant's value rather than the exponent.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

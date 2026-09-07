@@ -120,8 +120,8 @@ with frozen rarity, and the constraint lives exactly where H1's tension
 lives. The proof of NBT-Q has ONE non-author pass (the audit of record:
 full re-derivation plus a fresh digest-verified control run,
 byte-identical results); its author seat and auditor seat are distinct,
-both same-chain — the rung stays candidate-proof pending the standing
-verify docket.
+both same-chain — the rung stays candidate-proof until an independent
+fresh-context verification.
 
 ## Positioning (checked live against the ledger)
 
@@ -164,7 +164,7 @@ content off the frozen stratum: non-frozen hops violate the crash bound
 330 times on the corpus — deep landings are financeable exactly where N2
 says they are.
 
-## What it buys the door (honest account)
+## What it gives the door (honest account)
 
 The height/bank-LEVEL column's missing object is the supply-side
 recurrence/density law. NBT gives the qualitative supply fact (the bank

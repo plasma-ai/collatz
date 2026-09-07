@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/_index|leads/]]: Leads of the D1-D3 door: durable observations about the door's own
 bar and its adjudicability. One entry: the bar's clause (1)(iii)
-is not adjudicable as an extensional condition, with two priced
+is not adjudicable as an extensional condition, with two proposed
 amendments for the owning front.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/routes/_index|routes/]]: Routes of the D1-D3 door: approach-specific derivations of the
@@ -122,4 +122,4 @@ L586; the index-theoretic reading remains
 conditional on L586 and is recorded on the
 [[research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|a-adic
 duality lead]]; genuinely external non-factoring constructions remain the
-live wake shape.
+live direction.

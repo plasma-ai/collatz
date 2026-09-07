@@ -1,8 +1,14 @@
 ---
 name: research/wall/chains/wall_datum_point_l234
 desc: |
-  Approaches and exploratory material concerning L234:
-  wall datum point, with the precise claim and its warrants in theory.
+  Approaches to sign consumption at fixed integers, the residual L234
+  leaves after minting the pole p_{q,c} = -c/q as a point of Z_2. A
+  consuming mechanism must anchor on one of the two poles and draw an
+  integral-orbit conclusion that changes under the anchor swap
+  without regenerating the letter field. Nothing has passed this bar:
+  the two known exhibits (the shell order flip and the anchor-product
+  law) are faithful readers of the point's location, adjudicated
+  blind at port depth zero.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

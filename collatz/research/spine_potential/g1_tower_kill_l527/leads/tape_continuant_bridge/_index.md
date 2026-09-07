@@ -210,11 +210,11 @@ odd-state events on the `DIV* ∧ H1` class — TIF* in this coordinate. No
 finite computation addresses that quantifier, and this lead supplies no
 instrument for it.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — note grade, rank 3 of this intake.** An honest re-encoding
+**A coordinate, not a result.** An honest re-encoding
 by a unit at the continuant moduli, not a reduction — the entry says so
-itself. Adopted as vocabulary beside
+itself. It serves as vocabulary beside
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary/_index|tape_bit_dictionary]];
-no consumption is planned until an instrument needs the rung-aligned
-coordinates. Tier 0; the grade adopts a coordinate, never standing.
+nothing consumes it until an instrument needs the rung-aligned
+coordinates. Tier 0; what is retained is a coordinate, never standing.

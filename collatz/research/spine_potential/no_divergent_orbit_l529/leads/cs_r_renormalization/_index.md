@@ -46,9 +46,9 @@ score band of E (the interior is the
 pricing ground). Nothing here serves L526: periodic words have linear
 or negative score, outside the class by construction.
 
-**Bridge obligation, priced exactly (two mints, both compositions of
+**Bridge obligation, stated exactly (two mints, both compositions of
 held rows; until they land the equivalence is a tier-0 composition and
-any grade prices the bridges).**
+any assessment of it must include the bridges).**
 
 - **B-a (word <-> seed; the realization bridge).** nu(w) is a positive
   integer iff a positive integer realizes w, and then that integer's
@@ -56,14 +56,14 @@ any grade prices the bridges).**
   unique lift) + L601's proposition (tier 0); the composition is the
   cylinder equivalence recorded on
   [[research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]].
-  Price: one mintable row, one page of held-input assembly.
+  Remaining work: one mintable row, one page of held-input assembly.
 - **B-b (the E-narrowing; divergence -> the class).** Every divergent
   orbit's word lies in E; every realized E-word's realizer diverges.
   Held inputs: L683 (tier 2, read live) + L146(P3)/L147(c) (tier 1) +
   the elementary product identity; the composition is
   [[research/spine_potential/no_divergent_orbit_l529/leads/realized_score_dichotomy/_index|realized_score_dichotomy]]
-  (tier 0), whose own map names this mint as its gap. Price: one
-  mintable row.
+  (tier 0), whose own map names this mint as its gap. Remaining
+  work: one mintable row.
 
 Given B-a + B-b at tier, CS-R <=> L529-critical with no residue: a
 divergent critical orbit is an admissible CS-R datum with nu(w) = its
@@ -127,7 +127,7 @@ the Ostrowski renormalization -- has no occupant in print (searched
 empty); the structured-drift flank (twisted Hecke-Mahler slices at the
 2-adic point) is per-slice strictly stronger but its needed
 2-adic-point Mahler input is print-unconfirmed, a verification owed
-before pricing.
+before it is relied on.
 
 ## Map (the critical-stratum kill)
 

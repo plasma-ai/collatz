@@ -1,14 +1,14 @@
 ---
 name: research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object
 desc: |
-  Open lead: the minimal-gap object for the commissioning door. The
-  mechanism is residue-decoded prime-exponent simulation, with the
-  six-axis card and the priced bridge obligation. Three fences:
-  single-completion, the modulus axis (Kascak's 396 only a qualified
-  benchmark), and state sharing as bisimulation reduction (least
-  coupled modulus 6 b(P)). Ivanov's route is dead (1620 > 396);
-  residual window b(P) in [6, 65], candidate-proof both sides; one
-  completion enterable at orbit grade. Tier 0.
+  Open lead: the minimal-gap object for the
+  minimal_programmable_extension door: residue-decoded prime-exponent
+  simulation, with the six-axis card and the itemized bridge
+  obligation. Three fences: single-completion, the modulus axis
+  (Kascak's 396 only a qualified benchmark), and state sharing as
+  bisimulation reduction (least coupled modulus 6 b(P)). Ivanov's route
+  is dead (1620 > 396); residual window b(P) in [6, 65], candidate-proof
+  both sides; one completion enterable at orbit grade. Tier 0.
 tags: []
 sources: []
 status: open
@@ -31,33 +31,32 @@ boundary (orbit-only witness, profile grid, census).
 
 ***
 
-**Status: open.** The first pass at bar (a) of the commissioning door
+**Status: open.** The first pass at bar (a) of the door
 [[research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension/_index|minimal_programmable_extension]].
 Everything below is tier 0, author-recorded: the compiler theorem and the fence are
 candidate arguments awaiting adversarial audit, the sign-site counts are
 computations, and the published-boundary statements are cited literature, not
 results of this tree. Nothing here beats Kaščák's modulus-396 record.
 
-## Independent grading fold
+## Independent verification fold
 
 This repair folds the independent verifier ruling at frozen pin
 `89da162e0e860cd1f33198fa0d9eb0bb927b322a` (report commit `1703e424`);
-the adopted verifier leg and its candidate record are preserved at
+the verifier leg and its candidate record are preserved at
 `evidence/verify/`. The verifier independently reconstructed the
 arithmetic criterion, six-phase elimination, DEC invariant, five-class floor,
-and \(U_2\) quotient; its subscription table was empty, its inbox remained
-sealed at 0/0, and it read committed-byte archives. Fences 1 and 1′ survived; Fence 3 survived only under
+and \(U_2\) quotient; it worked without author contact and read
+committed-byte archives. Fences 1 and 1′ survived; Fence 3 survived only under
 its displayed all-configuration, coupled-\(m=6Q\) discipline; both grade
 witnesses, \(b(P)\ge6\), \(b(U_2)=270\), and the qualified comparison
 \(1620>396\) survived. Fence 2's displayed modulus-1 identity was false by
 one omitted nonnegative term, and its total-positive `GCF(396)` endpoint was
 not entailed by the cited partial-OLOA construction. The corrected identity
 and the missing model-preserving totalization obligation are stated below.
-The lot is therefore refuted as originally stated; this page is a candidate
-repair, not a tier promotion. Lot C has no load-bearing dependency on Lots A
-or B. L19 supplies the setting and L315 context only; the proofs here are
-self-contained apart from the published literature imports named at their
-use sites.
+The lead is therefore refuted as originally stated; this page is a candidate
+repair, not a tier promotion. L19 supplies the setting and L315 context only;
+the proofs here are self-contained apart from the published literature
+imports named at their use sites.
 
 ## The object
 
@@ -488,7 +487,7 @@ class that placement opens, and the price.
 | **E — encoding discipline** | Conway gives a computation embedding through rational games; the probe here gives a direct step identity for a program-specific affine GCF; L17 distinguishes native from bridged clocks. | At step-exact grade the branch formula names every use of an additive correction. At orbit or reachability grade the \(+1\) may hide inside a synchronization section, which must then be named and checked. | Bisimulation and invariant proofs, compiler correctness, reachability reductions. | Boundary statements must carry their grade. The probe is step-exact but only for the enlarged affine class; family-level undecidability may use the weaker grade and cannot be silently upgraded. |
 | **F — definability fence** | [[theory/models_computation/L274_per_r_buchi_definability/_index\|L274]]: fixed-length realized-word registers are existentially definable in base-2 Büchi arithmetic; [[theory/models_computation/L275_per_r_decider_artifact/_index\|L275]] is the tier-0 finite decider. Dhiman--Pandey (arXiv:2602.06066v2) prove unparameterized reachability for \(T_{q,d}\) (\(q,d\) odd, \(q+d\) a power of two, so \(T_{3,1}\) included) is not definable in \(\langle\mathbb N,+,V_q\rangle\) — base \(q\), not base 2 — by Cobham's theorem, with no universality embedding. | In L274 the sign sits in the suffix congruence tower; in Dhiman--Pandey the fixed \(+d\) helps isolate the halving cycle that extracts powers of two. Neither turns the \(+1\) into a program register. | Büchi arithmetic, automatic structures, Cobham-type nonrecognizability. | Per-length automaticity does not give uniform reachability, and nondefinability is not universality. This fence keeps either side from being mislabelled as the programmable boundary. |
 
-## The priced bridge obligation
+## The itemized bridge obligation
 
 There is **no live family-to-instance transfer identity** in the arsenal. To
 infer hardness of the exact instance from family hardness one needs an effective
@@ -503,7 +502,7 @@ Concretely it must supply:
 4. a **sign-consuming clause** — the transition at which the odd-branch \(+1\) is
    indispensable. A construction whose proof still works with every \(b_r=0\), or
    after replacing \(+1\) by the \(-1\) twin, has not crossed the bridge.
-   The previously priced DEC-sharing collision equation
+   The previously stated DEC-sharing collision equation
    \(Q(2^x3^y-2^{x'}3^{y'})=km\) would read the integrality coordinate of the
    same \(2\)-versus-\(3\) datum as \(\Delta=2^A-3^K\), but Fence 3's complete
    phase table closes state sharing before that global equation is reached; the
@@ -552,7 +551,7 @@ small-modulus probe and the axis price.
 At the minimal stride \(Q=q\) the modulus is \(6q\), so this route beats 396
 exactly when a compatible universal two-counter machine has at most 65 states
 (66 ties) — sufficient, not sharp; the class currency below sharpens it, and
-the decision it prices is recorded in the 65-class section. The route must therefore either cross the 65-state threshold or
+the decision it governs is recorded in the 65-class section. The route must therefore either cross the 65-state threshold or
 compile richer instructions without expanding them into elementary states. That
 is a sharp obligation inside this compiler, not a lower bound for all GCF
 constructions.
@@ -598,7 +597,7 @@ candidate proofs, the quotient and floor arguments are candidate proofs
 awaiting adversarial audit, and the decision against the explicit route is a
 conditional result riding the exact-floor theorem above.
 
-**The explicit route prices out at 1620.** Ivanov's published 278-state weakly
+**The explicit route comes out at 1620.** Ivanov's published 278-state weakly
 universal elementary two-register machine \(U_2\) (Ivanov 2015, §5.2 and
 Appendix; 165 `INC` + 112 `DECJZ` + 1 `HALT`) has coarsest
 instruction-labelled bisimulation with exactly
@@ -729,7 +728,7 @@ universal machine exists in the window. Nothing filed here beats 396.
   record.
 
 "396 is still the smallest published partial-OLOA universal branch modulus"
-rests on the commissioned survey plus accessible secondary descriptions, not
+rests on a literature survey plus accessible secondary descriptions, not
 on an exhaustive bibliographic proof, and must not be upgraded to a theorem
 about the total-positive GCF class. Ivanov's primary thesis was read and its
 \(U_2\) instruction inventory checked; the comparison remains cross-format.

@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/diagonal_exact_mu_l284
 desc: |
-  Approaches and exploratory material concerning L284:
-  diagonal exact mu, with the precise claim and its warrants in theory.
+  The search for a second cell family beyond L284's c = -1 diagonal
+  where the census minimum mu_c(r, E) is a closed form, not a table
+  entry. Candidates: the near-diagonal bands E = r + k at small k,
+  images of the diagonal under the exact append and prepend ladders,
+  and the window's maximal-budget edge at fixed r. The exhibited
+  obstruction: off the diagonal the minima already split by sign, at
+  the (2, 10) cell mu_- = 11 vs mu_+ = 7, so any off-diagonal form
+  must carry the sign. Unattempted.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

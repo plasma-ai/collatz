@@ -47,9 +47,9 @@ the delivered Archimedean inequality never sees it. ∎
 This verdict is scoped.  Simons--de Weger's published argument combines
 transcendence bounds with finite-\(m\) estimates and computation to exclude
 nontrivial \(m\)-cycles for \(m\le75\) — the held source's figure
-(`source_notes.md`), cited as that source's purchase, not as the current
-published frontier.  That is a real purchase.  What is proved worthless is
-the proposed *uniform window-only* route.
+(`source_notes.md`), cited as that source's actual result, not as the
+current published frontier.  That result is real.  What is proved worthless
+is the proposed *uniform window-only* route.
 
 ## 2. The two abc channels
 
@@ -182,7 +182,7 @@ run length is 152927.  At the deep witness
 crossover values at the two recorded scales.
 
 **Verdict (L568 `gap_cost_dlog_law` sharpening; LIVE CARRIER).**  The
-published specialization buys a valid effective cap at the exact additive
+published specialization supplies a valid effective cap at the exact additive
 sign-site, so it is not killed by L5 and is not classified as a
 window-only input.  Its first probe is quantitatively inert and structurally
 offset-dependent: the missing bridge is not “a two-log bound” but a new

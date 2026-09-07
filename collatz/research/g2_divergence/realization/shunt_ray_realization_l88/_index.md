@@ -1,12 +1,17 @@
 ---
 name: research/g2_divergence/realization/shunt_ray_realization_l88
 desc: |
-  Approaches and exploratory material concerning L88:
-  shunt ray realization, with the precise claim and its warrants in theory.
+  Approaches to the open halves of L88's realization gap ledger: whether a
+  level-1 model of axioms (i)-(vii) plus the local per-class cap (viii)
+  can still have sub-polynomial count (gap R-d), and whether the best
+  stationary steered witness attains the game value, gamma-model_k =
+  gamma*_k for k >= 2 (gap R-b), via LP duality. One lead proposes the
+  rational-multiplier weak-duality certificate as the missing upper half
+  of that LP, first at k = 2 against L89's bracket.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/realization/shunt_ray_realization_l88
@@ -20,7 +25,7 @@ exist?) and the stationary value-equality question (gap R-b: is
 gamma-model_k = gamma*_k for k >= 2, via LP duality between the
 Bellman game and stationary schedules?).
 
-[[research/g2_divergence/realization/shunt_ray_realization_l88/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[research/g2_divergence/realization/shunt_ray_realization_l88/leads/_index|leads/]]: The claim's lead folder: observations on the
 realization program's gap ledger. Currently one open lead -- the
 Gibbs dual transport: the rational-multiplier weak-duality
 certificate format the corpus already runs in wall (L563(f)) and

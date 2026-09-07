@@ -77,9 +77,10 @@ Phi = x^24 2^{15 v} at pd points is L304's pd-point form verbatim, the
 same pd/suffix-min-anchor vocabulary — and supplies the deep-arrival
 rate 861 A_2 > 285 O with no Dd condition plus the (v,m) price atlas,
 on the very deep-top face d1l5_1 scopes]]; L521's clause (d) carries
-the per-window cost, cited above. Grades read off the live rows and
-nothing here moves them; this entry asserts navigation and
-possibility, never standing — tier-0 lead material. Neither side
+the per-window cost, cited above. Each cited result keeps the standing
+its own page records and nothing here moves it; this entry asserts
+navigation and possibility, never standing — author-recorded lead
+material. Neither side
 supplies the law: the wall filings name the need and the g1_tower
 instruments price single windows, but nothing yet bounds the
 recurrence of re-anchored starts, and nothing here proves or implies
@@ -95,4 +96,4 @@ overlaps H2 and registers false progress). Then record the L242 and
 L304 discharges as consumptions of the minted law — labeled edges from
 the wall rows to the new object — never re-derivations on the wall
 side. The cross-wiring recorded as labeled edges alone would already
-promote this entry to a route; the law itself is the purchase.
+promote this entry to a route; the law itself is the object sought.

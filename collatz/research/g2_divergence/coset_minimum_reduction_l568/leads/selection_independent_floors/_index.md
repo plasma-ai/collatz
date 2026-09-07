@@ -34,8 +34,8 @@ sqrt scales.
 conditional-inventory clause, filed beside the budget-reach lemma of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
 (item 5, the canonical copy of the lift-budget pincer): the budget-reach
-lemma prices what a LIFT-BUDGETED inventory reaches; the floors here
-price what ANY selection functional -- lift-reading or not -- must
+lemma bounds what a LIFT-BUDGETED inventory reaches; the floors here
+bound what ANY selection functional -- lift-reading or not -- must
 carry.  Read with the budget-reach pincer of
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/full_class_inventory_no_go/_index|full_class_inventory_no_go]],
 they upgrade its no-go seam to selection-independence.
@@ -72,7 +72,7 @@ and `T >= 20,173,760,239,158,637` bits at `(84,53)`.  For a
 two-free-exponent family (`2^t 3^beta`, both unbounded) the floor is
 box-area, minimized at heights `~ sqrt(P log2 3 / W)` bits -- exactly
 21,343.7 bits at `(46,29)` and `2.60358e9` bits at `(84,53)`:
-relaxing the label grammar buys exactly a square root and no more, and
+relaxing the label grammar gains exactly a square root and no more, and
 the coarse information-wall form `log2 H >~ sqrt(1.52 P)` is
 conservative since `log2 3 = 1.5849... > 1.52`.
 
@@ -87,7 +87,7 @@ exactly the congruence cover of
 -- that route pays these floors rather than evading them.
 
 **Lens.**  Both floors are `+1`-blind by construction, declared: they
-price anchor supply and cardinality, never orbit events, and consume no
+bound anchor supply and cardinality, never orbit events, and consume no
 sign.  Nothing here is a kill instrument; the floors serve the
 selection-layer bookkeeping of the conditional clause.
 
@@ -95,7 +95,7 @@ selection-layer bookkeeping of the conditional clause.
 `(27,17)` label set is small enough for the same exhaustive sweep); the
 per-coset (non-over-counted) `|Lambda|` floors; and the composed
 statement "every inventory meeting C1 at rung k carries anchors of
-height `>= f(k)`" as a stated hypothesis-side lemma for the door owner.
+height `>= f(k)`" as a stated hypothesis-side lemma for the door.
 
 **What is not claimed.**  No orbit-demand statement and no inventory
 theorem; no refutation of L568's clause (the floors are lower bounds on

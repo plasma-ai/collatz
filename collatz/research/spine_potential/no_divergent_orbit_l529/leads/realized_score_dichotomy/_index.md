@@ -99,7 +99,7 @@ score discrepancy.
    verified TIF*-class words and the ghost never die -- the observable
    consumes integrality in its domain by definition.
 
-## Map (for the owning front to adopt, rank, or grade dead)
+## Map
 
 1. HELD -- L685's shell (tier 0) or L315's two-horn assembly (tier 2):
    L529 read on words.

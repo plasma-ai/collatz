@@ -7,8 +7,8 @@ desc: |
   thetas, sign asymmetry, the reindex substitution exact) and its
   recession successor (strict climb face invisible to any r <= 6
   column; recession-limit theta = 0 exactly, sign-blind; coast
-  rows column-invisible by semantics). Verdicts carried at their
-  recorded grade.
+  rows column-invisible by semantics). Verdicts author-recorded
+  (tier 0).
 tags: []
 sources: []
 status: walled
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: walled** (recorded instrument verdicts, exact-arithmetic
-LP batteries with no-shared-code checkers at their source; carried
-here at author grade, Tier-0 capped, numbers re-derivable from the
+LP batteries with no-shared-code checkers at their source;
+author-recorded here at tier 0, numbers re-derivable from the
 stated recipes). The question this door closes: can a column of
 certified per-class values — this claim's mu census, extended
 through the reindex identity of
@@ -52,7 +52,7 @@ recession directions, which odd-start rows cannot contain — a
 fence-datum about the population, not the column; (ii) at the
 six critical cells (grid depth 6, window lengths 2/3/4) the
 exact thetas are 0 / ~0.93 / over-absorption past 1, so the
-column buys ~93 percent of the critical violation at length 3;
+column absorbs ~93 percent of the critical violation at length 3;
 (iii) the twin lane's thetas differ by an order of magnitude on
 the same grid geometry, and depth REVERSES the trend between
 signs; (iv) the reindex substitution
@@ -81,11 +81,11 @@ identically, so no extension of the committed table shape can
 price the coast currency; (iii) the extended population is
 critical at every window length — the sub-criticality wall was
 population geometry, as predicted — and the realized-population
-purchase is 0–8 percent at short lengths; (iv) **in the exact
+absorption is 0–8 percent at short lengths; (iv) **in the exact
 recession limit, at every one of the 184 limit cells, both
 signs: violation = pure climb debt K(log2 3 - 1) exactly, dual
 certificate = the climb row alone, theta = 0 exactly — the
-certified column buys NOTHING of the climb debt, and the reading
+certified column absorbs NOTHING of the climb debt, and the reading
 is SIGN-BLIND.**
 
 **The blindness-instance disposition (carried honestly, both
@@ -93,7 +93,7 @@ halves).** The battery was also the test of whether the LP/dual
 object is a further committed local-blindness instance of the
 transport wall. On the odd-start population the blindness kill
 did not fire (maximal sign-distinctness); on the recession-limit
-population the staked kill signature IS met — identical
+population the pre-stated kill signature IS met — identical
 pure-debt values, identical one-row climb duals, both lanes — a
 DEGENERATE instance (the family is blind there because the
 column is empty there), a different genre from the nontrivial
@@ -110,8 +110,8 @@ unbounded-scale channel (the D3 read of
 [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]]) is exactly
 what survives this pricing.
 
-**Reopens if**: (a) the recession-limit blindness is proved at
-theorem grade for all window lengths (the one-row climb dual
+**Reopens if**: (a) the recession-limit blindness is proved
+as a theorem for all window lengths (the one-row climb dual
 plus the structural zero-increment verdict is the proof
 skeleton) — an upgrade, not a reversal; (b) the reindex
 procedure is executed at r = 7 and beyond (a finite per-r

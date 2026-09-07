@@ -311,7 +311,7 @@ correspondingly exact: at `W = 1` the (A.4)-face ceiling excludes nothing
 below `x_min ≈ 10^{2.114·10^12}` (previously printed `10^{2.06·10^12}`).
 Every realizable window has `A_W ≥ 2W`, so the clause stays all-distances
 in FORM and force-empty at every reachable scale; the REACHABLE force
-lives on the `m̃_0 = m̃_W` diagonal (L592 (1.5) grade), owned import-free
+lives on the `m̃_0 = m̃_W` diagonal (L592's display (1.5)), owned import-free
 by
 [[research/g1_tower/recycling_funnel_l427/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling]].
 
@@ -330,8 +330,8 @@ by
    endpoints and span (at `W = 1` that cap is L610's carry cap (1.1) with
    its depth pinch (1.2), which is why `W = 1` closes absolutely; at
    `W ≥ 2` it would cap the window's interior exponent word — depths and
-   gaps — which no standing row does). Composition spends budget for that
-   object, not for a derivation.
+   gaps — which no standing row does). Composition needs that object,
+   not a further derivation.
 3. The falsifier record of this section (telescope identity, positivity,
    bracket, floors, ceiling, both mutations, K-dagger equal-face routing,
    creature discipline) stands as run — extended by a box-complete sweep
@@ -354,7 +354,7 @@ rode the posed display.
 1. HELD — L379 THEOREM U + L577(D) (tiers read live): the hop identity
    and the anchor clock; everything below is stated in its coordinates.
 2. HELD — L579(i),(vi) (tier 1): type rigidity (LTE ladder) and the
-   exact bank telescope; buys the window form `Λ_W` and type-recurrence
+   exact bank telescope; yields the window form `Λ_W` and type-recurrence
    sparsity on any distinct-value orbit.
 3. HELD — L580(a),(b) + the Evertse pass (tier 1; ineffective,
    divergence consumed at L29(i) only): finitely many low–low hops and
@@ -362,7 +362,7 @@ rode the posed display.
    (import landed:
    [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]], tier read
    live), at most `⌈M/2⌉²·A_0` low–low hops ever — finiteness where
-   link 5 buys sizes.
+   link 5 gives sizes.
 4. HELD — the linear-forms import row is minted:
    [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (tier read
    live; the row the trichotomy and pd_pair routes gate on; posed by
@@ -378,12 +378,13 @@ rode the posed display.
    equal-endpoint returns priced by L579(vi) + L328 + L29(i) alone, no
    L591 gate, polynomial force at reachable scales; strictly below 5
    in strength, strictly above it in warrant.
-6. HELD (route-grade) — the two-run collapse above (import-gated like
-   4): per-hop `d <= D*(M)` caps the depth any single bounded-bank hop
-   carries; composed with 5, a bounded-bank return's budget must spread
-   over `>= B/D*(M)` hops — the return cannot be depth-concentrated.
-7. GAP — the churn conversion (owner: the demand_rate_law door's
-   executor): the composition lemma turning "budget → ∞ along every
+6. HELD (author-recorded on this route) — the two-run collapse above
+   (import-gated like 4): per-hop `d <= D*(M)` caps the depth any
+   single bounded-bank hop carries; composed with 5, a bounded-bank
+   return's budget must spread over `>= B/D*(M)` hops — the return
+   cannot be depth-concentrated.
+7. GAP — the churn conversion (posed here, for the demand_rate_law
+   door): the composition lemma turning "budget → ∞ along every
    `<= M`-bank return subsequence" plus per-hop depth caps into the
    door's currency without re-entering its two dead classes (this chain
    prices RETURNS, not exits; the flat family's `m' < m` decreasing
@@ -395,9 +396,9 @@ rode the posed display.
 Sign-site of the path: carry positivity at every link (`Λ_W > 0`; the
 S-unit nondegeneracy; the LTE site). Ghost: dies at links 2, 3, 5. The
 composed warrant today is links 1–5 held (5 at candidate-proof rung,
-import-conditional; tiers read live) plus 6 at route grade; link 7 —
-the churn conversion — is the one remaining gap and the posed
-sub-problem of record.
+import-conditional; tiers read live) plus 6 author-recorded on this
+route; link 7 — the churn conversion — is the one remaining gap and
+the posed sub-problem of record.
 
 ## Divergent-side novelty (the completed sweep's verdicts for this route)
 
@@ -427,7 +428,7 @@ family qualitatively, so novelty language is "explicit-constant,
 box-uniform, orbit-assembled, exponential-floor", never bare
 first-ness.
 
-## Bridge price and referee items
+## Bridge requirements and referee items
 
 1. The linear-forms import row (shared with
    [[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the

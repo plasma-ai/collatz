@@ -110,7 +110,7 @@ three-versus-one separation, nothing more.
    bounds via the dictionary), converting each filed instance into a
    corollary of A4.
 3. Then attack the residual quadrant as its own object — it is the same
-   quadrant the L528 post-floor residual names, so one instrument prices
+   quadrant the L528 post-floor residual names, so one instrument addresses
    both shells' remainder.
 
 ## Lens
@@ -132,13 +132,12 @@ twin divergence countermodel); the exemption is honest and stated.
 (iii) Any instrument reaching into the residual quadrant — that is the
 open frontier this route deliberately does not claim.
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED as a route (the root scout's p2 verdict rides).** A4 is the
-right unifier for the collision mechanism's filed kill instances, and
-its residual quadrant ({exp-or-worse envelope} × {at-or-above-firing
-complexity}) is a sharper statement of where
+A4 is the right unifier for the collision mechanism's filed kill
+instances, and its residual quadrant ({exp-or-worse envelope} ×
+{at-or-above-firing complexity}) is a sharper statement of where
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/_index|the fence]]
-stops than any prior form. The posed six-line proof + the four
-analytic bounds are claim-sized spawn material; they enter the spawn
-queue behind the lift-bit program's fragments, not ahead of them.
+stops than any prior form. The posed six-line proof and the four
+analytic bounds are claim-sized separable sub-problems; they rank
+behind the lift-bit program's fragments, not ahead of them.

@@ -315,5 +315,5 @@ own shadow lives on the strip route (`strip_complexity_quadratic.py`,
 - **Novelty unresolved.** Elementary combinatorics on words + the fenced
   classical contact (parity-vector bijection; Morse–Hedlund/rotation-word
   complexity; Dubickas' slope on the cards). The assembled family
-  statement's novelty question rides the scout's literature docket before
-  any mint.
+  statement's novelty question must be settled against the literature
+  before any mint.

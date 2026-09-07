@@ -33,9 +33,9 @@ full modulus Delta = 2^A - 3^K where no factorization and no Galois
 action is available: per-stratum gcd certificates that eliminate every
 small multiplicative order at once, no divisor named.
 
-**Verification standing (independent steward, refuted-as-stated on one
+**Verification standing (independent verifier, refuted-as-stated on one
 artifact surface; mathematical core survived whole).** An isolated
-verify steward's fresh-context attack left the arbitrary-prime-power
+verifier's fresh-context attack left the arbitrary-prime-power
 identity, the composition law, the exact 1-through-20,000 corner
 elimination, the all-prime joint-order inference, and the known-prime
 anchor all standing. The refutation surface is the evidence contract
@@ -43,9 +43,9 @@ alone: the scan script's success predicate omits the corner
 conclusion — an exact A+1, d = 6 mutation prints the counterexample
 G_6 = 7 and still exits zero. QUARANTINE: the scan script is not the
 checker for the corner conclusion until its exit gate reads that leg.
-Repair shape (named by the steward): the one-line exit gate; a regrade
-after repair is the commissioner's call. No tier moves on this page
-from that survival alone.
+Repair shape (named by the verifier): the one-line exit gate; a change
+of standing after repair needs independent re-verification. No tier
+moves on this page from that survival alone.
 
 ## The proved-form succinct identity
 
@@ -73,7 +73,7 @@ negative twin (7,11) for d <= 30, and yields two exact consequences:
    needed. The scale wall on the naive form is real; the identity is
    its repair.
 
-## The corner elimination (what is already bought)
+## The corner elimination (what is already established)
 
 The exhaustive corner scan (evidence/succinct_identity/) finds
 G_d = 1 for every 1 <= d <= 20000 at the corner cell (11,925

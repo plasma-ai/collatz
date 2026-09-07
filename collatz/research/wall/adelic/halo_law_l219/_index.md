@@ -1,12 +1,18 @@
 ---
 name: research/wall/adelic/halo_law_l219
 desc: |
-  Approaches and exploratory material concerning L219:
-  halo law, with the precise claim and its warrants in theory.
+  L219's halo law reads the 2-adic valuation of the cycle-equation
+  discrepancy as a word-agreement length. Open: an analogue at a wild
+  prime p >= 5 -- run- and block-statistic rules are killed at p = 5
+  by a same-cell pair and machine-refuted for every p <= 59, open
+  beyond. Walled: deciding cycle existence from halo data at any fixed
+  depth, as identical depth-s packages can carry opposite cycle truth.
+  A lead reads Chim's two-logarithm bound as a per-prime cap
+  v_p(2^A - 3^K) <= C(p) log max(A, K).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/adelic/halo_law_l219
@@ -21,8 +27,12 @@ blindness: identical finite-depth halo packages with opposite
 cycle truth; the decisive depth is the rigidity threshold and
 re-poses the problem).
 
-[[research/wall/adelic/halo_law_l219/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the halo
-law. One directory per idea; tier-0 by construction.
+[[research/wall/adelic/halo_law_l219/leads/_index|leads/]]: Leads of L219: the Chim wild-prime cap -- a published two-logarithm
+bound (Chim 2025) whose (2, 3) specialization is an effective
+per-prime cap v_p(2^A - 3^K) <= C(p) log max(A, K) at every wild
+prime p >= 5, the terrain where no word-statistic law is known to
+compute v_p. Author-recorded navigation observations; one directory
+per idea.
 
 ***
 

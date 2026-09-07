@@ -2,7 +2,7 @@
 name: research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma/evidence
 desc: |
   Machine evidence for the rung-quantifier determination: exact
-  arithmetic pricing the three quantifier readings, all-exponent
+  arithmetic comparing the three quantifier readings, all-exponent
   certificates for the two RIDER fence facts, typed weld-interface
   specimens, a complete finite pivot-word census probing
   conductor-reduction stability (label lifts, ladder-gcd overlap,

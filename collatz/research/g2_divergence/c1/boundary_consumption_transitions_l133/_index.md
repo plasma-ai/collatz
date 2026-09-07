@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c1/boundary_consumption_transitions_l133
 desc: |
-  Approaches and exploratory material concerning L133:
-  boundary consumption transitions, with the precise claim and its warrants in theory.
+  Three continuations of L133's h = 1 transition system. Open: the
+  self-similar presentation of the growing affine filtration --
+  generation-(g+1) cuts equal to the generation-g cuts composed with one
+  fixed affine substitution, an exact-cover endgame shape with a kill
+  test and sign discipline -- and constancy of the 10-straggler census
+  across ranges (the nonemptiness half is now L152). Dormant: the h >= 2
+  window levels, graded mod 3^h, expected to transcribe verbatim but
+  never derived or run.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

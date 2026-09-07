@@ -1,13 +1,12 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/verification_record
 desc: |
-  Non-author adversarial disposition for this lead (pooled
-  demand-law-cluster docket, spare lot S3-POSTTAPE) — refuted-as-stated
-  on the mandatory dependency leg alone: the filed package consumes the
-  live author-only L600 row. Lemma S, W1–W6, the conditional no-hijack
-  chain, and the constructed q = 1183 witness all survived fresh
-  disjoint attacks. Graded accepted; no tier is asserted; the lead
-  remains tier 0.
+  Non-author adversarial disposition for this lead (the
+  demand-law-cluster verifier) — refuted-as-stated on the mandatory
+  dependency leg alone: the filed package consumes the live author-only
+  L600 row. Lemma S, W1–W6, the conditional no-hijack chain, and the
+  constructed q = 1183 witness all survived fresh disjoint attacks.
+  Graded accepted; no tier is asserted; the lead remains tier 0.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
@@ -16,9 +15,9 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/verification_record
 
-An isolated fresh-context non-author verify steward
-(`main.collatz.g1.verify_demand_cluster`, the pooled demand-law-cluster
-docket, spare lot S3-POSTTAPE) audited this lead's filed package frozen at
+An isolated fresh-context non-author verifier
+(`main.collatz.g1.verify_demand_cluster`, within its demand-law-cluster
+pass) audited this lead's filed package frozen at
 commit `879fe71bb18eb0f708ab72ddedf2da16f55613b9` and returned
 **refuted-as-stated**, verbatim: "Lemma S, W1–W6, the conditional
 no-hijack chain, and the constructed q = 1183 witness survived fresh

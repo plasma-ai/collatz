@@ -42,6 +42,6 @@ any closure of this door must read something other than entry depth.
 revisits D3 <= D0 states with unbounded log2 x. The quantitative
 structure of such flat returns — what a walk confined to
 bounded-storage re-certification must pay per segment — is the
-terrain of the chain's next round
+terrain of the chain's next claim
 ([[theory/wall/wallb/d1/L295_flat_return_ledger/_index|L295]]), which prices funded
 flat-to-flat growth without killing this face.

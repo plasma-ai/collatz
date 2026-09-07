@@ -2,7 +2,7 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/verification_record
 desc: |
   Non-author adversarial disposition for the schedule-family section
-  (repair-regrade steward, lot 1) — refutation-failed: the family
+  (independent post-repair verifier) — refutation-failed: the family
   theorem over the whole inventory Π (DIV* and H1 for every W(D), the
   memberwise polynomial multiplier bound, the uniform quadratic factor
   ceiling, the realizer exclusion, and the continuum injective
@@ -17,16 +17,15 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/verification_record
 
-An isolated fresh-context non-author verify steward
-(`main.collatz.verify_fence_regrade`, lot 1) audited the repaired
+An isolated fresh-context non-author verifier
+(`main.collatz.verify_fence_regrade`) audited the repaired
 schedule-family section of this lead frozen at commit
 `7840f2ce30cbd07cdf88029c005e29590e612c18` and returned
 **refutation-failed**, verbatim: "The repaired schedule-family surface
 survived every named mathematical, evidence, mutation, consequence, and
 dependency attack in this cycle." The grading record carries the
-verdict as: lot 1 refutation-failed whole — the repaired surfaces hold
-their first survived independent cycle (one cycle; no two-cycle policy
-event).
+verdict as refutation-failed whole — the repaired surfaces hold their
+first survived independent cycle (one cycle only).
 
 ## What survived
 
@@ -51,9 +50,9 @@ its greedy word `W(D)` built by the largest-`m_i` integer power test:
   coverage statement, with no class-density, all-quadratic-words,
   map-gap closure, or reduction claim.
 
-The steward re-derived the weakest steps (the tail pd criterion with
+The verifier re-derived the weakest steps (the tail pd criterion with
 its quantifier order, and the uniform quadratic count) and ran a
-structurally disjoint keeper harness, adopted at
+structurally disjoint keeper harness, retained at
 [evidence/verify/disjoint_schedule_space.py](evidence/verify/disjoint_schedule_space.py)
 with named red input `--mutate-head`.
 

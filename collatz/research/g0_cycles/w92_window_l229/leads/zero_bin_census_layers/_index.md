@@ -1,14 +1,14 @@
 ---
 name: research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers
 desc: |-
-  Open lead: the zero_bin_automaton door was shelved because the
-  automaton and census layers it assumes had not been built -- those
-  layers now exist. L59's group-ring DP is the door's per-prime
+  Open lead: the automaton and census layers the zero_bin_automaton
+  door lacked now exist. L59's group-ring DP is the door's per-prime
   zero-bin machine, L85's coset itinerary a free product-automaton
   factor, L91 the decider discipline for NFA-presented families, L69
-  the standing price on the door's regularity question. The door's
-  first test at p = 17218217 is funded, not hypothetical. Tier-0
-  lead.
+  the exact rate at which the full Terras coding relation resists
+  regularity -- the benchmark for the door's regularity question. The
+  door's first test at p = 17218217 needs only construction over
+  existing machinery. Tier-0 lead.
 tags: []
 sources: []
 status: open
@@ -50,8 +50,9 @@ shadow]], and the
 [[research/g0_cycles/w92_window_l229/leads/corner_rotation_calculus/_index|corner_rotation_calculus
 lead holds the word-side instrument for the door's regularity
 question]]; this lead files the rest of the estate -- the constraint
-factor, the decider discipline, the price on the hinge -- and the
-funding of the door's own first test.
+factor, the decider discipline, the quantified nonregularity
+benchmark on the hinge -- and the concrete form of the door's own
+first test.
 
 **What it rests on.** Four recorded results, each read at its own
 page's strength:
@@ -88,7 +89,7 @@ page's strength:
 - [[theory/models_computation/L69_terras_coding_nonregular/_index|L69's wall
   theorem: the Terras coding relation of the shortcut map is not
   synchronized-regular, and the depth-j Nerode resolution of live
-  prefixes is exactly ord_{2^j}(3) * 2^j]]: the standing price on the
+  prefixes is exactly ord_{2^j}(3) * 2^j]]: the benchmark for the
   door's sharp unasked question -- is the residual word-class regular
   at block granularity? -- telling the automaton designer which
   couplings of 2-adic class data and value data provably resist
@@ -105,8 +106,8 @@ regularity (L69). The door's concrete first test at p = 17218217 --
 Delta's known prime divisor, both facts one-line
 modular-exponentiation checks -- therefore asks for finite-state
 construction over machinery already filed, not for new theory. What
-the test buys is the decision of the door's regularity question and
-the twin gate at that prime, never a promised kill: the
+the test settles is the door's regularity question and the twin gate
+at that prime, never a promised kill: the
 block_residue_automaton lead's honesty rider records L531's
 all-survive branch REALIZED at this very prime, so per-prime
 emptiness can fail branch-wise at the one prime the ledger holds.
@@ -118,9 +119,9 @@ residue argument, never the kill; the twin duty on the m92_residue
 door gates any closing statement, and the door's twin gate (the
 product automaton at the 3n-1 twin cells must stay nonempty and
 accept exactly the realized twin words) is the executable form of
-that fence. Second, L69 prices the regularity question; it does not
-answer it: its theorem is about the full Terras coding relation at
-step data (3, +1), not about the corner's residual word-class, so
+that fence. Second, L69 quantifies nonregularity for the full Terras
+coding relation at step data (3, +1); it does not answer the door's
+question, whose subject is the corner's residual word-class, so
 block-granularity regularity at the corner is neither implied nor
 refuted by it -- which is exactly why the door's question is still a
 question. Third, L91 transports as method, not statement: its theorem

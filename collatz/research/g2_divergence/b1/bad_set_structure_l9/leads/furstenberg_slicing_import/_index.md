@@ -7,27 +7,27 @@ desc: |
   dimension arguments. The Collatz translation: a slicing statement for
   the never-dip class against the finite-support filtration of
   Z+; the bridge obligation is invariance transport; the
-  summability leg of the toll is priced -- reciprocal sum below
-  0.034 above the floor, either sign.
+  summability leg of the toll is bounded by an exact rational --
+  reciprocal sum below 0.034 above the floor, either sign.
 tags: []
 sources: []
 status: open
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import
 
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/_index|..]]
 
-[[research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import/evidence/_index|evidence/]]: Machine support for the lead's priced bridge: the L47 survivor
+[[research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import/evidence/_index|evidence/]]: Machine support for the lead's quantified bridge: the L47 survivor
 recursion cross-checked against literal word enumeration and
 L498's integer anchor hinges, the L497 and L498 bounds on the
 rebuilt counts at every level, exhaustive both-sign fidelity of
 the threshold-window chain at low starts and just above the
 floor, the exact rational reciprocal bound as a function of the
 floor with its toll floors, and the T_{3,-1} basin census
-pricing the twin.
+measuring the twin.
 
 ***
 
@@ -82,14 +82,14 @@ this import must deliver.
 **Bridge obligation.** Target-statement import, not an equivalence:
 a proved Collatz slicing statement would imply non-realization,
 while the published theorems imply nothing here, because ND is
-neither x2- nor x3-invariant. The obligation, priced before any
+neither x2- nor x3-invariant. The obligation, stated before any
 dimension arithmetic counts: establish an invariance transport from
 ND -- a survival-cylinder class over the 2-adic shift with 3-adic
 recording -- to the x2/x3-invariant category, and state exactly
 which +1-dependent refinement of the class is sliced (the warning
 inherited from the grave).
 
-**One part of the toll is priced: the reciprocal sum above the
+**One part of the toll is quantified: the reciprocal sum above the
 floor.** The naive slicing statement addresses
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]]'s
 b-blind coefficient-survival class, and the compact-skeleton grave
@@ -133,7 +133,7 @@ twin's root set. The critical 1/m shape is therefore summable over
 the root set, with sum below one for any uniform constant below
 29.7.
 
-**What the price actually buys, and what it costs.** The bound is
+**What the reciprocal bound gives, and what it costs.** The bound is
 b-blind: both signs consume the same N3. Read as a function of the
 floor it becomes sharp about where the sign obligation lives. The
 reciprocal bound over never-dipping roots exceeding 2^{k0-1} falls

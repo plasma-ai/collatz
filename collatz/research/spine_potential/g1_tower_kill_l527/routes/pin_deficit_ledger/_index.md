@@ -247,7 +247,7 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    `ΔH = L3·D − D' − 1 + κ` at `g = 1`: `ρ > 5/3` — pd terrain does not
    exist over Z₂ (anchor scores strictly increase; for integers,
    positivity alone forces attained records: the pd record structure is
-   archimedean data, purchasable by no word); `ρ ∈ [L3, 5/3]` — killed
+   archimedean data, available to no word); `ρ ∈ [L3, 5/3]` — killed
    by the telescope + `m ≥ 1` +
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1): the
    bank falls, so each rigid word carries a per-word non-integrality
@@ -259,11 +259,11 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    kill in the diagram is positivity/integrality-side, never
    congruential — consistent with the closure recorded on
    [[research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall/_index|finite_modulus_closure_wall]]
-   (the pin consumes exactly its opt-ins (β) integrality of the
-   accumulated carry and (γ) archimedean magnitude, with moduli growing
-   along the orbit — not a finite-modulus argument).
+   (the pin consumes exactly two of that wall's reopening inputs, (β)
+   integrality of the accumulated carry and (γ) archimedean magnitude,
+   with moduli growing along the orbit — not a finite-modulus argument).
 
-## What landing would buy
+## What landing would give
 
 A deficit-rigidity statement on any positive-density hop class is an
 arithmetic-injection-form fragment for gap g1 in the demand law's own
@@ -295,32 +295,31 @@ vacuous floor into par-sized certificates on the H1-cheap class; whether
 the printed literature contains the late-window aggregation is not yet
 checked and rides any mint pass as an obligation.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment
 
-**ADOPTED — route rank 3 on this shell's ladder,** behind the
-tape-currency lanes: the coset/S-unit closure relocated the surviving
-demand load to the integrality address, and this route's currency is
-clearance-side. The graded assets are the seed-free 3-adic mantissa pin
-(link 3), the corridor word bound (`m_0 ≥ 2^3438` at 13 hops, link 7's
-corridor), and the deficit dictionary `δ_3 = δ_2 + O(1)` (link 4). The
-two posed sub-problems (deficit rigidity, link 5; the √(log2 3)-shell
-occupation law, link 6) and the single-branch exit problem beside them
-are spawn material, never this front's own pose. Consumption condition:
-compositions with the door's demand law price in clearance currency
-only — no positional or finite-window instrument may consume this route
-(L600's obstruction corollary).
+A route of lower promise than the tape-currency lanes: the coset/S-unit
+closure relocated the surviving demand load to the integrality address,
+and this route's currency is clearance-side. Its assets are the
+seed-free 3-adic mantissa pin (link 3), the corridor word bound
+(`m_0 ≥ 2^3438` at 13 hops, link 7's corridor), and the deficit
+dictionary `δ_3 = δ_2 + O(1)` (link 4). The two posed sub-problems
+(deficit rigidity, link 5; the √(log2 3)-shell occupation law, link 6)
+and the single-branch exit problem beside them are separable attacks in
+their own right. Consumption condition: compositions with the door's
+demand law price in clearance currency only — no positional or
+finite-window instrument may consume this route (L600's obstruction
+corollary).
 
-**ADOPTED-note — the single-hop √L3 pin.** The single-hop floor
+**The single-hop √L3 pin.** The single-hop floor
 `m' ≥ minrep((2^g − 1)·2^{−(g+d')} mod 3^d)` with its `ρ = √(log2 3)`
-shell boundary (link 6) is adopted as an instrument-shelf entry;
-consumption is gated on this route's rank.
+shell boundary (link 6) stands as an instrument-shelf entry; its
+consumption follows the condition above.
 
-**ADOPTED (owner's pass) — the sharpened ladder.** The closed-form lift
-recurrence (the affine increment law — THEOREM U at address level), the
-deficit dichotomy (super-ceiling deficit is exact integer borrowing,
-unbankable), and the chain-lift pruning stand as filed at their stated
-rungs. The route's open sub-problem is now exactly the single-branch
-exit problem in steering-capacity form — a uniform contraction/exit
-estimate for the one surviving high-deficit branch per window, or an
-aiming-witness refutation — spawn-sized, held at the owner's pen for
-commissioning decisions.
+**The sharpened ladder.** The closed-form lift recurrence (the affine
+increment law — THEOREM U at address level), the deficit dichotomy
+(super-ceiling deficit is exact integer borrowing, unbankable), and the
+chain-lift pruning stand as filed at their stated rungs. The route's
+open sub-problem is now exactly the single-branch exit problem in
+steering-capacity form — a uniform contraction/exit estimate for the one
+surviving high-deficit branch per window, or an aiming-witness
+refutation.

@@ -42,7 +42,7 @@ an exactly rational all-heights envelope]], and
 that engine up the rung ladder with strict certificates -- strict
 envelope, strict rung monotonicity, per-rung gaps -- by exact integer
 and rational comparisons only]]; each holds tier 1 from its own
-independent fresh-context verification campaign, and together they
+independent fresh-context verification, and together they
 are exactly the two-sided bracket instrument class that clause (iii)'s
 h_2..h_6 certificates require. On the enumeration side,
 [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348(c) proves
@@ -70,8 +70,8 @@ charge route -- Lemma ST's g*(j)+1 per-window dwell charge -- and the
 entrance-band closure behind kill(S)'s corridor]], and that composite
 is the leading way in on
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the G2'
-top-density front whose ranked board carries the KS-mass closing
-composite]]. A discharged L536 caveat is priced directly into that
+top-density front whose ranked doors carry the KS-mass closing
+composite]]. A discharged L536 caveat feeds directly into that
 chain.
 
 **Sign-site.** The brackets certify survival-side spectral data; the
@@ -90,7 +90,7 @@ with named in-tree instruments.
 
 **Fences.** Navigation only: nothing here moves L536's tier -- its
 warrant stays outside the tree until the recomputation is run and
-audited. The L494/L495 tier-1 grades cover those claims' own
+audited. The L494/L495 tier-1 standings cover those claims' own
 statements (slope-only Beatty-block products), never L536's corridor
 cocycle, and no inequality between the two matrix families is
 asserted. No probe has been run.

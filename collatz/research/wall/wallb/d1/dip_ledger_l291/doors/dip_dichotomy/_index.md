@@ -1,7 +1,7 @@
 ---
 name: research/wall/wallb/d1/dip_ledger_l291/doors/dip_dichotomy
 desc: |
-  The round's named synthesis, open on both sides: on a divergent
+  The dip ledger's named synthesis, open on both sides: on a divergent
   tail, either the dip profile is bounded (events recur with DL2's
   explicit B-constants) or dips of arbitrary mass occur (and each
   big dip carries unbounded sub-critical mass or launches from

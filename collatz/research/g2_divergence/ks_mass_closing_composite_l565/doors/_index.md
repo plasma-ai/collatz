@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors
@@ -23,7 +23,7 @@ but their re-earned-tier consumption and the whole-composition
 adversarial pass remain open. Closing it needs the same orbit-run-decomposition
 object the source program's kernel spine identified.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, re-priced): Lemma ST -- the per-window dwell
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, re-scoped): Lemma ST -- the per-window dwell
 charge on every beyond-threshold non-dipping window -- has no
 reachable statement anywhere, but every displayed constant
 decodes into Terras's admissible-word count, so g*(j) is
@@ -44,13 +44,13 @@ UP-exit windows ride only analytic ~2^{0.9502 j} derivations --
 the one segment of the financing not on an exact-integer
 certificate. Extending the exact far-band certificate past
 100000, or proving the analytic law as a theorem, is the
-sharpest single purchase left on the DIV face.
+sharpest single advance left on the DIV face.
 
 ***
 
 The four doors are the claim's gap inventory G1-G4, carried
 exactly as the composition names them; G5 (what the composite does
-not buy) is scope prose on the claim page, not an approach. The
+not establish) is scope prose on the claim page, not an approach. The
 write-up door is the gate: G4 closes with it, G3 closes by the
 source-statement import rather than at the write-up, and G2 is the
 one leg that needs new mathematics or new certificates.
@@ -61,5 +61,5 @@ They stay recorded on the scope-audit forensics (the
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing]]
 route and the
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence]]
-lead) pending their evidence legs; door status is the owning
-front's decision, taken when those legs land.
+lead) pending their evidence legs; whether they become doors is
+decided when those legs land.

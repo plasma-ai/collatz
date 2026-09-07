@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/deep_funnel_identification_l567/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
+  The claim's lead folder: durable observations on the
   funnel's owed identity weld -- the stride-window descent that
   reduces the door's index-3 half to statement work in L568's
   window grammar, the d4_d5 descent template that names the

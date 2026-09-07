@@ -53,7 +53,7 @@ break_ledger door: -1's <2>-coset mod 3^d realized as break targets]], the
 door this row's shared ledger reads on the divergent side.
 
 **Where it points.** This claim's named missing object — the
-divergent-side window-ledger demand law, priced at
+divergent-side window-ledger demand law, stated at
 [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|the
 demand_rate_law door]] — and the kernel branch's named missing
 proper-segment floor — the bound L561's fence expressly withholds and
@@ -92,9 +92,10 @@ THEOREM U on
 identity m'*2^{d'+v} = 3^d*m + (2^v - 1) yields the demanded coset form in
 one line]]; the carry identity with both strict bounds on t at L561's
 clause (e); the kernel identification at L548 (F1) and L557 (b), cited
-above. Grades read off the live rows and nothing here moves them; this
-entry asserts navigation and possibility, never standing — tier-0 lead
-material. Neither side supplies the floor: the dictionary converts a
+above. Each cited result keeps the standing its own page records and
+nothing here moves it; this entry asserts navigation and possibility,
+never standing — author-recorded lead material. Neither side supplies
+the floor: the dictionary converts a
 bound, it does not create one, and nothing here proves or implies anything
 about Collatz divergence.
 
@@ -107,5 +108,5 @@ realized break census (the all-deep first-return witnesses
 x_0 = 3, 23, 39, 5631, whose break-coset congruences are already
 machine-checked in L379's evidence), and recorded as the two-completion
 pin this claim's prose promises. That lemma promotes this entry to a
-route; the successor purchase is unchanged — the floor itself, priced at
-the demand_rate_law door.
+route; the object still sought is unchanged — the floor itself, as stated
+at the demand_rate_law door.

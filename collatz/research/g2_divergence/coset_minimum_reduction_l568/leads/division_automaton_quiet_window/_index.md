@@ -41,8 +41,8 @@ lower bound (this claim's MISSING object) is EQUIVALENT to a quiet-window
 visitation statement: the machine, started at the anchor register value,
 does not visit registers below the window's floor during the window.
 
-Implication direction: equivalent. Bridge obligation: discharged, and
-priced at zero -- the identifications (i)-(iii) are verified by the probed
+Implication direction: equivalent. Bridge obligation: discharged, at no
+cost -- the identifications (i)-(iii) are verified by the probed
 copy on the predecessor ladder
 ([[research/g2_divergence/coset_minimum_reduction_l419/leads/division_automaton_quiet_window/_index|the probed twin]],
 evidence leg at D = 7153: anchor b_0 = 13^(-1) = 2201, one complete orbit
@@ -57,24 +57,24 @@ entire content of the windowed object lives in the SECTION coordinate
 (the representative in (0, D)); the +D carry is the section's reduction
 map. Every instrument stated purely in coset-class terms is blind to the
 object -- the conductor-level echo of the corpus law that value-grade,
-integer-side inputs are the surviving channel. Triage rule this buys: a
+integer-side inputs are the surviving channel. Triage rule this yields: a
 proposed instrument that factors through the quotient rotation is
-pre-priced dead here.
+ruled dead here in advance.
 
 **Upgrade.** Run the sign separator's general-(q, s) ledger machinery AT
 q = 1, s = +D on the section -- the twin-strip apparatus applied to the
 borrow machine itself; whether its positivity mechanism has a q = 1
 analog on the section is a sharp, checkable question.
 
-**Pricing.** The bridge costs nothing because the reformulation is a
+**Cost of the bridge.** The bridge costs nothing because the reformulation is a
 restatement: the equivalence transports the question into the section
 coordinate and does not constrain the minimum there by so much as one unit,
 so the whole of this lead's difficulty is the quantitative bound. Reading
 the equivalence as evidence of quantitative repulsion is the specific error
-the pricing forecloses, and an instrument that only re-expresses the
-section event -- the quiet-window reading included -- is pre-priced dead
-alongside the quotient-factoring ones, for the same reason at one remove.
-Adoption reads the probed copy on L419's ladder.
+this assessment forecloses, and an instrument that only re-expresses the
+section event -- the quiet-window reading included -- is ruled dead in
+advance alongside the quotient-factoring ones, for the same reason at one
+remove. The probed copy on L419's ladder carries the evidence.
 
 **Registers.** State machine: B_D itself -- the +1 (here the +D carry)
 sits in the odd transition, nowhere else. Geometric: quotient rotation
@@ -83,7 +83,7 @@ a cusp-excursion reading gives the same
 picture on the modular surface.
 
 **Sign-site.** The carry transition IS the sign-site: every 1-bit of the
-output stream is one +D consumption, and the window statement prices how
+output stream is one +D consumption, and the window statement measures how
 long the machine can run carry-free.
 
 **Fences.** Offset-windowed and index-carrying by construction; no

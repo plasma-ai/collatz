@@ -47,8 +47,7 @@ their recorded scopes. The
 retains the threshold event, certified brackets, and safe width and remains
 proved at tier 0. Its repaired whole statement needs its own independent pass.
 Finite-band firing mass additionally needs finite-cylinder endpoint errors;
-the exponential decay rate remains unproved. Neither obligation is an
-unrecorded campaign closeout.
+the exponential decay rate remains unproved. Both obligations remain open.
 
 **Theta dual expansion.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta page]]
@@ -70,7 +69,8 @@ actual repaired literals of:
 - [[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/_index|event-stream cap]]:
   the SUPPLY-ZERO boundary and lock families.
 - [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually periodic TIF]]:
-  the corrected grading description and its exact scope.
+  the repaired dependency statement (eventual periodicity implies rationality;
+  the converse is open) and its exact scope.
 
 All four remain author-recorded at tier 0; the repairs inherit neither earlier
 candidate verdict. The same restriction applies to
@@ -240,5 +240,6 @@ committed inputs before any history reset.
 
 In particular, an independent verdict on a frozen earlier statement must not be
 rewritten to imply that the verifier read a later repair. Continuing the
-mathematics requires the exact scope and the reproducible evidence, not the
-operator's assignments, prices, messages, or timing.
+mathematics requires the exact scope, the reproducible evidence, and the
+reviewer attribution and audited-subject provenance those records carry, not
+the operational assignments, prices, messages, or timing around them.

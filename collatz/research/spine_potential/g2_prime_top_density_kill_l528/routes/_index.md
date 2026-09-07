@@ -1,19 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes
 desc: |
-  The G2' shell's map shelf, ranked by the owning front: 1
-  div_face_direct_kill, the map of record; 2
-  face_freeze_anchor_form, 3 board_composition_path, 4
-  reset_chain_transience (each ADOPTED); 5 omega_core_reformulation
-  and 6 pd_word_class_dictionary, live, unadopted; 7
-  occupancy_capacity_squeeze, survey-filed; 8
-  forced_window_reduction, dead. Off-rank: window_floor_strip_kill,
-  graded+adopted census instrument closing the (1, 139/138) band
-  slice; event_stream_reload_floor, open, below it.
+  End-to-end maps and reformulation routes toward the G2' kill (L528):
+  the DIV/CARRY face split at the cofinal-tameness clock (the map of
+  record), the anchor-stream face freeze, the composition of the g2
+  divergence rows, the reset-chain, band-coordinate and seed-support
+  maps, the corner and band kills, and dead or re-scoped routes with
+  their obstructions. Every live map converges on the CARRY face
+  (PF-H2-minus); the open cells include the high-entropy band words and
+  the steady-drift residual.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -46,8 +45,8 @@ has polynomial complexity at EVERY c (Matveev), so the greedy
 family dies at every target (c <= 1 via FLOOR). Repaired per the
 cycle verdict (evidence/verify/); not a closure of L528.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, adopted by the owning front as its second
-live map: the live g2 board (L565/L566/L567/L568 with
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, the second live map beside
+div_face_direct_kill: the live g2 board (L565/L566/L567/L568 with
 L343/L393/L396 beneath) composed to the G2' kill. The board
 reaches L528, not L529 (the survivor is the H1 horn, cross-front,
 no discount); the sufficiency seam is HELD at this target's
@@ -59,8 +58,8 @@ throughout.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer/]]: Open route (tier-0 lead material): the center gate reduced to
 per-rung arc repulsion by an exact zero-loss descent equivalence (no
 discrete log), feeding the rung-transfer induction toward (RES) on
-h2_cap_div. Two mint-ready specs stand for the owning front's pen:
-the guarded descent law (boundary-hardened) and the
+h2_cap_div. Two mint-ready specs stand: the guarded descent law
+(boundary-hardened) and the
 monomial-window floor (twelve-rung leg plus two-sign argument).
 The census-level
 sign-sensitive dock appendages are dead as probed; the open joints
@@ -86,7 +85,7 @@ firing-condition card.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
-(L315 tier 2; the freeze adopted at tier 0 with its clearance
+(L315 tier 2; the freeze held at tier 0 with its clearance
 contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
 both tier 1, its WITHOUT-FLOOR programme insurance only), one
 gap: entry 4, the CARRY face, owned by this front, is the whole
@@ -111,14 +110,14 @@ third frontend: reload phases pull back to congruences on the pin
 DEFICIT, above the cylinder window. Any floor must respect the
 run-cluster overlap and quotient-reset dichotomy.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Re-scoped by the owning front to a quoted-source base-rung
-candidate, unranked: L548's F1 weld composed with the quoted
-p-adic two-log lower bound (Bugeaud-Laurent 1996, Chim 2025
-constants) would give a family-cut-free windowed floor. The driver
-checks the F1 identity and 8 grid cells exactly, the quoted bound
-as calibration only; the source specialization, the Chim
-sharpening and the consumer-coverage census are owed. If landed
-it gives a published partial Phi-trigger on f1-collapsed cells.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Re-scoped to a quoted-source base-rung candidate, unranked: L548's
+F1 weld composed with the quoted p-adic two-log lower bound
+(Bugeaud-Laurent 1996, Chim 2025 constants) would give a
+family-cut-free windowed floor. The driver checks the F1 identity
+and 8 grid cells exactly, the quoted bound as calibration only;
+the source specialization, the Chim sharpening and the
+consumer-coverage census are owed. If landed it gives a published
+partial Phi-trigger on f1-collapsed cells.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
@@ -134,7 +133,7 @@ statement (identity I4, verified with converse): seed-window
 functionals finer than positivity are priced out at the fifth
 wall W5. The sighted corridor is one object (a survey judgment):
 the kick-forcing principle on the kicked contraction, sign inlets
-only the switch constants and eps_j > 0. I4/W5 core adopted; the
+only the switch constants and eps_j > 0. I4/W5 core retained; the
 echo coordinates are CLOSED; the toll clause (1') is mandatory;
 the live ground is the switch renewal law R23/R32.
 
@@ -177,8 +176,8 @@ every divergent tail eventually lives in S_B for every B with
 divergent reciprocal sum (bridge proved in-entry, no H2 input), so
 MASS-TaoCC -- some B has finite reciprocal S_B-sum -- empties FaceDIV
 for every W and reduces L528 to FaceCARRY. Deliberately unwindowed:
-the exceptional-set shape counting methods natively produce; priced
-one named exponent beyond Tao 2019's log-density zero.
+the exceptional-set shape counting methods natively produce, one
+named exponent beyond Tao 2019's log-density zero.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|korobov_repetend_reformulation/]]: Open route (lead; reformulation, equivalence): by Korobov's
 identity, the windowed ⟨2⟩-coset minimum at any odd conductor D
@@ -260,8 +259,8 @@ residual layer.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
 An exact pd reset law recasts H2 as non-escape of a one-dimensional
 chain of reset seeds read at pd times; the face kill becomes chain
-transience under Div and CT. ADOPTED by the owning front (its
-standing pose runs here). Linear Lyapunov family dead (response-identity
+transience under Div and CT; the standing pose runs in these
+coordinates. Linear Lyapunov family dead (response-identity
 kill); seed-only excursion charges dead (L582 brick, obstruction iv);
 the missing object is a funding-stream-at-base-value liminf coupling.
 
@@ -271,15 +270,14 @@ H2-sampled anchor (pd, Q_r <= 5V), log2 m' > log2 A − (5/3)(g + V),
 so with an adaptive threshold h(A) → ∞, h = o(log A), each sampled
 hop either spends g > h into the even run (superconstant value
 crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
-endpoint gcd. Two open arms close the two channels. For the owning
-front to adopt, rank, or grade dead.
+endpoint gcd. Two open arms close the two channels.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map/]]: Open end-to-end map: L528 in the 2-adic digit coordinate — the
 binary support of the fixed seed nu(w). Held prefix at tier 1;
 the tape face makes the kill a digit statement, the stratum
 trichotomy prices the archimedean channel out of two strata, and
 the confinement ledger is the instrument shelf on the canonical
-cell. Gap docket g1-g4; g1 (pointwise non-stabilisation) is the
+cell. Gaps g1-g4; g1 (pointwise non-stabilisation) is the
 posed sub-problem — first proved class and prior-art instance
 close on carry_nonstabilisation_principle. Tier 0.
 
@@ -311,13 +309,13 @@ collapse). Convention joint PINNED (nu = n* at 2^700); corner
 F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
 is candidate-proved. Non-promotable subclass ground.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead), re-scoped by the owning front to the exact
-finite/profile fence; unranked as a theorem route. Certified
-content is the finite profile (291-bit reach ceiling near K = 320,
-negative by K = 500; L567 refinement, 408 collision pairs, 0
-violations). The bulk form — almost every {P,Q} residual word has
-finite reach via the 010-junction decoder transport — is a named
-proof obligation, not established here.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead), re-scoped to the exact finite/profile fence;
+unranked as a theorem route. Certified content is the finite
+profile (291-bit reach ceiling near K = 320, negative by K = 500;
+L567 refinement, 408 collision pairs, 0 violations). The bulk
+form — almost every {P,Q} residual word has finite reach via the
+010-junction decoder transport — is a named proof obligation, not
+established here.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier
 contains a strictly stronger per-window theorem — WINDOW-FLOOR:
@@ -325,24 +323,20 @@ N_J <= 8(J+1)*2^{J*delta2} points per dyadic block, J >= 29, with
 sharp in-tree exponent delta2 = 138/139. Composed with the
 realized height law through MASTER it empties every growth
 exponent in (1, 139/138) and every eventual envelope (little-o) —
-graded and adopted as a census instrument, not a kill; it
+a census instrument, not a kill; it
 discharges L565's conclusion (ledger_census_power_saving).
 
 ***
 
-The shelf holds this kill's filed end-to-end maps and reformulation routes; the
-owning front adopts, ranks, or grades each dead, and the ranking of record is
-the desc above. Eight stand here: the div_face_direct_kill map of record and
-the dead forced_window_reduction, both the front's own; the adopted face-freeze
-anchor form, which fixes the DIV/CARRY face predicates of the working
-decomposition as exact functionals of the anchor stream and carries the two
-fences any CARRY killer must price; the adopted board-composition path (the
-second live map, carrying the scope repair); the omega-core reformulation
-and PD word-class dictionary, graded live and unadopted; and the two DIV-face
-kill poses in orbit coordinates, survey-filed and awaiting the front's
-adoption — the reset-chain transience recasting and the occupancy capacity
-squeeze, each with its missing object named and its dead sub-families fenced.
-The cross-horn assembly that consumes this shell lives on
+The shelf holds this kill's end-to-end maps and reformulation routes. The
+principal ones: the div_face_direct_kill map of record and the dead
+forced_window_reduction; the face-freeze anchor form, which fixes the DIV/CARRY
+face predicates of the working decomposition as exact functionals of the anchor
+stream and carries the two fences any CARRY killer must answer; the
+board-composition path (the second live map, carrying the scope repair); the
+omega-core reformulation and PD word-class dictionary; and the two DIV-face
+kill poses in orbit coordinates — the reset-chain transience recasting and the
+occupancy capacity squeeze, each with its missing object named and its dead
+sub-families fenced. The cross-horn assembly that consumes this shell lives on
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]'s ladder; the lanes'
-own programs live in the [[theory/g2_divergence/_index|g2_divergence area]], whose
-front owns adoption and ranking.
+own programs live in the [[theory/g2_divergence/_index|g2_divergence area]].

@@ -33,7 +33,7 @@ live on their doors.
 
 **What would change this door.** A genuinely horn-blind
 instrument -- one bounding divergence without reading pd depth
-behavior -- would be a new route and a new door. None is filed,
-proposed, or priced anywhere in this tree; the door records that
+behavior -- would be a new route and a new door. None is filed
+or proposed anywhere in this tree; the door records that
 absence as a fact about the corpus, not a theorem about the
 problem.

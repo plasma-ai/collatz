@@ -38,9 +38,9 @@ duplicate.
 equivalence posed per the anatomy's lead form — the complexity
 statement named, the Collatz fragment named, the implication
 direction stated (equivalent / stronger / weaker-but-informative),
-the bridge obligation priced or proved, a first probe run at toy
-scale in exact arithmetic; or (b) the honest closure — a
-characterization of why no equivalence exists at the corpus's
+the bridge obligation stated with what it requires or proved, a first
+probe run at toy scale in exact arithmetic; or (b) the honest closure
+— a characterization of why no equivalence exists at the corpus's
 fragments (e.g. the certificate classes' known kills bar every
 reduction shape the pose names), filed as an obstruction record.
 A costume that forgets where the +1 sits fails the compass and does

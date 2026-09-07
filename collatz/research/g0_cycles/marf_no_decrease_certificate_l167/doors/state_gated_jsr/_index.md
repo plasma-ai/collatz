@@ -28,8 +28,8 @@ c = +1 matrix system. Runs in under a second, no flags.
 ***
 
 **Status: walled** (by exact-rational witness, carried in this door's
-own evidence; the walling is a computation, not a theorem page — the
-grade is stated below).
+own evidence; the walling is a computation, not a theorem page — its
+standing is stated below).
 
 **The program.** In the pole coordinate u = x + c/3 the shortcut step
 x -> (3x + c)/2^a is exactly linear: (u, 1) -> M_a(c) (u, 1) with
@@ -59,20 +59,20 @@ is quotiented out — the all-ones gate, affine-slack sign — is
 pre-existing classical arithmetic, not a positivity unlock.
 
 **Do not conflate.** This wall is a mathematical falsification of the
-specific root claim, by witness. It is independent of the separate,
-judgment-grade closure of generic "JSR / matrix-norm search"
-proposals (a strategic ruling, no refuting theorem); refuting either
-does not reopen the other. A future norm-family attempt must survive
-this door's conjugation witness even after satisfying that ruling's
-opt-in.
+specific root claim, by witness. It is independent of the separate
+closure of generic "JSR / matrix-norm search" proposals, which is a
+judgment with no refuting theorem; refuting either does not reopen
+the other. A future norm-family attempt must survive this door's
+conjugation witness even after meeting that closure's reopening
+condition.
 
-**Grade and opt-in.** Killing instrument: the exact-rational
-conjugation witness (reproducible in one line of Fraction
-arithmetic; re-run via this door's evidence). Scope: any "the
-matrix/positivity toolbox exists only at c = +1" root claim on the
-pole-coordinate family. Grade: scope-bounded computational
+**Standing and reopening condition.** Killing instrument: the
+exact-rational conjugation witness (reproducible in one line of
+Fraction arithmetic; re-run via this door's evidence). Scope: any
+"the matrix/positivity toolbox exists only at c = +1" root claim on
+the pole-coordinate family. Standing: scope-bounded computational
 falsification — the walling brick is this recorded computation, not
-a filed theorem. Opt-in: a norm family whose contraction certificate
-READS the sign datum (it must consume a named +1 input per the wall
-area's port discipline, register as a floor shape, and still survive
-the conjugation witness).
+a filed theorem. Reopening condition: a norm family whose contraction
+certificate READS the sign datum (it must consume a named +1 input
+per the wall area's port discipline, take a floor shape, and still
+survive the conjugation witness).

@@ -1,11 +1,11 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry
 desc: |
-  Dormant door: the graded backlog of unexplored approaches to
-  the DIV/CARRY face -- spray counting, hover realizability,
+  Dormant door: the backlog of unexplored approaches to the
+  DIV/CARRY face -- spray counting, hover realizability,
   carry-cocycle structure -- ideation-sweep one-liners judged
   meritorious, never pushed past their first tests; devaluation
-  and promotion grades carried.
+  and promotion notes carried.
 tags: []
 sources: []
 status: dormant
@@ -19,14 +19,14 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: dormant.** The DIV/CARRY face's graded negative space:
-approaches to spray counting, hover realizability, and
-carry-cocycle structure, named and graded by a systematic
-ideation sweep and never pushed past their first tests. Grades
-carried verbatim: **(H)-devalued** marks entries demoted to
+**Status: dormant.** The DIV/CARRY face's unexplored approaches:
+spray counting, hover realizability, and carry-cocycle
+structure, named and assessed in a systematic ideation sweep and
+never pushed past their first tests. Assessments carried
+verbatim: **(H)-devalued** marks entries demoted to
 sharpening-only when the dwell-cap theorem
 ([[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]])
-closed the hover residual at author grade -- their surviving
+closed the hover residual at author-recorded standing -- their surviving
 value is sharpening or their non-hover half; **promoted** marks
 spray-facing entries upgraded when the spray became the sole DIV
 residual. No entry is a claim or asserts a tier; pilots that RAN
@@ -51,7 +51,7 @@ are recorded-only measurement data.
   window census and renewal-gap rows (sound, wall OK; repairs:
   scope certified contraction to the short-gap band, restore the
   by-integrality-alone fence wording); its first test
-  (decidable either way) is the graded fence for the
+  (decidable either way) is the recorded fence for the
   divergence lane's renewal step.
 - **The bounded-luck law: prescribed-bit non-vanishing.**
   (H)-devalued; the chained half is spray-facing and NOT
@@ -70,13 +70,13 @@ are recorded-only measurement data.
 - **Sheaf max-flow/min-cut on the block complex.** RUN TO A
   NEGATIVE DECISION; the fence is carried here: a divergent orbit induces a unit
   escaping flow (the ledger's crossing calculus), flow-cut
-  duality makes capacity facts local cut data, and the priced
-  question was whether the composed cut class bounds sustained
+  duality makes capacity facts local cut data, and the question
+  posed was whether the composed cut class bounds sustained
   up-flux below any divergent profile's demand uniformly over
-  dwell profiles. The finite-LP test decided NO as priced: the
+  dwell profiles. The finite-LP test decided NO as posed: the
   only binding cut family is the sign-blind pigeonhole, and an
   explicit feasible flow with >= 1.78x headroom exists, so no
-  min-cut certificate in the priced class contracts the face
+  min-cut certificate in the class considered contracts the face
   (same-model verification only; never adversarially passed).
   What survives: the composition harness is a correct INSTRUMENT
   SPEC -- it closes the face the moment either band's
@@ -106,7 +106,7 @@ are recorded-only measurement data.
   three ways at once (Terras class, three-distance arc, joint
   integer point); realizability fails once the modulus outruns
   the arc -- at most L+1 explicit Diophantine coincidences per
-  block, each priceable by the effective irrationality measure;
+  block, each controllable by the effective irrationality measure;
   merged formulations: the integer family, the break-length
   three-gap prediction, Ostrowski odometer evolution of pinned
   classes, deviation spectroscopy at convergents. Wall: the pin
@@ -131,7 +131,7 @@ are recorded-only measurement data.
   irrationality measure; hover words tower-sum to an explicit
   bound; contrapositive: near-capacity hover forces
   CF-spike-riding -- a second consumer of any effective-measure
-  improvement. Overlap disclosed at grading: generalizes the
+  improvement. Overlap disclosed at assessment: generalizes the
   re-entry toll's periodic kill
   ([[theory/wall/wallb/d1/L322_reentry_toll/_index|L322]]) to ALL
   subcritical words. Wall: consumes the signed additive channel
@@ -144,7 +144,7 @@ are recorded-only measurement data.
   thinning plus cross-run memory (the 3-adic class propagates
   deterministically -- successive runs cannot refresh residue
   freedom). Wall: slaved residues are the annihilated coordinate
-  as exact integer data; honest cap carried from grading: slaved
+  as exact integer data; honest cap carried from the assessment: slaved
   class SETS are c-equivariant so pure counts transfer
   (acceptable on this face); the modulus-5 control is the one
   that matters. First test: joint 2-run/3-run pattern counts on
@@ -192,7 +192,7 @@ are recorded-only measurement data.
   entry/crossing ledger. Wall: the +1 enters as exact branch
   phase twists at unbounded level; 5n+1 exits at the premise.
   First test: measure the cancellation exponent along lab
-  orbits; one focused session on the cascade second moment.
+  orbits; then a focused attempt at the cascade second moment.
 
 - **Collatz Weyl sums: Poisson summation on the cover.**
   (H)-devalued. Mech: counting integer realizers is
@@ -202,7 +202,7 @@ are recorded-only measurement data.
   data (recorded-only): exhaustive sums decay strictly better
   than sqrt-cancellation, unexplained; the two signs' sums are
   exactly equal in modulus (machine-visible sign-symmetry).
-  Wall: the stated opt-in of the standard Fourier wall; fails on
+  Wall: it accepts the standard Fourier wall as stated; fails on
   the twin exactly as required (its cycle words contribute
   genuine main terms). First test: twisted-transfer contraction
   at the band ensemble, fixed conductor (band conditioning
@@ -322,10 +322,10 @@ are recorded-only measurement data.
   stratification
   ([[theory/models_computation/L347_automatic_certificate_kills/_index|L347]]).
   Step 2: the energy-decidable stratum, honestly unrun. Checked
-  sound with repairs; the wall paragraph graded "the best part".
+  sound with repairs; the wall paragraph judged "the best part".
   Never dived.
 
 **What would change this door.** A pushed entry either dies with
 its kill recorded (the sheaf min-cut entry above already
-carries its fence) or graduates to its own claim. The grades are
+carries its fence) or graduates to its own claim. The assessments are
 the sweep's; no deeper standing is asserted.

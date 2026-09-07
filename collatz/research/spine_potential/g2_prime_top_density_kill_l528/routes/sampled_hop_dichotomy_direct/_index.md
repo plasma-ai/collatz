@@ -7,8 +7,7 @@ desc: |
   so with an adaptive threshold h(A) → ∞, h = o(log A), each sampled
   hop either spends g > h into the even run (superconstant value
   crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
-  endpoint gcd. Two open arms close the two channels. For the owning
-  front to adopt, rank, or grade dead.
+  endpoint gcd. Two open arms close the two channels.
 tags: []
 sources: []
 status: open
@@ -29,8 +28,7 @@ countermodel family); runner RERUN.sh, a fresh run ends PASS.
 
 ***
 
-**Status: open (sketch-map lead; tier-0 throughout; unranked — the shelf's
-ranking is the owning front's).**
+**Status: open (sketch-map lead; tier-0 throughout; unranked).**
 
 **Why this map exists.** The map of record's standing shorten-question asks
 for a direct `{Div ∧ H2} = ∅` argument that never splits on the CT/NT
@@ -106,11 +104,11 @@ MANTISSA: m' > A^{1−o(1)}·2^{−(5/3)V}, next depth relative-o(1), endpoint g
 hard as the corresponding face-side gaps UNLESS the channel structure
 itself does work neither face sees — the candidate for that work is the
 per-hop exchange rate (a crash priced in value against a decommit priced
-in freshness), which neither live map states in any form. If the owning
-front judges the arms to be exactly the standing cap obligation and the
-global capacity bar in new clothes, the correct grade is a lead welding
-the two survey routes, not a third map; the map is offered under the
-shelf's anti-duplication law, and that grading is itself informative.
+in freshness), which neither live map states in any form. If the arms
+are judged to be exactly the standing cap obligation and the global
+capacity bar in new clothes, the correct reading is a lead welding the
+two survey routes, not a third map; the map is offered under the
+shelf's anti-duplication law, and that judgment is itself informative.
 
 **Sign-site.** The +1 enters three times, load-bearing: the charge rides
 L577(C) (run-law sign-site); the display's strict inequality is the

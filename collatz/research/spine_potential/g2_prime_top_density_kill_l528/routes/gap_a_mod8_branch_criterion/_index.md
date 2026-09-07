@@ -116,7 +116,7 @@ b_{N+1} = -P_{N+1}(u_N >> e_N),
 u_{N+1} = (u_N >> e_N) - 3^{-D_{N+2}}.                 (U)
 ```
 
-The pooled audit found the page refuted as stated only because its displayed
+The audit of that page found it refuted as stated only because its displayed
 twin coordinate was false.  The plus-lane identities `(U)` survived; the
 correct twin relation under its definitions is `u^-=-1-u`.  Nothing below
 uses the false display or any twin transport of `(U)`.
@@ -1344,7 +1344,7 @@ surviving `o(B)` form — the exact hypothesis the conversion needs — is
 **predicted false** by `(ENTROPY)`, whose first-moment law fits all twelve
 measured census points and yields `Z(B) ~ B/23.81`.  *Reopening condition:* a
 refutation of `(COVER-Q)`, or a word-uniform mechanism the first-moment model
-does not see.  **Do not spend an iteration on the `Z(B)` upper bound.**
+does not see.  **The `Z(B)` upper bound is not worth pursuing further.**
 
 **(D7) Any tail whose letters are eventually all in `{1,2}`.**  *Theorem.*
 `(DESCENT)`: `D_h > 0` exactly for `h ∈ {1,2}`, and the least legal state at
@@ -2817,7 +2817,7 @@ stand unchanged.
    residual class and buys the subcritical exclusion in B3.
 2. **HELD — band_to_digit_transfer (E)/(E3), parity_transfer_law, and the
    plus-lane core of shift_coordinate_constant2_kill §1** (in-area tier-0
-   composition).  The pooled audit left PT's one-hop law and the plus-lane
+   composition).  The audit of those pages left PT's one-hop law and the plus-lane
    shift/renewal intact; the shift page's false twin display is expressly not
    consumed.  These links buy the mod-8 criterion, the positive tail realizer,
    and Theorem A's coordinate.
@@ -2992,11 +2992,10 @@ quantifier, so this map warrants no claim about L528.
 Therefore this filing is ground gained and **not bar-passing**.  GAP A and
 L528 remain open.
 
-## Proposed door edits (ADJUDICATED ACCEPT and EXECUTED at the parent's
-## pen — the door page carries the condensed forms; this section remains
-## the full staged statements of record)
+## Proposed door edits (accepted; the door page carries the condensed forms)
 
-Add to the banked-ground paragraph of the mod-2/parity-program door:
+This section remains the full staged statements of record. Add to the
+banked-ground paragraph of the mod-2/parity-program door:
 
 > **GAP A exact-subclass periodic kill, all periods (tier-0 candidate).**
 > Eventual branch exactness supplies a positive-integer tail realizer ((E3),
@@ -3112,7 +3111,7 @@ coordinate and a sieve, not a kill.  Its forward value is that it splits the
 door's per-return demand into a bit count (`v >= 3`) and a congruence
 (`v = 0 (mod 3)`) on the ONE fresh valuation `v = v_2(1+3^r u)` per return.
 
-### New proposals (PENDING adjudication at the parent's pen)
+### New proposals (pending a decision on the door page)
 
 Add to the door's partial-credit ground:
 
@@ -3146,19 +3145,19 @@ Add to the standing bricks (never re-walked):
 > and holds for corner cycles, so it cannot by itself reach a class that a
 > corner cycle could inhabit.
 
-Judgment the parent owes (radioed): whether this value-coordinate floor
-meets the L528 index's adoption condition for `event_stream_reload_floor`
-("open, UNADOPTED ... until an inter-event cluster charge law is posed
-theoremically"), given that it does not price that route's own
+Open judgment: whether this value-coordinate floor meets the condition
+recorded for `event_stream_reload_floor` in `window_floor_strip_kill`'s
+placement section (open until an inter-event cluster charge law is posed
+theoremically), given that it does not price that route's own
 quotient-reset coordinate.  No claim id is requested; this route mints
 nothing.
 
-Do not change the door status or bar.
+The door status and bar are unchanged.
 
-**Proposal (event-cylinder carrier; staged for the parent's pen — proposal
-only, no closure claim; changes no door verdict, mints nothing, discharges
-no bar clause).**  The earlier in-thread handoff version calling the carrier
-a "carrier reduction" is SUPERSEDED and must not be adjudicated: verification
+**Proposal (event-cylinder carrier; proposal only, no closure claim;
+changes no door verdict, mints nothing, discharges no bar clause).**  An
+earlier version calling the carrier a "carrier reduction" is SUPERSEDED
+and must not be adjudicated: verification
 found that characterisation unsupported (the target of the equivalence IS
 GAP A's corner obligation on the `B = 1` face, and four independent legs out
 of the carrier all return to an already-walled object — dead-route census
@@ -3206,21 +3205,19 @@ entries (D1)–(D4) above).
 > 3-adic side is spent" now has a theorem behind it on this face, not a
 > judgment.
 
-### What this seat asks the parent to decide
+### Open decisions for the door page
 
 1. Whether the banked-ground entry above is brick-grade for the door page
-   (use the wording staged on this page, never any session handoff
-   artifact's).
+   (use the wording staged on this page).
 2. Whether the bar-reading corroboration is worth a line beside clause 1, or
    belongs only on the route page.
 3. Nothing else. **The door verdict, the two gaps, and the bar are unchanged.**
 
-> **OPEN ITEM — three ungraded door proposals (tier-0 estate; drain).**  The
-> parent's closeout graded this route's EVENT-FLOOR door proposal (adopted as
-> banked ground, with corrected saturation wording) and declined the
-> `event_stream_reload_floor` adoption question.  Three further proposals
-> staged in this page's PENDING section were NOT graded and are pinned
-> unconsumed:
+> **OPEN ITEM — three unassessed door proposals (tier 0).**  This route's
+> EVENT-FLOOR door proposal was accepted as banked ground on the door page
+> (with corrected saturation wording) and the `event_stream_reload_floor`
+> question was declined.  Three further proposals staged in this page's
+> PENDING section have not been assessed and are pinned unconsumed:
 >
 > 1. the `B = 1` event-cylinder jump carrier and its three readouts, proposed
 >    as door banked ground;
@@ -3228,29 +3225,28 @@ entries (D1)–(D4) above).
 >    reaching the same conclusion as (FORCE)/LET by a second instrument);
 > 3. the `(F1')` event-clock exactness note (`v_3(8 xi_{n+1} - 1) = 2h_n + 1`).
 >
-> None is adopted, none is refuted, and no door text changes on their
-> account.  Grading each is a single pen-pass at the owning lane's next
-> re-arm (shape: read the proposal, price its instrument, ADOPT / PIN /
-> REFUTE), and item 3 must be graded only AFTER the pool9 lot-e finding
-> recorded on this page — the `F1'` claim refuted as stated by the mod-27
-> witness — is consumed or repaired, since an ungraded adoption there would
-> file a claim this route's own verification has already contradicted (that
-> consumption is now recorded in this page's verification-remainder
-> consumption record, so item 3 is gradable at the next pen-pass).
+> None is accepted, none is refuted, and no door text changes on their
+> account.  Assessing each means reading the proposal, determining its
+> instrument's reach, and accepting, pinning, or refuting it; item 3 must be
+> assessed only AFTER the finding recorded on this page — the `F1'` claim
+> refuted as stated by the mod-27 witness — is consumed or repaired, since
+> accepting it unassessed would file a claim this route's own verification
+> has already contradicted (that consumption is now recorded in this page's
+> verification-remainder consumption record, so item 3 can now be assessed).
 
 **Proposal (retire the `Z(B)` upper-bound target; promote (COVER-Q)) —
-staged for the parent's pen, proposal only.**
+proposal only.**
 
 ### Proposal — retire the `Z(B)` upper-bound target; promote `(COVER-Q)`
 
 **What the program currently carries.**  GAP A's route on the `B = 1` event
 face reduces (as an exact equivalent reformulation, not a reduction) to
-"`c_n ≠ 0` infinitely often".  The docket's most tempting next instrument has
+"`c_n ≠ 0` infinitely often".  The most tempting next instrument has
 been a word-uniform upper bound on `Z(B)`, the maximal trailing jump-free run
 over words whose cylinder minimum is below `2^B`, because `(MIN-FLOOR)(iii)`
 converts any `o(B)` such bound into a quantitative cylinder-minimum rate.
 
-**What GAP A's lane established this iteration.**
+**What GAP A's lane established.**
 
 1. *By theorem (tier 0, candidate rung, exact-arithmetic evidence with teeth).*
    For every `r` there is an explicit one-event steering prefix `(J_r)` whose
@@ -3284,7 +3280,7 @@ obstruction, which would itself be new structure.  It is **measured**: the
 terminal-state map covers residues mod `2^M` exactly as a random map does
 (worst deviation `0.008` from `1 − exp(−n/2^M)` across `M = 8..14`,
 `Q = 30..60`), so no obstruction is visible.  And it is **cheap relative to the
-docket**: it asks about the carrier's own finite map, which the program already
+other open items**: it asks about the carrier's own finite map, which the program already
 has in exact arithmetic.
 
 **Honest limits of this proposal.**  Nothing here discharges any clause of THE
@@ -3292,7 +3288,7 @@ BAR, and nothing here is partial credit at the door.  Item 2 is a heuristic;
 it prices an instrument, never an orbit, and must never be consumed as an input
 to a kill.  If the program's judgment is that a predicted-false target still
 deserves a proof attempt, this proposal should be declined — it is a
-prioritisation call, and the pen is the parent's.
+prioritisation call.
 
 ## Evidence and reproduction
 
@@ -3530,7 +3526,7 @@ with an exact witness.
 The finite censuses corroborate the symbolic all-period proof; they are not
 its warrant.
 
-## Novelty and terminal frontier handoff
+## Novelty and the live frontiers
 
 The affine periodic-vector core is classical, in the line of Lagarias's 1985
 survey and the Bernstein-Lagarias 2-adic conjugacy.  No novelty is claimed for
@@ -3571,7 +3567,7 @@ two-sided height comparison, and deliver **nothing** toward the pincer's
 fails there while `z_K` diverges — G3 is an identity on an already realized
 chain with no `n_min` term in it.
 
-### Terminal handoff: the live frontiers
+### The live frontiers
 
 GAP A remains open at chain item 4: exclude every corner-confined divergent
 positive integer, equivalently prove `Phi_j -> infinity` on every corner NT
@@ -3626,11 +3622,11 @@ divergence.  The two cheap tests remain binding: a fixed-precision invariant
 is killed by cylinder fullness, and a statement surviving deletion of the
 divergence hypothesis is limited by the corner-cycle control.
 
-### Parent-pen action items
+### Pending door proposals
 
 Three door proposals remain pending, without changing the door verdict or
-minting a claim: adopt EVENT-FLOOR provisionally as partial-credit ground and
-record its saturation brick after this route merges; bank the event-cylinder
+minting a claim: record EVENT-FLOOR provisionally as partial-credit ground on
+the door page together with its saturation brick; bank the event-cylinder
 carrier as an exact equivalent transducer (not a tractability reduction);
 and retire the `Z(B)` upper-bound target in favor of `(COVER-Q)`.  Their full
 wording remains in the proposal section above.
@@ -3649,7 +3645,7 @@ Chain item 4 has the following priority order:
    (`R_K = o(K)`) that the occupancy dichotomy proves no rate instrument
    can reach.  Standing obstructions, exactly: the mod-`2^k` brick (no
    fixed-modulus close), W′'s wall (no single-horizon size coupling), and
-   the parent-owned inter-event charge law (run-cluster overlap / quotient
+   the inter-event charge law (run-cluster overlap / quotient
    reset, `event_stream_reload_floor`).
 1. Condition (1′) — the replacement of the walled reopening condition 1
    (Theorem W′'s corollary): a word-uniform pointwise lower bound on the
@@ -3669,7 +3665,7 @@ Chain item 4 has the following priority order:
    compactness — F3's collapse of letter adaptivity at `B = 1` is visible in
    one line (the word is a function of the state's three lowest odd-part
    bits, so the adversary's only freedom is the seed).
-   The `Z(B)`-to-`n_min^+` conversion route ((MIN-FLOOR)(iii)) is priced on
+   The `Z(B)`-to-`n_min^+` conversion route ((MIN-FLOOR)(iii)) is assessed on
    the record: constant and `o(log B)` trailing-run bounds are dead by
    theorem, the surviving `o(B)` form is predicted false, and the live
    finite substitute is (COVER-Q) — see the trailing-run frontier section
@@ -3692,7 +3688,7 @@ Chain item 4 has the following priority order:
    realized-chain odd-part growth bounds (automatic by W′'s closed form,
    kill-less — see (1′)'s precision guard); chronological `Delta_K` floors
    derived from occupancy (dead by explicit countermodel — sparse late
-   valleys; reopening needs an inter-event charge law, the parent's
+   valleys; reopening needs an inter-event charge law, the
    `event_stream_reload_floor` obstruction, never an occupancy refinement);
    occupancy/rate refinements below polynomial-in-`q` per-block caps
    (fenced by OCC-FLOOR + OCC-DICHOTOMY — a cap summing below the universal
@@ -3730,7 +3726,7 @@ cylinder minimum is below `2^B`.  GAP A on this face is exactly the statement
 that no word has an INFINITE trailing jump-free run.  `(MIN-FLOOR)(iii)`
 converts a word-uniform `Z(B) = o(B)` upper bound into a quantitative
 cylinder-minimum rate, which is why that upper bound has stood as the route's
-most tempting next target.  This section prices it.  All statements tier 0; evidence:
+most tempting next target.  This section assesses it.  All statements tier 0; evidence:
 `evidence/event_clock_independent_audit.py` (the laws, with raw-orbit
 mutation teeth), `evidence/b1_census_uniform_window.py` (the uniform-window
 census and stability sweep), and the two measurement appendices
@@ -3945,7 +3941,7 @@ are consumed by the laws and evidence already carried on this page:
    the card, and the gate is discriminating: a surviving mutation exits `0`
    and fails the run.
 
-The door proposals remain staged as filed on this page; adjudication belongs
-to the parent-owned door pen.  This record grades existing repairs and makes
+The door proposals remain staged as filed on this page; their adjudication
+belongs on the door page.  This record assesses existing repairs and makes
 no door-closure or tier claim.  Nothing from the withdrawn C4 cylinder
 addendum is consumed here or may be.

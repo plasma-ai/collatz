@@ -1,8 +1,14 @@
 ---
 name: research/wall/chains/c2b_theorem_r6_l224
 desc: |
-  Approaches and exploratory material concerning L224:
-  c2b theorem r6, with the precise claim and its warrants in theory.
+  Approaches to C2'b beyond L224's theorem at r <= 6. The one open
+  door is the r >= 7 frontier: the finite per-r Direction-B procedure
+  (V-table, very-high census, lattice and peel closure) stays cheap to
+  run, but the missing piece is a uniform-in-r mechanism. First data:
+  the trailing-one ladder mu_-(r+1, E+1) = 3 mu_-(r, E) + 2^E is an
+  injection proved at every r whose minima preservation is unproved,
+  and the very-high census grows by new top classes only (counts
+  2/4/5), its boundedness unproved.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -249,7 +249,7 @@ between-return run count tends to infinity.  The twin has the same conclusion:
 its reversed boundary signs can cancel only at odd part or endpoint `1`, which
 a divergent twin orbit never visits.
 
-## Priced bridge obstruction
+## Bridge obstruction
 
 The grouped theorem lowers the exact recurrence bridge to
 
@@ -303,8 +303,8 @@ conclusion:
 closes the checkpoint set under the immediate pd predecessor, making the
 bounded-odd-step hypothesis free at the cost of one attached point per
 checkpoint — unconditionally at depth 0, and through the conditional lemma
-above in general.  (BRR) remains exactly the price of the same-threshold
-statement.
+above in general.  (BRR) remains exactly the hypothesis the same-threshold
+statement needs.
 
 ## Quantitative count probe and its aggregation gap
 

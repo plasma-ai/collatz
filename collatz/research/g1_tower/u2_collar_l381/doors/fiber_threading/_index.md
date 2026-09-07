@@ -51,8 +51,8 @@ question, not an approximation question.
 orbit-side cap: a value-reading bound on which mantissa ratios an
 orbit can realize at given (O, E, floor), needed ONLY against
 ratios pinned to their own exceptional scales — not against tall
-ratios per se. The candidate instruments named by the source
-campaign are lock-in/escalation reads (drift-quantum bands, arrival
+ratios per se. The candidate instruments identified so far are
+lock-in/escalation reads (drift-quantum bands, arrival
 surfaces); LEMMA LOCK is one such removed degree of freedom, in
 hand: in the determinism regime a threading orbit is a
 single deterministic thread through the (nu, O, m) ledger, so any
@@ -65,7 +65,7 @@ part of this residual and is not discharged by anything here: the
 collar prices pairs given their (u, O, E, floor); (t1) would supply
 the hypothesis that priced pairs occur; they compose. No zero law
 is claimed anywhere (the polynomial-quantum ceiling is inherited).
-The source campaign reached this one object under nine recorded
+Earlier work reached this one object under nine recorded
 names (among them THE INHOMOGENEOUS INSTANCE, FREE PHASE DRIFT,
 FREE-RATIO ESCAPE, the growing-ratio face, the TALL-RATIO FACE,
 ABOVE-BOX DRIFT, FAST-DRIFT ESCAPE); the fiber-threading statement

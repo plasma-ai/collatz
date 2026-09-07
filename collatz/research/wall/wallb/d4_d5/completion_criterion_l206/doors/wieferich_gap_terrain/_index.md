@@ -3,7 +3,7 @@ name: research/wall/wallb/d4_d5/completion_criterion_l206/doors/wieferich_gap_te
 desc: |
   Open door: the hunted gap object g_q(r; c) after Theorem D's
   confinement -- it can live only over Wieferich-type bases
-  (w_p >= 2). Priced at the two known 2-Wieferich primes by L210
+  (w_p >= 2). Decided at the two known 2-Wieferich primes by L210
   (collapse at p, sweep-restored attainment at p^2, no gap
   exhibited); the remaining prime-power cells close at L251 under
   the known-primes fence. Open exactly as far as unknown Wieferich

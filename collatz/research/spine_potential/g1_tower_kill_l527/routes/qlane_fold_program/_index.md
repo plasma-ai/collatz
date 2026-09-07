@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open. Tier 0 — candidate identities and pricing on their own
+**Status: open. Tier 0 — candidate identities and assessments on their own
 chain; nothing here is a claim of record.** Setting: L601's seed
 `ν(w) = −1 − Σ_i (2^{g_i} − 1)·2^{u_i}·3^{−w_i}` (the node identity on
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/_index|the
@@ -126,17 +126,17 @@ quality.
 
 1. The type-(19) cut-criterion lane stays walled
    ([[research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|cut_criterion_wall]]);
-   this route prices (ii)-suppliers, never cut criteria; the
+   this route assesses (ii)-suppliers, never cut criteria; the
    geometric-stratum chain program enters only under that lead's
    recorded reopening condition.
-2. No linear-forms one-family kill (the door's lane-pricing record); a
-   Mahler-METHOD family kill is a different lane and is priced above.
+2. No linear-forms one-family kill (the door's lane record); a
+   Mahler-METHOD family kill is a different lane and is assessed above.
 3. H1 enters ONLY in the TENDING form; family kills are per-word and
    quantifier-free (H1 selects targets through L577(E)).
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — instrument shelf.** A fold-localization program: the
+An instrument-shelf entry: a fold-localization program. The
 coefficient-absorption identity concentrates the q-machine's whole gap
 in the fold (pillars 1–2 schedule-free on every H1 staircase), with
 the transport no-go and the mechanism census carried as walls. The

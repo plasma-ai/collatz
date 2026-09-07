@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b1/kl_ladder_rung3_l148
 desc: |
-  Approaches and exploratory material concerning L148:
-  kl ladder rung3, with the precise claim and its warrants in theory.
+  Raising L148's k = 3 predecessor floor exponent 149/256. The open door
+  keeps the advanced s = 1 term the certificate truncates: the
+  untruncated 18-class Perron value ~0.611262 matches
+  Krasikov-Lagarias's gamma_3 to six decimals, and the identity
+  "untruncated C-native supremum = gamma_k" is a lemma target, blocked
+  by the monotone y-induction format. The deeper-residue door became the
+  k = 4 rung L149; its k >= 5 tail fades as increments decay x0.366 per
+  rung while class counts triple.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

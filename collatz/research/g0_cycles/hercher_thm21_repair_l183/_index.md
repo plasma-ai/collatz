@@ -1,8 +1,13 @@
 ---
 name: research/g0_cycles/hercher_thm21_repair_l183
 desc: |
-  Approaches and exploratory material concerning L183:
-  hercher thm21 repair, with the precise claim and its warrants in theory.
+  Exploration around L183's repair of Hercher's Theorem 21. The one
+  door asks whether the printed Theorem 21 statement is true despite
+  its unjustified proof step: Theorem 21' gives an incomparable width
+  (tighter at large m2, looser at m2 = 2), so the repair neither
+  proves nor refutes the printed formula, and the question is dormant
+  because every published consumer is covered by Theorem 21' at its
+  own parameters.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

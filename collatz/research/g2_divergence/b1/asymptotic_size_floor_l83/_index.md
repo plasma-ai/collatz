@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/b1/asymptotic_size_floor_l83
 desc: |
-  Approaches and exploratory material concerning L83:
-  asymptotic size floor, with the precise claim and its warrants in theory.
+  Approaches to two gaps in L83's x^0.84 bad-set floor: its
+  Krasikov-Lagarias LP constants are numeric, not exactly certified, and
+  its effective leg excludes cycle roots. The doors seek an
+  exact-rational LP feasible point (k = 3, then k = 11) and an
+  effective floor covering B_cyc. The leads read one k = 3 certificate
+  as a debt shared with L148 and L175, track its external
+  mechanization, find two of the cycle-root door's three routes in
+  Applegate-Lagarias 1995, and compose them into one program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83
@@ -19,15 +25,14 @@ certified) and the dormant cycle_root_effective_branch (extend
 the effective leg to the B = B_cyc-only world that Thm 2.2's
 cycle exclusion walls off).
 
-[[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
-record-exponent floor -- the certificate nexus reading one
-exact-rational K-L LP feasible point as the finite object three
-cards wait on, the ccchallenge pipeline tracking that
-certificate's external kernel-grade venue, the tree-search
-precedent reading the cycle-root door's routes out of a held 1995
-PDF, and the composed floor program binding four leads into one
-density-clash program. Tier-0 by construction; one directory per
-idea.
+[[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/_index|leads/]]: Observations on the record-exponent floor: the certificate nexus
+reading one exact-rational Krasikov-Lagarias LP feasible point as the
+finite object three claims wait on, the ccchallenge pipeline tracking
+where that certificate may first be mechanized externally, the
+tree-search precedent reading the cycle-root door's routes out of
+Applegate-Lagarias 1995, and the composed floor program binding four
+leads into one density-clash program. Author-recorded; one directory
+per idea.
 
 ***
 

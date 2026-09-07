@@ -35,7 +35,7 @@ in this frame, must relate the cylinder class c(w) mod 2^{n(w)} --
 a 2-adic address -- to the Archimedean magnitude of the forced
 solution, across that single equation.
 
-**What walking through would buy.** Any spread bound R <= f(m) on
+**What walking through would establish.** Any spread bound R <= f(m) on
 realizable minima profiles feeds the flat-ceiling corollary of
 [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]] and converts
 the per-order ceiling family from exponential in m to m log m --

@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/per_r_buchi_definability_l274
 desc: |
-  Approaches and exploratory material concerning L274:
-  per r buchi definability, with the precise claim and its warrants in theory.
+  Around the per-r Buchi definability of Real_r^c: the uniform-in-r
+  sentence judged dead as posed (a fixed sentence forces O(log r) per-r
+  sections against measured 5/13/46/158/547, pending the unproved
+  min-DFA growth bound Gap A; {3^r} is not 2-recognizable), the
+  PREPEND(r) conjecture with r <= 4 machine-proved, two untaken roads
+  (parameterized automata, base-3 logics), the walled refutation program
+  carrying two near-misses as mutation legs, and a 2026 preprint's
+  undefinability complement.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

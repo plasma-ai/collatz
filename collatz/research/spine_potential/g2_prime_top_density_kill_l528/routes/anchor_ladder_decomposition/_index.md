@@ -52,7 +52,7 @@ dictionary]]'s trace) makes the pd-anchor ladder the site's analogue of
 the continued-fraction denominator ladder: the decomposition half is
 measure-free bookkeeping. (b) Within one ladder block, the indices
 contributing to S carry pairwise-distinct odd integer values, so the
-block's reciprocal mass is priced by
+block's reciprocal mass is bounded by
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]'s sieved
 packing cap / [[theory/wall/drift/L259_packing_consumption_cadence/_index|L259]]'s
 dwell ledger / the depth-stratified packing cap (recorded instrument on
@@ -63,7 +63,7 @@ named a.e./all crossing device the door's realizer fence demands.
 clock-coupling gap already recorded as the reset route's brick: the
 blocks are cut at pd anchors, the sum is read at tame endpoints, and
 nothing yet forces the deep-excursion blocks that dominate S to be
-priced by anchors of depth ≤ V; the reset law's corollary (ii) is the
+controlled by anchors of depth ≤ V; the reset law's corollary (ii) is the
 coupling's foothold.
 
 **Would-deliver.** SC_HIRC reduced to ONE residual inequality (the

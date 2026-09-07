@@ -90,7 +90,7 @@ Landing gives TIF* (through L601 and the tape form) on every Perron
 schedule in the band — the first beyond-quasi-affine stratum carried
 by printed-method mathematics.
 
-Obligations, priced and never assumed: (i) the transposition audit —
+Obligations, stated and never assumed: (i) the transposition audit —
 list the analytic-leg lemmas against the C₂ maximum principle; draft
 the transposed chain or name the first genuinely failing lemma;
 (ii) functional linear independence of `1, F₁, F₂` over `Q̄(z)`
@@ -98,7 +98,7 @@ the transposed chain or name the first genuinely failing lemma;
 H1 membership in the TENDING form via L577(E) — the reach card's
 membership currency, re-proved off-class per family.
 
-**Obligation (i), discharged in survey form (lead grade; the
+**Obligation (i), discharged in survey form (at lead level; the
 assembly is owed, the audit is done).** The full lemma chain of
 arXiv:1809.04823's Thm 2.1/Cor 2.2 was inventoried from the source
 against the C₂ maximum principle, with three findings. (1) **No
@@ -174,7 +174,7 @@ consistent with the chart's terminal form.
 ## Fences / lens
 
 TENDING horn only — the per-family H1 proofs ride L577(E)'s tending
-criterion and are priced in obligation (iii), never assumed.
+criterion and are stated in obligation (iii), never assumed.
 Ghost-immune: a ν(w)-integrality consumer through L601 and the tape
 form. Independence from the map of record's gaps (g1, g2) stated:
 perimeter completion of the reach boundary, the same service class as

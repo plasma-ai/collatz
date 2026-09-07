@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover
 desc: |
-  Dormant door: the graded backlog of unexplored approaches to
-  the shallow/hover face -- corridor residency, schedule
-  rigidity, dwell pricing -- ideation-sweep one-liners judged
-  meritorious, never pushed past their first tests.
+  Dormant door: the backlog of unexplored approaches to the
+  shallow/hover face -- corridor residency, schedule rigidity,
+  dwell bounds -- ideation-sweep one-liners judged meritorious,
+  never pushed past their first tests.
 tags: []
 sources: []
 status: dormant
@@ -18,17 +18,17 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: dormant.** The shallow-horn front's graded negative
-space: approaches to corridor residency, chart switching,
-schedule rigidity, and dwell pricing, each named and graded
-meritorious by a systematic ideation sweep and never pushed past
-its first test. No entry is a claim or asserts a tier; each
-carries one mechanism, one wall answer, one priced first test.
+**Status: dormant.** The shallow-horn front's unexplored
+approaches: corridor residency, chart switching, schedule
+rigidity, and dwell bounds, each named and judged meritorious in
+a systematic ideation sweep and never pushed past its first
+test. No entry is a claim or asserts a tier; each carries one
+mechanism, one wall answer, one first test.
 Where a pilot RAN, that is recorded-only measurement data, not a
 tier. A pushed entry that yields independent value graduates to
 its own claim.
 
-## Corridor and schedule pricing
+## Corridor and schedule bounds
 
 - **Kotecky-Preiss polymer expansion across rungs.** Mech: treat
   deviations from the corridor floor word as polymers with
@@ -65,7 +65,7 @@ its own claim.
   recurse). Wall: floor and toll constants are exact +1
   integers; minus-sign periodic cores are the permitted
   tightness cases. First test: symbolic single-switch
-  pricing for (011)^p s (011)^q; two-switch demand growth with
+  toll for (011)^p s (011)^q; two-switch demand growth with
   gap (the needed monotonicity). Shares its floor lemma with the
   pin-class Freiman lead on the div/carry door -- build once,
   consume twice.
@@ -82,7 +82,7 @@ its own claim.
 - **Cech H^1 torsor obstruction for corridor emptiness.** Mech:
   cover corridor residency by plank windows; the nerve is
   1-dimensional, so the ONLY obstruction is a Cech 1-cocycle in
-  a finite phase group (entry pins and re-entry prices from the
+  a finite phase group (entry pins and re-entry tolls from the
   plank rows); class nonzero iff the stratum is empty at that
   scale (an iff) -- a new per-scale kill-certificate format.
   Wall: the +1 lives in the transition 1-cochain; on the twin
@@ -146,7 +146,7 @@ its own claim.
   at an odd step is the carry loop's resource count v_2(n+1);
   test conjecture: principal type SHAPES stabilize per 2-adic
   residue class, yielding a compositional finite presentation of
-  the carry structure. Honest risk graded in: possibly a
+  the carry structure. Honest risk noted: possibly a
   re-encoding (the test is designed to kill in two days). Wall:
   the successor gadget's type multiset counts the exact +1
   ripple; the twin term is untypable by divergence. First test:
@@ -211,8 +211,8 @@ its own claim.
   16,383 windows, zero violations, near-tight at max-dwell hover
   windows. Wall: nonnegativity of the partial carries IS the +1
   (fails on the twin). First test: formalize the bridge and the
-  r = 1 equality as a prose lemma for a verifier batch
-  ; derive the anchor-scale pincer against the ledger
+  r = 1 equality as a prose lemma for a verifier; derive the
+  anchor-scale pincer against the ledger
   criterion and measure its charge on spray shapes. A pilot is recorded.
 
 ## Operator, numeration, and limit-object leads
@@ -227,7 +227,7 @@ its own claim.
   digit -1, outside the canonical language. First test: hours --
   compute representations to 10^6, identify v_2(x+1) as a suffix
   functional, prove from the odometer (half-page induction).
-  Fence carried from grading: import structure, never export
+  Fence carried from the assessment: import structure, never export
   into Mahler's Z-number problem.
 - **3-adic word determinism: divergence as forever-anomalous
   least residues.** Mech: proved wave-phase (recorded-only): for
@@ -306,7 +306,7 @@ its own claim.
   non-deciding Archimedean input -- one jaw of a pincer; every
   named consumer couples it to a +1-exact 2-adic jaw. First
   test: the first three tools were derived in the wave
-  (recorded-only); next is a verifier-ready one-session
+  (recorded-only); next is a verifier-ready
   write-up.
 - **The refuel skew product: a 2-adic large sieve for moving
   targets.** Mech: fuel >= t iff the odd part agrees with a
@@ -339,7 +339,7 @@ its own claim.
   counting-invisible mass and the shallow horn's B = 2 case as
   ONE open kernel (with the at-most-one-candidate claim
   Terras-pinning-airtight). Checked sound, wall OK, with tier
-  bookkeeping softenings. Grading note: a genuine
+  bookkeeping softenings. Assessment note: a genuine
   two-thread weld. Never dived.
 - **The corridor Weyl problem.** Transplant the
   quantitative-Denjoy tool shape (head-sum family, exactness
@@ -359,7 +359,7 @@ its own claim.
   Checked SOUND, wall OK (one wording repair). Never dived.
 
 **What would change this door.** A pushed entry either dies with its kill
-recorded or graduates to its own claim; the grades above are the sweep's own,
+recorded or graduates to its own claim; the assessments above are the sweep's own,
 and nothing deeper is asserted. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/twisted_continuant_invariant/_index|twisted
 continuant]] door is the worked example of the killed fate.

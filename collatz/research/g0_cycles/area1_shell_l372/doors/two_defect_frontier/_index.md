@@ -39,9 +39,9 @@ imports at the exact integer predicates 49 q_{j+1} / 16 q_{j+1}
 (the >= 3.474/2.474 margins met with derivation, every constant
 carrying its integer witness); the L587 transplants were weighed and
 not consumed (no inherited audit exposure); the repaired whole
-stands at candidate proof awaiting adversarial audit, tier 0,
-staged into the verify channel. The commissioned audit's refutation
-of the OLD bridge stands as the correction record on the dossier
+stands at candidate proof awaiting adversarial audit, tier 0. The
+commissioned audit's refutation of the OLD bridge stands as the
+correction record on the dossier
 (exact witness 40^300 · 2^55 > 3^1041, a 0.003433 deficit; the old
 machine alpha threshold 15 q_{j+1} was additionally unsound,
 log3 15 = 2.46497 < 2.474). Margin note for any audit: the binding
@@ -99,7 +99,7 @@ the unit case, and the shell's difficulty index is the seam count r
 (r moved seams give exactly r + 1 collapse monomials), not the
 metric area.
 
-**The bar (fixed; stated before any program pricing).** The door
+**The bar (fixed; stated before any attack).** The door
 passes when all four hold mechanically:
 
 1. **Statement fidelity.** The door's object is the
@@ -142,16 +142,15 @@ passes when all four hold mechanically:
    "area 4 exactly" is not used as a sharp fence until the
    convention is pinned.
 
-**Program docket (both poses discharged; the audit is the open act).**
+**Program (both poses discharged; the audit is the open act).**
 
 1. **The SZ repair — DISCHARGED, candidate-repaired.** The uniform
    bridge is closed per the exact spec in bar item 3 (the exact
    integer predicates, derived; the L587 transplants weighed and not
-   consumed) and the repaired whole is staged into the verify
-   channel. The door's pass condition now rests on the independent
+   consumed). The door's pass condition now rests on the independent
    audit alone.
 2. **The straddle class — DISCHARGED by the repaired bridge, the
-   same audit pending.** The instrument the pose priced turned out
+   same audit pending.** The instrument the pose named turned out
    to be the mixed X2 = (1,0) shift already in the three-shift
    cover: the one-common-shift transport fails on all 7357 residual
    configurations at j = 7 while the repaired three-shift predicate

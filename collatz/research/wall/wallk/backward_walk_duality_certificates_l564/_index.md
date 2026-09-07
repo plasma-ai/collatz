@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallk/backward_walk_duality_certificates_l564
 desc: |
-  Approaches and exploratory material concerning L564:
-  backward walk duality certificates, with the precise claim and its warrants in theory.
+  Work on L564's backward-walk census: re-reading the off-stem minimum
+  as the least y whose minimal-exponent backward walk W survives tau
+  steps, making the residual pointwise gap an orbit question for W;
+  carrying the tau >= 55 certificate via L548's F1 identity to the f=1
+  end-class object; a theorem-level prior-art reading; and a
+  conjectured growth law min rep >= tau^(-C') (3/2)^tau mirroring
+  Rozier's Lower Bound Hypothesis, trend-checked through tau = 61.
+  None closes the general pointwise gap.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

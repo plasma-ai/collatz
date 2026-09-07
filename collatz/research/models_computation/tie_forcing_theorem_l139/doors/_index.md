@@ -4,13 +4,13 @@ desc: |
   Doors of L139: the refute_tie_forcing attack brief (off-grid
   structural probes and a complete disjunct-enumeration LP search
   for a strict per-residue-affine survivor, both executed by the
-  fresh-context campaign; walled) and the collapse_all_rates
-  strengthening, walled by the machine-checked weakness example
-  A(n) = n [3 | n].
+  independent fresh-context verification; walled) and the
+  collapse_all_rates strengthening, walled by the machine-checked
+  weakness example A(n) = n [3 | n].
 tags: []
 sources: []
 created: 2026-07-23T17:32:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/models_computation/tie_forcing_theorem_l139/doors
@@ -25,20 +25,19 @@ halving cycles do not reach; tie location (the theorem as stated)
 is the strongest conclusion at this hypothesis level. Walled by
 the machine-checked example on the claim's evidence.
 
-[[research/models_computation/tie_forcing_theorem_l139/doors/refute_tie_forcing/_index|refute_tie_forcing/]]: Attack program against L139 and its Corollary S: structural
-re-verification of the proof's objects at moduli off the author
-grid, and a complete disjunct-enumeration LP search for a
-strictly T-monotone per-residue-affine survivor at P = 4 and
-P = 8 with honest eventually-semantics. Both designs executed
-by the fresh-context campaign: every probe agrees (the evidence
-folds these moduli in); the LP search is empty at P = 4 and
-P = 8. Walled; reopens on a SAT pattern or an off-grid probe
-failure.
+[[research/models_computation/tie_forcing_theorem_l139/doors/refute_tie_forcing/_index|refute_tie_forcing/]]: Attack program against L139 and its Corollary S: re-verification
+of the proof's objects at moduli off the author grid, and a
+complete disjunct-enumeration LP search for a strictly T-monotone
+per-residue-affine survivor at P = 4 and P = 8 with honest
+eventually-semantics. Both designs executed by the independent
+fresh-context verification: every probe agrees (the evidence folds
+them in); the LP search is empty at P = 4 and P = 8. Walled;
+reopens on a SAT pattern or an off-grid probe failure.
 
 ***
 
-Both doors are walled: the attack program by the fresh-context
-campaign's execution of both designs (every probe agrees; the LP
-search is empty at P = 4 and P = 8), the strengthening by an
-explicit counterexample. Neither door conditions the theorem,
-whose proof stands on its own.
+Both doors are walled: the attack program by the independent
+fresh-context verification's execution of both designs (every probe
+agrees; the LP search is empty at P = 4 and P = 8), the
+strengthening by an explicit counterexample. Neither door conditions
+the theorem, whose proof stands on its own.

@@ -34,7 +34,7 @@ pricing this face moved by one chain.
 door of L363 prices the composed canonical-core closure as verification debt —
 "what is owed is verified grade on that claim, not a derivation" — and itself
 records the grade as standing and uncashed]]: this claim's standing prose
-carries the tier-1 warrant (an independent fresh-context refutation campaign
+carries the tier-1 warrant (an independent fresh-context refutation attempt
 re-derived Lemma S, Lemma D, and Theorem L in full, exact per-scale sweep
 included, and failed to refute), which is exactly the condition the door
 names. The composed per-scale canonical-core closure — no integral T-orbit

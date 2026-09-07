@@ -185,7 +185,7 @@ values, the lift is not integral, the completions converge).
 
 ## How to verify
 
-The attack's battery (6,969 positive-clearance consecutive-pd windows in 2,514
+This page's battery (6,969 positive-clearance consecutive-pd windows in 2,514
 maximal chains; 6,335 `O=0` boundary windows; two mutation controls firing on
 every window; 4,096 grammar blocks; 4,096 rational-lift rows; ten completions in
 five height pairs; 502 exhaustive short words; the affine-creature control) and
@@ -195,6 +195,6 @@ the positional clearance and L577(C) verified on the grammar, and the
 brute-forced cylinder residue and discrete log reproducing the witness seed.
 The in-tree runnable evidence is `evidence/main.py` alone; no second
 implementation is preserved in this tree, and no unpreserved run carries
-evidentiary weight here (independent disjoint verification of this page is
-the verify wake's business, on the verify record). The family checks live in
+evidentiary weight here (independent disjoint verification of this page, if
+performed, belongs on a verify record). The family checks live in
 the `repetition_length_rigidity` lead's evidence on this ladder.

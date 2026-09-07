@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:21:43Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g1_tower/break_rewrite_dissolved_l379/doors
@@ -26,8 +26,8 @@ counting cannot close it.
 extra per-return bit of forced terminal depth drop that was an
 x-currency decomposition artifact; the m-currency cap already
 closes the fenced side boundary-free on the d_W < d_0 stratum, so
-there is no residual bit to mint. Retracted in the source
-campaign by its own lane; recorded here so it is not re-derived.
+there is no residual bit to mint. Retracted by its original
+authors; recorded here so it is not re-derived.
 
 ***
 

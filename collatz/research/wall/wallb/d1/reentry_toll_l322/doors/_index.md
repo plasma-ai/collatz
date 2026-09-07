@@ -1,7 +1,7 @@
 ---
 name: research/wall/wallb/d1/reentry_toll_l322/doors
 desc: |
-  Doors of L322: the one open cell routed to this claim -- the
+  Doors of L322: the one open cell on this claim -- the
   second-germ consumption read (build-heads P6), asking whether a
   typed consumption battery certifies the v_2(x + 7) corridor
   pricing as a legitimate sign-read. The aperiodic-mixing residual
@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:04:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d1/reentry_toll_l322/doors
@@ -20,10 +20,10 @@ updated: 2026-09-05T00:54:50Z
 cell). Does a consumption battery of L333's type, extended to
 sign-reads, type this claim's v_2(x + 7) corridor pricing as a
 legitimate sign-read (CONSUMING) or as blind? The companion
-supercritical-sign cell (P5) was delivered CONSUMING (owner
-acceptance unrecorded -- settled-with-caveat); P6 is the
-remaining open cell. A typing/funding verdict, not a
-mathematical result.
+supercritical-sign cell (P5) was typed CONSUMING on its source
+claims, a verdict never confirmed on this claim (settled with
+that caveat); P6 is the remaining open cell. A typing verdict,
+not a mathematical result.
 
 ***
 

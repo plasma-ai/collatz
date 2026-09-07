@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/cascade_or_descend_l242
 desc: |
-  Approaches and exploratory material concerning L242:
-  cascade or descend, with the precise claim and its warrants in theory.
+  Whether anything realizes the linear checkpoint-depth tower L242
+  forces on persistent escape from R_A1-descent: the theorem fixes its
+  rate window ((8/5)(1 - delta log2(10/3)) below, 2/3 above) and two
+  funding channels but neither builds nor excludes one. The
+  L65(ii)-form C-step budget cannot close it; the anchored reading
+  leaves re-anchored funded windows and nontrivial-cycle orbits as the
+  surviving carriers, and whether reading the germ(-1) arrival-depth
+  sequence consumes sign is unresolved.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

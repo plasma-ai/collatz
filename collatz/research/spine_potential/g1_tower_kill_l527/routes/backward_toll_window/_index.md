@@ -29,7 +29,7 @@ kill-condition measurements; stdlib only, exit 0 = green.
 
 ***
 
-**Status: open. Tier 0 — a graded scout lead (worth a node), not a
+**Status: open. Tier 0 — an author-recorded exploratory lead, not a
 claim of record. Consumes at live tiers:
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]] (tier 0,
 candidate proof — the hit recurrence and cylinder transfer; everything
@@ -128,7 +128,7 @@ current-gap carry `e_i` at L604's own site.
   the exclusion content rides the size dichotomy and the
   cross-segment mismatch — the class is computed from the BACKWARD
   segment while (KC) reads the FORWARD letter, data not determined by
-  the class. Full look-back is the re-buy ((KC)-consistency at every
+  the class. Full look-back is circular ((KC)-consistency at every
   scale is equivalent to the conclusion); the look-back here is fixed
   or anchor-keyed, never unbounded.
 - **Anchor-keyed form.** The window may be taken from the previous pd
@@ -150,10 +150,10 @@ current-gap carry `e_i` at L604's own site.
   clock dilution and slow growth are independent resisters beside the
   `R → 1` edge; only history-mass or deficit self-keying survives them.
 
-## The growing-window extension (BW′), priced
+## The growing-window extension (BW′), stated exactly
 
 Growing look-back `m(i) = ⌈c·d_i⌉ ∧ i` — the flag the first filing left
-unpriced — is now priced exactly (scout survey, lead language, tier 0
+unquantified — is now stated exactly (lead language, tier 0
 by inheritance from L604 and the deficit criterion's bracket):
 
 - **Coverage law replacing `m*(R, β)`.** With shapes parametrized by
@@ -186,14 +186,14 @@ by inheritance from L604 and the deficit criterion's bracket):
   the `a = b` collision face returns exactly as the census dictionary
   records it.
 - **Tautology line.** Alive on all of `c ∈ (c*, 1)`; dead at `c = 1`
-  (the recorded full-look-back re-buy — the margin identity
+  (the recorded full-look-back circularity — the margin identity
   degenerates and (KC)-consistency at every scale is the conclusion);
   the kill's quantifier shape is [pinch margin `→ ∞` eventually-always]
-  ∧ [(KC) fails i.o.] — any all-`i` restatement re-buys at every `c`.
+  ∧ [(KC) fails i.o.] — any all-`i` restatement is circular at every `c`.
 - **Cost and the orbit-side debt.** Look-back stays budget-free (fixed
   letters; no horizon-clause invocation); window existence costs the
   onset `i₀(c, d₀) = ⌈c·d₀/(1−c)⌉ + O(1)`. Designed-word side needs no
-  new legality argument. The ORBIT side's debt was first priced as "a
+  new legality argument. The ORBIT side's debt was first stated as "a
   floor on the trailing-window depth sum along H1 horns in the TENDING
   form" — that statement is REFUTED at the schedule level and re-keyed;
   see the resolution section below. Any merely-unbounded-depth
@@ -219,7 +219,7 @@ clock), `G(i) = Σ_{j<i} g_j`, `α = log₂3`; anchors, depths `d`, mantissas
 `m_{i+1}·2^{d_{i+1}+g_i} = 3^{d_i}m_i + (2^{g_i}−1)` as carried on
 L577(D).
 
-**The debt as first priced is FALSE at the schedule level, at every
+**The debt as first stated is FALSE at the schedule level, at every
 `c ∈ (0,1]`, in both eventually-always and i.o. forms.** Four independent
 `g ≡ 1` witness families, each satisfying the structural anchor-hop laws
 with H1 in the TENDING form (pd criteria positional per L577(A)/(B)/(E),
@@ -234,7 +234,7 @@ clearances → ∞) and DIV*:
 2. **The stuffed stride** (deep anchors with pd-legal depth-1 interior
    stuffing, designed clearance `Q_n = 3d_{n+1} − 2 − 4β_n → ∞`): window
    sums exactly `|W|` — LINEAR — at `c = 21/100` and `c = 1/4`, the exact
-   rationals the staircase coverage prices as firing.
+   rationals the staircase coverage law puts on the firing side.
 3. **The plateau family** (constant-depth plateaus of free length): kills
    every window law keyed to ANY function of current-anchor data, for
    every realizer down to bank 1 — banks grow linearly in AGE at fixed
@@ -355,7 +355,7 @@ to be filed as horn progress.
 `log B` caveat carried).** The Bugeaud–Laurent face at `(2, 3, −1/m)`
 caps the `g ≡ 1` demand: `d_{j+1} + 1 ≤ K̃·ln H_m·Λ² (K̃ = 228.45…)` on
 the independent face, `v ≤ 2` on power-of-3 banks — so deep demands
-CERTIFY source-bank height (depth cannot self-fund), and summed over
+CERTIFY source-bank height (depth cannot supply itself), and summed over
 bounded-bank windows, depth mass ≤ polylog × gap mass. Both point the
 WRONG WAY for coverage: the horn self-finances its toll. The certified
 chain supplies toll-side fences, never the supply floor — recorded so the

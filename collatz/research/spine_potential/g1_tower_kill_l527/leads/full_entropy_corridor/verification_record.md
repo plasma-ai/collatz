@@ -1,13 +1,13 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/verification_record
 desc: |
-  Non-author adversarial disposition (corridor-packages docket, lots
-  1-2) — both refuted-as-stated on artifact surfaces: false
-  rerun/proof-location pointers, a float-tolerance density gate that
-  silently accepted counterexamples, and an overbroad
+  Non-author adversarial disposition of the two corridor packages (w_FE
+  floor, w_FS ceiling) — both refuted-as-stated on artifact surfaces:
+  false rerun/proof-location pointers, a float-tolerance density gate
+  that silently accepted counterexamples, and an overbroad
   factor-statistics consequence; the mathematical cores survived by
-  name. The adjudicated repairs are live in evidence/; the steward's
-  disjoint legs are adopted under evidence/verify/. No tier is
+  name. The adjudicated repairs are live in evidence/; the verifier's
+  disjoint legs are retained under evidence/verify/. No tier is
   asserted; the lead remains tier 0.
 tags: []
 sources: []
@@ -17,14 +17,14 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/verification_record
 
-An isolated fresh-context non-author verify steward
+An isolated fresh-context non-author verifier
 (`main.collatz.verify_corridor_packages`) audited this lead frozen at
-commit `009a3af42b189bd38eb6cf0a99a102c5c69b9313` in two lots and
+commit `009a3af42b189bd38eb6cf0a99a102c5c69b9313` in two packages and
 returned **refuted-as-stated** on both — refutations of the
 artifact/claim surfaces, with the mathematics surviving whole and not
 promoted by the pass.
 
-## Lot 1 — the `w_FE` floor package
+## First package — the `w_FE` floor
 
 Verdict, verbatim: "The frozen mathematical `w_FE` construction, exact
 pd description, DIV*/entropy/height/stabilization/cap conclusions, and
@@ -43,7 +43,7 @@ generated report carried an unconditional verdict for a finite audit;
 `deep_checks.py`'s docstring advertised a `q = 13` injection its pinned
 `max_q = 12` run does not perform.
 
-## Lot 2 — the `w_FS` ceiling
+## Second package — the `w_FS` ceiling
 
 Verdict, verbatim: "The construction, exact pd/strong-H1 result, DIV*,
 full factor language, appearance ceiling, polynomial height,
@@ -73,16 +73,16 @@ the analytic premises; `deep_checks.py` describes exactly its
 `max_q`-plus-one-witness-block run; the density gate decides by exact
 integer cross-multiplication against the six-place display band with an
 integer-power certificate bracketing `log₃ 2` in the same band (the
-steward's counterexample input now fails the check); and the page's
+verifier's counterexample input now fails the check); and the page's
 free-shift consequence is restricted to invariants determined by the
 unweighted factor set, expressly excluding frequencies and
 first-appearance data. Every affected driver re-runs green after
-repair. The fresh whole-package pass the lot-1 verdict requires remains
-owed and is not asserted here.
+repair. The fresh whole-package pass the first package's verdict
+requires remains owed and is not asserted here.
 
-## Adopted verifier legs
+## Retained verifier legs
 
-The steward's structurally disjoint legs are adopted runnable under
+The verifier's structurally disjoint legs are retained runnable under
 `evidence/verify/` and preserved unedited: `verify_lot1.py` (independent
 `w_FE` rebuild — greedy counts by monotone binary search, pd by fresh
 forward future scans; named red input `--m-shift=1` failing at
@@ -92,7 +92,7 @@ integer-power form, the coefficient-23 appearance ceiling summed
 directly; named red input `--shallow`), and `density_gate_probe.py`
 (the exact counterexample construction against the pinned float gate;
 its red input `--candidate-count=630930` shows a compliant count is not
-a counterexample). All exit 0 as adopted.
+a counterexample). All exit 0 as retained.
 
 No tier is asserted: the lead remains tier 0, author-recorded, and the
 surviving fragments are not promoted by this record.

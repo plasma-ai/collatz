@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:22:16Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d1/kernel_replay_mu_census_l193/doors
@@ -30,8 +30,8 @@ debt -- the dual-gap probe (sub-criticality wall, critical-band
 thetas, sign asymmetry, the reindex substitution exact) and its
 recession successor (strict climb face invisible to any r <= 6
 column; recession-limit theta = 0 exactly, sign-blind; coast
-rows column-invisible by semantics). Verdicts carried at their
-recorded grade.
+rows column-invisible by semantics). Verdicts author-recorded
+(tier 0).
 
 ***
 

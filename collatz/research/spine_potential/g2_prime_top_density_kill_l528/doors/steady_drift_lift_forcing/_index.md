@@ -4,8 +4,8 @@ desc: |
   Open door: prove P5 — no positive integer realizes any infinite
   steady-drift germ (depths in {2,3} forever), i.e. every
   positive-integer seed's lift stream is nonzero infinitely often.
-  Bar fixed before pricing; partial rungs recorded, never bar
-  satisfaction. The seven-wall instrument-pricing board lives on the
+  The bar is fixed in advance; partial rungs recorded, never bar
+  satisfaction. The seven-wall instrument inventory lives on the
   steady-drift lead; the two live objects — the multi-context carry
   functional and the effective-avoidance question — are one
   mechanism read in two registers, per the two-shell weld.
@@ -22,14 +22,13 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: OPEN. Sole ownership: the G2′ front. The bar below is fixed
-BEFORE any pose is priced against it; poses through this door are
-sized to 90-minute-plus turns. A candidate's death is recorded on this
-door with its brick, never re-walked.**
+**Status: OPEN. The bar below is fixed before any candidate is
+assessed against it. A candidate's death is recorded on this door
+with its brick, never re-walked.**
 
 ## The program
 
-P5 — the steady-drift automaton kill — is the graded residual statement
+P5 — the steady-drift automaton kill — is the residual statement recorded
 on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]:
 no positive integer `z₀` keeps `d_j = v₂(z_j) ∈ {2,3}` under
@@ -45,7 +44,7 @@ cited here stands at its carrying lead's recorded tier-0 candidate
 standing except where a ledger tier is named; nothing on this page
 implies L528 or the Collatz conjecture.
 
-## The bar (fixed before pricing)
+## The bar
 
 > **Bar**: prove P5 — no positive integer realizes any infinite
 > steady-drift germ (depths in {2,3} forever); equivalently, every
@@ -56,9 +55,9 @@ implies L528 or the Collatz conjecture.
 > and driver; (ii) the germ-restricted kill on a named germ class
 > strictly containing the steering counterfamily's germs.
 
-## The instrument board (frontier inventory)
+## The instrument inventory (frontier)
 
-The instrument-pricing board lives on
+The instrument inventory lives on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]];
 this page names its walls and never restates their proofs. Seven walls
 stand: deficit-sign instruments; fixed-2-adic-horizon instruments (the
@@ -68,7 +67,7 @@ fixed modulus (with the effective odd-seed decoder as the fence's
 strict generalization); fixed-prime/CRT congruence readers; finite-fiber
 adaptive readers (the compatible-transcript scope note is part of the
 wall's statement); and the equal-factor collision family, whose reach
-ceiling is priced on
+ceiling is bounded on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|collision_face_ceiling]].
 
 ## Bar status
@@ -88,9 +87,9 @@ ceiling is priced on
   B2 through the conversion lemma on the collision-face ceiling lead —
   so it earns no rung.
 
-The equal-factor collision wall's pricing covers the whole block-power
-repetition board, not one instrument: Corollary CG′ prices out the face
-itself, RC2–RC4 on
+The equal-factor collision wall covers the whole block-power
+repetition family, not one instrument: Corollary CG′ rules out the face
+itself as a P5 closer, RC2–RC4 on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|collision_face_ceiling]]
 collapse `A`, `E`, `Z`, `Z′`, `V` and every sharpening of their constants
 into the face's reach `{E = ∞}`, and Theorem PB4 there replaces the
@@ -108,7 +107,7 @@ not route through an equal-factor collision.
   strict growth or packet production, and its first mandatory tests are
   the steering counterfamily, the deposit-free ghost, and
   high-complexity finite germs. This sharpens the steady-drift lead's
-  two-observable pricing: couple the future-reading 2-adic window to
+  two-observable analysis: couple the future-reading 2-adic window to
   the conserved offset more finely than through the positivity
   inequality.
 - **(b) The effective-avoidance question (Theorem W's open edge).**
@@ -125,7 +124,7 @@ two-shell weld on the steady-drift lead: the germ-shell lift stream and
 the seed-shell digit packets are the same integers, so an instrument
 that produces nonzero packets in either register produces them in both.
 
-## Wall pricing (every pose answers before pricing)
+## Wall duties (every candidate answers these first)
 
 Any instrument posed at this door answers the twin/ghost/creature
 battery. *Twin:* state the transport at the minus lane's constants and

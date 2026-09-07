@@ -1,14 +1,14 @@
 ---
 name: research/g0_cycles/rc0_statement_l367/leads/double_billed_purchase
 desc: |-
-  Open lead: three links make the chapter's priced floor raise a
-  provenance-hardened, double-billed purchase. Link 1: the refereed
-  Barina 2025 print of the 2^71 floor closes the provenance gap still
-  open on L235, the W92 C2 pins, clause (C1), and the shelf card.
-  Link 2: the 2^74 - 1 buy is double-billed -- G0's ledger plus
-  L271's V-parametric rows -- at door rank only, never at claim rank.
-  Link 3: L4's kernel-decide ladder hardens the warrant root at L271's
-  certified constants. Tier-0 lead.
+  Open lead: three links give the chapter's floor raise to 2^74 - 1
+  hardened provenance and consequences on two sides. Link 1: the
+  refereed Barina 2025 print of the 2^71 floor closes the provenance
+  gap on L235, the W92 C2 pins, clause (C1), and the shelf card.
+  Link 2: the floor raise serves two areas -- G0's kills and L271's
+  V-parametric rows -- recorded on doors, not on the claim cards.
+  Link 3: L4's kernel-decide ladder hardens the warrant root at
+  L271's certified constants. Tier-0 lead.
 tags: []
 sources: []
 status: open
@@ -31,19 +31,21 @@ strength, the literature is tier-0 context, and nothing asserts standing.
 door -- one verified floor raise to 2^74 - 1 retiring the R* singleton,
 the m = 92 clearing threshold, and the all-upper subclass through
 m = 98]], which is
-[[theory/g0_cycles/_index|the chapter's priced floor raise to X*, ranked among
-what remains as a computation owned by the operator, not this tree]]. The
+[[theory/g0_cycles/_index|the chapter's floor raise to X*, an external
+computation rather than mathematics in this tree]]. The
 observation: three recorded links, composed and sequenced, turn that door
-from a bare compute buy into a provenance-hardened, double-billed
-purchase with a kernel-graded warrant root beneath it -- the full
-justification story the ranked door currently carries only in fragments.
+from a bare computation into a floor raise with hardened provenance,
+consequences on two sides, and a kernel-checked warrant root beneath
+it -- the full justification the door currently carries only in
+fragments.
 
 **The three links.** Each endpoint read as it stands; the third link's
 ground is owned by a sibling entry on L4, and this entry adds the
 composition, never a duplicate.
 
-- **Link 1 -- print provenance (free).** A refereed account of the 2^71
-  verification exists: David Barina, J. Supercomput. 81:810 (2025), DOI
+- **Link 1 -- print provenance (statement work only).** A refereed
+  account of the 2^71 verification exists: David Barina,
+  J. Supercomput. 81:810 (2025), DOI
   10.1007/s11227-025-07337-0, open access (tier-0 context, cited as
   literature; no shelf copy under the library/_index.md) puts the 2^71 limit in
   print, where the held 2021 paper (J. Supercomput. 77 (2021) 2681-2688)
@@ -69,81 +71,84 @@ composition, never a duplicate.
   holds only the 2021 paper]].
   ([[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239 carries
   the same 2021-only citation, scope-qualified: its floor appears only in
-  an optional remark, deliberately not consumed]].) A pricing rider: the
-  door's recorded pricing -- 2^75 - 1 at roughly twice the 2^74 - 1
-  compute -- is the linear-in-range verification cost of exactly the
-  computation the 2025 paper reports, and the door currently cites the
-  Barina card for floor semantics only, not pricing.
+  an optional remark, deliberately not consumed]].) A cost rider: the
+  door's recorded cost comparison -- 2^75 - 1 at roughly twice the
+  2^74 - 1 compute -- is the linear-in-range verification cost of
+  exactly the computation the 2025 paper reports, and the door
+  currently cites the Barina card for floor semantics only, not cost.
 
-- **Link 2 -- the double bill.** At door rank the joint purchase is
-  recorded on both sides: the purchase door's rider paragraph carries
+- **Link 2 -- consequences on two sides.** At door level the joint
+  consequences are recorded on both sides: the floor-raise door's
+  rider paragraph carries
   [[theory/g0_cycles/L374_m92_free_kills/_index|L374's m = 94 spine duty, every
   spine-window top certified below the line (X*_j(94) < 2^74 - 1), whose
-  roadmap names the buy "the same purchase RC-0 prices"]] and
+  roadmap names the same floor raise RC-0 records on its door]] and
   [[theory/g2_divergence/div/L271_taut_crash_absorption/_index|L271's row form,
   parametric in a certified basin bound V throughout -- its slack-floor
   row R3 reads 3n + 1 > V * 2^D, its provenance paragraph records the
-  door as the one procurement line for larger V inputs, and its roadmap
+  door as the one source of larger V inputs, and its roadmap
   records external floors as exactly such V inputs, every row sharpening
   with V]], with
   [[research/g2_divergence/div/taut_crash_absorption_l271/doors/corridor_anchoring/_index|corridor_anchoring,
   the one recorded row shape that can kill, its min-anchored corridor row
   parametric in the same V (first nonvacuous near w ~ 2^40.5 at
   V = 2^32)]] the open consumer of the row form on the G2' side. What is
-  recorded nowhere is the claim-rank ledger: this claim's significance
-  prose and roadmap item, and the chapter's ranked framing, bill the buy
-  to the G0 triple alone, so the rank at which the spend is authorized
-  never sees the second kill's benefit rows. One procurement, two kills'
-  ledgers; the joint bill lives one level down from where the purchase is
-  ranked.
+  recorded nowhere is the claim-level account: this claim's significance
+  prose and roadmap item, and the chapter's framing, attribute the floor
+  raise to the G0 triple alone, so the claim cards never see the second
+  kill's consequences. One floor raise, two kills' consequences; the
+  joint record lives on the doors, one level below the claim cards.
 
 - **Link 3 -- the kernel warrant root.** The ground is owned by
   [[research/g0_cycles/conditional_cycle_length_floor_l4/leads/kernel_census_confluence/_index|the
-  kernel-census confluence lead on L4: one funded kernel-decide build
+  kernel-census confluence lead on L4: one kernel-decide build
   discharges L4's floor-premise hardening, L271's V provenance, and an
   L19 census fragment]] -- resting on
   [[research/g0_cycles/conditional_cycle_length_floor_l4/doors/kernel_verified_floor/_index|L4's
-  kernel_verified_floor door, the chunked kernel-decide ladder priced at
-  H(2^32) ~ two core-days with H(2^40)/H(2^48) as successive rungs]],
+  kernel_verified_floor door, the chunked kernel-decide ladder with
+  H(2^32) estimated at about two core-days and H(2^40)/H(2^48) as
+  successive rungs]],
   whose first two rungs land exactly on L271's machine-certified
   constants V = 2^32 and V = 2^40, and whose chunk pattern is the base
   [[theory/models_computation/L19_immortal_tag_configurations/_index|L19's
   census clause needs one step beyond -- 265,719 start words behind a
   verified-reflection simulation layer]]. What this entry adds is the
-  link's place in the procurement story: the ladder raises the warrant
-  root's grade beneath both ledgers while the purchase raises the floor's
-  height at program-reliance grade -- complementary lines, never competitors --
-  and the door records the honest gap: the ladder tops near 2^48, below
-  the 2^71/2^74 premises, so each rung buys only the kernel-conditional
-  variant of the floor claims.
+  link's place in the floor-raise story: the ladder strengthens the
+  warrant root beneath both sides' consequences while the floor raise
+  lifts the floor's height on program-reliance warrant -- complementary
+  lines, never competitors -- and the door records the honest gap: the
+  ladder tops near 2^48, below the 2^71/2^74 premises, so each rung
+  yields only the kernel-conditional variant of the floor claims.
 
 **Why the chain beats its links.** Sequenced, the three links are one
-program. Print provenance (link 1) is free and de-risks the premise every
-consumer of the verified floor shares; the joint ledger (link 2)
-authorizes the spend -- a single procurement justified by two kills; the
-kernel ladder (link 3) upgrades the warrant root's grade where its rungs
-reach. Each link alone touches one ledger; composed they give the
-chapter's ranked floor-raise door its full justification story:
-provenance-hardened, double-billed, kernel-rooted.
+program. Print provenance (link 1) needs no computation and de-risks the
+premise every consumer of the verified floor shares; the joint record
+(link 2) justifies a single floor raise by two kills; the kernel ladder
+(link 3) strengthens the warrant root where its rungs reach. Each link
+alone touches one side; composed they give the chapter's floor-raise
+door its full justification: hardened provenance, consequences on two
+sides, a kernel root.
 
 **Honesty rider.** The 2025 print is tier-0 context, never verification:
 re-pointing a provenance line de-risks a premise, it upgrades no tier and
 raises no floor. The kernel ladder's gap is the door's own recorded
-honesty -- no rung reaches the 2^71 premise, so link 3 hardens grade, not
-height. Navigation only: this lead asserts that three recorded links
-compose, never standing -- each endpoint's grade lives on its own page.
+honesty -- no rung reaches the 2^71 premise, so link 3 hardens the
+warrant, not the height. Navigation only: this lead asserts that three
+recorded links compose, never standing -- each endpoint's standing lives
+on its own page.
 
-**What would upgrade it.** In order. (i) Statement work, free: re-point
+**What would upgrade it.** In order. (i) Statement work: re-point
 the open provenance lines -- L235's C2-floor pin, the W92 chain's C2 pin
 on L229/L230, this claim's clause (C1) rider, and the shelf's Barina
 card -- to the printed 2025 source, carrying the map-semantics pin
 (falls-below-start composing to converges-to-1 below the floor) each
-consumer already states. (ii) Lift the door's rider paragraph to claim
-rank: add L271's V-parametric benefit rows and L374's spine duty to this
-claim's purchase ledger where the spend is ranked. (iii) Commission the
-kernel ladder at the door's H(2^32) acceptance bar and re-point L271's V
+consumer already states. (ii) Lift the door's rider paragraph to the
+claim card: add L271's V-parametric rows and L374's spine duty to this
+claim's record of what the floor raise discharges. (iii) Build the
+kernel ladder through its H(2^32) rung and re-point L271's V
 constants on its own doors' terms -- the sibling lead's recorded path.
-The lead dies when the purchase door closes either way (the computation
-published, semantics-pinned, and consumed, or the line walled), or when a
+The lead dies when the floor-raise door closes either way (the
+computation published, semantics-pinned, and consumed, or the door
+walled), or when a
 link's ground dies on its own page -- this entry asserts composition and
 has no content its links do not carry.

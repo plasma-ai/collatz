@@ -36,7 +36,7 @@ rung below is a candidate proof awaiting adversarial audit). No full corner
 exclusion is claimed. The exact partial movements claimed at tier 0 are the
 zero/one-jump exclusions, the floor J >= 91, and the exclusion of the bottom
 233,899 target integers; no gap bound is claimed on the surviving window
-(Y, X*], and no movement of the census price is claimed.
+(Y, X*], and no reduction of the census cost is claimed.
 
 ## Setting
 
@@ -142,7 +142,7 @@ Unconditional: no size chain, no factorisation of `N`, no certified bound.
 
 **Size of the stratum.** `|{w : J(w) <= 1}| = A` exactly. At the corner that is
 `325919355854421968365` words against `C(A,K) ~ 2^(0.9489 A)` — a negligible
-fraction. This rung is structural, not a price movement.
+fraction. This rung is structural, not a cost reduction.
 
 ## Rung 6 — the whole two-level stratum, graded by run count (candidate proof)
 
@@ -358,7 +358,7 @@ on a single fixed crown, so **no term cap below `n_max + 2` covers the class
 of universal unit-gap telescopes at the actual corner** — in particular a
 hoped `<= 13`-term reduction is false. Bounded dyadic mass plus the unit-climb
 discipline does not yield a small bounded-term relation: below level `-150`
-the corridor's mass cap has no purchase, so the number of run boundaries is
+the corridor's mass cap has no grip, so the number of run boundaries is
 free while the mass stays fixed.
 
 **Scope, stated plainly.** This is a wall on a named class only. A
@@ -486,10 +486,10 @@ shrink; valid for arcs of at least 400 sites) and `w(m) >= 3/4`,
   `-1`, so it costs at least `1/2`).
 * **Two-run crowns with both arcs of >= 400 sites are excluded:**
   `1.75 + 2 WAF = 4.7468 > 4.6018`. Two-run crowns with a SHORT gap are
-  **not** excluded — pricing every arc at `WAF` is invalid for a short arc
+  **not** excluded — assigning every arc the floor `WAF` is invalid for a short arc
   (truncation lowers a positive sum), and an earlier version of this census
   did exactly that and missed the fourth crown below. The corrected
-  enumeration prices short arcs exactly, per configuration, in both
+  enumeration bounds short arcs exactly, per configuration, in both
   orientations.
 * **The complete census — FOUR crowns survive the exact ceiling:**
 
@@ -526,7 +526,7 @@ shrink; valid for arcs of at least 400 sites) and `w(m) >= 3/4`,
 
 **Defect record (audit trail).** As first derived this census claimed three
 crowns and constants `{4, 7, 10}` (after multiplying by 3): the two-run
-exclusion priced both arcs at `WAF`, which is not a floor for a short arc.
+exclusion charged both arcs the floor `WAF`, which is not a floor for a short arc.
 The adversarial audit exhibited the fourth crown at exact floor `13/3` (the
 `2 WAF`-style floor for it reads `4.886 > ceiling`; the exact floor is
 `4.333 < ceiling`) and re-proved the census by an independent enumeration.
@@ -643,7 +643,7 @@ floor contradicts rung 15's first-jump ceiling — see the Frontier corollary.)
 `x >= t_0 * floor(C)/3`: crown `{0,beta}(0,0)` closures have
 `x >= 1.4044e22` (top 53.2% of the window); `{beta, 2beta-alpha}` closures
 have `x >= 13 t_0/9 = 1.6228e22` (top ~16.8%); `{0,beta}(1,0)` closures have
-`x >= 1.6852e22` (top **6.35%**). Any instrument priced per-`x` (e.g. the
+`x >= 1.6852e22` (top **6.35%**). Any instrument whose cost is per-`x` (e.g. the
 L619 prefix-budget sieve) may consume these strata bounds.
 
 ### (g) The vertex rows (the jump-free words), and a duality
@@ -667,7 +667,7 @@ baseline's `x` sits just under `T` and **inside** the demand window
 window artifact. The fourth crown's vertex row is derived and killed at
 rung 14(a)-(b).
 
-**Negative result (recorded so it is not re-bought).** The `(1,0)` crown is
+**Negative result (recorded so it is not re-attempted).** The `(1,0)` crown is
 NOT killable by mass: its weighted floor `4.5` is attained by its admissible
 vertex word inside the corridor, so sharpening the arc floor cannot kill the
 stratum; the only mass-side kill is `X*` falling below `1.5 t_0 =
@@ -1140,7 +1140,7 @@ independent information.
 Emptiness. The floor moves `90 -> 91` and no further by this route: the envelope
 kills every `J <= 90` and no `J >= 91` (`N_91/floor = 1.51-1.54`), so a further
 `+1` needs the envelope cut by `~34%` — about `0.6` extra bits of penalty at
-every step, where the entire valuation penalty currently buys `4%` at `J = 91`.
+every step, where the entire valuation penalty currently gains `4%` at `J = 91`.
 `(V')` is tight (the unit-rise staircase `E_m = m` is budget-admissible), so
 sharpening it is not the missing `34%`. What `(V)` does leave is the **odd
 part**: wherever `g > t` it is an equality, `x_m = 2^{v_2(b)+E_m} u_m` with
@@ -1149,8 +1149,8 @@ guaranteed is bounded but small — the budget alone
 (`t <= log2(b 2^theta B(C)) + (lambda-1) j_{m+1}`) forces `g > t` at **at least
 2 of the 90 steps (1 on the fourth crown)**, by an exact rational dynamic
 program; a sharper count needs a two-index program over `(j_m, j_{m+1})` that
-has not been run. The odd part is the priced object; its coverage is not yet
-priced.
+has not been run. The odd part is the surviving object; its coverage is not
+yet quantified.
 
 ### Fences
 
@@ -1338,7 +1338,7 @@ under `k = m+1` with weight `(2/3)^{j_{m+1}}`,
 
 and, using `2^s - 1 >= s`,
 `sum_{m in D_set} 2^{p_m}s_m(2/3)^{j_{m+1}} <= P_C`  (B2). This is the exact
-Archimedean depth pricing, but it is inherited shape data: by (b),
+Archimedean depth bound, but it is inherited shape data: by (b),
 `m in D_set` means exactly `rho_{m+1} >= s_m`, so `(B1)` merely replaces the
 already-given `delta_{m+1}` by an evident lower bound. It carries no phase and
 no closure divisibility.
@@ -1347,7 +1347,7 @@ no closure divisibility.
 
 Call a separator **source-faithful local rise** if its cut state is
 `X_m = R_m/Delta` (or its 2-local unit/sector), its rejection event is failure
-of `(M)`, and its other consequence is only the DEEP pricing of (d). Parts
+of `(M)`, and its other consequence is only the DEEP depth bound of (d). Parts
 (a)–(d) prove:
 
 > Every source-faithful local rise separator accepts every admissible
@@ -1560,7 +1560,7 @@ internal quotient is even (rung 16(b)). The demand that remains is exactly:
 > `j_(m+1) < 74 + j_m log_2 3 + O(1)` at every step, and `2 | x_m` at every
 > internal cut.
 
-**The forced-`x_m = 1` candidate — formerly priced here as candidate (1) — is
+**The forced-`x_m = 1` candidate — formerly listed here as candidate (1) — is
 DEAD.** Consecutive m-cuts obey the exact oriented transfer `(T)` (rung 16(a));
 since all four crown coefficients `b = 2/8/4/16` are even, reduction modulo two
 forces `2 | x_m` for every internal cut. Hence no internal equation
@@ -1583,14 +1583,14 @@ widens this to all row reads below depth `g_m + 1`. The wall does **not**
 cover the full quotient recurrence, a noncircular integrality certificate
 for `R_m/Delta`, deeper row reads, or a global observable outside `(Qloc)`.
 
-**Re-priced objects, in order:**
+**Surviving objects, reassessed, in order:**
 
 1. **The quotient-valuation recurrence (the surviving face), with its
    odd-part rise congruence now WALLED.** `(Q)` gives
    `v2(x_m) >= min(g, v2(b delta_(m+1)))`, with equality when
    `g > v2(b delta_(m+1))` (rung 16(c)); the one-or-two-step Archimedean
    envelope is SPENT: it kills every `J <= 90` and no `J >= 91` (a further
-   `+1` needs it cut ~34% while `(V')` is tight — do not buy "a sharper
+   `+1` needs it cut ~34% while `(V')` is tight — do not pursue "a sharper
    `E_m`"). Wherever `g > t` the valuation is exact,
    `x_m = 2^(v2(b)+E_m) u_m` with `u_m` odd, and by (TEL) the `u_m` are one
    orbit determined by `x_0` — that full-modulus orbit coupling survives.
@@ -1601,13 +1601,13 @@ for `R_m/Delta`, deeper row reads, or a global observable outside `(Qloc)`.
    such a read factors through the local tuple `(b, K, h_m, delta_(m+1))`
    (positions enter only through `h_m`, and `h_m` only modulo
    `ord_(2^(g_m+1))(3)`, i.e. `2^(g_m-1)` for `g_m >= 2`) and is
-   content-blind. What is priced next on this face is therefore a read at
+   content-blind. What comes next on this face is therefore a read at
    depth `>= d*_m`, where by rung 17(f) the row first learns something
    other than its next rise: either the following jump `delta_(m+2)` (at
    `v + p_(m+1) + g_m`) or the **global height** `(1+D)` (at
    `v + v2(1+D) + L - j_(m+1)`). The second is the only non-local layer,
    and rung 15(c)'s budget constrains the same object — that coupling is
-   unposed and unpriced. Any instrument here remains a full-modulus
+   unposed and unassessed. Any instrument here remains a full-modulus
    quotient read — not a pivot-depth read and not a normalized aggregate;
    it must exploit structure in the residues, never their scarcity (the
    vacuity trap and the no-witness-search fence bind), and the
@@ -1643,7 +1643,7 @@ for `R_m/Delta`, deeper row reads, or a global observable outside `(Qloc)`.
 3. **The bounded first pair `(j_1, delta_1)`.** It now carries the exact
    extra facts `2 | x_0` and the first quotient-transfer row, plus (TEL)'s
    first↔last coupling (`z_J >= z_0` relates `j_J` to `(j_1, x_0)`). Any
-   instrument must price the quotient without re-reading target displacement
+   instrument must bound the quotient without re-reading target displacement
    (the displacement-tautology fence remains live).
 
 **Sign and scope of the wall.** The argument is oriented at `Delta > 0`; the
@@ -1675,7 +1675,7 @@ These are verification obligations, not additional mathematical conclusions.
 
 1. **Corrected four-crown census (rung 12): fresh-context verification.** A
    commissioned verifier should reconstruct the one-/two-/three-run screen in
-   both orientations from the statement, reproduce the exact short-arc prices
+   both orientations from the statement, reproduce the exact short-arc floors
    and the `(12,7)`/`(16,9)` brute-force ground truth, and preserve a runnable
    independent leg under `evidence/verify/`. Until that pass lands, the rung
    remains tier 0.

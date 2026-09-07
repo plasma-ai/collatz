@@ -4,7 +4,7 @@ desc: |
   The transfer-gap complement classified: the margin trichotomy crossed
   with increment periodicity and factor entropy covers every DIV*-and-H1
   word except two inhabited cells (strip entropy cell, deep void) plus
-  two priced walls; the L614 saturation word is placed
+  two assessed walls; the L614 saturation word is placed
   (Tschakaloff-reached, band-to-digit-invisible, no third mechanism
   needed); two enemy words with exact failure coordinates calibrate every
   instrument; ring-1 elimination closed to bookkeeping. Lead language
@@ -142,11 +142,9 @@ valuation LINEARLY — a linear gain against a quadratic deficit. So no
 elimination-shaped argument (transport, product, or cross) closes
 ring 1; what remains is a genuinely simultaneous construction beating
 Padé at the coefficient-divisibility level (new q-algebra, not new
-bookkeeping). Best published import law reaches Ω(2) = 1.281 < L3
-(graded import table of record, with pinned primaries, in the 19.10
-survey's assets).
+bookkeeping). Best published import law reaches Ω(2) = 1.281 < L3.
 
-## The void's quality law (spend guidance)
+## The void's quality law (effort guidance)
 
 Deep-stratum truncations have quality → 1/L3 ≈ 0.631 with pure 3-power
 denominators: below every classical Diophantine threshold (Ridout's
@@ -188,7 +186,7 @@ the dial crosses III-d as follows.
   (shell lemma; block-height + LOCK; surplus-demand; the exclusion
   map's corresponding link) — one reconciliation sentence across the
   four records, owed whenever any of them is next audited, prevents
-  the wall being priced four times.
+  the wall being counted four times.
 - **The drift-rung ladder** (sparse insertions, staircase, geometric)
   sits above the ray chart as before; the sub-chart adds no claim
   there.
@@ -199,15 +197,15 @@ battery gains ray legs at qualities {0.70, 0.794 (the collar edge),
 and the 3/2-ray as the rational-ratio negative control (same shape, no
 Pisot exactness — the recorded non-collapse witness). A demand-law
 candidate not executed against the swept window including these legs
-is unpriced.
+is unassessed.
 
 ## Mechanism supports (recorded gaps, each named)
 
 The collapse-class characterization (regrouping collapse ⟺ eventually
 d_{u+P} = d_u + δ_{u mod P} with eventually periodic gaps; two named
 forcing gaps), the interlude one-value maximal class (candidate theorem,
-ready as an extension of the tschakaloff entry behind its audit gate —
-the mint is the owning front's), the geometric-defect stability budget
+ready as an extension of the tschakaloff entry, pending its independent
+audit), the geometric-defect stability budget
 (ratio ≥ 3; effective-constants pass owed), and the Sturmian
 Hecke–Mahler gate (the R3-lane pose behind its licensed reopening, fence
 text answered on the record) — all carried with their gaps as the
@@ -215,9 +213,9 @@ covered strata's supporting instruments. The superquadratic wall
 (d_u = u^κ, κ > 1: no finite-order ladder at any blocking) stands as
 (III-d) evidence beside W_E.
 
-## Owner's grade (the owning front)
+## Role as the negative-control battery
 
-**ADOPTED — instrument-shelf (enemy battery of record).** The atlas's
+**The atlas is the enemy battery of record.** The atlas's
 W_S/W_E enemy words with their exact failure tables are the standing
 negative controls for every demand-law candidate on this terrain: the
 strip-entropy enemy W_S is the mandatory battery leg demand-law attacks
@@ -225,4 +223,4 @@ run (alongside the free-filler variants on
 [[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]]
 and L614's saturation word, the computable residual-cell inhabitant on
 [[research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall/_index|descriptive_axis_wall]]).
-A candidate that has not been executed against this shelf is unpriced.
+A candidate that has not been executed against this shelf is unassessed.

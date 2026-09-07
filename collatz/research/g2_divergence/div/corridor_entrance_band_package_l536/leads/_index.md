@@ -1,12 +1,12 @@
 ---
 name: research/g2_divergence/div/corridor_entrance_band_package_l536/leads
 desc: |-
-  The claim's lead folder: durable graded observations on the
-  corridor entrance-band package -- the bracket-engine weld matching
-  its n=1200 recomputation and factor-enumeration obligations to the
-  L494/L495 certified exact-rational bracket engine and L348's
-  integer Sturmian complexity kernel. Tier-0 by construction; one
-  directory per idea.
+  Leads on the corridor entrance-band package: the bracket-engine
+  weld, matching the package's n=1200 recomputation and
+  factor-enumeration obligations to the L494/L495 certified
+  exact-rational bracket engine and L348's integer Sturmian
+  complexity kernel. Author-recorded (tier 0); one directory per
+  idea.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z

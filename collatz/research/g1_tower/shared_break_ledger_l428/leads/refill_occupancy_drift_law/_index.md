@@ -4,10 +4,10 @@ desc: |
   Open lead (designed, missing mathematics): a Foster-Lyapunov
   drift law in the coordinates (v2(m+1), funding) -- the named
   missing object of the refill lane, whose refill half is the
-  demand_rate_law door's object on the g = 1 face. The source
-  grading demanded five properties fencing all recorded kills; the
-  property list is not carried here and is flagged
-  reconstruction-owing. Expensive; front-owned ground.
+  demand_rate_law door's object on the g = 1 face. The original pose
+  demanded five properties fencing all recorded kills; the property
+  list is not carried here and must be reconstructed from the lane's
+  recorded kills before the pose can be relied on.
 tags: []
 sources: []
 status: open
@@ -38,16 +38,15 @@ demand-rate lane's missing supply-side law: it would price how often
 deep refills can recur against the funding the schedule actually
 carries, which is the door's bar in its own coordinates.
 
-**Reconstruction-owing flag.** The source grading demanded FIVE named
+**Reconstruction owed.** The original pose demanded FIVE named
 properties of the law, chosen to fence all recorded kills; the list
-itself was not preserved with the pose. Per the filing law this page
-carries the obligation visibly: the property list cannot be consumed
-as warrant and must be reconstructed from the lane's recorded kills
-(each kill the law must fence is one property) before any consumer
-budgets on the pose.
+itself was not preserved with the pose. This page carries the
+obligation visibly: the property list cannot be consumed as warrant
+and must be reconstructed from the lane's recorded kills (each kill
+the law must fence is one property) before any consumer relies on
+the pose.
 
 **First construction step.** Reconstruct the fence list from the
 recorded kills of the refill/demand lane, then write the candidate
 drift inequality against the borrowing witness and the `g = 1` face's
-exact transfer law. Expensive by its own grading; the ground is the
-front's.
+exact transfer law.

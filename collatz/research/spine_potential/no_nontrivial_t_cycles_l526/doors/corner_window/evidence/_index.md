@@ -116,6 +116,6 @@ that must exit 1.
 ***
 
 The door's machine floor: one evidence subdirectory per member page,
-plus the adopted verify keepers. Every engine is stdlib-only exact
-arithmetic naming its expected terminal line; outputs are
+plus the verification legs retained under `verify/`. Every engine is
+stdlib-only exact arithmetic naming its expected terminal line; outputs are
 regenerate-on-demand and never committed.

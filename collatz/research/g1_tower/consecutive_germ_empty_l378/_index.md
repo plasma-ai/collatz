@@ -1,8 +1,14 @@
 ---
 name: research/g1_tower/consecutive_germ_empty_l378
 desc: |
-  Approaches and exploratory material concerning L378:
-  consecutive germ empty, with the precise claim and its warrants in theory.
+  Approaches around L378's zero law for consecutive germ returns:
+  extending it to deeper thresholds w >= 3 for all mantissas
+  (F_W-FIXED-POINT-FREE, a one-variable fixed-point question
+  F_w(m) = m, certified empty for m < 2^31 at w in {3, 4} and
+  m < 2^20 at w = 5, open beyond), and the walled attempt to extend
+  it to long-range germ returns, where per-return Diophantine floors
+  bound only a rate (X^{-1/2}) and cannot give emptiness against
+  growing words.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

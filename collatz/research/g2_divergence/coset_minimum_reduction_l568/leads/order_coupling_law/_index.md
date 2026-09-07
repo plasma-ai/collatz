@@ -29,8 +29,9 @@ battery carrying the support-table corrections, and the independent
 
 ***
 
-**Status: open.**  Design input for the owner of the order-import
-frame on this claim's ladder — served from claim level, never adopted.
+**Status: open.**  Design input for the order-import frame on this
+claim's ladder, recorded at claim level; the frame's pages do not yet
+consume it.
 
 **The law (candidate lemma, proof inline).**  Let m > 1 divide
 |2^A - 3^K| with gcd(m, 6) = 1.  Put P = ord_m(2), R = ord_m(3),
@@ -57,7 +58,7 @@ WHERE off-line relations can sit, it excludes none.
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import]]
 — the unsatisfiable-display proof, the repaired demand
 ord_{M_pi}(2^S) > 2^Delta ceil(M_pi/2^S), and its per-(pi, r)
-disjunction — prices order-clause demands class by class; the law
+disjunction — quantifies order-clause demands class by class; the law
 pins each class's order pair to a rectangle computable from (A, K)
 alone, entering the disjunction's phase-cover and size-demand clauses
 as a free constraint.  On the
@@ -90,7 +91,7 @@ the aggregate counts — 41 of 115 reduced-conductor classes killed, 15
 order-hopeless — but the individual class rows exist upstream only at
 runtime.  The evidence here law-checks every COMMITTED object and
 claims no object-by-object check of the 115-class census; a
-reproducible row export is the upstream owner's to supply, and any
+reproducible row export from the upstream census is still needed, and any
 composition at class level waits on it.
 
 **Structure, not control.**  The law is +1-blind by construction,

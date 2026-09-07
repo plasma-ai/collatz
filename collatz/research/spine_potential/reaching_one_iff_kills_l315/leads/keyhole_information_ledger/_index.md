@@ -576,9 +576,9 @@ exact Python integers and rationals and no third-party dependency.
 
 1. Independent adversarial audit of the card pairing and of anything
    outside the frozen candidate-theorem sections; the body's
-   counterexamples and corrected arrows survived the rigidity steward's
-   independent hostile docket (C1/C8 refutation-failed, record at the
-   sibling `keyhole_ladder_rigidity` lead's `evidence/verify/`).
+   counterexamples and corrected arrows survived the independent hostile
+   verification of the rigidity lead (C1/C8 refutation-failed, record at
+   the sibling `keyhole_ladder_rigidity` lead's `evidence/verify/`).
 2. If retained as a statement-design component, kernelize the finite-level
    hierarchy and coherence law, including the lift index; do not kernelize the
    refuted dlog-only statement.

@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/every_horizon_demand_l266
 desc: |
-  Approaches and exploratory material concerning L266:
-  every horizon demand, with the precise claim and its warrants in theory.
+  The frequency residual of L266's every-horizon demand: MF2 forces a
+  horizon-linear event from one anchor but not how often events
+  recur, because re-anchoring at a later pd time a costs the forward
+  Phi-dip Delta(a) = log2 Phi(x_a) - log2 min{Phi(x_k) : pd k >= a}.
+  Bounding that dip profile along a divergent tail would turn the
+  event-size floor into an event-frequency floor; restarts are free at
+  forward Phi minima and every dip is transient, but no bound in
+  either direction is known.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

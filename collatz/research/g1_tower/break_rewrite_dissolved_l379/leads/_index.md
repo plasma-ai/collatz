@@ -1,7 +1,7 @@
 ---
 name: research/g1_tower/break_rewrite_dissolved_l379/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
+  The claim's lead folder: durable observations on the
   break-ledger residual. One open entry -- the two-horn orbit
   visitation identification, reading the break targets and the g2
   kernel's F1 pointwise object as windowed positional-visitation

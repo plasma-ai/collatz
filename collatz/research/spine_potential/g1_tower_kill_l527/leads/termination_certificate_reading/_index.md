@@ -38,7 +38,7 @@ STRONGER than
 proving it would close everything; importing from it costs nothing but
 supplies nothing until restricted.
 
-## The demand-bar reading (why the front cares)
+## The demand-bar reading (why it matters for L527)
 
 A termination certificate in their frame — a ranking function
 decreasing along every rewrite — is exactly a Ψ-form supplier for the
@@ -51,9 +51,9 @@ usable content: their exclusion of the matrix-interpretation class of
 certificates for the Collatz system is a foreign, machine-checked echo
 of the door's (ii)-failure ledger — one more supplier family shown
 structurally unable to carry the demand, from a shelf (automated
-termination) the corpus had not priced.
+termination) the corpus had not yet assessed.
 
-## The bridge obligation (priced, standing)
+## The bridge obligation (cost stated, standing)
 
 To serve L527 rather than the whole conjecture, the certificate demand
 must be RESTRICTED to the residual cell (the DIV\*∧H1 words with their
@@ -64,7 +64,7 @@ alphabet. The cell is cut out by tending clearance along pd anchors
 presentable as a rewriting restriction; any consumer of this
 reformulation must either discharge that presentability question or
 work with over-approximations (which surrender the equivalence and
-must re-price the H2-overlap fence). Until then this entry is a
+must re-assess the H2-overlap fence). Until then this entry is a
 framing import and a supplier-failure citation, not a route.
 
 ## What would sharpen it

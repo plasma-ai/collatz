@@ -36,11 +36,12 @@ above the floor -- a per-segment cost that grows with N, a
 schedule-level obstruction across consecutive segments, or a
 realization fence promoted to a theorem. The adjacent general-M
 context sharpens the question rather than answering it: the
-general-M ramp study (alias d1l8_3, a verified study never filed as
-a claim) finds the ramp deficit c(M) growing superlinearly in M,
+general-M ramp study (cited on L299 by alias d1l8_3 only, a
+verified study not recorded as a claim) finds the ramp deficit c(M)
+growing superlinearly in M,
 while [[theory/wall/wallb/d1/L532_corridor_saturation/_index|L532]] proves
 the corridor floor frozen at (7, 11) for every M >= 4, so deeper
-depth caps buy per-segment tax but never move the floor -- the
+depth caps add per-segment tax but never move the floor -- the
 corridor's openness is depth-stable, and whatever closes the regime
 will not be a deficit of any size on these ledgers. The battery
 fence (no funded M_seg <= 3 segment in the examined battery) marks

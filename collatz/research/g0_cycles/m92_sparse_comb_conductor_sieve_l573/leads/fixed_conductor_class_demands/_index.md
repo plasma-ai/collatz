@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands
 desc: |
-  Lead (fence-grade): the class-level demand any fixed prime p | Delta
+  Lead (obstruction): the class-level demand any fixed prime p | Delta
   forces at the corner is x-free -- b_A - S = Delta identically, so
   closure gives S == b_A == 0 (mod d) for every d | Delta -- its whole
   power is counting against the admissible completion set, which fails
@@ -30,7 +30,7 @@ divisor of Delta below the limit; v_p = 1).
 
 ***
 
-## The instrument (exact, sound, and held at candidate)
+## The instrument (exact, sound, and author-recorded)
 
 For a length-k shortcut prefix sigma with L619's integer pair (f, b),
 and a completion with corner totals (K, A), put
@@ -46,10 +46,11 @@ condition: at the twin cell (K, A) = (7, 11), where 3^7 - 2^11 = 139
 is prime and a real 3n-1 cycle exists (x = -17 in signed convention),
 b_A = 2224 = 16*139 == 0 (mod 139) — the transported demand passes a
 genuine cycle, as a necessary condition must. Candidate proof,
-author-recorded; four-seat verified this lap (byte-identical replay +
-two methodologically distinct re-derivations + a fresh audit leg).
+author-recorded; the evidence directory carries an independent-formula
+verifier (`independent_verify.py`, no imports from the driver) beside
+the construction driver.
 
-## The identity that prices it out
+## The x-free identity
 
 (i) b_A(eps) - S(eps) = Delta identically — every parity word, no
 closure hypothesis (telescope V_i = 2^i 3^{K-f_i} from V_0 = 3^K to
@@ -92,7 +93,7 @@ unbounded parameter). The counting necessity in general is
 folklore-shaped and carries an open primary-source check; rigorous
 here as "surjectivity kills the demand", which is what is exhibited.
 
-## The total-cost verdict (the door's docket carries the decision)
+## The total-cost verdict
 
 Reach bound: a shared-prefix class of depth k has at most
 (X* - t_0)/2^k = 2^{72.345-k} candidate-realized completions (each
@@ -102,8 +103,8 @@ swamps the modulus (no counting margin); above it the class's entire
 window population (< 2^23.35 integers) is individually sweepable for
 less than any completion enumeration (~2^{0.95(A-k)} words at every
 depth). Every ENUMERATIVE fixed-conductor certificate is therefore
-dominated at every depth. The corner_window door's second amendment
-carries this verdict in its pricing currency.
+dominated at every depth. The corner_window door records the same
+verdict against its bar of candidate-relevant integers per odd step.
 
 ## What this is not
 
@@ -141,5 +142,5 @@ instance that makes the counting fail are the contribution. The
 mechanism is L573's conductor test re-coordinatized (b_A = S + Delta
 with p | Delta makes the demand identical to S == 0 mod p): the new
 content is the split of the carry into a class-fixed part and a
-completion part, and the proof that this split buys nothing at fixed
+completion part, and the proof that this split gains nothing at fixed
 conductor. Tier 0 throughout; standing labels per part as stated.

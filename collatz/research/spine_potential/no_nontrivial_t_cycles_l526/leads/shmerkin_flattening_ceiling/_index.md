@@ -24,14 +24,14 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Tier-0 throughout; the probe below has NOT been
 run — this entry preserves a fully specified borrow program with its
-fences priced. Field calibration recorded with it, so the shelf is
-never re-bought: the ×2×3 rigidity field's flagship mod-N result
+fences stated. Field calibration recorded with it, so the literature
+survey is never redone: the ×2×3 rigidity field's flagship mod-N result
 certifies only 0.993-of-circle density at the corner modulus; the
 strong Furstenberg-intersection statements EXEMPT the rational
 stratum the targets live on; Stewart's Baker-currency effective
 bounds reach ~12 digits against K ~ 2e20; the transfer-product
 reframing of the route's first checkpoint passes exactly at toys but
-its corner death is priced (operator-product width); a Stepanov-style
+its corner death is accounted for (operator-product width); a Stepanov-style
 bespoke shift is calibration-pole, near-dead. The one live borrow is
 the ceiling below.
 
@@ -57,7 +57,7 @@ the standing re-proof obligation on the bespoke structure.
 ## Role, walled honestly
 
 Any uniform-over-positions multiplicity ceiling is phase-blind, and
-the relative_phase_wall prices that by theorem: this lead CANNOT be
+the relative_phase_wall enforces that by theorem: this lead CANNOT be
 the instrument alone. Its legal role is the CEILING HALF of a
 two-part mechanism whose phase half — the (A, |Delta|)-addressed
 shape layer plus displacement layer of
@@ -67,7 +67,7 @@ is answered by PAIRING, not evaded. The normalized-kernel amendment
 is accepted, not contested: the demand is emptiness, and structural
 counting is not a soft shortcut. A per-window multiplicity moment is
 not a rational-interval cover, but that reading is flagged for the
-door to grade, not self-cleared. The ceiling must be proved at the
+door to judge, not self-cleared. The ceiling must be proved at the
 Archimedean scale (integer windows), never through a p-adic re-read —
 the 3-adic sibling of the transversality input is false in general.
 

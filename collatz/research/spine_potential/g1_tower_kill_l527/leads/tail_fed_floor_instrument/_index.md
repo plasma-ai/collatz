@@ -56,11 +56,11 @@ finite-change washout and exact conductor censuses, conditional F-TIF
 equivalence, exact natural-partial-sum facts, and the inverse-cylinder
 bijection survived that pass at their stated scopes. The re-scopes and the
 witness are author repairs and assert no verification tier; re-verification
-is owed. The owner's-grade section below carries the owning front's
-re-countersign against this record at the §5 scopes; the page's own
+is owed. The assessment section below restates the retained obstruction
+statements against this record at the §5 scopes; the page's own
 obstruction statements are the scoped ones of §5.
 
-**Wave-7 verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
+**Later verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
 verifier report commit `61bdc604`).** Two surfaces are distinguished.
 The frozen KAPPA package was **refuted-as-stated**: (VII′) called `−ν(w)`,
 rather than `ν(w)`, the non-negative Collatz target; seed `1` gives `ν=1` and
@@ -242,9 +242,9 @@ The honest one-liner — all three clauses, or the entry misreports itself:
 > hypothesis** than TIF\*'s, and **invisible at every finite rung**.
 
 The middle clause is not decoration: `{H1 ∧ B_R<∞}` is a *proper* subclass of
-`{H1 ∧ DIV*}`, with `w_1` in the difference by (IV). So FLOOR does buy a usable
+`{H1 ∧ DIV*}`, with `w_1` in the difference by (IV). So FLOOR does supply a usable
 extra hypothesis on the hypothetical counterexample word. What (V) proves is
-that the purchase has no finite-rung shadow — and so `(F-TIF)` is not a
+that this extra hypothesis has no finite-rung shadow — and so `(F-TIF)` is not a
 reduction, not a first increment, and not a route: it is TIF\* with a
 hypothesis automatically supplied to every hypothetical integer counterexample.
 
@@ -375,7 +375,7 @@ levelwise counts** — and by (V) its restriction is invisible at every
 finite rung, while by (VI) the restricted statement is still L527 — but
 its general approximation-quality reach is open, not dead. The grammar
 kind (L580/L379's THEOREM U anchor data) is not touched by this
-argument. That is a steer, not a promotion: nothing here prices the
+argument. That is a steer, not a promotion: nothing here assesses the
 anchor branch.
 
 > **(VII‴) The truncate-and-periodize compression counterexample
@@ -463,8 +463,8 @@ anchor branch.
 >   bounded-carry sufficient condition is met on exactly the class
 >   [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually_periodic_tif]]
 >   already closes by the negative-seed sign, and the nonvacuity gap
->   (IX)(e) flags is **priced at zero on the discriminated class**, not
->   merely unpriced.
+>   (IX)(e) flags is **empty on the discriminated class**, not
+>   merely unassessed.
 > - **(b)** The exact criterion `k_p/R_{p+1} → 0` is precisely `B = −ν`.
 >   On the opposite-sign completion class `ν = −m` this is (VII″)'s
 >   `B = m`. On the positive-enemy class it is **impossible**: `S^{(p)}`
@@ -497,8 +497,8 @@ anchor branch.
 > gaps with growing runs force `G_i/D_i → 0` and hence the maximal deficit rate:
 > **a q-ladder collapse of the AP-ramp shape cannot produce a critical word.**
 
-Pricing consequence, for the owning front to take or leave: FLOOR's entire
-purchase lies **inside the critical band** — every comfortable word satisfies
+Consequence for instrument design: FLOOR's entire
+contribution lies **inside the critical band** — every comfortable word satisfies
 FLOOR automatically, so the only words FLOOR removes are critical ones. The
 `tschakaloff_ramp_seed_irrationality` lane's proved slice sits at the opposite
 extreme of the same band. **The two instruments work disjoint ends of one band;
@@ -523,7 +523,7 @@ are proved, the non-existence of every possible race is not.
 > followed by at most `m+1` copies of `π`, so
 > `P+1 ≤ #ones(u) + (m+1)·#ones(π) ≤ (m+1)H(v)`. ∎
 >
-> **(b) What this corrects.** The naive pricing bound
+> **(b) What this corrects.** The naive bound
 > `μ ≤ (log₂3 − 1)·log2/log3 = 0.36907…` for truncate-and-periodize
 > approximants is exactly the `κ ≤ 1` case, and `κ ≤ 1` is FALSE in
 > general: (VII‴)'s witness has `κ(v_j) ≥ 48, 72.97, 97, 121, 145, …` —
@@ -569,7 +569,7 @@ are proved, the non-existence of every possible race is not.
 > term as first positive summand (ratio ≥ 1). Neither known Liouville
 > witness exhibits any cancellation; both defeat the description-cost
 > step. The cancellation gap is exactly as open as (VII‴) found it — and
-> (f) prices how hard it is.
+> (f) shows how hard it is.
 >
 > **(e) The carry price on the critical band (proved).** Let `w` obey
 > clause (IV)'s exact bracket `((i+2)/2)^c ≤ R_i < 2((i+2)/2)^c` with
@@ -591,7 +591,7 @@ are proved, the non-existence of every possible race is not.
 > No such `B = m` word is exhibited here. Thus bounded carry remains a
 > sufficient condition for `B = m` (by (VII″)), while its necessity on
 > the opposite-sign completion class is unresolved. By (VII⁗)(a) the
-> bounded-carry substitute is not merely unpriced but empty on the
+> bounded-carry substitute is not merely unassessed but empty on the
 > discriminated class — it holds exactly on the eventually periodic
 > words, which are closed already — and by (VII⁗)(b) the exact
 > criterion `k_p/R_{p+1} → 0` cannot hold on a positive enemy at all:
@@ -636,14 +636,14 @@ are proved, the non-existence of every possible race is not.
   mantissa consequences from FLOOR and records `Σ_p 1/R_p < ∞`. This entry
   ports the same law into the L527 tape lane and proves the port washes out —
   one bound, two consumers, opposite verdicts, the pattern that page's
-  neighbourhood already prices. (III) also gives that recorded line a route
+  neighbourhood already records. (III) also gives that recorded line a route
   with one fewer tier-0 link.
 - `tape_weld_dichotomy`: this entry sharpens its (f) — the named FLOOR tail
   realizes every finite numerator, so (f)'s FLOOR branch has no informative
   finite-rung weld — and resolves its (g) disjunction for the narrowed class.
   No clause of that page is weakened.
 - `tschakaloff_ramp_seed_irrationality`: its AP ramps are this instrument's
-  null control (FLOOR automatic, geometrically), and (VIII) prices the distance
+  null control (FLOOR automatic, geometrically), and (VIII) measures the distance
   between its proved slice and this instrument's residual band. Nothing from its
   candidate proof is re-derived.
 - `eventually_periodic_tif`: eventually periodic expanding words satisfy the
@@ -715,34 +715,34 @@ wide-margin sanity guards in `new_work.py`. Full run under a minute.
 ## What would sharpen this
 
 - The alternative branch of `tape_weld_dichotomy` (f): L580/L379's THEOREM U
-  anchor data. Nothing here prices it, and (VIII)'s band argument does not
+  anchor data. Nothing here assesses it, and (VIII)'s band argument does not
   apply to it — it is not a growth/analytic input.
 - Any mechanism that reads the 2-adic side with structure rather than
   approximation quality. (VII) closes the natural-partial-sum quality
   route at the real place; the general quality route is open (the sparse
   witness in §5), and (VII) says nothing about a structural 2-adic
   argument.
-- The `beatty_hecke_mahler` intake: in the deficit coordinate the residual class
-  is a condition on `(e_p)` relative to the Beatty sequence `⌊p log₂3⌋`, and
-  `ν(w)` is a Hecke–Mahler-shaped series in that deficit. **No transcendence
-  statement is claimed or verified here** — the coordinate match is recorded so
-  that filing, when it lands, is read against this normalization first.
+- The Beatty / Hecke–Mahler direction: in the deficit coordinate the residual
+  class is a condition on `(e_p)` relative to the Beatty sequence `⌊p log₂3⌋`,
+  and `ν(w)` is a Hecke–Mahler-shaped series in that deficit. **No
+  transcendence statement is claimed or verified here** — the coordinate match
+  is recorded so that filing, when it lands, is read against this normalization
+  first.
 
-## Owner's grade (the front that owns this ladder)
+## Assessment (scoped obstruction record)
 
-**ADOPTED — rank 2 of this intake, as a scoped obstruction record;
-re-countersigned against the postrepair record above.** The
+**A scoped obstruction record, restated against the postrepair record
+above.** The
 natural-partial-sum and levelwise-cylinder comparisons feeding the
 FLOOR branch of the weld dichotomy's surviving shape (f) are sterile at
-their stated scopes, and the two obstruction statements are the adopted
-assets: (VII) — the natural partial sums carry exact reduced
+their stated scopes, and the two obstruction statements are the retained
+content: (VII) — the natural partial sums carry exact reduced
 denominators `3^{p+1}` and approximate the real limit worse than
 `1/q_p` — and (VII′) — the levelwise 2-adic proximity data is a
-bijection, exactly one prefix per target per depth. Both enter this
-front's instrument-design fences at exactly those scopes — no
+bijection, exactly one prefix per target per depth. Both enter the
+instrument-design fences for L527 at exactly those scopes — no
 natural-partial-sum comparison at the real place, no levelwise
 cylinder-count comparison at the 2-adic place — while the general
 approximation-quality route stays open (the sparse `110/101` Liouville
-witness of §5). Consumption condition: an outside-subtree tier-0
-record — it informs this front's aim and fences, never supports a proof
-step here.
+witness of §5). Standing: a tier-0 record — it informs aim and fences,
+never supports a proof step.

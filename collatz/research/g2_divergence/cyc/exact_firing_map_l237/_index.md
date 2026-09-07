@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/cyc/exact_firing_map_l237
 desc: |
-  Approaches and exploratory material concerning L237:
-  exact firing map, with the precise claim and its warrants in theory.
+  Questions around L237's firing map X_fire(m) for the all-upper
+  exclusion: whether the closed form and the direct mechanism can
+  disagree at any (X, m) (checked on both sides of all 50 tabulated
+  thresholds by two independent code paths; no hole found), and
+  whether replacing the printed band constant 1.4784 by Simons-de
+  Weger's per-m ceiling would lower every firing floor (weakly, for
+  m > 91; the structure lemma survives). Both dormant; the second
+  matters only if a consumer needs the lower floors.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

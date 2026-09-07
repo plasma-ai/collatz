@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/dip_ledger_l291
 desc: |
-  Approaches and exploratory material concerning L291:
-  dip ledger, with the precise claim and its warrants in theory.
+  The dichotomy L291's dip ledger sets up but does not decide: on a
+  divergent tail, either the forward Phi-dip profile Delta(a) is
+  bounded by some B, and events of every size recur with DL2's
+  explicit constants, or dips of arbitrary mass occur, each carrying
+  sub-critical mass at least half its size or launching from depth
+  more than a thirtieth of it (DL3c). Neither side is known for any
+  orbit; B is a hypothesis parameter, and L292's trichotomy routes the
+  question pointwise without answering it.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

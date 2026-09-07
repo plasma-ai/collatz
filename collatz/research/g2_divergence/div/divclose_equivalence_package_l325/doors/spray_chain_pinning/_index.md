@@ -64,7 +64,7 @@ stand as separate tier-0 filings and are consumed only at their own tier:
 L382 -> [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
 L383 -> [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], and
 L390 -> [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]. Their
-source-registry grades do not transfer. Source ids L384 and L389 remain
+source-registry standings do not transfer. Source ids L384 and L389 remain
 source-only at recorded standing. The live L537 wedge kill caps lifetime
 corridor down-window counts at
 2^{0.94996 j + O(log j)} <= 2^j/j^4, reducing the spray residual to the
@@ -94,7 +94,7 @@ rigidity of sibling claim
 return-gap pin, now filed with the window census as sibling claim
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]] (i); and a first
 executed pass on the contraction question and the corridor entrance band,
-recorded at author-grade with its caveats on the sibling door
+carried at author-recorded standing with its caveats on the sibling door
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|chain_pin_entrance_band]]
 -- consult it before fresh work here. The sibling crash-table door
 [[research/g2_divergence/div/taut_crash_absorption_l271/doors/corridor_anchoring/_index|corridor_anchoring]]

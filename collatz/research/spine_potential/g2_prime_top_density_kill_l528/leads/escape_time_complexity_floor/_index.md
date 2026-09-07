@@ -32,8 +32,9 @@ int/Fraction, stdlib only; exit 0 = green.
 
 **Lead, tier 0 (author-recorded).** Rungs, per clause: Theorems A and B and
 their corollaries are **candidate proofs awaiting adversarial audit**; the
-battery is **computational evidence**; the "what this buys" reading is
-**prose judgment**, labelled where it appears. No tier is asserted.
+battery is **computational evidence**; the interpretive reading (what the
+law recovers and what it adds) is **prose judgment**, labelled where it
+appears. No tier is asserted.
 
 Conventions: `T(x) = (3x+1)/2` at odd `x`, `x/2` at even (the shared tools
 package fixes the definitions); `w` is the parity word of the orbit, read
@@ -244,8 +245,8 @@ lead's repeated-block law, and the two-sided repeat-excess theorem
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|collision_face_ceiling]]
 lead plus a choice of what to feed it. That lead records the face's exact
 reach and its ceiling (Theorems CF/CG and Corollary CG′: the reach is the
-recurrence stratum `{E(d) = ∞}`, null for the reference measure — the face
-prices out, it does not decide). On the steady-drift family, Corollary B2 at
+recurrence stratum `{E(d) = ∞}`, null for the reference measure — the face's
+reach is exactly bounded; it does not decide). On the steady-drift family, Corollary B2 at
 depth ceiling `A = 3` **formally implies** the depth-coordinate floor
 `liminf p_d(n)/n ≥ κ_* = 3/(3log₂3 − 4)` through the conversion Lemma C
 recorded on the same lead.
@@ -264,11 +265,11 @@ recorded on the same lead.
   against an upper bound `p_w(N) < N/G` on the face under attack. The
   available upper bounds are exponential (`2^N`, or `λ_A^N` for words with
   all `1`-runs `≤ A`) and do not bite against a linear floor. That gap is the
-  posed sub-problem this page hands to the shelf's owner.
+  sub-problem this page poses.
 - **No literature novelty.** The words↔residues bijection is folklore
   (parity-vector), as L260's own honesty clause records, and L544(c) already
   records the `1.7095` slope from an external source registry. What is new to
   this lead is the candidate in-tree derivation, the constant-free escape-time
   form, and the growth-grading. No priority is claimed.
-- **Nothing is minted here** and no route is adopted or ranked: this page is a
-  lead on the shelf, and adoption belongs to the front that owns the claim.
+- **No claim id is minted here**, and this page selects or ranks no route: it
+  is a lead on the shelf.

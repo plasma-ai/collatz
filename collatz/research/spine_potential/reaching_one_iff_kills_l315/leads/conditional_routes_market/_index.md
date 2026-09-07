@@ -14,18 +14,18 @@ sources:
   - https://doi.org/10.4064/aa123-1-2
 status: open
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/_index|..]]
 
-[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|bridge_obligations]]: Tier-0 priced obligations for the market's live rows (ABC-RAD,
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|bridge_obligations]]: Tier-0 bridge obligations for the market's live rows (ABC-RAD,
 PADIC-PREFIX, GRH-ARTIN, ESS-EFFECTIVE): each names its target ladder,
-the input actually bought, the open bridges with their sign-sites, a
-first increment, and the kill condition. Future obligations only; they
-inform and support no current claim.
+the input the hypothesis actually supplies, the open bridges with their
+sign-sites, a first increment, and the kill condition. Future
+obligations only; they inform and support no current claim.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/evidence/_index|evidence/]]: Exact normalized-coordinate probe for the candidate ESS
 quantitative strengthening: 149720 L580 bridge windows, widths
@@ -37,7 +37,7 @@ specialization, and the ESS uniform-count candidate proof with
 its normalization, nondegeneracy, and recovery lemmas.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/market_table|market_table]]: The eight-row market table: deliverable shape, channel, verdict
-(four worthless-with-proof, four live carriers), proof-or-price
+(four worthless-with-proof, four live carriers), proof-or-bridge
 pointer, implication direction, twin behavior, and carrying
 claims with tiers.
 
@@ -48,9 +48,10 @@ Simons-de Weger cycle-exclusion figure.
 ***
 
 **Status: open; implication direction: weaker-but-informative.**  This page
-prices hypotheses and proves one quantitative fragment.  It is neither
-equivalent to nor stronger than L315, and it does not reduce a kill to a
-named classical conjecture: every live row still has a corpus-specific
+classifies external hypotheses by what each would supply toward L315 and
+what bridge each still owes, and proves one quantitative fragment.  It is
+neither equivalent to nor stronger than L315, and it does not reduce a kill
+to a named classical conjecture: every live row still has a corpus-specific
 bridge.
 
 **Binary market outcome.**

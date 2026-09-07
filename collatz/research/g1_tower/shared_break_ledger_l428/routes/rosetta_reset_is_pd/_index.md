@@ -81,15 +81,16 @@ divergent enemy's way); its kill-use is that any excursion-coupling
 inequality may take the schedule axis as ONE variable, leaving only
 funding/mantissa free.
 
-**What its landing buys.** Discharges record_financing_map entry 6's
+**What its landing yields.** Discharges record_financing_map entry 6's
 last-argmax-is-pd and pd-reset-propagation items as corollaries of
 L577(B); converts the reset-toll H2 subsequence into genuine reset events;
 hands the excursion-coupling gap a one-variable target.
 
 **Posed sub-problem.** Mint the biconditional + join + spacing law as one
 claim on this ledger (the two-line proof and the index conversion are
-written in `evidence/proof_and_join_audit.md`), with filing-grade evidence
-(mutation controls exist and fire) and one independent fresh-context pass.
+written in `evidence/proof_and_join_audit.md`), with evidence meeting the
+evidence contract (mutation controls exist and fire) and one independent
+fresh-context pass.
 
 **Evidence (exact integers; runner `evidence/RERUN.sh`).** Biconditional:
 42,352/42,352 positive-clearance hops over 5,003 seeds; controls fire
@@ -103,7 +104,7 @@ witnesses.
 
 **Lens.** Transfer identity: L577(B)/(C) verbatim. Sign-site: every object
 is built on `v_2(x+1)` — the run law's depth face; as pure bookkeeping the
-dictionary excludes nothing (twin-symmetric and priced as such): its kill
+dictionary excludes nothing (twin-symmetric and recorded as such): its kill
 use is only through the funding/mantissa injections where the +1 enters.
 Ghost: vacuous as an exclusion; its consumers dock at the carry channel
 through THEOREM U.

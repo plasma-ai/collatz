@@ -33,13 +33,13 @@ drivers live under demand_law_flank/ (own card).
 
 **Lead, tier 0 (author-recorded).** Every result below is at the
 mathematical rung stated in place — candidate proof awaiting
-adversarial audit unless marked otherwise — verified in-thread by two
-independent fresh-context seats and an audit re-derivation (four
-implementations total), which is chain hygiene, not a tier. The cited
+adversarial audit unless marked otherwise — checked by two independent
+fresh-context re-implementations and an audit re-derivation (four
+implementations total), working hygiene rather than a tier. The cited
 rows are consumed at their live `collatz/lemmas.md` standing.
 
-**Reconciliation note (discharged by the fold).** The root front's
-independent filing formerly at
+**Reconciliation note (discharged by the fold).** The independent
+filing formerly at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
 lives whole in the demand-law flank section below, at its stated
 rungs, its evidence at
@@ -179,7 +179,7 @@ observed hop is LOW lift; the high-lift branch is the dichotomy's
 exhaustiveness leg, exercised only on synthetic affine cases, and is
 not an operative kill mechanism on the corner.
 
-*Cross-cite (adopted from the spine commons):*
+*Cross-cite (from the L529 research collection):*
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport]]
 carries an exact anchor↔tape dictionary confining this page's
 high-lift branch to the boundary `a_N = P_N`, and
@@ -428,11 +428,10 @@ Caveats that travel with it:
    sign. Brick: an exact counterexample; the sign hypothesis or the
    strip's lower fence is load-bearing.
 
-## The demand-law flank (folded from the root front's independent construction)
+## The demand-law flank (folded from an independent construction)
 
-The root front filed this construction on this ladder independently
-from the demand-law side; it is folded here whole, at its stated
-rungs. Evidence:
+This construction was filed on this ladder independently, from the
+demand-law side; it is folded here whole, at its stated rungs. Evidence:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|evidence/demand_law_flank/]]
 — three exact-integer drivers (`main.py`, `middle_row_checks.py`,
 `mutation_controls.py`), stdlib only, every verdict an integer or
@@ -454,7 +453,7 @@ yields only eventual finite localization (`K ≥ K_0`), so "no
 refinement of this mechanism reaches the post-FLOOR positive-entropy
 residual" is withdrawn. They are not equivalent as stated, and
 neither implies the other. (D) is a
-two-way pricing on the corner hypothesis class: the transfer's
+two-way statement on the corner hypothesis class: the transfer's
 hypothesis, the anchored floor `F_N → ∞`, is *equivalent* to the kill,
 consuming the transfer identity and carry convergence and mentioning
 no complexity. The cap law is a one-way voiding on a growth-defined
@@ -466,11 +465,11 @@ cylinder representative. The collision's own hypothesis is not its
 conclusion: firing implies seed escape (the exclusion law, one-way),
 never conversely — so "this mechanism's hypothesis is its conclusion"
 describes (D) alone, while the cap law's side is hypothesis-voiding,
-not hypothesis-pricing. Where they compose: a corner word on which the
+not a hypothesis-equivalence. Where they compose: a corner word on which the
 collision fires has `r̄_N → ∞`, so the collision is one engine
 supplying (D)'s floor; the cap law localizes where that engine runs
 (to `K < K_0` under memberwise hypotheses); (D)
-prices every such engine at the kill. Open item: an older standing
+shows every such engine is as strong as the kill. Open item: an older standing
 note read the two as one statement seen from two sides; as stated
 they are two statements aimed at the same residual, and no bridge
 deriving either from the other is filed on either side.
@@ -751,7 +750,7 @@ only if `x^θ = n ∈ Z`, and then `3^{a+x} = 2^{a+2x+n}` contradicts
 unique factorization (`a + x ≥ 1`); the irrational-algebraic case is
 transcendental by Gelfond–Schneider.
 
-**Scope repair of record (pooled repair-regrade steward; verdict
+**Scope repair of record (independent re-check; verdict
 refuted-as-stated on the unrestricted sentence; the θ = 1/4 word and
 every retained certificate surviving).** For arbitrary REAL θ the
 never-integer claim and its strict-strip consequence are FALSE:
@@ -1000,10 +999,10 @@ word outright, so the corner's live enemy set is aperiodic words only.
 
 ## Verification record
 
-The exact layer's four sections were adjudicated on the report of
-verify steward main.collatz.g2p.verify_g2p_pool5 (report commit
-048ffdbd), one verdict per section, this page repaired to surviving
-strength:
+The exact layer's four sections were adjudicated on the report of an
+independent fresh-context verifier (`main.collatz.g2p.verify_g2p_pool5`,
+report commit 048ffdbd), one verdict per section, this page repaired to
+surviving strength:
 
 - **(A) digit extraction — refutation-failed.** Telescope, exact tail
   valuation, both congruences, sharp cutoff, and the
@@ -1023,7 +1022,7 @@ strength:
   exponents also satisfy, breaking the one-bit identity and the
   reverse implication. Repair applied: the best exponent is defined in
   (C) and (D) is re-anchored on it — the repaired statement is the one
-  the steward's harness verified at every state.
+  the verifier's harness verified at every state.
 - **(E′) parity criterion — refutation-failed.** The sufficient
   criterion, onset, and exact per-index certificate survived every
   attack; "never necessary" is re-worded to "not claimed necessary" —
@@ -1045,14 +1044,13 @@ withdrawn as a search artifact — see the adaptive-stress note at
 aggregate/Weyl machinery is walled for pointwise minima (L545(d)), so
 an equidistribution theorem does not discharge it; what is needed is
 pointwise non-avoidance at a fixed small modulus on the adaptive
-class. Nothing on this page shortens the map of record — the
-instrument-space is re-coordinatized, not the chain.
+class. Nothing on this page shortens the primary sketch — the
+instrument space is re-coordinatized, not the chain of reductions.
 
 **Verification debt (standing).** The pullback-sign qualifier on (E)
 is undischarged: a consuming scope lemma — the eventually-all-odd leg
 of the composition refutation filed on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
 — reads (E) as an unqualified equivalence, while the criterion holds
-only up to the pullback-sign clause. The qualifier rides the pooled
-verification-debt list; every consumer of (E) carries it until
-discharged.
+only up to the pullback-sign clause. The qualifier is a standing
+verification debt; every consumer of (E) carries it until discharged.

@@ -24,8 +24,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**What an extension buys.** The certified terrain ends at m = 112. Beyond it the
-census keeps pricing the Archimedean completion (live windows per rung, integer
+**What an extension gives.** The certified terrain ends at m = 112. Beyond it the
+census keeps measuring the Archimedean completion (live windows per rung, integer
 occupancy, duty share of the corner ray — which erodes from its ~86 percent peak
 near rung 105 toward 61.5 percent at 112), and each new rung feeds the descent
 boundary walk of the
@@ -44,13 +44,13 @@ overcount integer-live windows (160 certified integer-empty
 survivors through 112), so extensions should record both counts or
 the census silently inflates.
 
-**Prior independent run on this road (recorded, not re-run).** A
-separate general-m duty-curve campaign reproduced the m = 92 census
+**Prior independent computation on this road (recorded, not re-run).** A
+separate general-m duty-curve computation reproduced the m = 92 census
 exactly against the crown's records and extended survivor-cell data
 through m = 112 with a measured growth ratio of delta ~ 0.664
 bits/rung and a per-cell ray/translate lattice decomposition — the
 residual-class object in exactly the coordinates the RC-0 register
 ([[theory/g0_cycles/L367_rc0_statement/_index|L367]]) asks for. Its next
-rung was priced as a compiled port to m ~ 130. Any extension should
+rung would be a compiled port to m ~ 130. Any extension should
 reconcile against that run's decomposition as well as the hazards
 above.

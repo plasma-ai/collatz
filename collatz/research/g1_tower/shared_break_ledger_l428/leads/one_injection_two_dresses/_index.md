@@ -45,7 +45,7 @@ floor. The two banks differ exactly by the `+1` shift (`x` versus
 [[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]] enters, read in
 orbit-affine form.
 
-**What this buys.** The H2-side dress (excursion law, even bank) is
+**What this gives.** The H2-side dress (excursion law, even bank) is
 auto-supplied wherever a tameness hypothesis stands, because the floor is
 the hypothesis; the H1-side dress (upper law, odd bank) has no such
 supplier — the face asymmetry the break-ledger's injection accounting
@@ -55,9 +55,9 @@ prices.
 upper law and the open H2 excursion law are consequences of ONE
 quantified injection, minted once at the demand-rate-law door — is not
 yet a stated theorem anywhere on disk. This entry deliberately holds only
-the two verified dresses; the common statement is the door owner's mint,
-and any consumer citing "one injection" before that mint lands is citing
-an obligation, not a result.
+the two verified dresses; the common statement is a mint belonging to
+the demand-rate-law door, and any consumer citing "one injection" before
+that mint lands is citing an obligation, not a result.
 
 **What would sharpen it.** The quantified common statement itself, with
 both dresses derived from it; or a counterexample separating the dresses
@@ -127,17 +127,13 @@ carries this outcome as its part (c), with the common-bank algebra
 recorded on that door's dead list (not a common supplier — walling brick
 (CI) above).
 
-## Owner's grade (the owning front)
+## Standing
 
-**Recorded assessment: adopted as an obligation record, with claim creation
-deferred.** The common-injection obligation is real and stands as recorded
-above. The
-remaining scope question is the demand-rate-law door's bar, now
-entropy-side integrality
+**An obligation record, author-recorded; no claim has been created for
+it.** The common-injection obligation is real and stands as recorded
+above. The remaining scope question is the demand-rate-law door's bar,
+now entropy-side integrality
 ([[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]),
 so the common-injection statement still needs to be restated against that
-bar. Its independent-verification obligation remains open; a claim may be
-recorded or reused provisionally with these gaps explicit. Review is
-commissioned only when pivotal uncertainty threatens substantial wasted
-downstream effort on a meaningful proof route, and tier promotion still
-requires the corresponding independent warrant.
+bar. It has not been independently verified; a claim may be recorded or
+reused provisionally with these gaps explicit.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:05:04Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/c2/level4_barrier_bracket_l164/doors
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 richer window certificates. The staged search's own growth data
 (~+0.004 per odd-depth step in the fixed-game band, +0.0049 at the
 windowed top edge o = 16 -> 18) shows the engine stopped at its
-budget, not at a wall; the partial-retirement certificate family
+compute limit, not at a wall; the partial-retirement certificate family
 is unexplored at level 4. Open.
 
 [[research/g2_divergence/c2/level4_barrier_bracket_l164/doors/tighten_the_ceiling/_index|tighten_the_ceiling/]]: Door on L164: lower the level-4 ceiling 1 + log2(44769/50000) by

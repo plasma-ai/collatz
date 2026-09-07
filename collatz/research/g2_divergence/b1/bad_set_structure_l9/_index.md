@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9
 desc: |
-  Approaches and exploratory material concerning L9:
-  bad set structure, with the precise claim and its warrants in theory.
+  The gap L9 leaves open: density(B) = 0, via B = union of PredTree(m)
+  over never-dipping m > 2^68. The live door needs a within-window tree
+  bound plus a +1-specific excursion-control invariant; the
+  residue-class/scaled-cutoff route and the annealed Kesten tree bound
+  are dead. Leads test non-realization instruments (Furstenberg slicing,
+  Erdos ternary digits) after choice and compactness arguments failed,
+  and import the Applegate-Lagarias majorant as the missing alien-tree
+  upper bound.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

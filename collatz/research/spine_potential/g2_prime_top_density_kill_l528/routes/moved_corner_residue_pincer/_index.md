@@ -32,16 +32,17 @@ identities. Exit 0; every check count-pinned and mutation-audited.
 ***
 
 **Status: open route (tier 0 throughout; a map — it asserts navigation,
-never standing). The pooled identity audit is filed on this page: gap 4
-is verdicted (the jaw and pinch lemmas carry candidate proofs, the
-coherence lemma is refuted as stated with its surviving repairs beside
-it), the storage identity and its extension family carry candidate
-proofs with boundary cases classified, and gap 5's lever list matches
-the audit's verdicts. The lane-B first probe is also filed: the
-bounded-dodging enemy is CONSTRUCTED (a continuum of corner words, two
-explicit members unrealized by macro-series transcendence), the
-deposit-flow stratum frame is walled as framed with its brick, and
-gap 5's surviving levers are (b) RATE and (d) SIGN-RIG.**
+never standing). The identity audit (the pooled identity audit cited by
+L647) is filed on this page: gap 4 is verdicted (the jaw and pinch
+lemmas carry candidate proofs, the coherence lemma is refuted as stated
+with its surviving repairs beside it), the storage identity and its
+extension family carry candidate proofs with boundary cases classified,
+and gap 5's lever list matches the audit's verdicts. The lane-B first
+probe is also filed: the bounded-dodging enemy is CONSTRUCTED (a
+continuum of corner words, two explicit members unrealized by
+macro-series transcendence), the deposit-flow stratum frame is walled
+as framed with its brick, and gap 5's surviving levers are (b) RATE and
+(d) SIGN-RIG.**
 
 ## The object
 
@@ -362,7 +363,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
       `h_j <= 4`; non-eventually-periodic codes give aperiodic words —
       a continuum of bounded dodgers, so "corner meets bounded dodging
       trivially" is dead at the word level. Finite-alphabet coherence
-      from the pooled audit still binds: a member keeping the anchored
+      from the identity audit still binds: a member keeping the anchored
       `Phi_j` bounded would be a realized divergent orbit; the explicit
       members instead have `Phi_j -> infinity`, as lever (b) proves.
    4. **Not a repulsion instrument (locality).** Inside a run
@@ -388,7 +389,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    `h_j` and every function of it do not. The staircase-Padé wedge is
    orphaned with this lever — its stated target was a valuation bound on
    the same deviation — and must be re-posed on a non-local functional
-   before it is priced again; the pre-Padé probe (see the probe record)
+   before it is assessed again; the pre-Padé probe (see the probe record)
    found no cheap kill of the wedge either.
    (d) **SIGN-RIG (adelic sign rigidity).** The positive `+1` deposits
    make the real limit of `-Gamma_J` strictly negative, while the same
@@ -659,7 +660,7 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   in the anchor coordinate, infinitely many bounded-offset returns
   already force `n_min` stabilization directly; the gap question stays
   meaningful only for the mantissa-`G` normalization.
-- **Pooled identity audit** (exact integer arithmetic; A1, the `Gamma`
+- **Identity audit** (exact integer arithmetic; A1, the `Gamma`
   increment law, the window reconstruction, the deposit and `Delta`-weld closed
   forms on 323,847 anchor prefixes and 199,287 mantissa words at letters
   `<= 3`, length `<= 5`; an independent second leg at letters up to 20 and
@@ -673,7 +674,7 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   `6,543,101,591`); 17,918 random hops obey the three-term defect bound and the
   localization implication with no exception, and the H2 constant chain is
   clean on 17,632 grid points.
-- **Window collapse, wrap census** (additive to the pooled audit, which
+- **Window collapse, wrap census** (additive to the identity audit, which
   supersedes the old identity verdicts): the exhaustive wrap census was
   reproduced — 323,847 prefixes, 2,839,993 offsets, 6,286 wraps, all at
   `t - N = -4`, none at or right of the endpoint. Finite ensemble only.
@@ -722,19 +723,19 @@ Mint, hold, and intake decisions on this page's audited material
   of item 4's consequence paragraph, free of lemma (iii) — is minted
   as
   [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]
-  (tier 0, candidate proof; the pooled audit on this page is its cited
+  (tier 0, candidate proof; the identity audit on this page is its cited
   audit, and the claim carries its own machine gate and its verify
   debt). Candidate B — H2's exact purchase (under the anchor bound
   every H2_V index is an exact hop) together with the finite-alphabet
   truth of lemma (iii) — is HELD from minting: two heterogeneous
   components without a single crisp statement; re-weigh after the
-  crew's RATE/SIGN-RIG levers settle which component the lane
+  RATE/SIGN-RIG levers settle which component the lane
   consumes.
-- **Intake, provisional steering.** The digit-production unification
-  triage (routed from the root scout survey) is recorded as
+- **Provisional steering.** The digit-production unification
+  triage is recorded as
   PROVISIONAL steering only: its claims — RATE ⟺ face on the killable
   class; the RATE/SIGN-RIG collapse to one digit-production mint; six
-  gates over the non-anchored buy-list — are not gradable at claim
+  gates over the non-anchored candidate list — are not assessable at claim
   grade until the material lands in-tree. The standing rider that the
   archimedean-dodging class f5 is empty-as-worded (the card owes its
   metric before any Padé spend) already binds. No mint issues from
@@ -761,7 +762,7 @@ Mint, hold, and intake decisions on this page's audited material
   every conceivable future transport. L596 stands repaired on the live
   ledger (proved, tier 0) and carries the same L557(c) wall internally;
   this fence rests on L557(c) alone and consumes nothing from L596.
-  Opt-in/reopening condition: construct a native
+  Reopening condition: construct a native
   transport into the enemy-anchored family with the deposit recursion
   preserved; a family resemblance or slot renaming does not suffice.
 - **Baker/two-log has no domain on this route's alphabets** (and is an
@@ -776,7 +777,7 @@ Mint, hold, and intake decisions on this page's audited material
   constructive and generic (the separator family, lever (c) brick
   3). The
   species "p-adic many-log with constant polynomial in the reset count"
-  is graded against the published frontier at theorem level: the record
+  is compared against the published frontier at theorem level: the record
   product-form constant is super-exponential in the number of logs (Yu,
   Acta Math. 211 (2013), `~(38n)^n`; the series is Yu I: J. reine
   angew. Math. 502 (1998), II: Acta Arith. 89 (1999), III: Forum Math.
@@ -818,7 +819,7 @@ Mint, hold, and intake decisions on this page's audited material
   states its metric on this card FIRST (front rider, binding): the
   card's deviation metric is the 3-adic valuation in the `gamma`
   coordinate as lever (c) defines it — never an Archimedean distance —
-  and no Padé-transplant material is attacked or funded until the
+  and no Padé-transplant material is pursued until the
   re-pose's target metric is stated here.
 - **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
@@ -869,7 +870,7 @@ never duplicate: a repulsion statement proved for either face's residue
 transfers its content through (MASTER), and the (RES)-family object of
 the retired door program is this object with the CT hypothesis swapped
 for NT. The two faces are moreover WELDED through the bank (candidate
-identities audited at the pooled gate, tier 0 author record: the weld,
+identities audited in the identity audit, tier 0 author record: the weld,
 its boundary cases, and the displayed consequences survived that audit
 and remain exact identities — this promotes nothing and proves no
 repulsion):
@@ -957,7 +958,7 @@ macro-series argument reaches it (fixed equal-total macro alphabets
 force bounded runs) — the only enemy face with NO current instrument;
 (4) the staircase-Padé wedge only after it is re-posed on a
 non-prefix-local functional (its stated target was a valuation bound on
-the deviation, which is prefix-local); only then price the `r = 2`
+the deviation, which is prefix-local); only then assess the `r = 2`
 determinant test — reopening the "wedge dies cheaply" branch requires
 an explicit asymptotic family achieving full-depth valuations at
 sub-two-log height, not a larger finite excess; (5) gap-4 lemma (iii)

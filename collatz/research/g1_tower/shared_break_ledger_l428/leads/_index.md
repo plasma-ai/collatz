@@ -1,18 +1,19 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads
 desc: |
-  The claim's lead folder: durable graded observations on the shared
-  break ledger. Four aim at the named missing object — the
-  two-completion pin, the re-anchoring nexus, the cross-break rate
-  mint, and one-purchase-both-horns — beside the carry/refill
-  instrument rows (refill-occupancy drift, seam-refill depth
-  production, carry handoff, floors, records) and the dead records
-  (schedule-level insufficiency, uniform flat-run law, tao-decay
-  instrument). Tier-0 by construction; one directory per idea.
+  Observations on the shared break ledger, one per directory. Four
+  aim at the demand rate law — the two-completion pin, the
+  re-anchoring nexus, the cross-break rate mint, and
+  one_purchase_both_horns — beside the carry/refill instruments
+  (cofactor law, refill-occupancy drift, seam-refill depth production,
+  carry handoff, least-representative floors, record-margin
+  separation) and the dead lanes (schedule-level insufficiency,
+  uniform flat-run law, tao-decay instrument). Author-recorded
+  (tier 0).
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads
@@ -49,9 +50,9 @@ adaptive-congruence argument (mixed moduli, adaptive per depth) can
 establish demand-vs-payment anti-correlation along a divergent tail —
 joint prescriptions are inhabited with zero slack, the odd payment
 side is (seed, word)-deterministic, finite level is ghost-blind.
-Opt-ins: the pd suffix record, 2-adic integrality of the accumulated
-carry, or archimedean magnitude — the lane's remaining content is
-never congruential.
+Reopens only on the pd suffix record, 2-adic integrality of the
+accumulated carry, or archimedean magnitude — the remaining content
+is never congruential.
 
 [[research/g1_tower/shared_break_ledger_l428/leads/least_representative_floors/_index|least_representative_floors/]]: Finite-window freeness and the least-residue floors: no
 finite-modulus k-hop anchor window is obstructed at any k (the
@@ -119,12 +120,12 @@ the depths.
 [[research/g1_tower/shared_break_ledger_l428/leads/refill_occupancy_drift_law/_index|refill_occupancy_drift_law/]]: Open lead (designed, missing mathematics): a Foster-Lyapunov
 drift law in the coordinates (v2(m+1), funding) -- the named
 missing object of the refill lane, whose refill half is the
-demand_rate_law door's object on the g = 1 face. The source
-grading demanded five properties fencing all recorded kills; the
-property list is not carried here and is flagged
-reconstruction-owing. Expensive; front-owned ground.
+demand_rate_law door's object on the g = 1 face. The original pose
+demanded five properties fencing all recorded kills; the property
+list is not carried here and must be reconstructed from the lane's
+recorded kills before the pose can be relied on.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Dead lane, recorded so it is never re-bought: the demand rate law
+[[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Dead lane, recorded so it is never re-walked: the demand rate law
 is unreachable from schedule-level data. A witness schedule
 satisfies every schedule-expressible constraint of the held price
 rows while realizing the tower horn; financing words are dense;
@@ -145,9 +146,9 @@ conductors -- with the valuation word FIXED, the offset law is a
 Dirac mass, worst-case squared Fourier coefficient exactly 1 at
 every 3^n tested (witness: the all-ones word), while bounded
 ensembles have collision probability < 1 -- so the
-average-to-worst-case gap is total. Opt-in: a nontrivial family
-remaining random AFTER conditioning (a different instrument, not
-a repair).
+average-to-worst-case gap is total. Reopening condition: a
+nontrivial family remaining random AFTER conditioning (a different
+instrument, not a repair).
 
 [[research/g1_tower/shared_break_ledger_l428/leads/two_completion_pin/_index|two_completion_pin/]]: Open lead: the two-completion pin L428's prose promises exists
 unnamed — L561's clause (e) identity 2^e M_n(k) = 1 + 3^n t,

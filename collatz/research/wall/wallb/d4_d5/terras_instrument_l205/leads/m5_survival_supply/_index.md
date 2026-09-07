@@ -68,15 +68,15 @@ exact equality 1 - D_k = f(k) checked at both pinned values. What
 remains is (1) the carry boundary correction: a dipped
 class value-descends only past a threshold set by its window carry
 (the c_w term, the rho of the models_computation vocabulary), so an
-equicontinuity argument run through the class structure must price
-finitely many small never-descending n per dipped class; and (2)
-the infinite-horizon transfer: the door's set is the nested
-intersection of the never-descend-by-k class unions, and the
+equicontinuity argument run through the class structure must
+account for finitely many small never-descending n per dipped
+class; and (2) the infinite-horizon transfer: the door's set is the
+nested intersection of the never-descend-by-k class unions, and the
 monotone per-level limit >= c5 does not by itself give lower
 natural density -- exactly the missing exchange the door names.
 
 **What it chains toward.** [[theory/wall/wallb/d4_d5/_index|The d4_d5 door
-program prices every candidate against the two-leg verdict, the K1
+program tests every candidate against the two-leg verdict, the K1
 family leg first: does the mechanism provably fail on the 5x+1
 family?]] A positive-density never-descend theorem at q = 5 would
 harden that gate: the K1 kill upgrades from "no vanishing-budget

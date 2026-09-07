@@ -33,9 +33,10 @@ grammar/creature controls. Exact int/Fraction; 16 legs, exit 0.
 **Status: open.** Where it points: the frozen CARRY face of the G2' working
 decomposition — the joint slope-runaway ∧ H2 stream — as the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form
-map]]'s posed sub-problem #1 poses it, in the clearance currency
-[[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s rank-1 door states its
-demand in. What it rests on:
+map]]'s posed sub-problem #1 poses it, in the clearance currency in which
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
+door states its demand. What it rests on:
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (B), (C), (D), (E) and
 [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i); clause (SEAM)
 alone also consumes
@@ -50,7 +51,7 @@ verification tier. The reduction in **The ceiling** is what the page exists
 for; the toll clauses are recorded because the reduction is a statement *about*
 them.
 
-**Verification and repair record.** Independent two-lot, fresh-context
+**Verification and repair record.** Independent fresh-context
 adjudication of the superseded formulation is **refuted-as-stated**. Its local
 tolls, retained clause (f), exact window identity, inclusive-tie reading, H2
 bridge, and initial-segment fence survived. Its claimed cofinal-subsequence
@@ -59,8 +60,7 @@ sentence had the wrong implication direction. The present formulation narrows
 the obstruction to that consecutive-tail scope, records the cofinal
 countermodels, repairs the sign sentence and the depth-zero wording, and
 changes none of the surviving formulas — and it survived an independent
-fresh-context refutation cycle run by the root's verify steward node
-`main.collatz.verify_carry_shelf` (root commit 026d9233): the refutation
+fresh-context refutation cycle (recorded at commit 026d9233): the refutation
 failed, and the cycle's structurally disjoint keeper leg is preserved verbatim
 at `evidence/verify/` — autonomous anchor hops generated backwards from
 `(d', g, m')`, the inclusive max-plus recursion exhausted over bounded integer
@@ -216,7 +216,7 @@ none of the live three is re-deriving the ceiling:
    `ΣQ/Σ(d+g) → 4/3`), or from finite-cylinder/height-free reasoning (every
    finite member prefix has honest completions at arbitrarily high
    representatives). This item reopens only on an argument consuming global
-   arithmetic, and the inputs on the board are now three, not two: the
+   arithmetic, and the available inputs are now three, not two: the
    cofactor lane (item 3), Diophantine finiteness (item 4), and
    **word-arithmetic rigidity** (`repetition_length_rigidity` on this ladder
    — elementary, effective, mechanism filed at L11(3)/L35), which already
@@ -228,7 +228,7 @@ none of the live three is re-deriving the ceiling:
 2. **~~A lower bound on the even-bank product `P`~~ — CLOSED: the bank is
    ledger-decided.** The lower side is now claimed (the reset-toll floor term
    `u_j ≥ (1/2)·2^{g_j}/A_j` is L379's filed f-bracket — tier 1, carried in
-   L379's own row — in these coordinates, sharper at `g = 1`), and it buys
+   L379's own row — in these coordinates, sharper at `g = 1`), and it gains
    nothing here for three independent reasons. (i) **Sign:** the bank enters
    this page's ceiling as positive slack — `1 < 2^{ΣQ − S1}·P^3` with
    `ΣQ − S1 ≥ 0` termwise by L577(C) — so a lower bound weakens the toll, and
@@ -242,7 +242,7 @@ none of the live three is re-deriving the ceiling:
    even_bank_ledger_cap(e), `P_∞ = ∞ ⟺ Σ_j 2^{−R_j} = ∞ ⟺ Σ_j 1/x_{r_j} = ∞`
    (mechanism kin at tier 1: L325(c)'s five-way dichotomy on the odd-point
    clock) — the word decides the bank in both directions. The premise this
-   item rested on is withdrawn. **The one live residue is a chartered cell,
+   item rested on is withdrawn. **The one live residue is an already-named cell,
    not a new lane:** the bank is unbounded iff `Σ_j 1/x_{r_j} = ∞`, which
    under NT is L393(a)'s `kill(FD)` cell (necessary form: for every `ε > 0`,
    `R_j < (1+ε)log_2 j` infinitely often — below every supercritical
@@ -312,5 +312,5 @@ never used — so they apply verbatim on the H2-supplied anchor subsequence.
   joint slope-runaway-and-top-density face is empty, or the conjecture. The
   window clause (d) is a statement about the gap at a single hop; the sparse
   clause (e) constrains one asymptotic corner of one subsequence; the global
-  clauses (f) price excursions and exclude nothing. Every eventual statement is
+  clauses (f) bound excursions and exclude nothing. Every eventual statement is
   read past the first anchor (L577's initial-segment fence).

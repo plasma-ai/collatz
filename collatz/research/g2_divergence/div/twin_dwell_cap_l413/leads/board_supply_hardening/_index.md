@@ -96,7 +96,7 @@ certified exact-rational spectral engine for truncated cocycle
 block products]] and
 [[theory/models_computation/L495_truncated_spectral_ladder/_index|L495's
 strict-certificate rung ladder over that engine]], each tier 1
-from its own verification campaign, plus
+from its own independent verification, plus
 [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348(c)'s
 window-uniform left-special uniqueness p_W(m) <= m + 1, integer
 Sturmian complexity at its recorded tier 1]] -- the weld filed as

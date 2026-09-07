@@ -49,7 +49,7 @@ would give the decay rate; this is genuinely finer information than
 the halo law (which only locates each class), and no route to it is
 recorded here. Sharp collapse at j ~ A + L is the same territory.
 Any approach through lower bounds on |Delta(V) y - d C(V)| in the
-A >> L regime should be priced carefully: that shape trends toward
+A >> L regime should be weighed carefully: that shape trends toward
 linear-forms-in-logarithms input, which this lane deliberately
 avoids.
 

@@ -250,7 +250,7 @@ derivations. How far that can be pushed, exactly:
 - A derivation that consumes the corner's **quantitative** margin
   \(\binom AK<2^{A-74}<\Delta\) is **not** covered, and cannot be: the right-hand
   side is below 1 for every \(A<74\), so no small witness can satisfy it. **This
-  is the surviving escape route, and it is the one to price next.**
+  is the surviving escape route, and it is the one to assess next.**
 
 Stating this is not a weakening — it is the scope the argument actually has.
 The same clause binds any wall proved by replacement transport.
@@ -348,15 +348,15 @@ hoped common-\(G\) ladder shift exists in its **ideal** form
   breaks the common-\(G\) shift exactly as R2 predicts at the corner.
 
 The one residue that remains is inherent and now exactly stated: a *future*
-derivation may add premises beyond \(T\); R6 prices what any such premise must
-be.
+derivation may add premises beyond \(T\); R6 states exactly what any such
+premise must be.
 
-## R8 — fence annotation on the surviving escape (pricing, not a claim)
+## R8 — fence annotation on the surviving escape (an assessment, not a claim)
 
 The escape route the wall leaves open — consume
 \(\binom AK<2^{A-74}<\Delta\) and couple it to the sign site (\(\Delta>0\), the
 L371 window) — carries one pre-barred spend, recorded so the next pose does not
-buy it: summing the demand over phases gives exactly
+repeat it: summing the demand over phases gives exactly
 \(\sum_t N_j(t)=\prod_i\binom{A_i}{K_i}\le\binom AK\) (verified exactly at both
 rigs, `evidence/resolve_checks.py` C5), so the margin yields "mean over \(t\)
 below 1" for free — and any derivation of \(t=0\) emptiness routed through a
@@ -379,7 +379,8 @@ kernel or aggregate (the door's eighth amendment), no proper divisor of
 search, no cylinder enumeration. Everything is at the full modulus; the only
 large computation is a 91-factor symbolic autocorrelation, and no candidate word
 is enumerated. Being a structural wall (branch (ii)), this lead is exempt from
-the priced bar and lands as a re-price.
+the door's fixed bar (it excludes nothing) and changes only the assessment of
+what survives.
 
 Relation to in-tree prior art: L59 (proved, tier 1) already records that its
 unipotent transfer identity "holds for arbitrary weights … and excludes nothing

@@ -7,7 +7,7 @@ desc: |
   composite and the CARRY four-gap/coset-minimum board.  Every live
   tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
   narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
-  with semantic adoption and the lanes' scope debts remaining.
+  with the choice of face reading and the lanes' scope debts remaining.
 tags: []
 sources: []
 status: open
@@ -169,11 +169,11 @@ statement shells; no tier rides any of them.
    single pinned convention, followed by the exact cash-out required by
    [[theory/g2_divergence/L393_exact_factorization/_index|L393]] (tier 0).  It would
    kill the DIV branch and its fake-DIV companion at the scopes actually
-   stated.  The first construction is L565's sharpest purchase: extend the
+   stated.  The first construction is L565's sharpest increment: extend the
    exact far-band cap past \(10^5\), or prove the claimed
    \(2^{0.9502j}\)-type analytic tail with uniform constants, before composing
-   anything.  Instrument fence, from the chartroom's D4 narrowing: the
-   weighted-capacity instrument space on this gap is priced for
+   anything.  Instrument fence, from the recorded D4 narrowing: the
+   weighted-capacity instrument space on this gap is charted for
    regularly-varying gauges only — an explicit summable mod-3-weighted
    witness (twin-blind, exact rational certificate) meets every weight-level
    sub-duplication demand with deficit \(\lambda = 9/5\), so the binding
@@ -269,7 +269,7 @@ statement shells; no tier rides any of them.
    rung, all but finitely many rungs with summable slack, or one sufficiently
    deep rung with orbit-uniform constants; its RIDER prevents spending the
    apparent margin before that quantifier and the conductor weld are proved.
-   RE-PRICED against the owning front's refutation certificates (its
+   RE-ASSESSED against the owning front's refutation certificates (its
    forced-window reduction route, walled on the front's board with exact
    certificates): the residual read as "a lower bound on a windowed
    \(\langle2\rangle\)-coset minimum" is refuted over both forced-window
@@ -282,13 +282,13 @@ statement shells; no tier rides any of them.
    successor: the orbit's residue must sit strictly inside the window, or
    the pinch is definitionally absent — a divergence-only word-condition
    cut is the only repair shape. The windowed lower bound this entry
-   demands must be posed on windows meeting that rule; any pricing of this
-   entry that predates the rule is stale.
+   demands must be posed on windows meeting that rule; any assessment of
+   this entry that predates the rule is stale.
 
 10. **GAP, NARROWED -- the face freeze exists at tier 0; what remains is
-    adoption and the lanes' scope debts (owner:
+    the choice of face reading and the lanes' scope debts (owner:
     [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|the open L528
-    shell]], adoption and prosecution the g2p front's).**  The first
+    shell]], the choice and its prosecution the g2p front's).**  The first
     construction this entry demanded is done: the
     [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form
     route]] freezes the two face predicates on the *global* L393
@@ -303,22 +303,22 @@ statement shells; no tier rides any of them.
     (FLOOR \(\Longleftrightarrow\) kill(DIV), fenced at L393(c)) is untouched;
     the literal same-checkpoint reading of the area chapter's phrase is
     obstructed (\(\neg\)ACT \(\not\Rightarrow\) NT -- grammar countermodel),
-    so reading the recorded working advice as the global freeze is a semantic
-    adoption the owning front must make on the record; and the lanes stand
-    asymmetrically to their faces -- L396/L566 target exactly FaceCARRY while
-    L393/L565 target the strictly larger \(\{Div\wedge CT\}\), so the H2
-    conjunct is unspent on the DIV face (the route's second posed
-    sub-problem).  Only after adoption may entries 6, 8, and 9 cash out as
+    so reading the recorded working advice as the global freeze is a
+    definitional choice the owning front must make explicitly; and the lanes
+    stand asymmetrically to their faces -- L396/L566 target exactly FaceCARRY
+    while L393/L565 target the strictly larger \(\{Div\wedge CT\}\), so the
+    H2 conjunct is unspent on the DIV face (the route's second posed
+    sub-problem).  Only after that choice may entries 6, 8, and 9 cash out as
     L528.  Once this residual and the G1 gap are closed, entry 1 assembles
     L527 and L528 to L529 in the kernel.
 
-The ordered gap docket is entries 3, 6, 8, 9, and 10.  Entry 3 is the posed
+The ordered gap list is entries 3, 6, 8, 9, and 10.  Entry 3 is the posed
 sub-problem of record because it is the first break in chain order.  Entry 10
-has narrowed from the widest logical seam to an adoption-plus-residuals gap:
-the face theorem exists at tier 0 under the global freeze, and completed DIV
-and CARRY programs would constitute L528 once the owning front adopts that
-freeze -- with the caveat that the DIV lane as it stands buys more than
-FaceDIV needs, at FLOOR's price.
+has narrowed from the widest logical seam to a reading-choice-plus-residuals
+gap: the face theorem exists at tier 0 under the global freeze, and completed
+DIV and CARRY programs would constitute L528 once that freeze is taken as the
+face definition -- with the caveat that the DIV lane as it stands buys more
+than FaceDIV needs, at FLOOR's price.
 
 ## Composed warrant and adjacent-seam audit
 
@@ -408,7 +408,7 @@ map.
 the certified near-periodic schedule mechanisms at their stated scopes; they
 explicitly leave the aperiodic bulk.  [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]]
 (tier 1) shows why its twin-side strip cap is vacuous on \(+1\).  Accordingly,
-no gap above is priced as another fixed-profile, continued-fraction-only, or
+no gap above is posed as another fixed-profile, continued-fraction-only, or
 sign-blind strip argument.
 
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] (tier 1) supplies the
@@ -457,4 +457,4 @@ literature; entry 6 is flagged for a source-level scope check on every
 Lemma-ST/corridor estimate L565 inherited; and entry 9 is flagged for primary
 results on least representatives of multiplicative subgroup cosets and
 effective S-unit equations at varying composite conductors.  These are survey
-charges for the owning fronts' PLAN steps, not support for any link here.
+obligations for the owning fronts, not support for any link here.

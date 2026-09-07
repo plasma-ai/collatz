@@ -1,14 +1,16 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  KS-mass composite and its up-window tail -- the volume-register
-  duplication reading of the G2 door. Tier-0 by construction; one
-  directory per idea.
+  Leads on the KS-mass composite, one directory per idea: the
+  volume-register duplication reading of the up-window tail (G2),
+  and two readings of the Lemma-ST gap (G3) -- that no ST statement
+  is reachable anywhere, and the import verdict decoding the
+  displayed constants into Terras's admissible-word count. Tier-0
+  by construction.
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads
@@ -22,7 +24,7 @@ per-level window caps 2^(theta j), theta < 1, are exactly
 sub-duplication-rate statements for the inverse branching; the
 published engine of this shape is the Krasikov-Lagarias
 difference-inequality method. Tier-0 lead material, not probed;
-adoption reads the sharpened copy on L416's ladder.
+the sharpened copy under L416 is the one to consume.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict/]]: Lead (verdict-shaped): the Lemma-ST statement import fails as posed —
 no reachable statement exists in-repo, in git history, or in the
@@ -44,14 +46,19 @@ and settle the provenance fork), not a reading act.
 
 ***
 
-One lead stands on this claim, open: the duplication-tail reading
-of the G2 door, in which level-j window classes are Haar tubes of
+Three leads stand on this claim, all open. The duplication-tail
+reading of the G2 door: level-j window classes are Haar tubes of
 measure 2^(-j), the KS-mass sum is dwell-charge times tube-volume,
 and the per-level caps of the composite's financing legs read as
 sub-duplication-rate statements for the inverse branching -- with
 the Krasikov-Lagarias difference-inequality method as the
-published engine of that shape. What would sharpen it rides
-L416's ladder: the sharpened copy's transfer-certificate-first
-probe; adoption reads that copy, never this one. The lead is
+published engine of that shape. This copy predates the lead's
+sharpening; the sharpened copy, with its transfer-certificate-first
+probe, lives under L416 and is the one to consume. The lead is
 DIV-face only by construction, and the composite spends none of
-it.
+it. The two Lemma-ST leads record that no statement of ST is
+reachable in the corpus, its history, or the published record, so
+the G3 door is a missing-statement gap, and that every displayed
+constant decodes into Terras's admissible-word count -- defining
+g*(j) in-tree as the census capacity crossing and turning the
+import into a statable, census-testable ST candidate.

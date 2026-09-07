@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:18:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/doors
@@ -47,9 +47,9 @@ program's closure of the hover channel.
 run_count / Sturmian / Lemma T theorem stack, dwell bridged to
 the honest T-orbit) into the repository lean tree and its audit
 gate, registering the supersedes-by-improvement relation against
-the L335(c)/(d)/(e) constants. Execution belongs to the lean
-lane; until it lands, L348's kernel standing is provenance prose
-and tiers here rest on _proof.md.
+the L335(c)/(d)/(e) constants. Until the port lands, L348's kernel
+standing is provenance prose and its tier rests on _proof.md and
+the evidence suite.
 
 ***
 

@@ -1,14 +1,17 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/routes
 desc: |
-  The claim's route folder: researched, actionable approaches to
-  the composite's open doors -- currently the strip-face occupancy
-  reformulation purchased from the lambda ledger's linear cone.
-  Tier-0 by construction; one directory per idea.
+  Routes on the KS-mass composite's open doors, one directory per
+  idea: the ST-free charge financing (the ST/low-chain/high-chain
+  split forced by a gap-weighted census, its graved census leg, and
+  the sufficient (DECAY) target), the carry-flatness instrument
+  attacking (DECAY) through L568's zero-run dictionary, the
+  within-budget confined-walk bound for the exit-side census, and the
+  plus-side linear-cone occupancy reformulation. Tier-0 by construction.
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes
@@ -21,10 +24,10 @@ updated: 2026-09-05T00:54:50Z
 an exact linear value cone by the lambda ledger alone, so the
 in-strip-forever adversary of the +1-only pinch face is exactly
 the density-one dyadic-occupancy adversary -- plus-side in-strip
-finiteness is purchased by NO-PERSISTENT-DENSITY, a statement far
-weaker than the KS-mass close, priced in occupancy mass rather
-than ledger positivity. Tier-0 lead material, not probed;
-adoption reads the probed copy on L416's ladder.
+finiteness follows from NO-PERSISTENT-DENSITY, a statement far
+weaker than the KS-mass close, measured in occupancy mass rather
+than ledger positivity. Tier-0 lead material, not probed; the
+probed copy under L416 is the one to consume.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing/]]: Open route: finance the ST-free charge honestly. The
 "chain factor ~0.66j" has no carrying clause in any filed row;
@@ -39,16 +42,21 @@ leg (i) is GRAVED by theorem-grade horizon/saturation bricks;
 
 ***
 
-One route stands on this claim, open: the plus-side linear-cone
-occupancy reformulation, whose mechanism is the lambda ledger's
-exact value cone -- an in-strip plus-side ride is pinched into
-linear growth, so the in-strip-forever adversary is exactly the
-density-one dyadic-occupancy adversary and plus-side in-strip
-finiteness is purchased by NO-PERSISTENT-DENSITY, a statement far
-weaker than the KS-mass close, priced in occupancy mass rather
-than ledger positivity. It carries its posed sub-problem (attempt
-NO-PERSISTENT-DENSITY from the in-tree dwell and entry caps plus
-at most one new counting lemma) and its first probe (the
-adversarial one-page cone-plus-pigeonhole write-up). Adoption and
-ranking belong to the front that owns the claim; the ladder holds
-the researched candidate, tier-0 by construction.
+Four routes stand on this claim, all open. The ST-free charge
+financing route replaces the unsourced "chain factor ~0.66j" by the
+ST-priority / low-chain / high-chain three-way split a gap-weighted
+census forces; its census leg is graved by theorem-grade
+horizon/saturation bricks, and its live target is (DECAY), a
+sufficient (not equivalent) condition: the non-dipping cheap window
+count N_j(g) decays like 2^{j - c g} above the capacity crossing.
+The carry-flatness instrument attacks (DECAY) through carry-ensemble
+collision flatness; its uniform 2-adic depth-flatness input is
+refuted as probed, and its live remainder is a weight-tilted
+completion inequality. The within-budget transfer gives an
+unconditional class bound for the exit-side census at its j^-4
+target, g-constant, so the weighted leg stays open. The plus-side
+linear-cone occupancy reformulation pinches an in-strip plus-side
+ride into an exact linear value cone, so plus-side in-strip
+finiteness follows from NO-PERSISTENT-DENSITY; this copy predates
+the probe, and the probed copy under L416 is the one to consume.
+All four are author-recorded candidates, tier 0 by construction.

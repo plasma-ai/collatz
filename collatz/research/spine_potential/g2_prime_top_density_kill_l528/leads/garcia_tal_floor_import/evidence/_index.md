@@ -28,13 +28,13 @@ an executed failing input.
 
 Run `main.py` from this directory (or anywhere — paths resolve relative to
 the file): it executes the four verify legs with their pinned arguments and
-requires each leg's printed verdict line. Exit 0 = green. Standard library/_index.md
+requires each leg's printed verdict line. Exit 0 = green. Standard library
 only; total runtime is a few minutes on commodity hardware, dominated by the
 reverse-lift sweep.
 
-The four legs were authored inside an independent, sealed verification pass,
+The four legs were authored inside an independent, isolated verification pass,
 structurally disjoint from the frozen dossier's own audit script; they are
-adopted here as this page's runnable record. Each leg's directory preserves a
+retained here as this page's runnable record. Each leg's directory preserves a
 convenience `output.txt` (committed outputs carry zero evidentiary weight —
 re-run to verify) and a `negative_control.txt` showing an executed failing
 input with exit status 1.

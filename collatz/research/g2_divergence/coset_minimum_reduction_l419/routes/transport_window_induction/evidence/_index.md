@@ -6,10 +6,10 @@ desc: |
   collapse-rung, prediction, and telescoped-loss checks through
   (149,94), both signs, plus legs for the loss law, the
   seven-pair denominator census, the two-sheet floor closed form,
-  the drifted-family identification and workshop kills, the
-  3-twist form, and the cap-relative beta-reentry inventory.
-  Route evidence only: no claim, tier, adoption, or missing
-  minimum bound.
+  the drifted-family identification and its obstruction records,
+  the 3-twist form, and the cap-relative beta-reentry inventory.
+  Route evidence only: no claim, no tier, and no missing minimum
+  bound.
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
@@ -78,7 +78,7 @@ probe. Both steps are now covered by the sibling evidence leg
 `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/main.py`
 (its 228 + 228 spine cell census runs the strengthened transport lemma on
 every consecutive spine pair, those two included). Which list is canonical
-remains unadjudicated — the g2p front rules it at adoption.
+remains unadjudicated.
 
 **Orientation data.** `sigma_itinerary.json` records, per consecutive spine
 pair, whether \(\sigma=+1\) transports to \(\sigma'=+1\) under the
@@ -157,7 +157,7 @@ The non-rung step \((11,7)\) is labeled external rather than silently treated
 as a route-rung basis.
 
 **S1+S2 — 18-row convention.** “18 predictions” is underdetermined by the
-route page. The evidence takes the only reading fixed by this docket:
+route page. The evidence takes the only reading fixed by this evidence page:
 nine consecutive pairs times two signs. For \(D>1\), its parameter-free
 window is
 \[
@@ -171,7 +171,7 @@ P=\frac{M'D+\sigma2^{t_*}}{D'}.
 \]
 The row verdict checks \(P=M\), the section range, and the route inequality
 \(M\ge(M'D-2^T)/D'\), all exactly. The four current-\(D=1\) rows use the
-disclosed residue-zero calibration convention. The executed docket obtains
+disclosed residue-zero calibration convention. The executed checks obtain
 18/18 passing rows; the tight minus row is \(P=M=549\) at offset \(4\).
 
 **Cap versus boundary.** Through \((84,53)\) the cap \(128\) is inert, so
@@ -209,7 +209,7 @@ mediant shift are load-bearing.
 - Prediction windows: the exact \(T(D)\) rule above.
 - Telescoped-loss windows: \(T\in\{8,16,24,32\}\).
 - `--quick`, default, and `--full` are intentionally identical: every mode
-  runs the full docket. Expected runtime is under two seconds on one worker.
+  runs the full set of checks. Expected runtime is under two seconds on one worker.
 
 No randomness, seed, float, logarithm, factorization package, or external
 data table enters a verdict. Modular inverses use exact gcd checks and
@@ -260,8 +260,8 @@ Finite success here cannot prove the generic descent lemma, the induction
 inequality outside the enumerated grid, any asymptotic window bound, or
 L419's missing windowed coset-minimum bound. In particular, the loss sum does
 not prove that successively transported, shifted minima form one compatible
-all-rung chain. This page is route evidence only: it changes no claim tier,
-route status, adoption, or ranking.
+all-rung chain. This page is route evidence only: it changes no claim tier
+or route status.
 
 ## The loss-law leg (loss_law.py)
 

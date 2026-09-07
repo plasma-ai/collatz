@@ -4,7 +4,7 @@ desc: |
   Strip closure at zero entropy: would deliver that no DIV*-and-H1
   word with O(log N) margin and zero factor entropy has a
   positive-integer realization, upgrading the W-star kill to a
-  class statement; residual: the entropy cell h(1+c) >= 1. GRADE
+  class statement; residual: the entropy cell h(1+c) >= 1. VERDICT
   OF RECORD: the displayed proof shape is REFUTED (S_N <= N/3
   lacks a P-floor; the defect is inhabited), but the route stays
   open and the would-deliver is not withdrawn: the repair restates
@@ -54,7 +54,7 @@ W_S enemy on
 
 ## Proof shape (one page, composition of filed instruments)
 
-**REFUTED AS DISPLAYED — read the grade of record below before
+**REFUTED AS DISPLAYED — read the verdict of record below before
 consuming any step.** The `S_N ≤ N/3` inference is not available from
 this route's one-sided hypothesis (the defect, its inhabited
 counterexample, and the surviving repair direction are the next
@@ -66,13 +66,13 @@ identity), so Φ(N) = 2^{C_0}(N+2)^c(M + N/3) + 1 is a nondecreasing
 height envelope with log2 Φ(N) ≤ (c+1)·log2(N+2) + C_1(M). DIV* gives
 pairwise-distinct orbit values. The exclusion law fires as soon as
 2^K + 2 > Φ(p_w(K)); with h = 0, log2 p_w(K) = o(K), so
-log2 Φ(p_w(K)) = o(K) + O_M(1) < K for all large K. Obligations, priced:
+log2 Φ(p_w(K)) = o(K) + O_M(1) < K for all large K. Obligations, stated:
 the exclusion law's audit (that lead's gate), Fekete for the existence
 of h (classical), the envelope line (elementary).
 
-## Grade of record
+## Verdict of record
 
-**Refuted-as-proof at the displayed step, NOT disproved — a grade plus a
+**Refuted-as-proof at the displayed step, NOT disproved — a verdict plus a
 repair direction, not a new claim. Tier-0 labels; the route stays open and
 its would-deliver is NOT withdrawn.**
 
@@ -132,10 +132,10 @@ Prefer the non-shrinking repair:
 > (conditional on the exclusion-law rung, as every (F)-kill is) with no
 > measurement left in the chain.
 
-**Open, claim-sized (spawn material, not this route's next increment).**
+**Open, claim-sized (a separable sub-problem, not this route's next increment).**
 Does `p_w(K) = 2^{o(K)}` together with the one-sided margin condition imply
 (F)? A proof repairs the route without shrinking it; a counterexample (a
-zero-entropy one-sided-strip DIV*∧H1 word with `liminf F > 0`) prices the
+zero-entropy one-sided-strip DIV*∧H1 word with `liminf F > 0`) delimits the
 strip residual exactly. THEOREM Q settles the witness, not the class.
 
 Evidence: `evidence/strip_gap_probe.py` (13 checks, zero failures) — the
@@ -148,7 +148,7 @@ finite DIV* floors, and the direct failure of the route inference
 
 **THEOREM Q (candidate proof awaiting adversarial audit; tier 0, own
 chain).** Consumes nothing beyond elementary arithmetic and the
-construction's own definition (the word is the grade note's
+construction's own definition (the word is the verdict note's
 inhabited-defect witness; L577/L601 enter only through the already-verified
 membership facts, which this section does not re-prove). Finite shadow:
 `evidence/strip_complexity_quadratic.py` (8 checks, zero failures; exact
@@ -156,7 +156,7 @@ integer arithmetic for the word, float log-space labelled for the envelope;
 an independent build, cross-validated against `strip_gap_probe.py` at stage
 36 and a second independent build at stage 48).
 
-**Setup.** `w` is the greedy one-sided strip witness (the grade note's
+**Setup.** `w` is the greedy one-sided strip witness (the verdict note's
 word): the word starts with one `1`; for each stage `j = 4, 5, 6, …` in
 turn, `j` cycles are appended, each cycle being `0^j` followed by `1^d`
 with `d ≥ 1` least such that the endpoint value `P = 3^{O_N}/2^N` satisfies
@@ -263,18 +263,18 @@ exactly as the transient boundary terms predict.)
 `log₂H*_w(p_w(K)) ≤ ((9/8)·25K²)^{1/3} + (1/3)log₂(25K²) + O(1)
 = (225/8)^{1/3}·K^{2/3} + (2/3)log₂K + O(1)`, and
 `(225/8)^{1/3} < 61/20 = 3.05` because `225·20³ < 8·61³` (exact integer
-certificate: `1 800 000 < 1 815 848`); subtract `K`. (Anti-re-buy note:
+certificate: `1 800 000 < 1 815 848`); subtract `K`. (Recorded caution:
 `1.04` is NOT an upper coefficient for `(9/8)^{1/3}` — `(26/25)³ < 9/8` —
 and the deficit is a positive constant times `K^{2/3}`, absorbable by
 neither the `O(1)` nor the `O(log K)` remainder.) ∎
 
 **Scope, loud.** Nothing here touches TIF* or realizes any word: this is a
-complexity statement about one explicit witness word, feeding the grade of
+complexity statement about one explicit witness word, feeding the verdict of
 record above and the strata of record on
 [[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]].
 The rotation-coding law (Q1) is standalone machinery — it applies to any
 greedy return-to-band construction on this terrain. H1/DIV* membership of
-`w` is the grade note's verified ground (shadowed by
+`w` is the verdict note's verified ground (shadowed by
 `evidence/strip_gap_probe.py`), not re-proved here.
 
 ## First increment / probe
@@ -316,11 +316,11 @@ the collision instruments (its carrier is height_complexity_collision);
 the band-to-digit exclusion is a different instrument and is not what
 fires here.
 
-## The (F) implication at the strip address: the class question answered, the residual priced
+## The (F) implication at the strip address: class question answered, residual delimited
 
 The repair direction above poses (F) at the complexity address; the
 class question — does `p_w(K) = 2^{o(K)}` plus the one-sided margin
-force (F)? — is answered: **NO**, with the residual priced and the
+force (F)? — is answered: **NO**, with the residual delimited and the
 revival strata named. Candidate proofs on their own chain, tier 0;
 machine records under evidence/.
 
@@ -334,7 +334,7 @@ machine records under evidence/.
   cell corridors in its gaps, bits from a uniformly recurrent stream
   of factor complexity `2^{Θ(√m)}` — zero entropy, c = 0, DIV*, H1
   (tending), and `liminf H*_w(p_w(K))/2^K = +∞`. (F) fails at zero
-  entropy: the would-deliver cannot be bought at the (F) step for the
+  entropy: the would-deliver cannot be obtained at the (F) step for the
   full zero-entropy class. Standing obligations for `W_F`: the
   recurrent-stream citation or construction — DISCHARGEABLE BY
   CITATION: J. Cassaigne, "Constructing infinite words of intermediate
@@ -369,7 +369,7 @@ machine records under evidence/.
   (F), needing neither DIV* nor H1 — improving the fence page's
   COROLLARY 4 threshold κ → 1 + κ on the strip class. Linear revival
   (candidate, one named gap): strip + DIV* + `p_w(K) = O(K)` ⟹ (F)
-  at any slope — in-situ and banked financing both priced out; the
+  at any slope — in-situ and banked financing both ruled out; the
   gap is the mixed-financing accounting (a banking potential pricing
   DEPTH, not height), and it alone decides whether the revival stops
   at 1 + κ or reaches all linear complexity. The boundary of the

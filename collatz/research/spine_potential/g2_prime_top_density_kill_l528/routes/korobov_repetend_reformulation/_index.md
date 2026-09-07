@@ -91,7 +91,7 @@ The door's window scale sits inside the open gap of the entire
 published record, per species, with each species' missing hypothesis
 named.
 
-## Prime-support pricing at the conductors (adjacent anti-re-buy record)
+## Prime-support vacuum at the conductors (adjacent record, kept so it is not re-derived)
 
 The combined-sum prime-support vacuum, recorded here because this
 route's conductor species are where the demand recurs: NO published
@@ -99,10 +99,10 @@ Zsygmondy-for-sums analogue exists (primitive-divisor statements for
 S-unit combinations of three or more terms), and the obstruction is
 real, not bibliographic — 3-term S-unit sums vanish or go smooth in
 engineered families. The published heir of the demand is the
-S-unit-equation COUNT (the bought form, L611), and BHV 2001 is the
+S-unit-equation COUNT (the imported form, L611), and BHV 2001 is the
 genre's sharpest effective member, binary recurrences only. Durable
-pricing rule: any future "sum-Zsygmondy" claim is
-red-flag-or-breakthrough, nothing between — price it as one or the
+rule: any future "sum-Zsygmondy" claim is
+red-flag-or-breakthrough, nothing between — treat it as one or the
 other, never as an increment.
 
 ## Calibrator record (registered domains; evidence/)
@@ -182,11 +182,10 @@ species only, NO repulsion clause, sourced or reconstructed. The
 paper's statement SHAPE (anchor-uniform, pinned windows) is the door
 object's shape in print, on the enemy side, at the wrong scale.
 
-## Adoption note (owning front)
+## Standing note
 
-ADOPTED into the ladder's reading order, graded on merits: an exact
-reformulation lens at its stated rungs, consumed rows read at live
-tiers, no closure claimed. The audit obligations — the
-window-alignment bookkeeping lemma and the first-hit probe's run
-record (the calibrator record above) — are pooled-verification
-material (the front's verify-docket intake).
+Retained in the L528 collection as an exact reformulation lens at its
+stated rungs, consumed rows read at live tiers, no closure claimed. The
+audit obligations — the window-alignment bookkeeping lemma and the
+first-hit probe's run record (the calibrator record above) — remain
+open verification items.

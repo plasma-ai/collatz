@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:21:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/excursion/excursion_ledger_l297/doors
@@ -20,8 +20,8 @@ equality. The in-budget census (E <= 26) cannot exclude a
 smaller deep end at higher letter sum; an unbounded-budget
 forward sweep over odd u < 105 (checking no u has plus-side
 forward-depth 12) decides it. The row keeps the conservative
-flag deliberately; adoption requires a committed evidence leg,
-not a rerun claim.
+flag deliberately; upgrading to equality requires a committed
+evidence leg, not a rerun claim.
 
 ***
 

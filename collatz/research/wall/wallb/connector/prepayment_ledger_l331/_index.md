@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/connector/prepayment_ledger_l331
 desc: |
-  Approaches and exploratory material concerning L331:
-  prepayment ledger, with the precise claim and its warrants in theory.
+  Two doors past L331's constancy theorem. One is the staged
+  admission of a rational-shift instrument (s6) on the cell-core menu
+  {a_cell/(4 b_cell)}: decide first whether the corridor lane's
+  surviving wall needs the residency countdown; if so, register the
+  shape at the (19, 30) cell and run the full admission bar before any
+  theory. The other asks which fixed shifts read deep constants
+  (s == 7 mod 16 in a sweep to 10^4 at the (19, 30) ladder) and why no
+  fixed family reads the residency index.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

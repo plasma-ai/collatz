@@ -4,13 +4,13 @@ desc: |
   Routes of L526: the open corner-window end-to-end map -- the
   cycle equation and the Hercher ladder pin the band frontier's
   cycles to the m = 92 corner cell, the corner dies by the
-  integrality residue or the priced floor buy, and the remaining
-  distance is the program-reliance leg plus a uniform-in-m Delta
-  instrument.
+  integrality residue or the floor raise to L230's closing price,
+  and the remaining distance is the program-reliance leg plus a
+  uniform-in-m Delta instrument.
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -53,10 +53,10 @@ geometric-sumset avoidance.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path/_index|corner_integrality_path/]]: Open end-to-end map: the corner-window path to the G0 kill --
 the cycle equation and the Hercher ladder pin the band
 frontier's cycles to the m = 92 corner cell, the corner dies by
-the integrality residue or the priced floor buy, and the
-remaining distance is the program-reliance leg plus a
-uniform-in-m instrument consuming Delta > 0. Lead language
-throughout.
+the integrality residue or the floor raise to L230's closing
+price, and the remaining distance is the program-reliance leg
+plus a uniform-in-m instrument consuming Delta > 0. Lead
+language throughout.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/loop_charge_duality/_index|loop_charge_duality/]]: Open reformulation route: no T-cycle above a threshold is equivalent
 to the existence of a value function non-increasing along T-edges and
@@ -69,7 +69,7 @@ defect census as the posed experiment. Lead language throughout.
 conductor reads the Archimedean sign for A >= 3, so L526 there is
 equivalent to the producer gap H: plus-cell cycle existence never
 yields u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
-uniform in m. The closure-blindness lemma prices the bridge: no
+uniform in m. The closure-blindness lemma shapes the bridge: no
 residue-level functional mod Delta can be the producer. Foreign
 tools: x^2 + 2y^2 representations, ring class fields of
 Z[sqrt(-2)], theta series. Lead language throughout.
@@ -128,10 +128,10 @@ of the s-unit ascent map's remainder legs. Lead language throughout.
 cycles are the descent-threshold equality points of the corner
 window, the window census equals the word census once descent
 word-faithfulness is proved, and the whole-window kill runs as a
-certified class-level descent/budget computation -- a PURCHASE
-rigorously priced in [2^56.15, 2^64.44] class operations, never a
-finite-horizon theorem (the all-odd class walls every horizon
-h <= 72). Lead language throughout.
+certified class-level descent/budget computation -- a finite
+computation, rigorously costed in [2^56.15, 2^64.44] class
+operations, never a finite-horizon theorem (the all-odd class
+walls every horizon h <= 72). Lead language throughout.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
 exact cycle equation through the Christoffel kernel and the

@@ -43,7 +43,7 @@ distinctness is the load-bearing input.
 
 **What stands and what does not.** This entry holds the exact conversion
 (1/6 bit per block) and its no-false-fire battery — the currency in
-which any per-block funding cap must be priced. KILL-W itself — the
+which any per-block funding cap must be expressed. KILL-W itself — the
 weakest sufficient form yet stated for the DIV face: under
 divergence + bounded odd-density + bounded-depth returns, per-block
 funding is summable — is NOT tested and cannot be tested on finite
@@ -55,4 +55,4 @@ horizon. The capacity law is ammunition; the shave is the theorem.
 shave from divergence-conditioned inputs (the reset-chain and financing
 rows are the natural suppliers), or an exhibit family showing per-block
 funding bounded away from summability under the antecedent's finite
-approximations — either directs the DIV face's next purchase.
+approximations — either would direct the next work on the DIV face.

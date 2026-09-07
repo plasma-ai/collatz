@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/leads
@@ -55,7 +55,7 @@ make the K_*(O_2) = 0 covariance-flip risk a finite computation.
 
 [[research/wall/foundations/no_affine_linearization_l66/leads/livsic_direction_grave/_index|livsic_direction_grave/]]: Dead lead: classical Livsic rigidity transports periodic data to
 global conclusions -- the transpose of the direction the
-conjecture needs, which L66 prices -- so it is an organizing
+conjecture needs, which L66 obstructs -- so it is an organizing
 frame, never an engine. The durable frame: the +1-class is
 nontrivial only relative to a regularity class of primitives,
 the Holder class of the cocycle is the cycle-core inventory

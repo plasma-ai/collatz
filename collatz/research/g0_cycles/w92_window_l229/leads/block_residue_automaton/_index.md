@@ -93,7 +93,7 @@ one translate direction to all block coordinates -- then decide
 regularity of the corner word-class from the duty-atlas
 parametrization. With both halves in hand, per-prime emptiness of the
 product automaton becomes a finite check, and the (M92+) target is
-priced honestly against L531's deficit ledger -- what a residue-side
+measured honestly against L531's deficit ledger -- what a residue-side
 kill must undercut is
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230's closing price, the
 floor raise to X* = 2^73.8676 that closes m = 92 outright]]. A route

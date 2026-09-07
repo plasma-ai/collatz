@@ -1,8 +1,14 @@
 ---
 name: research/wall/adelic/adelic_dichotomy_void_l218
 desc: |
-  Approaches and exploratory material concerning L218:
-  adelic dichotomy void, with the precise claim and its warrants in theory.
+  Cycle exclusion through L218's residue reformulation, where the
+  archimedean place enters only as the term-size bound and the places
+  2 and 3 realize the full modulus 2^N 3^K per word. Both recorded
+  roads are walled by the claim: sharpening the irrationality measure
+  of log2(3) or any linear-forms bound gains nothing per word because
+  the exponent never enters the frame, and nothing per-word is left to
+  extract at 2 or 3. Ensemble arguments and the wild places p >= 5 lie
+  outside both walls.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

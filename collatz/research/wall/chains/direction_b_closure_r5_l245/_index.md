@@ -1,8 +1,12 @@
 ---
 name: research/wall/chains/direction_b_closure_r5_l245
 desc: |
-  Approaches and exploratory material concerning L245:
-  direction b closure r5, with the precise claim and its warrants in theory.
+  Approaches to extending L245's Direction-B closure past r = 5. The
+  claim's mechanism reduces each fixed r to a finite procedure
+  (V-table, strip census, floor/spacing/peel closure); that procedure
+  was run and closed at r = 6 by L224, so the extension door is
+  walled by theorem. The live question, a uniform-in-r mechanism for
+  r >= 7, is recorded on L224's r7_frontier door rather than here.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

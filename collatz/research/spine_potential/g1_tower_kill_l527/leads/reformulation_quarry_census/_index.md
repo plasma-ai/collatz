@@ -1,9 +1,9 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census
 desc: |
-  The graded census of foreign reformulation candidates for the tower
-  kill: what each printed family offers, why it transports or not,
-  and the standing empties — the Erdos-ternary difficulty bar, the
+  A census, with verdicts, of foreign reformulation candidates for the
+  tower kill: what each printed family offers, why it transports or
+  not, and the standing empties — the Erdos-ternary difficulty bar, the
   conjugacy inventory pinned to primaries, the Furstenberg
   times-2-times-3 category void on Z_2 with its reopening condition
   unfilled, the wrong-completion genres, the tape-form voids, the
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open lead (tier 0; an organizing census — burn guard for the
 reformulation quarry, no instrument claimed). Confirmations, never
-re-buys: each verdict below cites the graded record it rests on and
+repeated searches: each verdict below cites the record it rests on and
 reopens only under its stated condition.**
 
 ## The census
@@ -55,9 +55,9 @@ reopens only under its stated condition.**
   condition is confirmed unfilled by the latest rim sweep on the record
   (nothing in print through 2026-07 meets it).
 - **‖(3/2)^n‖ smallness genre (Mahler Z-numbers, Flatto–Lagarias–
-  Pollington)**: wrong completion — its statements price archimedean
+  Pollington)**: wrong completion — its statements bound archimedean
   fractional parts, and every transport into the tower kill runs
-  through the effective Bugeaud–Laurent import as already priced on the
+  through the effective Bugeaud–Laurent import already assessed on the
   fenced lane (L591's standing applies). Supply-side calibration only.
 - **Bailey–Crandall / normality-from-dynamics**: wall-killed as a
   demand law (the walled conclusion classes: almost-all and
@@ -122,7 +122,7 @@ reopens only under its stated condition.**
   bounded-complexity.
 
 - **The Tate-curve reading of the one-sidedness wall (quarry entry;
-  stronger-but-informative; bridge unpriced — two open problems per
+  stronger-but-informative; bridge cost unassessed — two open problems per
   the reformulation contract)**: the corridor modulus in the
   2-adically small direction is `q′ = 2^M/3^A` — an honest Tate-curve
   parameter over Q₂, and BDGP's p-adic Mahler–Manin theorem

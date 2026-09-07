@@ -64,9 +64,10 @@ quadratic order above the WHOLE conductor at once, and its sign
 constraint (odd-multiplicity split primes) is invisible to any one-prime
 mechanism -- different modulus family, no overlap with the refuted
 clause. The recorded anticorrelation fence on the corner ground (residue
-coverage cost grows as words bought shrink) bears on the consumption
-experiment below: any per-residue certificate this route yields must be
-priced against that fence before it claims bar-clearing economics.
+coverage cost grows as the words excluded shrink) bears on the
+consumption experiment below: any per-residue certificate this route
+yields must have its cost checked against that fence before it claims
+to clear the bar.
 
 ## Posed sub-problem
 

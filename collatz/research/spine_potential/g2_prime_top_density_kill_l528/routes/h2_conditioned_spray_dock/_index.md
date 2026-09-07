@@ -22,9 +22,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Lead language throughout — a map-lead in the map
-grammar for the owning front to adopt, rank, or grade dead. Composed
-warrant is the contiguous held prefix at its lowest tier; the map entry
-itself is author-recorded.
+grammar. Composed warrant is the contiguous held prefix at its lowest
+tier; the map entry itself is author-recorded.
 
 **The exchange inequality (mint-ready; carried here until minted).** On
 every divergent (hence pairwise-distinct-valued) positive germ, for

@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b1/root_uniform_predecessor_pressure_l40
 desc: |
-  Approaches and exploratory material concerning L40:
-  root uniform predecessor pressure, with the precise claim and its warrants in theory.
+  Ways past L40's root-uniform predecessor floor at exponent 9/40. One
+  door inventories the proof's undercounts (worst-case exponent
+  charging, sterile rays and even nodes, single-level counting); its
+  class-tracked branch became the ladder rungs L52/L148/L149, and only a
+  two-dimensional ray-mass count could still move theta. The
+  literature-transfer door would import Krasikov-Lagarias 2003's 0.84
+  exponent via Pred_T subset Pred_C at the cost of an ineffective
+  threshold and a T-cycle exclusion.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

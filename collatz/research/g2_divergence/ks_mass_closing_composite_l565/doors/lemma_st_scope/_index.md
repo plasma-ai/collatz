@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope
 desc: |
-  Open door (gap G3, re-priced): Lemma ST -- the per-window dwell
+  Open door (gap G3, re-scoped): Lemma ST -- the per-window dwell
   charge on every beyond-threshold non-dipping window -- has no
   reachable statement anywhere, but every displayed constant
   decodes into Terras's admissible-word count, so g*(j) is
@@ -22,17 +22,17 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open — re-priced: the import act is DEAD as posed; the
+**Status: open — re-scoped: the import act is DEAD as posed; the
 resolution is a MINT.**
 
-**The re-price (the import verdict).** The independent source hunt
+**The re-scoping (the import verdict).** The independent source hunt
 is complete and negative
 ([[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]):
 no reachable ST statement exists in the repo, its git history, or
 the published record (Terras 1976 read whole at source; six
 distinctive-string searches empty, logged) — the fork below settles
 as "no source statement exists on either row." But the verdict's
-positive half re-prices the door rather than walling it: every
+positive half re-scopes the door rather than walling it: every
 displayed constant decodes exactly into Terras's admissible-word
 count — h_inf = log₂(3)·H(1/log₂3) = 1.5056439... is the
 per-gap-step entropy of the L341(iii) census and the displayed
@@ -45,10 +45,10 @@ the same way (orthogonal basis, per the verdict lead); any up-exit
 use below the exact-certificate end still consumes an unstated
 hypothesis until the mint states its class. The original import
 framing below is retained as the door's history; its "import act"
-is superseded by this re-price.
+is superseded by this re-scoping.
 
-**The gap.** The primary charge route prices each beyond-threshold
-non-dipping window at g*(j) + 1 ~ 0.664 j + 1 via Lemma ST -- and
+**The gap.** The primary charge route charges each beyond-threshold
+non-dipping window g*(j) + 1 ~ 0.664 j + 1 via Lemma ST -- and
 ST has no statement, no proof, and no definition of g* anywhere in
 the corpus (the full trace is the
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence]]
@@ -64,7 +64,7 @@ both tier 0. So the door is not "confirm the scope at write-up":
 there is no "as written" to check. It is a missing-statement gap,
 and its resolution is an IMPORT act -- file ST's source statement
 with its window-class quantifier explicit, settle the L358/L383
-fork by source lookup, and only then grade the extension from the
+fork by source lookup, and only then assess the extension from the
 stated class to every beyond-threshold non-dipping window. Until
 that import lands, the composite's citable text consumes ST only
 as a named hypothesis on the crossing class.

@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/renormalized_value_identity_l92
 desc: |
-  Approaches and exploratory material concerning L92:
-  renormalized value identity, with the precise claim and its warrants in theory.
+  Approaches around L92's renormalized value identity: the dormant
+  all-window sharpening (strengthen the prefix-band hypothesis to every
+  window ratio and improve the linear constants of (ii) by the factor
+  6^W), the walled attempt to refute the pinch at band boundaries or
+  equality cases, and a candidate uniqueness lemma for the renormalized
+  value read at infinity as the bounded forward-determined
+  affine-equivariant real coordinate on the divergence window.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

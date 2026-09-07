@@ -6,7 +6,7 @@ desc: |-
   opener (L337 N1/N5), per-rung twin-split verdicts (the four-name
   fence + Hasse, CRT at composite conductors), the d4_d5
   order/index ledger, a certified 3-power floor family
-  (L564/L548/L561), and the weld's priced descent half -- isolating
+  (L564/L548/L561), and the weld's bounded descent half -- isolating
   the composition's residual to one seam: conductor transport
   across L557(c)'s fence. Tier-0 lead material.
 tags: []
@@ -76,7 +76,8 @@ prose with its matching form recorded on
 [[research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density/_index|L273's
 hasse_even_order_density lead]]. Together: each of the nine certified
 rungs gets a split/merge verdict -- the door's sign-economy rider
-evaluated, the twin rows priced -- before any repulsion is funded.
+evaluated and the twin rows' independence decided -- before any repulsion
+mechanism is attempted.
 
 **Piece three: the index ledger.** The
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/stabilization_index_import/_index|stabilization_index_import
@@ -107,7 +108,7 @@ segment-only, by
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's (c)-(d)
 constant-4 full-period obstruction]].
 
-**Piece five: the descent half (already priced at the weld).** The
+**Piece five: the descent half (already bounded at the weld).** The
 stride-window descent is recorded on
 [[research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld/_index|L567's
 identity_weld door as its author-recorded candidate mechanism]]: <8>
@@ -118,13 +119,13 @@ the stabilization face of
 Theorem S]], and
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561(a)-(b), where
 membership localizes once mod 9]]); the F1 points 2^{-1-3k_2} occupy
-one mod-3 exponent class; and the door prices that descent half at
+one mod-3 exponent class; and the door puts that descent half's cost at
 factor 4 plus one endpoint of window slack -- the kernel branch
 absorbed as stride-3 rows of this claim's window grammar.
 
 **Composed, and the seam.** With the five pieces in place the door
 holds transport recursion, per-rung twin verdicts, an index ledger, a
-certified 3-power floor family, and the weld's priced descent half.
+certified 3-power floor family, and the weld's bounded descent half.
 NOT armed: the door's boxed quadratic-form leg and its occupancy
 conjecture. The composition's entire residual then isolates to
 conductor transport across
@@ -140,11 +141,11 @@ lives.
 **Chains toward.** The G2' horn:
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the
 top-density kill]], reached through this claim's windowed-minimum door
--- the board's center gate.
+-- the program's center gate.
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
-own door ranking places the coset-minimum gate third, behind the
+own door list places the coset-minimum gate third, behind the
 KS-mass composite and the CARRY four-gap doors]] -- the composition
-arms the gate; it does not re-rank the front.
+arms the gate; it does not change that order.
 
 **Upgrade.** File the pieces as claims, cheapest first: the
 transport-recursion identification (L337's N5 arithmetic checked

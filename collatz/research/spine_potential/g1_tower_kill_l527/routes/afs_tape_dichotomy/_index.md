@@ -29,12 +29,12 @@ wall branch's reopening condition at probe level.
 
 ***
 
-**Status: open. Tier 0 — a priced bridge with one decisive gate;
-nothing here is a claim of record.** Printed base: Akiyama–Frougny–
-Sakarovitch, Israel J. Math. 168 (2008) 53–91 (the 3/2-number system:
-unique finite expansions of integers; the language `L_{3/2}` is not
-context-free; no real's expansion is eventually periodic);
-Frougny–Klouda, RAIRO-TIA 46 (2012) 87–106 (the p-adic side);
+**Status: open. Tier 0 — a bridge with one decisive gate and its
+obligations stated; nothing here is a claim of record.** Printed base:
+Akiyama–Frougny–Sakarovitch, Israel J. Math. 168 (2008) 53–91 (the
+3/2-number system: unique finite expansions of integers; the language
+`L_{3/2}` is not context-free; no real's expansion is eventually
+periodic); Frougny–Klouda, RAIRO-TIA 46 (2012) 87–106 (the p-adic side);
 Eliahou–Verger-Gaugry, C. R. Acad. Sci. 363 (2025) 329–336,
 arXiv:2504.13716; Andrieu–Eliahou–Vivion, arXiv:2510.11723 (the
 normality program, with the printed attestation that no implication
@@ -146,7 +146,7 @@ tape — the odd step appends the digit 1 (Cor. 3.2 above), the even
 step is the five-state machine — and the kill re-poses as
 carry-sustainability for one explicit finite machine along the H1
 schedule, whose pd runs print `1^d` verbatim; the remaining gap is
-(G3) a tail-coherent integrality theorem on a printed machine, priced
+(G3) a tail-coherent integrality theorem on a printed machine, recorded
 as new mathematics. The tape is the whole orbit history, so this
 instrument consumes construction data (never a DIV*∩H1-only
 universal inequality).
@@ -345,7 +345,7 @@ diverges and the orbit is critically slow (`liminf (log x_t)/t = 0`),
 paying a non-summable class-occupancy bill; the quiet remainder is a
 rigid-rotation coding through a summable threshold perturbation.
 H1-TENDING itself is exactly divergence (the deficit is the height gain)
-and buys no rate. The two named instruments that would close the arms —
+and yields no rate. The two named instruments that would close the arms —
 an upper bound on consecutive-hit pass-gaps, or an exclusion of
 critically slow divergent orbits — are the frontier; neither is available
 on this route today.
@@ -439,24 +439,23 @@ door's unconditioned baseline).
   or wall, never a kill carrier.
 - The tail-transfer dictionary (lift bits ⟺ an AFS-side tail property
   of the same integer data) is a two-completion digit dictionary —
-  priced as the problem itself, never consumed as a lemma.
+  recognized as the problem itself, never consumed as a lemma.
 - H1 enters ONLY in the TENDING form. The even-density equivalence of
   Eliahou–Verger-Gaugry (Prop. 2.6: Collatz ⟺ every Collatz word has
   even-density → 1/2) is whole-conjecture currency and carries the
   H2-OVERLAP flag if ever read as a horn statement.
 - No export into the Z-number problem; content flows inward only.
 
-## Owner's grade (G1 front)
+## Assessment
 
-**ADOPTED — with the gate's probe verdict recorded.** The route stands
-as the only coordinate system on record where scale is height, and its
-fate rides entirely on the ÷2 tape lemma; on that gate the
-suffix-local branch is refuted-as-probed — edits to the second tape
-are global — so the dichotomy's wall branch is the live one, filed
+The route stands as the only coordinate system on record where scale
+is height, and its fate rides entirely on the ÷2 tape lemma; on that
+gate the suffix-local branch is refuted-as-probed — edits to the second
+tape are global — so the dichotomy's wall branch is the live one, filed
 with its reopening condition ("any transducer class realizing ÷2 on
 `L_{3/2}`") and the lane import-structure-only as fenced. The Z-number
 calibration and the state-conditioned push-out ride as the lawful
-residue. The wall-branch resolution is adopted as a wall record,
-consumed per its stated scope only: the verdict is sample refutation
-on exact integers, never a proof-grade closure of the dichotomy, which
-remains the gate's open form.
+residue. The wall-branch resolution stands as a wall record, consumed
+per its stated scope only: the verdict is sample refutation on exact
+integers, never a proof-grade closure of the dichotomy, which remains
+the gate's open form.

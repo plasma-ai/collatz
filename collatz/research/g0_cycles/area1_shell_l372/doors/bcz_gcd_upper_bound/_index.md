@@ -31,7 +31,8 @@ updated: 2026-09-05T00:54:50Z
 
 **The reduction.** Every word w at cell (K, A) realizes exactly one
 primitive 3x+d cycle with d_w = D/gcd(D, rho_w), D = 2^A - 3^K (a
-fibration lemma, machine-verified in its source campaign). The G0
+fibration lemma, machine-verified at its original derivation and not
+re-run here). The G0
 question is therefore a gcd upper bound: full gcd = integer 3x+1
 cycle, and gcd(rho, D) is a rotation-class invariant — a statement
 about necklace conductors, which is this claim's frame (the
@@ -50,7 +51,7 @@ approximants at (2, 3) with geometric coefficients and the subsum
 floor of [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]];
 exceptional families killed by word rigidity.
 
-**Recorded calibration (its source campaign, not re-run here).** A
+**Recorded calibration (from its original derivation, not re-run here).** A
 census with refutation intent failed to refute the shape: the only
 full-gcd words found are trivial-necklace powers plus the twin
 17-cycle's rotations, and the sampled maximum of log_D(gcd) decays
@@ -59,7 +60,7 @@ own known-cycle probe (five cycles satisfying x D = c rho, the
 17-cycle at the non-convergent cell (7, 11)) is the same fibration
 read at the realized points.
 
-**Recorded instrument (its source campaign, not re-run here): the
+**Recorded instrument (from its original derivation, not re-run here): the
 parse-collapse route to the run decomposition.** The gap this door
 owns on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path]]
@@ -67,7 +68,7 @@ link 7 — a finite rank/run decomposition writing every remaining
 cycle-shaped rho(w) as a controlled moving-target S-unit sum — has a
 recorded first object: a master parse identity
 D(v) * rho(w) - rho(v) * D = W * S_u (verified exact on 300/300
-instances at its source campaign), whose corridor cap
+instances at its original derivation), whose corridor cap
 E_i < i * alpha + 1 excludes every {s_{r-1}, s_{r-2}}-parsable word at
 every Delta > 0 cell once q_{r-1} > log_3(2 M' T); the exclusion fired
 119/119 at four cells including rung-sum tower cells, with 120/120
@@ -76,12 +77,12 @@ structure jointly with the closure divisibility (L5-compliant by
 construction), and it converges with the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline]]
 route, which measures the quotient the parse identity controls. Posed
-sub-problem: mint the identity as link 7's run-decomposition route.
+sub-problem: file the identity as link 7's run-decomposition route.
 Flagged reconstruction-owing at filing: the recorded row does not
 exhibit its own objects (the block operands v and u of the parse, the
 cofactor W, the block sum S_u, or the constants M', T), so it cannot
-be carried as warrant — the mint must reconstruct the identity and its
-verification data before any grade is priced on it.
+be carried as warrant — the filing must reconstruct the identity and its
+verification data before any standing is claimed for it.
 
 **Sign stratification.** D > 0 is the Collatz fiber; the
 exceptional locus at the odd-branch fixed point is x = -1

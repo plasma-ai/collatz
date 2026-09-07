@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_keyhole_coordinate
 desc: |
-  Dormant door: the graded backlog of the keyhole-coordinate
+  Dormant door: the recorded backlog of the keyhole-coordinate
   survey -- instrument, reformulation, and negative-structure
   rows on the keyhole coordinate shared by the three kill
   fronts, judged worth the record and developed only through their recorded
@@ -22,18 +22,18 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: dormant.** Nothing here is wrong; nobody has pushed. This
-door is the graded backlog of a systematic survey of the keyhole
+door is the recorded backlog of a systematic survey of the keyhole
 coordinate — the residue/lift reading at S-unit conductors
 D = |2^A − 3^K| whose faithfulness law is
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]] and whose
 optimum is
 [[theory/spine_potential/L691_keyhole_ladder_optimum/_index|L691]]. Every
-entry was graded worth the record (instrument, reformulation, or
+entry was judged worth the record (instrument, reformulation, or
 negative structure), with development limited to its recorded first test. No entry is
 a claim, no entry asserts a tier, and none carries depth beyond what
 is written. The door sits on the cycle front because its
 cycle-facing rows (the conductor window; the spectral-transfer
-pricing) bite here and the coordinate's cycle-face dictionary row
+assessment) bite here and the coordinate's cycle-face dictionary row
 lives on this shelf
 ([[research/spine_potential/no_nontrivial_t_cycles_l526/leads/keyhole_deposit_dictionary/_index|keyhole
 deposit dictionary]]); tower and divergence faces are named per
@@ -41,15 +41,15 @@ entry. A push on any entry that produces independent value graduates
 to its own claim per the anatomy.
 
 **How to read an entry.** Each entry states the observation and its
-survey grade; *sign* is where the +1 enters (the standing acceptance
+survey assessment; *sign* is where the +1 enters (the standing acceptance
 test for any instrument on this front); *filed* is what already
 reached the corpus; *upgrade* is the cheapest recorded move that
-would change the grade — unrun unless marked otherwise.
+would change the assessment — unrun unless marked otherwise.
 
 ## Instrument rows
 
 - **The six-law keyhole transfer package.** Six exact laws on the
-  coordinate, machine-checked at the survey's grading: the carry
+  coordinate, machine-checked during the survey: the carry
   dictionary (DICT); the fixed-conductor tower; the even law
   (carry-free, invertible); the odd law with overflow g in {0..3};
   the j-step transport identity with a 3-twisted carry cocycle G
@@ -100,12 +100,12 @@ would change the grade — unrun unless marked otherwise.
   [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three-gap
   rotation port]]'s displacement ladder. Upgrade: the carry-word
   factor-complexity probe (never run).
-- **The x2x3 reformulation** (weaker-but-informative, priced). The
+- **The x2x3 reformulation** (weaker-but-informative). The
   keyhole profile is exactly base-2 window data of the
   ×3-semigroup orbit; r(n) = 2^A − 3n at tight (A,1) rungs with
-  3n < 2^A. Bridge obligation, priced: integer-point effectivity of
+  3n < 2^A. Bridge obligation, assessed: integer-point effectivity of
   BLMV-type ×2×3 statements — orbit integers are the opposite of
-  Diophantine-generic (the corner docket's CP/BCZ collision
+  Diophantine-generic (the corner window's CP/BCZ collision
   verbatim). Reopen/upgrade: an effectivity-at-integer-points result
   in the ×2×3 literature.
 - **The tableau identification** (equivalent re-coordinatization with
@@ -125,8 +125,8 @@ would change the grade — unrun unless marked otherwise.
 
 - **Odometer non-factoriality.** The +1 successor *branches* at the
   glued point Phi(0) = Phi(1): the keyhole reading system is a factor
-  of no adic system and no group rotation — this prices every
-  spectral-transfer-through-the-reading pose dead at the pose.
+  of no adic system and no group rotation — this rules out every
+  spectral-transfer-through-the-reading pose at the pose.
   Pointed coincidence on record: the faithful-coordinate defect
   {0,1} and the L526 survivor pair {1,2} together with {0} are the
   same two seeds. Carry sheaf: fixed-K nesting proved; ripple-carry
@@ -138,14 +138,14 @@ would change the grade — unrun unless marked otherwise.
   schema-uniform; jointly in (A,K) it is provably *not* uniform — the
   Sterin–Woods fence bites the reading family, not the action law.
   Pose automaticity attacks on the diagonal action law only.
-- **The piecewise BS(2,3) flag** (wild-card lane; record, do not
-  fund). T∘Add^2 = Add∘T on evens and T∘Add^2 = Add^3∘T on odds: the
+- **The piecewise BS(2,3) flag** (wild-card lane; recorded
+  only). T∘Add^2 = Add∘T on evens and T∘Add^2 = Add^3∘T on odds: the
   shift-and-add pair generates a piecewise Baumslag–Solitar action on
-  Z_2. No mechanism, no price, and no known rigidity theorem for
+  Z_2. No mechanism, no cost estimate, and no known rigidity theorem for
   piecewise BS actions; recorded for a future foreign-fields pass.
 
 **What would change this door.** Any entry pushed past its first test
 either dies (record the kill on this door or as its own walled door)
 or produces an object that graduates to its own claim. Until then the
-door stays dormant: the grades above are the survey's, and no deeper
+door stays dormant: the judgments above are the survey's, and no deeper
 standing is asserted.

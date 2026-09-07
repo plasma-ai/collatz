@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/div/size_forced_concentration_l170
 desc: |
-  Approaches and exploratory material concerning L170:
-  size forced concentration, with the precise claim and its warrants in theory.
+  Approaches around L170's size-forced concentration of the depth-j
+  record law, a sign-blind confinement statement holding verbatim for
+  the 3x+1, 3n-1, and 5x+1 drivers. The one door is the opposite,
+  sign-carrying direction: which letter words, with which entropy and
+  degeneracy statistics, the integer orbits of a given driver realize.
+  Measurements show letter-level non-degeneracy does not separate the
+  drivers, so any rigidity mechanism must place its
+  driver-distinguishing premises there.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

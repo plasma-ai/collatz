@@ -100,16 +100,17 @@ defect-family side. The kernel-K estate door at
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|L273
 points the estate's remaining push at the pointwise gap "against L564's
 certificate terrain" at estate level]], but names neither this claim, nor the
-off-stem mechanism, nor any transported floor. This lead is that weld, at lead
-grade: it turns the wallk staging (L564, with L563 behind it) into a direct
-supply line for the AND composition through L548 and this claim,
+off-stem mechanism, nor any transported floor. This lead is that weld, an
+observation rather than a claim: it turns the wallk staging (L564, with L563
+behind it) into a direct supply line for the AND composition through L548 and
+this claim,
 beside L561/L562, toward the windowed coset-minimum object that
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|the G2' top-density
 kill names among its ranked doors as the coset-minimum center gate]].
 
 **What would upgrade it.** Three steps, in order. (i) Verification of L564
 above its author-recorded standing — every floor above enters at tier 0, and
-everything downstream prices that. (ii) A one-page corollary card restating
+everything downstream inherits it. (ii) A one-page corollary card restating
 L564's clauses (2), (4), (5) in this family's coordinates — coset-segment
 floors at conductor `3^{2k_1}`, transport up the `3^n` ladder — filed as its
 own claim so consumers stop re-deriving the translation. (iii) Re-aim the

@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization
 desc: |
-  Dormant door: the realization-layer graded shelf -- worth-a-note
-  leads never pushed past their first tests, census and no-go
-  records on the realization instrument stock, and anti-re-buy
-  graves with exact obstruction sites and stated opt-ins, from
+  Dormant door: the realization-layer shelf -- worth-a-note leads
+  never pushed past their first tests, census and no-go records on
+  the realization instrument stock, and do-not-retry graves with
+  exact obstruction sites and stated reopening conditions, from
   systematic sweeps of the layer where words meet integers.
 tags: []
 sources: []
@@ -19,18 +19,18 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: dormant.** The realization layer's graded shelf: leads,
+**Status: dormant.** The realization layer's shelf: leads,
 census records, and graves produced by systematic sweeps of the
 ground where H1 words meet integer seeds — the demand side of the
 tower kill. No entry is a claim or asserts a tier; recorded
 measurement values are author-recorded data whose probe artifacts
-were scratch, so every number here is carried at row grade and any
-consumer re-derives before consuming. Dead entries state their exact
-obstruction and the condition that would justify reopening; they
-exist so no seat re-buys the path. A pushed entry that produces
-independent value graduates to its own claim.
+were scratch, so every number here carries only this page's own
+standing and any consumer re-derives before consuming. Dead entries
+state their exact obstruction and the condition that would justify
+reopening; they exist so the path is not retried. A pushed entry that
+produces independent value graduates to its own claim.
 
-## Worth-a-note leads (graded, never pushed)
+## Worth-a-note leads (assessed, never pushed)
 
 - **The pd-skeleton transition law as a twisted 2-adic
   Gauss–Schneider algorithm.** Reformulation (direction:
@@ -44,7 +44,7 @@ independent value graduates to its own claim.
 - **Same-mantissa double-financing cap.** An elementary,
   unconditional cap on double-financing from the same mantissa,
   riding the financing cluster's `(d, m)`-coupling site. Upgrade: a
-  cheap exact check, then price its consumer.
+  cheap exact check, then work out what its consumer would gain.
 - **Mantissa brick + window functional.** Two halves. (C1)
   Unconditional divergent-orbit mantissa equidistribution appears
   unpublished — a small mintable brick; honest limit: it is
@@ -60,7 +60,7 @@ independent value graduates to its own claim.
   (retrieval-gated).** Transport the adelic height-floor mechanism —
   totally-p-adic Bogomolov, adelic Fekete–Szegő with local
   rationality: the only published mechanism that spends p-adic
-  address constraints to buy an archimedean height floor pointwise,
+  address constraints to obtain an archimedean height floor pointwise,
   with no measure-zero step and no anchor — from Galois orbits to the
   L146 P3 tail constellation, every member a positive integer, with
   deposit positivity making every local energy one-sided. Target: a
@@ -93,7 +93,7 @@ independent value graduates to its own claim.
   published body yet turns wild-place slopes into value exclusions.
   If one appears in the Di Vizio q-Grothendieck circle it is the
   first native competitor to the q-series genre at this pair — watch,
-  do not buy; the genre's anchor-site fence is
+  do not pursue; the genre's anchor-site fence is
   [[research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]'s
   ground.
 
@@ -117,7 +117,7 @@ independent value graduates to its own claim.
   the realization instrument stock, no instrument breaks on the
   H1-only horn: DIV* enters as a class label eleven times, is
   absent or native four times, and does real internal work exactly
-  once — the strip closure's orbit-value distinctness, repurchased
+  once — the strip closure's orbit-value distinctness, recovered
   realizer-side via pigeonhole and never runnable on words; the
   [[research/spine_potential/g1_tower_kill_l527/leads/h1_oscillator_cell/_index|H1
   oscillator]] is the standing counterexample to any word-level
@@ -140,9 +140,9 @@ independent value graduates to its own claim.
   re-derivation of one of them or false. Scope fence: this no-go
   runs on exponential-height ground — fence-shape kills run fine at
   subexponential complexity, and the two shapes must not be conflated
-  at adoption.
+  when a proposal is taken up.
 
-## Graves (anti-re-buy; exact sites and opt-ins)
+## Graves (do not retry; exact sites and reopening conditions)
 
 - **Design deaths at the realization layer.** (a) Naive
   at-most-one-integer per family WITHOUT a lingering-growth
@@ -155,11 +155,11 @@ independent value graduates to its own claim.
   configuration where descent bites is the exact-Mersenne tangency,
   which deposit positivity `rho_j > 0` closes at `c = +1`, and
   divergence kills value descent independently — no revival; this
-  stone stops Fermat-descent re-buys. (c) LRS-carry certificate
+  stone stops Fermat-descent retries. (c) LRS-carry certificate
   families collapse to the eventually-periodic stratum (the
   Skolem–Mahler–Lech reading is settled ground); revival only as
-  holonomic carry. (d) Additive energy of the carry stream buys no
-  separate purchase — it folds into the 2-adic Tschakaloff
+  holonomic carry. (d) Additive energy of the carry stream adds no
+  separate leverage — it folds into the 2-adic Tschakaloff
   near-integrality body.
 - **The ×2×3/BGK and Anashin import bridges are dead at import
   scope.** (a) ×2×3/BGK: the `Z_2` face is trivially useless —
@@ -174,7 +174,7 @@ independent value graduates to its own claim.
   (b) Anashin: `T` is in the wrong (expanding) Lipschitz class — the
   1-Lipschitz theory speaks to the coding, not the forward smallness
   demands — and a.e.-genre conclusions are blind to the Haar-null
-  self-selected H1 class. Opt-in: only a fixed-object reformulation
+  self-selected H1 class. Reopening condition: only a fixed-object reformulation
   inside those literatures reopens either bridge. Salvage (the
   surviving angle, not the import): quantify the approach rate to the
   atom at `−1` and what integer seeds forbid; in Anashin-native
@@ -184,13 +184,13 @@ independent value graduates to its own claim.
   `≥ 2` against the CURRENT value somewhere along the tail" is dead
   as stated: pointwise excess `≤ 1` against the current value is free
   (`v2(x+1) ≤ log2(x+1)`), and the census fence does not travel along
-  the orbit. Airtight — an elementary inequality; no opt-in.
+  the orbit. Airtight — an elementary inequality; no reopening condition.
 - **Ostrowski/Sturmian rigidity does not attach to H1.** The pd
   boundary is RATIONAL — slope `2/3`, the horn pair two adjacent
   Stern–Brocot certificates — so the import's premise (a
-  `log2 3`-irrational boundary) fails at this site. Opt-in: an
-  instrument reading the `log2 3` direction at a site OTHER than the
-  pd boundary. Recorded so the import is never re-bought.
+  `log2 3`-irrational boundary) fails at this site. Reopening condition:
+  an instrument reading the `log2 3` direction at a site OTHER than the
+  pd boundary. Recorded so the import is not retried.
 - **Seam stones beside the quantifier note.** Two residual stones at
   the `(d, m)`-coupling seam, complementing
   [[research/spine_potential/g1_tower_kill_l527/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note]]'s
@@ -204,18 +204,18 @@ independent value graduates to its own claim.
   tropical carry-valuation reads are vacuous (`v2(C)` freezes,
   `v3(C) = 0`); seed-in-place-set Evertse dies on term blowup with
   the seed invisible at finite places; the exact-U tail shortcut pays
-  an equivalence tax and buys nothing; the crude cumulative-access
+  an equivalence tax and gains nothing; the crude cumulative-access
   law is false (`2^B + 1` witness); per-window MinAccess is empty
   (all 256 words at cost `≤ 4`); first-order carry-valuation reads
   are word-automatic and pre-killed; the G1
   algebraic-digit-complexity inversion dies twice (inversion plus
   vanishing quality at rational targets); skew-product/ergodic poses
   die at site — both relevant sets defeat measure AND category.
-  Standing opt-in: the arithmetic-transversality watch clause —
+  Standing reopening condition: the arithmetic-transversality watch clause —
   congruence-level Furstenberg-type conclusions would reopen the
   transversality corner; and arXiv:2211.03030 is checked
   not-applicable (its Pisot–Vijayaraghavan ratio is not the rational
-  `9/4`), recorded against a mis-buy.
+  `9/4`), recorded so it is not mistakenly taken up.
 - **Genre verdicts at the tape corner.** The truncation/linear-form
   genre is shut by number theory itself: the sieve locus is the
   floor's, the bounds are sub-Dirichlet, and the defining series
@@ -236,7 +236,7 @@ independent value graduates to its own claim.
   [[research/spine_potential/g1_tower_kill_l527/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas]],
   [[research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]).
 - **Foreign import graveyard (residue).** One line per stone by
-  design; a re-buy proposal must first name which obstruction site
+  design; a proposal to retry must first name which obstruction site
   changed. Maynard restricted-digits imports die at the pressure
   lane; Pila–Wilkie is a rename of the Baker carve-out; the
   Salehi-Golsefidy–Varjú expansion genre dies because `Aff(Z[1/6])`
@@ -261,7 +261,7 @@ independent value graduates to its own claim.
   discriminator test: an instrument that cannot distinguish
   carry-replenished from valuation-starved division sees only the
   linear skeleton and is not the pinch — run the `c = 0 / c = +1`
-  calibration before pricing any import. Scale-gate unification
+  calibration before assessing any import. Scale-gate unification
   datum: `⟨2⟩ mod 3^O` and `⟨3⟩ mod 2^N` are one wall hit from two
   sides.
 - **Print killers for instrument design.** Akin: the Rationality
@@ -280,5 +280,6 @@ independent value graduates to its own claim.
 
 **What would change this door.** A pushed lead either dies with its
 kill recorded here or graduates to its own rung; a grave reopens
-exactly by meeting its stated opt-in, recorded on the reopening work
-with the stone cited. Until then: named and graded, never pushed.
+exactly by meeting its stated reopening condition, recorded on the
+reopening work with the stone cited. Until then: named and assessed,
+never pushed.

@@ -8,13 +8,13 @@ desc: |
   Primary brick: the shape barrier on the L566 compass lead -- the
   typing is shape-determined and transfers nothing. Secondary
   bricks: the live MISSING object pins no family/floor predicate,
-  and the proposed maximal-run counting collapse is false on the
-  toy docket.
+  and the proposed maximal-run counting collapse is false at
+  D = 5, 13, 7153.
 tags: []
 sources: []
 status: dead
 created: 2026-07-30T03:48:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 costume at D = 5, 13, 7153: no-walk/walk agreement at every
 offset and cyclic window, witness-count correctness, run-closer
 census correctness, and refutation of the proposed equality
-between those two distinct counts.  Exit 0 confirms the docket.
+between those two distinct counts.  Exit 0 confirms every check.
 
 ***
 
@@ -52,7 +52,7 @@ its witness count lies in #P.  The windowed-minimum fragment for
 \(\mathcal P\) is equivalent, in both directions, to
 \(V_{\mathcal P}=\varnothing\).
 
-**Implication direction and price.**  Conditional equivalence to the pinned
+**Implication direction and yield.**  Conditional equivalence to the pinned
 finite-window fragment.  The complexity memberships \(V\in\mathrm{NP}\) and
 \(\#V\in\#\mathrm P\) are strictly weaker: they hold whether or not the bound
 is true.  The emptiness assertion is a \(\Pi^0_1\)-shaped mathematical
@@ -74,7 +74,7 @@ transfer-free, and hardness of the counterexample language is *polarized*: it
 would refute the fragment, never prove it.  The theorem, the executable kill
 (the same typing erected over unrelated true and false \(\Pi_1\) sentences and
 at floors straddling the coset minimum), and the two surviving slots with
-their prices are filed on the
+what each requires are filed on the
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/shape_barrier|shape barrier]]
 page of the compass lead.
 
@@ -104,9 +104,9 @@ the unique borrow-predecessor of \(y\) is \(2y\) when \(2y<D\) (else
 \(2y-D\)), and \(e\mapsto e/2\) is a bijection from the even states onto the
 states below \(D/2\) — so the half-floor witness count is the number of even
 states while the run census counts odd states below \(D/2\); their difference
-is the number of even states below \(D/2\) (1, 3, 441, 422 on the docket).
-The corrected small-representative count is exactly the existing dlog lane's
-count and creates no new bridge.
+is the number of even states below \(D/2\) (1, 3, 441, 422 on the toy cases).
+The corrected small-representative count is exactly the dlog_avoidance_count
+lead's count and creates no new bridge.
 
 **Lens and sign-site.**  Completion pair
 \(\mathbb R\times\mathbb Z_2\), through L568's zero-run dictionary.  The \(+1\)
@@ -123,10 +123,10 @@ the visitation and dlog components, leaving only verifier engineering.
 
 **Brick and reopening.**  Brick, primary: dead by shape — the typing is
 shape-determined and transfer-free, so no repair of the promise, floor, or
-encoding reopens this lane.  Bricks, secondary: the live window/floor promise
+encoding reopens this approach.  Bricks, secondary: the live window/floor promise
 is unpinned, and the proposed run-census bridge is false.  Reopening is only
 by leaving the instance-side emptiness slot entirely: either the
-search/totality typing with its named price paid (a polynomial
+search/totality typing with its named requirement met (a polynomial
 total-stopping-time bound — TFNP membership asserts convergence AND that
 bound), or the proof-side slot with its three obligations (a named family
 containing the fragment, a certificate class sound over it whose soundness

@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/realization/joint_involution_statement_l131
 desc: |
-  Approaches and exploratory material concerning L131:
-  joint involution statement, with the precise claim and its warrants in theory.
+  Research around L131's negation involution: extending the derived
+  deviation-cell tables from m = 3 (the 12-cell table on l <= 22,
+  j <= 8) and the m = 5 first-column facts to general odd
+  multipliers, matched across the three formalisms. The chain
+  recursion, transport lemma, boundary law, and L106's trichotomy are
+  already multiplier-generic; the matched forward-formalism
+  derivation of the tables is the open work.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

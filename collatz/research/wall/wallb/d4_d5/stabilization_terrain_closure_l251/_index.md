@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/stabilization_terrain_closure_l251
 desc: |
-  Approaches and exploratory material concerning L251:
-  stabilization terrain closure, with the precise claim and its warrants in theory.
+  The two boundaries of the prime-power terrain closure (every cell
+  bar-attained or inventory-empty for p non-Wieferich or p in {1093,
+  3511}). The composite_q_habitat door names the gap hunt's last
+  habitat: moduli with several odd prime factors, where (Z/q^r)* is
+  non-cyclic and both the criterion and the stabilization argument need
+  rework. The super_wieferich_fence door records the load-bearing fence:
+  Wieferich primes beyond the two known and depth w >= 3 lie outside the
+  computed decisions.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

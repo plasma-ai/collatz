@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/b1/sharpened_power_floor_l104
 desc: |
-  Approaches and exploratory material concerning L104:
-  sharpened power floor, with the precise claim and its warrants in theory.
+  Ways to lift L104's bad-set floor exponent 27/64 further through the
+  same floor-agnostic bridge from L81. The one door records what a next
+  rung takes: inside the k = 2 class-system architecture only
+  ~0.013-0.015 of exponent remains (a float-grade measurement; a rung
+  like 55/128 is plausibly certifiable), so a material lift needs a k =
+  3 architecture -- which the ladder rungs L148 and L149 later supplied,
+  consumed at L190 and L191.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -5,15 +5,15 @@ desc: |
   cycles are the descent-threshold equality points of the corner
   window, the window census equals the word census once descent
   word-faithfulness is proved, and the whole-window kill runs as a
-  certified class-level descent/budget computation -- a PURCHASE
-  rigorously priced in [2^56.15, 2^64.44] class operations, never a
-  finite-horizon theorem (the all-odd class walls every horizon
-  h <= 72). Lead language throughout.
+  certified class-level descent/budget computation -- a finite
+  computation, rigorously costed in [2^56.15, 2^64.44] class
+  operations, never a finite-horizon theorem (the all-odd class
+  walls every horizon h <= 72). Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T15:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/evidence/_index|evidence/]]: Evidence for the return-time census route: the classwise-exact
 battery and block-uniform tiling of the r2 instrument
-(corner_block_tiling), the two-sided rigorous price bracket
+(corner_block_tiling), the two-sided rigorous cost bracket
 (census_price_bracket), and the validated toy transcription of the
 shared-prefix class recursion (the r2 plank's design datum).
 
@@ -35,8 +35,8 @@ lead language throughout; the map asserts navigation, never standing. It is
 genuinely distinct from the sibling
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path/_index|corner
 integrality path]] by mechanism: that map's g1 falls by a residue statement
-or a purchased floor; this map's falls by a certified first-descent census
-whose soundness plank is a word-faithfulness lemma and whose price is
+or a computed floor raise; this map's falls by a certified first-descent
+census whose soundness plank is a word-faithfulness lemma and whose cost is
 measured at class level. The two maps share their held prefix — the pinning
 stack is the pinning stack — and diverge at every gap.
 
@@ -67,7 +67,7 @@ stack is the pinning stack — and diverge at every gap.
    functional, and the closed strip below the threshold — the census's
    cheapest stratum is already dead and its accounting discipline exists.
 6. **GAP r1 — descent word-faithfulness at the corner window (owner: the
-   G0 front, priced; the natural home of its resolution is the full-window
+   G0 front; the natural home of its resolution is the full-window
    program that L369's door structure names).** What must exist: for
    every odd x in the explicit corner window and every
    1 <= j < 137528045312 (the Cor-29 convergent denominator), word
@@ -83,15 +83,14 @@ stack is the pinning stack — and diverge at every gap.
    word census for the minimum-orbit candidates, and every first-dip
    class cut sound with no per-class threshold check below the horizon.
    The resulting claim should compose into this map.
-   L588 (open row, candidate dossier) supplies the candidate frame,
-   initially graded PASS against the repaired bar; its independent
-   verification (pool #2's row 3) returned a statement-surface
+   L588 (open row, candidate dossier) supplies the candidate frame;
+   its first independent verification returned a statement-surface
    refutation — the unqualified descent-index sentence, exact witness
    x = 1, outside the window — now REPAIRED in place with the
    explicit x > X_w frame the proof itself derives, satisfied by
    every corner-window element (the window sits entirely above
    1.35 X_w). The keeper harness rides the row's `evidence/verify/`.
-   Re-verification has since run through pool 8, lot 3. L588 remains
+   A later independent re-verification has since run. L588 remains
    open with no tier: that pass returned a narrow refuted-as-stated
    verdict on three dossier surfaces, while the word-faithfulness
    mathematics and certificates survived by name. The remaining
@@ -103,8 +102,8 @@ stack is the pinning stack — and diverge at every gap.
    This map retains r1 as open; provisional use of the candidate frame
    inherits those qualifications.
 7. **GAP r2 — the certified class-level computation (owner: the front
-   that prices g1's purchases).** The class-level instrument now exists
-   at candidate: the corner-prefix budget exclusion
+   that assesses g1's closing computations).** The class-level
+   instrument now exists at candidate: the corner-prefix budget exclusion
    ([[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]],
    proved|0) kills a shared-prefix class outright when its exact integer
    budget numerator satisfies b t_0 > (D+1) 3^f — unconditional at the
@@ -150,8 +149,8 @@ stack is the pinning stack — and diverge at every gap.
    25 <= h <= 34). They may be cited only in convergence-census
    contexts, where they are prior art (Angeltveit, arXiv:2602.10466).
 
-   The price, bracketed rigorously from both sides (both ends exact
-   word-DP computations, no growth fit): 2^56.15 <= census price <=
+   The cost, bracketed rigorously from both sides (both ends exact
+   word-DP computations, no growth fit): 2^56.15 <= census cost <=
    2^64.44 in the bar's 3.5-per-exclusion currency (2^56.93 / 2^65.14
    at the measured 6-odd-steps-per-deep-survivor rate); the
    previously projected interior 2^59.7–2^62.6 is INVALIDATED by the
@@ -159,20 +158,21 @@ stack is the pinning stack — and diverge at every gap.
    low-budget ascending integers, whose amortized marginal sweep cost
    is 17.20 ± 0.05 odd steps at h = 70 — 4.92x the flat mean, at 250M
    production samples with two calibration anchors reproducing filed
-   values), so the realistic finishing price sits near the rigorous
+   values), so the realistic finishing cost sits near the rigorous
    ceiling — the endpoints stand, the interior does not; optimum
    horizon ~ h = 70, set by the window width 2^72.345 independently of
-   the growth rate. Every remainder price on this ground is stated
+   the growth rate. Every remainder cost on this ground is stated
    conditionally on survival, never as flat-mean-times-count (the
    corner_window door's second amendment carries the rule). The route's previously recorded 2^62.3 T-steps sits
    inside the bracket. Attribution: the rigorous ceiling uses prefix
    amortization of the plain descent census alone (the published
-   recursion of V. Angeltveit, arXiv:2602.10466); the budget cut buys
+   recursion of V. Angeltveit, arXiv:2602.10466); the budget cut gains
    ~1.9–4.7 bits beyond it. Against the measured whole-window sweep
    2^73.15 the census saves at least 2^8.7 and at most 2^17.0.
 8. **CLOSE.** With r1 landed and r2's instrument verified, the corner
-   cell dies by census — AS A PURCHASE, NEVER AS A FINITE-HORIZON
-   THEOREM. Walling brick (exact): the all-odd class n == -1 (mod 2^h)
+   cell dies by census — AS A FINITE COMPUTATION OF BRACKETED COST,
+   NEVER AS A FINITE-HORIZON THEOREM. Walling brick (exact): the
+   all-odd class n == -1 (mod 2^h)
    has B_h = 0 and 3^h > 2^h, so neither the budget branch nor descent
    can fire at any horizon h <= 72; it is inhabited in the window at
    every 2 <= h <= 72 (witnesses 11805916207174113034239 = 5·2^71 − 1
@@ -191,14 +191,14 @@ stack is the pinning stack — and diverge at every gap.
    (~6e21/2^h members at depth h). The brick's conclusion is
    untouched: the finite-horizon cost is dominated by the other
    surviving classes, every finite-horizon run still ends with a live
-   remainder, the census's kill is the priced purchase
-   above (rigorously between 2^56.15 and 2^64.44), and the operator
-   decision it feeds is purchase-vs-integrality-route, not
-   theorem-vs-theorem. Priced against the door's bar, the deep sweep
-   itself is a structural kill of the named wall and a price
-   NEGATIVE (~2^36 odd steps buying 2^30.15) — the wall is made of
+   remainder, the census's kill is the cost-bracketed computation
+   above (rigorously between 2^56.15 and 2^64.44), and the
+   decision it feeds is computation-vs-integrality-route, not
+   theorem-vs-theorem. Measured against the door's bar, the deep sweep
+   itself is a structural kill of the named wall at a net LOSS in cost
+   (~2^36 odd steps spent to save 2^30.15) — the wall is made of
    the window's most expensive integers, and sweeping it is never a
-   purchase. What remains above this map is exactly what
+   cost-saving computation. What remains above this map is exactly what
    remains above its sibling — the conditional legs of links 3–4 — so
    the two maps rise or fall on the same held prefix while their kills
    are independent.

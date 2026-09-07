@@ -1,17 +1,17 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor
 desc: |
-  Re-scoped by the owning front to a quoted-source base-rung
-  candidate, unranked: L548's F1 weld composed with the quoted
-  p-adic two-log lower bound (Bugeaud-Laurent 1996, Chim 2025
-  constants) would give a family-cut-free windowed floor. The driver
-  checks the F1 identity and 8 grid cells exactly, the quoted bound
-  as calibration only; the source specialization, the Chim
-  sharpening and the consumer-coverage census are owed. If landed
-  it gives a published partial Phi-trigger on f1-collapsed cells.
+  Re-scoped to a quoted-source base-rung candidate, unranked: L548's
+  F1 weld composed with the quoted p-adic two-log lower bound
+  (Bugeaud-Laurent 1996, Chim 2025 constants) would give a
+  family-cut-free windowed floor. The driver checks the F1 identity
+  and 8 grid cells exactly, the quoted bound as calibration only;
+  the source specialization, the Chim sharpening and the
+  consumer-coverage census are owed. If landed it gives a published
+  partial Phi-trigger on f1-collapsed cells.
 status: open
 created: 2026-08-01T04:27:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor
@@ -21,8 +21,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/evidence/_index|evidence/]]: Exact driver for the f1 end-class two-log floor route: main.py
 evaluates the composed windowed floor at the 8 pre-registered grid
 cells (BL96 Cor. 1 instantiation at (3;2,m) with explicit
-constants) and checks the demand inequality at each. Exit 0 at
-adoption.
+constants) and checks the demand inequality at each. Exit 0 is
+the pass.
 
 ***
 
@@ -88,13 +88,13 @@ census decides).
 
 The demand-curve census above (exact, cheap): its verdict decides
 whether this route's coverage claim survives on corner witnesses
-before any further source work is bought.
+before any further source work is undertaken.
 
-## Owning-front grading
+## Standing
 
 **Verdict: RE-SCOPE — a quoted-source base-rung candidate, UNRANKED**
 pending the owed checks; a placement verdict, not a tier promotion;
-tier-0 throughout. Rung as graded: partial result / computational
+tier-0 throughout. Rung: partial result / computational
 evidence.
 
 **What the driver establishes and what it does not.** The driver
@@ -107,8 +107,8 @@ windowed-minimum display, and it decides nothing about cofinal
 consumer coverage.
 
 **Not walked, stated exactly.** The quoted (p; 2, m) = (3; 2, m)
-Corollary-1 source specialization was not proof-walked at any grading
-seat (the corpus holds the 1996 primary PDF and has separately
+Corollary-1 source specialization was not proof-walked in any review
+pass (the corpus holds the 1996 primary PDF and has separately
 audited other specializations, but not this one), nor was the claimed
 2025 Chim sharpening — both stay owed and named. The posed finite
 plant scan and demand-curve census have not run. This placement
@@ -121,9 +121,9 @@ core — acceptable for a conditional carrier, insufficient for a kill
 route by itself.
 
 **Evidence rerun.** `evidence/main.py` re-ran exit 0 with its marker
-`ALL CHECKS PASSED (assertions raised none)` at each of the three
-grading seats.
+`ALL CHECKS PASSED (assertions raised none)` in each of the three
+review passes.
 
-**Provenance.** Scout-delivered route (155.1 drain grading); verdict
-produced at ATTACK, held at CONVERGE, confirmed at RESOLVE. The
-scout's own grades were attributed inputs, never conclusions.
+**Provenance.** The verdict was produced in a first review pass, held
+in a second pass, and confirmed in a third; the route author's own
+assessments were inputs, never conclusions.

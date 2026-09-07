@@ -39,7 +39,7 @@ re-verification cycle can absorb the edit.
 
 **The values form is now carried by
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
-(tier 0, candidate proof, this front)**: at every supercritical
+(tier 0, candidate proof)**: at every supercritical
 convergent rung (h,q) with successor numerator h' ≥ 8, L261 Theorem A's
 cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)⌋
 ≥ h'−2, with the intercept quantifier absorbed at a one-bit price
@@ -57,9 +57,9 @@ cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)�
   factor-set invariance plus linear recurrence (the occurrence input
   already imported in-corpus at L346's lemma package) a defect-FREE
   sub-window is available a bounded distance in, and Theorem A applies
-  there. The three-distance route to (R-b) as recorded is burn for the
+  there. The three-distance route to (R-b) as recorded serves no
   values-form purpose (it may still serve a sharper single-window
-  statement — fund only with that distinct goal named).
+  statement — pursue it only with that distinct goal named).
 - **The per-rung ceiling law is a theorem with an exact side
   condition**, not a conjecture (L583 Lemma P + Theorem C; the lead
   [[research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]

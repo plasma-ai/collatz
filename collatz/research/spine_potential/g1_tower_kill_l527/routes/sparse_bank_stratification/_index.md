@@ -34,11 +34,11 @@ currency of
 TENDING → merely-unbounded (H2 overlap — opens nothing alone, the door's
 clause 2), and it is SIGN-BLIND (the 3x−1 mirror satisfies the same
 exclusions; the kill leg must be sign-consuming — a −1-mirror audit is
-mandatory on any candidate composition). Entered through a recorded
-opt-in: the digit-rigidity lane's standing grave (measure rigidity is
-ghost-admitting; base-sparse-only is structural) reopened exactly
-because TIF\* makes the enemy configuration itself the tape-finite —
-base-2-finite — seed; the grave's reasons remain the grading bar.**
+mandatory on any candidate composition). The digit-rigidity lane's
+standing grave (measure rigidity is ghost-admitting; base-sparse-only
+is structural) is reopened here exactly because TIF\* makes the enemy
+configuration itself the tape-finite — base-2-finite — seed; the
+grave's reasons remain the bar any result here must clear.**
 
 Lens: R (DIV\* growth `P_N(1+S_N) → ∞`) vs Z_2 (the binary tape of
 `ν(w)`); transfer identity the cylinder identity `x_N = P_N(n + S_N)`
@@ -105,15 +105,15 @@ in-corpus 2-adic Bugeaud–Laurent cap (the trichotomy route's certify
 branch) has a p = 3 dual: `v_3(m'·2^A − (2^g − 1)) ≤
 C·max(g, log m')·(log A)²` — "a deep source cannot land on a low bank,"
 effective, and sign-consuming (nonvanishing of the form IS carry
-positivity). Candidate grade pending a two-log hypotheses referee at
+positivity). Candidate rung pending a two-log hypotheses referee at
 p = 3 (degenerate faces routed as in the 2-adic leg). Convergence
 obligation, stated: this is the per-hop v_3-side of the same transfer
-boundary priced per-window by the endpoint-bank window ceiling and
+boundary bounded per-window by the endpoint-bank window ceiling and
 per-pair by the Steiner-reduction sharpening on the recycling funnel's
 hop-ceiling route — one boundary, three grains; any mint must cite all
 three.
 
-## What the route buys (the fragment, priced honestly)
+## What the route gives (the fragment, stated honestly)
 
 Per fixed k, finitely many deep k-sparse landings EVER on a divergent
 tail — so along any H1 tail `s_2(m_n) → ∞` AND (symmetrically in base 3

@@ -31,15 +31,14 @@ mutations, exit 0 = green.
 
 ***
 
-**Status: open, ADOPTED by the owning front** (the adopted dependency is the
-consumed fence clauses, which the witness repair below does not change; it is
-graded against the door's obstruction ledger — the closure composes with the
-reset route's obstruction (iv) brick and does not touch it, and the kill(FD)
-identification cross-checks
-against L393(a)'s cell vocabulary as filed. Rank: first consumer of
+**Status: open** (what other work consumes from this page is its fence
+clauses, which the witness repair below does not change; the closure
+composes with the reset route's obstruction (iv) brick and does not touch
+it, and the kill(FD) identification cross-checks
+against L393(a)'s cell vocabulary as filed. It is the first consumer of
 the reset-toll ceiling's reopening item 2; its surviving corner is
-CARRY-face terrain — the root's kill(FD) docket — so this front
-consumes it as a fence, not a pose). Where it points: the even-bank term of the
+CARRY-face terrain — L393's kill(FD) cell — so it serves as a fence,
+not as a route). Where it points: the even-bank term of the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset-toll
 ceiling]] — its **Reopening condition** item 2, the "lower bound on the even-bank
 product `P` beyond `P > 1`" that the ceiling names as the only Archimedean
@@ -62,7 +61,7 @@ re-proved). Nothing on this page claims a verification tier. The page's
 content is filed formulas composed in a few lines; its value is the closure
 and the identification, not the algebra.
 
-**Verification and repair record.** Independent two-lot, fresh-context
+**Verification and repair record.** Independent fresh-context
 adjudication of the superseded formulation is **refuted-as-stated**. Its
 half-open telescope, exact factorisation, cap, fence-word bound, retained
 clause (f), both directions of the bank equivalence, epsilon direction,
@@ -160,7 +159,7 @@ with the bank on the **left**, where a lower bound is restrictive — equivalent
 states clause (f) with `P > 1` already dropped; retaining it is strictly stronger.
 So the injection's missing consumer was never missing. By (b)–(c), however, the
 bank contributes `O(1)` on the **linearly-runaway fence stream** against
-companions growing linearly in `τ`, so the retained form buys nothing there.
+companions growing linearly in `τ`, so the retained form gains nothing there.
 No `O(1)` bank statement is made on the whole runaway face: the residual
 near-critical logarithmic corner below has an unbounded bank.
 
@@ -196,7 +195,7 @@ and all-odd reciprocal sums are equivalent within factor 3, since a run's
 values grow geometrically (`x_{r+s} ≥ (3/2)^s x_r`, so
 `Σ_{odd} 1/x ≤ 3 Σ_{anchors} 1/x_r`).
 
-**What (e) buys.** Injection 2 is closed by an **equivalence**, not merely a
+**What (e) establishes.** Injection 2 is closed by an **equivalence**, not merely a
 cap: the bank's divergence on any orbit is decided by the `(d,g)` word alone,
 in both directions, so the bank cannot carry non-ledger content either way.
 A "lower bound on `P` beyond `P > 1`" strong enough to matter would be a
@@ -240,7 +239,7 @@ the conjunction on this alphabet.  What is new is a **near-critical** member:
 the greedy word on the same alphabet `{(2,1),(1,1)}` — this page's
 adaptive-band technique with the target changed — eventually tracking
 `2 log_2(j+2)` within one (the unit band holds for all `j ≥ 66`, not from
-`j = 0`; the docket countermodel at `j = 0` is on the verify record) has
+`j = 0`; the countermodel at `j = 0` is on the verify record) has
 NT, a series bounded by a constant multiple of
 `sum_j (j+2)^{-2}`, every anchor pd with `Q_j in {1,4}`, and polynomially
 growing anchors adjacent to the FLOOR boundary; it is one member of a
@@ -318,7 +317,7 @@ cone L330 + L343 + L341 + L535). Consequences:
   force the convergents of `log_2 3`, but the witnesses above need none.
 - **Aiming**: progress on the corner belongs to the DIV-face program's
   two-band residual (L393(d)), which consumes Archimedean content exactly as
-  the fences require. It is not fresh territory for a CARRY-face pose.
+  the fences require. It is not fresh territory for a CARRY-face attempt.
 
 **Scope.** The corner word is a grammar object: no mantissa, no THEOREM U hop
 constraint. It fences; it constructs no divergent orbit and must never be read
@@ -396,13 +395,13 @@ proof and not an orbit construction.
   of (d)'s cone and of the H2 bridge is L527's rank-1 door demand, through
   L577(E); nothing here is L527 content, and the honest-scoping law binds —
   this page is CARRY-face material, not L527, not L528.
-- **Literature flag** (per the owning route's survey duty): the classical
+- **Literature flag**: the classical
   cycle-case product identity `2^K/3^O = Π(1+1/(3x_i))` (Crandall 1978;
   Eliahou 1993; Simons–de Weger; Lagarias's surveys) is the **odd-step
   product on cycles** — a different object from the divergent-tail even
   bank; no external novelty is claimed for product telescoping or for any
   display above, and no published lower-bound law on the even bank along
-  divergent anchor windows is known to the plan-of-record's survey.
+  divergent anchor windows is known to the author.
 
 ## Fences
 

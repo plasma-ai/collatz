@@ -73,7 +73,7 @@ proof or the count.
 3. *Its mechanism is in-tree.* L369's BUDGET certificate at the same depth
    `n = s+h` already kills every reachable instance (checked on 14 real
    small-cell instances; BUDGET dominates the certificate on 10 of them and
-   is marginally dominated on 4, killing all 14). What the family buys is
+   is marginally dominated on 4, killing all 14). What the family gains is
    evaluation cost — a class-level closed form with no orbit walk — not
    exclusion power.
 4. *It cannot change the growth exponent.* The killed density is

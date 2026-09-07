@@ -8,7 +8,7 @@ desc: |
   fixed-coefficient count sees.  Any composed window theorem must
   carry an anchor-lift budget as an explicit hypothesis, in the
   exact budget-law form B(k,t) = ceil(2^t/(D_k D_{k-1})).  Design
-  input for the window-demand owner; lead language throughout.
+  input for composed window theorems on this ladder.
 tags: []
 sources: []
 status: open
@@ -49,14 +49,14 @@ ceil = floor + 1 exactly.  The N5 family ATTAINS the ceil at both
 licensed rungs (361 and 10494 above) -- the budget is
 boundary-attained, not slack -- with t* +- 3 mutation controls
 bracketing it in ceil form: 46/361/2887 at (19,12) and
-1312/10494/83949 at (84,53).  The extension rows price the demand in
+1312/10494/83949 at (84,53).  The extension rows put the demand in
 ceil form at 12818 for (149,94) over (84,53), 3691 for (233,147) over
 (149,94), 117058 for (485,306) over (84,53), and 5604990 for
 (1054,665) over (485,306); N5 licensing at the extension rungs is NOT
-ESTABLISHED -- these are demand prices, never attainment witnesses.
+ESTABLISHED -- these are demand values, never attainment witnesses.
 Any statement quoting these rows quotes the PAIR, never a bare floor:
 the recorded attainments sit at the ceil, and a floor-quoted budget
-silently under-prices the demand by exactly one lift everywhere.
+silently understates the demand by exactly one lift everywhere.
 
 The lifts GROW along the ladder (|lambda| ~ q'q'/4 in the CF
 convergent's denominators), and the coefficient obeys the exact moving
@@ -71,13 +71,12 @@ does not reach the diagonal.
 anchor families must carry an ANCHOR-LIFT BUDGET as an explicit
 hypothesis: the theorem's anchor inventory is licensed only up to a
 stated lift bound, and the N5 diagonal witnesses that the budget is
-consumed at growing scale.  This is design input for the owner of the
-windowed demand on this claim's ladder -- served from claim level,
-never adopted into the door.
+consumed at growing scale.  This is design input for the windowed
+demand on this claim's ladder; the door does not consume it.
 
 **What would sharpen it.**  (i) The N5 diagonal traced along the
 ladder to (1054,665): whether the family's licensing conditions hold
-at any extension rung, where the exact ceil-form demand prices above
+at any extension rung, where the exact ceil-form demand values above
 are already pinned; (ii) whether the N5 anchor value is
 systematically a chain head of the deep census (a five-minute exact
 check per rung with mutation control t* +- 3); (iii) a second
@@ -96,5 +95,5 @@ treated as license.
 statement about any anchor family, no claim that the N5 family is the
 only budget consumer; the two witnesses are exact finite data at the
 two licensed rungs and the growth law past them is the recorded scale
-match, not a proof; nothing here edits or ranks the windowed demand
+match, not a proof; nothing here alters the windowed demand
 itself.

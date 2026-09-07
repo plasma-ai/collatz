@@ -50,7 +50,7 @@ honest "effective side" of the closure is rung AVAILABILITY, which
 under this claim's A = 3 budget needs no threshold at all -- the
 additive form serves every b0.
 
-**Reopen price (exact, wild-card grade).** A bridging lemma of
+**Reopen price (exact).** A bridging lemma of
 genuinely new content: canonical-word-realizing orbits recurringly
 present equal-mantissa u = 1 anchor pairs with all intermediate
 values >= X_f(N, O). Nothing in the committed record suggests a

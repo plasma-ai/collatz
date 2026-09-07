@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/c1/affine_filtration_growth_l163
 desc: |
-  Approaches and exploratory material concerning L163:
-  affine filtration growth, with the precise claim and its warrants in theory.
+  Four open continuations of L163: the g -> g+1 filtration induction for
+  every g (the (a)-identity supplies the cuts; the witness step at
+  general g is missing); the self-similar presentation cuts(g+1) =
+  S(cuts(g)) under one fixed affine substitution, with a kill-first
+  stability test; all-even-K uniformity of the (c) witness family, with
+  window-tail margins unproved; and constancy of the measured
+  D2-collision census (five sigma_1 states, six events), the sharpest
+  kill-or-confirm numerical target.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

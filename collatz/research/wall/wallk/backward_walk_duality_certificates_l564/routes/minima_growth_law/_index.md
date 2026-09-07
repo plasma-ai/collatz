@@ -58,7 +58,7 @@ significant digits (0.4779987 vs 0.4779953), and successive retained
 counts decay at ~2/3, the walk's death rate. (Support pattern, not
 evidence of the law.)
 
-**What proving it buys.** Through the walk-survival equivalence, the law
+**What proving it would give.** Through the walk-survival equivalence, the law
 is a census certificate at EVERY threshold simultaneously — survival
 depth S(y) <= log_{3/2} y + C' log_{3/2} log y + O(1) — flooring the
 f=1 pointwise objects at every depth (not just tau >= 55) where the
@@ -68,7 +68,7 @@ lead now has a single-threshold floor, and handing the
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/four_move_supply_weld/_index|four_move_supply_weld]]
 lead an exponential-in-tau floor generator in place of a constant one.
 
-**Why the published proof does not transfer (the bridge, priced).**
+**Why the published proof does not transfer (what the bridge needs).**
 Rozier's proved fragment (his Thm 2.6) controls the harmonic product
 along the walk exactly as the mirror telescope would here (the carry
 telescope of the mirror package's slack identity supplies the 3-adic
@@ -81,7 +81,7 @@ values from a small survivor — the same residual the walk-survival
 reformulation already isolates. The equidistribution input is a
 short-interval statement about an explicitly generated 3-adic Cantor set
 (2^tau classes in modulus 3^tau read in [1, Y], Y ~ (3/2)^tau) — the
-unavailable-locality wall; Rozier's own §6 discrete-log pricing names
+unavailable-locality wall; Rozier's own §6 discrete-log remarks name
 its simplest stratum's difficulty at the other prime.
 
 **The posed sub-problem (three legs, cheapest first).**
@@ -118,7 +118,7 @@ approximately -0.315..0.031 against the known high point
 c'(54) ~ 0.301, with no upward record drift — the pre-registered
 verdict is BOUNDED-TREND at range 61. The ansatz as posed survives its
 cheapest trend killer. This is finite backward-census evidence only: it
-neither proves the infinite law nor moves the sign/ghost pricing below.
+neither proves the infinite law nor changes the sign-site analysis below.
 Legs 2 and 3 remain unrun.
 
 **Sign-site, tagged plainly.** The SHAPE (minima at the average gap) is
@@ -128,5 +128,5 @@ carry c_w, and the witness arithmetic (the slack identity's Q_w >= 0 is
 the plus-side datum). L34 one-liner, answered although no kill is
 claimed: the instrument consumes the genuine map's mod-3^tau class
 arithmetic, which the constant-stride ghost lacks — but its outputs are
-backward-census facts, not forward-orbit exclusions, so wall pricing
-caps what any success here can claim on its own.
+backward-census facts, not forward-orbit exclusions, which caps what
+any success here can establish about the wall on its own.

@@ -140,14 +140,14 @@ finiteness).
   ineffective (counts never bound sizes); nothing here conditions on
   the clearance. The known lower-bound construction
   (Erdős–Stewart–Tijdeman line) blocks only coefficient-CLASS
-  uniformity claims, not this fixed-Γ use. Import price: one row
+  uniformity claims, not this fixed-Γ use. Import requirement: one row
   carrying E–G 1988 (pinned above) + ESS 2002 (own primary pass owed);
   size bounds for the same hops live on
   [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
   hop-ceiling route]] — counts and sizes compose, neither implies the
   other.
 
-## What does not transfer (anti-re-buy)
+## What does not transfer
 
 The paper's recurrence results (Theorem 3, Corollaries 3–4, Lemma 2)
 do not apply to the anchor recursion (hop-varying exponents; Lemma 2's

@@ -45,7 +45,7 @@ defect flow, merge and anti-merge rays swapping under the flip — is
 exactly the shape of a cross-map transport mechanism, and a break has
 no special status in it.
 
-**Where it points.** At the divergent side of the g1 area's ranked
+**Where it points.** At the divergent side of the g1 area's
 doors, where the named missing object lives.
 [[theory/g1_tower/L428_shared_break_ledger/_index|L428 reads H1, via THEOREM
 U, as the anchor stream self-tuning into ever-deeper 2-adic cosets —
@@ -53,7 +53,7 @@ the shared G0/G1 break ledger, closed on cycles by the ledger
 identity, open on divergent orbits, with the rate law as its named
 missing object]];
 [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|its
-demand_rate_law door prices that gap in-area]], and
+demand_rate_law door states that gap in-area]], and
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|L527's
 break_ledger_rate door is the spine-side consumer — pd depths tending
 to infinity force re-anchorings at a rate the shared ledger cannot
@@ -61,7 +61,7 @@ finance]]. A break-crossing mantissa recursion is the object those
 doors are missing: a defect flow that survives breaks turns the
 ledger's per-hop Mersenne carries into one transported affine flow —
 the shape a rate law can be proved against, rather than a per-hop
-demand re-priced at every break.
+demand recomputed at every break.
 
 **What it rests on.** Both endpoints stand on their own pages and
 nothing here moves them: this claim's master identity and twin-flow
@@ -81,7 +81,7 @@ Mersenne carry 2^v - 1 of L379's hop identity appears as the shifted
 carry sum S_y(r) - 2^k S_x(r). A match, machine-checked in exact
 integers along sampled orbits through breaks, files the twin-flow
 recursion as the break-crossing object on the g1 side — a new claim
-consumed by L428's ledger and priced into L527's rate-law door — and
+consumed by L428's ledger and feeding L527's rate-law door — and
 promotes this entry to a route whose posed sub-problem is the rate law
 in twin-flow currency. A mismatch sharpens the record the other way:
 it locates exactly which carry the g1 ledger tracks that the pair

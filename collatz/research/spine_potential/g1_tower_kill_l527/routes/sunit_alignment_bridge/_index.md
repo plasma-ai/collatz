@@ -32,8 +32,8 @@ FACT PI.
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded). Maturation
-verdict: sailable as a posed route, not adopted. The L527 front owns any
+**Status: open route (tier 0 throughout, author-recorded). Standing: a
+posed route, not yet taken up as an attack. The L527 front owns any
 prosecution; the route shares its engine with the complexity-floor
 reformulation. Implication direction: weaker-but-informative relative to
 L527, and conditionally sufficient only for the few-run subspace jaw
@@ -141,7 +141,7 @@ projective classes.  G1's finiteness then still contradicts realization.
 past the last run the form's valuation is frozen —
 \(F_{t+\ell}=3^{\ell}F_t\) inside a run, a fixed integer plus \(2^t\) beyond
 it — while the height grows, so the consumer's fixed-\(\eta\) comparison
-already contradicts realization there.)  No unpriced third gap appears: the
+already contradicts realization there.)  No unstated third gap appears: the
 uncompressed carry is all-positive by L146(P3), tier 1 read live, so the only
 degeneracies at issue are those the signed run compression could introduce,
 and those are exactly what THEOREM ND excludes.
@@ -298,9 +298,9 @@ This excludes the few-run subspace jaw only.  It does **not** exclude the
 lock-favorable many-run jaw, the linear-zero-count middle, every H1 word,
 or L527.
 
-**First increment for the owning front.**  The all-block G2 classification for
-\(w^*\) at arbitrary fixed \(m\) is DONE (THEOREM ND and CLASSIFICATION C
-above, with the `nondegeneracy.py` leg); the injectivity half is retired and
+**First increment.**  The all-block G2 classification for \(w^*\) at
+arbitrary fixed \(m\) is DONE (THEOREM ND and CLASSIFICATION C above,
+with the `nondegeneracy.py` leg); the injectivity half is retired and
 replaced by the class-count clause of G2, which is immediate.  The front's
 first increment is therefore the G1 subproblem itself, restricted to the one
 explicit word: show that one fixed positive integer cannot lie in the cofinal

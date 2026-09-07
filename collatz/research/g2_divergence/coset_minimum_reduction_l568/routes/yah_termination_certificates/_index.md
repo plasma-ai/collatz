@@ -4,11 +4,11 @@ desc: |
   Open route: dock the windowed-minimum door bar's sufficient form
   onto SAT-searched exact-string rewriting termination certificates
   (Yolcu-Aaronson-Heule). Stage (a) machine-checked and audited;
-  stage (b) deepened to a 223-rule typed local system with quota
-  tape and conditional one-way bridge, blind-steward verified
-  (bridge one-way, conditional; the encoding-lemma lot refuted on
-  ARTIFACT FIDELITY only, provenance debt open). Stage
-  (c)'s SAT gate pends the quantified macro-step encoding lemma.
+  stage (b), a 223-rule typed local system with quota tape and
+  one-way bridge, survived an independent fresh-context cycle
+  (bridge one-way and conditional; encoding-lemma leg refuted on
+  ARTIFACT FIDELITY only, provenance debt open). Stage (c)'s SAT
+  gate awaits the quantified macro-step encoding lemma.
 tags: []
 sources: []
 status: open
@@ -39,7 +39,7 @@ Yolcu–Aaronson–Heule exact-string rewriting termination certificates
 is a machine-certified "every nonconvergent trajectory hits
 {2,3,4,6} mod 8", i.o.-free by tail-invariance; their unary-negative
 theorem is the creature test in print). Door-facing conclusions are
-the door owner's to adopt; this route holds the dock at claim level.
+drawn on the door page itself; this route holds the dock at claim level.
 
 **The mechanism.** Encode the corner all-odd/low-lift quota system
 and the mod-8 demand-restricted system as nondeterministic exact
@@ -100,7 +100,7 @@ with the encoding lemma (termination ⇔ the door statement's
 sufficient form) at candidate-proof rung, respecting the
 nonregularity fence. (c) SAT interpretation search, dimensions 2–6,
 both semirings, negative branching, on the RESTRICTED systems only
-(days of CPU; gated on (b) landing and on adoption by the front). (d)
+(days of CPU; gated on (b) landing). (d)
 Any found certificate ships with an exact stdlib verifier and five
 mutation teeth: deposit flip, twin UNSAT, separator bit, matrix
 perturbation, repunit pricing. Search failure ships the failure
@@ -173,22 +173,22 @@ before each computation (the FORMULATION files beside each leg).
   invariant and unique-carry lemma — unaudited — and isolates the
   remaining obligations).
 
-**Stage-(b) verification record (135.1, three lots adjudicated at the
-front's pen from a blind steward's independent cycle).** Lot 2 (the
-quota-gap certificate) and lot 3 (the door bridge): REFUTATION-FAILED —
+**Stage-(b) verification record (three legs, from an independent
+fresh-context verifier's cycle).** The quota-gap certificate
+leg (lot 2) and the door-bridge leg (lot 3): REFUTATION-FAILED —
 the exact inequality, both equivalences, and the conditional preload
 role survived independent exact recomputation and the consuming-site
 audit; the bridge is genuinely ONE-WAY and CONDITIONAL with its premise
 inventory disclosed (E′ not inverted) — survived-cycle marks, first
 independent cycle; neither verifies M2 nor strengthens the route beyond
-its tier-0 conditional wording. Lot 1 (the encoding lemma):
+its tier-0 conditional wording. The encoding-lemma leg (lot 1):
 REFUTED-AS-STATED on ARTIFACT FIDELITY ONLY — the 223-rule
 legal-boundary arithmetic and counter semantics SURVIVED the attacks;
 the three false evidence assertions at the audited pin were (i) the
 fresh wrapper's doubled producer path, (ii) a source digest pointing at
-an untracked prior-node scratch path, (iii) two cited rule JSONs never
-committed (regenerable by design). Repair standing of record (the
-pool9 fidelity lot, lot d of the sealed five-lot docket):
+an untracked earlier-run scratch path, (iii) two cited rule JSONs never
+committed (regenerable by design). Repair standing of record (from a
+later independent fidelity pass):
 `run_fresh_stage_a.py` repointed, REFUTATION-FAILED -- it runs whole
 from the frozen artifact (2,360 rows regenerated and validated,
 mutation teeth rejected); the rule-JSON citations corrected to the
@@ -201,7 +201,7 @@ audited strength -- no cited PDF exists in the frozen artifact,
 so the recorded digest cannot be recomputed from committed bytes; and
 the claimed regeneration commands REFUTED-AS-STATED -- only script
 names are on the page, and bare invocations fail at required
-arguments. The steward's disjoint keeper harness is adopted at
+arguments. The verifier's disjoint keeper harness is retained at
 `evidence/stage_b/verify_lots/` and re-runs clean from the filed
 location (lots 2–3: zero false leaves; lot 1: the false leaves are
 exactly the pin-state artifact defects, preserved as the refutation
@@ -222,14 +222,14 @@ invocations of `literal_srs_smoke.py`, `full_typed_srs_smoke.py`,
 `binary_counter_smoke.py`, and `compact_typed_srs_smoke.py` with
 explicit rows/rules/output/timeout arguments (bare script names exit
 asking for required arguments); (3) a current-pin keeper leg whose
-exit gates all three repairs (the adopted keeper pins the pre-repair
+exit gates all three repairs (the retained keeper pins the pre-repair
 commit and its reproducibility findings are informational only). The
 223-rule mathematical core needs no re-audit under this item.
 
 What remains before stage (c): the quantified macro-step encoding
 lemma at candidate-proof rung (`ENCODING_LEMMA_AUDIT.md`'s candidate
 proof of the prefix invariant and unique-carry lemma is still
-author-recorded — the lot-1 cycle attacked the boundary arithmetic and
+author-recorded — the lot-1 leg attacked the boundary arithmetic and
 artifacts, not that lemma); then translation of the 223-rule system
 into the certificate-search format with the five mutation teeth
 retained. No SAT or interpretation search has run — the stage-(c) gate

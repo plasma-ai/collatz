@@ -45,7 +45,7 @@ dependency edge.
 recorded in-corpus:
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441's
 standing carries a tier-1 warrant -- an independent fresh-context
-refutation campaign re-derived Lemma S (the zero window), Lemma D
+refutation attempt re-derived Lemma S (the zero window), Lemma D
 (the demand), and Theorem L, including the exact per-scale sweep of
 all 23683 scales, and failed to refute the claim]]. Nothing has
 cashed it: the composed canonical-core closure this door conditions
@@ -53,7 +53,7 @@ remains unminted, and the cash-out reads as a statement of record,
 not new mathematics -- though a freshly minted composed row would
 still owe its own grade.
 
-**What consumption buys.** With M1 landed at verified grade, the composed
+**What consumption yields.** With M1 landed at verified grade, the composed
 per-scale closure of the canonical core -- no integral orbit with window
 values <= 2^{b0} walks the canonical word's shifted window, for every b0, at
 rungs served by the additive availability that the A = 3 budget of this claim

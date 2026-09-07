@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/bx/backward_package_bx_l96
 desc: |
-  Approaches and exploratory material concerning L96:
-  backward package bx, with the precise claim and its warrants in theory.
+  Two remainders of L96's backward package: the dormant threshold form
+  BX_R0(eps, K), imposing BX3's existence-iff only above a size
+  threshold R0 -- what j = 1 members with b >= 5 (R0 = (b+3)/2) and
+  unmixed j >= 2 members actually satisfy -- and the open other half of
+  the offset-class mixing question, whether any exotic labeling rescues
+  mixed j >= 2 members at level 1. A refutation there would turn the
+  'can fail' clause into a clean unmixed-iff-threshold dichotomy.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -2,7 +2,7 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression
 title: Block compression and the cover-pricing wall
 desc: |
-  Two lemmas and a pricing verdict on the mod-Delta collider's
+  Two lemmas and a certificate-size verdict on the mod-Delta collider's
   certificate mechanism: the exact m-block compression of the corner
   residual (the 92-variable reduction), and the lattice-resolution
   floor on any interval-closure certificate — N_occ >= 2^70.02,
@@ -80,7 +80,7 @@ independently reproduced at 160/320 by the 2.11 REVIEW engine):
 \(N_{\rm cells}=(X^*-t_0)/4=1499639363615231875015=2^{70.3451055927698571468}\).
 
 **The criterion.** Against the door's \(2^{64.44}\) census finishing ceiling,
-interval closure lowers the door's price only if
+interval closure lowers the door's finishing cost only if
 \(N_{\rm occ}<2\cdot2^{64.44}=5.0050\times10^{19}\) — occupancy **below
 3.337 %** of the cells.
 
@@ -101,7 +101,7 @@ Saturation appears as soon as the class outnumbers the cells (by 21× and 111×
 here). At the corner the m=92 class has
 \(\binom{K-1}{91}\binom{A-K-1}{91}\approx2^{11279}\) members against
 \(2^{70.35}\) cells, with an in-band fraction measured at 28–50 %. The
-(306,485) m=3 row was started and not completed (budget); recorded NOT
+(306,485) m=3 row was started and not completed; recorded NOT
 VERIFIED, corroboration only.
 
 ## Measured at the corner cell — rung: computational evidence
@@ -139,14 +139,14 @@ overlap margins 0.223894, 0.152333, 0.316101, verified in **exact rational
 arithmetic** by the 2.11 REVIEW engine (the fixed points and image endpoints
 are exact fractions). So \(I\) is invariant, hence \(V=I\). \(\square\)
 
-**Corollary (the pricing figure) — REFUTED-AS-STATED; the occupancy
+**Corollary (the occupancy figure) — REFUTED-AS-STATED; the occupancy
 conclusion is OPEN pending a finite-net lemma.** The original display
 claimed the depth-91 truncation lies within
 \(r_{\max}^{91}|I|=2^{-83.03}\) of every attractor point, hence
 \(4\delta\)-density and "every in-band cell is occupied, proved" with
 \(N_{\rm occ}\ge1.2005\times10^{21}=2^{70.0242}\) (engine print
-1200537821090292886602). The independent verification (the pooled
-steward's lot, exact-`Fraction` closed-form endpoints against the
+1200537821090292886602). The independent verification (a fresh-context
+verifier's exact-`Fraction` closed-form endpoints against the
 author's iterative `Decimal`) refuted the absorbing-tail error bound as
 stated: the **finite** corner family is the depth-91 truncation *set*,
 not an \(r_{\max}^{91}\)-net of the attractor — the identification of
@@ -165,7 +165,7 @@ mode-5a walling exponent is the only consumer kept available.
 ## The verdict — rung: candidate proof for mode 5a, CONDITIONAL on the open finite-net transfer
 
 **The interval-closure mechanism (mode 5a) of the mod-Delta collider
-cannot lower this door's finishing price, conditional on the corollary's
+cannot lower this door's finishing cost, conditional on the corollary's
 open finite-net transfer.** Lemma C + the interval cell counts force
 \(\ge2^{67.09}\) intervals (depth-20-compliant; \(\ge2^{69.02}\)
 unconstrained) against the \(2^{64.44}\) ceiling — \(6.3\times\) to
@@ -216,12 +216,12 @@ bits/letter rising toward \(H(1/\log_23)=0.951\); extrapolated
 window's own scale \(\log_2T=73.25\).
 
 That is not a win for the design: enumerating surviving shared-prefix classes
-and excluding each **is** L619's method, and its price is what the door's
-census ceiling already books. (Stated as prose judgment: it rests on reading
+and excluding each **is** L619's method, and its cost is what the door's
+census ceiling already records. (Stated as prose judgment: it rests on reading
 the design's operation 5 as a shared-prefix class exclusion — the only reading
 under which a cylinder closes more than one integer at a time. Under the
-narrower per-integer reading the floor is \(2^{70.35}\) and the horn is priced
-out outright.)
+narrower per-integer reading the floor is \(2^{70.35}\) and the horn exceeds
+the ceiling outright.)
 
 ## Complete bar verdict
 

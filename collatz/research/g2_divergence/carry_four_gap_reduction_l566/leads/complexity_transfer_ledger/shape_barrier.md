@@ -3,13 +3,13 @@ name: research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_tran
 title: 'The shape barrier: instance-side complexity typings of Pi-1 fragments transfer nothing'
 desc: |
   The shape barrier for the complexity costume: every Pi-1 fragment
-  with a coNP matrix is equivalent to emptiness of an NP language
-  -- so an instance-side complexity equivalent of such a fragment
-  transfers nothing. Closes the emptiness slot, prices the two
-  that survive (TFNP typing pays a polynomial stopping-time bound;
+  with a coNP matrix is equivalent to emptiness of an NP language --
+  so an instance-side complexity equivalent of such a fragment
+  transfers nothing. Closes the emptiness slot, states what the two
+  survivors owe (TFNP typing owes a polynomial stopping-time bound;
   proof-side typing owes proof-system completeness), and supplies
-  the shape kill that screens candidates before a probe is
-  written. Author-recorded; the normal form is folklore.
+  the shape kill that screens candidates before probing.
+  Author-recorded; the normal form is folklore.
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
@@ -66,7 +66,7 @@ follow verbatim for a false sentence of the same shape.
 ## Hardness polarity
 
 The barrier says the typing transfers nothing. This says what the one thing a
-complexity equivalent was meant to buy — hardness — would actually mean.
+complexity equivalent was meant to deliver — hardness — would actually mean.
 
 **Hardness polarity.** Let \(F\) be a \(\Pi_1\) fragment with coNP matrix and
 \(L_F\) its counterexample language, so \(F\iff L_F=\varnothing\).
@@ -116,23 +116,23 @@ mechanism behind the transport-only brick recorded on
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/_index|succinct_witness_form]]:
 that lead is dead by shape, not by accident of its floor.
 
-## The three slots, priced
+## The three slots and what each owes
 
-| Slot | Complexity statement | Barrier / price |
+| Slot | Complexity statement | Barrier / obligation |
 |---|---|---|
-| Instance-side emptiness | \(L=\varnothing\) for \(L\in\mathrm P/\mathrm{NP}\) | **Closed** by the shape barrier. Record as bookkeeping; never buy it as an instrument. |
-| Search / totality typing | the trajectory search relation lies in TFNP | Not shape-determined, but taxed: TFNP demands polynomial balance, so the typing asserts convergence **and** a polynomial total-stopping-time bound — strictly stronger than the fragment, with no converse in this tree. The price is nameable and unpaid. |
-| Proof-side typing | soundness/completeness or automatizability of a certificate class | Not shape-determined and untaxed by balance: the one live slot. Its price is a **class-level** completeness theorem, spelled out below — three obligations, not one. |
+| Instance-side emptiness | \(L=\varnothing\) for \(L\in\mathrm P/\mathrm{NP}\) | **Closed** by the shape barrier. Record as bookkeeping; never treat it as an instrument. |
+| Search / totality typing | the trajectory search relation lies in TFNP | Not shape-determined, but taxed: TFNP demands polynomial balance, so the typing asserts convergence **and** a polynomial total-stopping-time bound — strictly stronger than the fragment, with no converse in this tree. The obligation is nameable and undischarged. |
+| Proof-side typing | soundness/completeness or automatizability of a certificate class | Not shape-determined and untaxed by balance: the one live slot. Its obligation is a **class-level** completeness theorem, spelled out below — three obligations, not one. |
 
 **The quantifier note that makes this a closure rather than a complaint.** The
-full convergence statement is \(\Pi_2\); this tree's reductions buy \(\Pi_1\)
-fragments with bounded matrices. That purchase is exactly what activates the
+full convergence statement is \(\Pi_2\); this tree's reductions yield \(\Pi_1\)
+fragments with bounded matrices. That reduction is exactly what activates the
 first row: the moment a fragment is \(\Pi_1\) with a poly-checkable matrix, its
 instance-side complexity typing is a normal form. The \(\Pi_2\) original escapes
 the barrier only to land in the second row and owe the balance tax. There is no
 shape at which instance-side typing is both barrier-free and toll-free.
 
-## What the proof-side price actually is
+## What the proof-side obligation actually is
 
 The sibling certificate-class record names the unpaid bridge as *completeness*.
 Two elementary fences say which completeness, and the distinction is the
@@ -165,7 +165,7 @@ matrix/arctic-interpretation impossibility on the mixed binary–ternary encodin
 \(\le 4\)-state P1 certificates at every threshold, and the De Mol-encoding
 kills — each a statement about a class over a family, never about one sentence.
 
-**Corrected price, one line.** Not "a completeness theorem", but: a named family
+**Corrected obligation, one line.** Not "a completeness theorem", but: a named family
 containing the fragment, a class sound over it whose soundness reads the
 sign-site, and class-level completeness for that class over that family. Three
 obligations; this tree holds soundness for some classes and neither of the
@@ -197,6 +197,6 @@ spent.
 Compass and screen only: no instrument proposed, no margin consumed, the L566
 RIDER untouched. The barrier closes one slot of the placement table; it is not
 an impossibility theorem for complexity equivalents, and the TFNP and proof-side
-slots stay live with their prices stated. Novelty of the screen is not asserted:
+slots stay live with their obligations stated. Novelty of the screen is not asserted:
 the normal form is folklore and no literature sweep for prior statements of the
 screen was run.

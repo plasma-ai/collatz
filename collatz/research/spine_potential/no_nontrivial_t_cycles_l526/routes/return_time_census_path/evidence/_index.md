@@ -3,13 +3,13 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_ce
 desc: |
   Evidence for the return-time census route: the classwise-exact
   battery and block-uniform tiling of the r2 instrument
-  (corner_block_tiling), the two-sided rigorous price bracket
+  (corner_block_tiling), the two-sided rigorous cost bracket
   (census_price_bracket), and the validated toy transcription of the
   shared-prefix class recursion (the r2 plank's design datum).
 tags: []
 sources: []
 created: 2026-07-30T00:26:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/evidence
@@ -24,7 +24,7 @@ big-int with the jump identity, C odd-Syracuse without it — agree
 exhaustively; the reduction is a candidate proof, the exhaustion
 computational evidence.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/evidence/census_price_bracket/_index|census_price_bracket/]]: The two-sided rigorous price bracket for the census purchase: the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/evidence/census_price_bracket/_index|census_price_bracket/]]: The two-sided rigorous cost bracket for the census computation: the
 ceiling 2^64.44 (s = 3.5, optimum h = 70; 2^65.14 at the measured
 s = 6 rate) by exact word-DP with the self-anchoring
 ballot(25) = 573,162 assert, and the floor 2^56.15 / 2^56.93
@@ -57,7 +57,7 @@ linear-depth memory. Design datum for the 2^30 sub-band port.
 ***
 
 The census route's machine floor, one subdirectory per instrument: the
-r2 validation battery and tiling, the two-sided price bracket, the
+r2 validation battery and tiling, the two-sided cost bracket, the
 deep all-odd sweep, and the two shared-prefix mini-ports (descent-only
 and path-merging) that serve as design data for the sub-band port.
 Reductions are candidate proofs; the exhaustions are computational

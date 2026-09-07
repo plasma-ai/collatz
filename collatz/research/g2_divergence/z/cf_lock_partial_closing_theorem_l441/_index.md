@@ -1,12 +1,18 @@
 ---
 name: research/g2_divergence/z/cf_lock_partial_closing_theorem_l441
 desc: |
-  Approaches and exploratory material concerning L441:
-  cf lock partial closing theorem, with the precise claim and its warrants in theory.
+  Approaches to the residuals Theorem L leaves open after killing the
+  canonical word at every value scale b0 <= 23683: (R-a) rung
+  availability beyond the ten certified convergents of log2 3, a
+  CF-growth condition no irrationality measure supplies, and (R-b) the
+  uniform-intercept timing lemma at an absolute F0. Leads would re-run
+  the kill over L188's 202-term ladder, seek F0 from three-distance
+  geometry, Ostrowski floors, or L381's SEP counting, and chain both
+  toward closing the width-L3 stratum.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441
@@ -21,7 +27,7 @@ uniform-intercept timing lemma (open; the full-family supply,
 with the engineered 12-cell intercept battery). Together they are
 the exact price of closing the face in full.
 
-[[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|leads/]]: The claim's lead folder: graded observations --
+[[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|leads/]]: The claim's lead folder: observations --
 deep-rung certification, (R-a) over L188's 202-term CF ladder;
 record-family timing, (R-b) to three-distance first-entrance
 geography; SEP intercept supply, tier-1 SEP/PW-2 counting as the

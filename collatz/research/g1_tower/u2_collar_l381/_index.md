@@ -1,8 +1,14 @@
 ---
 name: research/g1_tower/u2_collar_l381
 desc: |
-  Approaches and exploratory material concerning L381:
-  u2 collar, with the precise claim and its warrants in theory.
+  Closing the u != 1 face the collar leaves open. The fiber-threading
+  residual — escape through fresh ratios at their own exceptional
+  scales — needs an orbit-side cap on the ratios an orbit realizes,
+  a dynamics input (THEOREM B walls every height-uniform
+  exception-free floor). Two author-recorded candidate proofs identify
+  the fiber condition with the L579(vi) telescope error and put late
+  witness pairs of a divergent orbit on-fiber, which would kill the
+  off-fiber K5 route on the late H1 stream.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

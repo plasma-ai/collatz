@@ -105,7 +105,8 @@ forbid gap lengths growing past `3/2` of the depth — though restoring the
 equivalence as stated would still need an argument beyond the cited rows.
 Alternatively, adopting the repair below and re-stating the equivalence on the
 clearance along pd anchors closes it by correction. Until one of those lands,
-the claim's headline should be read as carrying an unpriced obligation.
+the claim's headline should be read as carrying an obligation of undetermined
+size.
 
 **The repair, which exists and is exact.** The equivalent anchor-stream condition
 is not `d_i → ∞` but `Q_{r_i} → ∞` along pd anchors, where the clearance is the
@@ -121,6 +122,7 @@ demand rate law) is untouched either way.
 
 **Relation to the rest of this ladder.** This lead does not compete with
 `leads/one_purchase_both_horns`, whose mechanism is a windowed coset-minimum
-increment at power-of-three conductors: that lead prices a purchase, this one
-prices a statement. Nor does it bear on the cycle side, where the ledger identity
+increment at power-of-three conductors: that lead assesses the cost of a result
+to be obtained, this one the cost of a statement. Nor does it bear on the cycle
+side, where the ledger identity
 already closes.

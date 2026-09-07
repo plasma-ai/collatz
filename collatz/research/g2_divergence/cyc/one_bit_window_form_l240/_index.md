@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/cyc/one_bit_window_form_l240
 desc: |
-  Approaches and exploratory material concerning L240:
-  one bit window form, with the precise claim and its warrants in theory.
+  L240's single external-constant exposure: the window endpoint
+  X* = 17233559145553948757361 is consumed exactly and never
+  re-derived, so a source-side change to X* by even one digit would
+  require rerunning the Lambda * X* in (1, 2) certification (one named
+  constant in evidence/main.py). X* is pinned by a 23-digit agreement
+  between two independent computations, so no move is expected; the
+  door is dormant.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

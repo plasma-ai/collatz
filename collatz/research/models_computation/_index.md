@@ -1,137 +1,375 @@
 ---
 name: research/models_computation
 desc: |
-  Research on models computation: approaches, experiments, and obstructions
-  linked to the corresponding precise claims and verification record.
+  Approaches through machine models of the iteration: De Mol's tag
+  system and transducer rederivations, exact regularity of the level-k
+  dip sets against non-regular carry and Terras coding languages,
+  annotation kills and Buchi definability limits for certificate
+  languages, sign-blindness falsifiers on the 3n-1 cousin rig, and the
+  survival spectra of cousin-map families. Open: the carry-atom
+  converse, the bounded-excess window frontier, exact non-regularity
+  tools.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/models_computation
 
 [[research/_index|..]]
 
-[[research/models_computation/affine_annotation_kill_l127/_index|affine_annotation_kill_l127/]]: Approaches and exploratory material concerning L127:
-affine annotation kill, with the precise claim and its warrants in theory.
+[[research/models_computation/affine_annotation_kill_l127/_index|affine_annotation_kill_l127/]]: Approaches around L127, which rules out fixed-modulus affine
+representations of the class map s_p and threshold map N_p on dip
+words. Open: whether the one-bit rebound indicator t = [N > s] is
+representable per residue class of the word data, and whether the
+defeat extends to finite-modulus-keyed limit representations of N_p
+through the L108 denominator-realization engine. Also kept: the
+executed refutation program and the superseded Pillai-conditional
+route to the global level-set form.
 
-[[research/models_computation/affine_measure_unsat_l43/_index|affine_measure_unsat_l43/]]: Approaches and exploratory material concerning L43:
-affine measure unsat, with the precise claim and its warrants in theory.
+[[research/models_computation/affine_measure_unsat_l43/_index|affine_measure_unsat_l43/]]: Approaches around L43's UNSAT verdicts for affine and mod-2-refined
+affine termination measures of De Mol's tag system on its regular
+invariant. Live questions: which non-affine certificate classes
+(growth terms, matrix products with rotation blocks, lexicographic
+orders, weak-decrease variants) could survive, and whether the
+location of the minimal infeasible core can serve as a sign-seeing
+diagnostic across the (m, b) rig family. Also kept: the executed
+adversarial program.
 
-[[research/models_computation/all_degrees_annotation_kill_l109/_index|all_degrees_annotation_kill_l109/]]: Approaches and exploratory material concerning L109:
-all degrees annotation kill, with the precise claim and its warrants in theory.
+[[research/models_computation/all_degrees_annotation_kill_l109/_index|all_degrees_annotation_kill_l109/]]: Approaches around L109, which extends the affine annotation kill to
+fixed-modulus polynomial families of every degree. Open: killing
+finite-modulus-keyed limit representations of N_p (an incomparable
+class, with a recorded recipe via L108 pumping and Lemma E), and
+enriching the signature with s_p mod M or richer inputs, where no
+proof is on record. Also kept: the executed adversarial
+re-verification program (certificate re-verification, engine
+re-derivation, existence search).
 
-[[research/models_computation/automatic_certificate_kills_l347/_index|automatic_certificate_kills_l347/]]: Approaches and exploratory material concerning L347:
-automatic certificate kills, with the precise claim and its warrants in theory.
+[[research/models_computation/automatic_certificate_kills_l347/_index|automatic_certificate_kills_l347/]]: Approaches around L347's kills of small padding-stable 2-tape DFA
+descent certificates for the shortcut map. Open: the N = 5 uniform
+window (sixty residues, compute-bound), re-running the twelve N = 4
+verdicts by re-runnable means, a modulo-base certificate search at
+N = 6..16, completing the register-avoidance emptiness census, and
+the third obligation class any threshold-uniform impossibility proof
+needs. A lead transports the g0_cycles divisor lattice to the fooling
+census via Lemma C.
 
-[[research/models_computation/b_blindness_theorem_l48/_index|b_blindness_theorem_l48/]]: Approaches and exploratory material concerning L48:
-b blindness theorem, with the precise claim and its warrants in theory.
+[[research/models_computation/b_blindness_theorem_l48/_index|b_blindness_theorem_l48/]]: Approaches around L48's sign-blindness of the survival counting
+structure. The doors map the scope boundary against the spine-side
+certificate-level kill and hold the hidden-sign audit design for the
+threshold layer, where the additive constant enters. The leads push
+the blindness up the amenable-analytic toolbox (invariant means,
+characters, twisted spectra, measured orbit equivalence via Dye and
+Connes-Feldman-Weiss), arguing that only cone data and pointwise
+integrality can carry the sign.
 
-[[research/models_computation/bounded_excess_fragments_l115/_index|bounded_excess_fragments_l115/]]: Approaches and exploratory material concerning L115:
-bounded excess fragments, with the precise claim and its warrants in theory.
+[[research/models_computation/bounded_excess_fragments_l115/_index|bounded_excess_fragments_l115/]]: Approaches around L115's bounded-excess fragments of the m = 3 and
+m = 5 survival cocycle. Open: how sup_E of the certified fragment
+rates compares with the full family's rate; whether the uniform-in-E
+anti-coverage statement, blocked at the E0 = 12 crossing with E = 7
+the only undecided value, reopens under a stronger full-family lower
+constant; and how the excess ceiling E relates to the carry bound C of
+the carry-bounded languages. Also kept: the executed refutation
+program.
 
-[[research/models_computation/carry_bounded_atoms_l128/_index|carry_bounded_atoms_l128/]]: Approaches and exploratory material concerning L128:
-carry bounded atoms, with the precise claim and its warrants in theory.
+[[research/models_computation/carry_bounded_atoms_l128/_index|carry_bounded_atoms_l128/]]: Approaches around L128's lemma bundle on the carry-bounded languages
+W^(C): Nerode classes as unions of binding-endpoint atoms, endpoint
+arithmetic, sign symmetry, the two-sided-margin separation criterion,
+certified class lower bounds, and the periodic-word carry law. The one
+open question is the A1' converse: are the live Nerode classes exactly
+the binding-endpoint atoms? Machine-corroborated at every feasible
+cell, consumed by nothing. Also kept: the executed fresh-context
+refutation program.
 
-[[research/models_computation/carry_language_nonregular_l114/_index|carry_language_nonregular_l114/]]: Approaches and exploratory material concerning L114:
-carry language nonregular, with the precise claim and its warrants in theory.
+[[research/models_computation/carry_language_nonregular_l114/_index|carry_language_nonregular_l114/]]: Approaches around L114's non-regularity of every fixed-C carry-bounded
+language W^(C). With regular tools closed at every fixed carry bound,
+the open program asks for an exact decidable formalism above regular
+(visibly-pushdown languages, algebraic or holonomic series, weighted
+automata over an exact semiring) carrying level-j first-dip coverage
+data at carry bounds growing with depth; nothing places W^(C) in any
+such class yet. Also kept: the executed refutation program.
 
-[[research/models_computation/certificate_validity_decidable_l91/_index|certificate_validity_decidable_l91/]]: Approaches and exploratory material concerning L91:
-certificate validity decidable, with the precise claim and its warrants in theory.
+[[research/models_computation/certificate_validity_decidable_l91/_index|certificate_validity_decidable_l91/]]: Approaches around L91's decision procedure for validity of regular
+certificate-word families under the exponent test m^a < 2^|p|. All
+three doors are terminal: the closure one-liner is impossible because
+neither the valid words nor the violating set is regular; the
+Parikh/semilinear route is sound in outline but superseded by the
+cycle-reduction proof; and the refutation program against the
+procedure (independent deciders, exact-length sweeps, adversarial edge
+families) found only agreement.
 
-[[research/models_computation/cf_spectral_family_l494/_index|cf_spectral_family_l494/]]: Approaches and exploratory material concerning L494:
-cf spectral family, with the precise claim and its warrants in theory.
+[[research/models_computation/cf_spectral_family_l494/_index|cf_spectral_family_l494/]]: Approaches around L494's periodic spectral family: Perron roots and
+rational envelopes of truncated survival matrix products along the
+continued-fraction convergents of log_m 2. The live question is the
+missing comparison mechanism between this periodic data and the
+aperiodic m = 3 survival growth rate, a Lyapunov-type quantity; routes
+are slope continuity, Sturmian renormalization, and common window
+refinement. A second door asks for factorization of the characteristic
+polynomials.
 
-[[research/models_computation/congruence_covering_partition_l68/_index|congruence_covering_partition_l68/]]: Approaches and exploratory material concerning L68:
-congruence covering partition, with the precise claim and its warrants in theory.
+[[research/models_computation/congruence_covering_partition_l68/_index|congruence_covering_partition_l68/]]: Approaches around L68's machine-certified partition of residue classes
+mod 2^k into first-dip classes and the never-dipped set ND_k, with the
+exact minimal automaton sizes. The open question is a growth law for
+the minimal ND_k automaton sizes, whose k <= 22 sequence stalls at
+non-Beatty levels (near-plateaus 24/25, 111/112, 1581/1582). Also
+kept: the catalogued attack surface, including the two statement
+wordings refuted and repaired at source.
 
-[[research/models_computation/cousin_kill_rig_l42/_index|cousin_kill_rig_l42/]]: Approaches and exploratory material concerning L42:
-cousin kill rig, with the precise claim and its warrants in theory.
+[[research/models_computation/cousin_kill_rig_l42/_index|cousin_kill_rig_l42/]]: Approaches around L42's 3n-1 tag rig D' and its sign gate for
+termination certificates of De Mol's system. Live questions: kill rigs
+for general (m, -1) cousin maps along the negation conjugation family;
+and whether the mirrored regular over-approximation R' of D' deserves
+formalization (D's cycles avoid its invariant while D' cycles inside
+a*). Also kept: the executed adversarial re-verification program
+(independent inventories, both cycles, the bridge-identity sweep).
 
-[[research/models_computation/denominator_realization_l108/_index|denominator_realization_l108/]]: Approaches and exploratory material concerning L108:
-denominator realization, with the precise claim and its warrants in theory.
+[[research/models_computation/denominator_realization_l108/_index|denominator_realization_l108/]]: Approaches around L108's realization of denominator residues
+d(j, a) = 2^j - 3^a mod M by infinitely many valid certificate pairs
+along linear families. Live questions: an exact characterization of
+the boundary strip (j < s or a < t), where a residue class can be met
+only finitely often, and the interface watch on clause (iv-b), owed a
+re-derivation if a consumer generalizes the certificate-word class.
+Also kept: the executed adversarial re-verification program.
 
-[[research/models_computation/dk_exactly_regular_l20/_index|dk_exactly_regular_l20/]]: Approaches and exploratory material concerning L20:
-dk exactly regular, with the precise claim and its warrants in theory.
+[[research/models_computation/dk_exactly_regular_l20/_index|dk_exactly_regular_l20/]]: Approaches around L20's exact regularity of the stopping-time sets D_k
+in base 2 and their minimal DFA sizes. Live questions: the growth of
+the minimal state counts (odd k, beyond k = 18, a structural account
+of the roughly x1.8 rate per two levels through L21's dip levels), and
+what a cousin-rig D_k page for general (m, b) would need from L129's
+threshold trichotomy, where b = -1 admits finite pieces instead of
+rays. Also kept: the executed refutation program.
 
-[[research/models_computation/dk_machine_rederivation_l129/_index|dk_machine_rederivation_l129/]]: Approaches and exploratory material concerning L129:
-dk machine rederivation, with the precise claim and its warrants in theory.
+[[research/models_computation/dk_machine_rederivation_l129/_index|dk_machine_rederivation_l129/]]: Approaches around L129's independent re-derivation of the D_k automata
+and its per-class descent trichotomy for both signs. The open question
+is algebra-free anchoring: the transducer route (composition and
+projection from the one-step bit transducer) certifies isomorphism
+with the automata only at k <= 6 for the m = 3 rigs and k <= 5 for
+(5, +1), so every larger k rests on the parity-prefix algebra plus
+exhaustive and adversarial semantics. Also kept: the executed
+adversarial program.
 
-[[research/models_computation/first_dip_automata_l496/_index|first_dip_automata_l496/]]: Approaches and exploratory material concerning L496:
-first dip automata, with the precise claim and its warrants in theory.
+[[research/models_computation/first_dip_automata_l496/_index|first_dip_automata_l496/]]: Approaches around L496's certified minimal automata for the exact
+stopping-level sets F_j at levels up to the horizons 18/18/12. The
+live question is a uniform-in-j characterization, a single object or
+theorem deciding F_j for every j, obstructed because level-j data
+lives mod 2^j so no fixed-modulus automaton family covers all levels.
+Also kept: the four-layer attack surface (sweep thresholds,
+minimization, the acceptance bridge, the survivor-table identity) a
+fresh verifier should re-derive.
 
-[[research/models_computation/fixed_level_obstruction_l21/_index|fixed_level_obstruction_l21/]]: Approaches and exploratory material concerning L21:
-fixed level obstruction, with the precise claim and its warrants in theory.
+[[research/models_computation/fixed_level_obstruction_l21/_index|fixed_level_obstruction_l21/]]: Approaches around L21's fixed-level obstruction: never-dipped classes
+exist at every level, first dips occur only at the Beatty levels, and
+the exact survivor counts N3(k) run to k = 40. Live questions: a
+self-contained quantified proof that N3(k)/2^k tends to 0 with an
+explicit rate (classical via Terras 1976, cited but not derived here),
+and the multiplier-3 versus multiplier-5 survivor contrast, whose
+asymptotic statement lives in L493 and L492. Also kept: the executed
+refutation program.
 
-[[research/models_computation/immortal_tag_configurations_l19/_index|immortal_tag_configurations_l19/]]: Approaches and exploratory material concerning L19:
-immortal tag configurations, with the precise claim and its warrants in theory.
+[[research/models_computation/immortal_tag_configurations_l19/_index|immortal_tag_configurations_l19/]]: Approaches around L19's immortal configurations of De Mol's tag
+system, which force certificates to relativize. Open: whether the
+periodic words appear in prior literature (Hooper, Kari-Ollinger, and
+Wang as the search baseline), and the arithmetic-side boundary between
+the exact 3n+1 map and the Conway-programmable family, pursued on the
+minimal-gap-object lead (compiler probe, three fences, residual window
+b(P) in [6, 65]; author-recorded). A register maps hardness-frontier
+fences.
 
-[[research/models_computation/m3_survival_growth_floor_l497/_index|m3_survival_growth_floor_l497/]]: Approaches and exploratory material concerning L497:
-m3 survival growth floor, with the precise claim and its warrants in theory.
+[[research/models_computation/m3_survival_growth_floor_l497/_index|m3_survival_growth_floor_l497/]]: Approaches around L497's certified lower rates for the never-dipped
+survivor counts, N3(k) >= (19/10)^(k-512) and N5(k) >=
+(99/50)^(k-256), by worst-window column sums over the Sturmian driving
+word. The live question is pushing the m = 3 rate above 19/10 by
+longer windows, certified Sturmian frequency weights, or carrying the
+boundary excess distribution through the chain. Porting the m = 5
+positive-fraction mechanism to m = 3 is refuted by L498's geometric
+decay of the never-dip fraction.
 
-[[research/models_computation/m3_survival_upper_bound_l498/_index|m3_survival_upper_bound_l498/]]: Approaches and exploratory material concerning L498:
-m3 survival upper bound, with the precise claim and its warrants in theory.
+[[research/models_computation/m3_survival_upper_bound_l498/_index|m3_survival_upper_bound_l498/]]: Approaches around L498's certified upper rate r3 < 1932/1000 for the
+m = 3 never-dipped survivor counts by the endpoint relaxation. Live
+questions: a strictly better upper rate, which must re-consume prefix
+constraints since the endpoint mechanism saturates at the binary
+entropy of log_3 2; and whether lim N3(k)^(1/k) exists, the counts
+being iterates of a two-matrix cocycle over an aperiodic Sturmian
+word, so the route runs through unique ergodicity and subadditive
+ergodic machinery.
 
-[[research/models_computation/m5_survival_lower_bound_l493/_index|m5_survival_lower_bound_l493/]]: Approaches and exploratory material concerning L493:
-m5 survival lower bound, with the precise claim and its warrants in theory.
+[[research/models_computation/m5_survival_lower_bound_l493/_index|m5_survival_lower_bound_l493/]]: Approaches around L493's all-k positive floor c5 (about 0.17319) on
+the never-dipped class fraction at m = 5. The single door records
+where the slack in the constant lives (the worst-case jump census, the
+weight c = 17/13 chosen for clean arithmetic, and the discarded jump
+boundary term), what a sharp bound would mean (the monotone limit,
+estimated near 0.176026, so c5 is conservative by roughly 1.6
+percent), and that no consumer needs sharpness, since the gap claim
+uses only positivity.
 
-[[research/models_computation/macro_step_cone_l137/_index|macro_step_cone_l137/]]: Approaches and exploratory material concerning L137:
-macro step cone, with the precise claim and its warrants in theory.
+[[research/models_computation/macro_step_cone_l137/_index|macro_step_cone_l137/]]: Approaches around L137's emptiness of the keyed affine macro-step
+certificate cone for De Mol's D and the 3n-1 rig D' across the modulus
+grid. The live question is the j%16 pair, decided by theorem rather
+than an author-pipeline Farkas dual: independent verifying duals exist
+in this tree, and recounting the grid as 32 certificate-backed cells
+would amend the verified statement. Also kept: the grid-count
+incident, enforced by the inventory check, and the attack brief
+against the cone.
 
-[[research/models_computation/ms_localization_theorem_l138/_index|ms_localization_theorem_l138/]]: Approaches and exploratory material concerning L138:
-ms localization theorem, with the precise claim and its warrants in theory.
+[[research/models_computation/ms_localization_theorem_l138/_index|ms_localization_theorem_l138/]]: Two lines of work around the MS localization theorem: a refutation
+program that rebuilds both tag-system steppers from the 2-tag rule and
+stress-tests the segment inventory, nextpure totality, the
+construction's row conditions, and the D' E(5) cycle (every probe
+agrees with the proof); and the uncharted gap where a Q_{>=0}-valued
+certificate whose boundary image has no common denominator escapes the
+margin/Q corollary's converse, which nothing downstream needs yet.
 
-[[research/models_computation/negation_conjugation_transducer_l491/_index|negation_conjugation_transducer_l491/]]: Approaches and exploratory material concerning L491:
-negation conjugation transducer, with the precise claim and its warrants in theory.
+[[research/models_computation/negation_conjugation_transducer_l491/_index|negation_conjugation_transducer_l491/]]: Around the negation conjugation transducer: making the sufficient-only
+fusion principle decide something where no fixed-point boundary
+analysis exists (weighted or automatic-class state spaces, beyond
+L70's exact law); a catalogue of where to probe the argument (the s =
+0 corner, the all-integers quantifier on t, the class-track-only
+tensor, one-sided fusion bookkeeping); and a walled map of instrument
+classes that cannot read the sign of b, each kill author-recorded with
+its scope.
 
-[[research/models_computation/negation_pairing_law_l70/_index|negation_pairing_law_l70/]]: Approaches and exploratory material concerning L70:
-negation pairing law, with the precise claim and its warrants in theory.
+[[research/models_computation/negation_pairing_law_l70/_index|negation_pairing_law_l70/]]: Around the negation pairing law: the open program for one joint
+theorem unifying the four recorded presentations of the conjugation
+(extension-state rig, prefix-relation transducer, tag-system pivot
+reversal, spine certificate mirror), which must carry the affine
+prefix identity and explain the exceptional-point asymmetry; and the
+walled attack surface at the exceptional-class boundary, where a prose
+clause once fell and the repaired law survived a full independent
+attack.
 
-[[research/models_computation/nonaffine_boundary_empty_l140/_index|nonaffine_boundary_empty_l140/]]: Approaches and exploratory material concerning L140:
-nonaffine boundary empty, with the precise claim and its warrants in theory.
+[[research/models_computation/nonaffine_boundary_empty_l140/_index|nonaffine_boundary_empty_l140/]]: Around the two seeded non-affine MS boundary kills: the undecided
+shapes beyond them (uncapped v_2 keying, non-polynomial primaries,
+secondaries on unbounded aperiodic data, ordinal-valued primaries),
+each with the hypothesis of the kill machinery it evades; a designed
+but unbuilt program of per-cutoff boundary-only cone LPs with Farkas
+duals for shape (b); and an attack brief against both kills
+(localization hand-off, flat-tie families off-grid, key periodicity,
+the verbatim-refinement step).
 
-[[research/models_computation/per_r_buchi_definability_l274/_index|per_r_buchi_definability_l274/]]: Approaches and exploratory material concerning L274:
-per r buchi definability, with the precise claim and its warrants in theory.
+[[research/models_computation/per_r_buchi_definability_l274/_index|per_r_buchi_definability_l274/]]: Around the per-r Buchi definability of Real_r^c: the uniform-in-r
+sentence judged dead as posed (a fixed sentence forces O(log r) per-r
+sections against measured 5/13/46/158/547, pending the unproved
+min-DFA growth bound Gap A; {3^r} is not 2-recognizable), the
+PREPEND(r) conjecture with r <= 4 machine-proved, two untaken roads
+(parameterized automata, base-3 logics), the walled refutation program
+carrying two near-misses as mutation legs, and a 2026 preprint's
+undefinability complement.
 
-[[research/models_computation/per_residue_affine_impossibility_l51/_index|per_residue_affine_impossibility_l51/]]: Approaches and exploratory material concerning L51:
-per residue affine impossibility, with the precise claim and its warrants in theory.
+[[research/models_computation/per_residue_affine_impossibility_l51/_index|per_residue_affine_impossibility_l51/]]: Around the per-residue affine impossibility: the shapes it does not
+cover -- non-polynomial magnitude, growing-modulus keys, targets not
+factoring through Q_{>=0} (lexicographic pairs, ordinals), and
+non-per-step macro-step or amortized schemes -- each still facing
+L41's forcings and the D' mirror filter; and the walled existence
+attack (cone sweeps at moduli 1..8 on D and D', a trajectory-level LP,
+hostile re-derivation of the weakest steps), every instance UNSAT with
+verified Farkas duals.
 
-[[research/models_computation/polynomial_trajectory_impossibility_l90/_index|polynomial_trajectory_impossibility_l90/]]: Approaches and exploratory material concerning L90:
-polynomial trajectory impossibility, with the precise claim and its warrants in theory.
+[[research/models_computation/polynomial_trajectory_impossibility_l90/_index|polynomial_trajectory_impossibility_l90/]]: Around the polynomial trajectory kill: the residual gap outside the
+killed class (non-integer or super-polynomial growth, unbounded
+2-adic keying, lexicographic or ordinal targets, non-factoring
+measures), where any surviving shape must live; an executed but
+unfiled d = 2 trajectory-window grid (28 systems, all UNSAT, Farkas
+duals independently re-verified); and the walled adversarial program
+(existence attack, re-derivation, definition-order probe, D'
+falsifier, segment census).
 
-[[research/models_computation/regular_over_approximation_l18/_index|regular_over_approximation_l18/]]: Approaches and exploratory material concerning L18:
-regular over approximation, with the precise claim and its warrants in theory.
+[[research/models_computation/regular_over_approximation_l18/_index|regular_over_approximation_l18/]]: One walled refutation program against the invariant language R:
+membership triangulated by three independent deciders, the (gamma)
+parameter table diffed against the raw string stepper on every R-word
+to a length bound with a coverage guard, exact (delta) step counts
+predicted and simulated, and the halted-word inventory pressed. Every
+attack closed against the five-case closure proof; no live approach is
+recorded.
 
-[[research/models_computation/sigma_chi_agreement_l22/_index|sigma_chi_agreement_l22/]]: Approaches and exploratory material concerning L22:
-sigma chi agreement, with the precise claim and its warrants in theory.
+[[research/models_computation/sigma_chi_agreement_l22/_index|sigma_chi_agreement_l22/]]: Around the sigma = chi agreement through level 30: the walled
+four-prong refutation program against the class audit (independent
+re-enumeration pinned to the DP identity, exact recomputation of all
+1,166,059 margins, a second-tight-point hunt, a whole-number scan),
+and the boundary beyond chi <= 30 -- raising the bound is compute only
+(about x2.5 classes per dip level), while the full coefficient
+stopping conjecture needs a margin lower bound uniform in the class
+that no known method gives.
 
-[[research/models_computation/survival_spectral_gap_l492/_index|survival_spectral_gap_l492/]]: Approaches and exploratory material concerning L492:
-survival spectral gap, with the precise claim and its warrants in theory.
+[[research/models_computation/survival_spectral_gap_l492/_index|survival_spectral_gap_l492/]]: Around the m = 3 vs m = 5 survival gap: the reopened spectral program
+-- a backward-tree transfer-operator gap test on the units mod 3^j
+(certified k-step character-sum contraction enclosures to 3^12),
+ordered kill-test first under binding riders including the
+b-blindness value cap, resting on two stacked unproved conjectures --
+and the observation that its operator is exactly Tao's Lemma 1.12
+recursion (arXiv:1909.03562), whose Proposition 1.17 is a published
+partial shadow for the kill test.
 
-[[research/models_computation/survival_sturmian_cocycle_l47/_index|survival_sturmian_cocycle_l47/]]: Approaches and exploratory material concerning L47:
-survival sturmian cocycle, with the precise claim and its warrants in theory.
+[[research/models_computation/survival_sturmian_cocycle_l47/_index|survival_sturmian_cocycle_l47/]]: Around the survival cocycle: verification designs beyond the semantic
+sweep (the class sweep against the actual maps stops at k <= 18): a
+from-definitions DP, raw-map sweeps at higher k, the (5,-1) corner,
+per-level g_j(0) pinning; and the growth-rate question -- the rate of
+N_m(k) is a Lyapunov quantity of an aperiodic cocycle, with
+C-finiteness of N_3 open in both directions, an entropy-form rate
+heuristic, and the periodic-vs-aperiodic comparison lacking an
+effective Diophantine input.
 
-[[research/models_computation/tag_system_equivalence_l17/_index|tag_system_equivalence_l17/]]: Approaches and exploratory material concerning L17:
-tag system equivalence, with the precise claim and its warrants in theory.
+[[research/models_computation/tag_system_equivalence_l17/_index|tag_system_equivalence_l17/]]: One walled refutation program against the exact simulation:
+word-by-word falsification of the segment inventories with
+phase-overlap consistency, two independent steppers diffed on an
+exhaustive word corpus, composition replayed against exact T-orbits
+(halt word, checkpoints, step counts), the charter bridge tested as an
+interleaving decomposition rather than a vacuous iff, and pressure on
+the weakest joints. Every attack closed against the _proof.md
+inductions; no live approach is recorded.
 
-[[research/models_computation/terras_coding_nonregular_l69/_index|terras_coding_nonregular_l69/]]: Approaches and exploratory material concerning L69:
-terras coding nonregular, with the precise claim and its warrants in theory.
+[[research/models_computation/terras_coding_nonregular_l69/_index|terras_coding_nonregular_l69/]]: Around the Terras coding nonregularity: the walled adversarial program
+(constructive falsification of the C2 assembly at every target,
+recomputation of the min-DFA table and saturation lengths, an
+exhaustive tightness hunt on Lemmas A and B); the open per-length
+saturation question (caps 2, 8, ..., 1024 attained at length 22 for j
+<= 6 by two independent codepaths, the length-uniform proof missing);
+and the bounded-carry route around the wall, whose fragments are
+studied on L114 and L115.
 
-[[research/models_computation/threshold_boundary_resolved_l141/_index|threshold_boundary_resolved_l141/]]: Approaches and exploratory material concerning L141:
-threshold boundary resolved, with the precise claim and its warrants in theory.
+[[research/models_computation/threshold_boundary_resolved_l141/_index|threshold_boundary_resolved_l141/]]: Around the threshold resolution: the (GM) frontier where every
+surviving MS boundary must live (not eventually per-residue polynomial
+for any fixed modulus), with two candidate routes in -- orbit-local
+tie-forcing and L69's automata-side coverage structure; an attack
+brief on the (c-finite) kill; walled presentation escapes; and two
+leads: four monovariant-impossibility results meeting at the same (GM)
+frontier, and Kohl's tame/wild dichotomy for rcwa mappings as the
+published toolbox there.
 
-[[research/models_computation/tie_forcing_theorem_l139/_index|tie_forcing_theorem_l139/]]: Approaches and exploratory material concerning L139:
-tie forcing theorem, with the precise claim and its warrants in theory.
+[[research/models_computation/tie_forcing_theorem_l139/_index|tie_forcing_theorem_l139/]]: Two walled doors around the tie-forcing theorem: an attack program
+(structural probes at seven moduli off the author's grid; an
+exhaustive disjunct-enumeration LP search for a strictly T-monotone
+per-residue-affine survivor at P = 4 and P = 8, empty), and the
+tempting strengthening that weak T-monotonicity collapses all rates,
+refuted by A(n) = n [3 | n], which grows linearly on the 3-divisible
+classes -- tie location is the strongest conclusion at this hypothesis
+level.
 
-[[research/models_computation/trajectory_forcing_kill_l41/_index|trajectory_forcing_kill_l41/]]: Approaches and exploratory material concerning L41:
-trajectory forcing kill, with the precise claim and its warrants in theory.
+[[research/models_computation/trajectory_forcing_kill_l41/_index|trajectory_forcing_kill_l41/]]: Around the trajectory forcing kill: what the five kills leave open --
+matrix shapes without the standard-form convention, targets not
+embedding in Q_{>=0}, and non-per-step certificate methods, each still
+forced to non-monotone, non-periodic, segment-descending trajectories;
+the single-rate route to the arctic/tropical kills, refuted by a
+reducible dim-3 witness and repaired by Lemma N; and the
+Yolcu-Aaronson-Heule SAT-search program, whose mixed-base encodings
+the kills do not yet cover.
 
-[[research/models_computation/transducer_dk_rederivation_l67/_index|transducer_dk_rederivation_l67/]]: Approaches and exploratory material concerning L67:
-transducer dk rederivation, with the precise claim and its warrants in theory.
+[[research/models_computation/transducer_dk_rederivation_l67/_index|transducer_dk_rederivation_l67/]]: Around the algebra-free D_k re-derivation: extending the certified
+anchor from k <= 6/6/5 to the algebra route's k <= 18 horizon, blocked
+by the subset-construction blow-up of the compose ladder at 400,000
+states while minimal |R_j| stays near m^j (reversed composition order
+is worse; per-class affine decomposition reintroduces the algebra),
+and the exhausted refutation program over the claim's four failure
+modes: padding closure, shared error, data rows, oracle coverage.
 
-[[research/models_computation/truncated_spectral_ladder_l495/_index|truncated_spectral_ladder_l495/]]: Approaches and exploratory material concerning L495:
-truncated spectral ladder, with the precise claim and its warrants in theory.
+[[research/models_computation/truncated_spectral_ladder_l495/_index|truncated_spectral_ladder_l495/]]: Two dormant programs on what the ladder deliberately does not say:
+identifying sup_E r_E (strictly increasing along every ladder and
+strictly below the envelope R(p,q); the candidate is the untruncated
+Perron value, needing a convergence argument for truncated roots or a
+certified tail bound), and transferring the per-rung m = 3 vs m = 5
+gap from the periodic truncated family to the true aperiodic words,
+where the missing periodic-vs-aperiodic comparison mechanism is the
+one L494 names.
 
 ***
 

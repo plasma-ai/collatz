@@ -130,12 +130,12 @@ on realized double-S-unit solutions; extraction recovery exact; the
 tuples — the solution set is tiny exactly as the coefficient-uniform
 count predicts.
 
-## Owner's grade (the front that owns this ladder)
+## Standing
 
-**ADOPTED — instrument shelf.** Any-size banks in finitely generated
+**An instrument, author-recorded.** Any-size banks in finitely generated
 multiplicative lattices: the route extends
 [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]]'s exclusion
-mechanism past every bounded-bank hypothesis, and it is shelved as an
+mechanism past every bounded-bank hypothesis, and it is held as an
 instrument accordingly. Consumption condition: the entry carries L580's
 ineffectivity fences (Subspace lineage — no effective prefix bound), and
 it informs, never supports, until its posed sub-problem is minted and

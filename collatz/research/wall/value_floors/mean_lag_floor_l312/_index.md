@@ -1,8 +1,14 @@
 ---
 name: research/wall/value_floors/mean_lag_floor_l312
 desc: |
-  Approaches and exploratory material concerning L312:
-  mean lag floor, with the precise claim and its warrants in theory.
+  The other jaw of the pincer around L312's mean-lag floor
+  tau = 3c/(2c-3): an upper wall on the reader R_J on integral
+  divergent cap-2 orbits, forcing limsup inter-chain mean lag < tau
+  against the floor. The bounded-lag certificate stream satisfies every
+  word-level wall clause and the floor, so the wall must consume
+  integrality, as an aggregate statement over the corridor cells an
+  orbit occupies. A dormant door extends the floor to deeper depth caps
+  through the per-cap ramps (cap 3 is L472).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

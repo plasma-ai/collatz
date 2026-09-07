@@ -33,7 +33,7 @@ parity mechanism in both directions. Standard library only.
 
 **Lead, tier 0 (author-recorded page); a component sign-audit and a
 negative result about one currency.** It asserts no divergence kill,
-proves nothing about L528, and prices no separator beyond naming which
+proves nothing about L528, and identifies no separator beyond naming which
 side of [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]]'s
 asymmetry each currency sits on.
 
@@ -115,13 +115,13 @@ No divergence kill; no progress on PF-H2-minus or L528; no claim that
 the mirror's divergence-only FLOOR analogue is true or false; no claim
 that Z+ >= 1 per deep run funds anything (the finite-word fence and its
 LATE-PHASE-COMPLETION gap are untouched). The separators L260/L261
-(tier 2) and L321 (tier 1) remain the price.
+(tier 2) and L321 (tier 1) remain the obstacle to be met.
 
-## Verification record (4.11)
+## Verification record
 
-Adjudicated **refuted-as-stated** at the 4.11 REVIEW on the report of
-verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7), jointly
-with
+Adjudicated **refuted-as-stated** on the report of an independent
+fresh-context verification (label main.collatz.g2p.verify_g2p_pool4,
+commit 2ea1eea7), jointly with
 [[research/g2_divergence/div/supercritical_count_escape_l581/leads/diagonal_exposure_wall/_index|diagonal_exposure_wall]];
 this page is repaired to the surviving core. Defects found here:
 
@@ -144,4 +144,4 @@ finite-depth late anchors; the group asymmetry (-1 not in <3> mod 2^d
 for d >= 3, +1 the identity); the exceptionless plus floor at depth
 >= 3; the depth-3 even-O_a mirror criterion in both directions; and
 both finite censuses on their finite-depth domain. Both frozen
-evidence legs reran byte-identically for the steward.
+evidence legs reran byte-identically for the verifier.

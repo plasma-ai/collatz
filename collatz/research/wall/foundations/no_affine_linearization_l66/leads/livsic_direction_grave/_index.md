@@ -3,7 +3,7 @@ name: research/wall/foundations/no_affine_linearization_l66/leads/livsic_directi
 desc: |
   Dead lead: classical Livsic rigidity transports periodic data to
   global conclusions -- the transpose of the direction the
-  conjecture needs, which L66 prices -- so it is an organizing
+  conjecture needs, which L66 obstructs -- so it is an organizing
   frame, never an engine. The durable frame: the +1-class is
   nontrivial only relative to a regularity class of primitives,
   the Holder class of the cocycle is the cycle-core inventory
@@ -46,26 +46,26 @@ test. And the periodic data pin the terrain to the corpus's own
 inventory: the Livsic obstruction at a word w is
 phi(x_w) = rho_w/(2^p - 3^k) -- verbatim the periodic-core formula of
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] Theorem B -- so the
-Holder class of the Collatz cocycle IS the cycle-core inventory. A
-priced instance of exactly this pairing shape stands on
+Holder class of the Collatz cocycle IS the cycle-core inventory. An
+assessed instance of exactly this pairing shape stands on
 [[research/wall/foundations/no_affine_linearization_l66/leads/sarithmetic_affine_home/_index|the
 S-arithmetic affine home lead]], whose horocyclic height balance is
 a product formula.
 
 **Obstruction.** Classical Livsic theory (Kalinin's matrix-cocycle
-form, Annals 173 (2011) -- a citation to verify at corpus grade before
+form, Annals 173 (2011) -- a citation to check against the source before
 any load-bearing use) transports periodic data to global conclusions.
 The conjecture needs the transpose direction -- global hypotheses to
 pointwise conclusions on Z^+ -- and that direction is exactly what L66
-prices. An organizing frame, never an engine. The lead reopens only
+obstructs. An organizing frame, never an engine. The lead reopens only
 with a transpose-direction rigidity mechanism: a theorem concluding
 pointwise statements on the integer trace from global or cohomological
 hypotheses.
 
-**Residue worth a session.** Write the coboundary-equation framing as
+**What remains to write up.** Write the coboundary-equation framing as
 a lead-language reading of the existing theorem (no new mathematics --
-consistency only); verify Kalinin at citation grade and shelve it
+consistency only); check the Kalinin citation against the source and shelve it
 under [[library/dynamics_matrix_cocycles|the matrix-cocycles
-shelf]]; cross-link L261 Theorem B; and add a remark-grade annotation
+shelf]]; cross-link L261 Theorem B; and add a remark
 on L154's page naming the pairing-with-a-coboundary mechanism behind
 its recorded verdict.

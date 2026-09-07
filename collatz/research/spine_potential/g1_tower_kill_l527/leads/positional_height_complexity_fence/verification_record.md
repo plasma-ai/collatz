@@ -2,8 +2,8 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/verification_record
 desc: |
   Non-author adversarial disposition for the carrier-weld/strata
-  surfaces reading this fence (demand-law-cluster docket, FIDELITY
-  lot) — refutation-failed: the carrier note and strata section
+  surfaces reading this fence (the demand-law-cluster verifier's
+  fidelity pass) — refutation-failed: the carrier note and strata section
   preserve the narrow subsumption scope, withdraw the obsolete CAP
   consequence, transcribe the corrected firing window, and reserve
   "partition" for B1. Surface-only scope: the carrier's own soundness
@@ -16,10 +16,10 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/verification_record
 
-An isolated fresh-context non-author verify steward
-(`main.collatz.g1.verify_demand_cluster`, the pooled demand-law-cluster
-docket, FIDELITY lot) audited the carrier-weld and strata surfaces that
-read this fence as their carrier, frozen at commit
+An isolated fresh-context non-author verifier
+(`main.collatz.g1.verify_demand_cluster`, the fidelity pass of its
+demand-law-cluster review) audited the carrier-weld and strata surfaces
+that read this fence as their carrier, frozen at commit
 `879fe71bb18eb0f708ab72ddedf2da16f55613b9`, and returned
 **refutation-failed**, verbatim: "The pinned carrier note and strata
 section preserve the narrow subsumption scope, withdraw rather than
@@ -47,6 +47,7 @@ carried beside the note had not drifted: L577 `proved|1`, L260
 `proved|2`, no stale marks.
 
 No tier is asserted: this lead remains tier 0, author-recorded. The
-separate repair-regrade pass on this page's EXTREMAL approach clause is
-recorded in the card's own steward note, with its keeper leg adopted at
+separate post-repair verification pass on this page's EXTREMAL approach
+clause is recorded in the card's own EXTREMAL block, with its keeper leg
+retained at
 [evidence/verify/disjoint_lp_and_automaton.py](evidence/verify/disjoint_lp_and_automaton.py).

@@ -1,7 +1,7 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency
 desc: |
-  Dead lane, recorded so it is never re-bought: the demand rate law
+  Dead lane, recorded so it is never re-walked: the demand rate law
   is unreachable from schedule-level data. A witness schedule
   satisfies every schedule-expressible constraint of the held price
   rows while realizing the tower horn; financing words are dense;
@@ -46,7 +46,7 @@ funded-window prices, depth-rate ceilings, stretch meters).
    finiteness, and the [d1] floor — while the tower horn HOLDS on it, every
    deep anchor pd with `Q = 3d → ∞` and terminal single-hop spikes
    `3d' − 2g = 6k + 7 → ∞`. Every schedule-expressible constraint of the
-   held board is simultaneously satisfiable with the demand's violation.
+   held price rows is simultaneously satisfiable with the demand's violation.
 2. **Financing words are dense.** The cascade extension makes
    schedule-level financing words a dense family: schedule-level
    certificates (potential hunts included) are empty.

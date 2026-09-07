@@ -1,7 +1,7 @@
 ---
 name: research/wall/wallk/anchored_census_transport_l273/leads
 desc: |-
-  The claim's lead folder: durable graded observations on the
+  The claim's lead folder: durable observations on the
   subgroup fence and its general-q program -- the Hasse even-order
   density calibration of the unbuilt classification. Tier-0 by
   construction; one directory per idea.

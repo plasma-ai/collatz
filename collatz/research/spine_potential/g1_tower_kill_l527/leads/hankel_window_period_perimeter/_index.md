@@ -8,7 +8,7 @@ desc: |
   re-encoding and the DIV*-free tape-form target; the R1 family's H1
   boundary is 3c > 2h (unconditional), completing family-restricted
   TIF*_min conditional on the Rochev import and R1(a); the period-2
-  successor demand is priced.
+  successor demand is quantified.
 tags: []
 sources: []
 status: open
@@ -197,9 +197,9 @@ Three facts, each with enclosure separation:
 
 This is the exact form of the
 [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|theta_reach_boundary]]
-verdict "reach = eventually quasi-affine schedules" in the threshold
-currency: the schedules are reachable, but the *printed threshold*
-pays for only one period, and each further period costs a measured
+verdict "reach = eventually quasi-affine schedules" in threshold
+terms: the schedules are reachable, but the *printed threshold*
+covers only one period, and each further period costs a measured
 amount of the corridor.
 
 ## THEOREM P4 — the perimeter is encoding-robust (candidate)

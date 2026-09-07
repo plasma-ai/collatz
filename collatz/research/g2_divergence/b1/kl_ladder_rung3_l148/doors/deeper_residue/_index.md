@@ -30,7 +30,7 @@ z mod 81. Tracking roots mod 81 (54 fertile classes) makes the
 child's mod-27 residue exact and pushes the min one level up, to
 the three mod-243 lifts. The J-saturation observation of this
 rung's headroom decomposition says the window direction is nearly
-exhausted at k = 3 (deeper blocks buy ~4e-4), so the lift budget
+exhausted at k = 3 (deeper blocks gain ~4e-4), so the lift budget
 lives entirely in residue depth: k = 4 at J = 1 is the right next
 system. That system is built and certified as the ladder's fourth
 rung, L149 (theta_4 = 41/64 = 0.640625): this door's content

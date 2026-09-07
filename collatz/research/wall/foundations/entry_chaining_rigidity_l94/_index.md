@@ -1,8 +1,14 @@
 ---
 name: research/wall/foundations/entry_chaining_rigidity_l94
 desc: |
-  Approaches and exploratory material concerning L94:
-  entry chaining rigidity, with the precise claim and its warrants in theory.
+  The direction L94 leaves open. The run decomposition factors deep
+  arrivals into phase matches (exact ledger decay), ties (depth reset
+  beyond the ledger, only where lead = local height), and
+  exhaustion-separated cold re-entries (>= d_i halvings each); killing
+  infinite tie chains or cold re-entries is the residue of L65(iii).
+  Both channels occur (the 27-orbit realizes both tie flavors), so any
+  kill must be asymptotic and consume 6-specific input (5x+1 satisfies
+  the claim in full).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

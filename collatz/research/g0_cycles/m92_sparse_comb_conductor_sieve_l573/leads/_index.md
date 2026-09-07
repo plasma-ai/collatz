@@ -9,14 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:05:31Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads
 
 [[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/_index|..]]
 
-[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/conductor_cyclotomic_barrenness/_index|conductor_cyclotomic_barrenness/]]: Open lead, fence-grade: the corner conductor Delta = 2^A - 3^K has NO
+[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/conductor_cyclotomic_barrenness/_index|conductor_cyclotomic_barrenness/]]: Open lead (obstruction): the corner conductor Delta = 2^A - 3^K has NO
 prime in any accessible cyclotomic family -- exact modexp-gcd
 negatives close the 3-side family below 1.2e17, the 2-side families,
 and doubly-small-order pairs to 1200 -- the cheap half of the
@@ -25,7 +25,7 @@ residue-shaped instruments. Folded in: the power-residue forced-class
 law -- conductor scarcity is FORCED and future hunts sieve in the
 forced classes. Lead language.
 
-[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands/_index|fixed_conductor_class_demands/]]: Lead (fence-grade): the class-level demand any fixed prime p | Delta
+[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands/_index|fixed_conductor_class_demands/]]: Lead (obstruction): the class-level demand any fixed prime p | Delta
 forces at the corner is x-free -- b_A - S = Delta identically, so
 closure gives S == b_A == 0 (mod d) for every d | Delta -- its whole
 power is counting against the admissible completion set, which fails
@@ -34,7 +34,7 @@ at every depth: p = 17218217 is the only prime factor of Delta below
 counting/sweep crossover at k ~ 48.3. Surviving shape: a structural
 omission proof.
 
-[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction/_index|structural_omission_reduction/]]: Lead (fence-grade): the structural omission lemma posed as reopening
+[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction/_index|structural_omission_reduction/]]: Lead (obstruction): the structural omission lemma posed as reopening
 condition 1 is closed in both frames. Word frame: refuted by witness
 -- a 2^28-word family passing every word-grade predicate surjects
 onto Z/p. Point frame: on candidate-realizable corner-window orbits
@@ -45,7 +45,7 @@ class predicates.
 
 ***
 
-Leads of L573, all fence-grade. conductor_cyclotomic_barrenness closes
+Leads of L573, all obstructions. conductor_cyclotomic_barrenness closes
 the cheap half of the larger-conductor reopening lane;
 fixed_conductor_class_demands shows every fixed-divisor closure demand
 is x-free and reduces to counting that fails at every depth;

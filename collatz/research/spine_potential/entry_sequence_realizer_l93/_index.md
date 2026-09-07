@@ -1,8 +1,14 @@
 ---
 name: research/spine_potential/entry_sequence_realizer_l93
 desc: |
-  Approaches and exploratory material concerning L93:
-  entry sequence realizer, with the precise claim and its warrants in theory.
+  Approaches to L93's entry-sequence realizer: what an impossibility
+  mechanism for repeated shadow entries can still claim once finite
+  symbolic chaining is free. Doors hold walled stage-1 refutation
+  attempts, the dormant mixed-word stage 2 (phase compatibility at
+  cross-word handoff), and the open family-line recurrence question on
+  the deep-cofinal germ-(-1) face: how much depth one positive orbit
+  accumulates across re-entries; one unrun test welds the
+  finite-cascade guard to the episode ledger.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

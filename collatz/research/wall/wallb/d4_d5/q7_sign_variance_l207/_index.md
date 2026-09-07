@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d4_d5/q7_sign_variance_l207
 desc: |
-  Approaches and exploratory material concerning L207:
-  q7 sign variance, with the precise claim and its warrants in theory.
+  The dormant continuation of the q = 7 sign-variance result ((7, +1)
+  attains the bar at every r; the (7, -1) INTO-1 inventory is empty at
+  every r): reading the letter as a 2-adic point coordinate
+  e(v) = v_2(v + c/q), the distance to the map's odd pole, and asking
+  whether the dichotomy instantiates a point-fixed truth flip. The flip
+  question graduated to L208, which proves it with the point held fixed;
+  pushing the coordinate reading beyond the flip belongs to the
+  flip-atom rows L255-L258.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

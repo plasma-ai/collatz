@@ -94,8 +94,8 @@ proved special event, so the demand layer is posed special-family-only:
 a demand law for a pre-registered special family, never a generic one.
 
 **Ghost pricing and lens.**  The cover by itself is parity-blind by
-construction: sold as a divergence instrument it would be ghost-adjacent;
-sold as what it is -- the selection/carriage layer of an inventory -- it
+construction: read as a divergence instrument it would be ghost-adjacent;
+read as what it is -- the selection/carriage layer of an inventory -- it
 asserts no divergence statement for the ghost test to void.  The `+1`'s
 carry ledger enters at the composition point: the consumer applies the
 run-closing read (one modexp -- is `[a_j 2^o]_D` odd with double below

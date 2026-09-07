@@ -136,6 +136,6 @@ screen); QRI-2's four-schedule harness (the two record-margin
 separations must not fire; the `g ≡ 1` escape schedule must; the
 near-critical staircase passes vacuously). The map-lead sketch through
 L577/L579/the moving-threshold spacing law to the kill composition,
-with its first open gap at QRI-1's replacement, is held in the survey
-record; its composed warrant today is nothing — navigation, not
-standing.
+with its first open gap at QRI-1's replacement, is not carried on this
+page (navigation only); its composed warrant today is nothing —
+navigation, not standing.

@@ -1,11 +1,11 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent
 desc: |
-  Dormant door: the graded backlog of unexplored approaches to the
+  Dormant door: the recorded backlog of unexplored approaches to the
   depth-ladder / trade-calculus ground of the shell ascent -- the
   unit-depth excess problem, its posed carry lemma, two
   reformulations that open published literatures, and a
-  counterexample-backed deformation fixture. Survey-graded rows,
+  counterexample-backed deformation fixture. Surveyed rows,
   never pushed past their first tests; exact identities re-verified
   by this door's evidence leg.
 tags: []
@@ -29,11 +29,11 @@ green. Full run ~2-4 minutes; `--quick` stops at j <= 13.
 ***
 
 **Status: dormant.** Nothing here is wrong; nobody has pushed. This
-door is the shell ascent's graded negative space on the depth-ladder
-ground: rows judged worth the record by systematic grading passes,
-developed only through their recorded first tests, and consolidated here so the
-grades, the exact verified kernels, and the proposed first tests
-survive. The ground is the
+door is the shell ascent's recorded negative space on the depth-ladder
+ground: rows judged worth the record, developed only through their
+recorded first tests, and consolidated here so the judgments, the
+exact verified kernels, and the proposed first tests survive. The
+ground is the
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
 door's frame rule (its bar item 3) and the
 [[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound]]
@@ -72,7 +72,7 @@ value graduates to its own claim per the anatomy.
   records. Consistent with the addendum's F-cap: at r = 2,
   F <= b_2 = 9 bits, so ~38 of the 46 unit-depth excess bits at the
   (14,11) level need genuine CANCELLATION -- which the flat-form row
-  below prices as a three-distance quantized supply, two independent
+  below quantifies as a three-distance quantized supply, two independent
   derivations agreeing.
 - **The deformed-Ostrowski carry lemma (the posed sub-problem of
   this ground).** The peel identity rho_j = 32 D_j +
@@ -107,7 +107,7 @@ value graduates to its own claim per the anatomy.
   audit open. The cancellation NEED is
   ~(log2 q_j + log2 q_{j+1} - b_2) bits and its SUPPLY is quantized
   in <= deficit_j-bit units by three-distance -- the one place the
-  effective irrationality measure prices BOTH sides of a mechanism.
+  effective irrationality measure quantifies BOTH sides of a mechanism.
   Opens the flat-S-unit / three-distance literature with the
   Bajpai-Bennett obstruction honestly bypassed (the object now
   genuinely has unit coefficients, which is what that obituary said
@@ -117,7 +117,7 @@ value graduates to its own claim per the anatomy.
 - **The toric frame grammar.** The trade calculus IS reduction
   modulo the binomial lattice ideal (x^{p_j} - y^{q_j}) in Z[x,y];
   one-step trades are the binomial reduction moves. Direction:
-  equivalent per shell component, bridge price zero by
+  equivalent per shell component, bridge cost zero by
   construction. Opens the Eisenbud-Sturmfels / Graver-basis
   literature on the frame rule -- canonical normal forms, finite
   move bases, termination/confluence on bounded windows: the
@@ -136,8 +136,8 @@ value graduates to its own claim per the anatomy.
   wants a small representative to EXIST, while
   [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
   center gate wants small representatives NOT to exist -- one
-  family, two windows, opposite quantifiers; repulsion increments
-  bought for either side price the other. Adjacent ground:
+  family, two windows, opposite quantifiers; a repulsion increment
+  obtained for either side serves the other. Adjacent ground:
   [[research/g0_cycles/area1_shell_l372/leads/four_term_window_bridge/_index|the
   four_term_window_bridge lead]] carries the same conductor-family
   bridge without the quantifier mirror.
@@ -163,25 +163,25 @@ value graduates to its own claim per the anatomy.
   area_r bar items 3-4).** Hunt the fixed-coefficient bound at
   BOUNDED depth only: at m = 3, L618(iv)'s closed form is a
   TWO-monomial object whose normalized rows could admit a fixed
-  comparison of the (R)-style; any pricing must survive large-a
+  comparison of the (R)-style; any bound must survive large-a
   levels (the (14,11) near-miss is a depth-3 site with a_14 = 55).
   Consistent with the recorded depth-3 both-legs data.
 - **The explicit-modulus Skolem program.** The local-global Skolem
   method at explicit moduli, re-targeted at the two-defect stratum
   (the [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier]]
-  door's residue). Graded worth a note with its bridge priced in a
+  door's residue). Judged worth a note, with its bridge estimated in a
   source no longer carried -- flagged reconstruction-owing: the
-  price must be re-derived before any lane budgets on it.
+  estimate must be re-derived before anything is built on it.
 - **The four-term bridge aim flag.** The
   four_term_window_bridge lead's object was flagged as needing an
-  aim correction before it is funded; the correction itself is
+  aim correction before it is pursued; the correction itself is
   reconstruction-owing (not carried). The flag survives so the
-  lead is re-audited at pricing time rather than funded as filed.
+  lead is re-audited before any push rather than pursued as filed.
 
 **What would change this door.** Any entry pushed past its first
 test either dies (record the kill here or as its own walled door)
 or produces an object that graduates to its own claim -- the carry
 lemma and the flat-form bridge are the two entries whose landing
-would immediately re-price the area_r and BCZ doors. Until then
-the door stays dormant: the grades above are the grading passes',
+would immediately reshape the area_r and BCZ doors. Until then
+the door stays dormant: the judgments above are survey judgments,
 and no deeper standing is asserted.

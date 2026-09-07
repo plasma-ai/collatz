@@ -11,7 +11,7 @@ desc: |
   is candidate-proved. Non-promotable subclass ground.
 status: open
 created: 2026-08-01T04:27:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence
@@ -21,11 +21,11 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence/evidence/_index|evidence/]]: Exact drivers for the TM seed-transcendence route: main.py (the
 16-check seed-identity driver at 2^700 with mutation teeth),
 padic_mahler_instance.py (the [W1]-[W10] instance suite, 26 exact
-checks), the adopted probe legs (seed-convention bridge, corner
+checks), the retained probe legs (seed-convention bridge, corner
 collapse, series-definition witness, two finite-shadow audits), the
 all-k corner proof and same-function criterion memos (byte-exact),
 and run_suite.py — the byte-stable re-run of the five probe legs.
-Everything exit 0 at adoption.
+Exit 0 on every driver is the pass.
 
 ***
 
@@ -89,7 +89,7 @@ language throughout; every carrier is named at its live ledger tier.
      with margin `2^14 > 3^5`: Liouville-quality. "F₂(128/243) ∉ Q"
      is therefore a one-page five-obligation candidate lemma — no
      auxiliary polynomial, no transcendence import — with every
-     obligation graded mechanical and every constant exact in the
+     obligation judged mechanical and every constant exact in the
      driver.
 
 ## Posed sub-problem
@@ -144,7 +144,7 @@ Both first probes are executed and green (drivers re-run exit 0 via
   height margins (integer margin `8·2^k − bitlen(H(B_k))` = 0, 8, 24,
   56, 120, 248, 505, 1017, 2041, 4089); the point margin `2^16 > 3^5`
   is exact (`evidence/corner_collapse.py`). The balanced-subclass
-  extension's first step is bought.
+  extension's first step is taken.
 - **All-k candidate proof (author-produced, audit owed):**
   `evidence/corner_deepening_proof.txt` closes the corner instance
   for every `k` (TM prefix-polynomial identification, prime-by-prime
@@ -161,26 +161,26 @@ Both first probes are executed and green (drivers re-run exit 0 via
   develop negative height margins as expected
   (`evidence/generalization_audit.py`). Scope honesty: one function's
   point family — it does NOT supply other balanced codes' Mahler
-  systems (those still price per-code identity work).
+  systems (those still require per-code identity work).
 
 **Next probe.** The composed-chain audit (g2) in fresh context —
 the convention joint is discharged; the remaining audit surface is
 the three-pen composition itself plus the all-k collapse and
 same-function candidate proofs above.
 
-## Owning-front grading
+## Standing
 
 **Verdict: both author-candidate memos HOLD** — a placement verdict,
 not a tier promotion; both remain tier-0 candidate proofs. The
-line-by-line audit ran at all three grading seats: walked line by
-line at ATTACK (the Mahler collapse
+line-by-line audit ran in all three review passes: walked line by
+line in the first pass (the Mahler collapse
 `B_k = D_k/((1−z)(1+z^m))`, the all-prime denominator reduction, the
 exact Q2 error valuation `2r·2^{k−1}`, uniform rational-approximant
 bounds in both real regimes, the cross-numerator rate contradiction
-exactly when `2^{2r} > 3^s`); independently re-walked at CONVERGE
-(all four coprimality legs and the alternating-ratio bound
+exactly when `2^{2r} > 3^s`); independently re-walked in the second
+pass (all four coprimality legs and the alternating-ratio bound
 re-derived, the corner constants exact); machine-witnessed and
-confirmed at RESOLVE (error valuation `r·2^k` and exact denominators
+confirmed in the third pass (error valuation `r·2^k` and exact denominators
 `δ·(3^{5m} + 2^{rm})` at `(7,5)` and `(8,5)` for `k ≤ 4`).
 
 **Dependency correction, binding on any consumer.** The
@@ -208,9 +208,9 @@ probe.
 
 **Evidence rerun.** The route's gate (`evidence/run_suite.py`, the
 five-leg byte-stable suite) re-ran exit 0 with its marker
-`TM EVIDENCE SUITE PASS` at each of the three grading seats.
+`TM EVIDENCE SUITE PASS` in each of the three review passes.
 
-**Provenance.** Scout-delivered route (155.1 drain grading); the
-verdicts above are the owning front's — produced at ATTACK, held at
-CONVERGE, confirmed at RESOLVE. The scout's own grades were
-attributed inputs to this grading, never conclusions.
+**Provenance.** The verdicts above were produced in a first review
+pass, held in an independent second pass, and confirmed in a third;
+the route author's own assessments were inputs to the review, never
+conclusions.

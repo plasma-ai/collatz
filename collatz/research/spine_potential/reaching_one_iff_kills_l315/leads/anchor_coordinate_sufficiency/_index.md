@@ -518,7 +518,7 @@ contrapositively turns that into \(K_A\). \(\square\)
    nontrivial positive cycle exists. The 3-adic representative framing of §7 is
    a change of vocabulary, not a reduction in difficulty, and §7 should be read
    that way.
-3. *What the coordinate does buy.* By (10.2) and (10.3) the anchor coordinate
+3. *What the coordinate does give.* By (10.2) and (10.3) the anchor coordinate
    splits exactly into an integer seed part \(\nu_j\ge1\) and a fractional
    deposit part \(\Gamma_j\) bounded by \(1+\sum_jR_j^{-1}\). So
    "\(\Phi_j\to\infty\)" is precisely "\(\nu_j\to\infty\)": the whole content
@@ -549,19 +549,19 @@ planted mutations for these mechanisms die fail-closed alongside the base
 battery's thirteen. Nothing here proves \(K_A\), \(K_C\), or any
 infinite-word statement.
 
-## 11. Adversarial standing and grading record
+## 11. Adversarial standing and fresh-parameter pass record
 
 **Standing.**  This card's chain has survived one hostile fresh-parameter
-grading cycle at the commissioning pen: an independent implementation of the
+refutation pass: an independent implementation of the
 displayed definitions (imports no filed evidence code) attacked the forced
 package (F2/F4), the B1 non-wrap pinch, the reverse-realizer split at fresh
 block words, the increment identity (10.4), and the period-14 \(K_C\)
 census — and refuted nothing.  The leg is preserved runnable at
 `evidence/verify/fresh_params.py`.  Author-side scrutiny under the tier
-law — one grading cycle, not an independent steward cycle — and the card
-stays **tier 0**.
+law — one refutation pass, not independent fresh-context verification — and
+the card stays **tier 0**.
 
-**Grading facts of record.**
+**Facts of record.**
 
 1. **The equivalence stands at tier-1-dependent candidate standing, never
    above it:** L325 and L647's MASTER (both tier 1) are load-bearing

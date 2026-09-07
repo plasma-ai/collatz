@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/corner_slice_2e58_l369
 desc: |
-  Approaches and exploratory material concerning L369:
-  corner slice 2e58, with the precise claim and its warrants in theory.
+  Pushing L369's exclusion above the certified 2^58 slice. The 2^60 rung
+  is compute only: its census of 47,934,314,122 candidates is certified
+  and a contiguous ~2^30 subrange is unscanned. Clearing the whole
+  habitable window (about 2^74 above the floor, 10^11 times the 2^58
+  record) would close m = 92 outright; it needs the class-tree DP at
+  scale, whose measured exchange rate stays unfavourable, or a mechanism
+  killing whole bands without enumeration, calibrated on one
+  forty-cylinder instance.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

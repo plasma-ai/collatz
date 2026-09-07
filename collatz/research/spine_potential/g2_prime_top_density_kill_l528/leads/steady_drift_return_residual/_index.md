@@ -309,9 +309,10 @@ prefix `2^J,3` the terminal is `z = (9^{J+2} − 25)/4`, so
 
 Hence the run is `≥ r` iff `v₂(J+1) ≥ 3r − 1`; the least such `J` is
 `2^{3r−1} − 1`; and `J+1` odd gives run **zero**. The uniform-waiting-time
-obstruction's family is therefore exactly extremal for its own shape, and its
-price `r = (log₂K + 1)/3` at `K = 2^{3r−1}` is the best that shape can give —
-it is not a weak instance of a stronger construction of the same kind.
+obstruction's family is therefore exactly extremal for its own shape, and the
+run length `r = (log₂K + 1)/3` it attains at `K = 2^{3r−1}` is the best that
+shape can give — it is not a weak instance of a stronger construction of the
+same kind.
 
 **CENSUS (computational evidence, exact, finite scope).** Maximizing
 `v₂(z_P + 4)` over the `2^K` level-`K` least representatives, the cylinder
@@ -342,7 +343,7 @@ integer as the `K = 14` maximal-`v₂` witness: its 14-block terminal has
 2-adically closest to the depth-two fixed point `−4`; this is a construction
 principle for deep survivors, not a numerical accident.
 
-**Wall pricing.** *Twin:* the fixed point `−4` is produced by the `+1`
+**Wall tests.** *Twin:* the fixed point `−4` is produced by the `+1`
 deposit in `z ↦ (z+1)/2`; on the minus lane the depth-two map is
 `z ↦ (9z − 4)/8` with fixed point `+4` and the valuation bookkeeping changes
 sign — nothing transports. *Ghost:* the law consumes exact integer cylinders
@@ -453,7 +454,7 @@ linked by R23/R32, every link clearing its congruence gate, and every
 gate reads a fresh 2-adic window of the ×3-semigroup orbit of the
 run's odd part (the odd part is multiplied by exactly `3^d` per block
 within a run) — precisely the unbounded-scale data L321's separator
-demands, with W5 pricing out window-reading imports.
+demands, with W5 ruling out window-reading imports.
 
 **Census (computational evidence; the geometric model behind it is a
 HEURISTIC — successive valuations are not proved independent).** Over
@@ -466,12 +467,12 @@ congruence (necessary, not sufficient) 0.14258 against `1/7`. The
 valuation histograms are exactly geometric. The two-congruence product
 per full 2-run/3-run cycle is `2/105`; full-cycle survival multiplies
 further by the depth-two exit's `μ′ ≡ 1 (mod 4)` filter
-(heuristically another `1/2`). **Scope honesty: this census is a
-pricing of the renewal door, not an attack on it** — a
+(heuristically another `1/2`). **Scope honesty: this census quantifies
+the renewal door's demand; it is not an attack on it** — a
 density/counting argument over seeds is what this route's
 `not measure/counting` fence and L545(d) forbid as a kill: the germ is
 one orbit, not a sample, and successive valuations are correlated
-through the ×3-semigroup. What it buys is a quantified statement of
+through the ×3-semigroup. What it gives is a quantified statement of
 how much a renewal argument must deliver, and the exact gates it must
 engage.
 
@@ -517,7 +518,7 @@ representative `n` and terminal `z_K`, the depth-two zero-lift run is at most
 gives `A_K z_0 ≤ 3^{D_K}` and the carry `C_K` is dominated by its first term
 (successive ratios `(1/2)(3/2)^d ≥ 9/8`), `z_K = O(3^{D_K})`, so the run is
 `≤ (D_K log₂3)/3 + O(1) ≤ 1.585K + O(1)` (and `≤ 1.057K + O(1)` on all-depth-two
-codes). **With the census lower bound this prices the wait as `Θ(K)`: any
+codes). **With the census lower bound this puts the wait at `Θ(K)`: any
 instrument with an `o(K)` horizon is dead against explicit witnesses, and no
 witness family of this kind can force a horizon above `1.585K`.**
 
@@ -528,12 +529,12 @@ contraction ratios `2^{-3}, 2^{-4}` and Hausdorff dimension
 dimension-0.288 closed subset of `ℤ₂` can contain positive integers and the
 integers are dense, so **no measure- or dimension-based instrument separates
 the P5 enemy** — `break_ledger_rate`'s pre-kill, in this coordinate, with a
-number attached. Calibration it does buy, matching the exhausted census within
+number attached. Calibration it does give, matching the exhausted census within
 a factor `[0.56, 3.8]` for `J ≤ 18`: the smallest positive integer surviving
 `J` blocks grows like `(16/3)^J` (at `J = 18`, predicted `1.22e13` against the
 observed `45,773,603,864,571`).
 
-## 5. Instrument fences: the 3-adic finite-memory fence and the two-observable pricing
+## 5. Instrument fences: the 3-adic finite-memory fence and the two-observable synthesis
 
 **LEMMA (candidate proof, tier 0).** Let `z_0, z_1, …` follow unit-gap
 blocks `A_d(z) = (3^d z + 2^d)/2^{d+1}` with all depths `d_j ≥ 2` (the
@@ -564,7 +565,7 @@ blocks (this lemma — past-reading). Neither retains the seed.
 `z_j mod 3^m` at fixed `m` (or `z_j mod 2^a 3^m` at fixed levels, `j` deep
 enough) is a word function; admissible words all have nonempty cylinders,
 so no word function forces a nonzero cylinder lift or excludes a seed.
-Fourth wall on the pricing board, beside: deficit-sign instruments
+Fourth wall in the instrument inventory, beside: deficit-sign instruments
 (the RULING), fixed-2-adic-horizon instruments (the steering-density
 obstruction), and measure/dimension counting (the computed null/0.288
 record).
@@ -729,7 +730,7 @@ the required non-stabilisation.
 *Sign, ghost and creature audit (decoder and sixth wall together).* The
 `+1` is spent in `B`, hence in the image coset, the decoder, and the
 cylinder class; the factorisation and the saturation wall remain valid
-with altered minus-lane constants — they price readers rather than kill
+with altered minus-lane constants — they constrain readers rather than kill
 orbits. The deposit-free ghost survives finite fibers, as it must. No
 periodicity or cycle premise is used, so the creature is untouched.
 
@@ -745,7 +746,7 @@ cannot prove an infinite limit theorem.
 
 **THE SEVENTH WALL — the equal-factor collision family (short row).**
 The recurrence/complexity instrument family — exact context returns,
-repeat excess, complexity floors — is priced out whole on the sibling
+repeat excess, complexity floors — is ruled out whole on the sibling
 lead
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|collision_face_ceiling]]:
 its collision face reaches exactly the germs whose equal-factor excess
@@ -754,10 +755,10 @@ excess (Theorem CG), so the face cannot close P5 at any sharpening of
 its constants (Corollary CG′) — a stratum instrument with its stratum
 named exactly. The face spends the `+1` only through the single
 positivity step `0 < z_t − z_s`, so it is drift-only in precisely the
-sense the synthesis below prices; the collapse identity, the ceiling and
+sense the synthesis below describes; the collapse identity, the ceiling and
 the constants live on that lead.
 
-**The two-observable synthesis (pricing, tier 0).** Along a realized
+**The two-observable synthesis (tier 0).** Along a realized
 steady-drift orbit the seed survives in exactly two observables:
 
 1. the **unbounded-scale 2-adic window** — the future-reading valuations
@@ -779,9 +780,9 @@ coin), or retain prefix history. This sharpens "germ-dependent or
 history-retaining" to: **couple the future-reading 2-adic window to the
 conserved offset more finely than through the positivity inequality.**
 
-**Wall pricing.** *Twin:* the lemma itself is sign-blind (the unrolled `B_j`
+**Wall tests.** *Twin:* the lemma itself is sign-blind (the unrolled `B_j`
 changes constants on the minus lane but the memory structure is identical);
-the fence is therefore twin-safe to state — it prices instruments, not
+the fence is therefore twin-safe to state — it constrains instruments, not
 orbits. *Ghost:* L34 has no integer cylinders, and the fence consumes only
 word data — it says nothing a ghost could violate. *Creature:* no periodic
 input is used; the fence applies to the aperiodic bulk and says so.
@@ -798,7 +799,7 @@ different words agreeing on the window (400/400); mutation control
 
 **The weld (candidate proof, tier 0; recorded as a notational
 identification).** This section identifies two tier-0 constructions; the
-root-authored `confinement_digit_ledger` lead informs the correspondence
+`confinement_digit_ledger` lead informs the correspondence
 at its recorded candidate standing and is not used to assert a tier or
 an L528 conclusion. Let `W_ε = 1^{d_0}0 1^{d_1}0 ⋯`, `d_j = 2 + ε_j`,
 and let `N_j` be the completed-prefix clock. Use the same endpoint
@@ -887,7 +888,7 @@ does not provide this object: fixed or levelwise-adaptive odd
 congruences are CRT-saturated, and a coherent growing odd tower survives
 only by testing Archimedean boundedness, which reconstructs the same
 seed appearing in (W6). The surviving shapes remain exactly those
-already priced in §5: a genuinely pointwise coupling of the
+already identified in §5: a genuinely pointwise coupling of the
 future-reading 2-adic packets to the conserved size, or retained prefix
 history strong enough to force their mismatch.
 
@@ -1021,12 +1022,12 @@ would be false, and is not made.
 **What it is worth anyway, and why it is not the collision face again.**
 
 1. **It meets this page's stated surviving-shape requirement in form.**
-   The two-observable synthesis (§5) prices the seed as surviving in
+   The two-observable synthesis (§5) identifies the seed as surviving in
    exactly two observables and asks for a coupling finer than the
    positivity inequality `v₂(z+4) ≤ log₂(z+4)`. Theorem W couples the
    2-adic datum (`4 | z_j`) to the conserved offset through the *exact*
    two-sided bound `Σ^{(j)} ∈ [8/11, 4]`, not through positivity. It is
-   the first instrument on this board that does.
+   the first instrument recorded here that does.
 2. **It is provably not drift-only — it reads the deposits.** The whole
    content is the window's positive width, and that width is `S_∞`, the
    deposit series `Σ 2^{N_i+d_i}/3^{D_{i+1}}` — the accumulated images
@@ -1050,7 +1051,7 @@ would be false, and is not made.
    about a real orbit rather than a probabilistic slogan, which is what
    makes the published technique applicable at all.
 
-**Wall pricing.** *Twin:* on the minus lane the deposits change sign, so
+**Wall tests.** *Twin:* on the minus lane the deposits change sign, so
 `S_∞ ↦ −S_∞` and the window moves to `[Θ_j, Θ_j + 4]`-shaped constants;
 the mechanism survives with different constants and asserts nothing
 plus-only — it is a reformulation, so it cannot falsely kill the twin.
@@ -1073,7 +1074,7 @@ deposit series, is there an **effective** bound `J(z_0)` beyond which
 the window condition must fail? Equivalently: does the *arithmetic* form
 of `Θ` (integer plus a `{2,3}`-adic deposit series) forbid the
 orbit-avoidance that a generic real can achieve? A well-posed
-sub-problem of claim size, and the first on this board whose failure
+sub-problem of claim size, and the first recorded here whose failure
 mode is *not* "the instrument is drift-only".
 
 **Evidence.** `offset_window.py` (stdlib, exact `Fraction` arithmetic;
@@ -1100,7 +1101,7 @@ conversion inequality and the certified constants filed on
 ## 8. Carrier standing of the Φ-equivalence
 
 The equivalence (P5.6)–(P5.7) holds unconditionally at the tier-0
-candidate standing of the root front's
+candidate standing of the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
 lead on this shell's ladder: its THEOREM D proves L647's storage
 identity A1 and the B1 pinch unconditionally on every unit-gap word with
@@ -1129,10 +1130,10 @@ until that reading is paid.
 ## 10. Open verification obligations
 
 **Two-stage independent verification.** Everything on this page is
-tier-0/candidate. Fresh-context verification covers the following
-obligations in dependency order.
+tier-0/candidate. Independent fresh-context verification would cover the
+following obligations in dependency order.
 
-**Steward one — the return system and its laws (5 lots).** (1) The P5
+**First stage — the return system and its laws.** (1) The P5
 return system whole: (P5.1)–(P5.5) and the lift stream/criterion
 (P5.8)–(P5.10), with the Φ-equivalence (P5.6)–(P5.7) read at its §8
 carrier standing (the confinement lead informs, never supports);
@@ -1142,8 +1143,8 @@ finite-horizon universality record; (4) the constant-depth run
 calculus (§4); (5) R10, the triadic-memory fence (its evidence leg
 beside this page).
 
-**Lot-1 probes worth mounting** (attack decomposition, filed with the
-docket): the (P5.3)/(P5.4) transition table and its CRT joins
+**Probes worth mounting on item (1)** (an attack decomposition): the
+(P5.3)/(P5.4) transition table and its CRT joins
 characterized by two structurally disjoint legs — exhaustive residue
 enumeration mod 32/96 against forward simulation of the shortcut map
 on `z = 2^d u` measuring `v₂(1 + 3^d u)` — any mismatch refuting the
@@ -1157,14 +1158,14 @@ off-by-one bug class an author-side algebra could share); the (P5.9)
 fine print — whether the least representative of a cylinder can fail
 to realize the infinite word while sharing its first `N_J` parity
 bits — plus (P5.10)'s carry-series summability at exact integer
-arithmetic to `J` in the hundreds; the §8 carrier standing graded as
+arithmetic to `J` in the hundreds; the §8 carrier standing checked as
 stated (any load-bearing use of tier-0 content inside §1 is itself a
 dependency-check finding); and the §1 consequence sentences audited
 one by one (the `≥ 9/8` drift bound exactly at its `d = 2` edge, the
 1/8–1/16–3/16 density constants by residue count).
 
-**Steward two — the walls, the weld, and the window (after steward
-one; 5 lots).** (1)–(3) the §5 instrument-fence inventory's
+**Second stage — the walls, the weld, and the window (after the first
+stage).** (1)–(3) the §5 instrument-fence inventory's
 candidate-proof walls — the fixed-modulus 3-adic finite-memory fence
 with its instrument-fence consequence, the fixed-prime affine/CRT
 FIFTH wall, the finite-fiber adaptive SIXTH wall with its
@@ -1173,11 +1174,11 @@ collision family); (4) the two-shell weld `τ_J = H_J` (§6), the
 identity both completions ride; (5) Theorem W with Lemmas S/T/T′
 (§7), the endpoint-strictness clause T′ audited against the located
 endpoint defect record on the evidence page. Every wall verdict
-prices the twin and the constant-stride ghost exactly as the page's
-own wall-pricing paragraphs do.
+tests the twin and the constant-stride ghost exactly as the page's
+own wall-test paragraphs do.
 
-Dependency outward: the collision-face pooled docket (the
+Dependency outward: the collision-face verification (the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|collision_face_ceiling]]
-lead's own OPEN ITEM block) reads steward two's SEVENTH-wall verdict;
-neither docket waits on the carry page's separately filed
-three-package pass.
+lead's own open verification obligations) reads the second stage's
+SEVENTH-wall verdict; neither depends on the carry page's separate
+verification.

@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/value_law/mu_equality_locus_l243
 desc: |
-  Approaches and exploratory material concerning L243:
-  mu equality locus, with the precise claim and its warrants in theory.
+  Two open questions behind L243's last-step dichotomy: a
+  slack-threshold law (equality EQ(r, E) exactly when the cell's slack
+  is below the strip width w_c(r), whose measured widths through r = 7
+  refute both closed-form extrapolations), and extending the dichotomy
+  and EQ-CHAR from period-1 anchor self-loops to period-k anchor
+  cycles, with the (5, +1) two-cycle {1, 3} and its block law
+  rho'' = 25 rho + 7 2^E as first instance. Neither is a theorem; the
+  cycle extension is unattempted.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

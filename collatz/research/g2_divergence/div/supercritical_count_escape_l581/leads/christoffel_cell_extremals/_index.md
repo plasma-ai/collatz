@@ -6,7 +6,7 @@ desc: |
   cells over all 33,554,430 words of length <= 24, and the primary
   model has non-mechanical extrema in 112 cells including all six
   (V,W) cells at N = 24 (unique, non-Christoffel). Neither payoff
-  collectable; the infinite-width question NOT decided. Opt-in: a
+  collectable; the infinite-width question NOT decided. Reopening: a
   canonical cell from L581's actual quantifiers plus a swap lemma.
 tags: []
 sources: []
@@ -50,7 +50,7 @@ trying a Christoffel-shaped pose at a DIFFERENT site, and that license
 was consumed legitimately here; this gravestone is the outcome, and
 the boundary stone stands unchanged.
 
-**Opt-in.** A canonical finite cell DERIVED from L581's actual
+**Reopening condition.** A canonical finite cell DERIVED from L581's actual
 quantifiers (no free conventions), plus a stated swap lemma proving
 extremum-invariance under the convention choices the derivation still
 leaves open. Any re-pose without both is one of the three disagreeing

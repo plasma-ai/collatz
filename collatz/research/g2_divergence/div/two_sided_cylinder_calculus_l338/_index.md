@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/div/two_sided_cylinder_calculus_l338
 desc: |
-  Approaches and exploratory material concerning L338:
-  two sided cylinder calculus, with the precise claim and its warrants in theory.
+  Approaches around L338 (Theorem F's least-realizer bound, the E_dyn
+  sharpening of the run-count law, Lemma R's dwell floor). The doors
+  would port the Theorem F Lean artifact into the tree; prove Lemma U,
+  the corridor-injectivity plank, where a certified occupancy exponent
+  below 1 drops the corridor channel from the spray residual (measured
+  ~0.876); and push the max-dwell census past j = 4096 to test the
+  ~3^{-k} exceedance tail and state the coupling conjecture that
+  closes hover via L335.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

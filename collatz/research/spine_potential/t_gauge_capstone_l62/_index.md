@@ -1,8 +1,13 @@
 ---
 name: research/spine_potential/t_gauge_capstone_l62
 desc: |
-  Approaches and exploratory material concerning L62:
-  t gauge capstone, with the precise claim and its warrants in theory.
+  Approaches around L62's t-gauge capstone: the two residual family
+  gaps the statement names without claiming -- class-adaptive rules over
+  unbounded parametric families, where per-member rules defeat the
+  finite pigeonhole, and history-reading global rules over families
+  with per-member firing bounds, where the never-firing prong can
+  scatter its witnesses -- plus the walled adversarial battery against
+  the dichotomy's edges, kept as evidence legs.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

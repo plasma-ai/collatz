@@ -64,14 +64,14 @@ convergent-difference witnesses across the certified ladder]], and
 which pins three-distance necessity of first entrances on the record family
 and the CF-parity split of approach directions]]. None of this is wired: no
 g2_divergence or wall page outside this claim's lead folder cites L381, and
-this claim's tier-1 campaign records its pins as wall-side only.
+this claim's tier-1 verification records its pins as wall-side only.
 
 **Where it points.** Closing (R-b) at an absolute F0 kills every W_gamma at
 every scale served by availability — the door's own closing clause — which is
 the effective face of
 [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362's ZK+- fence sentence,
 the all-intercept kill proved sign-blind with no effective content]] and the
-M3 leg priced on
+M3 leg named on
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|L363's
 m3_full_family door, which extends the per-scale kill from the canonical word
 to the full slope-1/L3 mechanical family]]: the width-L3 zero-entropy stratum

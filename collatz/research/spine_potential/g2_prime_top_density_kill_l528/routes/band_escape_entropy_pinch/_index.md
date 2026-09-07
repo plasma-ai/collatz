@@ -33,14 +33,15 @@ exit 0; ~15 s.
 ***
 
 **Route, tier 0 (author-recorded).** The two compositions below are
-**candidate proofs carrying a completed fresh-context steward cycle** —
+**candidate proofs carrying a completed independent fresh-context
+verification cycle** —
 the verdict of record (`evidence/verify/`) is REFUTED-AS-STATED at the
 frozen pin on three sentences (the c-uniform `O_c(N)` ramp count, the
 rotation-language equality, the exact-arithmetic evidence descriptor),
 with the repaired per-word pinch and the greedy all-target exclusion
 surviving the same pass; the compositions below carry the repaired
-forms, and the retained steward verdict remains ungraded, as the
-adoption note records. Consumed rows are read at their live tiers and never
+forms, and the retained verdict stands as recorded (see Present standing
+below). Consumed rows are read at their live tiers and never
 strengthened: [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 2), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
 (tier 1), and two tier-0 leads on this shelf —
@@ -99,7 +100,7 @@ from this directory.
    `x_{r_n}+1 = 2^{ρ_n+d_0}(m_0+S_n) ≤ 2^{d_0+1}(m_0+S_∞)(n+2)^c`. Block
    interiors multiply `x+1` by at most `9/4` and `r_n − r_0 ∈ [2n, 3n]`,
    so absorbing the finite prefix: **`x_t + 1 ≤ C(t+2)^c` for all `t`**
-   — the polynomial height cap. The link buys the escape-time floor its
+   — the polynomial height cap. The link supplies the escape-time floor's
    exponent.
 2. HELD — [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
    (tier 2) + [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
@@ -149,7 +150,7 @@ from this directory.
    transfer) is re-derived surviving, and link 4's quantifiers are
    REFUTED at the c-uniform ramp count (exact de Bruijn counterexample
    family) with the repaired per-word form, carried in link 4,
-   surviving the same pass. The retained verdict remains ungraded;
+   surviving the same pass. The retained verdict stands as recorded;
    (I) keeps its candidate standing. This is a verification qualification,
    not an additional mathematical link.
 
@@ -195,7 +196,7 @@ from this directory.
    boundary-order argument delivers containment, the repaired form
    carried in link 3 — and the Matveev quotation is checked faithful
    against the primary source in the same non-author pass. The retained
-   verdict remains ungraded; the composition keeps its candidate standing.
+   verdict stands as recorded; the composition keeps its candidate standing.
 
 ## The audit contacts (stated for the auditor)
 
@@ -240,13 +241,13 @@ from this directory.
   `2^{1+d_{j+1}}m_{j+1} = 3^{d_j}m_j + 1`, both of which the twin
   negates.
 
-## What this buys, and what it does not
+## What this gives, and what it does not
 
 If the candidate arguments hold, the moved corner's entire named enemy
 family below
 `c_*` dies: the canonical `c = 2` witness, the near-critical family, and
 every greedy band word at every target — the first aperiodic-word
-exclusions in the corner, repricing the corner to high-entropy band words
+exclusions in the corner, reducing the corner to high-entropy band words
 only. What remains open — the successor face — is
 **`{c ≥ c_*, h_w ≥ 1/c}`** (high-entropy band words), all non-band words,
 and the shell's strictly weaker bounded-depth pd-subsequence hypothesis
@@ -268,26 +269,23 @@ absolute constant.
 The independent fresh-context audit covered chain (I) links 1–5 as one
 statement (the telescope/T-clock seam and the counting quantifiers), and
 chain (II)'s boundary-order lemma with its Matveev specialization. The
-first pooled cycle's verdict of record is at `evidence/verify/`, and its
-probe FIRED — the de Bruijn family gives band words whose ramp-window
+first independent verification cycle's verdict of record is at
+`evidence/verify/`, and its probe FIRED — the de Bruijn family gives band words whose ramp-window
 factors are NOT c-uniformly
 `O(N)` — so the compositions above carry the repaired per-word forms;
 the enclosure of `c_*` is independently reproduced in the same pass.
 The evidence driver (`evidence/main.py`, exit 0 = green, ~15 s)
 re-certifies every finite leg from this directory.
 
-## Historical adoption and present standing
+## Present standing
 
-The owning front ADOPTED this route into the ladder's reading order at
-the pincer's flank, graded on merits: candidate proofs with runnable
-exact-arithmetic legs, consumed rows read at live tiers, no closure
-claimed. **Flag carried on chain (I):** the chain carries a fresh-context steward
-refutation-as-stated report (verify steward, root's pen), still
-ungraded; the chain's links are consumed here at candidate rung with
-that flag carried. Explicit provisional use retains these qualifications.
-The named review seams remain available, but adoption or reuse does not
-itself trigger an audit. Commission review when pivotal uncertainty
-plainly threatens substantial wasted downstream effort.
+This route sits on the ladder at the pincer's flank: candidate proofs
+with runnable exact-arithmetic legs, consumed rows read at live tiers, no
+closure claimed. **Flag carried on chain (I):** the chain carries an
+independent fresh-context refutation-as-stated report; the chain's links
+are consumed here at candidate rung with that flag carried. Explicit
+provisional use retains these qualifications. The named review seams
+remain available; reuse does not itself trigger an audit.
 
 **Composition contact, refuted as a source of new kill content.**
 The dictionary is exact: this page's `γ = (2−λ)/(λ−1)` IS the

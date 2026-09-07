@@ -36,7 +36,7 @@ unconstrained). **USS-J0** (the unified seed-support statement): *no word of
 `U` has 2-adic seed `ν(W)` of finite binary support.* This entry records why
 that one hypothesis-free statement is exactly the two open shells restricted
 to `U`-tail orbits, what is free on `U`, what separates the shells inside
-it, and the transfer instrument the join buys. L527-side material appears
+it, and the transfer instrument the join yields. L527-side material appears
 here as cross-pointers only; nothing below edits L527-side pages.
 
 ## What is free on U (the load-bearing hinge)
@@ -56,8 +56,8 @@ the bare iff with no ledger machinery attached, and
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]
 (tier 1) attaches the machinery only on its CORNER class, whose `H2_V`-word
 clause excludes every H1 word of `U` (depths → ∞ make `3d_{j+1} ≤ 2 + 5V`
-cofinally false). The unit-gap grammar is the one place currently on the
-board where the L527-side residual gets L647-grade coordinates for free.
+cofinally false). The unit-gap grammar is the one place currently known
+where the L527-side residual gets L647-grade coordinates for free.
 
 ## The two-shell identification inside U
 
@@ -90,7 +90,7 @@ orbit enemy's word need only be eventually in `U`; the ledger applies from
 the tail anchor — one page, standard, must be written before the join is
 consumed). The join (candidate): USS-J0 ⟺ [L527 ∧ L528, both restricted to
 `U`-tail orbits]. `U` covers neither shell's full residual; the boundary is
-priced exactly below.
+stated exactly below.
 
 ## The exact Diophantine form (VL)
 
@@ -139,7 +139,7 @@ design killed by that cap is recorded as the redundant control). Position
 checked against filed ground: outside L260's kill, L602's quasi-affine
 cell, L647's corner class, the collar skeleton's ray cells, and the
 sparse-twist family. If E-U survives independent audit, this is a
-digit-currency family annexation inside L527's residual stratum purchased
+digit-currency family annexation inside L527's residual stratum obtained
 by an L528-side instrument — and the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
 card supplies NO L527 instance (its own record), so E-U is currently the
@@ -161,7 +161,7 @@ pd) versus sparse strata; ownership as filed:
 | sparse, super-critical | any gaps | archimedean channel — the [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]'s N1(2)/R2 at tier-0 candidate standing, quoted in the repaired two-channel N1′ frame (`δ` and `δ̂` separate unboundedly; growth constant `4·log₂3 − 5`) | the bridge (cross-pointer only) |
 | sparse, sub-critical | non-unit gaps | NONE — unfilled flag (NT + convergent ledger become hypotheses at this boundary) | none — second flag for this front |
 
-Boundary pricing, exact: at `d = 1` the bank diverges and the dictionary
+The boundary, exactly: at `d = 1` the bank diverges and the dictionary
 FAILS (witness `(10)^∞`: realizer 1); at half-gap (`2g_j ≤ d_j`) the
 dictionary survives with Mersenne deposits (a small mintable theorem); at
 per-block criticality the convergent ledger becomes a hypothesis — the
@@ -193,8 +193,7 @@ first boundary where the join statement acquires a corner-word clause.
 ## What would upgrade this lead
 
 1. A fresh-context derivation of E-U's two stated proof obligations (one
-   page) — surviving it, the certified family files as a claim-grade kill
-   and the entry promotes.
+   page) — surviving it, the certified family files as a claim.
 2. The TAIL TRANSPORT bridge page (the join's named obligation).
 3. The two unfilled complement flags above are free-standing filing
-   targets for this front; the half-gap dictionary is the cheapest.
+   targets; the half-gap dictionary is the cheapest.

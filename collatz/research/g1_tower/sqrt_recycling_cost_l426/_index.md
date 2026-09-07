@@ -1,8 +1,12 @@
 ---
 name: research/g1_tower/sqrt_recycling_cost_l426
 desc: |
-  Approaches and exploratory material concerning L426:
-  sqrt recycling cost, with the precise claim and its warrants in theory.
+  How to join L376's PW leg and L377's SQ leg into one
+  square-root-of-height window bound for u = 1 mantissa returns below
+  the corpus fences. The single approach pins the constant c to one
+  named hyperbola form (E-form 0.2205 or N+2-form about 0.11) and
+  writes the AM-GM join as one auditable statement for independent
+  checking; the bracket [0.11, 0.22] stands until the pin is ruled.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

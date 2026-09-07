@@ -103,7 +103,7 @@ certified rung above 41/64]], and
 theta_ladder door records the exponent-raising route the K-L ladder
 makes concrete]]. Possibility, not standing: no composition is
 filed, and the interface between a certified T-count floor and the
-C-native Step 4' is part of the priced work, not a given.
+C-native Step 4' is work still to be done, not a given.
 
 **What would upgrade it.** An exact-arithmetic feasible point for
 the k = 3 Krasikov-Lagarias system with certified Perron value
@@ -120,6 +120,6 @@ conjecture becomes corpus-grade data.
 
 **What it does not say.** Nothing here moves standing. The door
 stays dormant until the bound lands, L83's provenance flag stays
-priced exactly as its statement writes it, the gamma_3 identity
+exactly as its statement writes it, the gamma_3 identity
 stays a conjecture (the certificate anchors one side of it; it
 proves no identity), and the literature values stay tier-0 context.

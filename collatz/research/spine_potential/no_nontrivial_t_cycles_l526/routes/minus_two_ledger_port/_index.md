@@ -5,7 +5,7 @@ desc: |
   conductor reads the Archimedean sign for A >= 3, so L526 there is
   equivalent to the producer gap H: plus-cell cycle existence never
   yields u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
-  uniform in m. The closure-blindness lemma prices the bridge: no
+  uniform in m. The closure-blindness lemma shapes the bridge: no
   residue-level functional mod Delta can be the producer. Foreign
   tools: x^2 + 2y^2 representations, ring class fields of
   Z[sqrt(-2)], theta series. Lead language throughout.
@@ -25,9 +25,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 A reformulation route per the corpus law's reformulation-entry contract:
-implication direction and bridge obligation stated below, and the grade
-prices the bridge, not the reformulation. Tier-0 throughout. The
-corner-parity ancestor of this statement lives on
+implication direction and bridge obligation stated below; the route's
+standing rests on the bridge, not the reformulation. Tier-0 throughout.
+The corner-parity ancestor of this statement lives on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quadratic_genus_sign_ledger/_index|the
 quadratic genus sign ledger]]; this entry is the all-parity, one-bit
 form of its ledger half together with the proved wall that reshapes what
@@ -77,7 +77,7 @@ theory of x^2 + 2y^2 (representability = local solvability at
 h(-8) = 1), ring class fields of Z[sqrt(-2)], theta-series /
 half-integral-weight analytics for represented multiples.
 
-## The bridge obligation, priced honestly
+## The bridge obligation, stated honestly
 
 **The closure-blindness lemma (the wall that shapes the bridge).** Let
 Q(x) be any integer functional of a window integer x whose residue mod
@@ -107,7 +107,7 @@ prediction: at the twin's one nontrivial conductor (139, where
 functionals (x, x+1, 2x+-1, element sums and products, power sums,
 alternating sums, S-partials) hits +-sqrt(-2) mod 139. Until the bridge
 is proved and filed as its own claim, a "stronger statement" is two
-open problems -- this entry's grade prices exactly that.
+open problems -- this entry's standing reflects exactly that.
 
 ## Supporting facts folded in
 
@@ -162,8 +162,8 @@ local predicate (and the mod-2^h fixed-point demand constructed en
 route is identically satisfied, L118(A) in action);
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] -- no
 monotone certificate; L575(iii) -- no word family proposed; the
-corner_window door's bar -- H scores ZERO today on both amendment
-halves (no class killed at any depth, no remainder priced), the same
+corner_window door's bar -- H scores ZERO on both amendment
+halves (no class killed at any depth, no remainder cost bounded), the same
 zero-score class as L573/L574, said plainly: its value is structural
 (F4c's surviving shape: arithmetic that is not a residue certificate
 at all, a symbol-of-the-quotient obstruction); walled doors -- no
@@ -190,7 +190,8 @@ arithmetic, not genus.
 
 The identity minted and audited (mechanical); any producer fragment --
 a single forced non-definitional symbol at any plus cell -- would be
-the first nonzero purchase on this route and would immediately price a
-re-grade; a foreign-tool bridge (theta-series or class-field statement
+the first nonzero kill content on this route and would immediately
+call for reassessment; a foreign-tool bridge (theta-series or
+class-field statement
 about represented multiples of Delta) that couples to L371's strip
 would move the route to door-grade material for the owning front.

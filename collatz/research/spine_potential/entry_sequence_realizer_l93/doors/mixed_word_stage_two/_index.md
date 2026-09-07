@@ -42,7 +42,7 @@ from single-shadow recurrence to the full germ inventory: impossibility
 mechanisms could no longer restrict attention to orbits recurring at one germ.
 The recurrence program held by the
 [[research/spine_potential/entry_sequence_realizer_l93/doors/family_entry_recurrence/_index|family_entry_recurrence]]
-door names exactly this multi-germ chaining as one of its two priced leak
+door names exactly this multi-germ chaining as one of its two quantified leak
 channels, so stage 2 is where that program's cold-re-entry channel either widens
 or closes.
 
@@ -51,5 +51,5 @@ U = V_1^{m_1} g_1 V_2^{m_2} g_2 ... with explicit gap words g_i, then an
 exact computation of the arrival depth at x_{W_{i+1}} as a function of
 the gap word -- (V3) prices the arrival depth against the point where
 the orbit's word first departs from W_{i+1}'s stream, so the question
-reduces to which arrival depths the gap words can buy. Nothing here is
+reduces to which arrival depths the gap words can reach. Nothing here is
 blocked; it is unstarted.

@@ -1,8 +1,14 @@
 ---
 name: research/models_computation/tag_system_equivalence_l17
 desc: |
-  Approaches and exploratory material concerning L17:
-  tag system equivalence, with the precise claim and its warrants in theory.
+  One walled refutation program against the exact simulation:
+  word-by-word falsification of the segment inventories with
+  phase-overlap consistency, two independent steppers diffed on an
+  exhaustive word corpus, composition replayed against exact T-orbits
+  (halt word, checkpoints, step counts), the charter bridge tested as an
+  interleaving decomposition rather than a vacuous iff, and pressure on
+  the weakest joints. Every attack closed against the _proof.md
+  inductions; no live approach is recorded.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -21,9 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open — a lead (a composition of filed budgets), candidate proof
-awaiting adversarial audit; tier 0, author-recorded.** It closes the open
-sub-item of
+**Status: open — a lead (a composition of L578's recorded budget
+inequalities), candidate proof awaiting adversarial audit; tier 0,
+author-recorded.** It closes the open sub-item of
 [[research/g1_tower/u2_collar_l381/leads/fiber_condition_is_the_telescope_error/_index|the
 fiber-condition lead]] (window length against the window's own least
 anchor value).
@@ -76,7 +76,7 @@ below-threshold initial segment remain anywhere.
    while the right grows by `< (9271/9180)² < 1.02`. So `t_n ≥ 100`
    (i.e. `log2 x_{e_n} ≥ 99`) suffices. ∎
 
-## What this settles for the front (spawn-relevant)
+## What this settles for fiber-face programs
 
 Any fiber-face program aimed at the H1 witness stream: the horn "a
 bounded mantissa ratio/class recurs along a subsequence large enough for

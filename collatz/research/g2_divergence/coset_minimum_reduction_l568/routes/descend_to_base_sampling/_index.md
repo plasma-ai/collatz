@@ -39,7 +39,7 @@ coset at (19,12) contains 1 at offset 370 = dlog_2(13) = dlog_2(D_prev)
 at the dlog of the previous conductor, and every telescoped floor must
 state how the descended anchors avoid it.
 
-**The reduction this buys.** Windowed repulsion at all rungs, on the
+**The reduction this gives.** Windowed repulsion at all rungs, on the
 sampled window class, is equivalent to: the twist-dlog walk avoids the base
 conductor's finitely many low-value offsets (computed at (19,12): planted
 heads 1@370, 3@1082, 9@89, 13@740, 25@261, 27@801, first unplanted 35@963).

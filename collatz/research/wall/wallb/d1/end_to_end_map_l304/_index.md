@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/end_to_end_map_l304
 desc: |
-  Approaches and exploratory material concerning L304:
-  end to end map, with the precise claim and its warrants in theory.
+  The three gaps between L304's planks and the unclaimed amortization
+  lemma. G0: no nontrivial cycle, needed outright since cycle
+  Phi-minima break the interface (external floors cited, not verified
+  here). G1: kill H1, the cascade/tower horn, whose live content is
+  the deep-top sub-face (depths diverging at liminf density >= 1/L3).
+  G2': kill H2, the top-density horn, where BL4's (1,1,0)^R word
+  family realizes H2's statistics, so a kill must read integral germ
+  lock-in, not density bookkeeping.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

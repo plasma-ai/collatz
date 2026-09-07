@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b2/class_a_statistics_l32
 desc: |
-  Approaches and exploratory material concerning L32:
-  class a statistics, with the precise claim and its warrants in theory.
+  Attacks on and refinements of L32, deriving Terras-type stopping (rate
+  exp(-k/200)) and Korec-type dips (theta = 0.97) for every (2,3) parity
+  system from Ax1-Ax3 alone. The walled door spent Ax3's full C2 N^(1/2)
+  slack on heavy itinerary words; the proof's own counting kills it
+  (o(N) at fixed depth, O(N^0.85) under the depth cap k <= (1/2) log2
+  N). The dormant door would sharpen constants toward the binomial rate
+  D(11/20 || 1/2) and the Korec exponent log 3 / log 4; no consumer
+  needs it.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -62,9 +62,9 @@ the tag step and kill syntactic certificate classes; here both the relation
 a `W_k` presented as a size-only or residue-affine functional of record
 values likely dies to an L51-style forcing transported to record
 granularity — that transported forcing is the PRE-REGISTERED KILL TEST to
-run before funding any interpretation search; size-only covering families
-die on the constant-stride ghost outright (its record pairs are all
-consecutive sizes). The tropical limitedness toolbox does not import:
+run before any interpretation search is attempted; size-only covering
+families die on the constant-stride ghost outright (its record pairs are
+all consecutive sizes). The tropical limitedness toolbox does not import:
 value-function recognizability over a regular language fails at the
 integer-realizable carry language's non-regularity (L114/L69, tier 1).
 
@@ -77,4 +77,5 @@ pairs the candidate covering observable is the coupling
 **First increment.** A coverage audit — the fraction of composed record
 pairs `W_depth` already covers, stratified by pd/non-pd and depth movement
 — makes the uncovered stratum's shape visible; then the pre-registered
-kill test above decides whether interpretation search is fundable at all.
+kill test above decides whether an interpretation search is worth
+attempting at all.

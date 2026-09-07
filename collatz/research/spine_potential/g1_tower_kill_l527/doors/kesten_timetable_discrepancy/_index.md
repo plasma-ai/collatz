@@ -30,7 +30,7 @@ tower kill would follow from equidistribution technology alone.
 The Kesten half of the played machinery is held:
 [[library/dynamics_symbolic|the symbolic shelf's Kesten
 1966 card carries the bounded-remainder characterization this
-route priced]] (Dupain-Sos is not held); the route is walled, so
+route invokes]] (Dupain-Sos is not held); the route is walled, so
 no proof path consumes it here.
 
 **The wall.** Cofinality-vs-rate mismatch, categorical rather

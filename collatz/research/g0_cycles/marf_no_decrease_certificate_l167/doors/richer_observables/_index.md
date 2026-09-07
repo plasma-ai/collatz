@@ -6,7 +6,7 @@ desc: |
   scale-mixing potentials -- or non-linear-form observables with
   unbounded orbit nu2 but no entry jump. The climb-entry jump is
   finite in any FIXED linear form, so such atoms leave the killed
-  class; the margin data prices the entry fee: a survivor must
+  class; the margin data fixes the entry requirement: a survivor must
   absorb a +K(L3-1) log-gain on all-ones windows.
 tags: []
 sources: []
@@ -39,7 +39,7 @@ pinned by finitely many low digits away from its jump locus, and the
 jump hits each atom linearly and independently. An observable
 violating either fact evades the recession reduction -- the linear
 program simply has no row for it. But the margin face is a real
-price, not bookkeeping: with the Archimedean atom normalized
+quantitative demand, not bookkeeping: with the Archimedean atom normalized
 (alpha >= 1), the best candidate in the killed class overshoots by
 exactly K(L3-1) at every tested template, and the binding window is
 the all-ones (deep climb) window. Any survivor must produce a
@@ -50,11 +50,11 @@ observables are gamma-absorbable and dead (Annex B); cutoffs and
 monotone rescalings are dead (Annexes B, C); the survivor has to be
 genuinely scale-mixing.
 
-**What entering here buys.** The clause-inventory reading of the
+**What entering here would establish.** The clause-inventory reading of the
 kill says the format died because its congruence side was too weak
 to stabilize its single order-consuming atom. A working scale-mixing
 atom would be the first order-coupled congruence observable in the
 program -- exactly the "richer order-coupled atoms" the inventory
 names as the survivor requirement -- and would carry past this kill
 to face the amortized (Proposition 2) and lexicographic (Annex D)
-walls with new rows the linear program has never priced.
+walls with new rows the linear program has never carried.

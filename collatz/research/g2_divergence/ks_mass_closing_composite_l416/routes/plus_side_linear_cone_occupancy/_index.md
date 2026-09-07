@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy
@@ -24,13 +24,13 @@ box scans certifying the box-scoped maxima (52 at B=2 below 2^14,
 106 at B=3 below 2^17, each attained uniquely), prefixwise checks
 of the Lambda ledger and certified rational checks of the
 displayed linear cone, and the windowed-pigeonhole and syndetic
-checks behind the purchase paragraph, on four real in-strip
+checks behind the implication paragraph, on four real in-strip
 rides. Integer/Fraction arithmetic only.
 
 ***
 
 **Status: open.** Reformulation route on the strip
-face, built on the twin-side pricing of the sign separator
+face, built on the twin-side treatment of the sign separator
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1 per the live
 ledger row).
 
@@ -50,7 +50,7 @@ box-scoped maxima, not global champions -- the evidence leg also certifies
 a 142-step STRIP(3) ride from x_0 = 4143031 -- and the leg exhausts the
 stated boxes and checks the ledger and cone at every witness prefix.
 
-**The purchase.** Via the source program's dyadic-block occupancy clause
+**The implication.** Via the source program's dyadic-block occupancy clause
 (registry row L325(c), quoted at its recorded standing -- re-cite the live
 ledger row before consuming), an in-strip-forever plus ride is forced into
 positive-fraction occupancy of dyadic blocks. The forcing is a windowed
@@ -89,7 +89,7 @@ Three consequences, in order:
 
 So the in-strip-forever adversary of L321(iv)'s +1-only pinch face is the
 **positive-fraction dyadic-occupancy adversary**, and plus-side in-strip
-finiteness is purchased by:
+finiteness follows from:
 
 > **NO-PERSISTENT-DENSITY**: no divergent T-orbit occupies a positive
 > fraction of a dyadic block at infinitely many scales.
@@ -100,12 +100,12 @@ The syndetic form of the forcing means a strictly weaker statement already pays:
 > a dyadic block at a set of scales of positive lower density.
 
 `NO-SYNDETIC-DENSITY` rules out less (sparse-scale adversaries survive it), so it
-is the cheaper purchase, and `NO-SYNDETIC-DENSITY` implies plus-side in-strip
+is the weaker hypothesis, and `NO-SYNDETIC-DENSITY` implies plus-side in-strip
 finiteness by the same three steps. Where "density-one" appears in this route it
 means positive first-order density, never occupancy fraction tending to one --
 the pigeonhole delivers a constant, and the boxed statements ask for no more.
 
-**Where the purchase sits against the DIV floor.** Registry row L327(c) names
+**Where the implication sits against the DIV floor.** Registry row L327(c) names
 the realization shapes of the floor -- "non-summability suffices, e.g.
 V_j ~ 2^j/j on average, or bounded-fraction occupancy on an infinite sparse set
 of scales" -- and localizes the closer: a constant per-block density bound can
@@ -122,18 +122,18 @@ infinity.
 Relative to the DIV-face close the statement is weaker-but-informative -- the
 KS-mass composite implies far more; the value is that the twin theorem becomes
 the easy bounded-box sign of one two-sided ledger pinch while the plus side is
-priced in a genuinely different currency (occupancy mass, not ledger
+controlled by a genuinely different quantity (occupancy mass, not ledger
 positivity), at a bounded gap between the scales where that mass is forced.
 
-**Posed sub-problem (what a child attacks).** Attempt NO-PERSISTENT-DENSITY
+**Posed sub-problem.** Attempt NO-PERSISTENT-DENSITY
 from in-tree rows at their recorded standing -- the dwell caps of registry
 row L343(b) and the entry/landing caps of registry row L330(b)/(d) -- plus
 at most one new counting lemma. If it composes, a corner of the strip face
 closes at composable tier; if it visibly cannot, the failure isolates which
 entry class (down-entries at density) carries the remaining strip
-difficulty -- a priced output for the DIV-face program either way.
+difficulty -- informative for the DIV-face program either way.
 
-**Pricing note on the posed sub-problem.** The cited inputs are per-block
+**Difficulty note on the posed sub-problem.** The cited inputs are per-block
 constant-fraction statements: L330(b) caps up-entries into B_j at
 2^(j-1)/3 + 4 (about 1/6 of block odds), L330(c)'s crossing calculus caps
 entries-from-above by the down-crossings of 2^(j+1), themselves at most
@@ -150,7 +150,7 @@ across scales (the syndetic confinement above names the coupling length:
 windows of 4B + 3 consecutive scales); per-block sharpening of the cited
 constants cannot compose to either boxed statement.
 
-**First probe (run; see evidence/).** The one-page write-up is the purchase
+**First probe (run; see evidence/).** The one-page write-up is the implication
 paragraph above; the evidence leg certifies, in exact integer/Fraction
 arithmetic, the exhaustive box maxima, the ledger and cone at every witness
 prefix, the window count and confinement, the pigeonhole bound and index
@@ -158,18 +158,18 @@ confinement, and the syndetic width and climb facts, at every window endpoint
 along four real in-strip rides. Its honest limit: real rides are short
 relative to their seeds, so the checks certify the inequality chain at
 concrete K, never a non-vacuous asymptotic density -- no infinite ride is
-known, and the purchase argument is a conditional structure statement about a
+known, and the implication argument is a conditional structure statement about a
 hypothetical one.
 
 **Registers.** State machine: the strip automaton reading the parity word,
 the +1 entering as the Lambda increment at each odd transition. Geometric:
 the cone is the horocyclic shadow of the affine walk at bounded height
 (see the affine walk lead under
-[[research/g2_divergence/coset_minimum_reduction_l419/leads/affine_iwasawa_walk_home/_index|L419's ladder]]).
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/affine_iwasawa_walk_home/_index|L419]]).
 
 **Sign-site.** The +1's own Lambda stream finances exactly the linear
-growth that the occupancy currency kills -- the pinch is priced where the
-stream feeds.
+growth that the occupancy argument kills -- the pinch is accounted for where
+the stream feeds.
 
 **Fences.** Consumes the strip hypothesis only; no Fourier object (the
 L404 pricing is not touched); no Baker input; the L417 RIDER is not spent.

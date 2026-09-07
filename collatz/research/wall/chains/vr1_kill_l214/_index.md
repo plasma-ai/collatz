@@ -1,8 +1,14 @@
 ---
 name: research/wall/chains/vr1_kill_l214
 desc: |
-  Approaches and exploratory material concerning L214:
-  vr1 kill, with the precise claim and its warrants in theory.
+  Approaches around L214's Lemma Q decomposition, in which the
+  per-residue offsets between a -1 source class and its blocked +1
+  partner are quantized to the lattice 3^r 2^k and only their sign
+  carries content. The dormant question is whether any of the three
+  negative cells within the enumeration caps (the K2 witness hits at
+  t = 1, 2, 3) is forced by (r, E, k) data alone, through a level-up
+  identity predicting the offset sign, or whether the 3-cell residue
+  is irreducibly enumerative. Unpushed.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

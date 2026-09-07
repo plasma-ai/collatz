@@ -7,7 +7,7 @@ desc: |
   satisfiable yet carry zero R4 mass; every natural globalization
   collapses onto divergence; the surviving obligation R4-U is
   capped — lowest-endpoint read density below 2^-13, so
-  near-criticality buys no mass.  Beside these, the exact (h, B, j)
+  near-criticality yields no mass.  Beside these, the exact (h, B, j)
   lowest-endpoint read classification.  Tier 0.
 tags: []
 sources: []
@@ -405,7 +405,7 @@ largest being `1.200514e-04 = 0.9834... * 2^-13` at `(1054, 665)` and the
 smallest `3.120040...e-05 = 0.2555... * 2^-13` at `(4048, 2554)`.
 
 **(c) Consequence — near-criticality is a dead route for R4.** A larger margin
-does **not** buy read supply. `(1054,665)` has margin `22,906.8...` —
+does **not** yield read supply. `(1054,665)` has margin `22,906.8...` —
 `47.8...` times `(84,53)`'s `478.397...` — yet its read density is under
 double `(84,53)`'s and still sits beneath `2^-13`. The two effects cancel by
 construction: a larger margin admits more endpoint scales `h` (gaining `~M`),
@@ -483,8 +483,8 @@ densities are computed for the 67 near-critical rungs with `K <= 3000`
 Clause 4's enumeration is of coprime pairs (the stated scope); the
 non-coprime extension is recorded beside it.  The general-endpoint
 extension of clause 1's coordinate (every endpoint, not only the lowest) is
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach]]'s
-lane; the tape-rigid designated-state family and the gap-criterion converse
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach]]'s;
+the tape-rigid designated-state family and the gap-criterion converse
 are
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]'s.
 Cross-link

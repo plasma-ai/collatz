@@ -24,11 +24,10 @@ updated: 2026-09-05T00:54:50Z
 **Status: open route (tier 0 throughout, author-recorded). This panel is the
 value-coordinate under-chart of
 [[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/_index|cross_horn_live_board]]:
-the incumbent board predates the tape family L684–L689 and prices its G1
+the incumbent board predates the tape family L684–L689 and states its G1
 branch in orbit vocabulary and its G2' branch in window/coset vocabulary;
 this panel names the shared conclusion currency — binary support of `nu(w)`
-— and charts where each horn's terminal gap lives in VALUE coordinates. The
-owning front adopts, ranks, or grades it dead.**
+— and charts where each horn's terminal gap lives in VALUE coordinates.**
 
 ## The chart
 
@@ -91,8 +90,8 @@ h1_appearance_floor C2 as held.
    band-return floors — adversarial audit
    of the floor derivation (audit surface named on
    [[research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|band_return_seed_floors]]);
-   (c) widened lemma + comb ceiling + AMV retrieval (g1 audit fold +
-   research purchase); (d) theta half-row fresh-context audit + the
+   (c) widened lemma + comb ceiling + AMV retrieval (g1 audit fold plus
+   new research); (d) theta half-row fresh-context audit + the
    `theta = 1/2` endpoint (g2p). On ALL landing, every structured stratum
    of the axes above is dead at candidate-or-better strength on both horns,
    and the enemy set is exactly R.
@@ -147,11 +146,11 @@ h1_appearance_floor C2 as held.
 6. **GAP — the G2' bookkeeping the principle does not touch (owners on the
    incumbent board):** the KS-mass debts and two-band cash-out (board entry
    6), SAT density + seam (entry 8), DEEP coset weld under the binding
-   design rule (entry 9), face-freeze semantic adoption (entry 10). These
+   design rule (entry 9), the face-freeze reading choice (entry 10). These
    are orbit-side programs the value chart cannot substitute for; the
    principle removes their aperiodic residue only.
 7. **HELD/assembly — with 3–6 closed, entry 1 recombines L527 ∧ L528 → L529
-   in the kernel.** Nothing here shortens the incumbent board's docket;
+   in the kernel.** Nothing here shortens the incumbent board's gap list;
    link 5 gives its entries 3 and 8/9 a shared value-chart address and one
    candidate mechanism instead of two unrelated missing theorems.
 
@@ -165,7 +164,7 @@ the deposit-side placements (parity-quota extinction; theta-bracket
 half-row) address per this rule; their common boundary is R's criterion
 above.
 
-## Gaps docket (beyond the map's own)
+## Further gaps (beyond the map's own)
 
 1. g1's block-height criterion card is absent from this tree;
    placement in link 4's ground is provisional
@@ -182,12 +181,12 @@ above.
    statements (owners g2p / g1) — open regardless of link 5's unification;
    the unification only removes the duplication.
 
-## Owner's adoption — the G1 leg (the L527 front's grade)
+## The G1 leg, read from L527's side
 
-**ADOPTED as the value-coordinate under-chart of the G1 terrain** (the
-owning front's pen; tier 0 throughout, links read live at adoption).
-Scope of this grade: the G1 leg — links 1–5 as they bear on L527; the
-G2' bookkeeping (link 6) is the other horn's to grade. Three riders:
+**This panel is the value-coordinate under-chart of the G1 terrain** (tier
+0 throughout, links read live at the time of writing). Scope of this
+reading: the G1 leg — links 1–5 as they bear on L527; the G2' bookkeeping
+(link 6) belongs to the other horn. Three riders:
 
 1. **Link 2's standing, read live:** L601 is proved tier 0 AND carries a
    fidelity-defect return of record (disclosure seam; math core
@@ -196,8 +195,8 @@ G2' bookkeeping (link 6) is the other horn's to grade. Three riders:
    link 2 INFORMS navigation and supports nothing — consistent with the
    panel's own tier honesty, made explicit here.
 2. **Link 3's mint (owner: g1) is acknowledged as this front's debt** —
-   the trichotomy/discharge mint remains staged behind the id budget and
-   the verify wake; it rides this front's roadmap, not silently.
+   the trichotomy/discharge mint remains to be made; it rides this
+   front's roadmap, not silently.
 3. **The toll landing supplies link 5's G1 face its first concrete
    payer:** the depth-event cap (`k_N ≡ −q_N 3^{−O_N} (mod 2^Λ)` against
    digit supply, `+1` spent as deposit positivity) is exactly the

@@ -3,8 +3,8 @@ name: research/g0_cycles/hercher_ladder_stall_l119/leads/tower_confinement
 desc: |
   Open lead: a recorded confinement observation on the per-m
   exclusion ladder -- through band ~100 the live tower is confined
-  to K = a*q_43 + b*q_42 with K >= q_43 -- graded two-line mintable
-  but never minted; conventions (band range, coefficient domain)
+  to K = a*q_43 + b*q_42 with K >= q_43 -- judged provable in two
+  lines but never minted; conventions (band range, coefficient domain)
   must be pinned at mint time. Tier 0.
 tags: []
 sources: []
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** A **lead**, not a claim; tier 0. A durable
-observation recorded from a grading pass over the per-m ladder
+observation recorded on the per-m ladder
 machinery that [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]
 anatomizes, kept so the mintable statement is not lost.
 
@@ -32,7 +32,7 @@ Through band ~100, the live tower is confined to
 
 (q_42, q_43 the 42nd and 43rd convergent denominators of log2 3;
 q_43 = 205632218873398596256 is L119's stall value K >= q'). The
-grading pass judged the statement "two-line mintable" from the
+statement is judged "two-line mintable" from the
 ladder's own fixpoint structure: the stall pins the floor at q_43,
 and the reachable rung values above it are combinations on the top
 two denominators.

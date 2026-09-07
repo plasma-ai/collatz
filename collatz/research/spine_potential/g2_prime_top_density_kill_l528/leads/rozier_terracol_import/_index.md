@@ -7,7 +7,7 @@ desc: |
   BOTH endpoints). The asymptotic Div-only exclusion instantiation is
   dead — no L326 consumption, and its o(1) slope needs unproved
   q = o(n). Surviving object: the exact finite tail-minimum bound,
-  the sharpest priced form of the reset-chain funding-cap question.
+  the sharpest quantitative form of the reset-chain funding-cap question.
 tags: []
 sources: []
 status: open
@@ -49,7 +49,7 @@ counts — the import is faithful, not paraphrase.
 559/593 window ends have `v2(x+1) ≤ 3`: the paradoxical species is
 overwhelmingly shallow-pd at BOTH endpoints. The full distributions are
 in the evidence. This puts the carry-financed exceptional windows in the
-shallow band the L528 horn prices — window financing and bounded-depth
+shallow band the L528 horn targets — window financing and bounded-depth
 returns are one terrain here, not two.
 
 **The obstruction (what died).** The advertised upgrade — bracket
@@ -72,4 +72,4 @@ tail minima of a divergent orbit, or a per-window exact cap replacing
 the slope law. Either would make this the funding-cap half of
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience/_index|reset_chain_transience]]'s
 missing object; the residual corpus-original question (value-record ↔
-depth-record coupling) stands unpriced.
+depth-record coupling) stands unquantified.

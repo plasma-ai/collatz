@@ -5,21 +5,21 @@ desc: |
   the mechanism's true boundary past the shell (open; the
   two-unit-defect leg won at tier 0 by L576 pending audit), the
   BCZ/subspace gcd-upper-bound road on the necklace conductor
-  (open), the level-uniform certificate route priced out by the
-  saturation law (dormant), and the graded backlog of unexplored
+  (open), the level-uniform certificate route made impractical by
+  the saturation law (dormant), and the recorded backlog of unexplored
   shell-ascent approaches to the depth-ladder / trade-calculus
   ground (dormant).
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors
 
 [[research/g0_cycles/area1_shell_l372/_index|..]]
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse/]]: Open door (bar fixed before pricing): extend the shell mechanism to
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse/]]: Open door (bar fixed before any attack): extend the shell mechanism to
 r distinct signed unit seams via the r-free staircase cover (Cond_r)
 plus a usable depth collapse UC_mS at Cond_r-failing levels; the
 open content is purely Archimedean. First rung r = 3. Depth-free
@@ -52,11 +52,11 @@ r >= 3 family is re-classified by the area_r_usable_depth_collapse
 door. The 4-term S-unit premise and 92.8/76.0 split are repaired as
 unsupported.
 
-[[research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent/_index|unexplored_leads_shell_ascent/]]: Dormant door: the graded backlog of unexplored approaches to the
+[[research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent/_index|unexplored_leads_shell_ascent/]]: Dormant door: the recorded backlog of unexplored approaches to the
 depth-ladder / trade-calculus ground of the shell ascent -- the
 unit-depth excess problem, its posed carry lemma, two
 reformulations that open published literatures, and a
-counterexample-backed deformation fixture. Survey-graded rows,
+counterexample-backed deformation fixture. Surveyed rows,
 never pushed past their first tests; exact identities re-verified
 by this door's evidence leg.
 
@@ -68,6 +68,6 @@ doors here sit on the far side of the shell theorem's mechanism: one
 asks what replaces the single-unit collapse at area 2, one extends
 the mechanism to r distinct signed unit seams, one recasts
 the no-nontrivial-cycles statement as a gcd upper bound for subspace
-machinery, one prices the certificate route the mechanism made
-unnecessary at area 1, and one holds the graded backlog of unexplored
+machinery, one quantifies the certificate route the mechanism made
+unnecessary at area 1, and one holds the recorded backlog of unexplored
 shell-ascent approaches.

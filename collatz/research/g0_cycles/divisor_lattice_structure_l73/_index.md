@@ -1,8 +1,13 @@
 ---
 name: research/g0_cycles/divisor_lattice_structure_l73
 desc: |
-  Approaches and exploratory material concerning L73:
-  divisor lattice structure, with the precise claim and its warrants in theory.
+  Refinements of L73's relation lattice L_p. The one direction recorded
+  is lifting the modulus to p^2: L_{p^2} is a sublattice of L_p of index
+  1 or p, a Wieferich-type dichotomy per prime, so in the index-p case
+  p^2-divisibility thins the lattice by a factor p. Which primes lift,
+  and what global p^2-density would give size or counting arguments on
+  window pairs, is unexplored; dormant because the band's consumers use
+  per-ray valuations (L76) instead.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

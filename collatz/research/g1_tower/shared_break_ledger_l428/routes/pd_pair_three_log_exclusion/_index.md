@@ -27,12 +27,11 @@ Minted as L595 — see collatz/theory/g1_tower/L595_pd_pair_three_log_exclusion/
 **Status: open — candidate proof awaiting independent verification,
 Conditional on the archimedean linear-forms import for the `u ≠ 1` face
 (the `u = 1` slice runs on [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
-tier read live, no import).** The route's engine is single-front-authored
-and its import row is not yet a corpus row: it MINTS only after (i) the
-import row exists as a source-carried claim (the same gate the sibling
-route `dlog_linear_forms_trichotomy` names; the row's consumer spec rides
-both) and (ii) an independent seat re-derives the budget chain. Until
-then this page is the statement of record at lead strength.
+tier read live, no import).** The route's engine is author-recorded;
+its import row is now L591 and the exclusion is minted as L595 (tier 0,
+conditional on L591 for the `u ≠ 1` face). What remains is an
+independent re-derivation of the budget chain; the statement of record
+lives on L595 and this page keeps the route narrative.
 
 ## The statement (mint-ready, verbatim)
 
@@ -121,7 +120,7 @@ The H1 corollary: Q_n → ∞ along pd anchors (L577(E)) makes every late pd
 anchor positive-clearance and δ_n ≥ Q_n/5 → ∞ (L578(a)); apply the engine
 at every late n and invert the monotone δ*(M).
 
-## Relation to the sibling route (adopt-or-challenge run)
+## Relation to the sibling route
 
 Same instrument family and the SAME import gate as
 `dlog_linear_forms_trichotomy` (the 2-adic leg: Yu / Bugeaud–Laurent caps
@@ -165,5 +164,4 @@ consumes Evertse.
 Linear forms in logarithms applied to 3x+1 structures are classical on
 the cycle side (Steiner; Simons–de Weger). No published application to
 the divergent-side pd/witness structure is known to this corpus, but the
-primary-source pass has not run — it rides the scout's docket beside the
-import row's transcription task. No novelty language until it lands.
+primary-source pass has not run. No novelty language until it lands.

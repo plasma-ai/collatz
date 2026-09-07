@@ -1,9 +1,13 @@
 ---
 name: research/g0_cycles/locked_block_exclusion_l368/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  locked-block exclusion. One directory per idea; tier-0 by
-  construction.
+  Leads on the locked-block exclusion, both open navigation
+  observations: the cut-backchain identity (the gamma-backchain this
+  claim reads for the lock dichotomy and the divergence side's cut-set
+  chain are one preimage chain of one cut) and the two-binade calculus
+  (three doors in two areas name the same missing extension of the
+  two-letter cut-dichotomy engine). Both are author-recorded and
+  assert nothing about standing.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
@@ -43,7 +47,8 @@ for different verdicts with neither consulting the other's chain certificates.
 The two-binade calculus composes atop it: three doors in two areas — this
 claim's multi-block extension, L348's cross-block corridor complexity, L329's
 multi-block pinning — name the same missing two-binade extension of the same
-proved cut-dichotomy engine, with L413's certified chain walk as its funded
-compute and the L329(f)/L93 realizability fences as its design gate. Both leads
-are navigation observations only — they name shared infrastructure, transport,
-and design constraints, and assert nothing about standing.
+proved cut-dichotomy engine, with L413's certified chain walk as its
+computational approach and the L329(f)/L93 realizability fences as its design
+gate. Both leads are navigation observations only — they name shared
+infrastructure, transport, and design constraints, and assert nothing about
+standing.

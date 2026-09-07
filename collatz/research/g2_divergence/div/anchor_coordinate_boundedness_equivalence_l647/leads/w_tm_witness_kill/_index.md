@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill
@@ -27,7 +27,7 @@ through 2^1024, 256 prefix A1/Phi identities, the formal Thue-Morse
 functional equation through coefficient 511, and the Bugeaud-Yao
 import's numerical hypotheses at (p,w,r,s) = (2,7,1,243); the
 preserved primary-source audit and the paper's digest receipt ride
-as adopted assets.
+as recorded assets.
 
 ***
 
@@ -97,13 +97,14 @@ would be the family statement this entry expressly does not make.
 no independent verification of the published theorem beyond hypothesis
 checking; no twin statement; nothing beyond the single word `W_TM`.
 
-## Adversarial standing and grading record
+## Adversarial review record
 
 **Standing.**  The mathematical chain has survived one hostile
-fresh-parameter grading cycle by the work's reviewer; the card stays
-**tier 0** (one grading cycle, not an independent steward cycle).
+fresh-parameter review by the work's own reviewer; the card stays
+**tier 0** (an author-side review, not an independent fresh-context
+verification).
 
-**Grading facts of record.**
+**Review facts of record.**
 
 1. **The chain survived.**  Fresh macro-carry, 2-adic weld, A1, and
    functional-equation legs (23 macro cells, 3 deep welds at
@@ -119,13 +120,13 @@ fresh-parameter grading cycle by the work's reviewer; the card stays
    to transcendence; this card's hypothesis set lists it anyway — a
    harmless superset (it holds: `243 < 2^14`).  No rate is claimed, so
    nothing changes.
-3. **Repaired at grading — the source package.**  The evidence
+3. **Repaired at review — the source package.**  The evidence
    package's preservation claims were false as filed: the audit
-   document listed session artifacts (scripts, transcripts, the PDF
+   document listed working files (scripts, transcripts, the PDF
    itself) that were not committed, the digest receipt named a
-   vanished session path (a no-other-worlds violation), and the
-   evidence entry only regex-matched the receipt text.  Repairs in
-   place: the author manuscript is shelved at
+   machine-local path no longer present (a self-containment
+   violation), and the evidence entry only regex-matched the receipt
+   text.  Repairs in place: the author manuscript is shelved at
    [[library/diophantine_rational_approximation|the library/_index.md]]
    (digest byte-equal to the receipt), the receipt names the shelf
    holding by corpus path, the evidence entry hashes the shelf bytes,

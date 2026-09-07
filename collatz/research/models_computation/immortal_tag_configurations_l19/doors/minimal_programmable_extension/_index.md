@@ -28,9 +28,9 @@ Kurtz--Simon 2007), while the exact \(3n+1\) instance sits below every known
 construction -- this claim's tag costume (L17/L19) simulates the instance, but
 the instance programs nothing. Pose the boundary itself as the object: what is
 the SMALLEST extension of the exact \(3n+1\)/Syracuse map -- extra affine
-branches, moduli, register couplings, the extension axes enumerated and priced
--- that Conway-style constructions CAN program, and what exact obstruction
-separates the extensions below it?
+branches, moduli, register couplings, the extension axes enumerated with the
+resource each spends -- that Conway-style constructions CAN program, and what
+exact obstruction separates the extensions below it?
 
 **The bar.** Two ways to close, and only these two.
 
@@ -38,7 +38,7 @@ separates the extensions below it?
   on this ladder: a smallest-known extension programmed (an explicit
   construction, machine-checkable at toy scale), and an impossibility or
   obstruction statement for the extensions below it -- the mechanism named; the
-  bridge obligation priced (what any "the instance is hard because the family
+  bridge obligation itemized (what any "the instance is hard because the family
   is" transfer would need -- the gap is exactly what blocks it); the first probe
   run and green in exact arithmetic, evidence per the corpus contract
   (`evidence/main.py`, exit 0 = green).
@@ -52,7 +52,7 @@ published construction, is neither.
 
 **Status: open.** The lead
 [[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|minimal_gap_object]]
-carries the first pass at bar (a): the axis card, the priced bridge, a green
+carries the first pass at bar (a): the axis card, the itemized bridge, a green
 first probe, and three fences. What it does not do is settle the boundary --
 Kaščák's modulus-396 universal one-state linear operator algorithm (1992) is
 still the standing published record, and nothing filed here beats it. The door
@@ -73,7 +73,7 @@ phase-varying, or microcoded encodings; \(\mathrm{GCF}(3)\) reachability;
 and an actual universal construction below modulus 396 — where the explicit
 published route is now decided against: Ivanov's 278-state weakly universal
 two-counter machine quotients to exactly 270 bisimulation classes, so this
-route prices it at \(6\cdot270=1620>396\) (tier 0, conditional on the exact
+route puts it at \(6\cdot270=1620>396\) (tier 0, conditional on the exact
 floor; comparison-currency qualifier on the lead), and the residual is
 two-sided at candidate-proof grade — a strict beat needs a compatible
 universal machine with \(b(P)\in[6,65]\) (\(m\in[36,390]\), 66 ties), the

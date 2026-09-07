@@ -3,7 +3,7 @@ name: research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fr
 desc: |
   Dormant door on L269: promote the finite exact determinant
   packaging to a genuine operator/Fredholm build with analytic
-  truncation control ("floors from zeros alone"). Priced dormant:
+  truncation control ("floors from zeros alone"). Dormant because
   a build stalls at the landing-equidistribution gap or smuggles
   per-word Diophantine input. Three checkable revival conditions
   are recorded.
@@ -26,8 +26,8 @@ The natural analytic program is to promote this to an actual
 transfer operator whose Fredholm determinant *is* the untruncated
 zeta, with a truncation-error theorem strong enough that spectral
 information ("zeros") yields cycle-exclusion floors. On record is a
-serious pricing of this program, not an attempt at the build itself:
-the build was deliberately not started, because the pricing shows
+serious assessment of this program, not an attempt at the build itself:
+the build was deliberately not started, because the assessment shows
 where it must stall.
 
 **Why dormant, not open.** The truncation error of the associated
@@ -44,15 +44,15 @@ landings from the near-critical cells |2^A - 3^k| < 3^k 2^{A-L-1} --
 the continued-fraction convergents of log2 3, i.e. Diophantine
 (linear-forms/convergent-gap) territory that this lane deliberately
 does not import per-word. A build would either stall at (i) or
-smuggle (ii); both paths are priced dead. The door is dormant
-rather than walled because the pricing leaves specific, checkable
+smuggle (ii); both paths are judged dead. The door is dormant
+rather than walled because the assessment leaves specific, checkable
 revival conditions below -- the program is parked behind them, not
 barred; a walling here would be a prose judgment the recorded
-pricing supports but does not compel. One adjacent channel IS
+assessment supports but does not compel. One adjacent channel IS
 closed: the Berg-Meinardus functional-equation route remains closed
-as a re-encoding (the kill memo's verdict) -- it re-expresses the
-same window-landing quantity and supplies no new control, so it is
-not a fourth revival condition.
+as a re-encoding -- it re-expresses the same window-landing
+quantity and supplies no new control, so it is not a fourth revival
+condition.
 
 **Revival conditions (specific and checkable).** Any one of:
 

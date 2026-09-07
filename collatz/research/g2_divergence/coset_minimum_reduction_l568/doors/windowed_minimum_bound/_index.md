@@ -3,10 +3,10 @@ name: research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum
 desc: |
   Open door (THE object): a lower-bound mechanism for windowed
   coset minima at S-unit conductors -- the single missing object
-  of the reduction and the board's center gate; one increment
-  advances the deep horn, the kernel-pointwise program, and the
-  funnel at once. Extreme-value terrain with no precedent of a
-  win; fund repulsion, not more structure.
+  of the reduction; one increment advances the deep horn, the
+  kernel-pointwise program, and the funnel at once. Extreme-value
+  terrain with no precedent of a win; what is missing is a
+  repulsion mechanism, not more structure.
 tags: []
 sources: []
 status: open
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** The 4.11 ESS statement-shape ruling has landed on this
+**Status: open.** The ESS statement-shape ruling is recorded on this
 page — full-conductor consumption FIRES, with the guarded-fragment
 correction that travels with it (the ruling paragraphs at the foot).
 
@@ -52,10 +52,9 @@ realize small representatives and falsify the bound (probed 19/19 at
 realized positions). The design rule that survives: the orbit's residue must
 sit strictly inside the window, never at its extremum, and the defining
 conditions must be asymptotic/germ-scale — no convergent initial segment may
-satisfy them. Repulsion candidates below are priced against this fence.
+satisfy them. Repulsion candidates below are tested against this fence.
 
-**The door program's bar (fixed before pricing; the G2' front owns this
-door).** The program's object is the deciding functional the fence above
+**The door program's bar.** The program's object is the deciding functional the fence above
 forces — the Psi object of the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill
 map]]'s entry 3: a functional Psi of the orbit's anchor-window data, read
@@ -69,11 +68,10 @@ tower witnesses), the creature battery (clause (ii) must consume value
 growth, never word statistics), and the twin one-liner (clause (ii) must
 fail vacuously on the twin, where the CT cell is empty by P_p < 1) — with
 clauses (ii) and (iii) carried by proof or by named proof obligations, and
-it is missed by any candidate a battery witness survives. Poses against
-this bar are sized to 90-minute-plus turns; a candidate's death is recorded
-on this door with its brick, never re-walked.
+it is missed by any candidate a battery witness survives. A candidate's
+death is recorded on this door with its brick, never re-walked.
 
-**The program's port coordinate (named before any pricing).** The shared
+**The program's port coordinate.** The shared
 port is the sign/integrality bit of Δ = 2^A − 3^K at the wild places; this
 door's coordinate of it is the center gate itself — windowed ⟨2⟩-coset
 minima at S-unit conductors D = |2^A − 3^K|, where one lower-bound
@@ -113,15 +111,14 @@ measurement); the route's single surviving interface is the dominance form
 minimum") — a lower bound on specific windowed-coset elements at O(log D)
 offsets, which even granted reaches only the guarded fragment, never the
 pinned-window minimum. The next pose at this door is NOT another transfer
-shape inside the probe family; it buys position/anchor content or a
+shape inside the probe family; it must supply position/anchor content or a
 different repulsion species. One new seam the probe surfaced, binding on
 any sign-economy use: at a sign-blind conductor (−1 ∈ ⟨2⟩), twin data are
 free for FULL cosets only — the fixed anchored windows see disjoint
 stretches (minima 10214057 ≠ 19344295 at D = 1738366812781), so windowed
 twin data require transporting the anchor.
 
-**Post-FLOOR clause statuses (recorded at the h2_cap_div
-retirement).** With L683 + L325(e) (tier 1 both) every divergent
+**Post-FLOOR clause statuses.** With L683 + L325(e) (tier 1 both) every divergent
 orbit has finite tame sets at every base and width, so the program
 record's clause (ii) is VACUOUS on divergent orbits and clause (iii)
 closes ONLY in its instantiated SC_HIRC scope (the escaping-germ
@@ -129,7 +126,7 @@ family is empty); the detached all-pd-times reading of the bar text
 stays OPEN and lives on the successor obligation
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]).
 The walled transfer family, the CIRC identities, and the dominance
-species records below are unchanged — they price the successor's
+species records below are unchanged — they still fence the successor's
 value-side instruments.
 
 **The program record at the bar (tier 0 throughout; the ledger row is the
@@ -173,14 +170,14 @@ lead: band-narrow (width <= L3) countermodels are mechanical by L320(c)
 and are DEAD in the values form at every scale, intercept, and rung
 ([[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
 superseding the earlier 2^24699 certified-rung frontier); band-wide
-countermodels buy entropy but pay the F-D graded altitude budget. The
+countermodels gain entropy but pay the F-D graded altitude budget. The
 exact surviving obligation — the (RES) statement, with the
 saturating-schedule verdict that word-level ledgers alone do not
 self-contradict — is recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]].
 
-**Design fences on future candidates (test before pricing; each one line
-on cited tier-1 rows).** F-A (tautology): a candidate value-comparable at
+**Design fences on future candidates (test each against them first; each one
+line on cited tier-1 rows).** F-A (tautology): a candidate value-comparable at
 width W — bounded below at W-tame endpoints by c·(orbit value) − C — has
 its clause (iii) equivalent to the face's emptiness: the tame values of a
 divergent orbit are distinct positive integers, so a bounded such
@@ -239,7 +236,7 @@ MIN-GAP's growth at W-tame times by O(x_r p^{1/9}): the ratio can
 diverge, but no faster than the value itself, so any MIN-GAP mechanism
 asserting faster growth is dead on arrival.
 
-**Ways in (the source board's openers, at recorded standing).**
+**Ways in (the source program's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}
 through the general +-3^b (D_{k-1})^{-1}<2> transport form -- and
 NOT through the observed 13-recurrence, which is data, not law,
@@ -270,11 +267,11 @@ standard-word (convergent) ladder -- the same forms
 clause consumes on the cycle side, so one tier-1 pass serves both
 areas.
 
-**The 4.11 ESS statement-shape ruling (tier 0, author-recorded).** A
-statement-shape ruling on a question the scout front's
-`ess_sunit_window_kill` route (not yet filed in this tree) posed to this
-door's pen. It settles the *modulus* question only, and the correction
-below travels with it — never cite the ruling without it.
+**The ESS statement-shape ruling (tier 0, author-recorded).** A
+statement-shape ruling on a question posed by the
+`ess_sunit_window_kill` route (not yet filed in this tree). It settles
+the *modulus* question only, and the correction below travels with it —
+never cite the ruling without it.
 **Full-conductor consumption: the mechanism FIRES.** L568's conditional
 reduction quantifies its windows "*at D_k = |2^{A_k} − 3^{K_k}|*" — the
 whole composite modulus — and its "*required 2/3-prime identification*"
@@ -288,7 +285,7 @@ prime power dividing D_k, occurs in the consumption.** Consequently a
 route whose bound is stated at the full conductor is the right arithmetic
 species, and the ess_sunit_window_kill route's stated kill condition — "a
 door-side ruling that only per-prime windows serve the reduction's
-inventory" — **does not fire**. Do not grave that route on factorization
+inventory" — **does not fire**. Do not rule that route out on factorization
 grounds.
 
 **The correction that travels with the ruling.** The ruling settles the
@@ -332,10 +329,10 @@ segments as the only possible evasion, which is affirmative support for
 the route's window **shape** and never for its bound. No weld between
 the families is inferred.
 
-**Recommendation carried forward.** The composed-theorem pose that
-follows the route's filing is briefed to prove or refute the ESS
-implication in the initial full-conductor anchor family (injectivity
-plus the entire degenerate tree), marking the inventory/anchor extension
+**Recommendation.** A composed-theorem attempt that follows the
+route should prove or refute the ESS implication in the initial
+full-conductor anchor family (injectivity plus the entire degenerate
+tree), marking the inventory/anchor extension
 as an explicit assumption; it may not claim the L568 consumer theorem
 until the b > 0, sign, least-chain-head, anchor, lift, and 2/3-side
 clauses are discharged — and until the guarded-fragment gap above is

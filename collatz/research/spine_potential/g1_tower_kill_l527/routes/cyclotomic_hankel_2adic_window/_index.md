@@ -218,7 +218,7 @@ is P6 on
   `7c169967c35ae3f274f1aea91594913423804eb6fb321aff3aad7b78dafb22ce`.
   No PDF is committed.
 
-## The corridor-close map (for the front to adopt, rank, or grade dead)
+## The corridor-close map
 
 1. **[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved,
    tier 0)** — the tape form: ν(w)-integrality is the single
@@ -246,8 +246,8 @@ is P6 on
    constrained only by growth/density of the DIV*∧H1 type with linear
    coefficient heights (six nearest misses, each failing exactly one
    hypothesis); closing the corridor closes named rays, never the
-   whole cell — the residual is priced as genuinely new mathematics.
-   The residual is now MEASURED: the instrument family buys period-1
+   whole cell — the residual stands as genuinely new mathematics.
+   The residual is now MEASURED: the instrument family reaches period-1
    (two-point) quasi-affine schedules only, and the H1-relevant
    uncovered low band swallows the corridor as the schedule period
    grows

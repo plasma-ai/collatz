@@ -30,8 +30,8 @@ nothing; runtime well under a minute.
 
 ***
 
-**Status: open.** Recorded by its author; tier 0. Nothing here is promoted above
-the rung its check earns, and the residual it reframes is not settled.
+**Status: open.** Recorded by its author; tier 0. Nothing here claims more than
+its check establishes, and the residual it reframes is not settled.
 
 **Where it points.** Clause (1) states that the backward walk reads the letters
 of `w` in reverse order. Taken literally that identifies the census — a
@@ -88,8 +88,8 @@ point. Hence:
 `W` is deterministic — one orbit per `y`, no branching. That is the structural
 reason an aggregate calculus cannot close this gap however sharp its statistics
 get: no distributional estimate decides the fate of one prescribed orbit. It
-records WHY the five-direction pricing recorded on the kernel-K door reaches a
-wall, and it replaces a diffuse programme with a single question.
+records WHY the five-direction gap measurement recorded on the kernel-K door
+reaches a wall, and it replaces a diffuse programme with a single question.
 
 **Evidence, and exactly what it warrants.** Computational evidence, executed
 and re-runnable at
@@ -136,7 +136,7 @@ bibliography's own hedge), and is annotated with the Mahler Z-number analogy
 the one-prescribed-orbit wall this lead already records. The Banerji primary
 is UNVERIFIED-AT-SOURCE (paywalled); any use beyond conjecture priority
 needs the paper. Any filing that poses the walk-death question must cite
-Banerji. What the theorem-level docket reading (see
+Banerji. What the theorem-level prior-art reading (see
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|walk_prior_art_docket]])
 still did NOT find anywhere: the identity between the walk's survival
 records and a census minimum (basin-of-fixed-point framing, one-sentence
@@ -152,7 +152,7 @@ both-parity scan already named on this claim's roadmap may overlap it.
 **What would upgrade it.** Three things, in order. (i) Prove the reverse-reading
 identity for all `tau` directly from clause (1), which turns the equivalence from
 conditional into a theorem. (ii) Prior-art largely settled at theorem level
-(the docket lead beside this one; residue: the Banerji primary and the three
+(the prior-art lead beside this one; residue: the Banerji primary and the three
 named completeness-neighbour checks recorded there). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
 no non-dying divergent orbit — which is where the estate's pointwise gap now
 lives.

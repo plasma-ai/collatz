@@ -1,12 +1,18 @@
 ---
 name: research/wall/wallk/anchored_census_transport_l273
 desc: |
-  Approaches and exploratory material concerning L273:
-  anchored census transport, with the precise claim and its warrants in theory.
+  Approaches around L273's sign transport of anchored-census reads.
+  The general-q program would prove the q-analog transport for every
+  odd q with -1 in <2> mod q^r (true at q = 5, 11, 13, false at
+  q = 7, 15, where the wall thins), with Hasse's density 17/24 of
+  primes with ord_p(2) even as the density half of that
+  classification. The kernel (K) door records the source program's
+  3-adic kernel results at source standing, the aggregate-vs-pointwise
+  gap being the residual L563 and L564 leave open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273
@@ -20,7 +26,7 @@ thinner wall on the other) and the kernel (K) estate door holding
 the source program's remaining rows at their honest standing, with
 the aggregate-vs-pointwise gap as the residual.
 
-[[research/wall/wallk/anchored_census_transport_l273/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
+[[research/wall/wallk/anchored_census_transport_l273/leads/_index|leads/]]: The claim's lead folder: durable observations on the
 subgroup fence and its general-q program -- the Hasse even-order
 density calibration of the unbuilt classification. Tier-0 by
 construction; one directory per idea.

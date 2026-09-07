@@ -55,7 +55,7 @@ X for divergent trajectories was found on a directed search of the
 Garcia-Tal lineage and its citing literature. The gap between L683's
 summability and any counting bound is untouched ground in print.
 
-**What it opens.** Foreign tools priced on counting functions --
+**What it opens.** Foreign tools built for counting functions --
 sieve-free density arguments, second-moment methods on return counts,
 the induced-map bootstrap -- can be aimed at a one-sentence statement
 with no corpus vocabulary; any partial rung (O(X^epsilon), or O(log^K

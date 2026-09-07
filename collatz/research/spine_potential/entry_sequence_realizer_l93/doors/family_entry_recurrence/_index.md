@@ -82,7 +82,7 @@ episode ledger sum(d_i - r_i) <= e(K) (L112(iv)) and the 7/4-bit span
 ceiling (L142(ii)) in exact integer arithmetic: does the cascade's
 geometric depth demand outrun the linear halvings budget inside the
 hop-time caps, or is there a leak? The two leak channels are already
-priced by this line's own theorems: tie injection (L112(ii) -- unbounded
+quantified by this line's own theorems: tie injection (L112(ii) -- unbounded
 at ties, but ties fire only at small residual, each injection paying a
 fresh episode charge) and cold re-entries (this claim -- unobstructed,
 but each pays its charge to the same global ledger). Deliverable either

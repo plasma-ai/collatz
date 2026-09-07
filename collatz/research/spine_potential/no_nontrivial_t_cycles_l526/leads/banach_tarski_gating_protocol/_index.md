@@ -5,7 +5,7 @@ desc: |-
   one gated protocol -- L269's certified atom counts as D1's
   acceptance test, L153(d) as D3's tier-2 anchored target, the
   Schreier spectral measure as the first fence-evading construction,
-  the Tarski side as advance admissibility pricing, the
+  the Tarski side as an advance admissibility filter, the
   sandwich/quasimorphism split as one design law, L333's battery as
   the vetting gate -- sharing one calibration set: the three
   negative cycle components.
@@ -25,9 +25,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 **Where it points.** The Banach-Tarski material standing around this
-claim reads as a pile of independent bets: an operator probe on one
-card, a Schreier construction on another, an amenability question, a
-quasimorphism hunt, a battery only two of them route through.
+claim reads as a pile of independent approaches: an operator probe on
+one card, a Schreier construction on another, an amenability question,
+a quasimorphism hunt, a battery only two of them route through.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|The
 one-object reduction]] already did the typing work -- "one
 Banach-Tarski invariant" is four carrier demands (D1 operator, D2
@@ -36,7 +36,7 @@ bridge theorems -- and left the entries around it unordered. Read each
 neighbouring entry for the ROLE it plays rather than the object it
 studies, and six links appear that between them supply an acceptance
 test, a reformulated target, a first construction, an admissibility
-pricing, a design law, and a vetting discipline: the parts of a
+filter, a design law, and a vetting discipline: the parts of a
 protocol, in that order, all sharing one calibration dataset. The
 observation is the routing, not new mathematics -- every part below is
 already recorded on some card.
@@ -86,7 +86,7 @@ target, not the bridge.
 **(3) The first construction that clears D3's exclusion fence.**
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|The
 Schreier spectral measure lead]] builds M = a + b + c, bounded
-self-adjoint on the l^2 of each orbit, and prices exactly the gap the
+self-adjoint on the l^2 of each orbit, and identifies exactly the gap the
 exclusion clause leaves: functions of the component partition,
 stopping times, descent depth or raw ball growth are forbidden, and
 each spectral moment is such a fenced finite-ball return probability,
@@ -117,7 +117,7 @@ extension to regular graphs makes ||M|| = 3 on an orbit equivalent to
 amenability of its Schreier graph, so component amenability is itself
 a candidate separating datum.
 
-**(4) Admissibility is priced before construction, not after.**
+**(4) Admissibility is decided before construction, not after.**
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|The
 Tarski-side lead poses where the acting three-involution group itself
 sits on the amenable-or-paradoxical line, the cell the sandwich's two
@@ -126,15 +126,15 @@ filter that runs before the expensive builds: an amenable verdict
 puts invariant means on every G_T-set, making mean- and measure-type
 invariants of the Schreier graphs design-law-blind on the acting group
 itself rather than merely on the affine shadow -- a whole instrument
-class priced out at once -- while a ping-pong F_2 inside the group
-prices the remaining classes through the paradox horn. Its named
+class ruled out at once -- while a ping-pong F_2 inside the group
+assesses the remaining classes through the paradox horn. Its named
 machinery is tier-0 context: K. Juschenko and N. Monod, "Cantor
 systems, piecewise translations and simple amenable groups", Ann. of
 Math. 178 (2013) 775-787, whose amenability theorem for topological
 full groups of Cantor minimal systems is the habitat argument, not a
 citation for the printed generators, whose unequal moduli make the
 action piecewise affine with genuine scaling. Either verdict is
-end-blind under the twin fence, so what it buys is admissibility, not
+end-blind under the twin fence, so what it yields is admissibility, not
 sign.
 
 **(5) One design law, stated in two languages, with one watch
@@ -193,7 +193,7 @@ tested against the same three cycles -- with two per-carrier controls
 already fixed beside them, the sign-blind M_5 on the Schreier side and
 the at-least-3 count on the operator side.
 
-**What it rests on.** Grades as the live cards print them: L269 proved
+**What it rests on.** Standing as the live cards print it: L269 proved
 at tier 1, L153 proved at tier 2, L333 proved at tier 1; L66, L211 and
 L337 proved at tier 0. Everything else composed here is ladder
 material -- leads and dormant doors, author-recorded, tier-0 by
@@ -209,21 +209,22 @@ no link on this page moves standing on any of them.
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|this claim, the
 cycle kill the D3 clause of link (2) targets]] -- by supplying the one
 thing the Banach-Tarski collection lacks: an order of work with a
-decision at each step, in place of parallel unpriced bets. The
-cheapest step is already priced as a first test on
+decision at each step, in place of parallel unassessed approaches. The
+cheapest step is already specified as a first test on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|the
-dormant backlog door, whose index-theorem entry prices exactly link
+dormant backlog door, whose index-theorem entry specifies exactly link
 (1)'s truncation run and records a no-stable-integer outcome as a
 kill]].
 
 **Not a reformulation.** A routing note over recorded entries: it
 asserts no implication toward the conjecture or toward this claim, so
 no bridge obligation arises. The one reformulation in the chain is the
-germ groupoid reading of link (2), graded and bridge-obligated on its
-own card, and this entry consumes it at that grade.
+germ groupoid reading of link (2), with its standing and bridge
+obligation recorded on its own card, and this entry consumes it at
+that standing.
 
-**Upgrade condition.** Three steps, in order. File the protocol as a
-docket note on the one-object reduction naming the shared calibration
+**Upgrade condition.** Three steps, in order. Record the protocol as a
+note on the one-object reduction naming the shared calibration
 set, so the four demands are worked against one dataset rather than
 four. Run link (1)'s truncation probe first as the cheapest decisive
 test: a stable integer of the truncated defect operator equal per
@@ -235,7 +236,7 @@ recorded revival conditions the result is checked against]]. Then the
 finite-quotient spectra of link (3) against the control, and every
 surviving candidate through the L333 harnesses before any card
 records it. The protocol dies as a program if the two constructive
-steps both return recorded kills and the Tarski verdict prices the
+steps both return recorded kills and the Tarski verdict marks the
 remaining invariant classes blind on the acting group: with nothing
 left to order, the entries revert to their individual graves and this
 entry files as their index.

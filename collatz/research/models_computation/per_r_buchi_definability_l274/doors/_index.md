@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:54:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/models_computation/per_r_buchi_definability_l274/doors
@@ -45,7 +45,7 @@ never close this reading. Reading B (modulus as input) dies by
 FACT B: {3^r} is not 2-recognizable. Not an impossibility
 theorem.
 
-[[research/models_computation/per_r_buchi_definability_l274/doors/untaken_roads/_index|untaken_roads/]]: OPEN, recorded not planned: two roads never taken against the
+[[research/models_computation/per_r_buchi_definability_l274/doors/untaken_roads/_index|untaken_roads/]]: OPEN, recorded only: two roads never taken against the
 uniform-in-r wall. (a) r-as-input parameterized or regular-cost
 automata — narrowed by Reading A's section bound: any reopening
 needs a mechanism that evades it, not more instances. (b)

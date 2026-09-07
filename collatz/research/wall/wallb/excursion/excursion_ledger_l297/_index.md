@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/excursion/excursion_ledger_l297
 desc: |
-  Approaches and exploratory material concerning L297:
-  excursion ledger, with the precise claim and its warrants in theory.
+  The excursion census's loose end: m_obs(12) = 105 is only an upper
+  bound, since the census budget (E <= 26) cannot exclude a smaller deep
+  end at higher letter sum, while m(l) is exact for l <= 11. The dormant
+  m12_exactness door specifies the closing leg -- a committed forward
+  sweep over odd u < 105 with no letter-budget cap, checking that no u
+  has plus-side forward-depth 12 -- and notes that nothing downstream
+  needs exactness: the twelve empty windows and B_1^+(r) = 2r (r <= 12)
+  hold either way.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

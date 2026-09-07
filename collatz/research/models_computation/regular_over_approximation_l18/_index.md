@@ -1,8 +1,13 @@
 ---
 name: research/models_computation/regular_over_approximation_l18
 desc: |
-  Approaches and exploratory material concerning L18:
-  regular over approximation, with the precise claim and its warrants in theory.
+  One walled refutation program against the invariant language R:
+  membership triangulated by three independent deciders, the (gamma)
+  parameter table diffed against the raw string stepper on every R-word
+  to a length bound with a coverage guard, exact (delta) step counts
+  predicted and simulated, and the halted-word inventory pressed. Every
+  attack closed against the five-case closure proof; no live approach is
+  recorded.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

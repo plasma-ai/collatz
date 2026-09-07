@@ -1,8 +1,13 @@
 ---
 name: research/wall/value_floors/segment_exchange_ledger_collapse_l471
 desc: |
-  Approaches and exploratory material concerning L471:
-  segment exchange ledger collapse, with the precise claim and its warrants in theory.
+  The cap-3 analogue of L471's segment exchange: a seam lemma and a
+  closure theorem at depth cap 3 that would collapse the cap-3 reader
+  hunt onto the lag multiset, as Theorem X1 and Corollary LC do at
+  cap 2. Dormant: the cap-3 clause inventory beyond the ramp, which
+  would supply the seam signature, is uncommitted, and no downstream
+  question consumes the closure. The surviving cap-2 question is the
+  integral upper wall on L312's door.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

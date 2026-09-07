@@ -37,7 +37,7 @@ decides whether the corridor lane's surviving wall NEEDS the
 residency countdown: assemble the lane's walls on the
 corridor-empty face and read off whether the residual wall consumes
 a residency tax no fixed-shift instrument supplies. A NEGATIVE
-reading re-closes this door with zero further spend — the honest
+reading re-closes this door with no further work — the honest
 outcome in which the countdown is a true theorem nobody needs. On
 a positive reading: registration of the s6 shape at the committed
 floor cell (O, N) = (19, 30), then the FULL admission bar — anchor
@@ -46,14 +46,14 @@ any theory, exactly the discipline the s5 verdict
 ([[theory/wall/wallb/connector/L323_s5_bar_verdict/_index|L323]])
 established for the lane.
 
-**Binding conditions.** Any run through this door inherits:
+**Binding conditions.** Any attack through this door inherits:
 
 1. A transport lemma for the certified evaluator to rational
    shifts precedes the bar (the one symbolic prerequisite; its
    falsifier — the wrong stopping exponent failing on a named
    witness — must execute, per the evidence discipline).
 2. The anchor-family null is pre-registered: v_2(a - 4b) = 3 at
-   the (19, 30) cell — the pinned kill criterion the bar is graded
+   the (19, 30) cell — the pinned kill criterion the bar is evaluated
    against.
 3. The FS/TG scope stays loud: proved at the (19, 30) ladder only;
    other cells carry the same congruence argument via their own
@@ -62,8 +62,8 @@ established for the lane.
    enumeration over realized cells.
 5. Success and kill criteria are pinned BEFORE theory: a bar FAIL
    files as a genuine refutation with its content; a bar PASS
-   opens theory round 1 (the residual wall consuming the constancy
-   theorem), and nothing in between is claimed.
+   opens the first theory step (the residual wall consuming the
+   constancy theorem), and nothing in between is claimed.
 
 **Failure modes, named.** A genuine bar-fail mode exists — the
 class-exit arithmetic may not split at the rational atom on the
@@ -71,5 +71,5 @@ climb family — and the composition draft may show the surviving
 wall does not need the countdown at all. In either case the door
 re-closes honestly. The best plausible outcome is symmetric with
 s5's: an admitted instrument, not a kill; the pre-payment ledger
-this row establishes is the template for what round-1 theory on an
-admitted s6 would owe.
+this row establishes is the template for what the first theory step
+on an admitted s6 would owe.

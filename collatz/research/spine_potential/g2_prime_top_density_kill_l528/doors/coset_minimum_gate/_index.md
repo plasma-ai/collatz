@@ -5,7 +5,7 @@ desc: |
   coset-minimum bound -- the CARRY-DEEP residual, the kernel
   pointwise gap, and the funnel are one object, so one repulsion
   increment advances three programs at once. The hardest and the
-  highest-leverage single purchase on the front.
+  highest-leverage single step on the front.
 tags: []
 sources: []
 status: open
@@ -36,4 +36,4 @@ center-gate door]].
 
 **Honesty rider.** Extreme-value terrain with no recorded
 precedent of a win, and now load-bearing for multiple faces --
-the board's own assessment, carried verbatim.
+the ranking's own assessment, carried verbatim.

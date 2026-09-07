@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:54:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors
@@ -26,11 +26,11 @@ per-q dichotomy is stated and exact; the general-q theorem with its
 own exhibits and consumers is unbuilt.
 
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel_k_program/]]: Dormant door recording the source program's 3-adic kernel (K) estate at
-recorded grades: mirror slack calculus (L339), exact aggregate (L404),
+source standing: mirror slack calculus (L339), exact aggregate (L404),
 pointwise strata floors (L403, refuted-as-worded), census certificates
 (L405). The calculus and census cores refile as L563/L564; L404 as L545;
-L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, transferring
-no source grade and supplying no windowed coset-minimum lower bound. SBC
+L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, importing no
+source standing and supplying no windowed coset-minimum lower bound. SBC
 and NK stay source-only leads; the pointwise gap is the residual.
 
 ***

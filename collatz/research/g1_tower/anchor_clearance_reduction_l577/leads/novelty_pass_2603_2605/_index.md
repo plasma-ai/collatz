@@ -58,13 +58,13 @@ enumeration); the v1 PDF remains downloadable and was read whole.
 
 ## What the pass yields beyond the verdict
 
-- The conditional-residue-tree instrument (Chang's exact binary-tree
-  recursion, run CONDITIONAL on finite-horizon positional-pd
-  truncations) and the Diophantine window-repulsion pricing (Niu's
-  cutoff through Rozier–Terracol's Rhin-based corollaries, re-denominated
-  through `Q = 3D − 2τ`) are recorded with their priced bridge
-  obligations on the scout's graded ledger; the repulsion lead's
-  killed-lane-(ii) adjacency is flagged there.
+- Two instruments recorded, each with bridge obligations still open
+  before it could serve the reduction: the conditional-residue-tree
+  instrument (Chang's exact binary-tree recursion, run CONDITIONAL on
+  finite-horizon positional-pd truncations) and the Diophantine
+  window-repulsion pricing (Niu's cutoff through Rozier–Terracol's
+  Rhin-based corollaries, re-denominated through `Q = 3D − 2τ`); the
+  repulsion instrument's adjacency to the killed lane (ii) is flagged.
 - Load-bearing citations surfaced: Chang's companion arXiv 2603.11066
   (carries his entire reduction frame — transfer operators, ensemble
   laws, bit-growth; a hypothesis-display question about its Lemma 10.33

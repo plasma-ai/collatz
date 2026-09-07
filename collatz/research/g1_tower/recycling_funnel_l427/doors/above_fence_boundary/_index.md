@@ -34,7 +34,7 @@ Every fence is a certified-computation artifact, not a structural
 wall: extending the certified CF ladder past index 217 raises
 q_217; each Baker-Davenport decade block extends the FC3 range;
 longer certified enclosures raise the kappa horizon. These are
-budget-priced computations with known per-decade cost, and every
+finite computations with known per-decade cost, and every
 extension propagates through the funnel with no change to its
 logic.
 

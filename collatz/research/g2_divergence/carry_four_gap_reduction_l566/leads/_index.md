@@ -1,9 +1,9 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l566/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
-  carry-face reduction -- the undecidability compass pricing where
-  machine reformulations place the +1; its geometric sibling
+  The claim's lead folder: durable author-recorded observations on
+  the carry-face reduction -- the undecidability compass reading
+  where machine reformulations place the +1; its geometric sibling
   fence: no vertex-transitive, purely 2-3-symbolic machine exists
   (Eskin-Fisher-Whyte), so every good machine must carry the
   archimedean seat; and the amazing-matrix carry null, the
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/leads
@@ -34,8 +34,8 @@ place the +1 as the affine defect every computational costume
 must carry; removing the carry from the transition rule only
 moves it into the section. The costume table files per-row
 complexity statement, direction versus a named fragment, and
-bridge price; the certificate-class strictness record and the
-shape barrier sit beside it. Tier-0 compass; the shape-kill
+bridge obligation; the certificate-class strictness record and
+the shape barrier sit beside it. Tier-0 compass; the shape-kill
 probe is run.
 
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/efw_archimedean_seat_fence/_index|efw_archimedean_seat_fence/]]: Open lead: the geometric half of the machine-design law whose
@@ -59,7 +59,7 @@ section, never killed it; its value is calibration -- judge machine
 reformulations by where they place the +1 and what tools that
 placement opens. The Eskin-Fisher-Whyte fence is the geometric half:
 no vertex-transitive, purely 2-3-symbolic machine exists at all, so
-every costume the compass grades must also carry the archimedean
+every costume the compass judges must also carry the archimedean
 seat. What would sharpen the pair is the compass's recorded upgrade --
 the costume table (FRACTRAN, tag, transducer, borrow machine, affine
 walk) against +1 placement and the tool class each placement opens,

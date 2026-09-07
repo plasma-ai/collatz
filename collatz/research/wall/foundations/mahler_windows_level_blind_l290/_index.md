@@ -1,8 +1,14 @@
 ---
 name: research/wall/foundations/mahler_windows_level_blind_l290
 desc: |
-  Approaches and exploratory material concerning L290:
-  mahler windows level blind, with the precise claim and its warrants in theory.
+  Past L290's finite-window kill, any Mahler/Fourier foothold on
+  divergence must be a tail-functional rigidity statement in the
+  quantities the claim does not kill -- coefficient decay slopes
+  (= residue levels, L289), full itinerary languages, and the
+  empirical-limit statistics V(s) -- together with positivity of the
+  integer trace, which nu_7 shows measure-side hypotheses cannot
+  supply. The other door seeks independent adversarial verification
+  of L290 with L289; both stand at tier 0 until then.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

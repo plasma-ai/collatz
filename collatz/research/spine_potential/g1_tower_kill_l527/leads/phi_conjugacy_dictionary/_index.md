@@ -71,8 +71,8 @@ PROBE 1).
 - Bernstein–Lagarias state the Periodicity Conjecture is equivalent to
   no-divergence for EVERY `3x + k`, `k ≡ ±1 (mod 6)` — the published
   form of the inhabited-pole discipline (rational T-cycles are integer
-  3x+k cycles rescaled; any instrument pricing rational-cycle
-  denominators too cheaply is false at the `q = 5077565` pole).
+  3x+k cycles rescaled; any instrument that treats rational-cycle
+  denominators as too cheap is false at the `q = 5077565` pole).
 - Their own structure theorems for Φ (cycle structure mod 2^n) carry the
   printed disclaimer "not related to the 3x + 1 Conjecture in any
   immediate way" — the only published study of Φ's internal structure
@@ -101,7 +101,7 @@ difficulty bar is the Erdős 2^n-ternary conjecture (open since 1979);
 adaptivity cuts both ways against it: it destroys the sampling-rigidity
 slack but supplies the hop identity, which the Erdős problem lacks.
 
-## The Rozier 2019 pin (adopted)
+## The Rozier 2019 pin
 
 O. Rozier, "Parity sequences of the 3x+1 map on the 2-adic integers and
 Euclidean embedding", Integers 19 (2019), article A8 (arXiv 1805.00133),
@@ -127,7 +127,7 @@ structure beyond Bernstein–Lagarias:
   periodic orbit" along these maps (distance under Φ, not along
   T-orbits).
 
-This pin re-prices the previous nearest-miss recollection that no
+This pin corrects the previous nearest-miss recollection that no
 carrying functional equation for the pair exists in print: one exists,
 of doubling type; the absence that matters to the fenced lane (a
 q-difference-type equation) is confirmed, not weakened.
@@ -135,7 +135,8 @@ q-difference-type equation) is confirmed, not weakened.
 ## What would sharpen it
 
 The tape lead's untranscribed classical citations can be pinned to the
-hashed primaries above at its next touch (its owner's pen). Beyond
-that: any published movement on the open half of the Periodicity
-Conjecture, or any digit-reading statement for solenoidal isometries of
-Z_2, re-prices this lead — the standing hunt names those two genres.
+hashed primaries above at its next revision. Beyond that: any
+published movement on the open half of the Periodicity Conjecture, or
+any digit-reading statement for solenoidal isometries of Z_2, changes
+this lead's assessment — the standing literature watch names those two
+genres.

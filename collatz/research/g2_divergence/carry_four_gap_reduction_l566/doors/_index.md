@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/doors
@@ -23,9 +23,9 @@ distributionally.
 
 [[research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality/_index|coset_coherence_inequality/]]: Open door (the DEEP residual): one coset-coherence inequality
 -- the same object as the windowed coset-minimum bound, the
-board's center gate. Work belongs on L568's door; this door
-records what a DEEP-side kill must additionally read (the
-x2-x3 coset datum).
+center gate of the funnel programs. Work belongs on L568's door;
+this door records what a DEEP-side kill must additionally read
+(the x2-x3 coset datum).
 
 [[research/g2_divergence/carry_four_gap_reduction_l566/doors/drs_pricing/_index|drs_pricing/]]: Open door (price(DRS)): the deep-run spray stratum is the
 occupancy split's unreached case -- the one unconditional

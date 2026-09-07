@@ -3,13 +3,12 @@ name: research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_coun
 desc: |
   Open lead: the periodic core's one remaining opening is a
   CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
-  |V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Two
-  equivalent formulations; three-door convergence: L393's two-band
-  residual and L565's up-window tail want the hard lower-bound
-  half of the same Maynard-template instrument, this lead the easy
-  upper-bound half. The folding fence |F_2 mod ord_q(2)| = 2L is
-  mandatory beyond the conductor family. Claim-sized spawn
-  material.
+  |V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Three-door
+  convergence: L393's two-band residual and L565's up-window tail
+  want the hard lower-bound half of the same Maynard-template
+  instrument, this lead the easy upper-bound half. The folding
+  fence |F_2 mod ord_q(2)| = 2L is mandatory beyond the conductor
+  family. Claim-sized: one estimate, three consumers.
 tags: []
 sources: []
 status: open
@@ -32,12 +31,11 @@ with order certificates.
 
 ***
 
-**Status: open. Tier 0 (author-recorded).** A designed-lead gap
-statement — the estimate below is missing mathematics, an open
-obligation, never a result. It is claim-sized spawn material: one
-self-contained estimate, three consumers on tracked pages, and (per
-the approach ladder) whoever prices funded work on it names its door
-in the same motion, before the work starts.
+**Status: open. Tier 0 (author-recorded).** A gap statement — the
+estimate below is missing mathematics, an open obligation, never a
+result. It is claim-sized: one self-contained estimate, three
+consumers on tracked pages; any attack on it should name the door it
+serves before the work starts.
 
 **The object.** For a primitive supercritical period
 `π = (d_0, …, d_{L-1}) ∈ {1,2}^L` put `Δ = Σ d_i`, `S = L + Δ`,
@@ -131,7 +129,7 @@ fourteen rows) — no gross resonance in this family. Stated plainly:
 `C ≤ 43` is what these rows need, no constant is claimed proved, and
 the fourteen rows are the decided hard-class set, not all patterns.
 
-**The three-door convergence.** Three obligations of the g2 front
+**The three-door convergence.** Three obligations of the g2 program
 want one analytic instrument — the Maynard restricted-digits template
 catalogued at
 [[library/number_theory_exponential_sums|the exponential-sums
@@ -145,7 +143,7 @@ same theorem) want a LOWER bound — supply, many digit-constrained
 survivors — the hard direction, the one the full circle method
 exists for. This lead wants an UPPER bound — few digit-restricted
 words land in the fibre — the major-arc/easy half of the same
-decomposition. One estimate, bought once, spent three times; the
+decomposition. One estimate, obtained once, used three times; the
 statement is self-contained and independent of every Collatz fence.
 
 **The literature home.** Identification by titles and abstracts only
@@ -191,8 +189,8 @@ generality the corner grammar needs (running it at the Bohr
 coordinate instead of a coprime residue is new mathematics, not a
 citation). Maynard 2016's ℓ¹/moment/level-set kit (Lemmas
 10.2–10.4) transfers with position-dependent matrices along the
-gap-2/3 pattern at the price of re-proving two block-matrix spectral
-bounds (absolute constants); it buys the full-modulus moment sums,
+gap-2/3 pattern at the cost of re-proving two block-matrix spectral
+bounds (absolute constants); it yields the full-modulus moment sums,
 which are unit-invariant — and unit-invariant pieces provably cannot
 finish: at the same `A_2`, the unit `u = +1` admits `2^Δ − 1` fibre
 members against the budget `C·2^{Δ−L}`, while `u = −1` admits
@@ -226,9 +224,9 @@ the exclusion.
 V-counts are unfiltered: the fibre interval is all of `(0, q)`, with
 no coprimality or reachability filter on the residue
 `u·a mod 2^{kS}`. The periodic core's projection criterion — which
-prices the image `P_{π,r}(D,k)` of `V_k(q)` in `Z/D` at a divisor
+compares the image `P_{π,r}(D,k)` of `V_k(q)` in `Z/D` at a divisor
 `D | q` against `ord_D(2^S)` — stays sound under this convention,
-because the orbit it prices lies in the classes coprime to `q` and
+because the orbit it constrains lies in the classes coprime to `q` and
 unfiltered counting only enlarges `P`: a criterion fired against the
 unfiltered count is fired a fortiori against the true orbit.
 
@@ -247,7 +245,7 @@ constant-factor bound, as an external input, the way a classical
 order fact is cited.
 
 **Scope.** A periodic-core boundary instrument. Even proved in full
-it does not price L260/L261's aperiodic bulk, is no progress on
+it does not touch L260/L261's aperiodic bulk, is no progress on
 L528's top-density kill, and supplies nothing toward L393/L565's
 lower-bound half — the convergence shares the instrument, not the
 conclusion.
@@ -329,9 +327,9 @@ stratum.  The 3-tail, where present, supplies the fence wholesale:
 **The Ostrowski mis-aim datum (fences the dual's literature home).**
 At every measured row the continued-fraction-convergent frequencies
 carry ≤ 1.6% of the honest Fourier error: the three-distance/Ostrowski
-shelf prices the Archimedean axis while the mass here is 2-adic — the
+shelf addresses the Archimedean axis while the mass here is 2-adic — the
 joint object is the repulsion lattice already displayed above, not a
-new one. Beatty-dual literature rows, graded: Bourgain
+new one. Beatty-dual literature rows, assessed: Bourgain
 prescribed-binary-digits (per-position restrictions at small density;
 statement via Maynard's survey arXiv:1910.13402 Thm 2.2;
 primary UNVERIFIED-AT-SOURCE); Swaenepoel PLMS 2020 (explicit
@@ -342,4 +340,4 @@ Drmota–Müllner–Spiegelhofer Beatty-digit line (single-functional
 equidistribution direction — no constant-factor uppers; CF-hypothesis
 uniformity failure at this family). Source-visible degeneracy note:
 Maynard's Lemma 10.1 hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) is empty
-at base-power moduli. The four graded verdicts above stand untouched.
+at base-power moduli. The four verdicts above stand untouched.

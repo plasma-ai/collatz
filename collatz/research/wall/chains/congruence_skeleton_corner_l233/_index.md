@@ -1,8 +1,14 @@
 ---
 name: research/wall/chains/congruence_skeleton_corner_l233
 desc: |
-  Approaches and exploratory material concerning L233:
-  congruence skeleton corner, with the precise claim and its warrants in theory.
+  Open questions left by L233's congruence-skeleton closure of the
+  blocked corner: whether the class-agnostic cascade closes all
+  blocked classes (the full cokernel characterization); whether minima
+  are preserved on the trailing-loop ladder, where the append
+  injection gives mu(r+1, E+shift) <= 3 mu(r, E) + 2^E, L243
+  characterizes equality and settles r = 1, and the census counts
+  21/41 and 9/34 exact pairs; and source-side per-residue minimality
+  beyond t <= 3 (an enumeration fact at t <= 3 only).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

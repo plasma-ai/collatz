@@ -1,25 +1,30 @@
 ---
 name: research/g2_divergence/div/corset_pivot_enemy_form_l534
 desc: |
-  Approaches and exploratory material concerning L534:
-  corset pivot enemy form, with the precise claim and its warrants in theory.
+  Approaches to the mechanism L534's capacity fence demands: a
+  non-counting, cross-scale argument forcing block-entry sparsity
+  R_j = O(2^j/(j^2 (log j)^{1+eps})), since the up-entry count ceiling
+  alone leaves a divergent j/18 envelope. The one lead reads Tao's
+  entropy decrement argument as a published mechanism of that shape,
+  with the return-gap pin as the candidate per-entry information cost
+  and L31's limit-measure frame as the setting; no Collatz analogue of
+  its cross-scale transport is known.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534
 
 [[research/g2_divergence/div/_index|..]]
 
-[[research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
-corset-pivot enemy form -- currently the entropy-decrement lead,
-matching the capacity-honesty leg's demand for a non-counting
-cross-scale sparsity mechanism to Tao's published entropy
-decrement argument, with the return-gap pin as the candidate
-per-entry information cost. Tier-0 by construction; one
-directory per idea.
+[[research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/_index|leads/]]: Leads on the corset-pivot enemy form: currently the
+entropy-decrement lead, matching the capacity-honesty leg's demand
+for a non-counting cross-scale sparsity mechanism to Tao's
+published entropy decrement argument, with the return-gap pin as
+the candidate per-entry information cost. Author-recorded
+(tier 0); one directory per idea.
 
 ***
 

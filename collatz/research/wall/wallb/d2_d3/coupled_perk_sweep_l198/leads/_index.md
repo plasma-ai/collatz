@@ -1,8 +1,8 @@
 ---
 name: research/wall/wallb/d2_d3/coupled_perk_sweep_l198/leads
 desc: |
-  Leads on L198: durable observations about this row, one directory
-  per lead, graded on filing, tier 0 by construction.
+  Leads on L198: durable observations about this claim, one directory
+  per lead, each author-recorded.
 tags: []
 sources: []
 created: 2026-07-27T13:30:00Z
@@ -21,7 +21,7 @@ not about whether the cone exists.
 
 ***
 
-The approach ladder's first rung for this claim: one directory per
-observation, most entries a lone card, probes under each entry's
-`evidence/` per the corpus law. Ranking lives in the claim's roadmap;
-this folder is the complete unranked record.
+Observations about this claim that are not part of its proposition:
+one directory per observation, most entries a lone page, probes under
+each entry's `evidence/` per the corpus law. Each entry states its own
+support and what remains open; this folder is the complete record.

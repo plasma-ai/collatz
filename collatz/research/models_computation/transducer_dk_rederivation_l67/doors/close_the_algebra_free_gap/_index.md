@@ -57,7 +57,7 @@ projection, not of the relations themselves.
 representation for the composition -- any way of computing the
 composed relation's minimal automaton whose intermediate state count
 is polynomial in |R_j|min rather than in the subset construction's
-blow-up. Candidates worth pricing: on-the-fly determinization
+blow-up. Candidates worth exploring: on-the-fly determinization
 interleaved with bisimulation reduction (minimize while
 determinizing, never materializing the full subset space), or a
 wheel-of-residues product order that keeps the middle track short.

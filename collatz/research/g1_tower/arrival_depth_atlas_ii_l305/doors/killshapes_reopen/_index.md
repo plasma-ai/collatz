@@ -1,14 +1,14 @@
 ---
 name: research/g1_tower/arrival_depth_atlas_ii_l305/doors/killshapes_reopen
 desc: |
-  The reopened G1 kill-shapes route (status open): the lane's two
+  The reopened G1 kill-shapes route (status open): the atlas's two
   unexecuted kill shapes -- the (v, m) moving-window pinch and the
-  ch-1 price-gap push -- refunded by new currency: L328's certified
-  u = 1 kill line (threshold collapse 2^11803 -> 2^295), the DL
-  mantissa ledger with DL-5 all-ones repulsion, and the landing
-  of the run-ledger family (L265/L266). Funding verdict
-  with binding caveats; every fenced conclusion of the atlas stands
-  as a consumable input, never relitigated.
+  ch-1 price-gap push -- made viable by three later results: L328's
+  certified u = 1 kill line (threshold collapse 2^11803 -> 2^295),
+  the DL mantissa ledger with DL-5 all-ones repulsion, and the
+  landing of the run-ledger family (L265/L266). Reopened with
+  binding caveats; every fenced conclusion of the atlas stands as a
+  consumable input, never relitigated.
 tags: []
 sources: []
 status: open
@@ -23,18 +23,17 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open (a reopened, never-executed route).** The
-lane that built this atlas registered two kill shapes it never got
+work that built this atlas registered two kill shapes it never got
 to execute: (A) deep-top banking -- does above-critical-density
 manufacture pay for the tower's pd cashes against the wedge and
 chain-ledger budgets? -- and (B) moving-window recurrence -- what
 funds re-anchoring between deficit windows? Shape (A)'s lemma side
 was routed to the wall's run-ledger family; shape (B) was queued
-behind it and never executed at all. Both were graded
-budget-abandoned, not refuted: they need funding, not
-fence-pushing.
+behind it and never executed at all. Both were abandoned
+unexecuted, not refuted: they need executing, not fence-pushing.
 
-**What changed (the new currency).** Three later results fund the
-route, and none is consumed by its premises:
+**What changed (the new currency).** Three later results make the
+route worth executing, and none is consumed by its premises:
 
 1. **L328** -- the anchored depth law EIM(14.3, 360, 1) for
    log2(3), two-sided, effective, no exceptional q. It collapses
@@ -45,7 +44,7 @@ route, and none is consumed by its premises:
    constraint beside the chain-ledger exchange rate and the joint
    budget line.
 2. **The mantissa ledger** (THEOREM AW + THEOREM DL, wall-owned)
-   reads the mantissa in exactly the (v, m) coordinates the lane
+   reads the mantissa in exactly the (v, m) coordinates the atlas
    never tracked; DL-5 all-ones repulsion expels 2^d - 1 (the pure
    tower class, the depth-value lock's equality case) from the
    K-local Phi-anchor structure for d >= 17.
@@ -56,7 +55,7 @@ route, and none is consumed by its premises:
    swung from.
 
 **The concrete legs.** (i) Re-derive the u = 1 reduction chain
-in-corpus (consumed from L328's estate where possible). (ii) The
+in-corpus (consumed from L328's card where possible). (ii) The
 (v, m) moving-window kill shape: compose the certified kill line,
 the chain-ledger exchange rate alpha*(eps), the joint budget line,
 and the mantissa-headroom ledger against the re-anchored funded
@@ -79,8 +78,8 @@ needs ALL segment values above the threshold -- the
 between-checkpoint dip is uncovered mathematics. The ceiling is
 guarded: this route can at most close the bounded-mantissa/u = 1
 face and sharpen the funnel onto the positional-manufacture face --
-a fence-push and a lane-kill, which is what the route's opt-in
-asks for.
+a fence-push and a lane-kill, which is exactly what this route sets
+out to do.
 
 **A later fourth constraint (carried as recorded).** A subsequent
 pass added: consecutive deep points (v >= 2) never form a germ
@@ -92,10 +91,10 @@ unconditional; only the joint pincer read -- L378 composed with
 the frozen bank and DL-5 -- is carried as a constraint candidate,
 not a minted plank.
 
-**What this door is not.** Reopening is a funding verdict, not a
-mathematical result: nothing here asserts a kill, a closure, or a
-tier for the unminted objects (the u = 1 kill mint, the composed
-(v, m) kill, the forced-price lemma). The atlas's fenced
-conclusions -- the balanced value ledger, the census fences, the
-anchored kill's divergent-orbit scope -- all stand and are consumed
-as inputs.
+**What this door is not.** Reopening is a judgment that the route is
+worth executing, not a mathematical result: nothing here asserts a
+kill, a closure, or a tier for the unminted objects (the u = 1 kill
+mint, the composed (v, m) kill, the forced-price lemma). The atlas's
+fenced conclusions -- the balanced value ledger, the census fences,
+the anchored kill's divergent-orbit scope -- all stand and are
+consumed as inputs.

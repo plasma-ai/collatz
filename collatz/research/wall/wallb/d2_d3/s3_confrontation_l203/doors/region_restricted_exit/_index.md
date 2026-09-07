@@ -5,7 +5,7 @@ desc: |
   collapsed certificates with both base constants at or below the
   level (b4), the requirement-OFF reading (c), and every other
   zero-set semantics (G5) — all region-restricted validity, the
-  region door's charge. Routed with no claim; the priced interface
+  region door's charge. Routed with no claim; the required interface
   is Lemma V's value map.
 status: open
 created: 2026-07-24T03:58:00Z
@@ -37,7 +37,7 @@ must consume Lemma V's value map: which families a sublevel region
 can exclude is controlled by the value recessions alpha (w-direction,
 both base families), alpha + B0 (DESC, t-direction), and alpha + B1
 (CLIMB, t-direction), plus the rest-form atoms' off-terrain
-behavior. Two priced facts travel with the routing: for alpha > 0
+behavior. Two facts travel with the routing: for alpha > 0
 the region excludes nothing — deep members of all four families sit
 above any fixed level and the schedule-uniform kill re-fires inside
 (the claim's leg (c), machine-certified); for alpha <= 0 the region

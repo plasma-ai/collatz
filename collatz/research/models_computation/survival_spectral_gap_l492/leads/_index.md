@@ -1,9 +1,9 @@
 ---
 name: research/models_computation/survival_spectral_gap_l492/leads
 desc: |
-  The claim's lead folder: durable graded observations on the
+  The claim's lead folder: durable observations on the
   survival spectral gap -- the Tao diagonal-decay shadow reading
-  the reopened spectral program's priced sub-Markov operator as
+  the reopened spectral program's sub-Markov operator as
   exactly the Lemma 1.12 recursion of Tao (arXiv:1909.03562), with
   Proposition 1.17's diagonal-regime decay as the published partial
   shadow both branches of the door's gap(j) kill test now read
@@ -30,7 +30,7 @@ published regime. Tier-0 context.
 ***
 
 One lead stands on this claim, open: the Tao diagonal-decay shadow
-identifies the reopened spectral program's priced live-tree
+identifies the reopened spectral program's live-tree
 sub-Markov operator with the Lemma 1.12 recursion of a published
 paper held on the analytic shelf, so both branches of the door's
 gap(j) kill test read against a named theorem -- a certified

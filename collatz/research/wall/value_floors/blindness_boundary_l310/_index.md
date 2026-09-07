@@ -1,8 +1,14 @@
 ---
 name: research/wall/value_floors/blindness_boundary_l310
 desc: |
-  Approaches and exploratory material concerning L310:
-  blindness boundary, with the precise claim and its warrants in theory.
+  L310 names the reader classes, reduces coast-cone geometry to the
+  lag sequence, localizes the coast test to a window of width
+  ceil(3M/2) - 1, and leaves anchor-stream functionals open.
+  The doors: re-deriving the two consumed column-blindness verdicts
+  (coast rows column-invisible in the committed table shape; the small-r
+  column covers zero climb debt), which scope the class-C kill, and the
+  walled residual hunt above the boundary, closed by L311, L312, and
+  L471, the value question routed to L312.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

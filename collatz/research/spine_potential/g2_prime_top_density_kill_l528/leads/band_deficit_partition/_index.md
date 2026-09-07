@@ -33,7 +33,7 @@ exit-determining; finite prefix checks only, no L528 conclusion.
 
 **Lead, tier 0 (author-recorded).** Rungs per clause: TRANSFER, THEOREM A–D,
 THEOREM S, the RULING with its sharpening, and the witness table's properties
-are *Candidate proof awaiting adversarial audit* (own chain); the tables of §7
+are *Candidate proof awaiting adversarial audit* (this page's own argument); the tables of §7
 are *Computational evidence* with their stated finite scope; the
 expected-count law of §8 is a *heuristic*. No clause is asserted at any
 verification tier and none is promoted by its author.
@@ -56,14 +56,12 @@ it is the exclusion under another name and is false class-wide). The enemy
 family is a *word* family: no member is asserted to have a positive-integer
 realizer, and asserting one would be asserting an L528 counterexample.
 
-**Provenance.** §2 and §7's first bullet are the 138.1 ATTACK product
-(`THEOREM.md`, sections 1–4), verified at CONVERGE with two corrections carried
-in below: the kill content of the partition's parts 1–2 is THEOREM R2 restated
-in this coordinate, not new, and the dependency line above replaces a disclosure
-that cited L647 at its row tier. §3–§6's RULING, §7's second bullet and §8 are
-the 138.1 CONVERGE product. §7's third bullet with the table, and §6's
-sharpening, are the 138.1 RESOLVE product, written after re-verifying THEOREM
-A–D and both drivers against the live pages.
+**Corrections carried in.** Two corrections from the author's own re-check of
+§2 and §7's first bullet are folded in below: the kill content of the
+partition's parts 1–2 is THEOREM R2 restated in this coordinate, not new, and
+the dependency line above replaces a disclosure that cited L647 at its row
+tier. §7's third bullet with the table, and §6's sharpening, were written after
+re-verifying THEOREM A–D and both drivers against the live pages.
 
 ## 1. Notation
 
@@ -179,10 +177,10 @@ for the channel to fire and never sufficient.
 
 This is the G2′ analogue of COROLLARY N1′ and is only as strong as the bridge
 package it consumes. It closes a lane; it does not wall the kill. **Scope
-fence:** the partition and this pricing are word-level statements about
+fence:** the partition and this ruling are word-level statements about
 *corner words* — an enemy word outside the corner class (NT, the convergent
 ledger, or `H2_V` failing) is outside this ruling's fence, and nothing here
-prices it; the ruling closes the archimedean lane on the corner class, where
+constrains it; the ruling closes the archimedean lane on the corner class, where
 the N1/R2 instrument operates, not on every conceivable enemy word.
 
 **Sharpening (via THEOREM S below).** The second branch's second conjunct —
@@ -238,7 +236,7 @@ super-critical windows against THEOREM D's thresholds
 `V = 3` and any integer sequence `R_i ≥ 4`, `R_i → ∞`. Build: a burn-in of 8
 filler blocks `(2,1)`; then per stage `i` a stretch of `F_i` filler blocks
 `(2,1)` with `F_i` minimal subject to both `F_i ≥ (3/2)R_i` and `⌊ρ⌋ ≥ 2R_i`
-at the stretch's end, closed by one insertion block `(R_i, 1)` — CONVERGE's
+at the stretch's end, closed by one insertion block `(R_i, 1)` — the
 sparse-witness design loop with the margin inverted: the filler is grown until
 the surplus outruns twice the coming run. Then: (a) corner word (every block
 multiplies `2^ρ` by `≥ 9/8` exactly, so NT with certificate
@@ -315,8 +313,8 @@ the `+1` deposit from the `z` recursion; the cap slope `2/3 → 1/2`; the cap
 started from non-pd times; THEOREM B without its bounded-run hypothesis; the
 sparse witness's filler shortened below the `(3/2)` threshold.
 
-`evidence/band_deficit_driver.py` (the TRANSFER's driver, adopted from the 138.1
-ATTACK): 510 exhaustive codes, 3,586 block-prefixes, 67,319 exit-determining
+`evidence/band_deficit_driver.py` (the TRANSFER's driver): 510 exhaustive
+codes, 3,586 block-prefixes, 67,319 exit-determining
 checks, 3/3 mutations rejected, two runs byte-identical at SHA-256
 `c979ba0476fa50f34e29eeb35cf24028c555cd95583ccb1e932d1d3a92b928e9`; it verifies
 the carry transfer against a letter-stepped carry, A1 and `Φ` at each prefix, the
@@ -350,9 +348,9 @@ deposit deleted from the carry (MASTER fails on the actual realizer).
 All three drivers state their scope: finite identity and prefix checks only,
 no L528 conclusion.
 
-## Owning-front adoption and composition grade
+## Composition and placements
 
-ADOPTED as a tier-0 lead, with its consumption fence intact.  The exact
+This lead stands at tier 0 with its consumption fence intact.  The exact
 TRANSFER and THEOREMs A--D/S remain candidate proofs at the lead's recorded
 standing; this composition adds three placements: (P1) B/C are wholly immune
 to deficit-sign instruments by THEOREM B with M=2; (P2, corrected) sub-critical
@@ -367,7 +365,7 @@ restricted to super-critical windows.  Exact stdlib drivers with mutations
 accompany each placement.  No positive realizer, L528 consequence, or
 verification tier is asserted.
 
-The composition repairs two overstatements from its intake pose: the
+The composition repairs two overstatements from its original filing: the
 `(2,1)/(2,2)` mix lies in D rather than B/C, and a corner immune word cannot
 lie in ledger-divergent A.  It also repairs the band map's universal
 burst-only description of E.

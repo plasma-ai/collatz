@@ -3,7 +3,7 @@ name: research/wall/wallb/d4_d5/margin_residual_identity_l252/doors/replacement_
 desc: |
   What any replacement for the margin-reader shape must read:
   attainment structure of the receding class rather than the margin
-  datum itself. Priced by the terrain — L251 proves attain-or-empty
+  datum itself. Constrained by the terrain — L251 proves attain-or-empty
   at every fenced odd prime power, leaving the s-law of L250 as the
   only prime-power sign structure. Open.
 tags: []
@@ -24,7 +24,7 @@ an equality, the margin datum has no content beyond (v_0, r, E), and all five
 ways of reading that die on standing walls. A successor consumer therefore
 cannot mine the residual — it must read the attainment structure of the receding
 (r, E) class itself: which cells the receding family visits, and what
-distinguishes them. The terrain rows price this exactly:
+distinguishes them. The terrain rows settle this exactly:
 [[theory/wall/wallb/d4_d5/L251_stabilization_terrain_closure/_index|L251]] proves every
 fenced odd-prime-power cell is bar-attained or inventory-empty (no gap object
 anywhere), and the only sign structure over those cells is the s-law of

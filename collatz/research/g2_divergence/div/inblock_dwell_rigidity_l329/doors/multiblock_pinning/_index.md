@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open** (a reopened route: originally killed, the kill
-regraded scope-bounded on review).
+reassessed as scope-bounded on review).
 
 **The approach.** L329(c) pins entries per single-block word class.
 The multi-block extension tracks a window of D consecutive blocks
@@ -40,7 +40,7 @@ which carries the run-chaining variant of the same hope).
 **The original kill and why it did not hold as written.** The route
 was recorded dead as "free valuation shift = positive entropy:
 counting recovers capacity only." On adversarial review the kill was
-regraded SCOPE-BOUNDED: it was a one-paragraph entropy observation
+reassessed as SCOPE-BOUNDED: it was a one-paragraph entropy observation
 with zero driver coverage, and the quantity its verdict turns on --
 H(D) for the position-tracked two-sided language -- was never
 computed. In fact H(D) < 1 strictly for every fixed D (the no-11-type
@@ -58,13 +58,13 @@ any finite-depth exact count into a certified upper bound H_ub(D),
 D = 1..8, no extrapolation. Control legs: N_1(m) = m + 1 must
 reproduce the single-block census; the no-11/no-222 exclusions at
 D = 1; the unconstrained count 2^{E-1} recovered as the confinement
-is removed. (2) Only then the assembly probe, with the pre-priced
+is removed. (2) Only then the assembly probe, with the anticipated
 failure mode stated: an entry escaping its D-window in O(1) steps
 accrues only O(D) pin bits, and since 1 - H(D) decays like 2^{-cD},
 catching sprawlers by growing D explodes the confinement threshold.
 Success criterion: entry counts R_j = O(2^j/(j^2 (log j)^{1+eps})).
 
-**Binding guard (printed as the source ordered).** No
+**Binding guard (carried from the source record).** No
 valuation-forcing or corridor plank from other lanes enters any
 count on this route without a normalization audit in the style of
 L329's own L320 guard (see [_proof.md](../../../../../../theory/g2_divergence/div/L329_inblock_dwell_rigidity/_proof.md), final
@@ -77,5 +77,5 @@ transfer between the full-T-orbit and odd-points-only normalizations.
 for the first) are word-implied and cut nothing extra; the operative
 cut is the position confinement, and the exact count is the actual
 demand. Strategic success was assessed at well under 50%; the
-H_ub(D) table is the verdict-independent deliverable (it prices
+H_ub(D) table is useful whatever the verdict (it prices
 every future multi-block counting proposal).

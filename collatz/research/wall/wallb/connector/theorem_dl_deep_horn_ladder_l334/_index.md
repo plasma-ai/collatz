@@ -1,8 +1,13 @@
 ---
 name: research/wall/wallb/connector/theorem_dl_deep_horn_ladder_l334
 desc: |
-  Approaches and exploratory material concerning L334:
-  theorem dl deep horn ladder, with the precise claim and its warrants in theory.
+  Realized anchor batteries carry depths d in {2, 3} only, so the
+  deep-d regime of L334's THEOREM DL rests on the analytic proof
+  alone; the Terras parity-word lift would supply K-local anchors at
+  d >= 4, on which the DL-1 escalation bound and the DL-5 headroom
+  floor can be probed for sharpness and cascades d -> ceil((5d - 2)/3)
+  chained into the multi-hop test bench the undercut question (L336)
+  needs. A law failure on realized terrain would refute the theorem.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

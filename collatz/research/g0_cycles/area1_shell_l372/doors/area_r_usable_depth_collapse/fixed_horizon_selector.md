@@ -19,11 +19,11 @@ updated: 2026-07-30T17:33:52Z
 # The renewal selector at adjacent, two-step, and fixed horizon
 
 **Standing: tier 0; one independent fresh-context adversarial verification
-cycle survived** — the pooled DE-docket verification returned
+cycle survived** — that independent verification returned
 **refutation-failed** for the page's three conditional selector
 implications (m = 2 and m = 3 closures and the fixed-m k_m/J_m bounds,
-confirmed by disjoint exact reproduction; the verdict report lives with
-the verifying steward's records). Candidate proof awaiting
+confirmed by disjoint exact reproduction; the verdict report is not
+retained in this repository). Candidate proof awaiting
 adversarial audit. Consumes L328 at its live tier and the (S1)/(S2)/L618/
 selector package at their tier-0 candidate standing. This page carries the
 adjacent, two-step, and fixed-horizon results as one dossier: they share
@@ -49,7 +49,7 @@ selector.** What is not proved: any bound on the actual run lengths. See
 `selector_l328_obstruction.md` for why that gap cannot be closed from L328
 plus finite data.
 
-## Verified constants (CONVERGE 2.9, exact Fractions, independent)
+## Verified constants (exact Fractions, independently recomputed)
 
     gamma(1+gamma) - 1              = 18919/100
     x gamma                         = 2516227/1000
@@ -98,7 +98,7 @@ j0_minus_one and bad_tail (two-step); wrong_series and undercut_k (horizon).
 
 ## An adjacent-depth selector special case
 
-**Ladder label:** candidate proof awaiting adversarial audit.
+**Standing:** candidate proof awaiting adversarial audit.
 
 ### Result
 
@@ -252,7 +252,7 @@ python3 evidence/depth_free/adjacent_selector_check.py \
 
 ## A two-step renewal selector special case
 
-**Ladder label:** candidate proof awaiting adversarial audit.
+**Standing:** candidate proof awaiting adversarial audit.
 
 Assume the same candidate selector package and L328 standing as in
 the adjacent lemma above.  For every \(j\ge36\) with
@@ -313,7 +313,7 @@ python3 evidence/depth_free/two_step_selector_check.py \
 
 ## A fixed-horizon selector theorem
 
-**Ladder label:** candidate proof awaiting adversarial audit.
+**Standing:** candidate proof awaiting adversarial audit.
 
 Assume the candidate selector package and L328 standing used in the adjacent
 and two-step lemmas.  Fix an integer \(m\ge2\), put

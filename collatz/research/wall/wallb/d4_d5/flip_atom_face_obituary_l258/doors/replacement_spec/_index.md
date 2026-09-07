@@ -1,10 +1,10 @@
 ---
 name: research/wall/wallb/d4_d5/flip_atom_face_obituary_l258/doors/replacement_spec
 desc: |
-  The priced open door of the obituary: the six-clause replacement
+  The open door of the obituary: the six-clause replacement
   spec any surviving pole-choice consumer must clear simultaneously
   — the strip between W-DET (realized side walled from above) and
-  BS-3 (unrealized side priced from below).
+  BS-3 (unrealized side bounded from below).
 tags: []
 sources: []
 status: open

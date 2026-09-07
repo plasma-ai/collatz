@@ -3,8 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address
 desc: |
   Finite-window realized-word counting equals positional counting
   on the stated depth-word class. A candidate supply-side routing
-  conclusion through L614's corollaries carries their scoped,
-  ungraded adverse verdict. The forest pincer's raw-count stall
+  conclusion through L614's corollaries carries their scoped adverse
+  verdict, not yet adjudicated. The forest pincer's raw-count stall
   motivates a weighted transfer-operator approach; it does not
   exclude new constraints or other inputs.
 tags: []
@@ -29,9 +29,10 @@ zero violations. Realized-word counting equals positional counting.
 **Status: open (candidate routing consequence; tier 0,
 author-recorded). Rungs are labelled per sentence; the routing
 identification at the end is prose judgment, not a theorem.** L614's
-corollaries carry a steward-filed, ungraded refuted-as-stated verdict
-on their finite-prefix-to-integer transfer; their repair remains open
-on [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]].
+corollaries carry a verifier-filed refuted-as-stated verdict, not yet
+adjudicated, on their finite-prefix-to-integer transfer; their repair
+remains open on
+[[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]].
 This page inherits that uncertainty and does not adjudicate the verdict
 or change the claim's `proved`, tier-0 standing.
 
@@ -50,7 +51,7 @@ instrument reading only positional data plus DIV\*, H1, and the displayed
 L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
 landing. The recorded adverse verdict challenges that inference from
 changing finite-prefix realizers to one actual orbit; the word and
-finite-prefix clauses survived the same ungraded pass.
+finite-prefix clauses survived that same pass.
 
 **(2) Candidate routing inside L600's own trichotomy.** L600's COROLLARY
 offers three inputs: (i) the infinite tail (divergence or H1's
@@ -60,7 +61,7 @@ because the witness has (i), for bank-level conclusions **(i) is
 insufficient by itself and (iii) is dead, leaving only (ii)** — or an
 additive global currency outside the display set. In L601's vocabulary,
 that proposed routing conclusion points to the **integrality of `ν(w)`**.
-It shares the ungraded adverse standing stated above; the named display
+It shares the unadjudicated adverse standing stated above; the named display
 set does not exhaust possible new inputs.
 
 The routing question concerns the inference "we consume the infinite tail,
@@ -157,15 +158,15 @@ L601 (tier 0), L379/L30/L96/L34 (tier 1, cited at their filed standing,
 L379 fenced to the hop identity). Does **not** consume NBT-Q, any L610
 numerical bound, or any L591 face. **No novelty is claimed:** L600/L601
 already own the obstruction class and its integrality address, the ray is
-L34's, the backward kit is Krasikov–Lagarias via L96, and the fleet-wide
+L34's, the backward kit is Krasikov–Lagarias via L96, and the corpus-wide
 Steiner / Simons–de Weger prior-art sweep remains owed.
 
-## Historical owner assessment
+## Historical assessment
 
-**ADOPTED — rank 2 of the 3.9 intake, steering-grade.** The owner
-treated L614's corollaries and the finite-window exchange rate as naming
-a sole supply-side address and made that routing recommendation binding
-on the front's poses. The assessment cited the S-unit/radical and coset
+An earlier assessment of this lead treated L614's corollaries and the
+finite-window exchange rate as naming a sole supply-side address and
+made that routing recommendation binding on the front's later attacks.
+The assessment cited the S-unit/radical and coset
 closures on the
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
 door as corroboration and proposed a tail-coherent theorem on the

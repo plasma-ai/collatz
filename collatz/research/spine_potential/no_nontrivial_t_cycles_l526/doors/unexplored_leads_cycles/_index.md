@@ -1,11 +1,11 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles
 desc: |
-  Dormant door: the graded backlog of unexplored cycle-side
+  Dormant door: the recorded backlog of unexplored cycle-side
   approaches -- ideation-sweep one-liners judged meritorious,
   never pushed past their first tests. Negative space with
   value: each entry names a mechanism, its wall answer, and a
-  priced first test.
+  stated first test.
 tags: []
 sources: []
 status: dormant
@@ -20,10 +20,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: dormant.** Nothing here is wrong; nobody has pushed.
-This door is the cycle front's graded negative space: approaches
-named and graded by a systematic ideation sweep -- every entry
+This door is the cycle front's recorded negative space: approaches
+named and assessed by a systematic ideation sweep -- every entry
 judged meritorious (novel and wall-plausible), with development limited to
-its recorded first test -- and retained so the grades and the
+its recorded first test -- and retained so the assessments and the
 proposed first tests survive. No entry is a claim, no entry
 asserts a tier, and none carries depth beyond what is written:
 one mechanism, one wall answer, one first test each. A push on
@@ -34,7 +34,7 @@ claim per the anatomy.
 problem (why the instrument would read the +1 rather than being twin-blind --
 the standing acceptance test for any cycle instrument, cf. the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/wild_primes/_index|wild
-primes]] wall record); *first test* is the priced cheapest kill-or-continue
+primes]] wall record); *first test* is the cheapest stated kill-or-continue
 experiment, unrun unless marked otherwise.
 
 ## Verification-economics leads (exempt infrastructure)
@@ -96,13 +96,13 @@ experiment, unrun unless marked otherwise.
   congruence, certifying WHERE the sign lives; a missed
   generator would be a jackpot. Wall: the twin ideal has a
   genuinely different basis (sign in the affine generators).
-  First test: an audit using Macaulay2/Singular. Graded: continue
+  First test: an audit using Macaulay2/Singular; continue
   past the audit only if a generator appears.
 - **Skolem-Strassman zero-counting on corner cycle families.**
   Mech: one-parameter word families turn per-residual-class
   integrality into q-adic analytic equations;
   Strassman/Newton-polygon bounds integral solutions per class --
-  a first non-LP instrument for the cycle campaign. Wall:
+  a first non-LP instrument for the cycle front. Wall:
   Strassman COUNTS, so the twin's real cycles occupy part of the
   zero budget. First test: calibrate on small-m with known
   answer, then the corner family at q in {5,7,11}.
@@ -132,10 +132,10 @@ experiment, unrun unless marked otherwise.
   reads the +1 through the word constant and 2^m - 3^r; sign at
   the letter swap. First test: transport the corner fence and
   corner congruences to dual cells, check for new exclusions
-  (one session).
+  (a short computation).
 - **The two-tank ledger: joint (v_2, v_3)(x+1) fuel calculus.**
-  Mech: in u = x+1 the odd step is exactly (3/2)u; graded with
-  two wave-phase recorded-only derivations (max consecutive-odd
+  Mech: in u = x+1 the odd step is exactly (3/2)u; assessed with
+  two recorded-only derivations (max consecutive-odd
   backward chain = v_3(x+1); cycles carry 3-adic (x+1)-mass
   bounded below by a constant fraction of the period --
   exponentially 3-adically close to -1). Wall: every quantity is
@@ -162,7 +162,7 @@ experiment, unrun unless marked otherwise.
   per-prime XOR pruning. The original composition (welding a
   modulo-D architecture onto continuant injections) was checked
   NOT SOUND -- an interface pun on "modulo-D"; this re-scope is
-  the checker's offered repair, graded real-and-cheap but never
+  the checker's offered repair, judged real and cheap but never
   run. Wall: registers carry the exact affine word constants.
   First test: build the automaton on the conductor lane, G0-only.
 
@@ -199,5 +199,5 @@ experiment, unrun unless marked otherwise.
 **What would change this door.** Any entry pushed past its first
 test either dies (record the kill on this door or as its own
 walled door) or produces an object that graduates to its own
-claim. Until then the door stays dormant: the grades above are
+claim. Until then the door stays dormant: the judgments above are
 the sweep's, and no deeper standing is asserted.

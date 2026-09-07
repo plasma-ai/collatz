@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/c1/odd_children_rotation_l14/leads
 desc: |-
-  The claim's lead folder: graded observations on the phase-tower
+  The claim's lead folder: observations on the phase-tower
   exact-system door. One entry stands -- Wirsching's published
   predecessor-density program read as a worked instance of the
   door's substitution-presentation recipe, with his Conjectures 1-3
@@ -39,7 +39,7 @@ digital completion, and the whole reduction sampled along the
 scale-neutral line that is the corpus's 1/L3 criticality -- with the
 three unbridged star-conjectures as the published form of the door's
 self-propagation question and a test object for L36's bounded-summary
-kill-or-confirm. Its recorded upgrade is acquisition of both sources
+kill-or-confirm. What would advance it is acquisition of both sources
 into the library/_index.md and the identification check of his generator
 recursion against the corpus's first derived rung (L133's sigma_1
 filtration, L163's substitution identity). Literature is tier-0

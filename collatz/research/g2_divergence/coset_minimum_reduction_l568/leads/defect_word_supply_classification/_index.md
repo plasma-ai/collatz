@@ -3,7 +3,7 @@ name: research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supp
 desc: |
   Dead lead (dead at creation, obstruction on its face): the
   bounded-defect word supply was to be the "supply classification
-  predicting the unplanted minima" the planted grave's reopening
+  predicting the unplanted minima" the dead planted route's reopening
   condition asks for. It is not: the coverage predicate is vacuous
   — the pooled depth-<=3 formal supply is <2>-surjective at all 27
   witness conductors of the A,K <= 12 grid and at every rung of
@@ -31,10 +31,9 @@ never gated.
 
 ***
 
-**Status: dead — at creation, by the authoring chain's own verification.**
-A kill brought home: this entry exists so that the next agent who reads the
-graved route's reopening condition does not rebuild this instrument. Do not
-re-walk it; sharpen it only if the obstruction prose below is too vague to
+**Status: dead — at creation, by the author's own verification.**
+This entry exists so that the next reader of the dead route's reopening
+condition does not rebuild this instrument. Do not re-walk it; sharpen it only if the obstruction prose below is too vague to
 stop a rename.
 
 **What the instrument was.** Read the g0 staircase/W2S collapse
@@ -43,7 +42,7 @@ conductor, to an explicit (n+1)-monomial integer) at the coset object
 instead of the cycle equation: the bounded-defect-word **supply** — all
 residues `±2^x 3^y ρ(w′)` for `w′` a ≤n-defect word of the cell's
 mechanical word — is strictly richer than the planted two-term family
-`3^v|2^a − 3^b|` of the graved
+`3^v|2^a − 3^b|` of the dead
 [[research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/_index|planted_sunit_avoidance
 route]], whose reopening condition asks for "a supply classification that
 predicts the unplanted A,K ≤ 12 minima (an extension of the planted family
@@ -52,7 +51,7 @@ covering the witnesses)". The instrument was to be that extension.
 **What the census established (arithmetic, reproduced by three independent
 implementations).** On the A,K ≤ 12 grid (144 ordered cells, 136 retained
 conductors, 1,126 nonprincipal ⟨2⟩-coset minima with `8mI < D`, 317 outside
-the grave's disclosed planted box at 27 conductors, first witness `m = 35`
+the dead route's disclosed planted box at 27 conductors, first witness `m = 35`
 at `D = 18659`, `I = 18`): pooled formal-modular defect words of depth ≤ 3
 cover all 317 (least-depth histogram `n=0:14, n=1:177, n=2:121, n=3:5`),
 and planted-box ∪ defect supply covers all 1,126.
@@ -89,12 +88,12 @@ exactly the conductors that carry the witnesses.
   space is minuscule while the depth-≤3 supply enumerates 10^4–10^8 words:
   the predicate is certified to discriminate nothing at any rung.
 
-**Therefore the grave's reopening condition is not met.** A predicate
+**Therefore the dead route's reopening condition is not met.** A predicate
 satisfied by every residue predicts nothing. **Brick: prose judgment plus
 the executable occupancy/control measurement** (the evidence leg re-runs
 both). There is no theorem here forbidding every defect-supply
 classification — a differently posed instrument (e.g. a depth-stratified
-least-depth comparison against a non-target control, which no seat has
+least-depth comparison against a non-target control, which has not been
 run) would be a new lead against this entry's counts, not a re-walk.
 
 **Two secondary obstructions, independent of the first.**
@@ -117,8 +116,8 @@ and is filed where it belongs: the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/_index|rho_coset_identification
 lead's delivered Upgrade]] — (UW)/(UT), proved (tier 0), the hover coset
 identified and signed at every unimodular step, with the S_a boundary
-closing multi-step transport permanently. Supply obligations priced on the
-coverage result (B-EXH, B-DOMAIN, B-FLOOR, B-SIGN as first priced) price a
+closing multi-step transport permanently. Supply obligations posed on the
+coverage result (B-EXH, B-DOMAIN, B-FLOOR, B-SIGN as first posed) concern a
 vacuous object and are not inherited by any future entry.
 
 **Sign-site (the record's five-part discipline).** The +1 enters through

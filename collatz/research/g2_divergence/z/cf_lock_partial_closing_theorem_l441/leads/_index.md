@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads
 desc: |
-  The claim's lead folder: graded observations --
+  The claim's lead folder: observations --
   deep-rung certification, (R-a) over L188's 202-term CF ladder;
   record-family timing, (R-b) to three-distance first-entrance
   geography; SEP intercept supply, tier-1 SEP/PW-2 counting as the

@@ -6,9 +6,9 @@ desc: |
   establish demand-vs-payment anti-correlation along a divergent tail —
   joint prescriptions are inhabited with zero slack, the odd payment
   side is (seed, word)-deterministic, finite level is ghost-blind.
-  Opt-ins: the pd suffix record, 2-adic integrality of the accumulated
-  carry, or archimedean magnitude — the lane's remaining content is
-  never congruential.
+  Reopens only on the pd suffix record, 2-adic integrality of the
+  accumulated carry, or archimedean magnitude — the remaining content
+  is never congruential.
 tags: []
 sources: []
 status: open
@@ -30,7 +30,7 @@ witness, and the counterfamily and creature replays; script + log.
 
 **Status: open (a wall candidate, tier-0 throughout — a bar on an
 argument class, recorded so nobody re-walks the lane below its
-opt-ins).**
+reopening conditions).**
 
 **The bar (candidate).** No finite adaptive-congruence argument —
 finitely many congruences on anchor mantissas at mixed moduli
@@ -71,7 +71,7 @@ constructible; `log2(novelty) < g` always). What they force is exactly
 cylinder membership — never anything conditioned on pd, tails, or
 integrality.
 
-**Opt-in conditions (what legitimately reopens the lane).** An
+**Reopening conditions (what legitimately reopens the lane).** An
 instrument consuming at least one non-congruence input: (α) the pd
 suffix record as such (not a finite-modulus proxy); (β) integrality of
 the 2-adic limit — the ghost site, where the +1 enters as the POSITIVE
@@ -98,7 +98,7 @@ gates (CRT-orthogonal: they add zero anti-correlation power to the
 2-power chain, and the partition stays exact after any odd-modulus
 enrichment).
 
-**Anti-re-buy record (why this is not the dead lane resold).** Relative
+**Why this is not the dead lane restated.** Relative
 to the dead adaptive-equidistribution row: nothing here counts, samples,
 or estimates; the zero-slack fact is EXTENDED constructively to mixed
 moduli (killing the "add carrier congruences to create slack" rescue);
@@ -120,8 +120,8 @@ flag: the counterfamily's unbounded reset entry is ∃-per-coset, never
 eventually-always.
 
 **What would sharpen this.** A fresh-context adversarial walk of the
-mixed-moduli joint-inhabitation construction (the wall's engine 1) at
-one-page grade; and a precise statement of the word-level coupling
-object the opt-ins leave open (the word-block pigeonhole), so the wall's
-boundary with the word-oracle route is a displayed formula rather than
-prose.
+mixed-moduli joint-inhabitation construction (the wall's engine 1) as
+a one-page argument; and a precise statement of the word-level
+coupling object the reopening conditions leave open (the word-block
+pigeonhole), so the wall's boundary with the word-oracle route is a
+displayed formula rather than prose.

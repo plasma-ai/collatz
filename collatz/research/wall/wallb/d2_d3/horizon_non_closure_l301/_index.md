@@ -1,12 +1,18 @@
 ---
 name: research/wall/wallb/d2_d3/horizon_non_closure_l301
 desc: |
-  Approaches and exploratory material concerning L301:
-  horizon non closure, with the precise claim and its warrants in theory.
+  Approaches around L301, the horizon non-closure statement refuted
+  as stated and repaired at L558. The leads serve the repair: the
+  exact closed form of the JUMP_X1 read vector, its maximal
+  constancy classes C(eps, v) and why the t == 3 (mod 4) qualifier
+  is needed, and finite-parameter boundary corrections to the class
+  partition and the JUMP_X endpoint formula. The door is whether
+  deep-ending horizon windows exist at unbounded scale, which the
+  depth-budget law leaves open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T06:00:46Z
 ---
 
 # research/wall/wallb/d2_d3/horizon_non_closure_l301
@@ -20,8 +26,8 @@ class-guaranteed realization is walled by the depth-budget
 law).
 
 [[research/wall/wallb/d2_d3/horizon_non_closure_l301/leads/_index|leads/]]: Leads on L301: durable observations serving the successor repair
-of this refuted row. One directory per lead, graded on filing,
-tier 0 by construction.
+of this refuted claim. One directory per lead, each
+author-recorded.
 
 ***
 

@@ -106,7 +106,7 @@ through L568's fenced conditional inventory clause, and the
 identification brick recorded on the index page binds every inventory
 map to carry the integer lift at the correct window anchor (valuation
 is not a class function of the coset -- five-conductor witnesses).
-The lift-and-anchor pincer already adopted into the index's inventory
+The lift-and-anchor pincer already recorded under the index's inventory
 obligation (the anchor-transport inventory with the anchor-lift
 budget) is exactly the transfer-half pricing this route defers to;
 nothing here re-prices it.
@@ -159,9 +159,9 @@ the start, and the battery's value is the kill switch, the
 lambda/index ledger (which decides the envelope fork), and the
 mechanism fingerprints.
 
-**What landing buys.**  The count side of the windowed demand's
+**What landing would establish.**  The count side of the windowed demand's
 guarded fragment, priced at polylog(D_k) union-bound cost per rung,
-handed to the door owner as served design input; through L568's
+supplied as design input to the windowed-demand door; through L568's
 fenced conditional clause the cap transfers to exactly the
 inventoried class -- no kill is claimed, divergence conclusions ride
 only that fenced clause, and the sign leg (the +1 at the +D odd-state
@@ -191,17 +191,17 @@ consumer, never by any all-coset count of this family.
    only.
 5. Transfer of the guarded fragment (gap): the window form plus link
    4 through L568's fenced clause; the guarded-to-pinned gap is the
-   door owner's named residue.
-6. The sign leg (gap, owned by the G2' front): the count is twin-safe
-   and kills nothing; wall faces F1/F2/F3 are untouched because no
-   contact is made.
+   residue named on the door.
+6. The sign leg (gap, belonging to the G2' kill program): the count is
+   twin-safe and kills nothing; wall faces F1/F2/F3 are untouched
+   because no contact is made.
 
 **Posed sub-problem.**  Run the battery kill-arm (the 1-3 hour
 factoring-bounded primitive-ladder slice, engine committed on the
 finite-alphabet route) WITH the attribution rider, and discharge the
 two write-up debts; either battery outcome lands the composed
 statement in final form -- census-law text killed and the envelope
-form permanent, or survival booked at its calibrated (bounded)
+form permanent, or survival recorded at its calibrated (bounded)
 evidential weight with the lambda/index ledger deciding the envelope
 fork.
 
@@ -226,5 +226,5 @@ implication; no tier above author-recorded for anything here; no
 claim that the tolerance is evidenced (the accident fence prices the
 entire recorded census as noise-consistent); no numeric usefulness of
 the composed constants; nothing about rungs beyond the certified
-table; the door and its ranking are the owner's -- this page serves
-input and adopts nothing.
+table; what this means for the door is decided on the door, not here
+-- this page supplies input and settles nothing there.

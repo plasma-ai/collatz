@@ -42,7 +42,7 @@ filed is an upper bound on the true firing floor; every kill it
 certifies is real). Re-pricing is worth doing only if a consumer
 needs the cheaper floors (e.g. a cascade argument that misses by less
 than the per-m slack, like the m = 98 row at ratio 0.9527); until
-then the refinement buys nothing the pinned form does not already
+then the refinement adds nothing the pinned form does not already
 certify. Reopening cost: restate the per-m ceiling as a named
 external input with its exact citation, recompute n_req and the
 table, and rerun the both-sides battery.

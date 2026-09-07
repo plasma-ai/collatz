@@ -29,7 +29,7 @@ green.
 ***
 
 **Status: open.** Author-recorded throughout (tier 0); rung labels per
-item below. This lead prices the countermodel space of the
+item below. This lead maps the countermodel space of the
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
 door's clause (iii) against the wall — it advances no cap and kills no
 face.
@@ -41,7 +41,7 @@ odd-point clock
 cap), which forces it to spend almost all of its clock at near-critical
 density and high altitude — the mechanical/Sturmian regime. That is
 exactly the regime [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]
-THEOREM Z prices. Concretely: the slow padded fence witness recorded on
+THEOREM Z governs. Concretely: the slow padded fence witness recorded on
 the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience/_index|reset
 route]] (obstruction (iv)'s sharper variant) pads each stage with the
@@ -49,7 +49,7 @@ first L_m = (m+1)^12 letters of the canonical slope-1/L3 mechanical
 word; over the pad the relative multiplier 3^{e(t)}/2^t <= 1, so the
 pad's window values never exceed
 (27/16) L_m^2 (3/2)^{d_m} (x_r + K)(1 + 2^{-10}) with K < 16m (the
-funding factor is priced, not dropped) — at stage m = 2 the prefactor is
+funding factor is accounted for, not dropped) — at stage m = 2 the prefactor is
 (3^28/2^5)(x_r + 32)(1 + 2^{-10}), i.e. ≈ 2^40 x_r.
 
 **The exposure is structural, not a pad choice.** A thin-funding pad
@@ -62,7 +62,7 @@ its phase quantifier. Exact re-derivation (evidence leg 1): in the band
 (1/3, 1] a `1` is admissible iff a <= 2/3 and a `0` iff a > 2/3, so the
 band partitions at 2/3 and exactly one letter is legal at every step. No
 substitute pad dodges Theorem Z while staying L326-compatible; the only
-alternative is a band wider than L3, which buys entropy by L320(d) but
+alternative is a band wider than L3, which gains entropy by L320(d) but
 must excurse deeper than a factor 3 below the running high-water mark,
 and each such excursion is one of at most 5 theta x_r p^{1/9} visits
 below altitude theta (the door's F-D graded form).
@@ -142,9 +142,9 @@ profile's periodic extension at a phase, cell fire test
    x_r ≤ 2^125717 from rung (50508,31867) alone (exact boundary,
    both sides). The family has NO remaining life at any base; (R-b)
    is not needed at all in the values form (L583 Theorem U absorbs
-   the intercept via the occurrence input at a one-bit price).
+   the intercept via the occurrence input at a one-bit cost).
 
-**The (50508,31867) rung's runnable legs (adopted evidence, graded).**
+**The (50508,31867) rung's runnable legs (imported evidence, reviewed).**
 The third exact point's full certificate chain is runnable at
 `evidence/ra_next_rung/`: `indep_cf.py` (the rung and its subcritical
 flank certified by exact power comparisons + Stern–Brocot mediant
@@ -155,8 +155,8 @@ boundaries — prefix b0 = 37633, shifted b0 = 125758, each verified
 firing and failing one above — and the stage-2 frontier conversion),
 `ceiling_law_derived.py` (Lemma A/Lemma B/Corollary C exact at every
 measured rung), and `plateau_zero_row.py` (the zero-row theorem at all
-certified rungs). All four re-run green from this home. Grading note at
-adoption: the derivation prose's Lemma A gloss overstates the ceiling
+certified rungs). All four re-run green from this home. Review note:
+the derivation prose's Lemma A gloss overstates the ceiling
 by exactly one at the two D = 1 rungs — the exact side condition is
 item 4's (L583's corrected form); the ceilings asserted here are the
 exact integer comparisons, which are unaffected. The conditional
@@ -164,14 +164,14 @@ frontier sentence carries its rider verbatim: the exclusion rides L261
 Theorem A (tier 2, cited) and this lead's stage-2 pad conversion,
 which is author-recorded prose not audited by the cell's chain.
 
-**Consequence for ranking** (prose judgment): the chart's F3 all-scale
+**Consequence for the route map** (prose judgment): the F3 all-scale
 CF lock is not a parallel route to the DIV-face kill — it is UPSTREAM
 of clause (iii)'s countermodel space; the two share their hard boundary
 (the [[research/spine_potential/g2_prime_top_density_kill_l528/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary]]
 route records the same corner from the word side). Closing G2′-Z
 deletes the band-narrow half entirely.
 
-**Next increments.** (a) CONSUMED: the next-rung compute landed (the
+**Next increments.** (a) DONE: the next-rung computation exists (the
 ra_rung_cell's third exact point, reproduced independently) and the
 all-rung law is L583's — this increment is closed. (b) The band-wide
 half: turning the graded altitude budget into a contradiction — the
@@ -181,12 +181,12 @@ cofinal subunit-carry depletion or a quantitative lower bound sending
 the least positive representatives of the nested parity cylinders to
 infinity). The exact surviving obligation (RES) and the
 saturating-schedule verdict — the U′ deviation-rate fence is the
-word-combinatorial lane's exit product, and no window-combinatorial
+word-combinatorial approach's exit product, and no window-combinatorial
 refinement closes the face — are recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Honest limits.** Per-rung, per-window-family computation plus cited
 tier-2 rows; none of it touches (R-a) itself. The exclusion binds the
 slow witness family (pads = prefixes/shifts of the canonical word at
-intercept 0). Nothing here advances SC_HIRC itself; it prices the
+intercept 0). Nothing here advances SC_HIRC itself; it maps the
 countermodel space.

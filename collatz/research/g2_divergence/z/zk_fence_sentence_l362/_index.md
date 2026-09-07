@@ -1,8 +1,13 @@
 ---
 name: research/g2_divergence/z/zk_fence_sentence_l362
 desc: |
-  Approaches and exploratory material concerning L362:
-  zk fence sentence, with the precise claim and its warrants in theory.
+  Approaches to the effective content L362's fence sentence does not
+  deliver: it excludes every slope-1/L3 mechanical word as an orbit tail,
+  sign-blind, but gives no per-scale kills with finite windows and
+  computable floors. That face routes through L363's budget (M2, proved)
+  and the M1 lemma package proved at L441, still owing a composed
+  statement for the canonical core; the M3 bypass receipt records that
+  the full-family growth clause was bypassed, not solved.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

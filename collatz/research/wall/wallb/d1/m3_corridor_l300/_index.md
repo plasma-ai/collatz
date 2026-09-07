@@ -1,8 +1,14 @@
 ---
 name: research/wall/wallb/d1/m3_corridor_l300
 desc: |
-  Approaches and exploratory material concerning L300:
-  m3 corridor, with the precise claim and its warrants in theory.
+  The open face of L300's M = 3 corridor. Above the floor cell (9, 14)
+  the corridor is a filled band -- alive at every N in
+  {14} u {17, ..., 23} and at every N >= 24, because the floor
+  certificate raised to O-th powers funds a ramp-admissible cell
+  wherever [9N/14, (3N - 6)/4] contains an integer -- so no bounded
+  per-segment deficit (the six-unit head tax) can close it. Open: what
+  beyond cell arithmetic could price the depth-cap-3 regime, and
+  whether any integral orbit realizes an alive cell.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

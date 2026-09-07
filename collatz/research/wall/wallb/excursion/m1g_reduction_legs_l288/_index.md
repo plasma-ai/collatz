@@ -1,8 +1,12 @@
 ---
 name: research/wall/wallb/excursion/m1g_reduction_legs_l288
 desc: |
-  Approaches and exploratory material concerning L288:
-  m1g reduction legs, with the precise claim and its warrants in theory.
+  Approaches around L288's reduction of all-ones optimality for INTO-1
+  chains to the port identity, the cheap-letter tower at -1 mod 3^L,
+  and the congruence-relaxation self-loop. The one door asks whether
+  the tower and the self-loop have c = -1 mirrors at +1 mod 3^L; probe
+  data replays the mirror run exactly at L <= 8, and nothing is
+  claimed there.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -1,8 +1,14 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434
 desc: |
-  Approaches and exploratory material concerning L434:
-  tao consumption map, with the precise claim and its warrants in theory.
+  The two gaps between Ax1-Ax5 and Tao's conclusion left open by L434's
+  consumption map: the first-passage/restart implication ([GAP-FP]),
+  with no class-level proof, and the character-sum decay import
+  ([IMPORT-CS]), whose quantifiers and beta != 1 transfer rider are
+  unpinned. Two unverified literature leads bear on the import: Tao
+  2022's Proposition 1.17, whose decay statement has no digit-block
+  condition and would dissolve the rider, and Wegner's constant-offset
+  3x+k relation.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

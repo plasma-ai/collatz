@@ -123,8 +123,8 @@ nonzero remainder (so ceil = floor + 1 exactly):
   witnesses.
 
 **The surviving pose — the route's sub-problem.**  The partial-inventory
-rescue, design input for the owner of the windowed demand on this
-claim's ladder (served from claim level, never adopted): the
+rescue, design input for the windowed demand on this claim's ladder
+(offered to that door; nothing there rests on it): the
 lattice-born subclass (defect-decorated words plus the N5/transport
 family) admits an inventory meeting C1–C4 with the budget law as
 explicit hypothesis — anchors of both species with a sidedness bit, the

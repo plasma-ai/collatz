@@ -10,7 +10,7 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation fixed before probing
 
-Original docket formulation (verbatim):
+Original formulation, fixed before the probe ran (verbatim):
 
 > **P3 one_injection_two_dresses** — Fraction check of both identities: H1
 > upper law and H2 excursion law as two quantifier dresses of ONE injection;
@@ -20,9 +20,10 @@ Original docket formulation (verbatim):
 Sharpening actually tested:
 
 The phrases “H1 upper law” and “H2 excursion law” name open quantified
-targets in the survey, not two explicit identities.  The checkable common
-substrate is sharpened to the following two exact window identities for a
-shortcut-orbit window \([e,k)\), \(N=k-e\), and \(O\) odd letters:
+targets of the originating formulation, not two explicit identities.  The
+checkable common substrate is sharpened to the following two exact window
+identities for a shortcut-orbit window \([e,k)\), \(N=k-e\), and \(O\)
+odd letters:
 
 \[
 P_{[e,k)}
@@ -38,8 +39,9 @@ Q_{[e,k)}
 =\frac{x_k+1}{x_e+1}\frac{2^N}{3^O}.
 \]
 
-The second is the survey's `(x+1)`-clock “even bank” identity (the survey
-uses `P` once for this column, but the carrying route calls it `Q`).
+The second is the `(x+1)`-clock “even bank” identity (the originating
+formulation uses `P` once for this column, but the carrying route calls
+it `Q`).
 At a \(W\)-tame prefix \(k\), test the exact equivalent bank floor
 
 \[

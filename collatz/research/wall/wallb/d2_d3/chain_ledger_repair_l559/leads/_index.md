@@ -26,7 +26,7 @@ above 2^85 is untouched because the fixture hardcodes its seed at
 ***
 
 Observations worth the shared record that are not part of L559's proposition.
-The claim prices exactly the seven committed exhibits at the minima of their
+The claim pins exactly the seven committed exhibits at the minima of their
 validity points; entries here concern what the *construction* behind those
 exhibits can and cannot be pushed to, and what an all-threshold conclusion
 would still owe.

@@ -1,8 +1,14 @@
 ---
 name: research/g0_cycles/face_b_idempotent_types_l168
 desc: |
-  Approaches and exploratory material concerning L168:
-  face b idempotent types, with the precise claim and its warrants in theory.
+  What survives of Face-B after L168 refutes its orbit-uniform form. The
+  single-orbit version (no nonneg-drift idempotent type realized with
+  unbounded multiplicity within one orbit) is open: not refuted, not
+  provable from the type combinatorics alone, so a proof must consume
+  order or positivity data per orbit; the tripwire is super-null
+  concentration of a fixed type in random orbits at kappa >= 6, none
+  seen. Skeleton-only arguments are walled: the exact 3n-1 twin mirror
+  makes them sign-blind.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

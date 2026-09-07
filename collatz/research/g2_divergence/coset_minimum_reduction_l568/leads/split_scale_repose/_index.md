@@ -68,7 +68,7 @@ the restricted-digit shelf's Lemma 10.2, in the subshift generality the
 grammar needs); the two finite spectral obligations are (O1) primitivity
 of the block product and (O2) a Birkhoff contraction bound with an
 absolute constant, both checkable per pattern family.  T1 is
-`+1`-blind by construction and declared so: it prices mass, not sign.
+`+1`-blind by construction and declared so: it measures mass, not sign.
 
 **Lemma D (the open kernel; the entire k=2 content).**  With W and T1 in
 place, the displayed fair-share obligation reduces to ONE scalar
@@ -117,8 +117,8 @@ identity is the fair-share reduction of the fibre count (this page's
 display).  The prefix-vs-full discrepancy carries ALL the `+1`: the
 sign enters through the unit's dlog coordinate `s` (the gate of Lemma
 D), the untwisted `s = 0` stratum is the measured 102.9x enemy, and
-Lemmas W/T1 are `+1`-blind by construction -- declared loudly, priced
-as bookkeeping.
+Lemmas W/T1 are `+1`-blind by construction -- declared loudly, and
+classed as bookkeeping.
 
 **What would sharpen this.**  Prove W and T1 (mintable now -- W is one
 line, T1's two obligations are finite per-family computations); the

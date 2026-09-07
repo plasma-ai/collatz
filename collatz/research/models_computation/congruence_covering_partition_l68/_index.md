@@ -1,8 +1,13 @@
 ---
 name: research/models_computation/congruence_covering_partition_l68
 desc: |
-  Approaches and exploratory material concerning L68:
-  congruence covering partition, with the precise claim and its warrants in theory.
+  Approaches around L68's machine-certified partition of residue classes
+  mod 2^k into first-dip classes and the never-dipped set ND_k, with the
+  exact minimal automaton sizes. The open question is a growth law for
+  the minimal ND_k automaton sizes, whose k <= 22 sequence stalls at
+  non-Beatty levels (near-plateaus 24/25, 111/112, 1581/1582). Also
+  kept: the catalogued attack surface, including the two statement
+  wordings refuted and repaired at source.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

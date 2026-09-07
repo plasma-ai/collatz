@@ -6,9 +6,9 @@ desc: |
   recurrence is cofinal at bounded depth -- the rigidity dress of
   the divergence dichotomy, absorbing the pole into the conclusion
   and opening the rigidity toolbox on the bounded-depth horn. Both
-  implications close propositionally; the priced upgrade is the
-  mint plus a bounded-length realizer census, which awaits a
-  finite-word pd cylinder convention.
+  implications close propositionally; the next step is to mint the
+  equivalence and run a bounded-length realizer census, which awaits
+  a finite-word pd cylinder convention.
 tags: []
 sources: []
 status: open
@@ -37,8 +37,7 @@ arithmetic consumption is explicit; once explicit, the +1 enters at the
 realizer constants (d, a). Divergence-only scope — nothing here is
 falsified by twin cycles.
 
-**Upgrade path (priced).** Mint the equivalence, then run the
+**Upgrade path.** Mint the equivalence, then run the
 bounded-length realizer census (lengths <= 24). The census is blocked on a
 convention the statement does not yet supply: a finite-word pd cylinder
-convention naming which cylinders count as shallow-pd returns. Adoption
-and ranking are the owning front's.
+convention naming which cylinders count as shallow-pd returns.

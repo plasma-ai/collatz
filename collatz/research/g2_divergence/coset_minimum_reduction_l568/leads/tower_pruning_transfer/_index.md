@@ -36,8 +36,8 @@ M_n(k) >= 4, no conductor-growing lower bound for the minimum over an
 arbitrary proper -- in particular short -- segment of k]]. This lead
 observes that the corpus already holds, proved on the same cyclic
 3-power tower, the mechanism that turns a threshold census into a
-theorem for exactly this kind of object, and that no entry in the
-coset-minimum lane consumes it.
+theorem for exactly this kind of object, and that no entry in this
+collection consumes it.
 
 **The mechanism, proved next door.**
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564's
@@ -124,7 +124,7 @@ conductors is a first inhabitant of the windowed coset-minimum genre
 whose missing lower bound is
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|L528's
 coset-minimum center gate, where one repulsion increment pays three
-programs at once]], and the same purchase is
+programs at once]], and the same increment is
 [[research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality/_index|L566's
 coset-coherence gap on the CARRY carrier]] -- navigation only, with
 the S-unit transport gap fenced above.
