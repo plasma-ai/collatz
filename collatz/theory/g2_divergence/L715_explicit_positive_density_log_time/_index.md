@@ -61,8 +61,8 @@ The constants are the closed arithmetic definitions
 [Constants.lean](../../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean).
 The [[library/mazur_2026_positive_density_log_time/section_8|Section 8 recipe]]
 uses `c = 3/(256 M_bound 2^m)` and `X0 = 32(2^B M_bound + 1)`, with the fixed
-auxiliary naturals defined there. `M_bound` is an explicit bound on the chosen
-convergent seed, not a parameter chosen by the caller. No mixing, seed, or
+auxiliary naturals defined there. `M_bound` is a fixed auxiliary natural in that
+closed arithmetic recipe, not a parameter chosen by the caller. No mixing, seed, or
 convergence hypothesis is left to the caller. The finite recipes do not imply
 that their numerical values are practical to evaluate.
 

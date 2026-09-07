@@ -31,9 +31,13 @@ analysis, then accounts for every ordinary step when returning to the theorem.
    The renewal cases, fresh-coordinate estimates and Fourier cancellation
    establish the budget; the final theorem does not assume mixing from a caller.
 2. **A convergent seed in the required residue class.** The reverse construction
-   selects a unit-supported root with a known path to one. Its value is bounded
-   by the fixed arithmetic `M_bound`. The final constants use that upper bound,
-   not an unspecified favorable root.
+   supplies an odd unit-supported root `r` with the required marked mass,
+   `16^b <= r < M_bound`, and `Tao.syracuse r = 1`. The existence theorem is
+   [`exists_onePeriod_bounded_successful_full_core_mark`](../../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/UnitSupportedFrozenSeed.lean),
+   specialized at `b = densityFloor` and `N = seedGeneration b mixingCoefficient`.
+   The identity [`ConstantsBridge.seedRootBound_eq`](../../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/ConstantsBridge.lean)
+   identifies its strict upper bound with the fixed arithmetic `M_bound`. The
+   final constants use that bound independently of which witness is selected.
 3. **Positive retained mass and source counting.** Transport, variation and
    target-selection estimates retain enough marked mass for the supported
    target count. The fixed-modulus density-height estimate converts that mass
