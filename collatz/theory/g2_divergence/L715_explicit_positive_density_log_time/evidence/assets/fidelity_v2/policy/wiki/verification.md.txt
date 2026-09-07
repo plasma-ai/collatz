@@ -1,0 +1,394 @@
+---
+name: verification
+desc: |
+  Selective independent review of pivotal uncertainty, focused assessments,
+  and whole-statement verification: exact subjects, independence, warranted
+  tiers, durable evidence, and the canonical audit checklist.
+tags: []
+sources: []
+created: 2026-09-05T00:00:00Z
+updated: 2026-09-05T00:00:00Z
+---
+
+# verification
+
+Independent review tests mathematical uncertainty through fresh-context
+adversarial attack. A focused review can inform a research decision without
+asserting a claim tier. Tier 1 is earned only by surviving a whole-statement
+review charged to refute the claim under the full contract below. These rules
+apply regardless of whether people, isolated agent sessions, or another workflow
+perform the review. The tier law and claim layout live in
+[[anatomy|the corpus law]].
+
+An author's checks, a collaborator's exchange, or another step in the author's
+own working context can find errors and demote a claim. They do not establish
+independent verification or permit self-promotion. Splitting the task between
+models or tools without isolating the reviewer does not change that fact.
+
+## When to verify
+
+Commission independent review only when a pivotal unresolved uncertainty plainly
+threatens substantial wasted downstream effort on a credible route to a
+meaningful result. Review should resolve a decision about that effort. A route
+becoming credible, an apparent gap closure, or a result's proposed reuse makes
+review possible, not compulsory. Sharing author-recorded results and building on
+explicit provisional premises are ordinary research, including across
+contributors and lines of work. Routine author and collaborator checks continue
+throughout the attack; they confer no independent tier.
+
+Choose the scope that addresses the uncertainty. A focused review may test one
+premise or its fit with an intended application while taking stated surrounding
+premises as assumptions. Review the wider chain when the threatened failure lies
+in its dependencies or their composition. A successful focused review does not
+validate its assumed premises or the whole route. Dedicated formalization
+follows independent mathematical verification of the argument to be encoded;
+earlier Lean work is welcome when it helps discovery. A final proof or disproof
+of Collatz needs a complete proof and independent scrutiny of the whole
+conclusion before presentation as an accepted solution. Intermediate complete
+proofs may remain author-recorded without automatic review.
+
+Freeze the concrete claim, argument, construction, or computation to be reviewed
+after the author's own checks. The surrounding research may continue, but the
+review remains about those exact bytes. An exploratory sketch or a subject still
+being revised is not ready for a tier assertion. When a claim's canonical
+statement is a section of a shared page, freeze the whole page and identify the
+section. Unresolved gaps and limits of verification remain visible when work
+stops; deferring review neither settles the mathematics nor changes its tier.
+
+A focused report states the exact question and subject, explicit assumptions,
+attacks attempted, findings, and limits. It follows this page's independence,
+exact-subject, and durable-evidence rules, but need not perform a whole-claim
+checklist or seek a tier verdict. Preserve useful independent checks and their
+required inputs. Any later tier assertion must satisfy its whole-statement
+requirements under [[anatomy#tiers|the tier law]]; favorable findings on a
+narrower question do not substitute for them.
+
+## Independence and the assignment
+
+The reviewer is never the author, a collaborator who helped construct the
+subject, or someone whose purportedly independent review context already built
+on it. A review is a distinct, isolated assignment, not a named step in the
+author's own loop. Where a report is graded, the grader is distinct from both
+the author and the reviewer: reviewing a claim does not authorize grading one's
+own report. Identify the reviewer and any grader.
+
+An author may request review and assemble its inputs, but cannot be the sole
+judge of either independence or the report. A tier-bearing review requires a
+non-author grader who checks the assignment against the exclusions below, grades
+the report, and makes any tier assertion. Name that grader and the reviewer on
+the claim card. If more than one grader is needed to resolve a conflict,
+preserve their distinct judgments and identify who authorized the resulting
+standing.
+
+For a review seeking tier 1, the assignment contains:
+
+1. A refutation charge: find a real error, a counterexample, an unproved
+   load-bearing step, or a failure from the audit checklist. Agreement is not
+   the goal. A surviving claim needs a report that exhibits serious attacks.
+2. Each exact claim statement, its map convention, and the full list of ledger
+   rows consumed by the frozen statement and proof. Derive this list from the
+   frozen bytes, including consequence and schedule sentences; an author's
+   summary is insufficient. An omitted consumed row is an assignment defect that
+   the reviewer must disclose and the grader must resolve.
+3. The exact subject: immutable source revision and repository-relative paths
+   for the claim, proof, code, and required inputs. Read a frozen extraction,
+   not an author's changing working tree. A preserved snapshot may replace a
+   historical revision that is no longer available, provided its exact contents
+   and relation to the original reviewed subject remain explicit.
+4. The complete audit checklist and report contract on this page, without a
+   shortened substitute.
+5. The claim's durable verification home, normally `evidence/verify/`, and
+   instructions to preserve independent reasoning, any code used, and required
+   mathematical inputs with the report. Temporary work stays in ignored scratch.
+6. How to check dependency standing at verdict filing. If a dependency's grade
+   is pending, either hold the verdict or report both current and prospective
+   readings so the grader can apply the one warranted at integration.
+7. For a batch, the required structurally disjoint reproduction leg. For a
+   second cycle, the prior cycle's attack routes and the required distinct
+   attacks, as specified below.
+
+**Exclusions.** Do not supply the author's private plans, memory, motivating
+narrative, explanations of why the claim should be true, sibling verdicts, or
+unrelated approach information. A proof sketch being assessed and the
+mathematical context needed to judge its intended application belong in the
+frozen subject; private advocacy does not. Read only allowed material while
+blind; a broad search that exposes excluded information contaminates the review
+just as a direct message does. Prior-cycle attacks deliberately included for a
+second independent cycle are the explicit exception, not permission to read
+unrelated reviews.
+
+Do not feed substantive reconciliation, encouragement, or verification content
+into a blind review before its verdict. A stop directive or a ruling resolving
+an isolation boundary may be conveyed without introducing mathematical content.
+An isolation breach must be disclosed immediately and resolved before a verdict
+is accepted. If excluded content reached the reviewer's context, use a fresh
+reviewer; merely closing the channel afterward does not restore independence.
+
+## Exact subjects and durable evidence
+
+The report identifies who reviewed what: the exact statement or section, map
+convention, proof and code paths, required inputs, and frozen source revision or
+preserved snapshot. Every reference needed to reconstruct the assessed subject
+must resolve from an ordinary clone. Private branches and temporary files are
+not the evidence citation.
+
+A report remains about the subject it actually assessed. A later correction can
+be supported by a new assessment; editing an old report to imply that it
+reviewed the correction is not allowed. Mechanical path maintenance may make a
+retained report or leg runnable after reorganization, provided the mathematical
+checks and subject remain unchanged and the transformation is visible in version
+control. Preserve exact historical inputs before a history reset removes their
+source revisions. A commit hash whose object is unavailable is insufficient.
+
+The durable record contains the mathematical reasoning, verdict, dependency
+check and explicit assumptions, reviewer and any grader attribution, relevant
+independence facts, and runnable independent checks. It excludes launch
+commands, current allocations, spending arithmetic, inbox transcripts, message
+identifiers, process snapshots, and chronological run logs. An old commissioning
+record may be reduced to its necessary subject and independence facts without
+pretending it reviewed a new subject or removing the justification for an
+accepted tier. Preserve witnesses, finite data, and useful coverage required for
+recomputation as mathematical assets, even if a search originally generated
+them.
+
+## Report contract — void if any part is missing
+
+This complete contract applies to a report used to warrant tier 1. Focused
+reviews retain their stated scope and carry no tier. Tier 2 requires a kernel
+proof and independent whole-statement fidelity audit under the tier law.
+
+A report opens with a **subject** block containing the reviewer identity, the
+frozen subject and its paths, the exact claim scope and convention, and the
+independent reasoning and, when computational, code location and rerun
+instructions. Its **independence** section records how the reviewer was
+separated from authorship, which material was allowed and actually read, whether
+the frozen subject stayed unchanged, and whether any excluded communication or
+search exposure occurred. It records relevant facts and their basis, not a
+runtime transcript. A reader must be able to resolve what was assessed and why
+the review qualifies as independent.
+
+Use identifiable sections for every contract part below; in a batch, file
+(a)–(e) for each claim. Equivalent descriptive headings are acceptable when the
+parts are unambiguous.
+
+- **(a) Restatement.** Restate the claim in the reviewer's own words, preserving
+  all quantifiers, scope conditions, and the map convention.
+- **(b) Checklist verdicts.** Give an item-by-item verdict against every
+  bulleted canonical failure mode and named pattern below. Mark an inapplicable
+  mode explicitly; silence is not a verdict. The two disciplines referenced
+  after the list are checked under their home pages and reported where they
+  apply, rather than counted as additional checklist items.
+- **(c) Weakest steps.** Re-derive the weakest steps, up to three, in the
+  reviewer's own words.
+- **(d) Strongest attack.** Explain the strongest attack attempted and why it
+  failed, or exhibit the defect and its exact witness if it succeeded.
+- **(e) Dependencies.** Every claim consumed as a premise on which the proof's
+  validity rests must stand at tier at least 1, with no `standing: stale` mark,
+  in the live claim ledger at verdict filing. A tier-0 load-bearing citation
+  fails the audit. Record the dependency reading used; do not silently use the
+  frozen ledger when the relevant standing has changed.
+
+A claim mentioned only as the identification or refutation target, as
+terminology, or as quoted definitional material is not automatically an (e)
+citation. Definitional material is admissible only after the reviewer confirms
+it is well-defined without relying on the tier-0 claim's unproved assertions. An
+explicit hypothesis of a conditional statement is assumed, not certified: the
+audit can warrant the implication while leaving its antecedent unresolved. The
+reviewer checks that the statement and standing expose this qualification and
+that no conditional conclusion is presented as unconditional. When a dependency
+is pending, report (e) under both the current and pending standing if the
+verdict cannot wait; the grader identifies the applicable reading rather than
+granting the prospective tier.
+
+A batch-internal citation satisfies (e) exactly when the cited claim passes in
+the same report and the report records an acyclic verification order, cited
+claims before citing claims. External dependencies must already satisfy (e). The
+same rule applies to separate reports accepted together: grade and promote the
+cited claim first, then the consuming claim, and record that ordering on both
+cards. Batch-internal dependencies are declared on claim cards like any other
+dependencies. Circular promotion does not establish a foundation.
+
+A conclusion needs more than agreement with an author's output. Preserve the
+independent mathematical attacks and reasoning. When verification relies on
+computation, retain its independent code under the evidence contract, with exact
+arithmetic where required, necessary inputs, and concrete rerun instructions. A
+scratch-only implementation cannot satisfy that recomputation requirement; a
+purely mathematical verification need not manufacture executable evidence.
+
+## Independent routes and repeated review
+
+For a batch whose verification relies on computation, include a reproduction leg
+whose route differs structurally from the author's: another enumeration
+direction, generation method, or algorithmic primitive. Rerunning author code or
+copying its algorithm line for line does not satisfy this requirement. Name both
+routes and explain why the relevant suspected bug class cannot affect both in
+the same way. Agreement between distinct exact calculations is useful evidence,
+but neither agreement nor the word independent supplies a proof by itself.
+
+A second independent cycle is a fresh adversarial review, not a countersign of
+the first. Its assignment identifies the first cycle's attacks from the frozen
+report and requires structurally different ones: another attack surface,
+reproduction primitive, or refutation strategy. The second report explains the
+disjointness. Two repetitions of the same attacks count as one route tested
+twice, not two complementary cycles. The mathematical reason is concrete: an
+independent implementation can reproduce the same mistaken stopping rule and
+miss the same counterexample. A reliability argument that relies on multiple
+cycles must establish their distinct coverage.
+
+## Grading and claim standing
+
+A grader distinct from the author and reviewer checks the entire report contract
+and independence record, then records **pass** or **void** for each claim before
+any promotion. Missing attacks, an unresolved subject defect, or contaminated
+context cannot be cured by agreement with the author. A void report does not
+warrant a tier; a tier assertion requires a repaired assignment and valid
+review.
+
+If refutation fails and the contract is met, the grader may assert tier 1 under
+[[anatomy#tiers|the tier law]]. The claim's verification record cites the frozen
+subject, report, independent legs, and grader's accepted judgment. Quote the
+verdict-bearing content needed to explain the standing; a temporary worker or
+branch name is not the citation. Reconcile standing prose and roadmap items in
+the same change. The author never makes their own promotion.
+
+Distinguish a disproof of the frozen statement from a failure in its supplied
+proof. A missing hypothesis or unsupported inference defeats that argument; it
+does not establish the negation of its conclusion. Without another complete
+proof, the target remains unresolved. Marking a statement refuted requires a
+counterexample or disproof. Record the exact defect and correct status and tier
+to what the record warrants. Inform contributors affected by the error. Reassess
+consumers by what they actually read, using statement and proof sites as well as
+`depends_on`:
+
+- A consumer whose verification relied on the refuted or unsupported premise
+  becomes stale, including when the premise returns to open because its proof
+  failed rather than its statement being disproved.
+- A successor mentioning the old claim solely as the predecessor it repairs is
+  not thereby a dependent and remains unmarked.
+- A dependent shown to consume only surviving fragments remains stale until
+  independently re-verified as a whole. Preserve the fragment-survival proof on
+  its card; it does not itself discharge verification debt.
+
+If only the proposed proof fails, report **proof defective; statement
+unresolved**. That is neither a disproof nor a successful verification. Use
+**refuted-as-stated** for an actual disproof of the frozen statement, and
+**refutation-failed** when the claimed proof survives the commissioned attacks
+under the full contract.
+
+Stale does not mean refuted: the statement remains, but its prior verification
+no longer warrants use. It cannot be adopted again as a verified premise until
+re-verified.
+
+A refuted-as-stated verdict with a rerunnable certificate is graded against this
+contract; it does not automatically need an infinite chain of reviews of the
+refutation. If the disproof is filed as its own claim, its tier follows the same
+requirements as any other claim. A consequential refutation, a missing
+rerunnable witness, or an unusually high refutation rate may expose systematic
+uncertainty. Decide additional independent review by the criterion above. A
+spot-audit reruns the witness against the exact frozen statement and convention;
+preserve its mathematical findings while keeping operational sampling records
+private. An unsound refutation restores only the standing independently
+warranted by the record. Inspect related verdicts for the same failure mode,
+including a verifier's other passes when a passed claim is later refuted; this
+inspection does not automatically commission another independent review.
+
+Write **refutation-failed** and **refuted-as-stated** in full wherever verdicts
+are carried. They are opposites despite sharing initials. Never abbreviate them
+into an ambiguous verdict.
+
+## Audit checklist — the canonical failure modes
+
+Every failure mode here is demotion on sight, wherever found, with the finding
+filed in the report:
+
+- "almost all" quietly upgraded to "all";
+- induction that presupposes termination;
+- probabilistic or averaging heuristics presented as proofs;
+- circular use of a statement equivalent to Collatz;
+- exceptional sets dropped from density arguments;
+- 2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers;
+- finite verification (~2^71) cited as more than base-case coverage;
+- convergence of a relaxed or averaged system standing in for the actual orbit.
+
+Named patterns checked explicitly, each an instance of a canonical mode above:
+
+- **Model-class transport instead of entailment** (an instance of circular use
+  on the classification side): classify an axiom-system or certificate-class
+  extension by the model class it admits — what structures satisfy it — never by
+  the syntactic form of its axioms; two syntactically parallel extensions can
+  differ wildly in strength. The entailment check is mandatory: before calling
+  an extension new, check whether the base system already entails it.
+- **Uniformity over an infinite family asserted from finitely many instances**
+  (an instance of finite verification overreach): a constant or bound verified
+  on finitely many family members quietly claimed uniform in the family
+  parameter. Every uniformity claim states whether its constants depend on the
+  family parameter.
+- **Extremal claims are audited in the claim's own units**: a sharpness,
+  inf/sup, or attained/not-attained sentence is checked by computing the
+  extremum in exactly the claim's own coordinates (exact-rational ratios for a
+  ratio claim), never by re-verifying neighboring absolute quantities — slack
+  margins, counts, exit codes — however many independent implementations agree
+  on those: redundant re-verification of the same coordinates adds no eyes, and
+  three structurally independent implementations have unanimously missed an
+  inverted inf/sup ratio claim exactly this way.
+- **Consequence sentences are claim surfaces**: every "hence X" / "so no Y" on a
+  claim page is auditable and refutable on its own, independent of the display
+  it follows — attack them separately. A stronger reading of your own corollary
+  is a NEW claim (its own id, its own verification), never an in-place upgrade.
+  Prefer budget phrasing over forcing phrasing for quantitative consequences
+  ("depletes at rate r, repaid by Z" over "forces Z"): budget forms state
+  exactly what is proved; forcing forms smuggle a quantifier and die under
+  attack.
+- **Carry hypotheses actually used by a quantified argument**: when an argument
+  relies on an inventory's boundedness or realizability, state that hypothesis
+  and the family it concerns. Dropping it can turn a true per-inventory result
+  into an unsupported global assertion. An infinite family does not itself
+  require a boundedness hypothesis; valid nonconstructive arguments remain
+  available.
+- **A composition inherits its unproved premises**: if a component leaves a
+  consumed clause owed or unsupported, the claimed proof lacks that link,
+  however sound its arithmetic. The source may stand at any tier without
+  asserting the clause consumed. State the missing clause as an explicit
+  hypothesis or prove it. Without another complete argument, the conclusion
+  remains unresolved; refuting its statement requires a disproof, not merely a
+  defect in the proposed proof. Read source statements and standing against the
+  actual composition.
+- **Reproducibility notes are claims**: rerun instructions, "N/N checks pass"
+  lines, and harness-coverage statements are auditable claims — rerun the stated
+  line verbatim from committed bytes and refute mismatches exactly like
+  mathematical statements.
+- **Verifier quotations are claims**: a card sentence characterizing a
+  verifier's ruling is checked against the frozen report and keeper legs at the
+  pinned commit; an absent or reversed ruling is refuted exactly like a
+  mathematical statement; see [[approach_vetting]] for source fidelity.
+- **Verdict words spelled in full**: refutation-failed (the claim survived
+  attack) and refuted-as-stated (the pinned statement fell) compress to the same
+  abbreviation and are opposites — write the verdict words in full, every time,
+  in every surface that carries them.
+- **Certified-bracket functions fail loudly**: a numeric routine returning
+  brackets or enclosures under a step or iteration cap must raise on cap
+  exhaustion, never return the cap artifact as if certified; phase-sensitive
+  quantities of periodic data use period-safe windows. The catch pattern:
+  hand-derive one instance analytically and refuse to believe the code until
+  they agree.
+- **A harness leg with no failing input is decoration**: a leg that passes on
+  every input whether or not the claim holds checks nothing — for each leg, name
+  the input that would make it fail; replace tautological legs with sampled
+  checks that can fail on both sides of the claimed boundary.
+- **A gate that reads caches instead of re-running is defective**: a final gate
+  that parses previously written summaries — return-code green over cached bytes
+  — certifies nothing, per [[anatomy]]'s evidence contract. Check explicitly
+  that every gate the verdict rides re-executes its generators; re-run them
+  yourself where the reading leaves doubt.
+
+Two neighbouring disciplines live elsewhere: account for overlapping orbits
+before statistical inference under [[approach_vetting]], and match each proof or
+computational check to its actual coverage under
+[[anatomy#evidence|the evidence contract]].
+
+State a discovered failure mode in reusable mathematical terms and preserve its
+exact witness or argument. The authorized integrator corrects the reviewed
+result and reassesses directly affected consumers. Inspect analogous uses when
+there is a concrete reason to suspect the same error and the search is worth its
+cost. A reviewer stays inside the commissioned read set; wider independent
+review follows the commissioning criterion above.

@@ -1,0 +1,99 @@
+{
+  "schema": "collatz.fidelity.definition-only-reproduction.v1",
+  "source_commit": "f5da34aad648e87bf63875d61a35beeaa56bf428",
+  "asset_pin": "f1f9195dffcd7b88641c4eb84eb7f0cfb2247aa6",
+  "definition_only_project": [
+    {
+      "asset": "native/lean/Collatz/Core.lean.txt",
+      "destination": "Collatz/Core.lean",
+      "bytes": 742,
+      "sha256": "70aa32fd64d99a2f755f41caa231cf95822324a36243a29e492d140b69dc0ea7"
+    },
+    {
+      "asset": "native/lean/Collatz/Core/Maps.lean.txt",
+      "destination": "Collatz/Core/Maps.lean",
+      "bytes": 3553,
+      "sha256": "522591f912d8755d0df249fff7e374c4783eda59f4b07a204143f2c9dfb7395a"
+    },
+    {
+      "asset": "native/lean/Collatz/Core/Orbits.lean.txt",
+      "destination": "Collatz/Core/Orbits.lean",
+      "bytes": 1237,
+      "sha256": "7849985703211ea8d61982a963193b34f3c950bafde63bfdc1b21150151ab2c0"
+    },
+    {
+      "asset": "native/lean/Collatz/Core/ParityVec.lean.txt",
+      "destination": "Collatz/Core/ParityVec.lean",
+      "bytes": 1856,
+      "sha256": "ae46980b985d587b22a9f6640aaa3961d6f4af21757c645fa5e6481bd8b457df"
+    },
+    {
+      "asset": "native/lean/Collatz/Core/CycleEquation.lean.txt",
+      "destination": "Collatz/Core/CycleEquation.lean",
+      "bytes": 1361,
+      "sha256": "4b74168692c00fbc6acc8343558eda12293ae861c982a9d4fc51b34ea0e64767"
+    },
+    {
+      "asset": "native/lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean.txt",
+      "destination": "Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean",
+      "bytes": 8308,
+      "sha256": "3e8b832b656fc944bbcaf904bcc2ffcba12ccb46cf56610e203c0475bf843ab1"
+    },
+    {
+      "asset": "native/lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean.txt",
+      "destination": "Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean",
+      "bytes": 2861,
+      "sha256": "bb6d40d2ad98e85ffd81268fc3f9acb84d3717c8a156e46710383410b5a475e7"
+    },
+    {
+      "asset": "environment/lean/lean-toolchain",
+      "destination": "lean-toolchain",
+      "bytes": 29,
+      "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed"
+    },
+    {
+      "asset": "environment/lean/lakefile.toml",
+      "destination": "lakefile.toml",
+      "bytes": 755,
+      "sha256": "a92b88a6f501fb16003e1fceb0dc81b640fe6a92503ca021878fd0e4b84ca30a"
+    },
+    {
+      "asset": "environment/lean/lake-manifest.json",
+      "destination": "lake-manifest.json",
+      "bytes": 3158,
+      "sha256": "bb1e31065771f43e895b1f8325a3cf2aa6d05ae4a9e8a3d03213329085b460ce"
+    },
+    {
+      "asset": "independent/Fidelity.lean",
+      "destination": "Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fidelity.lean",
+      "bytes": 10008,
+      "sha256": "b857b4ec607c862c43b411b38cbd2aa8a47046b40ce83235074de859401b1ded"
+    },
+    {
+      "asset": "independent/FidelitySpec.lean",
+      "destination": "Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/FidelitySpec.lean",
+      "bytes": 4210,
+      "sha256": "6b3a9ee22ce4d3b2ff4c97e1e1068f014e0ca77b2b82f515c015583eb0acfb6e"
+    },
+    {
+      "asset": "independent/grader/GraderDiagnostics.lean",
+      "destination": "Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/GraderDiagnostics.lean",
+      "bytes": 1142,
+      "sha256": "c201011a1df6321f11293d679fc371fe69ad46a5a3235ffe12cd4ebf88b77220"
+    }
+  ],
+  "optional_failed_experiments": [
+    {
+      "asset": "independent/FidelityBridge.lean",
+      "bytes": 5869,
+      "sha256": "d64b9f0cdee69e08bc429be8f55504d40e98f68189d0c5a7bacca8b246d06cd1",
+      "certificate": false
+    },
+    {
+      "asset": "independent/failed/Fidelity-envlean-2.lean",
+      "bytes": 11955,
+      "sha256": "d4c82a37e3ba7f74cc2d330f495dc484e1bff3c3eb397b6460d3be0a78acc48e",
+      "certificate": false
+    }
+  ]
+}

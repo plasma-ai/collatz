@@ -26,7 +26,7 @@ tier: 0
 lean: Collatz.L715.claim
 depends_on: []
 created: 2026-09-07T00:00:00Z
-updated: 2026-09-07T07:15:55Z
+updated: 2026-09-07T16:39:50Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time
@@ -36,6 +36,9 @@ updated: 2026-09-07T07:15:55Z
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/_proof|_proof]]: Proof of L715: Mazur's quantitative mixing, convergent unit seed,
 all-history height and ordinary-clock argument, with its native
 proof-module and constant map.
+
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/_index|evidence/]]: Exact source inputs, independent statement checks and graded
+whole-statement fidelity evidence for L715.
 
 ***
 
@@ -70,7 +73,7 @@ that their numerical values are practical to evaluate.
 least `c`. For `n >= 1`, the natural logarithm is nonnegative, so the weaker
 clock `262/25 = 10.48` counts at least as many starts. The declaration
 `Collatz.L715.positive_density_ten48` derives that corollary with the same
-`c` and `X0`; the claim's sharp bound is `523/50 = 10.46`. Neither bound
+`c` and `X0`; the claim's sharper bound is `523/50 = 10.46`. Neither bound
 asserts a density limit, density one, convergence of every start, or a
 positive-density conclusion for every target. In particular, this result alone
 does not exclude a hypothetical divergent orbit.
@@ -93,12 +96,23 @@ establish the formal endpoint under the permitted axioms; they do not establish
 independent whole-statement fidelity. The authored constant and counting
 correspondences are part of the implementation, not that independent audit.
 
+The [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/fidelity_v2_graded|independently graded whole-statement fidelity assessment]]
+records a pass and recommends tier 2. Its constant comparison is an independent
+symbolic derivation; the retained Lean statement checks keep the two
+constant-equality hypotheses explicit. The assessment and its exact inputs are
+retained; the adopted tier remains 0 until a non-author clean gate covers the
+integrated native fidelity files.
+
 **Verification.** From the repository's `lean/` directory, run `lake build`
 and `lake exe audit --check`; `tools gate --lean` runs the complete repository
 battery from its root. Inspect the source-defined `Collatz.L715.statement`
 alongside the prose statement. For fidelity, check all three named parts and
 the definitions they consume, including the ordinary map and exact arithmetic
-constants; a fingerprint of only the part names is insufficient.
+constants; a fingerprint of only the part names is insufficient. The
+[frozen keeper instructions](evidence/assets/fidelity_v2/independent/README.md)
+reproduce the independent statement checks from retained sources. The native
+[Fidelity.lean](../../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fidelity.lean)
+is included in the repository build and records its conditional coverage.
 
 ## Roadmap
 
@@ -107,9 +121,5 @@ question: whether favorable inverse histories admit an arithmetic transport or
 covering argument reaching prescribed starts. L715 supplies a positive-density
 set of convergent starts; that additional bridge remains unproved.
 
-- [x] Record the fixed positive coefficient, fixed positive cutoff, and sharp
-  ordinary-time counting bound in one native claim, with the same-constant
-  `10.48` consequence and original attribution.
-- [ ] Retain independent whole-statement fidelity scrutiny of the exact prose,
-  ordinary map, counted interval, clock, constants and public Lean endpoint
-  before assigning tier 2.
+- [ ] Complete the non-author clean gate for the native fidelity files before
+  adopting the graded whole-statement assessment at tier 2.

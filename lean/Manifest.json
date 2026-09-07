@@ -78,6 +78,8 @@
   "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Statement",
   "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Constants",
   "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Correspondence",
+  "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fidelity",
+  "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.FidelitySpec",
   "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Proof",
   "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Statement",
   "Collatz.ModelsComputation.L17_TagSystemEquivalence.Fidelity",

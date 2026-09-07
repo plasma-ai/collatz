@@ -1,0 +1,317 @@
+{
+  "schema": "collatz.fidelity.subject.v1",
+  "claim_id": "L715",
+  "scope": "Whole-statement native/prose/source-expression fidelity, including fixed constants and same-constant weaker public clock; not an independent analytic proof audit.",
+  "source_commit": "f5da34aad648e87bf63875d61a35beeaa56bf428",
+  "file_inventory_sha256": "c202f63474513b26d9cdb5e9016ef81c2984fa409f983f6cf81889d79c93bfef",
+  "native_claim_declaration": "Collatz.L715.claim",
+  "native_statement_declaration": "Collatz.L715.statement",
+  "manifest_dependencies": [],
+  "source_release": "0aef8b0cfaaf6959500063472f2e328c60df8d54",
+  "files": [
+    {
+      "asset_path": "environment/lean/lake-manifest.json",
+      "original_path": "lean/lake-manifest.json",
+      "sha256": "bb1e31065771f43e895b1f8325a3cf2aa6d05ae4a9e8a3d03213329085b460ce",
+      "bytes": 3158,
+      "kind": "environment-pin",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "environment/lean/lakefile.toml",
+      "original_path": "lean/lakefile.toml",
+      "sha256": "a92b88a6f501fb16003e1fceb0dc81b640fe6a92503ca021878fd0e4b84ca30a",
+      "bytes": 755,
+      "kind": "environment-pin",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "environment/lean/lean-toolchain",
+      "original_path": "lean/lean-toolchain",
+      "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed",
+      "bytes": 29,
+      "kind": "environment-pin",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "mathematical-specification.md.txt",
+      "original_path": null,
+      "sha256": "e44c4ed15cc92f26385a02a54f52e368a15cdc9a2171bc7452722bc68bd6a790",
+      "bytes": 2901,
+      "kind": "factual-mathematical-specification",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/claim-consequences.txt",
+      "original_path": "collatz/theory/g2_divergence/L715_explicit_positive_density_log_time/_index.md",
+      "original_file_sha256": "3f19aceec30beb7b07110544b7f977420f2fa437d1ba7a2c2105bd6f48be15de",
+      "utf8_byte_range_half_open": [
+        2178,
+        3906
+      ],
+      "sha256": "f11759ccccb7fbc3308b8f76aa6b6031459ebe5139c096a8f15c4a5e17337e30",
+      "bytes": 1728,
+      "kind": "exact-canonical-scope-and-consequence-extract",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/claim-statement.txt",
+      "original_path": "collatz/theory/g2_divergence/L715_explicit_positive_density_log_time/_index.md",
+      "original_file_sha256": "3f19aceec30beb7b07110544b7f977420f2fa437d1ba7a2c2105bd6f48be15de",
+      "utf8_byte_range_half_open": [
+        589,
+        1123
+      ],
+      "sha256": "8b1af9f07f314bb54fdc85fbf364e845819035a92c294acb11afd1332d4eeaeb",
+      "bytes": 534,
+      "kind": "exact-canonical-statement-extract",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/lean/Collatz/Core.lean.txt",
+      "original_path": "lean/Collatz/Core.lean",
+      "sha256": "70aa32fd64d99a2f755f41caa231cf95822324a36243a29e492d140b69dc0ea7",
+      "bytes": 742,
+      "kind": "exact-source",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/lean/Collatz/Core/CycleEquation.lean.txt",
+      "original_path": "lean/Collatz/Core/CycleEquation.lean",
+      "sha256": "4b74168692c00fbc6acc8343558eda12293ae861c982a9d4fc51b34ea0e64767",
+      "bytes": 1361,
+      "kind": "exact-source",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/lean/Collatz/Core/Maps.lean.txt",
+      "original_path": "lean/Collatz/Core/Maps.lean",
+      "sha256": "522591f912d8755d0df249fff7e374c4783eda59f4b07a204143f2c9dfb7395a",
+      "bytes": 3553,
+      "kind": "exact-source",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/lean/Collatz/Core/Orbits.lean.txt",
+      "original_path": "lean/Collatz/Core/Orbits.lean",
+      "sha256": "7849985703211ea8d61982a963193b34f3c950bafde63bfdc1b21150151ab2c0",
+      "bytes": 1237,
+      "kind": "exact-source",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/lean/Collatz/Core/ParityVec.lean.txt",
+      "original_path": "lean/Collatz/Core/ParityVec.lean",
+      "sha256": "ae46980b985d587b22a9f6640aaa3961d6f4af21757c645fa5e6481bd8b457df",
+      "bytes": 1856,
+      "kind": "exact-source",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean.txt",
+      "original_path": "lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean",
+      "sha256": "3e8b832b656fc944bbcaf904bcc2ffcba12ccb46cf56610e203c0475bf843ab1",
+      "bytes": 8308,
+      "kind": "exact-source",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean.txt",
+      "original_path": "lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean",
+      "sha256": "bb6d40d2ad98e85ffd81268fc3f9acb84d3717c8a156e46710383410b5a475e7",
+      "bytes": 2861,
+      "kind": "exact-source",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/manifest-L715.json",
+      "original_path": "lean/Manifest.json",
+      "original_file_sha256": "ab7139c67571c68e920fe0ab769d7ebb8298ff4c250096b97b99d092cfcdb21d",
+      "json_selection": "ppWidth, ppOptions, claims[id == L715]",
+      "sha256": "3c7af8e3b31bfc3f10565ec431dd0246816547086b8765f327840219cd937c14",
+      "bytes": 1106,
+      "kind": "exact-final-installed-manifest-row",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "native/public-types.txt",
+      "original_path": null,
+      "sha256": "56a86f98bc001368f96c2925330290109a5660c601fe4bb5d719b0b76da08563",
+      "bytes": 492,
+      "kind": "compiler-printed-theorem-types-only",
+      "reviewer_allowed": true,
+      "declarations": [
+        "Collatz.L715.claim",
+        "Collatz.L715.densityConstant_pos",
+        "Collatz.L715.cutoff_pos",
+        "Collatz.L715.positive_density",
+        "Collatz.L715.positive_density_ten48"
+      ],
+      "source_manifest_asset": "native/manifest-L715.json",
+      "pp_width": 100,
+      "pp_options_from_asset": "native/manifest-L715.json"
+    },
+    {
+      "asset_path": "paper-identity.json",
+      "original_path": null,
+      "sha256": "50d32e6f5e3aa1b65991a64fd9574efd36cb1dae8366d6d6f9a85a374dca9174",
+      "bytes": 707,
+      "kind": "primary-source-identity",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/AGENTS.md.txt",
+      "original_path": "AGENTS.md",
+      "sha256": "58277efdaaa2c3c4d42c9a16dda119d88b07abe8a9f3f7f5fccc03c1dca3f5c1",
+      "bytes": 5062,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/README.md.txt",
+      "original_path": "README.md",
+      "sha256": "b46772cd7517e6136515e11213d5471773384ee8fea7a14baee27b9bd4e23911",
+      "bytes": 5040,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/campaign/AGENTS.md.txt",
+      "original_path": "campaign/AGENTS.md",
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "bytes": 4498,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/campaign/guides/verification.md.txt",
+      "original_path": "campaign/guides/verification.md",
+      "sha256": "4eb1011ab5e8f29b01d4ce1e138e6f48ca7051e9aaaba7bab043dd1eeeaef141",
+      "bytes": 10670,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/lean/README.md.txt",
+      "original_path": "lean/README.md",
+      "sha256": "1341fdbbceb20f532e9bf96814c9e93afc660429124960fa178592a123da04f8",
+      "bytes": 7067,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/wiki/anatomy.md.txt",
+      "original_path": "wiki/anatomy.md",
+      "sha256": "fb7d2c2b8e23791a6f6b2950097ab9ad6021e7e65776fff6ff35d1c199e59005",
+      "bytes": 21286,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/wiki/approach_vetting.md.txt",
+      "original_path": "wiki/approach_vetting.md",
+      "sha256": "d0419cf9a470a34590c6082acf1ae36d22ee19215e6852b6c3a1316be1d311b2",
+      "bytes": 17911,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/wiki/lean_authoring.md.txt",
+      "original_path": "wiki/lean_authoring.md",
+      "sha256": "2f995a47b27146ae4aa6460436427c57868b4dcda938e6e5773ea21d04865ad8",
+      "bytes": 21344,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "policy/wiki/verification.md.txt",
+      "original_path": "wiki/verification.md",
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "bytes": 24138,
+      "kind": "governing-policy",
+      "reviewer_allowed": true
+    },
+    {
+      "asset_path": "record/claim-index.md.txt",
+      "original_path": "collatz/theory/g2_divergence/L715_explicit_positive_density_log_time/_index.md",
+      "sha256": "3f19aceec30beb7b07110544b7f977420f2fa437d1ba7a2c2105bd6f48be15de",
+      "bytes": 6399,
+      "kind": "exact-canonical-whole-page",
+      "reviewer_allowed": false
+    },
+    {
+      "asset_path": "source/LICENSE",
+      "original_path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "bytes": 11357,
+      "kind": "licensed-primary-expression-or-notice",
+      "reviewer_allowed": true,
+      "source_release": "0aef8b0cfaaf6959500063472f2e328c60df8d54"
+    },
+    {
+      "asset_path": "source/NOTICE",
+      "original_path": "NOTICE",
+      "sha256": "a511be2dcf9e76eddb333eb9a7da1d8b9be2af21ee8ed58f762b5ef2b2c5e2bf",
+      "bytes": 1164,
+      "kind": "licensed-primary-expression-or-notice",
+      "reviewer_allowed": true,
+      "source_release": "0aef8b0cfaaf6959500063472f2e328c60df8d54"
+    },
+    {
+      "asset_path": "source/RIGHTS.md",
+      "original_path": "RIGHTS.md",
+      "sha256": "233fb16082f17e53c8c0ba5b5c225b8e33cc4fb899d9a38ea8d8fe9948e4e2b8",
+      "bytes": 878,
+      "kind": "licensed-primary-expression-or-notice",
+      "reviewer_allowed": true,
+      "source_release": "0aef8b0cfaaf6959500063472f2e328c60df8d54"
+    },
+    {
+      "asset_path": "source/arithmetic-expressions.txt",
+      "original_path": null,
+      "sha256": "f5d7a3324cac49c549e9f684016925d5b3ff65efddfb82bbb6c1f40e89822900",
+      "bytes": 15616,
+      "kind": "licensed-primary-expression-or-notice",
+      "reviewer_allowed": true,
+      "source_release": "0aef8b0cfaaf6959500063472f2e328c60df8d54",
+      "extraction_index_asset": "source/excerpt-index.json"
+    },
+    {
+      "asset_path": "source/excerpt-index.json",
+      "original_path": null,
+      "sha256": "0227accb698b7469a6260e5c11d62596526529da53f4598ab379bbe53909cb13",
+      "bytes": 29554,
+      "kind": "licensed-primary-expression-or-notice",
+      "reviewer_allowed": true,
+      "source_release": "0aef8b0cfaaf6959500063472f2e328c60df8d54"
+    },
+    {
+      "asset_path": "source/public-expressions.txt",
+      "original_path": null,
+      "sha256": "655ab48e16623fa194d264ee87e06d1e086031ac229c2206a9a28ecaf669567f",
+      "bytes": 2269,
+      "kind": "licensed-primary-expression-or-notice",
+      "reviewer_allowed": true,
+      "source_release": "0aef8b0cfaaf6959500063472f2e328c60df8d54",
+      "extraction_index_asset": "source/excerpt-index.json"
+    }
+  ],
+  "excluded_from_blind": [
+    "record/",
+    "authored Proof, Correspondence, ConstantsBridge and all supporting proof bodies",
+    "private plans, motivating narrative, collaborator reviews and sibling verdicts"
+  ],
+  "source_type_extraction": {
+    "mechanism": "Lean #check of the five named theorem constants; proof values were not printed",
+    "matched_source_file_count": 397,
+    "matching_origins": "Preserved author-side type extraction, rebound by exact equality of all 397 relevant source files (388 L715 modules, Core facade and four leaves, complete Manifest, three environment pins) with the bound source commit. No new compiler execution or independent review conclusion is implied. Machine-local provenance is a private operator record, not an input dependency."
+  },
+  "policy_aliases": [
+    {
+      "original_path": "CLAUDE.md",
+      "target_path": "AGENTS.md",
+      "retained_asset": "policy/AGENTS.md.txt"
+    }
+  ],
+  "source_tree": "6ecaf96bddf8da2efa1067fbdeaaf3a63e29087b"
+}

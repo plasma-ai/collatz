@@ -1,0 +1,7 @@
+Collatz.L715.claim : Collatz.L715.statement
+Collatz.L715.densityConstant_pos : 0 < Collatz.L715.densityConstant
+Collatz.L715.cutoff_pos : 0 < Collatz.L715.cutoff
+Collatz.L715.positive_density (X : ℕ) (hX : Collatz.L715.cutoff ≤ X) :
+  ↑Collatz.L715.densityConstant * ↑X ≤ ↑(Collatz.L715.countBelow (523 / 50) X)
+Collatz.L715.positive_density_ten48 (X : ℕ) (hX : Collatz.L715.cutoff ≤ X) :
+  ↑Collatz.L715.densityConstant * ↑X ≤ ↑(Collatz.L715.countBelow (262 / 25) X)

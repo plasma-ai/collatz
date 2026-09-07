@@ -1,0 +1,383 @@
+RELEASE: 0aef8b0cfaaf6959500063472f2e328c60df8d54
+Research and formalization: Lech Mazur, 2026. Apache-2.0; see LICENSE, NOTICE, RIGHTS.md.
+These are exact source excerpts, not a compilable Lean module.
+Each excerpt kind and original byte ranges are recorded in excerpt-index.json.
+No theorem proof bodies or author correspondence arguments are included.
+
+===== Erdos1135.ND.PositiveDensity.explicitCoreEnvelope =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitVariationBudgets.lean
+Kind: whole definition
+
+@[irreducible] def explicitCoreEnvelope (b C : ℕ) : ℕ :=
+  2 ^ 467 * b * 16 ^ b * (C + 1)
+
+===== Erdos1135.ND.PositiveDensity.explicitDensityFloor =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitPositiveDensityPair.lean
+Kind: whole definition
+
+@[irreducible] def explicitDensityFloor : ℕ := 2 ^ 80
+
+===== Erdos1135.ND.PositiveDensity.explicitExactSeedConductor =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitExactSeedConductor.lean
+Kind: whole definition
+
+@[irreducible] def explicitExactSeedConductor (b N : ℕ) : ℕ :=
+  ndRootCoreBackwardConductor b (explicitSeedFloor b N / 4) N
+
+===== Erdos1135.ND.PositiveDensity.explicitLogarithmicGoodMarkedStart =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitLogarithmicFrozenSeed.lean
+Kind: whole definition
+
+@[irreducible] def explicitLogarithmicGoodMarkedStart (b C N : ℕ) : ℕ :=
+  N + explicitLogarithmicTerminalStart b C 0
+
+===== Erdos1135.ND.PositiveDensity.explicitLogarithmicRoomStart =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitLogarithmicConductorRoom.lean
+Kind: whole definition
+
+def explicitLogarithmicRoomStart (m : ℕ) : ℕ :=
+  200 * (Nat.clog 2 m - 78)
+
+===== Erdos1135.ND.PositiveDensity.explicitLogarithmicSeedGeneration =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitLogarithmicVariationBudgets.lean
+Kind: whole definition
+
+@[irreducible] def explicitLogarithmicSeedGeneration (b C : ℕ) : ℕ :=
+  20000 * (Nat.clog 2 (explicitCoreEnvelope b C) + 64)
+
+===== Erdos1135.ND.PositiveDensity.explicitLogarithmicTerminalStart =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitLogarithmicVariationBudgets.lean
+Kind: whole definition
+
+@[irreducible] def explicitLogarithmicTerminalStart (b C e : ℕ) : ℕ :=
+  20000 * (Nat.clog 2 ((e + 21) * explicitCoreEnvelope b C) + 96)
+
+===== Erdos1135.ND.PositiveDensity.explicitMaximumPublicGeneration =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitMaximumGuardPositiveDensityPair.lean
+Kind: whole definition
+
+@[irreducible] def explicitMaximumPublicGeneration (b C N m : ℕ) : ℕ :=
+  max (explicitLogarithmicGoodMarkedStart b C N)
+    (max (explicitLogarithmicRoomStart m) (20 * 10 ^ 9))
+
+===== Erdos1135.ND.PositiveDensity.explicitOnePeriodSeedRootBound =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitOnePeriodSeedToCount.lean
+Kind: whole definition
+
+@[irreducible] def explicitOnePeriodSeedRootBound (b N : ℕ) : ℕ :=
+  explicitOnePeriodSuccessfulRootBound b (explicitExactSeedConductor b N)
+
+===== Erdos1135.ND.PositiveDensity.explicitOnePeriodSuccessfulRootBound =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitOnePeriodSuccessfulRoot.lean
+Kind: whole definition
+
+@[irreducible] def explicitOnePeriodSuccessfulRootBound (b q : ℕ) : ℕ :=
+  4 ^ (2 * b + 1 + 3 ^ q)
+
+===== Erdos1135.ND.PositiveDensity.explicitPositiveDensityUnitSeedConstant =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean
+Kind: whole definition
+
+@[irreducible] def explicitPositiveDensityUnitSeedConstant : ℚ :=
+  explicitUnitSeedDensityConstantAt explicitDensityFloor explicitSyracuseMixingCoefficient
+
+===== Erdos1135.ND.PositiveDensity.explicitPositiveDensityUnitSeedCutoff =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean
+Kind: whole definition
+
+@[irreducible] def explicitPositiveDensityUnitSeedCutoff : ℕ :=
+  explicitUnitSeedDensityCutoffAt explicitDensityFloor explicitSyracuseMixingCoefficient
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalCase1Threshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase1Threshold.lean
+Kind: whole definition
+
+def explicitRenewalCase1Threshold (A E : ℕ) : ℕ :=
+  (128 * A * 2 ^ (3 * E)) ^ 2 + 2
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalCase2MomentThreshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Moment.lean
+Kind: whole definition
+
+def explicitRenewalCase2MomentThreshold (A E : ℕ) : ℕ :=
+  2 ^ (8192 * A * 2 ^ (3 * E))
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalCase2PointThreshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Threshold.lean
+Kind: whole definition
+
+def explicitRenewalCase2PointThreshold (A B E : ℕ) : ℕ :=
+  2 * (explicitRenewalCase1Threshold A E + B ^ 2 + 1) + 4
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalCase2Threshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Threshold.lean
+Kind: whole definition
+
+def explicitRenewalCase2Threshold (A B E : ℕ) : ℕ :=
+  max (explicitRenewalCase2PointThreshold A B E)
+    (max (explicitRenewalCase2MomentThreshold A E) 2)
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalCase3ScaleThreshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Scale.lean
+Kind: whole definition
+
+def explicitRenewalCase3ScaleThreshold
+    {constants : TaoSection7Lemma710Constants} {A : ℕ} {epsilon : ℝ}
+    (fixed : TaoSection7Case3FixedParameters constants A epsilon) (S0 : ℕ) : ℕ :=
+  2 + fixed.P + fixed.Pmax ^ 10 +
+    (8 ^ (4 * fixed.Aweight) * (1 + fixed.Pmax) ^ 3) ^ 3 + (100 * S0) ^ 2
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalCase3Threshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Threshold.lean
+Kind: whole definition
+
+def explicitRenewalCase3Threshold
+    {constants : TaoSection7Lemma710Constants} {A : ℕ} {epsilon : ℝ}
+    (fixed : TaoSection7Case3FixedParameters constants A epsilon) (S0 : ℕ) : ℕ :=
+  max taoSection7Prop78LowerThreshold
+    (max (explicitRenewalCase3ScaleThreshold fixed S0)
+      (explicitRenewalOuterBadJThreshold A fixed.P))
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalEpsilon =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean
+Kind: whole definition
+
+def explicitRenewalEpsilon (E : ℕ) : ℝ := ((2 : ℝ) ^ E)⁻¹
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalMonotonicityThreshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalMonotonicity.lean
+Kind: whole definition
+
+def explicitRenewalMonotonicityThreshold
+    {constants : TaoSection7Lemma710Constants} {A E : ℕ}
+    (fixed : TaoSection7Case3FixedParameters constants A (explicitRenewalEpsilon E))
+    (S0 L : ℕ) : ℕ :=
+  max (explicitRenewalCase1Threshold A E)
+    (max (explicitRenewalCase2Threshold A L E) (explicitRenewalCase3Threshold fixed S0))
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalOuterBadJThreshold =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalOuterBadJAbsorption.lean
+Kind: whole definition
+
+def explicitRenewalOuterBadJThreshold (A P : ℕ) : ℕ :=
+  (2 ^ 38 * A) ^ 2 + 2 ^ 38 * (P + 65)
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalPrimitiveCoefficient =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitNumericalPrimitiveDecay.lean
+Kind: whole definition
+
+@[irreducible] def explicitRenewalPrimitiveCoefficient : ℕ :=
+  explicitRenewalPrimitiveCoefficientAt numericalExponentGuard (2 ^ 80)
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalPrimitiveCoefficientAt =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitNumericalPrimitiveDecay.lean
+Kind: whole definition
+
+@[irreducible] def explicitRenewalPrimitiveCoefficientAt {E : ℕ}
+    (hE : 20 ≤ E) (L : ℕ) : ℕ :=
+  let fixed := explicitRenewal_fixed hE
+  let C := explicitRenewalMonotonicityThreshold fixed (2 ^ 34 * (fixed.Pmax + 1)) L
+  (32 * 6409 * C) ^ 6409
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalPriority =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean
+Kind: whole definition
+
+def explicitRenewalPriority (E : ℕ) : ℕ := 10 * 6409 * 2 ^ (3 * E)
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewalWhiteStops =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean
+Kind: whole definition
+
+def explicitRenewalWhiteStops (E : ℕ) : ℕ :=
+  2 ^ E * (explicitRenewalPriority E + 3 * (8192 + 3) + 1) + 1
+
+===== Erdos1135.ND.PositiveDensity.explicitRenewal_fixed =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean
+Kind: selected signature/local value bindings/Nat-field assignments; proof fields omitted
+
+def explicitRenewal_fixed {E : ℕ} (hE : 20 ≤ E) :
+    TaoSection7Case3FixedParameters explicitRenewalConstants 6409
+      (explicitRenewalEpsilon E) := by
+  let T := explicitRenewalPriority E
+  let R := explicitRenewalWhiteStops E
+  let Pmax := lemma79CanonicalSurvivalMaxTime 8 32768 T R
+  let P := Pmax + 1
+      Aweight := 8192
+      T := T
+      Amarkov := 8193
+      R := R
+      Pmax := Pmax
+      P := P
+
+===== Erdos1135.ND.PositiveDensity.explicitSection6MixingCoefficientAt =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitNumericalSyracuseMixing.lean
+Kind: whole definition
+
+@[irreducible] def explicitSection6MixingCoefficientAt (C : ℕ) : ℕ :=
+  2 * (C * 20 ^ 6409) + 2 + 2 ^ 481
+
+===== Erdos1135.ND.PositiveDensity.explicitSeedFloor =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitFrozenCoreSeed.lean
+Kind: whole definition
+
+def explicitSeedFloor (b : ℕ) : ℕ → ℕ
+  | 0 => b
+  | n + 1 => explicitSeedFloor b n + explicitSeedFloor b n / 100
+
+===== Erdos1135.ND.PositiveDensity.explicitSyracuseMixingCoefficient =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitNumericalSyracuseMixing.lean
+Kind: whole definition
+
+@[irreducible] def explicitSyracuseMixingCoefficient : ℕ :=
+  explicitSection6MixingCoefficientAt explicitRenewalPrimitiveCoefficient
+
+===== Erdos1135.ND.PositiveDensity.explicitTernaryAccumulatedExponent =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean
+Kind: whole definition
+
+def explicitTernaryAccumulatedExponent (b : ℕ) : ℕ → ℕ
+  | 0 => 0
+  | n + 1 => explicitTernaryAccumulatedExponent b n + 17 + n / 100 +
+      explicitTernaryGrowthExponent (explicitSeedFloor b n)
+
+===== Erdos1135.ND.PositiveDensity.explicitTernaryGrowthExponent =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean
+Kind: whole definition
+
+def explicitTernaryGrowthExponent (b : ℕ) : ℕ := 2 * b - 19 * b / 12
+
+===== Erdos1135.ND.PositiveDensity.explicitTernaryIntervalHeight =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean
+Kind: whole definition
+
+@[irreducible] def explicitTernaryIntervalHeight (b M N : ℕ) : ℕ :=
+  2 ^ (explicitTernaryAccumulatedExponent b N + 2 * explicitSeedFloor b N / 3) * M
+
+===== Erdos1135.ND.PositiveDensity.explicitTernaryPublicCutoff =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean
+Kind: whole definition
+
+@[irreducible] def explicitTernaryPublicCutoff (b M N : ℕ) : ℕ :=
+  32 * (explicitTernaryIntervalHeight b M N + 1)
+
+===== Erdos1135.ND.PositiveDensity.explicitUnitSeedConductorFor =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitUnitSeedConductor.lean
+Kind: whole definition
+
+@[irreducible] def explicitUnitSeedConductorFor (M C : ℕ) : ℕ :=
+  Nat.nthRoot 6 (88 * M * C) + 1
+
+===== Erdos1135.ND.PositiveDensity.explicitUnitSeedDensityConstantAt =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean
+Kind: whole definition
+
+@[irreducible] def explicitUnitSeedDensityConstantAt (b C : ℕ) : ℚ :=
+  let N := explicitLogarithmicSeedGeneration b C
+  let M := explicitOnePeriodSeedRootBound b N
+  let m := explicitUnitSeedConductorFor M C
+  3 / (256 * (M : ℚ) * ((2 ^ m : ℕ) : ℚ))
+
+===== Erdos1135.ND.PositiveDensity.explicitUnitSeedDensityCutoffAt =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean
+Kind: whole definition
+
+@[irreducible] def explicitUnitSeedDensityCutoffAt (b C : ℕ) : ℕ :=
+  let N := explicitLogarithmicSeedGeneration b C
+  let M := explicitOnePeriodSeedRootBound b N
+  let m := explicitUnitSeedConductorFor M C
+  explicitTernaryPublicCutoff b M (explicitMaximumPublicGeneration b C N m)
+
+===== Erdos1135.ND.PositiveDensity.ndGeom2ShiftedWideSymmetricHorizon =====
+Source: Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBalancedCrossingRate.lean
+Kind: whole definition
+
+def ndGeom2ShiftedWideSymmetricHorizon (b : ℕ) : ℕ :=
+  b + ndGeom2ShiftedWideSymmetricWidth b
+
+===== Erdos1135.ND.PositiveDensity.ndGeom2ShiftedWideSymmetricWidth =====
+Source: Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBalancedCrossingRate.lean
+Kind: whole definition
+
+def ndGeom2ShiftedWideSymmetricWidth (b : ℕ) : ℕ := 3 * b / 5
+
+===== Erdos1135.ND.PositiveDensity.ndRootCoreBackwardConductor =====
+Source: Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreBackwardMean.lean
+Kind: whole definition
+
+def ndRootCoreBackwardConductor (b k : ℕ) : ℕ → ℕ
+  | 0 => k
+  | n + 1 => ndGeom2ShiftedWideSymmetricHorizon b + ndRootCoreBackwardConductor (b + b / 100) k n
+
+===== Erdos1135.Tao.TaoSection7Case3SourceStoppingRun.Lemma79TailExpectation.lemma79CanonicalSurvivalMaxTime =====
+Source: Erdos1135/Tao/Renewal/QEndpointFreshSurvival.lean
+Kind: whole definition
+
+def lemma79CanonicalSurvivalMaxTime
+    (base Kcut T R : ℕ) : ℕ :=
+  ((taoSection7Case3BaseKcutNextBound base Kcut T)^[R - 1]) T
+
+===== Erdos1135.Tao.taoSection7Case3BaseKcutNextBound =====
+Source: Erdos1135/Tao/Renewal/Prop78Case3Event.lean
+Kind: whole definition
+
+def taoSection7Case3BaseKcutNextBound (base Kcut T q : ℕ) : ℕ :=
+  taoSection7Case3LaterSearchBound
+    (taoSection7Case3ExitGapBoundWithBase base Kcut) T q
+
+===== Erdos1135.Tao.taoSection7Case3ExitGapBoundWithBase =====
+Source: Erdos1135/Tao/Renewal/Prop78Case3Event.lean
+Kind: whole definition
+
+def taoSection7Case3ExitGapBoundWithBase (base A q : ℕ) : ℕ :=
+  10 * base ^ A * (q + 1) ^ 3
+
+===== Erdos1135.Tao.taoSection7Case3HeightExitBound =====
+Source: Erdos1135/Tao/Renewal/Prop78Case3Event.lean
+Kind: whole definition
+
+def taoSection7Case3HeightExitBound
+    (gapBound : ℕ → ℕ) (q : ℕ) : ℕ :=
+  q + gapBound q
+
+===== Erdos1135.Tao.taoSection7Case3LaterSearchBound =====
+Source: Erdos1135/Tao/Renewal/Prop78Case3Event.lean
+Kind: whole definition
+
+def taoSection7Case3LaterSearchBound
+    (gapBound : ℕ → ℕ) (threshold q : ℕ) : ℕ :=
+  taoSection7Case3LaterSearchStart gapBound q + threshold
+
+===== Erdos1135.Tao.taoSection7Case3LaterSearchStart =====
+Source: Erdos1135/Tao/Renewal/Prop78Case3Event.lean
+Kind: whole definition
+
+def taoSection7Case3LaterSearchStart
+    (gapBound : ℕ → ℕ) (q : ℕ) : ℕ :=
+  taoSection7Case3HeightExitBound gapBound q + 1
+
+===== Erdos1135.Tao.taoSection7Prop78LowerThreshold =====
+Source: Erdos1135/Tao/Renewal/QmStatement.lean
+Kind: whole definition
+
+def taoSection7Prop78LowerThreshold : ℕ := 1
+
+===== numericalExponentGuard =====
+Source: Erdos1135/ND/PositiveDensity/ExplicitNumericalPrimitiveDecay.lean
+Kind: type only: identifies implicit numerical exponent; proof excluded
+
+private theorem numericalExponentGuard : 20 ≤ (2 : ℕ) ^ 170
+
+===== Erdos1135.Tao.TaoSection7Case3FixedParameters (Nat fields) =====
+Source: Erdos1135/Tao/Renewal/Prop78Case3FixedParameters.lean
+Kind: selected structure header and Nat field types; all proof fields omitted
+
+structure TaoSection7Case3FixedParameters
+    (constants : TaoSection7Lemma710Constants)
+    (A : ℕ) (epsilon : ℝ) where
+  Aweight : ℕ
+  T : ℕ
+  Amarkov : ℕ
+  R : ℕ
+  Pmax : ℕ
+  P : ℕ

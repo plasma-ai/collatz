@@ -1,0 +1,66 @@
+RELEASE: 0aef8b0cfaaf6959500063472f2e328c60df8d54
+Research and formalization: Lech Mazur, 2026. Apache-2.0; see LICENSE, NOTICE, RIGHTS.md.
+These are exact source excerpts, not a compilable Lean module.
+Each excerpt kind and original byte ranges are recorded in excerpt-index.json.
+No theorem proof bodies or author correspondence arguments are included.
+
+===== CollatzPositiveDensity.countBelow =====
+Source: CollatzPositiveDensity.lean
+Kind: whole definition
+
+noncomputable def countBelow (C : ℝ) (X : ℕ) : ℕ := by
+  classical
+  exact Nat.count (fastConvergent C) X
+
+===== CollatzPositiveDensity.cutoff =====
+Source: CollatzPositiveDensity.lean
+Kind: whole definition
+
+noncomputable def cutoff : ℕ :=
+  Erdos1135.ND.PositiveDensity.explicitPositiveDensityUnitSeedCutoff
+
+===== CollatzPositiveDensity.densityConstant =====
+Source: CollatzPositiveDensity.lean
+Kind: whole definition
+
+noncomputable def densityConstant : ℚ :=
+  Erdos1135.ND.PositiveDensity.explicitPositiveDensityUnitSeedConstant
+
+===== CollatzPositiveDensity.fastConvergent =====
+Source: CollatzPositiveDensity.lean
+Kind: whole definition
+
+def fastConvergent (C : ℝ) (n : ℕ) : Prop :=
+  0 < n ∧ ∃ k : ℕ, (k : ℝ) ≤ C * Real.log (n : ℝ) ∧ step^[k] n = 1
+
+===== CollatzPositiveDensity.step =====
+Source: CollatzPositiveDensity.lean
+Kind: whole definition
+
+def step (n : ℕ) : ℕ := if Even n then n / 2 else 3 * n + 1
+
+===== CollatzPositiveDensity.densityConstant_pos =====
+Source: CollatzPositiveDensity.lean
+Kind: theorem type only; body excluded
+
+theorem densityConstant_pos : 0 < densityConstant
+
+===== CollatzPositiveDensity.cutoff_pos =====
+Source: CollatzPositiveDensity.lean
+Kind: theorem type only; body excluded
+
+theorem cutoff_pos : 0 < cutoff
+
+===== CollatzPositiveDensity.positive_density =====
+Source: CollatzPositiveDensity.lean
+Kind: theorem type only; body excluded
+
+theorem positive_density (X : ℕ) (hX : cutoff ≤ X) :
+    (densityConstant : ℝ) * X ≤ (countBelow (523 / 50) X : ℝ)
+
+===== CollatzPositiveDensity.positive_density_ten48 =====
+Source: CollatzPositiveDensity.lean
+Kind: theorem type only; body excluded
+
+theorem positive_density_ten48 (X : ℕ) (hX : cutoff ≤ X) :
+    (densityConstant : ℝ) * X ≤ (countBelow (262 / 25) X : ℝ)

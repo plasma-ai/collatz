@@ -1,0 +1,354 @@
+---
+name: anatomy
+desc: |
+  The corpus law: repository layout, precise claims, free-form research,
+  evidence, verification tiers, source records, and naming. Binding for
+  every contribution to collatz/, regardless of the tools used.
+tags: []
+sources: []
+created: 2026-07-23T11:32:25Z
+updated: 2026-09-05T00:00:00Z
+---
+
+# anatomy
+
+`collatz/` is one mathematical wiki with three children:
+
+- `library/` holds source digests and individual literature results.
+- `research/` holds approaches, attempts, useful partial results, and dead ends.
+- `theory/` holds precisely stated claims, including open and refuted claims,
+  with their proofs or refutations, evidence, and independent verification.
+
+The distinction is purpose, not maturity: an open proposition belongs in theory;
+an approach to proving it belongs in research, even if it concerns only that
+claim. A source result has one canonical library page, linked wherever consumed.
+
+`lean/` holds the kernel corpus. `tools/` holds shared Python APIs, maintained
+commands, generators, and required checks. Repository-root `scripts/` holds
+durable standalone helpers that do not need the shared package. `wiki/` holds
+repository conventions and method; none of its rules requires an agent harness.
+Optional integration instructions and templates have their own home under
+`campaign/`.
+
+The corpus on `main` and public contribution branches is timeless: it states
+what is known, why, and what remains unresolved. It carries no current
+assignments, active budgets, run logs, checkpoints, or cleanup instructions
+inherited from a previous run. Scratch and operational records belong in ignored
+repository-root `tmp/` or private runtime storage, never in corpus citations.
+Mathematical verification records and useful witnesses are durable evidence, not
+operational logs. A fresh clone must support continuing the mathematics without
+recovering someone's private runtime state.
+
+Understand material before importing it: identify its statement, scope,
+dependencies, and warranted standing, and run available executable checks.
+Reorganization preserves useful mathematical content, evidence, and
+obstructions; a substantive omission needs an explicit mathematical reason.
+Removing duplication or run administration must not erase the only explanation,
+witness, or warrant.
+
+## Claims
+
+A claim is a single, precisely stated mathematical proposition. Every claim gets
+a folder under an area in `collatz/theory/`, at any depth: thematic organizing
+subtrees are encouraged wherever related claims read as a unit. A **claim
+directory** is exactly a directory named `L<id>_<slug>` whose `_index.md`
+carries the matching `id:`. The ledger generator enforces the bijection and
+rejects mismatches or duplicates. An **organizing directory** has a plain name,
+no `id:`, and a description. Claims never nest inside claims. Reorganizing a
+subtree updates its links in the same change.
+
+```
+collatz/theory/<area>/L<id>_<slug>/
+├── _index.md          # required: metadata, statement, standing, roadmap
+├── _proof.md          # proof, when one exists
+├── _refutation.md     # refutation, when one exists
+├── <freely named>.md  # supporting mathematical pages
+└── evidence/
+    ├── main.py        # verification entry point: exit 0 = green
+    ├── util/          # claim-local Python helpers
+    ├── assets/        # exact inputs: fixtures, witnesses, pinned data
+    ├── verify/        # independent reports and runnable verification legs
+    └── output/        # ignored, reproducible run output; never committed
+```
+
+`_index.md` frontmatter carries `id` (an immutable L-number), `statement` (exact
+prose, with the map convention named), `status` (`open`, `proved`, or
+`refuted`), `tier` (0, 1, or 2; absent while open), `lean` (declaration name,
+when formalized), and `depends_on` (claim IDs). Coordinate new IDs with a
+maintainer before allocating them; concurrent work may use disjoint allocated
+blocks. An existing ID never changes or gets reused. Neither allocation nor
+verification requires a particular agent role or communication system.
+
+The optional `standing` key takes exactly one sanctioned value, `stale`: a
+refuted or no-longer-warranted premise has invalidated the claim's verification.
+The row no longer warrants its prior verified standing, though qualified
+provisional use remains available. A stale card may carry a fragment-survival
+note, with retained mathematical evidence, showing that it consumes only
+surviving fragments. That analysis is useful but does not lift the mark;
+independent re-verification of the dependent whole does. The claim's body states
+its significance, how to verify it, current standing, and roadmap. A refuted
+statement remains precise, with its reason visible.
+
+`depends_on` declares substantive consumption, neither more nor less: a row owes
+a declared edge exactly when its statement or proof consumes the cited row's
+result — never for prose context, and never in the reverse direction, where the
+cited row realizes this row's construction. The frontmatter graph is therefore
+an index, not a census: a refutation's blast-radius sweep is defined over prose
+citations — the statement and proof sites read — with declared edges as an entry
+point into the sweep, never its boundary. Decorative lineage or context recorded
+in `depends_on` is a defect the same way — it books exposure the cited sites do
+not warrant — so lineage rides labeled links or bare-id prose instead, and a
+blast-radius ruling audits the cited statement and proof sites before assigning
+exposure to any declared edge.
+
+Every claim's body carries a `## Roadmap` section describing its current
+mathematical obligations and linking relevant research. Checkbox items may mark
+held and open obligations; any suggested next steps explain what they would
+establish. Detailed approaches live in research instead of being copied onto
+claim cards. A closed claim with nothing open says so in one line.
+
+Roadmaps are rewritten in place. They do not carry assignments, run dates,
+prices, session references, or wind-down markers. Unresolved mathematical gaps
+and limitations on verification remain visible when work stops; a change of
+plans does not discharge them. When a result discharges a roadmap item or
+changes standing, reconcile the owning page in the same change: check the item,
+rewrite the limitation, and state only the tier warranted by the accepted
+record. A superseding note beside incorrect standing prose is not a repair.
+
+`_proof.md` and `_refutation.md` are reserved for claims — only propositions
+have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
+on a refuted-as-stated row the original argument remains the artifact of record;
+`_refutation.md` identifies what was refuted: the statement, or a supplied
+argument. A counterexample or disproof defeats the statement; an invalid proof
+alone leaves its truth unresolved. Preserve failed-premise analyses with that
+distinction explicit. Proof and refutation records may coexist on one claim. The
+canonical proof is a judgment call; alternates live as supporting pages.
+
+## Research
+
+Research pages are free-form. Their useful content is the idea, its mathematical
+support, the obstruction or gap, and what would resolve it. They need no fixed
+headings, mandatory roadmap, promotion ladder, or campaign authorization. Review
+an idea for mathematical value and search existing material before adding it;
+raw brainstorming transcripts and chronological work diaries stay in scratch. If
+an idea is already ruled out, sharpen or extend the existing obstruction instead
+of creating a duplicate page.
+
+**Lead**, **route**, and **door** remain optional descriptions: an observation,
+a developed approach, or a way into a target. Existing folders with those names
+may be retained for navigation. They are not required stages, and a funded or
+unfunded assignment never changes the mathematical category of an approach.
+Existing `open`/`dead` and `open`/`walled`/`dormant` status words can remain as
+compact descriptions; no research page needs that taxonomy. Conditionality and
+convention sensitivity belong in the prose.
+
+A dead end states its obstruction precisely enough to prevent rediscovery and,
+where appropriate, the condition that would justify reopening. Distinguish a
+proved obstruction, linked to its claim, from a tentative judgment. Reopening
+explains how the condition is met; it does not silently weaken or erase the old
+obstruction. Correcting a mistaken obstruction is an explicit, justified change.
+When a claim closes, reconcile research that the result settles while retaining
+independently useful ideas and refutations.
+
+A reformulation states its implication direction: equivalent, stronger, or
+weaker but informative. An unproved bridge remains an open obligation; a
+rephrasing does not acquire the target's warrant. Explain whether the idea
+weakens the problem sufficiently, imports a tool, or changes vocabulary. In the
+last case, name the concrete computation, theorem, or reduction the new wording
+enables. A missing ingredient can itself be useful research when the page says
+what must exist, what it would establish, and how one might construct it.
+
+Every sustained attack maintains an editable **proof sketch**, on its research
+page or a linked page. Scouts may discover routes before a sketch exists. The
+sketch states the precise target and scope, proposed argument, dependencies and
+gaps, and current mathematical standing. Explain how the argument would reach
+the target, including how adjacent steps compose when their conventions or
+hypotheses differ. Prose is the default; no fixed headings, graph format, or
+Lean development is required. Contributors may improve or replace the
+decomposition, and wholly new routes are welcome.
+
+A sketch distinguishes **held links**, **provisional premises**, and **gaps**. A
+held link cites its supporting argument or claim with its actual verification
+standing and scope qualifications. Distinguish an author-recorded proof from an
+assumption still lacking proof. A gap states the missing mathematics and links
+relevant research or an open claim when available. Shared provisional premises
+are normal: state them precisely in an accessible place and expose their use in
+the dependent argument. Contributors and separate lines of work may build on
+them without an audit or repeated per-use disclaimers.
+
+A composition of author-recorded proofs remains author-recorded. An argument
+using an unproved premise establishes at most an implication conditional on that
+premise; verifying the implication does not establish its antecedent. A sketch
+with unresolved gaps does not prove its unconditional target. State what the
+route does establish and what remains unsupported. Update the sketch when a
+premise changes, an argument fills a gap, or a supporting result is refuted or
+becomes stale, preserving valid conditional results and useful obstructions.
+Closing a gap, sharing a result, or drawing a complete sketch does not itself
+change a claim's tier.
+
+An argument using an inventory, witness, exceptional set, or computed data
+provides its construction or a proof of existence and of every property it
+consumes. Preserve exact data needed for computational checks. Merely naming an
+object with desired properties leaves an obligation; a valid nonconstructive
+proof does not require displaying every element. Precise results of independent
+value receive claim pages in theory, linked from the research that uses them;
+speculation itself carries no claim tier.
+
+Topic-specific probes live with the research in `evidence/`, under the evidence
+contract below. A probe checking an obstruction exits successfully when the
+stated obstruction holds. Such probes are run when their mathematical content is
+assessed; their presence does not make every exploration a global gate. Shared
+or reusable maintenance helpers belong in `tools/` or repository-root `scripts/`
+according to their scope.
+
+## Evidence
+
+`main.py` is deterministic, states what it checks, exits nonzero on failure, and
+documents expected runtime. Offer `--quick` when a full run is expensive; the
+default run is the full check. Every asserted clause needs a proof or evidence
+of explicitly stated scope. Each computational check must test the property it
+claims and fail when its specified obligations fail. A clause outside that
+coverage remains unsupported by the check; a finite computation proves a broader
+claim only through a justified reduction. Preserve independent mathematical
+arguments for noncomputational results; do not manufacture code to stand in for
+a proof. Tautological checks warrant nothing.
+
+Every file in `evidence/` has a defined home:
+
+- `util/` contains Python helpers.
+- `assets/` holds exact inputs read by the checker: fixtures, pinned data,
+  witnesses, useful finite coverage, or partial constructions. Inputs are part
+  of the mathematics and open to a verifier's scrutiny, even when generated by
+  an earlier search. Preserve the actual data and its scope, not just a prose
+  description or success summary.
+- `output/` contains only disposable files generated by a run. It is ignored and
+  never committed. Captured terminal output and cached success summaries carry
+  no evidentiary weight.
+- `verify/` holds independent assessments and runnable verification legs,
+  governed by [[verification|the independent verification contract]]. It is not
+  a home for commissioning budgets, inbox transcripts, or process logs.
+
+A claim's independent verification legs are alternative derivations or
+constructions made by a fresh-context verifier. Computational legs follow the
+same executable contract as `main.py`: deterministic, with failure reported by a
+nonzero exit. Noncomputational legs retain the mathematical derivation and
+attacks. These are frozen records, not continuously gated checks. Re-run
+relevant computational legs when assessing their content and for promotion,
+re-verification, and removal of a stale mark.
+
+Verification legs are **maintained, never re-derived**: mechanical maintenance
+of paths, filenames, comments, or self-containment is legal and recorded in Git;
+the substantive checks are not quietly changed. A changed check is a new leg, or
+the old leg is explicitly retired. Preserve the exact audited subject and its
+attribution. If a history reset would remove a necessary source revision, retain
+those exact inputs in durable assets first. Never relabel a repaired statement
+as the subject of an earlier audit. Wiki-generated `_index.md` cards are
+tool-owned and exempt from the evidence-file layout rule.
+
+Where two or more independent probes carry a claim, use per-probe subdirectories
+under `evidence/`, each following this contract. The top-level `main.py`
+aggregates every probe and fails if any fails. Keep the probes independent and
+their required inputs available.
+
+A gate that reads cached artifacts instead of rerunning the computation it
+vouches for is defective. Re-execute the relevant generators and read their
+outputs; exit 0 over stale summaries certifies nothing. A checker may validate a
+retained mathematical witness instead of repeating its discovery search, but
+must establish the property actually claimed from that witness. If several
+drivers print the same named constant, rerun every affected driver when its
+statement or calculation changes and reconcile contradictory outputs. A
+successful exit code alone does not establish agreement.
+
+## Tiers
+
+Tier is the kind of scrutiny a claim has survived, warranted by this tree alone:
+
+- **2:** the named Lean declaration exists here, passes the axiom audit
+  (`propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`),
+  and faithfully renders the claim's whole statement, confirmed by a non-author
+  statement audit.
+- **1:** the claim survived independent, fresh-context adversarial verification
+  charged to refute it.
+- **0:** the claim is recorded by its author.
+
+Never assert a tier the tree cannot warrant. Never promote your own work. A Lean
+declaration proving only a fragment is a **partial kernel warrant**: the claim
+keeps its evidence-earned tier and its standing prose explicitly names the
+covered scope. A populated `lean` field is not whole-statement coverage.
+
+Independent review is commissioned only when pivotal mathematical uncertainty
+plainly threatens substantial wasted downstream effort on a credible route to a
+meaningful result. A promising route, candidate gap closure, or reuse makes a
+statement eligible for review; none is an automatic trigger. Shared provisional
+work keeps its explicit dependencies and inherited qualifications without
+creating an audit requirement. Dedicated formalization follows independent
+mathematical verification; Lean may be used earlier when it helps discovery. A
+proof or disproof of Collatz must receive whole-conclusion independent scrutiny
+before it is presented as an accepted solution. Intermediate complete arguments
+may be retained as author-recorded proofs without automatically commissioning
+review. The [[verification|independent verification contract]] distinguishes
+focused reviews for research decisions from whole-statement audits that warrant
+a tier.
+
+## Generated views
+
+`collatz/lemmas.md` (the ledger) is generated from claim frontmatter —
+hand-written sources, generated views; the gate is regenerate-and-diff-empty.
+`collatz/standing.md` is a second generated view of the same frontmatter — the
+compact standing table (readable claim name, area, status, tier, Lean
+declaration) without the statements, regenerated by the same `tools ledger` run.
+On the Lean side there is no hand-maintained roster: `lake exe audit` walks
+every declaration in the corpus (axiom hygiene has no opt-out and no silence),
+checks the claim surface (`Collatz.L<id>.statement` / `.claim` / `.refutation`),
+and emits `lean/Manifest.json`, committed and freshness-checked. Each manifest
+claim row records `depends` — the kernel dependency check: the ids of the other
+claims whose namespace constants the claim triple's proof closure reaches — and
+the reference linter gates every recorded id against the claim page's
+`depends_on`, so a page always discloses what its kernel proof rides on. A
+claim's `lean:` field names a fully qualified declaration in that claim's own
+namespace (`Collatz.L<id>.*`) — the cell certifies the claim's own
+statement/claim/refutation triple and never points into another claim's
+namespace; a card whose statement is kernel-held only by an interior theorem of
+another claim leaves the cell empty and names the holding theorem in its
+standing prose. The reference linter's forward check verifies the pin against
+the manifest for tier-2 claims only — a `lean:` pin on a claim below tier 2 (a
+partial-warrant or vocabulary-landing pin) is not covered by the forward check —
+a pin naming no surfaced declaration rests on source grep, while a claim that
+surfaces in the manifest has its pin gated by the backward check at any tier,
+which enforces the own-namespace rule for surfaced claims; the rule binds
+unsurfaced pins by the same law even though only source grep can check them.
+
+## Library cards
+
+The library organizes sources in folders, with a source digest in `_index.md`
+and individual lemma or theorem pages where useful. Preserve original result
+labels in their filenames and headings. The source digest links its result
+pages; a result has one canonical statement and proof discussion, linked from
+its consumers rather than duplicated. A bibliography entry or a held PDF does
+not imply that all of its results have been extracted or verified.
+
+Each source digest in `collatz/library/` carries a **read status** identifying
+which statements the corpus consumes and at what depth: **unread** means the
+consumed statements have not been checked against the primary text; **claims
+checked** means their hypotheses and statements were read clause by clause;
+**proof verified** means the proofs of the consumed statements were checked,
+with links to those checks. A missing status is an open prior-art debt. A
+consumer of a merely claims-checked result discloses that limitation where it
+uses it. A result page can refine the source digest's coverage; it must not
+imply more coverage of its source than the record establishes.
+
+## Naming
+
+Use underscores, never dashes. Claim IDs are `L<n>`, immutable and never reused;
+claim-shaped names belong only to claim directories in theory. The mathematical
+areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
+`models_computation`, and `spine_potential`.
+
+Wikilinks resolve within one wiki root. `library/`, `research/`, and `theory/`
+share the `collatz/` root; cross-root references use relative Markdown links,
+checked by the reference linter. Links woven between claims, literature, and
+research state why the target matters. A claim mentioned as a **bare ID**, with
+no linked proof-chain edge, supplies reading or interpretive context; any
+substantive consumption must still be disclosed in `depends_on` and explained in
+the proof. Committed content never depends on a machine-local path, a private
+session artifact, or a file absent from the repository.

@@ -1,0 +1,26 @@
+**Exact scope.** The count is over positive starts strictly below the natural
+number `X`, including both odd and even starts. The bound holds for every
+`X >= X0`, with `c` and `X0` fixed before `X` varies. The time witness counts
+one step for each ordinary application, including each division by two; it is
+not the shortcut-map or odd-Syracuse time. Taking the least such witness gives
+the equivalent least-hitting-time bound, and the start 1 qualifies at time 0.
+
+The constants are the closed arithmetic definitions
+`Collatz.L715.densityConstant : ℚ` and `Collatz.L715.cutoff : ℕ` in
+[Constants.lean](../../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean).
+The [[library/mazur_2026_positive_density_log_time/section_8|Section 8 recipe]]
+uses `c = 3/(256 M_bound 2^m)` and `X0 = 32(2^B M_bound + 1)`, with the fixed
+auxiliary naturals defined there. `M_bound` is a fixed auxiliary natural in that
+closed arithmetic recipe, not a parameter chosen by the caller. No mixing, seed, or
+convergence hypothesis is left to the caller. The finite recipes do not imply
+that their numerical values are practical to evaluate.
+
+**Consequences and limits.** The qualifying set has lower natural density at
+least `c`. For `n >= 1`, the natural logarithm is nonnegative, so the weaker
+clock `262/25 = 10.48` counts at least as many starts. The declaration
+`Collatz.L715.positive_density_ten48` derives that corollary with the same
+`c` and `X0`; the claim's sharp bound is `523/50 = 10.46`. Neither bound
+asserts a density limit, density one, convergence of every start, or a
+positive-density conclusion for every target. In particular, this result alone
+does not exclude a hypothetical divergent orbit.
+

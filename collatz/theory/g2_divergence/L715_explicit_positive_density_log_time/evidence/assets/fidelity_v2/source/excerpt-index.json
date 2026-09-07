@@ -1,0 +1,830 @@
+{
+  "release_commit": "0aef8b0cfaaf6959500063472f2e328c60df8d54",
+  "upstream_development_origin": "3a4127987027d8fea1aff2327f8d050efa2d39cb",
+  "upstream_url": "https://www.proofatlas.ai/sources/positive-density-log-time-collatz/",
+  "public_source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+  "dependency_lock_sha256": "0c78651fa8272a3c9bca3310539d856dd8e347077c9b3b56ede9a71384522bb5",
+  "fragments": [
+    {
+      "name": "CollatzPositiveDensity.countBelow",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          1346,
+          1458
+        ]
+      ],
+      "excerpt_sha256": "5cb1d4d1b3a781c43d8bc1f3d76e4207c5402503a474d63c0e5336dd3598c299"
+    },
+    {
+      "name": "CollatzPositiveDensity.cutoff",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          1160,
+          1263
+        ]
+      ],
+      "excerpt_sha256": "a34a70126e33a4ef1b847c4fefa9c21b8ab561d7e4600855e367f7d13c354b10"
+    },
+    {
+      "name": "CollatzPositiveDensity.densityConstant",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          978,
+          1092
+        ]
+      ],
+      "excerpt_sha256": "754c48a3d0966156770eb0bb7ee27517e51e71bfb1438f1936ea571966c01ab7"
+    },
+    {
+      "name": "CollatzPositiveDensity.fastConvergent",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          772,
+          902
+        ]
+      ],
+      "excerpt_sha256": "f04d12b1ff1bfae829e9f4e7567e5b4bb7846d512b775f23bcbf288d5349a3c5"
+    },
+    {
+      "name": "CollatzPositiveDensity.step",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          622,
+          686
+        ]
+      ],
+      "excerpt_sha256": "af11a29e4cfe1140b380ce241afbcd7ef1ee2cab98e376fbe2c8e34c628e6254"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitCoreEnvelope",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitVariationBudgets.lean",
+      "source_sha256": "1a797fd19202e97b1939f28256b87f60873f7f56676f454ead2149233d89b529",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          510,
+          604
+        ]
+      ],
+      "excerpt_sha256": "0134de208f34ed07317b72916d5a3305531f9a040f988d6ec11217bc52a69bfe"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitDensityFloor",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitPositiveDensityPair.lean",
+      "source_sha256": "6a70d38851733d1ca77e53d14cb460badb71a8fc152c1b1aac1ea55d09a8b854",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          1147,
+          1203
+        ]
+      ],
+      "excerpt_sha256": "aedd0dab07517e90997c82c225a4993cb86e96387d28caf89d99fd132cbf700f"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitExactSeedConductor",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitExactSeedConductor.lean",
+      "source_sha256": "8461d396b5deb00592c44e1fb39b7a66593fa7286e8729dd0a955b3127d9aacf",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          448,
+          577
+        ]
+      ],
+      "excerpt_sha256": "7ff5a0da674612734ec5fb912a1e8bf7eee64419671c31955d38c4a661fbe3f3"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitLogarithmicGoodMarkedStart",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitLogarithmicFrozenSeed.lean",
+      "source_sha256": "255cdfce27ef69e049f53537d84bf0645f945572ac2e57260e89969395e50294",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          4467,
+          4589
+        ]
+      ],
+      "excerpt_sha256": "57f8250c54cb47007cc128b88521e509fc37842c9d75ebcc0637ba2a50c81d86"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitLogarithmicRoomStart",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitLogarithmicConductorRoom.lean",
+      "source_sha256": "cbffd140673a48890bcef3c0bd2b4a0d4e4d724d3c6694146317934aaad1363e",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          597,
+          677
+        ]
+      ],
+      "excerpt_sha256": "c71d2a0f40990599a82d77f62845634630223bdf96dc68c4fdff285f4d33cf45"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitLogarithmicSeedGeneration",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitLogarithmicVariationBudgets.lean",
+      "source_sha256": "83b4c799a9255e3f1bff70681daba6ab7ab8efeaae60e74507dde239fb2157a3",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          290,
+          419
+        ]
+      ],
+      "excerpt_sha256": "2835066ded240aab092b108f2318e9b4d2c8fc4bc82b82bd227d70cef0b2735d"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitLogarithmicTerminalStart",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitLogarithmicVariationBudgets.lean",
+      "source_sha256": "83b4c799a9255e3f1bff70681daba6ab7ab8efeaae60e74507dde239fb2157a3",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          420,
+          561
+        ]
+      ],
+      "excerpt_sha256": "c1b22ce027a1701ca001eae22160c6c1675e3e6d91c12854530ad5c4d0da367e"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitMaximumPublicGeneration",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitMaximumGuardPositiveDensityPair.lean",
+      "source_sha256": "7532419f185cb80242b32fb6a6fdbf9eaaf3a491edef6e8689c0458c36eaca46",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          276,
+          458
+        ]
+      ],
+      "excerpt_sha256": "596e687e5de9d6710e9ad5a216283a17e634d3297a45ca78ebb53cf5d51d7482"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitOnePeriodSeedRootBound",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitOnePeriodSeedToCount.lean",
+      "source_sha256": "5ba8834c45a549f6024f079485b6ce7813e26cdf7f8936af72d38ba0f2ed7564",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          926,
+          1071
+        ]
+      ],
+      "excerpt_sha256": "f3eb1296d72a40acb90f7b44d48e17dfcd9c7ed73f797dd02c5ea345a14779d6"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitOnePeriodSuccessfulRootBound",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitOnePeriodSuccessfulRoot.lean",
+      "source_sha256": "ac49ff11460fbe1326dc103bcf4dbe6dee060fd3d6db0e44fc9331da185e2a03",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          449,
+          552
+        ]
+      ],
+      "excerpt_sha256": "87671e2f0edaf1e97f89be30d358e4ad57f9943b0e5402e2a52620f3601cea99"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitPositiveDensityUnitSeedConstant",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean",
+      "source_sha256": "5762b48eeb1663682071cd179b36cdfbfd9426be93aa5d640dac503cd2e9597b",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2995,
+          3154
+        ]
+      ],
+      "excerpt_sha256": "4abc76e0274d59810f1daaa860c40a5a75887f6de1de6c8108de76d486129ff4"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitPositiveDensityUnitSeedCutoff",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean",
+      "source_sha256": "5762b48eeb1663682071cd179b36cdfbfd9426be93aa5d640dac503cd2e9597b",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          3155,
+          3310
+        ]
+      ],
+      "excerpt_sha256": "ab0e72a3a2f5bb33ff9c8b6d466cbdf33312f9598b8fcc693510a5473fe56421"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalCase1Threshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase1Threshold.lean",
+      "source_sha256": "8f52d029a1356beca9643640bc14ba68e0e895fb680fb519e5b243860ff90470",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2600,
+          2689
+        ]
+      ],
+      "excerpt_sha256": "737f668c4f8eb532ef9af98db748ec1c7a09a258c142cae3f7751659499350a2"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalCase2MomentThreshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Moment.lean",
+      "source_sha256": "7bf715fb5532e02578762e18ba6d70b56bf48be01e184c2eb2c52d33612a19a2",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          4359,
+          4451
+        ]
+      ],
+      "excerpt_sha256": "8c850a95b34d6219b6011c2b826cfe153ba7b9e3d02a580f62ba1cfa49f890f3"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalCase2PointThreshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Threshold.lean",
+      "source_sha256": "f4e25701c797f89429c68511f127e770db7d8835611c07d316553f7cd936c892",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2313,
+          2433
+        ]
+      ],
+      "excerpt_sha256": "378f007f455ce82bf45a773896208afacb66aad702d59eb91c08c5fbc5b1a9ea"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalCase2Threshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Threshold.lean",
+      "source_sha256": "f4e25701c797f89429c68511f127e770db7d8835611c07d316553f7cd936c892",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          5026,
+          5186
+        ]
+      ],
+      "excerpt_sha256": "e9007de74e7962ff08ad088917c869750ec5f02c710b289e7bdd049c056a2cbc"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalCase3ScaleThreshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Scale.lean",
+      "source_sha256": "073704dfbca1dee7553b718d2b4eb0927a789b4c8aaf7911b4aaebc974680728",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          464,
+          770
+        ]
+      ],
+      "excerpt_sha256": "2caffa01be55c0ce3d81a5d12c02ca8fca1ad587e90fdcfa07ec9c2800ba4a65"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalCase3Threshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Threshold.lean",
+      "source_sha256": "d2883c0ebc05e7fc40c4b3649ecfe0bc7b8c7157209805f1810b192bfca85c5c",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          564,
+          903
+        ]
+      ],
+      "excerpt_sha256": "a0a475520e3a9f3b95c696798d42a49c9f450ccf7a76c18cfcd4275318b398e9"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalEpsilon",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean",
+      "source_sha256": "f3e8987f8549e4f4e23379e1e71ab842b190d60a7e64da59ef1d3e511a0ca7ef",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          5440,
+          5507
+        ]
+      ],
+      "excerpt_sha256": "e9b7a401d730309216f57c2027bf5af13725e9343857e3bf79fc89ffc49ebac2"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalMonotonicityThreshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalMonotonicity.lean",
+      "source_sha256": "0da1bbe2297ce9a0ca6a02d41e8e0e57763f200e8427b9c614608bffd34a9941",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          594,
+          936
+        ]
+      ],
+      "excerpt_sha256": "e731d5143eea8e3d2f492a282c54d86c4435e7e93d189b2ed7b4d5f35b854570"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalOuterBadJThreshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalOuterBadJAbsorption.lean",
+      "source_sha256": "0712ab0f262d7ab35a02e64c461f5e103fc96514d68a4bccd76a8645df954da5",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          381,
+          479
+        ]
+      ],
+      "excerpt_sha256": "03a63646a09e445b4b06f89172d83a859c7bf36e662d53b2bf00d1cc3214a640"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalPrimitiveCoefficient",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNumericalPrimitiveDecay.lean",
+      "source_sha256": "0f11b93260f5546176a0663a531555c3b8c8a8354ccad70b1e6a36debd9015e0",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2506,
+          2642
+        ]
+      ],
+      "excerpt_sha256": "20ac276404d0fdcaee09a18fc8585fe794ae38338c96db2039a3e2cac058b151"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalPrimitiveCoefficientAt",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNumericalPrimitiveDecay.lean",
+      "source_sha256": "0f11b93260f5546176a0663a531555c3b8c8a8354ccad70b1e6a36debd9015e0",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          832,
+          1087
+        ]
+      ],
+      "excerpt_sha256": "a344088aaf0cce1fbff08f5dd68cbaa79ddfea90a6af14d97f2fbe74ea14003e"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalPriority",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean",
+      "source_sha256": "f3e8987f8549e4f4e23379e1e71ab842b190d60a7e64da59ef1d3e511a0ca7ef",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          5508,
+          5579
+        ]
+      ],
+      "excerpt_sha256": "e5094bc1f9ee5f2b2b0511b46c2a0b542d021d7ffb6191cfe62a124ffce185d8"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewalWhiteStops",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean",
+      "source_sha256": "f3e8987f8549e4f4e23379e1e71ab842b190d60a7e64da59ef1d3e511a0ca7ef",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          5580,
+          5692
+        ]
+      ],
+      "excerpt_sha256": "b66e3612632c3260b152420dd189b426816edd6786f5e604030b1044b8b07ed4"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitRenewal_fixed",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean",
+      "source_sha256": "f3e8987f8549e4f4e23379e1e71ab842b190d60a7e64da59ef1d3e511a0ca7ef",
+      "excerpt_kind": "selected signature/local value bindings/Nat-field assignments; proof fields omitted",
+      "utf8_byte_ranges_half_open": [
+        [
+          7733,
+          7787
+        ],
+        [
+          7787,
+          7853
+        ],
+        [
+          7853,
+          7892
+        ],
+        [
+          7892,
+          7929
+        ],
+        [
+          7929,
+          7968
+        ],
+        [
+          7968,
+          8026
+        ],
+        [
+          8026,
+          8046
+        ],
+        [
+          8711,
+          8733
+        ],
+        [
+          8857,
+          8870
+        ],
+        [
+          8908,
+          8930
+        ],
+        [
+          8954,
+          8967
+        ],
+        [
+          9115,
+          9134
+        ],
+        [
+          9155,
+          9168
+        ]
+      ],
+      "excerpt_sha256": "35c6375dfe2cbcba285a40bf294f0958ea776c554a01cfdbf75a85496dc3e899"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitSection6MixingCoefficientAt",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNumericalSyracuseMixing.lean",
+      "source_sha256": "1834d9d923a15d41a70df9691a146d26f093343e852740c873d5b70cb38bff88",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          409,
+          519
+        ]
+      ],
+      "excerpt_sha256": "af938db80af08fc366161aea761c2529b17423d55a8464f6100094a62efa40e7"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitSeedFloor",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitFrozenCoreSeed.lean",
+      "source_sha256": "c6a40839f9a40b9eff9661c0c45f66814ba41a44b2a4b35ceb686286dca7ebef",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          499,
+          621
+        ]
+      ],
+      "excerpt_sha256": "198adc3b3334fcea3a676b18695b3a25c1bc622bb6b6944c4ca1094b62792d36"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitSyracuseMixingCoefficient",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNumericalSyracuseMixing.lean",
+      "source_sha256": "1834d9d923a15d41a70df9691a146d26f093343e852740c873d5b70cb38bff88",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          1314,
+          1450
+        ]
+      ],
+      "excerpt_sha256": "0130d8d9c3494741c6b796485cd99836ad4280562661bf1105a958c25d7a2a63"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitTernaryAccumulatedExponent",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean",
+      "source_sha256": "a5babd79f2e8f6c977fca9fdf854c00c616aadff41973078b7817c15fdbaab94",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2362,
+          2565
+        ]
+      ],
+      "excerpt_sha256": "f1a3a3e3aed4e7714a3ff341d0428f0f803332f584eb274034828a3a0cf35926"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitTernaryGrowthExponent",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean",
+      "source_sha256": "a5babd79f2e8f6c977fca9fdf854c00c616aadff41973078b7817c15fdbaab94",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          280,
+          353
+        ]
+      ],
+      "excerpt_sha256": "b6ee36e677e70b34e11979e3f711aba88f71ac28e44fef89cfb1a74d51014819"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitTernaryIntervalHeight",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean",
+      "source_sha256": "a5babd79f2e8f6c977fca9fdf854c00c616aadff41973078b7817c15fdbaab94",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2566,
+          2721
+        ]
+      ],
+      "excerpt_sha256": "cd5c600ec6e841c7c846baf11bc308297aef189885ca3a74e434971a4bb5fa9f"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitTernaryPublicCutoff",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean",
+      "source_sha256": "a5babd79f2e8f6c977fca9fdf854c00c616aadff41973078b7817c15fdbaab94",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2722,
+          2841
+        ]
+      ],
+      "excerpt_sha256": "1a60d837342fafe587c2f8e9ba28b134b953f8535124a06fcad2e1adb8adc5de"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitUnitSeedConductorFor",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSeedConductor.lean",
+      "source_sha256": "de48bd7a85c26e5220e26b26a1e962ffdbe37e900be34205505b8ff1bf638a75",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          728,
+          830
+        ]
+      ],
+      "excerpt_sha256": "f4564fe11964969166f0d52eaaa429141d855322e5fffe3d08024c5f3eb91a9c"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitUnitSeedDensityConstantAt",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean",
+      "source_sha256": "5762b48eeb1663682071cd179b36cdfbfd9426be93aa5d640dac503cd2e9597b",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2445,
+          2706
+        ]
+      ],
+      "excerpt_sha256": "fdb69f72b1e64f1f8f6163d617853053bc69f9b01415ea55873f95f397cf0a0d"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.explicitUnitSeedDensityCutoffAt",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean",
+      "source_sha256": "5762b48eeb1663682071cd179b36cdfbfd9426be93aa5d640dac503cd2e9597b",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          2707,
+          2994
+        ]
+      ],
+      "excerpt_sha256": "ad2802a88b15e9653f8009dbac68093e71ddb0ec9ca5240adb4cf9ca7c2afad8"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.ndGeom2ShiftedWideSymmetricHorizon",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBalancedCrossingRate.lean",
+      "source_sha256": "25d6aed27584e3d466a080c14f300e6b3c344e2ef0dc2a6ea879254817fae39f",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          1506,
+          1605
+        ]
+      ],
+      "excerpt_sha256": "33bda2d110fda1f731d6162562d3ca8aa7f042e5f5bf7d9f6418a036d7f656da"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.ndGeom2ShiftedWideSymmetricWidth",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBalancedCrossingRate.lean",
+      "source_sha256": "25d6aed27584e3d466a080c14f300e6b3c344e2ef0dc2a6ea879254817fae39f",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          1210,
+          1276
+        ]
+      ],
+      "excerpt_sha256": "369d6dd9c3d091b1fd0b2dcdc29023fe84a9c9b2f648df7ea3e02514905f7e44"
+    },
+    {
+      "name": "Erdos1135.ND.PositiveDensity.ndRootCoreBackwardConductor",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreBackwardMean.lean",
+      "source_sha256": "77785491dcbdaee1bebd9fc41f6b281f6b488ac2c3015f3abcf8c3db1f42a72b",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          15976,
+          16143
+        ]
+      ],
+      "excerpt_sha256": "4ad6cf45e56a897c7d0c3d799158de45fde56c80a5d09f07caf36ebfe60a21ca"
+    },
+    {
+      "name": "Erdos1135.Tao.TaoSection7Case3SourceStoppingRun.Lemma79TailExpectation.lemma79CanonicalSurvivalMaxTime",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshSurvival.lean",
+      "source_sha256": "2fbd39d448edb18b1d361f7809daa51504c374a875372156eb8aefc0e2ab2037",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          874,
+          1007
+        ]
+      ],
+      "excerpt_sha256": "32e0ea04cfd3358db705c3228d916858d9fa734a446f05e4616d3b652141ffef"
+    },
+    {
+      "name": "Erdos1135.Tao.taoSection7Case3BaseKcutNextBound",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3Event.lean",
+      "source_sha256": "806aad3b1200f2d0cfaa1b17faa4b9fb30f978f66f725fddbd5362dde1241558",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          32960,
+          33121
+        ]
+      ],
+      "excerpt_sha256": "c7b3e2fdef351cf743a5d1965cbed06b556d7c5fd8282b57cc17e12ac918cee3"
+    },
+    {
+      "name": "Erdos1135.Tao.taoSection7Case3ExitGapBoundWithBase",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3Event.lean",
+      "source_sha256": "806aad3b1200f2d0cfaa1b17faa4b9fb30f978f66f725fddbd5362dde1241558",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          25523,
+          25620
+        ]
+      ],
+      "excerpt_sha256": "023b15fd57d507a2c72bda0f285671af7b88667a9af7c09734c7a6857c6cba6a"
+    },
+    {
+      "name": "Erdos1135.Tao.taoSection7Case3HeightExitBound",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3Event.lean",
+      "source_sha256": "806aad3b1200f2d0cfaa1b17faa4b9fb30f978f66f725fddbd5362dde1241558",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          25100,
+          25201
+        ]
+      ],
+      "excerpt_sha256": "449874763e06673f49be6d924444f11300950f5182f9c7dcd38c1adc4eec7066"
+    },
+    {
+      "name": "Erdos1135.Tao.taoSection7Case3LaterSearchBound",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3Event.lean",
+      "source_sha256": "806aad3b1200f2d0cfaa1b17faa4b9fb30f978f66f725fddbd5362dde1241558",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          32196,
+          32349
+        ]
+      ],
+      "excerpt_sha256": "908cb5141c8f0075b0feb3f8152cf447770ebc15b5a181f5914b441f642571f7"
+    },
+    {
+      "name": "Erdos1135.Tao.taoSection7Case3LaterSearchStart",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3Event.lean",
+      "source_sha256": "806aad3b1200f2d0cfaa1b17faa4b9fb30f978f66f725fddbd5362dde1241558",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          31836,
+          31970
+        ]
+      ],
+      "excerpt_sha256": "3cf0603312cb4b24fdd9401320b6a2c4a7874e915435c39f27f522567bb65b0d"
+    },
+    {
+      "name": "Erdos1135.Tao.taoSection7Prop78LowerThreshold",
+      "source_path": "Erdos1135/Tao/Renewal/QmStatement.lean",
+      "source_sha256": "7a1abd72a5e8d805f098f7aee01a17d449a7cd7771d1af48bcef45d57b9fec6d",
+      "excerpt_kind": "whole definition",
+      "utf8_byte_ranges_half_open": [
+        [
+          21298,
+          21345
+        ]
+      ],
+      "excerpt_sha256": "1584d9262a38510b097a43d8eb52154ad69774699dcae0e06ab9a957054f42fe"
+    },
+    {
+      "name": "CollatzPositiveDensity.densityConstant_pos",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "theorem type only; body excluded",
+      "utf8_byte_ranges_half_open": [
+        [
+          1459,
+          1509
+        ]
+      ],
+      "excerpt_sha256": "913c10a8caa29f22942536a8a8b2c47bef64034b433ab8d38f3d25d94576dac4"
+    },
+    {
+      "name": "CollatzPositiveDensity.cutoff_pos",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "theorem type only; body excluded",
+      "utf8_byte_ranges_half_open": [
+        [
+          1588,
+          1620
+        ]
+      ],
+      "excerpt_sha256": "be90d6b97b9b55466eee8b879bac81e164b9d8ba30149d572a4b353d8ac7f4a2"
+    },
+    {
+      "name": "CollatzPositiveDensity.positive_density",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "theorem type only; body excluded",
+      "utf8_byte_ranges_half_open": [
+        [
+          1781,
+          1906
+        ]
+      ],
+      "excerpt_sha256": "71df57125f5ce0e3b4fc2fe1b02cbd1c1a246c8ce3de24adcde24f0ec3eba54f"
+    },
+    {
+      "name": "CollatzPositiveDensity.positive_density_ten48",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "excerpt_kind": "theorem type only; body excluded",
+      "utf8_byte_ranges_half_open": [
+        [
+          2075,
+          2206
+        ]
+      ],
+      "excerpt_sha256": "fe5d3fc9c9e3a0cf5658f976388d3bd3fa85ca79b6c86b00044202ac8df5ad1c"
+    },
+    {
+      "name": "numericalExponentGuard",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNumericalPrimitiveDecay.lean",
+      "source_sha256": "0f11b93260f5546176a0663a531555c3b8c8a8354ccad70b1e6a36debd9015e0",
+      "excerpt_kind": "type only: identifies implicit numerical exponent; proof excluded",
+      "utf8_byte_ranges_half_open": [
+        [
+          2426,
+          2490
+        ]
+      ],
+      "excerpt_sha256": "d1d3304a20ee80c5c24fe309fe622789a9dd1f1d4d4f54ef815f4165778c88b2"
+    },
+    {
+      "name": "Erdos1135.Tao.TaoSection7Case3FixedParameters (Nat fields)",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3FixedParameters.lean",
+      "source_sha256": "76283716d7369009497083d7cf30a55005731f78947933b2ca5cddc55709f58b",
+      "excerpt_kind": "selected structure header and Nat field types; all proof fields omitted",
+      "utf8_byte_ranges_half_open": [
+        [
+          968,
+          1010
+        ],
+        [
+          1010,
+          1057
+        ],
+        [
+          1057,
+          1093
+        ],
+        [
+          1163,
+          1179
+        ],
+        [
+          1357,
+          1367
+        ],
+        [
+          1457,
+          1473
+        ],
+        [
+          1510,
+          1520
+        ],
+        [
+          1647,
+          1660
+        ],
+        [
+          1735,
+          1745
+        ]
+      ],
+      "excerpt_sha256": "d1a6c9fe775708e795d698f990c1a73038958d3e7f625938da4ec6b8ebd20407"
+    }
+  ]
+}

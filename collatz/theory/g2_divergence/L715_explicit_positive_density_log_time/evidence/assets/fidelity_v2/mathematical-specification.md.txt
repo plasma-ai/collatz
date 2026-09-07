@@ -1,0 +1,88 @@
+# Mathematical specification to be independently compared
+
+This is a factual mathematical transcription prepared for the assignment, not
+a facsimile, quotation of the paper's prose, or verification certificate.
+The frozen original Lean expressions are the separately preserved primary
+source. A reviewer who also inspects the identified paper records the exact
+clauses and formulas checked in their own restatement; the PDF is not included.
+
+Use natural numbers including zero, rational coefficient c, and real logarithms.
+Define C_map(n) = n/2 for even n, and C_map(n) = 3n+1 for odd n. Ordinary iteration
+counts one application per step. Set
+
+    A(K,X) = #{n in N : 1 <= n < X and
+      exists k in N, k <= K log n and C_map^k(n) = 1}.
+
+For the fixed numbers below, Theorem 1.1 states c > 0, X0 > 0 and
+A(523/50,X) >= cX for every natural X >= X0. Corollary 1.2 states the same
+inequality for A(262/25,X), with the identical c and X0. Zero iterations are
+allowed. The bounded witness can equivalently be the least hitting time.
+The mathematical claim is a uniform lower count; no density limit, density one
+or universal convergence is part of it.
+
+In the recipe, all lettered parameters except c are natural numbers; arithmetic
+divisions inside integer recurrences are floors, subtraction on naturals is
+truncated at zero, and the last division defining c is rational. Let
+ell(u) = ceiling(log base 2 of u) for positive u, v_plus = max(v,0), and b = 2^80.
+Every g-iterate has a prescribed finite number of iterations. The conductor m
+uses the integer sixth root, not a real approximation. M_bound is an explicit
+upper bound, not a selected seed supplied to the theorem. The fixed generation
+caps are 16 + floor(j/100).
+
+```text
+A_star = 6409
+E_star = 2^170
+L_star = 2^80
+T_star = 10 A_star 2^(3 E_star)
+R_star = 2^E_star (T_star + 3(8192+3) + 1) + 1
+```
+
+```text
+g(t) = t + 10 · 8^32768 (t+1)^3 + 1 + T_star
+P_star = g iterated (R_star-1) times, starting at T_star
+P = P_star + 1
+S_star = 2^34 (P_star+1)
+```
+
+```text
+D1 = (128 A_star 2^(3 E_star))^2 + 2
+Dpt = 2(D1 + L_star^2 + 1) + 4
+Dexp = 2^(8192 A_star 2^(3 E_star))
+D2 = max(Dpt,Dexp,2)
+Dsc = 2 + P + P_star^10 + (8^32768 (1+P_star)^3)^3 + (100 S_star)^2
+Dbad = (2^38 A_star)^2 + 2^38 (P+65)
+D3 = max(1,Dsc,Dbad)
+D_star = max(D1,D2,D3)
+C_star = (32 A_star D_star)^A_star
+C = 2 C_star 20^6409 + 2 + 2^481
+```
+
+```text
+F = 2^467 b 16^b (C+1)
+N = 20000(ell(F)+64)
+Nt = 20000(ell(21F)+96)
+beta(0) = b
+beta(j+1) = beta(j) + floor(beta(j)/100)
+```
+
+```text
+Q(u,k,0) = k
+Q(u,k,j+1) = u + floor(3u/5) + Q(u+floor(u/100),k,j)
+q = Q(b,floor(beta(N)/4),N)
+M_bound = 4^(2b+1+3^q)
+m = floor((88 M_bound C)^(1/6)) + 1
+J = max(N+Nt,200(ell(m)-78)_plus,20 · 10^9)
+```
+
+```text
+t(u) = 2u - floor(19u/12)
+E(0) = 0
+E(j+1) = E(j) + 17 + floor(j/100) + t(beta(j))
+B = E(J) + floor(2 beta(J)/3)
+```
+
+```text
+c = 3/(256 M_bound 2^m)
+X0 = 32(2^B M_bound + 1)
+```
+

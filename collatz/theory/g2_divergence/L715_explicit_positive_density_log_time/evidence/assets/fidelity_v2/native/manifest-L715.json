@@ -1,0 +1,39 @@
+{
+  "ppWidth": 100,
+  "ppOptions": {
+    "pp.universes": false,
+    "pp.notation": true,
+    "pp.funBinderTypes": true,
+    "pp.fullNames": true,
+    "pp.explicit": false
+  },
+  "claims": [
+    {
+      "statement": {
+        "sha256Unfolded": "14b069b6e5ec0201d15910e8c4b27209e9128811ca90af9c1f9a83250a4e477d",
+        "sha256": "d56119bdd3c0284e8b56ed3735307676cd472190ea5b9ade7c1464855fd4079c",
+        "pretty": "Collatz.L715.coefficientPositive ∧ Collatz.L715.cutoffPositive ∧ Collatz.L715.sharpCountingBound"
+      },
+      "module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Statement",
+      "id": "L715",
+      "depends": [],
+      "decls": [
+        {
+          "role": "statement",
+          "name": "Collatz.L715.statement"
+        },
+        {
+          "role": "claim",
+          "name": "Collatz.L715.claim"
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "original_path": "lean/Manifest.json",
+  "original_manifest_sha256": "ab7139c67571c68e920fe0ab769d7ebb8298ff4c250096b97b99d092cfcdb21d"
+}

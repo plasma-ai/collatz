@@ -1,0 +1,10 @@
+statement: |
+  Let C(n) = n/2 when n is even and C(n) = 3n+1 when n is odd
+  (the ordinary map Collatz.collatzC). Let c be the fixed rational
+  Collatz.L715.densityConstant and X0 the fixed natural number
+  Collatz.L715.cutoff, defined by the finite Section 8 arithmetic recipe.
+  Then c > 0, X0 > 0, and for every natural X >= X0,
+  #{n in N : 1 <= n < X and there exists k in N with
+    k <= (523/50) log n and C^k(n) = 1} >= cX.
+  Here log is natural, every ordinary map application is one step,
+  and k = 0 is permitted. [map: C]
