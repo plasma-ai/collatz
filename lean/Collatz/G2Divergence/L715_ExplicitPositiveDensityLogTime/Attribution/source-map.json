@@ -1,0 +1,2709 @@
+{
+  "format_version": 1,
+  "source": {
+    "title": "Explicit Positive-Density Collatz Convergence in Logarithmic Time",
+    "author": "Lech Mazur",
+    "version": "2",
+    "release_commit": "0aef8b0cfaaf6959500063472f2e328c60df8d54",
+    "artifact": "https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html",
+    "distribution": "https://www.proofatlas.ai/sources/positive-density-log-time-collatz/"
+  },
+  "description": "Original upstream module paths and immutable source SHA-256 hashes mapped to adapted native support modules. Native paths are relative to the L715 claim directory; source hashes identify whole original modules, not a claim that every declaration was retained. New public interfaces and correspondence proofs are described in the accompanying attribution.",
+  "namespace_map": [
+    {
+      "source": "Erdos1135",
+      "native": "Collatz.L715"
+    },
+    {
+      "source": "CollatzConjecture",
+      "native": "Collatz.L715.SourceMap"
+    },
+    {
+      "source": "CollatzPositiveDensity",
+      "native": "Collatz.L715.SourcePublic"
+    }
+  ],
+  "modules": [
+    {
+      "source_module": "CollatzPositiveDensity",
+      "source_path": "CollatzPositiveDensity.lean",
+      "source_sha256": "ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.PublicSourceInterface",
+      "native_path": "Section8/PublicSourceInterface.lean"
+    },
+    {
+      "source_module": "Erdos1135.Basic",
+      "source_path": "Erdos1135/Basic.lean",
+      "source_sha256": "cf8f99310847c1e3aeb4019a1dee229e5c437f0619495ac2818f3af8139a9d99",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.MapAlias",
+      "native_path": "Basic/Ordinary/MapAlias.lean"
+    },
+    {
+      "source_module": "Erdos1135.CollatzStep",
+      "source_path": "Erdos1135/CollatzStep.lean",
+      "source_sha256": "be7a77bc4ec1f7c4b111d25733e52148b4e22cd4fce507630fe0fb1ca2de398a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.BranchEquations",
+      "native_path": "Basic/Ordinary/BranchEquations.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.Fourier.FixedTotalReferenceRatio",
+      "source_path": "Erdos1135/ND/Fourier/FixedTotalReferenceRatio.lean",
+      "source_sha256": "f915681102762d0fe5120383e532344e2abb06f03df318b222ed03190f8f32ed",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.WeightedExpectation",
+      "native_path": "Basic/Probability/WeightedExpectation.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.A5CoarseUnitSupport",
+      "source_path": "Erdos1135/ND/PositiveDensity/A5CoarseUnitSupport.lean",
+      "source_sha256": "48eecd9669d4b29d24b92799f6a2d677bf008d7dbc90b1cee44d3d6f94a22128",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.UnitSupport.CoarseResidues",
+      "native_path": "Selection/UnitSupport/CoarseResidues.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.A5HistoricalAdjacentCylinderPreviousPhysicalLowerShellNoGo",
+      "source_path": "Erdos1135/ND/PositiveDensity/A5HistoricalAdjacentCylinderPreviousPhysicalLowerShellNoGo.lean",
+      "source_sha256": "04635f7287a5c3ea4db24fc31ae82b7db0b54c8a1411dc008fa1dd68efa82c52",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.PreviousPhysicalCollapse",
+      "native_path": "Transfer/CommonZ/PreviousPhysicalCollapse.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.A5HistoricalAdjacentCylinderQOneRootDyadicPhysicalCensus",
+      "source_path": "Erdos1135/ND/PositiveDensity/A5HistoricalAdjacentCylinderQOneRootDyadicPhysicalCensus.lean",
+      "source_sha256": "46551a4c8dcaf7df718ece9df3dd2e9e61966ba9d953fb796124d0dca75c09dc",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootDyadicCensus",
+      "native_path": "Counting/RootDyadicCensus.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.A5SupportedTargetCounting",
+      "source_path": "Erdos1135/ND/PositiveDensity/A5SupportedTargetCounting.lean",
+      "source_sha256": "f4be520c416714d38e00566964f48cd06db56be4e1f8a40f33e642aeaabd2379",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.SupportedTarget",
+      "native_path": "Counting/SupportedTarget.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.BoundedPMFDisintegration",
+      "source_path": "Erdos1135/ND/PositiveDensity/BoundedPMFDisintegration.lean",
+      "source_sha256": "64c3dcb31283726270eded3bae9e917526ff36afab6a0dea5c544d390b05bfdd",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.BoundedDisintegration",
+      "native_path": "Basic/Probability/BoundedDisintegration.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZBalancedChainFirstEntryEnergyNoRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZBalancedChainFirstEntryEnergyNoRate.lean",
+      "source_sha256": "d765e00f46ac3e18145b6a5eb0ba6d3286407d4bf2fb9fdb3c1e815625d9bac6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.BalancedChainFirstEntryEnergyNoRate",
+      "native_path": "Transfer/CommonZ/BalancedChainFirstEntryEnergyNoRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZEndpointAdaptiveCanonicalTotal",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZEndpointAdaptiveCanonicalTotal.lean",
+      "source_sha256": "c6ea66482af14eea2519a06d2eb032e1c76ff6ecdfafc4125e0c02ab1dc1bf96",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.EndpointAdaptiveCanonicalTotal",
+      "native_path": "Transfer/CommonZ/EndpointAdaptiveCanonicalTotal.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZEndpointPrefixFactorization",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZEndpointPrefixFactorization.lean",
+      "source_sha256": "2b47bc72d068d26a0ac9d38efc9eae3c515fa58c8056d7cead1ff2589e55fe1b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.EndpointPrefixFactorization",
+      "native_path": "Transfer/CommonZ/EndpointPrefixFactorization.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZFullReverseKernel",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZFullReverseKernel.lean",
+      "source_sha256": "1f735d5accd9183604cb36f38b8367181a21e789b258ad6fcd31d82cfe820e5d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.FullReverseKernel",
+      "native_path": "Transfer/CommonZ/FullReverseKernel.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZKCapLongTailFiberCentering",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZKCapLongTailFiberCentering.lean",
+      "source_sha256": "36d4cbf72b4387fcf4af51f04709fd20c427edebe53e5c391e29e03992a38385",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.KCapLongTailFiberCentering",
+      "native_path": "Transfer/CommonZ/KCapLongTailFiberCentering.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZLongRangeCoordinateCapFirstBad",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZLongRangeCoordinateCapFirstBad.lean",
+      "source_sha256": "c5a5e8cdcb4c9b62a557c66b76b354ad367daed02b62eb53f6b2853222531dd1",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.LongRangeCoordinateCapFirstBad",
+      "native_path": "Transfer/CommonZ/LongRangeCoordinateCapFirstBad.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZPathTelescoping",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZPathTelescoping.lean",
+      "source_sha256": "d29b2258557336fa1e98c3539acf31ee6dc7da8d44bf5ac61065208656c47f7c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.PathTelescoping",
+      "native_path": "Transfer/CommonZ/PathTelescoping.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZProjectionEnergyBound",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZProjectionEnergyBound.lean",
+      "source_sha256": "e33174d732bb31713ce3f63ce3c6fbe47a5e1a700d58dd7ddc1334483f195ca3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.ProjectionEnergyBound",
+      "native_path": "Transfer/CommonZ/ProjectionEnergyBound.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.CommonZReverseGenerator",
+      "source_path": "Erdos1135/ND/PositiveDensity/CommonZReverseGenerator.lean",
+      "source_sha256": "1e3587994d7f66d4f6b6a49d01b08382565ac9f15d9aade6b46f7aaa03f1eb86",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.ReverseGenerator",
+      "native_path": "Transfer/CommonZ/ReverseGenerator.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitAccumulatedFloorHeight",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitAccumulatedFloorHeight.lean",
+      "source_sha256": "889ee2cbe1af2bc00a58c2e334a3bf6b9be40045970676d52d944769caa7b925",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.AccumulatedFloorHeight",
+      "native_path": "Section8/AccumulatedFloorHeight.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase1Threshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase1Threshold.lean",
+      "source_sha256": "8f52d029a1356beca9643640bc14ba68e0e895fb680fb519e5b243860ff90470",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case1Threshold",
+      "native_path": "Section8/Canonical/Case1Threshold.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase2Moment",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Moment.lean",
+      "source_sha256": "7bf715fb5532e02578762e18ba6d70b56bf48be01e184c2eb2c52d33612a19a2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case2Moment",
+      "native_path": "Section8/Canonical/Case2Moment.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase2Threshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Threshold.lean",
+      "source_sha256": "f4e25701c797f89429c68511f127e770db7d8835611c07d316553f7cd936c892",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case2Threshold",
+      "native_path": "Section8/Canonical/Case2Threshold.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase3Parameters",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean",
+      "source_sha256": "f3e8987f8549e4f4e23379e1e71ab842b190d60a7e64da59ef1d3e511a0ca7ef",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case3Parameters",
+      "native_path": "Section8/Canonical/Case3Parameters.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase3Scale",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Scale.lean",
+      "source_sha256": "073704dfbca1dee7553b718d2b4eb0927a789b4c8aaf7911b4aaebc974680728",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case3Scale",
+      "native_path": "Section8/Canonical/Case3Scale.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase3Threshold",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Threshold.lean",
+      "source_sha256": "d2883c0ebc05e7fc40c4b3649ecfe0bc7b8c7157209805f1810b192bfca85c5c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case3Threshold",
+      "native_path": "Section8/Canonical/Case3Threshold.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCollar",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCollar.lean",
+      "source_sha256": "9ac7f017ab10944ba1f81dcb67de10792382c5cdc35d59fcb14fd53622388724",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Collar",
+      "native_path": "Section8/Canonical/Collar.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalFirstPassagePointwise",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalFirstPassagePointwise.lean",
+      "source_sha256": "b346a848efee1cc4e683a99b6287b30fb35dde4bb123fbc5604f2b581d47bc3f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FirstPassagePointwise",
+      "native_path": "Section8/Canonical/FirstPassagePointwise.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalFirstPassageTails",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalFirstPassageTails.lean",
+      "source_sha256": "62fddd6915b298a95f1d849ed417abd8427b5c28cfa8941f8ca414dcbcc394cf",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FirstPassageTails",
+      "native_path": "Section8/Canonical/FirstPassageTails.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalFreshEStar",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalFreshEStar.lean",
+      "source_sha256": "0cb0d9062604544f02a1b8ebd13cce5bbb2e6a24c6b0226d6437a32d65cf0b3a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FreshEStar",
+      "native_path": "Section8/Canonical/FreshEStar.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalFreshEprime",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalFreshEprime.lean",
+      "source_sha256": "0e3a026f8a0e5b32658137c5c82a5d03d8796c30810f9e4ea9877898484d3612",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FreshEprime",
+      "native_path": "Section8/Canonical/FreshEprime.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalGeom4Moment",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalGeom4Moment.lean",
+      "source_sha256": "85349e4e4b224c8ef7c53e3ccf0cf8422a9103d8c0824367e4798e40075ab48f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Geom4Moment",
+      "native_path": "Section8/Canonical/Geom4Moment.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalMonotonicity",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalMonotonicity.lean",
+      "source_sha256": "0da1bbe2297ce9a0ca6a02d41e8e0e57763f200e8427b9c614608bffd34a9941",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Monotonicity",
+      "native_path": "Section8/Canonical/Monotonicity.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalOuterBadJAbsorption",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalOuterBadJAbsorption.lean",
+      "source_sha256": "0712ab0f262d7ab35a02e64c461f5e103fc96514d68a4bccd76a8645df954da5",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.OuterBadJAbsorption",
+      "native_path": "Section8/Canonical/OuterBadJAbsorption.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalOuterBadJTail",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalOuterBadJTail.lean",
+      "source_sha256": "9911d5e0575d0b8d35dbc5479503bf23a85e4619d8c42bfaa69a070d1e3ea390",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.OuterBadJTail",
+      "native_path": "Section8/Canonical/OuterBadJTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalOutsideEprime",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalOutsideEprime.lean",
+      "source_sha256": "726544613f68788f0a8005d31c071c92905e2eb7bab401ee17fa710b3687a5b3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.OutsideEprime",
+      "native_path": "Section8/Canonical/OutsideEprime.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalPrimitiveCoefficient",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalPrimitiveCoefficient.lean",
+      "source_sha256": "afc5c979b7e6da2ccbd17cbbbe0fb69b2dcff071dc5f4d13a3cb3e07ed127f84",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.PrimitiveCoefficient",
+      "native_path": "Section8/Canonical/PrimitiveCoefficient.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalSourceMargin",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalSourceMargin.lean",
+      "source_sha256": "9cab69865ea3d163d1a9c23f2e11d62c20a3014b2adb9b9c9b47dc581d37dbbd",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.SourceMargin",
+      "native_path": "Section8/Canonical/SourceMargin.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCoreVariation",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCoreVariation.lean",
+      "source_sha256": "137de57927d8084684ef2a1c4772002923272abbe61acdd50caad92b2334cd84",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.CoreVariation",
+      "native_path": "Section8/CoreVariation.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitExactSeedConductor",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitExactSeedConductor.lean",
+      "source_sha256": "8461d396b5deb00592c44e1fb39b7a66593fa7286e8729dd0a955b3127d9aacf",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.ExactSeedConductor",
+      "native_path": "Section8/ExactSeedConductor.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitFrozenCoreSeed",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitFrozenCoreSeed.lean",
+      "source_sha256": "c6a40839f9a40b9eff9661c0c45f66814ba41a44b2a4b35ceb686286dca7ebef",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.FrozenCoreSeed",
+      "native_path": "Section8/FrozenCoreSeed.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitLogarithmicConductorRoom",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitLogarithmicConductorRoom.lean",
+      "source_sha256": "cbffd140673a48890bcef3c0bd2b4a0d4e4d724d3c6694146317934aaad1363e",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.LogarithmicConductorRoom",
+      "native_path": "Section8/LogarithmicConductorRoom.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitLogarithmicFrozenSeed",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitLogarithmicFrozenSeed.lean",
+      "source_sha256": "255cdfce27ef69e049f53537d84bf0645f945572ac2e57260e89969395e50294",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.LogarithmicFrozenSeed",
+      "native_path": "Section8/LogarithmicFrozenSeed.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitLogarithmicVariationBudgets",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitLogarithmicVariationBudgets.lean",
+      "source_sha256": "83b4c799a9255e3f1bff70681daba6ab7ab8efeaae60e74507dde239fb2157a3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.LogarithmicVariationBudgets",
+      "native_path": "Section8/LogarithmicVariationBudgets.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitMaximumGuardPositiveDensityPair",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitMaximumGuardPositiveDensityPair.lean",
+      "source_sha256": "7532419f185cb80242b32fb6a6fdbf9eaaf3a491edef6e8689c0458c36eaca46",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.MaximumPublicGeneration",
+      "native_path": "Section8/MaximumPublicGeneration.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitNormalizedSixthConductor",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNormalizedSixthConductor.lean",
+      "source_sha256": "c2b5fdf7b98976e6e5f97a008f653ec55e5bbe5865acf77ce1d36ed959564d62",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.NormalizedSixthConductor",
+      "native_path": "Section8/NormalizedSixthConductor.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitNumericalPrimitiveDecay",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNumericalPrimitiveDecay.lean",
+      "source_sha256": "0f11b93260f5546176a0663a531555c3b8c8a8354ccad70b1e6a36debd9015e0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.NumericalPrimitiveDecay",
+      "native_path": "Section8/NumericalPrimitiveDecay.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitNumericalSyracuseMixing",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitNumericalSyracuseMixing.lean",
+      "source_sha256": "1834d9d923a15d41a70df9691a146d26f093343e852740c873d5b70cb38bff88",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.NumericalSyracuseMixing",
+      "native_path": "Section8/NumericalSyracuseMixing.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitOnePeriodSeedToCount",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitOnePeriodSeedToCount.lean",
+      "source_sha256": "5ba8834c45a549f6024f079485b6ce7813e26cdf7f8936af72d38ba0f2ed7564",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.OnePeriodSeedToCount",
+      "native_path": "Section8/OnePeriodSeedToCount.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitOnePeriodSuccessfulRoot",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitOnePeriodSuccessfulRoot.lean",
+      "source_sha256": "ac49ff11460fbe1326dc103bcf4dbe6dee060fd3d6db0e44fc9331da185e2a03",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.OnePeriodSuccessfulRoot",
+      "native_path": "Section8/OnePeriodSuccessfulRoot.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitPolynomialGeometricTail",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitPolynomialGeometricTail.lean",
+      "source_sha256": "91c5d409f0dd2631692a8ae6bd288f3c64a57fa32c9c5adffcdaff161afbade2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.PolynomialGeometricTail",
+      "native_path": "Section8/PolynomialGeometricTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitPositiveDensityPair",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitPositiveDensityPair.lean",
+      "source_sha256": "6a70d38851733d1ca77e53d14cb460badb71a8fc152c1b1aac1ea55d09a8b854",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.DensityFloor",
+      "native_path": "Section8/DensityFloor.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitReferenceHeightCensus",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitReferenceHeightCensus.lean",
+      "source_sha256": "63fd69d673b41e1f27becf55e80418e757277a1cd7e55ff48ba1e42645e381e4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.ReferenceHeightCensus",
+      "native_path": "Section8/ReferenceHeightCensus.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitRetainedGeometricTail",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitRetainedGeometricTail.lean",
+      "source_sha256": "366f1cf3600d4ed6dd3559243d41a7599035f8f650febc7521fdb8034fa18b34",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.RetainedGeometricTail",
+      "native_path": "Section8/RetainedGeometricTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitSection6FixedSlice",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitSection6FixedSlice.lean",
+      "source_sha256": "fcf14f46a090d88935b6bd861c2cccaa7b17e52c9ce6324550f6e5a93317fe87",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Mixing.FixedSlice",
+      "native_path": "Section8/Mixing/FixedSlice.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitSection6Mixing",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitSection6Mixing.lean",
+      "source_sha256": "5da01da962e8154262c1720f06a735fb0178c6403f36e614189bc3f61af229e0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Mixing.Mixing",
+      "native_path": "Section8/Mixing/Mixing.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitSection6NumericalCutoff",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitSection6NumericalCutoff.lean",
+      "source_sha256": "42fa57197bfd6070667bafb277e92b77b6a60feac067e0ead40e7fee251bb67b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Mixing.NumericalCutoff",
+      "native_path": "Section8/Mixing/NumericalCutoff.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitSeedToCount",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitSeedToCount.lean",
+      "source_sha256": "e0f77c651454f5cd57d3fd13479c4f4b9675fed197e90a8d89997748fff151e2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.SeedToCount",
+      "native_path": "Section8/SeedToCount.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitTerminalVariation",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitTerminalVariation.lean",
+      "source_sha256": "38dc2c7fe0ce55950d56d6b24216bc84d1481ab973b917ec5c2dbcdda718f615",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.TerminalVariation",
+      "native_path": "Section8/TerminalVariation.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitTernaryDivisorHeight",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean",
+      "source_sha256": "a5babd79f2e8f6c977fca9fdf854c00c616aadff41973078b7817c15fdbaab94",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.TernaryDivisorHeight",
+      "native_path": "Section8/TernaryDivisorHeight.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitUnitSeedConductor",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSeedConductor.lean",
+      "source_sha256": "de48bd7a85c26e5220e26b26a1e962ffdbe37e900be34205505b8ff1bf638a75",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSeedConductor",
+      "native_path": "Section8/UnitSeedConductor.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitUnitSeedPositiveDensityPair",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSeedPositiveDensityPair.lean",
+      "source_sha256": "5762b48eeb1663682071cd179b36cdfbfd9426be93aa5d640dac503cd2e9597b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSeedPositiveDensityPair",
+      "native_path": "Section8/UnitSeedPositiveDensityPair.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitUnitSupportedCoreSeed",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSupportedCoreSeed.lean",
+      "source_sha256": "f0e2bcefbef588e5b6f0c33df9092242fcf9d431f0190d099f812fe0f0ee943f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSupportedCoreSeed",
+      "native_path": "Section8/UnitSupportedCoreSeed.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitUnitSupportedFrozenSeed",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitUnitSupportedFrozenSeed.lean",
+      "source_sha256": "458f8a8f5ab671782bf3bba0c8fb5313012405037770d7e77f58bb3aae8f639d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSupportedFrozenSeed",
+      "native_path": "Section8/UnitSupportedFrozenSeed.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ExplicitVariationBudgets",
+      "source_path": "Erdos1135/ND/PositiveDensity/ExplicitVariationBudgets.lean",
+      "source_sha256": "1a797fd19202e97b1939f28256b87f60873f7f56676f454ead2149233d89b529",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.VariationBudgets",
+      "native_path": "Section8/VariationBudgets.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.GatedFiberCovariance",
+      "source_path": "Erdos1135/ND/PositiveDensity/GatedFiberCovariance.lean",
+      "source_sha256": "9c8d239863bb5e442cf148cd7c1ecc8e02bd686ffd1a4cb7aa8f271ed1f08033",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedFiberCovariance",
+      "native_path": "Basic/Probability/GatedFiberCovariance.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2MarkedFirstHitUnitSupportEnergyFloor",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2MarkedFirstHitUnitSupportEnergyFloor.lean",
+      "source_sha256": "d4f4ae1892b9ef80c2d25c22b7fac1ecfbc2e2355bc1eb228ae3f571d2f6b58c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.UnitSupportEnergyFloor",
+      "native_path": "Selection/FirstHit/UnitSupportEnergyFloor.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2OneLawAlignedRenewalReturnRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2OneLawAlignedRenewalReturnRate.lean",
+      "source_sha256": "fdb058446ea85edea389d4bfe65b7880ba6b1aa9a7fa3ead1c47450c6f545303",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.AlignedRenewalReturnRate",
+      "native_path": "Selection/FirstHit/AlignedRenewalReturnRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2OneLawGaussianBaseAdaptiveFirstHitRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2OneLawGaussianBaseAdaptiveFirstHitRate.lean",
+      "source_sha256": "e04b56a7730d7c057ba4c34e8caad5013412ddab91caa4029a6d47a98db2bebb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.GaussianBaseAdaptiveFirstHitRate",
+      "native_path": "Selection/FirstHit/GaussianBaseAdaptiveFirstHitRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2OneLawGaussianFirstHitRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2OneLawGaussianFirstHitRate.lean",
+      "source_sha256": "73f3d5cca1aec2fbd8cefd54b7dd4ebf5b46a6354da88717fec781b4b4885e2e",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.GaussianFirstHitRate",
+      "native_path": "Selection/FirstHit/GaussianFirstHitRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricBalancedCrossingAffineDensity",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBalancedCrossingAffineDensity.lean",
+      "source_sha256": "fd7e138245a4c5b599277d0d7a18cfed8f16eb9c2f06227f40599f8bfb1dfc1b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.BalancedCrossingAffineDensity",
+      "native_path": "Selection/Crossing/BalancedCrossingAffineDensity.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricBalancedCrossingRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBalancedCrossingRate.lean",
+      "source_sha256": "25d6aed27584e3d466a080c14f300e6b3c344e2ef0dc2a6ea879254817fae39f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.BalancedCrossingRate",
+      "native_path": "Selection/Crossing/BalancedCrossingRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricBoundedOvershootPhysicalIncidence",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBoundedOvershootPhysicalIncidence.lean",
+      "source_sha256": "ee6526fd7be5ce9b1f1d375c5491d9bdbf5b360997b5be8ec8ebf1639830e911",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.BoundedOvershootPhysicalIncidence",
+      "native_path": "Transfer/BoundedOvershootPhysicalIncidence.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreBackwardMean",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreBackwardMean.lean",
+      "source_sha256": "77785491dcbdaee1bebd9fc41f6b281f6b488ac2c3015f3abcf8c3db1f42a72b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CoreBackwardMean",
+      "native_path": "Transfer/CoreBackwardMean.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreOrdinaryElevenClock",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreOrdinaryElevenClock.lean",
+      "source_sha256": "792f4fc3e1ca40ea3547ea277733e5aabcf104ce1ef80542ff5d78771a8260e2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.CoreOrdinaryElevenClock",
+      "native_path": "Time/CoreOrdinaryElevenClock.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreStripRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreStripRate.lean",
+      "source_sha256": "5346fddd0b49705f817d1f3b6379cfad61401302322efc003f1b566d71ae9eed",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.CoreStripRate",
+      "native_path": "Selection/Crossing/CoreStripRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreSummedVariation",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreSummedVariation.lean",
+      "source_sha256": "154fb5c42105b9a7740af3443f0e407f79be8dc504af1fe6c8e18d0cdbf372cf",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CoreSummedVariation",
+      "native_path": "Transfer/CoreSummedVariation.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreVariation",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreVariation.lean",
+      "source_sha256": "67d27db142deef38f122e6560a0216da6f3bcbdf34148c0a9103cebb73b73a29",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CoreVariation",
+      "native_path": "Transfer/CoreVariation.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricExplicitConductor",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricExplicitConductor.lean",
+      "source_sha256": "07d5569366b237006895be1eb0c0d531e166a6767fe62a0a50a4ab02f8bf72d6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ExplicitConductor",
+      "native_path": "Transfer/ExplicitConductor.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricExplicitCoreProduct",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricExplicitCoreProduct.lean",
+      "source_sha256": "7ba636708bc2033ee1210d2527e416d9b3b40024444fbce6ca2f5937994e8abb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ExplicitCoreProduct",
+      "native_path": "Transfer/ExplicitCoreProduct.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricExplicitCutoffCount",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricExplicitCutoffCount.lean",
+      "source_sha256": "8f617eb4d80e23949499f64716923b91388aaa23fe732cab98c1ceeb5f2f74fa",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.ExplicitCutoffCount",
+      "native_path": "Counting/ExplicitCutoffCount.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricExplicitVariationTail",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricExplicitVariationTail.lean",
+      "source_sha256": "23e5dc9364a0a006fbe86d3724f0a5d6f7b67c5553997567b7f7d16e878045dd",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ExplicitVariationTail",
+      "native_path": "Transfer/ExplicitVariationTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricFirstCrossingOvershootRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricFirstCrossingOvershootRate.lean",
+      "source_sha256": "3877048e4c5dd54895c1236acabeab5f228197537b3f6c07116500c38f823b29",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.FirstCrossingOvershootRate",
+      "native_path": "Selection/Crossing/FirstCrossingOvershootRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricFirstCrossingPhysicalShell",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricFirstCrossingPhysicalShell.lean",
+      "source_sha256": "cc9d0cf6069d633f92f5ce1d2c2a633b729a9627b4ffe61a1648463c3d8e4dab",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.FirstCrossingPhysicalShell",
+      "native_path": "Selection/Crossing/FirstCrossingPhysicalShell.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricOrdinaryTen46Clock",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricOrdinaryTen46Clock.lean",
+      "source_sha256": "feb89139cabd118a309a346639fcd766319734b75c71b7220d6056c775d4ddac",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.OrdinaryTen46Clock",
+      "native_path": "Time/OrdinaryTen46Clock.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricOutwardBaseGrowth",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricOutwardBaseGrowth.lean",
+      "source_sha256": "f6cb2a8e7f1e99b4129a43a1d2b5bf6ab271178c08949ba96f6a67e2371c7506",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.OutwardBaseGrowth",
+      "native_path": "Selection/Crossing/OutwardBaseGrowth.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricPhysicalScaleIntervalAdvance",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricPhysicalScaleIntervalAdvance.lean",
+      "source_sha256": "14540152514ab9daa41a085d9f2c3c97cbf41377246acd301855849322ff2f5c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.PhysicalScaleIntervalAdvance",
+      "native_path": "Transfer/PhysicalScaleIntervalAdvance.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricPhysicalScaleIntervalOverlap",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricPhysicalScaleIntervalOverlap.lean",
+      "source_sha256": "bb84300ae5da11225deeae9fc72d5554909fdb60c8b75be6cc5ed937b47a50f4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.PhysicalScaleIntervalOverlap",
+      "native_path": "Transfer/PhysicalScaleIntervalOverlap.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricReferenceDensityTransport",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricReferenceDensityTransport.lean",
+      "source_sha256": "f19303bcc0cfad0912bb0480d9ff1fdad70f59f7f8369e1e133bc9d206c44043",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ReferenceDensityTransport",
+      "native_path": "Transfer/ReferenceDensityTransport.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricReferenceMarkedPhysicalIncidence",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricReferenceMarkedPhysicalIncidence.lean",
+      "source_sha256": "5f12ac7610d55203290945042472e254232ec0f18bda795c2056b01610a72dbf",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ReferenceMarkedPhysicalIncidence",
+      "native_path": "Transfer/ReferenceMarkedPhysicalIncidence.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRegenerativeState",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRegenerativeState.lean",
+      "source_sha256": "e67c0ed4978674e5629ca1cc00938b38f5eba99beb4e75d51b783795606e0629",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RegenerativeState",
+      "native_path": "Transfer/RegenerativeState.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence.lean",
+      "source_sha256": "40648cc3d4909108df8a11380addc9f1b645ce97f107a680039b086e707ff9af",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.BoundedOvershootPhysicalIncidence",
+      "native_path": "Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideBoundedOvershootRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideBoundedOvershootRate.lean",
+      "source_sha256": "d5c89cd9b673ad8c1a656a999d1b2238fa7216dbb8361914a0e8f5ba99397c28",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.BoundedOvershootRate",
+      "native_path": "Transfer/RootSide/BoundedOvershootRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideCommonFloorFullTerminalPhysical",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideCommonFloorFullTerminalPhysical.lean",
+      "source_sha256": "465e4417989ec84c56ae1c2f14a94e436af83acb33d418ff0b0a571e3c56135e",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.CommonFloorFullTerminalPhysical",
+      "native_path": "Transfer/RootSide/CommonFloorFullTerminalPhysical.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideGeometricFullTerminalCount",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideGeometricFullTerminalCount.lean",
+      "source_sha256": "fbc78fd6555f735e7dc99a9295f9914a3d79e507a887b3f5baceb066db915225",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootSideGeometricFullTerminalCount",
+      "native_path": "Counting/RootSideGeometricFullTerminalCount.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideGeometricHistogramCapacity",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideGeometricHistogramCapacity.lean",
+      "source_sha256": "37eec6bc2a6096278dfd1e40a269713950aac4e2814b25e1e985edac2afa2c22",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootSideGeometricHistogramCapacity",
+      "native_path": "Counting/RootSideGeometricHistogramCapacity.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideGeometricSynchronizedIntervals",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideGeometricSynchronizedIntervals.lean",
+      "source_sha256": "82775b5f6e6906004f4e08244a840b173d2e35c883f2954afdf7148bd6f9ba8f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.GeometricSynchronizedIntervals",
+      "native_path": "Transfer/RootSide/GeometricSynchronizedIntervals.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideHistoryInjectivity",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideHistoryInjectivity.lean",
+      "source_sha256": "10946acf960335ac996383e5df652270aa8a016eac8562cc400f9ed2cdfcbaeb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.CapSchedule",
+      "native_path": "Transfer/RootSide/CapSchedule.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideHistoryPhysicalCollision",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideHistoryPhysicalCollision.lean",
+      "source_sha256": "4acf689a4cb577c5799301faad5369f1dfbc3413ed98e45810d731f59066ef29",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.HistoryPhysicalCollision",
+      "native_path": "Transfer/RootSide/HistoryPhysicalCollision.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideIntervalFirstReachingRootTerminal",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideIntervalFirstReachingRootTerminal.lean",
+      "source_sha256": "97c30cf126ec41b3f6793b4a9e254a1c09b578d4503fca180d8ed6d00b1d783c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.IntervalFirstReachingRootTerminal",
+      "native_path": "Transfer/RootSide/IntervalFirstReachingRootTerminal.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideIntervalFirstReachingTerminalSourceClock",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideIntervalFirstReachingTerminalSourceClock.lean",
+      "source_sha256": "deac056615bf1be5483d5d036aae4b0de276c6f7c256d6546dde6078755b51d7",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.RootSideIntervalFirstReachingTerminalSourceClock",
+      "native_path": "Time/RootSideIntervalFirstReachingTerminalSourceClock.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideKilledLiftHighExitPhysical",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideKilledLiftHighExitPhysical.lean",
+      "source_sha256": "f0589a0a579af12fba01a427c3e9f183f190dfdcf3bd19ab4307dd7bd1ea8be6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.KilledLiftHighExitPhysical",
+      "native_path": "Transfer/RootSide/KilledLiftHighExitPhysical.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorGeometricIntervalStoppedFlux",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorGeometricIntervalStoppedFlux.lean",
+      "source_sha256": "5e9e27e8e0d6306d0fa6389a46873de80d9860727137c72e451ff5992e53349a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorGeometricIntervalStoppedFlux",
+      "native_path": "Transfer/RootSide/UniformFloorGeometricIntervalStoppedFlux.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorGeometricIntervalStoppingGeometry",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorGeometricIntervalStoppingGeometry.lean",
+      "source_sha256": "676dc3642722ac5799471935fb03c698d3b6f47a0ca1b23418e7f23bd843ce73",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorGeometricIntervalStoppingGeometry",
+      "native_path": "Transfer/RootSide/UniformFloorGeometricIntervalStoppingGeometry.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorIntervalStoppedFlux",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorIntervalStoppedFlux.lean",
+      "source_sha256": "cf2ed7bfaaec157f5c95f72d773ea4baf234f2104ca7c6ad08fa1802f97d6c55",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorIntervalStoppedFlux",
+      "native_path": "Transfer/RootSide/UniformFloorIntervalStoppedFlux.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorPhysical",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorPhysical.lean",
+      "source_sha256": "b823aa6e46be95a6d1ece0dc86fa1659746573d925d70ec2d19e92b7cb22a7b2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorPhysical",
+      "native_path": "Transfer/RootSide/UniformFloorPhysical.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalHighExitAggregation",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalHighExitAggregation.lean",
+      "source_sha256": "e24ecc65a81c73bcfae81ff8143f3160e61d9833a5703de8fa962d9adbbccbb0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorTerminalHighExitAggregation",
+      "native_path": "Transfer/RootSide/UniformFloorTerminalHighExitAggregation.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff.lean",
+      "source_sha256": "d52019e6115ab8f65a86c3aed361a90628e46adaf1f86df74c7f8cdd1fbf6809",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorTerminalSourceTariff",
+      "native_path": "Transfer/RootSide/UniformFloorTerminalSourceTariff.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState.lean",
+      "source_sha256": "e607ca951281a91ac84522f6af225f6594fae8a15469154ea6b9ae8ce78a363b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorUnitChildState",
+      "native_path": "Transfer/RootSide/UniformFloorUnitChildState.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildTerminalPrefixCode",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildTerminalPrefixCode.lean",
+      "source_sha256": "38aac7b3e3eb7449f61e35c428dba3939c5f9ad1fac1b68ad0d4ff8599738338",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorUnitChildTerminalPrefixCode",
+      "native_path": "Transfer/RootSide/UniformFloorUnitChildTerminalPrefixCode.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUnitChildRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUnitChildRate.lean",
+      "source_sha256": "c6267745faf278ee4e2bee111e5a565a9527d47a854315dd35b780f23f1cabed",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UnitChildRate",
+      "native_path": "Transfer/RootSide/UnitChildRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootUniformCoreCapacity",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootUniformCoreCapacity.lean",
+      "source_sha256": "1f6ad28705b38f3ba9396194793fd813454598b489bba51275295e6c367281a2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootUniformCoreCapacity",
+      "native_path": "Counting/RootUniformCoreCapacity.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootUniformGroupedCapacity",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootUniformGroupedCapacity.lean",
+      "source_sha256": "3d5ac3b37279513cf8e68a729fd91125acbbe2707dd45501a18666b8d699e1f6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootUniformGroupedCapacity",
+      "native_path": "Counting/RootUniformGroupedCapacity.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalCapOneCompression",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalCapOneCompression.lean",
+      "source_sha256": "37f4a312452363e3d0bcd021e14b3f9a7dd1e9604b6b4d7ab94ab0b5092dee6c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.CapOneCompression",
+      "native_path": "Counting/Terminal/CapOneCompression.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalDepthShiftCensus",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalDepthShiftCensus.lean",
+      "source_sha256": "8ca48902ae0b86395937ef72a5ae77562841d5ee8a08a271b3b09dd72acb48c2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.DepthShiftCensus",
+      "native_path": "Counting/Terminal/DepthShiftCensus.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalDepthShiftMarkedLoss",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalDepthShiftMarkedLoss.lean",
+      "source_sha256": "4dcf71123a125ae3530ee02c91e499433637ad095900624537e550d82c59254b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.DepthShiftMarkedLoss",
+      "native_path": "Counting/Terminal/DepthShiftMarkedLoss.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalDepthShiftOrdinaryClock",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalDepthShiftOrdinaryClock.lean",
+      "source_sha256": "544fcfb64920289164ca2e3343877d4c14f644f0f81fabdda3e72bb2b4a1c2ca",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.TerminalDepthShiftOrdinaryClock",
+      "native_path": "Time/TerminalDepthShiftOrdinaryClock.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalDepthShiftTail",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalDepthShiftTail.lean",
+      "source_sha256": "7f26f66222ae1d6e8e4f7792f0b497700c65f01e02fa73f4bf1bcf5f1b2d2239",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.DepthShiftTail",
+      "native_path": "Counting/Terminal/DepthShiftTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalMaskedCensus",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalMaskedCensus.lean",
+      "source_sha256": "70ebb98bd7a4b93b01f63a42142b139de0bbec15d094fdad25e89e317d10e3b0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.MaskedCensus",
+      "native_path": "Counting/Terminal/MaskedCensus.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalShiftImageRate",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalShiftImageRate.lean",
+      "source_sha256": "6823cb9b111e4c7de607319f9e3ab22d1bdf80a0662afc4a82fcbc2e69b8c3d5",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.ShiftImageRate",
+      "native_path": "Counting/Terminal/ShiftImageRate.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalWeightedCensus",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalWeightedCensus.lean",
+      "source_sha256": "8d472368b0727631429cfdf9105d2a91f8c6c782a4e39ad5bd19b750d8655e86",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.WeightedCensus",
+      "native_path": "Counting/Terminal/WeightedCensus.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock",
+      "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock.lean",
+      "source_sha256": "fe212e47a0dcf3d37118231387bc5d156ce562a7478cd5d43fd5b6dea669f4ff",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.WholeHistoryOrdinaryClock",
+      "native_path": "Time/WholeHistoryOrdinaryClock.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.ReversedPrefixPredictableSibling",
+      "source_path": "Erdos1135/ND/PositiveDensity/ReversedPrefixPredictableSibling.lean",
+      "source_sha256": "458c310d816b7b152e5ce0684bf5d27cc2487f507169fbc6f24165d2de5fbceb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.ReversedPrefixSibling",
+      "native_path": "Transfer/RootSide/ReversedPrefixSibling.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.Statement",
+      "source_path": "Erdos1135/ND/PositiveDensity/Statement.lean",
+      "source_sha256": "46eb69e7eb7539e18bb7f87d9122d20422d736826be6658832988041dc44495f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.LogTimeSets",
+      "native_path": "Time/LogTimeSets.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.SuccessfulRootTernaryResidueCoverage",
+      "source_path": "Erdos1135/ND/PositiveDensity/SuccessfulRootTernaryResidueCoverage.lean",
+      "source_sha256": "7f58f027ad2c69463acc193aa6faac0a8a7ab85adcfe5d1296b4d3a7a6e8a901",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.RootResidueCoverage",
+      "native_path": "Selection/RootResidueCoverage.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.SyracuseBinaryAtomHeight",
+      "source_path": "Erdos1135/ND/PositiveDensity/SyracuseBinaryAtomHeight.lean",
+      "source_sha256": "a1c3ab43a9ad5e5f0be5f88f8fc612126c78faf37ed8c378cc80aff4a21b9726",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.BinaryAtomHeight",
+      "native_path": "Transfer/BinaryAtomHeight.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.SyracuseBoundedRealizer",
+      "source_path": "Erdos1135/ND/PositiveDensity/SyracuseBoundedRealizer.lean",
+      "source_sha256": "f470b7c2be2c1fa0154992dd113fce7d7627b33ed1d88da401e7cc7b4d766f32",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ThreeUnitResidue",
+      "native_path": "Transfer/ThreeUnitResidue.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.SyracuseWholeHistoryOrdinaryClock",
+      "source_path": "Erdos1135/ND/PositiveDensity/SyracuseWholeHistoryOrdinaryClock.lean",
+      "source_sha256": "0af9a8eba0d5737dd47f05e29410c4af664d0ea722c8096f30ea48e6ada02d9f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.SyracuseWholeHistoryClock",
+      "native_path": "Time/SyracuseWholeHistoryClock.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.TargetCounting",
+      "source_path": "Erdos1135/ND/PositiveDensity/TargetCounting.lean",
+      "source_sha256": "547ae52bf626f61616becab6a62d262d65955395a09a6c8a450539a0679f4983",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Target",
+      "native_path": "Counting/Target.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.PositiveDensity.TerminalTotalCancellation",
+      "source_path": "Erdos1135/ND/PositiveDensity/TerminalTotalCancellation.lean",
+      "source_sha256": "f181e9945df8177a3effea151f550fd3434f8e33ef811db0d2abb2ca3acb0925",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.TotalCancellation",
+      "native_path": "Counting/Terminal/TotalCancellation.lean"
+    },
+    {
+      "source_module": "Erdos1135.ND.Probability.Geom2FiniteTwoEventTail",
+      "source_path": "Erdos1135/ND/Probability/Geom2FiniteTwoEventTail.lean",
+      "source_sha256": "85872a860bfdbeeb231ff2bb43c92de57ea85a799f53b1ad95216e3db1430fe5",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2FiniteTwoEventTail",
+      "native_path": "Basic/Probability/Geom2FiniteTwoEventTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Basic",
+      "source_path": "Erdos1135/Tao/Fourier/Basic.lean",
+      "source_sha256": "2a791b97a9d3a19ca15de059aa373e7fcf20e41ff4adb8738bfce35f3b51afbe",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Basic",
+      "native_path": "Fourier/Basic.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.DecayStatement",
+      "source_path": "Erdos1135/Tao/Fourier/DecayStatement.lean",
+      "source_sha256": "6821d417795593c67c29b87e90490f2ae690f26dc8b5bbf95221caef2c099dbe",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.DecayStatement",
+      "native_path": "Fourier/DecayStatement.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74CanonicalClaimStar",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74CanonicalClaimStar.lean",
+      "source_sha256": "201bd0fb7706be7a58c1a221b09d9c64569c312b1debe3333e128bcab7c8e4e9",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalClaimStar",
+      "native_path": "Fourier/Lemma74/CanonicalClaimStar.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74CanonicalCoherence",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74CanonicalCoherence.lean",
+      "source_sha256": "e9bb4caa9f2dd86d4254168442af687bd89f8f434cec8cc2f70992ad8b0807a2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalCoherence",
+      "native_path": "Fourier/Lemma74/CanonicalCoherence.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74CanonicalFamily",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74CanonicalFamily.lean",
+      "source_sha256": "6d27f8875866006d013e6f1bca2c536e23e11499a71ea6b54f7c3ce7fe050ec1",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalFamily",
+      "native_path": "Fourier/Lemma74/CanonicalFamily.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74CanonicalRaw",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74CanonicalRaw.lean",
+      "source_sha256": "6c1e1b362280de37a88d1ce43d3c4575016800457b096f80df2f40720bfa309b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalRaw",
+      "native_path": "Fourier/Lemma74/CanonicalRaw.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74CanonicalSourceMem",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74CanonicalSourceMem.lean",
+      "source_sha256": "c83c52f13eb8281df934a8dbe691829446284ee1bdf3830710ee5ee034e7cb23",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalSourceMem",
+      "native_path": "Fourier/Lemma74/CanonicalSourceMem.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74ClaimStarMetric",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74ClaimStarMetric.lean",
+      "source_sha256": "60a13ecca4e57ed24fe449ed89b06a523af37207597216b2606387c9033d8614",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ClaimStarMetric",
+      "native_path": "Fourier/Lemma74/ClaimStarMetric.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74ClaimStarPropagation",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74ClaimStarPropagation.lean",
+      "source_sha256": "bec15834e7a201590f8b87bea86a6fcc7d3b2266569b459a1e3d5e677ef74c31",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ClaimStarPropagation",
+      "native_path": "Fourier/Lemma74/ClaimStarPropagation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74ClaimStarScalars",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74ClaimStarScalars.lean",
+      "source_sha256": "b2a79b1724049f398d17cbf7771a21c766142b484a4649b899a70e8390eb7601",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ClaimStarScalars",
+      "native_path": "Fourier/Lemma74/ClaimStarScalars.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74PrimitiveStrip",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74PrimitiveStrip.lean",
+      "source_sha256": "f77c8d60380086339159ce2a4ac460d9e3d32d214099192b3e5ba36f9e942140",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.PrimitiveStrip",
+      "native_path": "Fourier/Lemma74/PrimitiveStrip.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74SoutheastTransport",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74SoutheastTransport.lean",
+      "source_sha256": "dbef4e278de380114b75c601e63bc5d6d4560ecb7393e4f42b6e0d4a3c3819ae",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.SoutheastTransport",
+      "native_path": "Fourier/Lemma74/SoutheastTransport.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Lemma74ThetaArithmetic",
+      "source_path": "Erdos1135/Tao/Fourier/Lemma74ThetaArithmetic.lean",
+      "source_sha256": "2085f3e47db8ca74999353d185f76f3c8a044fe024deca5864d0bbd1ef623b16",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ThetaArithmetic",
+      "native_path": "Fourier/Lemma74/ThetaArithmetic.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.MixingStatement",
+      "source_path": "Erdos1135/Tao/Fourier/MixingStatement.lean",
+      "source_sha256": "ad1906d96c281fa6553d07577670db7712beed1bba0087f2a4c9319c4047144f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Definitions",
+      "native_path": "Mixing/Definitions.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.OscillationAlgebra",
+      "source_path": "Erdos1135/Tao/Fourier/OscillationAlgebra.lean",
+      "source_sha256": "3d9e37e7b216996885f88aac0bc1e382cdd0a92789e1c9535b61fabf94840759",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.OscillationAlgebra",
+      "native_path": "Fourier/OscillationAlgebra.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7Cancellation",
+      "source_path": "Erdos1135/Tao/Fourier/Section7Cancellation.lean",
+      "source_sha256": "8d24948df85382e29e5f5e20fd09624f4afe19eccc1a8df946ae2ceab905a355",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Cancellation",
+      "native_path": "Fourier/Cancellation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7Character",
+      "source_path": "Erdos1135/Tao/Fourier/Section7Character.lean",
+      "source_sha256": "d5ad75334cf19fd28339362ed9574ac636e540261ca3d8679b35c19882b52b90",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Character",
+      "native_path": "Fourier/Character.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7Geometry",
+      "source_path": "Erdos1135/Tao/Fourier/Section7Geometry.lean",
+      "source_sha256": "3396dab7cdf771abf67f9acdd2c5a592514b0b62287222411a4805c05a49520c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Geometry",
+      "native_path": "Fourier/Geometry.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7PairExpansion",
+      "source_path": "Erdos1135/Tao/Fourier/Section7PairExpansion.lean",
+      "source_sha256": "8097e84283a110bdba12ca32cca3275f54b5e872771c46753a327995481df752",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.PairExpansion",
+      "native_path": "Fourier/PairExpansion.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7PairExpectation",
+      "source_path": "Erdos1135/Tao/Fourier/Section7PairExpectation.lean",
+      "source_sha256": "b4cab97e37207cd905db2241eb4e7b0a3f21b9853bd908470b7d6d2a0fa4f214",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.PairExpectation",
+      "native_path": "Fourier/PairExpectation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7PairFiber",
+      "source_path": "Erdos1135/Tao/Fourier/Section7PairFiber.lean",
+      "source_sha256": "6ca5cdffa89510590295b1188a74b6391d1209a6d8d6be28de6b77c7b842d850",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.PairFiber",
+      "native_path": "Fourier/PairFiber.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7ProductPenalty",
+      "source_path": "Erdos1135/Tao/Fourier/Section7ProductPenalty.lean",
+      "source_sha256": "dff70b28e5cf4e4699bf16b516e2aa0ea0c79d59ee668a99268266d3a026c75a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.ProductPenalty",
+      "native_path": "Fourier/ProductPenalty.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7SChiActualQ",
+      "source_path": "Erdos1135/Tao/Fourier/Section7SChiActualQ.lean",
+      "source_sha256": "46f72388cf9d115420c135d9ea53c6e33a55f6997ab247a47e2ff2f510132ebc",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SChiActualQ",
+      "native_path": "Fourier/SChiActualQ.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7SourceDomain",
+      "source_path": "Erdos1135/Tao/Fourier/Section7SourceDomain.lean",
+      "source_sha256": "c34441a891d411b0ae7acebea61519ba3d7bc1860188aa5c7dc4a7e1720d8e2b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourceDomain",
+      "native_path": "Fourier/SourceDomain.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7SourceFThreeQFinite",
+      "source_path": "Erdos1135/Tao/Fourier/Section7SourceFThreeQFinite.lean",
+      "source_sha256": "74d5a054ae03a2e40bfed592154bee891f66ea5a42e76e038245a32d89b5709f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourceFThreeQFinite",
+      "native_path": "Fourier/SourceFThreeQFinite.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7SourceLaw",
+      "source_path": "Erdos1135/Tao/Fourier/Section7SourceLaw.lean",
+      "source_sha256": "214534e8b3bbaa3a532504ed2d932292999d824be8e3bf47d696ff91710fb019",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourceLaw",
+      "native_path": "Fourier/SourceLaw.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7SourcePairing",
+      "source_path": "Erdos1135/Tao/Fourier/Section7SourcePairing.lean",
+      "source_sha256": "f87009b60c27e04f648e0975f9a593556c419790a0754d345d9eed96a9c71251",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourcePairing",
+      "native_path": "Fourier/SourcePairing.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7SourcePredicates",
+      "source_path": "Erdos1135/Tao/Fourier/Section7SourcePredicates.lean",
+      "source_sha256": "860311d3a596d3e46b593ab057dca96d511ed555b107a07bd6a3918a74a2cbf8",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourcePredicates",
+      "native_path": "Fourier/SourcePredicates.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Fourier.Section7WhiteHitSplit",
+      "source_path": "Erdos1135/Tao/Fourier/Section7WhiteHitSplit.lean",
+      "source_sha256": "91f5a3cd1550f6a45acb8247b34a3a79fb990198abfba2baf9b3afa36230afaf",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.WhiteHitSplit",
+      "native_path": "Fourier/WhiteHitSplit.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.CountableMarkov",
+      "source_path": "Erdos1135/Tao/Probability/CountableMarkov.lean",
+      "source_sha256": "594ad7132da199dbab833eee413d7d090004df7f05503db4adeca869278c8788",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.CountableMarkov",
+      "native_path": "Basic/Probability/CountableMarkov.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Finite",
+      "source_path": "Erdos1135/Tao/Probability/Finite.lean",
+      "source_sha256": "2fdfd5d29e65fb2c33187775ae47b10d6be012a75f5c494da538b5f5f216f18f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Finite",
+      "native_path": "Basic/Probability/Finite.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.FullL1",
+      "source_path": "Erdos1135/Tao/Probability/FullL1.lean",
+      "source_sha256": "fc7b6680eb8462152548f0d309ad768bfd0308fdec44ec5823bc2bd5639c26ec",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.FullL1",
+      "native_path": "Basic/Probability/FullL1.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.GatedSubmass",
+      "source_path": "Erdos1135/Tao/Probability/GatedSubmass.lean",
+      "source_sha256": "a1f78255ed618876f7bbc3fea8da09b0394928ed7fdd059d8d68d1cc1e2fbad8",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedSubmass",
+      "native_path": "Basic/Probability/GatedSubmass.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.GatedSubmassComplement",
+      "source_path": "Erdos1135/Tao/Probability/GatedSubmassComplement.lean",
+      "source_sha256": "f17a9b8f1b3d21c912fbe2fad8beb04808f6f69b4bf7ed4d32205acd1c928aff",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedSubmassComplement",
+      "native_path": "Basic/Probability/GatedSubmassComplement.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.GatedSubmassPartition",
+      "source_path": "Erdos1135/Tao/Probability/GatedSubmassPartition.lean",
+      "source_sha256": "97404989ae19beab83a23cb721612677523bcec1b964f4f89d29c9c6903260c4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedSubmassPartition",
+      "native_path": "Basic/Probability/GatedSubmassPartition.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Geom",
+      "source_path": "Erdos1135/Tao/Probability/Geom.lean",
+      "source_sha256": "071d405a5b9fb9e18b1721485b2fb64e3ca8a22ef507a6925952eb4ab9d8e180",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom",
+      "native_path": "Basic/Probability/Geom.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Geom2CenteredMoment",
+      "source_path": "Erdos1135/Tao/Probability/Geom2CenteredMoment.lean",
+      "source_sha256": "ed2f630e6cc0964c725ae53aeb6c2ee91408d3e3a9166a2366a0ad92e665ea50",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2CenteredMoment",
+      "native_path": "Basic/Probability/Geom2CenteredMoment.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Geom2ListProjectivity",
+      "source_path": "Erdos1135/Tao/Probability/Geom2ListProjectivity.lean",
+      "source_sha256": "96ae7e249688e987192a352ecb2a181aac325c2c3b4ca628d3e667aadb6f7e9a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2ListProjectivity",
+      "native_path": "Basic/Probability/Geom2ListProjectivity.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Geom2ListReverse",
+      "source_path": "Erdos1135/Tao/Probability/Geom2ListReverse.lean",
+      "source_sha256": "bf059c7ecd2bffba9d5fa2b0c8e5cb507a6140149aeea023aa65b1e31e575af2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2ListReverse",
+      "native_path": "Basic/Probability/Geom2ListReverse.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Geom2TerminalMoment",
+      "source_path": "Erdos1135/Tao/Probability/Geom2TerminalMoment.lean",
+      "source_sha256": "a2e9671b705d0c7396f39e2cb2e0c489e185d375c0d42b63917e61f360065e8a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2TerminalMoment",
+      "native_path": "Basic/Probability/Geom2TerminalMoment.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.HoldExpWeight",
+      "source_path": "Erdos1135/Tao/Probability/HoldExpWeight.lean",
+      "source_sha256": "9f39fb56ea5256dcf49951769da129ffee44ede0f777673899f1c6182ea569e4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.HoldExpWeight",
+      "native_path": "Basic/Probability/HoldExpWeight.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Pascal",
+      "source_path": "Erdos1135/Tao/Probability/Pascal.lean",
+      "source_sha256": "8cfac743c9f19f0f9e2a2a0443081475325fd229a0b17ca4e76b5c26e505a3bd",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Pascal",
+      "native_path": "Basic/Probability/Pascal.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.PascalPrime",
+      "source_path": "Erdos1135/Tao/Probability/PascalPrime.lean",
+      "source_sha256": "c4d2ac96419a049853f790306c33d689d687c85ef3d6671cfb96d0d17b1402a8",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.PascalPrime",
+      "native_path": "Basic/Probability/PascalPrime.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.PascalPrimeList",
+      "source_path": "Erdos1135/Tao/Probability/PascalPrimeList.lean",
+      "source_sha256": "44a60235558413bbc3f692f412f9d40c9044854503dc0223445e9c7848897df9",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.PascalPrimeList",
+      "native_path": "Basic/Probability/PascalPrimeList.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Probability.Truncation",
+      "source_path": "Erdos1135/Tao/Probability/Truncation.lean",
+      "source_sha256": "09f4c839ee7faabf5c17e2ab4791d7a775c4044bf588f8b6dd5e99625a84174e",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Truncation",
+      "native_path": "Basic/Probability/Truncation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageEndpoint",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageEndpoint.lean",
+      "source_sha256": "58483d8d6b29e0abd29060cfc1d9bc6ba012fca84373b946e27b345e6b030e48",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Endpoint",
+      "native_path": "Renewal/FirstPassage/Endpoint.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageExpMoment",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageExpMoment.lean",
+      "source_sha256": "5cc1a50ad75fd1e1da9846e5b9321b2e59d10381d44983d1c86fcb0edf37e245",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.ExpMoment",
+      "native_path": "Renewal/FirstPassage/ExpMoment.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageHorizontal",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageHorizontal.lean",
+      "source_sha256": "b4af951b74cbea175c26958f7e636f5c60f7f910af25a83036c6867cacd5e53c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Horizontal",
+      "native_path": "Renewal/FirstPassage/Horizontal.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageLocalizedMass",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageLocalizedMass.lean",
+      "source_sha256": "7e9f205cc066a5504be24798938ed1677ad0baff21742943c4aac0308609de8e",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.LocalizedMass",
+      "native_path": "Renewal/FirstPassage/LocalizedMass.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSigmaCenters",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSigmaCenters.lean",
+      "source_sha256": "3e9086ff9c59e5cb02c38738d8925d384255d025e90fa3ab68718fdd86866c45",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SigmaCenters",
+      "native_path": "Renewal/FirstPassage/SigmaCenters.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSignedAverage",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSignedAverage.lean",
+      "source_sha256": "9be03adbe04b1b0c9a69c2db4de74fba4e32349b10f2d6b64762ee4aaec93589",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedAverage",
+      "native_path": "Renewal/FirstPassage/SignedAverage.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSignedCenterSum",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSignedCenterSum.lean",
+      "source_sha256": "b86cf3d9fa58be2f779bd5a4d617c18ea4a4dfb0f1b470e0e828c95744e9adf7",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedCenterSum",
+      "native_path": "Renewal/FirstPassage/SignedCenterSum.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSignedSparse",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSignedSparse.lean",
+      "source_sha256": "5ae81dccc046312294d5b64005cc9c915dcc078f53a9d6509dddf1fce66a8672",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedSparse",
+      "native_path": "Renewal/FirstPassage/SignedSparse.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSignedTotal",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSignedTotal.lean",
+      "source_sha256": "b6272b0bf8ac40f6c72b624bb2a8be8c3a1b132f2add7fe569036f58e276676c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedTotal",
+      "native_path": "Renewal/FirstPassage/SignedTotal.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageTails",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageTails.lean",
+      "source_sha256": "e47bdc3252339276182f70308a80f2909f1d20345c82b2e551e01b05721605ce",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Tails",
+      "native_path": "Renewal/FirstPassage/Tails.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageTerminal",
+      "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageTerminal.lean",
+      "source_sha256": "56f2fbc429c3609df7c06878dde4bdc4ff5108702c80cbf234f7e8549a744c17",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Terminal",
+      "native_path": "Renewal/FirstPassage/Terminal.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.GeometryBridge",
+      "source_path": "Erdos1135/Tao/Renewal/GeometryBridge.lean",
+      "source_sha256": "e1ab3ccc29ff48ea9717b0e1fab8d94efc9bc5ebb1f6d60d10f0936541b04570",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.GeometryBridge",
+      "native_path": "Renewal/GeometryBridge.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldExpectation",
+      "source_path": "Erdos1135/Tao/Renewal/HoldExpectation.lean",
+      "source_sha256": "334f3edbf74401dfd79f7ce60d6ad29a12da58f6dbd4f27c971341435bcb8e12",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.Expectation",
+      "native_path": "Renewal/Holds/Expectation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldFirstPassagePMF",
+      "source_path": "Erdos1135/Tao/Renewal/HoldFirstPassagePMF.lean",
+      "source_sha256": "68f4cbdeed45535573c0f7d86de6b292aa651e6b3e8636a2872ec26404e9da3f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.FirstPassagePMF",
+      "native_path": "Renewal/Holds/FirstPassagePMF.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldIID",
+      "source_path": "Erdos1135/Tao/Renewal/HoldIID.lean",
+      "source_sha256": "8185331fb5946025791c09872ca8f90f9a9ba127403b655665ec6e70a14b4905",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.IID",
+      "native_path": "Renewal/Holds/IID.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldListHorizontalMoment",
+      "source_path": "Erdos1135/Tao/Renewal/HoldListHorizontalMoment.lean",
+      "source_sha256": "2309e443059479b587931eddd2eda12898b631074d1e1dab2d79c4f8e7e0fb85",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.ListHorizontalMoment",
+      "native_path": "Renewal/Holds/ListHorizontalMoment.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldListHorizontalTail",
+      "source_path": "Erdos1135/Tao/Renewal/HoldListHorizontalTail.lean",
+      "source_sha256": "6bff4807c4ecb188aaf0a9c5f669e25431294b4a7c362f6587fad2e779303516",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.ListHorizontalTail",
+      "native_path": "Renewal/Holds/ListHorizontalTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldListVerticalTail",
+      "source_path": "Erdos1135/Tao/Renewal/HoldListVerticalTail.lean",
+      "source_sha256": "261fbd56a9d61c1b11fc891132dbaf1a3d3c9fd08819ac67a1b47aec83b3eaa5",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.ListVerticalTail",
+      "native_path": "Renewal/Holds/ListVerticalTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldPMF",
+      "source_path": "Erdos1135/Tao/Renewal/HoldPMF.lean",
+      "source_sha256": "b22f4ad2e839972b9731a203efa1575c585f1d520dc4d33659b641052b81efff",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.PMF",
+      "native_path": "Renewal/Holds/PMF.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldPoint",
+      "source_path": "Erdos1135/Tao/Renewal/HoldPoint.lean",
+      "source_sha256": "a1fd3da6d14a6100e57c7b5d62b460961795030056add5f168e26fc63e67a614",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.Point",
+      "native_path": "Renewal/Holds/Point.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.HoldStoppedTail",
+      "source_path": "Erdos1135/Tao/Renewal/HoldStoppedTail.lean",
+      "source_sha256": "b80edfbafe2b405f9fc4930d7235cc4caa3b287cc2a3744043de40044ad983bc",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.StoppedTail",
+      "native_path": "Renewal/Holds/StoppedTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma710EprimeProbability",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma710EprimeProbability.lean",
+      "source_sha256": "d557f81b71d340e307e187b624e89e05dc6daab0ece90f5d6143dedb52d74546",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Window.EprimeProbability",
+      "native_path": "Renewal/Window/EprimeProbability.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma710KernelWindow",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma710KernelWindow.lean",
+      "source_sha256": "e6fcc23a39c27481e9c84ed0a4f9429fce513c5a444dae730b5450f204f35452",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Window.KernelWindow",
+      "native_path": "Renewal/Window/KernelWindow.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma710PostStoppedKernel",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma710PostStoppedKernel.lean",
+      "source_sha256": "a04b998f1c1576bac368405d0c4aa268c0013a5678e7b9d55e5a77527101e439",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Window.PostStoppedKernel",
+      "native_path": "Renewal/Window/PostStoppedKernel.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77EndpointAssembly",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77EndpointAssembly.lean",
+      "source_sha256": "353050ea658cedfaec4776dd5b0b884dad422d19c79f1e417fcc785c2ab663e6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.EndpointAssembly",
+      "native_path": "Renewal/Endpoint/EndpointAssembly.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77FirstPassageEndpoint",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77FirstPassageEndpoint.lean",
+      "source_sha256": "0457011c52f19a09374627d9949bbb35e723decfc4b92e3c0256dade036b9799",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.FirstPassageEndpoint",
+      "native_path": "Renewal/Endpoint/FirstPassageEndpoint.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77HorizontalMarginal",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77HorizontalMarginal.lean",
+      "source_sha256": "a89e142b13c054fb5de809291ce3c5ac15bf123f3ac88ed43eb05a1597823a7b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.HorizontalMarginal",
+      "native_path": "Renewal/Endpoint/HorizontalMarginal.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77LocalLimit",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77LocalLimit.lean",
+      "source_sha256": "0018ceac8d80a6618eb8f10070d3f2a80fd6e3ceecb3ab7e93161b21f86d4d46",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.LocalLimit",
+      "native_path": "Renewal/Endpoint/LocalLimit.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77PascalComposition",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77PascalComposition.lean",
+      "source_sha256": "59a8fe1a2b7d17832f217a99b1f0845a31554bdeaacd5d57681cfe91261ab811",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalComposition",
+      "native_path": "Renewal/Endpoint/PascalComposition.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77PascalFormula",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77PascalFormula.lean",
+      "source_sha256": "31c87a96999e728cdd529a2f8eb87e6f354f8fab067323f8e695d0f38fb43025",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalFormula",
+      "native_path": "Renewal/Endpoint/PascalFormula.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77PascalGaussian",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77PascalGaussian.lean",
+      "source_sha256": "ed455a20486db6bbd7a3a0722ee6dfdfd2c0769d302552c720d19a244061bb01",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalGaussian",
+      "native_path": "Renewal/Endpoint/PascalGaussian.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77PascalPotential",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77PascalPotential.lean",
+      "source_sha256": "a4d9e36263e5dfc98a71ad26b9127049a6e103861d730a56868143d5e221cd40",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalPotential",
+      "native_path": "Renewal/Endpoint/PascalPotential.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77PotentialCore",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77PotentialCore.lean",
+      "source_sha256": "753f90f0474f06cd13ca4a0fc32b93e87a40803dbf1b120fb1efd684b7b0fbd0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PotentialCore",
+      "native_path": "Renewal/Endpoint/PotentialCore.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma77TerminalHoldMoment",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma77TerminalHoldMoment.lean",
+      "source_sha256": "edabf9bdc23d96db2d2fbee725354eac80d72845138188e2854044872da52324",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.TerminalHoldMoment",
+      "native_path": "Renewal/Endpoint/TerminalHoldMoment.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79AllRBound",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79AllRBound.lean",
+      "source_sha256": "717ed31f4b5fe4a209de8c651b7fa6ecbdcd19990987cd624656dfa2418e4d37",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.AllRBound",
+      "native_path": "Renewal/Restart/AllRBound.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79CanonicalExitWhite",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79CanonicalExitWhite.lean",
+      "source_sha256": "2e0245c70c5132eb739082196f7836ca5645d1e9fc7d75c4d1289976741f2c33",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CanonicalExitWhite",
+      "native_path": "Renewal/Restart/CanonicalExitWhite.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79CanonicalTraceProjection",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79CanonicalTraceProjection.lean",
+      "source_sha256": "aa7eee5c2b74abe3cce6c6497c11d92559000adb02a193d934822ebd7a4b3ee9",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CanonicalTraceProjection",
+      "native_path": "Renewal/Restart/CanonicalTraceProjection.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79Case3EventAdapter",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79Case3EventAdapter.lean",
+      "source_sha256": "8db39481baa629e35e8179346829821f64751d5c1dc2f309efa70f4685fced66",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.Case3EventAdapter",
+      "native_path": "Renewal/Restart/Case3EventAdapter.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79ClockDeath",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79ClockDeath.lean",
+      "source_sha256": "ce36627a0558c1c5478fe0ab6b651eb386dda7f7930df51241b2234ede45f8e1",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.ClockDeath",
+      "native_path": "Renewal/Restart/ClockDeath.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79CutoffLocality",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79CutoffLocality.lean",
+      "source_sha256": "edfbc05b3c6bfe6d01827e6252457625432143f2153420a59abbdffdf3252a1a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CutoffLocality",
+      "native_path": "Renewal/Restart/CutoffLocality.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79CutoffStatistic",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79CutoffStatistic.lean",
+      "source_sha256": "e0f1a60c7414db617cecf2002abe023f751e5e8b0cbbccb0fbc8669a27b93902",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CutoffStatistic",
+      "native_path": "Renewal/Restart/CutoffStatistic.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79EndpointFreshCoordinates",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79EndpointFreshCoordinates.lean",
+      "source_sha256": "5556b8526c47b17c58e58389325a28a5f305e0c527dafead7c90b3458f4935b8",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.EndpointFreshCoordinates",
+      "native_path": "Renewal/Restart/EndpointFreshCoordinates.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79EndpointFreshLaw",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79EndpointFreshLaw.lean",
+      "source_sha256": "7f92eb50cd50b9adf625f5775ca9c746cb0cf3aae15c9df1813d32109a7e4ce8",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.EndpointFreshLaw",
+      "native_path": "Renewal/Restart/EndpointFreshLaw.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79FirstEntryCount",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79FirstEntryCount.lean",
+      "source_sha256": "cb3aa4dd85d117e7a074e520b2e4fe1ef377e31645710c02d8815403f75e3aa9",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstEntryCount",
+      "native_path": "Renewal/Restart/FirstEntryCount.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79FirstEntryCylinder",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79FirstEntryCylinder.lean",
+      "source_sha256": "5f717daa1660d337d93ccdff83176621795cb538debf79ea31aae957500e1c1b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstEntryCylinder",
+      "native_path": "Renewal/Restart/FirstEntryCylinder.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79FirstEntryFiberLaw",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79FirstEntryFiberLaw.lean",
+      "source_sha256": "12b33e55247f557ff1533d9eadb62eeee3549b0084944ca8acd87b3e568f9cd0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstEntryFiberLaw",
+      "native_path": "Renewal/Restart/FirstEntryFiberLaw.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79FirstExit",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79FirstExit.lean",
+      "source_sha256": "7717ff926d375f986a3160e06661ab4dc0a06429dff0833117e5a142d0219026",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstExit",
+      "native_path": "Renewal/Restart/FirstExit.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79InclusiveTrace",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79InclusiveTrace.lean",
+      "source_sha256": "680021fe33b329b1422c76d65bf1355ec6e7d5edefbe626f3bf6141e52076381",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.InclusiveTrace",
+      "native_path": "Renewal/Restart/InclusiveTrace.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79NativeMarkov",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79NativeMarkov.lean",
+      "source_sha256": "5d30467e370f261cd1a4905d924d92316348c6353fbb76a397e4811eb05bd7a0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.NativeMarkov",
+      "native_path": "Renewal/Restart/NativeMarkov.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79OneStepBound",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79OneStepBound.lean",
+      "source_sha256": "37c001605d12f07dbbf5fdeffdf17eb4547c196c9e315ae29de358457698f863",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.OneStepBound",
+      "native_path": "Renewal/Restart/OneStepBound.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79PostExitFreshTail",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79PostExitFreshTail.lean",
+      "source_sha256": "7c07e65174aaaf49d47ff6b3a03697248a9833de8c1b24e97432bb4b5d8468f3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.PostExitFreshTail",
+      "native_path": "Renewal/Restart/PostExitFreshTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2Aggregation",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2Aggregation.lean",
+      "source_sha256": "2848a707308af41aebdad091c566e90c86f92365bfbd10616c009aaedcc7d5de",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2Aggregation",
+      "native_path": "Renewal/Restart/R2Aggregation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2EndpointContraction",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2EndpointContraction.lean",
+      "source_sha256": "65cf790012d2cc1d44bfa6399a623f27eca58242cb1b264c6b64c5235d9b71a8",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2EndpointContraction",
+      "native_path": "Renewal/Restart/R2EndpointContraction.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2MasterAtom",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2MasterAtom.lean",
+      "source_sha256": "a64f5d35ae27a22be2af152739a3248e56898566d333d3264c62ae2b5a1f3f84",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2MasterAtom",
+      "native_path": "Renewal/Restart/R2MasterAtom.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2MasterTransport",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2MasterTransport.lean",
+      "source_sha256": "f7439df0a1461235b564c3e60dbed5198563d36bf3289a4a6bef726c2549e705",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2MasterTransport",
+      "native_path": "Renewal/Restart/R2MasterTransport.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2Pointwise",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2Pointwise.lean",
+      "source_sha256": "1daaef9d5b09e075cad7110de7f6c38ead3d8f3b28983bfb19cc5e19a515cfff",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2Pointwise",
+      "native_path": "Renewal/Restart/R2Pointwise.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2PositiveKey",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2PositiveKey.lean",
+      "source_sha256": "7db0d0be976d8fda7eddae210fac96bc3c657cdecba2a6646603244c4425720e",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2PositiveKey",
+      "native_path": "Renewal/Restart/R2PositiveKey.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2PositiveKeyBound",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2PositiveKeyBound.lean",
+      "source_sha256": "d673e2e5c92fcbf1e2ae323e5236aca95ed110e14d12b55da0e344067e0874f6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2PositiveKeyBound",
+      "native_path": "Renewal/Restart/R2PositiveKeyBound.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R2Scalar",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R2Scalar.lean",
+      "source_sha256": "ad8da7444cadcc1ceaac5c7b642dd4944ea8c76559d8032b1a9772ea7520acc9",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2Scalar",
+      "native_path": "Renewal/Restart/R2Scalar.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R3AtomBound",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R3AtomBound.lean",
+      "source_sha256": "d2b07e2eddd2bc422b6bbb717b6394e96cbb7f4a4a5f0525b6bcb9a121432d76",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3AtomBound",
+      "native_path": "Renewal/Restart/R3AtomBound.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R3MasterAtom",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R3MasterAtom.lean",
+      "source_sha256": "5a1bdac42a7f8eaa52737d13b744f0211f01f3c10df54d5ddc25de662ef3f8b0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3MasterAtom",
+      "native_path": "Renewal/Restart/R3MasterAtom.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R3Pointwise",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R3Pointwise.lean",
+      "source_sha256": "69dfe9530612bcd0dd26831e633ea9a6626a962feb2f0d159f5dbd9ae36d6f05",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3Pointwise",
+      "native_path": "Renewal/Restart/R3Pointwise.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79R3Prefix",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79R3Prefix.lean",
+      "source_sha256": "f2e98db77b3ca7cb93155fd5c14e9960c49713fc080fb54812480b1533a588b0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3Prefix",
+      "native_path": "Renewal/Restart/R3Prefix.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79Recurrence",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79Recurrence.lean",
+      "source_sha256": "a4537e7cb3b0601316cdfbc8882250f685684c8afb3e217826f05e7247ccdadb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.Recurrence",
+      "native_path": "Renewal/Restart/Recurrence.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79Restart",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79Restart.lean",
+      "source_sha256": "05d06cd54efbde74c3740064fe3573600f84382a8468605e0e94c1ca3eaf3f9b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.Restart",
+      "native_path": "Renewal/Restart/Restart.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Lemma79TailExpectationCore",
+      "source_path": "Erdos1135/Tao/Renewal/Lemma79TailExpectationCore.lean",
+      "source_sha256": "af89d7739cb9da1cf3cd1bf8aabb34f1214c59e37478b532e34dd775f24a9d4d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.TailExpectationCore",
+      "native_path": "Renewal/Restart/TailExpectationCore.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Outer736HoldExpectation",
+      "source_path": "Erdos1135/Tao/Renewal/Outer736HoldExpectation.lean",
+      "source_sha256": "19009e23fc571a9d863efe8dfbf043a3b53ed06bc7c146399b78e66eb0e51695",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer736HoldExpectation",
+      "native_path": "Renewal/Outer/Outer736HoldExpectation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Outer736SourceAlgebra",
+      "source_path": "Erdos1135/Tao/Renewal/Outer736SourceAlgebra.lean",
+      "source_sha256": "de66cf5c7af17f071c4007ae9b41f1fabf8a2f748700220f12cb3a994fc12913",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer736SourceAlgebra",
+      "native_path": "Renewal/Outer/Outer736SourceAlgebra.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Outer754HorizontalFactor",
+      "source_path": "Erdos1135/Tao/Renewal/Outer754HorizontalFactor.lean",
+      "source_sha256": "193d2ec363ca7d338d92dff3452f6bf6e595d0ba8753fcaca5597d08b73d56b3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer754HorizontalFactor",
+      "native_path": "Renewal/Outer/Outer754HorizontalFactor.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Outer754SourceWeight",
+      "source_path": "Erdos1135/Tao/Renewal/Outer754SourceWeight.lean",
+      "source_sha256": "9ccc717d0f2c20ae2664026dc1078ab5ddf5698495781b61e42f39914dad3359",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer754SourceWeight",
+      "native_path": "Renewal/Outer/Outer754SourceWeight.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.PMFExpectationThreeRegion",
+      "source_path": "Erdos1135/Tao/Renewal/PMFExpectationThreeRegion.lean",
+      "source_sha256": "32c4fcc056f55d136de52279d87c093232c692acc989e139925e1d286511eb2a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.PMFExpectationThreeRegion",
+      "native_path": "Renewal/PMFExpectationThreeRegion.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.PMFIntWindowUnion",
+      "source_path": "Erdos1135/Tao/Renewal/PMFIntWindowUnion.lean",
+      "source_sha256": "db51d0205f0e29e2c334a68b7817161d123a083e61e999df17f82e4f8de2eb96",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.PMFIntWindowUnion",
+      "native_path": "Renewal/PMFIntWindowUnion.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.PathGrowth",
+      "source_path": "Erdos1135/Tao/Renewal/PathGrowth.lean",
+      "source_sha256": "0b950f8007da2b54601b593df397b61e5f5abe0fcc49a946c2cfc0b65993fd91",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.PathGrowth",
+      "native_path": "Renewal/PathGrowth.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78ActiveCover",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78ActiveCover.lean",
+      "source_sha256": "aef7631391a1b3ab7e54f2a65133e4ee7a95739136c01452255c6ac49fd3a45d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.ActiveCover",
+      "native_path": "Renewal/Cases/ActiveCover.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Boundary",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Boundary.lean",
+      "source_sha256": "eb22727913fbddd8091156b5071d86ccd50e9f55b5577c267c7253cc3ffcda39",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Boundary",
+      "native_path": "Renewal/Cases/Boundary.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case1Scalar",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case1Scalar.lean",
+      "source_sha256": "3ed22dbc823aaef04898fe154ac8c043807b704011b11d3cd181401018c87474",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.One.Scalar",
+      "native_path": "Renewal/Cases/One/Scalar.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case1White",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case1White.lean",
+      "source_sha256": "a3247039004192f706df15ccbf355c51ec46205c854721ab56107ffe295ff2b6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.One.White",
+      "native_path": "Renewal/Cases/One/White.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case2Discount",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case2Discount.lean",
+      "source_sha256": "5299d660d9083b17d3e7cd3c74990481f12c34f621924cf8f50f38a3a5ad64dc",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Discount",
+      "native_path": "Renewal/Cases/Two/Discount.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case2EndpointSplit",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case2EndpointSplit.lean",
+      "source_sha256": "ca353f9b196e19a87e4e6f946adc38560f91e1b7ebf3cab518ba2d29bfdd0560",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.EndpointSplit",
+      "native_path": "Renewal/Cases/Two/EndpointSplit.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case2Expectation",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case2Expectation.lean",
+      "source_sha256": "32ca5f984f014274f488430f49f1e58728a4eba84b658d54f2b33cb6eed936b4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Expectation",
+      "native_path": "Renewal/Cases/Two/Expectation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case2Geometry",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case2Geometry.lean",
+      "source_sha256": "88e1c3ac19569665adef39709e5f708984c2a0bc9b4e30ef46eec0db39f9275b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Geometry",
+      "native_path": "Renewal/Cases/Two/Geometry.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case2MomentScalar",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case2MomentScalar.lean",
+      "source_sha256": "1dab0bf8d2dc00ccba3c54177eedc542bbf5556fae15bb00208fcd32c73b1288",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.MomentScalar",
+      "native_path": "Renewal/Cases/Two/MomentScalar.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case2Pointwise",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case2Pointwise.lean",
+      "source_sha256": "5a23e8c5265f98583ea995fe1f3ca7d8f6532dddce3bd60e8bfeb5cb4f75389f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Pointwise",
+      "native_path": "Renewal/Cases/Two/Pointwise.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3BaseKcutFiniteSum",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3BaseKcutFiniteSum.lean",
+      "source_sha256": "a4dc9f5f37a14c2893483a9958edcb3dce9023fb7c9ccc7e06ca591e4ca8a464",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.BaseKcutFiniteSum",
+      "native_path": "Renewal/Cases/Three/BaseKcutFiniteSum.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3CutoffAlignment",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3CutoffAlignment.lean",
+      "source_sha256": "3d56d5b7c218d6f90994c9fb61a90779271980593ea999d003f1c20d38fad101",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.CutoffAlignment",
+      "native_path": "Renewal/Cases/Three/CutoffAlignment.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3EStarSupportProducer",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3EStarSupportProducer.lean",
+      "source_sha256": "5d4225cade4cd5d13d6d50ad1cdcad8b514a1cdba6ee578f031c055d9f6dd7e4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.EStarSupportProducer",
+      "native_path": "Renewal/Cases/Three/EStarSupportProducer.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3Event",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3Event.lean",
+      "source_sha256": "806aad3b1200f2d0cfaa1b17faa4b9fb30f978f66f725fddbd5362dde1241558",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.Event",
+      "native_path": "Renewal/Cases/Three/Event.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3EventualScale",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3EventualScale.lean",
+      "source_sha256": "815f5b5fdb5fefa4db618eff85979cdd9fa733a8adfef22b20cdf5dd48ee9984",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.EventualScale",
+      "native_path": "Renewal/Cases/Three/EventualScale.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3FixedParameters",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3FixedParameters.lean",
+      "source_sha256": "76283716d7369009497083d7cf30a55005731f78947933b2ca5cddc55709f58b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.FixedParameters",
+      "native_path": "Renewal/Cases/Three/FixedParameters.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3PriorityScalar",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3PriorityScalar.lean",
+      "source_sha256": "cf9b451b5e12c0111fa5f343db882f9dd8f53754a20fe8bc79c2c49bf6bda34d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.PriorityScalar",
+      "native_path": "Renewal/Cases/Three/PriorityScalar.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3Stopping",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3Stopping.lean",
+      "source_sha256": "c7564ab6fe9a90a406e7410805115315acb7feb08617898c4e7264762fce588a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.Stopping",
+      "native_path": "Renewal/Cases/Three/Stopping.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Case3TriangleExit",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Case3TriangleExit.lean",
+      "source_sha256": "dbf9f626138bdc6961a9cc633bd9b15da8bc33ba6681e82469ca03cc1178bb0c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.TriangleExit",
+      "native_path": "Renewal/Cases/Three/TriangleExit.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78CaseAssembly",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78CaseAssembly.lean",
+      "source_sha256": "eb5794108e102f7a170d3ccc955dddbb24b4cc5471d23f90c0fb310bb0cc00fa",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.CaseAssembly",
+      "native_path": "Renewal/Cases/CaseAssembly.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Pointwise737",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Pointwise737.lean",
+      "source_sha256": "a911e20dc373ddf400f4d9877c9831e2d813e8ce5b97afb4ba5820a5e586a444",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Pointwise737",
+      "native_path": "Renewal/Cases/Pointwise737.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.Prop78Threshold",
+      "source_path": "Erdos1135/Tao/Renewal/Prop78Threshold.lean",
+      "source_sha256": "9332df5ac63b37a18e0d48861397ed40549e47ee8beced372149f3275f1a30ee",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Threshold",
+      "native_path": "Renewal/Cases/Threshold.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QActualLimit",
+      "source_path": "Erdos1135/Tao/Renewal/QActualLimit.lean",
+      "source_sha256": "aea63e7863e5dedfa1501eb83f060399cc1808fdca763e78e1b73e6f2b3e2986",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.ActualLimit",
+      "native_path": "Renewal/Recursion/ActualLimit.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QActualRecursion",
+      "source_path": "Erdos1135/Tao/Renewal/QActualRecursion.lean",
+      "source_sha256": "93dac49e927330f3525d4072295f3fcabcde95f6ca4d07dc1660d1e8596b7953",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.ActualRecursion",
+      "native_path": "Renewal/Recursion/ActualRecursion.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshCloseout",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshCloseout.lean",
+      "source_sha256": "5e52b7f348908a182cc7b18bdfe8da7d2ef6483002732e92abaee635cdfa06e4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Closeout",
+      "native_path": "Renewal/FreshEndpoint/Closeout.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshCount",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshCount.lean",
+      "source_sha256": "9e5f77b134acc4f4e81cf84874fe7cabb9e0d3a3c57ef837a150d643c908c7f0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Count",
+      "native_path": "Renewal/FreshEndpoint/Count.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshDomain",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshDomain.lean",
+      "source_sha256": "a87529df98517ae36486ad6fe2995a678d28f43f3e46e72125ef21fce5fec8fb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Domain",
+      "native_path": "Renewal/FreshEndpoint/Domain.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEStarCountable",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEStarCountable.lean",
+      "source_sha256": "b2093d139ca989cb901c7b6476f76792226068f441f9353211b384aee5b51366",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarCountable",
+      "native_path": "Renewal/FreshEndpoint/EStarCountable.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEStarEprime",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEStarEprime.lean",
+      "source_sha256": "273d8eb2bf49125dc692810b8b2315973483a85af7ea4235a5576df5856eded0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarEprime",
+      "native_path": "Renewal/FreshEndpoint/EStarEprime.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEStarFiber",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEStarFiber.lean",
+      "source_sha256": "3fdd48adeae44868fc237c3b4f8e61d0b155265d62f46b5d2f2d1fa953b9950e",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarFiber",
+      "native_path": "Renewal/FreshEndpoint/EStarFiber.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEStarMass",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEStarMass.lean",
+      "source_sha256": "3b79011c48af544b16dc20a78dd30a6978c767207853c326a5a337901869c75c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarMass",
+      "native_path": "Renewal/FreshEndpoint/EStarMass.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEStarUniform",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEStarUniform.lean",
+      "source_sha256": "24a2d1ecfd3090bfb624d3b6ca6e7687f3180523e6939b8b4110545a176cc6f9",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarUniform",
+      "native_path": "Renewal/FreshEndpoint/EStarUniform.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEprimeFourTail",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEprimeFourTail.lean",
+      "source_sha256": "303e693ea84e666755a1d6bed5122f18b03be4e93d6f0feacceb18b88ba62c88",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeFourTail",
+      "native_path": "Renewal/FreshEndpoint/EprimeFourTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEprimeHorizontalTail",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEprimeHorizontalTail.lean",
+      "source_sha256": "b30b24bafffbd569e7bb3588dd59250eb6d48b00ec6928fcb96a6362231717ec",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeHorizontalTail",
+      "native_path": "Renewal/FreshEndpoint/EprimeHorizontalTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEprimeMarginalMass",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEprimeMarginalMass.lean",
+      "source_sha256": "2c936b7ded38f0c23c587495d1f5c94f401ea737afb154b4943ee482492a00d4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeMarginalMass",
+      "native_path": "Renewal/FreshEndpoint/EprimeMarginalMass.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEprimeMasterWidth",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEprimeMasterWidth.lean",
+      "source_sha256": "a22e8d32ed656de85b1a25858d20cbefb4ca2d0e47e352a1905ad3ab66ae1a14",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeMasterWidth",
+      "native_path": "Renewal/FreshEndpoint/EprimeMasterWidth.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshMarginals",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshMarginals.lean",
+      "source_sha256": "d0c92e2a82f352e47b58c66f29365329219b5a3fe1e67cdc9960e6a3d743ee92",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Marginals",
+      "native_path": "Renewal/FreshEndpoint/Marginals.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshMiddleMass",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshMiddleMass.lean",
+      "source_sha256": "e3049854665fc019bcc433a795cadb0a05551e0135bd5728823208e0419d8fdb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.MiddleMass",
+      "native_path": "Renewal/FreshEndpoint/MiddleMass.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOuterBadJ",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOuterBadJ.lean",
+      "source_sha256": "083bc31400445a7b1ea652f322e32d7f8b5c0055fd3da24e8ea835cb4a032ffd",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OuterBadJ",
+      "native_path": "Renewal/FreshEndpoint/OuterBadJ.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOuterBadJBoundary",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOuterBadJBoundary.lean",
+      "source_sha256": "ef54510dcceb0673ddcbe698687fd80e2007460930e4ceef9304ad459ea17678",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OuterBadJBoundary",
+      "native_path": "Renewal/FreshEndpoint/OuterBadJBoundary.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeBoundary",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeBoundary.lean",
+      "source_sha256": "a77f2ab844acd13e07b0a0086e8ab505fcd48a13815da7fe0a7bcd7ae92bf407",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeBoundary",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeBoundary.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeBudget",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeBudget.lean",
+      "source_sha256": "a8e824437ce7228e5a5c0847395660368312513d9a44ca2eab77d9ac8c35d066",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeBudget",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeBudget.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeFiber",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeFiber.lean",
+      "source_sha256": "66f174008d491e8d7d910f33b0dfd271670ce85d91e6b8e218e6a13e0793add2",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeFiber",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeFiber.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeHorizontal",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeHorizontal.lean",
+      "source_sha256": "d90313a7aa7a20d6e4caf1ac0499cd40501e08e10bc2db3eb2ae6473ab0f0ef6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeHorizontal",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeHorizontal.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeNative",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeNative.lean",
+      "source_sha256": "31353f1cd37d32c0af60b7e287bd690917ab9c21b1ff42cf01f6ef2c80dc3668",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeNative",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeNative.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeNearSigma",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeNearSigma.lean",
+      "source_sha256": "bfcab08be426cdc9dcdf76e90c0c54bef191f363da5499d550a850119a1a7157",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeNearSigma",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeNearSigma.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeScalar",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeScalar.lean",
+      "source_sha256": "a77c605833d9a285bdb033aade22e594cc03527e7ccdd3e1ca1b527bc07e846c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeScalar",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeScalar.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeSourceMargin",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeSourceMargin.lean",
+      "source_sha256": "c348a64021a04eb9995800bbeb354ac72ec271391d85f4ac0da932e0cc49ed5c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeSourceMargin",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeSourceMargin.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeSourceWidth",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeSourceWidth.lean",
+      "source_sha256": "8cdd147837b7e0fe4e85669090e7e92f867e4496ef62ce19c7bc89de012cb3ff",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeSourceWidth",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeSourceWidth.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeWidth",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeWidth.lean",
+      "source_sha256": "03617035e62bcc054c17d1ac6f85d44ee83a60028b5e38e0a5e50b5600535f2d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeWidth",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeWidth.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeWindow",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeWindow.lean",
+      "source_sha256": "45c71f2d526fccc7f213a46c314c5ea07f0cf9818352fe69b9d96fcbd968be46",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeWindow",
+      "native_path": "Renewal/FreshEndpoint/OutsideEprimeWindow.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshPairFSlack",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshPairFSlack.lean",
+      "source_sha256": "3fecd4a571741bef3ca8b122f94d385b17b10407a2b8ce11605fba19eec808a4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.PairFSlack",
+      "native_path": "Renewal/FreshEndpoint/PairFSlack.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshPriorityPartition",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshPriorityPartition.lean",
+      "source_sha256": "6c24c02c41ec2d71ddeccc0f098f0121094ff01d3aad7acc6cb54178a3eab94d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.PriorityPartition",
+      "native_path": "Renewal/FreshEndpoint/PriorityPartition.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshSupport",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshSupport.lean",
+      "source_sha256": "1959d0adc95d8b6fa39776ed04d8c0b79e286ca43f19c82b4e71d3aa02cd2d07",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Support",
+      "native_path": "Renewal/FreshEndpoint/Support.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshSurvival",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshSurvival.lean",
+      "source_sha256": "2fbd39d448edb18b1d361f7809daa51504c374a875372156eb8aefc0e2ab2037",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Survival",
+      "native_path": "Renewal/FreshEndpoint/Survival.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshTower",
+      "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshTower.lean",
+      "source_sha256": "e0800825936de544af8f6f2ead9a2c563b1f40e235a08700bf0fbc6fb790358a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Tower",
+      "native_path": "Renewal/FreshEndpoint/Tower.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QExpectation",
+      "source_path": "Erdos1135/Tao/Renewal/QExpectation.lean",
+      "source_sha256": "8ac2a03ed4b2b2fa98185e4e7c9ceed485e182650f71097a4206cc4536c3eacf",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.Expectation",
+      "native_path": "Renewal/Recursion/Expectation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QFinite",
+      "source_path": "Erdos1135/Tao/Renewal/QFinite.lean",
+      "source_sha256": "b5acc83181dfe1d4c081c65cb404d2c9ded27c2af481904ab1b5c7a3947c726a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.Finite",
+      "native_path": "Renewal/Recursion/Finite.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QFiniteApprox",
+      "source_path": "Erdos1135/Tao/Renewal/QFiniteApprox.lean",
+      "source_sha256": "0030f02b74e9b8da4bab942e3015817c199ed09976e5a0f7bc07403336ec70d6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.FiniteApprox",
+      "native_path": "Renewal/Recursion/FiniteApprox.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QFiniteIteration",
+      "source_path": "Erdos1135/Tao/Renewal/QFiniteIteration.lean",
+      "source_sha256": "8374ccdb492fc7105a1f5b326aac28a3af4dba733b49fe3c5252870fc142a1a0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.FiniteIteration",
+      "native_path": "Renewal/Recursion/FiniteIteration.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QPrefixFactor",
+      "source_path": "Erdos1135/Tao/Renewal/QPrefixFactor.lean",
+      "source_sha256": "7d542c1894f3a75a2f66e8f4149f7d8cce8d24161f269af9c9003297f5ed94a3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.PrefixFactor",
+      "native_path": "Renewal/Recursion/PrefixFactor.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QStoppedApprox",
+      "source_path": "Erdos1135/Tao/Renewal/QStoppedApprox.lean",
+      "source_sha256": "b4dc9df6cd33ba39cabad2e56ebb38b88bf7877812492c7c2059bc2aa5f37627",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.StoppedApprox",
+      "native_path": "Renewal/Recursion/StoppedApprox.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QStoppedEndpoint",
+      "source_path": "Erdos1135/Tao/Renewal/QStoppedEndpoint.lean",
+      "source_sha256": "d7175e66ca4b0bd3b9b1401eb135c9ebb65f5c01145c1a725a8a55660143e7b4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.StoppedEndpoint",
+      "native_path": "Renewal/Recursion/StoppedEndpoint.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QmHorizontalNormalization",
+      "source_path": "Erdos1135/Tao/Renewal/QmHorizontalNormalization.lean",
+      "source_sha256": "aff5b27547674353d4f7d7e328e04bce9e3cabb6295cd06669877f2140e9c3b7",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.QmHorizontalNormalization",
+      "native_path": "Renewal/Recursion/QmHorizontalNormalization.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.QmStatement",
+      "source_path": "Erdos1135/Tao/Renewal/QmStatement.lean",
+      "source_sha256": "7a1abd72a5e8d805f098f7aee01a17d449a7cd7771d1af48bcef45d57b9fec6d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.QmStatement",
+      "native_path": "Renewal/Recursion/QmStatement.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.RenewalPathBasic",
+      "source_path": "Erdos1135/Tao/Renewal/RenewalPathBasic.lean",
+      "source_sha256": "b509ed93bff7ec59c06c46c9d6948168578d5372432011fced8c34cfe5395b90",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Paths.Basic",
+      "native_path": "Renewal/Paths/Basic.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SeparatedWindowFlattening",
+      "source_path": "Erdos1135/Tao/Renewal/SeparatedWindowFlattening.lean",
+      "source_sha256": "5aba44617cedc799a216d398dbcf1556089b6a955be4f223539b02efebf9f7ea",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SeparatedWindow.Flattening",
+      "native_path": "Renewal/SeparatedWindow/Flattening.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SeparatedWindowGeometry",
+      "source_path": "Erdos1135/Tao/Renewal/SeparatedWindowGeometry.lean",
+      "source_sha256": "6c1d3d71017336dc186a774aba0cbb33a70a626578cfb44480ce53cfdd69026a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SeparatedWindow.Geometry",
+      "native_path": "Renewal/SeparatedWindow/Geometry.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SeparatedWindowSum",
+      "source_path": "Erdos1135/Tao/Renewal/SeparatedWindowSum.lean",
+      "source_sha256": "a0b608c87510fcb353c54d8ab985ae89b03dc9c1264c9730ce4d98e46fcdaa26",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SeparatedWindow.Sum",
+      "native_path": "Renewal/SeparatedWindow/Sum.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SourceActualQ",
+      "source_path": "Erdos1135/Tao/Renewal/SourceActualQ.lean",
+      "source_sha256": "ae75554fb6acd047e794400ec897367cb333b67210b11475639a25fe930cc212",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceActualQ",
+      "native_path": "Renewal/SourceActualQ.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SourceActualQIteration",
+      "source_path": "Erdos1135/Tao/Renewal/SourceActualQIteration.lean",
+      "source_sha256": "8b328d26e6db7bde0514a338e59a5f3831d8787baf7e7179d5aff87cc6734977",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceActualQIteration",
+      "native_path": "Renewal/SourceActualQIteration.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SourceCutoffStabilization",
+      "source_path": "Erdos1135/Tao/Renewal/SourceCutoffStabilization.lean",
+      "source_sha256": "919e74b56d16d999f67d03accd39b1920e7cc3e86d303a252569f334959bca30",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceCutoffStabilization",
+      "native_path": "Renewal/SourceCutoffStabilization.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SourceListBridge",
+      "source_path": "Erdos1135/Tao/Renewal/SourceListBridge.lean",
+      "source_sha256": "25d0bf78141c45cc1952802fb807c4afe6ea806c3f3c98290120ea096c915e71",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceListBridge",
+      "native_path": "Renewal/SourceListBridge.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.SourceRegeneration",
+      "source_path": "Erdos1135/Tao/Renewal/SourceRegeneration.lean",
+      "source_sha256": "fc1c78923a3db8bc818feefea983438ec2ceb3f66d864cc7bc47fda3e36fc1f1",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceRegeneration",
+      "native_path": "Renewal/SourceRegeneration.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Renewal.VerticalFirstPassageBasic",
+      "source_path": "Erdos1135/Tao/Renewal/VerticalFirstPassageBasic.lean",
+      "source_sha256": "b670459a915e0a7ff18a4cd0e32670fe7b2f671bcb3a2753870ec3cf58ffaf8c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.VerticalFirstPassageBasic",
+      "native_path": "Renewal/VerticalFirstPassageBasic.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section5.AffineSourceLaw",
+      "source_path": "Erdos1135/Tao/Section5/AffineSourceLaw.lean",
+      "source_sha256": "039dcc8970036e6216776fc5bda9643c725f983cc6abaf8f519b582d5bbf816a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.SourceLaws.AffineSourceLaw",
+      "native_path": "Syracuse/SourceLaws/AffineSourceLaw.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section5.EndpointRatio",
+      "source_path": "Erdos1135/Tao/Section5/EndpointRatio.lean",
+      "source_sha256": "a135aff25bc6bf37e3b272cb4ea3cd1799ec519d0d4782e32f633ac59fd94b61",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.SourceLaws.EndpointRatio",
+      "native_path": "Syracuse/SourceLaws/EndpointRatio.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section5.FiveStepCompression",
+      "source_path": "Erdos1135/Tao/Section5/FiveStepCompression.lean",
+      "source_sha256": "16676e3f607a63fd6b2fbc8e2a0e36ecd4feb2bb3c4b3cf4ebd40ca580d04916",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.SourceLaws.FiveStepCompression",
+      "native_path": "Syracuse/SourceLaws/FiveStepCompression.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.AdjacentOneStep",
+      "source_path": "Erdos1135/Tao/Section6/AdjacentOneStep.lean",
+      "source_sha256": "8c84675d6a7d63e6395263b63944c8c5eed15db300c37d0f9ad845b27132a40b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AdjacentOneStep",
+      "native_path": "Mixing/AdjacentOneStep.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.AdjacentTelescope",
+      "source_path": "Erdos1135/Tao/Section6/AdjacentTelescope.lean",
+      "source_sha256": "959e7acf3929306646ade6272c5f7ba3d7c0b41f79c9889068adda45ac712f12",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AdjacentTelescope",
+      "native_path": "Mixing/AdjacentTelescope.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.AmbientOffsetAppend",
+      "source_path": "Erdos1135/Tao/Section6/AmbientOffsetAppend.lean",
+      "source_sha256": "75f4e705c60dae84da42362b1c4ff44daebdcbda40e4b11299023fd598a36570",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AmbientOffsetAppend",
+      "native_path": "Mixing/AmbientOffsetAppend.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.AmbientTailDFT",
+      "source_path": "Erdos1135/Tao/Section6/AmbientTailDFT.lean",
+      "source_sha256": "4170caac0428cb347e7b3356ab074ba556c6e8ba5a084ee6c15f738ca6cc3c46",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AmbientTailDFT",
+      "native_path": "Mixing/AmbientTailDFT.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.AmbientTailDecay",
+      "source_path": "Erdos1135/Tao/Section6/AmbientTailDecay.lean",
+      "source_sha256": "27c9028ee667e2f6bcc1206034a542b5895fbcc549d8cca111c367d64c368bd0",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AmbientTailDecay",
+      "native_path": "Mixing/AmbientTailDecay.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.ConductorDFT",
+      "source_path": "Erdos1135/Tao/Section6/ConductorDFT.lean",
+      "source_sha256": "98d0a2e6f6cde4ae169c6d9b406983ee6a564ae66ae0a16b5f71bded8e8e4632",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorDFT",
+      "native_path": "Mixing/ConductorDFT.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.ConductorFrequency",
+      "source_path": "Erdos1135/Tao/Section6/ConductorFrequency.lean",
+      "source_sha256": "167590572fcb4585b8aa375021caa1dacd996a8e0c1bbb0aa7d20bb6a2c26e4b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorFrequency",
+      "native_path": "Mixing/ConductorFrequency.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.ConductorIndex",
+      "source_path": "Erdos1135/Tao/Section6/ConductorIndex.lean",
+      "source_sha256": "14ab0129a83c066e433e775446fe180282fd52b8de7859e0142690e29a8e437d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorIndex",
+      "native_path": "Mixing/ConductorIndex.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.ConductorProjectivity",
+      "source_path": "Erdos1135/Tao/Section6/ConductorProjectivity.lean",
+      "source_sha256": "c152c14fbfa1551eae7b2e97e8996ad8f040116257b3cae3cae4ec2ba8317486",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorProjectivity",
+      "native_path": "Mixing/ConductorProjectivity.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.Cor63HeadPrefix",
+      "source_path": "Erdos1135/Tao/Section6/Cor63HeadPrefix.lean",
+      "source_sha256": "b08b33d06eb314684508f057243e7a1b569b9eb5ff5687b55332d29e20c73230",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Cor63HeadPrefix",
+      "native_path": "Mixing/Cor63HeadPrefix.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.Corollary63",
+      "source_path": "Erdos1135/Tao/Section6/Corollary63.lean",
+      "source_sha256": "4ff57f86b370edae7d3d044206e5e782f936fd6e9c21cfc698ad45fa81ae235a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Corollary63",
+      "native_path": "Mixing/Corollary63.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.EventAggregation",
+      "source_path": "Erdos1135/Tao/Section6/EventAggregation.lean",
+      "source_sha256": "bee5e8551f42a564ce558d3f0e33e7c27186c92af68cecc0bc65dfeb1d290e43",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.EventAggregation",
+      "native_path": "Mixing/EventAggregation.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.FiberAverageDFT",
+      "source_path": "Erdos1135/Tao/Section6/FiberAverageDFT.lean",
+      "source_sha256": "2f28a5eed88677391f0024d8710d412f35966051b7bb6ef0f163b161c8fdb20f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiberAverageDFT",
+      "native_path": "Mixing/FiberAverageDFT.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.FiniteFourierCollision",
+      "source_path": "Erdos1135/Tao/Section6/FiniteFourierCollision.lean",
+      "source_sha256": "e0f32c511983843c757151d1431275c4826c761906916926a387904324f7937b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiniteFourierCollision",
+      "native_path": "Mixing/FiniteFourierCollision.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.FiniteFourierConvolution",
+      "source_path": "Erdos1135/Tao/Section6/FiniteFourierConvolution.lean",
+      "source_sha256": "a14cffa58be726c50cbd06c4a4bcbbf8b4a203ff2c834f01b7f42997fc1aab9c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiniteFourierConvolution",
+      "native_path": "Mixing/FiniteFourierConvolution.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.FiniteFourierParseval",
+      "source_path": "Erdos1135/Tao/Section6/FiniteFourierParseval.lean",
+      "source_sha256": "694c8c3e22e950a12cd72d01f851db2e6dc622d1cce53d5430d6ca919723669b",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiniteFourierParseval",
+      "native_path": "Mixing/FiniteFourierParseval.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.FirstCrossingPartition",
+      "source_path": "Erdos1135/Tao/Section6/FirstCrossingPartition.lean",
+      "source_sha256": "286aafc39555a306b664c92b6e10d585a1760e973c51e09853c77e6b996c3c3d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FirstCrossingPartition",
+      "native_path": "Mixing/FirstCrossingPartition.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.FixedAmbientSlice",
+      "source_path": "Erdos1135/Tao/Section6/FixedAmbientSlice.lean",
+      "source_sha256": "357c56707318486ead5d59f2ba6728c05c82cfaa1c35b01efe5708e1e73c0dac",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FixedAmbientSlice",
+      "native_path": "Mixing/FixedAmbientSlice.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.FixedSliceCollision",
+      "source_path": "Erdos1135/Tao/Section6/FixedSliceCollision.lean",
+      "source_sha256": "5d62ee1141473e37d2a3d3d3f8fced27738ea106d718f9bc7d9f933150ea3942",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FixedSliceCollision",
+      "native_path": "Mixing/FixedSliceCollision.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.GatePartition",
+      "source_path": "Erdos1135/Tao/Section6/GatePartition.lean",
+      "source_sha256": "ec41c12a081ad1ab53f2b491aef9e28d9cc351d7dd0b76eb7c24cd53807d1a1c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GatePartition",
+      "native_path": "Mixing/GatePartition.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.GatedSourceConvolution",
+      "source_path": "Erdos1135/Tao/Section6/GatedSourceConvolution.lean",
+      "source_sha256": "04441e299202fe4fdd881e33a46406ec68a85bac6df5f252b1e724dad3550734",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GatedSourceConvolution",
+      "native_path": "Mixing/GatedSourceConvolution.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.Geom2IntervalConcentration",
+      "source_path": "Erdos1135/Tao/Section6/Geom2IntervalConcentration.lean",
+      "source_sha256": "645919112f6eddd640de9f3a395ebe36cbd08eab462909cfbf2da14fbec1ca62",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Geom2IntervalConcentration",
+      "native_path": "Mixing/Geom2IntervalConcentration.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.GlobalOscillationBound",
+      "source_path": "Erdos1135/Tao/Section6/GlobalOscillationBound.lean",
+      "source_sha256": "9dda0242a55c40c7978cffaad0bb736fc3f8d70d56d37d57db94d5bd89708f3c",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GlobalOscillationBound",
+      "native_path": "Mixing/GlobalOscillationBound.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.GlobalTypicalEvent",
+      "source_path": "Erdos1135/Tao/Section6/GlobalTypicalEvent.lean",
+      "source_sha256": "cb2ebdb5da67de6f20433512fd8a6aff37e3ec6db63bcde463e0571c5bb0a332",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GlobalTypicalEvent",
+      "native_path": "Mixing/GlobalTypicalEvent.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.HeadEntropyScalar",
+      "source_path": "Erdos1135/Tao/Section6/HeadEntropyScalar.lean",
+      "source_sha256": "b0fba47a5de435060d20fefd87b43b7f84cb9980615f3156ea742182b3aa9034",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadEntropyScalar",
+      "native_path": "Mixing/HeadEntropyScalar.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.HeadGate",
+      "source_path": "Erdos1135/Tao/Section6/HeadGate.lean",
+      "source_sha256": "3701ab94e20d8487f6c9b4dd976e6b5eec1988fc8599a44d0f712c4a6d718bec",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadGate",
+      "native_path": "Mixing/HeadGate.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.HeadGateIndex",
+      "source_path": "Erdos1135/Tao/Section6/HeadGateIndex.lean",
+      "source_sha256": "e83ab2b2451775eadbb84178ffb0d2ecdae7d0c852246bd439c5050873b1f041",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadGateIndex",
+      "native_path": "Mixing/HeadGateIndex.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.HeadGateLocalization",
+      "source_path": "Erdos1135/Tao/Section6/HeadGateLocalization.lean",
+      "source_sha256": "8e7c8f759d16c53bd29166dd7f8c39d99924a9d144b4a0a20d4cfc5623ff4a8a",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadGateLocalization",
+      "native_path": "Mixing/HeadGateLocalization.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.HeadSubmass",
+      "source_path": "Erdos1135/Tao/Section6/HeadSubmass.lean",
+      "source_sha256": "cf1263768d048d40d66c8e747db956ff8e15d79001d1d61c2ef86c06d55d28e7",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadSubmass",
+      "native_path": "Mixing/HeadSubmass.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.HighRegimeAllScale",
+      "source_path": "Erdos1135/Tao/Section6/HighRegimeAllScale.lean",
+      "source_sha256": "b495df831a62c90a26d57aeeb220c0733fb2fd5bf5d1836f4f4bbe55661dc0d1",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HighRegimeAllScale",
+      "native_path": "Mixing/HighRegimeAllScale.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.HighRegimeMixing",
+      "source_path": "Erdos1135/Tao/Section6/HighRegimeMixing.lean",
+      "source_sha256": "d01280524a62bdf9be018cd71a65f688752c701b857b2a85737361e1fa06ff6d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HighRegimeMixing",
+      "native_path": "Mixing/HighRegimeMixing.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.InversePowerTail",
+      "source_path": "Erdos1135/Tao/Section6/InversePowerTail.lean",
+      "source_sha256": "dab9115e52f9ab4cfe2a227e9e6d4912ff1d13687d7723fa08a9726d9b0295e3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.InversePowerTail",
+      "native_path": "Mixing/InversePowerTail.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.ModulusProjection",
+      "source_path": "Erdos1135/Tao/Section6/ModulusProjection.lean",
+      "source_sha256": "bc88dcf64e1a19d7124656135de975aed43c42a614d9460f0a09a3552643e773",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ModulusProjection",
+      "native_path": "Mixing/ModulusProjection.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.OptionHeadTailConvolution",
+      "source_path": "Erdos1135/Tao/Section6/OptionHeadTailConvolution.lean",
+      "source_sha256": "6dd6d8e9037c3897b3b380d7ce54f34fdb2f9c76ab2fd32b1531b41373f79410",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.OptionHeadTailConvolution",
+      "native_path": "Mixing/OptionHeadTailConvolution.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.Prop114Assembly",
+      "source_path": "Erdos1135/Tao/Section6/Prop114Assembly.lean",
+      "source_sha256": "0e5aac15222536f60e7f2d5d2dfda6066a4e05710172ebae03adeb73cbd9fb14",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Prop114Assembly",
+      "native_path": "Mixing/Prop114Assembly.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Section6.UniformLift",
+      "source_path": "Erdos1135/Tao/Section6/UniformLift.lean",
+      "source_sha256": "e79628d63f7f72c05db63b5b784b43c00850a41d124ace1e3efa8690cca0b083",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.UniformLift",
+      "native_path": "Mixing/UniformLift.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.Affine",
+      "source_path": "Erdos1135/Tao/Syracuse/Affine.lean",
+      "source_sha256": "06a2f9aa999e96cb95bfd2cc64d71528d16965ed37e6623a40ae6116062798ae",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Affine",
+      "native_path": "Syracuse/Affine.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.AffineEnvelope",
+      "source_path": "Erdos1135/Tao/Syracuse/AffineEnvelope.lean",
+      "source_sha256": "53a558567aa9301a406f19811a111f755f52316a3f2762eba99a0e41e83d9a63",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineEnvelope",
+      "native_path": "Syracuse/AffineEnvelope.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.AffineOdd",
+      "source_path": "Erdos1135/Tao/Syracuse/AffineOdd.lean",
+      "source_sha256": "9e8123d7e6a943cea3da80d789bc9323e2aea08f3ecc2910cee17d0cf92b6570",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineOdd",
+      "native_path": "Syracuse/AffineOdd.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.AffineResidue",
+      "source_path": "Erdos1135/Tao/Syracuse/AffineResidue.lean",
+      "source_sha256": "df448feb7c3f06159c3d4798e1ba1feda108775d6c66f1a19ce610f19856dbd3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineResidue",
+      "native_path": "Syracuse/AffineResidue.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.AffineReverse",
+      "source_path": "Erdos1135/Tao/Syracuse/AffineReverse.lean",
+      "source_sha256": "d3ecd26c44de0eba086b849c87f7684068dc3df60d359e283a41179cdfed5468",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineReverse",
+      "native_path": "Syracuse/AffineReverse.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.AffineTrajectory",
+      "source_path": "Erdos1135/Tao/Syracuse/AffineTrajectory.lean",
+      "source_sha256": "dd37ad55df2f2a60001a57be07302d937d0632e32d196387f80f2a1d76c358c4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineTrajectory",
+      "native_path": "Syracuse/AffineTrajectory.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.Basic",
+      "source_path": "Erdos1135/Tao/Syracuse/Basic.lean",
+      "source_sha256": "fafec12689630a30946586513f5e51c350f94002dea430f2a182f44921fdc341",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Basic",
+      "native_path": "Syracuse/Basic.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.CollatzBridge",
+      "source_path": "Erdos1135/Tao/Syracuse/CollatzBridge.lean",
+      "source_sha256": "7252a1f2f500289b99adf15e817eea6b075998164448beafe8e5ca2be38b9fad",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.OrdinaryBridge",
+      "native_path": "Time/OrdinaryBridge.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.Defs",
+      "source_path": "Erdos1135/Tao/Syracuse/Defs.lean",
+      "source_sha256": "6a061710b03e35fcc7bea522e96aa634afdc68492f7055124315abb0b08a9f72",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Defs",
+      "native_path": "Syracuse/Defs.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.FirstPassageInterval",
+      "source_path": "Erdos1135/Tao/Syracuse/FirstPassageInterval.lean",
+      "source_sha256": "183d1bb1d28fb4de11cb2130fe831952185c8e8fe6ae912c201e3849d9f476e3",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.FirstPassageInterval",
+      "native_path": "Syracuse/FirstPassageInterval.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.LogTimeCollatzBridge",
+      "source_path": "Erdos1135/Tao/Syracuse/LogTimeCollatzBridge.lean",
+      "source_sha256": "ddb92897fba1d4a40720f4e1c834d17bb5d354d6f0f159506c99609588e59684",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.LogTimeBridge",
+      "native_path": "Time/LogTimeBridge.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.OddSource",
+      "source_path": "Erdos1135/Tao/Syracuse/OddSource.lean",
+      "source_sha256": "df5fa6a8aa7ac9e8e10e2981caa0faf7575590937b4e9d87e43dbadeca7ff5c4",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.OddSource",
+      "native_path": "Syracuse/OddSource.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.OffsetInjectivity",
+      "source_path": "Erdos1135/Tao/Syracuse/OffsetInjectivity.lean",
+      "source_sha256": "97dd716abdf6d667d954c063b7beb0156a8d3d34e4ca42466d70d9de8ed925e6",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.OffsetInjectivity",
+      "native_path": "Syracuse/OffsetInjectivity.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.ParityBridge",
+      "source_path": "Erdos1135/Tao/Syracuse/ParityBridge.lean",
+      "source_sha256": "35c35240788a53005055a61fe60a30c89b080f22404c2d963c17e693c5b7fc0f",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.ParityBridge",
+      "native_path": "Syracuse/ParityBridge.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.Syrac",
+      "source_path": "Erdos1135/Tao/Syracuse/Syrac.lean",
+      "source_sha256": "57266b4ae52def9c4f8d9348a4a6891cc15e87f72d2aff5b1952d6a27109c536",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Syrac",
+      "native_path": "Syracuse/Syrac.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.TruncatedValuationPacking",
+      "source_path": "Erdos1135/Tao/Syracuse/TruncatedValuationPacking.lean",
+      "source_sha256": "46c25fdbe6c3f6dc3b76d4a9b99d248cc9ac2de31f4bf7bd2f45f17d69572ed7",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.TruncatedValuationPacking",
+      "native_path": "Syracuse/TruncatedValuationPacking.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.TruncatedValuationTV",
+      "source_path": "Erdos1135/Tao/Syracuse/TruncatedValuationTV.lean",
+      "source_sha256": "0b6c00a4efc0654043b8170708ceb5bf3e9dbdf60822b40b7575a5a6bf89c2eb",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.TruncatedValuationTV",
+      "native_path": "Syracuse/TruncatedValuationTV.lean"
+    },
+    {
+      "source_module": "Erdos1135.Tao.Syracuse.ValuationDistribution",
+      "source_path": "Erdos1135/Tao/Syracuse/ValuationDistribution.lean",
+      "source_sha256": "a765c6aa38b87504514766274f33acfaf0b811f57ab883c1ffecba1745500c97",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.ValuationDistribution",
+      "native_path": "Syracuse/ValuationDistribution.lean"
+    },
+    {
+      "source_module": "Erdos1135.Terras.Core.Defs",
+      "source_path": "Erdos1135/Terras/Core/Defs.lean",
+      "source_sha256": "5d92f90e1b8ced2990fc76cc289dc72c54cbe2f9c29b2708986925b4ab2abae7",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.StandardMap",
+      "native_path": "Basic/Ordinary/StandardMap.lean"
+    },
+    {
+      "source_module": "Erdos1135.Terras.Density.NaturalDensity",
+      "source_path": "Erdos1135/Terras/Density/NaturalDensity.lean",
+      "source_sha256": "eef3c37c806454bf5a8c827a07d593ad05608687b4e538b1541ca50501621454",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Counting.NaturalCount",
+      "native_path": "Basic/Counting/NaturalCount.lean"
+    },
+    {
+      "source_module": "FormalConjectures.Wikipedia.CollatzConjecture",
+      "source_path": "FormalConjectures/Wikipedia/CollatzConjecture.lean",
+      "source_sha256": "8cfb4d394ac25fa6f6b146148d1b09c0cf4d405afda671703f0a00611a88c21d",
+      "native_module": "Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.SourceMap",
+      "native_path": "Basic/Ordinary/SourceMap.lean"
+    }
+  ]
+}

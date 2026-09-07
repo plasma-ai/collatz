@@ -1,13 +1,13 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds
 desc: |
-  Open door: prove density(B) = 0 through L9(d)'s decomposition
-  B = union of PredTree(m) over m in S_V, by uniform upper bounds
-  on alien predecessor trees. No statistics-grade theorem gives any
-  nontrivial density bound on B; the residue-class/scaled-cutoff
-  bound format is insufficient at three identified channels; the
-  live re-aim is a within-window bound plus an excursion-control
-  invariant, and the closing input must be +1-specific.
+  Open door: prove density(B) = 0 through L9(d)'s predecessor-tree
+  decomposition. Mazur gives upper natural density(B) <= 1-c for
+  fixed c > 0; density zero and the required uniform alien-tree
+  upper bounds remain open. The residue-class/scaled-cutoff format
+  is insufficient at three identified channels; the live re-aim is
+  a within-window bound plus an excursion-control invariant, and
+  the closing input must be +1-specific.
 tags: []
 sources: []
 status: open
@@ -29,11 +29,21 @@ No known theorem supplies it: Terras/Everett kill
 {n : sigma_T(n) = infinity} (natural density 0), not B, and the bridge
 of [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]](d) passes only
 through orbit minima; Krasikov-Lagarias's counting bound
-#B(x) <= x - x^{0.84} is asymptotically trivial for this purpose
-(positive lower density of the convergent set is itself open); Tao's
+#B(x) <= x - x^{0.84} is asymptotically trivial for this purpose; Tao's
 almost-all result gives logarithmic density 0 for every moving
 threshold f(n) -> infinity, and B is the constant-threshold case,
 exactly out of its reach.
+
+[[library/mazur_2026_positive_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
+gives a fixed c > 0 such that the set of positive starts reaching 1 has
+lower natural density at least c. Since B is its complement among the
+positive integers, B has upper natural density at most 1-c. This is a
+nontrivial density bound, but it does not give density zero or the
+root-dependent upper bounds required by this door. L9(0) identifies the
+positive convergent starts for ordinary C and shortcut T; this use makes
+no conversion of Mazur's ordinary-step time bound. The native
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+records the source theorem as an author-recorded adaptation, tier 0.
 
 **The exact missing inequality.** By L9(d),
 B = union over m in S_V of PredTree(m) with S_V of natural density 0.
@@ -44,8 +54,9 @@ h summable over every admissible root set with sum < 1, and tail
 control. Membership in PredTree(m) means the ORBIT passes through m --
 excursions above x included, which is the structural sting. All known
 predecessor-tree machinery (Krasikov-Lagarias, Applegate-Lagarias,
-Wirsching) bounds the tree of 1 from BELOW; nothing bounds alien trees
-from ABOVE. A caution that shaped the target: upper density is not
+Wirsching) bounds the tree of 1 from BELOW; it does not supply the
+root-dependent, uniform summable upper bounds on alien trees required
+here. A caution that shaped the target: upper density is not
 countably subadditive, so per-tree density bounds with a convergent sum
 do NOT bound the union's density -- the counting-function form with
 uniform x_0 is what a proof must produce.

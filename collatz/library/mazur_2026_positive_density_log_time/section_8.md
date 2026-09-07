@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Explicit Positive-Density Collatz Convergence in Logarithmic Time,
   version 2, Section 8, equations (8.1)-(8.6).
 created: 2026-09-06T22:00:00Z
-updated: 2026-09-06T22:00:00Z
+updated: 2026-09-07T00:00:00Z
 ---
 
 # Section 8: the explicit density and cutoff recipe
@@ -120,3 +120,21 @@ scale-overlap threshold effective. Applying source charge at scale `Y/32`
 then gives the stated `cY` bound for every integer `Y >= X0`. The selected
 sources retain the complete ordinary-time estimate of
 [[library/mazur_2026_positive_density_log_time/lemma_7_3|Lemma 7.3]].
+
+## Native arithmetic interface
+
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+names the coefficient `Collatz.L715.densityConstant : ℚ` and the threshold
+`Collatz.L715.cutoff : ℕ`. Their
+[Constants.lean](../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean)
+contains finite arithmetic definitions independent of the analytic proof
+modules. The native `Section8/ConstantsBridge.lean` proves equality to the
+adapted native copies of the corrected release's public unit-seed definitions;
+the [source map](../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Attribution/source-map.json)
+ties those copies to the upstream files and their hashes. The bridge separates
+arithmetic values from structures carrying proofs, without replacing the
+coefficient or cutoff by existential witnesses or evaluated approximations.
+The [[library/mazur_2026_positive_density_log_time/formalization|formalization record]]
+explains the pinned `Nat.clog` and `Nat.nthRoot` specifications used for the
+ceiling logarithm and floor sixth root. The claim card records the adaptation's
+verification standing.

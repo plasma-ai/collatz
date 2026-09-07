@@ -1,0 +1,119 @@
+import Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.AllRBound
+
+/-!
+# L715 support: Renewal.Restart.NativeMarkov
+
+Adapted from Lech Mazur (2026),
+`Explicit Positive-Density Collatz Convergence in Logarithmic Time`,
+upstream module `Erdos1135/Tao/Renewal/Lemma79NativeMarkov.lean` (Apache-2.0).
+This excerpt retains selected source declarations, with imports and namespace
+roots changed for the corpus. Retained declaration statements are preserved
+under that relocation. Proof-script adjustments and edits to retained source
+comments are listed in the claim folder's `Attribution/CHANGES.md`; exact edits
+and selection are recorded beside it. Original notices are preserved.
+-/
+
+
+
+/-!
+# Lemma 7.9 Countable Native Markov Bound
+
+This proof leaf turns the native `ENNReal` expectation bound into an event
+bound under `PMF.toOuterMeasure`.  It stays countable and does not pass through
+the finite-`Fintype` real expectation packet used by older Case 3 scaffolding.
+-/
+
+namespace Collatz.L715
+namespace Tao
+
+noncomputable section
+
+open TaoSection7Lemma77
+
+namespace TaoSection7Case3SourceStoppingRun
+namespace Lemma79TailExpectation
+
+/-- Division-free Markov inequality for a native nonnegative PMF payload on
+an arbitrary sample type. -/
+theorem lemma79_pmfToOuterMeasure_gt_mul_le_expectation
+    {Omega : Type*} (mu : PMF Omega)
+    (F : Omega -> ENNReal) (cutoff : ENNReal) :
+    mu.toOuterMeasure {omega | cutoff < F omega} * cutoff ≤
+      lemma79PMFENNExpectation mu F := by
+  let Event : Set Omega := {omega | cutoff < F omega}
+  rw [← lemma79PMFENNExpectation_indicator_one_eq_toOuterMeasure]
+  rw [← lemma79PMFENNExpectation_mul_const]
+  unfold lemma79PMFENNExpectation
+  apply ENNReal.tsum_le_tsum
+  intro omega
+  by_cases hEvent : omega ∈ Event
+  · have hcutoff : cutoff ≤ F omega := le_of_lt hEvent
+    have hmem : cutoff < F omega := by simpa [Event] using hEvent
+    simp only [Set.indicator, Set.mem_setOf_eq, hmem, if_true, one_mul]
+    change mu omega * cutoff ≤ mu omega * F omega
+    exact mul_le_mul_left' hcutoff _
+  · have hnot : ¬ cutoff < F omega := by simpa [Event] using hEvent
+    simp [Set.indicator, hnot]
+
+/-- Inclusive division-free Markov inequality.  This sibling is required for
+source events whose threshold equality belongs to the bad event. -/
+theorem lemma79_pmfToOuterMeasure_le_mul_le_expectation
+    {Omega : Type*} (mu : PMF Omega)
+    (F : Omega -> ENNReal) (cutoff : ENNReal) :
+    mu.toOuterMeasure {omega | cutoff ≤ F omega} * cutoff ≤
+      lemma79PMFENNExpectation mu F := by
+  let Event : Set Omega := {omega | cutoff ≤ F omega}
+  rw [← lemma79PMFENNExpectation_indicator_one_eq_toOuterMeasure]
+  rw [← lemma79PMFENNExpectation_mul_const]
+  unfold lemma79PMFENNExpectation
+  apply ENNReal.tsum_le_tsum
+  intro omega
+  by_cases hEvent : omega ∈ Event
+  · have hcutoff : cutoff ≤ F omega := by simpa [Event] using hEvent
+    simp only [Set.indicator, Set.mem_setOf_eq, hcutoff, if_true, one_mul]
+    exact mul_le_mul_left' hcutoff _
+  · have hnot : ¬ cutoff ≤ F omega := by simpa [Event] using hEvent
+    simp [Set.indicator, hnot]
+
+/-- Scaled native Markov inequality.  Only the common expectation base is
+cancelled; the scale may be any extended nonnegative real. -/
+theorem lemma79_pmfToOuterMeasure_base_mul_scale_gt_le_inv
+    {Omega : Type*} (mu : PMF Omega)
+    (F : Omega -> ENNReal) (base scale : ENNReal)
+    (hbase0 : base ≠ 0) (hbaseTop : base ≠ ⊤)
+    (hmean : lemma79PMFENNExpectation mu F ≤ base) :
+    mu.toOuterMeasure {omega | base * scale < F omega} ≤ scale⁻¹ := by
+  have hmarkov :=
+    lemma79_pmfToOuterMeasure_gt_mul_le_expectation
+      mu F (base * scale)
+  have hbaseMul :
+      base *
+          (mu.toOuterMeasure {omega | base * scale < F omega} * scale) ≤
+        base := by
+    calc
+      _ = mu.toOuterMeasure {omega | base * scale < F omega} *
+            (base * scale) := by ac_rfl
+      _ ≤ lemma79PMFENNExpectation mu F := hmarkov
+      _ ≤ base := hmean
+  have hmassScale :
+      mu.toOuterMeasure {omega | base * scale < F omega} * scale ≤ 1 := by
+    apply (ENNReal.mul_le_mul_iff_right hbase0 hbaseTop).mp
+    simpa using hbaseMul
+  have hdiv :
+      mu.toOuterMeasure {omega | base * scale < F omega} ≤ 1 / scale :=
+    (ENNReal.le_div_iff_mul_le
+      (a := mu.toOuterMeasure {omega | base * scale < F omega})
+      (b := scale) (c := (1 : ENNReal))
+      (Or.inr one_ne_zero)
+      (Or.inr (by simp : (1 : ENNReal) ≠ ⊤))).2
+      hmassScale
+  simpa [one_div] using hdiv
+
+
+end Lemma79TailExpectation
+end TaoSection7Case3SourceStoppingRun
+
+end
+
+end Tao
+end Collatz.L715

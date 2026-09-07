@@ -1,0 +1,121 @@
+import Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedSparse
+import Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SeparatedWindow.Geometry
+
+/-!
+# L715 support: Renewal.FirstPassage.SignedAverage
+
+Adapted from Lech Mazur (2026),
+`Explicit Positive-Density Collatz Convergence in Logarithmic Time`,
+upstream module `Erdos1135/Tao/Renewal/CanonicalFirstPassageSignedAverage.lean` (Apache-2.0).
+This excerpt retains selected source declarations, with imports and namespace
+roots changed for the corpus. Retained declaration statements are preserved
+under that relocation. Proof-script adjustments and edits to retained source
+comments are listed in the claim folder's `Attribution/CHANGES.md`; exact edits
+and selection are recorded beside it. Original notices are preserved.
+-/
+
+
+
+/-!
+# Signed Horizontal Kernel Local Average
+
+This leaf proves the second rate weakening in the sparse-kernel route.  A
+rate-`c/2` center is controlled by the exact length-`d` average of the
+rate-`c/4` kernel under the required kernel-width premise.
+-/
+
+namespace Collatz.L715
+namespace Tao
+
+noncomputable section
+
+open scoped BigOperators
+
+namespace TaoSection7Lemma77
+
+/-- Exact-length local averaging weakens the signed translated kernel rate
+from `c/2` to `c/4`. -/
+theorem
+    lemma77SignedTranslatedHorizontalKernel_centeredHalfOpen_localAverage_le
+    {C c : ℝ} (hC : 0 ≤ C) (hc : 0 < c)
+    (shift : ℤ) (s d : ℕ) (center : ℤ)
+    (hd : 0 < d)
+    (hd2 : (d : ℝ) ^ 2 ≤ 1 + (s : ℝ)) :
+    lemma77SignedTranslatedHorizontalKernel C (c / 2) shift s center ≤
+      (2 * Real.exp ((c / 2) ^ 2) / (d : ℝ)) *
+        (taoSection7CenteredHalfOpenIntWindow d center).sum
+          (fun w =>
+            lemma77SignedTranslatedHorizontalKernel
+              C (c / 4) shift s w) := by
+  have hpoint :
+      ∀ w ∈ taoSection7CenteredHalfOpenIntWindow d center,
+        lemma77SignedTranslatedHorizontalKernel
+            C (c / 2) shift s center ≤
+          2 * Real.exp ((c / 2) ^ 2) *
+            lemma77SignedTranslatedHorizontalKernel
+              C (c / 4) shift s w := by
+    intro w hw
+    have hrate : (c / 2) / 2 = c / 4 := by ring
+    simpa only [hrate] using
+      lemma77SignedTranslatedHorizontalKernel_bounded_radius_le
+        (c := c / 2) hC (half_pos hc) shift s d
+        (z := center) (w := w)
+        (abs_sub_center_le_of_mem_taoSection7CenteredHalfOpenIntWindow hw)
+        hd2
+  have hsum :
+      (d : ℝ) *
+          lemma77SignedTranslatedHorizontalKernel
+            C (c / 2) shift s center ≤
+        2 * Real.exp ((c / 2) ^ 2) *
+          (taoSection7CenteredHalfOpenIntWindow d center).sum
+            (fun w =>
+              lemma77SignedTranslatedHorizontalKernel
+                C (c / 4) shift s w) := by
+    calc
+      (d : ℝ) *
+          lemma77SignedTranslatedHorizontalKernel
+            C (c / 2) shift s center =
+          (taoSection7CenteredHalfOpenIntWindow d center).sum
+            (fun _ =>
+              lemma77SignedTranslatedHorizontalKernel
+                C (c / 2) shift s center) := by
+        rw [Finset.sum_const,
+          card_taoSection7CenteredHalfOpenIntWindow, nsmul_eq_mul]
+      _ ≤
+          (taoSection7CenteredHalfOpenIntWindow d center).sum
+            (fun w =>
+              2 * Real.exp ((c / 2) ^ 2) *
+                lemma77SignedTranslatedHorizontalKernel
+                  C (c / 4) shift s w) :=
+        Finset.sum_le_sum hpoint
+      _ =
+          2 * Real.exp ((c / 2) ^ 2) *
+            (taoSection7CenteredHalfOpenIntWindow d center).sum
+              (fun w =>
+                lemma77SignedTranslatedHorizontalKernel
+                  C (c / 4) shift s w) := by
+        rw [Finset.mul_sum]
+  have hdR : (0 : ℝ) < (d : ℝ) := by
+    exact_mod_cast hd
+  calc
+    lemma77SignedTranslatedHorizontalKernel C (c / 2) shift s center ≤
+        (2 * Real.exp ((c / 2) ^ 2) *
+          (taoSection7CenteredHalfOpenIntWindow d center).sum
+            (fun w =>
+              lemma77SignedTranslatedHorizontalKernel
+                C (c / 4) shift s w)) / (d : ℝ) := by
+      apply (le_div_iff₀ hdR).2
+      simpa [mul_comm] using hsum
+    _ =
+        (2 * Real.exp ((c / 2) ^ 2) / (d : ℝ)) *
+          (taoSection7CenteredHalfOpenIntWindow d center).sum
+            (fun w =>
+              lemma77SignedTranslatedHorizontalKernel
+                C (c / 4) shift s w) := by
+      ring
+
+end TaoSection7Lemma77
+
+end
+end Tao
+end Collatz.L715

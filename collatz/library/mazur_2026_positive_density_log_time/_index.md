@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Explicit Positive-Density Collatz Convergence in Logarithmic Time,
   version 2, September 5, 2026, ProofAtlas, 13 pages.
 created: 2026-09-06T22:00:00Z
-updated: 2026-09-06T22:43:50Z
+updated: 2026-09-07T07:15:55Z
 ---
 
 # Mazur (2026): positive-density convergence in logarithmic time
@@ -21,7 +21,8 @@ updated: 2026-09-06T22:43:50Z
 coefficient 262/25 = 10.48. This is the version 2 corollary, not its sharper
 main theorem.
 
-[[library/mazur_2026_positive_density_log_time/formalization|formalization]]: Exact public Lean statement, pinned source provenance, reproducibility, and limits of the external verification record.
+[[library/mazur_2026_positive_density_log_time/formalization|formalization]]: Public Lean statement, pinned source provenance, and the native L715
+correspondence, with external checking and corpus fidelity kept distinct.
 
 [[library/mazur_2026_positive_density_log_time/lemma_6_1|lemma_6_1]]: For the selected terminal histories, X U_(n,X) <= M times the number of
 distinct sources, all lying in [X,32X). Histories are retained until
@@ -45,7 +46,7 @@ Explicit does not mean practically evaluable; the definitions are checked.
 
 [[library/mazur_2026_positive_density_log_time/theorem_1_1|theorem_1_1]]: For fixed explicit c > 0 and X0, every integer X >= X0 has at least cX
 positive starts n < X reaching 1 within (523/50) log n ordinary steps.
-Version 2 statement checked; no corpus proof tier is assigned.
+Version 2 statement checked; the native L715 claim records adaptation standing.
 
 ***
 
@@ -67,8 +68,13 @@ argument, not an independent proof verification. In particular, the numerical
 Fourier and renewal estimates behind Lemma 8.1 are summarized in the paper and
 developed in the companion Lean source. The separate
 [[library/mazur_2026_positive_density_log_time/formalization|formalization record]]
-states what is retained and what executable checks warrant. No corpus claim ID
-or verification tier is assigned by this library import.
+describes the selected native source, its proof-script and comment adaptations,
+and what executable checks warrant. The native
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
+records Theorem 1.1 and its same-constant 10.48 consequence under the corpus's
+ordinary map. Its tier belongs to that adaptation; the library's read status
+does not become an independent proof verification merely because Lean code is
+available.
 
 ## Result and limits
 

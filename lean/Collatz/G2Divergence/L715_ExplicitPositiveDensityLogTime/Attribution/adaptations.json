@@ -1,0 +1,1528 @@
+{
+  "format_version": 1,
+  "source": {
+    "title": "Explicit Positive-Density Collatz Convergence in Logarithmic Time",
+    "author": "Lech Mazur",
+    "version": "2",
+    "release_commit": "0aef8b0cfaaf6959500063472f2e328c60df8d54",
+    "artifact": "https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html",
+    "distribution": "https://www.proofatlas.ai/sources/positive-density-log-time-collatz/"
+  },
+  "scope": "The selected support excerpt, its namespace/import relocation, proof-script adjustments, and documentation edits. The new native interface and correspondence files are described separately in README.md.",
+  "selection": {
+    "inventory": "retained-declarations.json",
+    "mapped_module_count": 383,
+    "retained_authored_declaration_count": 3165,
+    "private_authored_declaration_count": 227,
+    "statement_preservation": "Retained declaration statement text is unchanged except for documented namespace relocation. Selected original declaration spans were checked against the upstream source; declaration headers were compared through the proof-script and namespace adaptations. This is textual preservation evidence, not an independent whole-statement fidelity audit.",
+    "omissions": "Unselected declarations and anonymous examples are omitted. Imports bypass unselected intermediate modules; namespace, notation, option and attribute context needed by the excerpt is retained, with an attribute targeting the omitted explicitRenewalNumericalThreshold declaration removed.",
+    "source_map": "source-map.json"
+  },
+  "toolchain_proof_adjustments": {
+    "upstream_lean_toolchain": "leanprover/lean4:v4.30.0-rc2",
+    "native_lean_toolchain": "leanprover/lean4:v4.32.0-rc1",
+    "file_count": 66,
+    "changed_text_group_count": 101,
+    "text_convention": "Exact before/after changed-line groups in selected source excerpts, before namespace/import relocation. Hashes identify those complete selected source files at this boundary; excerpt line numbers are one-based. These adjustments change proof scripts, not declaration statements.",
+    "files": [
+      {
+        "source_module": "Erdos1135.Tao.Probability.Geom2ListProjectivity",
+        "source_path": "Erdos1135/Tao/Probability/Geom2ListProjectivity.lean",
+        "native_path": "Basic/Probability/Geom2ListProjectivity.lean",
+        "selected_source_before_sha256": "5edb09237f18b17db82b6d748ea32f01e728d545f35a201dac3f8d386ff77b16",
+        "selected_source_after_sha256": "8ef1dfe0a70f05b088bd6b0fcabc95638bf384674582ae56cff81751d867f582",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      convert PMF.map_const (geom2PNatListPMF L) ([] : List ℕ+) using 1\n",
+            "after": "      simpa only [List.take_zero, Function.const_def] using\n        PMF.map_const (geom2PNatListPMF L) ([] : List ℕ+)\n",
+            "before_excerpt_line": 25,
+            "after_excerpt_line": 25
+          },
+          {
+            "before": "      simpa [Function.comp_def] using\n        (PMF.map_id (geom2PNatListPMF N))\n",
+            "after": "      exact PMF.map_id (geom2PNatListPMF N)\n",
+            "before_excerpt_line": 151,
+            "after_excerpt_line": 152
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Probability.PascalPrime",
+        "source_path": "Erdos1135/Tao/Probability/PascalPrime.lean",
+        "native_path": "Basic/Probability/PascalPrime.lean",
+        "selected_source_before_sha256": "0477b0f61e311f0f0cbdc9272be2466e2044c0dffd4a54ee249f590171115397",
+        "selected_source_after_sha256": "da8cced98dd11a49e47492216c0225edd72ce5fbf67394d0764d755c75f78aa4",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    convert h using 1\n    ext n\n    simp\n  convert hbase.mul_left (1 / 4 : ℝ) using 1\n  ext n\n  rw [taoSection7PascalMassOn_eq_quarter_mul]\n",
+            "after": "    simpa only [Nat.choose_one_right] using h\n  exact (hbase.mul_left (1 / 4 : ℝ)).congr fun n =>\n    (taoSection7PascalMassOn_eq_quarter_mul n).symm\n",
+            "before_excerpt_line": 77,
+            "after_excerpt_line": 77
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootUniformGroupedCapacity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootUniformGroupedCapacity.lean",
+        "native_path": "Counting/RootUniformGroupedCapacity.lean",
+        "selected_source_before_sha256": "56820bce447863d4a522bf3b8c66aa7be29a338e66d366378189f8cb36e5de48",
+        "selected_source_after_sha256": "01c81caa04dfb88112a17c64329af81f6a21cf3a362c7eb88652fec2580a4ecc",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        simpa using pow_le_pow_right₀ (by norm_num : (1 : ℝ) ≤ 2) a.property\n",
+            "after": "        calc\n          (2 : ℝ) = 2 ^ 1 := by norm_num\n          _ ≤ 2 ^ (a : ℕ) := pow_le_pow_right₀ (by norm_num : (1 : ℝ) ≤ 2) a.property\n",
+            "before_excerpt_line": 55,
+            "after_excerpt_line": 55
+          },
+          {
+            "before": "      (M : ℝ) := by simpa [forwardWord, forwardAncestor, forwardFirstIncidence] using ha\n",
+            "after": "      (M : ℝ) := by simpa [forwardWord, forwardAncestor, forwardFirstIncidence, forwardIterate, W, M, N] using ha\n",
+            "before_excerpt_line": 260,
+            "after_excerpt_line": 262
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Lemma74CanonicalClaimStar",
+        "source_path": "Erdos1135/Tao/Fourier/Lemma74CanonicalClaimStar.lean",
+        "native_path": "Fourier/Lemma74/CanonicalClaimStar.lean",
+        "selected_source_before_sha256": "59f6b393a9861fcf8206cd99ca51b2a494d5a509106a1d919e63f220c3bd0cb7",
+        "selected_source_after_sha256": "df6603e44c695f986edec117ccdaf23449677d2bf4c9775497dfce6d86dada58",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      TaoSection7TopLeftWitness.triangle] using hheight\n",
+            "after": "      TaoSection7TopLeftWitness.triangle, TaoSection7Triangle.topLeft,\n      TaoSection7Point.lReal] using hheight\n",
+            "before_excerpt_line": 45,
+            "after_excerpt_line": 45
+          },
+          {
+            "before": "          TaoSection7TopLeftWitness.triangle, mul_comm] using hxWeight\n",
+            "after": "          TaoSection7TopLeftWitness.triangle, TaoSection7Triangle.topLeft,\n          mul_comm] using hxWeight\n",
+            "before_excerpt_line": 145,
+            "after_excerpt_line": 146
+          },
+          {
+            "before": "      TaoSection7TopLeftWitness.triangle] using hcornerGap\n",
+            "after": "      TaoSection7TopLeftWitness.triangle, TaoSection7Triangle.topLeft,\n      TaoSection7Point.jReal] using hcornerGap\n",
+            "before_excerpt_line": 200,
+            "after_excerpt_line": 202
+          },
+          {
+            "before": "        simpa [x, green] using h\n",
+            "after": "        simpa [x, green, TaoSection7Point.upN, TaoSection7Point.right] using h\n",
+            "before_excerpt_line": 236,
+            "after_excerpt_line": 239
+          },
+          {
+            "before": "          TaoSection7TopLeftWitness.triangle, mul_comm] using hxWeight\n",
+            "after": "          TaoSection7TopLeftWitness.triangle, TaoSection7Triangle.topLeft,\n          mul_comm] using hxWeight\n",
+            "before_excerpt_line": 261,
+            "after_excerpt_line": 264
+          },
+          {
+            "before": "          TaoSection7TopLeftWitness.triangle] using hheight\n",
+            "after": "          TaoSection7TopLeftWitness.triangle, TaoSection7Triangle.topLeft,\n          TaoSection7Point.lReal] using hheight\n",
+            "before_excerpt_line": 268,
+            "after_excerpt_line": 272
+          },
+          {
+            "before": "          simpa using hheight'\n",
+            "after": "          simpa [TaoSection7Point.lReal, TaoSection7Point.left] using hheight'\n",
+            "before_excerpt_line": 281,
+            "after_excerpt_line": 286
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Lemma74CanonicalCoherence",
+        "source_path": "Erdos1135/Tao/Fourier/Lemma74CanonicalCoherence.lean",
+        "native_path": "Fourier/Lemma74/CanonicalCoherence.lean",
+        "selected_source_before_sha256": "ab1740b7968c622f271b3882c1ad37ce8b7d8c013764b05aa46e5a21909ba6c2",
+        "selected_source_after_sha256": "1fda953a9cd021d43efab6d884f480705caaa711fcda4cf78ad8e4958ce181e3",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [hcornerL] using TaoSection7Triangle.mem_height_le hq\n",
+            "after": "    exact (TaoSection7Triangle.mem_height_le hq).trans_eq hcornerL\n",
+            "before_excerpt_line": 85,
+            "after_excerpt_line": 85
+          },
+          {
+            "before": "      · simpa [hcornerL] using hru\n",
+            "after": "      · exact hru.trans_eq hcornerL.symm\n",
+            "before_excerpt_line": 131,
+            "after_excerpt_line": 131
+          },
+          {
+            "before": "    simpa [hcornerL] using TaoSection7Triangle.mem_height_le hq\n",
+            "after": "    exact (TaoSection7Triangle.mem_height_le hq).trans_eq hcornerL\n",
+            "before_excerpt_line": 161,
+            "after_excerpt_line": 161
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Lemma74ClaimStarMetric",
+        "source_path": "Erdos1135/Tao/Fourier/Lemma74ClaimStarMetric.lean",
+        "native_path": "Fourier/Lemma74/ClaimStarMetric.lean",
+        "selected_source_before_sha256": "481365e72407bd8aa6094bc6a9c8fb7a722cc916bda2b2762f2a617f08a5167d",
+        "selected_source_after_sha256": "37b3d9fcc374e73d26ecf15f8b4731f402f0547bf79634ba5b1cc823f3ca3340",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      taoSection7CanonicalTopLeftWitness] using hbounds.1\n",
+            "after": "      TaoSection7Triangle.topLeft, taoSection7CanonicalTopLeftWitness] using hbounds.1\n",
+            "before_excerpt_line": 164,
+            "after_excerpt_line": 164
+          },
+          {
+            "before": "      taoSection7CanonicalTopLeftWitness] using hbounds.2\n",
+            "after": "      TaoSection7Triangle.topLeft, taoSection7CanonicalTopLeftWitness] using hbounds.2\n",
+            "before_excerpt_line": 168,
+            "after_excerpt_line": 168
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Lemma74ClaimStarPropagation",
+        "source_path": "Erdos1135/Tao/Fourier/Lemma74ClaimStarPropagation.lean",
+        "native_path": "Fourier/Lemma74/ClaimStarPropagation.lean",
+        "selected_source_before_sha256": "50bafd7fad5969f87546df8c88489c5d347fd8e10c7f578c15cb4dce29090baf",
+        "selected_source_after_sha256": "d8eed66f45ae07f9c501ec747fed084bdccd334eb5d305d9c232879756108fae",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [taoSection7SourceBlackPoint, taoSection7Black] using ha\n",
+            "after": "    simpa [taoSection7SourceBlackPoint, taoSection7Black,\n      taoSection7SourceTheta] using ha\n",
+            "before_excerpt_line": 129,
+            "after_excerpt_line": 129
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Section7PairExpansion",
+        "source_path": "Erdos1135/Tao/Fourier/Section7PairExpansion.lean",
+        "native_path": "Fourier/PairExpansion.lean",
+        "selected_source_before_sha256": "999c16a2570df217b6a0fef642b3e316793680e7fc8c4ab07fd564f7496a2553",
+        "selected_source_after_sha256": "9e0bf757f2de8ed12b7e47029fd163276d84ecd261596a487b867770aced84ee",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  simpa [taoTupleWeight, ← List.map_eq_flatMap, List.map_take] using hsum\n",
+            "after": "  simpa [taoTupleWeight, ← List.map_eq_flatMap, List.map_take,\n    Function.comp_def] using hsum\n",
+            "before_excerpt_line": 74,
+            "after_excerpt_line": 74
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Section7PairFiber",
+        "source_path": "Erdos1135/Tao/Fourier/Section7PairFiber.lean",
+        "native_path": "Fourier/PairFiber.lean",
+        "selected_source_before_sha256": "790091fd1a568590329853c999b6c22a3485e644801949760de8b3b9c42fff16",
+        "selected_source_after_sha256": "93ed4d3c2468bdaafc1cd333362845cb150b0fd0e4f0000d2f1cc906718e787b",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      simpa only [Set.indicator, Set.mem_setOf_eq] using\n",
+            "after": "      simpa only [Set.indicator, Set.mem_setOf_eq, Set.coe_setOf] using\n",
+            "before_excerpt_line": 134,
+            "after_excerpt_line": 134
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Section7SChiActualQ",
+        "source_path": "Erdos1135/Tao/Fourier/Section7SChiActualQ.lean",
+        "native_path": "Fourier/SChiActualQ.lean",
+        "selected_source_before_sha256": "c6c6d1d41fb7bb7be7fadbeeca22251dde699c9ce2e3c31ae209fb6f6ca14c01",
+        "selected_source_after_sha256": "e1767e2e27600e236627b8eb502710736846c4bb8c600a30144715f8adae948c",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "                    simpa [Nat.add_comm] using\n                      Nat.add_le_add_right p.j.property K)]\n",
+            "after": "                    calc\n                      K + 1 = 1 + K := Nat.add_comm K 1\n                      _ ≤ (p.j : ℕ) + K := Nat.add_le_add_right p.j.property K)]\n",
+            "before_excerpt_line": 425,
+            "after_excerpt_line": 425
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.AmbientTailDFT",
+        "source_path": "Erdos1135/Tao/Section6/AmbientTailDFT.lean",
+        "native_path": "Mixing/AmbientTailDFT.lean",
+        "selected_source_before_sha256": "e6ff6e98cbd8afcd50f1820faa2628eecbd0abc8bdabe8527f42dee5192afa79",
+        "selected_source_after_sha256": "e1ae45b5b1ac8678a839fb5c4cc3a4306d49566ecfdd8a0bd72524b1c78165a9",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [id_eq] using PMF.map_id (syracPMF T)\n",
+            "after": "    exact PMF.map_id (syracPMF T)\n",
+            "before_excerpt_line": 118,
+            "after_excerpt_line": 118
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.ConductorDFT",
+        "source_path": "Erdos1135/Tao/Section6/ConductorDFT.lean",
+        "native_path": "Mixing/ConductorDFT.lean",
+        "selected_source_before_sha256": "e3243806340a723a957115b5ccf585f5aa7c7cdb893b0d2f3bafb3232b973cf6",
+        "selected_source_after_sha256": "37e44ebab4d71f8f86db05b263a5435743c566b72bd5518a087d4251fa88a7ae",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "              simpa only [id_eq] using PMF.map_id (syracPMF (r + j))\n",
+            "after": "              exact PMF.map_id (syracPMF (r + j))\n",
+            "before_excerpt_line": 97,
+            "after_excerpt_line": 97
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.ConductorProjectivity",
+        "source_path": "Erdos1135/Tao/Section6/ConductorProjectivity.lean",
+        "native_path": "Mixing/ConductorProjectivity.lean",
+        "selected_source_before_sha256": "55f852b086ab5e93c0e72f9726d2dad98c0c1aea4b955154e9f4d55b2c2c7b9b",
+        "selected_source_after_sha256": "d366126cee22851d273d39d5ee83479b5d9a7e91b11a13ae76eb4270a856674a",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      convert PMF.map_const (geom2PNatListPMF L) ([] : List ℕ+) using 1\n",
+            "after": "      simpa only [List.take_zero, Function.const_def] using\n        PMF.map_const (geom2PNatListPMF L) ([] : List ℕ+)\n",
+            "before_excerpt_line": 29,
+            "after_excerpt_line": 29
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.FiberAverageDFT",
+        "source_path": "Erdos1135/Tao/Section6/FiberAverageDFT.lean",
+        "native_path": "Mixing/FiberAverageDFT.lean",
+        "selected_source_before_sha256": "110b98a8773842b1163935323e65cd424de35d3d391f50d98eea0be6b4fb8c1c",
+        "selected_source_after_sha256": "b1fc8b71b6fc1fb5930a77a1c51fe70368a324e08845a596ace016688bf80ff8",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "",
+            "after": "    change ZMod.stdAddChar (xi * g) = 1 at hvalue\n",
+            "before_excerpt_line": 142,
+            "after_excerpt_line": 142
+          },
+          {
+            "before": "      simpa [zmodPowKernelAddChar, AddChar.mulShift_apply, mul_comm]\n        using hvalue\n",
+            "after": "      simpa [mul_comm] using hvalue\n",
+            "before_excerpt_line": 143,
+            "after_excerpt_line": 144
+          },
+          {
+            "before": "  · simpa [zmodPowKernelAddChar, AddChar.mulShift_apply, mul_comm] using\n      (AddChar.sum_eq_card_of_eq_one\n        ((zmodPowKernelAddChar_eq_one_iff hmn xi).mpr hret))\n  · simpa [zmodPowKernelAddChar, AddChar.mulShift_apply, mul_comm] using\n      (AddChar.sum_eq_zero_of_ne_one\n        (mt (zmodPowKernelAddChar_eq_one_iff hmn xi).mp hret))\n",
+            "after": "  · have hsum := AddChar.sum_eq_card_of_eq_one\n        ((zmodPowKernelAddChar_eq_one_iff hmn xi).mpr hret)\n    change (∑ h : (taoZModThreeProjection hmn).toAddMonoidHom.ker,\n      ZMod.stdAddChar (xi * h.1)) = _ at hsum\n    simpa [mul_comm] using hsum\n  · have hsum := AddChar.sum_eq_zero_of_ne_one\n        (mt (zmodPowKernelAddChar_eq_one_iff hmn xi).mp hret)\n    change (∑ h : (taoZModThreeProjection hmn).toAddMonoidHom.ker,\n      ZMod.stdAddChar (xi * h.1)) = 0 at hsum\n    simpa [mul_comm] using hsum\n",
+            "before_excerpt_line": 173,
+            "after_excerpt_line": 173
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.FixedSliceCollision",
+        "source_path": "Erdos1135/Tao/Section6/FixedSliceCollision.lean",
+        "native_path": "Mixing/FixedSliceCollision.lean",
+        "selected_source_before_sha256": "25cfbbc889ea6309d5fb2681ea532b7563d5cd3153473f8d7c0e153a0c1ddd4e",
+        "selected_source_after_sha256": "d637793c0b9a59d204860dbf5d11324d5b5a889968b80bcc5fde0f5e8d9cca63",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [tau, pmfComplexMass] using\n      hdecay.dft_taoSection6AmbientTailPMF_le\n",
+            "after": "    exact hdecay.dft_taoSection6AmbientTailPMF_le\n",
+            "before_excerpt_line": 59,
+            "after_excerpt_line": 59
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.ModulusProjection",
+        "source_path": "Erdos1135/Tao/Section6/ModulusProjection.lean",
+        "native_path": "Mixing/ModulusProjection.lean",
+        "selected_source_before_sha256": "50e5ea218ea0845942ae8849b0b59d430480ebce7b0043df326de6938487f20a",
+        "selected_source_after_sha256": "93bfcef790d635cfa016098e5e18337f965bd1bb8bb7b7a1225633ec775ad3ac",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  simpa only [taoZModThreeTwoUnit_coe] using\n",
+            "after": "  simpa only [taoZModThreeTwoUnit_coe, Nat.cast_ofNat] using\n",
+            "before_excerpt_line": 61,
+            "after_excerpt_line": 61
+          },
+          {
+            "before": "    simpa only [Nat.cast_pow] using\n",
+            "after": "    simpa only [Nat.cast_pow, Nat.cast_ofNat] using\n",
+            "before_excerpt_line": 122,
+            "after_excerpt_line": 122
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Prop78Case1Scalar",
+        "source_path": "Erdos1135/Tao/Renewal/Prop78Case1Scalar.lean",
+        "native_path": "Renewal/Cases/One/Scalar.lean",
+        "selected_source_before_sha256": "fc0c5c4d0c5915edfb592091e455503cb416cb57488259ee810f5b281f29fff4",
+        "selected_source_after_sha256": "e55c70c8800e56564cd0f99343a8dae219a366a832101f1943cb4aabb2730670",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "            simpa using geom4PNat_apply_nat_succ_toReal n\n",
+            "after": "            simpa only [Nat.succPNat] using geom4PNat_apply_nat_succ_toReal n\n",
+            "before_excerpt_line": 47,
+            "after_excerpt_line": 47
+          },
+          {
+            "before": "    simpa using geom4PNat_apply_nat_succ_toReal n\n",
+            "after": "    simpa only [Nat.succPNat] using geom4PNat_apply_nat_succ_toReal n\n",
+            "before_excerpt_line": 84,
+            "after_excerpt_line": 84
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma77LocalLimit",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma77LocalLimit.lean",
+        "native_path": "Renewal/Endpoint/LocalLimit.lean",
+        "selected_source_before_sha256": "41eab6075366c3b516cb2092e0e2ad4869f10de4a75f01a127108416fa53104b",
+        "selected_source_after_sha256": "06b73a1d1ec7a95118659316980bc3df2b845f9cc4d3af24353ccbb591f1dd61",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  unfold taoLemma22GaussianWeight at hmul ⊢\n",
+            "after": "  simp only [taoLemma22GaussianWeight] at hmul ⊢\n",
+            "before_excerpt_line": 697,
+            "after_excerpt_line": 697
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma77PascalComposition",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma77PascalComposition.lean",
+        "native_path": "Renewal/Endpoint/PascalComposition.lean",
+        "selected_source_before_sha256": "2ac47b5650287917cedc5a8f18b636b45227a5a17c75b961327949f226b28e29",
+        "selected_source_after_sha256": "f9249c9aa3183dd49316758e1c5645c0bda36c558242356453a739e073734966",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        simpa [preList] using z.2.1 (Fin.cast (by simp [preList]) i)\n",
+            "after": "        simpa [preList, Fin.cast] using z.2.1 (Fin.cast (by simp [preList]) i)\n",
+            "before_excerpt_line": 315,
+            "after_excerpt_line": 315
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma77PascalPotential",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma77PascalPotential.lean",
+        "native_path": "Renewal/Endpoint/PascalPotential.lean",
+        "selected_source_before_sha256": "ff3e1765b09aa59d5b875145f6cdb7d6bd03de7f473f8e17527d39fabe92022e",
+        "selected_source_after_sha256": "f5d77097a586e338c3102a5e76054e4e0316900c0f890ffe41b7af04d1ef3b09",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  simpa [Function.comp_apply] using hsourceraw\n",
+            "after": "  simpa only [Function.comp_def, lemma77PositiveSourceRawHistoryEquiv_apply_val] using hsourceraw\n",
+            "before_excerpt_line": 964,
+            "after_excerpt_line": 964
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageHorizontal",
+        "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageHorizontal.lean",
+        "native_path": "Renewal/FirstPassage/Horizontal.lean",
+        "selected_source_before_sha256": "107b0e7fe00fdf00cc1e6376bc3735e2509eada0cd6a3df9686807ef8dffc632",
+        "selected_source_after_sha256": "d9ceefa0d1084b63ce116d56fc5aa692c44f06595655616d2e4f97eeb5c30cad",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  simpa using ((lemma77HorizontalFiberEquiv r).tsum_eq\n",
+            "after": "  simpa [lemma77HorizontalFiberEquiv] using ((lemma77HorizontalFiberEquiv r).tsum_eq\n",
+            "before_excerpt_line": 48,
+            "after_excerpt_line": 48
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSigmaCenters",
+        "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSigmaCenters.lean",
+        "native_path": "Renewal/FirstPassage/SigmaCenters.lean",
+        "selected_source_before_sha256": "4412eab180a6d267d1bdc0b80ee4377cd7b03ffe54f1fce7179e18fca976743a",
+        "selected_source_after_sha256": "6026458e9a08561a2d686bbd24d7bc42b61c46333c66aa4dfaedcfd8467657bd",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  simpa using\n",
+            "after": "  exact\n",
+            "before_excerpt_line": 65,
+            "after_excerpt_line": 65
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSignedCenterSum",
+        "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSignedCenterSum.lean",
+        "native_path": "Renewal/FirstPassage/SignedCenterSum.lean",
+        "selected_source_before_sha256": "74ecfc15a81e009de1159b93ed72be6454073df3bcf10018c3a23469578bcd4c",
+        "selected_source_after_sha256": "293f5878faa43bf6db1fae6063ae256ff6700b21718eb07800fcc417963bfbb0",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [Function.comp_apply] using\n",
+            "after": "    simpa only [Function.comp_def] using\n",
+            "before_excerpt_line": 87,
+            "after_excerpt_line": 87
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageSignedTotal",
+        "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageSignedTotal.lean",
+        "native_path": "Renewal/FirstPassage/SignedTotal.lean",
+        "selected_source_before_sha256": "d57f95f2d93d4642dedaa108189adc23103b023a74a9365fecba8c3dd16ea940",
+        "selected_source_after_sha256": "184ad05dca137c1dfb3542589ae08237d50c61aa14e280b04a7630bb10887ba8",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  convert hraw using 1\n  ext z\n",
+            "after": "  apply hraw.congr\n  intro z\n  dsimp only [Function.comp]\n",
+            "before_excerpt_line": 70,
+            "after_excerpt_line": 70
+          },
+          {
+            "before": "  convert hraw using 1\n  ext z\n",
+            "after": "  apply hraw.congr\n  intro z\n",
+            "before_excerpt_line": 85,
+            "after_excerpt_line": 86
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageTails",
+        "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageTails.lean",
+        "native_path": "Renewal/FirstPassage/Tails.lean",
+        "selected_source_before_sha256": "772936c23e59fa3db9dfbe1c269e740ab3ebab9290111d44a99cebdddf98dfb6",
+        "selected_source_after_sha256": "bd546ad9d117b9e754d6b548ad8227252390245bc831bce83f6d2960829bc897",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  convert h using 1\n  ext r\n",
+            "after": "  apply h.congr\n  intro r\n",
+            "before_excerpt_line": 55,
+            "after_excerpt_line": 55
+          },
+          {
+            "before": "  convert h using 1\n  ext r\n",
+            "after": "  apply h.congr\n  intro r\n",
+            "before_excerpt_line": 74,
+            "after_excerpt_line": 74
+          },
+          {
+            "before": "  convert hscaled using 1\n  ext u\n",
+            "after": "  apply hscaled.congr\n  intro u\n",
+            "before_excerpt_line": 545,
+            "after_excerpt_line": 545
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshCloseout",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshCloseout.lean",
+        "native_path": "Renewal/FreshEndpoint/Closeout.lean",
+        "selected_source_before_sha256": "b0a700f4b129b941e99ea782d14eb18f8a29d9d6e6d0ba3b04bc502f76792970",
+        "selected_source_after_sha256": "e51d35d27af6975d85993f21294b1383d10f590fe1ae5fbf3b038ad2713d6cd6",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      simpa [μ, payload, lemma79EndpointFreshContinuationPayload,\n        lemma79EndpointFreshOrigin] using\n",
+            "after": "      exact\n",
+            "before_excerpt_line": 173,
+            "after_excerpt_line": 173
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshCount",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshCount.lean",
+        "native_path": "Renewal/FreshEndpoint/Count.lean",
+        "selected_source_before_sha256": "ac4fd33bd59e945cd4febabbd3cbbe4a44fd2a1376907bfddaf5f072f48bc59c",
+        "selected_source_after_sha256": "4d0d47bad01fb6196b155695f2b123b2a392fa31e57465ae02a1dd6af7e699ce",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [lemma79EndpointFreshPointAt] using\n",
+            "after": "    exact\n",
+            "before_excerpt_line": 105,
+            "after_excerpt_line": 105
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshEStarFiber",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshEStarFiber.lean",
+        "native_path": "Renewal/FreshEndpoint/EStarFiber.lean",
+        "selected_source_before_sha256": "4e8b1aa7edc615026117dce7ad278ea5871f774bd8986cee8509d37f07f8e2a8",
+        "selected_source_after_sha256": "196ee325875215da0fd9f01e938db6f8714378beaead4fa976e9539fe64e25f6",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [PMF.map, Function.comp_apply] using\n",
+            "after": "    simpa only [PMF.map, Function.comp_def] using\n",
+            "before_excerpt_line": 29,
+            "after_excerpt_line": 29
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshMiddleMass",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshMiddleMass.lean",
+        "native_path": "Renewal/FreshEndpoint/MiddleMass.lean",
+        "selected_source_before_sha256": "3b7df3a49cfdd8026cc44957b11414f34c88f9ff1921815efb0d07550ad55784",
+        "selected_source_after_sha256": "8d0e5233231b106fd346b21221c655e050eb38b29e9882d20cb72d916cf85980",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  · simpa [lemma79CanonicalEndpointFreshLowWhiteEvent,\n      lemma79CanonicalEndpointFreshCutoffW,\n      lemma79EndpointFreshPointAt, lemma79EndpointFreshOrigin,\n      lemma79HoldPathPointAt] using hatom.1\n",
+            "after": "  · exact hatom.1\n",
+            "before_excerpt_line": 60,
+            "after_excerpt_line": 60
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshOutsideEprimeWindow",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshOutsideEprimeWindow.lean",
+        "native_path": "Renewal/FreshEndpoint/OutsideEprimeWindow.lean",
+        "selected_source_before_sha256": "1f65c65c9b48d1feb2277d66fc29c903da8b5857203c37f552ecbf3877a64558",
+        "selected_source_after_sha256": "433fde514f2cba361e5825e47a79edfcd67b79f48932c448e253aa1ade156b0f",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        exact hpoint c r (by simpa [coord, shift] using hr))\n",
+            "after": "        exact hpoint c r (by simpa [coord, shift, sigmaHorizontalCoord] using hr))\n",
+            "before_excerpt_line": 61,
+            "after_excerpt_line": 61
+          },
+          {
+            "before": "      simpa [coord, shift] using hr\n",
+            "after": "      simpa [coord, shift, sigmaHorizontalCoord] using hr\n",
+            "before_excerpt_line": 74,
+            "after_excerpt_line": 74
+          },
+          {
+            "before": "      exact ⟨q, hq, by simpa [coord, shift] using hr⟩\n",
+            "after": "      exact ⟨q, hq, by simpa [coord, shift, sigmaHorizontalCoord] using hr⟩\n",
+            "before_excerpt_line": 77,
+            "after_excerpt_line": 77
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshSurvival",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshSurvival.lean",
+        "native_path": "Renewal/FreshEndpoint/Survival.lean",
+        "selected_source_before_sha256": "0907a1e5b6427dc80985ff3e53d74856863bc7c33b667cde51a2bd8483526d6e",
+        "selected_source_after_sha256": "da3deef9fe2590b9cb1c3bf93a8dd17da9191177ca476a6949bfd53e4d9d9419",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    hqMaxIter.trans_lt (by simpa [Next] using hroom)\n  exact ⟨q, by simpa [steps, pointAt] using htR, hqP⟩\n",
+            "after": "    hqMaxIter.trans_lt hroom\n  exact ⟨q, htR, hqP⟩\n",
+            "before_excerpt_line": 367,
+            "after_excerpt_line": 367
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshTower",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshTower.lean",
+        "native_path": "Renewal/FreshEndpoint/Tower.lean",
+        "selected_source_before_sha256": "4ff84a495035ed6d913bc26432e03c901cead2b39dd145d889843e8fb1ed3c97",
+        "selected_source_after_sha256": "fb9037069b91c57894aa4bdebba4b9f64b4964f5e3022aee75896cd3c99391cc",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [Function.comp_apply] using hsum.comp_injective hinj\n",
+            "after": "    simpa only [Function.comp_def] using hsum.comp_injective hinj\n",
+            "before_excerpt_line": 49,
+            "after_excerpt_line": 49
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.GeometryBridge",
+        "source_path": "Erdos1135/Tao/Renewal/GeometryBridge.lean",
+        "native_path": "Renewal/GeometryBridge.lean",
+        "selected_source_before_sha256": "3a9349566aa577b4460b5bb8f9475a100d5217361b2711acbe39b95ad4b55fdd",
+        "selected_source_after_sha256": "d8e11a530c5760c148c99cd93579ab72c23051411046f4164d7ce410c7c84ac0",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    exact ⟨hJ, by simpa [TaoSection7RenewalPoint.toPoint] using hwhite⟩\n",
+            "after": "    exact ⟨hJ, hwhite⟩\n",
+            "before_excerpt_line": 56,
+            "after_excerpt_line": 56
+          },
+          {
+            "before": "    exact ⟨p.j.property, hJ,\n      by simpa [TaoSection7RenewalPoint.toPoint] using hwhite⟩\n",
+            "after": "    exact ⟨p.j.property, hJ, hwhite⟩\n",
+            "before_excerpt_line": 58,
+            "after_excerpt_line": 58
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.HoldIID",
+        "source_path": "Erdos1135/Tao/Renewal/HoldIID.lean",
+        "native_path": "Renewal/Holds/IID.lean",
+        "selected_source_before_sha256": "2ff3b7cc6dda759ae339a3b66e03608066ea321b09970b547baef28198c11924",
+        "selected_source_after_sha256": "5773a6f3275665f5e6ba880dbba40843ef289912b91329f6537e4bd3c327ab3d",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "",
+            "after": "      congr 1\n",
+            "before_excerpt_line": 266,
+            "after_excerpt_line": 266
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.HoldListVerticalTail",
+        "source_path": "Erdos1135/Tao/Renewal/HoldListVerticalTail.lean",
+        "native_path": "Renewal/Holds/ListVerticalTail.lean",
+        "selected_source_before_sha256": "9d8487cdb2f55bd75ea94ad3ecaa55d6a801396775df94b659b090c63cfe220f",
+        "selected_source_after_sha256": "fbff116905f8ad8744a2ff85cc119f858cf4986ff9b4b603dc7f8f55c3a7d943",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    dsimp [cutoff, F]\n",
+            "after": "",
+            "before_excerpt_line": 264,
+            "after_excerpt_line": 264
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.HoldPMF",
+        "source_path": "Erdos1135/Tao/Renewal/HoldPMF.lean",
+        "native_path": "Renewal/Holds/PMF.lean",
+        "selected_source_before_sha256": "5d82760cf1e3defa551cbe91c288e08c2d1176cd851132df3f08e34fc4107723",
+        "selected_source_after_sha256": "cd4998ce321a3ba90cffa9f1d8fa070db9114446bd5f66500153699ed37bdd68",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  convert PMF.map_const (taoSection7PascalPrimeSourceListPMF m)\n    (⟨m + 1, Nat.succ_pos m⟩ : ℕ+) using 1\n",
+            "after": "  change PMF.map (fun _ : List ℕ => (⟨m + 1, Nat.succ_pos m⟩ : ℕ+))\n    (taoSection7PascalPrimeSourceListPMF m) = PMF.pure _\n  exact PMF.map_const (taoSection7PascalPrimeSourceListPMF m)\n    (⟨m + 1, Nat.succ_pos m⟩ : ℕ+)\n",
+            "before_excerpt_line": 134,
+            "after_excerpt_line": 134
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Outer736HoldExpectation",
+        "source_path": "Erdos1135/Tao/Renewal/Outer736HoldExpectation.lean",
+        "native_path": "Renewal/Outer/Outer736HoldExpectation.lean",
+        "selected_source_before_sha256": "762fdb95abd800127266fcd482fa6cde00ebe58cb75e1cea46330b62e3785090",
+        "selected_source_after_sha256": "b2c6212fe0db4bbacc2e2990b904873b86d44ba2ae69c71fa580d157a0658d88",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa using geom4PNat_apply_nat_succ_toReal n\n",
+            "after": "    simpa only [Nat.succPNat] using geom4PNat_apply_nat_succ_toReal n\n",
+            "before_excerpt_line": 45,
+            "after_excerpt_line": 45
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QStoppedApprox",
+        "source_path": "Erdos1135/Tao/Renewal/QStoppedApprox.lean",
+        "native_path": "Renewal/Recursion/StoppedApprox.lean",
+        "selected_source_before_sha256": "053b372ecd396656600b3232c35bda08f7d59d831c96fc325cdd341fc3e423f6",
+        "selected_source_after_sha256": "cc74a2373f06eeff6308c2a45ac922dc14e2a5566b7f93b48212e220f840beea",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [Function.comp_apply] using hpairSum.comp_injective hinj\n",
+            "after": "    simpa only [Function.comp_def] using hpairSum.comp_injective hinj\n",
+            "before_excerpt_line": 88,
+            "after_excerpt_line": 88
+          },
+          {
+            "before": "    simpa [rho, decode, N] using\n      taoSection7HoldSourcePrefixListPMF_map_holdPoint_eq N\n",
+            "after": "    exact taoSection7HoldSourcePrefixListPMF_map_holdPoint_eq N\n",
+            "before_excerpt_line": 192,
+            "after_excerpt_line": 192
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79FirstEntryCount",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79FirstEntryCount.lean",
+        "native_path": "Renewal/Restart/FirstEntryCount.lean",
+        "selected_source_before_sha256": "f8ff0005122112c96c069a3276b7694d93bb35afc05377cbe5914b8ba9f36c91",
+        "selected_source_after_sha256": "a8c5f44e61dbf2dc75108b3e82091e559e5e75a5defeb0dd7a9e60636acd6a71",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [taoSection7SourceWhitePoint] using hqWhitePoint\n",
+            "after": "    exact hqWhitePoint\n",
+            "before_excerpt_line": 107,
+            "after_excerpt_line": 107
+          },
+          {
+            "before": "      simpa [taoSection7SourceWhitePoint] using hpWhite\n",
+            "after": "      exact hpWhite\n",
+            "before_excerpt_line": 112,
+            "after_excerpt_line": 112
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79InclusiveTrace",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79InclusiveTrace.lean",
+        "native_path": "Renewal/Restart/InclusiveTrace.lean",
+        "selected_source_before_sha256": "6beb0ba85a9bdfbdb7a0d788d9fb91eaf926d16a720a9c6206ed6dd89e5df762",
+        "selected_source_after_sha256": "70ab5348866ec9b6933c28ce812bde4260d84882db1820f59c5cc18cd0b736ba",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "              (by simpa [hstart_eq] using hDelta'.2)\n",
+            "after": "              (by simpa [hstart_eq, lemma79TriangleOfHit] using hDelta'.2)\n",
+            "before_excerpt_line": 220,
+            "after_excerpt_line": 220
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79OneStepBound",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79OneStepBound.lean",
+        "native_path": "Renewal/Restart/OneStepBound.lean",
+        "selected_source_before_sha256": "21d5640fdb888b063e19a8a3e1cb12bdfa5767aaea38cf3c1a90fcb963c3f710",
+        "selected_source_after_sha256": "dc53a3adb1cc22248b22b43e8876caa91f257792036b9376f26d17f1fd81264c",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      simpa [family, longAtom, towerIntegrand] using\n",
+            "after": "      simpa [family, longAtom, towerIntegrand, entry] using\n",
+            "before_excerpt_line": 194,
+            "after_excerpt_line": 194
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79R2MasterAtom",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79R2MasterAtom.lean",
+        "native_path": "Renewal/Restart/R2MasterAtom.lean",
+        "selected_source_before_sha256": "29ec43e0240cd07661e1fbf563bbf89452eedd4d1b26156b4643c396883cd918",
+        "selected_source_after_sha256": "f23f06022a31ef9780ba4ef71accf147b10958a0e005af7c2fed4ff87f241ec9",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [full, entry, gap, Kfull, lemma79HoldFirstExitCut, hcut] using hdecoded\n",
+            "after": "    simpa [full, entry, gap, Kfull, lemma79HoldFirstExitCut, hcut,\n      suffix, lemma79HoldPathPointAt] using hdecoded\n",
+            "before_excerpt_line": 169,
+            "after_excerpt_line": 169
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79Recurrence",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79Recurrence.lean",
+        "native_path": "Renewal/Restart/Recurrence.lean",
+        "selected_source_before_sha256": "c3036d542e5667307eec98d253acd09c79bcba13f72534db6a8d195be1c3d8b8",
+        "selected_source_after_sha256": "e0da309da3ed9819c2ea3b3a71b12971410d7dc3e8cd379b12292385de987c6d",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        simpa [lemma79RestartPointAt] using hcount\n",
+            "after": "        exact hcount\n",
+            "before_excerpt_line": 110,
+            "after_excerpt_line": 110
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.SeparatedWindowFlattening",
+        "source_path": "Erdos1135/Tao/Renewal/SeparatedWindowFlattening.lean",
+        "native_path": "Renewal/SeparatedWindow/Flattening.lean",
+        "selected_source_before_sha256": "6e6549ce7710591dc48e94380ec3108aa5788a6a6371fa8d14dde6cc232f0771",
+        "selected_source_after_sha256": "c81e95199f5485ccbf49c4e11035b707ce2da4bee2b86f0271558d76ad065bab",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      simpa only [Function.comp_apply] using\n",
+            "after": "      simpa only [Function.comp_def] using\n",
+            "before_excerpt_line": 63,
+            "after_excerpt_line": 63
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.SourceRegeneration",
+        "source_path": "Erdos1135/Tao/Renewal/SourceRegeneration.lean",
+        "native_path": "Renewal/SourceRegeneration.lean",
+        "selected_source_before_sha256": "2f8624800df448035641664d751923b712febb7c336b02a8fcfff0b851f45954",
+        "selected_source_after_sha256": "4f00a3db0df1b5c40af822c7e7eec01529c28020725e3cdd6ea482ed30fcdf66",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "",
+            "after": "      congr 1\n",
+            "before_excerpt_line": 327,
+            "after_excerpt_line": 327
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase1Threshold",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase1Threshold.lean",
+        "native_path": "Section8/Canonical/Case1Threshold.lean",
+        "selected_source_before_sha256": "043639992e7bb51a3b5e0938b3a82382565716557f2fe242e85537f1dfa4245c",
+        "selected_source_after_sha256": "89207de28150a77b4d5a48f53f0d47c3f9faea23cfcfcb34f345eaa7b736b01c",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  convert explicitRenewal_case1Tau_lower\n    (div_nonneg hc0 (by norm_num)) (show (explicitRenewalEpsilon E) ^ 3 / 2 ≤ 1 by linarith) using 1 <;>\n    ring\n",
+            "after": "  calc\n    (explicitRenewalEpsilon E) ^ 3 / 16 =\n        ((explicitRenewalEpsilon E) ^ 3 / 2) / 8 := by ring\n    _ ≤ _ := explicitRenewal_case1Tau_lower\n      (div_nonneg hc0 (by norm_num))\n      (show (explicitRenewalEpsilon E) ^ 3 / 2 ≤ 1 by linarith)\n",
+            "before_excerpt_line": 116,
+            "after_excerpt_line": 116
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase2Threshold",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase2Threshold.lean",
+        "native_path": "Section8/Canonical/Case2Threshold.lean",
+        "selected_source_before_sha256": "4a360f9784e869724211738944d19d4e3e5037745ea4c339ffde91f757594871",
+        "selected_source_after_sha256": "9e297c7fb4bf12af7df567e5d76a08df42b1430728f7824780b6180bad8c04c0",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        simpa [mul_assoc] using hright\n",
+            "after": "        simpa [mul_assoc, t, rpos] using hright\n",
+            "before_excerpt_line": 186,
+            "after_excerpt_line": 186
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalCase3Parameters",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalCase3Parameters.lean",
+        "native_path": "Section8/Canonical/Case3Parameters.lean",
+        "selected_source_before_sha256": "63d10449ffa62bb47f5676cc7624e8c75b83f80012b251bc586e5c253bbcb2b5",
+        "selected_source_after_sha256": "7eb546b8b874f59225761bb74e6c8e718f0f3de7f471847565188b5e9dec5669",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      white_room := by simpa only [Nat.cast_ofNat] using explicitRenewal_white_room E\n",
+            "after": "      white_room := by simpa [T, R] using explicitRenewal_white_room E\n",
+            "before_excerpt_line": 205,
+            "after_excerpt_line": 205
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalGeom4Moment",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalGeom4Moment.lean",
+        "native_path": "Section8/Canonical/Geom4Moment.lean",
+        "selected_source_before_sha256": "7460032e7946bc3016754db4d65f4e448c1eb5848bcb2ad39d996d646a8cb00f",
+        "selected_source_after_sha256": "f41276a428fcd3a3a15457dd9081b442882214b08a87529d9b1af2833b5afe99",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      simpa using geom4PNat_apply_nat_succ_toReal k\n",
+            "after": "      simpa only [Nat.succPNat] using geom4PNat_apply_nat_succ_toReal k\n",
+            "before_excerpt_line": 30,
+            "after_excerpt_line": 30
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalOutsideEprime",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalOutsideEprime.lean",
+        "native_path": "Section8/Canonical/OutsideEprime.lean",
+        "selected_source_before_sha256": "9715c9dd5152182b56e3b3d4b5fec617f39ef8af7bf291d63a27796998187dd3",
+        "selected_source_after_sha256": "4c2337ddbd8808bf279b669f560c72f90b393a969f72be493d0442202259bd0c",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [kernel, Function.comp_apply] using\n",
+            "after": "    simpa only [kernel, Function.comp_def] using\n",
+            "before_excerpt_line": 66,
+            "after_excerpt_line": 66
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCoreVariation",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCoreVariation.lean",
+        "native_path": "Section8/CoreVariation.lean",
+        "selected_source_before_sha256": "87d0900895218bab51d3c8a614069df6eed7624eefef1168a487db35c71af9f6",
+        "selected_source_after_sha256": "8027bd125877827666e405feb5d98e5bd5e48705638d91d87f598756027e7cfc",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      convert herror using 1; ring\n",
+            "after": "      exact herror.trans_eq (by ring)\n",
+            "before_excerpt_line": 186,
+            "after_excerpt_line": 186
+          },
+          {
+            "before": "  simpa only [Nat.add_sub_of_le hNn] using h\n",
+            "after": "  simpa only [Nat.add_sub_of_le hNn, f, B, ndRootCoreVariationTail] using h\n",
+            "before_excerpt_line": 239,
+            "after_excerpt_line": 239
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitReferenceHeightCensus",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitReferenceHeightCensus.lean",
+        "native_path": "Section8/ReferenceHeightCensus.lean",
+        "selected_source_before_sha256": "c42fd18e2065e28eb181a37f1d7eba8291c5ecbbe532e9fa3e506fc38db86167",
+        "selected_source_after_sha256": "a8e2cd6dfc19ec65b0e67f8929ad43dfc7f44656c29aa9fafa641fc81098f2d7",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  convert h using 1 <;> unfold fullGoodCoreTerminalMass <;> ring\n",
+            "after": "  exact h.trans_eq (by simp only [fullGoodCoreTerminalMass, V]; ring)\n",
+            "before_excerpt_line": 45,
+            "after_excerpt_line": 45
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitRetainedGeometricTail",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitRetainedGeometricTail.lean",
+        "native_path": "Section8/RetainedGeometricTail.lean",
+        "selected_source_before_sha256": "627c20b94a97b998a080e4f21ebd014e8c4baac7805e7e9d681661b3e20fb083",
+        "selected_source_after_sha256": "f53e008cef690974f87b12286bfa21e665f9f439f8427d80da659ebcd98e3b24",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    convert hh using 1 <;> ring\n",
+            "after": "    exact hh.trans_eq (by ring)\n",
+            "before_excerpt_line": 49,
+            "after_excerpt_line": 49
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreStripRate",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreStripRate.lean",
+        "native_path": "Selection/Crossing/CoreStripRate.lean",
+        "selected_source_before_sha256": "8da3121dda24bd00f7e958e3c3b8aadf7557bbf165287f287a48da8957ef3e33",
+        "selected_source_after_sha256": "ea74ceb3e61d6c4f6a054a505ab145e7f285c28a6cd12640a7861e34bbb2c691",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      simpa only [hvw] using he\n",
+            "after": "      simpa only [hvw, w, Set.mem_setOf_eq] using he\n",
+            "before_excerpt_line": 402,
+            "after_excerpt_line": 402
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricFirstCrossingOvershootRate",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricFirstCrossingOvershootRate.lean",
+        "native_path": "Selection/Crossing/FirstCrossingOvershootRate.lean",
+        "selected_source_before_sha256": "a4cd086b613bab97d9a9daff68a84c22af3a772f5a51886f5e689595578b4c18",
+        "selected_source_after_sha256": "2e19cde5f2c2176519a76d052052a19e0ea533cf673a9fa97c7b903d5cd1e161",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [A, ndGeom2ShiftedWideSymmetricFirstCrossingAt] using\n",
+            "after": "    exact\n",
+            "before_excerpt_line": 617,
+            "after_excerpt_line": 617
+          },
+          {
+            "before": "      simpa only [I, Hit] using\n",
+            "after": "      exact\n",
+            "before_excerpt_line": 658,
+            "after_excerpt_line": 658
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricFirstCrossingPhysicalShell",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricFirstCrossingPhysicalShell.lean",
+        "native_path": "Selection/Crossing/FirstCrossingPhysicalShell.lean",
+        "selected_source_before_sha256": "1d3fd4a8330d8275c79f020d291f43a90af62e438af79d9e17657852b96c6383",
+        "selected_source_after_sha256": "d7f90fbc2e53d20bd28834407920d5c8acf9a28c3059e71f2c8bfe4873c3f263",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        Nat.zero_add] using hhitNat\n",
+            "after": "        Nat.zero_add, Nat.add_zero] using hhitNat\n",
+            "before_excerpt_line": 229,
+            "after_excerpt_line": 229
+          },
+          {
+            "before": "        Nat.zero_add] using hoverNat\n",
+            "after": "        Nat.zero_add, Nat.add_zero] using hoverNat\n",
+            "before_excerpt_line": 233,
+            "after_excerpt_line": 233
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Syracuse.TruncatedValuationPacking",
+        "source_path": "Erdos1135/Tao/Syracuse/TruncatedValuationPacking.lean",
+        "native_path": "Syracuse/TruncatedValuationPacking.lean",
+        "selected_source_before_sha256": "20d497cb40e73a73f9673a28efb652646d8748196ed35691786967ea392788a2",
+        "selected_source_after_sha256": "782c498005679e809fb7897facb28029ac02dd315c699f098d4937c322d20e92",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  convert List.ofFn_get as using 1\n",
+            "after": "  simpa only [Fin.cast_eq_self] using List.ofFn_get as\n",
+            "before_excerpt_line": 38,
+            "after_excerpt_line": 38
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock.lean",
+        "native_path": "Time/WholeHistoryOrdinaryClock.lean",
+        "selected_source_before_sha256": "3d0702ea4584ff0e828c8140c559d6a93942e70e3ccce7d689c407c1201b28dc",
+        "selected_source_after_sha256": "3c11072c2a42376e2b4c116f9fd50132c7e24e7afa40eb09697492fe2ad736f3",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    dsimp only at heq\n",
+            "after": "",
+            "before_excerpt_line": 60,
+            "after_excerpt_line": 60
+          },
+          {
+            "before": "      convert (sub_le_self _ ha).trans h using 1\n      simp only [fullClockFloorSum, forwardIterate, Nat.zero_add, Nat.cast_one,\n        one_mul, fullTerminalAncestor, forwardAncestor]\n      ring\n",
+            "after": "      have h' := (sub_le_self _ ha).trans h\n      calc\n        _ = _ := by\n          simp only [fullClockFloorSum, forwardIterate, Nat.zero_add, Nat.cast_one,\n            one_mul, fullTerminalAncestor, forwardAncestor]\n          ring\n        _ ≤ _ := h'\n",
+            "before_excerpt_line": 165,
+            "after_excerpt_line": 164
+          },
+          {
+            "before": "      simpa only [fullTerminalPath, NDGeom2RootSideSyracusePath.appendRootSideIncidence_depth,\n        NDGeom2RootSideSyracusePath.nil, Nat.zero_add] using\n        rootSidePhysicalBlock_history_floor_4096 U.state.root_odd hb hroot z\n",
+            "after": "      simp only [fullTerminalPath, NDGeom2RootSideSyracusePath.appendRootSideIncidence_depth,\n        NDGeom2RootSideSyracusePath.nil, Nat.zero_add]\n      exact rootSidePhysicalBlock_history_floor_4096 U.state.root_odd hb hroot z\n",
+            "before_excerpt_line": 261,
+            "after_excerpt_line": 263
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.SyracuseBinaryAtomHeight",
+        "source_path": "Erdos1135/ND/PositiveDensity/SyracuseBinaryAtomHeight.lean",
+        "native_path": "Transfer/BinaryAtomHeight.lean",
+        "selected_source_before_sha256": "1f2e7dd9a5d2ee929902fab56c2485236774c18b977ac5bf36f94c9a2261378c",
+        "selected_source_after_sha256": "167876727f9818d0d1a768bcfabbb6f6cb508c4830f4d0dc0b0f76853774772e",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa [g] using sum_ndSyracuseFullReverseLabelMass_eq_syracPMF 0 z\n",
+            "after": "    letI : Subsingleton (ZMod (3 ^ 0)) := by\n      change Subsingleton (Fin 1)\n      infer_instance\n    have h := sum_ndSyracuseFullReverseLabelMass_eq_syracPMF 0 z\n    rw [Fintype.sum_subsingleton _ (0 : ZMod (3 ^ 0))] at h\n    exact h\n",
+            "before_excerpt_line": 75,
+            "after_excerpt_line": 75
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.CommonZKCapLongTailFiberCentering",
+        "source_path": "Erdos1135/ND/PositiveDensity/CommonZKCapLongTailFiberCentering.lean",
+        "native_path": "Transfer/CommonZ/KCapLongTailFiberCentering.lean",
+        "selected_source_before_sha256": "221b6d0f961a35bbf8a974c39770446e0ec115c76ba455756c9fcb64a4ae92ae",
+        "selected_source_after_sha256": "cc3edd76409fec152ea958c29fc5ec95f1dd1c80dd100db9e379de6af4ce533b",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [Nat.cast_pow] using\n",
+            "after": "    simpa only [Nat.cast_pow, Nat.cast_ofNat] using\n",
+            "before_excerpt_line": 88,
+            "after_excerpt_line": 88
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreSummedVariation",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreSummedVariation.lean",
+        "native_path": "Transfer/CoreSummedVariation.lean",
+        "selected_source_before_sha256": "963fe8890db9757e6135d2075f5fab3a386d5d333b27abe452f1506be22bd79c",
+        "selected_source_after_sha256": "5b1c94ee0b39d86b496cd4f9eceaaaed660c5228c8f1c39e3af2da19a3112182",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  convert ((h3.add (h2.mul_left 3)).add (h1.mul_left 3)).add h0 using 1\n  ext n\n",
+            "after": "  apply (((h3.add (h2.mul_left 3)).add (h1.mul_left 3)).add h0).congr\n  intro n\n",
+            "before_excerpt_line": 323,
+            "after_excerpt_line": 323
+          },
+          {
+            "before": "  convert ((hm.mul_left ((2 * C * 8 ^ 6 + ndRootCoreStripConstant) / (b : ℝ) ^ 6)).add\n",
+            "after": "  apply (((hm.mul_left ((2 * C * 8 ^ 6 + ndRootCoreStripConstant) / (b : ℝ) ^ 6)).add\n",
+            "before_excerpt_line": 334,
+            "after_excerpt_line": 334
+          },
+          {
+            "before": "      ((2 : ℝ) ^ (b + 1) + (16 : ℝ) ^ b)) * (2 / 3 : ℝ)) using 1\n  ext n\n",
+            "after": "      ((2 : ℝ) ^ (b + 1) + (16 : ℝ) ^ b)) * (2 / 3 : ℝ))).congr\n  intro n\n",
+            "before_excerpt_line": 337,
+            "after_excerpt_line": 337
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricReferenceDensityTransport",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricReferenceDensityTransport.lean",
+        "native_path": "Transfer/ReferenceDensityTransport.lean",
+        "selected_source_before_sha256": "e7fecf7bb7db03dddfaeeb1f46d43c397c07582353272d45a3a4d88492909161",
+        "selected_source_after_sha256": "ed0269fd80c1318a3921db2bb60f6d3d4480ba51bcc8168c3644d1fc3fbd6048",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    (by simpa only [hi] using hi0)\n",
+            "after": "    (by simpa only [hi, ndGeom2ShiftedWideSymmetricFirstCrossingAt] using hi0)\n",
+            "before_excerpt_line": 622,
+            "after_excerpt_line": 622
+          },
+          {
+            "before": "    (by simpa only [hj] using hj0)\n",
+            "after": "    (by simpa only [hj, ndGeom2ShiftedWideSymmetricFirstCrossingAt] using hj0)\n",
+            "before_excerpt_line": 624,
+            "after_excerpt_line": 624
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence.lean",
+        "native_path": "Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean",
+        "selected_source_before_sha256": "bcf8460f75289cdcd8ae2e82bb90f0d8614af9c80e0b96d8217418cd79f53571",
+        "selected_source_after_sha256": "4465e383f7c7c0b96def96e146d5004aae951b911d150ad8be989c3d376adb3f",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [iz, sz, ← hzPrefix] using\n",
+            "after": "    simpa only [iz, sz, ← hzPrefix, ndGeom2ShiftedWideSymmetricFirstCrossingAt] using\n",
+            "before_excerpt_line": 507,
+            "after_excerpt_line": 507
+          },
+          {
+            "before": "    simpa only [iw, sw, ← hwPrefix] using\n",
+            "after": "    simpa only [iw, sw, ← hwPrefix, ndGeom2ShiftedWideSymmetricFirstCrossingAt] using\n",
+            "before_excerpt_line": 522,
+            "after_excerpt_line": 522
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideGeometricSynchronizedIntervals",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideGeometricSynchronizedIntervals.lean",
+        "native_path": "Transfer/RootSide/GeometricSynchronizedIntervals.lean",
+        "selected_source_before_sha256": "7182e766ad88a23d690b5dc277ff6086ddb8d2f4e55167a8075e8afe2d4d9d36",
+        "selected_source_after_sha256": "e16d39e25fcba834dd10ae33a696c54b33722251122c139b38fe7e3b577cd6b5",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        simpa only [P, Nat.succ_eq_add_one, Nat.add_assoc] using ht\n",
+            "after": "        rw [Nat.add_assoc]\n        exact ht\n",
+            "before_excerpt_line": 284,
+            "after_excerpt_line": 284
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ReversedPrefixPredictableSibling",
+        "source_path": "Erdos1135/ND/PositiveDensity/ReversedPrefixPredictableSibling.lean",
+        "native_path": "Transfer/RootSide/ReversedPrefixSibling.lean",
+        "selected_source_before_sha256": "83e514b0764e96550726dceddb50cdb5296b5cb1b5de38c7efaf572856796c81",
+        "selected_source_after_sha256": "85bfbbcdb787c77a830995604d544a3d81ca052fc00b63dc8a8db671218b0996",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [Nat.cast_pow] using\n",
+            "after": "    simpa only [Nat.cast_pow, Nat.cast_ofNat] using\n",
+            "before_excerpt_line": 163,
+            "after_excerpt_line": 163
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState.lean",
+        "native_path": "Transfer/RootSide/UniformFloorUnitChildState.lean",
+        "selected_source_before_sha256": "0b4de112c8b855022bb31440d8da1b3275e8ced87ec12d53d5e88a0e8f31e3c3",
+        "selected_source_after_sha256": "c1f5acd85f3267d4aea39f91923929a883d1278afbed56a04e5cf87d49b5e9a3",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    simpa only [i, s, u, rootSide] using hunit.2.2\n",
+            "after": "    exact hunit.2.2\n",
+            "before_excerpt_line": 216,
+            "after_excerpt_line": 216
+          },
+          {
+            "before": "    simpa only [s, rootSide, u] using hword.2.2.symm\n",
+            "after": "    exact hword.2.2.symm\n",
+            "before_excerpt_line": 299,
+            "after_excerpt_line": 299
+          },
+          {
+            "before": "    simpa only [physical, s, rootSide] using\n      (ndGeom2PredictableRootSideBoundedOvershootIncidence_root_eq_ambientChild_sourceDigit\n        hrootOdd (fun _ => hb) hrootLower physical)\n",
+            "after": "    exact ndGeom2PredictableRootSideBoundedOvershootIncidence_root_eq_ambientChild_sourceDigit\n      hrootOdd (fun _ => hb) hrootLower physical\n",
+            "before_excerpt_line": 306,
+            "after_excerpt_line": 306
+          },
+          {
+            "before": "      simpa only [NDGeom2ShiftedWideSymmetricRootSideUniformFloorState.iterate]\n        using\n          (U.iterate cap n).state.rootSideUniformFloorUnitNext_root_mem_same_target\n            (U.iterate cap n).floor (cap n)\n            (U.iterate cap n).floor_twoHundred\n            (U.iterate cap n).floor_le_base hC ih\n",
+            "after": "      exact (U.iterate cap n).state.rootSideUniformFloorUnitNext_root_mem_same_target\n        (U.iterate cap n).floor (cap n)\n        (U.iterate cap n).floor_twoHundred\n        (U.iterate cap n).floor_le_base hC ih\n",
+            "before_excerpt_line": 548,
+            "after_excerpt_line": 547
+          }
+        ]
+      }
+    ]
+  },
+  "native_proof_expression_adjustments": {
+    "file_count": 4,
+    "replacement_count": 5,
+    "reason": "Use existing proof terms and a direct Fin constructor without requesting unused equation lemmas for imported Nat.succPNat and Fin.cast definitions. No mathematical statement or audit policy is changed.",
+    "text_convention": "Exact expressions after namespace relocation; replacement_count counts occurrences within the named file.",
+    "files": [
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Prop78Case1Scalar",
+        "source_path": "Erdos1135/Tao/Renewal/Prop78Case1Scalar.lean",
+        "native_path": "Renewal/Cases/One/Scalar.lean",
+        "before": "simpa only [Nat.succPNat] using geom4PNat_apply_nat_succ_toReal n",
+        "after": "exact geom4PNat_apply_nat_succ_toReal n",
+        "replacement_count": 2
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Outer736HoldExpectation",
+        "source_path": "Erdos1135/Tao/Renewal/Outer736HoldExpectation.lean",
+        "native_path": "Renewal/Outer/Outer736HoldExpectation.lean",
+        "before": "simpa only [Nat.succPNat] using geom4PNat_apply_nat_succ_toReal n",
+        "after": "exact geom4PNat_apply_nat_succ_toReal n",
+        "replacement_count": 1
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitCanonicalGeom4Moment",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitCanonicalGeom4Moment.lean",
+        "native_path": "Section8/Canonical/Geom4Moment.lean",
+        "before": "simpa only [Nat.succPNat] using geom4PNat_apply_nat_succ_toReal k",
+        "after": "exact geom4PNat_apply_nat_succ_toReal k",
+        "replacement_count": 1
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma77PascalComposition",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma77PascalComposition.lean",
+        "native_path": "Renewal/Endpoint/PascalComposition.lean",
+        "before": "simpa [preList, Fin.cast] using z.2.1 (Fin.cast (by simp [preList]) i)",
+        "after": "simpa [preList] using z.2.1 ⟨i.val, by simpa [preList] using i.isLt⟩",
+        "replacement_count": 1
+      }
+    ]
+  },
+  "retained_source_comment_edits": {
+    "file_count": 10,
+    "edit_count": 17,
+    "categories": {
+      "module_overviews_rewritten": 9,
+      "declaration_docstrings_rewritten": 3,
+      "section_headings_rewritten": 1,
+      "orphan_comments_or_headings_removed": 4
+    },
+    "text_convention": "Exact retained source comment blocks replaced or removed; an empty after value means removal. Added common adaptation headers are separate metadata, not upstream comments.",
+    "edits": [
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideHistoryInjectivity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideHistoryInjectivity.lean",
+        "native_path": "Transfer/RootSide/CapSchedule.lean",
+        "before": "/-!\n# All-depth injectivity of root-side stopped histories\n\nThe chronological regenerative state nests histories from their newest edge\nback toward the seed.  For root-side stopping, the mathematically natural\norder is the opposite one: reveal the word from the frozen seed outward and\nstop at its first eligible prefix.  This file gives that order an exact\nall-depth interface.\n\n`rootSideForwardIterate` is propositionally the same state as the checked\nregenerative iterate, but its recursion exposes the first generation first.\nThe complete root-side history word is therefore a first edge followed by the\nremaining word.  The one-edge least-crossing theorem can be applied\nrecursively.  It follows that the initial label and complete root-side word\ndetermine both the number of generations and the entire decorated history.\n\nThis is an all-depth parse theorem.  It does not identify equal public sources\nor estimate the remaining signed covariance current.\n-/",
+        "after": "/-!\n# Cap-schedule tail\n\nThis retained excerpt defines `ndGeom2RootSideCapTail`, which drops the\nfirst entry of a cap schedule, and its evaluation equation. The upstream\nall-depth history-injectivity construction is not included in this module.\n-/",
+        "reason": "The selected module retains only the schedule-tail definition and simp equation, not the advertised history parser."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideHistoryInjectivity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideHistoryInjectivity.lean",
+        "native_path": "Transfer/RootSide/CapSchedule.lean",
+        "before": "/-! ## Forward presentation of the existing iterate -/",
+        "after": "/-! ## Cap-schedule tail -/",
+        "reason": "Replace the heading for an omitted iterate with the retained helper."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideHistoryInjectivity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideHistoryInjectivity.lean",
+        "native_path": "Transfer/RootSide/CapSchedule.lean",
+        "before": "/-! ## Seed label and complete root-side word -/",
+        "after": "",
+        "reason": "Remove an empty section left by declaration selection."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideHistoryInjectivity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideHistoryInjectivity.lean",
+        "native_path": "Transfer/RootSide/CapSchedule.lean",
+        "before": "/-! ## Recursive least-prefix recovery -/",
+        "after": "",
+        "reason": "Remove an empty section left by declaration selection."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideHistoryInjectivity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideHistoryInjectivity.lean",
+        "native_path": "Transfer/RootSide/CapSchedule.lean",
+        "before": "/-! ## A single all-generation history type -/",
+        "after": "",
+        "reason": "Remove an empty section left by declaration selection."
+      },
+      {
+        "source_module": "Erdos1135.Basic",
+        "source_path": "Erdos1135/Basic.lean",
+        "native_path": "Basic/Ordinary/MapAlias.lean",
+        "before": "/-!\n# Basic Collatz Target Interfaces\n\nThis file contains tiny aliases and proposition-level interfaces around the canonical\n`FormalConjectures.Wikipedia.CollatzConjecture` target.\n-/",
+        "after": "/-!\n# Ordinary Collatz map alias\n\nThe retained interface abbreviates the ordinary Collatz step defined in\n`Basic.Ordinary.SourceMap`.\n-/",
+        "reason": "The retained file contains one map abbreviation, not proposition-level conjecture interfaces."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState.lean",
+        "native_path": "Transfer/RootSide/UniformFloorUnitChildState.lean",
+        "before": "/-!\n# Literal unit-child state for a common root-side floor\n\nThis file resolves the continuation arm of the one-sided killed-lift split on\nthe same finite physical carrier.  A unit-child label retains the original\nouter label, selected first-crossing depth, the actual unit source digit, the\ncomplete root-side word, and its compensated Common-Z atom.  Exact finite\nFubini identifies the sum of these weights with the already checked\n`ndGeom2PredictableRootSideUnitChildSelectedDepthMass`.\n\nThe carrier is then packaged as a root-derived regenerative state while its\npacket floor is stored separately.  The checked common-floor physical theorem\nraises that floor from `b` to `b+b/100` and preserves the fixed logarithmic\ntarget clock.  No history quotient, source image, or weight normalization is\nintroduced.\n\nThis is the structural continuation recurrence.  Its quantitative retained\nmass still depends on the explicit killed-lift/coarse-anti-spike term, and the\nseparate terminal covariance remains open.\n-/",
+        "after": "/-!\n# Literal unit-child state for a common root-side floor\n\nDefines unit-child labels, their physical incidences, weights, and source\nvalues, then packages them into a regenerative state with a common floor.\nUnder the stated hypotheses, continuation raises that floor from `b` to\n`b + b / 100` and preserves the fixed logarithmic target clock.\n\nThe module also defines repeated continuation and proves the corresponding\nfloor-growth and target-clock invariants. Retained-mass and terminal-covariance\nestimates are outside this module's results.\n-/",
+        "reason": "Describe retained constructions and hypotheses without referencing an omitted mass declaration or declaring terminal covariance globally open."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma710PostStoppedKernel",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma710PostStoppedKernel.lean",
+        "native_path": "Renewal/Window/PostStoppedKernel.lean",
+        "before": "/-!\n# Lemma 7.10 Post-Stopped Source Ledger\n\nThis module starts the source-facing layer below the generic post-stopped\nkernel socket.  It names Tao Lemma 7.10's vertical first-passage prefix and a\nsupport-only random-`k` ledger that can later feed\n`OneCenterPostStoppedKernelInput`.\n\nIt does not prove the first-passage law `(7.48)`, event coverage, residual\nmass control, stopped independence, near-window comparison, Lemma 7.10,\nLemma 7.9, Proposition 7.8, or Tao's theorem.\n-/",
+        "after": "/-!\n# Renewal path identities and exceptional events\n\nProves append and prefix identities for renewal paths and defines the vertical\nand horizontal components of Tao's exceptional event `E'` on full\nHold-increment lists. The event thresholds and horizontal center remain\nexplicit parameters.\n-/",
+        "reason": "The retained module has path identities and event definitions; the original kernel-input and random-ledger interfaces are absent."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma710PostStoppedKernel",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma710PostStoppedKernel.lean",
+        "native_path": "Renewal/Window/PostStoppedKernel.lean",
+        "before": "/--\nVertical part of Tao's exceptional event `E'`, stated on a full source-side\nHold-increment list.\n\nThe real threshold parameter is intentionally explicit: later source-fidelity\nwork should instantiate it with the `2 * A^2 * (1 + p)` scale from the paper.\n-/",
+        "after": "/--\nVertical part of Tao's exceptional event `E'`, stated on a full source-side\nHold-increment list.\n\nThe threshold is an explicit parameter; the source scale is\n`2 * A^2 * (1 + p)`.\n-/",
+        "reason": "State the retained parameter convention without assigning future source-fidelity work."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma710PostStoppedKernel",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma710PostStoppedKernel.lean",
+        "native_path": "Renewal/Window/PostStoppedKernel.lean",
+        "before": "/--\nHorizontal part of Tao's exceptional event `E'`, stated on a full source-side\nHold-increment list.\n\nThe center is an absolute horizontal lattice coordinate.  The later source\nlayer should instantiate Tao's center as `start.j + s / 4`, not as a\nstandalone relative `s / 4`; the threshold remains explicit for the\n`s ^ 0.6` scale.\n-/",
+        "after": "/--\nHorizontal part of Tao's exceptional event `E'`, stated on a full source-side\nHold-increment list.\n\nThe center is an absolute horizontal lattice coordinate. Tao's center is\n`start.j + s / 4`, rather than the relative displacement `s / 4`;\nthe threshold remains an explicit parameter for the `s ^ 0.6` scale.\n-/",
+        "reason": "Preserve the absolute-coordinate requirement while removing a future-work instruction."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma77LocalLimit",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma77LocalLimit.lean",
+        "native_path": "Renewal/Endpoint/LocalLimit.lean",
+        "before": "/-!\n# Lemma 7.7 Local-Limit Vocabulary\n\nThis module starts the checked layer below the Lemma 7.7 pointwise endpoint\nsocket.  It names finite iid `Hold` prefix endpoint events and a local-limit\ninput surface over those events.\n\nIt does not prove Lemma 7.7, Lemma 7.6, Lemma 2.2, the pointwise endpoint law,\nor the vertical summation into `exactKernelTailSummand`.\n-/",
+        "after": "/-!\n# Lemma 7.7 kernel and convolution estimates\n\nSupplies summability and quantitative bounds for exponential and Gaussian\ntails, together with height-potential kernel estimates. The module defines\nvertical-smoothing and horizontal-convolution input structures and proves\nmass-to-kernel comparisons under their stated hypotheses.\n-/",
+        "reason": "Describe retained estimates and input structures without referring to the omitted exactKernelTailSummand interface."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QmStatement",
+        "source_path": "Erdos1135/Tao/Renewal/QmStatement.lean",
+        "native_path": "Renewal/Recursion/QmStatement.lean",
+        "before": "/- Compatibility aliases for notes/checkers that use neutral `Of` names for\nthe supplied-`Q` layer. -/",
+        "after": "",
+        "reason": "Remove an orphan comment whose neutral Of aliases were not retained."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma77FirstPassageEndpoint",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma77FirstPassageEndpoint.lean",
+        "native_path": "Renewal/Endpoint/FirstPassageEndpoint.lean",
+        "before": "/-!\n# Lemma 7.7 Pointwise First-Passage Endpoint Surface\n\nThis module names the red endpoint-law gate below the Lemma 7.7 horizontal\nmarginal summation.  It records the source/provenance facts and the pointwise\nkernel shape that a future proof of Tao's Lemma 7.7 must provide.\n\nIt does not prove Lemma 7.7, Lemma 7.6, Lemma 2.2, the iid Hold stopped-prefix\nlaw, endpoint-fiber probability estimates, vertical summation, `BadPre`, outer\n`(7.54)`, Proposition 7.8, or Tao's theorem.\n-/",
+        "after": "/-!\n# Lemma 7.7 pointwise endpoint kernel\n\nDefines the centered horizontal displacement and a pointwise endpoint kernel\nfor Lemma 7.7. These definitions specify comparison functions; this module\ncontains no probability estimate for the first-passage law.\n-/",
+        "reason": "The retained file has two definitions; remove the historical future-proof claim and unrelated excluded proof-stage inventory."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Prop78Case3EStarSupportProducer",
+        "source_path": "Erdos1135/Tao/Renewal/Prop78Case3EStarSupportProducer.lean",
+        "native_path": "Renewal/Cases/Three/EStarSupportProducer.lean",
+        "before": "/-!\n# Proposition 7.8 Case 3 `E*_used` Source-Producer Packets\n\nThis module records the downstream source-facing producer interface for the\nstrengthened Case 3 large-triangle event `E*_used`.\n\nIt refines the raw `TaoSection7Case3EStarUsedOffsetSupport` consumer from\n`Prop78Case3Event` into named packets: deterministic finite cover, Lemma 7.10\nadmissibility schedule, per-offset probability estimate, and finite-sum\nbudget.  The analytic source proofs remain future inputs.\n-/",
+        "after": "/-!\n# Case 3 large-triangle admissibility\n\nDefines the signs of the Lemma 7.10 constants and admissibility schedules for\nthe Case 3 large-triangle threshold. Monotonicity and positivity of the\nthreshold convert a bound at a finite offset cap into admissibility at each\nallowed offset. These are parameter and range conditions, not probability\nestimates.\n-/",
+        "reason": "The selected module retains constants and admissibility packages, not the omitted support consumer, probability estimates, or finite-sum budgets."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.Corollary63",
+        "source_path": "Erdos1135/Tao/Section6/Corollary63.lean",
+        "native_path": "Mixing/Corollary63.lean",
+        "before": "/-!\n# Section 6 Corollary 6.3 Star Surface\n\nThis module records the repaired Corollary 6.3 statement surface and the\ndeterministic final adapter from small congruent cleared offsets to tuple\nequality.  The analytic 3-adic separation and smallness estimates remain open.\n-/",
+        "after": "/-!\n# Section 6 Corollary 6.3 offset bounds\n\nDefines the inclusive typicality conditions and cleared offsets for\nCorollary 6.3 star, develops explicit bounds on cleared-offset sums, and\nderives tuple equality from residue congruence and the stated size bounds.\n-/",
+        "reason": "The module already contains many conditional smallness estimates; replace the historical global remain-open statement with its retained scope."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Section6.Corollary63",
+        "source_path": "Erdos1135/Tao/Section6/Corollary63.lean",
+        "native_path": "Mixing/Corollary63.lean",
+        "before": "/--\nSame final consumer with the residue congruence and `< 3^n` bounds made\nexplicit.  The proof-producing work left for Corollary 6.3 star is then exactly\nthe two size bounds plus the cleared-offset rational identities.\n-/",
+        "after": "/--\nDerives tuple equality from equal lengths, residue congruence, the two\n`< 3^n` size bounds, and the cleared-offset rational identities.\n-/",
+        "reason": "Describe the theorem inputs without presenting them as uncompleted project work."
+      },
+      {
+        "source_module": "CollatzPositiveDensity",
+        "source_path": "CollatzPositiveDensity.lean",
+        "native_path": "Section8/PublicSourceInterface.lean",
+        "before": "/-!\n# Explicit positive-density Collatz convergence\n\nFor the ordinary Collatz map, a fixed positive rational fraction of all positive\nintegers below every sufficiently large cutoff reaches one within10.46 times\nthe natural logarithm of the starting value. Both the fraction and cutoff are\nspecified by finite arithmetic expressions. Their sizes are not practical.\nThis is not the assertion that every positive integer reaches one.\n-/",
+        "after": "/-!\n# Explicit positive-density Collatz convergence\n\nFor the ordinary Collatz map, a fixed positive rational fraction of all positive\nintegers below every sufficiently large cutoff reaches one within 10.46 times\nthe natural logarithm of the starting value. Both the fraction and cutoff are\nspecified by finite arithmetic expressions. Their sizes are not practical.\nThis is not the assertion that every positive integer reaches one.\n-/",
+        "reason": "Fix the missing space in the public mathematical overview."
+      }
+    ]
+  },
+  "common_adaptation_header": {
+    "file_count": 383,
+    "text": "This excerpt retains selected source declarations, with imports and namespace\nroots changed for the corpus. Retained declaration statements are preserved\nunder that relocation. Proof-script adjustments and edits to retained source\ncomments are listed in the claim folder's `Attribution/CHANGES.md`; exact edits\nand selection are recorded beside it. Original notices are preserved.",
+    "description": "Adapter-authored metadata, following a file-specific title and original source credit. It distinguishes preserved notices from documented source-comment edits."
+  },
+  "retained_original_rights_records": [
+    {
+      "source_path": "LICENSE",
+      "retained_path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "verbatim": true
+    },
+    {
+      "source_path": "NOTICE",
+      "retained_path": "NOTICE",
+      "sha256": "a511be2dcf9e76eddb333eb9a7da1d8b9be2af21ee8ed58f762b5ef2b2c5e2bf",
+      "verbatim": true
+    },
+    {
+      "source_path": "RIGHTS.md",
+      "retained_path": "RIGHTS.md",
+      "sha256": "233fb16082f17e53c8c0ba5b5c225b8e33cc4fb899d9a38ea8d8fe9948e4e2b8",
+      "verbatim": true
+    },
+    {
+      "source_path": "license.json",
+      "retained_path": "license.json",
+      "sha256": "3ede74b79e40bc7a8509044b0a370fd19c6c309ab006315bc75af2c1bda34893",
+      "verbatim": true
+    },
+    {
+      "source_path": "UPSTREAM_LICENSES/Apache-2.0.txt",
+      "retained_path": "UPSTREAM_LICENSES/Apache-2.0.txt",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "verbatim": true
+    }
+  ],
+  "path_conventions": {
+    "source_path": "Relative to the pinned upstream source distribution.",
+    "native_path": "Relative to the L715 claim directory.",
+    "inventory_and_record_links": "Relative to this Attribution directory.",
+    "retained_original_rights_records": "source_path is relative to the upstream distribution; retained_path is relative to this Attribution directory."
+  }
+}

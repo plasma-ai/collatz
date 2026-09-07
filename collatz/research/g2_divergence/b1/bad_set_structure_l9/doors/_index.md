@@ -8,20 +8,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:08:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T07:15:55Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/doors
 
 [[research/g2_divergence/b1/bad_set_structure_l9/_index|..]]
 
-[[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds/]]: Open door: prove density(B) = 0 through L9(d)'s decomposition
-B = union of PredTree(m) over m in S_V, by uniform upper bounds
-on alien predecessor trees. No statistics-grade theorem gives any
-nontrivial density bound on B; the residue-class/scaled-cutoff
-bound format is insufficient at three identified channels; the
-live re-aim is a within-window bound plus an excursion-control
-invariant, and the closing input must be +1-specific.
+[[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds/]]: Open door: prove density(B) = 0 through L9(d)'s predecessor-tree
+decomposition. Mazur gives upper natural density(B) <= 1-c for
+fixed c > 0; density zero and the required uniform alien-tree
+upper bounds remain open. The residue-class/scaled-cutoff format
+is insufficient at three identified channels; the live re-aim is
+a within-window bound plus an excursion-control invariant, and
+the closing input must be +1-specific.
 
 ***
 

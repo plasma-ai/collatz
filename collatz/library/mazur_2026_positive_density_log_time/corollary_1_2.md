@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Explicit Positive-Density Collatz Convergence in Logarithmic Time,
   version 2, Corollary 1.2.
 created: 2026-09-06T22:00:00Z
-updated: 2026-09-06T22:00:00Z
+updated: 2026-09-07T00:00:00Z
 ---
 
 # Corollary 1.2: the 10.48 ordinary-time bound
@@ -19,8 +19,8 @@ updated: 2026-09-06T22:00:00Z
 
 ***
 
-With exactly the map, stopping time, natural logarithm, density constant `c`,
-and cutoff `X0` of
+With exactly the ordinary map, least reaching-one time (not first-descent
+stopping time), natural logarithm, density constant `c`, and cutoff `X0` of
 [[library/mazur_2026_positive_density_log_time/theorem_1_1|Theorem 1.1]], every
 integer `X >= X0` satisfies
 
@@ -38,3 +38,9 @@ This does not independently verify the main theorem on which the deduction
 depends. The public formal declaration is
 `CollatzPositiveDensity.positive_density_ten48`; see the
 [[library/mazur_2026_positive_density_log_time/formalization|formalization record]].
+
+The native counterpart is `Collatz.L715.positive_density_ten48`, linked from
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]].
+It is derived by clock monotonicity from the native sharp `523/50` bound and
+uses the identical fixed coefficient and cutoff; it is not a second source
+of density or a stronger theorem.

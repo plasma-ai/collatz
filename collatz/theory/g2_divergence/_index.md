@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T07:15:55Z
 ---
 
 # theory/g2_divergence
@@ -173,6 +173,11 @@ class. The bound stays the missing object. Map: T + 3n-1 twin.
 [[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585_regular_variation_capacity_package/]]: The regular-variation obstruction, its sharp index-one fence and resolvent
 corollary, and the exact finite-antichain criterion for a
 level-uniform sub-duplication content.
+
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715_explicit_positive_density_log_time/]]: L715 (explicit positive-density logarithmic-time convergence): Mazur's
+fixed positive coefficient and cutoff give at least cX starts below
+every X >= X0 reaching 1 within (523/50) log n ordinary Collatz steps.
+Native adaptation; author-recorded, tier 0.
 
 [[theory/g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the predecessor-pressure
 ladder: B's skeleton and floor, the parity-word calculus above it,

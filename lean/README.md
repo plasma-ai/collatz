@@ -118,17 +118,19 @@ never as a side effect of other work.
 
 ### Expected build profile
 
-With the mathlib cache in place, a from-scratch corpus build is
-minutes, not hours, and is dominated by a handful of
-kernel-computation leaves: the `L261` cell-certificate leaf is the
-single largest job (a few minutes on its own), the `L224` table leaf
-and the `L260` census leaf follow (tens of seconds and seconds
-respectively), and everything else compiles in seconds. A build
-stuck far beyond that shape — or one that starts compiling mathlib
-itself — means the cache step was skipped or the pins moved; fix
-that rather than waiting it out. Incremental rebuilds touch only the
-modules downstream of an edit, so day-to-day work rarely pays for
-the heavy leaves.
+With the mathlib cache in place, fresh corpus builds take minutes. The main
+kernel-computation leaves provide useful scale anchors: the `L261`
+cell-certificate leaf takes a few minutes, the `L224` table leaf tens of
+seconds, and the `L260` census leaf seconds. The `L715` positive-density proof
+adds a large analytic development. In one `lake build` consumer check, its
+388 modules compiled in about seven minutes with cached mathlib and the
+repository's pinned toolchain; no mathlib targets were rebuilt.
+
+These timings give scale, not a universal bound: hardware, parallelism and
+cache state affect the total. Incremental builds reuse unaffected modules,
+so ordinary edits rarely pay for the whole corpus. Fetch mathlib binaries
+before building, and use a warm copy of the complete `lean/.lake` tree for
+new worktrees when available, with matching toolchain and dependency pins.
 
 ## The audit self-test
 
