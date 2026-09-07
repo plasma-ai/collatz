@@ -177,3 +177,61 @@ mathematical findings even when the verdict is negative, and correct status,
 standing prose, dependencies, and route gaps together. Follow [[runtime]] for
 integration and [[operations]] for observed finish. Ending the node does not
 complete an unfinished audit or convert provisional work into a tier.
+
+### File a warranted fidelity audit
+
+Use this recipe to prepare grading inputs and file a warranted whole-statement
+fidelity examination under the neutral standard.
+
+**Grader packet.** Freeze the commission as actually launched, the allowed
+inputs, the unchanged delivery, and the isolation evidence needed to judge what
+the reviewer read, did, received, and delivered. Do not add collaborator
+mathematical advocacy or use channel summaries in place of primary evidence.
+Primary communication records needed to assess isolation belong in the private
+grading packet, labeled as isolation evidence. Include prior-cycle material only
+under the neutral standard's explicitly commissioned distinct-review exception.
+The report's own limitation text may be quoted, labeled as the reviewer's claim,
+so that the grader adjudicates it independently. A grader may reject optional
+check coverage and still pass an otherwise complete examination; the ruling is
+withheld or void only where a required contract or warrant remains unmet.
+
+**Absent logs, absent source.** Raw logs stay private; their absence from the
+public corpus is not a defect. A cited computation whose exact source was not
+delivered has a reproducibility limitation: reconstruct the bytes with explicit
+provenance when the trace allows, treating recorded writes and patches as data
+rather than replaying commands, then rerun what the accepted warrant needs.
+Cached output alone is never a check.
+
+**Filing.** The grader's candidate tree is a proposal. The integrator files the
+reviewer report and the graded account as pages under `evidence/verify/`, edited
+for publication as the standard allows: mathematical findings and necessary
+independence facts preserved, editorial changes enumerated in the page, the
+exact submitted bytes cited by hash as provenance, and the graded account
+controlling the accepted weight of the report's historical claims. Preserve
+under `evidence/assets/` the assessed subject and inputs needed to rerun checks
+supporting the accepted warrant. When a frozen subject inventory supplies the
+identity check, preserve its complete input set. Retain useful failed probes
+with their limits explicit; runtime inventories stay private.
+
+**Native keepers.** Successful fidelity keepers land in the claim's
+`Fidelity.lean` and supporting modules. Keep the exact submitted bytes under
+assets, disclose every mechanical change to the landed copy, and record both
+hashes; a comment-only correction is one instance, permitted path or import
+maintenance another. Failed source never enters the accepted module closure. A
+kernel-checked lemma that began as a grader diagnostic may be retained on its
+merits. Conditional theorems keep their hypotheses explicit, and the record
+states the evidence for any correspondence they assume.
+
+**Clone-relative reruns.** External validation revisions are provenance, not
+prerequisites. Instructions compare the checkout's native sources with the
+frozen manifest, then run the clean gate at the checked-out revision.
+
+**Gate and adoption.** Cite a clean-checkout gate covering the exact adopted
+Lean tree, run by someone who neither authored nor substantively collaborated on
+the audited statement or proof; authoring independent keeper checks does not
+disqualify the executor, and running the gate confers no grading eligibility.
+When new Lean artifacts land, a filing commit followed by a separate reviewed
+adoption commit keeps the gate's revision citable; when the gate already covers
+the retained artifacts, no duplicate build or intermediate commit is needed.
+Record the revision and result in the verification record and fold the fact into
+standing prose rather than a roadmap item.

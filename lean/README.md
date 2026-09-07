@@ -34,8 +34,8 @@ the audit certifies only that the *definition* is axiom-clean, never
 that the statement holds: only the presence of `claim` (a kernel-
 checked proof of `statement`) warrants `proved`. And no machine check
 certifies that a Lean statement means what its wiki prose says — that
-is the statement-fidelity audit, a human act, made bounded by the
-structure below.
+is the statement-fidelity audit, an independent mathematical
+assessment, made bounded by the structure below.
 
 **The assumed surface.** The only code taken as given is this
 project's one small, reviewed executable (`Audit/`, lib
@@ -78,6 +78,13 @@ vocabulary lives in plain `namespace Collatz` with mathlib naming
 conventions: `Collatz/Core/` corpus-wide (frozen; extending it is a
 corpus-level decision), area `Common.lean` when a third claim in the
 area needs it.
+
+A `Fidelity.lean` may include conditional checks whose hypotheses name
+a correspondence the pins do not prove. Such a theorem establishes only
+its stated implication: it neither discharges its hypotheses nor
+certifies whole-statement fidelity, and the claim's verification record
+names which checks are conditional and what evidence supports the
+correspondence.
 
 ## The manifest
 
