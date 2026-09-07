@@ -17,7 +17,7 @@ This is the complete candidate closure argument for the
 [one-defect transfer sketch](wronskian_transfer.md). The argument is
 author-recorded, tier 0, and has not received independent verification.
 It consumes L328 at tier 1 and Hercher's published Theorem 23 at the
-library's claims-checked standing. It proves the commissioned family
+library's claims-checked standing. It proves the displayed family
 exclusion on those inputs; it does not prove L526 or exclude general cycles.
 
 ## Statement and inputs
