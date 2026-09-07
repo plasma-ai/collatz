@@ -431,13 +431,17 @@ measured tails is `≥ 0.9995` on ATS0/ATS2 and in `[0.9955, 0.9990]` on
   frontier verdicts are unaffected. The probe's verdict strings are
   data, never calibration passes.
 
-The one open input, claim-sized: the **saturation demand** — prove
-`ρ_i ≥ g_i + c·d_{i+1}` for some fixed `c > 0` at infinitely many `i`
-on a designed schedule (the adjacent-gap lemma is the `c = 0` case).
-Its assessment — which instrument class can and cannot supply it — is a
-door matter and lives on
-[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]'s
-saturation-demand record.
+The general open input is the **saturation demand**: prove
+`ρ_i ≥ g_i+c·d_{i+1}` for a fixed `c>0` at infinitely many blocks of the
+schedule being consumed (the adjacent-gap lemma is the `c=0` case).
+For the saturation-first `(R,β,c)=(6/5,3/10,3/20)` family and every `d₀≥24`,
+[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the pair-rigidity route now records an author proof of this supply and its composed kill]]:
+no two consecutive blocks are unsaturated from block 0, and saturated indices
+`i≥11` have `δ̂_i≥0` and `ρ_i−δ_i≥(71/1450)d_i−2→∞`, including the carry.
+This restricted result is tier 0; it covers neither fixed-gap `w_R` nor `w*`
+and moves no map entry. The general demand and its instrument-class fences
+remain on
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|the door's saturation-demand record]].
 
 **Provenance of the measured schedules (discharged — no hedge owed).**
 The `w*` and `w_R` builders used in every measurement here are

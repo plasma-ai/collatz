@@ -2319,12 +2319,16 @@ mutation flags `drop_alpha_term`, `rhin_applies_c200`,
 `python3 escape_ii_pricing.py`; expect `ALL GATES PASSED` (JSON under
 `output/` for each).
 
-**Open problem — saturation supply.** Prove
-`ρ_i ≥ g_i + c·d_{i+1}` for some fixed `c > 0` at infinitely many
-blocks of a named schedule, in the demand's true instrument class
-above (2-adic digit-correlation input for `3^{−d}`; never L328-shaped).
-The relevant existing input is the
-[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|pair_rigidity_saturation]]
-route (candidate elementary supply at `c = 3/20` on `(6/5, 3/10)`
-OUTSIDE the wedge). A supply proof can build on that candidate rather
-than re-derive it.
+**Open problem — saturation supply.** The general demand is
+`ρ_i ≥ g_i+c·d_{i+1}` for a fixed `c>0` at infinitely many blocks of the
+schedule at issue, in the instrument class above (2-adic digit information
+for `3^{−d}`, never an L328-shaped input). The
+[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|pair-rigidity route supplies an author-recorded proof for the saturation-first family]]
+at `(R,β,c)=(6/5,3/10,3/20)` and every `d₀≥24`: adjacent unsaturated blocks
+are impossible from block 0, and the carry-corrected deficit criterion
+composes on saturated indices `i≥11` to a designed-word kill, with this
+shape's H1/TENDING and DIV* proved explicitly. The result stays tier 0 and
+passes the PRE-KILL through the explicit Archimedean least-residue floor.
+The fixed-gap `w_R`, `w*`, arbitrary orbit-selected schedules, and the
+short-spacing 3-power tower regime remain outside that conclusion; no map
+entry moves.

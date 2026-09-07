@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""Probe 1 (130.3): design-freedom lever on the saturation demand.
+"""Optional design-freedom statistics for the saturation demand.
 
-Exact integers only. See FORMULATION.md (pre-registered)."""
+Residues and threshold comparisons are exact; statistical displays use floats.
+These measurements are not consumed by the route proof or evidence/main.py.
+Successful completion is not a verification of every printed statistic against
+a claimed bound. Only the explicit window-width guard is a regression check.
+"""
 import math
 import sys
 
@@ -13,7 +17,8 @@ CS = [(1, 10), (1, 4), (1, 2)]
 def rho(d, g, dp):
     mod = 1 << (g + dp)
     r = (pow(3, -d, mod) * (1 - (1 << g))) % mod
-    assert r > 0
+    if r <= 0:
+        raise ValueError("the toll residue must be positive")
     return r.bit_length() - 1  # floor(log2 r)
 
 
@@ -106,8 +111,8 @@ def main():
                 wmax_b = max(wmax_b, w)
                 wtot += w
             print(f"RESULT Q2b c={cn}/{cd} base_failures={nfail0} W_max={wmax_b} W_mean={wtot/(DMAX-23):.3f}")
-    print("RESULT", "GREEN" if ok else "NOTE_WMAX_LARGE", "probe1_design_freedom")
-    return 0
+    print("RESULT", "COMPLETE" if ok else "WINDOW_BOUND_FAILED", "design_freedom_stats")
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

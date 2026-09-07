@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-07T11:02:20Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -210,14 +210,11 @@ census route's currency — and the sparse-edit transport ring
 family beyond eventual agreement. Gated on the tschakaloff base
 audit. Lead language throughout.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|pair_rigidity_saturation/]]: A candidate elementary supply of the saturation demand on designed
-schedules: double-gap failure at one block forces a pure form
-a·3^d ≡ −1 (mod 2^(g+1+d')) with small a (a determinant identity in
-the toll constants 2^g − 1), and two pure forms at the designed
-spacing force an exact 3-power relation killed by size. Composes
-with the toll-corrected deficit criterion toward a designed-word
-kill strictly outside the parametric wedge. Lead language
-throughout.
+[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|pair_rigidity_saturation/]]: Author-recorded pair-rigidity saturation and a designed-word kill:
+at (R,beta,c)=(6/5,3/10,3/20), adjacent unsaturated blocks are
+impossible from block 0 for every d_0 >= 24. The carry-corrected
+deficit diverges on saturated indices i >= 11; the word has H1,
+DIV*, and no nonnegative integer realizer. No map entry moves.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge/_index|pd_free_stratum_discharge/]]: Route: the word trichotomy (eventually-all-ones / score-unbounded /
 score-bounded) and the free discharge of TIF* off the first two
