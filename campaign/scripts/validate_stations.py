@@ -1,0 +1,781 @@
+#!/usr/bin/env python3
+"""Validate station deployment in retained external Git fixtures, without models.
+
+Requires an installed Fractal development environment. Invoke with --repo and
+--output, both explicit; --output must be outside the source repository. Every
+run creates a new directory there, never overwriting an earlier receipt.
+
+This exercises real template rendering, Node.init, step discovery and dispatch
+up to the provider process boundary. It does not establish model availability,
+instruction compliance, mathematical correctness, or the semantics of arbitrary
+pruning combinations. Human review of surviving duties remains required.
+"""
+
+from __future__ import annotations
+
+import argparse
+from contextlib import ExitStack, redirect_stdout
+from dataclasses import dataclass
+from datetime import datetime, timezone
+import hashlib
+from importlib import metadata, util
+import io
+import json
+import os
+from pathlib import Path
+import re
+import shlex
+import shutil
+import subprocess
+import sys
+import tempfile
+import tomllib
+import traceback
+from unittest.mock import patch
+
+
+GUIDANCE_TREES = ('wiki', 'campaign/guides')
+GUIDANCE_FILES = (
+    'README.md', 'AGENTS.md', 'CLAUDE.md', 'campaign/README.md', 'campaign/AGENTS.md',
+)
+CHAINS = {
+    'admiral': 'PREPARE PLAN DIRECT INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'crew': 'PREPARE PLAN INVADE ATTACK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'scout': 'PREPARE PLAN SURVEY PROBE INTEGRATE CHALLENGE SYNTHESIZE COMMIT',
+    'surveyor': 'PREPARE PLAN EXAMINE REPORT COMMIT',
+    'shipwright': 'PREPARE TRANSLATE PLAN FORMALIZE INTEGRATE CHALLENGE REVISE COMMIT',
+    'engineer': 'PREPARE SPECIFY PLAN BUILD INTEGRATE EXERCISE RUN CHALLENGE REVISE COMMIT',
+}
+CORE = {
+    'admiral': {'PREPARE', 'DIRECT', 'COMMIT'},
+    'crew': {'PREPARE', 'ATTACK', 'COMMIT'},
+    'scout': {'PREPARE', 'SURVEY', 'SYNTHESIZE', 'COMMIT'},
+    'surveyor': {'PREPARE', 'EXAMINE', 'COMMIT'},
+    'shipwright': {'PREPARE', 'FORMALIZE', 'REVISE', 'COMMIT'},
+    'engineer': {'PREPARE', 'EXERCISE', 'REVISE', 'COMMIT'},
+}
+WORK_STEPS = {
+    'admiral': {'DIRECT', 'RESOLVE'},
+    'crew': {'INVADE', 'ATTACK', 'RESOLVE'},
+    'scout': {'SURVEY', 'PROBE', 'SYNTHESIZE'},
+    'surveyor': {'EXAMINE'},
+    'shipwright': {'TRANSLATE', 'FORMALIZE', 'REVISE'},
+    'engineer': {'SPECIFY', 'BUILD', 'EXERCISE', 'RUN', 'REVISE'},
+}
+CODEX_CONFIG = {
+    'model_reasoning_effort': 'max', 'plan_mode_reasoning_effort': 'max',
+    'sandbox_mode': 'danger-full-access', 'approval_policy': 'never',
+    'features': {
+        'fast_mode': False, 'memories': False,
+        'context_management': {'experimental_mode': True},
+        'multi_agent_v2': {'enabled': True, 'max_concurrent_threads_per_session': 8},
+    },
+    'analytics': {'enabled': False},
+}
+CLAUDE_CONFIG = {
+    'fastMode': False, 'alwaysThinkingEnabled': True, 'autoMemoryEnabled': False,
+    'permissions': {'defaultMode': 'bypassPermissions'},
+    'env': {'CLAUDE_CODE_DISABLE_AUTO_MEMORY': '1', 'CLAUDE_CODE_ENABLE_TELEMETRY': '0'},
+}
+NODE_CONFIG = {
+    'agent': 'codex', 'model': 'gpt-6-astra', 'effort': 'max',
+    'sync': False, 'detached': False, 'step_timeout': '2h',
+    'max_depth': 0, 'max_children': 0, 'max_descendants': 0,
+}
+NATIVE_ONLY = (
+    'model_instructions_file', 'developer_instructions',
+    'experimental_instructions_file', '--system-prompt', '--system-prompt-file',
+    '--append-system-prompt', '--append-system-prompt-file',
+)
+COMMISSION = (
+    'Validate this dormant station fixture only; do not launch any agent.\n'
+    'Literal data: {{ untouched_name }}; {% untouched_block %}; {x: y}.\n'
+    'Quotes remain "double" and \'single\'.\n'
+    'Output: the fixture receipt. No mathematical work or outside communication.'
+)
+
+
+@dataclass(frozen=True)
+class Case:
+    label: str
+    excludes: tuple[str, ...] = ()
+    effort: str = 'max'
+    agent: str = 'codex'
+    model: str = 'gpt-6-astra'
+    work_timeout: str = '20m'
+    children: bool = False
+
+
+def run(argv, *, cwd, env=None, check=True):
+    return subprocess.run(argv, cwd=cwd, env=env, check=check, text=True, capture_output=True)
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def json_digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+
+
+def file_record(path):
+    if path.is_symlink():
+        return {'symlink': os.readlink(path)}
+    return {'sha256': digest(path), 'executable': bool(path.stat().st_mode & 0o111)}
+
+
+def source_inventory(source):
+    """Hash all station inputs, guidance, and this script when promoted in-repo."""
+    paths = set((source / 'campaign/stations').rglob('*'))
+    for relative in GUIDANCE_TREES:
+        paths.update(p for p in (source / relative).rglob('*.md')
+                     if not any(part.startswith('.') for part in p.relative_to(source).parts))
+    paths.update(source / p for p in GUIDANCE_FILES)
+    for charter in (source / 'campaign/stations').glob('*/NODE.md'):
+        paths.update(source / relative for relative in reading_paths(charter.read_text()))
+    helper = source / 'campaign/scripts/validate_stations.py'
+    if helper.is_file():
+        paths.add(helper)
+    result = {}
+    for path in sorted(paths):
+        if path.is_file() or path.is_symlink():
+            if path.is_symlink():
+                assert path.resolve().is_relative_to(source), f'External source symlink: {path}'
+            result[path.relative_to(source).as_posix()] = file_record(path)
+    return result
+
+
+def index_digest(repo):
+    path = Path(run(['git', 'rev-parse', '--git-path', 'index'], cwd=repo).stdout.strip())
+    if not path.is_absolute():
+        path = repo / path
+    return digest(path) if path.exists() else None
+
+
+def filenames(station):
+    return [f'{i:02d}-{name}.md' for i, name in enumerate(CHAINS[station].split())]
+
+
+def names(files):
+    return [Path(name).stem.split('-', 1)[1] for name in files]
+
+
+def exclusions_for(station, kept):
+    return tuple('steps/' + f for f in filenames(station) if names([f])[0] not in kept)
+
+
+def documented_exclusions(readme):
+    """Parse literal exclusion arguments; do not execute documentation as shell."""
+    cuts = []
+    pattern = r'^[ \t]*```(?:sh|shell|bash|zsh)?[ \t]*\n(.*?)^[ \t]*```'
+    for fence in re.finditer(pattern, readme, re.M | re.S):
+        block = fence.group(1).replace('\\\n', ' ')
+        for line in block.splitlines():
+            if '--exclude' not in line:
+                continue
+            words = shlex.split(line, comments=True)
+            cut = []
+            for i, word in enumerate(words):
+                if word == '--exclude':
+                    cut.append(words[i + 1])
+                elif word.startswith('--exclude='):
+                    cut.append(word.split('=', 1)[1])
+            assert cut and len(cut) == len(set(cut)), line
+            assert all(re.fullmatch(r'steps/\d{2}-[A-Z_]+\.md', p) for p in cut), cut
+            if tuple(cut) not in cuts:
+                cuts.append(tuple(cut))
+    return cuts
+
+
+def cases_for(station, readme):
+    documented = documented_exclusions(readme)
+    assert documented, f'{station}: no executable documented exclusion recipe'
+    cases = [Case('full', children=station == 'admiral')]
+    cases.extend(Case(f'recipe_{i + 1}', cut) for i, cut in enumerate(documented))
+    cases.append(Case('lower_astra_effort', effort='high'))
+    # Capture untouched defaults separately from the 20m acceptance override.
+    cases.append(Case('default_work_timeout', work_timeout='6h'))
+    if station == 'crew':
+        interactions = {
+            'invade_without_plan': {'PREPARE', 'INVADE', 'ATTACK', 'RESOLVE', 'COMMIT'},
+            'challenge_without_plan': {'PREPARE', 'ATTACK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+            'plan_challenge_without_invade': {'PREPARE', 'PLAN', 'ATTACK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+        }
+        for label, kept in interactions.items():
+            cut = exclusions_for(station, kept)
+            if not any(case.excludes == cut for case in cases):
+                cases.append(Case(label, cut))
+    if station == 'surveyor':
+        cases.append(Case('fable_full', agent='claude', model='claude-fable-5-1', effort='xhigh'))
+        cases.append(Case('fable_pruned', exclusions_for(station, CORE[station]),
+                          agent='claude', model='claude-fable-5-1', effort='max'))
+    for case in cases:
+        full = {'steps/' + f for f in filenames(station)}
+        assert set(case.excludes) <= full, (station, case)
+        kept = set(names(full - set(case.excludes)))
+        assert CORE[station] <= kept, (station, case, kept)
+    return cases
+
+
+def expected_frontmatter(station, step_name, case):
+    front = {'requires_approval': 'false'}
+    fable = station != 'surveyor' and (
+        step_name == 'PLAN' or (station == 'crew' and step_name == 'INVADE')
+        or (station in ('admiral', 'crew', 'scout') and step_name == 'CHALLENGE')
+    )
+    if fable:
+        front.update(agent='claude', model='claude-fable-5-1',
+                     effort='max' if step_name == 'INVADE' else 'xhigh')
+    if station in ('shipwright', 'engineer') and step_name == 'CHALLENGE':
+        front['detached'] = 'true'
+    if step_name in WORK_STEPS[station]:
+        front['timeout'] = case.work_timeout
+    return front
+
+
+def reject_agent_call(*args, **kwargs):
+    raise AssertionError('Dormant validation must never start a loop or call an agent.')
+
+
+def reading_paths(charter):
+    """Extract named Markdown inputs, including conditional reads, from Reading."""
+    sections = re.findall(r'^## Reading[ \t]*\n(.*?)(?=^##[ \t]+|\Z)', charter, re.M | re.S)
+    assert len(sections) == 1, 'Expected one charter Reading section.'
+    paths = sorted({token for token in re.findall(r'`([^`\n]+)`', sections[0])
+                    if token.endswith('.md')})
+    assert paths, 'Reading section names no Markdown input files.'
+    for relative in paths:
+        path = Path(relative)
+        assert not path.is_absolute() and '..' not in path.parts, ('Nonlocal Reading input', relative)
+    return paths
+
+
+def assert_reading_inputs(node, captured):
+    """Check rendered names and bytes, without asserting that any agent read them."""
+    paths = reading_paths((node.node_dir / 'NODE.md').read_text())
+    for relative in paths:
+        document = node.worktree / relative
+        assert document.is_file(), ('Named Reading input missing', relative)
+        assert document.resolve().is_relative_to(node.worktree), ('Reading input escapes worktree', relative)
+        assert relative in captured, ('Reading input missing from source snapshot', relative)
+        assert file_record(document) == captured[relative], ('Reading input bytes changed', relative)
+    return paths
+
+
+def isolate_environment():
+    """Prevent ambient Git or Fractal selectors redirecting fixture mutations."""
+    for key in tuple(os.environ):
+        if key.startswith('GIT_') or key in (
+            '_NODE', 'NODE_DIR', 'NODE_BRANCH', 'RUN_ID', 'ITER_ID', 'STEP_ID', 'ITER',
+            'MAX_DEPTH', 'MAX_CHILDREN', 'MAX_COST', 'FRACTAL_HEADLESS', 'TMUX',
+        ):
+            os.environ.pop(key, None)
+    os.environ['OFFLINE_MODE'] = 'true'
+    # Read-only source status must not refresh its index's cached stat data.
+    os.environ['GIT_OPTIONAL_LOCKS'] = '0'
+
+
+def assert_hook_commands(node, output):
+    """Execute actual hook shell control flow with a harmless tools recorder."""
+    binary = output / 'hook-bin'
+    binary.mkdir()
+    recorder = binary / 'tools'
+    recorder.write_text(
+        '#!/usr/bin/env python3\n'
+        'import json, os, sys\n'
+        'with open(os.environ["VALIDATOR_HOOK_RECORD"], "a") as stream:\n'
+        '    stream.write(json.dumps({"argv": sys.argv[1:], "cwd": os.getcwd(), '
+        '"pythonpath": os.environ.get("PYTHONPATH", "")}) + "\\n")\n'
+    )
+    recorder.chmod(0o755)
+    log = output / 'hook-invocations.jsonl'
+    env = {**os.environ, 'VALIDATOR_HOOK_RECORD': str(log),
+           'PATH': str(binary) + os.pathsep + os.environ.get('PATH', '')}
+    expected = {
+        'lint.sh': ['gate', '--lean-if-changed', '--strict'],
+        'validate.sh': ['gate', '--lean', '--strict'],
+        'test.sh': ['gate', '--lean-if-changed', '--strict'],
+    }
+    for hook, argv in expected.items():
+        run(['bash', str(node.node_dir / 'scripts' / hook)], cwd=node.worktree, env=env)
+        records = [json.loads(line) for line in log.read_text().splitlines()]
+        record = records[-1]
+        assert record['argv'] == argv, (hook, record)
+        assert record['cwd'] == str(node.worktree)
+        assert record['pythonpath'].split(os.pathsep)[0] == str(node.worktree / 'tools')
+    records = [json.loads(line) for line in log.read_text().splitlines()]
+    assert len(records) == len(expected), records
+    return records
+
+
+def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
+    """Run deployed setup in controlled cache directories and executable PATHs."""
+    root = output / 'setup-cases'
+    root.mkdir()
+    shell = shutil.which('bash')
+    assert shell, 'bash is required for setup validation'
+    explicit_agents = sorted({step.agent for step in steps if step.agent})
+    assert set(explicit_agents) <= {'claude'}, explicit_agents
+    fetches = station in ('admiral', 'shipwright')
+    variants = [('without_claude', 'modern', False, 0)]
+    if cache_matrix:
+        variants.extend((f'cache_{cache}', cache, True, 0)
+                        for cache in ('absent', 'source_only', 'modern', 'legacy'))
+        if fetches:
+            variants.append(('fetch_failure', 'source_only', True, 23))
+    records = []
+    for label, cache, claude_available, lake_status in variants:
+        case = root / label
+        case.mkdir()
+        binary = case / 'bin'
+        binary.mkdir()
+        worktree = case / 'worktree'
+        (worktree / 'lean').mkdir(parents=True)
+        # Keep real PATH out: installed Claude must not mask a missing binary.
+        for name in ('dirname', 'grep', 'awk', 'sort'):
+            command = shutil.which(name)
+            assert command, f'{name} is required for setup validation'
+            (binary / name).symlink_to(command)
+        for name in ('python', 'tools', 'wiki', 'pre-commit', *(['claude'] if claude_available else [])):
+            stub = binary / name
+            stub.write_text('#!/bin/sh\necho "Unexpected dependency execution" >&2\nexit 98\n')
+            stub.chmod(0o755)
+        lake_log = case / 'lake.jsonl'
+        recorder = case / 'record-lake.py'
+        recorder.write_text(
+            'import json, os, sys\n'
+            'with open(os.environ["VALIDATOR_SETUP_RECORD"], "a") as stream:\n'
+            '    stream.write(json.dumps({"argv": sys.argv[1:], "cwd": os.getcwd()}) + "\\n")\n'
+            'sys.exit(int(os.environ["VALIDATOR_LAKE_STATUS"]))\n'
+        )
+        lake = binary / 'lake'
+        lake.write_text('#!/bin/sh\nexec ' + shlex.quote(sys.executable) + ' '
+                        + shlex.quote(str(recorder)) + ' "$@"\n')
+        lake.chmod(0o755)
+        mathlib = worktree / 'lean/.lake/packages/mathlib'
+        if cache != 'absent':
+            mathlib.mkdir(parents=True)
+        if cache in ('modern', 'legacy'):
+            marker = mathlib / ('.lake/build/lib/lean/Mathlib.olean' if cache == 'modern'
+                                else '.lake/build/lib/Mathlib.olean')
+            marker.parent.mkdir(parents=True)
+            marker.write_text('Fixture marker; not a compiled Lean artifact.\n')
+        env = {**os.environ, 'PATH': str(binary), 'VALIDATOR_SETUP_RECORD': str(lake_log),
+               'VALIDATOR_LAKE_STATUS': str(lake_status)}
+        result = run([shell, str(node.node_dir / 'scripts/setup.sh')], cwd=worktree, env=env, check=False)
+        calls = [json.loads(line) for line in lake_log.read_text().splitlines()] if lake_log.exists() else []
+        (case / 'stdout.txt').write_text(result.stdout)
+        (case / 'stderr.txt').write_text(result.stderr)
+        missing_claude = 'claude' in explicit_agents and not claude_available
+        cold = cache in ('absent', 'source_only')
+        if missing_claude:
+            assert result.returncode != 0 and 'Missing step agent: claude' in result.stderr, (station, label, result)
+            assert not calls, (station, label, calls)
+        else:
+            assert result.returncode == (lake_status if cold and fetches else 0), (station, label, result)
+            expected_calls = [{'argv': ['exe', 'cache', 'get'], 'cwd': str(worktree / 'lean')}] if cold and fetches else []
+            assert calls == expected_calls, (station, label, calls, expected_calls)
+            assert ('cold' in result.stderr) == cold, (station, label, result.stderr)
+        entry = {'case': label, 'cache_layout': cache, 'claude_available': claude_available,
+                 'explicit_step_agents': explicit_agents, 'exit_code': result.returncode,
+                 'lake_calls': calls, 'stderr': result.stderr}
+        (case / 'receipt.json').write_text(json.dumps(entry, indent=2) + '\n')
+        records.append(entry)
+    return records
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--repo', type=Path, required=True, help='Source checkout; never modified.')
+    parser.add_argument('--output', type=Path, required=True, help='External parent for retained runs.')
+    parser.add_argument('--runtime-root', type=Path,
+                        help='External parent for disposable runtime; defaults to the system temp directory.')
+    parser.add_argument('--fractal-source', type=Path,
+                        help='Optional explicit Fractal source checkout; otherwise use installed Fractal.')
+    args = parser.parse_args()
+    isolate_environment()
+    source = args.repo.resolve()
+    output = args.output.resolve()
+    if output == source or output.is_relative_to(source):
+        parser.error('--output must be outside --repo')
+    if not (source / 'campaign/stations').is_dir():
+        parser.error('--repo must contain campaign/stations')
+    if sys.flags.optimize:
+        parser.error('Run without -O: validation assertions must remain enabled.')
+    runtime_hint = args.runtime_root
+    if runtime_hint is None:
+        # Validate an ambient temp location before tempfile probes it by writing.
+        runtime_hint = next((Path(os.environ[key]) for key in ('TMPDIR', 'TEMP', 'TMP')
+                             if os.environ.get(key)), None)
+    runtime_parent = (runtime_hint or Path(tempfile.gettempdir())).resolve()
+    if runtime_parent == source or runtime_parent.is_relative_to(source):
+        parser.error('--runtime-root must be outside --repo')
+    output.mkdir(parents=True, exist_ok=True)
+    work = Path(tempfile.mkdtemp(prefix='station-validation-', dir=output))
+    runtime_parent.mkdir(parents=True, exist_ok=True)
+    runtime = Path(tempfile.mkdtemp(prefix='station-validation-runtime-', dir=runtime_parent))
+    sys.dont_write_bytecode = True
+    if args.fractal_source:
+        sys.path.insert(0, str(args.fractal_source.resolve()))
+    import fractal
+    from fractal.core import template
+    from fractal.core.agent import Agent
+    from fractal.core.loop import Loop, StepResult
+    from fractal.core.node import Node
+    import tomli_w
+
+    module_path = Path(fractal.__file__).resolve()
+    if args.fractal_source:
+        assert module_path.is_relative_to(args.fractal_source.resolve())
+    temp = runtime / 'tmp'
+    temp.mkdir()
+    os.environ['TMPDIR'] = str(temp)
+    tempfile.tempdir = str(temp)
+    # No installed model executable is needed, and accidental execution fails.
+    binaries = runtime / 'nonexecuting-agents'
+    binaries.mkdir()
+    for name in ('codex', 'claude'):
+        stub = binaries / name
+        stub.write_text('#!/bin/sh\necho "Model execution forbidden in dormant validator" >&2\nexit 97\n')
+        stub.chmod(0o755)
+    os.environ['PATH'] = os.pathsep.join((str(binaries), str(Path(sys.executable).parent),
+                                        os.environ.get('PATH', '')))
+    fixture = runtime / 'fixture'
+    fixture.mkdir()
+    durable_inputs = work / 'source-inputs'
+    durable_inputs.mkdir()
+    before = source_inventory(source)
+    before_index = index_digest(source)
+    receipt = {
+        'schema': 1, 'status': 'running', 'scope': 'Dormant station deployment and dispatch',
+        'started_utc': datetime.now(timezone.utc).isoformat(),
+        'source': str(source), 'source_head': run(['git', 'rev-parse', 'HEAD'], cwd=source).stdout.strip(),
+        'runtime_directory': str(runtime), 'source_input_copy': str(durable_inputs),
+        'source_head_tree': run(['git', 'rev-parse', 'HEAD^{tree}'], cwd=source).stdout.strip(),
+        'source_status': run(['git', 'status', '--porcelain'], cwd=source).stdout,
+        'source_index_sha256_before': before_index,
+        'source_files': before, 'source_inventory_sha256': json_digest(before),
+        'validator_sha256': digest(Path(__file__)),
+        'fractal_module': str(module_path), 'python': sys.version,
+        'dependencies': {},
+        'fractal_consumer_hashes': {}, 'checks': [], 'deployments': [],
+        'limits': [
+            'No live provider, model availability, auth, pricing, or model behavior tested.',
+            'No mathematical correctness, tier, or independent verification established.',
+            'No corpus battery runs: actual hook shell flow is exercised with a recording tools stub.',
+            'Setup uses controlled PATHs and cache-marker fixtures, not real dependencies or usable compiled caches.',
+            'Setup checks explicit step agents; whole-node Fable Surveyor binary availability belongs to owner preflight.',
+            'Documented recipes and named extra interactions are tested, not arbitrary subsets.',
+            'Reading input bytes are available; reading compliance and pruning duties need review.',
+            'Session continuity, separation and reset require separate real-loop tests; dispatch capture does not resume sessions.',
+            'Pin validation is not filesystem isolation, nor validation of a free-form commission.',
+            'Input inventory covers stations and guidance, not a whole-corpus candidate acceptance.',
+        ],
+    }
+    package = module_path.parent
+    for distribution, module in (('plasma-fractal', 'fractal'), ('plasma-wiki', 'wiki'),
+                                 ('Jinja2', 'jinja2'), ('tomli-w', 'tomli_w')):
+        try:
+            version = metadata.version(distribution)
+        except metadata.PackageNotFoundError:
+            version = None
+        spec = util.find_spec(module)
+        receipt['dependencies'][distribution] = {
+            'version': version, 'module': spec.origin if spec else None,
+        }
+    receipt['wiki_executable'] = shutil.which('wiki')
+    for relative in ('core/template.py', 'core/render.py', 'core/node.py', 'core/loop.py',
+                     'core/agent.py', 'impl/codex.py', 'impl/claude.py', '_scripts/init.sh'):
+        receipt['fractal_consumer_hashes'][relative] = digest(package / relative)
+    fractal_git = run(['git', 'rev-parse', 'HEAD'], cwd=package, check=False)
+    if fractal_git.returncode == 0:
+        receipt['fractal_head'] = fractal_git.stdout.strip()
+        receipt['fractal_status'] = run(['git', 'status', '--porcelain'], cwd=package).stdout
+    receipt_path = work / 'receipt.json'
+
+    def save_receipt():
+        receipt_path.write_text(json.dumps(receipt, indent=2) + '\n')
+
+    save_receipt()
+    try:
+        for relative in before:
+            target = fixture / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source / relative, target, follow_symlinks=False)
+            durable_target = durable_inputs / relative
+            durable_target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source / relative, durable_target, follow_symlinks=False)
+        assert source_inventory(source) == before, 'Source changed while snapshotting; retry after handoff.'
+        assert source_inventory(fixture) == before
+        assert (fixture / 'CLAUDE.md').is_symlink()
+        assert (fixture / 'CLAUDE.md').resolve() == fixture / 'AGENTS.md'
+        run(['git', 'init', '-b', 'validation'], cwd=fixture)
+        run(['git', 'config', 'user.name', 'Station validator'], cwd=fixture)
+        run(['git', 'config', 'user.email', 'station-validator@example.invalid'], cwd=fixture)
+        hooks = work / 'empty-git-hooks'
+        hooks.mkdir()
+        run(['git', 'config', 'core.hooksPath', str(hooks)], cwd=fixture)
+        (fixture / '.gitignore').write_text('.fractal/\n.worktrees/\n')
+        (fixture / '.gitattributes').write_text('**/_index.md merge=wiki\n')
+        (fixture / 'frozen-subject.txt').write_text('Frozen subject: version A.\n')
+        run(['git', 'add', '--all'], cwd=fixture)
+        run(['git', 'commit', '-m', 'Dormant station validation subject'], cwd=fixture)
+        sha = run(['git', 'rev-parse', 'HEAD'], cwd=fixture).stdout.strip()
+        receipt['fixture_commit'] = sha
+        receipt['fixture_tree'] = run(['git', 'rev-parse', 'HEAD^{tree}'], cwd=fixture).stdout.strip()
+        frozen_base = runtime / 'frozen-subject-base'
+        run(['git', 'worktree', 'add', '-b', 'frozen_subject', str(frozen_base), sha], cwd=fixture)
+        values = work / 'values.toml'
+        values.write_text(tomli_w.dumps({'commission': COMMISSION, 'unused_probe': 'file-value'}))
+
+        class CaptureLoop(Loop):
+            """Use real discovery/dispatch, stopping before the provider process."""
+
+            def _launch(self, step, prompt, *, agent, budget):
+                invocation = agent.invocation(
+                    prompt, model=self._step_model, effort=self._step_effort,
+                    env=self._agent_env(self._step_label),
+                )
+                env = invocation.env or {}
+                argv = invocation.argv
+                assert argv[-1] == prompt
+                assert COMMISSION in re.sub(r'^> ?', '', prompt, flags=re.M)
+                assert 'requires_approval:' not in prompt
+                assert env['NODE_DIR'] == str(self.node.node_dir)
+                assert env['ITER_REF'] == sha
+                assert env['STEP_DETACHED'] == str(self._step_detached).lower()
+                assert env['STEP_MODEL'] == self._step_model
+                assert invocation.cwd == self.node.worktree
+                if agent.name == 'codex':
+                    assert argv[argv.index('-m') + 1] == self._step_model
+                    assert f'model_reasoning_effort="{self._step_effort}"' in argv
+                    assert env['CODEX_HOME'] == str(self.node.node_dir / '.codex')
+                else:
+                    assert argv[argv.index('--model') + 1] == self._step_model
+                    assert argv[argv.index('--effort') + 1] == self._step_effort
+                    assert argv[argv.index('--settings') + 1] == str(self.node.node_dir / '.claude/settings.json')
+                assert agent.provider is None
+                assert not any(key in arg for key in NATIVE_ONLY for arg in argv[:-1])
+                self.captured = {
+                    'step': step.path.name, 'agent': agent.name, 'provider': agent.provider,
+                    'model': self._step_model, 'effort': self._step_effort,
+                    'detached': self._step_detached,
+                    'timeout_seconds': self._step_timeout_effective,
+                    'argv_without_prompt': list(argv[:-1]),
+                    'prompt_sha256': hashlib.sha256(prompt.encode()).hexdigest(),
+                }
+                (self.output / (step.path.name + '.prompt')).write_text(prompt)
+                return StepResult(status='completed')
+
+        actual = sorted(p.name for p in (fixture / 'campaign/stations').iterdir() if p.is_dir())
+        assert actual == sorted(CHAINS), actual
+        with ExitStack() as stack:
+            for owner, method in ((Agent, 'spawn'), (Agent, 'preflight'), (Node, 'start'), (Loop, 'run')):
+                stack.enter_context(patch.object(owner, method, reject_agent_call))
+            Node(fixture).init(user=True, agent='codex')
+            parent = Node(fixture)
+            parent.config.set('local', True)
+            surveyors = []
+            for station in sorted(CHAINS):
+                station_path = f'campaign/stations/{station}'
+                source_dir = fixture / station_path
+                full = filenames(station)
+                assert sorted(p.name for p in (source_dir / 'steps').glob('*.md')) == full
+                assert json.loads((source_dir / 'config.json').read_text()) == NODE_CONFIG
+                expected_codex = {**CODEX_CONFIG}
+                if station == 'surveyor':
+                    expected_codex['tools'] = {'web_search': False}
+                assert tomllib.loads((source_dir / 'agents/codex/config.toml').read_text()) == expected_codex
+                assert json.loads((source_dir / 'agents/claude/settings.json').read_text()) == CLAUDE_CONFIG
+                for case in cases_for(station, (source_dir / 'README.md').read_text()):
+                    name = f'{station}_{case.label}'
+                    kwargs = {'agent': case.agent, 'model': case.model, 'effort': case.effort, 'local': True}
+                    if case.children:
+                        kwargs.update(max_depth=1, max_children=2, max_descendants=2)
+                    if station == 'surveyor':
+                        kwargs.update(pin=sha, base='frozen_subject', blind=True, sealed=True, sync=False,
+                                      max_depth=0, max_children=0, max_descendants=0)
+                    sets = ['unused_probe="cli-wins"']
+                    if case.work_timeout != '6h':
+                        sets.append(f'work_timeout="{case.work_timeout}"')
+                    stdout = io.StringIO()
+                    with redirect_stdout(stdout):
+                        log = parent.init(name=name, template=f'{source_dir}@{sha}', values=values,
+                                          sets=sets, exclude=list(case.excludes) or None, **kwargs)
+                    deployed = Node(fixture / '.worktrees' / f'validation.{name}')
+                    out = work / 'deployments' / name
+                    out.mkdir(parents=True)
+                    (out / 'init.txt').write_text(log + '\n' + stdout.getvalue())
+                    assert deployed.status() == 'idle'
+                    assert deployed.config.get('local') is True
+                    record = template.read_provenance(deployed.node_dir)
+                    expected_values = {'commission': COMMISSION, 'unused_probe': 'cli-wins',
+                                       'work_timeout': case.work_timeout}
+                    if station == 'surveyor':
+                        expected_values['pin'] = sha
+                    assert record['path'] == station_path and record['commit'] == sha
+                    assert record['values'] == expected_values
+                    assert record.get('exclude', []) == list(case.excludes)
+                    bundle = template.materialize(worktree=fixture, path=station_path, commit=sha,
+                                                  dest=out / 'extracted')
+                    sources = template.read_sources(bundle)
+                    assert template.read_defaults(bundle, path=station_path) == {'work_timeout': '6h'}
+                    template.trim(bundle, exclude=list(case.excludes) or None)
+                    template.vet(bundle)
+                    template.fill(bundle, sources=sources, path=station_path, values=record['values'])
+                    template.vet_steps(bundle, agent=case.agent, provider=None, root=parent.node_dir, detached=False)
+                    for key, value in NODE_CONFIG.items():
+                        assert deployed.config.get(key) == kwargs.get(key, value), (name, key)
+                    assert deployed.provider_effective() is None
+                    assert COMMISSION in re.sub(r'^> ?', '', (deployed.node_dir / 'NODE.md').read_text(), flags=re.M)
+                    for entry in [bundle / 'NODE.md', *(bundle / 'steps').glob('*.md'),
+                                  *(bundle / 'scripts').glob('*'), *(bundle / 'agents').rglob('*')]:
+                        if not entry.is_file():
+                            continue
+                        relative = entry.relative_to(bundle)
+                        if relative.parts[0] == 'agents':
+                            relative = Path('.' + relative.parts[1], *relative.parts[2:])
+                        assert entry.read_bytes() == (deployed.node_dir / relative).read_bytes(), (name, relative)
+                    for shell in (deployed.node_dir / 'scripts').glob('*.sh'):
+                        run(['bash', '-n', str(shell)], cwd=fixture)
+                    assert tomllib.loads((deployed.node_dir / '.codex/config.toml').read_text()) == expected_codex
+                    assert json.loads((deployed.node_dir / '.claude/settings.json').read_text()) == CLAUDE_CONFIG
+                    assert (deployed.worktree / 'CLAUDE.md').resolve() == deployed.worktree / 'AGENTS.md'
+                    reading = assert_reading_inputs(deployed, before)
+                    hook_records = assert_hook_commands(deployed, out) if case.label == 'full' else None
+                    if station == 'surveyor':
+                        charter = (deployed.node_dir / 'NODE.md').read_text()
+                        assert re.findall(r'^pin: (\S+)\s*$', charter, flags=re.M) == [sha]
+                        assert deployed.config.get('blind') is True
+                        assert deployed.config.get('sealed') is True
+                        assert deployed.config.get('sync') is False
+                        assert deployed.radio.subs() == []
+                        with patch.dict(os.environ, {'_NODE': str(deployed.worktree)}):
+                            assert deployed.radio.seal_binds()
+                            assert deployed.radio.messages(channel='inbox') == []
+                        assert run(['git', 'rev-parse', 'HEAD'], cwd=deployed.worktree).stdout.strip() == sha
+                        if case.label == 'full':
+                            try:
+                                deployed.init(name='forbidden_descendant', agent='codex')
+                            except ValueError as error:
+                                assert 'Max children' in str(error), str(error)
+                                receipt['checks'].append({'surveyor_descendant_rejected': str(error)})
+                            else:
+                                raise AssertionError('Surveyor unexpectedly admitted a descendant.')
+                            assert not (fixture / '.worktrees' / f'{deployed.branch}.forbidden_descendant').exists()
+                        surveyors.append(deployed)
+                    loop = CaptureLoop(deployed)
+                    loop.output = out
+                    loop._iter_ref = sha
+                    steps = loop._discover_steps()
+                    expected = [f for f in full if 'steps/' + f not in case.excludes]
+                    assert steps is not None and [step.path.name for step in steps] == expected
+                    assert sorted(p.name for p in (deployed.node_dir / 'steps').iterdir()) == expected
+                    setup_records = assert_setup_commands(deployed, station, out, steps,
+                                                          cache_matrix=case.label == 'full')
+                    routes = []
+                    for step in steps:
+                        front = expected_frontmatter(station, step.name, case)
+                        assert step.frontmatter == front, (name, step.path.name, step.frontmatter, front)
+                        loop._step_label = step.path.stem
+                        with redirect_stdout(stdout):
+                            result = loop._run_step(step)
+                        assert result.status == 'completed', (name, step.path.name, result)
+                        expected_route = (front.get('agent', case.agent), front.get('model', case.model),
+                                          front.get('effort', case.effort), front.get('detached') == 'true')
+                        actual_route = tuple(loop.captured[k] for k in ('agent', 'model', 'effort', 'detached'))
+                        assert actual_route == expected_route, (name, step.path.name, actual_route)
+                        seconds = (21600 if case.work_timeout == '6h' else 1200) if step.name in WORK_STEPS[station] else 7200
+                        assert loop.captured['timeout_seconds'] == seconds, (name, step.name, loop.captured)
+                        routes.append(loop.captured)
+                    (out / 'dispatch.txt').write_text(stdout.getvalue())
+                    entry = {'station': station, 'case': case.label, 'exclude': list(case.excludes),
+                             'inventory': expected, 'routes': routes, 'provenance': record,
+                             'node_config': deployed.config.load(), 'node_dir': str(deployed.node_dir),
+                             'named_reading_inputs_present': reading, 'hook_calls': hook_records,
+                             'setup_cases': setup_records}
+                    (out / 'consumer.json').write_text(json.dumps(entry, indent=2) + '\n')
+                    receipt['deployments'].append(entry)
+                    print(f'PASS {station}/{case.label}: {len(expected)} steps', flush=True)
+
+            # Upstream movement cannot mutate the explicitly frozen child checkout.
+            (fixture / 'upstream-moved.txt').write_text('A later parent revision, outside the frozen subject.\n')
+            (fixture / 'frozen-subject.txt').write_text('Changed subject: version B.\n')
+            run(['git', 'add', '--', 'upstream-moved.txt', 'frozen-subject.txt'], cwd=fixture)
+            run(['git', 'commit', '-m', 'Move fixture parent beyond frozen subject'], cwd=fixture)
+            later = run(['git', 'rev-parse', 'HEAD'], cwd=fixture).stdout.strip()
+            assert later != sha
+            for node in surveyors:
+                assert run(['git', 'rev-parse', 'HEAD'], cwd=node.worktree).stdout.strip() == sha
+                assert not (node.worktree / 'upstream-moved.txt').exists()
+                assert re.findall(r'^pin: (\S+)\s*$', (node.node_dir / 'NODE.md').read_text(), flags=re.M) == [sha]
+            receipt['checks'].append({'surveyor_frozen_after_upstream_move': len(surveyors),
+                                      'subject': sha, 'parent_after': later,
+                                      'checkout_frozen_by': 'base=frozen_subject, a checked-out branch at the subject'})
+            source_dir = fixture / 'campaign/stations/surveyor'
+            for label, kwargs, expected_error in (
+                ('missing_pin', {}, 'pin'),
+                ('conflicting_values_pin', {'pin': sha, 'sets': [f'pin="{later}"']}, 'pin'),
+                ('unresolvable_pin', {'pin': '0' * 40}, 'pin'),
+                ('symbolic_pin', {'pin': 'HEAD'}, 'pin'),
+            ):
+                name = f'surveyor_{label}'
+                try:
+                    parent.init(name=name, template=f'{source_dir}@{sha}', values=values,
+                                local=True, blind=True, sealed=True, sync=False, **kwargs)
+                except ValueError as error:
+                    assert expected_error in str(error).lower(), str(error)
+                    receipt['checks'].append({'case': label, 'rejected': str(error)})
+                else:
+                    raise AssertionError(f'Surveyor accepted {label}')
+                assert not (fixture / '.worktrees' / f'validation.{name}').exists()
+            # The documented pin-only recipe fixes extraction identity, not cwd.
+            pin_only_name = 'surveyor_pin_only'
+            parent.init(name=pin_only_name, template=f'{source_dir}@{sha}', values=values,
+                        pin=sha, local=True, blind=True, sealed=True, sync=False,
+                        agent='claude', model='claude-fable-5-1', effort='xhigh')
+            pin_only = Node(fixture / '.worktrees' / f'validation.{pin_only_name}')
+            assert run(['git', 'rev-parse', 'HEAD'], cwd=pin_only.worktree).stdout.strip() == later
+            assert (pin_only.worktree / 'frozen-subject.txt').read_text() == 'Changed subject: version B.\n'
+            assert re.findall(r'^pin: (\S+)\s*$', (pin_only.node_dir / 'NODE.md').read_text(), flags=re.M) == [sha]
+            extracted = run(['git', 'show', f'{sha}:frozen-subject.txt'], cwd=pin_only.worktree).stdout
+            assert extracted == 'Frozen subject: version A.\n'
+            (work / 'pin-only-frozen-extraction.txt').write_text(extracted)
+            receipt['checks'].append({'pin_only_identity_not_checkout': {
+                'pin': sha, 'worktree_head': later, 'extracted_subject': 'version A',
+                'worktree_subject': 'version B', 'node_dir': str(pin_only.node_dir),
+            }})
+            # Required commission errors are exercised independently of pin errors.
+            for station in sorted(CHAINS):
+                name = f'{station}_missing_commission'
+                extra = {'pin': sha} if station == 'surveyor' else {}
+                try:
+                    parent.init(name=name, template=f'{fixture / "campaign/stations" / station}@{sha}', **extra)
+                except ValueError as error:
+                    assert 'commission' in str(error).lower(), str(error)
+                    receipt['checks'].append({'case': name, 'rejected': str(error)})
+                else:
+                    raise AssertionError(f'{station}: missing commission accepted')
+                assert not (fixture / '.worktrees' / f'validation.{name}').exists()
+        assert source_inventory(source) == before, 'Source changed during validation; receipt is not current.'
+        assert index_digest(source) == before_index, 'Source index changed during validation.'
+        receipt['source_index_sha256_after'] = index_digest(source)
+        receipt['deployment_count'] = len(receipt['deployments'])
+        receipt['dispatch_count'] = sum(len(entry['routes']) for entry in receipt['deployments'])
+        receipt['status'] = 'passed'
+    except BaseException as error:
+        receipt['status'] = 'failed'
+        receipt['error'] = str(error)
+        receipt['traceback'] = traceback.format_exc()
+        raise
+    finally:
+        receipt['source_index_sha256_after'] = index_digest(source)
+        receipt['source_inventory_sha256_after'] = json_digest(source_inventory(source))
+        receipt['source_changed_during_validation'] = receipt['source_inventory_sha256_after'] != json_digest(before)
+        receipt['finished_utc'] = datetime.now(timezone.utc).isoformat()
+        save_receipt()
+        print(f'Receipt: {receipt_path}', flush=True)
+
+
+if __name__ == '__main__':
+    main()

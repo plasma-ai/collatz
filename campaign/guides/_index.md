@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-07T03:39:22Z
+updated: 2026-09-07T07:04:12Z
 ---
 
 # guides
@@ -22,6 +22,10 @@ handoff.
 [[principles|principles]]: The judgment behind the workflow: aim at the theorem,
 keep attacking, learn from precise obstructions, spend scrutiny where it changes
 decisions, and leave mathematics others can continue.
+
+[[readiness|readiness]]: Validate a settled station configuration with
+reproducible deployment, runtime and bounded live checks before commissioning
+substantial work.
 
 [[research|research]]: Pursue consequential mathematical progress through
 editable proof routes, sustained attacks, useful scouting, bounded probes, and

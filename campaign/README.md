@@ -22,14 +22,15 @@ actual inputs and limits, and start with supervision ready. Continue through
 [operations](guides/operations.md) and the [runtime boundary](guides/runtime.md)
 to integrate a useful result.
 
-| Task                                                   | Guide                                                                        |
-| ------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| Choose a role, compose the chain, or launch a node     | [Stations](guides/stations.md) and [commissioning](guides/commissioning.md). |
-| Sustain an attack, find a route, or plan useful probes | [Research](guides/research.md) and [principles](guides/principles.md).       |
-| Supervise, pause, continue, or finish                  | [Operations](guides/operations.md).                                          |
-| Preserve mathematics and keep run records private      | [Runtime and integration](guides/runtime.md).                                |
-| Change station behavior or a deployed node             | [Templates](guides/templates.md).                                            |
-| Commission or grade a warranted independent audit      | [Verification](guides/verification.md).                                      |
+| Task                                                     | Guide                                                                        |
+| -------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Choose a role, compose the chain, or launch a node       | [Stations](guides/stations.md) and [commissioning](guides/commissioning.md). |
+| Sustain an attack, find a route, or plan useful probes   | [Research](guides/research.md) and [principles](guides/principles.md).       |
+| Supervise, pause, continue, or finish                    | [Operations](guides/operations.md).                                          |
+| Preserve mathematics and keep run records private        | [Runtime and integration](guides/runtime.md).                                |
+| Change station behavior or a deployed node               | [Templates](guides/templates.md).                                            |
+| Validate a settled configuration before substantial work | [Readiness](guides/readiness.md).                                            |
+| Commission or grade a warranted independent audit        | [Verification](guides/verification.md).                                      |
 
 The [guides](guides/_index.md) are a reference wiki; the station sources own
 deployed behavior. Shared research guidance lives in root [AGENTS](../AGENTS.md)
@@ -37,6 +38,10 @@ and the [repository wiki](../wiki/_index.md). Stations retain each harness's
 native instructions and explicitly direct owners and advisers to the applicable
 repository documents. [Research](guides/research.md) applies the shared method
 to station work.
+
+The reusable [station validator](scripts/validate_stations.py) exercises
+deployment and dispatch without model calls; the readiness guide explains its
+external fixtures and the separate runtime and live checks.
 
 Actual assignments, grants, filled values, budgets, messages, and checkpoints
 stay in ignored `tmp/` or private runtime storage. Configure local operation
