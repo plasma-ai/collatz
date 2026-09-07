@@ -91,10 +91,14 @@ or allocation only when the existing mandate does not cover it.
 
 A quiet long step within its timeout is not necessarily stalled; spend can land
 late. Inspect the loop's recorded process identity, actual artifacts, and error
-output. A failed step may be retrying or its loop may be starting another
-iteration. Confirm that the loop ended before using `start --continue`.
-Configured and served models are different facts: inspect available session
-attribution before claiming which model did the work, and disclose uncertainty.
+output. Compare a Codex node's deployed configuration with its accepted
+pre-start configuration under the
+[stations README's project-trust rule](../stations/README.md), and investigate
+any other drift under the commissioned operating boundary. A failed step may be
+retrying or its loop may be starting another iteration. Confirm that the loop
+ended before using `start --continue`. Configured and served models are
+different facts: inspect available session attribution before claiming which
+model did the work, and disclose uncertainty.
 
 ## Step failure and recovery
 

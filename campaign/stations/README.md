@@ -120,6 +120,22 @@ command forms in its Claude route. Codex
 configuration does not configure Claude, so inspect each provider's deployed
 settings and the full model and effort tuple of every retained step.
 
+After a Codex step, compare the node's `.codex/config.toml` with its accepted
+pre-start deployed configuration. A single appended project-trust stanza may be
+accounted for when observed: both files must parse as TOML, the original bytes
+must remain an intact prefix, and the only new parsed leaf must be
+`projects."<inspected project root>".trust_level = "trusted"`. Match the literal
+inspected project key; do not substitute a worktree path or symlink spelling.
+Every other parsed value must match. Verify effective routing, effort, features,
+approval policy and caps against the accepted launch, since
+[project trust can enable project-local settings](https://learn.chatgpt.com/docs/config-file/config-reference).
+
+Keep the before/after hashes and observed difference privately. Do not assume
+this append occurs or attribute its writer or time without a trace. This
+exception authorizes no configuration write. Investigate other drift under the
+commissioned operating boundary; a frozen review retains its stricter
+[input and stop rules](../guides/verification.md).
+
 ## Scripts
 
 `setup.sh` checks the launch environment: `python`, `tools`, `wiki`,
