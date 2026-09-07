@@ -1,18 +1,15 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/evidence
 desc: |
-  Machine evidence for the one-defect rung: the identities the route
-  consumes, re-verified on freshly generated data (block identity,
-  six-monomial collapse, the (7,11) twin), the infinite-tail and
-  cyclic-invariance lemmas that make a bounded enumeration
-  exhaustive, the five-step exclusion battery at small cells, the
-  size step's soundness checks, the exact scan reproducing the
-  one-defect census with the K-bounded-domain infiniteness witness,
-  and the exact negative-conductor m-bound check behind S3.
+  Rerunnable exact checks for the one-defect route: block and transfer
+  identities, tail and cyclic transport, S1-S3, the original battery,
+  uniform-closure constants, residue/CRT predicates, and canonical
+  parameter-bounded coverage. The top-level entry point aggregates all
+  probes and fails when any probe fails.
 tags: []
 sources: []
 created: 2026-07-29T23:09:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T11:36:01Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/evidence
@@ -32,6 +29,11 @@ zero positive integral hits), verifying the infinite fixed-K family
 (1, h+1, h+1) over its first 100 members, and reconstructing the twin
 fixture (K,A,Delta,S) = (7,11,-139,2363), mirrored minimum 17.
 
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/evidence/wronskian_transfer/_index|wronskian_transfer/]]: Exact transfer, depth, conductor and CRT checks; rational constants
+for the uniform m >= 92 closure; negative-sign cycle controls; and
+a cover table with one row per cyclic word in the stated union of
+bounded domains. Inputs and expected counts are retained in assets.
+
 ***
 
 `main.py` re-verifies rather than records. Every identity it checks is
@@ -45,8 +47,8 @@ whose orbit is the 17-cycle under `(3n-1)/2^v`. That last check is why every
 statement on this route names its `Delta > 0` fence: the mirror statement is
 false, with a witness.
 
-Two lemmas make a bounded enumeration exhaustive over an unbounded family,
-and both are checked here rather than assumed. The **infinite-tail lemma**:
+The route proves the tail and cyclic lemmas algebraically; these checks
+exercise their stated finite scopes. The **infinite-tail lemma**:
 on a rotation carrying a maximum-excess block last, `2^max(h,h') >= 3^K`
 forces `0 < rho < Delta`, so the excess parameters may be capped at
 `floor(log2 3^K)` with nothing lost -- checked with its two intermediate
@@ -70,11 +72,31 @@ in the cell data and the two circuit conductors alone. Both are checked never
 to certify a configuration whose carry lies outside the band claimed; a false
 certification is a defect in the inequality, and the check is the guard.
 
+`wronskian_transfer/` is the probe of the decomposition of record
+([wronskian_transfer.md](../wronskian_transfer.md)): the general Wronskian
+identity and rotation congruence on seeded word pairs, the one-defect
+specialization `D(C) rho = r_C Delta + 3^{(m-1)k} W` exhaustively on the
+bounded-K core at `K <= 16` and outside it, nonvanishing and the 2-adic
+valuation of `W`, Theorem A (`Delta > |W|` on every both-conductors-positive
+tuple, a violation being a hard failure), Theorem B (the same above the sign
+threshold of the `(+,-)` stratum), the twin and mirror controls on the
+`Delta < 0` side where a genuine hit exists, and the cover table over the
+union of the core and census box, one row per cyclic word. It also checks
+the rational constants and conductor estimates in
+[uniform_closure.md](../uniform_closure.md), and compares the exact CRT
+interval predicate with direct signed-integer tests. Several seconds.
+
 `parameter_bounded_scan/` is the earlier, independent scan of the same
 census ground: it reproduces the 52,921-configuration census and exhibits
-the infinite fixed-K family that makes a K-bounded cover table ill-posed.
+the infinite raw fixed-K family `(1, h+1, h+1)`; a bounded-K core under the
+tail cap remains a legitimate finite domain. It exits nonzero on any
+positive integral hit.
 
-Integers only, standard library only, deterministic, under a second.
+`main.py` aggregates all three sub-probes after its own nine checks and
+fails if any sub-probe fails; the S3 driver runs there at `K = 2..30`, its
+`K <= 40` receipt being documented on its own index. Several seconds in
+all; exact integers and fractions; standard library plus `tools.Checker`;
+deterministic. No cached receipt is used as an input.
 
 `m_bound_negative_conductor/` is the runnable exact check behind the
 route page's statement S3 (the negative-conductor m-bound): over the

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-07T11:39:29Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -83,13 +83,11 @@ corner value clears 3.33e8 (bracket 2.8e8-2.0e9). Wall carried:
 GPF-class theorems yield existence, already banked at the corner;
 the residue consumer needs a NAMED prime.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/_index|one_defect_uck_rung/]]: Open route: the cell-general one-defect exclusion -- every one-defect
-perturbation of a periodic comb collapses against its circuit conductor
-to a six-monomial 2-3-Mersenne relation that is m-free at fixed cell;
-the posed theorem (no such configuration is integral at any Delta > 0
-cell) would be the first uniform-in-m exclusion on a primitive word
-family, the bottom-band rung of the g3 instrument. Lead language
-throughout.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/_index|one_defect_uck_rung/]]: Author-recorded candidate proof excluding one-defect circuit words.
+The Wronskian transfer, exact 2-adic depth, and L328 width control
+exclude m >= 92; Hercher's published theorem excludes actual cycle
+hits for m <= 91. Full proof, source qualifications, residue/CRT
+predicates, and rerunnable parameter-bounded coverage. Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/opposite_symbol_reciprocity_ladder/_index|opposite_symbol_reciprocity_ladder/]]: Open route: two-term-reducible closure demands force opposite
 Jacobi symbols J(u^k1 - 1 | Delta) = -J(u^k2 - 1 | Delta) at the

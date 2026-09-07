@@ -35,14 +35,27 @@ configuration whose carry is outside the band it claims.
    bound on V telescopes to a form containing no m, in the cell data and the
    two circuit conductors; checked never to certify falsely.
 
-Runtime: seconds; integers only; standard library only; deterministic;
-exit 0 iff every check passes.  Writes output/results.json.
+It then aggregates the three sub-probes, each of which must exit 0:
+wronskian_transfer/main.py (the decomposition of record: transfer identity,
+Theorems A and B, uniform-closure constants, exact residue/CRT predicates,
+twin and mirror controls, canonical cover table),
+parameter_bounded_scan/direct_scan.py at the census box with the
+fixed-K family checked to h = 100 (exit 2 on any positive integral hit),
+and m_bound_negative_conductor/m_bound_negative_conductor.py at K = 2..30
+(exit 2 on a violation or an empty negative stratum).  The receipt bounds of
+the S3 driver (K <= 40) are documented on its index and are not rerun here.
+
+Runtime: several seconds; exact arithmetic; standard library plus tools;
+deterministic; exit 0 iff every check and every sub-probe passes.  Writes
+output/results.json and each sub-probe's own output/.
 """
 
 from __future__ import annotations
 
 import json
 import random
+import subprocess
+import sys
 from pathlib import Path
 
 WORD_SEED = 5261001
@@ -130,7 +143,8 @@ def h_cap(K):
     """floor(log2(3^K)) with no floating point."""
     q = 3**K
     cap = q.bit_length() - 1
-    assert 2**cap < q < 2 ** (cap + 1)
+    if not 2**cap < q < 2 ** (cap + 1):
+        raise ValueError("incorrect exact excess cap")
     return cap
 
 
@@ -439,6 +453,36 @@ def check_scan_and_regime():
     }
 
 
+def run_subprobes():
+    """Run each sub-probe as a process; return {name: exit code}."""
+    here = Path(__file__).parent
+    for name in ("parameter_bounded_scan", "m_bound_negative_conductor"):
+        (here / name / "output").mkdir(parents=True, exist_ok=True)
+    commands = {
+        "wronskian_transfer": [
+            sys.executable, str(here / "wronskian_transfer" / "main.py"),
+        ],
+        "parameter_bounded_scan": [
+            sys.executable, str(here / "parameter_bounded_scan" / "direct_scan.py"),
+            "--baseline-m-max", "8", "--baseline-k-max", "6",
+            "--baseline-h-max", "6", "--baseline-defect-max", "4",
+            "--infinite-witness-h-max", "100",
+            "--output", str(here / "parameter_bounded_scan" / "output" / "direct_scan.json"),
+        ],
+        "m_bound_negative_conductor": [
+            sys.executable,
+            str(here / "m_bound_negative_conductor" / "m_bound_negative_conductor.py"),
+            "--K-min", "2", "--K-max", "30",
+            "--output", str(here / "m_bound_negative_conductor" / "output" / "m_bound_k2_30.json"),
+        ],
+    }
+    codes = {}
+    for name, command in commands.items():
+        print(f"SUBPROBE {name}")
+        codes[name] = subprocess.run(command, check=False).returncode
+    return codes
+
+
 def main():
     results = {}
 
@@ -487,6 +531,10 @@ def main():
         "size_step_exact_condition_sound",
         "size_step_m_free_condition_sound",
     ]
+    subprobe_codes = run_subprobes()
+    results["subprobe_exit_codes"] = subprobe_codes
+    results["subprobes_pass"] = all(code == 0 for code in subprobe_codes.values())
+    booleans.append("subprobes_pass")
     results["all_pass"] = all(results[name] for name in booleans)
 
     for name in booleans:

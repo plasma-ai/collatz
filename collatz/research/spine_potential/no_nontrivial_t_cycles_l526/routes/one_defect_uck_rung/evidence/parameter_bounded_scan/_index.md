@@ -21,5 +21,9 @@ updated: 2026-09-05T01:00:21Z
 
 ***
 
-`direct_scan.py` with its JSON and stdout receipts. Fixed K does not
-bound the one-defect domain; cover tables must be parameter-bounded.
+`direct_scan.py` with its JSON and stdout receipts (exit 0 iff the census
+box holds no positive integral fixed point). The raw fixed-K domain is
+infinite (the `(1, h+1, h+1)` family at `K = 3`), so parameter bounds are
+required for it; a bounded-K core enumerated under the proved tail cap
+`h, h' <= floor(log2 3^K)` is a legitimate finite domain and is what the
+sibling probes scan.

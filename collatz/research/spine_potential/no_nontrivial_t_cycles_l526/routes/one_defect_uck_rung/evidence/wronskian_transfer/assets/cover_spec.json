@@ -1,0 +1,68 @@
+{
+  "box": {
+    "defect": 4,
+    "h": 6,
+    "k": 6,
+    "m": 8
+  },
+  "closure": {
+    "s_min": 91,
+    "width_a": 10,
+    "width_b": 14
+  },
+  "core_K": {
+    "full": 16,
+    "quick": 12
+  },
+  "expected_counts": {
+    "full": {
+      "A_kill": 79628,
+      "B_kill": 9747,
+      "W_divisible": 0,
+      "box_words": 10131,
+      "core_words": 91834,
+      "overlap_words": 4838,
+      "raw_box_descriptions": 10598,
+      "raw_core_descriptions": 111093,
+      "residue_survivors": 0,
+      "rho_divisible": 0,
+      "rows": 97127,
+      "size_survivor_m_histogram": {
+        "2": 5101,
+        "3": 34,
+        "4": 1
+      },
+      "size_survivors": 5136,
+      "strata": {
+        "mm": 0,
+        "mp": 3463,
+        "pm": 14036,
+        "pp": 79628
+      }
+    },
+    "quick": {
+      "A_kill": 26318,
+      "B_kill": 3511,
+      "W_divisible": 0,
+      "box_words": 10131,
+      "core_words": 25589,
+      "overlap_words": 3311,
+      "raw_box_descriptions": 10598,
+      "raw_core_descriptions": 31705,
+      "residue_survivors": 0,
+      "rho_divisible": 0,
+      "rows": 32409,
+      "size_survivor_m_histogram": {
+        "2": 1546,
+        "3": 10
+      },
+      "size_survivors": 1556,
+      "strata": {
+        "mm": 0,
+        "mp": 1197,
+        "pm": 4894,
+        "pp": 26318
+      }
+    }
+  }
+}

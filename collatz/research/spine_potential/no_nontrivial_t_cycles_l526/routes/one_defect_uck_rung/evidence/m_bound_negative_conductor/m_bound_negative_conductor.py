@@ -14,7 +14,7 @@ statement at all:
 
   and M is FINITE. Hence at Delta > 0 cells the one-defect family with
   D(C) < 0 contains, for each circuit pair, only finitely many m — the
-  "uniform in m" content of the route's target lives entirely at D(C) > 0.
+  union over unbounded circuit pairs is not made finite by this lemma.
 
 Proof. Delta > 0 iff 3^K < 2^A iff 3^((m-1)k + k') < 2^((m-1)(k+h) + k'+h'),
 which is the j = m-1 membership in M's defining set. (i): the inequality
@@ -54,7 +54,8 @@ from pathlib import Path
 def h_cap(K):
     q = 3**K
     cap = q.bit_length() - 1
-    assert 2**cap < q < 2 ** (cap + 1)
+    if not 2**cap < q < 2 ** (cap + 1):
+        raise ValueError("incorrect exact excess cap")
     return cap
 
 
@@ -65,7 +66,8 @@ def M_exact(k, h, kp, hp):
     membership fails it fails forever (the ratio is monotone in j), so the
     first failure ends the scan.
     """
-    assert 3**k > 2 ** (k + h)
+    if not 3**k > 2 ** (k + h):
+        raise ValueError("M_exact requires a negative repeated conductor")
     lhs = 3**kp
     rhs = 2 ** (kp + hp)
     j = 0
@@ -110,7 +112,8 @@ def main():
                 kp = K - (m - 1) * k
                 for h in range(1, cap + 1):
                     DC = 2 ** (k + h) - 3**k
-                    assert DC != 0
+                    if DC == 0:
+                        raise ValueError("zero circuit conductor")
                     for hp in range(1, cap + 1):
                         if (kp, hp) == (k, h):
                             continue
@@ -143,8 +146,12 @@ def main():
         f"tight_at_M={tight} max_m_in_DC_negative_stratum={max_m_seen}"
     )
     verdict = (
-        "SOUND" if not violations and not dcp_violations else "UNSOUND"
+        "SOUND"
+        if not violations and not dcp_violations and dc_neg > 0
+        else "UNSOUND"
     )
+    if dc_neg == 0:
+        print("NONVACUITY_FAILED the D(C) < 0 stratum is empty on these bounds")
     print(f"RESULT {verdict}")
 
     args.output.write_text(

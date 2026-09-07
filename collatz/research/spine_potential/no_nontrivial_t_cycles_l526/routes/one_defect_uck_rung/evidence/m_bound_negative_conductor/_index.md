@@ -30,7 +30,8 @@ receipt run is
     python3 m_bound_negative_conductor.py --K-min 2 --K-max 40 \
         --output m_bound_k2_40.json
 
-(a few minutes; exact integers only; exit 0 = RESULT SOUND). It
+(a few minutes; exact integers only; exit 0 = RESULT SOUND, which also
+requires a nonempty `D(C) < 0` stratum on the given bounds). It
 re-derives the census tuple rule independently of the sibling scans,
 partitions on the sign of `D(C)` (the total, 5,705,210 tuples, equals
 the S1/S2 fit + held-out census exactly — same rule, independent loop),
