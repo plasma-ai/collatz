@@ -1,29 +1,26 @@
 ---
 name: research/g2_divergence/kl/kl_question_routing_l101
 desc: |
-  Research around L101's open remainder, the routing problem R(K):
-  can a class-A member with BX(eps, K) carry two disjoint cycles, one
-  with an off-cycle unit-label entry point and the other with a basin
-  of positive upper density? Open: the word-balance and density core
-  at finite K >= 2, the exponent-1 question R(infinity), full level-1
-  realizability, and the level-2 phase-matrix Perron certificate for
-  the forced live-live-dead ray pattern's class exponent and R(2)'s
-  feasibility boundary.
+  Research around L101's routing equivalence and structural lemmas.
+  L716 supplies an author-recorded affirmative witness for literal R(K)
+  at every finite K >= 2 and infinity, using L715's positive convergence
+  density. Open: full all-live level-1 realizability and the level-2
+  Perron certificate for quantitative class exponents. These stronger
+  questions are distinct from positive-density existence.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T08:04:56Z
 ---
 
 # research/g2_divergence/kl/kl_question_routing_l101
 
 [[research/g2_divergence/kl/_index|..]]
 
-[[research/g2_divergence/kl/kl_question_routing_l101/doors/_index|doors/]]: Doors of L101: the open routing problem R(K) itself (the
-word-balance and density core at finite K >= 2, plus the
-exponent-1 question R(infinity)) and the level-2 phase-matrix
-Perron certificate whose root is both the honest class exponent
-for the forced ray pattern and the feasibility boundary for R(2).
+[[research/g2_divergence/kl/kl_question_routing_l101/doors/_index|doors/]]: The literal routing question has an author-recorded resolution in
+L716 using Mazur's L715 convergence-density input. The level-2 Perron
+certificate remains a quantitative problem, and full all-live
+level-1 realizability remains open.
 
 ***
 

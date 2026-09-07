@@ -340,9 +340,15 @@ ancestry dichotomy
 cannot force a unique attractor: S_W admits full BX at every level
 ([[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]), the KL-Count
 interlock is satisfiable jointly with a dense bad set
-([[theory/g2_divergence/kl/L100_kl_count_interlock/_index|L100]]), and the KL
-question routes to an unresolved routing problem
-([[theory/g2_divergence/kl/L101_kl_question_routing/_index|L101]]).
+([[theory/g2_divergence/kl/L100_kl_count_interlock/_index|L100]]). The literal
+KL routing question of
+[[theory/g2_divergence/kl/L101_kl_question_routing/_index|L101]] has an
+author-recorded affirmative witness in
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]],
+under
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]'s
+counting premise. The all-live level-1 realization and stronger
+Perron/exponent questions remain separate.
 Phase-average engines quantify exactly what the class does yield —
 level-2 and level-3 floors
 ([[theory/g2_divergence/bx/L95_level2_phase_engine/_index|L95]],

@@ -92,26 +92,22 @@ K = 1 freedom enumeration, and cycle pinning on genuine {1, 2}.
 
 ***
 
-**Significance.** Q(KL) is the second-attractor question for KL-grade
-backward counting: can a class-A member carry a floored first attractor, a
-positive-density second basin, and full backward-counting structure all at
-once? This page answers the half that matters for the no-go atlas and
-names the half that stays open. The exceptional-set reading -- where the
-second-basin demand is weakened to a positive-density exceptional set --
-is settled by the witness of
-[[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]]: backward-counting
-structure at any depth, even with the uniform floors of
-[[theory/g2_divergence/kl/L100_kl_count_interlock/_index|L100]] on top, cannot
-exclude the configuration. The literal reading is NOT settled; its exact
-remainder is the routing problem R(K), and the two lemmas proved here --
-Lemma F and the Ray-Pattern Lemma -- are the fence around R(K)'s design
-space: backward-forest SHAPE is axiom-forced, labels carry exactly one
-free trit per off-cycle odd step (none at K = infinity), and every
-unit-label E-ray must run its O-children live-live-dead. The corollary
-kills a natural idealization: the all-live design whose counting ansatz
-sits exactly at exponent 1 is forbidden from level 2 on, so any
-real level->=2 forest is strictly sparser, ray by ray, than the theta = 1
-profile.
+**Significance.** Q(KL) asks whether a class-A member can carry a
+floored first attractor, a positive-density second basin, and full
+backward-counting structure together. This claim proves the exceptional-set
+instance and the iff reduction of the literal question to R(K). Its Lemma F
+and Ray-Pattern Lemma describe the permitted labels and the forced
+live-live-dead pattern; the all-live idealization is forbidden from level 2.
+
+The literal existence question is answered separately by
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]],
+an author-recorded corollary consuming Mazur's L715 counting bound. The existing
+S_W witness has planted basin 5R, where R is the genuine reaching-1 set,
+and hence lower s-density at least c/5. That new consequence does not change
+this claim's precise statement, dependencies, or tier-1 warrant. Its
+structural lemmas and routing reduction remain the established results
+recorded here; the stronger all-live and quantitative exponent questions
+remain separate.
 
 **Statement repair carried (Lemma F hypothesis).** Lemma F as first
 recorded quantified over ALL x with an odd preimage and is FALSE at cycle
@@ -129,14 +125,15 @@ constraints at cycle steps.
 
 **Honesty: what is and is not claimed.**
 
-- Part (a) is a theorem, an exact conjunction of L99 (i)+(ii) with
-  L49 (a). Its second requirement is met with BAD-SET density in place of
-  second-BASIN density: the exceptional mass is provably fat, but how it
-  splits between "converges to P2" and "does neither" is not controlled.
-  That is exactly why the literal form stays open.
-- In S_W, basin({5, 10}) is 5 x {n : the genuine T0-orbit of n reaches
-  1}: its density is the genuine convergence-density question transported
-  to the F-track. Nothing is claimed about it, in either direction.
+- Part (a) is a theorem, an exact conjunction of L99(i)+(ii) with
+  L49(a). Its proof establishes positive bad-set density from track
+  invariance without any convergence-density input. It does not itself
+  prove positive density of the planted basin.
+- In S_W, basin({5,10}) is 5 times the genuine reaching-1 set. The
+  additional density bound is recorded in
+  [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+  at tier 0, using L715. The tier-1 assertion on this page covers its original statement
+  and proof, not that added consequence.
 - The reduction, Lemma F, the Ray-Pattern Lemma, and both corollaries are
   theorems. The hardness marker (R(infinity) decides exponent-1 for
   alpha-forced forests) is a statement-level remark with NO theorem
@@ -162,10 +159,9 @@ three-lift structure with full enumeration at small K, both cycle-point
 counterexamples, both 3-cycles, the live-live-dead pattern on concrete
 genuine-T rays, the K = 1 freedom, and the theta = 1 identity facts.
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L101 as the routing theorem of its KL lane: the basin-density question
-reduced level-by-level to the word-balance problem R(K), with the
-exponent-1 wall located]].
+**Area frame.** [[theory/g2_divergence/_index|The divergence chapter]] places
+the KL routing equivalence and structural lemmas beside the other model
+obstructions. The literal existence consequence belongs to L716.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
 quick and full modes. The claim holds at tier 1: an independent
@@ -203,25 +199,20 @@ claim historically cited for it is not a dependency.
 
 ## Roadmap
 
-- [ ]
-  [[research/g2_divergence/kl/kl_question_routing_l101/doors/routing_problem_rk/_index|routing_problem_rk]]
-  -- R(K) itself: the word-balance and density core at finite K >= 2, the
-  exponent-1 question R(infinity), and the open full level-1 realizability.
+- [x] Literal R(K) for every finite K >= 2 and at infinity: the existing
+  S_W witness meets both basin conditions by
+  [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]],
+  at author-recorded standing under its L715 premise.
+- [ ] Full class-A realization of the all-live level-1 forest. L716's
+  live-live-dead witness does not realize that stronger prescribed shape.
 - [ ]
   [[research/g2_divergence/kl/kl_question_routing_l101/doors/level2_perron_certificate/_index|level2_perron_certificate]]
-  -- the honest exponent tool for the forced live-live-dead pattern (scalar
-  renewal computations are invalid for it).
+  -- an explicit matrix and rational certificate quantifying the forced
+  pattern and improving L97's engine floor. Positive-density
+  existence no longer waits on this certificate.
 
-**Next:**
-
-1. level2_perron_certificate -- one certificate (integer u, rational rho,
-   M u >= rho u) lands both the honest class exponent for the forced
-   pattern and the feasibility boundary for R(2)'s density demand; the
-   engine half (lifting the class exponent above 1/4) targets L97.
-2. routing_problem_rk at the smallest hard level, K = 2 -- either
-   resolution is a boundary lemma for the witness program, and the fence
-   (Lemma F's off-cycle trits, live-live-dead rays) already bounds the
-   design space.
+The
+[[research/g2_divergence/kl/kl_question_routing_l101/doors/routing_problem_rk/_index|routing page records the structural constraints and the supplied witness]].
 
 ## Research
 

@@ -78,19 +78,22 @@ density >= 1/5 in the s-counting, and no F-track orbit contains 1. QED
 at ANY label depth, even joined with the uniform counting floors of
 L100 (KL-Count(1/4, 1/4) at every unit root) -- FAILS TO EXCLUDE a
 second attractor coexisting with the first attractor's polynomial floor
-and with a positive-density exceptional set. Both requirements of Q(KL)
-are met by S_W except that second-BASIN density is replaced by BAD-SET
-density: the exceptional mass is provably fat, but how it splits between
-"converges to P2" and "does neither" is not controlled.
+and with a positive-density exceptional set. The density requirement in this part
+is expressed using BAD-SET density, obtained solely from
+track invariance. Positive second-BASIN density is a separate consequence
+of the convergence input recorded in
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]];
+it is not an input to the theorem proved in this part.
 
 ## 2. Part (b): the literal form, reduced to R(K)
 
-In S_W, B2 = basin({5, 10}) = 5 x {n : the genuine T0-orbit of n
-reaches 1}: its density is exactly the genuine convergence-density
-question transported to the F-track. S_W's construction deliberately
-pays nothing for it, and this page claims nothing about it. So the
-literal form -- a PROVED positive-density second basin -- is not settled
-by S_W. It reduces exactly to:
+In S_W, B2 = basin({5,10}) = 5 x {n : the genuine T0-orbit of n
+reaches 1}.
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+records the additional author-recorded density
+consequence obtained from L715. The following definition and iff reduction
+are independent of that input and retain their original proof: the
+literal positive-basin question reduces exactly to R(K).
 
 **Definition (the routing problem R(K)).** Fix a unit eps and a level
 K >= 2. R(K): does there exist a class-A member S = (X, T, s, pi)
@@ -131,9 +134,12 @@ still packs to total mass ~ N (Ax1 -- the L49 relabeled-copy mechanism
 shows how a density-(1 - delta) complement can carry a genuine copy),
 and the itinerary population stays within C2 N^(1/2) of coin-flip
 (Ax3). L49 solves the complement and word obligations at delta = 1/5
-with a genuine-copy forest -- whose density is the open question; a
-NON-genuine label/size design with provable density is what R(K)
-demands.
+with a genuine-copy forest. The definition does not require a nongenuine
+design.
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+supplies the missing density of this existing copy
+using L715; alternative designs remain possible but are not needed for
+the existential answer.
 
 ## 3. Lemma F (finite-level freedom: one free trit per off-cycle odd step)
 
@@ -296,18 +302,27 @@ from below without deciding. No claim in either direction is made here;
 the marker is: a NEGATIVE answer to R(infinity) would upper-bound every
 alpha-forced forest below density -- strictly beyond what the cited
 program provides; a POSITIVE answer must exhibit exponent-1 growth -- at
-least as strong as what it has not achieved. The finite-K problems
-R(K), where Lemma F's free trits re-open the design space at depth, are
-the tractable frontier.
+least as strong as what it has not achieved. Lemma F's
+finite-K free trits still describe a distinct design space, but that
+freedom is no longer needed to settle literal existence.
+
+The separate author-recorded consequence
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]],
+under its L715 counting premise, supplies the positive branch of this
+marker through the existing S_W witness. No uniform-in-alpha statement
+or Perron certificate follows. The classical fixed-level certificate
+program remains distinct from that existence statement. This contextual
+update is not a new premise in the proofs in Parts 1-4.
 
 ## 6. Verdict table for Q(KL)
 
 | form | status | where |
 | --- | --- | --- |
 | Exceptional-set form (second attractor + floored first attractor + positive-density bad set, all compliant) | FAILS TO EXCLUDE -- proved by instance | Part 1; L99; L49 |
-| Literal basin form, finite level K >= 2 | OPEN -- equivalent to R(K); design space bounded by Lemma F + Ray-Pattern Lemma | Parts 2-4 |
-| Literal basin form, K = infinity (the frozen wording) | OPEN -- equivalent to R(infinity); hardness marker: decides exponent-1 for alpha-forced forests | Part 5 |
-| K = 1 anomaly | all-live theta = 1 designs are level-1-consistent -- the literal question is qualitatively easier at K = 1 and says nothing about K >= 2 | Corollary 2 |
+| Literal basin form, finite level K >= 2 | WITNESS -- author-recorded L716 under its L715 premise; the reduction and structural lemmas here retain tier 1 | L716; Parts 2-4 |
+| Literal basin form, K = infinity (the frozen wording) | WITNESS -- the same L716 consequence at the inverse-limit level | L716; Part 5 for the structural limitation |
+| K = 1 anomaly | The literal level-1 analog without a prescribed shape is witnessed by S_W, using L99(i) and L716 at its author-recorded standing under L715; full class-A realization of the all-live shape remains open and says nothing about K >= 2 | L99(i); L716; Corollary 2 |
 
-Either resolution of R(K) for any K >= 2 is a boundary lemma the
-witness program consumes; the exact statement is frozen in Part 2.
+The exact routing definition and its reduction remain in Part 2. L716's
+additional consequence retains its own tier-0 standing; this table does not
+extend the independent warrant of the proof recorded here.

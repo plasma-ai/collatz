@@ -5,12 +5,14 @@ desc: |
   KL counting machinery of density exponents: the KL-Count interlock,
   the routing of the second-attractor question Q(KL) onto named objects,
   and the transport of KL profiles across formalisms. Its content ties
-  counting statements to witness families; the open question it routes
-  is Q(KL) itself.
+  counting statements to witness families. L716 records an author-recorded
+  answer to literal Q(KL) under L715's counting premise; full all-live
+  level-1 realization and the separate Perron/exponent problems remain
+  open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-07T08:04:56Z
 ---
 
 # research/g2_divergence/kl
@@ -35,15 +37,16 @@ integrality / rho-positivity, class-naming anchoring, positional
 structure, and the loophole for a mechanism sensitive to the
 constant's value rather than the exponent.
 
-[[research/g2_divergence/kl/kl_question_routing_l101/_index|kl_question_routing_l101/]]: Research around L101's open remainder, the routing problem R(K):
-can a class-A member with BX(eps, K) carry two disjoint cycles, one
-with an off-cycle unit-label entry point and the other with a basin
-of positive upper density? Open: the word-balance and density core
-at finite K >= 2, the exponent-1 question R(infinity), full level-1
-realizability, and the level-2 phase-matrix Perron certificate for
-the forced live-live-dead ray pattern's class exponent and R(2)'s
-feasibility boundary.
+[[research/g2_divergence/kl/kl_question_routing_l101/_index|kl_question_routing_l101/]]: Research around L101's routing equivalence and structural lemmas.
+L716 supplies an author-recorded affirmative witness for literal R(K)
+at every finite K >= 2 and infinity, using L715's positive convergence
+density. Open: full all-live level-1 realizability and the level-2
+Perron certificate for quantitative class exponents. These stronger
+questions are distinct from positive-density existence.
 
 ***
 
 This subject collection links research approaches to their theory claims.
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+records the literal second-basin witness at author-recorded standing under
+L715's counting premise.

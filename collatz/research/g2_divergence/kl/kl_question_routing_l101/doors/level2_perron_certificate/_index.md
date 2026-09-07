@@ -1,13 +1,12 @@
 ---
 name: research/g2_divergence/kl/kl_question_routing_l101/doors/level2_perron_certificate
 desc: |
-  Open door: the level-2 phase-matrix Perron certificate (integer
-  vector u, rational rho, M u >= rho u componentwise) for the forced
-  live-live-dead pattern. Its Perron root is simultaneously the
-  honest class exponent for the pattern and the feasibility boundary
-  for R(2)'s density demand. The routing half lands here; the engine
-  half (lifting the class exponent above 1/4) targets the engine
-  claim L97.
+  Open quantitative problem: an explicit level-2 phase matrix and
+  Perron certificate for the forced live-live-dead pattern, with an
+  honest treatment of down-steps and Ax2 size windows. Improving the
+  engine's class exponent remains useful. L716 separately resolves
+  literal positive-density existence at author-recorded standing under
+  its L715 premise, so existence does not wait on this certificate.
 tags: []
 sources: []
 status: open
@@ -32,14 +31,20 @@ together with an integer vector u > 0 and a rational rho such that
 M u >= rho u componentwise. Such a certificate lower-bounds the growth of
 the forced pattern by log rho in exact arithmetic.
 
-**Why it is doubly motivated.** (a) ROUTING (this claim): the Perron
-root of the true pattern is the feasibility boundary for R(2)'s density
-demand (R-b) -- root >= the density threshold means the forced forest
-CAN carry positive density and R(2) becomes a genuine design problem;
-root < threshold walls R(2) at level 2. (b) ENGINE: the same certificate
-would lift the certified class exponent above the engine's 1/4 from the
-same axiom subset. The engine half belongs to the engine claim (L97) and
-its successors, not here; this door records only the routing half.
+**What the certificate would add.** The quantitative question is what
+growth exponent this explicit fixed-level representation can certify,
+with down-steps and size windows handled soundly. Improving the engine's
+1/4 floor targets L97 and its successors; identifying sharp exponents
+would describe the strength of this certificate method.
+
+The literal R(2) existence question is answered separately by
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]],
+at author-recorded standing under its L715 counting premise, using
+the positive density of an existing genuine-copy basin. The certificate
+is no longer needed to decide whether any admissible model can have such
+a basin. A bound for a restricted representation must not
+be read as excluding that already exhibited model without proving that
+the representation covers it.
 
 **Status of tools.** The Ray-Pattern Lemma fixes the exact transfer
 structure the matrix must encode; scalar renewal computations are

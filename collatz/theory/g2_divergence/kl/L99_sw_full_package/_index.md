@@ -82,9 +82,9 @@ including the inverse limit K = infinity, with both of its attractors carrying
 the x^(1/4) ancestry floor of the engine (L97). Since the bad set of S_W has
 proved lower density >= 1/5 (L49(a): F = 5 Z+ is T-invariant and 1 is not in
 F), the entire Krasikov-Lagarias-grade backward apparatus, as axiomatized in
-BX, is jointly satisfiable with a positive-density second attractor: backward
-structure at any label depth fails to exclude a second attractor or to force
-any density bound on the bad set. The class-A axioms consumed here are those
+BX, is jointly satisfiable with two disjoint attractors and a positive-density
+bad set. Backward structure at any label depth therefore fails to exclude a
+second attractor or force the bad set to be empty or density-null. The class-A axioms consumed here are those
 of [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (the class-A
 statistics claim, which defines Ax1-Ax3 and derives their consequences); the
 BX package and its gauge lemma are defined on
@@ -112,13 +112,14 @@ member whose raw values are rearranged.
 
 **Honesty: what is and is not claimed.**
 
-- Nothing here claims anything about the density of the PLANTED BASIN (the
-  basin of {5, 10}): that equals 5 times the set of T0-convergent integers,
-  and its density is equivalent to a genuine-map question. The proved
-  positive-density statement is about the BAD SET, via invariance of F. The
-  basin-density form of the second-attractor question is exactly the routing
-  problem R(K) of
-  [[theory/g2_divergence/kl/L101_kl_question_routing/_index|L101]].
+- The positive-density result proved by this claim concerns the BAD SET,
+  via invariance of F. The planted basin of {5,10} is exactly 5 times
+  the genuine convergent set.
+  [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+  adds its positive lower-density
+  conclusion from Mazur's L715 input, with its own author-recorded
+  standing. That corollary answers L101's literal routing question;
+  it is not part of this claim's original tier-1 proof.
 - The engine floors in (ii) are counting floors (at least
   (1/2)(x/s~)^(1/4) ancestors below x), not density statements.
 - The S_W(m) compliance in (iii) is BX compliance only: the KL-Count GRADE
@@ -177,6 +178,7 @@ levels, the two floored roots, and the joint-consistency consequence (iv).
 
 ## Roadmap
 
-Closed -- nothing open on this card; the questions it feeds live on its
-consumers' doors (the large-C1 grade on L100, the routing problem R(K) on
-L101).
+Closed -- nothing open on this card. The large-C1 grade remains on L100's
+doors. L716 answers L101's literal routing question at author-recorded
+standing under its L715 premise; the stronger all-live realization and
+Perron/exponent questions remain on L101's research pages.

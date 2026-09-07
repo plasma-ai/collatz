@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:05:31Z
+updated: 2026-09-07T08:04:56Z
 ---
 
 # research/g2_divergence
@@ -175,8 +175,10 @@ divergent from convergent orbit series.
 KL counting machinery of density exponents: the KL-Count interlock,
 the routing of the second-attractor question Q(KL) onto named objects,
 and the transport of KL profiles across formalisms. Its content ties
-counting statements to witness families; the open question it routes
-is Q(KL) itself.
+counting statements to witness families. L716 records an author-recorded
+answer to literal Q(KL) under L715's counting premise; full all-live
+level-1 realization and the separate Perron/exponent problems remain
+open.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/_index|ks_mass_closing_composite_l416/]]: Research around L416, the KS-mass closing composite (refuted as
 written on a bookkeeping predicate; its core continues as L565).

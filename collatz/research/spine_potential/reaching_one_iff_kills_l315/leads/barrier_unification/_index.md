@@ -356,9 +356,13 @@ witnesses: T_minus carries BX(ε, K) at every level with three disjoint
 attractors (L97(iv)), and the two-track member S_W (L49) carries the full
 package with uniform O(1) discrepancy and KL-grade counting floors jointly
 with a bad set of lower density ≥ 1/5 (L99(iv), L100(IV)) — enriched-interface
-barrier rows of exactly this lead's mechanism, with L101(b)'s routing problem
-R(K) the recorded open cell. The two-sided resolution is recorded at the
-dormant door
+barrier rows of exactly this lead's mechanism. L101(b)'s literal routing
+question has an author-recorded affirmative witness in
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]],
+under L715's counting premise: S_W's planted basin has positive lower
+density. This does not settle the divergence or partial-exactness questions
+below. The two-sided resolution for the sparse-ray shape and the surviving
+BX witness family is recorded at the dormant door
 [[research/g2_divergence/b2/ghost_ray_divergence_l34/doors/ghost_under_stronger_axioms/_index|ghost_under_stronger_axioms]].
 
 ## 3. The read-exemption boundary (classification, not a theorem)
@@ -460,8 +464,11 @@ This lead is false or overstated if any of the following holds.
   (2) The joint cell this lead creates: BX(ε, 2) together with §2c's partial
   exactness Ax5_k — the §2c ray satisfies Ax5_k and fails BX1, while S_W's
   labels are counting-preserving rather than arithmetic and its Ax5_k status
-  is unexamined. L101(b)'s routing problem R(K) is the recorded open cell for
-  the attractor target.
+  is unexamined. L101(b)'s literal attractor-target routing question is
+  resolved by
+  [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+  at author-recorded standing under L715. That basin-density consequence settles neither a BX-compliant divergent
+  witness nor the joint BX + Ax5_k cell above.
 - **Second increment (the band's two remaining axes).** Integrality without the
   exact-division clause, and (Nd) weakened to bounded multiplicity. Each is a
   bounded exact computation over residues, and each either yields a surviving
