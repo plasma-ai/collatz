@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T12:59:53Z
 ---
 
 # theory/g0_cycles
@@ -492,6 +492,11 @@ integrality criterion, product-form pinch with cousin flip, exact
 floor dead test with column decision, and the C<->T bridge with
 the negative-min trap pinned. Independent of L1/L2 by design.
 Proved; map: shortcut T_d + C bridge.
+
+[[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717_one_defect_uck_exclusion/]]: One-defect circuit words have no positive integral cycle quotient,
+uniformly in their length and circuit parameters. The proof combines
+Wronskian transfer, L328 width control, and Hercher's published
+small-minimum exclusion at its recorded source standing.
 
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73_divisor_lattice_structure/]]: L73 (divisor-lattice structure): any prime p dividing any member of
 {2^n - 3^k} is coprime to 6, and the family's divisibility by p is

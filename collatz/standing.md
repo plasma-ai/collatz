@@ -493,3 +493,4 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L714 | [keyhole form conjecture](theory/spine_potential/L714_keyhole_form_conjecture/_index.md) | spine_potential | open |  |  |
 | L715 | [explicit positive density log time](theory/g2_divergence/L715_explicit_positive_density_log_time/_index.md) | g2_divergence | proved | 0 | `Collatz.L715.claim` |
 | L716 | [sw positive density second basin](theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index.md) | g2_divergence | proved | 0 |  |
+| L717 | [one defect uck exclusion](theory/g0_cycles/L717_one_defect_uck_exclusion/_index.md) | g0_cycles | proved | 0 |  |

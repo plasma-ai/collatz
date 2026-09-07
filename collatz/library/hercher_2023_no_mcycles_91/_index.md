@@ -48,5 +48,10 @@ it feeds the corner enclosure 2^26 < Lambda(q') x_max(92) < 2^27 in
 deep-agreement pin]] and the wild-places pricing; on the spine it
 feeds [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526's
 corner-window door on band-scale gaps above m = 92]].
+Theorem 23 itself, with Definition 5's local-minimum count, is consumed as
+published at this card's claims-checked standing by
+[[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717's one-defect
+family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
+branch there uses none of this source.
 
 Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each re-read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their C++ proofs unverified (the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified.

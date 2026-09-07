@@ -39,6 +39,10 @@ outstanding.** The target is the one-defect family, a consequence of
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|the open
 no-nontrivial-cycles target L526]]. It closes neither L526 nor the corner.
 
+The precise family exclusion and its proof composition are recorded in
+[[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717 at author-recorded tier 0]].
+The derivations and exact evidence remain here.
+
 ## Argument of record
 
 The [transfer sketch](wronskian_transfer.md) gives the quantified family,
