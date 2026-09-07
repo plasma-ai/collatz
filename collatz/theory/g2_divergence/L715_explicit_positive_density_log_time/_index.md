@@ -95,7 +95,7 @@ identify the corrected source release and its retained notices.
 fidelity at the frozen v2 statement and exact constants; tier 2. The paper's
 source record remains **claims checked**. The Lean build and axiom audit
 establish the formal endpoint under the permitted axioms; the constant
-correspondence has a human symbolic and elaborator warrant, and the retained
+correspondence rests on independent symbolic comparison, and the retained
 kernel keepers keep their constant-equality hypotheses explicit. No analytical
 proof audit and no successful constant bridge or mutation certificate is
 claimed.
@@ -124,6 +124,3 @@ The [[research/frontiers|positive-density frontier]] records a separate research
 question: whether favorable inverse histories admit an arithmetic transport or
 covering argument reaching prescribed starts. L715 supplies a positive-density
 set of convergent starts; that additional bridge remains unproved.
-
-- [x] Complete the non-author clean gate for the native fidelity files and
-  adopt the graded whole-statement assessment at tier 2.
