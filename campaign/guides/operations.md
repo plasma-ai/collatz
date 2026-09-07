@@ -189,6 +189,10 @@ commits are not a settled return. Keep unresolved conflicts and residual work
 with an explicit owner. Coordinate shared ledgers and index regeneration. A Git
 merge alone does not compose mathematical interfaces.
 
+For public adoption from an independent campaign repository, use [[runtime]]'s
+procedure for the current corpus destination, including a descriptive public
+commit summary and checks on any transferred squash.
+
 ## Pause, stop, resume, and continue
 
 The current Fractal interface distinguishes these operations:

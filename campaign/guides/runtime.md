@@ -200,7 +200,11 @@ it does not remove files.
 
 5. Before any authorized publication, inspect the public branch's effective
    diff, history, and commit messages for private run material. Describe the
-   durable change in the public commit message.
+   durable change in the public commit message. The current harness uses a
+   generic `merge NODE` summary. An authorized operator supplies a descriptive
+   summary when creating the corpus intake commit, or amends an owned,
+   unpublished tip after confirming its tree is unchanged. Preserve the original
+   and final revision pins privately; do not rewrite published history.
 
 The normal Fractal merge squashes a contribution and restores target `.fractal/`
 content; it leaves private node history off the target's ancestry. Verify the
@@ -218,6 +222,28 @@ files before declaring intake complete or retiring the child. The harness lock
 serializes its squashes, not arbitrary Git writers. A final return arriving
 after the last agent step still needs the parent/operator's post-run intake
 under [[operations]].
+
+### Transfer from an independent campaign repository
+
+After the public squash passes the procedure above, prefer a fast-forward of its
+inspected public-only history into the corpus. If corpus `main` has advanced so
+that a fast-forward is impossible, an authorized operator may instead apply only
+the reviewed public squash commit(s) with `git cherry-pick --no-commit` onto the
+current destination. This transfers the accepted contribution without importing
+raw node history. Coordinate writers and preserve unrelated work under the
+private-intake precautions above; do not reset `main` or force-push to recover
+the earlier base. This is not a bypass for scope or validation failures.
+
+Screen the newly resolved target and candidate before integration. Inspect the
+whole staged change against the destination's prior revision. Compare every
+offered path's blob and file mode with the accepted contribution, confirm
+intended deletions, and separately review intentional conflict resolutions and
+regenerated views. Matching offered files is not whole-tree identity or
+validation of the assembled destination. Before committing the transfer, run the
+station's `validate.sh` on that destination and rerun mathematical evidence
+affected by the composition. Inspect final content, history, and hook results.
+Keep the launch-side squash hash, final destination hash, any accepted
+differences, and the actual validation results in the private intake receipt.
 
 ## Preserve content before retirement
 
