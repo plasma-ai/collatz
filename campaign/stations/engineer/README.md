@@ -1,125 +1,88 @@
 # engineer
 
-Build or execute a specified computational product: a reusable tool, exact
-search or finite census, certificate/checker pair, evidence harness, or bounded
-production job. Engineer owns algorithm design as well as reliable execution.
-Ordinary construction has no independent-verification entrance requirement.
-Select crew or scout for computation within an evolving mathematical attack;
-select shipwright for a faithful kernel deliverable, including any generators
-and optimization that deliverable needs. Language does not set the boundary.
+Build or execute a specified computational product: a reusable tool, an exact
+search or finite census, a certificate and checker pair, an evidence harness, or
+a bounded production job, owning algorithm design as well as reliable execution.
+Choose crew or scout for computation inside an evolving mathematical attack, and
+shipwright for a faithful kernel deliverable with the generators it needs; the
+programming language does not choose the station.
 
-Supply one `commission` string in a private TOML values file. See
-[station inputs](../README.md), [role selection](../../guides/stations.md), and
-[commissioning](../../guides/commissioning.md). Supply the actual product or
-execution, consumer, reachable inputs, authority, resources, and acceptance
-condition. The source owns the reusable specification and checking duties.
-Execution-only recipes require an existing exact contract and supplied tool;
-the surviving steps assess them directly.
+Supply one literal `commission` string through a private TOML values file (see
+[station inputs](../README.md) and
+[commissioning](../../guides/commissioning.md)). The template's one default is
+`work_timeout = "6h"`, the ceiling on the substantive steps; lower it at launch
+with `--set 'work_timeout="4h"'`.
 
-The complete ordered source chain is:
+## Steps
 
-| File | Owner and context | Work |
-| --- | --- | --- |
-| `steps/00-PREPARE.md` | Astra max, continuous | Recovery, authority, inputs, current delta. |
-| `steps/01-SPECIFY.md` | Astra max, continuous | Domain, arithmetic, consumer, coverage, and acceptance. |
-| `steps/02-PLAN.md` | Fable xhigh, continuous | Advice on consequential design choices. |
-| `steps/03-BUILD.md` | Astra max, continuous | Algorithms, tools, certificates, and exact checkers. |
-| `steps/04-INTEGRATE.md` | Astra max, continuous | Eligible returns and actual interface composition. |
-| `steps/05-EXERCISE.md` | Astra max, continuous | Consumer and failure checks, applicable pilot or short full execution. |
-| `steps/06-RUN.md` | Astra max, continuous | Separately material production computation. |
-| `steps/07-CHALLENGE.md` | Astra max, detached | Coverage, arithmetic, witness, and inference challenge. |
-| `steps/08-REVISE.md` | Astra max, continuous | Substantive repair and checks of final changed work. |
-| `steps/09-COMMIT.md` | Astra max, continuous | Checked authorized commit or private handoff. |
+| Step | Runs as | Ceiling | Module | Keep when | Exclude |
+| --- | --- | --- | --- | --- | --- |
+| `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
+| `steps/01-SPECIFY.md` | Astra, node session | work_timeout | optional | no exact contract exists | `--exclude=steps/01-SPECIFY.md` |
+| `steps/02-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/02-PLAN.md` |
+| `steps/03-BUILD.md` | Astra, node session | work_timeout | optional | no supplied tool implements the contract | `--exclude=steps/03-BUILD.md` |
+| `steps/04-INTEGRATE.md` | Astra, node session | node | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
+| `steps/05-EXERCISE.md` | Astra, node session | work_timeout | core | always | |
+| `steps/06-RUN.md` | Astra, node session | work_timeout | optional | a separately material production computation is commissioned | `--exclude=steps/06-RUN.md` |
+| `steps/07-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/07-CHALLENGE.md` |
+| `steps/08-REVISE.md` | Astra, node session | work_timeout | core | always | |
+| `steps/09-COMMIT.md` | Astra, node session | node | core | always | |
 
-Node defaults are Codex `gpt-6-astra` at `max`, continuous context, `sync: false`,
-and zero child allowances. A node model override changes inherited steps,
-including CHALLENGE, but not PLAN's explicit `claude` / `claude-fable-5-1` /
-`xhigh` route. PLAN inherits continuous context and uses a Claude session separate
-from Astra's; CHALLENGE remains detached on the inherited model. Each new
-iteration starts fresh sessions, so private notes preserve needed continuity.
-Confirm actual served-model availability during preflight.
-Detached context and author checks confer no independent tier. Neither sharing
-the product nor completing a run triggers an automatic audit.
+## Routing
 
-PLAN writes `$NODE_DIR/tmp/plan.md`; CHALLENGE writes
-`$NODE_DIR/tmp/challenge.md`, with current `$ITER_REF`, question, input identity,
-paths, and complete/partial status. Each reads the repository guidance listed
-in `NODE.md` from its own worktree and the actual current artifacts; another
-agent's conversation is not inherited. Both phases are advisory only, limited
-to the named note and necessary private scratch; they cannot mutate the
-product, steer, delegate, commit, or communicate for the owner.
-The next substantive owner assesses applicable advice and then works. Fable
-failure exhaustion may stop the iteration tail and force-save; there is no
-automatic same-iteration Astra fallback. Repair or prune at a fully stopped
-boundary while preserving partial work and unresolved findings.
+The node preset is Codex `gpt-6-astra` at `max`, continuous, `sync: false`, with
+zero child allowances; Astra owns every substantive step. PLAN is pinned to
+`claude` / `claude-fable-5-1` / `xhigh` in its own frontmatter; CHALLENGE runs
+on the node model in a fresh Astra thread (`detached: true`). Never override
+the node agent: `--agent=claude` would fold the Fable adviser into the owner's
+session. A bounded commission may launch with `--effort=high`, which moves the
+Astra steps and leaves the PLAN pin in place.
 
-Start from the full source. The following cuts are supported before launch or
-at a fully stopped boundary, without editing downstream steps or putting
-workflow duties into the commission. PREPARE and COMMIT always remain; these
-recipes retain EXERCISE and REVISE. Never exclude NODE, config, hooks, or an
-entire deployment surface. Inspect actual deployed steps; arbitrary subsets
-are not promised safe.
+## Recipes
 
-| Remove when | Exact repeatable argument |
-| --- | --- |
-| An existing exact contract supplies the actual domain, inputs, consumer, and acceptance semantics; EXERCISE validates it. | `--exclude=steps/01-SPECIFY.md` |
-| Design is settled or advice would add little. | `--exclude=steps/02-PLAN.md` |
-| The supplied tool already implements the requested contract; EXERCISE checks applicability. | `--exclude=steps/03-BUILD.md` |
-| No existing or allowed children and no outstanding return obligations. | `--exclude=steps/04-INTEGRATE.md` |
-| No separate material production run is needed; EXERCISE executes any full scoped check required for delivery. | `--exclude=steps/06-RUN.md` |
-| Separate challenge adds no useful scrutiny; ordinary checks and prior objections remain in REVISE. | `--exclude=steps/07-CHALLENGE.md` |
+Each recipe names a commission shape and the exact exclude list appended to
+the authorized `fractal node init` command.
 
-Concrete leaf recipes, appended to the authorized init command:
+**Exact tool repair, such as an enclosure API.** Callers, boundary behavior,
+and cap failures are exercised; no production job exists. PREPARE, SPECIFY,
+BUILD, EXERCISE, REVISE, COMMIT.
 
-- **API-only repair, such as an exact enclosure tool:** PREPARE → SPECIFY →
-  BUILD → EXERCISE → REVISE → COMMIT. Actual callers, boundary behavior, and
-  cap failures remain part of EXERCISE; no production job is required.
+```sh
+--exclude=steps/02-PLAN.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/06-RUN.md \
+--exclude=steps/07-CHALLENGE.md
+```
 
-  ```sh
-  --exclude=steps/02-PLAN.md \
-  --exclude=steps/04-INTEGRATE.md \
-  --exclude=steps/06-RUN.md \
-  --exclude=steps/07-CHALLENGE.md
-  ```
+**Production census with a supplied tool and contract.** EXERCISE validates the
+contract, tool, consumers, and pilot before RUN spends the production
+allowance. PREPARE, EXERCISE, RUN, REVISE, COMMIT.
 
-- **Supplied tool and exact contract for a production census:** PREPARE →
-  EXERCISE → RUN → REVISE → COMMIT. EXERCISE checks input identity, coverage,
-  witness and exhaustion semantics, actual consumers, resources, and the
-  applicable pilot before RUN.
+```sh
+--exclude=steps/01-SPECIFY.md \
+--exclude=steps/02-PLAN.md \
+--exclude=steps/03-BUILD.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/07-CHALLENGE.md
+```
 
-  ```sh
-  --exclude=steps/01-SPECIFY.md \
-  --exclude=steps/02-PLAN.md \
-  --exclude=steps/03-BUILD.md \
-  --exclude=steps/04-INTEGRATE.md \
-  --exclude=steps/07-CHALLENGE.md
-  ```
+**Certificate replay on retained witnesses.** EXERCISE runs the full scoped
+checker on the retained inputs; there is no build, pilot, or repeated
+discovery search. PREPARE, EXERCISE, REVISE, COMMIT.
 
-- **Supplied short certificate check, such as an L432-style replay:** PREPARE →
-  EXERCISE → REVISE → COMMIT. EXERCISE runs the actual full scoped checker on
-  retained inputs; quick-only coverage and cached success are insufficient.
-  There is no fictional build, pilot campaign, or repeated discovery search.
+```sh
+--exclude=steps/01-SPECIFY.md \
+--exclude=steps/02-PLAN.md \
+--exclude=steps/03-BUILD.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/06-RUN.md \
+--exclude=steps/07-CHALLENGE.md
+```
 
-  ```sh
-  --exclude=steps/01-SPECIFY.md \
-  --exclude=steps/02-PLAN.md \
-  --exclude=steps/03-BUILD.md \
-  --exclude=steps/04-INTEGRATE.md \
-  --exclude=steps/06-RUN.md \
-  --exclude=steps/07-CHALLENGE.md
-  ```
+**New census whose finite-to-general reduction the commission asks to test.** A
+leaf without children. PREPARE, SPECIFY, PLAN, BUILD, EXERCISE, RUN, CHALLENGE,
+REVISE, COMMIT.
 
-- **New census with material production work:** PREPARE → SPECIFY → PLAN →
-  BUILD → EXERCISE → RUN → CHALLENGE → REVISE → COMMIT. Algorithm design,
-  consumer checks, coverage accounting, pilot validity, and final correction
-  all remain with one owner.
-
-  ```sh
-  --exclude=steps/04-INTEGRATE.md
-  ```
-
-All recipes preserve exact inputs and useful witnesses, honest finite scope and
-any consumed reduction, affected checks after repairs, and the authorized local
-`fractal commit "<summary>"` or permitted private handoff. See the
-[evidence contract](../../../wiki/anatomy.md#evidence). Runtime completion alone
-is not checked or integrated completion; late returns still need an owner.
+```sh
+--exclude=steps/04-INTEGRATE.md
+```

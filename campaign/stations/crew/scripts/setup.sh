@@ -1,11 +1,23 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Install dependencies in the launch environment before starting a node.
-# Nodes must not retarget a shared editable installation during an iteration.
+# Launch-environment checks: the shared tools, the agent binaries the deployed
+# steps route to, and the compiled Lean cache a Lean-touching commit will
+# need (a source-only mathlib checkout is not a cache).
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 for tool in python tools wiki pre-commit lake; do
     command -v "$tool" >/dev/null || {
         echo "Missing launch dependency: $tool" >&2
         exit 1
     }
 done
+for agent in $(grep -h '^agent:' "$SCRIPT_DIR"/../steps/*.md 2>/dev/null | awk '{print $2}' | sort -u); do
+    command -v "$agent" >/dev/null || {
+        echo "Missing step agent: $agent" >&2
+        exit 1
+    }
+done
+if [ ! -f lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean ] \
+    && [ ! -f lean/.lake/packages/mathlib/.lake/build/lib/Mathlib.olean ]; then
+    echo "lean/.lake is cold: set clone_dirs=lean/.lake on the root node or run 'lake exe cache get' in lean/ before a Lean-touching commit" >&2
+fi

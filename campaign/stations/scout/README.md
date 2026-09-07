@@ -1,75 +1,50 @@
 # scout
 
 Discover, probe, and synthesize directions that could change a mathematical
-research decision. Choose scout when the route or source application is still
-being discovered; choose crew for a sustained attack with an established
-working target. Scout can develop an editable sketch as a lead matures, use
-ordinary computation or exploratory Lean, and deliver a useful obstruction as
-well as a promising route.
+research decision: routes, constructions, source applications, and scoped
+obstructions, with an editable sketch once a lead becomes an attack. Choose crew
+for a sustained attack on an established target, surveyor for independent
+examination, and engineer for a specified computational product.
 
-Supply one `commission` string in a private TOML values file. See
-[station inputs](../README.md), [role selection](../../guides/stations.md), and
-[commissioning](../../guides/commissioning.md). The commission supplies the
-actual target, scope, resources, delegation and commit authority, and required
-result. It is not a reusable template default.
+Supply one literal `commission` string through a private TOML values file (see
+[station inputs](../README.md) and
+[commissioning](../../guides/commissioning.md)). The template's one default is
+`work_timeout = "6h"`, the ceiling on the substantive steps; lower it at launch
+with `--set 'work_timeout="4h"'`.
 
-The complete chain is:
+## Steps
 
-| Ordered file | Model and context |
-| --- | --- |
-| `00-PREPARE.md` | Inherited Codex / gpt-6-astra / max, continuous |
-| `01-PLAN.md` | Claude / claude-fable-5-1 / xhigh, continuous adviser |
-| `02-SURVEY.md` | Inherited Astra, continuous |
-| `03-PROBE.md` | Inherited Astra, continuous |
-| `04-INTEGRATE.md` | Inherited Astra, continuous |
-| `05-CHALLENGE.md` | Claude / claude-fable-5-1 / xhigh, continuous adviser |
-| `06-SYNTHESIZE.md` | Inherited Astra, continuous |
-| `07-COMMIT.md` | Inherited Astra, continuous |
+| Step | Runs as | Ceiling | Module | Keep when | Exclude |
+| --- | --- | --- | --- | --- | --- |
+| `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
+| `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
+| `steps/02-SURVEY.md` | Astra, node session | work_timeout | core | always | |
+| `steps/03-PROBE.md` | Astra, node session | work_timeout | optional | a computation, search, or exploratory Lean could decide the question | `--exclude=steps/03-PROBE.md` |
+| `steps/04-INTEGRATE.md` | Astra, node session | node | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
+| `steps/05-CHALLENGE.md` | Fable xhigh, Claude session | node | optional | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/06-SYNTHESIZE.md` | Astra, node session | work_timeout | core | always | |
+| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
-The substantive steps inherit node routing. A node model override changes those
-inherited steps, not the explicit Fable routes. The preset disables sync and
-permits no descendants until the parent supplies an authorized allowance. A
-separate context or model does not establish independent verification.
+## Routing
 
-PREPARE leaves a short current frontier and delta privately. PLAN and CHALLENGE
-inherit continuous context and share one Claude session within each iteration,
-separate from Astra's. A new iteration starts fresh sessions, so retain needed
-continuity in private notes. On first entry Fable reads the repository guidance
-listed in `NODE.md` from its own worktree, then the commission, current
-artifacts, and relevant private continuation. CHALLENGE rereads actual artifacts
-after Astra's work; its conversation is not inherited. Both phases are advisory
-only and write `$NODE_DIR/tmp/plan.md` or `$NODE_DIR/tmp/challenge.md` and
-necessary private scratch. The header identifies `$ITER_REF`, question, relevant
-input identity (including dirty bytes where relevant), artifact paths, and complete or partial
-status. SURVEY or SYNTHESIZE checks applicability, accepts, repairs, or rejects
-material findings with reasons, and does the work. No obligatory new plan,
-criticism, or fixed report form is imposed.
+The preset in `config.json` runs the node as Codex `gpt-6-astra` at `max`, with
+sync off and no descendants until the commission grants them; every Astra step
+inherits that route. PLAN and CHALLENGE pin Claude `claude-fable-5-1` at
+`xhigh` in their own frontmatter. Never override the node agent at launch:
+`--agent` would fold the Fable steps into the owner's session. A launch
+`--model` or `--effort` moves only the Astra steps; a bounded node may launch
+with `--effort=high`.
 
-Check actual served-model availability at preflight; valid source routing does
-not prove availability. An exhausted Fable failure stops the remaining
-iteration tail and may force-save. It does not automatically fall through to
-Astra. The parent preserves partial work and repairs or prunes at a fully
-stopped boundary before continuation.
+## Recipes
 
-## Supported pruning
+Each recipe applies the keep-when tests above to one commission shape; append
+its flags to the `fractal node init` command in
+[commissioning](../../guides/commissioning.md).
 
-Apply only the task-appropriate exclusions below before launch or at a fully
-stopped boundary, then inspect the full deployed inventory. These are exact,
-repeatable `--exclude` arguments to append to the normal `fractal node init`
-command in [commissioning](../../guides/commissioning.md). No downstream prompt
-rewriting or pasted workflow duties in the commission is needed. Retain
-PREPARE and COMMIT, plus all NODE, config, agent, and hook surfaces. These
-recipes do not promise that arbitrary subsets work.
-
-| Remove | Remove when |
-| --- | --- |
-| `steps/01-PLAN.md` | The question and next investigation are already sufficiently specified. |
-| `steps/03-PROBE.md` | Source reading and analytic development can answer the commission without a separate diagnostic. |
-| `steps/04-INTEGRATE.md` | There are no existing or allowed children and no outstanding return obligations. |
-| `steps/05-CHALLENGE.md` | Additional internal criticism is not useful for this bounded assignment; author checks remain. |
-
-A source-only leaf retains
-`PREPARE → SURVEY → SYNTHESIZE → COMMIT`:
+**Source survey.** The commission asks what a paper or a corpus area actually
+establishes and whether it applies to a target. The next move is clear, no
+computation could decide the question, no children are permitted, and no
+pivotal inference is named. PREPARE, SURVEY, SYNTHESIZE, and COMMIT remain:
 
 ```sh
 --exclude=steps/01-PLAN.md \
@@ -78,9 +53,10 @@ A source-only leaf retains
 --exclude=steps/05-CHALLENGE.md
 ```
 
-A prescribed diagnostic leaf retains
-`PREPARE → SURVEY → PROBE → SYNTHESIZE → COMMIT`. SURVEY briefly checks the
-supplied inputs and diagnostic's applicability:
+**Prescribed diagnostic.** The commission supplies the inputs and the check
+whose outcome decides the question; SURVEY confirms the inputs and the
+diagnostic's applicability before PROBE runs it. PREPARE, SURVEY, PROBE,
+SYNTHESIZE, and COMMIT remain:
 
 ```sh
 --exclude=steps/01-PLAN.md \
@@ -88,27 +64,22 @@ supplied inputs and diagnostic's applicability:
 --exclude=steps/05-CHALLENGE.md
 ```
 
-A leaf benefiting from both advisers retains
-`PREPARE → PLAN → SURVEY → PROBE → CHALLENGE → SYNTHESIZE → COMMIT`:
+**Route kill.** The commission asks whether a named route escapes a recorded
+obstruction and names that inference as the pivotal one to test. PROBE searches
+for the counterexample or derivation and CHALLENGE attacks the escape claim
+before SYNTHESIZE rules. PREPARE, SURVEY, PROBE, CHALLENGE, SYNTHESIZE, and
+COMMIT remain:
 
 ```sh
+--exclude=steps/01-PLAN.md \
 --exclude=steps/04-INTEGRATE.md
 ```
 
-A source survey with both advisers retains
-`PREPARE → PLAN → SURVEY → CHALLENGE → SYNTHESIZE → COMMIT`:
+**Open discovery with delegated probes.** The commission asks for routes into an
+open target, permits children, and leaves the first move to the scout. PLAN
+advises, PROBE and the children test, and INTEGRATE takes in their returns; no
+pivotal inference is named yet. Every step but CHALLENGE remains:
 
 ```sh
---exclude=steps/03-PROBE.md \
---exclude=steps/04-INTEGRATE.md
+--exclude=steps/05-CHALLENGE.md
 ```
-
-Omitting an adviser does not require a new advice file and does not erase prior
-unresolved objections. SYNTHESIZE develops and checks the actual result from
-the retained artifacts; no missing experiment or child report is presumed.
-COMMIT checks the final scope and evidence, invokes authorized local
-`fractal commit "<summary>"` for project changes, and inspects the result and
-hook rewrites. A private-only commission receives its permitted handoff. Finish
-requires the actual deliverable and necessary child disposition; the parent or
-operator observes completion and handles any returns arriving after the final
-seat.

@@ -125,10 +125,10 @@ normal no-op, and does not create a merge commit. For a pending merge:
 2. Inspect the whole proposed change against the authorized integration scope;
    ordinary Git will not enforce the node's scope for you. Stage reviewed
    resolutions with `git add -- RESOLVED_PATHS`. Regenerate the affected views,
-   run relevant mathematical evidence and `tools gate --lean` before the merge
-   commit, following [AGENTS](../../AGENTS.md). This special merge-completion
-   operation pays its required checks at PREPARE or INTEGRATE, before later
-   steps resume.
+   run relevant mathematical evidence, and run the station's `validate.sh`
+   (`tools gate --lean --strict`, the full battery) before the merge commit,
+   following [AGENTS](../../AGENTS.md). This special merge-completion operation
+   pays its required checks at PREPARE or INTEGRATE, before later steps resume.
 3. Complete it with `git commit --no-edit`, preserving the prepared merge
    message. Inspect hook output and rewrites, rerun affected checks, and verify
    `git status`, `git log -1`, and the actual merged content and parents. Leave
@@ -139,9 +139,10 @@ normal no-op, and does not create a merge commit. For a pending merge:
 This ordinary Git completion also handles an ancestry-only merge: the current
 `fractal commit` can report no staged change while such a merge remains pending.
 It is not a substitute for the terminal station's authorized normal
-`fractal commit "short lowercase summary"`, whose lint runs the full battery
-once for that commit. Do not bypass a scope or authority denial with ordinary
-Git, `--ignore-scope`, or `--force`. Inspect what actually arrived against the
+`fractal commit "short lowercase summary"`, whose lint hook runs the commit
+battery once for that commit, with the Lean legs added only when `lean/`
+changed. Do not bypass a scope or authority denial with ordinary Git,
+`--ignore-scope`, or `--force`. Inspect what actually arrived against the
 recorded pre-merge revision and compose its mathematical interfaces; Git
 ancestry does not establish a proof.
 
@@ -163,18 +164,22 @@ it does not remove files.
    rows from the merged sources. If either input advances, screen again.
 
 3. Integrate with the verified harness squash procedure and an explicit
-   destination validation script:
+   destination validation script, replacing `STATION` with the child's station:
 
    ```sh
-   fractal node merge NODE --validate=campaign/stations/crew/scripts/lint.sh
+   fractal node merge NODE \
+     --validate=campaign/stations/STATION/scripts/validate.sh
    ```
 
-   This script runs the full repository battery from the target's own tools
-   source. The harness invokes it after restoring runtime paths and refreshing
-   its wiki views, before committing the actual assembled destination. Verify
-   this installed interface before use; a plain squash does not run station
-   lint. The validator must pass without changing the staged tree or leaving
-   tracked unstaged changes. Run relevant claim evidence separately.
+   This script runs the full repository battery, `tools gate --lean --strict`,
+   from the target's own tools source; the six stations' `validate.sh` files are
+   identical, so any copy validates any child, and the node commit hook
+   `lint.sh` is not the merge validator. The harness invokes the script after
+   restoring runtime paths and refreshing its wiki views, before committing the
+   actual assembled destination. Verify this installed interface before use; a
+   plain squash runs no station script. The validator must pass without changing
+   the staged tree or leaving tracked unstaged changes. Run relevant claim
+   evidence separately.
 
 4. Inspect the actual result, including runtime restoration, scope, deletions,
    and required evidence. If a conflict or failed validation requires repair,
@@ -184,7 +189,8 @@ it does not remove files.
    inspected changes. Then finish with the same validation:
 
    ```sh
-   fractal node merge NODE --continue --validate=campaign/stations/crew/scripts/lint.sh
+   fractal node merge NODE --continue \
+     --validate=campaign/stations/STATION/scripts/validate.sh
    ```
 
    Keep the child at that inspected SHA. A failed continuation preserves the

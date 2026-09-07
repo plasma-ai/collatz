@@ -1,38 +1,23 @@
 ---
 requires_approval: false
+timeout: {{ work_timeout }}
 ---
 
 ## Probe
 
-Test the most consequential uncertainty in the current direction, using the
-actual surveyed artifacts and any prescribed diagnostic. Choose a direct
-argument, source comparison, counterexample search, computation, or exploratory
-Lean according to what could answer the question. Check input applicability and
-the precise property being tested rather than assuming a named experiment or
-plan exists.
+Test the most consequential uncertainty in the current direction with whatever
+answers it: a direct derivation, a source comparison, a counterexample search, a
+computation, or exploratory Lean. Check the inputs and the precise property
+under test.
 
-For computation, state the domain, arithmetic, coverage, expected failure, and
-what its outcome can decide. Check small and boundary cases before a costly
-run; cap exhaustion is not a certificate. Distinguish finite evidence from the
-reduction needed for an unbounded conclusion. Use retained sufficient witnesses
-when checking them can answer the question without repeating their discovery.
-For an analytic probe, exhibit the inference and its consumed hypotheses.
+For a computation, state the domain, arithmetic, coverage, expected failure, and
+what an outcome can decide; check small and boundary cases before a costly run.
+Cap exhaustion is not a certificate, and finite evidence is distinct from the
+reduction an unbounded conclusion needs. A retained witness may be checked
+instead of rediscovered. For an analytic probe, exhibit the inference and the
+hypotheses it consumes.
 
-Follow a promising result toward a substantial argument or useful next link.
-When a probe fails, identify the exact obstruction and try a materially
-different approach if the mathematics and remaining authority justify it.
-Update or replace the proof sketch as needed, keeping every provisional premise
-and missing bridge visible in the conclusions that consume them. Do not demand
-a new positive finding on every iteration.
-
-Delegate a separable bounded probe only under the commission's explicit
-authority and available child limits, with disjoint ownership, precise inputs,
-an observable deliverable, and resources reserved for supervision and intake.
-Continue useful local work. Do not re-arm a child while its returned revision
-is being integrated. A deployment omitting INTEGRATE has no existing or allowed
-children and no outstanding return obligations.
-
-Preserve useful exact inputs, witnesses, checker code, and mathematical
-reasoning in their authorized homes. Record what actually ran and its limits;
-cached success output carries no warrant. Topic-specific probes follow the
-corpus evidence contract, not an invented requirement for universal testing.
+Follow a positive result toward the next link; when a probe fails, name the
+exact obstruction and try a materially different attack if the mathematics
+justifies it. Exact inputs, witnesses, and checker code go to their homes under
+the evidence contract, with a record of what ran and its limits.

@@ -27,35 +27,37 @@ recovery notes stay private under [[runtime]].
    Frozen [[verification|surveyor]] inputs are an explicit exception to normal
    synchronization.
 2. **Work against the question.** Keep the route and next mathematical move
-   clear. Give detached work a complete brief and an on-disk return. Continue a
+   clear. Give delegated work a complete brief and an on-disk return. Continue a
    productive attack through its granted time; a change of step need not mean
    abandoning the approach.
 3. **Read returns and challenge conclusions.** Inspect actual artifacts and
-   their limitations. Detached station advice is internal research
+   their limitations. Station advice and challenge notes are internal research
    collaboration, with no tier effect. Integrate eligible child work before
    expanding beyond the capacity to assess it.
 4. **Review, check, and commit.** Inspect the final product, reconcile its
    standing and explanatory prose, regenerate affected views, and run relevant
    mathematical evidence after the last changes. Invoke the authorized local
-   `fractal commit "short lowercase summary"`; its lint hook supplies the full
-   `tools gate --lean` battery, so do not duplicate it immediately beforehand.
-   Use the station's `test.sh` when validation is needed without a commit.
-   Inspect the hook result and any rewrites; resolve failures and rerun checks
-   affected by subsequent changes. A no-op creates no new revision. An authority
-   denial requires a permitted partial handoff, never a different commit tool or
-   bypass flag. An authorized gate failure calls for repair within scope. Follow
-   [[runtime]] before adoption into a public contribution. An isolated surveyor
-   can instead complete its commissioned private handoff; the parent handles
-   corpus integration and its gates.
+   `fractal commit "short lowercase summary"`; its lint hook runs
+   `tools gate --lean-if-changed --strict`, the commit battery with the Lean
+   legs added only when the prospective `lean/` tree changed, so do not
+   duplicate it immediately beforehand. Use the station's `test.sh` when
+   validation is needed without a commit. Inspect the hook result and any
+   rewrites; resolve failures and rerun checks affected by subsequent changes. A
+   no-op creates no new revision. An authority denial requires a permitted
+   partial handoff, never a different commit tool or bypass flag. An authorized
+   gate failure calls for repair within scope. Follow [[runtime]] before
+   adoption into a public contribution. An isolated surveyor can instead
+   complete its commissioned private handoff; the parent handles corpus
+   integration and its gates.
 5. **Continue or finish deliberately.** Renew only when the remaining question,
    observed progress, and resources justify it. Self-finish follows the checked
    deliverable and necessary child disposition. Ordinary iterations may retain
    active children; the parent/operator observes final runtime cleanup.
 
-A parent may prune a task's default chain under [[templates]], while retaining
-the inputs and outcomes that later work needs. Prose updates within the existing
-mission can travel through ordinary communication. Structural seed changes wait
-for a stopped boundary.
+A parent composes a child's chain under [[commissioning]] and changes a deployed
+chain only under [[templates]], retaining the inputs and outcomes that later
+work needs. Prose updates within the existing mission can travel through
+ordinary communication. Structural seed changes wait for a stopped boundary.
 
 ## Observation and resources
 
@@ -94,19 +96,31 @@ iteration. Confirm that the loop ended before using `start --continue`.
 Configured and served models are different facts: inspect available session
 attribution before claiming which model did the work, and disclose uncertainty.
 
-A retained advisory step is a runtime dependency. When its failure attempts are
-exhausted, the remaining iteration tail does not run and the loop may force-save
-partial bytes. It may then try the same chain in a later iteration; there is no
-automatic same-iteration Astra fallback after Fable fails. Pause/resume
-re-enters the interrupted step. The parent repairs the route or prunes it only
-at a fully stopped boundary, preserving partial artifacts before continuation.
+## Step failure and recovery
 
-A subsequently reached owner distinguishes an excluded adviser from a retained
-step's completed, partial, stale, or missing report. Inspect the actual deployed
-inventory and advice, its `$ITER_REF`, question, relevant input bytes, and
-complete/partial status. An old report is not this iteration's completed review;
-removing a stage does not erase a prior unresolved objection. Consume applicable
-advice and do the substantive repair or next work in the surviving owner step.
+A step fails when it reaches its ceiling, when its launch attempts are
+exhausted, or when the served model does not match its pin. The substantive
+steps carry the template's `work_timeout` ceiling and the other steps the node
+`--step-timeout`; the run and iteration deadlines cap every step. Only a failed
+launch retries, per `--step-retries` (default 1); a timeout is never retried.
+After a failure the iteration's remaining steps do not run and are booked as not
+run, and the loop force-saves the worktree with the failure reason and the
+missed steps in the commit body. The next iteration starts from the checkpoint,
+`$MEMORY_DIR/frontier.md`, and the notes left on disk. An exhausted Fable step
+has no same-iteration Astra fallback; the next iteration runs the same chain
+again unless the parent changes it.
+
+A force-save bypasses normal scope, lint, and hooks and preserves unvalidated
+partial work. It is not a successful normal commit, it never counts as a
+validated Lean run for `lint.sh`, and merely omitting a COMMIT instruction does
+not disable this backstop. Pause and resume re-enter the interrupted step.
+Repeated failures of one module call for a decision at a fully stopped boundary:
+repair the route (binary, authentication, served model) or drop the module by
+removing its step file under [[templates]], preserving partial artifacts before
+continuation. The note headers and the checkpoint tell a later reader whether a
+producer was excluded, completed, or stopped partway; an old note is not this
+iteration's review, and an unresolved finding survives the removal of the step
+that raised it.
 
 Repeated immediate failures with no work call for stopping new launches into the
 affected environment and diagnosing the error. Do not infer a credit failure
@@ -145,17 +159,35 @@ such as "committed" or "filed" against Git and the owning page. Definitions and
 convention disputes are settled by the cited source, not a vote between reports.
 The sealed [[verification|surveyor]] has its own communication restrictions.
 
+A review-trigger notice arrives through the commissioned channel when a worker
+finds that pivotal uncertainty newly threatens substantial wasted effort: a new
+doubt about a premise its route depends on, an invalidated premise, a suspected
+hole in an author-recorded proof, or a large jump in the work resting on an
+unverified premise. The parent, an admiral in DIRECT or the operator, reads the
+notice with the artifacts it names and decides one of three things: commission
+an independent review under [[verification]] with a frozen subject, narrow or
+redirect the child's route through the same channel, or decline with reasons and
+let the work continue on the qualified provisional premise. Record the decision
+privately and reply so the child can close the item; the child keeps working
+meanwhile unless a lifecycle control stops it. A notice is not an audit, a stop,
+or a tier change, and it is owed only when the case newly arises: no
+per-iteration inventory and no routine justification for declining review. When
+a premise actually changed, its owner updates the sketch or claim under the
+corpus rules.
+
 A parent's child ownership includes launch preflight, a complete census,
 supervision, reading the result, and integration or an explicit disposition.
 Check that a delegated probe actually ran. Fund synthesis as part of a survey;
 raw fan-out output is not a reviewed recommendation. Integrate coherent,
 committed returns at the next safe boundary using [[runtime]]'s private intake
-procedure. Check the exact offered revision, settled ownership, descendants, and
-tracked, untracked, and relevant ignored residual work; prevent concurrent
-re-arm during intake. A stopped child can have useful uncommitted files, and an
-active child's commits are not a settled return. Keep unresolved conflicts and
-residual work with an explicit owner. Coordinate shared ledgers and index
-regeneration. A Git merge alone does not compose mathematical interfaces.
+procedure, and validate the assembled destination with a station's `validate.sh`
+(the full battery) before completing a manual upstream intake or a child merge.
+Check the exact offered revision, settled ownership, descendants, and tracked,
+untracked, and relevant ignored residual work; prevent concurrent re-arm during
+intake. A stopped child can have useful uncommitted files, and an active child's
+commits are not a settled return. Keep unresolved conflicts and residual work
+with an explicit owner. Coordinate shared ledgers and index regeneration. A Git
+merge alone does not compose mathematical interfaces.
 
 ## Pause, stop, resume, and continue
 
@@ -233,13 +265,11 @@ limit can produce `completed` without a drain; a finish can be recorded as
 `completed` with a failed final iteration. Neither certifies checked
 integration.
 
-A surveyor's private delivery may finish before corpus adoption. A runtime
-force-save bypasses normal scope, lint, and hooks and preserves unvalidated
-partial work; it is not a successful normal commit. Merely omitting a COMMIT
-instruction does not disable this backstop. Report-only work stays inside its
-allowed private output boundary; a prohibition on all Git writes needs verified
-runtime support. Do not delete a worktree until its current contents have been
-inspected and all needed work retained.
+A surveyor's private delivery may finish before corpus adoption. A force-save is
+not a successful normal commit; inspect what it preserved. Report-only work
+stays inside its allowed private output boundary; a prohibition on all Git
+writes needs verified runtime support. Do not delete a worktree until its
+current contents have been inspected and all needed work retained.
 
 For cold recovery, start with the current corpus and its evidence. To resume an
 old process, also recover its private commission, boundaries, and allowances. If

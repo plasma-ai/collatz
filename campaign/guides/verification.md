@@ -50,25 +50,39 @@ for the explicitly commissioned distinct review described by the neutral
 standard.
 
 Size the assignment for its attacks, independent computations, final report, and
-delivery. State the frozen revision in the single `commission` input and use
-matching `--pin=COMMIT` at init. Compare those two values explicitly: the
-station quotes the commission, whereas Fractal's charter-pin parser only checks
-unquoted column-zero `pin:` declarations. Here `--pin` validates that its own
-revision resolves; it neither proves agreement with the prose nor constrains
-later reads. The necessary isolation flags on the normal commissioning recipe
-are:
+delivery. State the frozen revision in the `commission` prose and pass the same
+revision as `--pin=COMMIT` at init. The surveyor charter carries a column-zero
+`pin: {{ pin }}` line rendered from that flag, and init refuses a missing pin, a
+pin that does not resolve to a commit, or a charter pin that disagrees with
+`--pin`, so no comparison by hand is needed. The pin fixes the commissioned
+subject's identity, not the worktree: the child checks out its ordinary base
+(the parent's HEAD, or a configured `base` branch), and PREPARE's `git archive`
+at the pinned revision is what fixes the subject bytes. Do not pass a commit as
+`--base` to start the worktree at the subject; `--base` names a checked-out
+branch that is also the squash destination. The required isolation flags on the
+normal commissioning recipe are:
 
 ```sh
---pin=COMMIT --blind --sealed --no-sync \
---max-depth=0 --max-children=0 --max-descendants=0
+--pin=COMMIT --blind --sealed
 ```
 
 These are additions to `fractal node init` with the surveyor source, values,
 locality, and explicitly authorized limits; they are not a standalone command.
-Inspect the completed seed, pin literals, actual step files, scripts, and loaded
-agent instructions before start. `node diff` is useful but cannot judge whether
-the commission selected the correct subject. The station source's ordinary
-config does not substitute for the audit's blind and sealed flags.
+The surveyor preset already sets `sync: false` and zero child caps, so
+`--no-sync` and the zero caps need no repetition, though repeating them makes
+the isolation explicit in the launch record. Inspect the completed seed, the
+rendered pin line, actual step files, scripts, and loaded agent instructions
+before start. `node diff` is useful but cannot judge whether the commission
+selected the correct subject. The station source's ordinary config does not
+substitute for the audit's blind and sealed flags.
+
+The default reviewer is Astra on the node route. When the author model is Astra
+and a different reviewer profile is wanted, launch the whole node on Fable with
+`--agent=claude --model=claude-fable-5-1 --effort=xhigh` (or `max`). This
+whole-node route is the one sanctioned agent override in the campaign, the
+surveyor bundle ships the Claude settings file it needs, and a bounded
+examination may instead lower the Astra effort with `--effort=high`. A different
+model is not itself independence: isolation and the frozen subject are.
 
 ## Maintain isolation
 

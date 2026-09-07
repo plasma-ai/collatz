@@ -4,25 +4,15 @@ requires_approval: false
 
 ## Prepare
 
-Recover the actual commission, current proof sketch or bounded task, private
-continuation, and relevant input changes. Read binding instructions on first
-entry and when they change. Inspect the deployed step inventory, resolved
-configuration, local operation, remaining resources, write and commit authority,
-and any child allowance. Read permitted messages, including unresolved requests
-to read an artifact, and inspect their actual referenced inputs. Reconcile stop
-directives and changed premises before extending the work.
+Read the checkpoint, then the commission and the current sketch or bounded
+task. Resolve or abort any interrupted Git operation before mathematical work;
+a clean reset is not routine recovery. Bring inspected, authorized upstream
+revisions into the worktree under the operations and runtime procedures, and
+take in child returns that are already settled and committed under the same
+intake procedure. When children exist, take a census of them. Read permitted
+messages, including unanswered requests to read an artifact, and reconcile
+stop directives and changed premises before extending the work.
 
-Inspect Git status and interrupted operations. Preserve owned dirty work and
-other authors' changes. Resolve or abort actual conflicts before mathematical
-work resumes; do not use a clean reset as routine recovery. Inspect authorized
-committed upstream revisions and bring applicable changes into the worktree
-through the operations and runtime procedures. The parent need not stop merely
-to supply a committed upstream revision; its uncommitted work is not that input.
-Recheck the resulting artifacts, not only the merge status.
-
-Read the relevant deltas rather than the whole corpus each iteration. Leave a
-short current frontier and material delta in private continuation: the next
-useful question, its actual artifacts, changed assumptions, unresolved findings,
-and any intake obligations. Resume a productive argument without manufacturing
-a new plan when nothing material changed. Do not create or assume an adviser
-output when its producing step is excluded.
+Read the deltas since the checkpoint rather than the whole corpus, then
+refresh it; a productive argument continues without a new plan when nothing
+material changed.

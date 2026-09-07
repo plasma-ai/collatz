@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T21:18:33Z
+updated: 2026-09-07T03:39:22Z
 ---
 
 # guides
 
 [[commissioning|commissioning]]: Start one useful assignment: choose a station,
-supply reachable inputs and authority, set limits, inspect the rendered node,
-and launch it.
+supply reachable inputs and authority, compose the chain, set limits, inspect
+the rendered node, and launch it.
 
 [[operations|operations]]: Supervise useful work, receive directives and child
 returns, diagnose failures, pause or continue safely, and finish with an honest
@@ -31,11 +31,11 @@ honest provisional work.
 preserving useful mathematics, exact evidence, and clean durable contributions.
 
 [[stations|stations]]: Choose a research, examination, Lean, or computational
-station by its promised result, then remove unnecessary steps from its complete
-chain.
+station by its promised result, then compose its chain from core steps and
+optional modules.
 
-[[templates|templates]]: Maintain station sources, understand rendering and
-inheritance, prune complete workflows, and validate stopped-node changes without
+[[templates|templates]]: Maintain station sources, understand rendering, values,
+timeouts, and the one-home rule, and validate stopped-node changes without
 hidden drift.
 
 [[verification|verification]]: Run a warranted independent audit with a frozen

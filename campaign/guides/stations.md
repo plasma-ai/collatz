@@ -2,7 +2,7 @@
 name: stations
 desc: |
   Choose a research, examination, Lean, or computational station by its
-  promised result, then remove unnecessary steps from its complete chain.
+  promised result, then compose its chain from core steps and optional modules.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
@@ -13,9 +13,9 @@ updated: 2026-09-05T00:00:00Z
 
 A **station** is a reusable definition in [stations/](../stations/README.md). A
 **node** is a running instance with an actual commission and resources. The
-Fractal CLI calls instances nodes. Choose by the useful result, then use the
-station README's exact exclusions to remove unnecessary steps. A small
-assignment can be one leaf.
+Fractal CLI calls instances nodes. Choose by the useful result, then compose the
+chain from the station's core steps and optional modules with the selection
+procedure in [[commissioning]]. A small assignment can be one leaf.
 
 | Need                                                            | Station                                        | Expected product                                                                                     |
 | --------------------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -39,7 +39,7 @@ questions that discriminate between them; a source finding can itself complete
 its commission. Crew owns a sustained attempt and keeps an editable sketch it
 may replace. Both can use Lean, computation, or new tools immediately when these
 advance the mathematics. A programming language never forces a station change.
-Ordinary bounded repairs also fit a pruned Crew without an invented proof
+Ordinary bounded repairs also fit a core-steps Crew without an invented proof
 sketch.
 
 Use Shipwright when faithful formal construction is the product. Its readiness
@@ -67,33 +67,55 @@ checked without repeating the discovery search; removing a production RUN does
 not remove actual consumer checks. A short complete replay may need no separate
 pilot or production step.
 
-## Scrutiny and models
+## Scrutiny
 
 Ordinary collaborators may share provisional results with their qualifications.
 Internal challenge helps an owner improve its work and earns no independent
 tier. Select Surveyor only when pivotal uncertainty on a credible route
 threatens substantial wasted effort, or when an independently justified
 tier/grade task is explicitly commissioned. Reuse, gap closure, and completion
-do not trigger it. Focused examination, a tier audit, and grading retain their
-different contracts under [[verification]]. A reviewer never grades its own
-report, and an author cannot supply the independent grading of their work.
+do not trigger it. A worker that meets the criterion notifies its parent through
+the commissioned channel when the case newly arises; [[operations]] explains how
+the parent handles that notice. Focused examination, a tier audit, and grading
+retain their different contracts under [[verification]]. A reviewer never grades
+its own report, and an author cannot supply the independent grading of their
+work.
 
-Astra max owns the main attack and completion. Admiral, Scout, and Crew include
-Fable PLAN and CHALLENGE by default. Crew also includes a removable INVADE:
-Fable attacks the current frontier and edits its permitted artifacts before
-Astra continues the mathematics. Retained Fable steps share one Claude session
-within the iteration, separate from Astra's. Shipwright and Engineer include
-Fable PLAN and a detached Astra CHALLENGE. Surveyor keeps one isolated
-continuous Astra context, with Sol max an optional whole-assignment
-substitution. The exact pins and effort live in source. Confirm the served route
-before attributing a result to a model.
+## Routing
 
-The complete chains are supersets, not spending targets. Prune INVADE when Astra
-already has a productive next move; retain it when a Fable construction or
-derivation could open the route. Prune advice before launch when the next move
-is already clear or scrutiny would be redundant. Keep it when a fresh
-perspective can change the research decision, and retain substantive owner work
-after it. A retained adviser still costs an invocation even when its useful
-answer is brief. [[templates]] explains safe cuts and context handoffs;
+Astra (Codex, `gpt-6-astra`, `max`) owns every substantive step in every
+station. Fable (`claude-fable-5-1`) is pinned in step frontmatter only: PLAN and
+the research CHALLENGE of admiral, scout, and crew at `xhigh`, and crew's INVADE
+at `max`. Retained Fable steps share one Claude session within an iteration,
+separate from Astra's Codex session. Shipwright and engineer run CHALLENGE as
+Astra in a fresh thread with a short reading list. The surveyor is Astra by
+default; the whole-node Fable surveyor described in [[verification]] is the one
+sanctioned agent override, and no mixed station takes a node `--agent` override.
+A bounded node may lower its Astra steps with `--effort=high`. Confirm the
+served route before attributing a result to a model.
+
+## Postures
+
+Steps are a superset, not a spending target. Each optional module has a
+keep-when test answered from the commission alone:
+
+- **PLAN** is kept unless the next useful move is already clear; that clarity is
+  a sufficient reason to drop it.
+- **INVADE** is dropped unless a Fable construction or derivation could open the
+  route. A kept INVADE runs every iteration, may improve or replace the
+  decomposition within the commission, and shows the mathematics it added in its
+  handoff.
+- **CHALLENGE** is dropped unless the commission names a pivotal inference or
+  fidelity question to test before further work. Author checks stay in ATTACK,
+  RESOLVE, REVISE, and COMMIT whether or not it runs.
+- **INTEGRATE** stays after the work step and is kept while children exist, are
+  permitted, or returns are pending. PREPARE may take in already-settled
+  committed child returns under the same intake procedure.
+- **RESOLVE**, **PROBE**, **TRANSLATE**, **SPECIFY**, **BUILD**, **RUN**, and
+  the surveyor's **PLAN** and **REPORT** carry their own tests in the module
+  table in [[commissioning]].
+
+A retained module still costs an invocation even when its useful answer is
+brief. [[templates]] explains the one-home rule and context handoffs;
 [[commissioning]] and [[operations]] carry the assignment through actual
 delivery.

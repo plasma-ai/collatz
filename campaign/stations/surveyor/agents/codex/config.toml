@@ -17,3 +17,6 @@ max_concurrent_threads_per_session = 8
 
 [analytics]
 enabled = false
+
+[tools]
+web_search = false

@@ -10,23 +10,25 @@ is a **node** with its own private commission and resources. The six stations
 are admiral for research direction and integration, scout for discovering
 routes, crew for sustained attacks, surveyor for commissioned independent
 examination or grading, shipwright for faithful Lean construction, and engineer
-for computational instruments and execution. A small assignment can use one crew
-leaf. Supporting code can stay with the worker who owns the result.
+for computational instruments and execution. Each station is a superset of
+steps: a launch keeps its core steps and composes the optional modules by their
+keep-when tests, so very few nodes run every step. A small assignment can use
+one crew leaf. Supporting code can stay with the worker who owns the result.
 
 Read [Campaign AGENTS](AGENTS.md), then follow
 [commissioning](guides/commissioning.md): supply the problem and authority,
-verify compatible tooling, render the station, inspect the actual inputs and
-limits, and start with supervision ready. Continue through
+compose the chain, verify compatible tooling, render the station, inspect the
+actual inputs and limits, and start with supervision ready. Continue through
 [operations](guides/operations.md) and the [runtime boundary](guides/runtime.md)
 to integrate a useful result.
 
 | Task                                                   | Guide                                                                        |
 | ------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| Choose a role or launch one assignment                 | [Stations](guides/stations.md) and [commissioning](guides/commissioning.md). |
+| Choose a role, compose the chain, or launch a node     | [Stations](guides/stations.md) and [commissioning](guides/commissioning.md). |
 | Sustain an attack, find a route, or plan useful probes | [Research](guides/research.md) and [principles](guides/principles.md).       |
 | Supervise, pause, continue, or finish                  | [Operations](guides/operations.md).                                          |
 | Preserve mathematics and keep run records private      | [Runtime and integration](guides/runtime.md).                                |
-| Change station behavior or prune its default chain     | [Templates](guides/templates.md).                                            |
+| Change station behavior or a deployed node             | [Templates](guides/templates.md).                                            |
 | Commission or grade a warranted independent audit      | [Verification](guides/verification.md).                                      |
 
 The [guides](guides/_index.md) are a reference wiki; the station sources own

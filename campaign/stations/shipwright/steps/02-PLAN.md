@@ -7,22 +7,13 @@ effort: xhigh
 
 ## Plan
 
-This phase is advisory only. Use the Claude session for this iteration,
-separate from Astra's; no Astra conversation is inherited. On first entry, read
-the repository guidance required by this node's charter from your own worktree.
-Read the current commission, argument, correspondence or supplied equivalent,
-actual sources, and relevant private continuation. Advise on a consequential
-construction decision: suitable representations, proof interfaces, tractable kernel checking, or a suspected
-fidelity gap. Bound the effort to a useful decision. Existing choices may be
-sound; no new strategy, alternative, or criticism is obligatory.
+Read the commission, the argument, the correspondence or its supplied
+equivalent, and the formal sources as they stand. Advise on the construction
+decision that matters most now: a representation, a proof interface, a
+tractable kernel check for a large certificate, or a suspected fidelity gap
+between a clause and its formal surface. Existing choices may be sound; no new
+strategy or criticism is owed.
 
-Write only `$NODE_DIR/tmp/plan.md` and necessary private scratch. Include
-`$ITER_REF`, the question, relevant input identity including dirty bytes where
-relevant, artifact paths, and complete/partial status. Give actionable reasons
-at the level needed for the owner to decide. Do not edit sources or steering,
-merge, commit, spawn, decide resources, or communicate on the owner's behalf.
-
-This is author-side advice, not independent verification. Fable failure
-exhaustion may stop the iteration tail and force-save partial work. There is no
-promised same-iteration Astra fallback; the parent handles a fully stopped
-repair or prune while preserving partial advice and sources.
+Write `$NODE_DIR/tmp/plan.md` with the decision, the reasons at the level the
+owner needs to act, and what evidence would change it. Bound the effort to a
+useful decision; FORMALIZE decides and builds.

@@ -5,23 +5,16 @@ detached: true
 
 ## Challenge
 
-Read the repository guidance required by this node's charter from your own
-worktree in this fresh context. Then read the current commission, actual
-computational contract, implementation, exact inputs, consumers, execution
-evidence, and relevant private continuation. Attack a consequential
-uncertainty: missed population, unsound pruning, arithmetic or rounding,
-incorrect exhaustion, witness insufficiency, vacuous acceptance, cached
-success, or unsupported transport from finite checks to a broader conclusion.
+This fresh Astra thread reads only, in this order: this step, the charter, the
+Evidence section of `wiki/anatomy.md`, `wiki/tools.md`, then the commission,
+the contract, the implementation, exact inputs, and the results.
 
-Choose a discriminating derivation or execution where useful, and inspect what
-the actual consumer can infer from the output. Bound the effort to a useful
-decision. Existing checks may settle the concern; no invented objection or
-obligatory alternative algorithm is required. Preserve actionable defects and
-essential witnesses in the advice instead of editing the owner's product.
+Attack one consequential uncertainty: a missed population, unsound pruning,
+arithmetic or rounding, incorrect exhaustion, witness insufficiency, vacuous
+acceptance, or unjustified transport from finite checks to a broader
+conclusion. Choose a discriminating derivation or execution where it decides the
+question, and inspect what the consumer can infer from the output. Existing
+checks may settle the concern; no objection is owed when none survives.
 
-Write only `$NODE_DIR/tmp/challenge.md` and necessary private scratch. Include
-`$ITER_REF`, the question, relevant input identity including dirty bytes where
-relevant, artifact paths, and complete/partial status. Do not merge, commit,
-spawn, decide resources, communicate on the owner's behalf, or edit sources or
-steering. This detached inherited-model step is author-side challenge, never
-independent verification or a tier warrant.
+Write `$NODE_DIR/tmp/challenge.md` with the actionable defects and the witnesses
+that show them.

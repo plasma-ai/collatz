@@ -4,24 +4,16 @@ requires_approval: false
 
 ## Prepare
 
-Recover the actual commission, current product or supplied tool, exact inputs,
-consumer, existing contract, and private continuation. Read binding instructions
-on first use and when changed; thereafter inspect relevant deltas. Confirm
-scope, locality, remaining resources, permitted messages, write/commit authority,
-and child limits. A computational construction needs no independent entrance
-audit; preserve its actual assumptions and evidence standing.
+Recover the commission, the checkpoint, and the Git state of this worktree, and
+inspect the deployed steps. Recover the product or supplied tool,
+its exact inputs, consumer, and existing contract. When SPECIFY or BUILD is
+absent, name the existing exact contract and tool that EXERCISE will validate;
+do not assume a plan, build, or contract artifact exists.
 
-Inspect Git state and recovery residue before writing. Preserve owned dirty work
-and other authors' changes. Resolve or abort actual conflicts before proceeding.
-Read permitted communications, including unresolved read requests. Inspect
-authorized upstream commits and their relevant differences before bringing them
-into this worktree under the operating procedure; the parent need not stop to
-supply a committed upstream revision. Another tree's dirty state is neither an
-upstream commit nor a grant of read authority.
+Inspect authorized upstream commits before taking them in, and take in child
+returns that are already settled and committed under the intake procedure. Where
+children exist, take a census of their state. Read permitted messages. Preserve
+dirty work you own and other authors' changes; resolve or abort actual conflicts
+before writing.
 
-Leave a short current frontier and material delta in private continuation:
-product and input identity, relevant contract, existing findings, and next useful
-action. Inspect deployed steps and supplied inputs. If SPECIFY or BUILD is
-absent, identify the existing exact contract and tool that surviving EXERCISE
-will validate; do not assume plan or build artifacts exist. No fresh design is
-required when the current one remains apt.
+Refresh the checkpoint.

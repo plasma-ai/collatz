@@ -1,8 +1,8 @@
 ---
 name: templates
 desc: |
-  Maintain station sources, understand rendering and inheritance, prune
-  complete workflows, and validate stopped-node changes without hidden drift.
+  Maintain station sources, understand rendering, values, timeouts, and the
+  one-home rule, and validate stopped-node changes without hidden drift.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
@@ -26,14 +26,21 @@ Editing the working tree does not change what init deploys. A template's
 Its README describes the input contract. Keep required inputs required instead
 of supplying placeholder defaults that merely satisfy the renderer.
 
-The ordinary station input is `commission`. Put reusable instructions in the
-source and the actual assignment in a private values file. Literal defaults in
-the source `_template.toml`'s `[values]` table are overridden by top-level
-values from `--values`, then by `--set`. Each override replaces its whole
-top-level value. For example,
-`--set 'commission="A complete authorized assignment"'` supplies a TOML string.
-Values are rendered once as literal data: a supplied string containing
-`{{ braces }}` is not evaluated again.
+The required station input is `commission`; the surveyor also requires `pin`,
+filled by `--pin`. Put reusable instructions in the source and the actual
+assignment in a private values file. Literal defaults in the source
+`_template.toml`'s `[values]` table are overridden by top-level values from
+`--values`, then by `--set`. Each override replaces its whole top-level value.
+For example, `--set 'commission="A complete authorized assignment"'` supplies a
+TOML string. Values are rendered once as literal data: a supplied string
+containing `{{ braces }}` is not evaluated again.
+
+The one real default is `work_timeout = "6h"`. Every substantive step carries
+`timeout: {{ work_timeout }}` in its frontmatter, so `--set 'work_timeout="4h"'`
+lowers the ceiling of those steps together. Steps, scripts, skills, and agent
+files are rendered before frontmatter validation, so a value can drive a ceiling
+or a route; keep such values few, defaulted only when the default is real, and
+recorded in the node's provenance.
 
 Jinja includes read only the same committed template bundle. They cannot reach
 `../` into a sibling station. Source-only fragments belong outside `steps/`,
@@ -66,20 +73,22 @@ existing node. Keep the resulting node history private under [[runtime]].
 Stations retain the installed harness's native instructions. Shared guidance
 lives in root [AGENTS](../../AGENTS.md) and the
 [repository wiki](../../wiki/_index.md); [Campaign AGENTS](../AGENTS.md) and
-these guides own the optional workflow. Keep one canonical home for each rule
-and use reading links in station sources. Do not replace the native base through
+these guides own the optional workflow. Do not replace the native base through
 `model_instructions_file` or duplicate these documents in
 `developer_instructions`. Retain the minimal station agent configs: omitting a
-config can restore a parent's configuration instead.
+config can restore a parent's configuration instead. The Claude settings file
+carries permissions, thinking, memory, and environment and no model or effort;
+the step frontmatter is the only Fable pin.
 
-The shared `NODE.md` charter is supplied on every step, including detached
-advice. It explicitly names the required repository reading for that role;
-advisory steps reaffirm that reading and retain their own action boundaries.
-Nested AGENTS files are not assumed to load automatically from the worktree
-root. Root `CLAUDE.md` links to `AGENTS.md`, providing the same entry point for
-Claude; another harness needs an equivalent explicit reading instruction.
-Independent examinations follow their frozen mathematical read set. A general
-link to research or a corpus index does not enlarge it.
+The shared `NODE.md` charter is supplied on every step, including the fresh
+construction CHALLENGE. Its Reading section names the pages each fresh context
+reads first from the node's own worktree and the pages to open before a
+particular kind of work; the construction CHALLENGE step carries its own short
+list and is carved out of that rule, or the list has no effect. Root `AGENTS.md`
+is loaded by both harnesses and is not re-read. Nested AGENTS files are not
+assumed to load automatically from the worktree root. Independent examinations
+follow their frozen mathematical read set; a general link to research or a
+corpus index does not enlarge it.
 
 These stations assume the repository-root project `.`. Read guidance from that
 node's own worktree, and check paths when using another project layout.
@@ -89,69 +98,52 @@ revisions privately; `node diff` checks deployed template outputs, not the
 contents of every referenced guide. A compatible refresh includes any needed
 repository update at the stopped boundary.
 
-## Complete default chains and opt-outs
+## One home for each rule
 
-Each [station README](../stations/README.md) owns its exact filenames, models,
-cut conditions, and complete exclusion commands. Start with its full chain.
-Supported recipes require only ordinary commission/configuration values and
-exclusions; the remaining prompts already own the necessary duties. A parent
-should not need to paste a deleted step into its successor.
+Steps carry only their work and the boundary that changes at that step.
+Agent-facing rules (authority, sessions, the checkpoint, notes, standing, homes,
+children, machine and time) live once in each charter as a Rules block that is
+byte-identical across admiral, scout, crew, shipwright, and engineer; the
+surveyor has its own block. Operator-facing rules (failure handling,
+composition, commit mechanics, intake) live once in these guides. A rule
+restated in a second place is a defect: fix the home and link to it. The Context
+block and the closing trailer are byte-identical across all six charters, and
+every charter reaches every step, so a step never restates them.
 
-| Station    | Default work                                                                        | Common cuts                                                                                                                                           |
-| ---------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Admiral    | Prepare, plan, direct, integrate, challenge, resolve, commit.                       | Remove advice for fixed choices; keep child intake and mathematical resolution while children exist.                                                  |
-| Crew       | Prepare, plan, invade, attack, integrate, challenge, resolve, commit.               | A leaf drops child intake; an established frontier can drop advice and Fable's opening attack. A tiny exact repair can also drop separate resolution. |
-| Scout      | Prepare, plan, survey, probe, integrate, challenge, synthesize, commit.             | A source-only leaf keeps preparation, survey, synthesis, and delivery.                                                                                |
-| Surveyor   | Prepare frozen subject, plan attacks, examine, inspect report, deliver.             | A narrow examination drops separate planning/report steps; EXAMINE and COMMIT still own their duties.                                                 |
-| Shipwright | Prepare, translate, plan, formalize, integrate, challenge, revise, commit.          | A short leaf with complete supplied correspondence keeps preparation, formalization, final author/kernel checks, and delivery.                        |
-| Engineer   | Prepare, specify, plan, build, integrate, exercise, run, challenge, revise, commit. | Omit building for a supplied instrument, or production RUN for tool-only work; actual consumer checks remain.                                         |
+Every consumer of a note says only that it reads `$NODE_DIR/tmp/plan.md`,
+`$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/invade.md` against its header
+when the producing step is retained. The header fields (iteration reference,
+question, input identity, artifact paths, status) let a reader tell an
+applicable note from a stale one and an excluded producer from a missing return,
+so the steps need no case analysis of their own.
 
-Keep PREPARE and COMMIT in every supported recipe. Preparation may have no
-upstream change; private report delivery may have no project commit. Those
-outcomes do not require artificial work. Remove child INTEGRATE only when there
-are no existing children, pending intake obligations, or permitted new children.
-A later child grant invalidates that recipe. Bounded probes never silently turn
-a worker into an admiral or authorize independent review.
+## Core steps and optional modules
 
-Keep the stage that does the actual job. Individually useful cuts can conflict:
-removing both construction and production is appropriate only when a retained
-stage performs the commissioned examination or supplied-artifact check. A
-supplied specification, correspondence, or pilot must be applicable to the
-actual current inputs. Removing an expensive RUN does not remove ordinary
-execution of a tool or checker. Do not replay a discovery search when its
-retained sufficient certificate answers the question.
+Each station is a superset. Its README carries one table with the columns Step,
+Runs as, Ceiling, Module, Keep when, and Exclude, then a Routing paragraph,
+Recipes named for the commission shape with exact `--exclude=` lists, and Launch
+notes only where the station needs them. The vocabulary is fixed: Runs as is
+"Astra, node session", "Fable xhigh, Claude session", "Fable max, Claude
+session", or "Astra, fresh thread"; Ceiling is "node" or "work_timeout"; Module
+is "core" or "optional". The selection procedure and the module table across all
+six stations live in [[commissioning]]; the postures behind the tests live in
+[[stations]]. Supported recipes need only values and exclusions, because the
+surviving steps own the necessary duties.
 
-Crew's INVADE is actual Fable authorship before Astra ATTACK. Retain it when
-another construction or derivation could open the current route; remove it when
-Astra already has a productive next move. PLAN and INVADE can be cut
-independently. INVADE can start from the commission and current sketch without
-PLAN; PLAN can advise Astra directly without INVADE. Preserve useful earlier
-work when cutting a producer. Keep ATTACK and reserve substantive Astra work
-after the handoff. INVADE advances the current frontier on each retained
-iteration, without repeating an already completed opening.
+Core steps are admiral PREPARE, DIRECT, COMMIT; scout PREPARE, SURVEY,
+SYNTHESIZE, COMMIT; crew PREPARE, ATTACK, COMMIT; surveyor PREPARE, EXAMINE,
+COMMIT; shipwright PREPARE, FORMALIZE, REVISE, COMMIT; engineer PREPARE,
+EXERCISE, REVISE, COMMIT. Preparation may find no upstream change and a private
+report delivery may need no project commit; those outcomes require no artificial
+work. Individually valid cuts can still conflict: removing both BUILD and RUN is
+appropriate only when EXERCISE performs the commissioned check on a supplied
+instrument, and a supplied specification, correspondence, or pilot must apply to
+the actual current inputs. Removing RUN does not remove ordinary execution of a
+tool or checker, and a retained sufficient certificate is checked without
+replaying its discovery search. Bounded probes never silently turn a worker into
+an admiral or authorize independent review.
 
-For research, prune advisory planning when the next useful move is already clear
-and challenge when its likely contribution is redundant. Retained advice still
-costs an invocation; a brief report need not mean cheap orientation. Neither an
-iteration boundary nor an unresolved target requires a fresh strategy, new
-literature survey, or repeat of an already answered criticism. A rich source
-gives options to remove, not a quota of work to manufacture.
-
-Protect substantive owner work after useful criticism or composition. RESOLVE,
-SYNTHESIZE, and REVISE repair the actual product and pursue the opening exposed
-by the new input. A tiny exact Crew leaf with no external findings can omit a
-separate RESOLVE because ATTACK already reconciles its work and COMMIT checks
-its final artifact. Ordinary self-checks never disappear with CHALLENGE and
-never become independent verification because that step is present.
-
-Each consumer inspects the deployed inventory and distinguishes an excluded
-producer, an applicable complete return, and a stale, partial, or missing return
-from a retained producer. Do not manufacture an experiment report or treat
-absent criticism as approval. Unresolved prior findings survive a later cut. The
-source handles those cases; unusual changes outside documented recipes still
-require checking their dependencies before deployment.
-
-## Step boundaries and sustained work
+## Steps, timeouts, and sessions
 
 Step files have consistent-width numeric prefixes and run in filename order. The
 loop discovers them and loads metadata at iteration start; prompt bodies may be
@@ -160,54 +152,41 @@ choice with a new body. Parent control at a stopped boundary is an integration
 rule even though the engine exposes stronger mutation tools. Nodes do not
 rewrite their own steering files.
 
-Station `config.json` files explicitly set `detached: false`. In step
-frontmatter, omit `detached` for continuous work; write `detached: true` only
-for a separate context. Omission follows the node mode, so retain the continuous
-node setting for workflows that share context between steps.
+Frontmatter holds only the flat scalars Fractal reads, in the order
+`requires_approval`, `agent`, `model`, `effort`, `detached`, `timeout`. Every
+step keeps `requires_approval: false`: the line is valid in every mode and
+matches the package seed. `detached: false` is omitted instead, because omission
+follows the node mode and the station `config.json` already sets it. Fable steps
+add `agent: claude`, `model: claude-fable-5-1`, and `effort: xhigh` (INVADE
+`effort: max`); the construction CHALLENGE adds `detached: true` and nothing
+else. Substantive steps add `timeout: {{ work_timeout }}`.
 
-Continuous steps share a session per agent within an iteration. A different
-model on the same agent is not a new independent context. Retained Fable PLAN,
-Crew INVADE, and research CHALLENGE steps share the Claude session even when
-Astra steps run between them. Astra has its own Codex session. Neither session
-automatically receives the other's conversation; read the actual changed
-artifacts at each handoff. A detached step starts a separate agent invocation;
-it does not by itself establish scientific independence or promise that work
-will survive its launcher. The main session resets across iterations, so
-sustained attack requires a concise private checkpoint of the actual frontier
-and its supporting artifacts. Avoid forced reorientation or a new method merely
-because an iteration ended.
+A step's `timeout:` replaces the node `--step-timeout` for that step; the run
+and iteration deadlines still cap it. The other steps keep the node ceiling. A
+ceiling bounds hangs: a step that reaches it fails; [[operations]] owns the
+failure and recovery semantics.
+
+Continuous steps share a session per agent within an iteration. Retained Fable
+steps share the Claude session even when Astra steps run between them, and Astra
+has its own Codex session; neither receives the other's conversation, so each
+handoff reads the actual changed artifacts. A `detached: true` step gets a fresh
+session and no extra mode text; it does not by itself establish scientific
+independence. Sessions reset at every iteration, so sustained work rides one
+private checkpoint, `$MEMORY_DIR/frontier.md`, with the same header fields as
+the notes: PREPARE reads it first and the last owner step of the iteration
+rewrites it. Reusable failed approaches, a precise obstruction a fresh session
+would plausibly retry, go to the corpus obstruction record; other continuation
+stays private. Avoid forced reorientation or a new method merely because an
+iteration ended.
 
 A dispatch brief names the question, applicable inputs and conventions, allowed
 writes, expected artifact, consumer, and acceptance test. Results crossing
 contexts need readable on-disk artifacts, not a claim that another session
-remembers them. Check inherited assertions before extending them and retain all
-qualifications. Preparation records meaningful deltas and unresolved conflicts;
-the next decision-maker checks them against the actual changes.
-
-The standard advisory returns are `$NODE_DIR/tmp/plan.md` and
-`$NODE_DIR/tmp/challenge.md`. They identify `$ITER_REF`, the question, relevant
-input identity, artifact paths, and complete or partial status. Bind meaningful
-uncommitted inputs to their actual bytes; a Git revision alone misses them.
-Astra reads current advice and adjudicates material findings before proceeding.
-Crew's INVADE leaves actual mathematical artifacts and a short private
-`$NODE_DIR/tmp/invade.md` handoff with the same input identity and status
-conventions. Astra reads both, then continues the attack, repairing or replacing
-the route when useful. Sequential work shares the node's worktree and needs no
-merge between authors.
-
-Every Fable step explicitly reads its charter's required repository guidance
-from its own worktree. Inspect each agent's deployed settings and reading
-instructions; a Codex setting does not configure Claude. PLAN and CHALLENGE
-restrict writes and actions to their private return and scratch. INVADE
-explicitly switches to authoring the permitted mathematical artifacts; CHALLENGE
-switches back to advice only. A resumed session follows the current phase's
-boundaries, not an earlier phase's broader or narrower grant. Merges and commits
-remain with the steps that own them.
-
-The runtime can stop an iteration tail after an exhausted advisory failure; it
-does not automatically hand failed advice to the next Astra step. A partial
-budget return, timeout, and paused invocation have different recovery behavior.
-See [[operations]] before continuing or pruning a failed provider route.
+remembers them. Sequential work shares the node's worktree and needs no merge
+between authors. Authority follows the current step even when its session
+continues: PLAN and CHALLENGE write only their notes and scratch, INVADE authors
+the permitted artifacts, and merges and commits stay with the steps that own
+them.
 
 Containment wins if an output request conflicts with an explicit write fence:
 keep the work inside the allowed surface and report the conflicting path to the
@@ -258,6 +237,8 @@ configuration. Stale exclusions may warn without removing a renamed step.
 Same-width obsolete steps can coexist with new ones even when malformed or
 mixed-width inventories are rejected. `node diff` compares recorded template
 outputs and can omit unexpected extra files; inspect the inventory separately.
+Dropping a module from a deployed node therefore means removing its step file at
+the stopped boundary; reseed will not do it.
 
 To follow a moved source, the supported re-point form is
 `fractal node reseed NODE --template=campaign/stations/STATION@REF`. It
@@ -288,6 +269,12 @@ maintained outputs, exercise the real consumer format and smallest valid input
 as well as the intended case. A declared gate must actually run its work and
 fail on relevant bad inputs; it cannot simply parse cached success output.
 
+Fractal's seed gate runs at every init and reseed that deploys a charter: it
+refuses a `NODE.md` without the literal headings `## Instructions` and
+`## Completion Requirements`, and a column-zero `pin:` line that is not a commit
+hash, does not resolve, or disagrees with `--pin`. Check the rendered charter
+against both before relying on a template change.
+
 Keep movable scratch instruments rooted by explicit input paths. Check shared
 Python imports against the tree under test. A result described as a check of a
 commit needs that commit's clean subject, with overlays accounted for. Use
@@ -296,7 +283,14 @@ removed. Generated wiki pages still need meaningful descriptions and bodies; an
 empty scaffold is not a completed artifact.
 
 After a reusable template change, validate rendering and relevant scripts,
-regenerate and lint all affected wiki roots, and run the repository gates.
-Sequence these with other authors sharing the checkout because formatter hooks
-can rewrite their in-flight files. Launch a live canary only under an explicit
-task and resource allowance; report static validation as static validation.
+regenerate and lint all affected wiki roots, and run the repository gates. A
+dormant rendering fixture needs no paid launch: clone the repository into
+scratch, copy the edited `campaign/` tree in, commit there, run
+`fractal init --agent codex` and `fractal node config set local=true`, then
+`fractal node init` one node per station with an inert
+`--set 'commission="..."'` and each recipe's exclusion list (the surveyor with
+`--pin`, `--blind`, and `--sealed`), and inspect the rendered charter, steps,
+and `fractal node diff` without ever starting a node. Sequence these checks with
+other authors sharing the checkout because formatter hooks can rewrite their
+in-flight files. Launch a live canary only under an explicit task and resource
+allowance; report static validation as static validation.

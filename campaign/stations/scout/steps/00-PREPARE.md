@@ -4,29 +4,20 @@ requires_approval: false
 
 ## Prepare
 
-Recover the actual commission, private continuation, and relevant instruction
-changes. Confirm authority, locality, permitted reads and writes, remaining
-resources, child limits, and commit and communication permissions. Inspect the
-complete deployed step inventory so an omitted adviser or probe is not mistaken
-for missing work. Read the mathematical deltas that affect the current question;
-do not reread the whole corpus or demand a new plan when nothing changed.
+Recover the commission, the checkpoint, and the git state of this worktree:
+tracked and untracked changes, any interrupted operation, and other authors'
+work, which you preserve. Read the instruction changes and mathematical deltas
+that affect the current question; do not reread the whole corpus when nothing
+changed.
 
-Inspect recovery state, tracked and untracked changes, and any interrupted Git
-operation. Preserve owned dirt and other authors' work. Resolve or abort actual
-conflicts before further work. Read permitted messages, including unresolved
-requests to read particular artifacts, and inspect those artifacts rather than
-treating a message summary as the result.
-
-Inspect authorized upstream commits and their relevant changes before bringing
-them into this private worktree under `campaign/guides/operations.md` and
-`campaign/guides/runtime.md`. There is no separate synchronization step and no
-requirement that the parent stop its own work to supply a committed revision.
-Do not merge an uninspected revision or discard uncommitted work to make intake
-easy. Keep unresolved interfaces and communications visible.
+Inspect authorized upstream commits before taking them in under
+`campaign/guides/operations.md` and `campaign/guides/runtime.md`; never merge an
+uninspected revision or discard uncommitted work to ease intake. Take in already
+settled, committed child returns under the same procedure and, where children
+exist, take a census of their status and obligations. Read permitted messages
+and inspect the artifacts they cite rather than trusting a summary.
 
 Identify what a useful scouting result could change: a reachable target, a
 discriminating uncertainty, a source theorem with a plausible application, or an
-obstruction worth testing. Existing routes and dead ends are prior knowledge,
-not a restriction on discovery. Leave a short current frontier and delta in
-private continuation, including relevant artifact paths, unresolved objections,
-and the useful next question.
+obstruction worth testing. Refresh the checkpoint with the frontier and the next
+question.

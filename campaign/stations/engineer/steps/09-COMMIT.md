@@ -4,39 +4,21 @@ requires_approval: false
 
 ## Commit
 
-Inspect the actual final diff, computational contract, consumer behavior,
-evidence, remaining findings, and achieved coverage. Account for late child
-returns, residual work, and local background writers before checking the
-candidate. Use the operations and runtime procedures for eligible intake; do
-not merge an unsettled return or re-arm its writer concurrently. Ordinary
-iterations may retain active children with explicit supervision and later
-intake obligations.
+Inspect the final diff, contract, consumer behavior, evidence, remaining
+findings, and achieved coverage. Take in eligible late child returns and account
+for children still active before checking the candidate.
 
-Preserve durable sources and required exact inputs, witnesses, and coverage in
-authorized homes; keep commissions, run records, and continuation private.
-Regenerate affected views, including the ledger before mathematics wiki updates
-after claim changes, and run relevant claim evidence. Check that the actual
-consumer and final implementation were exercised at the promised scope; a full
-repository gate does not replace a particular mathematical computation. A
-sufficient witness checker does not require repeated discovery search.
+Regenerate affected views (the ledger before the mathematics wiki after claim
+changes) and run the relevant claim evidence; the repository gate does not
+replace the particular computation vouched for at its promised scope.
 
-When authorized to make a project commit, explicitly run the local command
-`fractal commit "<summary>"`. Its current lint hook supplies the required full
-repository battery. Use `bash "$NODE_DIR/scripts/test.sh"` when validation is
-needed without a commit. Inspect the actual commit result and hook rewrites;
-repair failures and rerun checks affected by subsequent changes. A force-save
-is unvalidated partial work. If project commits are not authorized, deliver
-only permitted private output; do not manufacture edits or bypass a denial.
-
-Leave a concise private continuation with actual artifact paths, checked
-property and coverage, assumptions, unresolved obligations, and next useful
-work. Communicate the checked deliverable through the authorized channel.
-Self-finish with `fractal node finish --reason="<delivered outcome>"` only after
-the actual deliverable, necessary child disposition, and checked commit or
-permitted handoff. An exhausted allocation does not establish the claimed
-mathematical property.
-
-Finish-before-final-step draining is conditional, and late cleanup can yield
-returns after the last step. Hand remaining observation and intake obligations
-to the parent or operator. Do not equate a runtime completion label with checked
-or integrated completion.
+When the commission authorizes a project commit, run
+`fractal commit "<summary>"` and inspect the result and any hook rewrites;
+repair failures and rerun affected checks. Use
+`bash "$NODE_DIR/scripts/test.sh"` to validate without committing. Without
+commit authority, deliver only the permitted private output; never bypass a
+denial or manufacture edits to obtain a commit. Record the committed revision or
+handoff and remaining obligations in the checkpoint, report the checked
+deliverable through the commissioned channel, and finish with
+`fractal node finish --reason="<delivered outcome>"` only once the deliverable
+and its checked commit or handoff exist.

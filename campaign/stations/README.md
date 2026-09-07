@@ -1,25 +1,26 @@
 # stations
 
 Reusable templates for `fractal node init --template=campaign/stations/<kind>`.
-A station defines a role and a useful default workflow; a node is a launched
-instance. See [role selection](../guides/stations.md) and
+A station defines a role and a superset of steps; a node is a launched instance
+that keeps the station's core steps and the optional modules its commission
+needs. See [role selection](../guides/stations.md) and
 [commissioning](../guides/commissioning.md) for the operating procedure.
 
-| Station | Purpose | Default steps |
-| --- | --- | --- |
-| [admiral](admiral/README.md) | Direct and integrate research. | PREPARE, PLAN, DIRECT, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
-| [scout](scout/README.md) | Discover and probe routes. | PREPARE, PLAN, SURVEY, PROBE, INTEGRATE, CHALLENGE, SYNTHESIZE, COMMIT |
-| [crew](crew/README.md) | Sustain an attack. | PREPARE, PLAN, INVADE, ATTACK, INTEGRATE, CHALLENGE, RESOLVE, COMMIT |
-| [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, PLAN, EXAMINE, REPORT, COMMIT |
-| [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, TRANSLATE, PLAN, FORMALIZE, INTEGRATE, CHALLENGE, REVISE, COMMIT |
-| [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, SPECIFY, PLAN, BUILD, INTEGRATE, EXERCISE, RUN, CHALLENGE, REVISE, COMMIT |
+| Station | Purpose | Core steps | Optional modules |
+| --- | --- | --- | --- |
+| [admiral](admiral/README.md) | Direct and integrate research. | PREPARE, DIRECT, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [scout](scout/README.md) | Discover and probe routes. | PREPARE, SURVEY, SYNTHESIZE, COMMIT | PLAN, PROBE, INTEGRATE, CHALLENGE |
+| [crew](crew/README.md) | Sustain an attack. | PREPARE, ATTACK, COMMIT | PLAN, INVADE, INTEGRATE, CHALLENGE, RESOLVE |
+| [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, EXAMINE, COMMIT | PLAN, REPORT |
+| [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, FORMALIZE, REVISE, COMMIT | TRANSLATE, PLAN, INTEGRATE, CHALLENGE |
+| [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, EXERCISE, REVISE, COMMIT | SPECIFY, PLAN, BUILD, INTEGRATE, RUN, CHALLENGE |
 
 Dedicated formalization is a Shipwright assignment after independent examination
 of the argument being encoded, without a mandatory tier-promotion queue.
 Shipwright can own supporting generators and checker engineering. Attackers may
-use Lean and computation earlier when they advance discovery.
-Surveyors are commissioned for consequential uncertainty, never automatically
-when an attacker shares a result, closes a gap, or completes an iteration.
+use Lean and computation earlier when they advance discovery. Surveyors are
+commissioned for consequential uncertainty, never automatically when an attacker
+shares a result, closes a gap, or completes an iteration.
 
 ## One commission
 
@@ -40,93 +41,97 @@ commission = '''
 ```
 
 Actual values belong in ignored `tmp/` or external storage. Supply engine caps
-as explicit CLI flags; prose does not configure or enlarge them. All node presets
-use Codex, `gpt-6-astra`, `max`, and no descendants until the parent grants an
-allowance. Initialize every node with `--local`; the preset cannot set this flag.
-Sol max may replace the whole Surveyor assignment when appropriate.
+as explicit CLI flags; prose does not configure or enlarge them. All node
+presets use Codex, `gpt-6-astra`, `max`, `sync: false`, a node step ceiling, and
+no descendants until the parent grants an allowance. Initialize every node with
+`--local`; the preset cannot set this flag. The surveyor also needs `--pin`: its
+charter carries a column-zero `pin: {{ pin }}` line that init renders from the
+flag and validates, so a missing or stale pin fails before any spend.
 
-Station configs explicitly set `detached: false`. Step frontmatter omits
-`detached` for continuous work and uses `detached: true` for exceptions.
-Ordinary research PLAN and CHALLENGE steps explicitly select Claude,
-`claude-fable-5-1`, `xhigh`, and inherit continuous context. Crew also includes a
-removable Fable INVADE for an actual opening attack before Astra continues.
-All retained Fable steps share
-one Claude session within the iteration; Astra has its own continuous session.
-Shipwright and Engineer use Fable for PLAN only; their detached CHALLENGE inherits
-Astra. Surveyor keeps one isolated continuous worker.
-A node model override changes inherited steps, not explicit step overrides.
-Inspect the complete effective routing and actual instruction sources.
+The one template default is `work_timeout = "6h"` in `_template.toml`, the
+ceiling on the substantive steps. Lower it at launch with
+`--set 'work_timeout="4h"'` for a smaller commission. No populated commission is
+a template default. Fractal renders Jinja once: commission text containing
+braces remains literal. The node's recorded `_template.toml` retains the source
+revision, selection, and resolved values in private node state.
 
-Fractal renders Jinja once: commission text containing braces remains literal.
-Its recorded `_template.toml` retains the source revision, selection, and
-resolved values in private node state. No populated commission is a template
-default.
+## Routing
 
-## Adapt the supplied chain
+Astra (Codex, `gpt-6-astra`, `max`) owns every substantive step of every
+station, and the node agent is never overridden in the five mixed stations.
+Fable (`claude-fable-5-1`) is pinned in step frontmatter only: PLAN and the
+research CHALLENGE of admiral, scout, and crew run at `xhigh`, and crew's INVADE
+runs at `max`. Shipwright and engineer run CHALLENGE as Astra in a fresh thread
+(`detached: true`) with a short step-specific reading list. The surveyor runs
+every step on the node route.
 
-Parents start with the complete source and apply the station README's exact
-exclusion recipes before launch or while fully stopped. Supported cuts need no
-rewritten successor prompts: the remaining source owns the required duties and
-handles optional outputs. Keep PREPARE and COMMIT. Remove child INTEGRATE only
-with no existing children, outstanding returns, or permission to create them.
-Individual cuts are not a promise that every combination is meaningful.
+A node `--model` or `--effort` override moves only the Astra steps, so a bounded
+node may launch with `--effort=high`. A node `--agent` override is unsupported
+on the mixed stations because it would fold the Fable steps into the owner's
+Claude session. The one sanctioned agent override is the whole-node Fable
+surveyor, `--agent=claude --model=claude-fable-5-1 --effort=xhigh` (or `max`),
+chosen per commission when a different reviewer profile is wanted. Fable
+availability is a launch check: `setup.sh` requires the binary of every agent a
+deployed step names, and successful Astra startup proves nothing about Claude.
 
-Advice is internal collaboration and confers no independent tier.
-Astra consumes its actual current artifacts, then continues substantive work in
-RESOLVE, SYNTHESIZE, or REVISE. An omitted adviser, incomplete return, and old
-report are different facts. Unresolved previous criticism remains relevant even
-after its producing step is removed. Continuous steps share context per agent
-within an iteration; private continuation carries the frontier across iterations.
+## Compose the chain
 
-Use exact paths with `--exclude`, such as crew's `steps/05-CHALLENGE.md`; these are not
-globs. Do not exclude the whole steps directory: fallback steps may then seed.
-Avoid live or paused sequence edits. `reseed` preserves NODE, config, and memory
-and does not delete extra files. A substantially different contract should use
-a fresh node. See [template maintenance](../guides/templates.md).
+Every station is a superset, and very few nodes keep every step. Each README
+lists its steps with their route, ceiling, module status, keep-when test, and
+exact exclusion flag, followed by worked recipes named for the commission shape.
+The selection procedure and the module table across all six stations live in
+[commissioning](../guides/commissioning.md): keep the core steps, answer each
+optional module's keep-when test from the commission, and append
+`--exclude=steps/NN-NAME.md` for every module dropped.
+
+Exclusions are exact template-relative paths, such as crew's
+`--exclude=steps/05-CHALLENGE.md`, never globs. Do not exclude the whole steps
+directory: the package fallback steps may then seed. The surviving steps own the
+omitted step's duties, so no rewritten successor prompt is needed, and an
+unresolved finding from an earlier iteration survives the removal of the step
+that raised it. Compose before launch or at a fully stopped boundary; see
+[templates](../guides/templates.md) for changing a deployed node.
 
 ## Check the deployed instructions
 
-Commit template changes before seeding. Inspect `fractal node diff <name>` and
-the actual deployed file inventory, including unexpected extras. These templates
-keep the harness's native instructions. Each NODE explicitly requires the shared
-repository guidance from its own Collatz worktree; every detached advisory step
-reaffirms that reading in its fresh context. Neither automatic discovery of a
-nested AGENTS file nor an owner's earlier reading supplies that context. These
-templates assume project `.`.
+Commit template changes before seeding: init reads the template at the child's
+fork commit, not from the working tree. Inspect `fractal node diff <name>` and
+the deployed file inventory. Exit 0 means the recorded template outputs match;
+skills seeded from the Fractal package are expected in the inventory even though
+the stations ship none, and any other extra file is not. Diff does not judge
+mission meaning or changes to the repository guidance the charter names.
 
-The shared documents live outside the individual template bundle. Selecting a
-template at another revision does not select that revision's repository guidance.
-Confirm the required files exist and have the intended contents at the child's
-fork; record both repository and template revisions in private launch records.
-`node diff` alone does not validate those files. Inspect effective provider
-settings for inherited instruction overrides as well as template configuration.
-When migrating from a replacement prompt, use fresh Codex sessions: a resumed
-session can retain its earlier base instructions.
+Each charter names its role's first-read pages, read from the node's own
+worktree, and the pages to open before particular work; the fresh construction
+CHALLENGE reads only the list in its own step. Root `AGENTS.md` is loaded by
+both harnesses. The shared documents live outside the bundle, so selecting a
+template at another revision does not select that revision's guidance: confirm
+the named files exist at the child's fork and record both revisions privately.
+These templates assume project `.`.
 
 Codex presets disable approval prompts and memories, enable experimental context
-management and multi-agent v2, and cap concurrent threads at eight per session.
-This harness limit is separate from Fractal child caps and commission resources.
-Codex configuration does not configure Claude. Inspect each provider's deployed
-settings and full model/effort tuple. PLAN and CHALLENGE restrict their actions to
-private advice and scratch; Crew INVADE permits commissioned mathematical
-edits. Resuming a session does not carry a previous step's action grant into the
-current step. Fable availability is a launch check,
-not established by an Astra boot or successful template rendering.
+management and multi-agent v2, and cap concurrent threads at eight per session;
+the surveyor's also disables web search. This harness limit is separate from
+Fractal child caps and commission resources. `agents/claude/settings.json`
+carries fast mode, thinking, memory, permissions, and environment for the Fable
+steps and no model or effort: the frontmatter pin is the only route. Codex
+configuration does not configure Claude, so inspect each provider's deployed
+settings and the full model and effort tuple of every retained step.
 
-An exhausted advisory failure stops the rest of that iteration; it does not
-automatically fall through to Astra. Preserve partial work and have the parent
-repair routing or prune at a fully stopped boundary before continuation. See
-[operations](../guides/operations.md) for failure and completion handling.
+## Scripts
 
-Setup checks dependencies already installed in the launch environment. It does
-not retarget shared editable installs. The lint hook runs `tools gate --lean`
-against the node's own tools source. During an authorized Fractal commit, this
-hook supplies the required mechanical battery. Regenerate affected views and run
-relevant claim evidence before committing, then inspect the hook result and any
-formatter rewrites. Resolve failures and rerun checks affected by subsequent
-changes. Use `bash "$NODE_DIR/scripts/test.sh"` when validation is needed without
-a commit; it invokes the same battery. Required claim evidence remains separate
-and runs when relevant to the final mathematical changes.
+`setup.sh` checks the launch environment: `python`, `tools`, `wiki`,
+`pre-commit`, `lake`, and the binary of every agent named by a deployed step's
+`agent:` line. It warns when `lean/.lake` is cold; the admiral and shipwright
+copies fetch the mathlib cache instead. `lint.sh` is the commit hook: it runs
+`tools gate --lean-if-changed --strict` from the worktree's own `tools/`, adding
+the Lean legs only when the prospective `lean/` tree differs from the last
+validated one and failing on any leg skipped for a missing tool. `test.sh` runs
+the same battery without a commit. `validate.sh` runs
+`tools gate --lean --strict`, the full battery, for the parent's
+`merge --validate` and manual upstream intake; the six copies are identical.
+Regenerate affected views and run relevant claim evidence before an authorized
+commit; the hook does not run claim evidence.
 
 The pre-commit formatter excludes this template tree to preserve deployed
 prompt formatting. Parent inspection and the repository gate remain required.

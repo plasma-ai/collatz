@@ -1,36 +1,23 @@
 ---
 requires_approval: false
+timeout: {{ work_timeout }}
 ---
 
 ## Exercise
 
-Read the actual product, exact inputs, consumer, computational contract, and
-relevant private continuation. Inspect deployed steps and applicable advice;
-accept, repair, or reject material findings with reasons and do the work. If
-SPECIFY, PLAN, or BUILD was excluded, validate the supplied contract and tool
-directly. No absent specification, plan, or build report is a required input.
-Distinguish excluded producers from stale/partial/missing retained advice, and
-preserve unresolved prior objections.
+Read the product, exact inputs, consumer, and contract. If PLAN is retained,
+read `$NODE_DIR/tmp/plan.md` against its header. When SPECIFY or BUILD is
+excluded, validate the supplied contract and tool directly.
 
-Before material production, establish the actual input/domain identity,
-arithmetic, finite coverage or witness semantics, exhaustion behavior,
-consumer, relevant finite-to-general bridge, and authorized resource bound.
-Read what the checker really checks. Run actual consumers using their real
-format and pertinent cases; exercise boundaries, invalid inputs, cap failures,
-or positive/negative controls where they resolve plausible defects. Use a
-simpler exact comparison or mutation only when it tests a meaningful concern.
-Passing cached output, fixtures alone, or a vacuous success path is insufficient.
+Establish the input identity, arithmetic, coverage or witness semantics,
+exhaustion behavior, finite-to-general bridge, and authorized resource bound,
+and read what the checker really checks. Run the actual consumers on pertinent
+cases in their real format; exercise boundaries, invalid inputs, cap failures,
+and controls where they resolve plausible defects. Fixtures alone, cached
+output, or a vacuous success path establish nothing.
 
-For a costly RUN, execute a representative bounded pilot when needed to confirm
-correctness, coverage accounting, output validity, and feasible cost before
-committing production resources. Reuse a prior pilot only after checking that
-its validity survives the actual source and input changes. Repair the product
-and repeat affected checks if the pilot or consumers expose a problem. Do not
-start production on an unresolved acceptance or feasibility defect.
-
-When RUN is absent, perform the full scoped execution needed for delivery here,
-including a short full certificate replay. API-only work needs its relevant
-consumer and failure checks, not a fictional production run. Do not repeat
-discovery when retained sufficient witnesses and their checker establish the
-requested property. Inspect actual results and preserve exact useful inputs,
-witnesses, scope, and limitations for REVISE and COMMIT.
+Before a costly RUN, execute a representative bounded pilot that confirms
+correctness, coverage accounting, output validity, and feasible cost; reuse an
+earlier pilot only when source and input changes leave it valid. When RUN is
+absent, perform the full scoped execution here, including a short full
+certificate replay. Repair and repeat affected checks before production.

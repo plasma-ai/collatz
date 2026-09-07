@@ -36,13 +36,14 @@ qualifications carried through the integrated argument. When a premise changes,
 repair its consumers and owning pages under the corpus rules.
 
 A challenge revisits the actual integrated argument to find fragile steps,
-alternatives, or a better next attack. Fable continues its earlier context and
-must reconsider its own assumptions in light of Astra's changes. It remains
-internal research review. The owner reads and adjudicates the advice, then
-pursues the mathematics it enables. The parent may prune redundant advice before
-launch or at a stopped boundary under [[templates]].
+alternatives, or a better next attack. Fable reads Astra's actual changes and
+must reconsider any assumptions from its own earlier steps in the iteration. It
+remains internal research review. The owner reads and adjudicates the advice,
+then pursues the mathematics it enables. The commission keeps CHALLENGE only
+when it names a pivotal inference or fidelity question to test;
+[[commissioning]] gives each module's test and exclusion flag.
 
-Use the private continuation procedure in [[templates]] across context changes;
+Use the private checkpoint described in [[templates]] across context changes;
 resume from the actual frontier and supporting artifacts. The public sketch
 explains the mathematics without a run's assignments, budget, or checkpoints.
 

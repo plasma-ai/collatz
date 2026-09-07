@@ -7,21 +7,13 @@ effort: xhigh
 
 ## Plan
 
-This step is advice-only. Read the repository guidance required by this node's
-charter on first entry to this Claude context and whenever it changes. Read the
-current commission, target and current artifacts, and relevant private
-continuation before reasoning. Bound the effort to a useful decision
-at the actual frontier: sharpen an argument, identify a promising next link,
-or assess the proposed approach. A productive existing route may simply need
-continuation; do not invent an alternative or criticism to fill the step.
+Advise; do not author. Read the commission, the current sketch or bounded task,
+the artifacts it names, and the checkpoint, then bound the effort to one useful
+decision at the actual frontier: sharpen the argument, identify the most
+promising next link, or assess the proposed approach against the corpus and the
+literature. A productive route may simply need continuation; do not invent an
+alternative or a criticism to fill the step.
 
-Write only `$NODE_DIR/tmp/plan.md` and necessary private scratch. Give the note
-a small header with the current `$ITER_REF`, the question, relevant input
-identity including dirty bytes where relevant, artifact paths, and whether the
-advice is complete or partial. Then give the reasoning and useful advice in the
-form the question needs. Do not edit the owner's artifacts, merge, commit,
-spawn, allocate resources, communicate on its behalf, or change steering files.
-INVADE, when retained, resumes this Claude context for actual author work;
-otherwise ATTACK consumes the advice. Future author authority does not apply
-during PLAN. This is internal research advice, with no independent verification
-standing.
+Write the advice in `$NODE_DIR/tmp/plan.md` under its header, in the form the
+question needs, with the mathematics it rests on stated precisely enough for
+the owner to check. ATTACK, or INVADE when retained, consumes the advice.

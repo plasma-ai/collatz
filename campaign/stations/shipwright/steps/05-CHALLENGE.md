@@ -5,24 +5,17 @@ detached: true
 
 ## Challenge
 
-Read the repository guidance required by this node's charter from your own
-worktree in this fresh context. Then read the current commission, argument,
-correspondence, actual formal sources, relevant evidence, and private
-continuation. Attack the most consequential remaining construction
-uncertainty: an omitted clause, vacuous hypothesis, altered quantifier or
-endpoint, shared definition drift, unjustified finite reduction, or mismatch
-between a checker and its mathematical specification. Inspect proof and data
-interfaces where needed; compilation alone does not establish statement
-fidelity.
+This is a fresh thread. Read only this step, the charter, the Evidence and
+Tiers sections of `wiki/anatomy.md`, and the statement-fidelity section of
+`wiki/lean_authoring.md`; then the commission, the correspondence, and the
+formal sources with their consumed definitions and data.
 
-Bound the effort to a useful decision. Re-derive or execute a discriminating
-check where it resolves uncertainty; do not invent a required objection when
-existing evidence settles it. Preserve precise counterexamples or missing
-obligations in the advice rather than changing the owner's artifact.
+Attack the construction where a fidelity failure would matter most: an omitted
+clause, a vacuous hypothesis, an altered quantifier or endpoint, drift in a
+shared definition, an unjustified finite reduction, or a mismatch between a
+checker and its mathematical specification. Compilation alone establishes none
+of these; re-derive or execute a discriminating check where it decides the
+question, and do not manufacture an objection the evidence already settles.
 
-Write only `$NODE_DIR/tmp/challenge.md` and necessary private scratch. Include
-`$ITER_REF`, the question, relevant input identity including dirty bytes where
-relevant, artifact paths, and complete/partial status. Do not merge, commit,
-spawn, decide resources, communicate on the owner's behalf, or edit sources or
-steering. This detached inherited-model step is author-side challenge, never an
-independent fidelity audit or tier warrant.
+Record each finding, with its counterexample or missing obligation, in
+`$NODE_DIR/tmp/challenge.md`; REVISE adjudicates.

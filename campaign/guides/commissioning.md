@@ -2,7 +2,8 @@
 name: commissioning
 desc: |
   Start one useful assignment: choose a station, supply reachable inputs
-  and authority, set limits, inspect the rendered node, and launch it.
+  and authority, compose the chain, set limits, inspect the rendered node,
+  and launch it.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
@@ -11,18 +12,19 @@ updated: 2026-09-05T00:00:00Z
 
 # commissioning
 
-A station supplies a complete operating chain. A commission supplies the actual
-problem, authority, inputs, resources, and completion condition. Begin with one
-leaf when one worker can do the job; use an [[stations|admiral]] when
-coordination itself earns the effort. This guide commissions no work and
-supplies no budget.
+A station supplies a superset of steps. A commission supplies the actual
+problem, authority, inputs, resources, and completion condition, and decides
+which optional modules run. Begin with one leaf when one worker can do the job;
+use an [[stations|admiral]] when coordination itself earns the effort. This
+guide commissions no work and supplies no budget.
 
 Choose among admiral, scout, crew, surveyor, shipwright, and engineer by the
 commissioned product. Crew and scout can use early Lean and computation;
 shipwright owns dedicated formalization of independently examined mathematics,
 and engineer owns a specified computational product or execution. Their separate
 recipes do not require splitting one useful assignment across nodes. Use the
-[station contracts](../stations/README.md) for the exact sequence and cuts.
+[station contracts](../stations/README.md) for the input contract and routing;
+each station README carries its step table and worked recipes.
 
 ## Write the commission
 
@@ -46,12 +48,14 @@ Use concise prose that a cold worker can act on. Include:
   reserves, permitted descendants, reporting route, and reasons to stop or
   escalate. Include evaluation, synthesis, integration, and closeout in the cost
   of delegated work. No node must infer a spending grant from an available slot.
-- **Any opt-outs.** Start with the station's complete chain. Explain a material
-  omission briefly and use its README's supported `--exclude` recipe. Both
-  PREPARE and COMMIT stay; the surviving source already owns the omitted step's
-  necessary duties, so do not paste a replacement workflow into the commission.
-  The parent makes structural changes before launch or at a fully stopped
-  boundary, under [[templates]].
+  The reporting route is also where a worker sends a review-trigger notice;
+  [[operations]] explains how the parent handles one.
+- **Composition.** Name a kept or dropped module when the reason is not plain
+  from the commission itself, and name the pivotal inference when CHALLENGE is
+  kept. The surviving steps already own the omitted step's necessary duties, so
+  do not paste a replacement workflow into the commission. The parent composes
+  before launch or changes a deployed chain at a fully stopped boundary, under
+  [[templates]].
 
 An acceptance condition tests the mathematical question or usable artifact; it
 does not reward a count of pages, claims, or audits. A bounded experiment can
@@ -70,10 +74,72 @@ condition go here. This example authorizes nothing.
 '''
 ```
 
-The sole required template value is `commission`. Include specialized terms,
-such as an independent [[verification|surveyor]]'s subject and allowed read set,
-in that prose. Apply engine controls such as `--pin`, isolation flags, and
-resource caps through their actual CLI or configuration fields as well.
+The sole required template value is `commission`; the surveyor's `pin` comes
+from `--pin`. Include specialized terms, such as an independent
+[[verification|surveyor]]'s subject and allowed read set, in that prose. Apply
+engine controls such as `--pin`, isolation flags, and resource caps through
+their actual CLI or configuration fields as well.
+
+## Compose the chain
+
+Every station keeps its core steps; each optional module has a keep-when test
+answered from the commission alone and an exact exclusion flag. The procedure:
+
+1. Choose the station by its product with [[stations]].
+2. Start from the core steps: admiral PREPARE, DIRECT, COMMIT; scout PREPARE,
+   SURVEY, SYNTHESIZE, COMMIT; crew PREPARE, ATTACK, COMMIT; surveyor PREPARE,
+   EXAMINE, COMMIT; shipwright PREPARE, FORMALIZE, REVISE, COMMIT; engineer
+   PREPARE, EXERCISE, REVISE, COMMIT.
+3. For each optional module of that station in the table below, answer its
+   keep-when test. Append the module's `--exclude=` flag for every module
+   dropped; a kept module needs no flag.
+4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on the
+   substantive steps is wrong for the commission. The node `--step-timeout`
+   bounds the other steps.
+5. For a bounded node, add `--effort=high`; it lowers the Astra steps only and
+   leaves the Fable pins alone. Never pass `--agent` to a mixed station, and use
+   `--model` only for an Astra variant. The whole-node Fable surveyor in
+   [[verification]] is the one exception.
+6. Render without starting, then check the deployed `steps/` inventory against
+   the composition and run `fractal node diff`.
+
+| Module    | Station    | Step file               | Keep when                                                             | Exclude                           |
+| --------- | ---------- | ----------------------- | --------------------------------------------------------------------- | --------------------------------- |
+| PLAN      | admiral    | `steps/01-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/01-PLAN.md`      |
+| INTEGRATE | admiral    | `steps/03-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/03-INTEGRATE.md` |
+| CHALLENGE | admiral    | `steps/04-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/04-CHALLENGE.md` |
+| RESOLVE   | admiral    | `steps/05-RESOLVE.md`   | a retained CHALLENGE or intake must be acted on                       | `--exclude=steps/05-RESOLVE.md`   |
+| PLAN      | scout      | `steps/01-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/01-PLAN.md`      |
+| PROBE     | scout      | `steps/03-PROBE.md`     | a computation, search, or exploratory Lean could decide the question  | `--exclude=steps/03-PROBE.md`     |
+| INTEGRATE | scout      | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | scout      | `steps/05-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
+| PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/01-PLAN.md`      |
+| INVADE    | crew       | `steps/02-INVADE.md`    | a Fable construction or derivation could open the route               | `--exclude=steps/02-INVADE.md`    |
+| INTEGRATE | crew       | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | crew       | `steps/05-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
+| RESOLVE   | crew       | `steps/06-RESOLVE.md`   | a retained CHALLENGE, INVADE, or intake must be acted on              | `--exclude=steps/06-RESOLVE.md`   |
+| PLAN      | surveyor   | `steps/01-PLAN.md`      | the subject does not let EXAMINE choose attacks directly              | `--exclude=steps/01-PLAN.md`      |
+| REPORT    | surveyor   | `steps/03-REPORT.md`    | EXAMINE cannot complete the report within its allowance               | `--exclude=steps/03-REPORT.md`    |
+| TRANSLATE | shipwright | `steps/01-TRANSLATE.md` | no complete clause correspondence is supplied                         | `--exclude=steps/01-TRANSLATE.md` |
+| PLAN      | shipwright | `steps/02-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/02-PLAN.md`      |
+| INTEGRATE | shipwright | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | shipwright | `steps/05-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
+| SPECIFY   | engineer   | `steps/01-SPECIFY.md`   | no exact contract exists                                              | `--exclude=steps/01-SPECIFY.md`   |
+| PLAN      | engineer   | `steps/02-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/02-PLAN.md`      |
+| BUILD     | engineer   | `steps/03-BUILD.md`     | no supplied tool implements the contract                              | `--exclude=steps/03-BUILD.md`     |
+| INTEGRATE | engineer   | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
+| RUN       | engineer   | `steps/06-RUN.md`       | a separately material production computation is commissioned          | `--exclude=steps/06-RUN.md`       |
+| CHALLENGE | engineer   | `steps/07-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/07-CHALLENGE.md` |
+
+The postures behind the tests are in [[stations]]: PLAN is kept unless the next
+useful move is already clear; INVADE and CHALLENGE are dropped unless the
+commission supplies their reason; INTEGRATE follows the work step, and PREPARE
+may take in already-settled committed child returns. A later child grant
+invalidates a composition without INTEGRATE. Each station README turns common
+commission shapes into named recipes with complete exclusion lists; a
+composition outside those recipes still works, because the surviving steps own
+the duties, but check its dependencies before deployment. Excluding a step does
+not erase an unresolved finding it raised in an earlier iteration.
 
 ## Check the environment
 
@@ -92,44 +158,55 @@ fractal node merge --help
 
 The `python` above must be the interpreter serving that executable. Resolve a
 shim or differing environment before trusting the result. The required init
-interface includes `--template`, `--values`, `--set`, and `--pin`; independent
-review also uses `--blind`, `--sealed`, and `--no-sync`. The merge interface
-must support the explicit `--validate` script used in [[runtime]] to gate the
-actual destination before committing. A version string alone does not establish
+interface includes `--template`, `--values`, `--set`, `--exclude`, and `--pin`;
+independent review also uses `--blind` and `--sealed`. The merge interface must
+support the explicit `--validate` script used in [[runtime]] to gate the actual
+destination before committing. A version string alone does not establish
 compatibility. For an editable installation, record its revision and dirty state
 privately. Recheck provenance after environment changes.
 
-Activate the intended environment before starting a node. Station setup checks
-the required commands on `PATH`; lint and test put the worktree's `tools/` on
+Activate the intended environment before starting a node. Station `setup.sh`
+checks `python`, `tools`, `wiki`, `pre-commit`, `lake`, and the binary of every
+agent a deployed step names, so a retained Fable module needs `claude` on
+`PATH`; the lint and validation scripts put the worktree's `tools/` on
 `PYTHONPATH` before running the repository gate. Inspect that actual resolution.
 Verify that mathematical checks import the tree under test, including a frozen
-extraction, rather than a different editable checkout. Run the baseline
-`tools gate --lean` before launching a new campaign; inspect any failure instead
-of sending every child to rediscover it. A gate that did no required work is not
-a successful baseline.
+extraction, rather than a different editable checkout. Run the baseline full
+battery, `bash campaign/stations/STATION/scripts/validate.sh` for any station
+(`tools gate --lean --strict`; the six copies are identical), before launching a
+new campaign; inspect any failure instead of sending every child to rediscover
+it. A gate that did no required work is not a successful baseline.
+
+Fresh node worktrees have no `lean/.lake`, and the Lean legs of a first commit
+would otherwise compile mathlib inside the step ceiling. Set
+`clone_dirs=lean/.lake` on the root node once (below) so every new node worktree
+receives a copy-on-write clone of the cache at creation; `setup.sh` warns when
+the cache is cold, and the admiral and shipwright copies fetch it. The node
+commit hook adds the Lean legs only when the prospective `lean/` tree changed;
+parent validation always runs them.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
-instructions, tools, and configuration. Main attack and completion steps inherit
-Astra max; explicit Fable PLAN, Crew INVADE, and research CHALLENGE steps keep
-their own route when the node model is overridden. Fable steps share one Claude
-session within the iteration; Astra uses a separate session. Surveyor uses its
-isolated continuous node route; shipwright and engineer CHALLENGE are detached
-and inherit the node route. Validate the deployed inventory rather than
-inferring this from a station name.
+instructions, tools, and configuration. Astra owns every substantive step from
+the node preset; PLAN, crew INVADE, and the research CHALLENGE pin Fable in
+their frontmatter and keep that route when the node model or effort is
+overridden. Fable steps share one Claude session within the iteration; Astra
+uses a separate Codex session. Shipwright and engineer CHALLENGE run as Astra in
+a fresh thread; the surveyor runs every step on the node route. Validate the
+deployed inventory rather than inferring this from a station name.
 
-Stations use native harness instructions plus explicit repository reading in
-their charters and steps. Check that owners and advisers can read the applicable
-documents from their own worktree, within any frozen read set. Inspect each
-agent's deployed settings and applicable worktree/user settings; configuring
-Codex does not configure Claude. Follow [[templates]] when moving away from a
-custom base: a resumed session can retain its previous instructions. Confirm the
-current `claude` / `claude-fable-5-1` / `xhigh` route, authentication, accepted
-effort, tools, and loaded instructions in the actual launch environment. Inspect
-available served-model evidence before attributing work to that model.
-Successful source rendering and Astra startup do not establish Fable
+Stations use native harness instructions plus the explicit reading named in
+their charters. Check that each agent can read the applicable documents from its
+own worktree, within any frozen read set. Inspect each agent's deployed settings
+and applicable worktree/user settings; configuring Codex does not configure
+Claude, and the Claude settings file carries no model pin. Follow [[templates]]
+when moving away from a custom base: a resumed session can retain its previous
+instructions. Confirm that the pinned Fable route, `claude-fable-5-1` at `xhigh`
+(INVADE at `max`), is authenticated and served in the actual launch environment,
+and inspect available served-model evidence before attributing work to that
+model. Successful source rendering and Astra startup do not establish Fable
 availability: the loop's startup provider preflight covers the node's default
 route, not every step override. Use only an authorized bounded availability
-check; repair or prune an unavailable adviser before launch, and apply
+check; repair or drop an unavailable Fable module before launch, and apply
 [[operations]] if it fails live.
 
 ## Render and launch one leaf
@@ -141,23 +218,31 @@ wherever `NODE` appears. The station source must already be committed on the
 fork branch; append `@REF` to the template path to select another committed
 source explicitly.
 
-From the intended campaign checkout, initialize Fractal if needed and latch
-local operation before creating children:
+From the intended campaign checkout, initialize Fractal if needed, latch local
+operation, and warm the Lean cache for future node worktrees before creating
+children:
 
 ```sh
 fractal init --agent codex
-fractal node config set local=true
+fractal node config set local=true clone_dirs=lean/.lake
 fractal node config get local
 ```
 
 Inspect an existing setup before changing it. Local mode keeps node commits
 private and is inherited by children; [[runtime]] explains the publication
-boundary. Then render the assignment without starting it:
+boundary. Then render the assignment without starting it. The exclusions below
+compose a core-steps crew for a bounded repair whose next move is clear, with no
+children and no named inference to test; a different commission keeps different
+modules, and the `--set` and `--effort` lines go when the defaults fit:
 
 ```sh
 fractal node init TASK \
   --template=campaign/stations/crew \
   --values=tmp/commission.toml \
+  --exclude=steps/01-PLAN.md --exclude=steps/02-INVADE.md \
+  --exclude=steps/04-INTEGRATE.md --exclude=steps/05-CHALLENGE.md \
+  --exclude=steps/06-RESOLVE.md \
+  --set 'work_timeout="4h"' --effort=high \
   --local \
   --max-cost=CAP --reserve-budget=RESERVE \
   --max-iters=ITERATIONS --timeout=RUN_LIMIT --step-timeout=STEP_LIMIT \
@@ -171,20 +256,28 @@ selection can omit a required new producer. Preserve predecessor returns and
 unfinished obligations before changing the operating chain.
 
 Choose time limits that permit the planned mathematical work and its checks. The
-tightest run, iteration, and step deadline wins. A timeout bounds hangs; it is
-not a demand for a short proof attempt. Price reserve from actual filing and
-integration work, including unfinished useful results. Each launch arms a
-per-run cost cap; authorized campaign totals and restart accounting remain
-private responsibilities of the parent.
+substantive steps carry the template's `work_timeout` ceiling, which replaces
+`STEP_LIMIT` for those steps; `STEP_LIMIT` bounds the other steps, and the run
+and iteration deadlines cap every step, so the tightest applicable deadline
+wins. A ceiling bounds hangs; it is not a demand for a short proof attempt, and
+a step finishes when its work is done. A step that reaches its ceiling fails:
+the iteration's remaining steps do not run, the loop force-saves, and the next
+iteration can start from the checkpoint. Timeouts are not retried. Price reserve
+from actual filing and integration work, including unfinished useful results.
+Each launch arms a per-run cost cap; authorized campaign totals and restart
+accounting remain private responsibilities of the parent.
 
 Fractal's run total already includes its descendant runs; count their spend
 once. Codex costs are token-price estimates, and an invocation can overshoot the
-remaining cap before its usage settles. Startup model-acceptance probes run
-outside the step ledger, so include them separately in campaign accounting,
-including repeated probes. Leave headroom for delayed usage and those extra
-costs. Resolve warnings about unpriced steps before relying on the displayed
-balance: their unknown costs are excluded from its sum. Distinguish these
-estimates from actual provider billing.
+remaining cap before its usage settles. Each step draws on the iteration's live
+cost headroom in turn, so the Fable PLAN and INVADE steps spend before the Astra
+work step; Claude steps stop at a hard per-step cap while Codex spend can
+overshoot. Size `--max-iter-cost` for the whole chain rather than reserving a
+share for Astra. Startup model-acceptance probes run outside the step ledger, so
+include them separately in campaign accounting, including repeated probes. Leave
+headroom for delayed usage and those extra costs. Resolve warnings about
+unpriced steps before relying on the displayed balance: their unknown costs are
+excluded from its sum. Distinguish these estimates from actual provider billing.
 
 Use init's returned locations to inspect the node's `NODE.md`, `config.json`,
 `_template.toml`, complete `steps/` inventory, scripts, and agent instructions.
@@ -245,10 +338,11 @@ the integrated argument. It does not merely relay the mission downward.
 
 The default leaf has no descendant allowance. A parent may explicitly grant
 bounded autonomous probes, with their questions, allowances, output homes, and
-intake owner. Reserve enough capacity to read and integrate returns before
-launching the next wave. A child that supplies an artifact its parent never
-reads has not completed useful delegation. Scout scope can end after a useful
-survey; every manager need not maintain a permanent scout.
+intake owner; the parent then keeps INTEGRATE. Reserve enough capacity to read
+and integrate returns before launching the next wave. A child that supplies an
+artifact its parent never reads has not completed useful delegation. Scout scope
+can end after a useful survey; every manager need not maintain a permanent
+scout.
 
 Coordinate new claim IDs with maintainers before parallel allocation. Generated
 ledgers and wiki navigation are regenerated from merged sources. A frozen
