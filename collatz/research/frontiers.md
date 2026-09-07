@@ -26,14 +26,31 @@ unverified mathematics and incomplete statement audits from established results.
 [[library/mazur_2026_positive_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
 provides an explicit positive lower natural-density set of positive integers
 reaching 1 within (523/50) log n ordinary Collatz steps, with natural logarithm.
-This claims-checked source result strengthens the available convergence counts
-while leaving the remaining starts unresolved. Its
-[[library/mazur_2026_positive_density_log_time/_index|source card]] separates the
-paper statement from the formalization's retained warrant; no corpus claim
+The corpus statement is
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+(author-recorded, tier 0): it carries a Lean kernel proof of its declared
+statement on the standard axioms, and the whole-statement fidelity audit that
+would warrant tier 2 is pending. The
+[[library/mazur_2026_positive_density_log_time/_index|source card]] separates
+the paper statement from the formalization's retained warrant; no corpus claim
 acquires a stronger tier from this import.
 
-The construction is a useful input for studying inverse histories with a time
-bound. One possible research direction asks whether its favorable histories
+Write R for the set of positive integers reaching 1 under the ordinary map C,
+and c > 0 for L715's density constant. A corpus consequence is
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+(tier 0, conditional on L715): in the two-track witness S_W of L49 and L99, the
+basin B2 of the planted cycle {5, 10} equals 5R and has lower natural density
+at least c/5, and the first basin's condition is L99's root-4 floor, so S_W
+meets both literal Q(KL) basin conditions of
+[[theory/g2_divergence/kl/L101_kl_question_routing/_index|L101]] at every K >= 2
+and at K = infinity. L716 transports only the reaching-1 set and forgets the
+clock; it is not a logarithmic-time statement about S_W. The KL-grade
+backward-counting axioms therefore admit a second attractor with a
+positive-density basin in a relabeled model, not a second attractor of the
+genuine map.
+
+Mazur's construction is a useful input for studying inverse histories with a
+time bound. One possible research direction asks whether its favorable histories
 admit an arithmetic transport or covering argument reaching prescribed starts;
 the [[library/reading_routes|reading routes]] place that question alongside the
 earlier density and inverse-tree literature. Such a bridge remains to be proved.
@@ -349,6 +366,25 @@ their own constant-stride ghost and almost-all/all barriers in
 [[theory/wall/_index|the wall chapter]]. A successful comparison must explain which
 actual sign, phase, seed, or integer-realizability condition defeats the
 relevant counterexample.
+
+**The backward-counting barrier.**
+[[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]] and
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+jointly show that the full backward package BX(eps, K) and the literal Q(KL)
+basin requirements of
+[[theory/g2_divergence/kl/L101_kl_question_routing/_index|L101]] permit a
+positive-density second basin in the two-track witness S_W: given L715, B2 = 5R
+with lower natural density at least c/5. Separately,
+[[theory/g2_divergence/kl/L102_kl_profile_transport/_index|L102]] transports any
+genuine uniform-exponent backward-counting floor in its stated class to the
+corresponding roots of the family S_W(m) at the same exponent with changed
+constants; this is covariance of the class of positive constants and does not
+cover a constant-sensitive separation. These are limits on proving universal
+convergence to the distinguished attractor from those inputs alone. The bad sets
+involved are model-internal complements of that attractor's basin, not asserted
+divergent sets, and a second-cycle witness does not obstruct a proof that no
+orbit diverges. This is a research judgment consistent with the L100, L101 and
+L102 verdicts, not a new theorem.
 
 **Conductor-anchored effective bounds (CV1).** The existing Baker-type
 linear-form engines, including Stewart's two-base theorem, Yu's `p`-adic
