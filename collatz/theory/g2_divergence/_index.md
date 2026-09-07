@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-09-07T07:15:55Z
+updated: 2026-09-07T16:56:07Z
 ---
 
 # theory/g2_divergence
@@ -177,7 +177,8 @@ level-uniform sub-duplication content.
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715_explicit_positive_density_log_time/]]: L715 (explicit positive-density logarithmic-time convergence): Mazur's
 fixed positive coefficient and cutoff give at least cX starts below
 every X >= X0 reaching 1 within (523/50) log n ordinary Collatz steps.
-Native adaptation; author-recorded, tier 0.
+Native adaptation; kernel proof with independently graded whole-statement
+fidelity, tier 2.
 
 [[theory/g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the predecessor-pressure
 ladder: B's skeleton and floor, the parity-word calculus above it,

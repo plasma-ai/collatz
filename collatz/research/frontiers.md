@@ -28,9 +28,10 @@ provides an explicit positive lower natural-density set of positive integers
 reaching 1 within (523/50) log n ordinary Collatz steps, with natural logarithm.
 The corpus statement is
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
-(author-recorded, tier 0): it carries a Lean kernel proof of its declared
-statement on the standard axioms, and the whole-statement fidelity audit that
-would warrant tier 2 is pending. The
+(tier 2): it carries a Lean kernel proof of its declared statement on the
+standard axioms and an independently graded whole-statement fidelity audit,
+whose constant correspondence rests on independent symbolic comparison rather
+than a kernel certificate. The
 [[library/mazur_2026_positive_density_log_time/_index|source card]] separates
 the paper statement from the formalization's retained warrant; no corpus claim
 acquires a stronger tier from this import.

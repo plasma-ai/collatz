@@ -4,7 +4,8 @@ desc: |
   L715 (explicit positive-density logarithmic-time convergence): Mazur's
   fixed positive coefficient and cutoff give at least cX starts below
   every X >= X0 reaching 1 within (523/50) log n ordinary Collatz steps.
-  Native adaptation; author-recorded, tier 0.
+  Native adaptation; kernel proof with independently graded whole-statement
+  fidelity, tier 2.
 tags: []
 sources:
   - Lech Mazur, Explicit Positive-Density Collatz Convergence in Logarithmic Time,
@@ -22,7 +23,7 @@ statement: |
   Here log is natural, every ordinary map application is one step,
   and k = 0 is permitted. [map: C]
 status: proved
-tier: 0
+tier: 2
 lean: Collatz.L715.claim
 depends_on: []
 created: 2026-09-07T00:00:00Z
@@ -90,18 +91,21 @@ The [[library/mazur_2026_positive_density_log_time/formalization|formalization r
 and [attribution](../../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Attribution/README.md)
 identify the corrected source release and its retained notices.
 
-**Standing.** Author-recorded native adaptation, tier 0. The paper's source
-record remains **claims checked**. A successful Lean build and axiom audit
-establish the formal endpoint under the permitted axioms; they do not establish
-independent whole-statement fidelity. The authored constant and counting
-correspondences are part of the implementation, not that independent audit.
+**Standing.** Native Lean proof with independently graded whole-statement
+fidelity at the frozen v2 statement and exact constants; tier 2. The paper's
+source record remains **claims checked**. The Lean build and axiom audit
+establish the formal endpoint under the permitted axioms; the constant
+correspondence has a human symbolic and elaborator warrant, and the retained
+kernel keepers keep their constant-equality hypotheses explicit. No analytical
+proof audit and no successful constant bridge or mutation certificate is
+claimed.
 
 The [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/fidelity_v2_graded|independently graded whole-statement fidelity assessment]]
-records a pass and recommends tier 2. Its constant comparison is an independent
-symbolic derivation; the retained Lean statement checks keep the two
-constant-equality hypotheses explicit. The assessment and its exact inputs are
-retained; the adopted tier remains 0 until a non-author clean gate covers the
-integrated native fidelity files.
+records a pass, and this card adopts it. Its constant comparison is an
+independent symbolic derivation; the retained Lean statement checks keep the
+two constant-equality hypotheses explicit. The assessment and its exact inputs
+are retained, together with the record of the non-author clean-checkout gate
+run on the repository revision that landed the native fidelity files.
 
 **Verification.** From the repository's `lean/` directory, run `lake build`
 and `lake exe audit --check`; `tools gate --lean` runs the complete repository
@@ -121,5 +125,5 @@ question: whether favorable inverse histories admit an arithmetic transport or
 covering argument reaching prescribed starts. L715 supplies a positive-density
 set of convergent starts; that additional bridge remains unproved.
 
-- [ ] Complete the non-author clean gate for the native fidelity files before
-  adopting the graded whole-statement assessment at tier 2.
+- [x] Complete the non-author clean gate for the native fidelity files and
+  adopt the graded whole-statement assessment at tier 2.
