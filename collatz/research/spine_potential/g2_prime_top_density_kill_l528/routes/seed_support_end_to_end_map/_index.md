@@ -216,8 +216,27 @@ no importable engine below the kill's strength).
    + THEOREM W certify the CORRECTED target nonempty and named:
    `ε* = μ(ξ^{pf})` (paperfolding) is aperiodic, 2-automatic, and provably
    beyond the entire filed repetition-demand mechanism (THEOREMs A/E/V
-   silent by LEMMA M, not by measurement). The remaining open ground is
-   exactly the bounded-repetition-DEMAND class minus its closed instance:
+   silent by LEMMA M, not by measurement) — yet inside the collision
+   face's reach `{E = ∞}` through nonconsecutive repeats (the card's §7.4;
+   the collision lead's §4c), so its closed value problem is calibration
+   rather than off-face ground; the first proved class OFF that face is
+   THEOREM QP on
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+   (§7b): PB4's `d*` and every pair-balanced germ whose source zero or
+   one set is eventually a quadratic progression have irrational 2-adic
+   seeds (an affine image of a Tschakaloff value, killed by an explicit
+   Padé pinch on `3^10 < 2^21`, consuming THEOREM U; tier 0), hence no
+   realizer. Its source-agreement argument places all QP germs outside the
+   collision face. Section 7c adds an effective PB4 prefix bound (TP) and
+   a germ-window exclusion (TW): the latter allows arbitrary depths between
+   sufficiently long PB4 windows. On the general pair-balanced family,
+   Lemma SP constructs polynomial-height Padé forms; value-nonvanishing
+   at `128/243` remains the scalar input. The conditional criterion SR
+   (§7d) gives a sufficient real lower bound on selected denominators for
+   the positive-seed problem; the needed infinite selection remains open.
+   These remain short of the door's rung
+   (ii). The remaining ground excludes these established classes as well
+   as the previously closed instances. In particular,
    the named instance `T_{pf}(128/243) ∉ −(27/2)·(269/115 + Z_{≥0})` is
    CLOSED at the prior-art rung (the card's §7.3: the Bugeaud–Yao Remark
    read clause-by-clause, author-recorded, its transcendence clause read

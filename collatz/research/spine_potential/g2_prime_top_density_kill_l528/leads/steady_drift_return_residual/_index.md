@@ -1,20 +1,17 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual
 desc: |
-  The E-steady residual as an exact return system. P5: no positive
-  z-orbit keeps d_j in {2,3} under z -> ((3/2)^d z + 1)/2 forever;
-  cylinder-lift criterion and Phi-equivalence included. The
-  uniform-waiting-time lock is false (steering family); the run
-  calculus recasts the kill as an alternating 2-adic valuation
-  chain. Seven instrument walls
-  stand; the two-shell weld equates germ lifts and seed packets;
-  Theorem W reads P5 as a conserved-offset window mod 4. All
-  candidate/tier 0; prior-art owed.
+  P5 on unit-gap depth-{2,3} germs: exact return system, lift criterion,
+  seven scoped walls, and conserved-offset window. Candidate proofs
+  exclude the quadratic-progression pair-balanced class, including
+  PB4's off-collision-face germ; an effective PB4 prefix bound yields
+  a Padé-window exclusion for arbitrary depth germs. Universal short
+  forms leave evaluation nonvanishing open. P5 and rung (ii) remain open. All results tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T01:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T10:58:13Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual
@@ -22,13 +19,14 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/_index|evidence/]]: Exact stdlib-only drivers for the return system, zero-run laws,
-instrument walls, two-shell weld and Theorem W. main.py is the
-green gate: it runs the twelve drivers with pinned args, reports
+instrument walls, two-shell weld, Theorem W and the PB4 verdict.
+main.py is the green gate: it runs the thirteen drivers with pinned
+args, reports
 to a temp directory outside evidence/, and exits 0 iff every
-driver does, verdict lines printed. Legs span the cylinder tree,
-steering counterfamily, zero-run census, run calculus, switch
-renewal, 3-adic memory, CRT and adaptive walls, weld packets, a
-shared-nothing brute audit, and Theorem W legs.
+driver does, verdict lines printed. Legs: cylinder tree, steering
+counterfamily, zero-run census, run calculus, switch renewal,
+3-adic memory, CRT and adaptive walls, weld packets, brute audit,
+Theorem W, PB4 verdict.
 
 ***
 
@@ -40,8 +38,11 @@ with its continuation gates (corollaries of the run laws, at their
 standing), REFORMULATION, UPPER BOUND,
 the 3-adic finite-memory LEMMA, the fifth and sixth walls with the
 decoder and the coherent-tower lemma, the two-shell weld (W1)–(W4), and
-Lemmas S/T/T′ with THEOREM W are *candidate proofs awaiting adversarial
-audit* (own chain). The CENSUS tables and the driver tallies are
+Lemmas S/T/T′ with THEOREM W, Lemma TQ with THEOREM QP and its
+collision placement and Lemma SP (§7b), Proposition TP with Corollary
+TW (§7c), and the normalization, conditional criterion SR and real-place
+factor construction (§7d), are
+*candidate proofs awaiting adversarial audit* (own chain). The CENSUS tables and the driver tallies are
 *computational evidence* at exactly their stated finite ranges. The
 enemy-set-size ratio against the exhausted census is a *calibration
 heuristic*. No clause is asserted at any verification tier and none is
@@ -61,8 +62,16 @@ finite-bank standing exactly as already disclosed and reads
 `confinement_digit_ledger`'s THEOREM D `(e)`-form informs-only, at that
 lead's own tier-0 candidate standing — no tier here rides on it. Theorem
 W and Lemmas S/T (§7) consume only the block recursion (P5.3); Lemma T′
-additionally uses the weld's (a)⟺(b) at its own candidate rung. No
-clause here implies L528 or the Collatz conjecture.
+additionally uses the weld's (a)⟺(b) at its own candidate rung. Lemma TQ
+and THEOREM QP (§7b) consume the carry lead's THEOREM U at its tier-0
+candidate standing — load-bearing, not informs-only — together with the
+confinement lead's I.5/(0.1); their published confirmation
+(Väänänen–Wallisser 1991) is recorded as prior art at the standing the
+L527-side ramp lead records for it. The all-QP collision placement
+additionally consumes collision-face PB3 at its tier-0 candidate standing.
+TP and TW consume section 7b plus the literal block ledger. PH is an
+elementary sufficient criterion; SP constructs small-height approximants
+for every source word but leaves value-nonvanishing open. No clause here implies L528 or the Collatz conjecture.
 
 **Fence.** Every statement is about depth words in `{2,3}^ℕ`, their
 cylinders, least representatives and lift streams, or about explicitly
@@ -272,10 +281,10 @@ Two sharpenings, whose statements and proofs are §§3–4 below: (i) the
 zero-run length obeys the exact law `run = ⌊v₂(z + 4)/3⌋`, with the
 optimality corollary that `J = 2^{3r−1} − 1` is exactly the least `J` of
 its shape achieving run `r` — the steering family is optimal in its own
-shape, and `J + 1` odd gives run **zero**; (ii) the level-`K` census shows
-the true worst case is **linear** in `K`, so instruments with `o(K)`
-waiting horizons are dead against explicit finite witnesses, not merely
-unproven.
+shape, and `J + 1` odd gives run **zero**; (ii) the level-`K` census through `K = 18` shows a worst case growing
+like `K/3` on that range, so the observed waits already exceed the
+`(log₂K + 1)/3` the steering shape proves; the census supplies no infinite
+family, so it disproves no asymptotic `o(K)` bound.
 
 This record's exact logical role is a disproof of one sufficient local
 lemma and a route-pruning result; it is not filed as a P5 exclusion.
@@ -329,11 +338,12 @@ tree exhausted to `K = 18`:
 
 The observed slope is `max v₂(z_P + 4) ≈ K`, i.e. a worst-case zero-run
 **linear** in the prefix length (`≈ K/3`), against the `(log₂K + 1)/3` the
-steering shape proves. **Consequence for instrument design: any P5 instrument
-whose waiting horizon is `o(K)` is already dead against explicit finite
-witnesses, not merely unproven.** The linear rate itself is computational
-evidence at `K ≤ 18` and a random-terminal heuristic beyond it — not a
-theorem.
+steering shape proves. **Consequence for instrument design: a P5 instrument whose waiting
+horizon is below the observed `≈ K/3` at `K ≤ 18` is dead against these
+explicit finite witnesses; an asymptotic `o(K)` horizon is not excluded by
+them, because the census supplies no infinite family.** The linear rate
+itself is computational evidence at `K ≤ 18` and a random-terminal
+heuristic beyond it — not a theorem.
 
 **STRUCTURAL COROLLARY (why the extremal deep survivors are small).** The
 smallest 18-block least representative, `x = 45,773,603,864,571`, is the same
@@ -518,9 +528,11 @@ representative `n` and terminal `z_K`, the depth-two zero-lift run is at most
 gives `A_K z_0 ≤ 3^{D_K}` and the carry `C_K` is dominated by its first term
 (successive ratios `(1/2)(3/2)^d ≥ 9/8`), `z_K = O(3^{D_K})`, so the run is
 `≤ (D_K log₂3)/3 + O(1) ≤ 1.585K + O(1)` (and `≤ 1.057K + O(1)` on all-depth-two
-codes). **With the census lower bound this puts the wait at `Θ(K)`: any
-instrument with an `o(K)` horizon is dead against explicit witnesses, and no
-witness family of this kind can force a horizon above `1.585K`.**
+codes). **Read with the census: on `K ≤ 18` the observed worst-case wait is
+linear in `K` and this bound caps it at `1.585K + O(1)`, so no witness
+family of this kind can force a horizon above `1.585K`; the census supplies
+no infinite family, so the lower half of a `Θ(K)` law remains computational
+evidence, not a theorem, and an asymptotic `o(K)` horizon is not excluded.**
 
 **ENEMY-SET SIZE (computed).** The `J`-block admissible set in `ℤ₂` has Haar
 measure exactly `(3/16)^J`; the infinite enemy set is self-similar with
@@ -806,9 +818,15 @@ and let `N_j` be the completed-prefix clock. Use the same endpoint
 convention on both pages: `R_{N_j} ∈ [0, 2^{N_j})` is the canonical
 parity-cylinder residue of the original seed `x_0`, and `n_j` is its
 least positive representative. Since the word begins odd, `R_{N_j}` is
-odd and nonzero, so
+odd and nonzero for `j ≥ 1`, so
 
-    n_j = R_{N_j} .                                                  (W1)
+    n_j = R_{N_j}   for every j ≥ 1 .                                (W1)
+
+(At the empty prefix `j = 0` the canonical residue is `R_0 = 0` while the
+least positive representative modulo one is `n_0 = 1`; the identities of
+this section are stated for `j ≥ 1`, or equivalently after normalizing the
+empty prefix to `R_0 = 0` as the weld driver does. Every eventual-constancy
+and infinite-support statement below is unaffected.)
 
 The germ-side lift and the seed-side digit packet are not merely
 analogous — they are the same integer. The two increments share one
@@ -819,7 +837,7 @@ coefficient range,
 
 so by (W1) and uniqueness of the coefficient in this range,
 
-    τ_j = H_j   for every j .                                        (W2)
+    τ_j = H_j   for every j ≥ 1 .                                    (W2)
 
 Given the shared endpoint convention, (W2) is a base-`2^{N_j}` digit
 uniqueness, not a theorem. The binary digits of `H_j`, low to high, are
@@ -1098,6 +1116,607 @@ conversion inequality and the certified constants filed on
     python3 offset_window.py
     python3 resolve_check.py resolve_check.json
 
+## 7b. The PB4 verdict: quadratic-progression pair-balanced germs have irrational seeds
+
+This section settles the realizability question that
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|collision_face_ceiling]]'s
+Theorem PB4 poses — whether its explicit pair-balanced germ `d*`,
+provably outside the collision face's reach `{E = ∞}`, has a positive
+integer realizer — and settles it for a countable class of germs of the
+same shape. It is a partial result short of the door's rung (ii): pair
+balance forbids three consecutive depth-2 blocks, so no germ here contains
+the steering counterfamily's shape `2^J 3 2^r`, `J ≥ 3`. Nothing here is
+P5 or L528.
+
+**Consumed, load-bearing, at tier-0 candidate standing.** THEOREM U of
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+— for every `ξ ∈ {0,1}^ℕ`, with `μ(ξ)_{2n} = ξ_n`, `μ(ξ)_{2n+1} = 1 − ξ_n`
+and `T_ξ(z) = Σ_n (−1)^{ξ_n} z^n`,
+
+    ν(W_{μ(ξ)}) = −269/115 − (2/27)·T_ξ(α) ,   α := 128/243 ,   |α|₂ = 2^{−7} ,   (U)
+
+together with I.5/(0.1) of the confinement lead: a germ has a positive
+integer realizer iff its seed `ν` is a non-negative integer, so an
+irrational seed excludes every realizer. Unlike §6 and §8, where the
+confinement lead only informs, (U) is consumed by the seed exclusions
+here, which inherit its tier-0 candidate standing. The scalar Lemma TQ
+below has its own argument and does not depend on (U).
+
+**Link standing, in the sketch's vocabulary.** *Held:* Lemma TQ (candidate
+proof below, own chain) and the elementary zero-set arithmetic of `ξ*`.
+*Provisional premises:* THEOREM U at its tier-0 candidate standing, and
+I.5/(0.1) at the confinement lead's tier-0 candidate standing; the
+published Väänänen–Wallisser confirmation enters only as prior art, its
+hypothesis check author-recorded. *Gap:* none inside THEOREM QP; the open
+ground is value-nonvanishing of short forms for arbitrary
+source words: (PH) is sufficient and (SP) supplies height without that
+nonvanishing. The recurrence placement additionally consumes PB3 at tier 0;
+TP and TW below are author-recorded consequences of the displayed integer
+forms and the actual-orbit ledger. Section 7d's SR is conditional: the
+required infinite selection satisfying (SR2) remains unsupported.
+
+**The PB4 seed is a Tschakaloff value (elementary).** `ξ* = ∏_{n≥1} 1^n 0`
+has zeros exactly at `o_k = (k² + 3k − 2)/2 = C(k,2) + 2k − 1`, `k ≥ 1`
+(positions 1, 4, 8, 13, 19, …). Ones contribute `−1` to `T_{ξ*}`, so
+`T_{ξ*}(α) = −243/115 + 2θ` with `θ := Σ_{k≥1} α^{o_k}`, and by (U)
+
+    ν(W_{d*}) = −251/115 − (4/27)·θ .
+
+Since `o_k = C(k,2) + 2k − 1`, `θ = α^{−1}·(T(α²) − 1)` for the Tschakaloff
+series
+
+    T(z) := Σ_{k≥0} α^{C(k,2)} z^k ,      T(z) = 1 + z·T(αz) ,
+
+convergent in `Z₂` for `z ∈ Z₂`; hence `ν(W_{d*}) = −6997/3680 − (9/32)·T(α²)`
+and `ν(W_{d*}) ∈ Q ⟺ T(α²) ∈ Q`. (Driver: the I.1 ledger of `d*`, built
+letter by letter, agrees with the closed form modulo `2^{3000}`, with the
+controls `μ(0^∞) ↦ −287/115` and `μ(1^∞) ↦ −251/115`.)
+
+> **Lemma TQ (candidate proof, tier 0).** For integers `m ≥ 1` and `a ≥ 0`
+> the 2-adic number `T_{α^m}(α^a) := Σ_{k≥0} α^{m·C(k,2) + a·k}` is
+> irrational. In particular `T(α²) ∉ Q`.
+
+*Proof.* Fix `m ≥ 1`, `a ≥ 0`, and put `q = α^m`, `u = α^a` and
+`B = 243`. All Padé degrees below satisfy `n ≥ 1`. Write `[n;k]_q` for the
+Gaussian binomial and `(x;q)_n = Π_{i=0}^{n−1}(1 − q^i x)`.
+
+*(i) The Padé pair.* Set
+
+    Q_n(z) = Σ_{k=0}^n (−1)^k [n;k]_q q^{kn} z^k ,
+    P_n(z) = the degree-≤n truncation of Q_n(z) T_q(z) .
+
+For `ℓ ≥ n`, the `z^ℓ` coefficient of `Q_n T_q` is, by the q-binomial
+identity and `C(ℓ−k,2) = C(ℓ,2) − ℓk + C(k+1,2)`,
+
+    r_ℓ = q^{C(ℓ,2)} Σ_k (−1)^k [n;k]_q q^{C(k,2)} (q^{n+1−ℓ})^k
+        = q^{C(ℓ,2)} (q^{n+1−ℓ};q)_n .
+
+The product vanishes exactly for `n+1 ≤ ℓ ≤ 2n`. Consequently
+
+    R_n(z) = Q_n(z) T_q(z) − P_n(z) = Σ_{ℓ≥2n+1} r_ℓ z^ℓ ,
+    r_{2n+1} = (−1)^n q^{n(3n+1)/2} (q;q)_n .
+
+*(ii) Exact nonvanishing.* Gaussian binomials and `(q;q)_n` are
+polynomials in `q` with constant term 1, hence 2-adic units. Rewriting
+the negative powers in the product gives, for `ℓ ≥ 2n+1`,
+
+    v₂(r_ℓ u^ℓ) = 7m [C(ℓ,2) − Σ_{j=ℓ−2n}^{ℓ−n−1} j] + 7aℓ .
+
+The difference between consecutive valuations is `7m(ℓ−n)+7a > 0`.
+Thus the first remainder term is the unique term of least valuation:
+
+    V_n(m,a) := v₂(R_n(u)) = 7m·n(3n+1)/2 + 7a(2n+1) < ∞ .          (TQ1)
+
+In particular `R_n(u) ≠ 0`. Also `Q_n(u) ≡ 1 (mod 2)`, since all its
+nonconstant terms are divisible by 2.
+
+*(iii) Integer heights.* The term `[n;k]_q q^{kn} u^k` is a polynomial
+in `α` of degree `m(2nk−k²)+ak ≤ mn²+an`. A term contributing to
+`P_n(u)` has `k+j ≤ n` and degree
+`m(2nk−k²+C(j,2))+a(k+j) ≤ mn²+an`: here
+`2nk−k² = n²−(n−k)²` and `j ≤ n−k`.
+Therefore, with `D_n(m,a) := mn²+an`,
+
+    q_n = B^{D_n(m,a)} Q_n(u) ∈ Z ,
+    p_n = B^{D_n(m,a)} P_n(u) ∈ Z .                                (TQ2)
+
+The height bounds are uniform in these parameters. For the real number
+`0 < q ≤ α < 1`, the Weierstrass product inequality gives
+
+    (q;q)_∞ ≥ (α;α)_∞
+             ≥ (1−α)(1−α²)(1−α³/(1−α)) > 1/5 .
+
+Hence `0 < [n;k]_q < 5`. Since `n ≥ 1` and `0 < u ≤ 1`, summing the
+absolute values of the terms gives
+
+    |Q_n(u)| ≤ 5/(1−α) < 11 ,
+    |P_n(u)| ≤ [5/(1−α)] Σ_{j≥0} α^{C(j,2)}
+             ≤ [5/(1−α)] [2+α/(1−α)] < 33 .                        (TQ3)
+
+*(iv) The pinch.* Suppose `T_q(u) = A/C` with integers `A,C`, `C ≠ 0`.
+Then `M_n := A q_n − C p_n` is a nonzero integer by (TQ1), with
+`v₂(M_n) = v₂(C)+V_n(m,a) ≥ V_n(m,a)`. Thus
+
+    2^{V_n(m,a)} ≤ |M_n| < (11|A|+33|C|)·243^{D_n(m,a)} .
+
+The certificate `243² = 3^{10} < 2^{21}` implies
+
+    V_n(m,a) − (21/2) D_n(m,a) = (7/2)(m+a)n + 7a → ∞ ,
+
+contradicting that inequality. This proves the full parameter range,
+including `a = 0`. For PB4, `(m,a)=(1,2)`, so
+`V_n = 7(3n²+9n+4)/2` and `D_n = n²+2n`. ∎
+
+The controlling inequality is `3^{10} < 2^{21}`. In the notation of
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the ramp lead's classical Padé comparison]],
+`ω₂ = log₂243/7 < 3/2`, so the plain Szász slice suffices. The argument
+does not identify the real and 2-adic values of `T_q`: the real estimates
+bound only the finite rational polynomials in (TQ2).
+
+> **THEOREM QP (candidate proof, tier 0).** Let QP be the class of germs
+> `d = 2 + μ(ξ)` such that, outside a finite set of indices, the zero set
+> of `ξ` — or its one set — equals `{m·C(k,2) + a·k + b : k ≥ k₀}` for some
+> integers `m ≥ 1`, `a`, `b`, `k₀`. Every germ in QP has an irrational
+> 2-adic seed; hence no positive integer realizes it. In particular
+> `d* ∈ QP` (`m = 1`, `a = 2`, `b = −1`, `k₀ = 1`): **PB4's germ `d*` has
+> no positive integer realizer.**
+
+*Proof.* Re-indexing `k` makes the linear coefficient non-negative. A
+finite modification of `ξ`, and the choice of zero set versus one set,
+change `T_ξ(α)` by a rational number and a sign; the progression
+contributes `±2·α^{b'}·T_{α^m}(α^{a'})` with `a' ≥ 0` and `b'` the re-indexed
+constant term. Lemma TQ and (U) give `ν(W_d) ∉ Q`, and I.5/(0.1) exclude a
+realizer. ∎
+
+QP is countable, pair-balanced and aperiodic: the designated sparse symbol
+has infinitely many occurrences and unbounded gaps. This applies to either
+the zero-set or one-set case and survives finite modifications.
+The exclusion routes through none of L260, the block-power family
+`A/E/Z/Z′/V`, or the collision face; on `d*` PB4 proves the face silent
+(`E(d*) ≤ 104.29`), so this is the first exclusion on record of a germ
+provably outside `{E = ∞}`.
+
+**Placement of the whole class (candidate proof, tier 0).** In fact every
+QP germ has `E(d)<∞`. This placement consumes the source-agreement criterion
+PB3 on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index|the collision lead]],
+not its exclusion conclusion. After a finite initial segment, the designated
+sparse symbol occurs at a quadratic progression whose successive gaps are
+strictly increasing. An agreement interval between the source and a positive
+translate can therefore contain at most one sparse symbol: two would repeat
+a gap value in distinct places. If the interval begins at source position
+`i`, its length is `O(sqrt(i+1))+O(1)`, uniformly in the translation. An
+anti-agreement interval has length at most 4 once the sparse-symbol gaps are
+at least 4, by counting that symbol in the two windows. Absorbing the finite
+initial segment into the constant gives
+`R_k^σ(i) ≤ C sqrt(i+1)+C` for every `k≥1` and both signs. For each `γ>0`
+this is at most `γ(i+k)+C_γ`. Choose `γ≤2c/7` in PB3 to obtain `E(d)<∞`.
+Thus the entire QP class lies beyond the equal-factor face, not only the
+explicit PB4 instance. No new numerical bound on `E(d*)` is asserted.
+
+**Prior art (no novelty claimed).** The Padé pair is the classical
+Tschakaloff–Szász construction (Tschakaloff, Math. Ann. 84 (1921);
+re-proved in [Zudilin, math.NT/0506086](https://arxiv.org/abs/math/0506086),
+equations (7)–(10): set the auxiliary shift to zero, invert the base, and
+normalize its coefficient of `T` to obtain `Q_n`; the TeX is held under
+the ramp lead's evidence assets). The
+2-adic instance is also covered by the published theorem recorded as
+primary-read on the ramp lead:
+Väänänen–Wallisser, [*A linear independence measure for certain p-adic
+numbers*](https://doi.org/10.1016/0022-314X(91)90045-D), J. Number Theory 39
+(1991) 225–236, Theorem 1 at `D = 1`, as
+transcribed on the ramp lead — `q = s/r = 128/243`, `(s,r) = 1`, `r > 0`,
+`|s| > 1`, `2 | s`, `f(z) = Σ q^{n(n−1)/2} z^n = T(z)`, window
+`γ = 1 + log|s|₂/log max{|s|, r} = 1 − 7/(5·log₂3) = 0.1167… <
+Γ(1) = (3−√5)/2 = 0.3819…`, certified by `3^4 < 2^9` (so `log₂3 < 9/4` and
+`γ < 17/45`) and `101² = 10201 > 5·45² = 10125` (so `17/45 < (3−√5)/2`);
+it gives `1, f(γ₁)` linearly independent over `Q` for every `γ₁ ∈ Q^×`, in
+particular at `γ₁ = α^a`, and the window is `m`-invariant (`s = 2^{7m}`,
+`r = 3^{5m}`). The 1989 Manuscripta SATZ at `ℓ = 1` gives the same at
+qualitative strength. The verdict therefore stands at two standings at
+once: the candidate standing of Lemma TQ, and the standing the ramp lead
+records for the import (published theorem, author-recorded hypothesis
+check, proof not audited).
+
+**What the instrument couples.** The nonzero integer forms in (TQ2)
+couple the literal deposit series to integer size through
+`2^{v₂(M)} ≤ |M|`, without the collision step `0 < z_t−z_s`. This is live
+object (a) on a stratum for which the approximants and their exact
+nonvanishing are available. Section 7c makes this coupling effective on
+PB4 segments; the uniform version of object (b) remains open.
+
+**A value-nonvanishing criterion for general pair-balanced germs.** The following is
+a sufficient criterion, not a claimed obstruction to every Padé method.
+Let `F(z)=T_ξ(z)=Σ ±z^j`. Suppose there are integer polynomials `P_d,Q_d`
+of degree at most `d` for arbitrarily large `d`, with
+`Q_d F−P_d = Σ_{j≥R_d} c_j z^j`, `c_{R_d} ≠ 0`, and
+`0 ≤ v₂(c_{R_d}) ≤ 6`. Set
+`S_d = ||P_d||₁+||Q_d||₁`. If
+
+    7R_d − d log₂243 − log₂ S_d → ∞ ,                              (PH)
+
+then `F(α)` is irrational. Indeed all later coefficients are integers,
+so the leading evaluated term has strictly smaller valuation than every
+later term; `v₂((Q_d F−P_d)(α)) = 7R_d+v₂(c_{R_d})`. If `F(α)=A/C`,
+clearing by `243^d` gives a nonzero integer of valuation at least `7R_d`
+and absolute value at most `max(|A|,|C|)243^d S_d`, contradicting (PH).
+A different exact nonvanishing certificate may replace the bound `≤6`.
+
+For a degree-`d` Padé system with coefficients `±1`, each `d` by `d`
+minor is bounded by `d^{d/2}` by Hadamard. A kernel vector from maximal
+minors, and the resulting numerator coefficients, therefore give only
+`log₂ S_d ≤ (d/2)log₂d + O(log d)` as a generic upper bound. Even at
+`R_d=2d+1`, inserting that bound does not prove (PH): its `d log d` term
+outgrows the linear budget `(14−log₂243)d`. This is a limitation of the
+stated estimate, not a lower bound on the best possible approximants.
+There is also no general certificate here for the leading coefficient's
+valuation or for nonvanishing after evaluation. No numerical cutoff or finite
+seed bound follows from the diagonal estimate alone. The next lemma shows
+that moving away from diagonal degree/order already supplies a small height
+for every source word; the missing ingredient is a short form that does not
+vanish at the evaluation point.
+
+> **Lemma SP (universal short Padé forms; candidate proof, tier 0).** For
+> every series `F(z)=Σ_{j≥0} a_j z^j` with `a_j∈{−1,1}` and every `r≥1`,
+> there are integer polynomials `P,Q`, with `Q≠0`, such that
+>
+>     deg P, deg Q ≤ 2r ,   QF−P = O(z^{3r+1}) ,
+>     ||P||₁+||Q||₁ ≤ S_r := (2r+1)(2r+2)(4r+3).                   (SP)
+>
+> The coefficients depend only on `a_0,…,a_(3r)`. No nonvanishing of
+> `(QF−P)(α)` is asserted.
+
+*Proof.* Put `d=2r`, `H=2d+3=4r+3`, and consider the `(H+1)^{d+1}` vectors
+`(q_0,…,q_d)∈{0,…,H}^{d+1}`. Map each to the `r` convolution coefficients
+`Σ_{k=0}^d q_k a_(j−k)` at `j=d+1,…,d+r`. There are at most
+`[2(d+1)H+1]^r ≤ H^{2r}` outputs, fewer than the input vectors. The
+difference of two equal-output vectors is a nonzero integer vector with
+`|q_k|≤H`. Let `Q=Σ q_k z^k` and let `P` be the degree-`d` truncation of
+`QF`. Each coefficient of `P` has absolute value at most `(d+1)H`, giving
+`||P||₁+||Q||₁≤(d+1)(d+2)H`; the prescribed high coefficients vanish.
+This proves (SP) by a finite construction. ∎
+
+At `α=128/243`, these forms have an unbounded order/height margin:
+
+    7(3r+1) − 2r log₂243 − log₂ S_r
+      = (21−10 log₂3)r + 7 − log₂ S_r → ∞ ,                       (SP1)
+
+again by `3^{10}<2^{21}`. Thus a height construction by itself is not the
+remaining obstacle. If for each aperiodic source word one could choose such
+forms with `(QF−P)(α)≠0` for unbounded `r`, the integer-form argument would
+prove its value irrational. The assumption about the first coefficient in
+(PH) is one possible certificate for that nonvanishing, not a necessary
+condition.
+
+**Exact obstruction to the order-and-height-only inference.** For each
+(SP) pair, multiply both polynomials by `L(z)=243z−128`. The resulting
+pair is nonzero, has degree at most `2r+1`, order at least `3r+1`, and
+coefficient norm at most `371 S_r`; its order/height margin still tends to
+infinity. Yet its remainder evaluates to **zero** at `α` for every source
+word. Thus order and height alone do not force a nonzero integer form, even
+on a nonperiodic germ. This counterexample concerns a criterion that does
+not remove common factors at the evaluation point; it is not an obstruction
+to a criterion with additional coprimality or value-nonvanishing input.
+
+There is a stronger necessary condition under any proposed rational value.
+If `F(α)=A/C`, then for all sufficiently large `r`, **every** pair satisfying
+(SP) obeys `A Q(α)−C P(α)=0`. Otherwise multiplying by `243^{2r}` would give
+a nonzero integer with valuation at least `7(3r+1)` and absolute value at
+most `max(|A|,|C|)243^{2r}S_r`, contradicting (SP1). Removing common factors
+`243z−128` preserves the formal order and
+decreases coefficient norm, since `|| (243z−128) H ||₁ ≥ 115 ||H||₁`.
+The necessary condition therefore remains after their removal: the
+unresolved task is to produce
+a short form outside that rational evaluation relation, not merely a formal
+remainder that is nonzero as a series. No such construction is supplied for
+an arbitrary source word. Section 7d shows that these exact factors can
+always be removed within the SP bounds. It then gives a sufficient real
+lower bound on the denominator for the positive-integer-seed problem,
+and explains why that lower bound needs a selection argument.
+
+This use of counts constructs bounded integer coefficients; it neither counts
+parity cylinders toward a kill nor supplies a finite-prefix exclusion. The
+seed arithmetic enters only through (U). Deleting its deposits removes the
+inference from an integer seed to a rational value of `F`, so the short-form
+lemma alone has no ghost or plus-lane exclusion. Periodic source words have
+rational generating functions and do not satisfy the needed value-nonvanishing
+condition at unbounded degrees. The pair-balanced kill, and a fortiori P5,
+remain open.
+
+**Wall tests.** *Twin:* use `z⁺ = x+1` on the plus lane and `z⁻ = x−1` on the
+shortcut minus lane. Negation sends `z⁻ = −z⁺`, so the actual shortcut
+seeds satisfy `ν⁻ = −ν⁺`; irrationality transports, and the conclusion is
+"no `3x−1` integer realizes any QP germ" — a divergence-only statement,
+consistent with the twin's inhabited periodic codes (`(110)^∞` is `ε ≡ 0`,
+not pair-balanced). *Ghost:* the number proved irrational is the deposit
+series itself (`θ` collects the zero-site deposits of the pair-balanced
+ledger); deleting the `+1` gives `ν ≡ −1`, rational, and the instrument has
+nothing to say — the strong ghost test is passed by construction, as for
+Theorem W. *Creature:* QP is aperiodic; periodic codes remain L260's
+(tier 2). *Steering counterfamily:* the instrument is silent on every
+finite prefix (it speaks only of the infinite germ's seed), and no QP germ
+contains three consecutive depth-2 blocks; rung (ii) is not met.
+*Fences:* no cylinder counting, no class-wide virtual height, no extension
+of U2's peel or of the IFS certificate.
+
+**Honesty fence.** THEOREM QP kills one countable pair-balanced class. It
+proves neither packet non-stabilisation for every germ, P5, nor L528, and it
+does not meet rung (ii). Its standing is tier 0 throughout.
+
+**Evidence.** `pb4_tschakaloff_verdict.py` (stdlib, exact integers and
+fractions; optional output path, otherwise a fresh temporary directory;
+a few seconds) checks the PB4 ledger and Tschakaloff identity modulo
+`2^{3000}`, the two rational controls and the deposit-free seed. It checks
+the PB4 Padé degrees `1–24` and the parameter grid
+`m∈{1,2,3}`, `a∈{0,1,2,5}`, `n∈{1,2,3,4,6}`. In addition to the
+coefficient identities and integer clearing, it evaluates the remainder
+modulo `2^{V_n+8}` with a certified omitted tail and checks its exact
+valuation. The TP legs below check 24 literal prefix forms and departure
+from the prescribed PB4 germ for those seeds and `z=1..256`. Five mutations
+must fail: wrong denominator base, dropped Padé power, flipped deposit,
+changed affine seed constant, and changed real-factor constant. Forty
+additional kernel witnesses
+(five fixed source families, `r=1..8`) check SP's finite equations, norm,
+and evaluation-annihilator construction, with rational controls where the
+remainder vanishes. No finite run proves irrationality or
+a universal orbit exclusion; those conclusions use the displayed proofs.
+
+    python3 pb4_tschakaloff_verdict.py /tmp/pb4_tschakaloff_verdict.json
+
+## 7c. An effective PB4 prefix bound and a germ-window exclusion
+
+**Standing: candidate proofs, tier 0.** This section consumes the exact PB4
+seed identity and Lemma TQ at their section 7b standing, together with the
+block ledger. It bounds actual positive integer seeds realizing a specified
+finite prefix; no class-wide virtual height or count of cylinders enters.
+
+Use the PB4 Padé parameters `(m,a)=(1,2)` and write
+
+    J_n = 3n²+9n+4 ,   V_n = 7J_n/2 ,   D_n = n²+2n ,
+    H_n = V_n − D_n log₂243 ,       n≥1 .
+
+`J_n` is even, so the first `J_n` PB4 blocks comprise `J_n/2` balanced
+pairs and have completed parity clock `N_(J_n)=V_n`.
+
+> **Proposition TP (effective prefix bound).** If a positive integer `z`
+> follows the first `J_n` block depths of PB4's germ, then
+>
+>     2^{V_n} < (40480z+70642)·243^{D_n}.                            (TP)
+>
+> Consequently, let `n(z)` be the least `n≥1` for which the reverse strict
+> inequality holds. The germ must disagree with the integer's depth code
+> before `J_{n(z)}` blocks have been completed. This bound is effective and
+> `J_{n(z)}=O(log(z+1))`.
+
+*Proof.* Let `ν*` be PB4's 2-adic shortcut seed and `F=T(α²)`. The identity
+in section 7b is equivalently
+
+    1035 F + 3680(ν*+1) + 3317 = 0 .
+
+Literal realization of the prefix gives `ν* ≡ z−1 (mod 2^{V_n})`.
+Since `v₂(3680)=5`, the rational number
+`A_z/1035 := −(3680z+3317)/1035` satisfies
+`v₂(F−A_z/1035) ≥ V_n+5`. Put
+
+    M_n(z) = A_z q_n − 1035 p_n ∈ Z .
+
+By (TQ1), `v₂(R_n(α²))=V_n`, whereas the error from replacing `F` by
+`A_z/1035` has valuation at least `V_n+5` (`Q_n(α²)` is a unit and the
+clearing denominator is odd). Hence `v₂(M_n(z))=V_n` exactly and
+`M_n(z)≠0`. Bounds (TQ3) give
+
+    2^{V_n} ≤ |M_n(z)|
+             < [11(3680z+3317)+33·1035]·243^{D_n}
+             = (40480z+70642)·243^{D_n},
+
+as claimed. No infinite-orbit hypothesis was used.
+
+The search for `n(z)` terminates by exact integer comparison. In particular,
+`243<2^8` gives
+
+    H_n > (5n²+31n+28)/2 .
+
+If `h=ceil(log₂(40480z+70642))`, any `n≥1` with
+`5n²+31n+28≥2h` satisfies the reverse strict inequality. Choosing such an
+`n=O(sqrt(h))` proves the stated logarithmic block bound. All ceilings can
+be computed from integer bit lengths. ∎
+
+The conclusion is **departure from the prescribed PB4 depth germ**. At the
+first disagreement the actual integer may still have depth 2 or 3. Thus TP
+is a bound for a fixed named germ, not the uniform P5 escape time or live
+object (b)'s bound over arbitrary germs.
+
+> **Corollary TW (Padé-window exclusion).** For an arbitrary infinite depth
+> germ `d∈{2,3}^N`, write `ρ_s=log₂(3^{D_s}/2^{N_s})` for its actual prefix
+> drift. Suppose it has occurrences
+> `d[s:s+J_n]=d*[0:J_n]` for which `H_n−ρ_s` is unbounded above. Then `d`
+> has no positive integer realizer.
+
+*Proof.* If `z_0` realized `d`, its actual anchor at the occurrence is
+`z_s=2^{ρ_s}(z_0+S_s)` with `0≤S_s<4` and `2^{ρ_s}≥1`. Applying (TP) at
+that anchor gives
+
+    2^{H_n} < 40480z_s+70642
+             ≤ 2^{ρ_s}(40480z_0+232562).
+
+Therefore `H_n−ρ_s < log₂(40480z_0+232562)` at every occurrence, a
+contradiction. The deposited terms are used in the PB4 integer form;
+there is no comparison of the signs of `z_t−z_s`. ∎
+
+**Size and limits of the class.** TW imposes no pair balance on the whole
+germ. It includes every finite depth prefix followed by `d*`, because the
+occurrence start can remain fixed while `n→∞`. It also contains uncountably
+many germs with infinitely many arbitrary separators: start at `s_1=0`,
+choose `n_k=s_k+k`, append the PB4 prefix of length `J_(n_k)` and one freely
+chosen depth from `{2,3}`, and set `s_(k+1)=s_k+J_(n_k)+1`. The separator
+positions are fixed independently of their labels, so different infinite
+binary choices give different germs. Since every block multiplier is below
+2, `ρ_s<s` for `s>0`, while `H_(n_k)>(5/2)n_k²`; the TW excess tends to
+infinity for every such choice. Arbitrary finite prefixes can equally be
+put before this construction.
+
+Unbounded excess requires `n→∞`. An eventually periodic germ cannot contain
+arbitrarily long initial segments of the aperiodic word `d*`: there are only
+finitely many phases of its eventual period, and an unbounded subsequence in
+one phase would make `d*` periodic (an occurrence starting in the finite head
+would instead make `d*` eventually periodic). Thus TW is silent on the
+periodic codes already owned by L260. The class may overlap the collision
+face; `d*` is a member outside that face by PB4. No claim is made that every
+TW member has finite collision excess.
+
+QP and TW are two proved exclusions at author-recorded tier 0. The union
+strictly extends the countable QP class, but neither finite-prefix
+universality nor uncountability proves the required inclusion of the
+steering counterfamily's infinite germs. **Rung (ii) and P5 remain open.**
+For a general pair-balanced germ, SP supplies small-height forms while
+value-nonvanishing remains open; outside that family the scalar collapse is
+not available as stated. No general `J(z_0)` is supplied.
+
+**Evidence.** The additional legs of `pb4_tschakaloff_verdict.py` check the
+full-parameter formulas on an exact grid including `a=0`; the PB4 affine
+constant and valuation of `M_n(z)` on literal finite-prefix realizers;
+the prefix inequality and its effective stopping rule. A changed affine
+constant is required to fail the valuation check. These checks corroborate
+the formulas at their stated finite ranges; the universal TP and TW
+arguments are the proofs above.
+
+## 7d. Real separation for the positive-integer-seed problem
+
+**Standing: candidate proofs and an explicit conditional criterion, tier 0.**
+This section consumes U and SP at their section 7b standing. It separates
+the real and 2-adic values of the same formal series; no equality between
+them is assumed. The exclusion criterion is applied only to aperiodic
+pair-balanced germs, leaving periodic codes to L260.
+
+Write `F(z)=Σ a_j z^j`, `a_j∈{−1,1}`, and let `F₂=F(α)` in `Q₂` and
+`F_∞=F(α)` in `R`, with `α=128/243`. In particular,
+
+    |F_∞| ≤ 1/(1−α) = 243/115 .
+
+**Exact denominator zeros can be removed (candidate proof).** Every SP
+pair can be replaced, within the same degree, order and norm bounds, by
+one with `Q(α)≠0`. To see this, first note
+
+    S_r=(2r+1)(2r+2)(4r+3) < 2^{2r+5},
+    243^{2r} S_r < 2^{18r+5} < 2^{7(3r+1)} .                      (SN)
+
+The first inequality holds at `r=1`, and `S_(r+1)/S_r≤55/14<4` for
+`r≥1`; the second uses `243<256`. If `Q(α)=0`, then
+`v₂(P(α))≥7(3r+1)` by the formal order of `QF−P`. Clearing the odd
+denominator `243^{2r}` and using (SN) forces `P(α)=0`. Both integer
+polynomials are therefore divisible in `Z[z]` by the primitive polynomial
+`L(z)=243z−128`. Dividing both by L preserves formal order because
+`L(0)≠0`, and decreases coefficient norm since
+`||LH||₁≥115||H||₁`. Repeating removes all such factors; Q remains
+nonzero as a polynomial, so the procedure terminates with `Q(α)≠0`.
+This is denominator nonvanishing, not remainder nonvanishing. ∎
+
+If a positive integer `z` realizes the depth germ, U gives the rational
+2-adic value
+
+    F₂ = β_z := −(27/2)(z+154/115) .
+
+For all sufficiently large r, every SP-bounded pair then obeys
+`P(α)=β_z Q(α)`, by the integer-form argument after (SP1). On the real
+side the coefficient bound on the remainder gives
+
+    |Q(α)F_∞−P(α)|
+      ≤ ||Q||₁ α^{3r+1}/(1−α).
+
+Since `F_∞−β_z ≥ −β_z−243/115 > 0` and
+`(1−α)(−β_z−243/115)=(115z+136)/18`, every sufficiently late SP pair
+under this realization hypothesis must satisfy
+
+    (115z+136)|Q(α)| ≤ 18||Q||₁ α^{3r+1}.                         (SR1)
+
+> **Criterion SR (conditional exclusion).** Let `d=2+μ(ξ)` be aperiodic.
+> If for infinitely many r there is an SP-bounded pair for `F=T_ξ` with
+>
+>     251|Q(α)| > 18||Q||₁ α^{3r+1},                             (SR2)
+>
+> then d has no positive integer realizer.
+
+*Proof.* A proposed positive integer z has `115z+136≥251`; (SR1), which
+holds at every sufficiently late such r, contradicts (SR2). ∎
+
+Thus SR gives a sufficient real selection target for excluding positive
+seeds: select SP forms whose denominator is not too small at the real
+point α. It does not assert irrationality for every aperiodic F₂. The input is the
+explicit inequality (SR2), not merely `Q(α)≠0`. It is not supplied for
+arbitrary source words. Its proof uses the literal deposit identity U
+and the actual proposed integer z, without comparing `z_t−z_s`.
+Deleting the deposits removes `F₂=β_z`, so this criterion has no ghost
+exclusion. No germ-independent escape time or rung-(ii) conclusion follows.
+
+**Twin control.** On the shortcut minus lane use `z⁻=x−1` and
+`ν⁺=−x`, as in section 7b's negation transport. U then gives
+`F₂=(27/2)(z⁻−154/115)`, and the counterpart of (SR1) is
+`(115z⁻−172)|Q(α)|≤18||Q||₁α^{3r+1}`. A positive integer depth-{2,3}
+anchor has `z⁻≥4`, so its left coefficient is at least `288>251`.
+The same conditional SR test therefore transports as a divergence-only
+exclusion on the aperiodic pair-balanced class. It says nothing about
+the twin's inhabited periodic `(110)^∞` code, which is not pair-balanced.
+
+**Obstruction to automatic real separation from order and height.** There
+are integer polynomials G_h for every `h≥0` with
+
+    G_h(α)=243^{−h}≠0,
+    G_h(0) odd,    ||G_h||₁≤135(h+1).                             (NF)
+
+For `h=0`, take `G_0=1`. For `h≥1`, here is a finite construction. Express
+1 in the form
+`Σ_(k=0)^h g_k 128^k 243^{h−k}` by choosing `g_h,…,g_1` successively
+in `[-121,121]` to clear the current residue modulo 243, dividing the
+remainder by 243 at each step. This is possible because 128 is invertible
+modulo 243. The final integer is g_0, and evaluation gives (NF)'s first
+identity. Moreover
+
+    |g_0| ≤ 243^{−h}+121α/(1−α) < 135,
+
+and reduction of the displayed integer identity modulo 128 shows g_0
+odd. Thus G_h has nonzero constant term and no factor L. For example
+`G_1=59−112z` and `G_2=25+z−92z²`. These polynomials are small at the real
+place and units at the 2-adic place.
+
+Take normalized SP pairs and put `h=floor(r/2)`,
+`P̃=G_h P`, `Q̃=G_h Q`. Then `Q̃(α)≠0`, their degree is at most `2r+h`,
+their order is at least `3r+1`, and their total coefficient norm is at
+most `135(h+1)S_r`. They still meet the general order/height budget:
+
+    7(3r+1)−(2r+h)log₂243−log₂(135(h+1)S_r) → ∞,
+
+because `243<256` leaves at least `r+7−O(log r)`. Nevertheless,
+
+    |Q̃(α)| / (||Q̃||₁ α^{3r+1})
+      ≤ S_r 243^{−h} α^{−(3r+1)}
+      < 32 S_r 2^{−r} → 0.                                      (NF1)
+
+For the first bound use `|Q(α)|≤||Q||₁≤S_r` and the fact that a nonzero
+integer polynomial has norm at least 1. For the second use
+`h≥(r−1)/2` and `log₂243<8`. Hence order, coefficient height, and
+nonvanishing of Q at α do not force the real inequality needed by SR.
+The transformed pairs meet the general budget; they need not meet SP's
+exact degree and cubic norm limits at the same index.
+The pairs in this construction have the common factor G_h; the
+obstruction does not cover a criterion requiring coprime P and Q or a
+different selection rule. It also does not assert vanishing of their
+2-adic remainder: multiplying by G_h preserves that remainder's
+nonvanishing. Its scope is the proposed automatic real lower bound.
+
+**The surviving input.** SN removes exact denominator zeros; NF shows why
+excluding those zeros alone is inadequate. What is still missing is a
+choice of sufficiently many SP forms satisfying (SR2), or another direct
+nonvanishing argument on a substantive class beyond QP/TW. This is a
+finite-polynomial real-value selection problem. No such selection has
+been proved for all pair-balanced sources, much less all P5 germs.
+
+**Finite evidence.** The existing exact driver checks (SR2) on its forty
+selected SP witnesses, normalization margins for `r=1..64`, all 64
+factors `G_h`, `h=1..64`, and the transformed order/height and real-ratio
+bounds at `r=64,128,256`. A constant-coefficient perturbation must break
+each factor's evaluated identity. These checks give no infinite sequence
+of SR certificates, and the periodic rows are arithmetic controls only.
+
 ## 8. Carrier standing of the Φ-equivalence
 
 The equivalence (P5.6)–(P5.7) holds unconditionally at the tier-0
@@ -1119,10 +1738,16 @@ at that standing, and no clause of this page asserts a tier through it.
 The ingredients here are classical and must be cited as such: the
 parity-vector/cylinder bijection (Everett; Terras; named by Lagarias), the
 2-adic shift conjugacy (Bernstein–Lagarias 1996, Canad. J. Math. 48,
-1154–1169), and the subgroup fact that `9` generates `1 + 8ℤ₂` (textbook).
-The composite — no uniform, no `o(log K)`, and now no `o(K)`
-prefix-length-dependent waiting-time bound on the depth-{2,3}
-sub-automaton — is unpublished **on present evidence only**; the owed
+1154–1169), and the subgroup fact that `9` generates `1 + 8ℤ₂` (textbook). Section
+7b's Padé pair is the classical Tschakaloff–Szász construction
+(Tschakaloff, Math. Ann. 84 (1921); Zudilin, math.NT/0506086, at `β = 0`),
+and its 2-adic instance is covered by Väänänen–Wallisser, J. Number Theory
+39 (1991), Theorem 1, as recorded in §7b; no novelty is claimed for Lemma
+TQ, whose self-contained proof exists so that the chain carries no import.
+The composite — no uniform and no `o(log K)` prefix-length-dependent
+waiting-time bound on the depth-{2,3} sub-automaton (exact, via the
+steering family), with the `o(K)` question open beyond the `K ≤ 18`
+census — is unpublished **on present evidence only**; the owed
 reading (Bernstein–Lagarias, Wirsching, Applegate–Lagarias, Rozier) binds
 before any novelty language. This page states facts and claims no novelty
 until that reading is paid.
@@ -1173,7 +1798,19 @@ coherent-tower clause — plus the SEVENTH short row (the equal-factor
 collision family); (4) the two-shell weld `τ_J = H_J` (§6), the
 identity both completions ride; (5) Theorem W with Lemmas S/T/T′
 (§7), the endpoint-strictness clause T′ audited against the located
-endpoint defect record on the evidence page. Every wall verdict
+endpoint defect record on the evidence page; (6) Lemma TQ and THEOREM QP
+(§7b) — the q-binomial order identity, the exact remainder valuation, the
+clearing exponent and the rational size bounds, the zero-set arithmetic of
+`ξ*`, and the THEOREM U weld — audited jointly with the carry lead's
+THEOREM U resummation seam; the full parameter range including `a=0`
+and the all-QP collision placement; Lemma SP's coefficient count and
+the scope of its evaluation obstruction; (7) TP and TW (§7c), including the
+`z=x+1` affine constant, exact valuation after a finite-prefix match,
+actual-anchor size bound, and the distinction between leaving a specified
+germ and leaving the P5 alphabet; (8) section 7d's exact-factor
+normalization, the conditional SR inference with its still-open infinite
+selection premise, and NF's bounded-coefficient real-place construction
+with its explicitly limited obstruction. Every wall verdict
 tests the twin and the constant-stride ghost exactly as the page's
 own wall-test paragraphs do.
 

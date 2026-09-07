@@ -649,9 +649,19 @@ Both statements stand.
 
 **Consequences for this page's frontier, stated plainly.**
 
-1. Both of the page's completed infinite-support targets — the Thue–Morse class
-   of THEOREM 3 and `ε*` — lie inside `{E = ∞}`. The route has **no**
-   completed target off the collision face.
+1. Both of this page's completed infinite-support targets — the Thue–Morse
+   class of THEOREM 3 and `ε*` — lie inside `{E = ∞}`. The first completed
+   target off the collision face is recorded on
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+   (§7b, THEOREM QP): PB4's germ `d*` and the quadratic-progression
+   pair-balanced class, excluded through THEOREM U and a Tschakaloff/Padé
+   irrationality lemma (tier-0 candidate). That section also proves that
+   the entire QP class has finite collision excess, using PB3; its Lemma SP
+   constructs short forms for arbitrary pair-balanced sources but leaves
+   evaluation nonvanishing open. Its conditional SR criterion (§7d)
+   gives a sufficient condition for the positive-seed subproblem by
+   selecting denominators with an explicit real lower bound; that
+   selection is not established.
 2. The wall-SEVEN placement is therefore: *the pair-balanced family is not
    contained in the face* (an existence statement, now constructive — see
    `collision_face_ceiling` Theorem PB4, which names an explicit aperiodic

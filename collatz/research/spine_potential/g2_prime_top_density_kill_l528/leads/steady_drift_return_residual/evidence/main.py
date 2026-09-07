@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Green gate for the steady_drift_return_residual lead: runs the twelve
+"""Green gate for the steady_drift_return_residual lead: runs the thirteen
 drivers with pinned arguments and requires each one's printed verdict
 line; exit 0 = green.
 
@@ -63,6 +63,11 @@ LEGS = [
       "W3 endpoint failures=123 (all at Sigma=4, all on all-2 suffixes, "
       "as predicted)",
       "PASS resolve_check"]),
+    (["pb4_tschakaloff_verdict.py",
+      str(OUT / "pb4_tschakaloff_verdict.json")],
+     ["PASS pb4: ledger identity mod 2^3000, Pade degrees 1..24, "
+      "60 parameter cells, 24 prefix forms, 40 short-form witnesses, "
+      "64 real-place factors, mutations detected 5/5"]),
 ]
 
 fails = 0

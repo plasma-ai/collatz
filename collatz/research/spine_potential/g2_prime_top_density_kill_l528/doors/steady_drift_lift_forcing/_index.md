@@ -98,6 +98,19 @@ rung (i)'s collision wall and moves nothing on rung (ii); the two live
 objects below are untouched — they are exactly the instruments that do
 not route through an equal-factor collision.
 
+**A partial rung short of (ii), recorded.** THEOREM QP on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+(its §7b) excludes PB4's germ `d*` and the countable class QP of
+pair-balanced germs whose source zero set (or one set) is eventually a
+quadratic progression: their seeds are rational-affine images of 2-adic
+Tschakaloff values, irrational by an explicit Padé pinch whose only
+comparison is `3^10 < 2^21` (candidate proof, consuming THEOREM U at
+tier-0 candidate standing; covered by Väänänen–Wallisser 1991 as prior
+art). It is the first exclusion on record of a germ provably outside the
+collision face's reach `{E = ∞}` (PB4 proves `E(d*) < ∞`). QP does not meet rung (ii): pair balance forbids three consecutive
+depth-2 blocks. The TP/TW extensions below do not establish that rung
+either.
+
 ## The two live objects (the open frontier)
 
 - **(a) The multi-context carry functional requirement.** An instrument
@@ -123,6 +136,51 @@ carry-functional register and the Mahler–Z-number register — per the
 two-shell weld on the steady-drift lead: the germ-shell lift stream and
 the seed-shell digit packets are the same integers, so an instrument
 that produces nonzero packets in either register produces them in both.
+
+**What the partial result supplies to (a).** Section 7b's integer forms
+couple deposits to integer size without `0 < z_t−z_s`. Proposition TP in
+section 7c makes this effective for PB4: matching its first
+`J_n=3n²+9n+4` blocks requires
+`2^{7J_n/2} < (40480z+70642)243^{n²+2n}`. Exact integer comparison yields
+an `O(log(z+1))` bound on matching this prescribed germ. At arbitrary
+actual anchors, Corollary TW excludes any depth germ containing PB4
+prefix windows for which the Padé margin minus accumulated drift is
+unbounded. TW allows arbitrary depth labels between those windows and is
+uncountable. The whole QP class has finite collision excess by section
+7b's source-agreement argument; TW may overlap the collision face.
+
+**What remains missing.** Lemma SP on the lead constructs, for every
+pair-balanced source word, degree-`2r` integer approximants of order at
+least `3r+1` and total coefficient norm at most
+`(2r+1)(2r+2)(4r+3)`. Their height already fits the 2-adic margin. What is
+missing is a choice whose remainder does not vanish after evaluation at
+`128/243`, for unbounded `r`. The order-and-height-only inference is false:
+multiplication by `243z−128` preserves the asymptotic budget and forces
+zero value for every germ. That obstruction covers a criterion without
+an additional common-factor or nonvanishing condition. Even after those
+trivial factors are removed, a putative rational value forces every such
+short form eventually to obey its rational evaluation relation. Producing
+a form outside that relation is the surviving construction question.
+The diagonal Hadamard estimate does not establish this input; the short
+forms of SP show why a generic height law alone is no longer the right
+missing target.
+
+**A real selection target for positive seeds.** The lead's section 7d
+removes exact factors `243z−128` within the SP bounds, so denominator
+nonvanishing can be enforced. If a positive integer z realized the germ,
+all sufficiently late SP pairs would have to satisfy
+`(115z+136)|Q(128/243)|≤18||Q||₁(128/243)^{3r+1}`. Thus the conditional
+criterion SR would exclude the germ if infinitely many selected pairs
+satisfied `251|Q(128/243)|>18||Q||₁(128/243)^{3r+1}`. Such a selection is
+not proved. Bounded-coefficient factors with value `243^{−h}≠0` show that
+order and height do not automatically give this real lower bound, even
+after exact denominator zeros are excluded. This obstruction leaves
+coprime-pair selection and other direct nonvanishing arguments open.
+
+TP bounds disagreement with PB4, which need not be departure from the
+alphabet `{2,3}`. TW's finite-prefix universality does not establish the
+required inclusion of the steering counterfamily's infinite germs.
+**Rung (ii), P5, and object (b)'s germ-independent `J(z_0)` remain open.**
 
 ## Wall duties (every candidate answers these first)
 

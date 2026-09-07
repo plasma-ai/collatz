@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-07T11:44:11Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -382,15 +382,12 @@ a THEOREM lands: no all-odd tail is eventually constant depth 2
 toward (H) is refuted as stated; the periodic bridge is
 corrected to the reduced conductor M_pi; successor filed.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: The E-steady residual as an exact return system. P5: no positive
-z-orbit keeps d_j in {2,3} under z -> ((3/2)^d z + 1)/2 forever;
-cylinder-lift criterion and Phi-equivalence included. The
-uniform-waiting-time lock is false (steering family); the run
-calculus recasts the kill as an alternating 2-adic valuation
-chain. Seven instrument walls
-stand; the two-shell weld equates germ lifts and seed packets;
-Theorem W reads P5 as a conserved-offset window mod 4. All
-candidate/tier 0; prior-art owed.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: P5 on unit-gap depth-{2,3} germs: exact return system, lift criterion,
+seven scoped walls, and conserved-offset window. Candidate proofs
+exclude the quadratic-progression pair-balanced class, including
+PB4's off-collision-face germ; an effective PB4 prefix bound yields
+a Padé-window exclusion for arbitrary depth germs. Universal short
+forms leave evaluation nonvanishing open. P5 and rung (ii) remain open. All results tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
 whose entropy is capped by exact count -- A_300^10000 < 2^2358300

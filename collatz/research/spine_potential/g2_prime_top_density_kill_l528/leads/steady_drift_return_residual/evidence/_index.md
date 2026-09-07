@@ -2,17 +2,18 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence
 desc: |
   Exact stdlib-only drivers for the return system, zero-run laws,
-  instrument walls, two-shell weld and Theorem W. main.py is the
-  green gate: it runs the twelve drivers with pinned args, reports
+  instrument walls, two-shell weld, Theorem W and the PB4 verdict.
+  main.py is the green gate: it runs the thirteen drivers with pinned
+  args, reports
   to a temp directory outside evidence/, and exits 0 iff every
-  driver does, verdict lines printed. Legs span the cylinder tree,
-  steering counterfamily, zero-run census, run calculus, switch
-  renewal, 3-adic memory, CRT and adaptive walls, weld packets, a
-  shared-nothing brute audit, and Theorem W legs.
+  driver does, verdict lines printed. Legs: cylinder tree, steering
+  counterfamily, zero-run census, run calculus, switch renewal,
+  3-adic memory, CRT and adaptive walls, weld packets, brute audit,
+  Theorem W, PB4 verdict.
 tags: []
 sources: []
 created: 2026-08-01T01:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-07T10:54:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence
@@ -37,6 +38,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/p5_zero_run_counterfamily.py|p5_zero_run_counterfamily.py]]: ...
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/pb4_tschakaloff_verdict.py|pb4_tschakaloff_verdict.py]]: ...
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/q1_crt_wall.py|q1_crt_wall.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/q2_adaptive_dichotomy.py|q2_adaptive_dichotomy.py]]: ...
@@ -54,7 +57,7 @@ third-party dependencies):
 
     python3 <path>/main.py
 
-`main.py` runs the twelve drivers below with pinned arguments, pointing
+`main.py` runs the thirteen drivers below with pinned arguments, pointing
 every output report at a fresh `tempfile.mkdtemp()` directory and running
 each driver with that directory as its working directory, so nothing writes
 into `evidence/` at run time (bytecode caching is disabled with `-B`). It
@@ -155,6 +158,21 @@ The drivers and their verdict lines:
   and certified-constants sections consumed by the sibling
   collision-face lead (required lines: the section B tally and
   `PASS resolve_check`).
+
+- `pb4_tschakaloff_verdict.py <out>/pb4_tschakaloff_verdict.json` — the PB4
+  seed and Tschakaloff identities modulo `2^3000`; Padé degrees 1–24;
+  60 parameter cells including `a=0`, with the remainder evaluated at
+  certified precision; 24 literal prefix integer forms for TP and its
+  stopping rule on those seeds and `z=1..256`; forty short-form witnesses
+  for SP, its evaluation obstruction, and rational controls; real-separation
+  certificates on those forty finite witnesses; 64 bounded-coefficient
+  real-place factors and three transformed order/height profiles. Five mutations
+  must fail.
+  Required line: `PASS pb4: ledger identity mod 2^3000, Pade degrees 1..24, 60 parameter cells, 24 prefix forms, 40 short-form witnesses, 64 real-place factors, mutations detected 5/5`.
+  Runtime: a few seconds; no-argument output goes to a fresh temporary
+  directory outside evidence/. The proofs of irrationality, TP, TW, and
+  the conditional real-separation criterion SR
+  are on the lead, not supplied by these finite checks.
 
 All scopes are finite identity, census and prefix checks only; no driver
 asserts an infinite exclusion and none carries an L528 conclusion.

@@ -413,7 +413,12 @@ sup `E(d*)` is attained at `(208,240,60)` is evidence (the argmax freezes over
 a `3000`-position scan), not proof. The exact recurrence threshold for the
 general unit-gap `{2,3}` class — the analogue of PB2's `2c/7` slope — is open
 (PB2 quantifies the pair-balanced stratum only). Whether `d*` has a realizer is
-open: off-face says nothing — Theorem CF is silent there.
+settled off this page: off-face says nothing here — Theorem CF is silent —
+but
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]'s
+THEOREM QP (§7b) proves that `d*` has no positive integer realizer: its
+seed is a rational-affine image of a 2-adic Tschakaloff value, irrational
+by an explicit Padé pinch (tier-0 candidate, consuming THEOREM U).
 
 ## 4c. The repetition family collapses into the collision face
 
