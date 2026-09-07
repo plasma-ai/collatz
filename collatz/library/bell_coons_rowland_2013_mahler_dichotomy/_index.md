@@ -19,13 +19,22 @@ updated: 2026-09-05T08:30:44Z
 Jason P. Bell, Michael Coons, and Eric Rowland, *The rational-transcendental
 dichotomy of Mahler functions*, Journal of Integer Sequences **16** (2013),
 Article 13.2.10. [Journal article](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.html).
-The statement pin used here is [arXiv:1210.2070v2](https://arxiv.org/abs/1210.2070v2),
+The Theorem 1 extraction uses [arXiv:1210.2070v2](https://arxiv.org/abs/1210.2070v2),
 16 October 2012, [PDF](https://arxiv.org/pdf/1210.2070v2).
+The Corollary 8 reading below uses the
+[published journal PDF](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.pdf).
 A DOI is not asserted. No explicit redistribution license was established for
 this manuscript, so no PDF is bundled.
 
 Read status: **claims checked** for the Mahler definition (equation (2)),
-D-finiteness, and Theorem 1 on manuscript pp. 2–3; proofs not verified.
+D-finiteness, and Theorem 1 on manuscript pp. 2–3, and for Corollary 8 of the
+published journal PDF (p. 8): a k-Mahler formal power series over C that is
+algebraic is rational, with the definition (p. 3) allowing polynomial
+coefficients a_0, ..., a_d subject only to a_0 a_d nonzero; the sentence
+introducing it attributes the result to Nishioka, LNM 1631, Theorem 5.1.7.
+Proofs not verified. This corollary is the rational/transcendental bridge
+consumed by [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s
+prior-art note.
 The [[library/bell_coons_rowland_2013_mahler_dichotomy/theorem_1|Theorem 1 page]]
 records the D-finite rationality statement, attributed by the paper to Bézivin.
 The natural-boundary theorem is contextual reading, not a separately extracted

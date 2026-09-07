@@ -165,23 +165,55 @@ record those fences anticipate. Nothing below changes any standing.
   clearing, the `2>log_2(3)` two-completion certificate, and the uniform
   pinch-ratio bound over the genre are not found in print.
 
-- **UNRESOLVED coverage risk for NT's value conclusion.** Wang Tian-qin
-  and Xu Guang-shan, *p-adic transcendence measures for the values of
-  functions satisfying algebraic functional equation of Mahler type*,
-  Adv. Math. (China) 35 (2006) 463-475, is the source Bugeaud-Yao cite
-  ([WX06, p. 464]) for the final p-adic Mahler-value transcendence step.
-  If its point scope is general algebraic `alpha` in `C_p` with
-  `0<|alpha|_p<1` (the standard form), then `q=(2/3)^D` is in scope and
-  NT's value conclusion is a weak special case of a published
-  transcendence theorem. Both texts are now held (library/_index.md cards
-  `wang_xu_2006_padic_transcendence_measures_mahler.pdf` and
-  `wang_2006_padic_transcendence_mahler_values.pdf`): WX06's p. 464
-  Theorem has exactly that point scope — `alpha` in the coefficient field
-  `K` with `0 < |alpha|_p < 1`, under `P(z, f(z), f(z^d)) = 0` meeting
-  its conditions (2) — so the coverage question is now answerable by
-  reading NT's function and point against those hypotheses; that read is
-  owed, the question is UNRESOLVED until it lands, and no novelty language
-  may attach to NT before it.
+- **Prior-art coverage of NT's value conclusion (resolved, conditional).**
+  Wang Tian-qin and Xu Guang-shan, *p-adic transcendence measures for the
+  values of functions satisfying algebraic functional equation of Mahler
+  type*, Adv. Math. (China) 35 (2006) 463-475, the source Bugeaud-Yao cite
+  ([WX06, p. 464]), is held (library card
+  `wang_xu_2006_padic_transcendence_measures_mahler`), as is Wang 2006
+  (`wang_2006_padic_transcendence_mahler_values`). Read against NT: the
+  equation `H(x) = P(x) + c H(x^s)` is `F(z, y, u) = y - P(z) - c u` in
+  `K[z, y, u]` with `K = Q`, `d = s >= 2`, `m = deg_u F = 1` and
+  `deg_y F = 1`, so WX06's conditions (2), `d^2 > m^2 max{d, deg_y F}` and
+  `d > m deg_y F`, read `s^2 > s` and `s > 1`; `H` has integer coefficients,
+  so it converges on the open 2-adic unit disc `U = {|z|_2 < 1}` with
+  coefficients in `K`; the point `alpha = q = (2/3)^D` lies in `K ∩ U \ {0}`
+  because `|q|_2 = 2^(-D)`; and
+  `F(alpha^(s^k), H(alpha^(s^k)), u) = H(alpha^(s^k)) - P(alpha^(s^k)) - c u`
+  has `u`-coefficient `-c != 0`, so it is never the zero polynomial. The one
+  WX06 hypothesis NT does not assume is transcendence of `H` over `C_2(z)`; NT
+  assumes only non-rationality. The bridge is the rational/transcendental
+  dichotomy of Mahler functions, Nishioka, LNM 1631 (1996), Theorem 5.1.7,
+  read here in two published forms:
+  [[library/bell_coons_rowland_2013_mahler_dichotomy/_index|Bell, Coons and Rowland (2013)]],
+  Corollary 8, proves that an algebraic Mahler formal power series is
+  rational, and
+  [[library/adamczewski_bell_smertnig_2023_height_gap/_index|Adamczewski, Bell and Smertnig (2023)]],
+  p. 2537, records that Nishioka's theorem holds over any field of
+  characteristic zero, hence over `C_2`. Homogenize: substituting `z -> z^s`
+  in the equation and eliminating `P` gives
+  `P(z^s) H(z) - (c P(z^s) + P(z)) H(z^s) + c P(z) H(z^(s^2)) = 0`, a linear
+  Mahler equation whose end coefficients `P(z^s)` and `c P(z)` are nonzero
+  polynomials in `Q[z]`, so `H` is a Mahler function in the theorem's sense;
+  nothing about the values of these coefficients at `q` or along its orbit is
+  needed. If `H` were algebraic over `C_2(z)`, the dichotomy over `C_2` would
+  make it rational over `C_2(z)`: `B H = A` with `A, B in C_2[z]`, `B != 0`.
+  Rationality then descends to `Q(z)`: decompose the finitely many
+  coefficients of `A` and `B` in a `Q`-basis `e_1, ..., e_r` of their
+  `Q`-span, `B = sum e_i B_i`, `A = sum e_i A_i` with `A_i, B_i in Q[z]`;
+  since every coefficient of `B_i H` is rational, comparing coefficients of
+  `e_i` gives `B_i H = A_i` for each `i`, and some `B_i` is nonzero, so
+  `H in Q(z)`, contradicting NT's hypothesis. Hence a non-rational `H` is
+  transcendental over `C_2(z)`. So under WX06, `H(q)` is transcendental in
+  `C_2`, and NT's value conclusion, the irrationality of `H(q)`, is a weak
+  special case of a published theorem. Standing: this verdict rests on WX06's
+  proof, which its card records as claims checked and proofs not verified, and
+  on the dichotomy as read in the two cited published sources (claims checked,
+  proofs not verified); it is not an exhaustive novelty audit of every
+  quantitative consequence of WX06. L699's retained content is this particular
+  constructive approximation certificate (the auxiliary-degree bound and the
+  two-completion pinch), not supplied here by invoking the value theorem. No
+  novelty language attaches to NT's value conclusion.
 
 - **Misattribution guard.** Mahler, *Uber transzendente P-adische
   Zahlen*, Compositio Math. 2 (1935) 259-275 -- the obvious citation
@@ -224,8 +256,8 @@ record those fences anticipate. Nothing below changes any standing.
   is a generating function and no p-adic value statement appears; no
   Collatz/Mahler-value crossover is located anywhere swept. Not
   inspectable through those channels: zbMATH review pages, MathSciNet,
-  the Wang-Xu primary text, and Nishioka LNM 1631 beyond its table of
-  contents.
+  and Nishioka LNM 1631 beyond its table of contents; both Wang texts
+  are held (see the coverage note above).
 
 ## Threshold sharpness (the sub-threshold witness)
 

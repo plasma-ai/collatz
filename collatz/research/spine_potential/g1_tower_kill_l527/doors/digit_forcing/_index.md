@@ -135,7 +135,9 @@ reads the same wound as its link-5 gap.
   doubled-pair family shows a schedule-owned nonstationary functional
   equation can beat the deficit wall. And the margin can never again be the
   wall inside this genre: THEOREM NT (candidate proof, tier 0, own chain —
-  [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]])
+  [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]; its
+  value conclusion follows from the published results explained there,
+  its pinch-ratio certificate is its own)
   proves every integer Mahler grammar `H = P + cH(x^s)`, `s ≥ 2`, with
   non-rational solution has a guaranteed pinch-ratio lower bound rising to
   `2 > log₂3` —

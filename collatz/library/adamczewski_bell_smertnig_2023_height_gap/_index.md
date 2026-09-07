@@ -32,6 +32,12 @@ Weil height, Landau convention, and Theorems 1.1–1.2, pp. 2526–2528; proofs 
 verified. The [[library/adamczewski_bell_smertnig_2023_height_gap/theorems_1_1_1_2|result page]]
 contains the five growth alternatives and the automatic/regular thresholds.
 The general-field extension and decision procedure are not separately extracted.
+Also read: the last paragraph of the proof of Theorem 4.3 (p. 2537) invokes
+Nishioka [38, Theorem 5.1.7] for the rational/transcendental dichotomy of
+Mahler functions over any field of characteristic zero; that sentence is the
+field-scope warrant cited by
+[[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
+note, and the dichotomy's own proof is not verified here.
 
 This is arithmetic structure machinery for an already established Mahler
 series. It separates possible coefficient-height growth into five classes and
