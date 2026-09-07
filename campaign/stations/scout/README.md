@@ -32,7 +32,7 @@ permits no descendants until the parent supplies an authorized allowance. A
 separate context or model does not establish independent verification.
 
 PREPARE leaves a short current frontier and delta privately. PLAN and CHALLENGE
-set `detached: false` and share one Claude context within each iteration,
+inherit continuous context and share one Claude session within each iteration,
 separate from Astra's. A new iteration starts fresh sessions, so retain needed
 continuity in private notes. On first entry Fable reads the repository guidance
 listed in `NODE.md` from its own worktree, then the commission, current

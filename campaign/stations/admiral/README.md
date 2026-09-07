@@ -27,8 +27,8 @@ supported pruning needs no replacement workflow pasted into the commission.
 
 The node preset is `codex` / `gpt-6-astra` / `max`, continuous, with `sync: false`
 and zero child limits. PLAN and CHALLENGE explicitly set `agent: claude`,
-`model: claude-fable-5-1`, `effort: xhigh`, and `detached: false`. A node routing
-override affects inherited steps, not these explicit routes. Every step sets
+`model: claude-fable-5-1`, and `effort: xhigh`; they inherit continuous context.
+A node routing override affects inherited steps, not these explicit routes. Every step sets
 `requires_approval: false`; the actual commission still controls authority.
 Being an admiral does not grant children, spending, or publication.
 

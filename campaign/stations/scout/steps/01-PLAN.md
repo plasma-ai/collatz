@@ -1,6 +1,5 @@
 ---
 requires_approval: false
-detached: false
 agent: claude
 model: claude-fable-5-1
 effort: xhigh

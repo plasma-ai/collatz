@@ -34,7 +34,7 @@ The complete ordered source chain is:
 Node defaults are Codex `gpt-6-astra` at `max`, continuous context, `sync: false`,
 and zero child allowances. A node model override changes inherited steps,
 including CHALLENGE, but not PLAN's explicit `claude` / `claude-fable-5-1` /
-`xhigh` route, with `detached: false`. PLAN uses a Claude session separate
+`xhigh` route. PLAN inherits continuous context and uses a Claude session separate
 from Astra's; CHALLENGE remains detached on the inherited model. Each new
 iteration starts fresh sessions, so private notes preserve needed continuity.
 Confirm actual served-model availability during preflight.

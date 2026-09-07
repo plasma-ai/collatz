@@ -160,6 +160,11 @@ choice with a new body. Parent control at a stopped boundary is an integration
 rule even though the engine exposes stronger mutation tools. Nodes do not
 rewrite their own steering files.
 
+Station `config.json` files explicitly set `detached: false`. In step
+frontmatter, omit `detached` for continuous work; write `detached: true` only
+for a separate context. Omission follows the node mode, so retain the continuous
+node setting for workflows that share context between steps.
+
 Continuous steps share a session per agent within an iteration. A different
 model on the same agent is not a new independent context. Retained Fable PLAN,
 Crew INVADE, and research CHALLENGE steps share the Claude session even when

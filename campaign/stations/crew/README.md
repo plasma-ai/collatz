@@ -28,8 +28,8 @@ pruning does not require pasting replacement instructions into the commission.
 
 The node preset is `codex` / `gpt-6-astra` / `max`, continuous, with `sync: false`
 and zero child limits. PLAN, INVADE, and CHALLENGE explicitly set
-`agent: claude`, `model: claude-fable-5-1`, `effort: xhigh`, and
-`detached: false`. A node routing override affects inherited steps, not those
+`agent: claude`, `model: claude-fable-5-1`, and `effort: xhigh`; they inherit
+continuous context. A node routing override affects inherited steps, not those
 explicit routes. Every step sets
 `requires_approval: false`; actual commission authority still controls actions.
 The preset does not grant descendants, publication, or spending.

@@ -45,9 +45,12 @@ use Codex, `gpt-6-astra`, `max`, and no descendants until the parent grants an
 allowance. Initialize every node with `--local`; the preset cannot set this flag.
 Sol max may replace the whole Surveyor assignment when appropriate.
 
-Ordinary research PLAN and CHALLENGE steps explicitly select continuous Claude,
-`claude-fable-5-1`, `xhigh`. Crew also includes a removable Fable INVADE for
-an actual opening attack before Astra continues. All retained Fable steps share
+Station configs explicitly set `detached: false`. Step frontmatter omits
+`detached` for continuous work and uses `detached: true` for exceptions.
+Ordinary research PLAN and CHALLENGE steps explicitly select Claude,
+`claude-fable-5-1`, `xhigh`, and inherit continuous context. Crew also includes a
+removable Fable INVADE for an actual opening attack before Astra continues.
+All retained Fable steps share
 one Claude session within the iteration; Astra has its own continuous session.
 Shipwright and Engineer use Fable for PLAN only; their detached CHALLENGE inherits
 Astra. Surveyor keeps one isolated continuous worker.
