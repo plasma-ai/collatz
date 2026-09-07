@@ -109,6 +109,10 @@ pass too; a changing guide must not silently change its terms.
   Repository-wide searches may expose excluded research or reports. No broad
   process listing that reveals other command lines, prompts, or session state;
   use the reviewer's own job records or ask the operator to diagnose externally.
+  The surveyor's deployed Claude settings refuse the listed Bash command forms
+  (`ps`, `pgrep`, `pkill`, `killall`, `top`, `htop`) in that Claude route only;
+  the guard covers those forms, equivalent constructions remain governed by this
+  rule, and it guarantees no isolation.
 - **Synchronization.** Do not merge the live parent into a blind review. Check
   that the pinned subject still resolves and is unchanged. Unexpected merges,
   unaccounted overlays, or changed inputs require stopping to resolve the

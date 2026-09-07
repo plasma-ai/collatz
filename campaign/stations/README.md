@@ -114,7 +114,9 @@ management and multi-agent v2, and cap concurrent threads at eight per session;
 the surveyor's also disables web search. This harness limit is separate from
 Fractal child caps and commission resources. `agents/claude/settings.json`
 carries fast mode, thinking, memory, permissions, and environment for the Fable
-steps and no model or effort: the frontmatter pin is the only route. Codex
+steps and no model or effort: the frontmatter pin is the only route; the
+surveyor's adds deny rules for the listed process-listing and pattern-kill
+command forms in its Claude route. Codex
 configuration does not configure Claude, so inspect each provider's deployed
 settings and the full model and effort tuple of every retained step.
 

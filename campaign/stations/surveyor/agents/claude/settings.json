@@ -3,7 +3,18 @@
   "alwaysThinkingEnabled": true,
   "autoMemoryEnabled": false,
   "permissions": {
-    "defaultMode": "bypassPermissions"
+    "defaultMode": "bypassPermissions",
+    "deny": [
+      "Bash(ps)",
+      "Bash(ps:*)",
+      "Bash(pgrep:*)",
+      "Bash(pkill:*)",
+      "Bash(killall:*)",
+      "Bash(top)",
+      "Bash(top:*)",
+      "Bash(htop)",
+      "Bash(htop:*)"
+    ]
   },
   "env": {
     "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1",

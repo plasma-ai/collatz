@@ -72,7 +72,9 @@ is pending, hold the verdict or report both readings for the grader.
   worktrees, message channels, or sibling verdicts. Exposure to excluded
   material stops the examination: disclose it through the permitted outbound
   channel and run `fractal node stop`; a contaminated reviewer is replaced,
-  never repaired.
+  never repaired. Diagnose a hung or failed job only through its own handle,
+  log, or job record, or ask the operator externally; never list, search, or
+  kill processes by name or pattern.
 - **Subject.** Keep the frozen subject fixed: no upstream merges, no repairs
   to the author's argument, no widening of the read set. Missing material or
   drift is a boundary defect to report, not permission to broaden.

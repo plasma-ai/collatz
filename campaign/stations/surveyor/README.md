@@ -46,7 +46,11 @@ model family is wanted:
 `--effort=max` is the other level for that route. The bundle's
 `agents/claude/settings.json` supplies the Claude permissions, thinking, and
 environment for it and pins no model, so the flags above are the only place the
-Fable route is set.
+Fable route is set. Its deny rules refuse matching Bash command forms of `ps`,
+`pgrep`, `pkill`, `killall`, `top`, and `htop` in the surveyor's Claude route,
+including matching subcommands within pipelines. The charter governs equivalent
+constructions; these Claude settings do not constrain other harnesses and do not
+guarantee isolation.
 
 ## Recipes
 

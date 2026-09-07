@@ -77,6 +77,10 @@ CLAUDE_CONFIG = {
     'permissions': {'defaultMode': 'bypassPermissions'},
     'env': {'CLAUDE_CODE_DISABLE_AUTO_MEMORY': '1', 'CLAUDE_CODE_ENABLE_TELEMETRY': '0'},
 }
+SURVEYOR_CLAUDE_DENY = [
+    'Bash(ps)', 'Bash(ps:*)', 'Bash(pgrep:*)', 'Bash(pkill:*)', 'Bash(killall:*)',
+    'Bash(top)', 'Bash(top:*)', 'Bash(htop)', 'Bash(htop:*)',
+]
 NODE_CONFIG = {
     'agent': 'codex', 'model': 'gpt-6-astra', 'effort': 'max',
     'sync': False, 'detached': False, 'step_timeout': '2h',
@@ -586,7 +590,10 @@ def main():
                 if station == 'surveyor':
                     expected_codex['tools'] = {'web_search': False}
                 assert tomllib.loads((source_dir / 'agents/codex/config.toml').read_text()) == expected_codex
-                assert json.loads((source_dir / 'agents/claude/settings.json').read_text()) == CLAUDE_CONFIG
+                expected_claude = {**CLAUDE_CONFIG}
+                if station == 'surveyor':
+                    expected_claude['permissions'] = {**CLAUDE_CONFIG['permissions'], 'deny': SURVEYOR_CLAUDE_DENY}
+                assert json.loads((source_dir / 'agents/claude/settings.json').read_text()) == expected_claude
                 for case in cases_for(station, (source_dir / 'README.md').read_text()):
                     name = f'{station}_{case.label}'
                     kwargs = {'agent': case.agent, 'model': case.model, 'effort': case.effort, 'local': True}
@@ -639,7 +646,7 @@ def main():
                     for shell in (deployed.node_dir / 'scripts').glob('*.sh'):
                         run(['bash', '-n', str(shell)], cwd=fixture)
                     assert tomllib.loads((deployed.node_dir / '.codex/config.toml').read_text()) == expected_codex
-                    assert json.loads((deployed.node_dir / '.claude/settings.json').read_text()) == CLAUDE_CONFIG
+                    assert json.loads((deployed.node_dir / '.claude/settings.json').read_text()) == expected_claude
                     assert (deployed.worktree / 'CLAUDE.md').resolve() == deployed.worktree / 'AGENTS.md'
                     reading = assert_reading_inputs(deployed, before)
                     hook_records = assert_hook_commands(deployed, out) if case.label == 'full' else None
