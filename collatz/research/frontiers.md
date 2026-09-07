@@ -116,6 +116,15 @@ directions. Auxiliary-modulus, bounded-term-reduction, character-only, and
 conjugation approaches retain their recorded obstructions; the research
 indexes also retain the closed ideation and unexplored possibilities.
 
+The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/_index|one-defect UCK rung]]
+is closed as a family:
+[[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717]] (author-recorded,
+tier 0) excludes every positive integral cycle quotient on one-defect circuit
+words, uniformly in the length and circuit parameters, from L328's width bound
+at tier 1, an exact 2-adic depth, and Hercher's Theorem 23 for at most 91 local
+minima at claims-checked standing. It closes neither L526 nor the corner.
+
 The moving-conductor question is an **avoidance count**, not a multiplicity
 bound. In the notation of the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|MCLD program]],
@@ -175,6 +184,15 @@ reach is exactly eventual periodicity at the recorded candidate standing.
 The digit-forcing alignment bridge has an independent
 six-part verification record distinguishing narrow refutations from surviving
 cores.
+
+The
+[[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|pair-rigidity saturation route]]
+(author-recorded, tier 0) proves, for the saturation-first `(6/5, 3/10, 3/20)`
+designed schedule and every integer `d_0 >= 24`, that no two consecutive blocks are
+unsaturated, that the carry-corrected deficit diverges on saturated indices, and
+that the designed word has no nonnegative integer realizer. The schedule also
+satisfies its stated H1/TENDING and DIV* word conditions. It is a sub-critical
+family kill outside the parametric wedge; it reaches neither `w_R` nor `w*`.
 
 The
 [[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|S-unit alignment bridge]]
@@ -254,6 +272,19 @@ remain research targets, alongside
 and
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady-drift lift forcing]]
 (exclude positive integer realizers of infinite steady-drift germs).
+
+On the canonical depth-{2,3} unit-gap cell, the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady-drift return residual lead]]
+records, at tier 0, the PB4 realizability verdict: the countable class of
+pair-balanced germs whose source zero/one set is eventually a quadratic
+progression, including PB4's germ `d*`, has no positive integer realizer, from
+the consumed author-recorded seed identity (THEOREM U, at tier-0 candidate
+standing) and the 2-adic irrationality of Tschakaloff values; an effective
+prescribed-prefix bound and an uncountable window-exclusion class follow. P5 and
+rung (ii) stay open. For general aperiodic pair-balanced source words,
+evaluating a short-form remainder nontrivially at `128/243` for unbounded order,
+or an infinite selection satisfying the real lower bound SR2, remains open; this
+is not yet a construction for all P5 germs.
 
 The
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/twisted_continuant_invariant/_index|twisted-continuant]]
