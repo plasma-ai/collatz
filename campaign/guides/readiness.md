@@ -61,7 +61,7 @@ interactions through real node initialization and dispatch, stopping at the
 provider boundary. Its checks cover routes, efforts, detachment, configuration,
 default and overridden node/work ceilings, setup and validation hooks,
 reading-path existence, pin refusals, and reviewer channel/descendant
-restrictions. It checks CHALLENGE/RESOLVE pairing, INVADE without that pair or
+restrictions. It checks CHALLENGE/RESOLVE pairing, ATTACK without that pair or
 PLAN, documented child caps, an unused values-file input overridden by `--set`,
 and both surveyor owner routes. Surveyor's three-core chain has no exclusion
 list. It creates a fresh receipt directory and refuses optimized Python

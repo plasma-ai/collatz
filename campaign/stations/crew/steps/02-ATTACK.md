@@ -6,7 +6,7 @@ effort: max
 timeout: {{ work_timeout }}
 ---
 
-## Invade
+## Attack
 
 Author work on the commission's permitted artifacts begins here: the
 advice-only boundary of PLAN no longer applies, while merges, commits, and
@@ -17,7 +17,7 @@ develop a counterexample, or improve or replace the decomposition within the
 commission. For a sustained attack, keep the sketch current, distinguishing
 held links, provisional premises, and gaps.
 
-Write `$NODE_DIR/tmp/invade.md`: what the work establishes, the remaining
+Write `$NODE_DIR/tmp/attack.md`: what the work establishes, the remaining
 consequential gap, failed attempts worth avoiding, the reason for any route
 change, and the next promising move. The handoff carries continuation; the
 mathematics lives in the artifacts.

@@ -7,7 +7,7 @@ effort: xhigh
 
 ## Challenge
 
-Advice only, including when this session planned or invaded earlier: author
+Advice only, including when this session planned or attacked earlier: author
 authority does not carry into this step, and your own earlier work has no
 privileged standing. Inspect the actual product, including the current
 argument, source findings, executed probes, and composed interfaces. Test the

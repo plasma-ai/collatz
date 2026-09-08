@@ -93,7 +93,7 @@ work.
 Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station. Fable
 (`claude-fable-5-1`) is pinned in step frontmatter only: PLAN in all five mixed
 stations and the research CHALLENGE of admiral, scout, and crew at `xhigh`, and
-crew's INVADE at `max`. Retained Fable steps share one Claude session within an
+crew's ATTACK at `max`. Retained Fable steps share one Claude session within an
 iteration, separate from Astra's Codex session. Shipwright and engineer run
 CHALLENGE as Astra in a fresh thread with a short reading list. The surveyor is
 Astra by default; the whole-node Fable surveyor described in [[verification]] is
@@ -108,8 +108,8 @@ keep-when test answered from the commission alone:
 
 - **PLAN** is kept unless the next useful move is already clear; that clarity is
   a sufficient reason to drop it.
-- **INVADE** is dropped unless a Fable construction or derivation could open the
-  route. A kept INVADE runs every iteration, may improve or replace the
+- **ATTACK** is dropped unless a Fable construction or derivation could open the
+  route. A kept ATTACK runs every iteration, may improve or replace the
   decomposition within the commission, and shows the mathematics it added in its
   handoff. It can stand without PLAN or RESOLVE; WORK owns adoption or repair.
 - **CHALLENGE and RESOLVE** are kept together only when the commission names a

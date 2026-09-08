@@ -74,7 +74,7 @@ question.
 - **Notes.** PLAN and CHALLENGE write only their notes, `$NODE_DIR/tmp/plan.md`
   and `$NODE_DIR/tmp/challenge.md`, plus any private scratch they need under
   `$NODE_DIR/tmp/`; canonical artifacts are edited only by the author steps.
-  INVADE writes `$NODE_DIR/tmp/invade.md` beside its artifacts. Every note opens
+  ATTACK writes `$NODE_DIR/tmp/attack.md` beside its artifacts. Every note opens
   with the iteration reference, the question, the input identity, artifact
   paths, and complete or partial status. A reader checks that header against
   the current inputs; an excluded step owes no note, and an unresolved finding

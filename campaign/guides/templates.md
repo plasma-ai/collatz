@@ -36,7 +36,7 @@ TOML string. Values are rendered once as literal data: a supplied string
 containing `{{ braces }}` is not evaluated again.
 
 The one real default is `work_timeout = "6h"`. WORK, INTEGRATE, RESOLVE, and
-crew's INVADE carry `timeout: {{ work_timeout }}` in their frontmatter, so
+crew's ATTACK carry `timeout: {{ work_timeout }}` in their frontmatter, so
 `--set 'work_timeout="4h"'` lowers those ceilings together. Other steps use the
 node `step_timeout` preset of 2h or its actual `--step-timeout` override. Steps,
 scripts, skills, and agent files are rendered before frontmatter validation, so
@@ -121,7 +121,7 @@ Put conditional child-commissioning reading in Reading, where the gate inspects
 its named inputs.
 
 Every consumer of a note says only that it reads `$NODE_DIR/tmp/plan.md`,
-`$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/invade.md` against its header
+`$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/attack.md` against its header
 when the producing step is retained. The header fields (iteration reference,
 question, input identity, artifact paths, status) let a reader tell an
 applicable note from a stale one and an excluded producer from a missing return,
@@ -153,11 +153,11 @@ is checked without repeating its discovery search.
 
 The four stations admiral, scout, engineer, and shipwright have the consecutive
 superset `00-PREPARE`, `01-PLAN`, `02-WORK`, `03-INTEGRATE`, `04-CHALLENGE`,
-`05-RESOLVE`, `06-COMMIT`. Crew inserts `02-INVADE` and numbers the rest through
+`05-RESOLVE`, `06-COMMIT`. Crew inserts `02-ATTACK` and numbers the rest through
 `07-COMMIT`; surveyor has `00-PREPARE`, `01-WORK`, `02-COMMIT`. Each basename
 has the `.md` extension. Keep CHALLENGE and RESOLVE together for a named
 consequential concern, or exclude both. PLAN advice and intake alone do not need
-RESOLVE; crew's INVADE may stand without either PLAN or RESOLVE. WORK consumes
+RESOLVE; crew's ATTACK may stand without either PLAN or RESOLVE. WORK consumes
 its construction, and INTEGRATE owns the semantic composition and affected
 checks of its selected returns. Bounded probes do not change a station's product
 default or authorize independent review.
@@ -184,9 +184,9 @@ Frontmatter holds only the flat scalars Fractal reads, in the order
 step keeps `requires_approval: false`: the line is valid in every mode and
 matches the package seed. `detached: false` is omitted instead, because omission
 follows the node mode and the station `config.json` already sets it. Fable steps
-add `agent: claude`, `model: claude-fable-5-1`, and `effort: xhigh` (INVADE
+add `agent: claude`, `model: claude-fable-5-1`, and `effort: xhigh` (ATTACK
 `effort: max`); the construction CHALLENGE adds `detached: true` and nothing
-else. WORK, INTEGRATE, RESOLVE, and crew's INVADE add
+else. WORK, INTEGRATE, RESOLVE, and crew's ATTACK add
 `timeout: {{ work_timeout }}`.
 
 A step's `timeout:` replaces the node `--step-timeout` for that step; the run
@@ -215,7 +215,7 @@ writes, expected artifact, consumer, and acceptance test. Results crossing
 contexts need readable on-disk artifacts, not a claim that another session
 remembers them. Sequential work shares the node's worktree and needs no merge
 between authors. Authority follows the current step even when its session
-continues: PLAN and CHALLENGE write only their notes and scratch, INVADE authors
+continues: PLAN and CHALLENGE write only their notes and scratch, ATTACK authors
 the permitted artifacts, and merges and commits stay with the steps that own
 them.
 

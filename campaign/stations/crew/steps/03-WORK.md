@@ -6,7 +6,7 @@ timeout: {{ work_timeout }}
 ## Work
 
 If PLAN is retained, read `$NODE_DIR/tmp/plan.md` against its header. If
-INVADE is retained, read `$NODE_DIR/tmp/invade.md` against its header. Consume
+ATTACK is retained, read `$NODE_DIR/tmp/attack.md` against its header. Consume
 the actual artifacts, PREPARE's early intake, and unresolved findings in the
 checkpoint, including those from steps no longer retained. Adopt, repair, or
 reject material findings with mathematical reasons, then carry the

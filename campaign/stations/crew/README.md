@@ -21,7 +21,7 @@ Supply one literal `commission` string through a private TOML values file (see
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
-| `steps/02-INVADE.md` | Fable max, Claude session | work_timeout | optional | a Fable construction or derivation could open the route | `--exclude=steps/02-INVADE.md` |
+| `steps/02-ATTACK.md` | Fable max, Claude session | work_timeout | optional | a Fable construction or derivation could open the route | `--exclude=steps/02-ATTACK.md` |
 | `steps/03-WORK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
 | `steps/05-CHALLENGE.md` | Fable xhigh, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/05-CHALLENGE.md` |
@@ -30,9 +30,9 @@ Supply one literal `commission` string through a private TOML values file (see
 
 The core chain is PREPARE, WORK, COMMIT. Answer each optional module's test from
 the commission and append its flag when the answer is no. Keep CHALLENGE and
-RESOLVE together or exclude both. PLAN, INVADE, or intake alone does not require
+RESOLVE together or exclude both. PLAN, ATTACK, or intake alone does not require
 RESOLVE: WORK consumes advice, construction, early intake, and unresolved
-findings; INTEGRATE owns its selected returns and affected checks. INVADE may
+findings; INTEGRATE owns its selected returns and affected checks. ATTACK may
 run without PLAN or the review pair. INTEGRATE admits only returns settled and
 committed at its start; later arrivals need an explicit authorized next owner.
 
@@ -48,7 +48,7 @@ its ceiling ends the iteration's remaining steps; see
 
 The node preset is Codex, `gpt-6-astra`, `max`, continuous, with `sync: false`
 and zero child caps. PLAN and CHALLENGE pin `claude` / `claude-fable-5-1` /
-`xhigh` and INVADE pins the same route at `max`, in step frontmatter. The Fable
+`xhigh` and ATTACK pins the same route at `max`, in step frontmatter. The Fable
 steps share the continuous Claude session within an iteration; CHALLENGE is
 internal advice, including when that session constructed earlier work. Do not
 override the node agent: `--agent=claude` would fold the Fable steps into the
@@ -71,7 +71,7 @@ inventing a sketch for a bounded task. PREPARE, WORK, COMMIT: **10h**.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-INVADE.md \
+--exclude=steps/02-ATTACK.md \
 --exclude=steps/04-INTEGRATE.md \
 --exclude=steps/05-CHALLENGE.md \
 --exclude=steps/06-RESOLVE.md
@@ -82,7 +82,7 @@ the work after Fable's advice. No Fable construction or additional review
 concern is named. PREPARE, PLAN, WORK, COMMIT: **12h**.
 
 ```sh
---exclude=steps/02-INVADE.md \
+--exclude=steps/02-ATTACK.md \
 --exclude=steps/04-INTEGRATE.md \
 --exclude=steps/05-CHALLENGE.md \
 --exclude=steps/06-RESOLVE.md
@@ -91,8 +91,8 @@ concern is named. PREPARE, PLAN, WORK, COMMIT: **12h**.
 **Fable construction with a clear next move.** A Fable construction or
 derivation could open the route, and the commission already specifies the useful
 move. WORK adopts, repairs, or replaces the construction and checks the
-resulting argument; no separate review concern is named. PREPARE, INVADE, WORK,
-COMMIT: **16h**. INVADE requires neither PLAN nor RESOLVE.
+resulting argument; no separate review concern is named. PREPARE, ATTACK, WORK,
+COMMIT: **16h**. ATTACK requires neither PLAN nor RESOLVE.
 
 ```sh
 --exclude=steps/01-PLAN.md \
@@ -104,7 +104,7 @@ COMMIT: **16h**. INVADE requires neither PLAN nor RESOLVE.
 **Stuck route with an open next move.** Fable advice can identify the next
 useful construction, and Fable's derivation could open the route. WORK owns the
 construction's follow-through; no separate review concern is named. PREPARE,
-PLAN, INVADE, WORK, COMMIT: **18h**.
+PLAN, ATTACK, WORK, COMMIT: **18h**.
 
 ```sh
 --exclude=steps/04-INTEGRATE.md \
@@ -121,7 +121,7 @@ INTEGRATE, COMMIT: **16h**. Set the child ceilings to this actual grant:
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-INVADE.md \
+--exclude=steps/02-ATTACK.md \
 --exclude=steps/05-CHALLENGE.md \
 --exclude=steps/06-RESOLVE.md
 ```
@@ -135,7 +135,7 @@ COMMIT: **26h**.
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
---exclude=steps/02-INVADE.md
+--exclude=steps/02-ATTACK.md
 ```
 
 **Named concern in a solo attack.** The next move is clear and the commission
@@ -146,6 +146,6 @@ COMMIT: **18h**.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/02-INVADE.md \
+--exclude=steps/02-ATTACK.md \
 --exclude=steps/04-INTEGRATE.md
 ```

@@ -41,7 +41,7 @@ GUIDANCE_FILES = (
 IMPORT_FILES = ('pyproject.toml', 'uv.lock', 'tools/README.md')
 CHAINS = {
     'admiral': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'crew': 'PREPARE PLAN INVADE WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'crew': 'PREPARE PLAN ATTACK WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
     'scout': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
     'surveyor': 'PREPARE WORK COMMIT',
     'shipwright': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
@@ -57,7 +57,7 @@ CORE = {
 }
 WORK_STEPS = {
     'admiral': {'WORK', 'INTEGRATE', 'RESOLVE'},
-    'crew': {'INVADE', 'WORK', 'INTEGRATE', 'RESOLVE'},
+    'crew': {'ATTACK', 'WORK', 'INTEGRATE', 'RESOLVE'},
     'scout': {'WORK', 'INTEGRATE', 'RESOLVE'},
     'surveyor': {'WORK'},
     'shipwright': {'WORK', 'INTEGRATE', 'RESOLVE'},
@@ -304,9 +304,9 @@ def cases_for(station, readme):
     cases.append(Case('node_step_timeout_override', node_options=(('step_timeout', '7m'),)))
     if station == 'crew':
         interactions = {
-            'invade_without_plan_or_resolve': {'PREPARE', 'INVADE', 'WORK', 'COMMIT'},
+            'attack_without_plan_or_resolve': {'PREPARE', 'ATTACK', 'WORK', 'COMMIT'},
             'challenge_without_plan': {'PREPARE', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
-            'plan_challenge_without_invade': {'PREPARE', 'PLAN', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+            'plan_challenge_without_attack': {'PREPARE', 'PLAN', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
         }
         for label, kept in interactions.items():
             cut = exclusions_for(station, kept)
@@ -336,12 +336,12 @@ def cases_for(station, readme):
 def expected_frontmatter(station, step_name, case):
     front = {'requires_approval': 'false'}
     fable = station != 'surveyor' and (
-        step_name == 'PLAN' or (station == 'crew' and step_name == 'INVADE')
+        step_name == 'PLAN' or (station == 'crew' and step_name == 'ATTACK')
         or (station in ('admiral', 'crew', 'scout') and step_name == 'CHALLENGE')
     )
     if fable:
         front.update(agent='claude', model='claude-fable-5-1',
-                     effort='max' if step_name == 'INVADE' else 'xhigh')
+                     effort='max' if step_name == 'ATTACK' else 'xhigh')
     if station in ('shipwright', 'engineer') and step_name == 'CHALLENGE':
         front['detached'] = 'true'
     if step_name in WORK_STEPS[station]:

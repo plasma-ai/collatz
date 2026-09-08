@@ -95,7 +95,7 @@ answered from the commission alone and an exact exclusion flag. The procedure:
    dropped; a kept module needs no flag. Keep CHALLENGE and RESOLVE together or
    exclude both; no other module alone requires RESOLVE.
 4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on WORK,
-   INTEGRATE, RESOLVE, and crew's INVADE is wrong for the commission. The node
+   INTEGRATE, RESOLVE, and crew's ATTACK is wrong for the commission. The node
    `step_timeout` defaults to 2h; the actual `--step-timeout` override bounds
    the other steps.
 5. For a bounded node, add `--effort=high`; it lowers the Astra steps only and
@@ -116,7 +116,7 @@ answered from the commission alone and an exact exclusion flag. The procedure:
 | CHALLENGE | scout      | `steps/04-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
 | RESOLVE   | scout      | `steps/05-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/05-RESOLVE.md`   |
 | PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                              | `--exclude=steps/01-PLAN.md`      |
-| INVADE    | crew       | `steps/02-INVADE.md`    | a Fable construction or derivation could open the route                | `--exclude=steps/02-INVADE.md`    |
+| ATTACK    | crew       | `steps/02-ATTACK.md`    | a Fable construction or derivation could open the route                | `--exclude=steps/02-ATTACK.md`    |
 | INTEGRATE | crew       | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                  | `--exclude=steps/04-INTEGRATE.md` |
 | CHALLENGE | crew       | `steps/05-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
 | RESOLVE   | crew       | `steps/06-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/06-RESOLVE.md`   |
@@ -130,9 +130,9 @@ answered from the commission alone and an exact exclusion flag. The procedure:
 | RESOLVE   | engineer   | `steps/05-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/05-RESOLVE.md`   |
 
 The postures behind the tests are in [[stations]]. PLAN is kept unless the next
-useful move is already clear. Crew's INVADE needs its own construction reason
+useful move is already clear. Crew's ATTACK needs its own construction reason
 and may stand without PLAN or RESOLVE. CHALLENGE and RESOLVE form a pair for a
-named consequential concern; WORK consumes PLAN's advice and any INVADE result
+named consequential concern; WORK consumes PLAN's advice and any ATTACK result
 and performs all mandatory product duties when the pair is absent. Engineer's
 WORK normally performs the promised execution. For a preproduction concern, WORK
 supplies a reviewable instrument and bounded checks, and RESOLVE owns the
@@ -235,7 +235,7 @@ node's conditional Lean skip; parent validation always runs the full leg.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Astra owns WORK, INTEGRATE, and RESOLVE
-from the node preset; PLAN, crew INVADE, and the research CHALLENGE pin Fable in
+from the node preset; PLAN, crew ATTACK, and the research CHALLENGE pin Fable in
 their frontmatter and keep that route when the node model or effort is
 overridden. Fable steps share one Claude session within the iteration; Astra
 uses a separate Codex session. Shipwright and engineer CHALLENGE run as Astra in
@@ -253,7 +253,7 @@ applicable worktree/user settings; configuring Codex does not configure Claude,
 and the Claude settings file carries no model pin. Follow [[templates]] when
 moving away from a custom base: a resumed session can retain its previous
 instructions. Confirm that the pinned Fable route, `claude-fable-5-1` at `xhigh`
-(INVADE at `max`), is authenticated and served in the actual launch environment,
+(ATTACK at `max`), is authenticated and served in the actual launch environment,
 and inspect available served-model evidence before attributing work to that
 model. Successful source rendering and Astra startup do not establish Fable
 availability: the loop's startup provider preflight covers the node's default
@@ -291,7 +291,7 @@ modules, and the `--set` and `--effort` lines go when the defaults fit:
 fractal node init TASK \
   --template=campaign/stations/crew \
   --values=tmp/commission.toml \
-  --exclude=steps/01-PLAN.md --exclude=steps/02-INVADE.md \
+  --exclude=steps/01-PLAN.md --exclude=steps/02-ATTACK.md \
   --exclude=steps/04-INTEGRATE.md --exclude=steps/05-CHALLENGE.md \
   --exclude=steps/06-RESOLVE.md \
   --set 'work_timeout="4h"' --effort=high \
@@ -329,7 +329,7 @@ estimates do not enforce a hard in-call billing ceiling.
 Fractal's run total already includes its descendant runs; count their spend
 once. Codex costs are token-price estimates, and an invocation can overshoot the
 remaining cap before its usage settles. Each step draws on the iteration's live
-cost headroom in turn, so the Fable PLAN and INVADE steps spend before the Astra
+cost headroom in turn, so the Fable PLAN and ATTACK steps spend before the Astra
 work step; Claude steps stop at a hard per-step cap while Codex spend can
 overshoot. Size `--max-iter-cost` for the whole chain rather than reserving a
 share for Astra. Startup model-acceptance probes run outside the step ledger, so

@@ -10,7 +10,7 @@ needs. See [role selection](../guides/stations.md) and
 | --- | --- | --- | --- |
 | [admiral](admiral/README.md) | Own a combined research decision and its interfaces. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
 | [scout](scout/README.md) | Establish a supported research choice, source finding, or precise obstruction. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
-| [crew](crew/README.md) | Sustain an argument and improve its editable sketch. | PREPARE, WORK, COMMIT | PLAN, INVADE, INTEGRATE, CHALLENGE, RESOLVE |
+| [crew](crew/README.md) | Sustain an argument and improve its editable sketch. | PREPARE, WORK, COMMIT | PLAN, ATTACK, INTEGRATE, CHALLENGE, RESOLVE |
 | [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, WORK, COMMIT | None |
 | [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
 | [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
@@ -49,7 +49,7 @@ charter carries a column-zero `pin: {{ pin }}` line that init renders from the
 flag and validates, so a missing or stale pin fails before any spend.
 
 The one template default is `work_timeout = "6h"` in `_template.toml`, the
-ceiling on WORK, INTEGRATE, RESOLVE, and crew's INVADE. Adjust it under the
+ceiling on WORK, INTEGRATE, RESOLVE, and crew's ATTACK. Adjust it under the
 commission with, for example, `--set 'work_timeout="4h"'`. The other steps use
 the preset node `step_timeout = "2h"` or the actual `--step-timeout` override.
 At those defaults, every core sums to 10h; the full admiral, scout, engineer,
@@ -67,7 +67,7 @@ Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station, and the
 node agent is never overridden in the five mixed stations. Fable
 (`claude-fable-5-1`) is pinned in step frontmatter only: PLAN in all five mixed
 stations and the research CHALLENGE of admiral, scout, and crew run at `xhigh`,
-and crew's INVADE runs at `max`. Shipwright and engineer run CHALLENGE as Astra
+and crew's ATTACK runs at `max`. Shipwright and engineer run CHALLENGE as Astra
 in a fresh thread (`detached: true`) with a short step-specific reading list.
 The surveyor runs every step on the node route.
 
@@ -96,7 +96,7 @@ directory: the package fallback steps may then seed. WORK owns the complete
 ordinary product, including its construction, interpretation, checks, and
 reporting; it consumes applicable advice and early intake. Keep CHALLENGE and
 RESOLVE together for a named consequential concern, or exclude both. Crew's
-INVADE can stand without PLAN or RESOLVE. INTEGRATE owns the semantic
+ATTACK can stand without PLAN or RESOLVE. INTEGRATE owns the semantic
 composition and affected checks of its selected returns. An unresolved finding
 from an earlier iteration survives removal of the step that raised it. Compose
 before launch or at a fully stopped boundary; see
