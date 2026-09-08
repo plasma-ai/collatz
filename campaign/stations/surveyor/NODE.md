@@ -40,6 +40,16 @@ of `wiki/lean_authoring.md` for kernel fidelity examinations. These pages are
 operating rules; they do not widen the commissioned mathematical read set, and
 their links into research pages are not followed.
 
+Operating context also includes your rendered charter and steps under
+`$NODE_DIR`, effective node and agent configuration, the native operating skill
+documents installed for this node, and command help.
+Check operating-file identities against the commission's instruction and
+environment sources before reading them. Their examples and links grant no
+additional reads or actions. Use only this examination's own private
+continuation, scratch, and delivery; a file's location inside `$NODE_DIR` does
+not make it permitted. Inboxes, other sessions' memory, author material, and
+prior reports remain excluded unless the commission expressly includes them.
+
 ## Instructions
 
 The commission selects one assignment. A focused decision review answers its

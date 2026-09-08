@@ -92,6 +92,18 @@ commission identifies every path the instrument needs and the exact allowed
 supporting material. Pin the instruction and environment sources needed for the
 pass too; a changing guide must not silently change its terms.
 
+Include the operating inputs needed to obey the commission: the rendered
+surveyor charter and steps, effective node and agent configuration, installed
+native operating skill documents, and command help. Record their deployed
+identities in the launch packet separately from the mathematical subject pin, so
+the reviewer can check operating files before reading them. A closed
+mathematical read set must not accidentally exclude the documentation needed for
+its required subscription check or own stop command. Operating examples and
+links do not permit their execution or expand the mathematical set. Allow only
+this examination's own private continuation, scratch, and delivery; placing a
+file under the node directory does not authorize access to inboxes, other
+sessions' memory, author material, or prior reports.
+
 - **Subscriptions.** Use `--blind` and check the verifier's table both in parent
   preflight and at the reviewer's first boundary, including after startup:
   `fractal radio subs --json --path=REVIEWER_WORKTREE`. The empty table concerns
