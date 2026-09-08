@@ -76,7 +76,8 @@ CODEX_CONFIG = {
 CLAUDE_CONFIG = {
     'fastMode': False, 'alwaysThinkingEnabled': True, 'autoMemoryEnabled': False,
     'permissions': {'defaultMode': 'bypassPermissions'},
-    'env': {'CLAUDE_CODE_DISABLE_AUTO_MEMORY': '1', 'CLAUDE_CODE_ENABLE_TELEMETRY': '0'},
+    'env': {'CLAUDE_CODE_DISABLE_AUTO_MEMORY': '1', 'CLAUDE_CODE_ENABLE_TELEMETRY': '0',
+            'CLAUDE_CODE_MAX_OUTPUT_TOKENS': '128000'},
 }
 SURVEYOR_CLAUDE_DENY = [
     'Bash(ps)', 'Bash(ps:*)', 'Bash(pgrep:*)', 'Bash(pkill:*)', 'Bash(killall:*)',
