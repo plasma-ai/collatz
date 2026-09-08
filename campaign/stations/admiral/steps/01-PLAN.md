@@ -20,9 +20,5 @@ Explain the advice and its mathematical basis in `$NODE_DIR/tmp/plan.md`,
 with the derivations or counterexamples that support it. WORK owns the
 decision and the work that follows.
 
-Keep a usable note as the advice develops. Budget the handoff against the
-effective runtime allowance in `STEP_LIMIT_SECONDS`, counting elapsed time
-from this step's start, and check it before extending the inquiry. Reserve
-time to finish the note and return control before the allowance expires; if
-incomplete, give the useful advice obtained and name the unchecked inputs
-and unanswered questions.
+If the inquiry is incomplete, give the useful advice obtained in the note
+and name the unchecked inputs and unanswered questions.

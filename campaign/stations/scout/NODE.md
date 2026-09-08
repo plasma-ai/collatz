@@ -94,9 +94,17 @@ question.
   deployed seed belong to the parent at a fully stopped boundary; never edit
   your own steering files.
 - **Machine and time.** Bound parallel computation, run long grinds under
-  `nice`, and stop your own background writers before a step ends. A step
-  ceiling bounds hangs: finish when the work is done, and know that a step
-  which reaches its ceiling ends the iteration's remaining steps.
+  `nice`, and stop your own background writers before a step ends. Read
+  `STEP_LIMIT_SECONDS` from the runtime environment: a positive value is the
+  effective launch allowance, including step overrides and tighter run or
+  iteration limits; zero means no launch timer, and an absent value is not
+  zero. For step budgeting, this supersedes the Context time label and
+  `fractal node time remaining`. Count elapsed time from this step's start
+  and check the allowance before long work. Keep any required note or handoff
+  usable as work develops; reserve time for required checks, permitted
+  artifacts, and delivery, then return control before a positive allowance
+  expires. Finish when the work is done: a step that
+  reaches its ceiling fails and ends the iteration's remaining steps.
 
 ## Completion Requirements
 
