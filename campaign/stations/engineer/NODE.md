@@ -29,13 +29,15 @@ Each fresh context first reads, from this worktree, `README.md`,
 `wiki/anatomy.md`, `campaign/AGENTS.md`, `wiki/tools.md`, and
 `tools/README.md`; root `AGENTS.md` is already loaded by the harness. Open
 `wiki/approach_vetting.md` and `campaign/guides/research.md` only when the
-commission asks you to choose or attack a route; `wiki/math_authoring.md`
-before writing claim pages; `wiki/lean_authoring.md` before touching `lean/`;
-`campaign/guides/operations.md` and `campaign/guides/runtime.md` before intake,
-merges, commits, or closeout; and `wiki/verification.md` with
-`campaign/guides/verification.md`, in full, before commissioning or grading
-independent review. The fresh CHALLENGE context reads only the list in its own
-step.
+commission asks you to choose or attack a route; `wiki/math_authoring.md` and
+`wiki/weaving.md` before writing corpus pages; `wiki/lean_authoring.md` before
+touching `lean/`; `campaign/guides/operations.md` and
+`campaign/guides/runtime.md` before intake,
+merges, commits, or closeout; `campaign/guides/commissioning.md` and
+`campaign/guides/stations.md` before composing or launching a child; and
+`wiki/verification.md` with `campaign/guides/verification.md`, in full, before
+commissioning or grading independent review. The fresh CHALLENGE context reads
+only the list in its own step.
 
 ## Instructions
 

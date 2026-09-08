@@ -19,8 +19,8 @@ procedure in [[commissioning]]. A small assignment can be one leaf.
 
 | Need                                                            | Station                                        | Expected product                                                                                     |
 | --------------------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Choose and sustain a coordinated research program               | [Admiral](../stations/admiral/README.md)       | Informed allocations, answered interfaces, and integrated mathematical progress.                     |
-| Find or compare routes, constructions, or literature            | [Scout](../stations/scout/README.md)           | A reasoned survey, useful probes, scoped obstructions, and a concrete research choice.               |
+| Own a combined research decision and its interfaces             | [Admiral](../stations/admiral/README.md)       | A supported program decision, answered interfaces, and combined mathematical progress.               |
+| Find or compare routes, constructions, or literature            | [Scout](../stations/scout/README.md)           | A supported research choice, source finding, or precise obstruction, with useful probes.             |
 | Attack a consequential gap or develop a proof route             | [Crew](../stations/crew/README.md)             | Sustained mathematical work and an improved editable sketch, with honest results and gaps.           |
 | Independently examine a pivotal fixed subject or grade an audit | [Surveyor](../stations/surveyor/README.md)     | The commissioned report or eligible grading judgment, preserving its exact subject and independence. |
 | Faithfully encode independently examined mathematics in Lean    | [Shipwright](../stations/shipwright/README.md) | A kernel construction, statement correspondence, author checks, and precise coverage.                |
@@ -28,19 +28,21 @@ procedure in [[commissioning]]. A small assignment can be one leaf.
 
 ## Choose by the work
 
-Admiral owns the combined mathematical decision. It reads arguments and derives
-or repairs interfaces when that best advances the program. It answers blocked
-collaborators or gives their question an explicit owner; repeated delegation is
-not a substitute for resolving the interface. One sustained attack usually needs
-Crew directly, even when it has a few authorized probes.
+Admiral owns the combined mathematical decision, the interfaces between its
+parts, and contributor obligations. It reads arguments and derives or repairs
+interfaces when that best advances the program. It answers blocked collaborators
+or gives their question an explicit owner. No minimum child count applies: a
+program decision can need one owner without delegated work. Crew is the default
+for one sustained argument, including an attack with a few authorized probes.
 
 Scouting can precede a credible sketch. Scout develops mechanisms and tests
-questions that discriminate between them; a source finding can itself complete
-its commission. Crew owns a sustained attempt and keeps an editable sketch it
-may replace. Both can use Lean, computation, or new tools immediately when these
-advance the mathematics. A programming language never forces a station change.
-Ordinary bounded repairs also fit a core-steps Crew without an invented proof
-sketch.
+questions that discriminate between them; a supported research choice, source
+finding, or precise obstruction can itself complete its commission. It may prove
+within the assigned scope. Crew owns a sustained attempt and keeps an editable
+sketch it may replace. Both can use Lean, computation, or new tools immediately
+when these advance the mathematics. A programming language never forces a
+station change. Ordinary bounded repairs also fit a core-steps Crew without an
+invented proof sketch.
 
 Use Shipwright when faithful formal construction is the product. Its readiness
 condition is independent examination of the argument actually being encoded,
@@ -63,9 +65,14 @@ product. It owns exact inputs and coverage, consumer behavior, arithmetic,
 resource limits, witness checking, and the distinction between a quick sample
 and the requested result. It may invent algorithms and representations. Ordinary
 construction has no entrance audit. A sufficient retained certificate can be
-checked without repeating the discovery search; removing a production RUN does
-not remove actual consumer checks. A short complete replay may need no separate
-pilot or production step.
+checked without repeating the discovery search. WORK owns the exact contract,
+construction, actual consumer checks, and promised execution; a short complete
+replay needs no invented instrument or separate pilot. When the commission names
+a preproduction concern, WORK produces the reviewable instrument and bounded
+checks, CHALLENGE examines that concern, and RESOLVE owns the deferred full
+authorized execution once warranted. For an output-dependent concern, WORK
+executes first. Any accepted repair or return that invalidates production needs
+the affected execution rerun or an explicit unfinished obligation.
 
 ## Scrutiny
 
@@ -83,16 +90,16 @@ work.
 
 ## Routing
 
-Astra (Codex, `gpt-6-astra`, `max`) owns every substantive step in every
-station. Fable (`claude-fable-5-1`) is pinned in step frontmatter only: PLAN and
-the research CHALLENGE of admiral, scout, and crew at `xhigh`, and crew's INVADE
-at `max`. Retained Fable steps share one Claude session within an iteration,
-separate from Astra's Codex session. Shipwright and engineer run CHALLENGE as
-Astra in a fresh thread with a short reading list. The surveyor is Astra by
-default; the whole-node Fable surveyor described in [[verification]] is the one
-sanctioned agent override, and no mixed station takes a node `--agent` override.
-A bounded node may lower its Astra steps with `--effort=high`. Confirm the
-served route before attributing a result to a model.
+Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station. Fable
+(`claude-fable-5-1`) is pinned in step frontmatter only: PLAN in all five mixed
+stations and the research CHALLENGE of admiral, scout, and crew at `xhigh`, and
+crew's INVADE at `max`. Retained Fable steps share one Claude session within an
+iteration, separate from Astra's Codex session. Shipwright and engineer run
+CHALLENGE as Astra in a fresh thread with a short reading list. The surveyor is
+Astra by default; the whole-node Fable surveyor described in [[verification]] is
+the one sanctioned agent override, and no mixed station takes a node `--agent`
+override. A bounded node may lower its Astra steps with `--effort=high`. Confirm
+the served route before attributing a result to a model.
 
 ## Postures
 
@@ -104,16 +111,22 @@ keep-when test answered from the commission alone:
 - **INVADE** is dropped unless a Fable construction or derivation could open the
   route. A kept INVADE runs every iteration, may improve or replace the
   decomposition within the commission, and shows the mathematics it added in its
-  handoff.
-- **CHALLENGE** is dropped unless the commission names a pivotal inference or
-  fidelity question to test before further work. Author checks stay in ATTACK,
-  RESOLVE, REVISE, and COMMIT whether or not it runs.
-- **INTEGRATE** stays after the work step and is kept while children exist, are
-  permitted, or returns are pending. PREPARE may take in already-settled
-  committed child returns under the same intake procedure.
-- **RESOLVE**, **PROBE**, **TRANSLATE**, **SPECIFY**, **BUILD**, **RUN**, and
-  the surveyor's **PLAN** and **REPORT** carry their own tests in the module
-  table in [[commissioning]].
+  handoff. It can stand without PLAN or RESOLVE; WORK owns adoption or repair.
+- **CHALLENGE and RESOLVE** are kept together only when the commission names a
+  consequential concern worth another perspective, or both are excluded.
+  CHALLENGE tests that concern; RESOLVE adjudicates it and performs the affected
+  work and checks. Ordinary author checks, construction, fidelity, execution,
+  interpretation, and reporting remain in WORK when the pair is absent.
+- **INTEGRATE** follows WORK at `work_timeout` and is kept while children exist,
+  are permitted, or returns are pending. It owns composition and affected checks
+  of eligible returns under [[operations]]; PREPARE may take in already-settled
+  committed returns under the same procedure.
+
+Every station keeps PREPARE, WORK, and COMMIT. Surveyor has only those steps:
+WORK owns examination design, the complete commissioned report, and keeper
+evidence within its frozen read set. PLAN advice and ordinary intake alone do
+not require RESOLVE. Independent examination remains a separately justified
+commission under [[verification]].
 
 A retained module still costs an invocation even when its useful answer is
 brief. [[templates]] explains the one-home rule and context handoffs;

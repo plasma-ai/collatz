@@ -1,0 +1,60 @@
+---
+requires_approval: false
+timeout: {{ work_timeout }}
+---
+
+## Work
+
+Own the commissioned product and execution, unresolved findings, and
+substantive composition of early PREPARE intake. If PLAN is retained, read
+`$NODE_DIR/tmp/plan.md` against its header; adopt, repair, or reject its
+advice with reasons.
+
+Validate or establish one computational contract beside the product: consumer,
+exact inputs, domain, map and arithmetic conventions, API or output schema,
+accepted property, and resources. As applicable, define enumeration coverage,
+symmetry and pruning reductions, witness semantics, checker soundness and
+completeness, exhaustion meaning, full versus `--quick` scope, and
+reproducibility. Distinguish a checked witness, a complete finite census, and
+a diagnostic sample; an absent finite-to-general bridge remains open. Preserve
+a sufficient supplied contract and validate its tool directly.
+
+Construct or repair the tool, enumerator, certificate and checker, or evidence
+harness as needed. Invent useful algorithms, representations, and exact
+reductions; reuse shared map and arithmetic APIs in `tools/` and test their
+actual callers when changing them. Follow the evidence layout for helpers,
+assets, independent legs, and disposable output. Justify the
+soundness obligations behind pruning, coverage, certificates, and inference.
+Compose returned interfaces and consumer assumptions with their
+qualifications; a merge alone supplies no coverage argument. Never return an
+uncertified bracket or read an interrupted search as a negative result.
+
+Run deterministic checks that fail when their stated obligations fail.
+Exercise actual consumers in their real format, including pertinent
+boundaries, invalid inputs, cap failures, and controls that distinguish
+plausible defects. Read what the checker really checks; fixtures alone, cached
+output, or vacuous acceptance establish nothing. Bind checks to the actual
+implementation and exact inputs. Before costly execution, run or reuse a
+representative bounded pilot when correctness, coverage accounting, output
+validity, or feasible cost remains unresolved. A reused pilot must still apply
+to the current implementation, exact inputs, consumers, acceptance and
+exhaustion conditions, and resources after any source or intake changes.
+
+Normally execute the promised full scope here and inspect the output. A
+supplied witness replay may be the whole assignment, with no invented tool,
+pilot, or repeated discovery search. For a commissioned preproduction concern,
+prepare the reviewable instrument or argument and useful bounded checks for
+the retained CHALLENGE; RESOLVE owns the deferred authorized execution. For an
+output-dependent concern, execute first so CHALLENGE has the resulting
+inference to examine.
+
+Repair defects and rerun affected tests, evidence, consumer checks, pilots,
+and invalidated production. Reconcile counts, constants, coverage, and
+statuses across every affected driver. Cap exhaustion or zero observed
+survivors does not establish exhaustive absence. Interpret the result with its
+achieved scope and unsupported broader conclusions explicit. Retain exact
+inputs, witnesses, construction, coverage, and deterministic rerun
+instructions in their evidence homes, and preserve reusable failed approaches
+or precise obstructions in their proper corpus homes; keep disposable output
+uncommitted. Keep the checkpoint current, including exactly what execution
+remains unfinished and its named next owner.

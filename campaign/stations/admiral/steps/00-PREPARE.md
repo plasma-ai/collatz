@@ -4,18 +4,21 @@ requires_approval: false
 
 ## Prepare
 
-Recover the commission, the checkpoint, and the git state: interrupted
-operations, owned dirty work, and other authors' changes. Read the permitted
-messages, including requests still awaiting action, and reconcile stop
-directives and changed premises before new work. Take in inspected authorized
-upstream revisions under `campaign/guides/runtime.md`; uncommitted upstream
-work is not that input.
+Read the checkpoint, then the commission and current product, sketch, or
+bounded task. Resolve or abort interrupted Git operations before mathematical
+work; preserve dirty work and other authors' changes, and do not use a clean
+reset as routine recovery. Inspect authorized upstream revisions before intake
+under the operations and runtime procedures. Take in early child returns
+already settled and committed under the same intake procedure, accounting for
+relevant descendants, useful residual work, and live writers. Complete the
+intake procedure's required merge checks here before later steps resume; WORK
+owns the subsequent mathematical composition and its affected checks. Read
+consequential child artifacts to distinguish a difficult live attack from
+failure; silence and a completion label establish neither the result nor its
+mathematics.
 
-Census the children: population, committed returns, residual work, live
-writers, and pending intake. Take in returns that have already settled, under
-the same intake procedure, so that planning sees them; a child's completion
-label does not establish its artifact or its mathematics. Read consequential
-artifacts to distinguish a difficult live attack from failure; silence settles
-neither.
-
-Refresh the checkpoint. Nothing material having changed is a valid finding.
+Read permitted messages, including unanswered artifact-reading requests, and
+reconcile stop directives and changed premises. Read deltas since the
+checkpoint rather than the whole corpus, then refresh it with the inputs,
+child census, and unresolved findings WORK receives. Productive work needs no
+new plan when nothing material changed.

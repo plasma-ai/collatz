@@ -39,28 +39,28 @@ GUIDANCE_FILES = (
     'README.md', 'AGENTS.md', 'CLAUDE.md', 'campaign/README.md', 'campaign/AGENTS.md',
 )
 CHAINS = {
-    'admiral': 'PREPARE PLAN DIRECT INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'crew': 'PREPARE PLAN INVADE ATTACK INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'scout': 'PREPARE PLAN SURVEY PROBE INTEGRATE CHALLENGE SYNTHESIZE COMMIT',
-    'surveyor': 'PREPARE PLAN EXAMINE REPORT COMMIT',
-    'shipwright': 'PREPARE TRANSLATE PLAN FORMALIZE INTEGRATE CHALLENGE REVISE COMMIT',
-    'engineer': 'PREPARE SPECIFY PLAN BUILD INTEGRATE EXERCISE RUN CHALLENGE REVISE COMMIT',
+    'admiral': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'crew': 'PREPARE PLAN INVADE WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'scout': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'surveyor': 'PREPARE WORK COMMIT',
+    'shipwright': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'engineer': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
 }
 CORE = {
-    'admiral': {'PREPARE', 'DIRECT', 'COMMIT'},
-    'crew': {'PREPARE', 'ATTACK', 'COMMIT'},
-    'scout': {'PREPARE', 'SURVEY', 'SYNTHESIZE', 'COMMIT'},
-    'surveyor': {'PREPARE', 'EXAMINE', 'COMMIT'},
-    'shipwright': {'PREPARE', 'FORMALIZE', 'REVISE', 'COMMIT'},
-    'engineer': {'PREPARE', 'EXERCISE', 'REVISE', 'COMMIT'},
+    'admiral': {'PREPARE', 'WORK', 'COMMIT'},
+    'crew': {'PREPARE', 'WORK', 'COMMIT'},
+    'scout': {'PREPARE', 'WORK', 'COMMIT'},
+    'surveyor': {'PREPARE', 'WORK', 'COMMIT'},
+    'shipwright': {'PREPARE', 'WORK', 'COMMIT'},
+    'engineer': {'PREPARE', 'WORK', 'COMMIT'},
 }
 WORK_STEPS = {
-    'admiral': {'DIRECT', 'RESOLVE'},
-    'crew': {'INVADE', 'ATTACK', 'RESOLVE'},
-    'scout': {'SURVEY', 'PROBE', 'SYNTHESIZE'},
-    'surveyor': {'EXAMINE'},
-    'shipwright': {'TRANSLATE', 'FORMALIZE', 'REVISE'},
-    'engineer': {'SPECIFY', 'BUILD', 'EXERCISE', 'RUN', 'REVISE'},
+    'admiral': {'WORK', 'INTEGRATE', 'RESOLVE'},
+    'crew': {'INVADE', 'WORK', 'INTEGRATE', 'RESOLVE'},
+    'scout': {'WORK', 'INTEGRATE', 'RESOLVE'},
+    'surveyor': {'WORK'},
+    'shipwright': {'WORK', 'INTEGRATE', 'RESOLVE'},
+    'engineer': {'WORK', 'INTEGRATE', 'RESOLVE'},
 }
 CODEX_CONFIG = {
     'model_reasoning_effort': 'max', 'plan_mode_reasoning_effort': 'max',
@@ -107,7 +107,9 @@ class Case:
     agent: str = 'codex'
     model: str = 'gpt-6-astra'
     work_timeout: str = '20m'
-    children: bool = False
+    node_options: tuple[tuple[str, object], ...] = ()
+    documented_argv: tuple[str, ...] = ()
+    fixture_substitutions: tuple[tuple[str, str], ...] = ()
 
 
 def run(argv, *, cwd, env=None, check=True):
@@ -168,56 +170,155 @@ def exclusions_for(station, kept):
     return tuple('steps/' + f for f in filenames(station) if names([f])[0] not in kept)
 
 
-def documented_exclusions(readme):
-    """Parse literal exclusion arguments; do not execute documentation as shell."""
-    cuts = []
+def documented_recipes(station, readme):
+    """Parse complete init recipes and flag-only fragments without shell execution.
+
+    Only named fixture inputs and explicit resource placeholders are replaced.
+    Literal route, resource, timeout, and selection flags reach Node.init; an
+    unsupported flag is an error rather than silently disappearing from a case.
+    """
+    recipes = []
+    booleans = {'--local': ('local', True), '--blind': ('blind', True),
+                '--sealed': ('sealed', True), '--no-sync': ('sync', False)}
+    converters = {
+        '--agent': str, '--model': str, '--effort': str, '--step-timeout': str,
+        '--max-depth': int, '--max-children': int, '--max-descendants': int,
+        '--max-cost': float, '--reserve-budget': str, '--max-iters': int,
+        '--timeout': str, '--iter-timeout': str,
+    }
+    placeholders = {
+        ('--max-cost', 'CAP'): '10', ('--reserve-budget', 'RESERVE'): '1',
+        ('--max-iters', 'ITERATIONS'): '1', ('--timeout', 'RUN_LIMIT'): '1h',
+    }
     pattern = r'^[ \t]*```(?:sh|shell|bash|zsh)?[ \t]*\n(.*?)^[ \t]*```'
     for fence in re.finditer(pattern, readme, re.M | re.S):
         block = fence.group(1).replace('\\\n', ' ')
         for line in block.splitlines():
-            if '--exclude' not in line:
-                continue
             words = shlex.split(line, comments=True)
-            cut = []
-            for i, word in enumerate(words):
-                if word == '--exclude':
-                    cut.append(words[i + 1])
-                elif word.startswith('--exclude='):
-                    cut.append(word.split('=', 1)[1])
-            assert cut and len(cut) == len(set(cut)), line
-            assert all(re.fullmatch(r'steps/\d{2}-[A-Z_]+\.md', p) for p in cut), cut
-            if tuple(cut) not in cuts:
-                cuts.append(tuple(cut))
-    return cuts
+            if not words:
+                continue
+            full_command = words[:3] == ['fractal', 'node', 'init']
+            if not full_command and not words[0].startswith('--'):
+                continue
+            arguments = words[3:] if full_command else words[:]
+            substitutions = []
+            if full_command:
+                assert arguments and arguments[0] == 'TASK', (station, line)
+                substitutions.append(('TASK', 'unique dormant fixture name'))
+                arguments.pop(0)
+            cut, options, values, seen = [], {}, {}, set()
+            index = 0
+            while index < len(arguments):
+                word = arguments[index]
+                index += 1
+                flag, equals, value = word.partition('=')
+                assert flag == '--exclude' or flag not in seen, (station, 'Repeated documented flag', flag)
+                seen.add(flag)
+                if flag in booleans:
+                    assert not equals, (station, word)
+                    key, converted = booleans[flag]
+                else:
+                    assert flag in converters or flag in ('--exclude', '--set', '--template', '--values', '--pin'), (
+                        station, 'Unsupported documented flag', flag)
+                    if not equals:
+                        assert index < len(arguments), (station, 'Missing flag value', flag)
+                        value = arguments[index]
+                        index += 1
+                    assert value and not value.startswith('--'), (station, 'Missing flag value', flag)
+                    if flag == '--exclude':
+                        cut.append(value)
+                        continue
+                    if flag == '--set':
+                        parsed = tomllib.loads(value)
+                        assert set(parsed) == {'work_timeout'} and isinstance(parsed['work_timeout'], str), (
+                            station, 'Unsupported documented template value', value)
+                        assert not values, (station, 'Repeated work_timeout', line)
+                        values.update(parsed)
+                        continue
+                    if flag in ('--template', '--values', '--pin'):
+                        expected = {'--template': f'campaign/stations/{station}@REF',
+                                    '--values': 'tmp/commission.toml', '--pin': 'COMMIT'}[flag]
+                        assert value == expected, (station, flag, value)
+                        assert flag != '--pin' or station == 'surveyor', (station, flag)
+                        replacements = {'--template': 'captured station template at fixture commit',
+                                        '--values': 'inert fixture commission TOML',
+                                        '--pin': 'frozen fixture subject commit'}
+                        substitutions.append((word if equals else f'{flag} {value}', replacements[flag]))
+                        continue
+                    replacement = placeholders.get((flag, value))
+                    if replacement is not None:
+                        substitutions.append((f'{flag}={value}', f'{flag}={replacement}'))
+                        value = replacement
+                    key = flag[2:].replace('-', '_')
+                    converted = converters[flag](value)
+                assert key not in options, (station, 'Repeated documented flag', flag)
+                options[key] = converted
+            if full_command:
+                required = {'--template', '--values'}
+                if station == 'surveyor':
+                    required.update(('--pin', '--blind', '--sealed'))
+                assert required <= seen, (station, 'Incomplete documented init command', sorted(required - seen))
+            assert len(cut) == len(set(cut)), (station, line)
+            assert all(re.fullmatch(r'steps/\d{2}-[A-Z_]+\.md', path) for path in cut), cut
+            route = {key: options.pop(key) for key in ('agent', 'model', 'effort') if key in options}
+            assert station == 'surveyor' or route.get('agent', 'codex') == 'codex', (station, route)
+            recipes.append(Case(f'recipe_{len(recipes) + 1}', tuple(cut), **route,
+                                work_timeout=values.get('work_timeout', '6h'),
+                                node_options=tuple(options.items()), documented_argv=tuple(words),
+                                fixture_substitutions=tuple(substitutions)))
+    return recipes
+
+
+def validate_selection(station, excludes):
+    """Validate the station's core and coupled review module before deployment."""
+    full = {'steps/' + filename for filename in filenames(station)}
+    if not set(excludes) <= full or len(excludes) != len(set(excludes)):
+        raise ValueError(f'{station}: unknown or repeated exclusion: {excludes}')
+    kept = set(names(full - set(excludes)))
+    if not CORE[station] <= kept:
+        raise ValueError(f'{station}: excluded a core step: {kept}')
+    if 'CHALLENGE' in CHAINS[station].split():
+        if ('CHALLENGE' in kept) != ('RESOLVE' in kept):
+            raise ValueError(f'{station}: CHALLENGE and RESOLVE must be selected together')
+    return kept
 
 
 def cases_for(station, readme):
-    documented = documented_exclusions(readme)
-    assert documented, f'{station}: no executable documented exclusion recipe'
-    cases = [Case('full', children=station == 'admiral')]
-    cases.extend(Case(f'recipe_{i + 1}', cut) for i, cut in enumerate(documented))
+    documented = documented_recipes(station, readme)
+    assert documented, f'{station}: no literal documented init recipe or flag fragment'
+    cases = [Case('full'), Case('core', exclusions_for(station, CORE[station])), *documented]
     cases.append(Case('lower_astra_effort', effort='high'))
     # Capture untouched defaults separately from the 20m acceptance override.
     cases.append(Case('default_work_timeout', work_timeout='6h'))
+    cases.append(Case('node_step_timeout_override', node_options=(('step_timeout', '7m'),)))
     if station == 'crew':
         interactions = {
-            'invade_without_plan': {'PREPARE', 'INVADE', 'ATTACK', 'RESOLVE', 'COMMIT'},
-            'challenge_without_plan': {'PREPARE', 'ATTACK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
-            'plan_challenge_without_invade': {'PREPARE', 'PLAN', 'ATTACK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+            'invade_without_plan_or_resolve': {'PREPARE', 'INVADE', 'WORK', 'COMMIT'},
+            'challenge_without_plan': {'PREPARE', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+            'plan_challenge_without_invade': {'PREPARE', 'PLAN', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
         }
         for label, kept in interactions.items():
             cut = exclusions_for(station, kept)
             if not any(case.excludes == cut for case in cases):
                 cases.append(Case(label, cut))
     if station == 'surveyor':
-        cases.append(Case('fable_full', agent='claude', model='claude-fable-5-1', effort='xhigh'))
-        cases.append(Case('fable_pruned', exclusions_for(station, CORE[station]),
-                          agent='claude', model='claude-fable-5-1', effort='max'))
+        launch = next(case for case in documented
+                      if case.documented_argv[:3] == ('fractal', 'node', 'init'))
+        for effort in ('xhigh', 'max'):
+            route_flags = ('--agent=claude', '--model=claude-fable-5-1', f'--effort={effort}')
+            cases.append(Case(f'fable_{effort}', launch.excludes, agent='claude',
+                              model='claude-fable-5-1', effort=effort,
+                              work_timeout=launch.work_timeout, node_options=launch.node_options,
+                              documented_argv=(*launch.documented_argv, *route_flags),
+                              fixture_substitutions=launch.fixture_substitutions))
     for case in cases:
-        full = {'steps/' + f for f in filenames(station)}
-        assert set(case.excludes) <= full, (station, case)
-        kept = set(names(full - set(case.excludes)))
-        assert CORE[station] <= kept, (station, case, kept)
+        kept = validate_selection(station, case.excludes)
+        child_caps = {key: value for key, value in case.node_options
+                      if key in ('max_depth', 'max_children', 'max_descendants')}
+        if any(value > 0 for value in child_caps.values()):
+            assert 'INTEGRATE' in kept, (station, 'Child grant without intake', case)
+        if station == 'surveyor':
+            assert not any(child_caps.values()), ('Surveyor child grant', case)
     return cases
 
 
@@ -264,6 +365,33 @@ def assert_reading_inputs(node, captured):
         assert relative in captured, ('Reading input missing from source snapshot', relative)
         assert file_record(document) == captured[relative], ('Reading input bytes changed', relative)
     return paths
+
+
+def assert_shared_station_inputs(station_root):
+    """Keep common research behavior identical despite shifted crew filenames."""
+    research = ('admiral', 'scout', 'crew')
+    ordinary = (*research, 'engineer', 'shipwright')
+    charters = {station: (station_root / station / 'NODE.md').read_bytes().decode() for station in ordinary}
+    checks = []
+    for section, stations in (('Context', research), ('Reading', research), ('Rules', ordinary)):
+        contents = {}
+        for station in stations:
+            matches = re.findall(rf'^## {section}[ \t]*\n(.*?)(?=^##[ \t]+|\Z)',
+                                 charters[station], re.M | re.S)
+            assert len(matches) == 1, (station, 'Expected one charter section', section)
+            contents[station] = matches[0]
+        assert len(set(contents.values())) == 1, ('Shared charter section differs', section, stations)
+        checks.append({'section': section, 'stations': list(stations),
+                       'sha256': hashlib.sha256(contents[stations[0]].encode()).hexdigest()})
+    for step_name in ('PREPARE', 'INTEGRATE', 'CHALLENGE', 'RESOLVE', 'COMMIT'):
+        contents = {}
+        for station in research:
+            filename = next(filename for filename in filenames(station) if names([filename])[0] == step_name)
+            contents[station] = (station_root / station / 'steps' / filename).read_bytes()
+        assert len(set(contents.values())) == 1, ('Shared research step differs', step_name, research)
+        checks.append({'step': step_name, 'stations': list(research),
+                       'sha256': hashlib.sha256(contents[research[0]]).hexdigest()})
+    return checks
 
 
 def isolate_environment():
@@ -422,10 +550,12 @@ def main():
     if args.fractal_source:
         sys.path.insert(0, str(args.fractal_source.resolve()))
     import fractal
-    from fractal.core import template
+    from fractal.core import pricing, template
     from fractal.core.agent import Agent
+    from fractal.core.config import parse_reserve_budget
     from fractal.core.loop import Loop, StepResult
     from fractal.core.node import Node
+    from fractal.util import parse_duration_seconds
     import tomli_w
 
     module_path = Path(fractal.__file__).resolve()
@@ -464,12 +594,15 @@ def main():
         'dependencies': {},
         'fractal_consumer_hashes': {}, 'checks': [], 'deployments': [],
         'limits': [
-            'No live provider, model availability, auth, pricing, or model behavior tested.',
+            'No live provider, model availability, auth, or model behavior tested; cost-capped Codex recipes read the local pricing cache recorded in dependencies.',
             'No mathematical correctness, tier, or independent verification established.',
             'No corpus battery runs: actual hook shell flow is exercised with a recording tools stub.',
             'Setup uses controlled PATHs and cache-marker fixtures, not real dependencies or usable compiled caches.',
             'Setup checks explicit step agents; whole-node Fable Surveyor binary availability belongs to owner preflight.',
             'Documented recipes and named extra interactions are tested, not arbitrary subsets.',
+            'Literal recipe flags reach dormant init; named task/input/resource placeholders are recorded substitutions.',
+            'CHALLENGE/RESOLVE selection is a station-validator preflight check, not a Fractal runtime restriction.',
+            'Step timeout replacement is dispatched; run/iteration deadlines and monetary enforcement need real-loop tests.',
             'Reading input bytes are available; reading compliance and pruning duties need review.',
             'Session continuity, separation and reset require separate real-loop tests; dispatch capture does not resume sessions.',
             'Pin validation is not filesystem isolation, nor validation of a free-form commission.',
@@ -487,9 +620,15 @@ def main():
         receipt['dependencies'][distribution] = {
             'version': version, 'module': spec.origin if spec else None,
         }
+    # Codex steps under a cost cap consult fractal.core.pricing before dispatch, so a
+    # missing model rate fails a capped recipe here without any provider involved.
+    pricing_cache = Path(pricing._PRICING_CACHE).expanduser()
+    receipt['dependencies']['pricing_cache'] = {
+        'path': str(pricing_cache), 'sha256': digest(pricing_cache) if pricing_cache.is_file() else None,
+    }
     receipt['wiki_executable'] = shutil.which('wiki')
     for relative in ('core/template.py', 'core/render.py', 'core/node.py', 'core/loop.py',
-                     'core/agent.py', 'impl/codex.py', 'impl/claude.py', '_scripts/init.sh'):
+                     'core/agent.py', 'core/pricing.py', 'impl/codex.py', 'impl/claude.py', '_scripts/init.sh'):
         receipt['fractal_consumer_hashes'][relative] = digest(package / relative)
     fractal_git = run(['git', 'rev-parse', 'HEAD'], cwd=package, check=False)
     if fractal_git.returncode == 0:
@@ -536,8 +675,10 @@ def main():
             """Use real discovery/dispatch, stopping before the provider process."""
 
             def _launch(self, step, prompt, *, agent, budget):
+                budget_arg = budget if agent.enforces_budget else None
                 invocation = agent.invocation(
                     prompt, model=self._step_model, effort=self._step_effort,
+                    budget=budget_arg,
                     env=self._agent_env(self._step_label),
                 )
                 env = invocation.env or {}
@@ -549,6 +690,10 @@ def main():
                 assert env['ITER_REF'] == sha
                 assert env['STEP_DETACHED'] == str(self._step_detached).lower()
                 assert env['STEP_MODEL'] == self._step_model
+                assert env['STEP_TIMEOUT_SECONDS'] == str(self._step_timeout_effective)
+                assert env['STEP_BUDGET'] == (f'{budget:.6g}' if budget is not None else '')
+                for key in ('max_depth', 'max_children', 'max_descendants'):
+                    assert env[key.upper()] == str(self.node.config.get(key)), (key, env[key.upper()])
                 assert invocation.cwd == self.node.worktree
                 if agent.name == 'codex':
                     assert argv[argv.index('-m') + 1] == self._step_model
@@ -558,6 +703,10 @@ def main():
                     assert argv[argv.index('--model') + 1] == self._step_model
                     assert argv[argv.index('--effort') + 1] == self._step_effort
                     assert argv[argv.index('--settings') + 1] == str(self.node.node_dir / '.claude/settings.json')
+                    if budget_arg is not None:
+                        assert float(argv[argv.index('--max-budget-usd') + 1]) == budget_arg
+                    else:
+                        assert '--max-budget-usd' not in argv
                 assert agent.provider is None
                 assert not any(key in arg for key in NATIVE_ONLY for arg in argv[:-1])
                 self.captured = {
@@ -565,6 +714,7 @@ def main():
                     'model': self._step_model, 'effort': self._step_effort,
                     'detached': self._step_detached,
                     'timeout_seconds': self._step_timeout_effective,
+                    'computed_step_budget': budget, 'native_budget_argument': budget_arg,
                     'argv_without_prompt': list(argv[:-1]),
                     'prompt_sha256': hashlib.sha256(prompt.encode()).hexdigest(),
                 }
@@ -573,6 +723,7 @@ def main():
 
         actual = sorted(p.name for p in (fixture / 'campaign/stations').iterdir() if p.is_dir())
         assert actual == sorted(CHAINS), actual
+        receipt['checks'].append({'shared_station_inputs': assert_shared_station_inputs(fixture / 'campaign/stations')})
         with ExitStack() as stack:
             for owner, method in ((Agent, 'spawn'), (Agent, 'preflight'), (Node, 'start'), (Loop, 'run')):
                 stack.enter_context(patch.object(owner, method, reject_agent_call))
@@ -585,6 +736,17 @@ def main():
                 source_dir = fixture / station_path
                 full = filenames(station)
                 assert sorted(p.name for p in (source_dir / 'steps').glob('*.md')) == full
+                if 'CHALLENGE' in CHAINS[station].split():
+                    for missing in ('CHALLENGE', 'RESOLVE'):
+                        excludes = exclusions_for(station, set(CHAINS[station].split()) - {missing})
+                        try:
+                            validate_selection(station, excludes)
+                        except ValueError as error:
+                            assert 'selected together' in str(error), str(error)
+                            receipt['checks'].append({'case': f'{station}_without_{missing.lower()}',
+                                                      'validator_rejected': str(error)})
+                        else:
+                            raise AssertionError(f'{station}: half-selected review module accepted')
                 assert json.loads((source_dir / 'config.json').read_text()) == NODE_CONFIG
                 expected_codex = {**CODEX_CONFIG}
                 if station == 'surveyor':
@@ -597,9 +759,12 @@ def main():
                 for case in cases_for(station, (source_dir / 'README.md').read_text()):
                     name = f'{station}_{case.label}'
                     kwargs = {'agent': case.agent, 'model': case.model, 'effort': case.effort, 'local': True}
-                    if case.children:
-                        kwargs.update(max_depth=1, max_children=2, max_descendants=2)
+                    kwargs.update(case.node_options)
                     if station == 'surveyor':
+                        isolation = {'blind': True, 'sealed': True, 'sync': False,
+                                     'max_depth': 0, 'max_children': 0, 'max_descendants': 0}
+                        assert all(kwargs.get(key, value) == value for key, value in isolation.items()), (
+                            'Documented surveyor flag weakens frozen isolation', case)
                         kwargs.update(pin=sha, base='frozen_subject', blind=True, sealed=True, sync=False,
                                       max_depth=0, max_children=0, max_descendants=0)
                     sets = ['unused_probe="cli-wins"']
@@ -610,6 +775,10 @@ def main():
                         log = parent.init(name=name, template=f'{source_dir}@{sha}', values=values,
                                           sets=sets, exclude=list(case.excludes) or None, **kwargs)
                     deployed = Node(fixture / '.worktrees' / f'validation.{name}')
+                    if case.agent == 'codex' and kwargs.get('max_cost') is not None:
+                        assert deployed.agent().tracks_cost(case.model), (
+                            name, 'cost-capped Codex recipe needs model rates in the local pricing cache',
+                            str(pricing_cache), 'refresh with fractal.core.pricing.update()')
                     out = work / 'deployments' / name
                     out.mkdir(parents=True)
                     (out / 'init.txt').write_text(log + '\n' + stdout.getvalue())
@@ -633,6 +802,11 @@ def main():
                     template.vet_steps(bundle, agent=case.agent, provider=None, root=parent.node_dir, detached=False)
                     for key, value in NODE_CONFIG.items():
                         assert deployed.config.get(key) == kwargs.get(key, value), (name, key)
+                    for key, value in kwargs.items():
+                        if key not in ('pin', 'base'):
+                            expected_value = (parse_reserve_budget(value, kwargs.get('max_cost'))
+                                              if key == 'reserve_budget' else value)
+                            assert deployed.config.get(key) == expected_value, (name, key, expected_value)
                     assert deployed.provider_effective() is None
                     assert COMMISSION in re.sub(r'^> ?', '', (deployed.node_dir / 'NODE.md').read_text(), flags=re.M)
                     for entry in [bundle / 'NODE.md', *(bundle / 'steps').glob('*.md'),
@@ -692,11 +866,17 @@ def main():
                                           front.get('effort', case.effort), front.get('detached') == 'true')
                         actual_route = tuple(loop.captured[k] for k in ('agent', 'model', 'effort', 'detached'))
                         assert actual_route == expected_route, (name, step.path.name, actual_route)
-                        seconds = (21600 if case.work_timeout == '6h' else 1200) if step.name in WORK_STEPS[station] else 7200
-                        assert loop.captured['timeout_seconds'] == seconds, (name, step.name, loop.captured)
+                        duration = (case.work_timeout if step.name in WORK_STEPS[station]
+                                    else kwargs.get('step_timeout', NODE_CONFIG['step_timeout']))
+                        seconds = parse_duration_seconds(duration)
+                        assert seconds is not None and int(seconds) > 0, (name, step.name, duration)
+                        assert loop.captured['timeout_seconds'] == int(seconds), (name, step.name, loop.captured)
                         routes.append(loop.captured)
                     (out / 'dispatch.txt').write_text(stdout.getvalue())
                     entry = {'station': station, 'case': case.label, 'exclude': list(case.excludes),
+                             'documented_argv': list(case.documented_argv),
+                             'fixture_substitutions': dict(case.fixture_substitutions),
+                             'init_arguments': kwargs,
                              'inventory': expected, 'routes': routes, 'provenance': record,
                              'node_config': deployed.config.load(), 'node_dir': str(deployed.node_dir),
                              'named_reading_inputs_present': reading, 'hook_calls': hook_records,

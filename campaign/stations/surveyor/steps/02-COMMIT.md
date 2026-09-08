@@ -4,10 +4,12 @@ requires_approval: false
 
 ## Commit
 
-Check the whole delivered package at its paths against the report contract in
-`wiki/verification.md`, even when PLAN or REPORT is excluded. Run the relevant
-checks and distinguish mathematical findings from mechanical failures. Freeze
-the completed report and keeper evidence at the commissioned surface.
+Check the delivered package at its paths against `wiki/verification.md` for the
+commissioned product. Run relevant checks on the final report and keeper bytes,
+distinguishing mathematical findings from mechanical failures. Freeze the
+completed report, exact subject, and keeper evidence at the commissioned
+surface, with the inputs and rerun instructions needed for the parent to
+preserve and adopt them under `campaign/guides/verification.md`.
 
 Run `fractal commit "<summary>"` only when the commission grants commit
 authority and every read and write its hook performs lies within your allowed

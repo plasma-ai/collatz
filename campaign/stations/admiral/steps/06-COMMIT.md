@@ -4,21 +4,30 @@ requires_approval: false
 
 ## Commit
 
-Inspect the final argument, its standing, scope, and essential evidence,
-accounting for every unresolved finding. Refresh the messages and the child
-census; take in a late return only once it has settled, leave the rest pending
-with an owner, and repeat the checks it affects. Keep the map pages current:
-`collatz/research/frontiers.md`, `collatz/research/verification_obligations.md`,
-and `collatz/library/reading_routes.md`.
+Inspect the actual final deliverable for mathematical consistency, honest
+standing, allowed scope, unresolved findings, and essential evidence. Refresh
+permitted messages and child status; handle eligible late returns under the
+intake procedure, account for useful residual work and relevant descendants,
+and settle known owned writers before final checks. Compose accepted late
+returns with their qualifications intact and repeat WORK's affected checks.
+Substantial unfinished composition remains an exact obligation with a named
+authorized next owner, including the parent/operator for returns after the
+final seat; delivery is not a new research project.
 
-Inspect the owned diff for scope and runtime leaks. Regenerate the affected
-views and run the relevant claim evidence, then make the authorized commit
-with `fractal commit "<summary>"` and inspect its result and hook rewrites;
-`bash "$NODE_DIR/scripts/test.sh"` validates without committing. Without
-commit authority, deliver only the permitted private output; never bypass a
-denial or manufacture edits to obtain a commit.
+Reconcile affected authored maps within the commission's write scope:
+`collatz/research/frontiers.md`,
+`collatz/research/verification_obligations.md`, and
+`collatz/library/reading_routes.md`. Refer out-of-scope changes to the named
+parent/operator. Regenerate affected views, the ledger before the mathematics
+wiki after claim changes, and run the evidence the changes touch on the final
+candidate. Late changes invalidate affected checks.
 
-Record the commit result and every pending obligation in the checkpoint. Finish
-with `fractal node finish --reason="<delivered outcome>"` only when the
-deliverable, the child dispositions, and the checked commit or handoff are
-complete; otherwise hand off without claiming success.
+With project commit authority, run `fractal commit "<summary>"` and inspect
+its result, the final diff, and any hook rewrites; resolve failures and redo
+the checks that later changes affect. Use `bash "$NODE_DIR/scripts/test.sh"`
+for validation without a commit. Without that authority, deliver only the
+allowed private output. Record the checked revision or handoff and every
+pending obligation in the checkpoint, and report through the commissioned
+channel. Finish with `fractal node finish --reason="<delivered outcome>"` only
+when the deliverable, the child disposition, and the checked commit or handoff
+are complete; otherwise continue useful work within the allowance.

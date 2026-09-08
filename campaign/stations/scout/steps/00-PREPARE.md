@@ -4,20 +4,21 @@ requires_approval: false
 
 ## Prepare
 
-Recover the commission, the checkpoint, and the git state of this worktree:
-tracked and untracked changes, any interrupted operation, and other authors'
-work, which you preserve. Read the instruction changes and mathematical deltas
-that affect the current question; do not reread the whole corpus when nothing
-changed.
+Read the checkpoint, then the commission and current product, sketch, or
+bounded task. Resolve or abort interrupted Git operations before mathematical
+work; preserve dirty work and other authors' changes, and do not use a clean
+reset as routine recovery. Inspect authorized upstream revisions before intake
+under the operations and runtime procedures. Take in early child returns
+already settled and committed under the same intake procedure, accounting for
+relevant descendants, useful residual work, and live writers. Complete the
+intake procedure's required merge checks here before later steps resume; WORK
+owns the subsequent mathematical composition and its affected checks. Read
+consequential child artifacts to distinguish a difficult live attack from
+failure; silence and a completion label establish neither the result nor its
+mathematics.
 
-Inspect authorized upstream commits before taking them in under
-`campaign/guides/operations.md` and `campaign/guides/runtime.md`; never merge an
-uninspected revision or discard uncommitted work to ease intake. Take in already
-settled, committed child returns under the same procedure and, where children
-exist, take a census of their status and obligations. Read permitted messages
-and inspect the artifacts they cite rather than trusting a summary.
-
-Identify what a useful scouting result could change: a reachable target, a
-discriminating uncertainty, a source theorem with a plausible application, or an
-obstruction worth testing. Refresh the checkpoint with the frontier and the next
-question.
+Read permitted messages, including unanswered artifact-reading requests, and
+reconcile stop directives and changed premises. Read deltas since the
+checkpoint rather than the whole corpus, then refresh it with the inputs,
+child census, and unresolved findings WORK receives. Productive work needs no
+new plan when nothing material changed.

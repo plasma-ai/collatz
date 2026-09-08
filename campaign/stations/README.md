@@ -8,12 +8,12 @@ needs. See [role selection](../guides/stations.md) and
 
 | Station | Purpose | Core steps | Optional modules |
 | --- | --- | --- | --- |
-| [admiral](admiral/README.md) | Direct and integrate research. | PREPARE, DIRECT, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
-| [scout](scout/README.md) | Discover and probe routes. | PREPARE, SURVEY, SYNTHESIZE, COMMIT | PLAN, PROBE, INTEGRATE, CHALLENGE |
-| [crew](crew/README.md) | Sustain an attack. | PREPARE, ATTACK, COMMIT | PLAN, INVADE, INTEGRATE, CHALLENGE, RESOLVE |
-| [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, EXAMINE, COMMIT | PLAN, REPORT |
-| [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, FORMALIZE, REVISE, COMMIT | TRANSLATE, PLAN, INTEGRATE, CHALLENGE |
-| [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, EXERCISE, REVISE, COMMIT | SPECIFY, PLAN, BUILD, INTEGRATE, RUN, CHALLENGE |
+| [admiral](admiral/README.md) | Own a combined research decision and its interfaces. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [scout](scout/README.md) | Establish a supported research choice, source finding, or precise obstruction. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [crew](crew/README.md) | Sustain an argument and improve its editable sketch. | PREPARE, WORK, COMMIT | PLAN, INVADE, INTEGRATE, CHALLENGE, RESOLVE |
+| [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, WORK, COMMIT | None |
+| [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
 
 Dedicated formalization is a Shipwright assignment after independent examination
 of the argument being encoded, without a mandatory tier-promotion queue.
@@ -49,21 +49,27 @@ charter carries a column-zero `pin: {{ pin }}` line that init renders from the
 flag and validates, so a missing or stale pin fails before any spend.
 
 The one template default is `work_timeout = "6h"` in `_template.toml`, the
-ceiling on the substantive steps. Lower it at launch with
-`--set 'work_timeout="4h"'` for a smaller commission. No populated commission is
-a template default. Fractal renders Jinja once: commission text containing
+ceiling on WORK, INTEGRATE, RESOLVE, and crew's INVADE. Adjust it under the
+commission with, for example, `--set 'work_timeout="4h"'`. The other steps use
+the preset node `step_timeout = "2h"` or the actual `--step-timeout` override.
+At those defaults, every core sums to 10h; the full admiral, scout, engineer,
+and shipwright chains sum to 26h, crew to 32h, and surveyor to 10h. These are
+possible ceiling sums, not expected runtimes or spending allowances; run and
+iteration limits still cap every step. Size actual allowances under the
+[cost guidance](../guides/commissioning.md). No populated commission is a
+template default. Fractal renders Jinja once: commission text containing
 braces remains literal. The node's recorded `_template.toml` retains the source
 revision, selection, and resolved values in private node state.
 
 ## Routing
 
-Astra (Codex, `gpt-6-astra`, `max`) owns every substantive step of every
-station, and the node agent is never overridden in the five mixed stations.
-Fable (`claude-fable-5-1`) is pinned in step frontmatter only: PLAN and the
-research CHALLENGE of admiral, scout, and crew run at `xhigh`, and crew's INVADE
-runs at `max`. Shipwright and engineer run CHALLENGE as Astra in a fresh thread
-(`detached: true`) with a short step-specific reading list. The surveyor runs
-every step on the node route.
+Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station, and the
+node agent is never overridden in the five mixed stations. Fable
+(`claude-fable-5-1`) is pinned in step frontmatter only: PLAN in all five mixed
+stations and the research CHALLENGE of admiral, scout, and crew run at `xhigh`,
+and crew's INVADE runs at `max`. Shipwright and engineer run CHALLENGE as Astra
+in a fresh thread (`detached: true`) with a short step-specific reading list.
+The surveyor runs every step on the node route.
 
 A node `--model` or `--effort` override moves only the Astra steps, so a bounded
 node may launch with `--effort=high`. A node `--agent` override is unsupported
@@ -86,11 +92,17 @@ optional module's keep-when test from the commission, and append
 
 Exclusions are exact template-relative paths, such as crew's
 `--exclude=steps/05-CHALLENGE.md`, never globs. Do not exclude the whole steps
-directory: the package fallback steps may then seed. The surviving steps own the
-omitted step's duties, so no rewritten successor prompt is needed, and an
-unresolved finding from an earlier iteration survives the removal of the step
-that raised it. Compose before launch or at a fully stopped boundary; see
-[templates](../guides/templates.md) for changing a deployed node.
+directory: the package fallback steps may then seed. WORK owns the complete
+ordinary product, including its construction, interpretation, checks, and
+reporting; it consumes applicable advice and early intake. Keep CHALLENGE and
+RESOLVE together for a named consequential concern, or exclude both. Crew's
+INVADE can stand without PLAN or RESOLVE. INTEGRATE owns the semantic
+composition and affected checks of its selected returns. An unresolved finding
+from an earlier iteration survives removal of the step that raised it. Compose
+before launch or at a fully stopped boundary; see
+[templates](../guides/templates.md) for changing a deployed node. A source step
+inventory change or renumbering requires fresh init: reseed can leave obsolete
+same-width filenames alongside the new chain.
 
 ## Check the deployed instructions
 
@@ -107,6 +119,9 @@ CHALLENGE reads only the list in its own step. Root `AGENTS.md` is loaded by
 both harnesses. The shared documents live outside the bundle, so selecting a
 template at another revision does not select that revision's guidance: confirm
 the named files exist at the child's fork and record both revisions privately.
+For surveyor, inspect instruction and environment revisions separately from the
+frozen subject pin. Its commissioned read set, isolation, permitted hooks, and
+private handoff govern instead of generic intake, messages, or broad gates.
 These templates assume project `.`.
 
 Codex presets disable approval prompts and memories, enable experimental context

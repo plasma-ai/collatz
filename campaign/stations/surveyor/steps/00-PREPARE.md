@@ -9,7 +9,9 @@ Recover the commission and, on a continuing or resuming iteration, read
 as neither author of nor collaborator on the subject, the frozen revision
 against the rendered `pin:` line in the charter, the repository-relative
 subject paths, the allowed supporting reads, and the commissioned output
-surface. A grading commission also pins the report and its checks.
+surface. Check the commissioned instruction and environment sources too. A
+grading commission also pins the report and its checks and requires eligibility
+distinct from both the subject author and the reviewer.
 
 Inspect your subscription table with
 `fractal radio subs --json --path="$WORKTREE_DIR"`; an empty table supports

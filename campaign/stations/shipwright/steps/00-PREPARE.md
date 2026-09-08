@@ -4,7 +4,7 @@ requires_approval: false
 
 ## Prepare
 
-Recover the commission, the argument to be encoded, the current correspondence
+Recover the frontier, commission, argument to be encoded, current correspondence
 and its sources, and the independent assessment that covers the argument. Check
 that coverage against the actual subject: its conditional assumptions, its
 intended scope, and whether the promised kernel scope is a whole statement or a
@@ -13,8 +13,9 @@ work.
 
 Inspect the Git state and any recovery residue before writing; preserve owned
 dirty work and other authors' changes, and settle real conflicts first. Bring
-in inspected upstream commits and already-settled committed child returns
-under the intake procedure, and read permitted messages. Another tree's dirty
-state is neither an upstream commit nor read authority.
+in inspected authorized upstream commits and already-settled committed child
+returns under the intake procedure, and read permitted messages. Another tree's
+dirty state is neither an upstream commit nor read authority.
 
-Refresh the checkpoint.
+Refresh the checkpoint with the next construction decision and any intake that
+WORK must compose. WORK establishes unfinished clause correspondence.

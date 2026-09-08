@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Launch-environment checks: the shared tools, the agent binaries the deployed
-# steps route to, and the compiled Lean cache a Lean-touching commit will
+# steps route to, and the compiled Lean cache any full Lean validation will
 # need (a source-only mathlib checkout is not a cache).
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 for tool in python tools wiki pre-commit lake; do
@@ -19,5 +19,5 @@ for agent in $(grep -h '^agent:' "$SCRIPT_DIR"/../steps/*.md 2>/dev/null | awk '
 done
 if [ ! -f lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean ] \
     && [ ! -f lean/.lake/packages/mathlib/.lake/build/lib/Mathlib.olean ]; then
-    echo "lean/.lake is cold: set clone_dirs=lean/.lake on the root node or run 'lake exe cache get' in lean/ before a Lean-touching commit" >&2
+    echo "lean/.lake is cold: set clone_dirs=lean/.lake on the root node or run 'lake exe cache get' in lean/ before Lean validation, including child intake or an initial commit without a matching validation receipt" >&2
 fi

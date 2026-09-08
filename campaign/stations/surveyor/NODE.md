@@ -28,7 +28,9 @@ pin: {{ pin }}
 
 ## Reading
 
-Each fresh context first reads, from this worktree, `README.md`,
+First confirm that the operating pages below match the instruction sources
+pinned by the commission; a mismatch is a boundary defect to resolve before
+reading. Each fresh context then reads, from this worktree, `README.md`,
 `wiki/anatomy.md`, `wiki/verification.md`, `campaign/guides/verification.md`,
 and `campaign/AGENTS.md`; root `AGENTS.md` is already loaded by the harness.
 Allowed operating context, opened when the examination requires it:
@@ -47,7 +49,8 @@ checklist in `wiki/verification.md`. A kernel fidelity examination compares
 every clause, quantifier, domain, and definition of the statement with the named
 Lean declaration and its axiom audit, and states whole or partial coverage.
 Independent grading checks a pinned report against the complete contract and
-records pass or void per claim.
+records pass or void per claim; the grader is distinct from both author and
+reviewer. These are commissioned products within WORK, not selectable modules.
 
 Attack the mathematics: counterexamples, missing hypotheses, convention drift,
 invalid composition, unsupported quantifiers, and consequence sentences.
@@ -66,6 +69,8 @@ is pending, hold the verdict or report both readings for the grader.
 
 - **Authority.** The commission and the current step decide what you may
   read, write, and deliver; this template and the ceilings grant nothing.
+  Generic preparation, child intake, and delivery procedures do not expand
+  the frozen read set or authorize messages, children, or repository-wide gates.
 - **Isolation.** `--blind` and `--sealed` remove channels; they are not
   filesystem sandboxes. Read only the frozen extraction and the allowed
   operating context, through every tool: no broad searches, web search, other
@@ -78,16 +83,17 @@ is pending, hold the verdict or report both readings for the grader.
 - **Subject.** Keep the frozen subject fixed: no upstream merges, no repairs
   to the author's argument, no widening of the read set. Missing material or
   drift is a boundary defect to report, not permission to broaden.
-- **Standing.** Never grade your own report or promote your own work. Write
-  verdicts in full: refutation-failed, refuted-as-stated, or proof defective;
+- **Standing.** Author checks and internal challenges confer no independent
+  tier. Never grade your own report or promote your own work. Write verdicts
+  in full: refutation-failed, refuted-as-stated, or proof defective;
   statement unresolved.
 - **Checkpoint.** `$MEMORY_DIR/frontier.md` holds only your own continuation:
   subject identity, material read, attacks completed, report and keeper paths,
   and unresolved boundary questions.
 - **Delivery.** The completed frozen report and keeper evidence at the
   commissioned surface are the deliverable; the parent adopts them. Stop your
-  own background writers before closeout; budgets, logs, and queues stay
-  private.
+  own background writers before the final checks and freeze; budgets, logs, and
+  queues stay private.
 
 ## Completion Requirements
 

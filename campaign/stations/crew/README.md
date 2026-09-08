@@ -2,16 +2,18 @@
 
 Own a sustained mathematical attack and its editable proof sketch: derive,
 construct, compute, and use early Lean to advance the argument, and replace the
-decomposition when the mathematics warrants it. Choose scout when the route is
-still to be found, admiral when several workers need direction and intake,
-shipwright for dedicated formalization of independently examined mathematics,
-and engineer for a specified computational product.
+decomposition when the mathematics warrants it within the assigned objective.
+Choose scout for a supported research choice, obstruction, or source finding;
+admiral for the combined argument and decisions of a coordinated program;
+shipwright for dedicated formalization of independently examined mathematics;
+and engineer for a specified computational product. Crew can scout and
+coordinate bounded children when its actual attack needs them.
 
 Supply one literal `commission` string through a private TOML values file (see
 [station inputs](../README.md) and
 [commissioning](../../guides/commissioning.md)). The template's one default is
-`work_timeout = "6h"`, the ceiling on the substantive steps; lower it at launch
-with `--set 'work_timeout="4h"'`.
+`work_timeout = "6h"`, adjustable under the commission with, for example,
+`--set 'work_timeout="4h"'`.
 
 ## Steps
 
@@ -20,32 +22,52 @@ with `--set 'work_timeout="4h"'`.
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-INVADE.md` | Fable max, Claude session | work_timeout | optional | a Fable construction or derivation could open the route | `--exclude=steps/02-INVADE.md` |
-| `steps/03-ATTACK.md` | Astra, node session | work_timeout | core | always | |
-| `steps/04-INTEGRATE.md` | Astra, node session | node | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
-| `steps/05-CHALLENGE.md` | Fable xhigh, Claude session | node | optional | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
-| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | a retained CHALLENGE, INVADE, or intake must be acted on | `--exclude=steps/06-RESOLVE.md` |
+| `steps/03-WORK.md` | Astra, node session | work_timeout | core | always | |
+| `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
+| `steps/05-CHALLENGE.md` | Fable xhigh, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/06-RESOLVE.md` |
 | `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
-The core chain is PREPARE, ATTACK, COMMIT. Answer each optional module's test
-from the commission and append its flag when the answer is no; the selection
-procedure is in [commissioning](../../guides/commissioning.md).
+The core chain is PREPARE, WORK, COMMIT. Answer each optional module's test from
+the commission and append its flag when the answer is no. Keep CHALLENGE and
+RESOLVE together or exclude both. PLAN, INVADE, or intake alone does not require
+RESOLVE: WORK consumes advice, construction, early intake, and unresolved
+findings; INTEGRATE owns its selected returns and affected checks. INVADE may
+run without PLAN or the review pair. INTEGRATE admits only returns settled and
+committed at its start; later arrivals need an explicit authorized next owner.
+
+The node ceiling is the preset `step_timeout = "2h"` or its actual
+`--step-timeout` override. At the defaults the core sums to **10h** (one work
+and two node ceilings) and the full superset to **32h** (four work and four
+node ceilings). These are possible ceiling sums, not expected runtimes or
+allowances to consume; run and iteration limits still apply. A step reaching
+its ceiling ends the iteration's remaining steps; see
+[operations](../../guides/operations.md).
 
 ## Routing
 
 The node preset is Codex, `gpt-6-astra`, `max`, continuous, with `sync: false`
 and zero child caps. PLAN and CHALLENGE pin `claude` / `claude-fable-5-1` /
-`xhigh` and INVADE pins the same route at `max`, in step frontmatter. Do not
+`xhigh` and INVADE pins the same route at `max`, in step frontmatter. The Fable
+steps share the continuous Claude session within an iteration; CHALLENGE is
+internal advice, including when that session constructed earlier work. Do not
 override the node agent: `--agent=claude` would fold the Fable steps into the
 owner's session. A launch `--model` or `--effort` moves only the Astra steps,
 and a bounded node may launch with `--effort=high`.
 
+Size step and total allowances under the cost guidance in
+[commissioning](../../guides/commissioning.md).
+
 ## Recipes
 
-Each recipe names a commission shape, the retained steps, and the exact
-exclusions to append to the init command.
+Each recipe names a commission shape, retained steps, and exact flags appended
+to the authorized `fractal node init` command. Unless a child grant is stated,
+these are leaves with no children permitted or pending returns. Ceiling sums
+use the 6h work and 2h node defaults; recalculate when either ceiling changes.
 
-**Bounded repair.** A specified task with no children, no Fable turn, and no
-named inference to test. PREPARE, ATTACK, COMMIT.
+**Bounded repair.** A specified task with a clear next move, no Fable turn, and
+no named concern. WORK repairs and checks the argument or deliverable without
+inventing a sketch for a bounded task. PREPARE, WORK, COMMIT: **10h**.
 
 ```sh
 --exclude=steps/01-PLAN.md \
@@ -55,9 +77,9 @@ named inference to test. PREPARE, ATTACK, COMMIT.
 --exclude=steps/06-RESOLVE.md
 ```
 
-**Open next move.** A leaf whose next useful move is not clear from the
-commission; Astra carries the attack after Fable's plan. PREPARE, PLAN, ATTACK,
-COMMIT.
+**Open next move.** The next useful link in the attack is unclear; Astra carries
+the work after Fable's advice. No Fable construction or additional review
+concern is named. PREPARE, PLAN, WORK, COMMIT: **12h**.
 
 ```sh
 --exclude=steps/02-INVADE.md \
@@ -66,19 +88,64 @@ COMMIT.
 --exclude=steps/06-RESOLVE.md
 ```
 
-**Stuck route.** A route where a Fable construction or derivation could open
-the way; RESOLVE follows through on the handoff. PREPARE, PLAN, INVADE, ATTACK,
-RESOLVE, COMMIT.
+**Fable construction with a clear next move.** A Fable construction or
+derivation could open the route, and the commission already specifies the useful
+move. WORK adopts, repairs, or replaces the construction and checks the
+resulting argument; no separate review concern is named. PREPARE, INVADE, WORK,
+COMMIT: **16h**. INVADE requires neither PLAN nor RESOLVE.
+
+```sh
+--exclude=steps/01-PLAN.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
+```
+
+**Stuck route with an open next move.** Fable advice can identify the next
+useful construction, and Fable's derivation could open the route. WORK owns the
+construction's follow-through; no separate review concern is named. PREPARE,
+PLAN, INVADE, WORK, COMMIT: **18h**.
 
 ```sh
 --exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
-**Probes and a named inference.** The commission grants bounded child probes
-and names a pivotal inference to test; launch with the child caps it grants.
-PREPARE, PLAN, ATTACK, INTEGRATE, CHALLENGE, RESOLVE, COMMIT.
+**Attack with bounded child probes.** The next useful move is clear and the
+commission explicitly grants two disjoint bounded child probes, supervision,
+and intake resources. No Fable construction or review concern is named. WORK
+composes early returns; INTEGRATE handles eligible later returns. PREPARE, WORK,
+INTEGRATE, COMMIT: **16h**. Set the child ceilings to this actual grant:
 
 ```sh
+--max-depth=1 --max-children=2 --max-descendants=2 \
+--exclude=steps/01-PLAN.md \
+--exclude=steps/02-INVADE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
+```
+
+**Child probes with a named inference to challenge.** The commission explicitly
+grants two disjoint bounded probes, supervision, and intake resources. The next
+useful allocation is unclear, so PLAN advises. It names a consequential
+inference in the combined argument for internal CHALLENGE and RESOLVE; no Fable
+construction is needed. PREPARE, PLAN, WORK, INTEGRATE, CHALLENGE, RESOLVE,
+COMMIT: **26h**.
+
+```sh
+--max-depth=1 --max-children=2 --max-descendants=2 \
 --exclude=steps/02-INVADE.md
+```
+
+**Named concern in a solo attack.** The next move is clear and the commission
+names a consequential inference or claimed escape from an obstruction for
+another perspective. WORK produces the actual argument; CHALLENGE tests that
+concern and RESOLVE owns the response. PREPARE, WORK, CHALLENGE, RESOLVE,
+COMMIT: **18h**.
+
+```sh
+--exclude=steps/01-PLAN.md \
+--exclude=steps/02-INVADE.md \
+--exclude=steps/04-INTEGRATE.md
 ```

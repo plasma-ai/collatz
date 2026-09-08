@@ -1,16 +1,18 @@
 # scout
 
-Discover, probe, and synthesize directions that could change a mathematical
-research decision: routes, constructions, source applications, and scoped
-obstructions, with an editable sketch once a lead becomes an attack. Choose crew
-for a sustained attack on an established target, surveyor for independent
-examination, and engineer for a specified computational product.
+Discover and test mathematics that supports a research choice, a precise
+obstruction, or a source finding. Scout can follow a discovery into proof
+construction within the assigned objective, maintaining an editable sketch once
+the work becomes a sustained attack. As initial selection guidance, choose crew
+for an established sustained attack, admiral for a coordinated research program,
+surveyor for independent examination, and engineer for a specified computational
+product. A developing scout investigation can continue in the same station.
 
 Supply one literal `commission` string through a private TOML values file (see
 [station inputs](../README.md) and
 [commissioning](../../guides/commissioning.md)). The template's one default is
-`work_timeout = "6h"`, the ceiling on the substantive steps; lower it at launch
-with `--set 'work_timeout="4h"'`.
+`work_timeout = "6h"`, adjustable under the commission with, for example,
+`--set 'work_timeout="4h"'`.
 
 ## Steps
 
@@ -18,68 +20,103 @@ with `--set 'work_timeout="4h"'`.
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
-| `steps/02-SURVEY.md` | Astra, node session | work_timeout | core | always | |
-| `steps/03-PROBE.md` | Astra, node session | work_timeout | optional | a computation, search, or exploratory Lean could decide the question | `--exclude=steps/03-PROBE.md` |
-| `steps/04-INTEGRATE.md` | Astra, node session | node | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
-| `steps/05-CHALLENGE.md` | Fable xhigh, Claude session | node | optional | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
-| `steps/06-SYNTHESIZE.md` | Astra, node session | work_timeout | core | always | |
-| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
+| `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
+| `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
+| `steps/04-CHALLENGE.md` | Fable xhigh, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/04-CHALLENGE.md` |
+| `steps/05-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/05-RESOLVE.md` |
+| `steps/06-COMMIT.md` | Astra, node session | node | core | always | |
+
+The core chain is PREPARE, WORK, COMMIT. Select CHALLENGE and RESOLVE together
+or exclude both. WORK consumes advice and early intake; INTEGRATE owns its
+selected returns and affected checks. PLAN or intake alone does not require
+RESOLVE. Investigation, probing, interpretation, and a coherent result remain
+duties of WORK in every composition.
+
+The node ceiling is the preset `step_timeout = "2h"` or its actual
+`--step-timeout` override. The default core sums to 10h (one work and two node
+ceilings); the full superset sums to 26h (three work and four node ceilings).
+These are possible ceiling sums, not expected runtimes or allowances to consume;
+run and iteration limits still apply. A step reaching its ceiling ends the
+iteration's remaining steps; see [operations](../../guides/operations.md).
 
 ## Routing
 
-The preset in `config.json` runs the node as Codex `gpt-6-astra` at `max`, with
-sync off and no descendants until the commission grants them; every Astra step
-inherits that route. PLAN and CHALLENGE pin Claude `claude-fable-5-1` at
-`xhigh` in their own frontmatter. Never override the node agent at launch:
-`--agent` would fold the Fable steps into the owner's session. A launch
-`--model` or `--effort` moves only the Astra steps; a bounded node may launch
-with `--effort=high`.
+The node preset is Codex `gpt-6-astra` at `max`, continuous, `sync: false`,
+with zero child allowances; Astra owns every substantive step. PLAN and
+CHALLENGE pin `claude` / `claude-fable-5-1` / `xhigh` in their frontmatter
+and share their continuous Claude session within an iteration. Never override
+the node agent: `--agent` would fold the Fable steps into the owner's session.
+A launch `--model` or `--effort` moves only the Astra steps; a bounded node may
+launch with `--effort=high`.
+
+Size step and total allowances under the cost guidance in
+[commissioning](../../guides/commissioning.md).
 
 ## Recipes
 
-Each recipe applies the keep-when tests above to one commission shape; append
-its flags to the `fractal node init` command in
-[commissioning](../../guides/commissioning.md).
+Each recipe names a commission shape, the retained steps, and the exact flags to
+append to the authorized `fractal node init` command. Unless a recipe grants
+children explicitly, these are leaves with no children permitted or pending
+returns. Their sums use the 6h work and 2h node defaults; recalculate when
+either ceiling changes.
 
-**Source survey.** The commission asks what a paper or a corpus area actually
-establishes and whether it applies to a target. The next move is clear, no
-computation could decide the question, no children are permitted, and no
-pivotal inference is named. PREPARE, SURVEY, SYNTHESIZE, and COMMIT remain:
+**Source investigation.** The commission asks what a paper or corpus area
+actually establishes and whether it applies to a target. The next move is
+clear, and no separate review concern is named. WORK inspects the sources and
+supports the application or identifies its precise missing hypothesis.
+PREPARE, WORK, COMMIT: 10h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-PROBE.md \
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md
+--exclude=steps/03-INTEGRATE.md \
+--exclude=steps/04-CHALLENGE.md \
+--exclude=steps/05-RESOLVE.md
 ```
 
-**Prescribed diagnostic.** The commission supplies the inputs and the check
-whose outcome decides the question; SURVEY confirms the inputs and the
-diagnostic's applicability before PROBE runs it. PREPARE, SURVEY, PROBE,
-SYNTHESIZE, and COMMIT remain:
+**Prescribed diagnostic.** The supplied inputs and check make the next move
+clear; no separate review concern is named. WORK confirms applicability, runs
+the diagnostic, and interprets its result in the research question's units.
+PREPARE, WORK, COMMIT: 10h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md
+--exclude=steps/03-INTEGRATE.md \
+--exclude=steps/04-CHALLENGE.md \
+--exclude=steps/05-RESOLVE.md
+```
+
+**Open route comparison.** The commission asks which candidate mechanism offers
+the next useful move, and the discriminating uncertainty is not yet clear.
+PLAN advises and WORK develops and tests the candidates; no separate review
+concern is named. PREPARE, PLAN, WORK, COMMIT: 12h.
+
+```sh
+--exclude=steps/03-INTEGRATE.md \
+--exclude=steps/04-CHALLENGE.md \
+--exclude=steps/05-RESOLVE.md
 ```
 
 **Route kill.** The commission asks whether a named route escapes a recorded
-obstruction and names that inference as the pivotal one to test. PROBE searches
-for the counterexample or derivation and CHALLENGE attacks the escape claim
-before SYNTHESIZE rules. PREPARE, SURVEY, PROBE, CHALLENGE, SYNTHESIZE, and
-COMMIT remain:
+obstruction, supplies a clear next move, and names that inference as the concern
+for CHALLENGE. WORK seeks the derivation or counterexample, CHALLENGE tests the
+escape claim, and RESOLVE adjudicates and repairs the argument. Either a
+supported escape or a precise obstruction can answer the question.
+PREPARE, WORK, CHALLENGE, RESOLVE, COMMIT: 18h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/04-INTEGRATE.md
+--exclude=steps/03-INTEGRATE.md
 ```
 
 **Open discovery with delegated probes.** The commission asks for routes into an
-open target, permits children, and leaves the first move to the scout. PLAN
-advises, PROBE and the children test, and INTEGRATE takes in their returns; no
-pivotal inference is named yet. Every step but CHALLENGE remains:
+open target, leaves the first useful move unclear, and explicitly grants up
+to two child probes, depth one and two descendants, with their resources and
+supervision. PLAN advises, WORK investigates and supervises, and INTEGRATE
+composes settled returns; no separate review concern is named. PREPARE, PLAN,
+WORK, INTEGRATE, COMMIT: 18h.
 
 ```sh
---exclude=steps/05-CHALLENGE.md
+--max-depth=1 --max-children=2 --max-descendants=2 \
+--exclude=steps/04-CHALLENGE.md \
+--exclude=steps/05-RESOLVE.md
 ```

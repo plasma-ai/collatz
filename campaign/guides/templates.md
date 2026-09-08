@@ -35,12 +35,13 @@ For example, `--set 'commission="A complete authorized assignment"'` supplies a
 TOML string. Values are rendered once as literal data: a supplied string
 containing `{{ braces }}` is not evaluated again.
 
-The one real default is `work_timeout = "6h"`. Every substantive step carries
-`timeout: {{ work_timeout }}` in its frontmatter, so `--set 'work_timeout="4h"'`
-lowers the ceiling of those steps together. Steps, scripts, skills, and agent
-files are rendered before frontmatter validation, so a value can drive a ceiling
-or a route; keep such values few, defaulted only when the default is real, and
-recorded in the node's provenance.
+The one real default is `work_timeout = "6h"`. WORK, INTEGRATE, RESOLVE, and
+crew's INVADE carry `timeout: {{ work_timeout }}` in their frontmatter, so
+`--set 'work_timeout="4h"'` lowers those ceilings together. Other steps use the
+node `step_timeout` preset of 2h or its actual `--step-timeout` override. Steps,
+scripts, skills, and agent files are rendered before frontmatter validation, so
+a value can drive a ceiling or a route; keep such values few, defaulted only
+when the default is real, and recorded in the node's provenance.
 
 Jinja includes read only the same committed template bundle. They cannot reach
 `../` into a sibling station. Source-only fragments belong outside `steps/`,
@@ -95,8 +96,10 @@ node's own worktree, and check paths when using another project layout.
 Selecting a station with `@REF` does not select the repository revision of its
 reading material. Inspect and record both template and child repository
 revisions privately; `node diff` checks deployed template outputs, not the
-contents of every referenced guide. A compatible refresh includes any needed
-repository update at the stopped boundary.
+contents of every referenced guide. For surveyor, inspect instruction and
+environment revisions separately from the subject pin: the pin selects frozen
+mathematical inputs, not the checkout's guidance. A compatible refresh includes
+any permitted repository update at the stopped boundary.
 
 ## One home for each rule
 
@@ -107,8 +110,15 @@ byte-identical across admiral, scout, crew, shipwright, and engineer; the
 surveyor has its own block. Operator-facing rules (failure handling,
 composition, commit mechanics, intake) live once in these guides. A rule
 restated in a second place is a defect: fix the home and link to it. The Context
-block and the closing trailer are byte-identical across all six charters, and
-every charter reaches every step, so a step never restates them.
+block is byte-identical across the five author stations; surveyor adds its
+frozen subject pin. The closing trailer is shared by all six. Every charter
+reaches every step, so a step never restates these. Admiral, scout, and crew
+also share byte-identical Reading and Rules blocks and the complete PREPARE,
+INTEGRATE, CHALLENGE, RESOLVE, and COMMIT files; the deployment gate checks that
+equality. Their short role Instructions, Completion Requirements, WORK, and PLAN
+express different product defaults without granting different runtime authority.
+Put conditional child-commissioning reading in Reading, where the gate inspects
+its named inputs.
 
 Every consumer of a note says only that it reads `$NODE_DIR/tmp/plan.md`,
 `$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/invade.md` against its header
@@ -127,21 +137,38 @@ notes only where the station needs them. The vocabulary is fixed: Runs as is
 session", or "Astra, fresh thread"; Ceiling is "node" or "work_timeout"; Module
 is "core" or "optional". The selection procedure and the module table across all
 six stations live in [[commissioning]]; the postures behind the tests live in
-[[stations]]. Supported recipes need only values and exclusions, because the
-surviving steps own the necessary duties.
+[[stations]]. Supported recipes supply values and literal exclusions, plus
+actual resource flags when they grant children; the core owns the ordinary
+product duties.
 
-Core steps are admiral PREPARE, DIRECT, COMMIT; scout PREPARE, SURVEY,
-SYNTHESIZE, COMMIT; crew PREPARE, ATTACK, COMMIT; surveyor PREPARE, EXAMINE,
-COMMIT; shipwright PREPARE, FORMALIZE, REVISE, COMMIT; engineer PREPARE,
-EXERCISE, REVISE, COMMIT. Preparation may find no upstream change and a private
-report delivery may need no project commit; those outcomes require no artificial
-work. Individually valid cuts can still conflict: removing both BUILD and RUN is
-appropriate only when EXERCISE performs the commissioned check on a supplied
-instrument, and a supplied specification, correspondence, or pilot must apply to
-the actual current inputs. Removing RUN does not remove ordinary execution of a
-tool or checker, and a retained sufficient certificate is checked without
-replaying its discovery search. Bounded probes never silently turn a worker into
-an admiral or authorize independent review.
+All six stations keep PREPARE, WORK, and COMMIT. Surveyor has no optional
+modules. Preparation may find no upstream change, and private report delivery
+may need no project commit; those outcomes require no artificial work. WORK owns
+the complete ordinary product: research and interpretation, computational
+contract, construction and promised execution, kernel correspondence and final
+fidelity checks, or examination and report with keeper evidence, as appropriate
+to its station. Supplied specifications, correspondence, instruments, or
+certificates must apply to the actual inputs. A sufficient retained certificate
+is checked without repeating its discovery search.
+
+The four stations admiral, scout, engineer, and shipwright have the consecutive
+superset `00-PREPARE`, `01-PLAN`, `02-WORK`, `03-INTEGRATE`, `04-CHALLENGE`,
+`05-RESOLVE`, `06-COMMIT`. Crew inserts `02-INVADE` and numbers the rest through
+`07-COMMIT`; surveyor has `00-PREPARE`, `01-WORK`, `02-COMMIT`. Each basename
+has the `.md` extension. Keep CHALLENGE and RESOLVE together for a named
+consequential concern, or exclude both. PLAN advice and intake alone do not need
+RESOLVE; crew's INVADE may stand without either PLAN or RESOLVE. WORK consumes
+its construction, and INTEGRATE owns the semantic composition and affected
+checks of its selected returns. Bounded probes do not change a station's product
+default or authorize independent review.
+
+INTEGRATE remains whenever children exist, are permitted, or returns are
+pending; [[operations]] owns its selection, composition, and final-owner
+procedure. Engineer commissions distinguish a preproduction concern, whose full
+authorized execution belongs to RESOLVE once warranted, from an output-dependent
+concern, which WORK executes first. The station's
+[recipes](../stations/engineer/README.md) and [[commissioning]] describe that
+selection; accepted changes repeat affected checks and invalidated execution.
 
 ## Steps, timeouts, and sessions
 
@@ -159,12 +186,16 @@ matches the package seed. `detached: false` is omitted instead, because omission
 follows the node mode and the station `config.json` already sets it. Fable steps
 add `agent: claude`, `model: claude-fable-5-1`, and `effort: xhigh` (INVADE
 `effort: max`); the construction CHALLENGE adds `detached: true` and nothing
-else. Substantive steps add `timeout: {{ work_timeout }}`.
+else. WORK, INTEGRATE, RESOLVE, and crew's INVADE add
+`timeout: {{ work_timeout }}`.
 
 A step's `timeout:` replaces the node `--step-timeout` for that step; the run
-and iteration deadlines still cap it. The other steps keep the node ceiling. A
-ceiling bounds hangs: a step that reaches it fails; [[operations]] owns the
-failure and recovery semantics.
+and iteration deadlines still cap it. The other steps keep the node ceiling. At
+the 6h work and 2h node defaults, every core sums to 10h; the full four standard
+chains sum to 26h, crew to 32h, and surveyor to 10h. These are possible ceiling
+sums, not expected runtimes or resource grants; [[commissioning]] owns the cost
+guidance. A ceiling bounds hangs: a step that reaches it fails; [[operations]]
+owns failure and recovery.
 
 Continuous steps share a session per agent within an iteration. Retained Fable
 steps share the Claude session even when Astra steps run between them, and Astra
@@ -199,16 +230,19 @@ synthesis and corrections. Run relevant author checks after the last writes;
 this does not commission an independent audit. A private fingerprint can help
 detect subsequent changes, but neither a fingerprint nor a marker proves
 mathematical correctness. Surveyor may complete a frozen private handoff within
-its allowed read and write set. The parent preserves its report and keeper
-evidence in their durable homes before corpus adoption or tier assertion.
+its allowed read and write set. Generic intake, message reads, broad gates, and
+synchronization do not enlarge that set; only commissioned hooks and checks
+apply. The parent preserves its report and keeper evidence in their durable
+homes before corpus adoption or tier assertion.
 
 ## Change a deployed node
 
-Prefer a newly commissioned node for a new role, materially different subject,
-or changed input contract. A major chain expansion should use a new node;
-recorded exclusions can become stale when optional filenames change. Preserve
-its predecessor's useful results and unfinished work. For a compatible source
-refresh:
+Use fresh init for a source step inventory change or renumbering. Reseed leaves
+obsolete same-width step files, which can run beside the new chain; recorded
+exclusions can also become stale when optional filenames change. Prefer a newly
+commissioned node for a new role, materially different subject, or changed input
+contract. Preserve its predecessor's useful results and unfinished work. For a
+compatible source refresh:
 
 1. Stop the affected node and account for its descendants and partial work. A
    paused run retains an interrupted cursor and is not a safe structural

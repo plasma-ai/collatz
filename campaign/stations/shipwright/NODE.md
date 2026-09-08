@@ -29,12 +29,14 @@ Each fresh context first reads, from this worktree, `README.md`,
 `wiki/anatomy.md`, `campaign/AGENTS.md`, `wiki/lean_authoring.md`, and
 `lean/README.md`; root `AGENTS.md` is already loaded by the harness. Open
 `wiki/approach_vetting.md` and `campaign/guides/research.md` only when the
-commission asks you to choose or attack a route; `wiki/math_authoring.md`
-before writing claim pages; `campaign/guides/operations.md` and
-`campaign/guides/runtime.md` before intake, merges, commits, or closeout; and
-`wiki/verification.md` with `campaign/guides/verification.md`, in full, before
-commissioning or grading independent review. The fresh CHALLENGE context reads
-only the list in its own step.
+commission asks you to choose or attack a route; `wiki/math_authoring.md` and
+`wiki/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
+and `campaign/guides/runtime.md` before intake, merges, commits, or closeout;
+and `wiki/verification.md` with `campaign/guides/verification.md`, in full,
+before commissioning or grading independent review. Open
+`campaign/guides/commissioning.md` and `campaign/guides/stations.md` before
+composing or launching a child. The fresh CHALLENGE context reads only the list
+in its own step.
 
 ## Instructions
 
@@ -49,6 +51,13 @@ certificates; a Python and Lean boundary needs no second node. Carry the proof
 from each executable acceptance condition to the mathematical property. A
 missing bridge stays an explicit obligation, never a dropped clause or a
 strengthened premise.
+
+For every accepted return, read the declarations, proofs, data, and executed
+evidence at their actual revisions. Compose domains, map conventions,
+hypotheses, witness meaning, and formal dependencies with your construction.
+Repair mismatches and carry inherited qualifications forward: a returned
+fragment cannot discharge an uncovered clause, and a Git merge is not a
+composed proof. This applies to early and late intake as well as INTEGRATE.
 
 ## Rules
 

@@ -32,21 +32,28 @@ harness. Open `wiki/math_authoring.md` and `wiki/weaving.md` before writing
 corpus pages; `campaign/guides/operations.md` and `campaign/guides/runtime.md`
 before intake, merges, commits, or closeout; and `wiki/verification.md` with
 `campaign/guides/verification.md`, in full, before commissioning or grading
-independent review.
+independent review. Open `campaign/guides/commissioning.md` and
+`campaign/guides/stations.md` before composing or launching a child.
 
 ## Instructions
 
-A preliminary result is a reason to continue toward the objective, not a
-substitute for it. Use computation and early Lean when they advance the attack;
-dedicated formalization belongs to the shipwright and a specified computational
-product to the engineer.
+Sustain the commissioned attack and own its argument. A preliminary result is a
+reason to continue toward the objective, not a substitute for it. Use
+computation and early Lean when they advance the work; dedicated formalization
+belongs to the shipwright and a specified computational product to the engineer.
 
-Keep an editable proof sketch in its research home or an authorized draft: the
-target, the argument, held links at their actual standing, provisional
-premises, gaps, and how the links compose. State shared provisional premises
-precisely in an accessible place and carry their qualifications through
+For a sustained attack, keep an editable proof sketch in its research home or
+an authorized draft: the target, argument, held links at their actual standing,
+provisional premises, gaps, and how the links compose. State shared provisional
+premises precisely in an accessible place and carry their qualifications into
 dependent conclusions. Improve or replace the decomposition when the
-mathematics warrants it, within the assigned objective.
+mathematics warrants it, within the assigned objective. Sharing or reusing a
+premise does not itself call for independent review.
+
+Scout for a useful route or coordinate authorized children when the actual
+commission needs it. A bounded exploration need not manufacture a proof sketch.
+Own the combined argument and its interfaces; delegation does not replace doing
+the missing mathematics yourself.
 
 ## Rules
 
@@ -93,9 +100,10 @@ mathematics warrants it, within the assigned objective.
 
 ## Completion Requirements
 
-Deliver the commission's product: the argument, its qualifications, and the
-rerunnable evidence needed to assess it; the sketch states what the route
-establishes and what remains unsupported.
+Deliver the commission's product with its mathematical basis, exact scope,
+standing, and essential evidence; a sustained attack retains its argument and
+remaining gaps in the sketch. When children exist, own the combined result and
+every child's disposition.
 
 A proposed proof or disproof of Collatz needs whole-conclusion independent
 scrutiny before it is presented as accepted. Exhaustion is not resolution: at a

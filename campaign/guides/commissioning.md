@@ -15,8 +15,9 @@ updated: 2026-09-05T00:00:00Z
 A station supplies a superset of steps. A commission supplies the actual
 problem, authority, inputs, resources, and completion condition, and decides
 which optional modules run. Begin with one leaf when one worker can do the job;
-use an [[stations|admiral]] when coordination itself earns the effort. This
-guide commissions no work and supplies no budget.
+use an [[stations|admiral]] when ownership of a combined program decision and
+its interfaces is the useful product. This guide commissions no work and
+supplies no budget.
 
 Choose among admiral, scout, crew, surveyor, shipwright, and engineer by the
 commissioned product. Crew and scout can use early Lean and computation;
@@ -51,9 +52,9 @@ Use concise prose that a cold worker can act on. Include:
   The reporting route is also where a worker sends a review-trigger notice;
   [[operations]] explains how the parent handles one.
 - **Composition.** Name a kept or dropped module when the reason is not plain
-  from the commission itself, and name the pivotal inference when CHALLENGE is
-  kept. The surviving steps already own the omitted step's necessary duties, so
-  do not paste a replacement workflow into the commission. The parent composes
+  from the commission itself, and name the consequential concern when CHALLENGE
+  and RESOLVE are kept. The core already owns the ordinary product duties, so do
+  not paste a replacement workflow into the commission. The parent composes
   before launch or changes a deployed chain at a fully stopped boundary, under
   [[templates]].
 
@@ -86,16 +87,17 @@ Every station keeps its core steps; each optional module has a keep-when test
 answered from the commission alone and an exact exclusion flag. The procedure:
 
 1. Choose the station by its product with [[stations]].
-2. Start from the core steps: admiral PREPARE, DIRECT, COMMIT; scout PREPARE,
-   SURVEY, SYNTHESIZE, COMMIT; crew PREPARE, ATTACK, COMMIT; surveyor PREPARE,
-   EXAMINE, COMMIT; shipwright PREPARE, FORMALIZE, REVISE, COMMIT; engineer
-   PREPARE, EXERCISE, REVISE, COMMIT.
+2. Start from PREPARE, WORK, COMMIT in every station. Surveyor has no optional
+   modules. WORK owns the full ordinary product, including construction,
+   interpretation, required fidelity and execution checks, and reporting.
 3. For each optional module of that station in the table below, answer its
    keep-when test. Append the module's `--exclude=` flag for every module
-   dropped; a kept module needs no flag.
-4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on the
-   substantive steps is wrong for the commission. The node `--step-timeout`
-   bounds the other steps.
+   dropped; a kept module needs no flag. Keep CHALLENGE and RESOLVE together or
+   exclude both; no other module alone requires RESOLVE.
+4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on WORK,
+   INTEGRATE, RESOLVE, and crew's INVADE is wrong for the commission. The node
+   `step_timeout` defaults to 2h; the actual `--step-timeout` override bounds
+   the other steps.
 5. For a bounded node, add `--effort=high`; it lowers the Astra steps only and
    leaves the Fable pins alone. Never pass `--agent` to a mixed station, and use
    `--model` only for an Astra variant. The whole-node Fable surveyor in
@@ -103,43 +105,56 @@ answered from the commission alone and an exact exclusion flag. The procedure:
 6. Render without starting, then check the deployed `steps/` inventory against
    the composition and run `fractal node diff`.
 
-| Module    | Station    | Step file               | Keep when                                                             | Exclude                           |
-| --------- | ---------- | ----------------------- | --------------------------------------------------------------------- | --------------------------------- |
-| PLAN      | admiral    | `steps/01-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/01-PLAN.md`      |
-| INTEGRATE | admiral    | `steps/03-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/03-INTEGRATE.md` |
-| CHALLENGE | admiral    | `steps/04-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/04-CHALLENGE.md` |
-| RESOLVE   | admiral    | `steps/05-RESOLVE.md`   | a retained CHALLENGE or intake must be acted on                       | `--exclude=steps/05-RESOLVE.md`   |
-| PLAN      | scout      | `steps/01-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/01-PLAN.md`      |
-| PROBE     | scout      | `steps/03-PROBE.md`     | a computation, search, or exploratory Lean could decide the question  | `--exclude=steps/03-PROBE.md`     |
-| INTEGRATE | scout      | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
-| CHALLENGE | scout      | `steps/05-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
-| PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/01-PLAN.md`      |
-| INVADE    | crew       | `steps/02-INVADE.md`    | a Fable construction or derivation could open the route               | `--exclude=steps/02-INVADE.md`    |
-| INTEGRATE | crew       | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
-| CHALLENGE | crew       | `steps/05-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
-| RESOLVE   | crew       | `steps/06-RESOLVE.md`   | a retained CHALLENGE, INVADE, or intake must be acted on              | `--exclude=steps/06-RESOLVE.md`   |
-| PLAN      | surveyor   | `steps/01-PLAN.md`      | the subject does not let EXAMINE choose attacks directly              | `--exclude=steps/01-PLAN.md`      |
-| REPORT    | surveyor   | `steps/03-REPORT.md`    | EXAMINE cannot complete the report within its allowance               | `--exclude=steps/03-REPORT.md`    |
-| TRANSLATE | shipwright | `steps/01-TRANSLATE.md` | no complete clause correspondence is supplied                         | `--exclude=steps/01-TRANSLATE.md` |
-| PLAN      | shipwright | `steps/02-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/02-PLAN.md`      |
-| INTEGRATE | shipwright | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
-| CHALLENGE | shipwright | `steps/05-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
-| SPECIFY   | engineer   | `steps/01-SPECIFY.md`   | no exact contract exists                                              | `--exclude=steps/01-SPECIFY.md`   |
-| PLAN      | engineer   | `steps/02-PLAN.md`      | the next useful move is not already clear                             | `--exclude=steps/02-PLAN.md`      |
-| BUILD     | engineer   | `steps/03-BUILD.md`     | no supplied tool implements the contract                              | `--exclude=steps/03-BUILD.md`     |
-| INTEGRATE | engineer   | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                 | `--exclude=steps/04-INTEGRATE.md` |
-| RUN       | engineer   | `steps/06-RUN.md`       | a separately material production computation is commissioned          | `--exclude=steps/06-RUN.md`       |
-| CHALLENGE | engineer   | `steps/07-CHALLENGE.md` | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/07-CHALLENGE.md` |
+| Module    | Station    | Step file               | Keep when                                                              | Exclude                           |
+| --------- | ---------- | ----------------------- | ---------------------------------------------------------------------- | --------------------------------- |
+| PLAN      | admiral    | `steps/01-PLAN.md`      | the next useful move is not already clear                              | `--exclude=steps/01-PLAN.md`      |
+| INTEGRATE | admiral    | `steps/03-INTEGRATE.md` | children exist, are permitted, or returns are pending                  | `--exclude=steps/03-INTEGRATE.md` |
+| CHALLENGE | admiral    | `steps/04-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
+| RESOLVE   | admiral    | `steps/05-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/05-RESOLVE.md`   |
+| PLAN      | scout      | `steps/01-PLAN.md`      | the next useful move is not already clear                              | `--exclude=steps/01-PLAN.md`      |
+| INTEGRATE | scout      | `steps/03-INTEGRATE.md` | children exist, are permitted, or returns are pending                  | `--exclude=steps/03-INTEGRATE.md` |
+| CHALLENGE | scout      | `steps/04-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
+| RESOLVE   | scout      | `steps/05-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/05-RESOLVE.md`   |
+| PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                              | `--exclude=steps/01-PLAN.md`      |
+| INVADE    | crew       | `steps/02-INVADE.md`    | a Fable construction or derivation could open the route                | `--exclude=steps/02-INVADE.md`    |
+| INTEGRATE | crew       | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                  | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | crew       | `steps/05-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| RESOLVE   | crew       | `steps/06-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/06-RESOLVE.md`   |
+| PLAN      | shipwright | `steps/01-PLAN.md`      | the next useful move is not already clear                              | `--exclude=steps/01-PLAN.md`      |
+| INTEGRATE | shipwright | `steps/03-INTEGRATE.md` | children exist, are permitted, or returns are pending                  | `--exclude=steps/03-INTEGRATE.md` |
+| CHALLENGE | shipwright | `steps/04-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
+| RESOLVE   | shipwright | `steps/05-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/05-RESOLVE.md`   |
+| PLAN      | engineer   | `steps/01-PLAN.md`      | the next useful move is not already clear                              | `--exclude=steps/01-PLAN.md`      |
+| INTEGRATE | engineer   | `steps/03-INTEGRATE.md` | children exist, are permitted, or returns are pending                  | `--exclude=steps/03-INTEGRATE.md` |
+| CHALLENGE | engineer   | `steps/04-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
+| RESOLVE   | engineer   | `steps/05-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/05-RESOLVE.md`   |
 
-The postures behind the tests are in [[stations]]: PLAN is kept unless the next
-useful move is already clear; INVADE and CHALLENGE are dropped unless the
-commission supplies their reason; INTEGRATE follows the work step, and PREPARE
-may take in already-settled committed child returns. A later child grant
-invalidates a composition without INTEGRATE. Each station README turns common
-commission shapes into named recipes with complete exclusion lists; a
-composition outside those recipes still works, because the surviving steps own
-the duties, but check its dependencies before deployment. Excluding a step does
-not erase an unresolved finding it raised in an earlier iteration.
+The postures behind the tests are in [[stations]]. PLAN is kept unless the next
+useful move is already clear. Crew's INVADE needs its own construction reason
+and may stand without PLAN or RESOLVE. CHALLENGE and RESOLVE form a pair for a
+named consequential concern; WORK consumes PLAN's advice and any INVADE result
+and performs all mandatory product duties when the pair is absent. Engineer's
+WORK normally performs the promised execution. For a preproduction concern, WORK
+supplies a reviewable instrument and bounded checks, and RESOLVE owns the
+deferred full authorized execution once warranted; for an output-dependent
+concern, WORK executes first.
+
+INTEGRATE follows WORK at the work ceiling and owns composition and affected
+checks of its eligible returns, including invalidated production execution.
+[[operations]] owns its start-of-step selection, empty-window behavior, and
+late-return disposition. PREPARE may take in already-settled committed child
+returns under the same procedure. A later child grant invalidates a composition
+without INTEGRATE.
+
+Each station README turns common commission shapes into named recipes with
+complete literal exclusion lists and, when needed, actual child resource flags.
+A composition outside those recipes still works because the core owns the
+ordinary duties; check the optional dependencies before deployment. Excluding a
+step does not erase an unresolved finding it raised in an earlier iteration. At
+the 6h work and 2h node defaults, the core ceiling sum is 10h in every station.
+Full admiral, scout, engineer, and shipwright chains sum to 26h, crew to 32h,
+and surveyor to 10h. These are possible sums, not expected runtimes; run and
+iteration limits still cap every step.
 
 ## Check the environment
 
@@ -177,17 +192,18 @@ battery, `bash campaign/stations/STATION/scripts/validate.sh` for any station
 new campaign; inspect any failure instead of sending every child to rediscover
 it. A gate that did no required work is not a successful baseline.
 
-Fresh node worktrees have no `lean/.lake`, and the Lean legs of a first commit
-would otherwise compile mathlib inside the step ceiling. Set
-`clone_dirs=lean/.lake` on the root node once (below) so every new node worktree
-receives a copy-on-write clone of the cache at creation; `setup.sh` warns when
-the cache is cold, and the admiral and shipwright copies fetch it. The node
-commit hook adds the Lean legs only when the prospective `lean/` tree changed;
-parent validation always runs them.
+Fresh node worktrees have no `lean/.lake`. Any validation requiring Lean,
+including an initial commit without a matching validated-tree receipt, needs a
+prepared compiled cache before it begins. Set `clone_dirs=lean/.lake` on the
+root node once (below) so every new node worktree receives a copy-on-write clone
+of the cache at creation; `setup.sh` warns when the cache is cold, and the
+admiral and shipwright copies fetch it. The node commit hook adds the Lean legs
+only when the prospective `lean/` tree changed; parent validation always runs
+them.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
-instructions, tools, and configuration. Astra owns every substantive step from
-the node preset; PLAN, crew INVADE, and the research CHALLENGE pin Fable in
+instructions, tools, and configuration. Astra owns WORK, INTEGRATE, and RESOLVE
+from the node preset; PLAN, crew INVADE, and the research CHALLENGE pin Fable in
 their frontmatter and keep that route when the node model or effort is
 overridden. Fable steps share one Claude session within the iteration; Astra
 uses a separate Codex session. Shipwright and engineer CHALLENGE run as Astra in
@@ -196,10 +212,14 @@ deployed inventory rather than inferring this from a station name.
 
 Stations use native harness instructions plus the explicit reading named in
 their charters. Check that each agent can read the applicable documents from its
-own worktree, within any frozen read set. Inspect each agent's deployed settings
-and applicable worktree/user settings; configuring Codex does not configure
-Claude, and the Claude settings file carries no model pin. Follow [[templates]]
-when moving away from a custom base: a resumed session can retain its previous
+own worktree, within any frozen read set. For a surveyor, inspect its
+commissioned instruction and environment revisions separately from the frozen
+mathematical subject pin. Its allowed reads, isolation, permitted hooks, and
+private handoff take precedence over generic preparation, message intake,
+synchronization, or broad gates. Inspect each agent's deployed settings and
+applicable worktree/user settings; configuring Codex does not configure Claude,
+and the Claude settings file carries no model pin. Follow [[templates]] when
+moving away from a custom base: a resumed session can retain its previous
 instructions. Confirm that the pinned Fable route, `claude-fable-5-1` at `xhigh`
 (INVADE at `max`), is authenticated and served in the actual launch environment,
 and inspect available served-model evidence before attributing work to that
@@ -249,11 +269,13 @@ fractal node init TASK \
   --max-depth=0 --max-children=0 --max-descendants=0
 ```
 
-Prefer a new node for a new role or materially different contract. For a
-compatible stopped-node refresh, follow [[templates]] and inspect its entire
-deployed inventory: reseed does not delete obsolete extra steps, and a recorded
-selection can omit a required new producer. Preserve predecessor returns and
-unfinished obligations before changing the operating chain.
+Use fresh init for a source step inventory change or renumbering: reseed can
+leave obsolete same-width filenames alongside the new chain. Prefer a new node
+for a new role or materially different contract too. For a compatible
+stopped-node refresh, follow [[templates]] and inspect its entire deployed
+inventory: reseed does not delete obsolete extra steps, and a recorded selection
+can omit a required new producer. Preserve predecessor returns and unfinished
+obligations before changing the operating chain.
 
 Choose time limits that permit the planned mathematical work and its checks. The
 substantive steps carry the template's `work_timeout` ceiling, which replaces
@@ -266,6 +288,11 @@ iteration can start from the checkpoint. Timeouts are not retried. Price reserve
 from actual filing and integration work, including unfinished useful results.
 Each launch arms a per-run cost cap; authorized campaign totals and restart
 accounting remain private responsibilities of the parent.
+
+Fewer, longer steps give fewer between-step cost checks. Size `--max-step-cost`
+and the total allowance for each substantive interval, including intake and
+delivery. A time ceiling is not a spending guarantee, and Codex's retrospective
+estimates do not enforce a hard in-call billing ceiling.
 
 Fractal's run total already includes its descendant runs; count their spend
 once. Codex costs are token-price estimates, and an invocation can overshoot the

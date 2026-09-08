@@ -39,9 +39,9 @@ A challenge revisits the actual integrated argument to find fragile steps,
 alternatives, or a better next attack. Fable reads Astra's actual changes and
 must reconsider any assumptions from its own earlier steps in the iteration. It
 remains internal research review. The owner reads and adjudicates the advice,
-then pursues the mathematics it enables. The commission keeps CHALLENGE only
-when it names a pivotal inference or fidelity question to test;
-[[commissioning]] gives each module's test and exclusion flag.
+then pursues the mathematics it enables. The commission keeps CHALLENGE, paired
+with RESOLVE, only when it names a consequential concern worth another
+perspective; [[commissioning]] gives each module's test and exclusion flag.
 
 Use the private checkpoint described in [[templates]] across context changes;
 resume from the actual frontier and supporting artifacts. The public sketch

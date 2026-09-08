@@ -4,15 +4,21 @@ requires_approval: false
 
 ## Prepare
 
-Read the checkpoint, then the commission and the current sketch or bounded
-task. Resolve or abort any interrupted Git operation before mathematical work;
-a clean reset is not routine recovery. Bring inspected, authorized upstream
-revisions into the worktree under the operations and runtime procedures, and
-take in child returns that are already settled and committed under the same
-intake procedure. When children exist, take a census of them. Read permitted
-messages, including unanswered requests to read an artifact, and reconcile
-stop directives and changed premises before extending the work.
+Read the checkpoint, then the commission and current product, sketch, or
+bounded task. Resolve or abort interrupted Git operations before mathematical
+work; preserve dirty work and other authors' changes, and do not use a clean
+reset as routine recovery. Inspect authorized upstream revisions before intake
+under the operations and runtime procedures. Take in early child returns
+already settled and committed under the same intake procedure, accounting for
+relevant descendants, useful residual work, and live writers. Complete the
+intake procedure's required merge checks here before later steps resume; WORK
+owns the subsequent mathematical composition and its affected checks. Read
+consequential child artifacts to distinguish a difficult live attack from
+failure; silence and a completion label establish neither the result nor its
+mathematics.
 
-Read the deltas since the checkpoint rather than the whole corpus, then
-refresh it; a productive argument continues without a new plan when nothing
-material changed.
+Read permitted messages, including unanswered artifact-reading requests, and
+reconcile stop directives and changed premises. Read deltas since the
+checkpoint rather than the whole corpus, then refresh it with the inputs,
+child census, and unresolved findings WORK receives. Productive work needs no
+new plan when nothing material changed.

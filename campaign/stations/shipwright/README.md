@@ -10,24 +10,38 @@ early Lean discovery.
 Supply one literal `commission` string through a private TOML values file (see
 [station inputs](../README.md) and
 [commissioning](../../guides/commissioning.md)). The template's one default is
-`work_timeout = "6h"`, the ceiling on the substantive steps; lower it at launch
-with `--set 'work_timeout="4h"'`. A shipwright commission names the argument,
-the independent assessment that covers it with its scope, the promised kernel
-scope, reachable inputs, and the completion condition; readiness is examination
-of the actual argument, not a `tier >= 1` cell.
+`work_timeout = "6h"`, the ceiling on WORK, INTEGRATE, and RESOLVE; adjust it
+under the commission, for example with `--set 'work_timeout="4h"'`. A
+shipwright commission names the argument, the independent assessment that
+covers it with its scope, the promised kernel scope, reachable inputs, and the
+completion condition; readiness is examination of the actual argument, not a
+`tier >= 1` cell.
 
 ## Steps
 
 | Step | Runs as | Ceiling | Module | Keep when | Exclude |
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
-| `steps/01-TRANSLATE.md` | Astra, node session | work_timeout | optional | no complete clause correspondence is supplied | `--exclude=steps/01-TRANSLATE.md` |
-| `steps/02-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/02-PLAN.md` |
-| `steps/03-FORMALIZE.md` | Astra, node session | work_timeout | core | always | |
-| `steps/04-INTEGRATE.md` | Astra, node session | node | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
-| `steps/05-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission names a pivotal inference or fidelity question to test | `--exclude=steps/05-CHALLENGE.md` |
-| `steps/06-REVISE.md` | Astra, node session | work_timeout | core | always | |
-| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
+| `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
+| `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
+| `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
+| `steps/04-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission names a consequential inference or fidelity concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
+| `steps/05-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/05-RESOLVE.md` |
+| `steps/06-COMMIT.md` | Astra, node session | node | core | always | |
+
+Keep CHALLENGE and RESOLVE together or exclude both. PLAN's advice belongs to
+WORK and accepted child returns to INTEGRATE, so neither alone needs RESOLVE.
+WORK validates or establishes correspondence and performs the final author
+fidelity, dependency, standing, evidence, build, and axiom checks on every path.
+INTEGRATE admits only returns settled and committed at its start; a later
+arrival has no guaranteed seat and needs an explicit next owner.
+
+The node ceiling is the preset `step_timeout = "2h"` or its launch override
+`--step-timeout`; substantive step frontmatter uses `work_timeout` instead.
+At the defaults, the core sums to 2 + 6 + 2 = **10h** and the full superset to
+2 + 2 + 6 + 6 + 2 + 6 + 2 = **26h**. These are possible ceiling sums, not
+expected runtimes; the run and iteration limits still cap them. Size the actual
+commission for its retained steps, resources, and delivery work.
 
 ## Routing
 
@@ -39,41 +53,75 @@ own step. Never override the node agent at launch: it would fold PLAN into the
 owner's session. `--model` and `--effort` at launch move only the Astra steps,
 and a bounded commission may launch with `--effort=high`.
 
+Size step and total allowances under the cost guidance in
+[commissioning](../../guides/commissioning.md).
+
 ## Recipes
 
 Each recipe names a commission shape and the exact flags appended to the
 authorized `fractal node init` command.
 
-**Supplied-correspondence lemma.** FORMALIZE validates the supplied
-correspondence itself. PREPARE, FORMALIZE, REVISE, COMMIT.
+**Independently examined supplied argument.** The supplied correspondence and
+formal interfaces apply to the actual argument, the next construction move is
+clear, and there are no children or named concern. WORK validates the supplied
+correspondence and checks the finished construction. PREPARE, WORK, COMMIT;
+default ceiling sum **10h** (2 + 6 + 2).
 
 ```sh
---exclude=steps/01-TRANSLATE.md \
---exclude=steps/02-PLAN.md \
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md
+--exclude=steps/01-PLAN.md \
+--exclude=steps/03-INTEGRATE.md \
+--exclude=steps/04-CHALLENGE.md \
+--exclude=steps/05-RESOLVE.md
 ```
 
-**Settled proof needing clause translation.** A small supplied argument whose
-exact formal interfaces still need stating. PREPARE, TRANSLATE, FORMALIZE,
-REVISE, COMMIT.
+**Examined argument with open correspondence.** Its formal interfaces are still
+unclear, so PLAN advises on the representation and missing bridges from the
+current artifacts. WORK establishes and validates correspondence before
+encoding. No children or consequential concern are named. PREPARE, PLAN, WORK,
+COMMIT; default ceiling sum **12h** (2 + 2 + 6 + 2). If the next move is already
+clear, also append `--exclude=steps/01-PLAN.md` and use the 10h core.
 
 ```sh
---exclude=steps/02-PLAN.md \
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md
+--exclude=steps/03-INTEGRATE.md \
+--exclude=steps/04-CHALLENGE.md \
+--exclude=steps/05-RESOLVE.md
 ```
 
-**Certificate and kernel construction with a named fidelity question.** As in
-an L261-style extension: one owner builds the generators, proves evaluator
-equivalence, retains exact inputs, and reconciles finite Python and kernel
-coverage with the claim. PLAN weighs the encoding; CHALLENGE tests the
-reduction the commission names. PREPARE, TRANSLATE, PLAN, FORMALIZE,
-CHALLENGE, REVISE, COMMIT.
+**Generator and kernel construction with a named fidelity concern.** One owner
+builds the generators, proves evaluator equivalence, retains exact inputs, and
+reconciles finite Python and kernel coverage with the independently examined
+argument. The encoding choice remains open, so PLAN advises; CHALLENGE tests
+the coverage reduction named in the commission. With a concern that must be
+settled before expensive construction, WORK produces the reviewable
+correspondence and bounded construction, and RESOLVE completes the authorized
+work once warranted. No children are permitted. PREPARE, PLAN, WORK, CHALLENGE,
+RESOLVE, COMMIT; default ceiling sum **20h** (2 + 2 + 6 + 2 + 6 + 2).
 
 ```sh
---exclude=steps/04-INTEGRATE.md
+--exclude=steps/03-INTEGRATE.md
 ```
+
+**Kernel construction with separable child lemmas.** The next construction move
+is clear, bounded children have disjoint lemma ownership and authorized
+resources, and no consequential concern calls for CHALLENGE. Supply supervision
+and intake resources under [commissioning](../../guides/commissioning.md);
+raise the preset's zero child ceilings to match the actual grant before launch.
+WORK composes PREPARE's early returns, and INTEGRATE composes eligible later
+returns and checks the resulting kernel product. PREPARE, WORK, INTEGRATE,
+COMMIT; default ceiling sum **16h** (2 + 6 + 6 + 2).
+
+```sh
+--max-depth=1 --max-children=2 --max-descendants=2 \
+--exclude=steps/01-PLAN.md \
+--exclude=steps/04-CHALLENGE.md \
+--exclude=steps/05-RESOLVE.md
+```
+
+If the mixed generator/kernel commission also warrants those children, keep
+INTEGRATE as well as its advice and named challenge: keep the authorized child
+ceilings above and append no exclusion flags.
+Every keep test then holds, and the full superset's default ceiling sum is
+**26h** (2 + 2 + 6 + 6 + 2 + 6 + 2).
 
 ## Launch notes
 

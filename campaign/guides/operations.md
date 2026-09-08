@@ -15,7 +15,11 @@ The operator owns the running assignment and its descendants through final
 integration. [[commissioning]] provides the launch path. The station provides
 the work sequence; this guide explains the observations and interventions that
 keep it useful. All population snapshots, messages, resource accounting, and
-recovery notes stay private under [[runtime]].
+recovery notes stay private under [[runtime]]. An isolated
+[[verification|surveyor]] follows its frozen read set, communication
+restrictions, permitted hooks, and commissioned private handoff throughout;
+generic intake, message reads, synchronization, and broad gates below do not
+enlarge that permission.
 
 ## The ordinary operating chain
 
@@ -121,10 +125,11 @@ not disable this backstop. Pause and resume re-enter the interrupted step.
 Repeated failures of one module call for a decision at a fully stopped boundary:
 repair the route (binary, authentication, served model) or drop the module by
 removing its step file under [[templates]], preserving partial artifacts before
-continuation. The note headers and the checkpoint tell a later reader whether a
-producer was excluded, completed, or stopped partway; an old note is not this
-iteration's review, and an unresolved finding survives the removal of the step
-that raised it.
+continuation. CHALLENGE and RESOLVE remain selected together or both are
+removed; removing the pair does not discharge an unresolved finding. The note
+headers and the checkpoint tell a later reader whether a producer was excluded,
+completed, or stopped partway; an old note is not this iteration's review, and
+an unresolved finding survives the removal of the step that raised it.
 
 Repeated immediate failures with no work call for stopping new launches into the
 affected environment and diagnosing the error. Do not infer a credit failure
@@ -167,9 +172,9 @@ A review-trigger notice arrives through the commissioned channel when a worker
 finds that pivotal uncertainty newly threatens substantial wasted effort: a new
 doubt about a premise its route depends on, an invalidated premise, a suspected
 hole in an author-recorded proof, or a large jump in the work resting on an
-unverified premise. The parent, an admiral in DIRECT or the operator, reads the
-notice with the artifacts it names and decides one of three things: commission
-an independent review under [[verification]] with a frozen subject, narrow or
+unverified premise. The parent's owner step or the operator reads the notice
+with the artifacts it names and decides one of three things: commission an
+independent review under [[verification]] with a frozen subject, narrow or
 redirect the child's route through the same channel, or decline with reasons and
 let the work continue on the qualified provisional premise. Record the decision
 privately and reply so the child can close the item; the child keeps working
@@ -192,6 +197,17 @@ intake. A stopped child can have useful uncommitted files, and an active child's
 commits are not a settled return. Keep unresolved conflicts and residual work
 with an explicit owner. Coordinate shared ledgers and index regeneration. A Git
 merge alone does not compose mathematical interfaces.
+
+A retained INTEGRATE provides an in-iteration intake window at `work_timeout`.
+At its start, select only returns already settled and committed; never wait for
+children or re-arm them to obtain a return. If none is eligible, write one
+private checkpoint line and end. Compose the selected mathematical and product
+interfaces, reconcile assumptions and scope, and rerun affected checks or
+invalidated production execution. A difficult unfinished composition remains
+work to deliver, not an accepted merge. PREPARE may take in already-settled
+committed returns under the same procedure; WORK consumes their consequences.
+Returns that arrive after the final owner seat need a named parent or operator
+for subsequent intake and validation.
 
 For public adoption from an independent campaign repository, use [[runtime]]'s
 procedure for the current corpus destination, including a descriptive public
@@ -264,10 +280,12 @@ content. A new discovery can remain provisional; closeout does not trigger an
 audit or grant a tier. An already commissioned but incomplete audit remains
 explicitly incomplete.
 
-The final seat rechecks late returns and settles owned writers before final
-checks and filing. Returns arriving afterward belong to the named parent or
-operator, who inspects the ended run's status, exit reason, failed or unrun
-steps, actual commits and files, and remaining descendants. Complete any
+COMMIT rechecks late returns and settles owned writers before final checks and
+filing. It owns necessary filing and hook/merge repairs, while substantial
+unfinished composition remains explicit and prevents a false finish. Late intake
+invalidates its affected checks. Returns arriving afterward belong to the named
+parent or operator, who inspects the ended run's status, exit reason, failed or
+unrun steps, actual commits and files, and remaining descendants. Complete any
 required intake and affected checks before accepting delivery. An iteration
 limit can produce `completed` without a drain; a finish can be recorded as
 `completed` with a failed final iteration. Neither certifies checked
