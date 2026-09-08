@@ -16,14 +16,23 @@ and preserve the exact standing of every retained result.
 
 ## Installation and checks
 
-Install the shared tools and wiki tooling in your development environment:
+The root `pyproject.toml` owns packaging, dependencies, and Python check
+configuration. Shared Python code lives in `tools/` (distribution
+`collatz-tools`, import `tools`, CLI `collatz`); all tooling and repository
+tests live in root `tests/`, outside the mathematical corpus. The separate
+import and CLI names and tracked root `uv.lock` are deliberate choices. This
+manually maintained project follows org patterns and selected template blocks;
+it is not cruft-managed. Review matching template changes explicitly.
+
+Use the repository-local `.venv/`, not a global editable install. From the
+repository root:
 
 ```sh
-pip install -e tools pytest-xdist
-pipx install plasma-wiki
-pipx install pre-commit
-pre-commit install
-git config merge.wiki.driver "wiki _merge %O %A %B %L %P"
+uv sync --group test --group lint --group type
+uv run --no-sync pre-commit install
+uv run --no-sync wiki config --path collatz
+uv run --no-sync wiki config --path wiki
+uv run --no-sync wiki config --path campaign/guides
 ```
 
 Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
@@ -42,17 +51,27 @@ The three wiki roots are `collatz/`, `wiki/`, and `campaign/guides/`. After
 changing claims, regenerate the ledger before updating the mathematics wiki:
 
 ```sh
-tools ledger
-wiki update --path collatz && wiki lint --path collatz
-wiki update --path wiki && wiki lint --path wiki
-wiki update --path campaign/guides && wiki lint --path campaign/guides
-tools gate --lean
+uv run --no-sync collatz ledger
+uv run --no-sync wiki update --path collatz
+uv run --no-sync wiki lint --path collatz
+uv run --no-sync wiki update --path wiki
+uv run --no-sync wiki lint --path wiki
+uv run --no-sync wiki update --path campaign/guides
+uv run --no-sync wiki lint --path campaign/guides
+uv run --no-sync collatz gate --lean
 ```
 
-`tools gate --lean` runs the complete repository battery. Without `--lean`, the
-Lean checks are visibly skipped. Corpus checks require no Fractal installation.
-Run expensive claim evidence separately when the change affects it; passing the
-repository battery does not certify every mathematical computation.
+`collatz gate --lean` runs the complete repository battery. Without `--lean`,
+the Lean checks are visibly skipped. Corpus checks require no Fractal
+installation. Run expensive claim evidence separately when the change affects
+it; passing the repository battery does not certify every mathematical
+computation.
+
+Root pytest discovery is limited to `tests/` and `tools/`, including package
+doctests. It does not collect mathematical evidence or campaign scripts. The
+station deployment validator, `campaign/scripts/validate_stations.py`, runs
+separately under the campaign instructions; neither pytest nor the repository
+gate executes it.
 
 ## Orientation
 
@@ -94,7 +113,7 @@ repository battery does not certify every mathematical computation.
 6. **Gates before commits.** Wiki update and lint must be clean on all three
    roots; tools tests, ledger freshness, reference checks, display checks, and
    pre-commit must pass. Lean changes require build and axiom audit. Use
-   `tools gate --lean` for the full battery.
+   `collatz gate --lean` for the full battery.
 7. **Claim IDs.** `L<n>` IDs are immutable and never reused. Coordinate new
    allocations with the maintainers before parallel work; uniqueness is checked
    by the ledger. Existing claims retain their IDs when moved.

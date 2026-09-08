@@ -28,7 +28,7 @@ primitives instead of restating them:
   `collatz/standing.md`.
 - `tools.core.reflint` -- the repository reference linter.
 - `tools.core.display_extinction` -- the display-equality extinction gate behind
-  `tools display-gate` (rational and registered irrational decimal displays
+  `collatz display-gate` (rational and registered irrational decimal displays
   under `collatz/`).
 - `tools.core.hooks` -- the repo-local git hook installer (the pre-push
   backstop).
@@ -38,16 +38,17 @@ floats anywhere.
 
 ## Installation
 
+Run from the repository root:
+
 ```shell
-pip install -e tools/
+uv sync --group test --group lint --group type
 ```
 
-The editable install exposes the `tools` import package and the `tools` console
-script.
-
-To run the repository gate, install the test runner in the same environment:
-`pip install pytest-xdist`. The test configuration uses its parallel workers;
-installing the package alone does not install development dependencies.
+The root `pyproject.toml` owns the `collatz-tools` distribution, dependencies,
+and check configuration. The tracked root `uv.lock` pins the development
+environment in `.venv/`. The editable install exposes the `tools` import package
+and the `collatz` console script. Run commands with `uv run --no-sync` from the
+repository root so they use that environment.
 
 ## Usage
 
@@ -58,18 +59,18 @@ rows with a readable name in place of the statement). Library and research pages
 never mint claim rows; research has no mandatory lead/route/door taxonomy:
 
 ```shell
-tools ledger --path collatz
-tools ledger --path collatz --check   # report stale views; exit 1 when stale
+uv run --no-sync collatz ledger --path collatz
+uv run --no-sync collatz ledger --path collatz --check   # exit 1 when stale
 ```
 
 The views are regenerated explicitly, never as a side effect of a wiki sweep:
-run `tools ledger` after any claim edit and before `wiki update --path collatz`,
-and let `--check` catch a stale view at the gate.
+run `collatz ledger` after any claim edit and before
+`wiki update --path collatz`, and let `--check` catch a stale view at the gate.
 
 Lint every reference surface of the repository:
 
 ```shell
-tools reflint --path .
+uv run --no-sync collatz reflint --path .
 ```
 
 The linter checks tracked and non-ignored untracked working files, including new
@@ -86,10 +87,12 @@ frontmatter. While `lean/` is absent the manifest check is skipped with a note
 on stderr. Findings print as `path:line: message` diagnostics; the exit code is
 the contract (0 clean, 1 findings).
 
+Command errors exit 2; completed checks with failing findings exit 1.
+
 Gate the decimal displays of the math tree:
 
 ```shell
-tools display-gate --path .
+uv run --no-sync collatz display-gate --path .
 ```
 
 The gate scans corpus `.md` and `.py` files under `collatz/` and reports
@@ -103,7 +106,7 @@ justification.
 Install the repo-local git hooks (the pre-push backstop):
 
 ```shell
-tools install-hooks
+uv run --no-sync collatz install-hooks
 ```
 
 The installer writes `.git/hooks/pre-push` to reject pushed tips containing
@@ -120,23 +123,38 @@ and commit messages before publishing. Local campaign configuration and
 integration procedures belong to the optional
 [Fractal guides](../campaign/guides/_index.md).
 
-`tools gate` checks the current working files without requiring staging. Its
-pre-commit leg includes non-ignored new files as well as tracked files. Lean's
-build and universal audit run with `tools gate --lean`; otherwise they are
-visibly marked skipped. `tools gate --lean-if-changed` runs them only when the
+`collatz gate` checks the current working files without requiring staging. Its
+pre-commit leg includes non-ignored new files as well as tracked files,
+excluding symlinks and paths below symlinked directories. Failed Git enumeration
+fails this mutating leg, even without `--strict`; it never substitutes a
+filesystem walk. Read-only reference/display inspection retains an explicit
+non-Git fallback and does not establish complete Git publication coverage.
+
+Lean's build, universal audit, and refusal-test stamp validation run through
+`lean/scripts/gate.sh` with `collatz gate --lean`; otherwise they are visibly
+marked skipped. `collatz gate --lean-if-changed` runs them only when the
 prospective `lean/` tree differs from the validated-tree receipt
 (`lean/.lake/validated.json`, written after a passing run whose inputs held
 still), inputs that change while the legs run fail the leg, a cold `lean/.lake`
 cache (no compiled mathlib objects) fails it instead of building from scratch,
-and a missing `lake` fails a requested Lean leg. `tools gate --strict` fails any
-leg whose required tool (wiki, pre-commit) is unavailable instead of skipping
-it.
+and a missing `lake` fails a requested Lean leg. `collatz gate --strict` fails
+any leg whose required tool (wiki, pre-commit) is unavailable instead of
+skipping it.
 
-`tools screen` rehearses a candidate merge using ordinary Git and the corpus
+`collatz screen` rehearses a candidate merge using ordinary Git and the corpus
 checks. It checks the entire contribution by default. An integration that
 separately removes runtime paths may explicitly pass `--exclude-prefix`; the
 screen reports the excluded surface, and the caller remains responsible for
 ensuring those paths are actually removed before publication.
+
+Screened Python commands load the rehearsed checkout's package and
+configuration, including the historical nested layout, with isolated bytecode
+caches. They still use the invoking Python environment. Project or lockfile
+changes therefore receive a FLAG requiring a fresh environment, wheel/install,
+and entry-point check. The screen does not prove lifetime uniqueness of an
+allocated claim ID; the maintainer's allocation review remains required even
+when current-tree ID checks pass. Missing pre-commit is a visible FLAG, not a
+passing check.
 
 Library use from evidence code:
 
@@ -150,16 +168,30 @@ checker.check('27 stops', stopping_time(27, max_steps=1000) == 59)
 sys.exit(checker.finish())
 ```
 
+`Checker.passed` requires at least one successful check and no failures.
+`finish()` reports `NO CHECKS RUN` and returns 1 for an empty run, including
+under optimized Python. Always propagate its exit code; reading or discarding
+`summary()` does not terminate a process with the appropriate verdict.
+
 ## Development
 
-Run the suite from this directory:
+Run the suite from the repository root:
 
 ```shell
-python -m pytest
+uv run --no-sync python -m pytest
 ```
 
-Lint:
+The root `tests/` mirrors the shared package and holds repository-wide tests.
+Root pytest discovery is limited to `tests/` and `tools/`, including package
+doctests. Mathematical evidence and campaign scripts are not collected. The
+station deployment check, `campaign/scripts/validate_stations.py`, runs
+separately under the campaign instructions; it is not part of pytest or the
+repository gate.
+
+Lint and type-check the tooling:
 
 ```shell
-ruff check . && ruff format --check .
+uv run --no-sync ruff check tools tests
+uv run --no-sync ruff format --check tools tests
+uv run --no-sync pyright
 ```

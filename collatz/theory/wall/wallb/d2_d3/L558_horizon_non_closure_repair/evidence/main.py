@@ -58,7 +58,7 @@ ROOT = Path(
 
 def load_shared_core() -> tuple[object, object, object, object]:
     """Load tracked tools/core modules without importing unrelated CLI deps."""
-    core_dir = ROOT / "tools" / "tools" / "core"
+    core_dir = ROOT / "tools" / "core"
     package_name = "_l558_shared_core"
     package = types.ModuleType(package_name)
     package.__path__ = [str(core_dir)]

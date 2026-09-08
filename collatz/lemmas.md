@@ -2,7 +2,7 @@
 name: lemmas
 desc: |
   The claim ledger: one generated row per claim (id, statement, area,
-  status, tier, lean, link). Regenerated only by `tools ledger`;
+  status, tier, lean, link). Regenerated only by `collatz ledger`;
   hand edits are overwritten.
 tags: []
 sources: []
@@ -12,7 +12,7 @@ updated: 2026-07-29T04:18:41Z
 
 # lemmas
 
-One row per claim, generated from claim `_index.md` frontmatter. Regenerate with `tools ledger`; hand edits are overwritten.
+One row per claim, generated from claim `_index.md` frontmatter. Regenerate with `collatz ledger`; hand edits are overwritten.
 
 | id | statement | area | status | tier | lean | link |
 | --- | --- | --- | --- | --- | --- | --- |

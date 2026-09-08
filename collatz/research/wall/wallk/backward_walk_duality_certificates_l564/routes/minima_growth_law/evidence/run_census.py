@@ -11,7 +11,7 @@ p.add_argument('--cross-check-depth',type=int,default=9)
 p.add_argument('--timeout-seconds',type=int,required=True)
 p.add_argument('--output',type=Path,required=True)
 a=p.parse_args()
-repo=next(parent for parent in Path(__file__).resolve().parents if (parent/'tools'/'tools').is_dir())
+repo=next(parent for parent in Path(__file__).resolve().parents if (parent/'tools'/'core').is_dir())
 source=repo/'collatz/theory/wall/wallk/L564_backward_walk_duality_certificates/evidence/util/census.py'
 cmd=[sys.executable,str(source),'--threshold',str(a.threshold),'--depth',str(a.depth),'--cross-check-depth',str(a.cross_check_depth)]
 start=time.monotonic()

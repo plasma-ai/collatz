@@ -1,0 +1,914 @@
+"""Test the ``tools.core.screen`` module."""
+
+from __future__ import annotations
+
+import os
+import pathlib
+import shutil
+import subprocess
+import sys
+
+import pytest
+
+import tools.core.screen
+from tools.core.ledger import stale_views, write_ledger
+from tools.core.screen import Admission, run_screen
+
+from .._helpers import write_claim, write_page
+
+__all__ = [
+    'test_clean_candidate_passes_every_check',
+    'test_out_of_docket_paths_block_and_admissions_waive',
+    'test_fresh_mint_outside_block_and_missing_block_fail_safe',
+    'test_invalid_id_blocks_fail_before_git',
+    'test_malformed_candidate_metadata_blocks_with_a_complete_record',
+    'test_baseline_failures_report_bounded_diagnostics',
+    'test_c6_emits_one_verdict_and_preserves_owed_legs',
+    'test_c6_enumeration_failure_blocks_without_running_hooks',
+    'test_tier_increase_flags_and_refuted_deletion_blocks',
+    'test_custody_blocks_a_non_custodian_card_touch',
+    'test_excluded_prefixes_are_explicit_and_never_admit_other_paths',
+    'test_research_is_exempt_from_custody_but_theory_approaches_are_not',
+    'test_research_pages_do_not_mint_claim_ids',
+    'test_precommit_screens_every_changed_non_deleted_file',
+    'test_precommit_does_not_follow_committed_symlinks',
+    'test_python_surface_changes_run_the_relocated_suite',
+    'test_python_metadata_changes_flag_environment_validation',
+    'test_screen_runs_the_candidate_cli_from_its_own_checkout',
+    'test_screen_reloads_same_size_same_mtime_source',
+    'test_screen_uses_each_checkouts_own_ledger_generator',
+]
+
+
+def git(cwd: pathlib.Path, *args: str) -> subprocess.CompletedProcess:
+    """Run git in ``cwd``, isolated from machine-global config."""
+    env = dict(os.environ)
+    env['GIT_CONFIG_GLOBAL'] = os.devnull
+    env['GIT_CONFIG_SYSTEM'] = os.devnull
+    result = subprocess.run(
+        ['git', '-c', 'user.name=t', '-c', 'user.email=t@t', *args],
+        cwd=cwd,
+        capture_output=True,
+        text=True,
+        env=env,
+    )
+    assert result.returncode == 0, (args, result.stdout, result.stderr)
+    return result
+
+
+@pytest.fixture
+def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Path:
+    """Build a two-branch scratch repository with a minimal corpus.
+
+    ``main`` holds one claim and a current ledger; the ``lane`` branch
+    is ready for candidate work. The heavy C6/baseline battery legs
+    (wiki lint, reflint, display-gate, pytest, pre-commit) are stubbed
+    green — the screen's own check logic is the subject under test.
+    """
+    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
+    write_page(tmp_path / 'wiki' / 'anatomy.md', '# anatomy')
+    write_ledger(tmp_path / 'collatz')
+    git(tmp_path, 'init', '-q', '-b', 'main')
+    git(tmp_path, 'add', '-A')
+    git(tmp_path, 'commit', '-qm', 'seed')
+    git(tmp_path, 'branch', 'lane')
+
+    # stub the external battery legs green; the fixture ledger legs stay real
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        stale = []
+        if name == 'collatz' and args[0] == 'ledger':
+            try:
+                if '--check' in args:
+                    stale = stale_views(cwd / 'collatz')
+                else:
+                    write_ledger(cwd / 'collatz')
+            except ValueError as e:
+                stale = [str(e)]
+        return subprocess.CompletedProcess(
+            args=(name, *args),
+            returncode=int(bool(stale)),
+            stdout=', '.join(stale),
+            stderr='',
+        )
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    return tmp_path
+
+
+def lane_commit(repo: pathlib.Path, message: str) -> None:
+    """Commit the working tree onto the ``lane`` branch."""
+    git(repo, 'checkout', '-q', 'lane')
+    git(repo, 'add', '-A')
+    git(repo, 'commit', '-qm', message)
+    git(repo, 'checkout', '-q', 'main')
+
+
+def test_clean_candidate_passes_every_check(repo: pathlib.Path) -> None:
+    """Test that an in-docket candidate with a fresh mint in block passes."""
+    git(repo, 'checkout', '-q', 'lane')
+    write_claim(repo / 'collatz', 'wall', 2, 'second')
+    write_ledger(repo / 'collatz')
+    lane_commit(repo, 'mint L2')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        id_block='2:5',
+        custody=('collatz/theory/wall=wall',),
+    )
+    assert result.exit_code == 0, result.lines
+    assert any('[PASS] C1 scope' in line for line in result.lines)
+    assert any('[PASS] C3 ids' in line and '1 mint(s)' in line for line in result.lines)
+    assert any('FINAL: PASS' in line for line in result.lines)
+
+
+def test_out_of_docket_paths_block_and_admissions_waive(
+    repo: pathlib.Path,
+) -> None:
+    """Test C1 blocking on foreign paths and the recorded-waiver mechanism."""
+    git(repo, 'checkout', '-q', 'lane')
+    write_page(repo / 'collatz' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
+    lane_commit(repo, 'stray write')
+    # unwaived: the foreign path blocks
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=wall',),
+    )
+    assert result.exit_code == 1
+    assert any(
+        '[BLOCK] C1 scope' in line and 'collatz/theory/g1_tower/stray.md' in line
+        for line in result.lines
+    )
+    # a recorded admission converts the finding into a WAIVED verdict line
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=wall',),
+        admissions=(
+            Admission(
+                check='C1',
+                path='collatz/theory/g1_tower/stray.md',
+                warrant='captain ruled the stray in (radio ABC123)',
+            ),
+        ),
+    )
+    assert result.exit_code == 0, result.lines
+    assert any(
+        '[WAIVED] C1' in line and 'captain ruled' in line for line in result.lines
+    )
+    assert any('FINAL: PASS' in line for line in result.lines)
+
+
+def test_fresh_mint_outside_block_and_missing_block_fail_safe(
+    repo: pathlib.Path,
+) -> None:
+    """Test the block-bounds law: out-of-block mints and no-block both block."""
+    git(repo, 'checkout', '-q', 'lane')
+    write_claim(repo / 'collatz', 'wall', 9, 'ninth')
+    write_ledger(repo / 'collatz')
+    lane_commit(repo, 'mint L9')
+    # outside the allocated block
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        id_block='2:5',
+        custody=('collatz/theory/wall=wall',),
+    )
+    assert result.exit_code == 1
+    assert any('outside allocated block 2:5' in line for line in result.lines)
+    # no block given: unverifiable fails safe to BLOCK, never a silent pass
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=wall',),
+    )
+    assert result.exit_code == 1
+    assert any('UNVERIFIABLE' in line for line in result.lines)
+
+
+@pytest.mark.parametrize('id_block', ['', '1', '1:2:3', '3:1', 'x:2'])
+def test_invalid_id_blocks_fail_before_git(
+    tmp_path: pathlib.Path, id_block: str
+) -> None:
+    """Test core allocation preflight precedes Git even outside a repository."""
+    with pytest.raises(ValueError, match='--id-block'):
+        run_screen(
+            tmp_path,
+            owner='wall',
+            docket='collatz/theory/wall',
+            target='main',
+            candidate='lane',
+            id_block=id_block,
+        )
+    assert not list(tmp_path.iterdir())
+
+
+@pytest.mark.parametrize(
+    ('added', 'field', 'value', 'check'),
+    [
+        (True, 'id', 'broken', 'C3'),
+        (True, 'id', 'Q2', 'C3'),
+        (False, 'id', 'broken', 'C3'),
+        (True, 'tier', 'one', 'C5'),
+        (False, 'tier', 'one', 'C5'),
+    ],
+)
+def test_malformed_candidate_metadata_blocks_with_a_complete_record(
+    repo: pathlib.Path, added: bool, field: str, value: str, check: str
+) -> None:
+    """Test malformed new and edited claim fields yield BLOCK and cleanup."""
+    if added:
+        folder = write_claim(repo / 'collatz', 'wall', 2, 'second')
+    else:
+        folder = repo / 'collatz' / 'theory' / 'wall' / 'L1_first'
+    index = folder / '_index.md'
+    content = index.read_text(encoding='utf-8')
+    if field == 'id':
+        content = content.replace('id: L2' if added else 'id: L1', f'id: {value}')
+    else:
+        content = content.replace('status: open', f'status: open\ntier: {value}')
+    index.write_text(content, encoding='utf-8')
+    lane_commit(repo, 'malformed candidate metadata')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        id_block='2:5',
+    )
+    assert result.exit_code == 1, result.lines
+    assert check in result.blocks
+    assert any('invalid' in line and value in line for line in result.lines)
+    assert result.lines[-1].startswith('FINAL: BLOCK')
+    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+
+
+@pytest.mark.parametrize('leg', ['ledger', 'wiki', 'reflint'])
+@pytest.mark.parametrize('stderr', ['', 'x' * 250 + '\n stderr-only failure'])
+def test_baseline_failures_report_bounded_diagnostics(
+    repo: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    leg: str,
+    stderr: str,
+) -> None:
+    """Test baseline errors retain stderr or exit codes and clean up worktrees."""
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        failed = (name == leg) or (name == 'collatz' and args[0] == leg)
+        return subprocess.CompletedProcess(
+            args=(name, *args),
+            returncode=9 if failed else 0,
+            stdout='',
+            stderr=stderr if failed else '',
+        )
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 2, result.lines
+    expected = 'stderr-only failure' if stderr else 'exit 9'
+    assert any(expected in line for line in result.lines)
+    assert not any('x' * 201 in line for line in result.lines)
+    assert all('\n' not in line for line in result.lines)
+    assert result.lines[-1].startswith('FINAL: BASELINE')
+    assert not any('C6 gates' in line for line in result.lines)
+    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+
+
+@pytest.mark.parametrize(
+    ('failed_leg', 'returncode', 'lean', 'verdict'),
+    [
+        ('', 0, False, 'PASS'),
+        ('', 0, True, 'FLAG'),
+        ('pre-commit', 127, False, 'FLAG'),
+        ('pre-commit', 127, True, 'FLAG'),
+        ('wiki', 9, False, 'BLOCK'),
+        ('reflint', 9, False, 'BLOCK'),
+        ('display-gate', 9, True, 'BLOCK'),
+        ('python', 9, False, 'BLOCK'),
+        ('pre-commit', 9, True, 'BLOCK'),
+    ],
+)
+def test_c6_emits_one_verdict_and_preserves_owed_legs(
+    repo: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    failed_leg: str,
+    returncode: int,
+    lean: bool,
+    verdict: str,
+) -> None:
+    """Test C6 aggregates failures and flags once with BLOCK > FLAG > PASS."""
+    write_page(repo / 'tools' / 'probe.py', 'candidate source')
+    if lean:
+        write_page(repo / 'lean' / 'probe.txt', 'candidate Lean input')
+    lane_commit(repo, 'candidate gate inputs')
+    original = tools.core.screen._run_tool
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        root = cwd.parent if cwd.name == 'tools' else cwd
+        candidate = (root / 'tools' / 'probe.py').is_file()
+        failed = (name == failed_leg) or (name == 'collatz' and args[0] == failed_leg)
+        if candidate and failed:
+            return subprocess.CompletedProcess(
+                args=(name, *args),
+                returncode=returncode,
+                stdout='stdout context',
+                stderr='stderr failure',
+            )
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='tools,lean',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == (1 if verdict == 'BLOCK' else 0), result.lines
+    c6 = [line for line in result.lines if 'C6 gates:' in line]
+    assert len(c6) == 1, result.lines
+    assert '\n' not in c6[0]
+    assert c6[0].startswith(f'[{verdict}] C6 gates:')
+    assert result.lines[-1].startswith(f'FINAL: {verdict}')
+    if failed_leg:
+        assert 'stdout context' in c6[0]
+        assert 'stderr failure' in c6[0]
+    if lean:
+        assert 'Lean build + audit + refusal-test stamp required' in c6[0]
+    if returncode == 127:
+        assert 'pre-commit unavailable' in c6[0]
+    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+
+
+def test_c6_enumeration_failure_blocks_without_running_hooks(
+    repo: pathlib.Path,
+    tmp_path_factory: pytest.TempPathFactory,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Test a failed Git inventory becomes C6 BLOCK and never weakens coverage."""
+    write_page(repo / 'wiki' / 'candidate.md', '# Candidate page')
+    lane_commit(repo, 'candidate page')
+    real_git = shutil.which('git')
+    assert real_git is not None
+    external = tmp_path_factory.mktemp('screen_git_failure')
+    launcher = write_page(
+        external / 'git',
+        f'#!{sys.executable}',
+        'import os',
+        'import sys',
+        'if sys.argv[1] == "ls-files":',
+        '    print("enumeration denied", file=sys.stderr)',
+        '    raise SystemExit(9)',
+        f'os.execv({real_git!r}, [{real_git!r}, *sys.argv[1:]])',
+    )
+    launcher.chmod(0o755)
+    monkeypatch.setenv('PATH', f'{external}{os.pathsep}{os.environ["PATH"]}')
+    original = tools.core.screen._run_tool
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        assert name != 'pre-commit', 'Hooks require authoritative coverage.'
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='wiki',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 1, result.lines
+    assert result.blocks == ['C6']
+    c6 = [line for line in result.lines if 'C6 gates:' in line]
+    assert len(c6) == 1, result.lines
+    assert c6[0].startswith('[BLOCK] C6 gates: pre-commit working-file enumeration:')
+    assert 'enumeration denied' in c6[0]
+    assert '\n' not in c6[0]
+    assert result.lines[-1].startswith('FINAL: BLOCK')
+    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+
+
+def test_tier_increase_flags_and_refuted_deletion_blocks(
+    repo: pathlib.Path,
+) -> None:
+    """Test C4 flagging a tier move and C7 blocking refuted-card removal."""
+    # land a refuted claim on main first
+    write_claim(repo / 'collatz', 'wall', 3, 'third', status='refuted')
+    write_ledger(repo / 'collatz')
+    git(repo, 'add', '-A')
+    git(repo, 'commit', '-qm', 'refuted L3')
+    git(repo, 'checkout', '-q', 'lane')
+    git(repo, 'merge', '-q', 'main')
+    # the lane proves L1 at tier 1 and deletes the refuted card
+    index = repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_index.md'
+    index.write_text(
+        index.read_text(encoding='utf-8').replace(
+            'status: open', 'status: proved\ntier: 1'
+        ),
+        encoding='utf-8',
+    )
+    subprocess.run(
+        ['rm', '-r', str(repo / 'collatz' / 'theory' / 'wall' / 'L3_third')], check=True
+    )
+    write_ledger(repo / 'collatz')
+    lane_commit(repo, 'tier move and deletion')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=wall',),
+    )
+    assert result.exit_code == 1
+    assert any(
+        '[FLAG] C4 tiers' in line and 'tier 0 -> 1' in line for line in result.lines
+    )
+    assert any(
+        '[BLOCK] C7 refuted' in line and 'refuted card deleted' in line
+        for line in result.lines
+    )
+
+
+def test_custody_blocks_a_non_custodian_card_touch(repo: pathlib.Path) -> None:
+    """Test C2 blocking a custodial claim edit by another contributor."""
+    git(repo, 'checkout', '-q', 'lane')
+    index = repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_index.md'
+    index.write_text(
+        index.read_text(encoding='utf-8') + '\nEdited prose.\n', encoding='utf-8'
+    )
+    write_ledger(repo / 'collatz')
+    lane_commit(repo, 'custody touch')
+    result = run_screen(
+        repo,
+        owner='g0',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=g2p',),
+    )
+    assert result.exit_code == 1
+    assert any('[BLOCK] C2 custody' in line for line in result.lines)
+
+
+def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
+    repo: pathlib.Path,
+) -> None:
+    """Test that only explicitly excluded paths leave the screened delta."""
+    git(repo, 'checkout', '-q', 'lane')
+    estate = repo / '.fractal' / 'main.lane' / 'memory' / 'notes.md'
+    estate.parent.mkdir(parents=True)
+    estate.write_text('estate scratch\n', encoding='utf-8')
+    lane_commit(repo, 'estate write')
+    # No implicit harness exemption: an unrequested estate write blocks.
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=wall',),
+    )
+    assert result.exit_code == 1, result.lines
+    assert any('[BLOCK] C1 scope' in line for line in result.lines)
+    # An explicit prefix excludes the estate, with its scope and count disclosed.
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=wall',),
+        exclude_prefix=('.fractal/',),
+    )
+    assert result.exit_code == 0, result.lines
+    assert any(
+        '1 path(s) excluded under prefixes: .fractal/' in line for line in result.lines
+    )
+    assert any('[PASS] C1 scope' in line for line in result.lines)
+    # a stray beside the estate still blocks: exclusion is per path, not per lane
+    git(repo, 'checkout', '-q', 'lane')
+    write_page(repo / 'collatz' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
+    write_page(repo / '.fractal-looking' / 'stray.md', '# another stray')
+    lane_commit(repo, 'stray beside the estate')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='collatz/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('collatz/theory/wall=wall',),
+        exclude_prefix=('.fractal/',),
+    )
+    assert result.exit_code == 1
+    assert any(
+        '[BLOCK] C1 scope' in line and 'collatz/theory/g1_tower/stray.md' in line
+        for line in result.lines
+    )
+    assert any(
+        '[BLOCK] C1 scope' in line and '.fractal-looking/stray.md' in line
+        for line in result.lines
+    )
+
+
+@pytest.mark.parametrize(
+    ('path', 'blocked'),
+    [
+        ('collatz/research/wall/idea.md', False),
+        ('collatz/theory/wall/L1_first/leads/idea.md', True),
+    ],
+)
+def test_research_is_exempt_from_custody_but_theory_approaches_are_not(
+    repo: pathlib.Path, path: str, blocked: bool
+) -> None:
+    """Test the research boundary replaces the old lead/route exemptions."""
+    git(repo, 'checkout', '-q', 'lane')
+    write_page(repo / path, '# Idea')
+    lane_commit(repo, 'record an approach')
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='collatz',
+        target='main',
+        candidate='lane',
+        custody=('collatz=maintainer',),
+    )
+    assert ('C2' in result.blocks) is blocked, result.lines
+
+
+def test_research_pages_do_not_mint_claim_ids(repo: pathlib.Path) -> None:
+    """Test claim-id and tier checks only interpret theory claim pages."""
+    git(repo, 'checkout', '-q', 'lane')
+    write_claim(repo / 'collatz' / 'research', 'wall', 99, 'idea', tier=1)
+    lane_commit(repo, 'research metadata')
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='collatz/research',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 0, result.lines
+    assert any('no fresh mints' in line for line in result.lines)
+    assert any('[PASS] C4 tiers' in line for line in result.lines)
+
+
+def test_precommit_screens_every_changed_non_deleted_file(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Test later batches can fail screening and deleted files are omitted."""
+    write_page(repo / 'wiki' / 'deleted.md', '# Delete me')
+    git(repo, 'add', '-A')
+    git(repo, 'commit', '-qm', 'old page')
+    git(repo, 'checkout', '-q', 'lane')
+    git(repo, 'merge', '-q', 'main')
+    (repo / 'wiki' / 'deleted.md').unlink()
+    expected = set()
+    for index in range(205):
+        path = f'wiki/page_{index:03d}.md'
+        write_page(repo / path, f'# Page {index}')
+        expected.add(path)
+    lane_commit(repo, 'many pages')
+    batches = []
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        failed = False
+        if name == 'pre-commit':
+            assert args[:2] == ('run', '--files')
+            batches.append(args[2:])
+            failed = 'wiki/page_204.md' in args
+        return subprocess.CompletedProcess(
+            args=(name, *args),
+            returncode=int(failed),
+            stdout='bad final page' if failed else '',
+            stderr='',
+        )
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='wiki',
+        target='main',
+        candidate='lane',
+    )
+    covered = [path for batch in batches for path in batch]
+    assert len(batches) == 2
+    assert set(covered) == expected
+    assert len(covered) == len(expected)
+    assert 'C6' in result.blocks, result.lines
+    assert any('bad final page' in line for line in result.lines)
+
+
+def test_precommit_does_not_follow_committed_symlinks(
+    repo: pathlib.Path,
+    tmp_path_factory: pytest.TempPathFactory,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Test committed symlinks cannot send external files to mutating hooks."""
+    external = tmp_path_factory.mktemp('precommit_external')
+    target = external / 'target.md'
+    target.write_text('external content\n', encoding='utf-8')
+    (repo / 'wiki' / 'linked.md').symlink_to(target)
+    write_page(repo / 'wiki' / 'ordinary.md', '# Ordinary page')
+    lane_commit(repo, 'add a symlink and an ordinary file')
+
+    # run a formatter outside the checkout that writes every supplied file
+    observed = external / 'observed.txt'
+    formatter = external / 'precommit.py'
+    write_page(
+        formatter,
+        'import pathlib',
+        'import sys',
+        'pathlib.Path(sys.argv[1]).write_text(',
+        '    "\\n".join(sys.argv[2:]), encoding="utf-8")',
+        'for name in sys.argv[2:]:',
+        '    pathlib.Path(name).write_text("formatted\\n", encoding="utf-8")',
+    )
+    original = tools.core.screen._run_tool
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if name == 'pre-commit':
+            assert args[:2] == ('run', '--files')
+            return subprocess.run(
+                [sys.executable, str(formatter), str(observed), *args[2:]],
+                cwd=cwd,
+                capture_output=True,
+                text=True,
+            )
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='wiki',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 0, result.lines
+    assert target.read_text(encoding='utf-8') == 'external content\n'
+    assert observed.read_text(encoding='utf-8').splitlines() == ['wiki/ordinary.md']
+
+
+@pytest.mark.parametrize(
+    'path',
+    ['tools/probe.py', 'tests/test_probe.py', 'pyproject.toml', 'uv.lock'],
+)
+@pytest.mark.parametrize('layout', ['flat', 'nested'])
+def test_python_surface_changes_run_the_relocated_suite(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch, path: str, layout: str
+) -> None:
+    """Test source, tests, configuration and lock changes all run pytest."""
+    prefix = '' if layout == 'flat' else 'tools/'
+    config = f'{prefix}pyproject.toml'
+    write_page(repo / config, '[tool.pytest.ini_options]')
+    git(repo, 'add', config)
+    git(repo, 'commit', '-qm', 'Python configuration')
+    git(repo, 'checkout', '-q', 'lane')
+    git(repo, 'merge', '-q', 'main')
+    path = prefix + path
+    write_page(repo / path, 'changed Python input')
+    lane_commit(repo, 'change a Python input')
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        failed = name == 'python' and args[:2] == ('-m', 'pytest')
+        if failed:
+            assert args[2:4] == ('-c', str(cwd / 'pyproject.toml'))
+            assert (cwd / 'pyproject.toml').is_file()
+            math_root = cwd / 'collatz' if layout == 'flat' else cwd.parent / 'collatz'
+            assert math_root.is_dir()
+        return subprocess.CompletedProcess(
+            args=(name, *args),
+            returncode=int(failed),
+            stdout='relocated suite failed' if failed else '',
+            stderr='',
+        )
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    admissions = ()
+    if '/' not in path:
+        admissions = (Admission('C1', path, 'root Python metadata'),)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='tools,tests',
+        target='main',
+        candidate='lane',
+        admissions=admissions,
+    )
+    assert result.blocks == ['C6'], result.lines
+    assert any('relocated suite failed' in line for line in result.lines)
+
+
+@pytest.mark.parametrize(
+    'path', ['pyproject.toml', 'uv.lock', 'tools/pyproject.toml', 'tools/uv.lock']
+)
+def test_python_metadata_changes_flag_environment_validation(
+    repo: pathlib.Path, path: str
+) -> None:
+    """Test passing inherited-environment checks leave metadata validation owed."""
+    write_page(repo / path, 'changed Python metadata')
+    lane_commit(repo, 'change project metadata')
+    admissions = ()
+    if '/' not in path:
+        admissions = (Admission('C1', path, 'root Python metadata'),)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='tools',
+        target='main',
+        candidate='lane',
+        admissions=admissions,
+    )
+    assert result.exit_code == 0, result.lines
+    assert result.blocks == [], result.lines
+    c6 = [line for line in result.lines if 'C6 gates:' in line]
+    assert len(c6) == 1, result.lines
+    assert c6[0].startswith('[FLAG] C6 gates:')
+    expected = (
+        'fresh environment sync, wheel/install and entry-point validation required'
+    )
+    assert expected in c6[0]
+    assert 'pytest uses the invoking environment' in c6[0]
+    assert result.lines[-1].startswith('FINAL: FLAG')
+
+
+@pytest.mark.parametrize('layout', ['flat', 'nested'])
+def test_screen_runs_the_candidate_cli_from_its_own_checkout(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    layout: str,
+) -> None:
+    """Test candidate commands cannot certify the ambient installed package."""
+    project = tmp_path if layout == 'flat' else tmp_path / 'tools'
+    package = project / 'tools'
+    write_page(package / '__init__.py', '"""Candidate package."""')
+    write_page(package / 'cli' / '__init__.py', '"""Candidate CLI."""')
+    write_page(
+        package / 'cli' / 'main.py',
+        'def cli():',
+        '    print("candidate checkout")',
+        '    raise SystemExit(7)',
+    )
+    # an ambient package must not outrank either candidate source layout
+    ambient = tmp_path / 'ambient'
+    write_page(
+        ambient / 'tools' / '__init__.py',
+        'raise RuntimeError("The ambient package must not be imported.")',
+    )
+    monkeypatch.setenv('PYTHONPATH', str(ambient))
+    result = tools.core.screen._run_tool('collatz', 'reflint', cwd=tmp_path)
+    assert result.returncode == 7, (result.stdout, result.stderr)
+    assert result.stdout == 'candidate checkout\n'
+    # Python's test runner selects that same candidate source, not the host
+    result = tools.core.screen._run_tool(
+        'python', '-c', 'from tools.cli.main import cli; cli()', cwd=project
+    )
+    assert result.returncode == 7, (result.stdout, result.stderr)
+    assert result.stdout == 'candidate checkout\n'
+    # absence fails closed instead of falling back to the host package
+    (package / '__init__.py').unlink()
+    result = tools.core.screen._run_tool('collatz', 'reflint', cwd=tmp_path)
+    assert result.returncode == 127, (result.stdout, result.stderr)
+    assert 'package unavailable in screened checkout' in result.stdout
+
+
+@pytest.mark.parametrize('layout', ['flat', 'nested'])
+@pytest.mark.parametrize('cache', ['local', 'ambient'])
+def test_screen_reloads_same_size_same_mtime_source(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    layout: str,
+    cache: str,
+) -> None:
+    """Test reused checkouts cannot certify a candidate with baseline bytecode."""
+    root = tmp_path / 'repo'
+    project = root if layout == 'flat' else root / 'tools'
+    package = project / 'tools'
+    write_page(package / '__init__.py', '"""Fixture package."""')
+    write_page(package / 'cli' / '__init__.py', '"""Fixture CLI."""')
+    source = write_page(
+        package / 'cli' / 'main.py',
+        'def cli():',
+        '    print("baseline")',
+        '    raise SystemExit(0)',
+    )
+    git(root, 'init', '-q', '-b', 'main')
+    git(root, 'add', '-A')
+    git(root, 'commit', '-qm', 'baseline source')
+    git(root, 'checkout', '-qb', 'lane')
+    source.write_text(
+        source.read_text(encoding='utf-8')
+        .replace('baseline', 'modified')
+        .replace('SystemExit(0)', 'SystemExit(7)'),
+        encoding='utf-8',
+    )
+    git(root, 'add', '-A')
+    git(root, 'commit', '-qm', 'candidate source')
+    git(root, 'checkout', '-q', 'main')
+    baseline_stat = source.stat()
+
+    # seed bytecode outside the screen, including an inherited cache location
+    monkeypatch.delenv('PYTHONPYCACHEPREFIX', raising=False)
+    if cache == 'ambient':
+        monkeypatch.setenv('PYTHONPYCACHEPREFIX', str(tmp_path / 'ambient_cache'))
+    environment = {**os.environ, 'PYTHONPATH': str(project)}
+    environment.pop('PYTHONDONTWRITEBYTECODE', None)
+    command = 'from tools.cli.main import cli; cli()'
+    seeded = subprocess.run(
+        [sys.executable, '-c', command],
+        cwd=project,
+        capture_output=True,
+        text=True,
+        env=environment,
+    )
+    assert seeded.returncode == 0, (seeded.stdout, seeded.stderr)
+    assert seeded.stdout == 'baseline\n'
+    baseline = tools.core.screen._run_tool('collatz', 'reflint', cwd=root)
+    assert baseline.returncode == 0, (baseline.stdout, baseline.stderr)
+    assert baseline.stdout == 'baseline\n'
+
+    # reuse the checkout with a same-size edit inside the bytecode timestamp
+    git(root, 'checkout', '-q', 'lane')
+    os.utime(source, ns=(baseline_stat.st_atime_ns, baseline_stat.st_mtime_ns))
+    assert source.stat().st_size == baseline_stat.st_size
+    assert source.stat().st_mtime_ns == baseline_stat.st_mtime_ns
+    for name, args, cwd in (
+        ('collatz', ('reflint',), root),
+        ('python', ('-c', command), project),
+    ):
+        result = tools.core.screen._run_tool(name, *args, cwd=cwd)
+        assert result.returncode == 7, (result.stdout, result.stderr)
+        assert result.stdout == 'modified\n'
+
+
+@pytest.mark.parametrize(
+    ('layout', 'command'),
+    [('flat', 'collatz ledger'), ('nested', 'tools ledger')],
+)
+def test_screen_uses_each_checkouts_own_ledger_generator(
+    tmp_path: pathlib.Path, layout: str, command: str
+) -> None:
+    """Test old and new generated headers are checked by their own generator."""
+    project = tmp_path if layout == 'flat' else tmp_path / 'tools'
+    package = project / 'tools'
+    for directory in (package, package / 'core', package / 'cli'):
+        write_page(directory / '__init__.py', '"""Fixture package."""')
+    # retain each layout's generator vocabulary instead of borrowing the host's
+    source = pathlib.Path(tools.core.ledger.__file__)
+    for name in ('constants.py', 'typing.py'):
+        write_page(
+            package / name, (source.parents[1] / name).read_text(encoding='utf-8')
+        )
+    write_page(
+        package / 'core' / 'ledger.py',
+        source.read_text(encoding='utf-8').replace('collatz ledger', command),
+    )
+    write_page(
+        package / 'cli' / 'main.py',
+        'import sys',
+        'from pathlib import Path',
+        'from tools.core.ledger import stale_views, write_views',
+        '',
+        'def cli():',
+        '    root = Path.cwd() / "collatz"',
+        '    if "--check" in sys.argv:',
+        '        stale = stale_views(root)',
+        '        if stale:',
+        '            print(", ".join(stale))',
+        '        raise SystemExit(bool(stale))',
+        '    write_views(root)',
+    )
+    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
+    result = tools.core.screen._run_tool('collatz', 'ledger', cwd=tmp_path)
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    ledger = tmp_path / 'collatz' / 'lemmas.md'
+    assert command in ledger.read_text(encoding='utf-8')
+    assert tools.core.screen._ledger_check(tmp_path) == ''
+    # genuine drift still blocks, independent of the command-label generation
+    with ledger.open('a', encoding='utf-8') as stream:
+        stream.write('stale appended row\n')
+    assert 'lemmas.md' in tools.core.screen._ledger_check(tmp_path)

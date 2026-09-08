@@ -19,5 +19,5 @@ Use these boundaries:
 
 Promote useful generated data into a claim's evidence deliberately when it is
 needed for verification. Keeping a script does not make its cached output a
-mathematical warrant. Run checks appropriate to each script; `tools gate` does
+mathematical warrant. Run checks appropriate to each script; `collatz gate` does
 not automatically test every standalone helper.

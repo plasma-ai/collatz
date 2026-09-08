@@ -46,7 +46,9 @@ commissioned to refute the whole displayed L199 statement at frozen pin
 author communications or other agents' output. Adopted here verbatim by the commissioning manager, with one
 location-adaptation in `leg_h_author_rerun.sh`: the repo root is
 resolved via `git rev-parse --show-toplevel` where the seed layout used
-a relative climb. The graded report is preserved beside the legs as
+a relative climb. The current launcher also puts the live repository root on
+`PYTHONPATH` for the flat `tools` package; the frozen author bytes and graded
+verdict are unchanged. The graded report is preserved beside the legs as
 `report.txt`.
 
 **What it re-establishes.** The bijection lemma by explicit inverse

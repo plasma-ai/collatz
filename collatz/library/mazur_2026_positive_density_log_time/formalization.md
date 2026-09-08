@@ -129,7 +129,7 @@ toolchain and dependency lock. Its documented target is
 `lake --rehash build +CollatzPositiveDensity:olean`, followed by the statement,
 axiom, and dependency checks in `Verification/`. These source checks inspect
 formal statements and dependencies; they do not independently derive the
-mathematics or audit the whole paper's exposition. `tools gate --lean` checks
+mathematics or audit the whole paper's exposition. `collatz gate --lean` checks
 the native corpus project, not an external source checkout.
 
 ## Native counterpart and checking boundary
@@ -204,7 +204,7 @@ dependencies support reproduction without a private archive or source tarball.
 
 Run `lake build` and `lake exe audit --check` from `lean/` to check the native
 proof and universal axiom audit; the complete repository battery is
-`tools gate --lean` from the root. The L715 card records its actual verification
+`collatz gate --lean` from the root. The L715 card records its actual verification
 tier. External package checks and author-side correspondence lemmas do not
 supply the independent whole-statement fidelity needed for tier 2. Any retained
 fidelity assessment must identify recoverable, exact source inputs and cover

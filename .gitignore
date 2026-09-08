@@ -24,8 +24,7 @@
 __MACOSX/
 .AppleDouble
 .LSOverride
-Icon[
-]
+Icon?
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -131,7 +130,7 @@ ipython_config.py
 #   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
 #   This is especially recommended for binary packages to ensure reproducibility, and is more
 #   commonly ignored for libraries.
-uv.lock
+# uv.lock
 
 # poetry
 #   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
@@ -251,12 +250,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Regenerate-on-demand evidence artifacts (declared on their evidence pages)
-collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv
-collatz/theory/g1_tower/L610_two_run_hop_ceiling/evidence/output/
 # Evidence drivers regenerate output beside themselves. Wiki updates and
 # ordinary commits exclude these run outputs. Retain a generated artifact
 # deliberately as a mathematical input when a claim needs it for verification.
-**/evidence/output/
-**/evidence/*/output/
+**/evidence/**/output/
 **/evidence/aggregate_output/

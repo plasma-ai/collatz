@@ -25,8 +25,8 @@ import subprocess
 import sys
 
 REPO = next(p for p in Path(__file__).resolve().parents
-            if (p / "tools/tools/core/harness.py").is_file())
-sys.path.insert(0, str(REPO / "tools"))
+            if (p / "tools/core/harness.py").is_file())
+sys.path.insert(0, str(REPO))
 from tools import Checker  # noqa: E402
 
 MUTATIONS = {

@@ -56,12 +56,12 @@ from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent          # .../leads/<slug>/evidence
-ROOT = next(parent for parent in HERE.parents if (parent / "tools" / "tools").is_dir())
+ROOT = next(parent for parent in HERE.parents if (parent / "tools" / "core").is_dir())
 CLAIM = ROOT / "collatz/theory/wall/wallb/d2_d3/L301_horizon_non_closure"
 OUT = HERE / "output"
 OUT.mkdir(exist_ok=True)
 
-sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT))
 spec = importlib.util.spec_from_file_location(
     "l301", CLAIM / "evidence" / "main.py")
 l301 = importlib.util.module_from_spec(spec)

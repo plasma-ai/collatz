@@ -6,7 +6,7 @@ file records the warrant model and the operating instructions.
 
 ## Warrant model
 
-**What a green gate certifies.** Two commands constitute the gate:
+**What a green gate certifies.** The gate has three parts:
 
 1. `lake build` — the Lean kernel checks every proof in the corpus.
    The lakefile builds `Collatz/` by glob (`Collatz.+`): every module
@@ -28,6 +28,9 @@ file records the warrant model and the operating instructions.
    declarations themselves, `unsafe` constants, `@[implemented_by]`,
    `@[extern]` — and checks the claim surface (below), and verifies
    the committed `Manifest.json` is fresh.
+3. The self-test stamp matches the audit source, toolchain and dependency pins,
+   self-test harness, and refusal fixtures. A changed bound input
+   requires the full refusal suite again.
 
 **What the gate does not certify.** A statement-shell `def` passing
 the audit certifies only that the *definition* is axiom-clean, never
@@ -96,7 +99,7 @@ the statement's pretty-print with its sha256 under the pinned pp
 options recorded in the manifest itself. Pretty-print churn at
 toolchain bumps is accepted: visible, diffable, reviewable. The
 `declarations` array is the cross-check surface the repo-level
-reference linter (`tools reflint`) joins against claim frontmatter
+reference linter (`collatz reflint`) joins against claim frontmatter
 (`lean:` fields, tiers) in `collatz/theory/`; reflint also gates each row's
 `depends` against the claim page's `depends_on` disclosure.
 
@@ -109,15 +112,26 @@ lake build
 lake exe audit --check
 ```
 
-`scripts/gate.sh` runs these commands in place and additionally checks that
-the audit self-test stamp matches the audited surface. If the stamp is missing
-or stale, run `scripts/audit_selftest.sh` and inspect its result. At every
+`scripts/gate.sh` runs the build and audit in place and additionally checks that
+the audit self-test stamp matches the audited surface. The root
+`uv run --no-sync collatz gate --lean` uses this same shell gate. In-place
+validation requires an already compiled Mathlib cache; a missing root object at
+`.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean` (or the older
+`lib/Mathlib.olean` location) fails before any build, with instructions to fetch
+the cache. A present sentinel does not prove that the whole cache is current or
+complete; Lake's trace checks detect stale or partial build state. Run
+`lake exe cache get` after pin changes before requesting the gate. If the stamp
+is missing or stale, run `scripts/audit_selftest.sh` and inspect its result. At every
 tier-2 promotion a non-author runs the clean-checkout form, which archives a
-revision to a temp dir and runs those checks end-to-end:
+revision to a temp dir, fetches its binary cache, and runs those checks end-to-end
+against the archived tree's own audit and stamp:
 
 ```sh
 scripts/gate.sh --clean [rev]   # default rev: HEAD
 ```
+
+Unknown flags and extra arguments fail before any build. Uncommitted changes
+are not part of a clean revision check.
 
 Toolchain and mathlib pins (`lean-toolchain`, `lakefile.toml`,
 `lake-manifest.json`) move only by explicit corpus-level decision,
@@ -147,8 +161,15 @@ module per violation class (`scripts/selftest/` — sorried proof,
 native_decide, custom axiom, unsafe constant, `@[implemented_by]`,
 `@[extern]`, malformed claim triples, stale manifest) and requires
 the audit to fail each with the expected message, then requires the
-unmodified corpus to pass. Run it after any change to `Audit/` and at
-every toolchain or mathlib bump — a bump that silently disarms a
-check is exactly what it exists to catch. It rebuilds and re-imports
-the corpus once per fixture (minutes, not seconds), and leaves the
-tree exactly as found.
+unmodified corpus to pass. Run it after any change to `Audit/`, the self-test
+harness, a refusal fixture, and at every toolchain or mathlib bump — a
+bump that silently disarms a
+check is exactly what it exists to catch. It refuses a cold compiled cache or
+an existing probe path, including a symlink, before injecting source. It rebuilds
+and re-imports the corpus once per fixture (minutes, not seconds), removes the
+injected probe on exit, and rewrites the stamp only after every refusal and the
+control pass. Ignored build state may change on any run.
+
+The stamp records the refusal-tested surface, not a test of the gate launcher
+or digest helper. Root Python tests cover those shell workflow contracts;
+changes to either helper still require their relevant checks and a full gate.

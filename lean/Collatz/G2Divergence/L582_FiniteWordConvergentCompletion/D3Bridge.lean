@@ -7,7 +7,7 @@ corpus's formal home for that vocabulary is L527 (`L527.d3Term`, `L527.d3`,
 `L527.IsPd`), while `Content.lean` states clause (iv) with a based term
 `l582D3TermAt n j k` so that the L582 claim surface depends on L260 alone
 (`collatz/` discloses `depends_on: [L260]`, and the audit's per-claim
-dependency row is gated against that disclosure by `tools reflint`).
+dependency row is gated against that disclosure by `collatz reflint`).
 
 These two theorems discharge the resulting obligation: the based term IS
 L527's `d3Term` at the based point, and L582's full-orbit pd certificate IS

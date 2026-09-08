@@ -14,17 +14,17 @@ updated: 2026-09-05T00:00:00Z
 
 # integration_gate
 
-`tools screen` is an optional aid for integrating coordinated contributions with
-assigned scopes, claim-ID blocks, or custody constraints. It checks those
+`collatz screen` is an optional aid for integrating coordinated contributions
+with assigned scopes, claim-ID blocks, or custody constraints. It checks those
 constraints, refuted standing, generated-view freshness, and lint cleanliness;
 it does not decide whether the mathematics is true. Ordinary research does not
 need an ownership docket or a screen verdict before it can proceed.
 
 The required repository battery in [AGENTS.md](../AGENTS.md) still applies
-before committing contributions, including Lean build and axiom audit when
-required. Using the screen does not replace those checks, and passing a
-mechanical check does not establish an independent mathematical verification
-tier.
+before committing contributions, including the complete Lean gate (build, axiom
+audit, and refusal-test stamp) when required. Using the screen does not replace
+those checks, and passing a mechanical check does not establish an independent
+mathematical verification tier.
 
 The same screen can review a contributor branch or a coordinated set of parallel
 changes. Ownership prefixes, allocated claim ids, and any custody constraints
@@ -90,27 +90,34 @@ complete repair list.
 - **C2 custody.** A card under another owner's custody is byte-untouched — its
   claim page and its generated ledger row both. The custodian itself is exempt,
   by name.
-- **C3 id discipline.** Every claim id the delta introduces falls in the
-  candidate's allocated block; no refuted or retired id is re-minted; no id
-  collides with the merge base, the target base, or another block; a claim
-  folder's name and its frontmatter id agree. A claim is recognised by the
-  corpus frontmatter contract — its index page declares `id: L<n>` — so a lead,
-  route or evidence path that merely wears a claim-shaped name is not misread as
-  a mint.
+- **C3 id discipline.** Every fresh claim id the delta introduces falls in the
+  supplied allocation block, and its folder name and frontmatter id agree. C3
+  checks the added path against the target and merge base; C5's generated views
+  reject duplicate IDs in the rehearsed tree. These checks do not prove that the
+  allocation is unused across history or disjoint from another unpublished
+  block. Maintainers must establish that separately before assigning a block.
+  Refuted and retired IDs must never be reused, even when their old cards are no
+  longer visible to the screen. A claim is recognised by the corpus frontmatter
+  contract — its index page declares `id: L<n>` — so a lead, route or evidence
+  path that merely wears a claim-shaped name is not misread as a mint.
 - **C4 tier honesty.** Every tier increase — on a claim page or in a ledger row,
   including a fresh mint born above tier 0 — is flagged for judgment. Authorship
   cannot be detected mechanically, so the screen flags and a reader rules.
 - **C5 generated-view freshness.** The candidate is merged in a disposable
-  worktree, both generated claim views are regenerated with `tools ledger`, and
-  each result is compared byte for byte against the merged tree's copy
-  (equivalently, `tools ledger --check` gates the worktree). Drift means a
+  worktree, both generated claim views are regenerated with `collatz ledger`,
+  and each result is compared byte for byte against the merged tree's copy
+  (equivalently, `collatz ledger --check` gates the worktree). Drift means a
   generated view was hand-edited or left stale.
 - **C6 gate battery.** Wiki lint runs on every wiki root the delta touches — the
   mathematics root always, other configured roots whenever they are written —
-  and the reference linter runs on the merged candidate. A `lean/` touch is
-  flagged as requiring the Lean build and audit. The screen does not run those
-  legs; complete the applicable repository checks before integration instead of
-  treating the flag as certification.
+  and the reference linter and display gate run on the merged candidate.
+  Conditional pytest and pre-commit legs follow the path coverage in [[tools]].
+  A `lean/` touch is flagged as requiring the complete Lean gate: build, audit,
+  and refusal-test stamp validation. Project or lockfile changes require a fresh
+  environment, wheel/install, and entry-point check; the screen's Python
+  commands use its invoking environment. The screen does not perform these
+  additional checks; complete them before integration instead of treating a flag
+  as certification.
 - **C7 refuted standing.** No refuted card loses its standing — not by a status
   flip, and not by deletion of the card.
 
@@ -185,11 +192,11 @@ requires judgment before a new screen.
 
 ## Running it
 
-The screen's contract is this page; its runnable carrier is `tools screen` (the
-[[tools]] page carries the invocation contract, the recorded-waiver mechanism
-included: an `--admit CHECK:path --warrant '<text>'` pair prints a WAIVED
-verdict line, so the screen's output is the complete decision record). The
-screen takes the candidate's owner, a target base and a head. In its
+The screen's contract is this page; its runnable carrier is `collatz screen`
+(the [[tools]] page carries the invocation contract, the recorded-waiver
+mechanism included: an `--admit CHECK:path --warrant '<text>'` pair prints a
+WAIVED verdict line, so the screen's output is the complete decision record).
+The screen takes the candidate's owner, a target base and a head. In its
 merge-decision mode it prints the rehearsed tree identifier, one verdict line
 per check and a final verdict; a non-zero exit means at least one block or a
 failed baseline. It builds and destroys its own scratch worktrees — baseline and

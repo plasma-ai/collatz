@@ -29,7 +29,7 @@ before exploring an idea. Shared provisional work and editable arguments follow
   `[[theory/spine_potential/_index|area chapter]]`,
   `[[theory/spine_potential/L24_windowed_descent_schema/_index|L24]]`. A target
   that names the directory without `/_index` does not resolve, and `wiki lint`
-  does not flag it -- `tools reflint` does: its wikilink sweep resolves every
+  does not flag it -- `collatz reflint` does: its wikilink sweep resolves every
   `[[target]]` under the wiki roots and reports the dangling ones. Same-folder
   non-index pages can use plain relative markdown links
   (`[_proof.md](_proof.md)`).
@@ -64,11 +64,11 @@ before exploring an idea. Shared provisional work and editable arguments follow
   then `wiki update` + `wiki lint` until silent.
 - **The claim views are generated -- resolve their merge conflicts by
   regeneration.** `collatz/lemmas.md` and `collatz/standing.md` are rebuilt from
-  claim frontmatter by `tools ledger`; hand edits are overwritten. When parallel
-  branches both add claims, a merge may conflict in either file -- never
-  hand-merge the rows: take either side
+  claim frontmatter by `collatz ledger`; hand edits are overwritten. When
+  parallel branches both add claims, a merge may conflict in either file --
+  never hand-merge the rows: take either side
   (`git checkout --ours collatz/lemmas.md collatz/standing.md`), run
-  `tools ledger` over the merged filesystem, and commit the regenerated file.
+  `collatz ledger` over the merged filesystem, and commit the regenerated file.
 - **Committed conflict markers block `wiki update` -- for everyone.** A merge
   can land literal conflict markers inside a page body (prose markers read as
   authored page text), and once committed they make `wiki update` refuse the
@@ -79,9 +79,9 @@ before exploring an idea. Shared provisional work and editable arguments follow
 - **Batch prose edits: guard the statement fields.** `statement:` frontmatter is
   the audited object of record -- fidelity audits match it clause-for-clause, so
   editorial sweeps (clock-words, dates, citations) must not touch it even when
-  the offending phrase sits inside one. After any batch edit, run `tools ledger`
-  and diff `collatz/lemmas.md`: the ledger is generated from statements, so an
-  unexpected row change is a statement-field edit to revert.
+  the offending phrase sits inside one. After any batch edit, run
+  `collatz ledger` and diff `collatz/lemmas.md`: the ledger is generated from
+  statements, so an unexpected row change is a statement-field edit to revert.
 - **A set-identity sentence names its quantification.** An equality of sets can
   be true under catalog semantics (an upper bound on every member's read set)
   and FALSE under the natural per-member realizability reading -- and a hostile
@@ -141,11 +141,13 @@ before exploring an idea. Shared provisional work and editable arguments follow
   unquoted `$var` digests word-splits to empty-vs-empty and passes on nothing.
   Byte-identity checks are done in Python -- hashlib over explicit paths, a
   printed table -- never in an unquoted shell loop.
-- **A card's How-to-verify must run VERBATIM in place on bare `python3` at the
-  filing pen.** A staged harness that resolves `--python` as a cwd-relative Path
-  passes only for invocations that feed absolute venv paths and silently fails
-  bare invocation -- resolve interpreter arguments with a `shutil.which`
-  resolver.
+- **A card's How-to-verify must run verbatim in its documented environment.**
+  State the working directory. New commands using the shared package normally
+  run as `uv run --no-sync python <repo-relative-path>` from the repository
+  root; bare `python3` is suitable for a genuinely self-contained driver whose
+  environment has been tested. A staged harness that resolves `--python` as a
+  cwd-relative Path passes only for absolute venv paths and silently fails bare
+  invocation -- resolve interpreter arguments with a `shutil.which` resolver.
 - **Frozen checkers keep their frozen-era names.** A verifier checker preserved
   verbatim under `evidence/verify/` follows the anatomy's verify-leg law:
   maintained, never re-derived — mechanical maintenance (paths, filenames,
@@ -205,7 +207,7 @@ before exploring an idea. Shared provisional work and editable arguments follow
   culprit). Wrap so every line inside a list item keeps some prose: split a long
   inline tuple list into per-element spans joined by prose commas rather than
   one span broken across lines.
-- **Decimal displays: fix the direction AND the marker.** `tools display-gate`
+- **Decimal displays: fix the direction AND the marker.** `collatz display-gate`
   classifies every parsed rational display by exact arithmetic; ROUND-UP always
   offends, and ROUND-DOWN offends too unless the display carries an ellipsis or
   truncation marker (`0.403...`). So "fixing" a rounded-up display by rounding
@@ -252,7 +254,7 @@ before exploring an idea. Shared provisional work and editable arguments follow
   visible desc plainly ends in one -- the folded prose is the real tail). Keep
   the link-row section pure rows; every rerun block, sentinel, and narrative
   goes after the `***` separator.
-- **Cycle.** After adding or renaming pages: `tools ledger` when claim
+- **Cycle.** After adding or renaming pages: `collatz ledger` when claim
   frontmatter changed, then `wiki update --path collatz`, fix what
   `wiki lint --path collatz` flags, repeat until lint is silent. Run the same
   cycle on the wiki root you touched.

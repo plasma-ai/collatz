@@ -37,7 +37,7 @@ silence), imports them into a fresh environment, and checks:
    any use of another claim's namespace -- its proved `claim`, a
    helper lemma, or statement vocabulary -- because the kernel does
    not distinguish riding on a definition from riding on a theorem.
-   `tools reflint` gates each row's `depends` against the claim
+   `collatz reflint` gates each row's `depends` against the claim
    page's `depends_on` disclosure.
 
 Exit status: 0 iff every check passes.
@@ -304,7 +304,7 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
 
 /-! ## The manifest -/
 
-/-- Render the manifest. The `declarations` array is the `tools
+/-- Render the manifest. The `declarations` array is the `collatz
 reflint` contract surface: exactly the claim-triple declarations
 present in the corpus. -/
 def manifestJson (ourModules : Array Name) (result : AuditResult) : Json :=

@@ -125,7 +125,7 @@ the missing implication instead of presenting it as an established edge.
 - **Wikilink form is the explicit `/_index`, and `wiki lint` will not save
   you.** A link whose target names a claim, door, or shelf **directory** without
   `/_index` does not resolve as a wikilink — `wiki lint` does not flag it;
-  `tools reflint`'s wikilink sweep does, as a dangling wikilink (the test is
+  `collatz reflint`'s wikilink sweep does, as a dangling wikilink (the test is
   whether each target plus `.md` exists on disk). Repairing this form is a weave
   task in its own right: it converts an edge that does not arrive into one that
   does, and a dependency row linked this way still reads as unwoven to any
@@ -215,9 +215,9 @@ does not hold.
   across lines inside a list item** makes the *next* bullet lint as a "Wrapped
   list marker". Keep code spans on one line inside a list, or leave a blank line
   before the following item.
-- After a batch: `tools ledger` with an empty `collatz/lemmas.md` diff,
+- After a batch: `collatz ledger` with an empty `collatz/lemmas.md` diff,
   `wiki update --path collatz` and `wiki lint --path collatz` until silent, and
-  `tools reflint` clean. `wiki update` rewrites `updated:` on every file it
+  `collatz reflint` clean. `wiki update` rewrites `updated:` on every file it
   touches — that is the tool's own write, not a fence break.
 
 ## Optional navigation diagnostics

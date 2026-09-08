@@ -5,7 +5,7 @@ set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO="$(git -C "$HERE" rev-parse --show-toplevel)"
 PY="${PYTHON:-python3}"
-export PYTHONPATH="$REPO/tools${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$REPO${PYTHONPATH:+:$PYTHONPATH}"
 rm -rf "$HERE/data"
 fail=0
 "$PY" "$HERE/l559_dump_chains.py" || fail=1

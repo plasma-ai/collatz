@@ -30,6 +30,7 @@ WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
 # The original leg uses the repository tools package; that import is unchanged.
+# The flat package resolves from the live repository root on PYTHONPATH.
 python3 -c '
 import hashlib, json, pathlib, sys
 snapshot = pathlib.Path(sys.argv[1])
@@ -45,12 +46,12 @@ fail=0
 cd "$WORK/$CLAIM/evidence"
 
 t0=$SECONDS
-out_full="$(PYTHONPATH="$REPO/tools" python3 main.py 2>&1)"
+out_full="$(PYTHONPATH="$REPO" python3 main.py 2>&1)"
 rc_full=$?
 t_full=$((SECONDS - t0))
 
 t0=$SECONDS
-out_quick="$(PYTHONPATH="$REPO/tools" python3 main.py --quick 2>&1)"
+out_quick="$(PYTHONPATH="$REPO" python3 main.py --quick 2>&1)"
 rc_quick=$?
 t_quick=$((SECONDS - t0))
 

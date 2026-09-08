@@ -36,7 +36,7 @@ CAP = 400          # step cap; anything reaching it is a cycle/divergence candid
 BOUND = 2_000_000  # scan y in [3, BOUND]
 
 ROOT = next(parent for parent in pathlib.Path(__file__).resolve().parents
-            if (parent / 'tools' / 'tools').is_dir())
+            if (parent / 'tools' / 'core').is_dir())
 TABLE = ROOT / (
     'collatz/theory/wall/wallk/L564_backward_walk_duality_certificates/'
     'evidence/assets/census_table_full.txt'

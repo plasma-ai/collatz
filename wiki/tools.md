@@ -15,11 +15,14 @@ updated: 2026-09-05T00:00:00Z
 
 `tools/` at the repository root is the shared Python package behind the corpus's
 machine evidence (distribution `collatz-tools`, import name `tools`, one console
-script `tools`). Install it editable with `pip install -e tools/`; verify it
-with `python -m pytest` from `tools/`. Everything computes with exact integer
-and `fractions.Fraction` arithmetic -- no floats anywhere. `tools/README.md`
-documents the package itself; this page records the contracts contributors build
-against.
+script `collatz`). Root `pyproject.toml` owns packaging, dependencies, and check
+configuration; the tracked root `uv.lock` pins the local `.venv/`. From the
+repository root, install with `uv sync --group test --group lint --group type`,
+then prefix commands below with `uv run --no-sync` to use that environment.
+Verify the suite with `uv run --no-sync python -m pytest` from the same root.
+Everything computes with exact integer and `fractions.Fraction` arithmetic -- no
+floats anywhere. `tools/README.md` documents the package itself; this page
+records the contracts contributors build against.
 
 ## Library surface
 
@@ -43,8 +46,8 @@ against.
   by integer power comparison) and `log2_enclosure(n, p)` (certified `Fraction`
   bounds at width `2^-p`).
 - `tools.core.harness` -- `Checker` (named checks, `[ok]`/`[FAIL]` transcript,
-  `ALL CHECKS PASS` summary, `finish() -> exit code`) and
-  `evidence_parser(description)` (argparse with the standard `--quick`).
+  `ALL CHECKS PASS` only for a nonempty passing run, `finish() -> exit code`)
+  and `evidence_parser(description)` (argparse with the standard `--quick`).
 
 The canonical `evidence/main.py` shape:
 
@@ -60,6 +63,11 @@ checker.check('sigma(27) = 59', stopping_time(27, max_steps=bound) == 59)
 sys.exit(checker.finish())
 ```
 
+An empty run reports `NO CHECKS RUN` and returns 1 from `finish()`, including
+under `python -O`. `passed` is false until a check succeeds and remains false
+after any failure. A driver must propagate `finish()` to its process exit;
+calling `summary()` alone neither prints nor enforces a process verdict.
+
 **Recipe: a certified continued-fraction ladder of log2 3.** Several g0 evidence
 legs need the convergents p_j/q_j (the corner cells are convergent
 denominators). The dependency-free certified route: `log2_enclosure(3, bits)`
@@ -73,7 +81,7 @@ L531 and L337.
 
 ## Ledger contract
 
-`tools ledger [--path <corpus root>] [--check]` regenerates the two generated
+`collatz ledger [--path <corpus root>] [--check]` regenerates the two generated
 views at the math root from claim `_index.md` frontmatter in one scan.
 `collatz/lemmas.md`, the ledger, carries one row per claim with columns id |
 statement | area | status | tier | lean | link, sorted by id.
@@ -95,21 +103,22 @@ standing, or tier, tier on an open claim, tier 2 without `lean:`, duplicate ids)
 or a claim-shaped folder outside a legal claim home (outside theory or inside
 another claim) fails the run, naming every offending file.
 
-Regeneration is explicit, never a side effect of a wiki sweep: `tools ledger`
+Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
 rewrites each stale view and names it (`Wrote standing.md.`),
-`tools ledger --check` names each stale view without writing (exit 1 when either
-is stale). Run the writer before `wiki update --path collatz` so a claim edit
-and its rows land together. The gate's ledger leg, the reference linter, and
-`wiki update --check` report stale generated views without rewriting them.
+`collatz ledger --check` names each stale view without writing (exit 1 when
+either is stale). Run the writer before `wiki update --path collatz` so a claim
+edit and its rows land together. The gate's ledger leg, the reference linter,
+and `wiki update --check` report stale generated views without rewriting them.
 
 **The stream convention, shared by every command:** findings/issues print to
 stdout; advisory notes and informational detail print to stderr. Scripted
 consumers branch on the exit code and parse stdout only — a parser reading
-stderr as findings rewrites a recorded mis-triage class.
+stderr as findings rewrites a recorded mis-triage class. Command errors exit 2;
+completed checks with failing findings exit 1.
 
 ## Reference linter contract
 
-`tools reflint [--path <repo root>]` checks six surfaces and exits nonzero on
+`collatz reflint [--path <repo root>]` checks six surfaces and exits nonzero on
 findings (`path:line: message` on stdout, advisory notes on stderr):
 
 1. Every relative path reference in the repository's markdown resolves on disk,
@@ -160,7 +169,7 @@ silently skips it.
 
 ## Display gate contract
 
-`tools display-gate [--path <repo root>]` scans corpus `.md` and `.py` files
+`collatz display-gate [--path <repo root>]` scans corpus `.md` and `.py` files
 under `collatz/` and reports recognized rational equality displays with their
 source lines and exact directions. The rational checks use a restricted integer
 arithmetic grammar; registered repaired and irrational sites have separate
@@ -170,17 +179,30 @@ coverage and need separate justification.
 
 ## Gate battery contract
 
-`tools gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--precommit/--no-precommit]`
+`collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--precommit/--no-precommit]`
 runs the whole binding convention-6 battery as one command with a per-leg
 summary line (`[PASS]`/`[FAIL]`/`[SKIPPED]`, failures on stdout, the rest on
 stderr) and a single exit code: both generated views current,
 `wiki update --check` + `wiki lint` clean per wiki root present, the reference
-linter clean, the display gate clean, the tools test suite green, and pre-commit
-clean. The Lean legs (`lake build` + `lake exe audit --check`) are heavy and
-opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
-certified.
+linter clean, the display gate clean, the root Python test suite green, and
+pre-commit clean. Mutating hook coverage uses Git's file list and fails on Git
+errors, excluding symlinks and paths below symlinked directories. It does not
+use the explicit non-Git fallback available to read-only reference/display
+inspection.
 
-- `--lean` always runs both Lean legs and, when they pass, refreshes the
+The Lean leg delegates build, axiom audit, and refusal-test stamp validation to
+`lean/scripts/gate.sh`. It is heavy and opt-in; skipped legs print SKIPPED
+visibly — a skipped leg is never silently certified. The established output
+label `lean build+audit` is retained for compatibility; it now denotes this
+complete three-part gate, not a stamp-free shortcut.
+
+Root pytest discovery is limited to `tests/` and `tools/`, including package
+doctests; it does not collect mathematical evidence or campaign scripts. The
+station deployment validator, `campaign/scripts/validate_stations.py`, runs
+separately under the campaign instructions. Neither pytest nor the repository
+gate executes it.
+
+- `--lean` always runs the complete Lean gate and, when it passes, refreshes the
   validated-tree receipt.
 - `--lean-if-changed` (mutually exclusive with `--lean`) fingerprints the
   prospective `lean/` tree — the tree id a commit made now would record for
@@ -192,19 +214,20 @@ certified.
   pre-commit, so formatter rewrites are already applied. When the receipt names
   that tree the leg reports
   `[SKIPPED] unchanged inputs previously validated (receipt lean/.lake/validated.json)`;
-  a missing, malformed, or mismatching receipt runs both legs. Outside a Git
-  checkout, or when Git cannot produce the prospective tree (a `lean/` holding
-  no trackable content), the legs run, the leg's detail states the reason, and
-  no receipt is written.
-- The receipt `lean/.lake/validated.json` (`{"version": 1, "tree": "<sha>"}`,
+  a missing, obsolete, malformed, or mismatching receipt runs the full gate.
+  Outside a Git checkout, or when Git cannot produce the prospective tree (a
+  `lean/` holding no trackable content), the legs run, the leg's detail states
+  the reason, and no receipt is written.
+- The receipt `lean/.lake/validated.json` (`{"version": 2, "tree": "<sha>"}`,
   relative paths only, so it travels between worktrees with identical `lean/`
-  content) is written only after both legs pass and the fingerprint recomputed
-  afterwards equals the one taken before. Inputs that changed during validation
-  fail the leg with
+  content) is written only after build, audit, and stamp validation pass and the
+  fingerprint recomputed afterwards equals the one taken before. Inputs that
+  changed during validation fail the leg with
   `inputs under lean/ changed during validation; rerun the gate (no receipt written)`,
   since the validated bytes are not the bytes the commit would record; like any
   failure, that writes nothing. A commit made without running the gate still
-  invalidates: the receipt names content, not a commit.
+  invalidates: the receipt names content, not a commit. Version-1 receipts are
+  rejected because they did not certify refusal-stamp validation.
 - Cold cache: when the legs are due and the compiled mathlib root object is
   missing (`lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean`, or
   the older `lib/Mathlib.olean` layout; a source-only dependency checkout is not
@@ -222,7 +245,7 @@ The screen is optional coordination support when contributions have assigned
 ownership or custody constraints. It does not replace the required repository
 battery or establish the correctness of the mathematics.
 
-`tools screen --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']... [--exclude-prefix <prefix>]...`
+`collatz screen --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']... [--exclude-prefix <prefix>]...`
 is the integration gate's runnable carrier — the mechanical contract is
 [[integration_gate]]'s: resolved hashes printed, the merge rehearsed uncommitted
 in a self-managed scratch worktree, one verdict line per check (C1 scope, C2
@@ -231,17 +254,36 @@ final verdict. Explicit private bookkeeping exclusions must be named with
 `--exclude-prefix`; no runtime directory is excluded by default. Exit 0 iff no
 BLOCK and the baseline holds (2 on a failed baseline). C6 runs the binding gates
 on the rehearsed tree: wiki lint per touched root, the reference linter, the
-display gate, plus the conditional legs — pytest when `tools/` is touched,
-pre-commit on paths outside `collatz/` and `lean/`; a `lean/` touch is FLAGGED
-(build + audit owed, never silently certified). A recorded waiver —
-`--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
+display gate, plus the conditional legs — pytest when `tools/`, `tests/`, root
+`pyproject.toml`, or root `uv.lock` is touched, pre-commit on paths outside
+`collatz/` and `lean/`; a `lean/` touch is FLAGGED (build, audit, and
+refusal-test stamp validation owed, never silently certified). A recorded waiver
+— `--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
 `[WAIVED]` verdict line carrying the warrant, so the screen's output is the
 complete decision record: re-running with the recorded waivers reproduces the
 decision, not just the blocks. Unused admissions are disclosed as notes.
 
+The CLI rejects malformed allocation blocks, empty docket/custody components,
+and unpaired admissions before inspecting the repository. Malformed candidate
+claim IDs or tiers produce BLOCK findings rather than aborting the decision
+record. C6 emits one verdict with BLOCK taking precedence over FLAG, and FLAG
+over PASS; failed commands retain bounded, single-line diagnostics from both
+output streams. Unavailable pre-commit is a FLAG, never PASS. Failed Git file
+enumeration blocks C6 before any mutating hook runs.
+
+The checked-out Python source and project configuration are selected for both
+flat and historical nested layouts, with a fresh bytecode cache per subprocess.
+The interpreter and installed dependencies still come from the invoking
+environment. A project or lockfile change is therefore FLAGGED for a fresh
+environment sync, wheel/install, and entry-point validation outside the screen.
+A passing current-tree ID check does not establish lifetime uniqueness of an
+allocation: C3 does not search a durable history of deleted or retired IDs.
+Maintainers must establish that the allocated block is unused before authorizing
+new claims; this obligation is not discharged by a PASS verdict.
+
 ## Hooks contract
 
-`tools install-hooks [--path <repo root>]` installs the repository's optional
+`collatz install-hooks [--path <repo root>]` installs the repository's optional
 pre-push safeguard. A linked worktree shares the clone's common Git hooks, so
 installation affects every checkout in that clone. The installer refuses to
 overwrite a hook it does not own. Consult `tools/README.md` for the supported

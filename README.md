@@ -56,6 +56,7 @@ Some central results and targets:
 | `wiki/`             | Repository conventions and context, independent of the agent harness.   |
 | `lean/`             | The Lean project and universal axiom audit.                             |
 | `tools/`            | Shared mathematical code, generators, and repository checks.            |
+| `tests/`            | Python tooling tests and repository-wide checks.                        |
 | `scripts/`          | Durable standalone helpers for repository work.                         |
 | `campaign/`         | Optional templates and the reference wiki in `campaign/guides/`.        |
 
@@ -67,23 +68,34 @@ continue the research without cleaning up a previous run.
 
 ## Verification
 
-Install the shared package with `pip install -e tools`. See
-[AGENTS.md](AGENTS.md) for the Lean toolchain and wiki tooling setup.
+The root `pyproject.toml` owns the `collatz-tools` distribution (import `tools`,
+CLI `collatz`), dependencies, and Python check configuration. The tracked root
+`uv.lock` pins the environment. From the repository root, install the
+development groups into `.venv/`:
+
+```sh
+uv sync --group test --group lint --group type
+```
+
+See [AGENTS.md](AGENTS.md) for the Lean toolchain and wiki tooling setup.
 
 ```sh
 # Build Lean and check axiom hygiene and manifest freshness.
 (cd lean && lake build && lake exe audit --check)
 
 # From the repository root, run a particular claim's evidence.
-python collatz/theory/<area>/<claim>/evidence/main.py --quick
+uv run --no-sync python collatz/theory/<area>/<claim>/evidence/main.py --quick
 
 # Check the full repository, including Lean.
-tools gate --lean
+uv run --no-sync collatz gate --lean
 ```
 
 Some evidence programs offer `--quick`; their documentation defines its scope
 and the cost of the full check. The repository gate does not run every claim's
 mathematical computation. Cached success output carries no evidentiary weight.
+The root pytest suite collects only `tests/` and package doctests in `tools/`.
+The optional campaign station deployment validator runs separately, not through
+pytest or the repository gate.
 
 Verification tiers describe the scrutiny the retained record supports:
 

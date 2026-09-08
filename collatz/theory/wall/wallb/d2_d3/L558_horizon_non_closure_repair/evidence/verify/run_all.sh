@@ -5,7 +5,7 @@ set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO="$(git -C "$HERE" rev-parse --show-toplevel)"
 PY="${PYTHON:-python3}"
-export PYTHONPATH="$REPO/tools${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$REPO${PYTHONPATH:+:$PYTHONPATH}"
 fail=0
 for leg in   l558_leg_a_families.py   l558_leg_b_fibers.py   l558_leg_c_cone.py; do
   "$PY" "$HERE/$leg" || fail=1

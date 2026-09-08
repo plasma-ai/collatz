@@ -3,7 +3,7 @@ name: standing
 desc: |
   The compact claim standing table: one generated row per claim with a
   readable name, area, status, tier and Lean declaration. Regenerated
-  only by `tools ledger`; hand edits are overwritten.
+  only by `collatz ledger`; hand edits are overwritten.
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
@@ -12,7 +12,7 @@ updated: 2026-09-07T06:00:46Z
 
 # standing
 
-One row per claim, generated from claim `_index.md` frontmatter. The ledger `lemmas.md` carries the exact statements; look up one row with `grep '^| L527 |' collatz/lemmas.md`. Regenerate with `tools ledger`; hand edits are overwritten.
+One row per claim, generated from claim `_index.md` frontmatter. The ledger `lemmas.md` carries the exact statements; look up one row with `grep '^| L527 |' collatz/lemmas.md`. Regenerate with `collatz ledger`; hand edits are overwritten.
 
 | id | claim | area | status | tier | lean |
 | --- | --- | --- | --- | --- | --- |

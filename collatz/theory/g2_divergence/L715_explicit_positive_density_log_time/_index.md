@@ -108,7 +108,7 @@ are retained, together with the record of the non-author clean-checkout gate
 run on the repository revision that landed the native fidelity files.
 
 **Verification.** From the repository's `lean/` directory, run `lake build`
-and `lake exe audit --check`; `tools gate --lean` runs the complete repository
+and `lake exe audit --check`; `collatz gate --lean` runs the complete repository
 battery from its root. Inspect the source-defined `Collatz.L715.statement`
 alongside the prose statement. For fidelity, check all three named parts and
 the definitions they consume, including the ordinary map and exact arithmetic
