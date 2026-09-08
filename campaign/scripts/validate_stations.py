@@ -38,6 +38,7 @@ GUIDANCE_TREES = ('wiki', 'campaign/guides')
 GUIDANCE_FILES = (
     'README.md', 'AGENTS.md', 'CLAUDE.md', 'campaign/README.md', 'campaign/AGENTS.md',
 )
+IMPORT_FILES = ('pyproject.toml', 'uv.lock', 'tools/README.md')
 CHAINS = {
     'admiral': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
     'crew': 'PREPARE PLAN INVADE WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
@@ -130,9 +131,19 @@ def file_record(path):
     return {'sha256': digest(path), 'executable': bool(path.stat().st_mode & 0o111)}
 
 
+def import_inputs(source):
+    """The actual flat package and packaging inputs needed by import probes."""
+    paths = [source / relative for relative in IMPORT_FILES]
+    paths.extend(sorted((source / 'tools').rglob('*.py')))
+    assert source / 'tools/__init__.py' in paths, 'Flat tools package is missing.'
+    assert all(path.is_file() for path in paths), 'Required flat-package inputs are missing.'
+    return paths
+
+
 def source_inventory(source):
-    """Hash all station inputs, guidance, and this script when promoted in-repo."""
+    """Hash station, guidance, flat-package, and validator inputs."""
     paths = set((source / 'campaign/stations').rglob('*'))
+    paths.update(import_inputs(source))
     for relative in GUIDANCE_TREES:
         paths.update(p for p in (source / relative).rglob('*.md')
                      if not any(part.startswith('.') for part in p.relative_to(source).parts))
@@ -407,36 +418,112 @@ def isolate_environment():
     os.environ['GIT_OPTIONAL_LOCKS'] = '0'
 
 
+def write_command_recorder(binary, directory, commands):
+    """Record shell calls; uv probes imports with Fractal Python but installs nothing."""
+    recorder = directory / 'record-command.py'
+    recorder.write_text('''import importlib.machinery
+import json
+import os
+from pathlib import Path
+import sys
+import sysconfig
+
+command = sys.argv[1]
+arguments = sys.argv[2:]
+worktree = Path(os.environ['VALIDATOR_WORKTREE'])
+record = {'command': command, 'argv': arguments, 'cwd': os.getcwd(),
+          'pythonpath': os.environ.get('PYTHONPATH', ''),
+          'python_executable': sys.executable, 'sys_prefix': sys.prefix}
+try:
+    if command == 'git':
+        assert arguments == ['rev-parse', '--show-toplevel'], arguments
+        print(worktree)
+    elif command == 'uv':
+        # Inspect the fresh search path even if site startup already imported typing.
+        typing_spec = importlib.machinery.PathFinder.find_spec('typing', sys.path)
+        stdlib_typing = (Path(sysconfig.get_path('stdlib')) / 'typing.py').resolve()
+        assert typing_spec is not None and Path(typing_spec.origin).resolve() == stdlib_typing
+        import tools
+        import typing
+        assert Path(tools.__file__).resolve() == worktree / 'tools/__init__.py', tools.__file__
+        assert Path(typing.__file__).resolve() == stdlib_typing, typing.__file__
+        record.update(tools_module=tools.__file__, typing_module=typing.__file__,
+                      typing_search_origin=typing_spec.origin)
+        if sentinel := os.environ.get('VALIDATOR_SENTINEL'):
+            import validator_path_sentinel
+            assert Path(validator_path_sentinel.__file__).resolve() == Path(sentinel) / 'validator_path_sentinel.py'
+            record['sentinel_module'] = validator_path_sentinel.__file__
+    else:
+        assert command == 'lake' and arguments == ['exe', 'cache', 'get'], (command, arguments)
+finally:
+    with open(os.environ['VALIDATOR_COMMAND_RECORD'], 'a') as stream:
+        stream.write(json.dumps(record) + '\\n')
+sys.exit(int(os.environ.get('VALIDATOR_' + command.upper() + '_STATUS', '0')))
+''')
+    for command in commands:
+        executable = binary / command
+        executable.write_text('#!/bin/sh\nexec ' + shlex.quote(sys.executable) + ' -B '
+                              + shlex.quote(str(recorder)) + ' ' + command + ' "$@"\n')
+        executable.chmod(0o755)
+
+
+def make_pythonpath_sentinel(directory):
+    sentinel = directory / 'existing-pythonpath'
+    sentinel.mkdir()
+    (sentinel / 'validator_path_sentinel.py').write_text('VALUE = "preserved"\n')
+    (sentinel / 'tools').mkdir()
+    (sentinel / 'tools/__init__.py').write_text('raise AssertionError("Wrong tools import from inherited path")\n')
+    return sentinel
+
+
+def assert_recorded_pythonpath(record, worktree, sentinel=None):
+    expected = str(worktree) + (os.pathsep + str(sentinel) if sentinel else '')
+    assert record['pythonpath'] == expected, (record, expected)
+    assert Path(record['python_executable']).resolve() == Path(sys.executable).resolve(), record
+    if record['command'] == 'uv':
+        assert Path(record['tools_module']).resolve() == worktree / 'tools/__init__.py', record
+        if sentinel:
+            assert Path(record['sentinel_module']).resolve() == sentinel / 'validator_path_sentinel.py', record
+
+
 def assert_hook_commands(node, output):
-    """Execute actual hook shell control flow with a harmless tools recorder."""
+    """Execute actual hooks with inert uv, preserving paths and propagating failure."""
     binary = output / 'hook-bin'
     binary.mkdir()
-    recorder = binary / 'tools'
-    recorder.write_text(
-        '#!/usr/bin/env python3\n'
-        'import json, os, sys\n'
-        'with open(os.environ["VALIDATOR_HOOK_RECORD"], "a") as stream:\n'
-        '    stream.write(json.dumps({"argv": sys.argv[1:], "cwd": os.getcwd(), '
-        '"pythonpath": os.environ.get("PYTHONPATH", "")}) + "\\n")\n'
-    )
-    recorder.chmod(0o755)
+    for name in ('bash', 'dirname', 'git'):
+        executable = shutil.which(name)
+        assert executable, f'{name} is required for hook validation'
+        (binary / name).symlink_to(executable)
+    write_command_recorder(binary, output, ('uv',))
+    sentinel = make_pythonpath_sentinel(output)
     log = output / 'hook-invocations.jsonl'
-    env = {**os.environ, 'VALIDATOR_HOOK_RECORD': str(log),
-           'PATH': str(binary) + os.pathsep + os.environ.get('PATH', '')}
+    env = {**os.environ, 'VALIDATOR_COMMAND_RECORD': str(log),
+           'VALIDATOR_WORKTREE': str(node.worktree),
+           'PATH': str(binary)}
     expected = {
-        'lint.sh': ['gate', '--lean-if-changed', '--strict'],
-        'validate.sh': ['gate', '--lean', '--strict'],
-        'test.sh': ['gate', '--lean-if-changed', '--strict'],
+        'lint.sh': ['run', '--no-sync', 'collatz', 'gate', '--lean-if-changed', '--strict'],
+        'validate.sh': ['run', '--no-sync', 'collatz', 'gate', '--lean', '--strict'],
+        'test.sh': ['run', '--no-sync', 'collatz', 'gate', '--lean-if-changed', '--strict'],
     }
-    for hook, argv in expected.items():
-        run(['bash', str(node.node_dir / 'scripts' / hook)], cwd=node.worktree, env=env)
-        records = [json.loads(line) for line in log.read_text().splitlines()]
-        record = records[-1]
-        assert record['argv'] == argv, (hook, record)
-        assert record['cwd'] == str(node.worktree)
-        assert record['pythonpath'].split(os.pathsep)[0] == str(node.worktree / 'tools')
-    records = [json.loads(line) for line in log.read_text().splitlines()]
-    assert len(records) == len(expected), records
+    records = []
+    for label, inherited, status in (('unset_pythonpath', None, 0), ('preserved_pythonpath', sentinel, 0),
+                                      ('uv_failure', sentinel, 29)):
+        case_env = {**env, 'VALIDATOR_UV_STATUS': str(status)}
+        case_env.pop('PYTHONPATH', None)
+        case_env.pop('VALIDATOR_SENTINEL', None)
+        if inherited:
+            case_env.update(PYTHONPATH=str(inherited), VALIDATOR_SENTINEL=str(inherited))
+        for hook, argv in expected.items():
+            result = run(['bash', str(node.node_dir / 'scripts' / hook)],
+                         cwd=node.worktree / 'tools/core', env=case_env, check=False)
+            assert result.returncode == status, (label, hook, result)
+            calls = [json.loads(line) for line in log.read_text().splitlines()]
+            assert len(calls) == len(records) + 1, (label, hook, calls)
+            record = calls[-1]
+            assert record['command'] == 'uv' and record['argv'] == argv, (hook, record)
+            assert record['cwd'] == str(node.worktree), record
+            assert_recorded_pythonpath(record, node.worktree, inherited)
+            records.append({**record, 'case': label, 'hook': hook, 'exit_code': result.returncode})
     return records
 
 
@@ -449,41 +536,39 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
     explicit_agents = sorted({step.agent for step in steps if step.agent})
     assert set(explicit_agents) <= {'claude'}, explicit_agents
     fetches = station in ('admiral', 'shipwright')
-    variants = [('without_claude', 'modern', False, 0)]
+    variants = [('without_claude', 'modern', False, 0, 0, False),
+                ('preserved_pythonpath', 'modern', True, 0, 0, True)]
     if cache_matrix:
-        variants.extend((f'cache_{cache}', cache, True, 0)
+        variants.extend((f'cache_{cache}', cache, True, 0, 0, False)
                         for cache in ('absent', 'source_only', 'modern', 'legacy'))
+        variants.append(('sync_failure', 'source_only', True, 0, 31, True))
         if fetches:
-            variants.append(('fetch_failure', 'source_only', True, 23))
+            variants.append(('fetch_failure', 'source_only', True, 23, 0, False))
     records = []
-    for label, cache, claude_available, lake_status in variants:
+    for label, cache, claude_available, lake_status, sync_status, preserve_path in variants:
         case = root / label
         case.mkdir()
         binary = case / 'bin'
         binary.mkdir()
         worktree = case / 'worktree'
         (worktree / 'lean').mkdir(parents=True)
+        for original in import_inputs(node.worktree):
+            target = worktree / original.relative_to(node.worktree)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(original, target)
+            assert file_record(target) == file_record(original), target
+        sentinel = make_pythonpath_sentinel(case) if preserve_path else None
         # Keep real PATH out: installed Claude must not mask a missing binary.
         for name in ('dirname', 'grep', 'awk', 'sort'):
             command = shutil.which(name)
             assert command, f'{name} is required for setup validation'
             (binary / name).symlink_to(command)
-        for name in ('python', 'tools', 'wiki', 'pre-commit', *(['claude'] if claude_available else [])):
+        for name in (['claude'] if claude_available else []):
             stub = binary / name
             stub.write_text('#!/bin/sh\necho "Unexpected dependency execution" >&2\nexit 98\n')
             stub.chmod(0o755)
-        lake_log = case / 'lake.jsonl'
-        recorder = case / 'record-lake.py'
-        recorder.write_text(
-            'import json, os, sys\n'
-            'with open(os.environ["VALIDATOR_SETUP_RECORD"], "a") as stream:\n'
-            '    stream.write(json.dumps({"argv": sys.argv[1:], "cwd": os.getcwd()}) + "\\n")\n'
-            'sys.exit(int(os.environ["VALIDATOR_LAKE_STATUS"]))\n'
-        )
-        lake = binary / 'lake'
-        lake.write_text('#!/bin/sh\nexec ' + shlex.quote(sys.executable) + ' '
-                        + shlex.quote(str(recorder)) + ' "$@"\n')
-        lake.chmod(0o755)
+        log = case / 'commands.jsonl'
+        write_command_recorder(binary, case, ('git', 'uv', 'lake'))
         mathlib = worktree / 'lean/.lake/packages/mathlib'
         if cache != 'absent':
             mathlib.mkdir(parents=True)
@@ -492,25 +577,51 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
                                 else '.lake/build/lib/Mathlib.olean')
             marker.parent.mkdir(parents=True)
             marker.write_text('Fixture marker; not a compiled Lean artifact.\n')
-        env = {**os.environ, 'PATH': str(binary), 'VALIDATOR_SETUP_RECORD': str(lake_log),
+        env = {**os.environ, 'PATH': str(binary), 'VALIDATOR_COMMAND_RECORD': str(log),
+               'VALIDATOR_WORKTREE': str(worktree), 'VALIDATOR_UV_STATUS': str(sync_status),
                'VALIDATOR_LAKE_STATUS': str(lake_status)}
-        result = run([shell, str(node.node_dir / 'scripts/setup.sh')], cwd=worktree, env=env, check=False)
-        calls = [json.loads(line) for line in lake_log.read_text().splitlines()] if lake_log.exists() else []
+        env.pop('PYTHONPATH', None)
+        env.pop('VALIDATOR_SENTINEL', None)
+        if sentinel:
+            env.update(PYTHONPATH=str(sentinel), VALIDATOR_SENTINEL=str(sentinel))
+        result = run([shell, str(node.node_dir / 'scripts/setup.sh')],
+                     cwd=worktree / 'tools/core', env=env, check=False)
+        calls = [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
         (case / 'stdout.txt').write_text(result.stdout)
         (case / 'stderr.txt').write_text(result.stderr)
         missing_claude = 'claude' in explicit_agents and not claude_available
         cold = cache in ('absent', 'source_only')
+        git_calls = [call for call in calls if call['command'] == 'git']
+        uv_calls = [call for call in calls if call['command'] == 'uv']
+        lake_calls = [call for call in calls if call['command'] == 'lake']
+        assert len(git_calls) == 1, (station, label, calls)
+        assert git_calls[0]['argv'] == ['rev-parse', '--show-toplevel'], git_calls
+        assert git_calls[0]['cwd'] == str(worktree / 'tools/core'), git_calls
         if missing_claude:
             assert result.returncode != 0 and 'Missing step agent: claude' in result.stderr, (station, label, result)
-            assert not calls, (station, label, calls)
+            assert not uv_calls and not lake_calls, (station, label, calls)
         else:
-            assert result.returncode == (lake_status if cold and fetches else 0), (station, label, result)
-            expected_calls = [{'argv': ['exe', 'cache', 'get'], 'cwd': str(worktree / 'lean')}] if cold and fetches else []
-            assert calls == expected_calls, (station, label, calls, expected_calls)
-            assert ('cold' in result.stderr) == cold, (station, label, result.stderr)
+            assert len(uv_calls) == 1, (station, label, calls)
+            assert uv_calls[0]['argv'] == ['sync', '--group', 'test', '--group', 'lint', '--group', 'type'], uv_calls
+            assert uv_calls[0]['cwd'] == str(worktree), uv_calls
+            assert_recorded_pythonpath(uv_calls[0], worktree, sentinel)
+            if sync_status:
+                assert result.returncode == sync_status and not lake_calls, (station, label, result, calls)
+                assert 'cold' not in result.stderr, (station, label, result.stderr)
+            else:
+                assert result.returncode == (lake_status if cold and fetches else 0), (station, label, result)
+                assert len(lake_calls) == int(cold and fetches), (station, label, calls)
+                for call in lake_calls:
+                    assert call['argv'] == ['exe', 'cache', 'get'] and call['cwd'] == str(worktree / 'lean'), call
+                    assert_recorded_pythonpath(call, worktree, sentinel)
+                assert ('cold' in result.stderr) == cold, (station, label, result.stderr)
+        expected_order = ['git'] + ([] if missing_claude else ['uv']) + ['lake'] * len(lake_calls)
+        assert [call['command'] for call in calls] == expected_order, (station, label, calls)
         entry = {'case': label, 'cache_layout': cache, 'claude_available': claude_available,
                  'explicit_step_agents': explicit_agents, 'exit_code': result.returncode,
-                 'lake_calls': calls, 'stderr': result.stderr}
+                 'inherited_pythonpath': str(sentinel) if sentinel else None,
+                 'command_calls': calls, 'uv_calls': uv_calls, 'lake_calls': lake_calls,
+                 'stderr': result.stderr}
         (case / 'receipt.json').write_text(json.dumps(entry, indent=2) + '\n')
         records.append(entry)
     return records
@@ -590,13 +701,15 @@ def main():
         'source_index_sha256_before': before_index,
         'source_files': before, 'source_inventory_sha256': json_digest(before),
         'validator_sha256': digest(Path(__file__)),
-        'fractal_module': str(module_path), 'python': sys.version,
+        'fractal_module': str(module_path), 'python': sys.version, 'python_executable': sys.executable,
         'dependencies': {},
         'fractal_consumer_hashes': {}, 'checks': [], 'deployments': [],
         'limits': [
             'No live provider, model availability, auth, or model behavior tested; cost-capped Codex recipes read the local pricing cache recorded in dependencies.',
             'No mathematical correctness, tier, or independent verification established.',
-            'No corpus battery runs: actual hook shell flow is exercised with a recording tools stub.',
+            'No corpus battery or dependency installation runs: hook/setup shell flow uses recording uv, git, and lake stubs.',
+            'Fresh import probes use the accepted Fractal Python and captured flat tools package, not a uv-managed Collatz environment.',
+            'Unset and harmless inherited PYTHONPATH entries are checked; preserving other entries does not sanitize typing shadows or uv selectors.',
             'Setup uses controlled PATHs and cache-marker fixtures, not real dependencies or usable compiled caches.',
             'Setup checks explicit step agents; whole-node Fable Surveyor binary availability belongs to owner preflight.',
             'Documented recipes and named extra interactions are tested, not arbitrary subsets.',
@@ -606,12 +719,12 @@ def main():
             'Reading input bytes are available; reading compliance and pruning duties need review.',
             'Session continuity, separation and reset require separate real-loop tests; dispatch capture does not resume sessions.',
             'Pin validation is not filesystem isolation, nor validation of a free-form commission.',
-            'Input inventory covers stations and guidance, not a whole-corpus candidate acceptance.',
+            'Input inventory covers stations, guidance, and flat-package import inputs, not a whole-corpus candidate acceptance.',
         ],
     }
     package = module_path.parent
     for distribution, module in (('plasma-fractal', 'fractal'), ('plasma-wiki', 'wiki'),
-                                 ('Jinja2', 'jinja2'), ('tomli-w', 'tomli_w')):
+                                 ('Jinja2', 'jinja2'), ('tomli-w', 'tomli_w'), ('typer', 'typer')):
         try:
             version = metadata.version(distribution)
         except metadata.PackageNotFoundError:
@@ -627,6 +740,11 @@ def main():
         'path': str(pricing_cache), 'sha256': digest(pricing_cache) if pricing_cache.is_file() else None,
     }
     receipt['wiki_executable'] = shutil.which('wiki')
+    uv_executable = shutil.which('uv')
+    receipt['dependencies']['uv'] = {
+        'executable': uv_executable,
+        'version': run([uv_executable, '--version'], cwd=source).stdout.strip() if uv_executable else None,
+    }
     for relative in ('core/template.py', 'core/render.py', 'core/node.py', 'core/loop.py',
                      'core/agent.py', 'core/pricing.py', 'impl/codex.py', 'impl/claude.py', '_scripts/init.sh'):
         receipt['fractal_consumer_hashes'][relative] = digest(package / relative)

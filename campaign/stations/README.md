@@ -153,17 +153,30 @@ commissioned operating boundary; a frozen review retains its stricter
 
 ## Scripts
 
-`setup.sh` checks the launch environment: `python`, `tools`, `wiki`,
-`pre-commit`, `lake`, and the binary of every agent named by a deployed step's
-`agent:` line. It warns when `lean/.lake` is cold; the admiral and shipwright
-copies fetch the mathlib cache instead. `lint.sh` is the commit hook: it runs
-`tools gate --lean-if-changed --strict` from the worktree's own `tools/`, adding
-the Lean legs only when the prospective `lean/` tree differs from the last
-validated one and failing on any leg skipped for a missing tool. `test.sh` runs
-the same battery without a commit. `validate.sh` runs
-`tools gate --lean --strict`, the full battery, for the parent's
-`merge --validate` and manual upstream intake; the six copies are identical.
-Regenerate affected views and run relevant claim evidence before an authorized
+`setup.sh` checks host `uv`, `git`, `lake`, and the binary of every agent named
+by a deployed step's `agent:` line, then prepares that worktree's own `.venv`
+with `uv sync --group test --group lint --group type`. Each new worktree needs
+this preparation; never clone `.venv` between worktrees. Lean cache preparation
+is separate: setup warns when `lean/.lake` is cold, while admiral and shipwright
+fetch the mathlib cache. See [commissioning](../guides/commissioning.md) for the
+accepted Fractal environment and the target-local Python/import checks.
+
+The scripts enter the target worktree and prefix its root to the existing path
+with `export PYTHONPATH="$WORKTREE_DIR${PYTHONPATH:+:$PYTHONPATH}"`. Remove a
+legacy worktree `tools/` path entry before use: flat `tools/typing.py` could
+otherwise shadow stdlib `typing`. The Python import remains `tools`; the CLI is
+`collatz`.
+
+`lint.sh` runs `uv run --no-sync collatz gate --lean-if-changed --strict`,
+adding the Lean legs unless a valid receipt covers the prospective `lean/`
+inputs, and failing on any leg skipped for a missing tool. `test.sh` delegates
+to that lint hook without a commit. `validate.sh` runs
+`uv run --no-sync collatz gate --lean --strict`, the full battery, for the
+parent's `merge --validate` and manual upstream intake; the six copies are
+identical. These gates never synchronize the Python environment or fetch a
+missing cache in place. Their Lean leg checks the full build, axiom audit, and
+refusal self-test stamp freshness. Regenerate affected views with the target's
+`uv run --no-sync wiki` and run relevant claim evidence before an authorized
 commit; the hook does not run claim evidence.
 
 The pre-commit formatter excludes this template tree to preserve deployed

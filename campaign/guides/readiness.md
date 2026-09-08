@@ -36,15 +36,25 @@ separate receipts when the mathematical corpus is still changing.
 
 ## Deployment and runtime checks
 
-From a Fractal development environment with `tomli_w` installed, run the durable
-deployment helper with explicit external destinations:
+Run the standalone deployment helper with the Python interpreter belonging to
+the accepted Fractal CLI environment and its required dependencies, including
+`tomli_w`. Substitute that interpreter below and retain explicit external
+destinations:
 
 ```sh
-python campaign/scripts/validate_stations.py \
+/path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
   --repo /path/to/candidate \
   --output /path/to/private/receipts \
   --runtime-root /path/to/private/runtime
 ```
+
+Record that interpreter, Fractal's source and the resolved Fractal/wiki
+consumers separately from uv and the Collatz interpreter. The Collatz project
+has no Fractal dependency: do not run this helper through its `uv run`.
+Fractal's init-time bare `wiki` subprocess and trust behavior belong to the
+accepted harness environment; corpus wiki commands use the target's uv
+environment instead. A `--fractal-source` selection neither installs the
+required dependencies nor selects a different interpreter.
 
 The helper renders the six supersets, documented recipes and selected cut
 interactions through real node initialization and dispatch, stopping at the
@@ -57,7 +67,10 @@ and both surveyor owner routes. Surveyor's three-core chain has no exclusion
 list. It creates a fresh receipt directory and refuses optimized Python
 execution, which would disable its assertions. No model is called. Cost-capped
 Codex recipes need model rates in Fractal's global pricing cache; the receipt
-records the cache it read.
+records the cache it read. Hook and setup cases use controlled uv recorders, not
+real dependency installation or corpus gates. Their argv, path-selection, and
+failure-propagation checks do not establish that the real target environment is
+ready.
 
 The expected chains, core duties and routing rules are an independent test of
 the intended design, not values inferred from the templates under test. A
@@ -87,26 +100,48 @@ workspace and environment; an isolated temporary-directory pass does not
 establish that separate path. Never remove a global trust store to make a
 fixture initialize.
 
-## Cache and final checks
+## Environment, cache, and final checks
+
+Exercise a fresh target worktree with no `.venv`. From that root, run
+`uv sync --group test --group lint --group type` and retain the actual uv and
+Python identities. Check `sys.prefix` against that target's `.venv`,
+`tools.__file__` against its root `tools/__init__.py`, and `typing.__file__`
+against the standard library. Check target-local `collatz`, wiki and pre-commit
+resolution, and ensure a second worktree does not import the first one's
+editable source. Follow [[commissioning]] for path and uv override checks. Never
+clone `.venv`, and keep source and lock bytes fixed during this check. Dormant
+path probes under Fractal Python do not establish real uv environment readiness.
 
 Match the Lean toolchain and dependency lock before cloning `lean/.lake` from a
-validated checkout. Exercise the configured `clone_dirs=lean/.lake` path into a
-child; inspect the actual compiled cache and private validated-tree receipt. A
-source-only mathlib checkout is not a compiled cache. A cold-cache case must
-fail with the cache-get/clone remedy before it begins compiling mathlib.
+validated checkout. Exercise `clone_dirs=lean/.lake` into a child; inspect the
+actual compiled cache and private validated-tree receipt independently of the
+Python environment. A source-only mathlib checkout is not a compiled cache. An
+in-place cold-cache gate must refuse before building, with the cache-get or
+clone remedy; it must not fetch in place or compile mathlib from source.
 
-From the candidate root, run its full battery through a station's wrapper:
+From the prepared candidate root, run the real full battery through a station's
+wrapper:
 
 ```sh
 bash campaign/stations/crew/scripts/validate.sh
 ```
 
-The wrapper selects that checkout's tools and runs `tools gate --lean --strict`.
-Then a prose-only conditional node gate should visibly skip the unchanged,
-previously validated Lean inputs while still running the other checks. Missing,
-invalid or mismatched receipts must not grant that skip. Input changes during
-Lean validation must fail and leave no new receipt. Parent merge validation
-remains full; check the actual final bytes after hooks.
+The wrapper runs `uv run --no-sync collatz gate --lean --strict` with the target
+root first on `PYTHONPATH`. It checks the full Lean build, axiom audit and
+refusal self-test stamp freshness. Verify real uv invocation and failure
+propagation; a recorder receipt does not cover these checks. Then a prose-only
+conditional node gate should visibly skip unchanged, previously validated Lean
+inputs while running the other checks. Missing, invalid or mismatched receipts
+must not grant that skip. Input changes during Lean validation must fail and
+leave no new receipt. Parent merge validation remains full; check the actual
+final bytes after hooks.
+
+Run corpus wiki configuration, update and lint from the target project with
+`uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three
+roots. Root pytest and the repository gate do not run the station deployment
+validator; keep its separate receipt. An old command/layout receipt cannot
+certify changed hooks or environment bytes, and these checks establish no paid
+live acceptance.
 
 ## Bounded live acceptance
 

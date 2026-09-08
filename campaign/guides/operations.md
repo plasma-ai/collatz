@@ -42,17 +42,17 @@ enlarge that permission.
    standing and explanatory prose, regenerate affected views, and run relevant
    mathematical evidence after the last changes. Invoke the authorized local
    `fractal commit "short lowercase summary"`; its lint hook runs
-   `tools gate --lean-if-changed --strict`, the commit battery with the Lean
-   legs added only when the prospective `lean/` tree changed, so do not
-   duplicate it immediately beforehand. Use the station's `test.sh` when
-   validation is needed without a commit. Inspect the hook result and any
-   rewrites; resolve failures and rerun checks affected by subsequent changes. A
-   no-op creates no new revision. An authority denial requires a permitted
-   partial handoff, never a different commit tool or bypass flag. An authorized
-   gate failure calls for repair within scope. Follow [[runtime]] before
-   adoption into a public contribution. An isolated surveyor can instead
-   complete its commissioned private handoff; the parent handles corpus
-   integration and its gates.
+   `uv run --no-sync collatz gate --lean-if-changed --strict` in the prepared
+   target environment. This commit battery adds the Lean legs unless a valid
+   receipt covers the prospective `lean/` inputs, so do not duplicate it
+   immediately beforehand. Use the station's `test.sh` when validation is needed
+   without a commit. Inspect the hook result and any rewrites; resolve failures
+   and rerun checks affected by subsequent changes. A no-op creates no new
+   revision. An authority denial requires a permitted partial handoff, never a
+   different commit tool or bypass flag. An authorized gate failure calls for
+   repair within scope. Follow [[runtime]] before adoption into a public
+   contribution. An isolated surveyor can instead complete its commissioned
+   private handoff; the parent handles corpus integration and its gates.
 5. **Continue or finish deliberately.** Renew only when the remaining question,
    observed progress, and resources justify it. Self-finish follows the checked
    deliverable and necessary child disposition. Ordinary iterations may retain

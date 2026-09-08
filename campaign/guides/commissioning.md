@@ -165,14 +165,16 @@ and the command interface before the first launch:
 
 ```sh
 command -v fractal
-python -c 'import fractal; print(fractal.__file__)'
+/path/to/accepted-fractal-python -c 'import fractal; print(fractal.__file__)'
 fractal node init --help
 fractal node reseed --help
 fractal node merge --help
 ```
 
-The `python` above must be the interpreter serving that executable. Resolve a
-shim or differing environment before trusting the result. The required init
+Replace `/path/to/accepted-fractal-python` with the interpreter serving the
+accepted Fractal executable. Resolve a shim or differing environment before
+trusting the result. Fractal's environment is separate from the Collatz project:
+the repository's uv environment does not install Fractal. The required init
 interface includes `--template`, `--values`, `--set`, `--exclude`, and `--pin`;
 independent review also uses `--blind` and `--sealed`. The merge interface must
 support the explicit `--validate` script used in [[runtime]] to gate the actual
@@ -180,26 +182,56 @@ destination before committing. A version string alone does not establish
 compatibility. For an editable installation, record its revision and dirty state
 privately. Recheck provenance after environment changes.
 
-Activate the intended environment before starting a node. Station `setup.sh`
-checks `python`, `tools`, `wiki`, `pre-commit`, `lake`, and the binary of every
-agent a deployed step names, so a retained Fable module needs `claude` on
-`PATH`; the lint and validation scripts put the worktree's `tools/` on
-`PYTHONPATH` before running the repository gate. Inspect that actual resolution.
-Verify that mathematical checks import the tree under test, including a frozen
-extraction, rather than a different editable checkout. Run the baseline full
-battery, `bash campaign/stations/STATION/scripts/validate.sh` for any station
-(`tools gate --lean --strict`; the six copies are identical), before launching a
-new campaign; inspect any failure instead of sending every child to rediscover
-it. A gate that did no required work is not a successful baseline.
+Prepare each target checkout from its own root before any manual gate, first
+hook, or merge validation:
 
-Fresh node worktrees have no `lean/.lake`. Any validation requiring Lean,
-including an initial commit without a matching validated-tree receipt, needs a
-prepared compiled cache before it begins. Set `clone_dirs=lean/.lake` on the
-root node once (below) so every new node worktree receives a copy-on-write clone
-of the cache at creation; `setup.sh` warns when the cache is cold, and the
-admiral and shipwright copies fetch it. The node commit hook adds the Lean legs
-only when the prospective `lean/` tree changed; parent validation always runs
-them.
+```sh
+uv sync --group test --group lint --group type
+```
+
+The root `pyproject.toml` and `uv.lock` own this `.venv`; default groups are
+empty, so bare `uv sync` is insufficient. Do not clone `.venv` between
+worktrees. Station `setup.sh` checks host `uv`, `git`, `lake`, and every agent
+named by a deployed step, then runs that sync. A retained Fable module requires
+`claude` on `PATH`. Lint and validation consume the prepared environment with
+`uv run --no-sync`; they never install dependencies or fall back to a global
+`tools` command. The Python package remains `tools`, and its console command is
+`collatz`.
+
+The scripts enter the target worktree and use
+`export PYTHONPATH="$WORKTREE_DIR${PYTHONPATH:+:$PYTHONPATH}"` to put its root
+first while preserving other entries. Remove legacy worktree `tools/` entries:
+flat `tools/typing.py` could shadow stdlib `typing` even later in that path.
+Confirm `sys.prefix` names the target's `.venv`, `tools.__file__` resolves to
+its `tools/__init__.py`, and `typing` comes from the standard library. Resolve
+ambient `UV_PROJECT`, `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`,
+`UV_NO_PROJECT`, or `--active` selections that redirect execution; changing
+directory alone does not establish the selected environment. Mathematical
+checks, including frozen extractions, must import their commissioned tree rather
+than another checkout.
+
+Use `uv run --no-sync wiki` for `config`, `update`, and `lint`, with the
+appropriate `--path` from the target project root, as in
+[AGENTS](../../AGENTS.md). Fractal's own bare `wiki` subprocess is a separate
+accepted-runtime dependency: inspect that executable, its version and trust
+behavior too. Run the station deployment validator with the accepted Fractal
+Python, not the Collatz project's `uv run`; [[readiness]] specifies the checks.
+
+Before a new campaign, run the baseline full battery with
+`bash campaign/stations/STATION/scripts/validate.sh` for any station
+(`uv run --no-sync collatz gate --lean --strict`; the six copies are identical).
+Inspect failures instead of sending each child to rediscover them. A gate that
+did no required work is not a successful baseline.
+
+Lean cache preparation is separate from Python setup. Any validation requiring
+Lean, including an initial commit without a matching validated-tree receipt,
+needs a prepared compiled cache. Set `clone_dirs=lean/.lake` on the root node
+once (below) so new worktrees receive a copy-on-write cache clone; do not add
+`.venv`. Setup warns when the cache is cold, while admiral and shipwright fetch
+it. In-place gates never fetch the cache: they fail before building from a
+source-only dependency checkout. The Lean leg runs the full build, axiom audit,
+and refusal self-test stamp check. A matching validated-tree receipt permits the
+node's conditional Lean skip; parent validation always runs the full leg.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Astra owns WORK, INTEGRATE, and RESOLVE

@@ -89,13 +89,16 @@ Preserve such work for authorized reconciliation instead of copying an active
 child's files into the destination. Frozen surveyors consume neither moving
 upstream inputs nor child writeback while their review is open.
 
-Work from the destination worktree with its writers coordinated. Recover any
-interrupted Git operation first. Preserve owned dirty work by an authorized
-checked commit or a recoverable private copy/stash; verify its contents and
-restore it deliberately. Never discard another author's changes. Resolve the
-source ref to an immutable commit and inspect it before beginning. Check
-relevant ignored files too: ordinary status output omits them, and incoming
-tracked paths can overwrite them.
+Work from the destination worktree with its writers coordinated. Prepare its own
+uv environment under [[commissioning]] before merge validation, using
+`uv sync --group test --group lint --group type` from that root; do not copy
+another worktree's `.venv`. Prepare the matching compiled Lean cache separately.
+Recover any interrupted Git operation first. Preserve owned dirty work by an
+authorized checked commit or a recoverable private copy/stash; verify its
+contents and restore it deliberately. Never discard another author's changes.
+Resolve the source ref to an immutable commit and inspect it before beginning.
+Check relevant ignored files too: ordinary status output omits them, and
+incoming tracked paths can overwrite them.
 
 ```sh
 git rev-parse --verify 'INCOMING_REF^{commit}'
@@ -126,9 +129,10 @@ normal no-op, and does not create a merge commit. For a pending merge:
    ordinary Git will not enforce the node's scope for you. Stage reviewed
    resolutions with `git add -- RESOLVED_PATHS`. Regenerate the affected views,
    run relevant mathematical evidence, and run the station's `validate.sh`
-   (`tools gate --lean --strict`, the full battery) before the merge commit,
-   following [AGENTS](../../AGENTS.md). This special merge-completion operation
-   pays its required checks at PREPARE or INTEGRATE, before later steps resume.
+   (`uv run --no-sync collatz gate --lean --strict`, the full battery) before
+   the merge commit, following [AGENTS](../../AGENTS.md). This special
+   merge-completion operation pays its required checks at PREPARE or INTEGRATE,
+   before later steps resume.
 3. Complete it with `git commit --no-edit`, preserving the prepared merge
    message. Inspect hook output and rewrites, rerun affected checks, and verify
    `git status`, `git log -1`, and the actual merged content and parents. Leave
@@ -171,15 +175,17 @@ it does not remove files.
      --validate=campaign/stations/STATION/scripts/validate.sh
    ```
 
-   This script runs the full repository battery, `tools gate --lean --strict`,
-   from the target's own tools source; the six stations' `validate.sh` files are
-   identical, so any copy validates any child, and the node commit hook
-   `lint.sh` is not the merge validator. The harness invokes the script after
-   restoring runtime paths and refreshing its wiki views, before committing the
-   actual assembled destination. Verify this installed interface before use; a
-   plain squash runs no station script. The validator must pass without changing
-   the staged tree or leaving tracked unstaged changes. Run relevant claim
-   evidence separately.
+   Prepare the actual destination's own uv environment and compiled Lean cache
+   under [[commissioning]] before this operation. The script runs
+   `uv run --no-sync collatz gate --lean --strict` with the target root first on
+   `PYTHONPATH`, consuming its prepared `.venv` without syncing or fetching a
+   missing cache in place. The six stations' `validate.sh` files are identical,
+   so any copy validates any child, and the node commit hook `lint.sh` is not
+   the merge validator. The harness invokes the script after restoring runtime
+   paths and refreshing its wiki views, before committing the actual assembled
+   destination. Verify this installed interface before use; a plain squash runs
+   no station script. The validator must pass without changing the staged tree
+   or leaving tracked unstaged changes. Run relevant claim evidence separately.
 
 4. Inspect the actual result, including runtime restoration, scope, deletions,
    and required evidence. If a conflict or failed validation requires repair,
