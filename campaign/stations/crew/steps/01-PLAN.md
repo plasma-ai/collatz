@@ -18,3 +18,10 @@ Write the advice in `$NODE_DIR/tmp/plan.md` under its header, in the form the
 question needs, with the mathematics it rests on stated precisely enough for
 the owner to check. INVADE consumes the advice when retained; WORK owns the
 resulting handoff.
+
+Keep a usable note as the advice develops. Budget the handoff against the
+effective runtime allowance in `STEP_LIMIT_SECONDS`, counting elapsed time
+from this step's start, and check it before extending the inquiry. Reserve
+time to finish the note and return control before the allowance expires; if
+incomplete, give the useful advice obtained and name the unchecked inputs
+and unanswered questions.
