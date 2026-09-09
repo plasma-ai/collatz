@@ -7,12 +7,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-09T20:23:20Z
+updated: 2026-09-09T23:45:35Z
 ---
 
 # library
 
 [[_index|..]]
+
+[[library/abouzaid_2006_jtnb/_index|abouzaid_2006_jtnb/]]: Abouzaid (2006): the complete lists of n-defective Lucas pairs for
+n in {2, 3, 4, 6} and Lehmer pairs for n in {3, 4, 5, 6, 8, 10, 12},
+redoing Bilu–Hanrot–Voutier's small-index cases with the corrections
+set in bold; Théorème 4.1 with its two tables is the corrected table
+that L75's Zsigmondy backbone cites. The paper prints no theorem
+numbered 1.4 and cites the n > 30 result from Bilu–Hanrot–Voutier.
 
 [[library/abram_lagarias_2014_3adic_cantor_intersections/_index|abram_lagarias_2014_3adic_cantor_intersections/]]: Finite automata and Perron eigenvalues for intersections of multiplicative 3-adic Cantor translates.
 
@@ -25,6 +32,14 @@ updated: 2026-09-09T20:23:20Z
 [[library/adamczewski_faverjon_2020_multivariate_mahler/_index|adamczewski_faverjon_2020_multivariate_mahler/]]: Multivariate Mahler methods with an explicit main-paper/addendum version seam.
 
 [[library/adamczewski_faverjon_2023_nishioka/_index|adamczewski_faverjon_2023_nishioka/]]: Regular-point transcendence-degree transfer and homogeneous relation lifting.
+
+[[library/akiyama_frougny_sakarovitch_2008/_index|akiyama_frougny_sakarovitch_2008/]]: Akiyama–Frougny–Sakarovitch (2008): the p/q number system of the modified
+division algorithm. Every non-negative integer has a unique finite
+p/q-expansion (Theorem 1); L_{p/q} is neither regular nor context-free
+(Corollaries 7, 9 from Lemmas 6, 8); a length-k suffix fixes the residue
+mod p^k (Proposition 10); no infinite expansion but 0^ω is eventually
+periodic (Proposition 26). Odometer, digit-set conversion and the Mahler
+Z-number passage digested. Author copy of the Israel J. Math. print.
 
 [[library/alessandri_berthe_1998_three_distance_theorems/_index|alessandri_berthe_1998_three_distance_theorems/]]: Alessandri-Berthe (1998): three distance theorems and their
 combinatorics-on-words generalizations.
@@ -132,6 +147,14 @@ route names as one printed costume of its engine; nothing is imported.
 has a primitive divisor, and the defective pairs for n <= 30 are tabulated;
 the citable backbone of L75's Zsigmondy input.
 
+[[library/bingham_goldie_teugels_regular_variation/_index|bingham_goldie_teugels_regular_variation/]]: Bingham-Goldie-Teugels, Regular Variation (Encyclopedia of Mathematics
+and its Applications 27, CUP 1987; paperback with additions 1989):
+only the publisher preview is held (front matter and pages 1-30 of
+Chapter 1), which contains the two statements the corpus consumes,
+Theorem 1.2.1 (the Uniform Convergence Theorem for slowly varying
+functions, page 6) and Theorem 1.5.6 (Potter's Theorem, page 25), both
+read on the page images; the rest of the book is not held.
+
 [[library/bleak_salazar_diaz_2013_free_products_thompson_v/_index|bleak_salazar_diaz_2013_free_products_thompson_v/]]: Bleak–Salazar-Díaz (2013): Theorem 1.1 of the arXiv version, K_1 * K_2
 embeds in Thompson's group V for non-trivial K_1, K_2 in a class
 containing the finite groups, Z and Q/Z; F_2 = Z * Z is the case the
@@ -216,6 +239,22 @@ surface -- the fastest map from an approach idea to its prior literature.
 [[library/chamberland_2015_averaging_structure/_index|chamberland_2015_averaging_structure/]]: Chamberland (2015): weighted averages over 3x+1 orbits and the
 functional-equation structure behind the contracts-on-average heuristic.
 
+[[library/champagnat_villemonais_2016/_index|champagnat_villemonais_2016/]]: Champagnat-Villemonais (2016): for an absorbed Markov process, Assumption
+(A) - a conditional minorization (A1) P_x(X_{t0} in . | t0 < tau) >= c1 nu
+and a survival comparison (A2) P_nu(t < tau) >= c2 P_x(t < tau) - is
+equivalent to uniform exponential convergence of the conditioned law to a
+unique quasi-stationary distribution in total variation, with the bound
+2(1 - c1 c2)^{floor(t/t0)} (Theorems 1.1 and 2.1). Read in arXiv v2; the
+PTRF print is not held.
+
+[[library/chim_2025_jnt/_index|chim_2025_jnt/]]: Kwok Chi Chim (2025), J. Number Theory 266: explicit lower bounds for
+linear forms in two p-adic logarithms, read by one open lead, from the
+abstract, as a per-prime cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) at
+every wild prime, and named by three routes and a second lead as the
+log B sharpening of Bugeaud–Laurent's constants. No copy is held,
+nothing was read from the print, and no numbered statement is
+consumed.
+
 [[library/collatz|collatz]]: Source interfaces for the 3x+1 problem: map conventions, established
 conclusions, arithmetic bridge questions, and guides to thematic reading.
 
@@ -255,6 +294,14 @@ and bibliographies covering 1963–1999 and 2000–2009.
 (Theorem 1) and Mendès France's period problem (Theorem 2); the
 band_return_seed_floors route lists it as the source of its lingering-face
 import.
+
+[[library/corvaja_zannier_2005_ens/_index|corvaja_zannier_2005_ens/]]: Corvaja–Zannier (2005), Ann. Sci. ENS 38: Theorem 3, at a fixed but
+arbitrary absolute value ν of a number field, puts S-unit points
+tending to 0 in K_ν^n, with heights O(−log max|x_hi|_ν), on which a
+C_ν-convergent power series with algebraic coefficients vanishes into
+finitely many cosets on which the series vanishes, the tori depending
+only on the series; the vanishing theorem one route names. Distinct
+from the Monatshefte height paper.
 
 [[library/corvaja_zannier_2005_height_sunit_points/_index|corvaja_zannier_2005_height_sunit_points/]]: Corvaja-Zannier (2005): height lower bounds for rational functions at S-unit
 points -- the general moving-target form of the gcd bound.
@@ -404,6 +451,14 @@ lim sup − lim inf {ξ(p/q)^n} ≥ 1/p for every real ξ > 0.
 
 [[library/freidlin_wentzell_2012_random_perturbations/_index|freidlin_wentzell_2012_random_perturbations/]]: Freidlin and Wentzell: small-noise dynamics, action functionals, and exit problems.
 
+[[library/garaev_2018_steklov/_index|garaev_2018_steklov/]]: Garaev (2018), Trudy MIAN 303, 59-66 (Russian original, held; English
+translation Proc. Steklov Inst. Math. 303, 50-57, not held): Theorem 1,
+for a large prime p, a subgroup G of F_p^*, an interval I mod p with
+|I| < p and any x_0, |x_0 G ∩ I| = (1 + O(p^{-eps/2})) |G||I|/p + O(R)
+with R = (|I|^{1/2} + |G|^{1/2} + |I|^{1/2}|G|^{3/8} p^{-1/8}) p^eps;
+Theorem 2 bounds solutions of x^d = lambda mod p in short intervals by
+p^{1/3 - 1/390 + o(1)}. Statements checked; proofs not read.
+
 [[library/garcia_tal_1999_dossier/_index|garcia_tal_1999_dossier/]]: The custody-frozen primary source behind the FLOOR import: Garcia-Tal
 (1999), the published collision-free-transversal density theorem for
 generalized 3n+1 maps, held byte-frozen beside its 13-payload adjudication
@@ -413,6 +468,15 @@ custody assertions rest on.
 [[library/gouillon_2006_two_logarithms/_index|gouillon_2006_two_logarithms/]]: Gouillon (2006): explicit two-logarithm lower bounds by Schneider's method
 with multiplicity and interpolation determinants; Corollary 2.3 is the
 real-pair bound read at (2, 3) by L413's two-log lead.
+
+[[library/greenfeld_moreira_zelmanov_2024/_index|greenfeld_moreira_zelmanov_2024/]]: Greenfeld-Moreira-Zelmanov, arXiv:2408.03403 (v1 2024, v2 2025;
+accepted in J. Eur. Math. Soc.): every
+non-decreasing f with f(n) >= n + 1 and f(2n) <= f(n)^2 is
+asymptotically equivalent to the complexity of a recurrent word
+(Theorem 1.1), and Proposition 1.2 realizes every non-decreasing,
+unbounded, submultiplicative f by a minimal subshift with
+f(n) <= p(n) <= n f(n) up to the constants of the asymptotic order.
+Read in both arXiv versions; the journal version is not held.
 
 [[library/grepstad_lev_2014_bounded_discrepancy_rotation/_index|grepstad_lev_2014_bounded_discrepancy_rotation/]]: Grepstad-Lev (2014): bounded remainder sets for irrational rotations of the
 d-torus -- parallelepiped constructions and the equidecomposability
@@ -454,6 +518,15 @@ by no claim.
 [[library/kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder/]]: Kesten (1966): an interval has bounded remainder under rotation by xi
 exactly when its length lies in xi Z + Z.
 
+[[library/khinchin_continued_fractions/_index|khinchin_continued_fractions/]]: Khinchin, Continued Fractions, University of Chicago Press 1964 (Phoenix
+edition, translated from the third Russian edition of 1961): the
+elementary convergent theory five tier-1 proofs cite -- Theorem 2 (the
+determinant identity), Theorems 8, 9, 12 and 13 (position, error bounds
+and growth of the convergents), Theorem 17 (convergents are best
+approximations of the second kind) and Theorem 19 (Legendre's
+criterion), read on the page images of the held 1964 copy; no proof
+verified.
+
 [[library/knight_2026_high_cycles/_index|knight_2026_high_cycles/]]: Knight (2026): exclusion of Collatz high cycles.
 
 [[library/kohl_2010_residue_class_simple_group/_index|kohl_2010_residue_class_simple_group/]]: Kohl (2010): CT(Z), the group generated by all class transpositions of
@@ -486,6 +559,15 @@ predict from what they prove.
 under a primitive-root hypothesis reported in two differing forms (on 2
 mod p by Lagarias's bibliography; on a mod p^2 by Chamberland's survey);
 primary text unread, formulations unresolved.
+
+[[library/korobov_1972_sbornik/_index|korobov_1972_sbornik/]]: Korobov (1972): the count of a digit block in the first P positions of
+the base-q period of a/m equals the count of x < P with a q^x in a
+residue window modulo m (identity (4)); for m = p^α,
+|Σ_{x<P} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²} with γ = 1/(3·10⁶), P^r = p^α,
+α > 12β and 1.5 < r < α/(8β) (Theorem 4), whence
+N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian original (Mat.
+Sb.) and English translation (Math. USSR-Sb.) held, each statement
+located in both.
 
 [[library/kowalski_2024_exponential_sums_small_subgroups/_index|kowalski_2024_exponential_sums_small_subgroups/]]: Kowalski (2024): expository account, with complete proofs, of the
 Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
@@ -554,6 +636,15 @@ Sturmian words; Result 4 and Lemmas 23–26 carry the proof and displays
 (15)–(16) bridge Φ_R to the 2-adic Φ. The corpus audits the proof and
 consumes nothing; distinct from the authors' 2009 and 2012 papers.
 
+[[library/lothaire_2002_algebraic_combinatorics_words/_index|lothaire_2002_algebraic_combinatorics_words/]]: Lothaire, Algebraic Combinatorics on Words (CUP 2002), chapter 2
+"Sturmian Words" (Berstel-Seebold), read in the authors' posted
+chapter file paginated 40-97: balanced words, Theorem 2.1.5 (Sturmian
+iff balanced aperiodic), mechanical words, Theorem 2.1.13 (Sturmian
+iff balanced aperiodic iff irrational mechanical) with Lemmas
+2.1.14-2.1.15, Proposition 2.1.18 (one factor set per slope). The
+complexity theorem is chapter 1's Theorem 1.3.13, not held; no
+recurrence function here.
+
 [[library/lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
 
 [[library/mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves/]]: Mahler (1968): Z-numbers -- reals x with frac(x (3/2)^n) < 1/2 for every n
@@ -585,13 +676,45 @@ for the 3x+1, divergent-orbit and nontrivial-cycle conjectures.
 
 [[library/monks_yazinski_2004_autoconjugacy/_index|monks_yazinski_2004_autoconjugacy/]]: Rational preservation by the Collatz autoconjugacy as an exact periodicity interface.
 
+[[library/mori_2025_collatz_operators/_index|mori_2025_collatz_operators/]]: Mori (2025): three C*-algebra formulations of the Collatz conjecture on a
+Hilbert space with basis indexed by the positive integers. Irreducibility
+of C*(T_1, T_2) (Theorem 4.2.7) and of the Cuntz-type C*(S_1, S_2)
+(Theorem 4.3.10) is equivalent to the conjecture; irreducibility of the
+single-operator C*(T) (Corollary 4.1.3) is proved sufficient only; Lemma
+4.2.2 identifies each basis vector's cyclic subspace with the span of its
+orbit class. Read in arXiv v2; journal numbering unverified.
+
 [[library/morris_2011_mather_sets_jsr/_index|morris_2011_mather_sets_jsr/]]: Morris (2011): Mather sets for sequences of matrices — the
 ergodic-optimization structure theory of maximal-growth products and joint
 spectral radii.
 
+[[library/morse_hedlund_1938_symbolic_dynamics/_index|morse_hedlund_1938_symbolic_dynamics/]]: Morse–Hedlund (1938), the paper the 1940 sequel cites as SD: symbolic
+trajectories, blocks, permutation numbers P(n) and recurrency functions
+R(n); Theorem 7.3 (P(m + 1) = P(m) for some m forces a period
+omega <= P(m)) with its corollary, and Theorem 7.4 (a non-periodic
+trajectory on mu generating symbols has P(n) >= n + mu - 1), the
+complexity theorem the research pages cite as Morse-Hedlund; stated for
+two-sided trajectories.
+
+[[library/morse_hedlund_1940_sturmian_trajectories/_index|morse_hedlund_1940_sturmian_trajectories/]]: Morse–Hedlund (1940): the comparison (1-balance) condition on two-symbol
+cell-sequences; frequency and the irrational/skew/periodic trichotomy;
+representation by the mechanical sequences T(c, alpha), T'(c, alpha)
+(Theorem 5.3); n + 1 chains of each length (Theorems 3.5-3.7); the
+recurrency function R(n, alpha) = D_{nu+1} + D_nu + n - 1 for
+D_nu <= n < D_{nu+1} (Theorem 10.1 with (10.15) and (11.2)). The general
+complexity theorem is cited to the 1938 paper, not printed here.
+
 [[library/neklyudov_2021_functional_analysis_collatz/_index|neklyudov_2021_functional_analysis_collatz/]]: Neklyudov (2021): a composition/transfer-operator dictionary for Collatz --
 cycles and divergent trajectories as fixed-point classes, with an index
 bound on the number of cycles.
+
+[[library/nishioka_1996_lnm1631/_index|nishioka_1996_lnm1631/]]: Kumiko Nishioka, Mahler Functions and Transcendence, Lecture Notes in
+Mathematics 1631, Springer 1996: the monograph behind L699's Mahler
+bridge, Theorem 5.1.7 (the rational/transcendental dichotomy for Mahler
+functions), which the corpus reads only through the carded
+Bell-Coons-Rowland (2013) Corollary 8 and Adamczewski-Bell-Smertnig
+(2023) page 2537. Only Springer's two-page preview of chapter 5 (pages
+150-151) is held; Theorem 5.1.7 was not read, so the card is unread.
 
 [[library/number_theory|number_theory]]: Analytic and combinatorial number theory beyond the Diophantine
 approximation lane: exponential and character sums over small multiplicative
@@ -604,11 +727,27 @@ estimates, the Bourgain-Varju / Salehi Golsefidy-Varju expansion theorems
 and Kowalski's expository proof of the Bourgain-Glibichuk-Konyagin bounds
 over very small subgroups (the BGK original is reference-only).
 
+[[library/ostrowski_1922_hamburg/_index|ostrowski_1922_hamburg/]]: Ostrowski, Bemerkungen zur Theorie der Diophantischen Approximationen,
+Abh. Math. Sem. Univ. Hamburg 1 (1922) 77-98: the original source of the
+Ostrowski numeration system L187 (tier 1) consumes -- every non-negative
+integer is uniquely sum b_i q_i over the convergent denominators of an
+irrational alpha, with 0 <= b_0 < a_1, 0 <= b_i <= a_{i+1} and
+b_i = a_{i+1} forcing b_{i-1} = 0 -- read here only as Allouche-Shallit's
+Theorem 3.9.1. No copy of the paper is held; unread.
+
 [[library/palojarvi_seppala_2022_padic_linear_form/_index|palojarvi_seppala_2022_padic_linear_form/]]: Palojarvi-Seppala (2022): explicit p-adic Baker-type lower bound for a
 linear form in logarithms -- the tool for 2-adic and 3-adic divisibility
 constraints.
 
 [[library/peres_schlag_2010_lacunary_sequences/_index|peres_schlag_2010_lacunary_sequences/]]: Quantitative integer-avoidance multipliers and the free-parameter limitation for Collatz.
+
+[[library/pink_ziegler_2018_monatsh/_index|pink_ziegler_2018_monatsh/]]: Pink–Ziegler (2018), Monatsh. Math. 185, read in the arXiv:1604.04720v1
+preprint: effective bounds for u_n + u_m = w p_1^z_1 ... p_s^z_s in a
+binary recurrence, pairing a complex linear form with two-term p-adic
+ones; the dlog trichotomy route consumes its display (8),
+ν_p(log_p ξ) = ν_p(ξ − 1) for |ξ − 1|_p < p^(−1/(p−1)), and its
+Theorem 2, a quotation of Bugeaud–Laurent's Corollary 1. The journal
+numbering is unverified.
 
 [[library/probability|probability]]: Probability foundations for mixing, tree models, large deviations, and
 perturbations, with explicit deterministic transfer questions.
@@ -671,6 +810,15 @@ super-approximation theorem for square-free moduli.
 the refereed application whose Lemma 12 proof consumes Rhin's proposition
 with the height-over-(u1, u2) convention.
 
+[[library/slater_1967_pcps/_index|slater_1967_pcps/]]: Slater (1967), Gaps and steps for the sequence n theta mod 1, Proc.
+Cambridge Philos. Soc. 63, 1115-1123: no copy held, nothing read
+against the print. The return-time (three gap) theorem the corpus's
+cf_lock leads name - returns of {n theta + gamma} to an interval take
+at most three values, one the sum of the other two, fixed by the
+continued fraction of theta and the interval length - is recorded here
+as the held Alessandri-Berthe survey states it, with that carrier's
+hypotheses.
+
 [[library/stephan_2026_steering_word_complexity/_index|stephan_2026_steering_word_complexity/]]: Stephan (arXiv:2607.11648v2, 2026, unrefereed): the steering word
 t_n = 2m_{n+1} − 3m_n of the nearest-integer orbit m_n = round((3/2)^n)
 has superlinear subword complexity (Theorem 1.1 = 5.7), formalized in
@@ -721,6 +869,14 @@ transcription and the zbMATH review's statement.
 
 [[library/varju_2016_bernoulli_convolutions/_index|varju_2016_bernoulli_convolutions/]]: Varju (2016): survey of recent progress on the regularity of Bernoulli convolutions.
 
+[[library/vdp_shparlinski_1996_glasgow/_index|vdp_shparlinski_1996_glasgow/]]: van der Poorten–Shparlinski (1996): a rational sequence satisfying a
+linear recurrence with polynomial coefficients and of bounded height is
+eventually periodic, so its generating function is rational (Lemma 1,
+page 148, by Carlson–Pólya and the absence of natural boundaries for
+D-finite series); the unnumbered THEOREM bounds the period in the bounded
+case and gives an effective height lower bound otherwise. Glasgow print
+read on page images; the paper has no "Theorem 1.2".
+
 [[library/waldschmidt_2016_linear_independence_logs/_index|waldschmidt_2016_linear_independence_logs/]]: Waldschmidt (2016 version): lecture notes on linear independence of
 logarithms of algebraic numbers; ch. 12 restates Rhin's |b0 + b1 log 2 + b2
 log 3| >= B^(-13.3) for B >= 2.
@@ -762,8 +918,39 @@ interpretations for Zantema's unary system even with dependency pairs
 nonconvergent Collatz trajectory cannot avoid 2, 3, 4, 6 mod 8 (Theorem
 4.10 = CADE Theorem 6); the publisher files were not inspected.
 
+[[library/yu_1989_linear_forms_padic_logarithms/_index|yu_1989_linear_forms_padic_logarithms/]]: Kunrui Yu (1989), Acta Arith. 53: Theorem 1 bounds
+ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under the Kummer condition
+(0.6) and the coefficient condition (0.7), with the constant table
+C_1(p, n); the print of the Bonn report MPI/87-20 that de Weger's
+Lemma 2.6 quotes, whose statement and constants agree with it apart
+from a simplified W. Theorem 2 and its Corollary are not consumed.
+
+[[library/yu_2007_padic_logarithmic_forms_iii/_index|yu_2007_padic_logarithmic_forms_iii/]]: Kunrui Yu (2007), Forum Math. 19: the third paper of the p-adic
+logarithmic forms and group varieties series, named on three research
+routes; only dlog_linear_forms_trichotomy records a Main Theorem in
+rational form taken from Palojärvi–Seppälä's Theorem A.2 and a Chim
+thesis Theorem 1.15, with no Kummer condition and prefactor 1.5315e11
+at (n, d, p) = (2, 1, 2); the other two name only the unconditional
+bound and the series. No copy is held and nothing was read from the
+print.
+
+[[library/yu_han_2021_tams_arxiv/_index|yu_han_2021_tams_arxiv/]]: Han Yu (2021): for closed ×2- and ×3-invariant A_2, A_3 ⊂ [0, 1] with
+dim_H A_2 + dim_H A_3 = s < 1/2, the distance set of l = A_2 ∩ (uA_3 + v),
+u ≠ 0, is super sparse near 0 and its occupied dyadic scales W(|l − l|)
+satisfy #(W ∩ [k + 1, k + N]) = O(N^{27s}) uniformly in k (Theorem 1.5,
+arXiv v3); Theorem 1.6 gives o(N) sparseness at every point for s < 1.
+arXiv v3 read (v2 has identical text); the TAMS print is unverified.
+
 [[library/zdun_2014_embedding_problem_iteration/_index|zdun_2014_embedding_problem_iteration/]]: Zdun (2014): survey of embedding a map into a real flow and the
 Abel/Schroder functional equations that decision requires.
+
+[[library/zudilin_2004_arxiv_rhin/_index|zudilin_2004_arxiv_rhin/]]: Zudilin, An essay on irrationality measures of pi and other logarithms,
+arXiv:math/0404523 (v1 29 April 2004, v2 27 May 2004): a survey of the
+integral constructions behind the best irrationality exponents of log 2
+(Rukhadze), pi (Hata) and log 3 (Rhin); Section 3.4 prints Rhin's
+polynomial H_n(z) with its six exponents and Theorem 3 "after Rhin",
+mu(gamma) < 8.616 on Q log 2 + Q log 3 -- the digit-level cross-check of
+L328's source ledger. Both versions held; statements checked.
 
 [[library/zudilin_2005_tschakaloff_irrationality/_index|zudilin_2005_tschakaloff_irrationality/]]: Zudilin (2005): an elementary proof that the Tschakaloff value T_q(z)
 is irrational for non-zero rationals q = q_1/q_2 and z with |q| > 1
