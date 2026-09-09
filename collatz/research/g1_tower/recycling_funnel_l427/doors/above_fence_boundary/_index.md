@@ -45,7 +45,7 @@ mechanism: on the u = 1 side that means beating the exponent-2 Dirichlet quality
 the mechanism direction is open, the constant direction is not); on the u != 1
 side, an unfenced analogue of PW-2 (the inhomogeneous form of the L328 genre —
 nothing of the kind is in the corpus, though
-[[library/diophantine_linear_forms|the linear-forms shelf holds the
+[[library/mignotte_voutier_2022_three_logs_kit/_index|the linear-forms shelf holds the
 Mignotte-Voutier three-logs kit for exactly this inhomogeneous shape, a
 prospective instrument no proof path consumes yet]]); on the germ side, a
 non-Diophantine reading of the long-range ledger (walled as a genre — L378's

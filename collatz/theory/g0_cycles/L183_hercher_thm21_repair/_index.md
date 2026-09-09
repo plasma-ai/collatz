@@ -155,7 +155,7 @@ BOTH-mode 7-round calibration re-derived from scratch with exact integer match,
 and the m2 = 2 reversal certified by mode-specific term comparison -- failed to
 refute the claim.
 
-**Literature.** [[library/collatz_cycles|The cycles shelf's
+**Literature.** [[library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card holds this claim's object text]]: part A is a
 finding about the printed proof of its Theorem 21, part B repairs it
 from the paper's own inventory ([H] Lemma 8, Lemma 20, Remark 7,

@@ -109,7 +109,7 @@ that the old form fails in both directions over the structural laws.
 Freshness is priced by the
 [[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/_index|cofactor
 law]] (the earlier "forced perpetually fresh via L378" reading was
-false on anchors: L378's zero law is deep-points-only). On cycles the
+false on anchors: [[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]]'s zero law is deep-points-only). On cycles the
 demand closes into the proved ledger identity; on divergent orbits it
 stays open as a recurrence demand, with
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] the first
@@ -125,7 +125,7 @@ L577 (E) carries H1 iff Q → ∞ along pd anchors (proof and runnable
 evidence on L577's card); taking v_2 of THEOREM U's identity (L379
 _proof.md) gives the per-hop coset form; the freshness price is the
 cofactor substitution (the lead's page; the general form inside
-L381's proof) and L381's LEMMA LOCK within its regime. The
+L381's proof) and [[theory/g1_tower/L381_u2_collar/_index|L381]]'s LEMMA LOCK within its regime. The
 ledger-identity constants are quoted verbatim from L379's THEOREM
 S-dagger. The record-margin separation's evidence re-runs on its
 lead; L579's evidence re-runs on its card.

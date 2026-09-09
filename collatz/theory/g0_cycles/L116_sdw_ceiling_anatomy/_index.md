@@ -232,19 +232,14 @@ margin bound no current linear-forms technology provides.
 
 **Literature.** The printed chain this anatomy dissects is
 shelf-held:
-[[library/diophantine_linear_forms|the linear-forms shelf's
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger 2010 card grounds the whole printed inventory --
 Lemma 4/Corollary 5, Lemmas 6, 7, and 12, Theorem 3(d) with its
 range anatomy, and the champion table -- consumed at printed
 strength as the object of parts A and C]]; the two-log exponent
 constant 13.3 is Rhin's measure, reaching this page through
-[[library/diophantine_linear_forms|the same shelf's
-reference-only Rhin 1987 card and its held secondary chain (Wu's
-thesis, Waldschmidt's notes, SdW's Lemma 12)]]. On the floor side,
-[[library/collatz_cycles|the cycles shelf's Hercher card
-grounds the published Corollary-24 floor K > 7.20e10, and its Barina
-card the verification-floor provenance behind the 2^68/2^71
-conditional inputs]].
+[[library/rhin_1987_pade_effective_measures/_index|the Rhin 1987 card (claims checked; proof not verified), reached here only through SdW's Lemma 12 at printed strength, with its held secondary chain (Wu's thesis, Waldschmidt's notes)]]. On the floor side,
+the cycles shelf's [[library/hercher_2023_no_mcycles_91/_index|Hercher card]] grounds the published Corollary-24 floor K > 7.20e10, and its [[library/barina_2020_convergence_verification/_index|Barina card]] the verification-floor provenance behind the 2^68/2^71 conditional inputs.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 ladder-anatomy stratum this claim opens: the exact pricing of where

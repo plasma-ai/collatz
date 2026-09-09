@@ -105,9 +105,7 @@ finite stopping time; Korec 1994: a.e. dip below n^theta for every
 theta > log 3 / log 4 ~ 0.7924); the content of this claim is the
 axiomatic sufficiency, not the constants, and the classical results are
 cited only as comparison, never consumed
-([[library/collatz_stochastic_models|the stochastic-models
-shelf's held Terras 1976 and Korec 1994 cards ground the comparison --
-consistency-only, not proof dependencies]]).
+(the stochastic-models shelf's held [[library/terras_1976_stopping_time_problem/_index|Terras 1976]] and [[library/korec_1994_density_estimate/_index|Korec 1994]] cards ground the comparison -- consistency-only, not proof dependencies).
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument,
 self-contained: three non-rational inputs (3^200 < 2^317, e > 2,

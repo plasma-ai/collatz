@@ -170,12 +170,15 @@ which is where `mu_max(j)` comes from.
 
 `L328` and `L372` only, both tier 1 live:
 
-- L372 (4) (the one-step Wronskian) and `gcd(D_{j-1}, D_j) = 1`;
+- [[theory/g0_cycles/L372_area1_shell/_index|L372]] (4) (the one-step Wronskian)
+  and `gcd(D_{j-1}, D_j) = 1`;
 - L372's size facts (S) and the balanced-path corollary (V) -- the two unit-sign
   instances of (V) pin `|E_s - s alpha| <= 1.1`, and `E_{q_j} = p_j` with
   `|theta_j| < 1/12` covers the wrap seam;
 - L372's `Cond+(j)`, established there numerically for `j = 5, 7..13` and for
-  every `j >= 14` from L328's effective irrationality measure.
+  every `j >= 14` from
+  [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s effective
+  irrationality measure.
 
 **No L576 input.** The two-step identity at `a_j = 1` (L576's Lemma W2S) is not
 needed: the one-step collapse is valid at every level because

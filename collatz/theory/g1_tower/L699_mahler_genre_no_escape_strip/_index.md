@@ -135,8 +135,7 @@ record those fences anticipate. Nothing below changes any standing.
   different point set).** Bugeaud and Yao, *Hankel determinants, Pade
   approximations, and irrationality exponents for p-adic numbers*, Ann.
   Mat. Pura Appl. 196 (2017) 929-946 (held at
-  [[library/diophantine_rational_approximation|the library/_index.md's
-  rational-approximation shelf]]) treats this theorem's grammar
+  [[library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the Bugeaud–Yao card]]) treats this theorem's grammar
   generalized -- integer-coefficient `f(z)=A(z)/B(z)+(C(z)/D(z))f(z^d)`,
   of which `H=P+cH(x^s)` is the constant-coefficient case -- evaluated
   p-adically through Pade pinches, with stronger conclusions

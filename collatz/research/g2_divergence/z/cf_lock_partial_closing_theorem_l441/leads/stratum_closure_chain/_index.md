@@ -76,7 +76,7 @@ return-time theorem (Noel B. Slater, "Gaps and steps for the sequence
 n theta mod 1", Proc. Cambridge Philos. Soc. 63 (1967) 1115-1123 — tier-0
 literature context, held nowhere in-tree) carries the every-gamma uniformity
 the door demands, with the
-[[library/dynamics_symbolic|Alessandri-Berthe survey held on the
+[[library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthe survey held on the
 symbolic-dynamics shelf — Pascal Alessandri and Valerie Berthe, "Three
 distance theorems and combinatorics on words", Enseign. Math. (2) 44 (1998)
 103-132 — as the three-distance citation base]]. And the Ostrowski margin

@@ -114,7 +114,7 @@ integers and repaired consumer map]] for the ladder closures.
 ledger against which K1--K6 are filed]], and
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 supplies the
 floor-adic ladder transferred to spine 2, 3, and 4]]. The
-[[library/collatz_cycles|cycles shelf holds the Hercher source
+[[library/hercher_2023_no_mcycles_91/_index|cycles shelf holds the Hercher source
 behind the repaired exclusion chain]].
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the m = 92

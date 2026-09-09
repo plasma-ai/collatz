@@ -96,10 +96,8 @@ width test and unique surviving cell]],
 corner denominator]], and
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183 supplies
 Theorem 21' at the raised floor]]. The
-[[library/collatz_cycles|cycles shelf holds the Hercher source
-behind this repaired conditional chain, and its Barina card grounds
-C2's floor provenance]]; the
-[[library/diophantine_linear_forms|linear-forms shelf's
+cycles shelf holds the [[library/hercher_2023_no_mcycles_91/_index|Hercher source]] behind this repaired conditional chain, and its [[library/barina_2020_convergence_verification/_index|Barina card]] grounds C2's floor provenance; the
+[[library/simons_de_weger_2010_mcycles_bounds/_index|linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band]].
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the m = 92

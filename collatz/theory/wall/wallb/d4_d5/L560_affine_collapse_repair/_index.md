@@ -150,6 +150,15 @@ because negation is a bijection of each layer onto its mirror with the residues
 negated and the moduli fixed. "No sign content" is that proved equality, never a
 sign-blind heuristic.
 
+**Dependency roles.**
+[[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167 supplies the
+imported certificate system and Farkas closure]], including the `K = 1`
+compound closure that uses the fifth family — L167 states that family by its
+parameter congruence `z == -inv(3) mod 2^(t+1)` and asserts no density for
+it, so nothing imported here carries the defective price; the affine identity
+and transport, the entire corrected price sheet, non-eating and survival, and
+the verdict are proved in `_proof.md`.
+
 **How to verify.** Read `_proof.md` in order: Lemma 4 (scaling) is the pivot —
 every price in Lemma 5 is one application of it, and the corrected compound row
 is the case `k = 1`. Then run `evidence/main.py` (exit 0 = green; `--quick` for

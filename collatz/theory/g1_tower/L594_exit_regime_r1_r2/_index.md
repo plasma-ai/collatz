@@ -75,6 +75,10 @@ R-1's full-corpus census counts.
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames the exit-price
 program whose near-critical regime this claim closes as a tail]].
 
+**Dependency roles.**
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577's anchor
+vocabulary]] supplies the statement's anchor setting.
+
 ## Significance
 
 The two structural facts of the rank-1 door's near-critical regime

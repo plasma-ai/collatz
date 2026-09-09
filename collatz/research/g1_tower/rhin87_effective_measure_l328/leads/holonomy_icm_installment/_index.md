@@ -31,9 +31,7 @@ Calegari-Dimitrov-Tang program with the exact reason "no named
 (mu, kappa, q0) for the (ln 2, ln 3) plane" and leaves its re-check
 open -- the standing charge "re-check when the full development
 lands" carried on the two Calegari-Dimitrov-Tang cards of
-[[library/diophantine_rational_approximation|the
-rational-approximation shelf, which holds both installments of the
-program]]. That open re-check is a reading task against text
+the rational-approximation shelf, which holds both installments of the program: [[library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|the 2024 development]] and [[library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|the 2025 survey]]. That open re-check is a reading task against text
 already in hand: the held full development (arXiv:2408.15403),
 read for a named (mu, kappa, q0) in the (ln 2, ln 3) plane. The
 ICM proceedings publication of the held survey is a separate

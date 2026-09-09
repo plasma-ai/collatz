@@ -100,6 +100,10 @@ controls.
 
 ***
 
+**Dependency roles.** The setting uses
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s positive
+shortcut-`T` anchor coordinates.
+
 ## Significance
 
 This is the coefficient-uniform quantitative strengthening of
@@ -134,7 +138,7 @@ transfer to the pd-anchor substream and no recurrence forcing.
 
 ## Import and dependency disclosures
 
-L611 supplies the ESS theorem and constants only.  L580 supplies exactly
+[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] supplies the ESS theorem and constants only.  L580 supplies exactly
 its bridge identity, nondegeneracy proof, ratio recovery, and visit-once
 assembly.  Both edges are explicit conditionals of the statement, never
 silent citations: L580(b) is an out-of-batch carrier — the census
@@ -157,7 +161,7 @@ survival of its source-pin discipline disclosed on L611.
 
 The census is a global whole-orbit statement.  The injection from
 occurrences to ESS tuples uses the infinite-tail divergence hypothesis
-through L29(i)'s pairwise distinctness, so the row is not a finite-window
+through [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)'s pairwise distinctness, so the row is not a finite-window
 positional law and is not fenced by
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]].
 

@@ -79,7 +79,7 @@ m = 92 -- the least open minima count, since m <= 91 is excluded
 unconditionally by Hercher (Theorem 23, "There are no Collatz m-cycles
 with m <= 91", arXiv:2201.00406v3; J. Integer Seq. 26 (2023),
 art. 23.3.5;
-[[library/collatz_cycles|the cycles shelf holds the Hercher 2023
+[[library/hercher_2023_no_mcycles_91/_index|the cycles shelf holds the Hercher 2023
 paper this band-start exclusion is consumed from at printed
 strength]]). How the firing threshold moves with the floor -- including
 the exact per-m firing floors X_fire(m) and the cascade at the
@@ -131,7 +131,7 @@ the Barina convergence-verification lineage (D. Barina, J.
 Supercomputing 77 (2021) 2681-2688 published 2^68; the 2^71 floor is the
 current verified extent of that computation -- the floor is a PARAMETER
 of the lemma and each instance states its floor;
-[[library/collatz_cycles|the cycles shelf holds the Barina
+[[library/barina_2020_convergence_verification/_index|the cycles shelf holds the Barina
 convergence-verification paper this floor lineage is drawn from]]).
 C4: 0 < Lambda <
 Sum_i 1/x_i < m/x_min (Simons-de Weger, version 1.44 (Aug 2010) of

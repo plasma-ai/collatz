@@ -69,5 +69,5 @@ convergence verification of the class that produced the current
 computation exists in published, semantics-pinned form; the claim's
 certificate fixes exactly what the floor raise discharges and at
 what margin. The
-[[library/collatz_cycles|cycles shelf's Barina verification
+[[library/barina_2020_convergence_verification/_index|cycles shelf's Barina verification
 card grounds the semantics of the present computational floor]].

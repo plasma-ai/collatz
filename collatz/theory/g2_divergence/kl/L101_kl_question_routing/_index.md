@@ -191,7 +191,8 @@ for this page and the machine legs re-implemented fresh. Consumes
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97]] (engine floor,
 via L99),
 [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] (witness
-construction and bad-set density), L99 (S_W compliance, floors, labels),
+construction and bad-set density),
+[[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]] (S_W compliance, floors, labels),
 and [[theory/g2_divergence/kl/L100_kl_count_interlock/_index|L100]] (the uniform
 floors named in part (a)'s consequence). The zero-label bare-ray fact is
 re-proved inline (one line from BX2-even + BX3), so the ancestry-structure

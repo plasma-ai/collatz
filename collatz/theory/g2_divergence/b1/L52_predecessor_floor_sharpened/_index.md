@@ -99,7 +99,7 @@ sits below the J = 3 frontier (~0.4350), which sits below the
 untruncated C-native k = 2 supremum — numerically indistinguishable
 from the shortcut-map value gamma_2 = 0.4365880 of Krasikov-Lagarias
 2003 (arXiv collatz/0205002, Acta Arith. 109;
-[[library/collatz_analytic|the analytic shelf's held
+[[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's held
 Krasikov-Lagarias 2003 card grounds this frontier comparison --
 consistency-only, not a proof dependency]]). And the true expectation
 for each fixed fertile root is positive density (exponent 1). What

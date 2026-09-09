@@ -74,9 +74,9 @@ specialization covers the ladder. Extracting constants there, or
 replacing the single-index input by a genuinely two-index bound,
 are the two known routes through this door; both live in territory
 represented by the
-[[library/diophantine_linear_forms|linear-forms shelf's
+[[library/laurent_2008_two_logs_interpolation_ii/_index|linear-forms shelf's
 reference-only Laurent card]] and the
-[[library/diophantine_s_unit|S-unit shelf's held Stewart
+[[library/stewart_2013_divisors_lucas_lehmer/_index|S-unit shelf's held Stewart
 card]], but deliberately kept off the band's proof paths.
 
 **Consumption shape.** Any effective base-point input plugs

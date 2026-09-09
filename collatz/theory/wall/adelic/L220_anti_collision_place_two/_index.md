@@ -66,7 +66,7 @@ bijection cross-check. Quick ~0.1 s, full ~2 s.
 **Significance.** Where a generic S-unit or subspace-theorem count of
 collisions among k-term sums of the shape sum 3^{a_i} 2^{b_i} pays
 exponential-in-k losses (the
-[[library/diophantine_s_unit|S-unit shelf's held
+[[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|S-unit shelf's held
 Evertse–Schlickewei–Schmidt card grounds this consistency-only
 contrast]], not a dependency), the structured Collatz family has an
 exact

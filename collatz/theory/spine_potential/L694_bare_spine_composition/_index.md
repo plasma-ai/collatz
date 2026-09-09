@@ -62,6 +62,30 @@ composed-predicate legs, run in place with real exit codes.
 
 ***
 
+**Dependency roles.** The conditionality is exactly the named tier-0
+rows: assume the author-recorded statement fidelity of
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] and the collective L684-L689 class
+(all `proved | 0`, read live from the ledger), and
+[[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]]'s Lemma 1/Theorem 2.
+The L684-L689 class comprises
+[[theory/spine_potential/L684_tape_form_cycle_shell/_index|L684]],
+[[theory/spine_potential/L685_tape_form_divergence_shell/_index|L685]],
+[[theory/spine_potential/L686_tape_form_g2p_horn/_index|L686]],
+[[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]],
+[[theory/spine_potential/L688_tape_form_horn_partition/_index|L688]], and
+[[theory/spine_potential/L689_tape_form_conjecture/_index|L689]].
+Its kernel-pinned iff declarations are consumed collectively by literal
+substitution through the parity-vector bijection.
+[[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]]
+supplies the support-constancy license for `Inf_L`. Under this same
+conditionality,
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]],
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]],
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]], and
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]
+are the open statement targets of the `G0_L`, `DIV_L`, `G1_L`, and
+`G2P_L` equivalences, respectively; no factor is proved or promoted.
+
 ## Significance
 
 The keyhole program's Phase-2 shape at full width: the conjecture itself,

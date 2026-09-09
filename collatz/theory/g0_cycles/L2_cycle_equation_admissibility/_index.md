@@ -121,8 +121,8 @@ L2 requires the cycle-encoding bridge noted on
 
 **Literature.** Consistency-only, as the fidelity notes state: the
 statement is the engine of the classical cycle literature --
-[[library/collatz_cycles|the cycles shelf's Hercher card]] and
-[[library/diophantine_linear_forms|the linear-forms shelf's
+[[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card]] and
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card]] hold the arguments that work from equivalent
 forms -- while the derivation here is from scratch to fix
 conventions, with no source on the proof path.

@@ -64,6 +64,10 @@ priced closed, plus two universal design laws -- is refuted as stated; the
 defect record below carries the exact witnesses. The four doors remain the
 named obligations inside the hypotheses, not an exhaustive residual.
 
+**Dependency roles.**
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325 supplies
+the statement's setting of distinct-values positive T-orbits]].
+
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L566 as the target map of its CARRY program: kill(CARRY) reduced to
 exactly four named gaps, every other instrument class fenced or

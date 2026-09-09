@@ -71,7 +71,7 @@ the Krasikov-Lagarias 2003 paper this claim consumes.
 
 **What it rests on.** The door and the shelf never meet today: the
 door names route 2 as hypothetical and route 3 as original, while
-[[library/collatz_analytic|the analytic shelf card holds this
+[[library/applegate_lagarias_1995_density_bounds_1/_index|the analytic shelf card holds this
 paper as "hook prospective -- no corpus claim consumes the
 tree-search method itself"]] -- this lead is the missing wire. The
 exponent geography makes the wire worth pulling: 0.65 sits strictly

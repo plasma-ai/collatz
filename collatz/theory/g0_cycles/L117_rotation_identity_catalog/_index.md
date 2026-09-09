@@ -174,7 +174,7 @@ and the joint-local profile question, since answered by
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]].
 
 **Literature.** Part (B)'s one printed input is shelf-held:
-[[library/diophantine_linear_forms|the linear-forms shelf's
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds Lemma 12, consumed as printed -- the
 linear-forms bound whose input heights depend on K alone, the fact
 the re-aim turns on]].

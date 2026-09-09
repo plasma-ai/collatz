@@ -270,8 +270,9 @@ These examples show the forms described above when a concrete model would help:
   plus a consistency-only literature edge that says so.
 - `collatz/theory/g0_cycles/L371_t_equals_f/_index.md` — an edge routed through
   the claim that imports the source rather than at the source directly.
-- `collatz/library/diophantine/linear_forms/_index.md` and
-  `collatz/library/collatz/cycles/_index.md` — shelf cards whose hooks are
-  labeled edges, including a reference-only card labeled as such.
+- `collatz/library/hercher_2023_no_mcycles_91/_index.md` and
+  `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` — source
+  cards whose hooks are labeled edges, including an unheld reference-only card
+  labeled as such.
 - `collatz/theory/spine_potential/L315_reaching_one_iff_kills/_index.md` —
   roadmap and door prose at the shape the currency test expects.

@@ -156,7 +156,7 @@ exact iterates). Consumed rows:
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1 — the
 measure at `(A_n, d_n)`),
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1,
-fenced), L29(i) (tier read live — divergence dichotomy), and
+fenced), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier read live — divergence dichotomy), and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](A)(D) (tier 1,
 repaired). No gap hypothesis anywhere; no L580 consumption (the
 positioning above is comparative only). `evidence/main.py` composes the

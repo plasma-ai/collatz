@@ -40,11 +40,11 @@ verification tier and none is promoted by its author.
 
 **Dependency disclosure, stated at the standing actually consumed.** The kill
 half of the TRANSFER consumes bridge `digit_forcing_alignment_bridge`'s
-N1(1)(2)(3), N1′ and R2 at their live **tier-0** standing. L647's row is ledger
+N1(1)(2)(3), N1′ and R2 at their live **tier-0** standing. [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s row is ledger
 tier 1, but the sub-objects used — the storage identity A1
 (`Phi_j = n_min(j) + Gamma_j`) and the nesting mechanisms (a)/(b) — are labelled
 **tier-0 candidate inside that row's own hypotheses bank**, and are consumed at
-that standing, not at the row's. L527/L528 are used only for their statements as
+that standing, not at the row's. [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]/[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] are used only for their statements as
 pinned in `collatz/lemmas.md`. No clause here implies L528 or the Collatz
 conjecture.
 
@@ -210,7 +210,7 @@ in the L528 shape at `V = 3` and is immune. It contains an explicit aperiodic
 member of maximal factor complexity (concatenate all binary words in
 length/lexicographic order, so every length-`k` factor occurs and
 `p_ε(k) = 2^k`), so the immunity is not periodic-core debris — periodic codes
-being already excluded by the fixed-profile sign law (L260).
+being already excluded by the fixed-profile sign law ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260, tier 2]]).
 
 A positive integer realizes such a word iff `Φ_j` is bounded (L647's mechanisms
 (a)/(b), consumed at their tier-0 candidate standing), and any realizer diverges

@@ -214,15 +214,15 @@ verified ranges of size delta^m, the ceiling itself -- so the floor route is
 brute force restated, not an amplifier.
 
 **Literature.** The three printed inputs are all shelf-held:
-[[library/collatz_cycles|the cycles shelf's Hercher 2023 card
+[[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher 2023 card
 grounds Theorem 21 + Lemma 22, consumed as printed statements at the
 conditionality stack's exact strength]] (the printed proof gap and its
 in-tree repair are L183's object, not this page's);
-[[library/diophantine_linear_forms|the linear-forms shelf's
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger 2010 card grounds printed Theorem 3(d) -- the entry
 bound and the ceiling K < 1.4784 m delta^m, consumed at its monotone
 floor hypothesis]]; and
-[[library/collatz_cycles|the cycles shelf's Barina card grounds
+[[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card grounds
 the verified-floor input's computational provenance]] -- the held
 paper documents the verification method, while the 2^71 record
 consumed here as the named conditional input X_0 = 2^71 - 1 is the

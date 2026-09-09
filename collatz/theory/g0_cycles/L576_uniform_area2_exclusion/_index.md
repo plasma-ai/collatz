@@ -99,6 +99,11 @@ data (V_r, Btilde_r) are what the certificates consume. L118's
 fence: every certificate couples a residue read to a global size
 bound; neither leg fires alone. No L167 descent object appears.
 
+**Dependency roles.**
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 supplies the
+effective irrationality measure, at its stated strength, on which the EIM
+tail is conditional]]; the tail applies that measure four times.
+
 **How to verify.** Walk
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_proof|_proof]] top to
 bottom (the collapse and W2S are a page of exact identities; the

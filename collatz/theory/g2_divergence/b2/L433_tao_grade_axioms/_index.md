@@ -90,7 +90,7 @@ constraint atlas. The statistics-only interface of
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (Ax1 counting, Ax2
 branch geometry, Ax3 itinerary equidistribution) carries no 3-adic
 structure, and Tao's almost-bounded-values mechanism (arXiv 1909.03562;
-[[library/collatz_analytic|the analytic shelf's held Tao card
+[[library/tao_2019_almost_all_orbits/_index|the analytic shelf's held Tao card
 grounds the mechanism this layer axiomatizes -- the method modeled,
 not a proof dependency]])
 consumes exactly such structure: Syracuse random variables are residues

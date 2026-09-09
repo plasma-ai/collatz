@@ -147,7 +147,7 @@ refuted. No Lean declaration exists for this claim in this tree.
   2)}).
 - [ ] Existence of lim N3(k)^(1/k) --
   [[research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|limit_existence]]
-  (dormant); the [[library/dynamics_matrix_cocycles|matrix-cocycles shelf
+  (dormant); the [[library/damanik_lenz_2004_uniform_ergodic_theorem/_index|matrix-cocycles shelf
   holds the Damanik-Lenz uniform ergodic theorem as that door's
   uniform-convergence input]], unconsumed here.
 

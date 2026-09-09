@@ -151,12 +151,12 @@ T7 certificate confirming the 43 dead rungs with R* live at both floors,
 and edge-case legs at the seed rung, single-rung levels, and the j = 1
 equality -- failed to refute the claim.
 
-**Literature.** [[library/collatz_cycles|The cycles shelf's
+**Literature.** [[library/barina_2020_convergence_verification/_index|The cycles shelf's
 Barina card grounds the H(V) floors T7 consumes]] -- the held paper is
 the published 2^68 verification; the 2^71 figure is the same
 project's later record, both consumed as named hypotheses only. The
 Eliahou-style comparison is consistency-only:
-[[library/collatz_cycles|the shelf's Halbeisen-Hungerbuhler
+[[library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|the shelf's Halbeisen-Hungerbuhler
 card records the classical cycle-length-bound neighborhood]], while
 the ladder-exact bound here is independently derived and no source is
 on the proof path.

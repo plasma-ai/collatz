@@ -187,10 +187,9 @@ scale-free real-chain witnesses]] in Part E,
 Simons--de Weger ceiling constants and their range]], and
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183 supplies the
 consumer-checked repair of Hercher's Theorem 21]]. The
-[[library/collatz_cycles|cycles shelf holds Hercher's paper
+[[library/hercher_2023_no_mcycles_91/_index|cycles shelf holds Hercher's paper
 behind the repaired Q7 provenance]], while the
-[[library/diophantine_linear_forms|linear-forms shelf holds
-Simons--de Weger's Lemma-12 source and the Rhin source chain]]
+linear-forms shelf holds [[library/simons_de_weger_2010_mcycles_bounds/_index|Simons--de Weger’s Lemma-12 source]] and [[library/rhin_1987_pade_effective_measures/_index|the Rhin source chain (card: claims checked; proof not verified)]]
 consumed by the ceiling and F' calculations.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the

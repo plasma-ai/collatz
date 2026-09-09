@@ -82,7 +82,7 @@ can and cannot exclude on the divergence face]].
 **What it rests on.** The door's statement and pin mandate as
 recorded; the claim page's proved beta-scaling identity and the T4
 inventory row naming [IMPORT-CS] ([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md));
-[[library/collatz_analytic|the analytic shelf holds the
+[[library/tao_2019_almost_all_orbits/_index|the analytic shelf holds the
 published paper (tao_2019_almost_all_orbits.pdf), the text this pin
 reads from]]. Proposition 1.17, Proposition 1.14, Remark 1.18, and
 Lemma 1.12 are tier-0 literature context -- cited in prose above,

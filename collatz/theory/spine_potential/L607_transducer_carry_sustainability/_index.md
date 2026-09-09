@@ -69,6 +69,14 @@ consecutive boundary-hit pass-gap upper bound.
 
 ***
 
+**Dependency roles.** [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577(E)'s TENDING
+form]] supplies the H1 condition on the printed schedule, paired with
+terminal-carry deficit tending to infinity in the statement's equivalence
+with L527.
+[[theory/spine_potential/L606_halving_realizer_correctness/_index|L606]]
+supplies the realizer for the base-3/2 halving machine on canonical AFS
+tape, least-significant digit first, in the stated setting of a positive shortcut orbit.
+
 ## Significance
 
 This is the AFS transducer program's restatement of

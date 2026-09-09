@@ -127,7 +127,7 @@ verification).
    machine-local path no longer present (a self-containment
    violation), and the evidence entry only regex-matched the receipt
    text.  Repairs in place: the author manuscript is shelved at
-   [[library/diophantine_rational_approximation|the library/_index.md]]
+   [[library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the held Bugeaud–Yao card]]
    (digest byte-equal to the receipt), the receipt names the shelf
    holding by corpus path, the evidence entry hashes the shelf bytes,
    and the audit document's artifact list now states exactly what is

@@ -37,6 +37,16 @@ tape forms over all truth assignments to the three L315 shells.
 
 ***
 
+**Dependency roles.** [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] is the
+first shell factor in L315's displayed three-factor reformulation;
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]] is the second
+shell factor;
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] is
+the third shell factor;
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] is the
+shell identified with the conjunction of the second and third factors by
+the cited kernel theorem. These are target statements in the equivalence.
+
 ## Significance
 
 This is the tape-coordinate statement of the full charter conjecture. It
@@ -46,7 +56,7 @@ factor per L315 shell.
 
 ## Proof
 
-The two-factor proof is the Lean declaration named in `lean:`. L315 gives
+The two-factor proof is the Lean declaration named in `lean:`. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] gives
 
 \[
  \mathrm{CollatzConjectureC}
@@ -55,7 +65,7 @@ The two-factor proof is the Lean declaration named in `lean:`. L315 gives
 \]
 
 Its kernel theorem `noDivergentOrbit_iff_kills` identifies
-\(L529\Longleftrightarrow L527\wedge L528\). Rewriting by L601's declarations
+\(L529\Longleftrightarrow L527\wedge L528\). Rewriting by [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s declarations
 `l526_iff_l526TapeForm` and `l529_iff_divStarTapeForm` gives the two-factor
 statement. Rewriting the three shell factors by
 `l526_iff_l526TapeForm`, `l527_iff_tifStarMinimal`, and

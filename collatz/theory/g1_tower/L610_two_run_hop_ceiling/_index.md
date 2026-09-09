@@ -318,6 +318,12 @@ and the RESOLVE-pass third-implementation recheck (36 certificates).
 
 ***
 
+**Dependency roles.** The setting uses one
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] anchor hop on
+the plus lane. The infinite tail is consumed ONLY through
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)'s
+divergence input.
+
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames the recycling
 demand this ceiling prices]].
 
@@ -363,7 +369,7 @@ LOWER enclosures by the adopted keeper leg `evidence/verify/main.py`
 (its Leg A proves `log c_M >= 11`, hence `v >= 21`, with correct
 interval directions); no more than this is claimed for the committed
 author scripts.
-The imported theorems L591(A.4)/(C.2)/(C.3) and L328 are CONSUMED, never
+The imported theorems [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]](A.4)/(C.2)/(C.3) and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] are CONSUMED, never
 verified here. The two-run displays, the bit identity (0.3), the run bound,
 the gcd/carry reduction, and all three degenerate faces are additionally
 swept over the rank-1 door's exact battery (100,554 seeds, 1,888,645 anchor

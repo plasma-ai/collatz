@@ -93,7 +93,7 @@ specifies those objects.
 - [ ] Independently recover the hidden \(O(\log j)\) constant and rerun
   the exact-integer closure through the stated threshold.
 - [ ] Audit that the lifetime census covers every corridor middle-band
-  window under L341's exact convention.
+  window under [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]'s exact convention.
 
 **Next:**
 

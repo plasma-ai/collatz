@@ -124,14 +124,9 @@ filing author (tier 0); never promoted by its own filer.
 
 **Literature.** The owed pass's two legs are shelf-held, awaiting
 execution rather than consumed:
-[[library/collatz_cycles|the cycles shelf holds
-Halbeisen-Hungerbuhler 1997 (the Lemma 9 neighborhood) and Knight
-2026 -- the declared prior art this claim's binding literature pass
-must search before any mint-grade consumption]]; the hook is
+the cycles shelf holds [[library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|Halbeisen-Hungerbuhler 1997 (the Lemma 9 neighborhood)]] and [[library/knight_2026_high_cycles/_index|Knight 2026]] -- the declared prior art this claim's binding literature pass must search before any mint-grade consumption; the hook is
 prospective until that pass runs.
-[[library/diophantine_linear_forms|The linear-forms shelf's
-reference-only Rhin 1987 card documents the source chain behind
-UK-2's declared-unverified Rhin import (22x slack)]] -- a recorded
+[[library/rhin_1987_pade_effective_measures/_index|The Rhin 1987 card (claims checked on L328's direct read; proof not verified) documents the source chain behind UK-2's declared-unverified Rhin import (22x slack)]] -- a recorded
 import, not coverage of record.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this

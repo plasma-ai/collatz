@@ -70,6 +70,11 @@ The mechanism producing the far-band cap from the \(3n+1\) map is in
 the external source warrant, so the crossover alone is never presented
 as a proof of the cap.
 
+**Dependency roles.**
+[[theory/g2_divergence/div/L341_spray_window_census/_index|L341 supplies the
+block and window conventions named in the statement's map bracket (blocks and
+windows per L341)]].
+
 **Standing and provenance.** Recorded by its author; tier 0. The
 statement relocates source-registry row L383 (recorded standing, not
 previously refiled in this corpus) via the in-tree door and L565 pages

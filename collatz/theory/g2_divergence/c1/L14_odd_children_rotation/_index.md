@@ -118,9 +118,7 @@ full-cycle, and L561's need is proper-segment.
 v -> 4v + 1 predecessor relation and the 3-adic layering appear in
 substance in Wirsching (LNM 1681, cited unheld) and the
 Applegate-Lagarias backward-tree papers
-([[library/collatz_analytic|the analytic shelf holds both
-Applegate-Lagarias 1995 density-bounds papers -- provenance for these
-classical components, not a proof dependency]]). Novelty is not claimed
+(the analytic shelf holds both Applegate-Lagarias 1995 density-bounds papers -- [[library/applegate_lagarias_1995_density_bounds_1/_index|part I (tree search)]] and [[library/applegate_lagarias_1995_density_bounds_2/_index|part II (Krasikov inequalities)]] -- provenance for these classical components, not a proof dependency). Novelty is not claimed
 for components. The content here is the
 exact assembled statements with self-contained proofs -- identities with
 zero error, which the counting literature immediately relaxes into

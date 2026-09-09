@@ -63,7 +63,7 @@ The two-rung decoder theorem in this claim's
 [[theory/spine_potential/L692_two_rung_decoder/derivation/_index|derivation package]] (candidate
 proof, full argument in its evidence and the rigidity vocabulary): at the
 tight rung `(A,1)` fibers have size at most two and collided seeds are
-adjacent; by the translate criterion (L691 (iii), kernel-backed as
+adjacent; by the translate criterion ([[theory/spine_potential/L691_keyhole_ladder_optimum/_index|L691]] (iii), kernel-backed as
 `Collatz.KeyholeRigidity.res_succ_iff`) a collision requires
 `[-3z]_{2^A} in {0,1,2}`; reducing mod 16 leaves `z == 0, 5, 10 (mod 16)`,
 and the `(4,3)` anchor numerators `{0, 7, 14}` against threshold `5` kill

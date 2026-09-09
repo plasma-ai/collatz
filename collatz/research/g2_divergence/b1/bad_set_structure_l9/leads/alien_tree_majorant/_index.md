@@ -40,7 +40,7 @@ N*_{jk+l}(a) <= N^+(k)^{j+1}, with Table 2.2 supplying
 g^+(30) = 1.358386 -- bounds the level counts of every pruned
 backward tree from above, alien roots included (any root
 a != 0 mod 3), root-uniformly and effectively.
-[[library/collatz_analytic|The analytic shelf holds the
+[[library/applegate_lagarias_1995_density_bounds_1/_index|The analytic shelf holds the
 paper as its Applegate-Lagarias part I tree-search card]]; tier-0
 context, as all literature: a published theorem the corpus cites,
 never verification.

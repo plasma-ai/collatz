@@ -93,7 +93,8 @@ trivial-cycle closure, and the mod-4 minimality residue below 2^20.
 certificate at the corner cell: the first filed instrument that excludes
 actual corner-window integers (whole shared-prefix classes of them) with
 a proof, rather than excluding pattern families of zero integer measure.
-The budget branch converts L371(i)'s archimedean threshold data into a
+The budget branch converts [[theory/g0_cycles/L371_t_equals_f/_index|L371]](i)'s
+archimedean threshold data into a
 per-parity-word integer predicate -- the exact transfer is the
 adjacent-swap tail minimum R_min. Consumed by the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/_index|return_time_census_path]]
@@ -108,6 +109,16 @@ route page's binding fence); B_k is the classical cycle-equation
 numerator rho_k reparametrised (rho_k = 3^f(1 + B_k) - 2^k); the new
 object is R_min and the class predicate it certifies at the named
 exponent pair.
+
+**Dependency roles.**
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
+exact cycle equation a cycle traversal satisfies and the fact that a cycle
+minimum cannot have a preceding strict descent]];
+[[theory/g0_cycles/L230_w92_closing_price/_index|L230]] and
+[[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]] carry X* and the
+certified corner floor t_0 (with the window's odd count); the dossier never
+recomputes floor(3^K/Delta) -- the evidence verifies the derived integer
+facts only.
 
 **Roadmap.**
 

@@ -130,10 +130,8 @@ xbar_max(91) and the 12.15 percent margin (enclosure inside
 xbar_max(90) -- every comparison a certified enclosure separation.
 
 **Literature.** The non-claim pins are shelf-grounded:
-[[library/collatz_cycles|the cycles shelf's Barina card
-grounds C2's floor provenance, and its Hercher card the printed
-theorems behind the repaired width chain]];
-[[library/diophantine_linear_forms|the linear-forms shelf's
+the cycles shelf's [[library/barina_2020_convergence_verification/_index|Barina card]] grounds C2's floor provenance, and its [[library/hercher_2023_no_mcycles_91/_index|Hercher card]] the printed theorems behind the repaired width chain;
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band]].
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the m = 92

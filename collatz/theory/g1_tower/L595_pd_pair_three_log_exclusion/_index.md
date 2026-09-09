@@ -114,7 +114,7 @@ levels → increments.
 ## How to verify
 
 [_proof.md](_proof.md) assembles the chain — steps 1–10, each step's
-carrying row named. Consumed rows: L591 (the import row, interface C1),
+carrying row named. Consumed rows: [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (the import row, interface C1),
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1, the u = 1
 face), [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U +
 f-bracket (tier 1, fenced), [[theory/g1_tower/L381_u2_collar/_index|L381]] LEMMA

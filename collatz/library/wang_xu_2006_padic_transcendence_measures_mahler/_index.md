@@ -55,6 +55,7 @@ clause at `f(z) = A/B + (C/D)·f(z^d)`, `b = p^w` (or `r p^w / s`): here
 `d^2 > d`, `d > 1`; `α = b` lies in `K ∩ U \ {0}` since `|b|_p < 1`; and
 `P(α^{d^k}, f(α^{d^k}), u) ≢ 0` in `u` whenever `B(α^{d^k}) C(α^{d^k}) ≠ 0`,
 which Bugeaud-Yao's `B·C·D ≠ 0` along the orbit supplies.
+Read directly against the consumed step by [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle §7.3, whose paperfolding close rides this Theorem's transcendence clause]].
 
 Read status: claims checked — the p. 464 Theorem read clause by clause
 against the consumed step (the reduction above), author-recorded and owed

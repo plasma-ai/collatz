@@ -47,7 +47,7 @@ strength.
 The proof is the Lean theorem named in the `lean:` field. Its two mathematical
 directions are as follows.
 
-If L526 holds and a \(p\)-periodic word has \(\nu(w)=n\ge1\), the seed-tail
+If [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] holds and a \(p\)-periodic word has \(\nu(w)=n\ge1\), the seed-tail
 recurrence iterated \(p\) times gives
 \(\nu(\operatorname{tail}^p w)=T^p(n)\). Periodicity makes the left side
 \(\nu(w)=n\), so \(n\) is a positive \(T\)-periodic point; L526 gives
@@ -81,7 +81,7 @@ python3 evidence/main.py
 ## Current standing
 
 Proved, tier 0 — author-recorded. The statement is kernel-held as
-`Collatz.L601.l526_iff_l526TapeForm`, an interior theorem of L601's
+`Collatz.L601.l526_iff_l526TapeForm`, an interior theorem of [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s
 namespace — no claim-surface declaration of this card's own exists, so the
 ledger row's lean cell is deliberately empty (a lean cell certifies a claim
 triple, never a pointer into another claim's namespace). The

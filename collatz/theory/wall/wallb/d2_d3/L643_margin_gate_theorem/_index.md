@@ -116,7 +116,8 @@ spine-legal to their gate.
 
 POOL-7 FRAGMENT-SURVIVAL NOTE. Pool 7's forward-first leg
 independently checked G1-G4 on 55 genuine first events. G3
-consumes only L645's exact event interval and positive-arm
+consumes only [[theory/wall/wallb/d2_d3/L645_drift_threshold/_index|L645]]'s
+exact event interval and positive-arm
 agreed-prefix envelope at the first event; both survive the
 repair. No G-clause consumes the false transition from the event
 to its successor. The regenerated repair driver checks that
@@ -154,6 +155,11 @@ does not obstruct P+; the measured all-post-gate positive events
 are data, not theorem). No twin statement (see pricing). The
 finite runs are consistency checks of a uniform argument, not the
 argument.
+
+**Dependency roles.**
+[[theory/wall/wallb/d2_d3/L646_spine_window_family/_index|L646 W, the window
+law, supplies the in-window condition at l = 1]], `d <= 2`, that the door
+consequence of G4 uses to give `j - k* <= 3`.
 
 **How to verify.** Run from the repo root (standard library only,
 ~30 s):

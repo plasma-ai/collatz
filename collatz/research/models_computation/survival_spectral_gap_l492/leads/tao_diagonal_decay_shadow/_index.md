@@ -31,7 +31,7 @@ reopened_spectral_program door proposes certified enclosures of uniform
 k-step character-sum contraction restricted to conductors
 3^j <= 3^12 on the live-tree sub-Markov operator, with a kill-test
 ordering under which a decaying gap(j) trend kills the theorem
-face]], and [[library/collatz_analytic|the analytic shelf's
+face]], and [[library/tao_2019_almost_all_orbits/_index|the analytic shelf's
 Tao card records that this door pursues Tao-adjacent character-sum
 contraction without citing the paper]]. The citation is exact, not
 adjacent. In Terence Tao, *Almost all orbits of the Collatz map

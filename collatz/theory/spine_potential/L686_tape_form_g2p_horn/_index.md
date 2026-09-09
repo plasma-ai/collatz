@@ -44,11 +44,11 @@ the realizer condition.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field. Suppose L528 and let
+The proof is the Lean theorem named in the `lean:` field. Suppose [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] and let
 \(w\) satisfy DIV* with finitely supported seed. The localization theorem
 realizes \(w\) by a natural \(n\); DIV* excludes \(n=0\), and the cylinder
 identity makes this a divergent positive orbit. L528 excludes H2 for that
-orbit. The kernel horn identity `Collatz.L527.h1_iff_not_h2`, transported by
+orbit. The [[theory/spine_potential/L527_g1_tower_kill/_index|kernel horn identity]] `Collatz.L527.h1_iff_not_h2`, transported by
 the word/seed realization, gives \(H1(w)\).
 
 Conversely, if a divergent positive orbit satisfied H2, its canonical word
@@ -76,7 +76,7 @@ python3 evidence/main.py
 
 Proved, tier 0 — author-recorded. The statement is kernel-held as
 `Collatz.L601.l528_iff_l528TapeForm`, an interior theorem of
-L601's namespace — no claim-surface declaration of this card's own exists,
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s namespace — no claim-surface declaration of this card's own exists,
 so the ledger row's lean cell is deliberately empty (a lean cell certifies
 a claim triple, never a pointer into another claim's namespace). Whole-statement fidelity against the Lean
 declaration has not yet survived non-author audit.

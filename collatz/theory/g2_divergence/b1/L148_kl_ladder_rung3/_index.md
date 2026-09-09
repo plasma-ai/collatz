@@ -102,7 +102,7 @@ lives in residue depth, not window depth); delta lag ~1.2e-3; and the dominant
 term, advanced-term truncation ~0.0268, up to the untruncated k = 3 supremum
 ~0.611262. That last value equals gamma_3 = 0.6112620 of Krasikov-Lagarias 2003
 (Bounds for the 3x+1 problem using difference inequalities, Acta Arith. 109;
-arXiv collatz/0205002, Table 2; [[library/collatz_analytic|the analytic
+arXiv collatz/0205002, Table 2; [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic
 shelf's held Krasikov-Lagarias 2003 card grounds this frontier comparison --
 consistency-only, not a proof dependency]]) to all six printed decimals, and the
 same identity holds at k = 2 (0.4365884 vs gamma_2 = 0.4365880) -- see the open

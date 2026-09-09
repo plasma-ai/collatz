@@ -114,7 +114,7 @@ L229's stated window, so its dependency set is exactly L229's. On the
 3n-1 twin the mirrored machinery realizes rather than excludes: the
 identity finds the realized cycles' harmonic means exactly.
 
-**Literature.** [[library/collatz_cycles|The cycles shelf's
+**Literature.** [[library/barina_2020_convergence_verification/_index|The cycles shelf's
 Barina card grounds the C2 floor pin the pin clause consumes]] --
 its only non-claim input; every other quantity at the fixed cell is
 an exactly computed number.

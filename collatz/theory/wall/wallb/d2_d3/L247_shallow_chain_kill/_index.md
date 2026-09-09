@@ -175,7 +175,9 @@ they provably fail under the charter map C — replays must use T.
 **Scope.** The unconditional ingredients consume L558 (alpha = 0
 forcing on a fixed JUMP_X1 class) and L559 (the shallow ledger). The
 class-empty conclusion additionally assumes H_Fa. The "only bar-passing
-schedule" clause consumes L196 (rational c in (0,1) Farkas) and L200
+schedule" clause consumes
+[[theory/wall/wallb/d2_d3/L196_four_family_farkas/_index|L196]] (rational c in
+(0,1) Farkas) and [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200]]
 (c > 1 vacuity);
 those proved/tier-0 inputs are provisional and cap this consumer at tier 0
 until independently verified, but do not by themselves create a stale edge.

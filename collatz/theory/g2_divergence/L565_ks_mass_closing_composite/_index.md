@@ -90,6 +90,11 @@ distinct-values orbit, closing the (S)-leg and the DIV face outright --
 is refuted as stated; the defect record below carries the exact
 witnesses, and no DIV-face closure is asserted on this page.
 
+**Dependency roles.**
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325 supplies,
+with L343, the statement's setting: T(x) = (3x+1)/2 for odd x and x/2 for even
+x on distinct-values positive T-orbits (all divergent orbits)]].
+
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L565 as the closing composite of its spray frontier: the KS-mass
 bound financed leg by leg, whose two-band closure would pay both

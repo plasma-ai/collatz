@@ -83,8 +83,7 @@ p-adic linear-forms bounds (Bugeaud-Laurent's 24 p/(log p)^2 quadratic
 bound, Yu's C(p) log B linear bound — both effective with constants at
 the pair (2, 3), where the p-adic-logarithm bridge condition fails for
 every p >= 5 and the power-product form must be consumed directly —
-[[library/diophantine_linear_forms|the linear-forms shelf holds
-Bugeaud-Laurent 1996 and the modern Yu-line tool, unconsumed]]);
+the linear-forms shelf holds [[library/bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud-Laurent 1996]] and [[library/diophantine_linear_forms|the modern Yu-line tool]], unconsumed);
 summing over p <= y against |D| ~ 3^k would force P(D) to grow
 window-wide, g = 1 included. Neither exit restores a primitive-divisor
 THEOREM on the ladder; both are open programs recorded elsewhere.

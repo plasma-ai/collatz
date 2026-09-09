@@ -111,7 +111,7 @@ inventory]].
 the simulation and its correctness are due to De Mol (2008), re-derived here in
 full because the area builds on the exact inventory, conventions, and counts
 rather than on the bare equivalence — the
-[[library/collatz_computation|computation shelf's held De Mol 2008 card
+[[library/de_mol_2008_tag_systems_collatz/_index|computation shelf's held De Mol 2008 card
 records that provenance]], not a proof dependency. Machine evidence green in
 both modes. Holding at tier 1: an independent fresh-context refutation campaign
 ran its own raw 2-tag simulator (list-plus-head-pointer semantics, distinct from

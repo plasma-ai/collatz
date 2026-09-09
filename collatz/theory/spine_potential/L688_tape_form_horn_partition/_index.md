@@ -60,8 +60,8 @@ forbid finite support, a contradiction. Thus `DivStarTapeForm` holds.
 ## Dependency audit
 
 The named Lean proof rewrites through
-`Collatz.L315.noDivergentOrbit_iff_kills`, the L527 H1/not-H2 partition, the
-L528 and L529 shells, and L601's tape declarations. Those are substantive
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315's theorem]] `Collatz.L315.noDivergentOrbit_iff_kills`, the [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] H1/not-H2 partition, the
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] and [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] shells, and [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s tape declarations. Those are substantive
 proof reads, so all five rows are declared in `depends_on`; the edges are not
 decorative lineage.
 

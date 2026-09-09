@@ -106,9 +106,7 @@ closed against the printed original.
   arXiv:2408.15403 and arXiv:2510.04156): no named (mu, kappa, q0)
   for the (ln 2, ln 3) plane as of the sweep behind this claim;
   both installments are held at
-  [[library/diophantine_rational_approximation|the
-  rational-approximation shelf, whose two Calegari-Dimitrov-Tang
-  cards carry this page's re-check charge]] -- the re-check itself
+  the rational-approximation shelf, whose [[library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|Calegari-Dimitrov-Tang 2024]] and [[library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|Calegari-Dimitrov-Tang 2025]] cards carry this page's re-check charge -- the re-check itself
   (reading the full development for a named measure) remains open --
   a potential future sharpening source.
 - **Rhin-Toffin 1986** (J. Number Theory 24, 284-297): superseded for

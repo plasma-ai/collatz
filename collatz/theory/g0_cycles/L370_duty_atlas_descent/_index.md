@@ -152,7 +152,7 @@ to its unique corner cell]],
 corner interval]], and
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230 pins its inclusive
 upper endpoint and least closing floor]]. The
-[[library/collatz_cycles|cycles shelf holds the Hercher source
+[[library/hercher_2023_no_mcycles_91/_index|cycles shelf holds the Hercher source
 whose repaired ladder underlies this dependency chain]].
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the

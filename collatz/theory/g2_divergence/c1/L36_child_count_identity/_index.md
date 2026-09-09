@@ -78,7 +78,7 @@ census with class split.
 **Significance (the Krasikov-Lagarias autopsy).** Krasikov-Lagarias-style
 difference-inequality systems at level 3^k drive the record lower bounds
 for #{n <= x reaching 1}
-([[library/collatz_analytic|the analytic shelf's held
+([[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's held
 Krasikov-Lagarias 2003 card is the record instance of the method class
 this identity autopsies -- context, not a proof dependency]]), and that
 whole method class works with counting

@@ -116,9 +116,7 @@ elementary transfer) -- prospective consumption gated behind those
 doors' own riders, not a dependency in either direction.
 
 **Provenance grade (load-bearing, primary-confirmed).** The primary
-Rhin 1987 text is held on
-[[library/diophantine_linear_forms|the linear-forms shelf]]
-and read directly: the Proposition (p. 160) states, for integers u0,
+Rhin 1987 text is held as [[library/rhin_1987_pade_effective_measures/proposition|the Rhin card's Proposition page (p. 160; claims checked, proof not verified)]] and read directly: the Proposition (p. 160) states, for integers u0,
 u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7)
 |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the
 effectively calculable H0 attaching only to the asymptotic companion

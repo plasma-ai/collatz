@@ -152,6 +152,12 @@ d*(G, M), and the bank telescope, with mutation controls.
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames the recycling
 program this claim opens unconditionally]].
 
+**Dependency roles.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683's
+FLOOR]] is consumed for (vi)'s divergent-orbit telescope constant: on a
+divergent positive `T`-orbit the reciprocal sum over odd orbit points
+converges, and anchor values are odd orbit points. The resulting constant
+is orbit-dependent; no effective bound is claimed.
+
 ## Significance
 
 The first unconditional, fence-free theorem on the shared break ledger's
@@ -176,7 +182,7 @@ the currency the rank-1 door's bar is written in.
 
 ## How to verify
 
-[_proof.md](_proof.md) assembles (i)–(vi) from THEOREM U and L29(i) alone —
+[_proof.md](_proof.md) assembles (i)–(vi) from [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379's THEOREM U]] and [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) alone —
 no Baker input, no L328, no measure, no height fence. `evidence/main.py`
 checks every leg in exact integers: THEOREM U re-derived on 28,343 hops from
 raw orbits over a battery of 1,524 seeds including the 2^N − 1, 2^N − 3,

@@ -142,8 +142,8 @@ P_j=\prod_{\substack{0\le t<r_j\\x_t\ {\rm even}}}
 opening does not change divergence. Its anchor stream is infinite: a finite
 positive value permits only finitely many consecutive odd steps
 (\(v_2(x+1)<\infty\)), while a positive integer orbit cannot remain even
-forever. L325(a), tier 1, gives pairwise distinct
-odd points. L683, tier 2, gives convergence both of the reciprocal sum over
+forever. [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](a), tier 1, gives pairwise distinct
+odd points. [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 2, gives convergence both of the reciprocal sum over
 odd points and of the full actual-orbit reciprocal sum. L325(c), tier 1, then
 gives convergence of \(\sum_{p\ge0}(R_p^{\rm odd})^{-1}\), where
 \(R_p^{\rm odd}=3^p/2^{e_p}\) is its Syracuse scale.
@@ -188,7 +188,7 @@ This proves Lemma F. \(\square\)
 
 *Candidate proof.* Since \(N_j\ge2j\to\infty\), eventually
 \(2^{N_j}>(n+1)P_\infty\). Then (F2) gives
-\(0<x_{r_j}<3^{D_j}\). L647's MASTER identity (tier 1 through L10/L115)
+\(0<x_{r_j}<3^{D_j}\). [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s MASTER identity (tier 1 through L10/L115)
 gives \(x_{r_j}\equiv c_j2^{-N_j}\pmod{3^{D_j}}\), so the anchor itself is
 the least positive representative in (3). Dividing (F2) by \(R_j\) yields
 
@@ -224,7 +224,7 @@ need to decide which horn an orbit occupies.
 
 Let \(n\ge1\) satisfy \(T^p(n)=n\), and let \(w\) be its \(p\)-letter parity
 word with \(k\) ones. If \(k=0\), then \(T^p(n)=n/2^p\ne n\). Thus \(k\ge1\).
-L260(T2), tier 2, excludes positive realizers on the supercritical side and
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T2), tier 2, excludes positive realizers on the supercritical side and
 also records \(3^k\ne2^p\), so \(\Delta=2^p-3^k>0\). L260(T1), tier 2, gives
 the unique fixed point
 
@@ -238,8 +238,8 @@ and \(2\), again by L260(T1). Therefore \(n\in\{1,2\}\), exactly L526.
 
 ### Pillar conclusion
 
-L315 (tier 2, `Collatz.L315.claim`) states that the charter conjecture is
-equivalent to the conjunction of the L526, L527 and L528 kills. CERT-D and
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2, `Collatz.L315.claim`) states that the charter conjecture is
+equivalent to the conjunction of the [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]], [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] kills. CERT-D and
 CERT-E therefore give the author-recorded candidate proof
 
 \[
@@ -354,8 +354,7 @@ and conductors.
 
 Böhm--Sontacchi, Atti Accad. Naz. Lincei, Rend. 64 (1978), 260--264, give the
 cycle equation that is exactly the classical source shape behind (4) and
-CERT-E; no novelty is claimed for \(K_C\). Simons--de Weger, Acta Arith. 117
-(2005), 51--70 (with the held 2010 update), exclude finite \(m\)-cycle ranges
+CERT-E; no novelty is claimed for \(K_C\). [[library/simons_de_weger_2010_mcycles_bounds/_index|Simons--de Weger, Acta Arith. 117 (2005), 51--70 (the held 2010 update; card claims checked), exclude finite m-cycle ranges -- cited as the finite-cycle frontier, not consumed]]
 using linear forms and Diophantine approximation; the library/_index.md records
 Hercher's 2023 extension through \(m\le91\). Those are
 finite-cycle frontier results; \(K_C\) is the still-open all-word divisibility
@@ -377,7 +376,7 @@ an orbit-free sufficient premise, with the missing H1 horn repaired by the
 all-horn quantifier and the forced package derived from L683/L325 rather than
 assumed. A path-scoped search of the L315 ladder found no existing
 L647-composition lead. Source locations and bibliographic details are recorded
-in `library/_index.md/` and in the sibling integrality-floor lead's published-frontier
+in [[library/_index|the library index]] and in the sibling integrality-floor lead's published-frontier
 survey; this page claims no publication priority.
 
 ## 9. Exact evidence scope

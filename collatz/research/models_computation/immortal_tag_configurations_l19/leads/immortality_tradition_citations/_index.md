@@ -73,7 +73,7 @@ encodings]], which is what the tradition positions;
 door's own framing that nothing in the claim depends on the answer --
 what would change is attribution and whether a literature technique
 could strengthen the census]]; and
-[[library/collatz_computation|the computation shelf, which
+[[library/de_mol_2009_solvability_boundaries_tag_systems/_index|the computation shelf, which
 already holds De Mol's 2009 solvability-boundaries survey as a held
 input to this same open door]] -- these three citations extend that
 held stack from De Mol's own survey to the tradition the door names.

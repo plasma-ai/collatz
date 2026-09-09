@@ -132,7 +132,7 @@ shortcut-cycle window in which the ray arithmetic is consumed]], and
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 supplies the
 coprimality and order-divisibility facts]] that turn a primitive
 divisor into the congruence p = 1 (mod g). The
-[[library/diophantine_s_unit|S-unit shelf's held Stewart 2013
+[[library/stewart_2013_divisors_lucas_lehmer/_index|S-unit shelf's held Stewart 2013
 card supplies one citable carrier of the primitive-divisor lower
 bound]] used in the external-input provenance.
 

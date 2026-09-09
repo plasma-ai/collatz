@@ -160,13 +160,13 @@ g2_divergence chapter's counting-door narrative frames this same
 content; the framing informs, this row supports.
 
 **Literature.** Three shelf-held sources sit among the graded
-inputs: [[library/diophantine_linear_forms|the linear-forms
+inputs: [[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms
 shelf's Simons-de Weger card grounds the Lemma-7 bands c_m, r_m and
 the printed ceiling -- consumed as printed formulas evaluated as
 certified intervals]] (this census, unlike the W92* chain, does
-consume Lemma 7); [[library/collatz_cycles|the cycles shelf's
+consume Lemma 7); [[library/barina_2020_convergence_verification/_index|the cycles shelf's
 Barina card grounds the floor's computational provenance]]; and
-[[library/diophantine_s_unit|the s-unit shelf's
+[[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|the s-unit shelf's
 Evertse-Schlickewei-Schmidt card grounds the Lemma-4.5 n!-floor,
 consumed verbatim at n = p - 1 and extended by the elementary
 padding remark]].

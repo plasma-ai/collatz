@@ -90,9 +90,9 @@ by the rest of the family:
 is annihilable by a slope-faithful deformation -- interpolation decoration, not
 integer-data content.
 
-**Literature.** [[library/collatz_real_dynamics|The real-dynamics shelf
+**Literature.** [[library/chamberland_1996_continuous_extension_real_line/_index|The real-dynamics shelf
 holds Chamberland 1996, the published primary source of the extension f_C this
-family is named for\]\] -- provenance for the attribution in the statement, not
+family is named for]] -- provenance for the attribution in the statement, not
 a proof dependency: the formula, the integer agreement, and every analytic fact
 used here are re-derived and machine-checked on this page.
 

@@ -114,8 +114,13 @@ only; exit 0 = green.
 at pin 9b36b5b9 attacked A1's wrap condition, the nested-cylinder
 stabilization limit, strict Phi monotonicity, both directions, the plus-lane
 scope, all five evidence legs, and every dependency. Its verdict was
-refutation-failed. MASTER and the prefix cylinders consume L10/L115; the
-finite-bank/anchor package consumes L325, L379, L577 and L683 at the tiers
+refutation-failed. MASTER and the prefix cylinders consume
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]];
+the finite-bank/anchor package consumes
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the tiers
 recorded in the live ledger. A1 and B1 are local mechanisms rederived by the
 verifier rather than unverified external premises.
 

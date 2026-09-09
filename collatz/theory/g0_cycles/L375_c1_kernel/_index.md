@@ -79,7 +79,7 @@ instance it needs, derived self-contained.
 Knight, "Collatz High Cycles Do Not Exist" -- preprint HAL
 hal-04261183 (2023); published in Discrete Mathematics, volume 349,
 issue 3, article 114812 (2026);
-[[library/collatz_cycles|held on the cycles shelf as the
+[[library/knight_2026_high_cycles/_index|held on the cycles shelf as the
 named prior art this novelty boundary is drawn against]] -- proves
 the positive-cycle balanced-necklace exclusion at the eligible
 abelianization. (The

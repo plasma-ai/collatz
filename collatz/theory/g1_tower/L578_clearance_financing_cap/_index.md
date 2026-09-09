@@ -131,8 +131,8 @@ disjoint — the additive accounting the door's bar demands.
 
 ## How to verify
 
-[_proof.md](_proof.md) proves (a)–(f) from L577's reduction, L521(e)'s
-unconditional window ceiling, L134(iii)'s span funding cap, and L29(i) —
+[_proof.md](_proof.md) proves (a)–(f) from [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s reduction, [[theory/g1_tower/L521_lock_pinch_package/_index|L521]](e)'s
+unconditional window ceiling, [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134]](iii)'s span funding cap, and [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) —
 every consumed row named at its consumption site, every constant carried by
 an integer certificate. `evidence/main.py` re-derives the machinery from the
 definitions and checks the certificates in exact integers on every seed in

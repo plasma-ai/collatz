@@ -44,7 +44,7 @@ coordinates: L529 has no orbit quantifier on the tape side.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field. If L529 holds and a
+The proof is the Lean theorem named in the `lean:` field. If [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] holds and a
 word satisfies DIV* while \(\nu(w)\) has finite binary support, the
 localization theorem realizes the word by a natural number \(n\). DIV* excludes
 \(n=0\) (the all-even word has scale \(2^{-N}\)), hence \(n\ge1\), and the
@@ -77,7 +77,7 @@ python3 evidence/main.py
 
 Proved, tier 0 — author-recorded. The statement is kernel-held as
 `Collatz.L601.l529_iff_divStarTapeForm`, an interior theorem of
-L601's namespace — no claim-surface declaration of this card's own exists,
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s namespace — no claim-surface declaration of this card's own exists,
 so the ledger row's lean cell is deliberately empty (a lean cell certifies
 a claim triple, never a pointer into another claim's namespace). The card/declaration pairing awaits a
 non-author whole-statement fidelity audit.

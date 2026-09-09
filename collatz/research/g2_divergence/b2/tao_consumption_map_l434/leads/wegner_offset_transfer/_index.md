@@ -43,7 +43,7 @@ quantity Tao's mechanism consumes does not depend on k, so that
 piece of the proof of Tao's almost-bounded-values theorem -- T.
 Tao, "Almost all orbits of the Collatz map attain almost bounded
 values", Forum of Mathematics, Pi 10 (2022), e12 (arXiv:1909.03562;
-[[library/collatz_analytic|the analytic shelf holds the
+[[library/tao_2019_almost_all_orbits/_index|the analytic shelf holds the
 published Tao paper (tao_2019_almost_all_orbits.pdf); Wegner's
 preprint is not held]]) -- holds for all such 3x+k. Wegner
 transfers the oscillation/decay piece of the proof, not the full

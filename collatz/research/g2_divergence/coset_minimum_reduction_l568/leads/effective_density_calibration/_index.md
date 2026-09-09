@@ -27,7 +27,7 @@ against the published form, cited as literature -- tier-0 context,
 not refiled): J. Bourgain, E. Lindenstrauss, P. Michel, A.
 Venkatesh, "Some effective results for x a x b", Ergodic Theory
 and Dynamical Systems 29 (2009), 1705-1722, held on
-[[library/dynamics_rigidity|the rigidity shelf, whose card
+[[library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|the rigidity shelf, whose card
 names L528's coset-minimum gate as this paper's prospective
 repulsion hook]].
 

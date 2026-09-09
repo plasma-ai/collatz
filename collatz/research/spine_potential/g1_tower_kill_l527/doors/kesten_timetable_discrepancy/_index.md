@@ -28,7 +28,7 @@ tower's forced visit schedule to deep bands were incompatible
 with the discrepancy budget of the rotation coordinate, the
 tower kill would follow from equidistribution technology alone.
 The Kesten half of the played machinery is held:
-[[library/dynamics_symbolic|the symbolic shelf's Kesten
+[[library/kesten_1966_bounded_remainder/_index|the symbolic shelf's Kesten
 1966 card carries the bounded-remainder characterization this
 route invokes]] (Dupain-Sos is not held); the route is walled, so
 no proof path consumes it here.

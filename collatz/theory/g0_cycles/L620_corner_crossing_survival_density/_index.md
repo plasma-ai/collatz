@@ -106,7 +106,8 @@ three grounds, surviving fragments by name — see Standing); the
 statement above is the author-executed repair, which has itself had no
 non-author audit.**
 
-**Significance.** L369 clears the bottom `2^58` of the corner cell's
+**Significance.** [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]] clears
+the bottom `2^58` of the corner cell's
 habitable window by censusing first-order candidates and killing each with a
 per-candidate certificate; its
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window]]
@@ -146,6 +147,11 @@ every statement here uses `F`, and the two differ by relative `(2/3)^K`,
 far below every margin in play. `sigma_nu` is a Haar (periodic) density in
 the phase; finite-band counts differ from it by endpoint terms bounded by
 the number of classes counted.
+
+**Dependency roles.**
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
+cycle equation the statement consumes]], the statement being unconditional
+at the cell and m-free.
 
 **How to verify.** Run `evidence/main.py` (~1 s). It re-derives part (A)
 exhaustively on 19,530 crossing profiles; checks part (B)'s difference

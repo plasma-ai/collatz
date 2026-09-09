@@ -159,9 +159,7 @@ squarefree-conductor laws]],
 root kill]], and
 [[theory/g0_cycles/L375_c1_kernel/_index|L375's Christoffel coprimality and
 cross-level divisor law]]. The
-[[library/collatz_cycles|cycles shelf records the held Hercher
-and high-cycle sources behind the repaired-fence and prior-art
-provenance]]; the in-tree claims above, not the shelf alone, carry
+cycles shelf records the held [[library/hercher_2023_no_mcycles_91/_index|Hercher]] and [[library/knight_2026_high_cycles/_index|high-cycle (Knight 2026)]] sources behind the repaired-fence and prior-art provenance; the in-tree claims above, not the shelf alone, carry
 the mathematical standing.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the

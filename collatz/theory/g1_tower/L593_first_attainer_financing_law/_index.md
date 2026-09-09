@@ -100,7 +100,7 @@ first-attainer identity
 
 The identities are elementary from L577(A)/(C)/(E)'s repaired forms,
 [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]](b) (tier 1,
-strict-interior convention) for the join, and L527's kernel-held
+strict-interior convention) for the join, and [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s kernel-held
 `d3_isGreatest` for attainment; the two repairs carry their exact
 counterexample seeds inside the statement. `evidence/main.py` runs
 `probe_cluster.py` at the two exhaustive bounds of record and requires the

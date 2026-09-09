@@ -126,9 +126,7 @@ log2(2 max(|x|, |x'|)) — the 2-adic isometry (the halo law of
 points) plus integer size. Instantiated at the m = 92 wedge corner
 with the literature ceiling on cycle minima (Simons–de Weger-type
 bound, minima below 2^99.9;
-[[library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf|the
-linear-forms shelf's held Simons–de Weger card supplies this imported
-ceiling]] — an instantiation input, not a proof dependency), any
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the Simons–de Weger card supplies this imported ceiling on cycle minima (Theorem 3(d)), an instantiation input at the card's claims-checked standing]] — an instantiation input, not a proof dependency), any
 two coexisting corner cycles' words
 must split within their first ~101 letters of N ~ 3.26e20 steps:
 word-level rigidity CAN say coexisting cycles separate early, even

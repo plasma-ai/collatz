@@ -51,10 +51,7 @@ stopping time problem on the positive integers", Acta Arithmetica
 the corpus library/_index.md already holds it:
 [[library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|the
 held Terras 1976 scan]] on
-[[library/collatz_stochastic_models|the stochastic-models
-shelf, whose catalog attributes the parity-vector engine -- the
-distribution of parity vectors over residue classes mod 2^k -- to
-this text]]. No lemma-precise modern restatement of the run-start
+[[library/terras_1976_stopping_time_problem/_index|the Terras 1976 card, whose digest attributes the parity-vector engine -- the distribution of parity vectors over residue classes mod 2^k -- to this text]]. No lemma-precise modern restatement of the run-start
 specialization is located -- tier-0 context -- so the primary text
 is the decisive read. The card's own hunt line through
 [[theory/wall/adelic/L219_halo_law/_index|L219's Bernstein--Lagarias

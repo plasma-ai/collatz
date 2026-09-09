@@ -89,6 +89,18 @@ commissioning door's word “non-tautologically” and does not wall that door;
 the aperiodic-class mark is determined by the class with no formula
 supplied, so an effective instrument may still gain from being handed it.
 
+**Dependency roles.**
+[[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16
+supplies the negation-transfer dictionary, whose integer conjugacy instance
+is used in Lemma 3 and clause (iv)]];
+[[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30(ii) supplies
+the parity-itinerary homeomorphism]] on \(\mathbb Z_2\), restricted
+set-theoretically in Lemma 3, while the self-contained \(\nu_2\) route makes
+the claim independent of L30;
+[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]] and
+[[theory/wall/sign_datum/L147_sign_consumption_witnesses/_index|L147]] supply
+the orbit-affine sign datum and cycle-side law used in the cyclic engine.
+
 The proof is [_proof.md](_proof.md).  Its exact finite evidence is:
 
 ```sh

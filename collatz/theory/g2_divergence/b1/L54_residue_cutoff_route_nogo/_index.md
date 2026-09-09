@@ -89,7 +89,7 @@ m has a predecessor tree carrying a summably small fraction h(m) of
 [1, x], and the bad set cannot exist (the closing inequality in the
 statement). The tempting machinery for such upper bounds is the
 Krasikov-Lagarias class-system shape run UPPER
-([[library/collatz_analytic|the analytic shelf's held
+([[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's held
 Krasikov-Lagarias 2003 card grounds the class-system shape this no-go
 models -- the method fenced, not a proof dependency]]): track residue
 classes mod 3^h with per-class size floors and a cutoff schedule,

@@ -208,6 +208,14 @@ consumed as published and never sampled.
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames the recycling
 program whose bounded-bank return spacing this claim prices]].
 
+**Dependency roles.** In the statement's §2 setting,
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29(i)]] supplies
+the divergence input for a late stretch of `J >= 1` consecutive-pd witness
+windows on a divergent positive shortcut-`T` orbit under H1, past L577's
+initial-segment fence and the value-floor index (every odd value in the
+span `>= 6`, L578(c)'s hypothesis). Divergence is consumed at that input
+and nowhere else in this setting.
+
 ## Significance
 
 The effective refinement of
@@ -230,10 +238,10 @@ spacing-not-payment verdict and its four named blockers verbatim.
 
 [_proof.md](_proof.md) proves the recursion legs — (H-REC), (H-DROP),
 (2.5), (2.6), the two threshold collisions, and the import-free `u = 1`
-face — from L578(a)–(d), L577(E), L579(vi), and L328, with the import
+face — from [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a)–(d), [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi), and L328, with the import
 consumed as published at L591's interface C1; the endpoint law's
-three-line derivation is in the statement's §1 (L381 LEMMA LOCK's pair
-ledger supplies the fiber-condition identity, L379's THEOREM U the hop
+three-line derivation is in the statement's §1 ([[theory/g1_tower/L381_u2_collar/_index|L381]] LEMMA LOCK's pair
+ledger supplies the fiber-condition identity, [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s THEOREM U the hop
 product). `evidence/main.py` runs both evidence legs and fails if either
 fails: exact integers and `Fraction` only, saturation skeletons to
 `N = 200`, certified rational `log2` brackets for every threshold

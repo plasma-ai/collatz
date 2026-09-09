@@ -121,9 +121,7 @@ Diophantine hypothesis). Proposition J7's rotation-word setting
 flags two more -- factor complexity 2n (Alessandri-Berthé) and the
 bounded-remainder characterization placing its words outside the
 balanced stratum (Kesten) -- both held on
-[[library/dynamics_symbolic|the symbolic shelf, whose
-Alessandri-Berthé and Kesten cards carry these exact
-characterizations]]. Anchor claims are consumed only at their
+the symbolic shelf, whose [[library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthé]] and [[library/kesten_1966_bounded_remainder/_index|Kesten]] cards carry these exact characterizations. Anchor claims are consumed only at their
 stated scope: L260 and
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] for the sign
 and power forms of the pricing

@@ -114,11 +114,11 @@ this page's: L227 asserts the
 population and nothing about survival.
 
 **Literature.** The two non-claim pins are shelf-grounded:
-[[library/collatz_cycles|the cycles shelf's Barina card
+[[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card
 grounds C2's computational provenance]] (the held paper documents
 the verification method; the 2^71 record is the project's later
 figure, consumed as a stated hypothesis), and
-[[library/diophantine_linear_forms|the linear-forms shelf's
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, the printed ceiling band capping
 the scan range]].
 

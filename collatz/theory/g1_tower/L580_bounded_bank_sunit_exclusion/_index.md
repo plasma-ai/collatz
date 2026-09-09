@@ -129,9 +129,9 @@ L381's ladder]]) reads multiplicatively.
 
 ## How to verify
 
-[_proof.md](_proof.md) assembles legs (a) and (b) from THEOREM U (L379,
-carried to the anchor stream by L577(D)), the imported Evertse theorem
-(quoted there with its hypothesis audit), and L29(i) — the import is
+[_proof.md](_proof.md) assembles legs (a) and (b) from THEOREM U ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
+carried to the anchor stream by [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577(D)]]), the imported Evertse theorem
+(quoted there with its hypothesis audit), and [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) — the import is
 consumed as published and is the claim's named conditionality.
 `evidence/main.py` checks every finitely-checkable leg in exact integers:
 THEOREM U and the four-term S-unit identity with a full proper-subsum scan

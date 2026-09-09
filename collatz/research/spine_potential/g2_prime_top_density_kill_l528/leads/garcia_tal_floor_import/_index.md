@@ -56,9 +56,7 @@ exactly as [[theory/g2_divergence/L393_exact_factorization/_index|L393]] defines
 
 ## The composition (imported, then verified)
 
-Source: Garcia–Tal (1999), the six-page published proof of the
-collision-free-transversal density theorem for generalized `3n+1` maps
-(source pinned: official PDF SHA-256 `dc2ab0a006bd…d5c51dd8`,
+Source: Garcia–Tal (1999), the six-page published proof of the collision-free-transversal density theorem for generalized `3n+1` maps (source pinned: official PDF SHA-256 `dc2ab0a006bd…d5c51dd8`, held byte-frozen on [[library/garcia_tal_1999_dossier/_index|the library's custody dossier card, proof verified for GT(6) at (3, 2)]],
 13/13 manifest payloads verified at adjudication).
 
 1. For the Hasse-map family with parameters `(M, d)`, `M < d^{d/(d-1)}`,

@@ -54,5 +54,5 @@ stronger form is machine-refuted, permanently. The door is
 open-by-citation: closing it is reading and pinning, not new
 mathematics, except for the beta-transfer rider, which may need a
 real argument. The text to pin from is held:
-[[library/collatz_analytic|the analytic shelf carries the
+[[library/tao_2019_almost_all_orbits/_index|the analytic shelf carries the
 published paper (tao_2019_almost_all_orbits.pdf)]].

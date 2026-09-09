@@ -227,8 +227,10 @@ growing-window charge.
 **Scope.** The c = 1 conditional kill consumes L558 (qualified alpha = 0
 forcing), L559 (shallow endpoint ledger), and L247 (H_Fa, with F-a
 inherited). The degradation
-analysis re-reads the c < 1 admission-bar legs of L196, and the
-c > 1 line consumes L200 as a transfer. L196 and L200 are proved/tier 0:
+analysis re-reads the c < 1 admission-bar legs of
+[[theory/wall/wallb/d2_d3/L196_four_family_farkas/_index|L196]], and the
+c > 1 line consumes [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200]]
+as a transfer. L196 and L200 are proved/tier 0:
 their provisional standing caps this consumer at tier 0 until they are
 independently verified, but does not by itself create a stale edge.
 

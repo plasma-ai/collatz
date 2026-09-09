@@ -28,7 +28,7 @@ updated: 2026-09-05T00:54:50Z
 A published quantitative claim adjacent to G0 sits in the corpus
 library/_index.md unaudited: Berg-Meinardus (1994/95) and Neklyudov
 (arXiv:2106.11859; Results Math. 79:140, 2024;
-[[library/collatz_analytic|PDF held in-library/_index.md]]) associate a
+[[library/neklyudov_2021_functional_analysis_collatz/_index|PDF held on the Neklyudov 2021 card]]) associate a
 composition/transfer operator T to the map on the Hardy space H^2(D)
 and assert that the Fredholm index of Id - T upper-bounds the number
 of cycles. Cycle-count finiteness is open, so the published claim is

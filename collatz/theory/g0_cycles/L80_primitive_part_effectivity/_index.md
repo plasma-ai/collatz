@@ -178,10 +178,10 @@ apparition progression and LTE valuation law]], and
 [[theory/g0_cycles/L79_per_prime_window_collinearity/_index|L79 supplies the
 collinearity radii and straddling-prime correction]] used in the
 coverage template. The
-[[library/diophantine_s_unit|S-unit shelf's held Stewart 2013
+[[library/stewart_2013_divisors_lucas_lehmer/_index|S-unit shelf's held Stewart 2013
 card records the classical intrinsic-prime provenance]], while the
 proof here remains self-contained; the
-[[library/collatz_cycles|cycles shelf's held Hercher card
+[[library/hercher_2023_no_mcycles_91/_index|cycles shelf's held Hercher card
 grounds the explicitly consistency-only frontier comparison]], not
 a proof dependency.
 

@@ -42,10 +42,7 @@ population]] through
 [[theory/g0_cycles/L230_w92_closing_price/_index|L230's exact closing
 price]], and
 [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's hardened
-Corollary-29 rerun]], which needs the exact printed form. On the wall
-it feeds the corner enclosure 2^26 < Lambda(q') x_max(92) < 2^27 in
-[[theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221's
-deep-agreement pin]] and the wild-places pricing; on the spine it
+Corollary-29 rerun]], which needs the exact printed form. On the spine it
 feeds [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526's
 corner-window door on band-scale gaps above m = 92]].
 Theorem 23 itself, with Definition 5's local-minimum count, is consumed as

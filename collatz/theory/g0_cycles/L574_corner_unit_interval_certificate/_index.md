@@ -160,6 +160,15 @@ its clauses:
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|the
    recorded_ideation_kills_corner door]].
 
+**Dependency roles.**
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
+closure identity x Delta = S(w)]] from which Theorem G's exact decomposition
+starts, and
+[[theory/g0_cycles/L229_w92_window/_index|L229's hypotheses are imported
+verbatim -- conditional on, consumed as stated hypotheses -- only by the
+composition clause that reads the exclusion against a hypothetical 92-cycle
+pinned to this cell]]; the fixed-cell theorem itself consumes none of them.
+
 **How to verify.** Walk [_proof.md](_proof.md). Then run
 `python3 evidence/main.py` (~5 s, standard library only): it runs
 both legs (`util/theorem_g.py`, 24 checks; `util/depth2.py`, the

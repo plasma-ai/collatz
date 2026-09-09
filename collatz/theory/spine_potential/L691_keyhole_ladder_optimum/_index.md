@@ -46,6 +46,11 @@ for the anchor-free ladder, and the impossibility census.
 
 ***
 
+**Dependency roles.** The vocabulary is as in
+[[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]],
+whose derivation package records the elementary
+largest-`K` selection for clause (ii).
+
 ## Significance
 
 The sharpest form of the keyhole coordinate's faithfulness question, closed

@@ -162,7 +162,8 @@ so for the Cesàro theorem and the saturation-language identification the
 claim's warrant lives OUTSIDE the tree.  The ledger algebra and DFA obstruction
 have fresh executable certificates here, and clause (e) is proved in this tree
 rather than relocated -- it is the only clause whose warrant is in-tree -- but no
-independent whole-statement adversarial pass has occurred.  L325 supplies the
+independent whole-statement adversarial pass has occurred.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the
 orbit/map vocabulary at tier 1.
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and

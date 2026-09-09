@@ -93,7 +93,7 @@ froze (Ax4 phase, Ax5 joint equidistribution) and matches it,
 object by object, against the mechanism of Tao's almost-bounded-values
 theorem (arXiv 1909.03562: min orbit value < f(N) for almost all N in
 logarithmic density, for any f -> infinity;
-[[library/collatz_analytic|the analytic shelf's held Tao card
+[[library/tao_2019_almost_all_orbits/_index|the analytic shelf's held Tao card
 grounds the mechanism being matched -- the import's own quantifiers
 stay unpinned on the character_sum_import door, not consumed
 here]]). The deliverable is the

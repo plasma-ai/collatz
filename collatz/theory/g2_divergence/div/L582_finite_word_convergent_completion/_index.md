@@ -87,6 +87,10 @@ The survey debt rides the roadmap below and is paid before any novelty
 language. What is corpus-new is only the exhaustive form replacing the
 recorded probe.
 
+**Dependency roles.**
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260(T1) is cited by the
+bijection step, as the statement's map bracket records]].
+
 **Tier 2.** All three legs of the tier-2 warrant stand on this tree.
 (i) The named kernel declaration `Collatz.L582.claim` exists and passes
 the universal axiom audit (standard trio, no sorry, no native_decide).

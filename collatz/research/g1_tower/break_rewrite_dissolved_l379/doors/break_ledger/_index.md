@@ -42,7 +42,7 @@ words.
   sum_breaks 1/x_{i+1} > ln2/(57 D) / 2 — some break target must be
   SMALL relative to its tower. The funding sum is a two-variable
   p-adic form, and
-  [[library/diophantine_linear_forms|the linear-forms shelf
+  [[library/bugeaud_laurent_1996_padic_distance_powers/_index|the linear-forms shelf
   holds Bugeaud-Laurent's specialized two-variable p-adic bounds as
   a prospective instrument for exactly this sum — held, not yet
   consumed]].

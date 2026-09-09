@@ -171,7 +171,7 @@ this tree.
   runnable under evidence/verify.
 - [ ] Supply the missing periodic-vs-aperiodic comparison mechanism --
   [[research/models_computation/cf_spectral_family_l494/doors/pin_the_aperiodic_rate/_index|pin_the_aperiodic_rate]]
-  (dormant); the [[library/dynamics_matrix_cocycles|matrix-cocycles shelf
+  (dormant); the [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|matrix-cocycles shelf
   holds the JSR finiteness counterexample as that door's exact-shape input]],
   unconsumed here.
 - [ ] Certified factorization of chi and the minimal polynomial of each r_E --

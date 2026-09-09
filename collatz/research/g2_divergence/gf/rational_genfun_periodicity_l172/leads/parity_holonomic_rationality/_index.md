@@ -96,7 +96,7 @@ mt1 door, whose named theorem target carries the same analogue
 below radius 1]] -- with no citation held: none of Szego 1922, van
 der Poorten-Shparlinski 1996, Bell-Chen 2017, or Carlson 1921 is
 recorded anywhere on the shelves. The closest holding is
-[[library/collatz_analytic|the analytic shelf's
+[[library/bell_miles_ward_2013_polya_carlson_dichotomy/_index|the analytic shelf's
 Bell-Miles-Ward card, the shelf's specimen of pushing the
 Polya-Carlson dichotomy beyond its classical home, hooked
 prospectively to L180's mt1 door]].

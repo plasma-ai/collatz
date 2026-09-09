@@ -67,7 +67,7 @@ composition, never a duplicate.
   card]]; this claim's own clause (C1)
   ([_proof.md](../../../../../theory/g0_cycles/L367_rc0_statement/_proof.md), group C: "Barina-class computation", no
   print pin); and
-  [[library/collatz_cycles|the cycles shelf's Barina card, which
+  [[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card, which
   holds only the 2021 paper]].
   ([[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239 carries
   the same 2021-only citation, scope-qualified: its floor appears only in

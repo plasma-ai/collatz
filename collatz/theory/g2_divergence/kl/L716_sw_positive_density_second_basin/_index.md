@@ -89,10 +89,13 @@ kernel keepers retain the explicit hypotheses `densityConstant = Spec.c`
 and `cutoff = Spec.X0`. Constant correspondence rests on independent
 symbolic comparison; no analytical proof audit, successful constant bridge,
 or executed mutation certificate is claimed.
-The other consumed claims retain their existing standing. Only L9(0)'s
+The other consumed claims retain their existing standing. Only
+[[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]](0)'s
 ordinary/shortcut reaching-1 equivalence is used from L9; its verified
-floor and other assertions are not inputs. L49 supplies the exact model
-and its class-A verdict; L99 supplies full BX compliance and the root-4
+floor and other assertions are not inputs.
+[[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]] supplies the exact model
+and its class-A verdict;
+[[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]] supplies full BX compliance and the root-4
 floor; L101 supplies the literal routing definition and proved equivalence.
 This composition does not acquire an independent audit or Lean warrant
 from its inputs. Mazur supplies the new convergence-density theorem;

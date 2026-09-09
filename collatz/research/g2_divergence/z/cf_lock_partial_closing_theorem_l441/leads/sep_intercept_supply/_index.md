@@ -82,7 +82,7 @@ its (R-b) half]] on the G2' front.
 
 **Adjacent, distinct.** Two neighbors carry other halves of this picture,
 neither this one. The
-[[library/dynamics_symbolic|symbolic-dynamics shelf's Alessandri-Berthe
+[[library/alessandri_berthe_1998_three_distance_theorems/_index|symbolic-dynamics shelf's Alessandri-Berthe
 card — Pascal Alessandri and Valerie Berthe, "Three distance theorems and
 combinatorics on words", Enseign. Math. (2) 44 (1998) 103-132, held on the
 shelf — names the external three-distance literature as this door's missing

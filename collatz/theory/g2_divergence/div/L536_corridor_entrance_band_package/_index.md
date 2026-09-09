@@ -98,6 +98,12 @@ explicitly. This is the package's sign-relevant content; the filing
 does not turn its sign-blind negative-binomial budget into a new
 sign-sensitive theorem.
 
+**Dependency roles.**
+[[theory/g2_divergence/div/L341_spray_window_census/_index|L341 supplies the
+capacity-crossing erratum 0.6642j = j/h_inf that clause (i)'s Paley--Zygmund
+block-escape argument theorem-backs, at source-registry row L358's recorded
+standing]].
+
 **Standing and provenance.** Recorded by its author; tier 0. The
 statement relocates source-registry row L358 (recorded standing, not
 previously refiled in this corpus) via the in-tree door and L565 pages

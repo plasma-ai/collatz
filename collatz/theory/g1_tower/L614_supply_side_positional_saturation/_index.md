@@ -192,10 +192,10 @@ clearance routes (a), the H1 iff and pd demand (b), DIV\* via block-boundary
 minima (c), the exact bank-rise certificates with L600 LEMMA A (d), the
 source class from the composed hop equations with L30(ii)'s bijection and
 L600 THEOREM 2 (e), and the two corollaries at L613(e)'s scope. Consumed
-rows: L577 (A)/(B)/(D)/(E) with its initial-segment fence, L578
-(a)/(b)/(c)/(e)/(f), L600 (LEMMA A, THEOREM 2, COROLLARY), L601 (DIV\*, H1
-positionality, TIF\*), L379 (tier 1, fenced — the hop identity only),
-L30(ii) (tier 1), L34 (tier 1 — provenance of the variant ray). L326 enters
+rows: [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (A)/(B)/(D)/(E) with its initial-segment fence, [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]]
+(a)/(b)/(c)/(e)/(f), [[theory/g1_tower/L600_post_tape_universality/_index|L600]] (LEMMA A, THEOREM 2, COROLLARY), [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (DIV\*, H1
+positionality, TIF\*), [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1, fenced — the hop identity only),
+[[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]](ii) (tier 1), [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] (tier 1 — provenance of the variant ray). L326 enters
 only through L600's COROLLARY route (iii). NBT-Q, L610's numerical bounds,
 and every L591 face are satisfied displays, never premises (scope clause 4).
 

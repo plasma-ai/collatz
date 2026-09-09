@@ -123,7 +123,7 @@ the correct erratum direction), the converse guard, and the 3n-1 twin —
 failed to refute the claim.
 
 **Literature.** Consistency-only:
-[[library/collatz_cycles|the cycles shelf's Hercher card holds
+[[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds
 the Theorem 27 this page's frontier calibration reads]] -- the
 self-derived bound (ii) reproduces its shape and locates the 25
 percent block-structure gain; no source sits on the proof path.

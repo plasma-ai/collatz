@@ -249,6 +249,11 @@ exist. The sqrt-composition of (L)/(V)/(B) is refuted as a route
 form (see the statement's loud note); it must never be cited as a
 lemma.
 
+**Dependency roles.**
+[[theory/wall/wallb/d2_d3/L646_spine_window_family/_index|L646 W supplies the
+level-l window law A_j <= beta_j + 2l - 2]] fixed among the statement's
+conventions.
+
 **How to verify.** Run from the repo root (standard library only,
 ~2 min):
 
@@ -271,7 +276,9 @@ C source (see the scan_ext_c page; ~minutes at -O3).
 - [ ] OPEN (from the extension): prove that (I)'s failure set is
   exactly the spike set rather than merely containing it; the
   one-epoch-per-pair characterisation is machine-asserted on 524232
-  epochs and follows from L645(T7) wherever the carriers apply.
+  epochs and follows from
+  [[theory/wall/wallb/d2_d3/L645_drift_threshold/_index|L645]](T7) wherever the
+  carriers apply.
 
 **Next:**
 

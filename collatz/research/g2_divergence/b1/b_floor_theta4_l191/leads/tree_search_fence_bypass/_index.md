@@ -61,7 +61,7 @@ a re-certified tree-search rung above 41/64 lifts this claim to a
 fifth B-floor with zero new interface work.
 
 **The gap in the shelf card.**
-[[library/collatz_analytic|The analytic shelf card's entry for
+[[library/applegate_lagarias_1995_density_bounds_1/_index|The analytic shelf card's entry for
 this paper records only generic adjacency -- "the same backward-tree
 counting mathematics" with the b1 program as nearest live front, hook
 prospective]]; it does not record that the paper's printed exponent

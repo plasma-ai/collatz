@@ -71,9 +71,7 @@ consumption]]. The remaining 3001 < q < q0 strip is vacuous by best
 approximation over
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's exact
 certified 202-term CF ladder of log2 3]]. Neither text is held on
-[[library/diophantine_linear_forms|the linear-forms shelf, whose
-nearest held cards are the Yamada 2025 two-log sharpening and the
-Mignotte-Voutier three-log kit]].
+the linear-forms shelf, whose nearest held cards are [[library/yamada_2025_argument_algebraic_power/_index|the Yamada 2025 two-log sharpening]] and [[library/mignotte_voutier_2022_three_logs_kit/_index|the Mignotte-Voutier three-log kit]].
 
 *Candidate 3 -- the identification (cross-area).*
 [[research/g0_cycles/locked_block_exclusion_l368/leads/cut_backchain_identity/_index|L368's

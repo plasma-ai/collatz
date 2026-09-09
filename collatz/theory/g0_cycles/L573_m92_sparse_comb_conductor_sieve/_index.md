@@ -150,6 +150,11 @@ composition clause -- reading the exclusion against a hypothetical
 [[theory/g0_cycles/L229_w92_window/_index|L229]]'s hypotheses verbatim, as
 stated in the statement block.
 
+**Dependency roles.**
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
+closure identity by which x = S(w)/Delta is the word's rational fixed
+point]], the setting the statement fixes.
+
 **How to verify.** Walk [_proof.md](_proof.md) (four steps: word
 shape, exact location, conductor reduction, exceptional emptying).
 Then run the machine leg: `python3 evidence/main.py` (~30 s, standard

@@ -127,7 +127,7 @@ degenerate -- reads v_2(y + 1) as the agreement length of y's parity word
 with 1^infinity, which at a maximal run start is exactly v_2(z_i + 1) = k_i
 and the single class -1 mod 2^k]]. L219 credits the underlying isometry to
 the printed Bernstein--Lagarias conjugacy
-([[library/collatz_analytic|the analytic shelf's held card]], read
+([[library/bernstein_lagarias_1996_conjugacy_map/_index|the held Bernstein–Lagarias 1996 card]], read
 here only through L219's attribution, never directly), so the rider's
 printed-source hunt runs through that line rather than the cycle-bound
 literature searched above.
@@ -158,7 +158,7 @@ run condition and ceiling-entry discipline]] behind Parts B and C,
 minimum-versus-margin bound]] crossed in Part C, and
 [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5 supplies the real
 tower witnesses]] showing Part B's integrality content. The
-[[library/diophantine_linear_forms|linear-forms shelf's held
+[[library/simons_de_weger_2010_mcycles_bounds/_index|linear-forms shelf's held
 Simons--de Weger card grounds the Lemma-12 input]] used at printed
 strength in Part C.
 

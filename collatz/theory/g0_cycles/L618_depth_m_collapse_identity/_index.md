@@ -91,10 +91,16 @@ identity package. No tier is asserted.
 
 ***
 
+**Dependency roles.**
+[[theory/g0_cycles/L375_c1_kernel/_index|L375(i) supplies
+gcd(rho_j, D_j) = 1]] to the proof dossier; apart from that and the
+L372(iii) import, everything is proved inside the dossier.
+
 **Roadmap.** Pool #3 independent verification returned
 refuted-as-stated on part (e) alone — L337 (tier 0) was a declared
 load-bearing premise (N1/N2/N6) and depends_on omitted L372 while the
-statement consumes L372(iii)'s uniqueness sentence; all four
+statement consumes [[theory/g0_cycles/L372_area1_shell/_index|L372]](iii)'s
+uniqueness sentence; all four
 mathematical clauses survived a fourth disjoint derivation route.
 Repaired by self-containment: the adjacent Wronskian and the
 cross-conductor divisor law are now proved inside the dossier (proof

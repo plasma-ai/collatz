@@ -64,7 +64,7 @@ grading M3-b's still-unmeasured longest-run probe would earn it]], and
 [[research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window/_index|L497's
 beat_the_worst_window door asks for certified cell-length bounds via
 three-distance structure on the same slope]]. The
-[[library/dynamics_symbolic|symbolic-dynamics shelf's
+[[library/alessandri_berthe_1998_three_distance_theorems/_index|symbolic-dynamics shelf's
 Alessandri-Berthe card already hooks the three-distance literature
 to the r_b door as its missing citation base]]. And
 [[theory/g2_divergence/z/L346_balanced_word_kill/lemma_package|L346's lemma

@@ -163,7 +163,7 @@ linear coefficients across residues — including the wrap, by comparing `F_0(n)
 with `F_{K−1}(n−1)`. Hence every `d_{Kn+s}` is constant in `n`. Conversely an
 eventually-periodic code makes each residue stream geometric. ∎
 
-**Dependencies.** L260 (tier 2) for (1). L602/L603 **inform the vocabulary
+**Dependencies.** [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 2) for (1). L602/L603 **inform the vocabulary
 only**; the instance in (2) and the exponent comparison in (3) are proved
 directly here and consume no theorem of either card.
 
@@ -363,7 +363,7 @@ THEOREMs A/E do not transfer verbatim: they use bounded depths and explicit long
 ## 9. Dependencies
 
 - **Consumed:** L260 (tier 2) — eventual periodic rigidity, the supercritical
-  sign theorem, and the exact `(110)^∞` defect floor; L527's pd definition, for
+  sign theorem, and the exact `(110)^∞` defect floor; [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s pd definition, for
   the enemy shape in I.5.
 - **Definitional only:** L601's `ν, C_t, R_t, y_t` vocabulary and (0.1).
 - **Informing only, not consumed:** L602/L603, for the named-grammar

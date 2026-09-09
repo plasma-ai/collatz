@@ -135,7 +135,7 @@ solution list, and it does so on a strict slice of the square.
   leaves `Λ = A·log2 − d·log3 + log(m'/m)`, a genuine three-log form; L328
   cannot bound it. The route is effective via any explicit three-log Baker
   bound — the shelf holds
-  [[library/diophantine_linear_forms|Mignotte–Voutier's 2022 three-log
+  [[library/mignotte_voutier_2022_three_logs_kit/_index|Mignotte–Voutier's 2022 three-log
   kit]] — but no constants have been extracted here, so the general case is
   a stated obligation, not a result.
 - **Fixed banks, not moving ones.** The cutoff is per cell. Making it usable

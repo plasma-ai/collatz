@@ -112,7 +112,7 @@ lag parameter is load-bearing for this rung's headline); and the dominant term,
 advanced-term truncation ~0.0444, up to the untruncated k = 4 supremum
 ~0.689109. That last value equals gamma_4 = 0.6891080 of Krasikov-Lagarias 2003
 (Bounds for the 3x+1 problem using difference inequalities, Acta Arith. 109;
-arXiv collatz/0205002, Table 2, p. 16; [[library/collatz_analytic|the
+arXiv collatz/0205002, Table 2, p. 16; [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the
 analytic shelf's held Krasikov-Lagarias 2003 card grounds this frontier
 comparison -- consistency-only, not a proof dependency]]) to all six printed
 decimals -- the third consecutive level of the identity (k = 2: 0.4365884 vs

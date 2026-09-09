@@ -44,8 +44,8 @@ slice, H1 itself forces divergence.
 
 ## Proof
 
-The proof is the Lean theorem named in the `lean:` field. L601 first proves
-L527 equivalent to its original TIF* form. It then proves that a word with H1
+The proof is the Lean theorem named in the `lean:` field. [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] first proves
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]] equivalent to its original TIF* form. It then proves that a word with H1
 and finite binary support is realized by a natural number, that \(0\) cannot
 satisfy H1, and that H1 on a natural orbit forces divergence. Consequently the
 DIV* premise in TIF* is automatic exactly where finite support could falsify

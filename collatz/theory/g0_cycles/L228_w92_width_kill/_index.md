@@ -127,10 +127,10 @@ the same test would kill candidate 1 is the closing price
 X* = 17233559145553948757361.
 
 **Literature.** The non-claim pins are shelf-grounded:
-[[library/collatz_cycles|the cycles shelf's Barina card
+[[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card
 grounds C2, the floor the width test invokes directly as
 xbar = X0]], and
-[[library/diophantine_linear_forms|the linear-forms shelf's
+[[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds C7, which reaches this page only
 through L227's population]].
 

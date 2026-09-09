@@ -42,8 +42,7 @@ Q_{n_0}(z, f(z)) = 0` with `Q_i ∈ K[z, u]` relatively prime, `Q_0 ≢ 0`,
 min{1, R}` and `g(α^{ρ^k}) ≠ 0` for all `k ≥ 0` (where `g ∈ K[z]`, `g ≢ 0`,
 lies in the ideal the `Q_i` generate), `f(α)` is transcendental. Theorem 2
 (p. 188) gives transcendence measures for the first-order rational case
-`f(z^ρ) = Q_1(z, f(z)) / Q_2(z, f(z))`. Consumed by the Bugeaud-Yao card
-above as the discharge of its Remark's transcendence clause: the step
+`f(z^ρ) = Q_1(z, f(z)) / Q_2(z, f(z))`. Consumed by [[library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the Bugeaud–Yao card]] as the discharge of its Remark's transcendence clause: the step
 `f(z) = A/B + (C/D)·f(z^d)` at `b = p^w` (or `r p^w / s`) is the `n_0 = 1`,
 `ρ = d` case of Theorem 1 — `Q_0 = B·C`, `Q_1 = A·D − B·D·u`, `m_0 = 1`,
 `M_0 = d < d^2`; integer coefficients give `R ≥ 1`; `g = B·C`, so the
@@ -51,6 +50,7 @@ nonvanishing condition is `B(b^{d^k})·C(b^{d^k}) ≠ 0` for all `k`, weaker
 than the `B·C·D ≠ 0` Bugeaud-Yao assume along the orbit — with the
 coprimality normalization of `A/B` and `C/D` as the one hypothesis to
 carry.
+Read independently against the same step by [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle §7.3, which takes Theorem 1's n_0 = 1 case as the second cover of its transcendence leg]].
 
 Read status: claims checked — Theorem 1 read clause by clause against the
 consumed step (the `n_0 = 1` reduction above), author-recorded and owed a

@@ -118,7 +118,7 @@ an independent census and subsum recount reproducing all 8 + 27 box
 solutions with exact tie sets, sign swap, and min-subsum floor, plus
 twin, valuation, and k = 1 boundary legs -- failed to refute the claim.
 
-**Literature.** [[library/diophantine_s_unit|The s-unit
+**Literature.** [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|The s-unit
 shelf's Evertse-Schlickewei-Schmidt card holds the uniform counting
 theorem whose degeneracy hatch this claim closes]] -- the downstream
 frame this floor serves, not a proof input; both proofs here are

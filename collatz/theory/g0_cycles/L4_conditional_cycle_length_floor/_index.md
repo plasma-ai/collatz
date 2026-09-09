@@ -132,11 +132,11 @@ computation but a transfer:
 bijection]] carries the odd-element bound between the shortcut and
 charter conventions verbatim.
 
-**Literature.** [[library/collatz_cycles|The cycles shelf's
+**Literature.** [[library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card grounds both named Hercher inputs -- Corollary 29,
 the program-reliance leg, and the version-stable Corollary-24 fallback
 row -- consumed at their printed statements]];
-[[library/collatz_cycles|the same shelf's Barina card grounds
+[[library/barina_2020_convergence_verification/_index|the same shelf's Barina card grounds
 the verification-floor hypothesis's provenance]] -- the held paper
 documents the verification method, while the 2^71 record consumed as
 hypothesis (i) is the project's later published figure, pinned in

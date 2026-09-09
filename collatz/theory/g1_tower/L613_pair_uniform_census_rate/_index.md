@@ -143,6 +143,10 @@ Eulerian extremal word that saturates the pigeonhole.
 
 ***
 
+**Dependency roles.** The setting uses
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s positive
+shortcut-`T` anchor coordinates.
+
 ## Significance
 
 L612 counts low-bank pairs on divergent orbits. This row observes that the
@@ -215,7 +219,7 @@ negative and all worth having:
 (a) is unconditional arithmetic and makes no orbit claim, so the
 obstruction class does not apply to it. (b)–(d) are orbit statements: their
 window displays are not finite-window positional laws, because the constant
-`B_1` is a whole-orbit count consuming the infinite tail through L29(i) and
+`B_1` is a whole-orbit count consuming the infinite tail through [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) and
 no bounded window of tape determines it. So
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] does not fence them,
 on exactly the grounds L612 records. Nothing here is a positional bar, a
@@ -223,7 +227,7 @@ coset cost, a cylinder-equidistribution claim, or a corridor allowance.
 
 ## Import and dependency disclosures
 
-L611 supplies the ESS theorem and its coefficient-uniformity; L612 supplies
+L611 supplies the ESS theorem and its coefficient-uniformity; [[theory/g1_tower/L612_low_low_hop_census/_index|L612]] supplies
 the normalization, the fixed rank-`2W+1` group, the nondegeneracy transfer
 and the visit-once assembly. Both edges, with L580(b)'s bridge identity,
 are explicit conditionals of the statement, never silent citations: all

@@ -129,6 +129,15 @@ per-block density can never imply summability, and demands that a closer
 `2^{E_min(L_0^{(c)}(j))} ~ j^{3c/2}` grows with the block index. It is a
 cross-scale coupling, not a fixed-modulus sieve.
 
+**Dependency roles.**
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335(e) supplies
+the proof's imported per-block estimate (1), the exact mid-band dwell bound for
+every admissible pair (j, L_0), cited and not re-derived, its independent
+quantifiers letting L_0 be chosen as a function of j]].
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330(a)'s
+universal run-mass identity converts finite run mass into the finite
+reciprocal sum of clause (c)]].
+
 **Standing and provenance.** Tier 1, warranted inside this tree: the whole
 statement survived the independent fresh-context adversarial pass recorded
 below. Freshly

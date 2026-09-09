@@ -148,9 +148,7 @@ many nonzero binary digits.
 3. **Divergence.** `x_N = P_N(n + S_N)` exactly, and `P_N`, `S_N` are
    positional, so `x_N → ∞ ⟺ P_N(1+S_N) → ∞ =: DIV*(w)` — the two sides
    differ by the fixed factor `n`. **Therefore divergence is
-   positional**, in the kernel's own sense (`Collatz.L529.DivergentOrbit`
-   is `Tendsto … atTop atTop`, i.e. `x_N → ∞`, and `Collatz.L527.statement`
-   consumes it).
+   positional**, in the kernel's own sense ([[theory/spine_potential/L529_no_divergent_orbit/_index|L529 supplies the kernel divergence predicate `Collatz.L529.DivergentOrbit`, `Tendsto … atTop atTop`, i.e. `x_N → ∞`, that DIV* is measured against]], and `Collatz.L527.statement` consumes it).
 
 ## The proposition
 
@@ -351,9 +349,7 @@ The cylinder identity and the parity-vector bijection are classical
 statement level, untranscribed. The 2-adic seed map is not merely
 analogous to the classical conjugacy: by a machine-checked
 identification (recorded on the dictionary page cited below),
-**ν(w) is Bernstein's Φ(w) verbatim**, and TIF\* is
-thereby **a slice of the open half of the Bernstein–Lagarias
-Periodicity Conjecture** (eventually periodic word ⟺ rational seed):
+**ν(w) is [[library/bernstein_1994_noniterative_2adic/_index|Bernstein's Φ(w) (1994 card: defining expansion, claims checked; proofs not verified)]] verbatim**, and TIF\* is thereby **a slice of the open half of the [[library/bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias Periodicity Conjecture (1996 card: conjugacy displays (1.4)–(1.6) and Appendix A isometry, claims checked; proofs not verified)]]** (eventually periodic word ⟺ rational seed):
 TIF\* asserts non-integrality of `Φ` on the DIV\* ∧ H1 word class. The
 identification is recorded on
 [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|the dictionary page]];

@@ -80,7 +80,7 @@ bridge by which stopping-time theorems (Terras 1976, Everett 1977: {n :
 sigma_T(n) = infinity} has natural density 0) touch B at all: they force the
 root set S_V to be a density-0 set, but B is the union of the full predecessor
 trees over S_V, and no known theorem bounds the density of a union of alien
-predecessor trees from above ([[library/collatz_stochastic_models|the
+predecessor trees from above ([[library/terras_1976_stopping_time_problem/_index|the
 stochastic-models shelf's held Terras 1976 card grounds the stopping-time
 context -- what part (d) bridges, not a proof dependency; the Everett companion
 is cited unheld]]). That gap is real and named -- see the
@@ -106,7 +106,7 @@ genuinely inhabited (the cycle through 5). Part (b) is exactly where the
 Barina's computational verification (D. Barina, "Convergence verification
 of the Collatz problem", J. Supercomputing 2020; every n <= 2^68 reaches 1
 under C). This corpus cites that verification and does not re-run it
-([[library/collatz_cycles|the cycles shelf's held Barina 2020
+([[library/barina_2020_convergence_verification/_index|the cycles shelf's held Barina 2020
 card grounds the floor input at exactly that cited-not-rerun
 strength]]); the
 evidence here checks the floor's LOGIC (a verified prefix forces orbit

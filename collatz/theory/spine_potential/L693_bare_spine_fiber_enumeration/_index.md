@@ -87,7 +87,7 @@ Theorems 1, 2 and 4 of
 invertibility of the odd `D_j` modulo `M_j` and induction; realizability by
 Koenig's lemma on the finitely branching nonempty tree plus cofinality;
 injective bonding from (LC) (`|delta| <= Q_{J+1} < M_J` forces `delta = 0`);
-the translate-run structure and size bound by L690's Lemma 1 and Theorem 2
+the translate-run structure and size bound by [[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]]'s Lemma 1 and Theorem 2
 (read live at `proved | 0`); support constancy because fiber members differ
 by ordinary integers and a straddle would need `-1` and `0` in one fiber,
 killed at every rung by `r(0) = 0 != S = r(-1)`.  The content survived the
