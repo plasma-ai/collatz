@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:21:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T07:37:27Z
 ---
 
 # theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence
@@ -17,6 +17,10 @@ updated: 2026-09-05T00:54:50Z
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|..]]
 
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/main.py|main.py]]: ...
+
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/_index|verify/]]: The retained pool5 lot-6 report on L302’s frozen reconstruction and
+repointed supply; historical refuted-as-stated verdict and source
+provenance, with no new verification or standing change.
 
 ***
 
@@ -34,3 +38,8 @@ the conjugation identity v_2(q n - 1) = v_2(q(-n) + 1) at q in
 sign(L_q - 2) = sign(q - 4) by integer power comparison; and the
 exact partial-sum identity sum_{i<=K} i 2^-i = 2 - (K + 2) 2^-K on
 the ladder K <= 20 and at K = 60, behind E[a] = 2.
+
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|The retained pool5 lot-6 report records the assessment of the frozen M1–M5 reconstruction and its repointed supply]].
+Its [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/_index|verification home links the exact original report and source provenance]].
+Retention does not lift the existing stale marker or extend the reported
+assessment to the cited external paper.

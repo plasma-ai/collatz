@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:19:00Z
-updated: 2026-09-09T05:27:28Z
+updated: 2026-09-09T07:37:27Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
@@ -22,6 +22,10 @@ updated: 2026-09-09T05:27:28Z
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the pooled verify steward's harness carrying L571's refutation-failed pass — exact-arithmetic, pin-bound, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: ...
+
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|pool5_report]]: Historical pool5 lot 5 on L571’s grading/adoption record, reproduced
+verbatim: refuted-as-stated on that record only, with no finding on
+L571’s mathematics and no tier move.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/predicate_census.py|predicate_census.py]]: ...
 
@@ -81,3 +85,9 @@ subjects' own verification pages —
 3, L581]], and
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report|lot
 4, the rung_transfer_break lead]].
+
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|The separately retained pool5 lot-5 report assesses the frozen grading/adoption record]].
+Its **refuted-as-stated** verdict is record-only, makes no finding on L571’s
+mathematics and moves no tier. The earlier pool3 report and its keeper legs
+remain distinct. The full six-lot pool5 original and its byte provenance are
+held at [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the first subject’s verification home]].

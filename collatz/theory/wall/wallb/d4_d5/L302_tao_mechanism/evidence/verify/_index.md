@@ -1,0 +1,28 @@
+---
+name: theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify
+desc: |
+  The retained pool5 lot-6 report on L302’s frozen reconstruction and
+  repointed supply; historical refuted-as-stated verdict and source
+  provenance, with no new verification or standing change.
+tags: []
+sources: []
+created: 2026-09-09T06:16:54Z
+updated: 2026-09-09T07:37:27Z
+---
+
+# theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify
+
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/_index|..]]
+
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|report]]: Historical pool5 lot 6 on L302’s frozen self-contained reconstruction
+and repointed supply, reproduced verbatim with its refuted-as-stated
+verdict, source boundaries, and unchanged stale-marker limitation.
+
+***
+
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|The retained lot-6 report records the historical assessment of L302’s frozen reconstruction and repointed supply]].
+The verdict is **refuted-as-stated** on that subject; it does not adjudicate
+the cited external paper or lift the card’s stale marker. The exact full
+six-lot original is preserved at
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the band-to-digit transfer verification home, with its gzip archive, readable copy and reversible path mapping]].
+This is a report-text recovery, not a new audit or evidence run.

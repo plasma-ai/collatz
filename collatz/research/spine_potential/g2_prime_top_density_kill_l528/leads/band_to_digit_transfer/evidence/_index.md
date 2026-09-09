@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T07:37:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence
@@ -76,6 +76,10 @@ mutation controls). Stdlib only; integer/Fraction verdicts.
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/stretch_obstructions.py|stretch_obstructions.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/transfer_common.py|transfer_common.py]]: ...
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verify/]]: The retained six-lot pool5 report: exact original archive, reversibly
+path-bracketed readable copy, and verbatim lots 1–4 for this lead,
+with pointers to the L571 record and L302 reconstruction lots.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/zero_run_coset.py|zero_run_coset.py]]: ...
 
@@ -146,3 +150,8 @@ commands and green lines on its own card; its legs run standalone and
 are not part of this directory's `main.py` gate.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/requirements.lock|requirements.lock]]: no third-party dependency (stdlib only, Python 3.13).
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|The retained pool5 report preserves the historical assessments of sections A, B, D and E′]].
+Its [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home records the exact full-report archive and source provenance]].
+This report-text recovery changes no standing and does not rerun the reported
+harnesses.

@@ -217,7 +217,7 @@ truth, and the remaining chain is named.
 
 **Verification record.** The repointed whole row was adjudicated
 **refuted-as-stated** on the report of verify steward
-main.collatz.g2p.verify_g2p_pool5 (report commit 048ffdbd) — the
+main.collatz.g2p.verify_g2p_pool5 ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]) — the
 verdict binds to the frozen, self-contained M1–M5 reconstruction and
 its repointed supply, never to the cited external paper — and this
 record repairs the row's account to its surviving strength. Survives:
@@ -272,7 +272,7 @@ remains un-claimed.
   docket #1, the L195/L196/L200 verification pass (the unverified
   roots under the d2_d3 lifts), which has not landed.
 - [x] Repoint record adjudicated refuted-as-stated by verify steward
-  main.collatz.g2p.verify_g2p_pool5 (report commit 048ffdbd); repairs
+  main.collatz.g2p.verify_g2p_pool5 ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]); repairs
   applied: the record re-scoped to the surviving legs with the M3/M4
   gaps stated (the verification record above), the decorative L204
   dependency edge dropped, the stale marker kept.
