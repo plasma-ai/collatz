@@ -1,8 +1,10 @@
 ---
 name: theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify
 desc: |
-  L583's independent verification lane, adopted from the sealed
-  six-lot cycle at pin a2bc488a: the lot-(a) verdict record and its
+  L583's verification lane: report.md retains lot 2 of the pooled
+  cycle at pin bfee10d3 (refuted-as-stated on the pre-remint L584
+  statement, core surviving); the sealed six-lot cycle at pin
+  a2bc488a supplies the lot-(a) verdict record and its
   two legs — independent_exact.py, the disjoint Stern-Brocot
   recomputation that reproduces the entering points 67/490/24737, and
   mutation_gate.py, the executed mutation showing the page's exact
@@ -10,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T05:27:28Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify
@@ -29,9 +31,21 @@ exit-determining).
 
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/mutation_gate.py|mutation_gate.py]]: ...
 
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|report]]: The retained lot-2 record of the pooled fresh-context verification at
+pin bfee10d3, whose subject was the L584 card that L583 remints:
+restatement, checklist, weakest steps, strongest attack, dependency
+check and verdict (refuted-as-stated on three named defects, the core
+surviving) reproduced verbatim from the report at commit 50226448, with
+source, shared-section pointers, historical-path note and attribution
+exactly as the report records it.
+
 ***
 
-The claim's independent verification lane. The verdict of record — the whole
+The claim's independent verification lane. `report.md` retains lot 2 of the
+earlier pooled cycle at pin `bfee10d3`, whose subject was the L584 statement
+this row remints: refuted-as-stated on three named defects, the core
+surviving; the card's roadmap and remint-provenance sections cite it. The
+later verdict of record — the whole
 page refuted as stated, with the mathematical core surviving by name — is on
 the card; this lane keeps the two legs behind it runnable. The verdict moves
 no tier: the report that carries it makes no ledger or tier change.

@@ -57,7 +57,9 @@ as a report with no expected-value predicate).
 
 **Verification and repair record.** Independent fresh-context
 adjudication by the verifier
-`main.collatz.g2p.verify_g2p_pool3` (commit 50226448) returned
+`main.collatz.g2p.verify_g2p_pool3` (its report retained as
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report|the
+retained verification report under evidence/verify/]]) returned
 **refuted-as-stated for the package as a whole**, with 12 of 14 asserted results
 surviving on structurally disjoint legs: the three refutations, both
 circularity identities and the pinned cocycle, the zero-hit membership

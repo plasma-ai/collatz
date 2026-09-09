@@ -1,14 +1,12 @@
 ---
 name: theory/g0_cycles/L575_corner_deviation_gap_fence/evidence
 desc: |
-  Machine evidence for L575, two independent legs: the fence leg
-  (letter/run laws brute-forced, the repaired cell translation swept,
-  the predecessor witness checked outside the fence, the closed-form
-  caps s_2 <= 114 / 190, the s_1 >= 49 band, the h <= 138 comb cap,
-  and the vacuity verdicts on L573/L574; 15 checks), and a
-  no-shared-code re-derivation of every cap in pure integer
-  arithmetic, including the witness that the superseded iterated
-  bound is not an element upper bound (13 checks).
+  Three-leg machine-evidence aggregate for L575: the fence laws,
+  repaired cell translation, caps and vacuity verdicts; a separate
+  integer re-derivation of the caps and regression witness; and the
+  maintained first-deviation cap check. All three legs must pass.
+  The aggregate rejects optimized Python and removes PYTHONOPTIMIZE
+  from child environments so the first-deviation leg's assertions run.
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
@@ -37,4 +35,22 @@ independent assessment of the repaired subject.
 
 ***
 
-Run `python3 main.py`; exit 0 = green (both legs must pass).
+From the repository root, run:
+
+```sh
+uv run --no-sync python collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py
+```
+
+Exit 0 means all three legs passed:
+
+- `util/gap_bound.py` brute-forces the letter/run laws, sweeps the repaired
+  cell translation, checks the predecessor witness outside its fence, and
+  checks the caps s_2 <= 114 / 190, the s_1 >= 49 band, the h <= 138 comb
+  cap, and the L573/L574 vacuity verdicts (15 checks).
+- `util/independent_caps.py` re-derives every cap in pure integer arithmetic
+  with no shared code and checks the witness that the superseded iterated
+  bound is not an element upper bound (13 checks).
+- `first_deviation_cap/main.py` checks the maintained corner-window
+  first-deviation cap with bare `assert`. The aggregate refuses optimized
+  Python and removes `PYTHONOPTIMIZE` from child environments to keep these
+  assertions active; a standalone run also requires unoptimized Python.

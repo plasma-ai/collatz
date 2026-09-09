@@ -1,12 +1,13 @@
 ---
 name: theory/g2_divergence/L568_coset_minimum_reduction/evidence
 desc: |
-  Machine evidence for L568's identity clauses: the zero-run
-  law, the z_max formula, the run census, twin negation, the
-  sign-split criterion, and the sieve property verified over
-  randomized conductors and the first ladder rungs. The
-  nine-rung minima table and all windowed constants stay at
-  recorded standing. Exit 0 = green.
+  Machine-evidence aggregate for L568's identity clauses and the
+  maintained windowed_table_convention pin. The identity checks cover
+  the zero-run law, z_max formula, run census, twin negation, sign-split
+  criterion and sieve property at sampled conductors and ladder rungs.
+  The pin checks live card fragments and the retained table digest.
+  Exit 0 requires every identity check and the pin; the nine-rung
+  minima table and windowed constants keep their recorded standing.
 tags: []
 sources: []
 created: 2026-07-24T12:22:14Z
@@ -33,8 +34,14 @@ deliberate card-clause edits.
 
 ***
 
-This leg certifies exactly the elementary identity layer. Source
-registry id L404 now exists separately as the tier-0 filing L545,
+The identity checks in `main.py` certify the elementary identity layer.
+The entry point also runs the maintained `windowed_table_convention/main.py`
+pin for the live card fragments and retained table digest; exit 0 requires
+every identity check and this pin. The frozen independent reconstruction
+remains separate, with its historical inputs and rerun procedure recorded
+in its [README](windowed_table_independent/README.md).
+
+Source registry id L404 now exists separately as the tier-0 filing L545,
 which this script does not re-prove or enlarge. The remaining composed
 clauses -- the residual-geometry reduction, the transport law, the
 nine-rung minima, and every windowed constant -- stay at recorded standing; their owed

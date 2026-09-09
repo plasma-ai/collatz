@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""Evidence for L568 (the coset-minimum reduction's identity clauses).
+"""Evidence for L568: identity clauses and the maintained convention pin.
 
 Source registry id L404 now exists separately as the tier-0 filing
 L545; this script does not re-prove or enlarge it. The elementary
 identity layer checked here remains exactly: the zero-run law, the z_max formula, the
 run census, the twin/negation sign law, the split criterion, and
-the sieve property. This leg verifies exactly those, over
+the sieve property. The identity checks verify exactly those, over
 randomized conductors and at the first ladder rungs. The nine-rung
 minima table, the windowed (offset) constants, the transport law,
 and every composed clause stay at recorded standing -- see the
 claim's doors.
+
+The entry point also runs windowed_table_convention/main.py. That maintained
+leg checks two live card fragments and the SHA-256 digest of the retained
+windowed table. The frozen independent reconstruction has its own separate
+rerun recipe; it is not invoked by this aggregate.
 
 What this checks
 ----------------
@@ -37,14 +42,16 @@ What this checks
    itself is NOT verified here; recorded standing).
 
 Deterministic (seeded); exact integer arithmetic in every verdict.
-Exit 0 iff all checks pass.
+Exit 0 iff every recorded check passes: the L404 -> L545 relocation-target
+check, the identity checks, and the maintained convention pin.
 
-Runtime: ~2 s quick, ~40 s full (the full-period orbit walk at
-D = 5077565 dominates).
+Expected runtime: a few seconds for the full aggregate; the full-period
+orbit walk at D = 5077565 dominates.
 """
 
 import math
 import random
+import subprocess
 import sys
 from pathlib import Path
 
@@ -54,7 +61,8 @@ arguments = evidence_parser(
     "Verify L568's identity clauses: zero-run law, z_max formula, "
     "run census, twin negation / split criterion, and the sieve "
     "property, over randomized conductors and the first ladder "
-    "rungs. Composed clauses stay at recorded standing."
+    "rungs, plus the maintained windowed-table convention pin. "
+    "Composed clauses stay at recorded standing."
 ).parse_args()
 checker = Checker()
 
@@ -219,6 +227,17 @@ checker.check(
 checker.check(
     "split criterion evaluated at every tested rung (twin data priced)",
     len(rung_split) == len(RUNGS),
+)
+
+convention_script = (
+    Path(__file__).resolve().parent / "windowed_table_convention" / "main.py"
+)
+print("==== running windowed_table_convention/main.py", flush=True)
+convention_result = subprocess.run([sys.executable, str(convention_script)])
+checker.check(
+    "maintained windowed-table convention pin "
+    f"(child exit {convention_result.returncode})",
+    convention_result.returncode == 0,
 )
 
 sys.exit(checker.finish())

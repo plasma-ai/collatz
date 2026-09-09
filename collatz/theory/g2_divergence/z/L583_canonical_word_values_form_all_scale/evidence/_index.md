@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T01:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T05:29:49Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence
@@ -29,8 +29,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/plateau_all_rungs.py|plateau_all_rungs.py]]: ...
 
-[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/_index|verify/]]: L583's independent verification lane, adopted from the sealed
-six-lot cycle at pin a2bc488a: the lot-(a) verdict record and its
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/_index|verify/]]: L583's verification lane: report.md retains lot 2 of the pooled
+cycle at pin bfee10d3 (refuted-as-stated on the pre-remint L584
+statement, core surviving); the sealed six-lot cycle at pin
+a2bc488a supplies the lot-(a) verdict record and its
 two legs — independent_exact.py, the disjoint Stern-Brocot
 recomputation that reproduces the entering points 67/490/24737, and
 mutation_gate.py, the executed mutation showing the page's exact

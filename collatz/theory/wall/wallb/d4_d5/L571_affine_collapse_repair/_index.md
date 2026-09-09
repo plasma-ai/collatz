@@ -210,8 +210,10 @@ proof rather than cited.
 
 **Tier 1.** The whole statement survived the independent fresh-context
 adversarial verification of the pooled verify steward (node
-`main.collatz.g2p.verify_g2p_pool3`, lot 1, report filed on its node branch at
-commit `50226448`), charged to refute the row frozen at pin
+`main.collatz.g2p.verify_g2p_pool3`, lot 1, its report retained as
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
+retained tier-1 verification report under evidence/verify/]]), charged to
+refute the row frozen at pin
 `bfee10d38d829b5326df0e757213070aea9bde8d`; its verdict is
 **refutation-failed** on a three-leg harness, adopted whole as the keeper
 legs under

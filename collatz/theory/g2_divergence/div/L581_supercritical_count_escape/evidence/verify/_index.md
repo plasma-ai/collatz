@@ -1,8 +1,11 @@
 ---
 name: theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify
 desc: |
-  Verification lane for L581: the statement-correspondence records the
-  fragment's open non-author fidelity audit reads — the L581-PI
+  Verification lane for L581: report.md retains lot 3 of the pooled
+  fresh-context verification at pin bfee10d3 (refuted-as-stated on the
+  row whole, the main escape theorem surviving), and the
+  statement-correspondence records the fragment's open non-author
+  fidelity audit reads — the L581-PI
   kernel-content correspondence (component map, disclosed proof-route
   substitution, exposure discipline, addendum corrections) and the
   L326 GLOBAL CAP discharge statement walk. Author records; no tier
@@ -10,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T05:27:28Z
 ---
 
 # theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify
@@ -33,9 +36,20 @@ kernel-certified headroom below the filed analytic constant), and
 the exact obstruction record from 40/27 to 4/3. Companion to the
 kernel_correspondence record; not a tier assertion.
 
+[[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|report]]: The retained lot-3 record of the pooled fresh-context verification of
+L581 at pin bfee10d3: restatement, checklist, weakest steps, strongest
+attack, dependency check and verdict (refuted-as-stated on the row
+whole, the main escape theorem surviving) reproduced verbatim from the
+report at commit 50226448, with source, shared-section pointers,
+historical-path note and attribution exactly as the report records it.
+
 ***
 
-The claim's verification lane holds the auditor's input, not a
+`report.md` retains the lot-3 record of the pooled fresh-context
+verification the card's roadmap cites: verdict refuted-as-stated on the
+row frozen at pin `bfee10d3`, the main escape theorem surviving; the
+repaired statement's re-verification has not run and the row stays
+tier 0. The two correspondence records hold the auditor's input, not a
 verdict: the L581-PI fragment landed as plain-namespace kernel content
 with zero claim surface, and the open act toward any tier movement is
 one non-author whole-statement fidelity audit against the landed

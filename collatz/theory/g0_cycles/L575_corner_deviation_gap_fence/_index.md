@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L2, L45, L229]
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T06:41:50Z
 ---
 
 # theory/g0_cycles/L575_corner_deviation_gap_fence
@@ -95,14 +95,12 @@ identity v_2(n Delta - 3^K) = v_2(n+1) is false at
 v_2(n+1) < A. The orbit laws and corner caps survive under that
 hypothesis.
 
-[[theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/_index|evidence/]]: Machine evidence for L575, two independent legs: the fence leg
-(letter/run laws brute-forced, the repaired cell translation swept,
-the predecessor witness checked outside the fence, the closed-form
-caps s_2 <= 114 / 190, the s_1 >= 49 band, the h <= 138 comb cap,
-and the vacuity verdicts on L573/L574; 15 checks), and a
-no-shared-code re-derivation of every cap in pure integer
-arithmetic, including the witness that the superseded iterated
-bound is not an element upper bound (13 checks).
+[[theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/_index|evidence/]]: Three-leg machine-evidence aggregate for L575: the fence laws,
+repaired cell translation, caps and vacuity verdicts; a separate
+integer re-derivation of the caps and regression witness; and the
+maintained first-deviation cap check. All three legs must pass.
+The aggregate rejects optimized Python and removes PYTHONOPTIMIZE
+from child environments so the first-deviation leg's assertions run.
 
 ***
 
@@ -144,11 +142,26 @@ scores zero on
 corner_window door]]'s bar by construction.
 
 **How to verify.** Walk [_proof.md](_proof.md) (five short steps).
-Then run `python3 evidence/main.py` (~5 s, standard library only):
-leg 1 brute-forces the laws and certifies the caps and vacuity
-verdicts in exact rational arithmetic; leg 2 re-derives every cap in
-pure integer arithmetic with no shared code and exhibits the witness
-against the superseded iterated bound.
+From the repository root, run:
+
+```sh
+uv run --no-sync python collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py
+```
+
+The aggregate runs `util/gap_bound.py`, `util/independent_caps.py`, and
+`first_deviation_cap/main.py`, and fails if any leg fails.
+
+The first-deviation leg uses bare `assert`. The aggregate refuses an
+optimized interpreter and removes `PYTHONOPTIMIZE` from each child's
+environment so those assertions remain active. Run the standalone leg
+with an unoptimized interpreter as well.
+
+The first leg brute-forces the laws and certifies the caps and vacuity verdicts in exact
+rational arithmetic. The second re-derives every cap in pure integer
+arithmetic with no shared code and exhibits the witness against the
+superseded iterated bound. The maintained first-deviation leg checks the
+corner-window cap used in the repaired clauses. These checks retain their
+stated scope and do not change the claim's standing.
 
 **Standing.** Author-recorded repaired whole. The cell translation now
 states the hypothesis its valuation proof uses,
@@ -201,11 +214,6 @@ restated whole is the open act; no independent tier is asserted.
   to the mirrored transport with the report's witness and corrects the
   check counts — a successor tier-0 statement, not an upgrade; the
   frontmatter proposition itself was NOT refuted and is unchanged.
-- [ ] Evidence debt (pool4 lot 1, non-verdict): the top-level
-  `evidence/main.py` does not aggregate
-  `evidence/first_deviation_cap/`, the subleg checking the repaired
-  72/186 clauses — wire the subleg into the aggregate or record the
-  two-command run in How-to-verify.
 - [ ] The sweep-backed cap beyond size: the deep all-odd sweep
   (return_time_census_path `evidence/allodd_deep_sweep/`, two
   independent implementations, 340,978,513 integers, zero survivors)

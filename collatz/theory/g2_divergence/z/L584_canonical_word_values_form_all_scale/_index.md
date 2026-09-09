@@ -225,12 +225,14 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 
 ## Refutation and remint (of record)
 
-The pool3 verify pass returned **refuted-as-stated** on the minted
-statement above, with three named defects — the window-price display,
-the all-phase endpoint clause, and the L320(c) citation — and the
-core surviving whole (the plateau, D+, Theorem C, U, the carry and
-pigeonhole legs). The in-place statement repair is superseded by the
-separate claim for the surviving core:
+The pool3 verify pass
+([[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|its
+lot-2 report, retained in the remint's verification lane]]) returned
+**refuted-as-stated** on the minted statement above, with three named
+defects — the window-price display, the all-phase endpoint clause, and
+the L320(c) citation — and the core surviving whole (the plateau, D+,
+Theorem C, U, the carry and pigeonhole legs). The in-place statement
+repair is superseded by the separate claim for the surviving core:
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 (tier 0, requiring its own independent verification). This row keeps
 the minted statement as the refuted historical record; its evidence

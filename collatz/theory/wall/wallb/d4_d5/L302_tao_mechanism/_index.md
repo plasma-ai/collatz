@@ -192,9 +192,12 @@ across it. The supply is
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] clause (i),
 which carries the package at tier 1 — the whole L571 statement survived
 independent fresh-context adversarial verification (pooled verify
-steward, node `main.collatz.g2p.verify_g2p_pool3`, lot 1, report filed
-on its node branch at commit `50226448`; refutation-failed, fenced to
-the pinned statement's witnessed inventory) — and L571's clause-(i)
+steward, node `main.collatz.g2p.verify_g2p_pool3`, lot 1, its report
+retained as
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
+tier-1 verification report kept under L571's evidence/verify/]];
+refutation-failed, fenced to the pinned statement's witnessed inventory)
+— and L571's clause-(i)
 fence, finite depth with explicit windows and no infinite-horizon
 density claim, covers exactly what this row consumes. No proof site on
 this row consumes

@@ -49,19 +49,20 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T06:41:50Z
 ---
 
 # theory/g2_divergence/L568_coset_minimum_reduction
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L568_coset_minimum_reduction/evidence/_index|evidence/]]: Machine evidence for L568's identity clauses: the zero-run
-law, the z_max formula, the run census, twin negation, the
-sign-split criterion, and the sieve property verified over
-randomized conductors and the first ladder rungs. The
-nine-rung minima table and all windowed constants stay at
-recorded standing. Exit 0 = green.
+[[theory/g2_divergence/L568_coset_minimum_reduction/evidence/_index|evidence/]]: Machine-evidence aggregate for L568's identity clauses and the
+maintained windowed_table_convention pin. The identity checks cover
+the zero-run law, z_max formula, run census, twin negation, sign-split
+criterion and sieve property at sampled conductors and ladder rungs.
+The pin checks live card fragments and the retained table digest.
+Exit 0 requires every identity check and the pin; the nine-rung
+minima table and windowed constants keep their recorded standing.
 
 ***
 
@@ -150,6 +151,27 @@ negating b negates every coset state, and C = -C exactly when -1 in <2>; and
 if 1 < q divides m(C) with q in <2>, then m(C)/q is a smaller positive
 representative of the same coset, a contradiction. These arguments are
 universal; the sweeps test their implementation and edge conventions.
+
+**How to verify.** From the repository root, run:
+
+```sh
+uv run --no-sync python collatz/theory/g2_divergence/L568_coset_minimum_reduction/evidence/main.py
+```
+
+The default run checks the full identity sample and ladder scope documented
+in the driver, then runs `windowed_table_convention/main.py` to check the
+maintained live-card fragments and retained table digest. The aggregate
+fails if an identity check or the convention leg fails. Add `--quick` for
+the driver's smaller identity sample and ladder scope; the maintained
+convention check still runs. These checks leave the mathematical coverage
+and recorded standing of the composed clauses unchanged.
+
+The frozen [independent windowed-table rerun recipe](evidence/windowed_table_independent/README.md)
+remains separate. Its README records the historical inputs, conventions,
+and rerun procedure. Follow its “Frozen input and interpreter” setup and
+“Exact rerun” command for that archived subject. The maintained convention
+leg above checks the current card and retained table digest; the frozen
+reconstruction is not part of this top-level aggregate.
 
 **Verification notes (author-side; tier language unchanged).** The elementary
 layer carries three independent re-derivations beyond the author leg. First, the
