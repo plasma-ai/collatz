@@ -429,8 +429,9 @@ foreign, orbit-free attack surface.
 ## 8. Published frontier and exact novelty delta
 
 Korec--Znám's residue results and Andaloro's \(1\bmod16\) result are subsumed
-in the strongest arithmetic-progression theorem in this family: Monks (2006),
-Theorem 1.1, proves that **every nonconstant arithmetic progression is a
+in the strongest arithmetic-progression theorem in this family: [[library/monks_2006_ap_sufficiency/_index|Monks
+(2006), Theorem 1.1 (card claims checked)]],
+proves that **every nonconstant arithmetic progression is a
 sufficient set**, with separate divergent-orbit and nontrivial-cycle
 corollaries.  Monks--Monks--Monks--Monks subsequently construct sufficient
 sets of arbitrarily low asymptotic density and develop strong sufficiency and
@@ -470,11 +471,12 @@ implication engine.
 
 Primary sources checked for this comparison:
 
-- Ivan Korec and Štefan Znám, *A Note on the 3x + 1 Problem*, American
-  Mathematical Monthly 94 (1987), DOI
+- [[library/korec_znam_1987_note_3x1/_index|Ivan Korec and Štefan Znám, *A Note on the 3x + 1 Problem*,
+  American Mathematical Monthly 94 (1987) (card unread)]], DOI
   `10.1080/00029890.1987.12000716`;
-- Kenneth M. Monks, *The Sufficiency of Arithmetic Progressions for the
-  3x + 1 Conjecture*, Proc. Amer. Math. Soc. 134 (2006), 2861--2872,
+- [[library/monks_2006_ap_sufficiency/_index|Kenneth M. Monks, *The Sufficiency of Arithmetic Progressions for
+  the 3x + 1 Conjecture*, Proc. Amer. Math. Soc. 134 (2006), 2861--2872
+  (card claims checked)]],
   `https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf`;
 - Keenan Monks, Kenneth G. Monks, Kenneth M. Monks, and Maria Monks,
   *Strongly sufficient sets and the distribution of arithmetic sequences in

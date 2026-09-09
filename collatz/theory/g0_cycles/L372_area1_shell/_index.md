@@ -254,7 +254,8 @@ S-unit family]].
   proof; independent audit = the door's pass condition), and the
   magnitude-2 single-defect component remains the open attack pose:
   [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier]].
-- [ ] The subspace-theorem gcd upper bound on Bohm-Sontacchi pairs -- finiteness
+- [ ] The subspace-theorem gcd upper bound on
+  [[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi pairs (card claims checked)]] -- finiteness
   of both twins' nontrivial cycles:
   [[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound]].
 - [ ] Level-uniform certificate primes (dormant; priced out by the saturation

@@ -15,7 +15,8 @@ updated: 2026-09-05T00:00:00Z
 
 Begin with [[library/lagarias_1990_rational_cycles/_index|rational cycles]]:
 a periodic parity word constructs a rational point, and integrality requires
-extra divisibility. Compare [[library/brox_2000_cycles_few_descents/_index|few
+extra divisibility; [[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm–Sontacchi]] state the same
+criterion for integer cycles of a given length. Compare [[library/brox_2000_cycles_few_descents/_index|few
 descents]], [[library/simons_2005_no_two_cycles/_index|two-block exclusion]],
 [[library/simons_de_weger_2010_mcycles_bounds/_index|general block bounds]], and
 Hercher below. Block count, odd period, and shortcut period are separate
@@ -34,6 +35,7 @@ coverage to a cycle bound.
 Sources in this subject are catalogued individually:
 
 - [[library/hercher_2023_no_mcycles_91/_index|hercher_2023_no_mcycles_91]]
+- [[library/bohm_sontacchi_1978_cycles_given_length/_index|bohm_sontacchi_1978_cycles_given_length]]
 - [[library/knight_2026_high_cycles/_index|knight_2026_high_cycles]]
 - [[library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds]]
 - [[library/barina_2020_convergence_verification/_index|barina_2020_convergence_verification]]

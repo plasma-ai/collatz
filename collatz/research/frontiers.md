@@ -381,8 +381,9 @@ and
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset-minimum descent sufficiency]],
 with the `anchor_horn_split` and `delta_partition_truth_cell` companions.
 Their certificate chains and orbit-free scope need independent verification.
-The source program draws on Korec–Znám, Monks' sufficient sets,
-Böhm–Sontacchi, Berg–Meinardus, Simons–de Weger, and the corpus's own
+The source program draws on [[library/korec_znam_1987_note_3x1/_index|Korec–Znám]], [[library/monks_2006_ap_sufficiency/_index|Monks' sufficient
+sets]], [[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm–Sontacchi]], [[library/berg_meinardus_1994_functional_equations/_index|Berg–Meinardus]],
+Simons–de Weger, and the corpus's own
 fragments. Conditional implications can be kernel targets while `K` stays
 open. A separate hardness direction asks for reductions to or from other hard
 problems, conditional implications, a precise universality boundary, and
@@ -419,8 +420,8 @@ orbit diverges. This is a research judgment consistent with the L100, L101 and
 L102 verdicts, not a new theorem.
 
 **Conductor-anchored effective bounds (CV1).** The existing Baker-type
-linear-form engines, including Stewart's two-base theorem, Yu's `p`-adic
-forms, and Bugeaud–Laurent two-log bounds, do not supply the needed
+linear-form engines, including [[library/stewart_1980_two_bases/theorem_1|Stewart's two-base theorem]], Yu's
+`p`-adic forms, and Bugeaud–Laurent two-log bounds, do not supply the needed
 keyhole/coset-minimum window estimate. Their doubly logarithmic strength in
 the value scale falls below the recorded polylogarithmic target. The
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|Stewart source and crossover]]

@@ -35,6 +35,7 @@ Sources in this subject are catalogued individually:
 
 - [[library/bell_lagarias_2014_genfun_natural_boundaries/_index|bell_lagarias_2014_genfun_natural_boundaries]]
 - [[library/neklyudov_2021_functional_analysis_collatz/_index|neklyudov_2021_functional_analysis_collatz]]
+- [[library/berg_meinardus_1994_functional_equations/_index|berg_meinardus_1994_functional_equations]]
 - [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities]]
 - [[library/bernstein_1994_noniterative_2adic/_index|bernstein_1994_noniterative_2adic]]
 - [[library/bernstein_lagarias_1996_conjugacy_map/_index|bernstein_lagarias_1996_conjugacy_map]]

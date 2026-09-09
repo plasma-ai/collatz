@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-06T22:38:33Z
+updated: 2026-09-09T15:46:29Z
 ---
 
 # library
@@ -85,11 +85,17 @@ group automorphisms.
 for fixed a, b, c -- the sharpest published constants on the |2^a - 3^b|
 gap.
 
+[[library/berg_meinardus_1994_functional_equations/_index|berg_meinardus_1994_functional_equations/]]: Berg–Meinardus (1994): forward-orbit generating functions and the linear
+functional equations equivalent to the Collatz conjecture.
+
 [[library/bernstein_1994_noniterative_2adic/_index|bernstein_1994_noniterative_2adic/]]: Bernstein (1994): the 3N+1 conjecture restated non-iteratively as Z^+
 contained in Phi((1/3)Z), via the 2-adic permutation Phi.
 
 [[library/bernstein_lagarias_1996_conjugacy_map/_index|bernstein_lagarias_1996_conjugacy_map/]]: Bernstein-Lagarias (1996): the 3x+1 conjugacy map Phi with Phi o S o
 Phi^{-1} = T, studied through its induced permutations mod 2^n.
+
+[[library/bohm_sontacchi_1978_cycles_given_length/_index|bohm_sontacchi_1978_cycles_given_length/]]: Böhm–Sontacchi (1978): the rational cycle formula for the shortcut map and
+the effective test for integer cycles of a given length.
 
 [[library/bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/]]: Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin, *Estimates for
 the number of sums and products and for exponential sums in fields of prime
@@ -314,6 +320,11 @@ predict from what they prove.
 [[library/korec_1994_density_estimate/_index|korec_1994_density_estimate/]]: Korec (1994): the set of n whose trajectory dips below n^theta has density
 1, for every theta > log 3 / log 4.
 
+[[library/korec_znam_1987_note_3x1/_index|korec_znam_1987_note_3x1/]]: Korec–Znám (1987): sufficient residue classes a mod p^n of density p^{-n}
+under a primitive-root hypothesis reported in two differing forms (on 2
+mod p by Lagarias's bibliography; on a mod p^2 by Chamberland's survey);
+primary text unread, formulations unresolved.
+
 [[library/kowalski_2024_exponential_sums_small_subgroups/_index|kowalski_2024_exponential_sums_small_subgroups/]]: Kowalski (2024): expository account, with complete proofs, of the
 Bourgain-Glibichuk-Konyagin bounds for exponential sums over very small
 multiplicative subgroups of prime fields.
@@ -395,6 +406,9 @@ code, for explicit lower bounds on linear forms in three logarithms.
 [[library/misiurewicz_rodrigues_2005_real_3x1/_index|misiurewicz_rodrigues_2005_real_3x1/]]: Misiurewicz-Rodrigues (2005): the free semigroup of the two branch maps on
 the positive reals -- what survives of 3x+1 rigidity without the integers.
 
+[[library/monks_2006_ap_sufficiency/_index|monks_2006_ap_sufficiency/]]: Monks (2006): every nonconstant arithmetic progression is a sufficient set
+for the 3x+1, divergent-orbit and nontrivial-cycle conjectures.
+
 [[library/monks_yazinski_2004_autoconjugacy/_index|monks_yazinski_2004_autoconjugacy/]]: Rational preservation by the Collatz autoconjugacy as an exact periodicity interface.
 
 [[library/morris_2011_mather_sets_jsr/_index|morris_2011_mather_sets_jsr/]]: Morris (2011): Mather sets for sequences of matrices — the
@@ -458,6 +472,11 @@ the refereed application whose Lemma 12 proof consumes Rhin's proposition
 with the height-over-(u1, u2) convention.
 
 [[library/stewart_1975_greatest_prime_factor/_index|stewart_1975_greatest_prime_factor/]]: Stewart: large prime factors of cyclotomic values at prime and twice-prime indices.
+
+[[library/stewart_1980_two_bases/_index|stewart_1980_two_bases/]]: Stewart (1980): for n > 25 the digits of n differing from fixed digits in
+two multiplicatively independent bases number more than
+log log n / (log log log n + C) - 1, C effective in the bases;
+Senge–Straus's bounded-digit-sum finiteness follows.
 
 [[library/stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer/]]: Stewart (2013): the greatest prime factor of Lucas and Lehmer numbers grows
 superlinearly -- effective primitive-divisor rank supply.

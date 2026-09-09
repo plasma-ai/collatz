@@ -341,18 +341,21 @@ so the coordinates above change the vocabulary of attack, not its difficulty.
 ## 8. Published frontier and exact delta
 
 The strongest sufficient-set results in the surveyed families retain an orbit
-premise. Korec--Znám, *A Note on the 3x+1 Problem*, Amer. Math. Monthly 94
-(1987), 771--772, prove sufficiency for certain classes
+premise. [[library/korec_znam_1987_note_3x1/_index|Korec--Znám, *A Note on the 3x+1 Problem*, Amer. Math.
+Monthly 94 (1987), 771--772 (card unread)]],
+prove sufficiency for certain classes
 \(a\pmod{p^n}\) with \(a\) a primitive root modulo \(p^2\), giving arbitrarily
-small positive density. K. M. Monks, *The Sufficiency of Arithmetic
-Progressions for the 3x+1 Conjecture*, Proc. Amer. Math. Soc. 134 (2006),
+small positive density. [[library/monks_2006_ap_sufficiency/_index|K. M. Monks, *The Sufficiency of
+Arithmetic Progressions for the 3x+1 Conjecture*, Proc. Amer. Math. Soc.
+134 (2006) (card claims checked)]],
 proves every nonconstant arithmetic progression sufficient, with analogous
 cycle and divergence forms. Their
 theorems say that convergence on a selected set of starting integers suffices;
 \(K_A\) and \(K_C\) quantify only over word constants, powers, representatives
 and conductors.
 
-Böhm--Sontacchi, Atti Accad. Naz. Lincei, Rend. 64 (1978), 260--264, give the
+[[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm--Sontacchi, Atti Accad. Naz. Lincei, Rend. 64
+(1978), 260--264 (card claims checked)]], give the
 cycle equation that is exactly the classical source shape behind (4) and
 CERT-E; no novelty is claimed for \(K_C\). [[library/simons_de_weger_2010_mcycles_bounds/_index|Simons--de Weger, Acta Arith. 117 (2005), 51--70 (the held 2010 update; card claims checked), exclude finite m-cycle ranges -- cited as the finite-cycle frontier, not consumed]]
 using linear forms and Diophantine approximation; the library/_index.md records
@@ -360,8 +363,9 @@ Hercher's 2023 extension through \(m\le91\). Those are
 finite-cycle frontier results; \(K_C\) is the still-open all-word divisibility
 law and \(K_A\) is a distinct divergence coordinate.
 
-Berg--Meinardus, *Functional Equations Connected with the Collatz Problem*,
-Results Math. 25 (1994), 1--12, give functional-equation equivalents of
+[[library/berg_meinardus_1994_functional_equations/_index|Berg--Meinardus, *Functional Equations Connected with the Collatz
+Problem*, Results Math. 25 (1994), 1--12 (card unread)]],
+give functional-equation equivalents of
 Collatz. They are global analytic reformulations, not a power-of-three
 representative growth premise. Terras/Everett/Korec stopping-time theorems and
 Tao's almost-bounded

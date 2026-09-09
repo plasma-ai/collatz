@@ -489,7 +489,8 @@ odd-density excess. The reformulations the framework yields are
 zero-compression and conceded as such: the conjecture is equivalent to
 (1 - z^3) F_n being a polynomial for all n, and to an Abel-mean identity
 at 7/3. The attribution ledger is binding on any use of the classical
-literature: F_n is exactly the Berg--Meinardus series h_n and their
+literature: F_n is exactly the [[library/berg_meinardus_1994_functional_equations/_index|Berg--Meinardus series h_n (card
+unread)]] and their
 functional equation is the z-transform of the shift recursion; the
 Berg--Meinardus Theorem-4 packaging holds for the SHORTENED map only --
 its charter-norm version is false as classically stated, with witness

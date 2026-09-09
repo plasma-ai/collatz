@@ -61,10 +61,11 @@ until then.
 
 **Diverged copy.** This copy diverged from its twin at
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's copy]],
-which holds the transcribed Stewart 1980 Theorem 1 statement, the
-named bridge obligations (ST-ALIGN, ST-LOCALIZE, ST-SCALE), and the
-executed Poisson-scale crossover with its evidence leg -- consult that
-copy. In this subtree the twin's L417 RIDER reference reads as
+which holds the transcribed [[library/stewart_1980_two_bases/theorem_1|Stewart 1980 (card claims
+checked)]] Theorem 1 statement, the named bridge obligations (ST-ALIGN,
+ST-LOCALIZE, ST-SCALE), and the executed Poisson-scale crossover with
+its evidence leg -- consult that copy. In this subtree the twin's L417
+RIDER reference reads as
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s RIDER,
 as the transfer sketch above already records.
 

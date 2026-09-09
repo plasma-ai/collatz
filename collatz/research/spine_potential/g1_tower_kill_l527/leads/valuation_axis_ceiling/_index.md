@@ -107,7 +107,8 @@ family's reach.
   2005): reach is exactly the multiplicatively-parametrized case — the
   lattice exclusion — and beyond it dead (the churning bank is not
   parametrized on the surviving branch).
-- **Stewart 1980** (two-base digit rigidity, Baker-based, effective):
+- **Stewart 1980** ([[library/stewart_1980_two_bases/theorem_1|source card, claims checked]]; two-base digit
+  rigidity, Baker-based, effective):
   does not fire on THEOREM U's two-integer shape (source and exit share
   the mantissa but are different integers). Designed import target
   worth recording: a two-integer Stewart variant along THEOREM U (digit

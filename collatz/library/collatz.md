@@ -57,9 +57,24 @@ these estimates or reaches the favorable set. Corpus obstructions in
 [[theory/g2_divergence/_index|g2_divergence]] concern their stated input classes,
 not every possible strengthening of probabilistic methods.
 
+**Sufficient sets.**
+[[library/korec_znam_1987_note_3x1/_index|Korec–Znám]] are reported by
+their corpus consumers to prove that certain residue classes are
+sufficient (card unread);
+[[library/monks_2006_ap_sufficiency/_index|Monks]] proves that every
+nonconstant arithmetic progression (printed with A, B nonnegative integers
+and B nonzero; the card records the zero-start caveat) is sufficient, with
+separate cycle and divergence corollaries (card claims checked), so an
+argument may choose any one progression with A >= 1 and B >= 1. These are
+orbit-merging theorems: they let an argument choose its domain, and they
+say nothing about how the chosen starts behave. A bridge question is which
+progression makes a given instrument's carry arithmetic cleanest.
+
 **Cycles and Diophantine analysis.**
 [[library/lagarias_1990_rational_cycles/_index|Rational cycles]] expose the
-integrality condition on a parity-word numerator and a difference of powers.
+integrality condition on a parity-word numerator and a difference of powers;
+[[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm–Sontacchi's criterion]] is the classical integer
+form of that condition.
 [[library/brox_2000_cycles_few_descents/_index|Brox]] gives finiteness in a
 restricted descent regime, while
 [[library/simons_de_weger_2010_mcycles_bounds/_index|Simons–de Weger]] and
@@ -93,7 +108,7 @@ analytic structure. [[library/reading_routes|The Mahler route]] asks whether
 an orbit-related series satisfies a genuine functional equation, with the
 necessary coefficient field and regularity; a suggestive resemblance is not
 such an equation. Corpus generating-function claims and convention-sensitive
-Berg–Meinardus attribution are in
+[[library/berg_meinardus_1994_functional_equations/_index|Berg–Meinardus]] attribution are in
 [[theory/g2_divergence/_index|g2_divergence]].
 
 **Inverse trees and algebraic relaxations.**

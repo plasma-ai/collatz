@@ -39,8 +39,9 @@ odd-map coordinates: L2's shortcut-T traversal of period n_L2 with
 odd positions q_1 < ... < q_k becomes the present data under
 n_L2 = A, q_i = b_{i-1}, and x_0 (2^n - 3^k) = rho_n is the first
 display rearranged (in the literature this arrangement is the
-Boehm-Sontacchi form, Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis.
-Mat. Nat. (8) 64 (1978), 260-264). Positivity of the sum forces
+[[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Boehm-Sontacchi form, Atti Accad. Naz. Lincei
+Rend. Cl. Sci. Fis. Mat. Nat. (8) 64 (1978), 260-264; card claims
+checked, proof not verified]]). Positivity of the sum forces
 2^A > 3^k for T and 3^k > 2^A for the twin (L2's admissibility
 consequence). Every cycle element is odd by definition of the maps
 and coprime to 3 because each element is a successor:

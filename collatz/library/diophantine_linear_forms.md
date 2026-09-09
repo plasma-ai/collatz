@@ -31,7 +31,9 @@ the card locates its applications while leaving the technical constants unread.
 [[library/stewart_1975_greatest_prime_factor/theorem_2|Stewart's prime-factor
 theorem]] is one example of logarithmic estimates feeding a concrete
 divisibility conclusion. Its prime-index hypotheses and fixed bases must be
-matched in any proposed application.
+matched in any proposed application. [[library/stewart_1980_two_bases/_index|Stewart's two-base digit
+theorem]] is the effective digit-rigidity statement the corpus compares
+against; its doubly logarithmic strength is recorded where it is cited.
 
 ## Source catalog
 
@@ -50,3 +52,4 @@ Sources in this subject are catalogued individually:
 - [[library/bennett_2001_pillai_exponential_equations/_index|bennett_2001_pillai_exponential_equations]]
 - [[library/mignotte_voutier_2022_three_logs_kit/_index|mignotte_voutier_2022_three_logs_kit]]
 - [[library/laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii]]
+- [[library/stewart_1980_two_bases/_index|stewart_1980_two_bases]]

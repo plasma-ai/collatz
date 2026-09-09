@@ -62,6 +62,10 @@ cycle bounds]], [[library/brox_2000_cycles_few_descents/_index|few-descents
 finiteness]], [[library/simons_2005_no_two_cycles/_index|two-block exclusion]],
 and [[library/hercher_2023_no_mcycles_91/_index|Hercher]] through
 [[library/simons_de_weger_2010_mcycles_bounds/_index|Simons–de Weger]].
+[[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm–Sontacchi's criterion]] is the integer form of
+the rational point; [[library/monks_2006_ap_sufficiency/_index|Monks's sufficiency theorem]], after
+[[library/korec_znam_1987_note_3x1/_index|Korec–Znám's residue classes]], lets a cycle or divergence argument
+restrict itself to one arithmetic progression of its choosing.
 
 The promising interface is the demand that the rational point be an integer:
 can the structured numerator and the difference of powers have enough common

@@ -46,8 +46,9 @@ sequence starts with v", with the explicit formula
 x(v) = (2^n - 3^{v_0+...+v_{n-1}})^{-1} sum_j v_j
 3^{v_{j+1}+...+v_{n-1}} 2^j; p. 34 credits the result: "Theorem 2.1
 is essentially due to Böhm and Sontacchi [4] (who however only study
-integer cycles), and is also proved in Gurwood [8]" (C. Bohm and G.
-Sontacchi, "On the existence of cycles of given length in integer
+integer cycles), and is also proved in Gurwood [8]" ([[library/bohm_sontacchi_1978_cycles_given_length/_index|C. Bohm and G.
+Sontacchi (card claims checked)]],
+"On the existence of cycles of given length in integer
 sequences like x_{n+1} = x_n/2 if x_n even, and x_{n+1} = 3x_n + 1
 otherwise", Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis. Mat. Natur.
 (8) 64 (1978), 260-264; C. Gurwood, "On periodicity in Collatz's

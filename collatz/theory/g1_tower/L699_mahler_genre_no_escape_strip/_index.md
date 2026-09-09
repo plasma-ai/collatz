@@ -250,8 +250,9 @@ record those fences anticipate. Nothing below changes any standing.
   Mahler 1935 text (NUMDAM); and sweeps of the p-adic Mahler-method,
   p-adic q-series, conjugacy/parity-vector, and Collatz
   functional-equation literatures -- the nearest art applying Mahler
-  operators to Collatz is Berg-Meinardus, *Functional equations connected
-  with the Collatz problem*, Results Math. 25 (1994), where the unknown
+  operators to Collatz is [[library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus, *Functional equations
+  connected with the Collatz problem*, Results Math. 25 (1994) (card
+  unread)]], where the unknown
   is a generating function and no p-adic value statement appears; no
   Collatz/Mahler-value crossover is located anywhere swept. Not
   inspectable through those channels: zbMATH review pages, MathSciNet,

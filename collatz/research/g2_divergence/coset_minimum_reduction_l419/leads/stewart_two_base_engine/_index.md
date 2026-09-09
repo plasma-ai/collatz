@@ -29,7 +29,8 @@ Exit 0 = green.
 ***
 
 **Status: open.** Published anchor (statement verified against the
-primary text; cited as literature, not refiled): C. L. Stewart, "On
+primary text; cited as literature, not refiled): [[library/stewart_1980_two_bases/theorem_1|C. L. Stewart
+(card claims checked)]], "On
 the representation of an integer in two different bases", J. reine
 angew. Math. 319 (1980) 63-72, Theorem 1 (printed p. 64). For
 integers a, b, n > 1 and digits alpha in [0, a), beta in [0, b), let

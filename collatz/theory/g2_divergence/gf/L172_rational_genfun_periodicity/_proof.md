@@ -263,9 +263,10 @@ Fatou).
 
 ## Attribution and prior art
 
-- The object F_n / h_{k,n} is **Berg-Meinardus's**: L. Berg and G.
+- The object F_n / h_{k,n} is **Berg-Meinardus's**: [[library/berg_meinardus_1994_functional_equations/_index|L. Berg and G.
   Meinardus, "Functional equations connected with the Collatz
-  problem", Results in Mathematics 25 (1994), 1-12, introduced the
+  problem", Results in Mathematics 25 (1994), 1-12 (card unread)]],
+  introduced the
   forward orbit generating functions (T-norm), the m-th-iterate
   generating functions, the bivariate F(z, w), and the functional
   equations; see also Berg-Meinardus, Rostock. Math. Kolloq. 48
@@ -282,7 +283,8 @@ Fatou).
   1985; Lagarias, Acta Arith. 56 (1990); Bernstein-Lagarias 1996; Wirsching, LNM
   1681). A citable prior statement of essentially the Steps-4-6 half is reported
   at Lagarias, Acta Arith. 56 (1990), Cor. 2.1b together with the dichotomy
-  stated on p. 37 (the periodic-point formula going back to Bohm-Sontacchi 1978;
+  stated on p. 37 (the periodic-point formula going back to
+  [[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi 1978 (card claims checked)]];
   corroborated by Bernstein-Lagarias 1996, pp. 2-3); this tree has not yet
   re-verified that citation against the paper -- the open door
   [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]]

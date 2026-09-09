@@ -21,11 +21,14 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Reformulation lead, tier 0 (literature import).** Kenneth M. Monks,
+**Reformulation lead, tier 0 (literature import).** [[library/monks_2006_ap_sufficiency/_index|Kenneth M. Monks,
 "The sufficiency of arithmetic progressions for the 3x+1 conjecture"
-(Proc. Amer. Math. Soc. 134 (2006), 2861–2872): the full conjecture is
+(Proc. Amer. Math. Soc. 134 (2006), 2861–2872; card claims checked)]]:
+the full conjecture is
 equivalent to its restriction to any single arithmetic progression
-`{A + Bn : n ≥ 0}` (nontrivial `B`), and — the clauses this shelf and
+`{A + Bn : n ≥ 0}` (`A`, `B` nonnegative integers, `B ≠ 0`, as printed;
+a consumer may take `A ≥ 1` so the set lies in the paper's positive-integer
+domain), and — the clauses this shelf and
 L529's care about — the **nontrivial-cycle conjecture and the
 divergent-orbit conjecture are separately equivalent to their own
 single-AP restrictions**.
@@ -34,8 +37,9 @@ single-AP restrictions**.
 — so unlike the shelf's designed reformulations this entry carries no
 bridge obligation, only a verification-at-consumption duty (the standard
 hypothesis-check of Monks' statement against the map convention in use;
-the result is stated for the 3x+1 map and transports to the shortcut
-form by the orbit inclusion).
+the paper states the result for the shortcut map T itself, as the card
+records, so a charter-map or Syracuse-map consumer supplies the orbit
+correspondence).
 
 **What it is for (domain freedom, honestly scoped).** Any future
 positive argument — a cycle exclusion here, a divergence exclusion on

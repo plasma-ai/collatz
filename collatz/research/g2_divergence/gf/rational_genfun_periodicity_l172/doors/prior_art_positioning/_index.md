@@ -36,7 +36,7 @@ falls, with verified citations.
 statement of essentially the Steps-4-6 half: Lagarias, Acta Arith.
 56 (1990), Corollary 2.1b together with the dichotomy stated on
 p. 37 -- with the underlying periodic-point formula going back to
-Bohm-Sontacchi 1978, corroborated by Bernstein-Lagarias 1996,
+[[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi 1978 (card claims checked)]], corroborated by Bernstein-Lagarias 1996,
 pp. 2-3. On that reading the novelty of L172 narrows to the front
 half plus the assembly, exactly the pre-declared fence in
 [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section. Consistency check
