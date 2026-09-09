@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-07T08:04:56Z
+updated: 2026-09-09T05:08:31Z
 ---
 
 # theory/g2_divergence/kl
@@ -44,7 +44,7 @@ conditional solely on L52. Proved; map: C and T, form-generic.
 gives the existing two-track witness S_W a planted basin of lower
 natural density at least c/5. It answers L101's literal routing
 question at every finite K >= 2 and at infinity. Author-recorded,
-tier 0; the input from L715 retains its author-recorded standing.
+tier 0; the input from L715 retains its recorded tier-2 standing.
 
 [[theory/g2_divergence/kl/L99_sw_full_package/_index|L99_sw_full_package/]]: L99 (S_W full package): the two-track witness S_W admits the full
 backward package BX(+1, K) at every level K including infinity

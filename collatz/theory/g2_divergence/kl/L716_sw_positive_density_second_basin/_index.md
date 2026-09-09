@@ -5,7 +5,7 @@ desc: |
   gives the existing two-track witness S_W a planted basin of lower
   natural density at least c/5. It answers L101's literal routing
   question at every finite K >= 2 and at infinity. Author-recorded,
-  tier 0; the input from L715 retains its author-recorded standing.
+  tier 0; the input from L715 retains its recorded tier-2 standing.
 tags: []
 sources: []
 id: L716
@@ -82,7 +82,13 @@ track index. Thus a point `5n` contributes at size `5n`, and the density
 factor is exactly `1/5`.
 
 **Standing and dependencies.** This is an author-recorded corollary,
-tier 0, conditional on the author-recorded counting statement of L715.
+tier 0, conditional on the counting statement of L715. L715 is recorded
+at tier 2 for its native Lean proof and independently graded whole-statement
+fidelity; its paper-source record remains claims checked. The independent
+kernel keepers retain the explicit hypotheses `densityConstant = Spec.c`
+and `cutoff = Spec.X0`. Constant correspondence rests on independent
+symbolic comparison; no analytical proof audit, successful constant bridge,
+or executed mutation certificate is claimed.
 The other consumed claims retain their existing standing. Only L9(0)'s
 ordinary/shortcut reaching-1 equivalence is used from L9; its verified
 floor and other assertions are not inputs. L49 supplies the exact model
