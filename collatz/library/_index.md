@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-09T15:46:29Z
+updated: 2026-09-09T17:00:18Z
 ---
 
 # library
@@ -93,6 +93,15 @@ contained in Phi((1/3)Z), via the 2-adic permutation Phi.
 
 [[library/bernstein_lagarias_1996_conjugacy_map/_index|bernstein_lagarias_1996_conjugacy_map/]]: Bernstein-Lagarias (1996): the 3x+1 conjugacy map Phi with Phi o S o
 Phi^{-1} = T, studied through its induced permutations mod 2^n.
+
+[[library/berthe_holton_zamboni_2006_initial_powers/_index|berthe_holton_zamboni_2006_initial_powers/]]: Berthé–Holton–Zamboni (2006): the initial critical exponent of a
+Sturmian sequence from its Ostrowski S-adic expansion; the
+characteristic sequence begins in its length-q_k standard prefix
+repeated to length exactly q_{k+1} + q_k − 2.
+
+[[library/bilu_hanrot_voutier_2001_primitive_divisors/_index|bilu_hanrot_voutier_2001_primitive_divisors/]]: Bilu–Hanrot–Voutier (2001): every Lucas and Lehmer number of index n > 30
+has a primitive divisor, and the defective pairs for n <= 30 are tabulated;
+the citable backbone of L75's Zsigmondy input.
 
 [[library/bohm_sontacchi_1978_cycles_given_length/_index|bohm_sontacchi_1978_cycles_given_length/]]: Böhm–Sontacchi (1978): the rational cycle formula for the shortcut map and
 the effective test for integer cycles of a given length.
@@ -195,6 +204,10 @@ general two-way simulation between tag systems and Collatz-like functions.
 [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|de_mol_2009_solvability_boundaries_tag_systems/]]: De Mol (2009): survey of the boundaries of solvability and unsolvability in
 tag systems, with computer-experimental results on very small tag systems.
 
+[[library/de_weger_1989_algorithms_diophantine_equations/_index|de_weger_1989_algorithms_diophantine_equations/]]: de Weger (1989), CWI Tract 65: Yu's p-adic linear-forms lemma with its
+explicit constant table (Lemma 2.6, the 2-adic carrier of L591), and the
+S-unit inequality chapter that quotes Tijdeman's gap theorem.
+
 [[library/diophantine|diophantine]]: Linear forms, rational approximation, S-unit equations, heights, and
 Mahler methods for cycle arithmetic and orbit-related analytic questions.
 
@@ -256,17 +269,41 @@ digit complexity, and rigidity of Mahler series.
 
 [[library/everett_1977_iteration/_index|everett_1977_iteration/]]: Everett 1977 density-of-descent paper; abstract inspected, full-text statements unread.
 
+[[library/evertse_1984_sums_of_s_units/_index|evertse_1984_sums_of_s_units/]]: Evertse (1984): only finitely many nondegenerate projective S-unit
+solutions of x_0 + ... + x_n = 0 over a number field (Theorem 1,
+Corollary 1) -- the qualitative import behind L580's bounded-bank
+exclusions, with the scaling pinned by the consumer.
+
+[[library/evertse_2004_multiplicative_group_subspaces/_index|evertse_2004_multiplicative_group_subspaces/]]: Evertse (2004): outside finitely many coefficient classes, the nondegenerate
+solutions of a_1 x_1 + ... + a_n x_n = 1 in a finite-rank group lie in at
+most 2^n proper subspaces; its introduction is L611's carrier for the ESS
+count, Rémond's bound, and the GSTE lower bound.
+
 [[library/evertse_2014_linear_forms_logarithms/_index|evertse_2014_linear_forms_logarithms/]]: Evertse (2014 edition): textbook chapter on Baker's lower bounds for linear
 forms in logarithms, with explicit versions and applications.
 
 [[library/evertse_2023_linear_forms_logarithms/_index|evertse_2023_linear_forms_logarithms/]]: Evertse (2023 edition): reworked later edition of the same chapter --
 different complex-logarithm setup and updated statements.
 
+[[library/evertse_gyory_1988_weighted_unit_equations/_index|evertse_gyory_1988_weighted_unit_equations/]]: Evertse–Győry (1988): the number of nondegenerate solutions of
+a_1 x_1 + ... + a_n x_n = 1 in a finitely generated group G is at most
+C_1(n, G), a bound depending only on n and G and not on the coefficients
+(Theorem 1) -- not explicit for n > 2.
+
 [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/]]: Evertse-Schlickewei-Schmidt (2002): uniform bound on the number of
 nondegenerate solutions of linear equations in n variables from a
 multiplicative group of finite rank.
 
+[[library/fatou_1906_series_trigonometriques/_index|fatou_1906_series_trigonometriques/]]: Fatou (1906): the Acta Mathematica memoir whose pages 368-371 show that a
+power series with integer coefficients representing a rational function has
+a denominator with constant term 1, the normalization L172 cites.
+
 [[library/flajolet_sedgewick_2009_analytic_combinatorics/_index|flajolet_sedgewick_2009_analytic_combinatorics/]]: Flajolet and Sedgewick: exact symbolic counting, transfer matrices, and asymptotic coefficient methods.
+
+[[library/flatto_lagarias_pollington_1995_fractional_parts/_index|flatto_lagarias_pollington_1995_fractional_parts/]]: Flatto–Lagarias–Pollington (1995): generalized Z-numbers Z_{p/q}(s, s+t),
+Mahler's decoupling of integer and fractional parts with the O(x^γ)
+count, Pollington's partial band, and the spread bound
+lim sup − lim inf {ξ(p/q)^n} ≥ 1/p for every real ξ > 0.
 
 [[library/freidlin_wentzell_2012_random_perturbations/_index|freidlin_wentzell_2012_random_perturbations/]]: Freidlin and Wentzell: small-noise dynamics, action functionals, and exit problems.
 
@@ -275,6 +312,10 @@ multiplicative group of finite rank.
 generalized 3n+1 maps, held byte-frozen beside its 13-payload adjudication
 manifest. The official PDF held here carries the digest the consuming pages'
 custody assertions rest on.
+
+[[library/gouillon_2006_two_logarithms/_index|gouillon_2006_two_logarithms/]]: Gouillon (2006): explicit two-logarithm lower bounds by Schneider's method
+with multiplicity and interpolation determinants; Corollary 2.3 is the
+real-pair bound read at (2, 3) by L413's two-log lead.
 
 [[library/grepstad_lev_2014_bounded_discrepancy_rotation/_index|grepstad_lev_2014_bounded_discrepancy_rotation/]]: Grepstad-Lev (2014): bounded remainder sets for irrational rotations of the
 d-torus -- parallelepiped constructions and the equidecomposability
@@ -380,6 +421,11 @@ space". Proves gcd inequalities for multivariable polynomials evaluated...
 
 [[library/levin_peres_wilmer_2009_markov_chains_mixing_times/_index|levin_peres_wilmer_2009_markov_chains_mixing_times/]]: Levin, Peres, and Wilmer: finite Markov chains, coupling, and mixing; first-edition source.
 
+[[library/lopez_stoll_2009_sturmian_conjugacy/_index|lopez_stoll_2009_sturmian_conjugacy/]]: López–Stoll (2009): a 2-adic series (Theorem 1) and a generalized
+continued fraction (Corollary 2) for the conjugacy-map image of the
+intercept-0 mechanical words; examples suggest full digit complexity,
+with no theorem.
+
 [[library/lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
 
 [[library/mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves/]]: Mahler (1968): Z-numbers -- reals x with frac(x (3/2)^n) < 1/2 for every n
@@ -449,6 +495,17 @@ Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind log
 
 [[library/robert_2000_padic_analysis/_index|robert_2000_padic_analysis/]]: Robert (2000): p-adic topology, continuous-function expansions, and analytic prerequisites.
 
+[[library/rochev_2010_q_hypergeometric_measures/_index|rochev_2010_q_hypergeometric_measures/]]: Rochev (2010, arXiv note): Archimedean linear independence of 1 and the
+derivatives f^{(sigma)}(alpha_j q^k) of a q-hypergeometric series when
+gamma < 1/M, with the polynomial-type measure exponent
+mu = (M - 1)/(1 - M gamma); the integer-forms endgame of sections 4-5.
+
+[[library/rochev_2011_q_series_linear_independence/_index|rochev_2011_q_series_linear_independence/]]: Rochev (2011): the Archimedean and p-adic m-point linear independence
+theorem for q-hypergeometric values with the explicit threshold
+(1.13); the paper has no arXiv version, and the 2010 note
+arXiv:1006.5413, cited by its id on two route pages that never name
+this paper, is a distinct paper carded apart.
+
 [[library/rozier_2023_abc/_index|rozier_2023_abc/]]: Conditional lower bounds for finite parity patterns with exactly one even term.
 
 [[library/rozier_terracol_2026_paradoxical_behavior/_index|rozier_terracol_2026_paradoxical_behavior/]]: Coefficient contraction can coexist with finite orbit growth; finiteness would imply Collatz.
@@ -500,6 +557,10 @@ variables mod 3^n.
 
 [[library/touchette_2009_large_deviation_statistical_mechanics/_index|touchette_2009_large_deviation_statistical_mechanics/]]: Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
 
+[[library/vaananen_wallisser_1989_tschakaloff_independence/_index|vaananen_wallisser_1989_tschakaloff_independence/]]: Väänänen–Wallisser (1989): linear independence measures, Archimedean
+and p-adic, for values and derivatives of the Tschakaloff-type series
+f(qx) = xf(x) + 1 at rational points; the SATZ on pages 200-201.
+
 [[library/varju_2016_bernoulli_convolutions/_index|varju_2016_bernoulli_convolutions/]]: Varju (2016): survey of recent progress on the regularity of Bernoulli convolutions.
 
 [[library/waldschmidt_2016_linear_independence_logs/_index|waldschmidt_2016_linear_independence_logs/]]: Waldschmidt (2016 version): lecture notes on linear independence of
@@ -529,6 +590,11 @@ of an algebraic power -- the two-variable shape of log 2 / log 3 questions.
 
 [[library/zdun_2014_embedding_problem_iteration/_index|zdun_2014_embedding_problem_iteration/]]: Zdun (2014): survey of embedding a map into a real flow and the
 Abel/Schroder functional equations that decision requires.
+
+[[library/zudilin_2005_tschakaloff_irrationality/_index|zudilin_2005_tschakaloff_irrationality/]]: Zudilin (2005): an elementary proof that the Tschakaloff value T_q(z)
+is irrational for non-zero rationals q = q_1/q_2 and z with |q| > 1
+and log|q_2|/log|q_1| < (3 - sqrt 5)/2, with a measure, through
+explicit integer forms B_n T_q(z) - A_n.
 
 [[library/zudilin_2007_three_halves_power_bound/_index|zudilin_2007_three_halves_power_bound/]]: Zudilin (2007): the lower bound ||(3/2)^k|| >= 0.5803^k for all large k --
 the state of the art on how close powers of 3/2 sit to integers.

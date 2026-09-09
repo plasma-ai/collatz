@@ -1,0 +1,148 @@
+---
+name: library/vaananen_wallisser_1989_tschakaloff_independence
+title: "Väänänen–Wallisser (1989): Skolem's theorem for theta series"
+desc: |
+  Väänänen–Wallisser (1989): linear independence measures, Archimedean
+  and p-adic, for values and derivatives of the Tschakaloff-type series
+  f(qx) = xf(x) + 1 at rational points; the SATZ on pages 200-201.
+tags: []
+sources: []
+created: 2026-09-09T15:29:19Z
+updated: 2026-09-09T17:00:18Z
+---
+
+# Väänänen–Wallisser (1989): Skolem's theorem for theta series
+
+[[library/_index|..]]
+
+[[library/vaananen_wallisser_1989_tschakaloff_independence/satz|satz]]: The SATZ (pages 200-201): for q = r/s with |r| > 1 and points alpha_i
+with no ratio a power of q, a p-adic or Archimedean linear
+independence measure under the window
+gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). The hypothesis
+clauses are read on page 200; the conclusion on page 201 was not
+reached: the consumers record it at sigma = 0 for f(0) and the
+f(alpha_i), and its extension to the derivatives f^{(s)}(alpha_i),
+s <= sigma, is this card's unverified reading of the abstract and
+Skolem's statement.
+
+***
+
+## Source and access
+
+K. Väänänen and R. Wallisser, *Zu einem Satz von Skolem über lineare
+Unabhängigkeit von Werten gewisser Thetareihen*, Manuscripta
+Mathematica **65** (1989), no. 2, 199–212, DOI
+[10.1007/BF01168299](https://doi.org/10.1007/BF01168299) (Crossref;
+issue dated June 1989). The running head reads "manuscripta math. 65,
+199 - 212 (1989)", © Springer-Verlag 1989; a footnote records that the
+work was done while the first author held an Alexander von Humboldt
+fellowship.
+
+No full copy is held. Springer's article page and its
+`content/pdf/10.1007/BF01168299.pdf` both answer a plain HTTP client
+with a JavaScript "Client Challenge" shell (3,038 bytes), so the full
+text was not reached. Springer's free first-page preview
+(`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`,
+94,149 bytes, SHA-256
+`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`)
+carries article pages 199–200 as page images with an OCR layer that
+garbles the mathematics; the reading below is from the images. The
+DigiZeitschriften digitization of Manuscripta Mathematica holds the
+article as `https://www.digizeitschriften.de/id/365956996_0065|log16`
+(its full-text search returns the title with hits on pages 201, 205 and
+210), but its viewer and image routes do not serve the page images to a
+non-browser client, so pages 201–212 were not inspected; a browser
+session or institutional access may reach them.
+The ramp lead records a SHA-256 (`420703b1…`) for the scan it read;
+that scan is not committed and was not available here. No
+redistribution license is verified for the preview and it is not
+bundled.
+
+## Digest and reading status
+
+The abstract (page 199) states the paper: arithmetic properties of the
+solution of the functional equation f(qx) = xf(x) + 1 for rational
+q ≠ 0 under certain conditions, a linear independence measure for the
+values of f and its derivatives at rational points "both in the
+archimedian and p-adic case", proved by a refinement of Skolem's
+method. § 1 recalls Skolem's theorem: for
+f(x) = Σ_{n≥0} q^{−binom(n+1, 2)} x^n (1) with q > 1 an integer, and
+nonzero rationals α_1, …, α_l no ratio α_i/α_j (i ≠ j) of which is a
+power of q, the values f(0) and f^{(s)}(α_j) (j = 1, …, l; s = 0, 1, …)
+are linearly independent over Q. The paper extends this to rational q
+and to Q_p and attaches a measure to every qualitative statement
+(page 200, with the prior measures of Bundschuh–Shiokawa, Katsurada and
+Stihl and the qualitative results of Bézivin placed around it; the
+p-adic case of a unit fraction q is treated separately with Maier's
+method in [8]).
+
+The [[library/vaananen_wallisser_1989_tschakaloff_independence/satz|SATZ]]
+begins on page 200: l, σ nonnegative integers; q = r/s ∈ Q with
+(r, s) = 1, |r| > 1, s ≥ 1, h = h(q) = max{|r|, s}; α_i (i = 1, …, l)
+nonzero rationals with α_i/α_j ≠ q^n for all n ∈ Z and i ≠ j; p prime
+or p = ∞; and condition (2),
+
+    γ := δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
+       = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
+
+Its conclusion and the definition of δ(p) follow on page 201, which
+was not reached: the consumers record δ(p) = 1 for p prime, the
+conclusion as a linear independence measure
+|L|_p > Λ · H^{−δ(p)−θ−ε} (at σ = 0, for f(0) and the f(α_i)), and
+the exponent θ = θ(l, σ, γ) as transcribed on
+[[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]];
+that the measured values at general σ are f(0) and f^{(s)}(α_i),
+s ≤ σ, is read here from the abstract and Skolem's statement on
+page 199, not from a consumer.
+For the corpus's parameters the window is Γ(1, 0) = (3 − √5)/2 and
+Γ(2, 0) = (5 − √17)/4, as the consumers compute; and with q = r/s,
+r = 3^c, s = 2^{c+h}, p = 2 and 3^c > 2^{c+h}, condition (2) reads
+γ = 1 − (c + h) log 2 /(c log 3) once δ(2) = 1 is granted. The
+functional equation f(qx) = xf(x) + 1 is printed in the abstract on
+page 199, and T_q(z) = f(qz) is the Tschakaloff series
+Σ z^n q^{−binom(n, 2)}; the corpus's reparametrization is exact.
+
+The corpus imports the SATZ verbatim as a conditional input, never
+re-proved:
+[[theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]]
+fences every irrationality conclusion of its mechanism as conditional
+on this theorem (its statement names the paper; its corollary
+restates the hypothesis γ < Γ(ℓ, 0) as a divergence-rate ceiling; its
+[[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|derivation package]]
+and
+[[theory/g1_tower/L602_quasi_affine_reach_package/derivation/derivation|derivation]]
+carry the ℓ = 3 and ℓ = 4 families conditional on it and cite the
+functional equation from page 199);
+[[theory/g1_tower/L603_collapse_no_cancellation/_index|L603]] cites
+only the functional equation. On the research side
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+applies it at (l, σ, p) = (1, 0, 2) for the constant-gap family and at
+(2, 0, 2) for THEOREM R1(b), stating the dependency in full and
+checking hypotheses at the page image;
+[[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+instantiates the printed exponent θ;
+[[research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
+places its ℓ = 2 window beside Rochev's;
+[[research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography/_index|merged_immune_geography]],
+[[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]],
+[[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]
+(why it cannot be reused on geometric exponents),
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]],
+[[research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+(the ℓ = 1 qualitative case beside the 1991 measure) cite it at the
+ramp lead's standing. The 1991 companion (J. Number Theory 39,
+225–236) is a separate source.
+
+**Read status: unread.** The SATZ was not read whole: its hypothesis
+clauses through condition (2) were read clause by clause on the page
+image of page 200, and the title, abstract, display (1), the functional
+equation and Skolem's statement on page 199; the conclusion clause,
+the definition of δ(p) and the exponent θ on page 201, and the proof
+on pages 201–212, were not reached. Consumers of the conclusion rely
+on the ramp lead's page-image check, not on this card.
+
+## Extracted result
+
+- [[library/vaananen_wallisser_1989_tschakaloff_independence/satz|SATZ: the p-adic and Archimedean linear independence measure]].
