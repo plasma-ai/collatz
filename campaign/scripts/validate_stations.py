@@ -46,6 +46,7 @@ CHAINS = {
     'surveyor': 'PREPARE WORK COMMIT',
     'shipwright': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
     'engineer': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'librarian': 'PREPARE INVENTORY EXTRACT INTEGRATE COMMIT',
 }
 CORE = {
     'admiral': {'PREPARE', 'WORK', 'COMMIT'},
@@ -54,6 +55,7 @@ CORE = {
     'surveyor': {'PREPARE', 'WORK', 'COMMIT'},
     'shipwright': {'PREPARE', 'WORK', 'COMMIT'},
     'engineer': {'PREPARE', 'WORK', 'COMMIT'},
+    'librarian': {'PREPARE', 'INVENTORY', 'EXTRACT', 'INTEGRATE', 'COMMIT'},
 }
 WORK_STEPS = {
     'admiral': {'WORK', 'INTEGRATE', 'RESOLVE'},
@@ -62,6 +64,7 @@ WORK_STEPS = {
     'surveyor': {'WORK'},
     'shipwright': {'WORK', 'INTEGRATE', 'RESOLVE'},
     'engineer': {'WORK', 'INTEGRATE', 'RESOLVE'},
+    'librarian': {'INVENTORY', 'EXTRACT', 'INTEGRATE'},
 }
 CODEX_CONFIG = {
     'model_reasoning_effort': 'max', 'plan_mode_reasoning_effort': 'max',
@@ -93,6 +96,14 @@ NATIVE_ONLY = (
     'experimental_instructions_file', '--system-prompt', '--system-prompt-file',
     '--append-system-prompt', '--append-system-prompt-file',
 )
+PROJECT_SELECTORS = ('VIRTUAL_ENV', 'UV_PROJECT', 'UV_PROJECT_ENVIRONMENT', 'UV_WORKING_DIR', 'UV_NO_PROJECT')
+PRESERVED_MARKERS = {
+    'OPENAI_API_KEY': 'validator-inert-openai-marker',
+    'ANTHROPIC_API_KEY': 'validator-inert-anthropic-marker',
+    '_NODE': 'validator-node-marker', 'NODE_DIR': 'validator-node-dir-marker',
+    'RUN_ID': 'validator-run-marker', 'STEP_ID': 'validator-step-marker',
+    'UV_RUN_RECURSION_DEPTH': '1',
+}
 COMMISSION = (
     'Validate this dormant station fixture only; do not launch any agent.\n'
     'Literal data: {{ untouched_name }}; {% untouched_block %}; {x: y}.\n'
@@ -274,6 +285,8 @@ def documented_recipes(station, readme):
             assert all(re.fullmatch(r'steps/\d{2}-[A-Z_]+\.md', path) for path in cut), cut
             route = {key: options.pop(key) for key in ('agent', 'model', 'effort') if key in options}
             assert station == 'surveyor' or route.get('agent', 'codex') == 'codex', (station, route)
+            if station == 'librarian':
+                assert not {'agent', 'model'} & route.keys(), (station, 'Forbidden launch route override', route)
             recipes.append(Case(f'recipe_{len(recipes) + 1}', tuple(cut), **route,
                                 work_timeout=values.get('work_timeout', '6h'),
                                 node_options=tuple(options.items()), documented_argv=tuple(words),
@@ -329,13 +342,15 @@ def cases_for(station, readme):
                       if key in ('max_depth', 'max_children', 'max_descendants')}
         if any(value > 0 for value in child_caps.values()):
             assert 'INTEGRATE' in kept, (station, 'Child grant without intake', case)
-        if station == 'surveyor':
-            assert not any(child_caps.values()), ('Surveyor child grant', case)
+        if station in ('surveyor', 'librarian'):
+            assert not any(child_caps.values()), (station, 'Leaf station child grant', case)
     return cases
 
 
 def expected_frontmatter(station, step_name, case):
     front = {'requires_approval': 'false'}
+    if station == 'librarian':
+        front['effort'] = 'high'
     fable = station != 'surveyor' and (
         step_name == 'PLAN' or (station == 'crew' and step_name == 'ATTACK')
         or (station in ('admiral', 'crew', 'scout') and step_name == 'CHALLENGE')
@@ -348,6 +363,29 @@ def expected_frontmatter(station, step_name, case):
     if step_name in WORK_STEPS[station]:
         front['timeout'] = case.work_timeout
     return front
+
+
+def assert_frontmatter_text(text, expected, identity):
+    """Reject duplicate, ignored, quoted or reordered route scalars before parsing."""
+    match = re.match(r'\A---\n(.*?)\n---\n', text, re.S)
+    assert match is not None, (identity, 'Missing initial frontmatter')
+    lines = [f'{key}: {value}' for key, value in expected.items()]
+    assert match.group(1).splitlines() == lines, (identity, 'Noncanonical frontmatter', match.group(1), lines)
+
+
+def assert_librarian_readme(readme):
+    """The leaf workflow documents the exact deployable chain and effort split."""
+    rows = [[cell.strip() for cell in line.strip().strip('|').split('|')]
+            for line in readme.splitlines() if line.startswith('|')]
+    expected = [['Step', 'Runs as', 'Ceiling', 'Module', 'Keep when', 'Exclude'], ['---'] * 6]
+    for filename in filenames('librarian'):
+        step_name = names([filename])[0]
+        ceiling = 'work_timeout' if step_name in WORK_STEPS['librarian'] else 'node'
+        expected.append([f'`steps/{filename}`', 'Astra high, node session', ceiling, 'core', 'always', ''])
+    assert rows == expected, ('librarian', 'README step table differs', rows, expected)
+    for heading in ('Steps', 'Routing', 'Recipes'):
+        assert readme.count(f'\n## {heading}\n') == 1, ('librarian', 'Missing or repeated README section', heading)
+    return {'station': 'librarian', 'readme_step_rows': rows[2:]}
 
 
 def reject_agent_call(*args, **kwargs):
@@ -432,8 +470,12 @@ import sysconfig
 command = sys.argv[1]
 arguments = sys.argv[2:]
 worktree = Path(os.environ['VALIDATOR_WORKTREE'])
+project_selectors = ''' + repr(PROJECT_SELECTORS) + '''
+preserved = json.loads(os.environ['VALIDATOR_EXPECTED_ENVIRONMENT'])
 record = {'command': command, 'argv': arguments, 'cwd': os.getcwd(),
           'pythonpath': os.environ.get('PYTHONPATH', ''),
+          'project_selectors_present': [key for key in project_selectors if key in os.environ],
+          'preserved_environment': {key: os.environ.get(key) == value for key, value in preserved.items()},
           'python_executable': sys.executable, 'sys_prefix': sys.prefix}
 try:
     if command == 'git':
@@ -450,10 +492,8 @@ try:
         assert Path(typing.__file__).resolve() == stdlib_typing, typing.__file__
         record.update(tools_module=tools.__file__, typing_module=typing.__file__,
                       typing_search_origin=typing_spec.origin)
-        if sentinel := os.environ.get('VALIDATOR_SENTINEL'):
-            import validator_path_sentinel
-            assert Path(validator_path_sentinel.__file__).resolve() == Path(sentinel) / 'validator_path_sentinel.py'
-            record['sentinel_module'] = validator_path_sentinel.__file__
+        sentinel_spec = importlib.machinery.PathFinder.find_spec('validator_path_sentinel', sys.path)
+        record['external_module_visible'] = sentinel_spec is not None
     else:
         assert command == 'lake' and arguments == ['exe', 'cache', 'get'], (command, arguments)
 finally:
@@ -471,24 +511,40 @@ sys.exit(int(os.environ.get('VALIDATOR_' + command.upper() + '_STATUS', '0')))
 def make_pythonpath_sentinel(directory):
     sentinel = directory / 'existing-pythonpath'
     sentinel.mkdir()
-    (sentinel / 'validator_path_sentinel.py').write_text('VALUE = "preserved"\n')
+    (sentinel / 'validator_path_sentinel.py').write_text('VALUE = "must be excluded"\n')
     (sentinel / 'tools').mkdir()
     (sentinel / 'tools/__init__.py').write_text('raise AssertionError("Wrong tools import from inherited path")\n')
+    (sentinel / 'tools/typing.py').write_text('raise AssertionError("Inherited tools shadows stdlib typing")\n')
     return sentinel
 
 
-def assert_recorded_pythonpath(record, worktree, sentinel=None):
-    expected = str(worktree) + (os.pathsep + str(sentinel) if sentinel else '')
-    assert record['pythonpath'] == expected, (record, expected)
+def script_test_environment(env, sentinel=None):
+    """Supply controlled project poison and nonsecret preservation markers."""
+    env = {**env, **PRESERVED_MARKERS}
+    for key in (*PROJECT_SELECTORS, 'PYTHONPATH'):
+        env.pop(key, None)
+    if sentinel:
+        env.update(VIRTUAL_ENV=str(sentinel / '.venv'), UV_PROJECT=str(sentinel),
+                   UV_PROJECT_ENVIRONMENT=str(sentinel / '.venv'), UV_WORKING_DIR=str(sentinel),
+                   UV_NO_PROJECT='1', PYTHONPATH=os.pathsep.join((str(sentinel / 'tools'), str(sentinel))))
+    # Compare inherited special paths in memory; retain only pass/fail booleans.
+    preserved = {key: env.get(key) for key in (*PRESERVED_MARKERS, 'HOME', 'CODEX_HOME', 'PATH')}
+    env['VALIDATOR_EXPECTED_ENVIRONMENT'] = json.dumps(preserved)
+    return env
+
+
+def assert_recorded_environment(record, worktree):
+    assert record['pythonpath'] == str(worktree), (record, worktree)
+    assert record['project_selectors_present'] == [], record
+    assert all(record['preserved_environment'].values()), record
     assert Path(record['python_executable']).resolve() == Path(sys.executable).resolve(), record
     if record['command'] == 'uv':
         assert Path(record['tools_module']).resolve() == worktree / 'tools/__init__.py', record
-        if sentinel:
-            assert Path(record['sentinel_module']).resolve() == sentinel / 'validator_path_sentinel.py', record
+        assert record['external_module_visible'] is False, record
 
 
 def assert_hook_commands(node, output):
-    """Execute actual hooks with inert uv, preserving paths and propagating failure."""
+    """Execute actual hooks with inert uv, checking isolation and exit propagation."""
     binary = output / 'hook-bin'
     binary.mkdir()
     for name in ('bash', 'dirname', 'git'):
@@ -507,13 +563,9 @@ def assert_hook_commands(node, output):
         'test.sh': ['run', '--no-sync', 'collatz', 'gate', '--lean-if-changed', '--strict'],
     }
     records = []
-    for label, inherited, status in (('unset_pythonpath', None, 0), ('preserved_pythonpath', sentinel, 0),
+    for label, inherited, status in (('clean_environment', None, 0), ('poisoned_environment', sentinel, 0),
                                       ('uv_failure', sentinel, 29)):
-        case_env = {**env, 'VALIDATOR_UV_STATUS': str(status)}
-        case_env.pop('PYTHONPATH', None)
-        case_env.pop('VALIDATOR_SENTINEL', None)
-        if inherited:
-            case_env.update(PYTHONPATH=str(inherited), VALIDATOR_SENTINEL=str(inherited))
+        case_env = script_test_environment({**env, 'VALIDATOR_UV_STATUS': str(status)}, inherited)
         for hook, argv in expected.items():
             result = run(['bash', str(node.node_dir / 'scripts' / hook)],
                          cwd=node.worktree / 'tools/core', env=case_env, check=False)
@@ -523,7 +575,7 @@ def assert_hook_commands(node, output):
             record = calls[-1]
             assert record['command'] == 'uv' and record['argv'] == argv, (hook, record)
             assert record['cwd'] == str(node.worktree), record
-            assert_recorded_pythonpath(record, node.worktree, inherited)
+            assert_recorded_environment(record, node.worktree)
             records.append({**record, 'case': label, 'hook': hook, 'exit_code': result.returncode})
     return records
 
@@ -538,15 +590,15 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
     assert set(explicit_agents) <= {'claude'}, explicit_agents
     fetches = station in ('admiral', 'shipwright')
     variants = [('without_claude', 'modern', False, 0, 0, False),
-                ('preserved_pythonpath', 'modern', True, 0, 0, True)]
+                ('poisoned_environment', 'modern', True, 0, 0, True)]
     if cache_matrix:
         variants.extend((f'cache_{cache}', cache, True, 0, 0, False)
                         for cache in ('absent', 'source_only', 'modern', 'legacy'))
         variants.append(('sync_failure', 'source_only', True, 0, 31, True))
         if fetches:
-            variants.append(('fetch_failure', 'source_only', True, 23, 0, False))
+            variants.append(('fetch_failure', 'source_only', True, 23, 0, True))
     records = []
-    for label, cache, claude_available, lake_status, sync_status, preserve_path in variants:
+    for label, cache, claude_available, lake_status, sync_status, poison_environment in variants:
         case = root / label
         case.mkdir()
         binary = case / 'bin'
@@ -558,7 +610,7 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(original, target)
             assert file_record(target) == file_record(original), target
-        sentinel = make_pythonpath_sentinel(case) if preserve_path else None
+        sentinel = make_pythonpath_sentinel(case) if poison_environment else None
         # Keep real PATH out: installed Claude must not mask a missing binary.
         for name in ('dirname', 'grep', 'awk', 'sort'):
             command = shutil.which(name)
@@ -581,10 +633,7 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
         env = {**os.environ, 'PATH': str(binary), 'VALIDATOR_COMMAND_RECORD': str(log),
                'VALIDATOR_WORKTREE': str(worktree), 'VALIDATOR_UV_STATUS': str(sync_status),
                'VALIDATOR_LAKE_STATUS': str(lake_status)}
-        env.pop('PYTHONPATH', None)
-        env.pop('VALIDATOR_SENTINEL', None)
-        if sentinel:
-            env.update(PYTHONPATH=str(sentinel), VALIDATOR_SENTINEL=str(sentinel))
+        env = script_test_environment(env, sentinel)
         result = run([shell, str(node.node_dir / 'scripts/setup.sh')],
                      cwd=worktree / 'tools/core', env=env, check=False)
         calls = [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
@@ -605,7 +654,7 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
             assert len(uv_calls) == 1, (station, label, calls)
             assert uv_calls[0]['argv'] == ['sync', '--group', 'test', '--group', 'lint', '--group', 'type'], uv_calls
             assert uv_calls[0]['cwd'] == str(worktree), uv_calls
-            assert_recorded_pythonpath(uv_calls[0], worktree, sentinel)
+            assert_recorded_environment(uv_calls[0], worktree)
             if sync_status:
                 assert result.returncode == sync_status and not lake_calls, (station, label, result, calls)
                 assert 'cold' not in result.stderr, (station, label, result.stderr)
@@ -614,13 +663,13 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
                 assert len(lake_calls) == int(cold and fetches), (station, label, calls)
                 for call in lake_calls:
                     assert call['argv'] == ['exe', 'cache', 'get'] and call['cwd'] == str(worktree / 'lean'), call
-                    assert_recorded_pythonpath(call, worktree, sentinel)
+                    assert_recorded_environment(call, worktree)
                 assert ('cold' in result.stderr) == cold, (station, label, result.stderr)
         expected_order = ['git'] + ([] if missing_claude else ['uv']) + ['lake'] * len(lake_calls)
         assert [call['command'] for call in calls] == expected_order, (station, label, calls)
         entry = {'case': label, 'cache_layout': cache, 'claude_available': claude_available,
                  'explicit_step_agents': explicit_agents, 'exit_code': result.returncode,
-                 'inherited_pythonpath': str(sentinel) if sentinel else None,
+                 'inherited_project_environment_poisoned': sentinel is not None,
                  'command_calls': calls, 'uv_calls': uv_calls, 'lake_calls': lake_calls,
                  'stderr': result.stderr}
         (case / 'receipt.json').write_text(json.dumps(entry, indent=2) + '\n')
@@ -710,12 +759,13 @@ def main():
             'No mathematical correctness, tier, or independent verification established.',
             'No corpus battery or dependency installation runs: hook/setup shell flow uses recording uv, git, and lake stubs.',
             'Fresh import probes use the accepted Fractal Python and captured flat tools package, not a uv-managed Collatz environment.',
-            'Unset and harmless inherited PYTHONPATH entries are checked; preserving other entries does not sanitize typing shadows or uv selectors.',
+            'Hook/setup project subprocesses require exact worktree PYTHONPATH and five absent project selectors; unrelated environment preservation is checked with nonsecret markers.',
             'Setup uses controlled PATHs and cache-marker fixtures, not real dependencies or usable compiled caches.',
             'Setup checks explicit step agents; whole-node Fable Surveyor binary availability belongs to owner preflight.',
             'Documented recipes and named extra interactions are tested, not arbitrary subsets.',
             'Literal recipe flags reach dormant init; named task/input/resource placeholders are recorded substitutions.',
             'CHALLENGE/RESOLVE selection is a station-validator preflight check, not a Fractal runtime restriction.',
+            'Librarian high-effort pins and separate max Surveyor dispatch are checked; source-fidelity commissioning and independence require human review.',
             'Step timeout replacement is dispatched; run/iteration deadlines and monetary enforcement need real-loop tests.',
             'Reading input bytes are available; reading compliance and pruning duties need review.',
             'Session continuity, separation and reset require separate real-loop tests; dispatch capture does not resume sessions.',
@@ -855,6 +905,24 @@ def main():
                 source_dir = fixture / station_path
                 full = filenames(station)
                 assert sorted(p.name for p in (source_dir / 'steps').glob('*.md')) == full
+                readme = (source_dir / 'README.md').read_text()
+                if station == 'librarian':
+                    receipt['checks'].append(assert_librarian_readme(readme))
+                for filename in full:
+                    step_name = names([filename])[0]
+                    front = expected_frontmatter(station, step_name, Case('source', work_timeout='{{ work_timeout }}'))
+                    assert_frontmatter_text((source_dir / 'steps' / filename).read_text(), front,
+                                            f'{station}/steps/{filename}')
+                for missing in sorted(CORE[station]):
+                    excludes = exclusions_for(station, set(CHAINS[station].split()) - {missing})
+                    try:
+                        validate_selection(station, excludes)
+                    except ValueError as error:
+                        assert 'excluded a core step' in str(error), str(error)
+                        receipt['checks'].append({'case': f'{station}_without_core_{missing.lower()}',
+                                                  'validator_rejected': str(error)})
+                    else:
+                        raise AssertionError(f'{station}: excluded core step accepted: {missing}')
                 if 'CHALLENGE' in CHAINS[station].split():
                     for missing in ('CHALLENGE', 'RESOLVE'):
                         excludes = exclusions_for(station, set(CHAINS[station].split()) - {missing})
@@ -875,7 +943,7 @@ def main():
                 if station == 'surveyor':
                     expected_claude['permissions'] = {**CLAUDE_CONFIG['permissions'], 'deny': SURVEYOR_CLAUDE_DENY}
                 assert json.loads((source_dir / 'agents/claude/settings.json').read_text()) == expected_claude
-                for case in cases_for(station, (source_dir / 'README.md').read_text()):
+                for case in cases_for(station, readme):
                     name = f'{station}_{case.label}'
                     kwargs = {'agent': case.agent, 'model': case.model, 'effort': case.effort, 'local': True}
                     kwargs.update(case.node_options)
@@ -976,6 +1044,7 @@ def main():
                     routes = []
                     for step in steps:
                         front = expected_frontmatter(station, step.name, case)
+                        assert_frontmatter_text(step.path.read_text(), front, f'{name}/{step.path.name}')
                         assert step.frontmatter == front, (name, step.path.name, step.frontmatter, front)
                         loop._step_label = step.path.stem
                         with redirect_stdout(stdout):
@@ -1003,6 +1072,20 @@ def main():
                     (out / 'consumer.json').write_text(json.dumps(entry, indent=2) + '\n')
                     receipt['deployments'].append(entry)
                     print(f'PASS {station}/{case.label}: {len(expected)} steps', flush=True)
+
+            effort_checks = []
+            for station, case_label, effort in (('librarian', 'full', 'high'),
+                                                ('librarian', 'lower_astra_effort', 'high'),
+                                                ('surveyor', 'full', 'max')):
+                entry = next(entry for entry in receipt['deployments']
+                             if (entry['station'], entry['case']) == (station, case_label))
+                assert entry['exclude'] == []
+                assert all((route['agent'], route['model'], route['effort'], route['detached'])
+                           == ('codex', 'gpt-6-astra', effort, False) for route in entry['routes']), entry
+                effort_checks.append({'station': station, 'case': case_label,
+                                      'node_effort': entry['node_config']['effort'],
+                                      'dispatched_effort': effort, 'step_count': len(entry['routes'])})
+            receipt['checks'].append({'librarian_and_separate_surveyor_efforts': effort_checks})
 
             # Upstream movement cannot mutate the explicitly frozen child checkout.
             (fixture / 'upstream-moved.txt').write_text('A later parent revision, outside the frozen subject.\n')

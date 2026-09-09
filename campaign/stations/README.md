@@ -14,6 +14,7 @@ needs. See [role selection](../guides/stations.md) and
 | [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, WORK, COMMIT | None |
 | [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
 | [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [librarian](librarian/README.md) | Maintain source holdings and canonical extractions with exact provenance and scoped read status. | PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT | None |
 
 Dedicated formalization is a Shipwright assignment after independent examination
 of the argument being encoded, without a mandatory tier-promotion queue.
@@ -43,19 +44,23 @@ commission = '''
 Actual values belong in ignored `tmp/` or external storage. Supply engine caps
 as explicit CLI flags; prose does not configure or enlarge them. All node
 presets use Codex, `gpt-6-astra`, `max`, `sync: false`, a node step ceiling, and
-no descendants until the parent grants an allowance. Initialize every node with
+zero descendant caps. Librarian permits no delegation; other author stations
+need an explicit parent allowance before delegating. Initialize every node with
 `--local`; the preset cannot set this flag. The surveyor also needs `--pin`: its
 charter carries a column-zero `pin: {{ pin }}` line that init renders from the
 flag and validates, so a missing or stale pin fails before any spend.
 
 The one template default is `work_timeout = "6h"` in `_template.toml`, the
-ceiling on WORK, INTEGRATE, RESOLVE, and crew's ATTACK. Adjust it under the
-commission with, for example, `--set 'work_timeout="4h"'`. The other steps use
-the preset node `step_timeout = "2h"` or the actual `--step-timeout` override.
-At those defaults, every core sums to 10h; the full admiral, scout, engineer,
-and shipwright chains sum to 26h, crew to 32h, and surveyor to 10h. These are
-possible ceiling sums, not expected runtimes or spending allowances; run and
-iteration limits still cap every step. Size actual allowances under the
+ceiling on WORK, INTEGRATE, RESOLVE, crew's ATTACK, and librarian's INVENTORY
+and EXTRACT. Adjust it under the commission with, for example,
+`--set 'work_timeout="4h"'`. The other steps use the preset node
+`step_timeout = "2h"` or the actual `--step-timeout` override.
+At those defaults, the six PREPARE/WORK/COMMIT cores sum to 10h; the full
+admiral, scout, engineer, and shipwright chains sum to 26h, crew to 32h, and
+surveyor to 10h. Librarian's five-step core sums to 22h: three substantive
+steps at 6h and PREPARE and COMMIT at 2h. These are possible ceiling sums, not
+expected runtimes or spending allowances; run and iteration limits still cap
+every step. Size actual allowances under the
 [cost guidance](../guides/commissioning.md). No populated commission is a
 template default. Fractal renders Jinja once: commission text containing
 braces remains literal. The node's recorded `_template.toml` retains the source
@@ -69,11 +74,15 @@ node agent is never overridden in the five mixed stations. Fable
 stations and the research CHALLENGE of admiral, scout, and crew run at `xhigh`,
 and crew's ATTACK runs at `max`. Shipwright and engineer run CHALLENGE as Astra
 in a fresh thread (`detached: true`) with a short step-specific reading list.
-The surveyor runs every step on the node route.
+The surveyor runs every step on the node route. Librarian keeps one continuous
+Codex session within each iteration, with explicit `effort: high` in all five
+steps over its Astra/max node preset; it has no Fable or detached step.
 
-A node `--model` or `--effort` override moves only the Astra steps, so a bounded
-node may launch with `--effort=high`. A node `--agent` override is unsupported
-on the mixed stations because it would fold the Fable steps into the owner's
+A node `--model` or `--effort` override moves only the unpinned Astra settings,
+so a bounded node may launch with `--effort=high`; librarian's explicit step
+effort remains high under either a max or high node effort. Keep librarian on
+its Codex/Astra route. A node `--agent` override is unsupported on the mixed
+stations because it would fold the Fable steps into the owner's
 Claude session. The one sanctioned agent override is the whole-node Fable
 surveyor, `--agent=claude --model=claude-fable-5-1 --effort=xhigh` (or `max`),
 chosen per commission when a different reviewer profile is wanted. Fable
@@ -82,10 +91,11 @@ deployed step names, and successful Astra startup proves nothing about Claude.
 
 ## Compose the chain
 
-Every station is a superset, and very few nodes keep every step. Each README
+The five mixed stations are supersets whose optional modules are selected for
+the commission. Surveyor and librarian retain their complete cores. Each README
 lists its steps with their route, ceiling, module status, keep-when test, and
 exact exclusion flag, followed by worked recipes named for the commission shape.
-The selection procedure and the module table across all six stations live in
+The selection procedure and the module table across all seven stations live in
 [commissioning](../guides/commissioning.md): keep the core steps, answer each
 optional module's keep-when test from the commission, and append
 `--exclude=steps/NN-NAME.md` for every module dropped.
@@ -103,6 +113,19 @@ before launch or at a fully stopped boundary; see
 [templates](../guides/templates.md) for changing a deployed node. A source step
 inventory change or renumbering requires fresh init: reseed can leave obsolete
 same-width filenames alongside the new chain.
+
+Librarian keeps `00-PREPARE`, `01-INVENTORY`, `02-EXTRACT`, `03-INTEGRATE`,
+and `04-COMMIT`, with no exclusions or delegation. INVENTORY includes permitted
+acquisition, EXTRACT owns source-faithful canonical result pages, and INTEGRATE
+owns source digests, read status, links, and the checked candidate even when
+there are no child returns. COMMIT freezes the final checked bytes. The parent
+then commissions a separate Surveyor/Astra max focused statement-fidelity pass,
+handles bounded repair and
+recheck, and performs intake under
+[the librarian handoff contract](../guides/commissioning.md#librarian-fidelity-handoff).
+This checks extraction fidelity, confers no tier or full-proof verification,
+and creates no audit trigger for ordinary reuse. For librarian work, Fable is
+available only through a parent commission on a concrete unresolved dispute.
 
 ## Check the deployed instructions
 
@@ -161,18 +184,19 @@ is separate: setup warns when `lean/.lake` is cold, while admiral and shipwright
 fetch the mathlib cache. See [commissioning](../guides/commissioning.md) for the
 accepted Fractal environment and the target-local Python/import checks.
 
-The scripts enter the target worktree and prefix its root to the existing path
-with `export PYTHONPATH="$WORKTREE_DIR${PYTHONPATH:+:$PYTHONPATH}"`. Remove a
-legacy worktree `tools/` path entry before use: flat `tools/typing.py` could
-otherwise shadow stdlib `typing`. The Python import remains `tools`; the CLI is
-`collatz`.
+The scripts enter the target worktree, clear `VIRTUAL_ENV`, `UV_PROJECT`,
+`UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`, and `UV_NO_PROJECT`, and set
+`PYTHONPATH` to exactly its root with `export PYTHONPATH="$WORKTREE_DIR"`.
+This removes inherited project selection and legacy `tools/` entries before
+invoking uv, preventing flat `tools/typing.py` from shadowing stdlib `typing`.
+The Python import remains `tools`; the CLI is `collatz`.
 
 `lint.sh` runs `uv run --no-sync collatz gate --lean-if-changed --strict`,
 adding the Lean legs unless a valid receipt covers the prospective `lean/`
 inputs, and failing on any leg skipped for a missing tool. `test.sh` delegates
 to that lint hook without a commit. `validate.sh` runs
 `uv run --no-sync collatz gate --lean --strict`, the full battery, for the
-parent's `merge --validate` and manual upstream intake; the six copies are
+parent's `merge --validate` and manual upstream intake; the seven copies are
 identical. These gates never synchronize the Python environment or fetch a
 missing cache in place. Their Lean leg checks the full build, axiom audit, and
 refusal self-test stamp freshness. Regenerate affected views with the target's

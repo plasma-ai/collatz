@@ -6,14 +6,17 @@ Fractal. The mathematical corpus works without it; begin with the repository
 rules.
 
 [Stations](stations/README.md) are reusable role templates. A launched instance
-is a **node** with its own private commission and resources. The six stations
+is a **node** with its own private commission and resources. The seven stations
 are admiral for research direction and integration, scout for discovering
 routes, crew for sustained attacks, surveyor for commissioned independent
-examination or grading, shipwright for faithful Lean construction, and engineer
-for computational instruments and execution. Each station is a superset of
-steps: a launch keeps its core steps and composes the optional modules by their
-keep-when tests, so very few nodes run every step. A small assignment can use
-one crew leaf. Supporting code can stay with the worker who owns the result.
+examination or grading, shipwright for faithful Lean construction, engineer for
+computational instruments and execution, and librarian for source holdings,
+digests, and canonical extractions. A launch keeps its station's core steps and
+composes any optional modules by their keep-when tests. Surveyor and librarian
+have no optional modules. Librarian's five-step author chain delivers a frozen
+candidate for a separate parent-commissioned focused Surveyor fidelity pass and
+bounded repair before intake. A small research assignment can use one crew leaf.
+Supporting code can stay with the worker who owns the result.
 
 Read [Campaign AGENTS](AGENTS.md), then follow
 [commissioning](guides/commissioning.md): supply the problem and authority,

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-07T07:04:12Z
+updated: 2026-09-09T04:27:22Z
 ---
 
 # guides
@@ -34,9 +34,9 @@ honest provisional work.
 [[runtime|runtime]]: Keep live commissions and node history private while
 preserving useful mathematics, exact evidence, and clean durable contributions.
 
-[[stations|stations]]: Choose a research, examination, Lean, or computational
-station by its promised result, then compose its chain from core steps and
-optional modules.
+[[stations|stations]]: Choose a research, library, examination, Lean, or
+computational station by its promised result, then compose its chain from core
+steps and optional modules.
 
 [[templates|templates]]: Maintain station sources, understand rendering, values,
 timeouts, and the one-home rule, and validate stopped-node changes without

@@ -1,7 +1,7 @@
 ---
 name: stations
 desc: |
-  Choose a research, examination, Lean, or computational station by its
+  Choose a research, library, examination, Lean, or computational station by its
   promised result, then compose its chain from core steps and optional modules.
 tags: []
 sources: []
@@ -17,14 +17,15 @@ Fractal CLI calls instances nodes. Choose by the useful result, then compose the
 chain from the station's core steps and optional modules with the selection
 procedure in [[commissioning]]. A small assignment can be one leaf.
 
-| Need                                                            | Station                                        | Expected product                                                                                     |
-| --------------------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Own a combined research decision and its interfaces             | [Admiral](../stations/admiral/README.md)       | A supported program decision, answered interfaces, and combined mathematical progress.               |
-| Find or compare routes, constructions, or literature            | [Scout](../stations/scout/README.md)           | A supported research choice, source finding, or precise obstruction, with useful probes.             |
-| Attack a consequential gap or develop a proof route             | [Crew](../stations/crew/README.md)             | Sustained mathematical work and an improved editable sketch, with honest results and gaps.           |
-| Independently examine a pivotal fixed subject or grade an audit | [Surveyor](../stations/surveyor/README.md)     | The commissioned report or eligible grading judgment, preserving its exact subject and independence. |
-| Faithfully encode independently examined mathematics in Lean    | [Shipwright](../stations/shipwright/README.md) | A kernel construction, statement correspondence, author checks, and precise coverage.                |
-| Build or execute a specified computational instrument           | [Engineer](../stations/engineer/README.md)     | A usable tool, exact census, certificate/checker, or scoped execution with rerunnable evidence.      |
+| Need                                                            | Station                                        | Expected product                                                                                                 |
+| --------------------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Own a combined research decision and its interfaces             | [Admiral](../stations/admiral/README.md)       | A supported program decision, answered interfaces, and combined mathematical progress.                           |
+| Find or compare routes, constructions, or literature            | [Scout](../stations/scout/README.md)           | A supported research choice, source finding, or precise obstruction, with useful probes.                         |
+| Attack a consequential gap or develop a proof route             | [Crew](../stations/crew/README.md)             | Sustained mathematical work and an improved editable sketch, with honest results and gaps.                       |
+| Independently examine a pivotal fixed subject or grade an audit | [Surveyor](../stations/surveyor/README.md)     | The commissioned report or eligible grading judgment, preserving its exact subject and independence.             |
+| Faithfully encode independently examined mathematics in Lean    | [Shipwright](../stations/shipwright/README.md) | A kernel construction, statement correspondence, author checks, and precise coverage.                            |
+| Build or execute a specified computational instrument           | [Engineer](../stations/engineer/README.md)     | A usable tool, exact census, certificate/checker, or scoped execution with rerunnable evidence.                  |
+| Maintain holdings and extract precise source results            | [Librarian](../stations/librarian/README.md)   | Canonical source records and results with exact provenance, scoped read status, and a frozen fidelity candidate. |
 
 ## Choose by the work
 
@@ -43,6 +44,17 @@ sketch it may replace. Both can use Lean, computation, or new tools immediately
 when these advance the mathematics. A programming language never forces a
 station change. Ordinary bounded repairs also fit a core-steps Crew without an
 invented proof sketch.
+
+Use Librarian when the product is a maintained holding, digest, or canonical
+source extraction. Scout still owns open-ended literature discovery and research
+choices. Librarian inventories the assigned sources and existing records,
+acquires material within the commission's authority, extracts statements with
+their exact hypotheses and locations, and integrates their corpus links and
+scoped read status. It preserves source identity, version, original result
+labels, and one canonical result page. Proposed Collatz applications remain
+distinct from the source statements. Its all-core workflow has no delegated
+work; the parent owns the separate focused fidelity handoff described in
+[[commissioning#librarian-fidelity-handoff|commissioning]].
 
 Use Shipwright when faithful formal construction is the product. Its readiness
 condition is independent examination of the argument actually being encoded,
@@ -78,15 +90,18 @@ the affected execution rerun or an explicit unfinished obligation.
 
 Ordinary collaborators may share provisional results with their qualifications.
 Internal challenge helps an owner improve its work and earns no independent
-tier. Select Surveyor only when pivotal uncertainty on a credible route
-threatens substantial wasted effort, or when an independently justified
-tier/grade task is explicitly commissioned. Reuse, gap closure, and completion
-do not trigger it. A worker that meets the criterion notifies its parent through
-the commissioned channel when the case newly arises; [[operations]] explains how
-the parent handles that notice. Focused examination, a tier audit, and grading
-retain their different contracts under [[verification]]. A reviewer never grades
-its own report, and an author cannot supply the independent grading of their
-work.
+tier. Select Surveyor for the explicitly commissioned librarian fidelity
+acceptance below, when pivotal uncertainty on a credible route threatens
+substantial wasted effort, or when an independently justified tier/grade task is
+explicitly commissioned. Reuse, gap closure, and completion do not trigger it. A
+worker that meets the criterion notifies its parent through the commissioned
+channel when the case newly arises; [[operations]] explains how the parent
+handles that notice. Focused examination, a tier audit, and grading retain their
+different contracts under [[verification]]. A reviewer never grades its own
+report, and an author cannot supply the independent grading of their work.
+Librarian's explicitly commissioned statement-fidelity acceptance checks the
+extraction against its primary source; it does not turn ordinary reuse into a
+review trigger or claim whole-proof verification.
 
 ## Routing
 
@@ -98,7 +113,11 @@ iteration, separate from Astra's Codex session. Shipwright and engineer run
 CHALLENGE as Astra in a fresh thread with a short reading list. The surveyor is
 Astra by default; the whole-node Fable surveyor described in [[verification]] is
 the one sanctioned agent override, and no mixed station takes a node `--agent`
-override. A bounded node may lower its Astra steps with `--effort=high`. Confirm
+override. Librarian uses a continuous Codex/Astra session with explicit
+`effort: high` on every step, over the same max node preset. A bounded node may
+lower its unpinned Astra steps with `--effort=high`; librarian's step pins stay
+high. Its separate focused Surveyor uses Astra at max. A parent may commission
+Fable only for a concrete unresolved dispute in that librarian handoff. Confirm
 the served route before attributing a result to a model.
 
 ## Postures
@@ -122,11 +141,17 @@ keep-when test answered from the commission alone:
   of eligible returns under [[operations]]; PREPARE may take in already-settled
   committed returns under the same procedure.
 
-Every station keeps PREPARE, WORK, and COMMIT. Surveyor has only those steps:
-WORK owns examination design, the complete commissioned report, and keeper
-evidence within its frozen read set. PLAN advice and ordinary intake alone do
-not require RESOLVE. Independent examination remains a separately justified
-commission under [[verification]].
+Admiral, scout, crew, surveyor, shipwright, and engineer keep PREPARE, WORK, and
+COMMIT. Surveyor has only those steps: WORK owns examination design, the
+complete commissioned report, and keeper evidence within its frozen read set.
+PLAN advice and ordinary intake alone do not require RESOLVE. Independent
+examination remains a separately justified commission under [[verification]].
+
+Librarian instead keeps PREPARE, INVENTORY, EXTRACT, INTEGRATE, and COMMIT, with
+no optional modules. Its INTEGRATE owns source integration and candidate
+preparation; COMMIT freezes the final checked bytes. The child-return keep-when
+test above does not apply to librarian. INVENTORY includes permitted
+acquisition, and all three substantive steps use `work_timeout`.
 
 A retained module still costs an invocation even when its useful answer is
 brief. [[templates]] explains the one-home rule and context handoffs;

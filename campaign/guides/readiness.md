@@ -56,15 +56,20 @@ accepted harness environment; corpus wiki commands use the target's uv
 environment instead. A `--fractal-source` selection neither installs the
 required dependencies nor selects a different interpreter.
 
-The helper renders the six supersets, documented recipes and selected cut
+The helper renders the seven station chains, documented recipes and selected cut
 interactions through real node initialization and dispatch, stopping at the
 provider boundary. Its checks cover routes, efforts, detachment, configuration,
 default and overridden node/work ceilings, setup and validation hooks,
 reading-path existence, pin refusals, and reviewer channel/descendant
 restrictions. It checks CHALLENGE/RESOLVE pairing, ATTACK without that pair or
 PLAN, documented child caps, an unused values-file input overridden by `--set`,
-and both surveyor owner routes. Surveyor's three-core chain has no exclusion
-list. It creates a fresh receipt directory and refuses optimized Python
+and both surveyor owner routes. Surveyor's three-core chain and librarian's
+five-core chain have no exclusion list. Librarian checks include its complete
+ordered INVENTORY/EXTRACT/INTEGRATE core, refusal of core exclusions, explicit
+high effort on all five steps, continuous Codex/Astra routing, and three work
+ceilings for a 22h default sum. Max and high node-effort cases must both
+dispatch librarian steps at high; the separate default Astra Surveyor stays at
+max. It creates a fresh receipt directory and refuses optimized Python
 execution, which would disable its assertions. No model is called. Cost-capped
 Codex recipes need model rates in Fractal's global pricing cache; the receipt
 records the cache it read. Hook and setup cases use controlled uv recorders, not
@@ -81,18 +86,24 @@ changes to those APIs may require updating the helper before accepting a result.
 
 Read the surviving steps against the commission as well: rendering cannot
 establish that a removed producer's useful duties survive or that a model will
-perform them. Check that every core is PREPARE, WORK, COMMIT, that all mandatory
-ordinary product duties remain in WORK, and that the short research presets
-retain their distinct product defaults. Inspect instruction and environment
-revisions separately from a surveyor's subject pin, including its frozen-read,
-isolation, permitted-hook, and private-handoff exceptions to generic procedures.
-After a source inventory change or renumbering, initialize a fresh node; reseed
-can leave obsolete same-width filenames active. Match distinct changed runtime
-behavior to real engine tests: within-lap sessions and next-lap reset,
-failure/timeout tails, force-save and recovery, child-state visibility, and
-final returns after the last intake point. Reuse adequate engine tests. Scripted
-providers can exercise transitions, but cannot certify mathematical judgment,
-adoption or an honest pending handoff.
+perform them. Check the six PREPARE/WORK/COMMIT cores and that their mandatory
+ordinary product duties remain in WORK; the short research presets retain their
+distinct product defaults. Librarian instead keeps PREPARE, INVENTORY, EXTRACT,
+INTEGRATE, COMMIT: acquisition belongs to INVENTORY; source integration and
+candidate preparation remain mandatory in INTEGRATE without child returns;
+COMMIT freezes the final checked bytes. Check that its charter permits no
+delegation and leaves focused fidelity review to a separate parent-commissioned
+Surveyor/Astra max assignment, with bounded repair and recheck before parent
+intake. Inspect instruction and environment revisions separately from a
+surveyor's subject pin, including its frozen-read, isolation, permitted-hook,
+and private-handoff exceptions to generic procedures. After a source inventory
+change or renumbering, initialize a fresh node; reseed can leave obsolete
+same-width filenames active. Match distinct changed runtime behavior to real
+engine tests: within-lap sessions and next-lap reset, failure/timeout tails,
+force-save and recovery, child-state visibility, and final returns after the
+last intake point. Reuse adequate engine tests. Scripted providers can exercise
+transitions, but cannot certify mathematical judgment, adoption or an honest
+pending handoff.
 
 Tests that replace HOME need a runtime tree outside the real home's global wiki
 configuration ancestry. Also test initialization in the intended operational
@@ -126,15 +137,16 @@ wrapper:
 bash campaign/stations/crew/scripts/validate.sh
 ```
 
-The wrapper runs `uv run --no-sync collatz gate --lean --strict` with the target
-root first on `PYTHONPATH`. It checks the full Lean build, axiom audit and
-refusal self-test stamp freshness. Verify real uv invocation and failure
-propagation; a recorder receipt does not cover these checks. Then a prose-only
-conditional node gate should visibly skip unchanged, previously validated Lean
-inputs while running the other checks. Missing, invalid or mismatched receipts
-must not grant that skip. Input changes during Lean validation must fail and
-leave no new receipt. Parent merge validation remains full; check the actual
-final bytes after hooks.
+The wrapper runs `uv run --no-sync collatz gate --lean --strict` with exactly
+the target root on `PYTHONPATH` and cleared project selectors under
+[[commissioning]]. It checks the full Lean build, axiom audit and refusal
+self-test stamp freshness. Verify real uv invocation and failure propagation; a
+recorder receipt does not cover these checks. Then a prose-only conditional node
+gate should visibly skip unchanged, previously validated Lean inputs while
+running the other checks. Missing, invalid or mismatched receipts must not grant
+that skip. Input changes during Lean validation must fail and leave no new
+receipt. Parent merge validation remains full; check the actual final bytes
+after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
 `uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three
@@ -170,6 +182,22 @@ Two focused cases exercise the WORK-owned duties:
   focused report, and exact keeper code/input custody within its commissioned
   private handoff. The report grades nothing and awards no tier. The pin does
   not choose checkout HEAD; see [[verification]] for the review boundary.
+
+A bounded librarian case uses an exact disposable primary source and assigned
+results, including a source hypothesis that an overbroad extraction would lose.
+Observe inventory and permitted acquisition handling, clause-by-clause
+extraction, one canonical result page, source version and page provenance,
+scoped read status, consumer links, and the frozen candidate. Its INTEGRATE must
+prepare the complete candidate with no children; COMMIT must freeze the checked
+bytes after any hook rewrites. Confirm every author step actually runs at high
+in the continuous Codex/Astra session. The parent commissions the separate
+frozen Surveyor/Astra max focused statement-fidelity pass, handles any bounded
+repair and recheck against the changed subject, and compares the final intake
+bytes with the accepted coverage. Include a missing-access or ambiguous source
+case only when exercising that boundary; a precise blocked handoff must not
+claim checked coverage. This case certifies neither a source proof nor a claim
+tier. Its full handoff contract is in
+[[commissioning#librarian-fidelity-handoff|commissioning]].
 
 Use the exact source and composition named in each private receipt. A receipt
 directly covers only the source revision and composition it names. Assess a

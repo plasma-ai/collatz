@@ -13,7 +13,9 @@ for tool in git uv lake; do
 done
 WORKTREE_DIR="$(git rev-parse --show-toplevel)"
 cd "$WORKTREE_DIR"
-export PYTHONPATH="$WORKTREE_DIR${PYTHONPATH:+:$PYTHONPATH}"
+# Native launchers can inherit another worktree's project environment.
+unset VIRTUAL_ENV UV_PROJECT UV_PROJECT_ENVIRONMENT UV_WORKING_DIR UV_NO_PROJECT
+export PYTHONPATH="$WORKTREE_DIR"
 for agent in $(grep -h '^agent:' "$SCRIPT_DIR"/../steps/*.md 2>/dev/null | awk '{print $2}' | sort -u); do
     command -v "$agent" >/dev/null || {
         echo "Missing step agent: $agent" >&2

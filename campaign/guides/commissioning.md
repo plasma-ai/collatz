@@ -19,11 +19,12 @@ use an [[stations|admiral]] when ownership of a combined program decision and
 its interfaces is the useful product. This guide commissions no work and
 supplies no budget.
 
-Choose among admiral, scout, crew, surveyor, shipwright, and engineer by the
-commissioned product. Crew and scout can use early Lean and computation;
+Choose among admiral, scout, crew, surveyor, shipwright, engineer, and librarian
+by the commissioned product. Crew and scout can use early Lean and computation;
 shipwright owns dedicated formalization of independently examined mathematics,
-and engineer owns a specified computational product or execution. Their separate
-recipes do not require splitting one useful assignment across nodes. Use the
+engineer owns a specified computational product or execution, and librarian owns
+source holdings, digests, and canonical extraction. Their separate recipes do
+not require splitting one useful assignment across nodes. Use the
 [station contracts](../stations/README.md) for the input contract and routing;
 each station README carries its step table and worked recipes.
 
@@ -87,21 +88,26 @@ Every station keeps its core steps; each optional module has a keep-when test
 answered from the commission alone and an exact exclusion flag. The procedure:
 
 1. Choose the station by its product with [[stations]].
-2. Start from PREPARE, WORK, COMMIT in every station. Surveyor has no optional
-   modules. WORK owns the full ordinary product, including construction,
-   interpretation, required fidelity and execution checks, and reporting.
+2. Start from PREPARE, WORK, COMMIT in admiral, scout, crew, surveyor,
+   shipwright, and engineer. WORK owns their full ordinary product, including
+   construction, interpretation, required fidelity and execution checks, and
+   reporting. Librarian instead keeps PREPARE, INVENTORY, EXTRACT, INTEGRATE,
+   COMMIT. Surveyor and librarian have no optional modules; librarian also has
+   no delegation.
 3. For each optional module of that station in the table below, answer its
    keep-when test. Append the module's `--exclude=` flag for every module
    dropped; a kept module needs no flag. Keep CHALLENGE and RESOLVE together or
    exclude both; no other module alone requires RESOLVE.
 4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on WORK,
-   INTEGRATE, RESOLVE, and crew's ATTACK is wrong for the commission. The node
-   `step_timeout` defaults to 2h; the actual `--step-timeout` override bounds
-   the other steps.
-5. For a bounded node, add `--effort=high`; it lowers the Astra steps only and
-   leaves the Fable pins alone. Never pass `--agent` to a mixed station, and use
-   `--model` only for an Astra variant. The whole-node Fable surveyor in
-   [[verification]] is the one exception.
+   INTEGRATE, RESOLVE, crew's ATTACK, and librarian's INVENTORY and EXTRACT is
+   wrong for the commission. The node `step_timeout` defaults to 2h; the actual
+   `--step-timeout` override bounds the other steps.
+5. For a bounded node, add `--effort=high`; it lowers unpinned Astra steps and
+   leaves the Fable pins alone. Every librarian step explicitly pins high, so a
+   max or high node effort leaves those steps at high. Keep librarian on
+   Codex/Astra. Never pass `--agent` to a mixed station, and use `--model` only
+   for an Astra variant. The whole-node Fable surveyor in [[verification]] is
+   the one exception.
 6. Render without starting, then check the deployed `steps/` inventory against
    the composition and run `fractal node diff`.
 
@@ -139,22 +145,79 @@ supplies a reviewable instrument and bounded checks, and RESOLVE owns the
 deferred full authorized execution once warranted; for an output-dependent
 concern, WORK executes first.
 
-INTEGRATE follows WORK at the work ceiling and owns composition and affected
-checks of its eligible returns, including invalidated production execution.
-[[operations]] owns its start-of-step selection, empty-window behavior, and
-late-return disposition. PREPARE may take in already-settled committed child
-returns under the same procedure. A later child grant invalidates a composition
-without INTEGRATE.
+In the mixed stations, INTEGRATE follows WORK at the work ceiling and owns
+composition and affected checks of its eligible returns, including invalidated
+production execution. [[operations]] owns its start-of-step selection,
+empty-window behavior, and late-return disposition. PREPARE may take in
+already-settled committed child returns under the same procedure. A later child
+grant invalidates a composition without INTEGRATE. Librarian's core INTEGRATE
+follows EXTRACT and always owns source integration and candidate preparation; it
+cannot be dropped for an empty child-return window. COMMIT freezes the final
+checked candidate.
 
 Each station README turns common commission shapes into named recipes with
 complete literal exclusion lists and, when needed, actual child resource flags.
 A composition outside those recipes still works because the core owns the
 ordinary duties; check the optional dependencies before deployment. Excluding a
 step does not erase an unresolved finding it raised in an earlier iteration. At
-the 6h work and 2h node defaults, the core ceiling sum is 10h in every station.
+the 6h work and 2h node defaults, each PREPARE/WORK/COMMIT core sums to 10h.
 Full admiral, scout, engineer, and shipwright chains sum to 26h, crew to 32h,
-and surveyor to 10h. These are possible sums, not expected runtimes; run and
-iteration limits still cap every step.
+and surveyor to 10h. Librarian's five-step core sums to 22h: INVENTORY, EXTRACT,
+and INTEGRATE at 6h, and PREPARE and COMMIT at 2h. These are possible sums, not
+expected runtimes; run and iteration limits still cap every step.
+
+## Librarian fidelity handoff
+
+A librarian commission names the source scope, reachable primary texts and
+existing records, permitted acquisition and redistribution, intended corpus
+uses, authored surfaces, and completion condition. Follow the
+[library holding policy](../../collatz/library/_index.md) and
+[corpus read-status rules](../../wiki/anatomy.md#library-cards). Acquisition is
+part of INVENTORY and stays within that authority. Missing or inaccessible
+primary text is a named limitation; a catalog entry or private copy does not
+establish a held source or a checked statement.
+
+The five core steps produce one reviewable extraction candidate. Preserve exact
+source identity, edition or version, provenance and source bytes where
+permitted; check provenance-grade locations against the source's page images.
+Keep original result labels and one canonical page per extracted result. Read
+status names the statements actually inspected and their depth; `claims checked`
+does not mean `proof verified`. INTEGRATE reconciles source digests, canonical
+results, consuming links, and prospective applications, performs author checks,
+and prepares the handoff. COMMIT freezes the candidate and its required primary
+inputs for the parent after final checks and any hook rewrites. Operational
+manifests and handoff records stay private; retained source and mathematical
+evidence must be reconstructible from the corpus.
+
+Before accepting that candidate as a fidelity-checked extraction, the parent
+commissions the existing Surveyor separately on Codex/Astra at max, using
+[[verification]]'s frozen-subject, fresh-context, blind, sealed, and exact-read
+boundaries. The commission asks whether the extracted statements, hypotheses,
+quantifiers, constants, conventions, locations, and claimed read coverage match
+the identified primary source. It also includes any candidate application text
+whose presentation could imply stronger source support. This is a focused
+statement-fidelity pass with explicit limits, not a whole-proof or tier audit.
+It is a separate isolated assignment, never a named step in the librarian's
+authoring loop; a detached step alone would not establish independence. Before
+dispatch, name the repository-relative durable home of each independent
+source-fidelity record and the exact subjects and necessary inputs it will
+retain; an operational handoff path is not the corpus evidence citation.
+
+The parent reads the report and commissions bounded author repair for concrete
+findings. Recheck changed claim-bearing material against a newly frozen
+candidate under an explicit scope and the applicable independence rules; an
+earlier report does not cover later corrections. If an explicitly commissioned
+follow-up reads the prior findings, disclose that exposure and limit its
+standing accordingly. The parent then reconciles the findings with the actual
+intake bytes, retains each independent source-fidelity record and its exact
+subject in the named durable home, and links that record from the source
+digest's or result page's read status with its actual scope, version, and
+limitations. It then runs the normal destination checks. Remaining disputes or
+unavailable inputs stay explicit rather than inheriting checked status. This
+acceptance contract grants no tier, full-proof verification, or automatic audit
+trigger for ordinary reuse. Fable is reserved for a parent commission on a
+concrete unresolved dispute; librarian has no Fable step and never delegates its
+review.
 
 ## Check the environment
 
@@ -198,17 +261,23 @@ named by a deployed step, then runs that sync. A retained Fable module requires
 `tools` command. The Python package remains `tools`, and its console command is
 `collatz`.
 
-The scripts enter the target worktree and use
-`export PYTHONPATH="$WORKTREE_DIR${PYTHONPATH:+:$PYTHONPATH}"` to put its root
-first while preserving other entries. Remove legacy worktree `tools/` entries:
-flat `tools/typing.py` could shadow stdlib `typing` even later in that path.
-Confirm `sys.prefix` names the target's `.venv`, `tools.__file__` resolves to
-its `tools/__init__.py`, and `typing` comes from the standard library. Resolve
-ambient `UV_PROJECT`, `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`,
-`UV_NO_PROJECT`, or `--active` selections that redirect execution; changing
-directory alone does not establish the selected environment. Mathematical
-checks, including frozen extractions, must import their commissioned tree rather
-than another checkout.
+Invoke the scripts from the actual target worktree. They resolve that Git root,
+clear `VIRTUAL_ENV`, `UV_PROJECT`, `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`,
+and `UV_NO_PROJECT`, and set `PYTHONPATH` to exactly the root before invoking
+uv. This removes inherited project selection and legacy `tools/` entries that
+could shadow stdlib `typing`. Authentication and native runtime variables remain
+unchanged. Native launchers can restore a common repository's environment after
+an operator sanitizes it, so setup, lint, and validation each enforce this at
+their own uv boundary; `test.sh` delegates to lint.
+
+Apply the same target-root selection to manual and model-issued project
+commands. Do not pass `--active` or flags selecting another project, directory,
+interpreter, or isolated environment. Confirm `sys.prefix` names the target's
+`.venv`, `tools.__file__` resolves to its `tools/__init__.py`, and `typing`
+comes from the standard library. Check the actual launch path: changing cwd or
+passing a synthetic environment test alone does not establish correct native
+inheritance. Mathematical checks, including frozen extractions, must import
+their commissioned tree rather than another checkout.
 
 Use `uv run --no-sync wiki` for `config`, `update`, and `lint`, with the
 appropriate `--path` from the target project root, as in
@@ -219,9 +288,9 @@ Python, not the Collatz project's `uv run`; [[readiness]] specifies the checks.
 
 Before a new campaign, run the baseline full battery with
 `bash campaign/stations/STATION/scripts/validate.sh` for any station
-(`uv run --no-sync collatz gate --lean --strict`; the six copies are identical).
-Inspect failures instead of sending each child to rediscover them. A gate that
-did no required work is not a successful baseline.
+(`uv run --no-sync collatz gate --lean --strict`; the seven copies are
+identical). Inspect failures instead of sending each child to rediscover them. A
+gate that did no required work is not a successful baseline.
 
 Lean cache preparation is separate from Python setup. Any validation requiring
 Lean, including an initial commit without a matching validated-tree receipt,
@@ -239,8 +308,10 @@ from the node preset; PLAN, crew ATTACK, and the research CHALLENGE pin Fable in
 their frontmatter and keep that route when the node model or effort is
 overridden. Fable steps share one Claude session within the iteration; Astra
 uses a separate Codex session. Shipwright and engineer CHALLENGE run as Astra in
-a fresh thread; the surveyor runs every step on the node route. Validate the
-deployed inventory rather than inferring this from a station name.
+a fresh thread; the surveyor runs every step on the node route. Librarian keeps
+all five steps in the continuous Codex session with explicit high effort; its
+separate Surveyor fidelity pass uses the max node route. Validate the deployed
+inventory rather than inferring this from a station name.
 
 Stations use native harness instructions plus the explicit reading named in
 their charters. Check that each agent can read the applicable documents from its
@@ -395,13 +466,14 @@ siblings disjoint authored surfaces and identify who reconciles shared
 mathematics. A parent remains responsible for the target, child supervision, and
 the integrated argument. It does not merely relay the mission downward.
 
-The default leaf has no descendant allowance. A parent may explicitly grant
-bounded autonomous probes, with their questions, allowances, output homes, and
-intake owner; the parent then keeps INTEGRATE. Reserve enough capacity to read
-and integrate returns before launching the next wave. A child that supplies an
-artifact its parent never reads has not completed useful delegation. Scout scope
-can end after a useful survey; every manager need not maintain a permanent
-scout.
+The default leaf has no descendant allowance. Librarian remains a leaf with no
+delegation; its parent commissions and supervises the separate fidelity pass.
+For the other author stations, a parent may explicitly grant bounded autonomous
+probes, with their questions, allowances, output homes, and intake owner; the
+parent then keeps INTEGRATE. Reserve enough capacity to read and integrate
+returns before launching the next wave. A child that supplies an artifact its
+parent never reads has not completed useful delegation. Scout scope can end
+after a useful survey; every manager need not maintain a permanent scout.
 
 Coordinate new claim IDs with maintainers before parallel allocation. Generated
 ledgers and wiki navigation are regenerated from merged sources. A frozen
