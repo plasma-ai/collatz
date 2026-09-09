@@ -38,7 +38,7 @@ checks warrant it.**
 ## The candidate (the transposed criterion)
 
 Zudilin's elementary construction for the Tschakaloff series
-`T_q(z) = Σ_{n≥0} z^n q^{−n(n−1)/2}` (arXiv collatz/0506086, read whole;
+`T_q(z) = Σ_{n≥0} z^n q^{−n(n−1)/2}` (arXiv math/0506086, read whole;
 its approximants are Tschakaloff 1919's and Bundschuh 1974's own) is
 completion-agnostic algebra: integer forms `Ĩ_n = B_n·T_q(z) − A_n`
 via the clearing at display (9), with only the SIZE estimates picking a
@@ -120,7 +120,7 @@ L34 ghost, and no direct horn use is possible or asserted.
 
 ## The transcription shelf (pins and debts)
 
-- **T1 (read whole, primary):** Zudilin, arXiv collatz/0506086 — the sole
+- **T1 (read whole, primary):** Zudilin, arXiv math/0506086 — the sole
   theorem (window `γ < γ₀ = (3−√5)/2`, i.e. `ω < φ`, with the
   quantitative measure), the Szász β = 0 attribution, and the
   provenance sentences tying the approximants to Tschakaloff 1919 and

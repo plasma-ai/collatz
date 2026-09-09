@@ -86,7 +86,7 @@ their own fence, now primary-source-corrected
 window correction]]): the previously recorded `B/A < 3/2` ceiling
 transcribes only the β = 0 (Szász 1915) slice of the q-difference
 measure — the construction's own optimized window is golden (`ω < φ`;
-Tschakaloff 1919, Bundschuh 1974, re-proved in Zudilin collatz/0506086),
+Tschakaloff 1919, Bundschuh 1974, re-proved in Zudilin math/0506086),
 and its 2-adic transposition puts (3, 2) INSIDE the window
 (`L3 < 144/89 < φ`, certificate `3^89 < 2^144`), so the window
 arithmetic does NOT shut this lane. What shuts it, and keeps it shut:

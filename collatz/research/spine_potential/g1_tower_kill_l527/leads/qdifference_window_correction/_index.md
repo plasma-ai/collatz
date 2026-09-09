@@ -39,7 +39,7 @@ certificate `2^3 < 3^2` says exactly: (3,2) fails an `ω < 3/2` window.
 
 ## The transcriptions
 
-- **Zudilin, collatz/0506086 (read whole).** Sole theorem: `T_q(z)`
+- **Zudilin, math/0506086 (read whole).** Sole theorem: `T_q(z)`
   irrational with an explicit measure for `γ < γ_0 = (3 − √5)/2` — i.e.
   `ω` up to `φ = 1.618...` — with the construction credited verbatim to
   Tschakaloff 1919 and Bundschuh 1974 (Satz 2). Section 3, verbatim: the

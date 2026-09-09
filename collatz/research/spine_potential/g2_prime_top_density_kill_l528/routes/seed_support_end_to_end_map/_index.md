@@ -419,7 +419,7 @@ reopening condition is the stated obstruction failing, never a re-walk.
   multiply-by-3/2-with-carries map satisfy a 2-adic window condition
   forever; I.3's cylinder rigidity is the at-most-one-per-interval
   countability in that setting. The oscillation results
-  (Flatto–Lagarias–Poonen genre) do not transfer pointwise — the staircase
+  (Flatto–Lagarias–Pollington genre) do not transfer pointwise — the staircase
   is one lacunary path with ratios in {9/8, 27/16}, lacunary
   equidistribution is a.e. (the enemy is exactly the exceptional point),
   and x2x3 rigidity needs the full semigroup. All external attributions

@@ -18,7 +18,10 @@ Sources in this subject are catalogued individually:
 - [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|bugeaud_corvaja_zannier_2003_gcd_upper_bound]]
 - [[library/corvaja_zannier_2005_height_sunit_points/_index|corvaja_zannier_2005_height_sunit_points]]
 - [[library/stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer]]
+- [[library/evertse_1984_sums_of_s_units/_index|evertse_1984_sums_of_s_units]]
+- [[library/evertse_gyory_1988_weighted_unit_equations/_index|evertse_gyory_1988_weighted_unit_equations]]
 - [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group]]
+- [[library/evertse_2004_multiplicative_group_subspaces/_index|evertse_2004_multiplicative_group_subspaces]]
 - [[library/levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups]]
 
 ## Effective short equations and prime-power sums
