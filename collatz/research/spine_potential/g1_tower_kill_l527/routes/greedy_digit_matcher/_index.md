@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded). Owner: the L527
-front. Value concentrates on the LINGERING face, where floors stall and
+**Status: open route (tier 0 throughout, author-recorded). Value
+concentrates on the LINGERING face, where floors stall and
 nothing else counts realizers; the fast face is already floor-killed
 entropy-blind.**
 

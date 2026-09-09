@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T05:20:38Z
 ---
 
 # theory/g1_tower/L592_moving_threshold_bridge_height/evidence/height_recursion_law
@@ -17,11 +17,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L592_moving_threshold_bridge_height/evidence/height_recursion_law/main.py|main.py]]: ...
 
-[[theory/g1_tower/L592_moving_threshold_bridge_height/evidence/height_recursion_law/results.json|results.json]]: ...
-
 ***
 
-`main.py` uses standard-library/_index.md exact integers and `fractions.Fraction`
+`main.py` uses Python's exact integers and `fractions.Fraction`
 only in every mathematical decision.  It checks (H-REC), (H-DROP),
 (2.5), (2.6), the standing per-window budgets, and the bridge identity
 on every consecutive-pd window pair and every \(J\le4\) stretch of the
@@ -35,4 +33,5 @@ five planted mutations to fire.  From this directory:
 python3 main.py
 ```
 
-The driver writes `results.json` beside itself.
+The driver writes disposable `output/results.json` beside itself (zero
+evidentiary weight; regenerated on every run).

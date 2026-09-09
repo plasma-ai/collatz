@@ -11,7 +11,7 @@ point arithmetic is used.  The committed manifest (assets/SHA256SUMS) is
 always checked against the page's pins; byte verification of the frozen
 source PDFs additionally runs when --frozen names a directory holding them
 (they ride the mint packet until shelf placement).  --output defaults to
-results.json beside this file.
+output/results.json beside this file (disposable, regenerated on every run).
 """
 
 from __future__ import annotations
@@ -111,7 +111,7 @@ def main() -> int:
                         help="directory holding the frozen source PDFs")
     parser.add_argument("--output", type=Path, default=None)
     args = parser.parse_args()
-    out_path = args.output or Path(__file__).with_name("results.json")
+    out_path = args.output or Path(__file__).with_name("output") / "results.json"
 
     checks: dict[str, bool] = {}
     details: dict[str, object] = {}

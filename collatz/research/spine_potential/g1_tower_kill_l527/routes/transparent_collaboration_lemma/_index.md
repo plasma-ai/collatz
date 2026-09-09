@@ -21,9 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded). Owner: the
-exit-law species (g1 consumes via the root's routing of the census
-package).**
+**Status: open route (tier 0 throughout, author-recorded). This route
+belongs to the exit-law species (g1 consumes through the census
+package's routing).**
 
 ## The lemma (candidate)
 

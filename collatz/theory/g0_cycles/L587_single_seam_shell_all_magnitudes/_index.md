@@ -269,4 +269,4 @@ the twin/loophole fixtures).
    letter-invalid, so the claim's value is the formal shell and the repricing
    of the area ladder. The live shell frontier is the r = 2 straddle class
    (see the s_unit_ascent_path map's leads); pose there, not here.
-2. The audit above, when the verify channel prices it into a docket.
+2. The audit above remains owed.

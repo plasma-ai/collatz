@@ -208,8 +208,7 @@ verification of the card as filed remains owed.
 
 - [x] Statement, proof on the card, and runnable evidence minted from
   the source lead.
-- [ ] Independent fresh-context adversarial verification (the pooled
-  docket).
+- [ ] Independent fresh-context adversarial verification.
 - [ ] Red-capable checker for the 2-adic face order and the two-level
   boundary extrema (the replacement proof's structural legs).
 - [ ] The CONSEQUENCE's R2 dependency standing (regrouping direction

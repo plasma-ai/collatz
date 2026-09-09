@@ -256,7 +256,7 @@ Independent fresh-context adversarial verification is owed.
 - [x] Statement and runnable evidence recorded from the derivation package
   (which keeps the VW-conditional families and the full derivation).
 - [ ] Independent fresh-context adversarial verification of the
-  package (the pooled docket).
+  package.
 - [ ] Close the unsplit (Bang) joint of Theorem C — prove it or wall
   it; the split-only classification is safe regardless.
 - [ ] Outstanding repairs: a pooled independent adversarial verification

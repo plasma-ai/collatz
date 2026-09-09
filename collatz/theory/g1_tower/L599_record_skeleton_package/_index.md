@@ -204,6 +204,5 @@ chain with zero gaps; nothing here promotes.
 
 **Next:**
 
-1. Re-verification of the repaired statement (the next pooled
-   docket).
+1. Re-verification of the repaired statement.
 2. The import-foundation verifications as the pooled docket lands.

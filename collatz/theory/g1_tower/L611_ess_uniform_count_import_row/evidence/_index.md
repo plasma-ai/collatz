@@ -32,4 +32,5 @@ The driver uses only the Python standard library and exact integer or
 `fractions.Fraction` arithmetic.  It does not prove the imported
 theorems.  It always checks the manifest and the tracked ESS source;
 `--frozen` verifies all three source files.  `--output` changes the
-destination, which otherwise defaults beside the driver.
+destination, which otherwise defaults to `output/results.json` under
+the driver's directory.

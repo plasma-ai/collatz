@@ -147,8 +147,7 @@ stays 0.
 - [x] Independent fresh-context adversarial pass (run at the pin above;
   the construction survived whole; the class-wide wall clause refuted by
   the recorded counterfamily and narrowed in place).
-- [ ] Re-verification of the repaired statement (the pooled verify
-  docket).
+- [ ] Re-verification of the repaired statement.
 
 **Next:**
 

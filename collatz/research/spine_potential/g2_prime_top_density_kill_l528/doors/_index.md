@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-09T05:55:00Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -30,10 +30,10 @@ pointwise gap, and the funnel are one object, so one repulsion
 increment advances three programs at once. The hardest and the
 highest-leverage single step on the front.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass/_index|div_ks_mass/]]: Open door (rank 1, DIV face): the KS-mass closing composite is
-kill(S)'s single remaining object -- landing it closes the DIV
-face on all divergent orbits, and through the exact
-factorization the same closure also closes the kill(FD) cell.
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass/_index|div_ks_mass/]]: Dormant door (DIV face): superseded by the recorded tame-face
+exclusion from L683 (tier 2) with L325(e) (tier 1). L565's
+conditional KS-mass route retains separate non-ledger obligations;
+its L651-based financing retirement remains tier-0 working advice.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/mod2_parity_program/_index|mod2_parity_program/]]: Open door, the mod-2/parity program: force the parity event on the
 residual enemy class — the mod-8 branch criterion (GAP A) or the
@@ -88,10 +88,12 @@ kill proved beneath it.
 
 The proposed ranking is read through the working
 decomposition G2' <=> kill(DIV) AND kill(CARRY) (working advice,
-not a theorem -- the g2 chapter carries the honest gap). The DIV
-door is the nearest to a single closing result; the CARRY door is
-a target map; the center gate is the one object whose increment
-advances multiple faces; the splice is the independent lane that
+not a theorem -- the g2 chapter carries the honest gap). The
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528 roadmap]]
+records the DIV door as superseded by L683 + L325(e) and ranks the
+CARRY target map first; L528 remains open. The center gate is the one
+object whose increment advances multiple faces; the splice is the
+independent lane that
 would close the G2'-Z sentence. Beside the ranked routes: two
 dormant backlog doors hold the front's unexplored approaches,
 assessed in a systematic ideation sweep and never pushed past

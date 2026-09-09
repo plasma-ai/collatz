@@ -24,3 +24,8 @@ rederive_154_1_witnesses.py: dynamics-first witness re-derivation.
 All exit 0 from this location.
 
 ***
+
+This directory gathers carry-spectrum calculations, exact witnesses, and
+independent verification dossiers shared by the no-nontrivial-cycle claim and
+related reductions. The `carry_spectrum_order_gaps/` child contains the probes
+and witness re-derivation described above.

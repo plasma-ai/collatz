@@ -273,8 +273,8 @@ None yet.
 
 - [x] Statement, proof on the card, and runnable evidence with three
   firing mutation controls.
-- [ ] Independent fresh-context adversarial verification (the pooled
-  docket), jointly with L604. The first independent cycle discharged
+- [ ] Independent fresh-context adversarial verification, jointly with
+  L604. The first independent cycle discharged
   refuted-as-stated on the EVIDENCE surface plus the batch rule: the
   exact subcritical predicate accepts forced-false decisions at two
   pairs, the checker never independently recomputes the suffix-max

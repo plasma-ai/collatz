@@ -189,8 +189,7 @@ docket.
 
 **Next:**
 
-1. The pooled verify pass (with L578, L579, and the repaired L428).
-2. The scout's primary-source pass on the assembled reduction.
+1. Primary-source review of the assembled reduction.
 
 ## Research
 

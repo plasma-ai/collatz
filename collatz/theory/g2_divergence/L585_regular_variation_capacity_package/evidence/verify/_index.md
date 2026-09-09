@@ -36,3 +36,10 @@ mechanically specialized shared driver `main.py`.  Third-party pins are in
 record for the pass that covered clauses 2a--2d.
 `grading_contract_check.py` is its mechanical checker; its rerun command is
 inside the record.
+
+The shared [report.md](report.md)'s Lot 1 subject is preserved verbatim in
+[L586's frozen obstruction_draft.md](../../../../wall/foundations/L586_recorded_transport_pair_form/evidence/verify/assets/frozen_subject/obstruction_draft.md);
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/_index|L586's verification index records its source provenance and unrecovered scratch-check limitation]].
+This archive concerns the D1–D3 component verdicts. L585's tier-1 warrant
+rests on Lot 2 clauses 2a–2d, as recorded in
+[verification_record.md](../../verification_record.md).

@@ -36,8 +36,7 @@ lemma has survived one fresh-context adversarial walk — every component
 independently re-derived, no component refuted; exact-arithmetic checks:
 all 16,382 words of length ≤ 13 at every position, 4,132 integer seeds to
 300 bits with both N_0 off-by-ones refuted on every seed, 8,191 prefixes'
-tracked continuations, six-way mutation controls all caught). Owner: the
-L527 front — the mint decision is the front's.**
+tracked continuations, six-way mutation controls all caught).**
 
 ## The dictionary (candidate lemma)
 
@@ -114,8 +113,8 @@ demand must run through the bit-level alignment cost, never through size.
    EXECUTED once (status block above; walk survived whole, one repair: the
    identification note now on this page; riders: `N_0` is the least
    TAIL-ONSET index, tracking non-monotone below it, witness `M = 2^k`;
-   `M = 0` corner excluded from the formula). Mint decision the front's;
-   evidence owed at mint: port the walk's checks to `evidence/main.py`
+   `M = 0` corner excluded from the formula).
+   Evidence owed at mint: port the walk's checks to `evidence/main.py`
    grade with mutation controls.
 2. The Strassmann companion: the exit-law single-block increment (the
    affine scalar channel is machine-confirmed — 8,176 parity/target cases

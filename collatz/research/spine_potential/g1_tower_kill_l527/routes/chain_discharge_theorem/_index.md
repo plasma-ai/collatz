@@ -28,9 +28,8 @@ rebuild from the entries alone reproduced the statement, exponent, and case
 split; all four boundary repairs held; no fifth repair needed; new
 adversarial schedules targeting the constant from below (minimal-violation
 margins, seed-1 launch, 160-zero dives, under-threshold mixed clusters)
-plus 2,983 fuzz chains found no case-split escapee — stronger wording
-remains the owner's call, never this route's). Owner: g1 — posed as a
-corollary beside
+plus 2,983 fuzz chains found no case-split escapee). These checks do not
+strengthen the recorded standing. Posed as a corollary beside
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]'s
 virtual LOCK criterion.**
 
@@ -89,9 +88,9 @@ Independent fresh-context verification of the repaired chain argument —
 EXECUTED once (status block above; the audit surface — chain-step
 exactness, the clock bound, the case split, the four boundary repairs —
 all held). Then mint as a corollary beside surplus_demand_law's virtual
-LOCK with the note on
-[[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]]'s card as the owner's owed
-action (tier read live at filing: L687 proved 0). Two sharpenings for the
+LOCK with a note owed on
+[[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]]'s card
+(tier read live at filing: L687 proved 0). Two sharpenings for the
 mint (improvements, not repairs): (s1) `nu = 0 ⟹ w = 0^∞` has a two-line
 elementary proof — if `w` has its first one at position `p`, the carry
 recursion gives `v2(C_N) = p` for all `N > p`, hence `v2(nu) = p < ∞`; the

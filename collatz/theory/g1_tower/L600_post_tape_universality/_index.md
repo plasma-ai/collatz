@@ -310,5 +310,4 @@ construction is published in substance).
 
 **Next:**
 
-1. Re-verification of the repaired statement (the next pooled
-   docket).
+1. Re-verification of the repaired statement.

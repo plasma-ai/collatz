@@ -301,7 +301,7 @@ def main() -> int:
     parser.add_argument("--output", type=Path)
     parser.add_argument("--quick", action="store_true")
     args = parser.parse_args()
-    output = args.output or Path(__file__).with_name("results.json")
+    output = args.output or Path(__file__).with_name("output") / "results.json"
 
     checks: dict[str, bool] = {}
     details: dict[str, object] = {}

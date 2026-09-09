@@ -211,8 +211,8 @@ only, stated against those contacts; the sweep's report of record is
   lower bounds on it (the linear-forms import row), never through
   off-fiber selection.
 - [x] Steiner / Simons–de Weger / "S-unit equations applied to 3x+1"
-  primary-source novelty pass (scout docket) (delivered: the 19.3
-  divergent-side verdict; contacts named in the novelty block).
+  primary-source novelty pass (delivered: the 19.3 divergent-side
+  verdict; contacts named in the novelty block).
 
 **Next:**
 

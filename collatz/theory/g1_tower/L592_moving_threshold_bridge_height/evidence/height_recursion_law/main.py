@@ -19,7 +19,7 @@ Checks, in order:
   7. the max-height countermodel family is capped by (H-REC)
   8. four planted mutations, each of which must fire
 
-Run:  python3 main.py
+Run:  python3 main.py   (writes disposable output/results.json beside this file)
 """
 
 from __future__ import annotations
@@ -395,7 +395,9 @@ def main() -> int:
                "u1_threshold_rows": u1_rows, "height_caps": cap_rows,
                "clearance_indexed_rows": q_rows,
                "C_M_lower_bound": str(cm)}
-    Path(__file__).with_name("results.json").write_text(
+    out_path = Path(__file__).with_name("output") / "results.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(
         json.dumps(payload, indent=2, sort_keys=True, default=str) + "\n")
 
     for name, good in sorted(checks.items()):

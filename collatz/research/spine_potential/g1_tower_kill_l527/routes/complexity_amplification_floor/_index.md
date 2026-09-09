@@ -23,9 +23,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open route, reformulation entry (tier 0 throughout,
-author-recorded). Owner: the L527 front or the diophantine seat (shares
-the subspace engine with
-[[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|sunit_alignment_bridge]]).**
+author-recorded). This route shares the subspace engine with
+[[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|sunit_alignment_bridge]].**
 
 ## The reformulation (implication direction: STRONGER)
 

@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded). Owner: the
-L527 front; g1's clearance calculus is the schedule supplier.**
+**Status: open route (tier 0 throughout, author-recorded).
+The schedule is supplied by g1's clearance calculus.**
 
 ## The mechanism
 

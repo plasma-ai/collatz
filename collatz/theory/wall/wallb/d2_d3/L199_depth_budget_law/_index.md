@@ -203,8 +203,8 @@ adopted keeper legs and the graded report live at
   — existence of deep-ending horizon windows at unbounded scale, open in both
   directions; a proof would re-arm the jump directions sporadically against
   c = 1.
-- [ ] Area-manager whole-statement fidelity audit toward tier 2; the
-  card stands at tier 1 until then.
+- [ ] Whole-statement fidelity audit toward tier 2; the card stands at
+  tier 1 until then.
 
 **Next:**
 

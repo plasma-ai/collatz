@@ -27,8 +27,9 @@ Battery: odd seeds in [1, 3000); the saturation skeletons 2^N - 1, 2^N - 3,
 27, 703, 26623, 670617279.
 
 Standard library only, exact integers only, deterministic. A positional
-output path is accepted and defaults to ``results.json`` beside this
-script. Exit 0 iff every base check passes and every mutation is detected.
+output path is accepted and defaults to ``output/results.json`` relative to
+this script's directory. Exit 0 iff every base check passes and every mutation
+is detected.
 """
 
 from __future__ import annotations
@@ -252,13 +253,18 @@ def run() -> dict[str, object]:
 
 
 def main() -> int:
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).parent / "results.json"
+    out = (
+        Path(sys.argv[1])
+        if len(sys.argv) > 1
+        else Path(__file__).parent / "output" / "results.json"
+    )
     res = run()
     for name, n in sorted(res["fails"].items()):
         print(f"{'PASS' if n == 0 else 'FAIL'}  {name}  failures={n}")
     for name, hit in sorted(res["mutations_detected"].items()):
         print(f"{'PASS' if hit else 'FAIL'}  {name}_fires")
     print("work:", json.dumps(res["work"], sort_keys=True))
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(res, indent=2, sort_keys=True) + "\n")
     print("wrote", out)
     return 0 if res["ok"] else 1

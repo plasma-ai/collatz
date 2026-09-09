@@ -30,3 +30,8 @@ independent bare-spine and anchor-transport verification instruments.
 [[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/verify/harness/verify_l568.py|verify_l568.py]]: ...
 
 ***
+
+This harness collects independent exact checks of the L315 and L568 interfaces
+used by the bare-spine derivation, together with mutation probes and retained
+finite results. Its README describes the frozen input, finite coverage,
+negative controls, and invocation.

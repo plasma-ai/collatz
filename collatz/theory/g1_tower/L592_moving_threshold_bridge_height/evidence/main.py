@@ -13,7 +13,7 @@ contract (deterministic, exit 0 = green):
                                threshold collisions, five mutations.
 
 This driver's only job is to run every leg and fail if any fails.
-Expected runtime: a few minutes, dominated by the saturation skeletons.
+The saturation skeletons dominate the runtime.
 """
 
 from __future__ import annotations

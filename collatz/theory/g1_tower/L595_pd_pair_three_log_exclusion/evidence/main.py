@@ -88,7 +88,7 @@ def anchors_of(dep: list[int]) -> list[int]:
 def main() -> int:
     import os
     out_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
-        os.path.dirname(os.path.abspath(__file__)), "results.json")
+        os.path.dirname(os.path.abspath(__file__)), "output", "results.json")
     fails = {k: 0 for k in [
         "R0_canonical_witness", "L578a_pd_cap", "depth_step", "pair_ledger",
         "eps_bracket", "H_le_E", "X_tail", "E_budget", "tau_budget",
@@ -260,6 +260,7 @@ def main() -> int:
         "blocks": ESCAPE_BLOCKS, "ledger_failures": esc_fail,
         "bank_bits_first": bank_bits[0], "bank_bits_last": bank_bits[-1],
         "growth_visible": growth_visible}))
+    os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
     with open(out_path, "w") as fh:
         json.dump({"checks": checks, "controls": controls, "fails": fails,
                    "muts": muts, "work": work,

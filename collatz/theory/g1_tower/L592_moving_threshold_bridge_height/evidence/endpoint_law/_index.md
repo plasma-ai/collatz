@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-09T05:20:38Z
 ---
 
 # theory/g1_tower/L592_moving_threshold_bridge_height/evidence/endpoint_law
@@ -17,11 +17,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L592_moving_threshold_bridge_height/evidence/endpoint_law/main.py|main.py]]: ...
 
-[[theory/g1_tower/L592_moving_threshold_bridge_height/evidence/endpoint_law/results.json|results.json]]: ...
-
 ***
 
-`main.py` uses standard-library/_index.md exact integers only in every mathematical
+`main.py` uses Python's exact integers only in every mathematical
 decision.  It enumerates the required saturation skeletons
 \(2^N-1,2^N-3,2^N-5\) for \(2\le N\le200\), mutation controls, real
 finite orbit windows, abstract budget countermodels, both record-margin
@@ -33,9 +31,13 @@ From this directory:
 python3 main.py
 ```
 
-The driver reads the import row's (L591) evidence `results.json` for
-one presence-and-green check; `--import-results` overrides the default
-in-repo path.
+The driver re-runs the import row's (L591) `evidence/main.py` as a
+subprocess and gates on its exit code, so the row's own checks execute
+live on every run; nothing is read from a cached summary.
+`--import-driver` overrides the default in-repo path to that driver; its
+fresh results land in `output/import_row_results.json` beside this
+driver's own output.
 
 `--output` changes the output destination; by default the driver writes
-`results.json` beside itself.
+disposable `output/results.json` beside itself (zero evidentiary weight;
+regenerated on every run).

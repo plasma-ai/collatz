@@ -286,10 +286,10 @@ sweep (Steiner / Simons–de Weger docket) remains owed.
 - [ ] The open lead: whether a backward-tree-grade argument reaches this
   witness — the recorded BX mechanism (no preimages) is dismissed, the
   grade is not. The natural next probe against COROLLARY 1's scope.
-- [ ] Independent fresh-context adversarial verification (the standing
-  verify docket; this row composes at tier 0 until then).
+- [ ] Independent fresh-context adversarial verification (this row
+  composes at tier 0 until then).
 
 **Next:**
 
 1. The BX-grade probe on the witness (lead, not resolved here).
-2. Independent fresh-context verification (the standing verify docket).
+2. Independent fresh-context verification.

@@ -255,7 +255,7 @@ literature check alongside the standing flags on
   [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](b) (tier
   read live; ineffective) gives return-hop distance → ∞ per fixed
   (M, K); the open extension is the effective moving-threshold version.
-- [ ] Pillai-literature novelty check (scout docket).
+- [ ] Pillai-literature novelty check.
 
 **Next:**
 

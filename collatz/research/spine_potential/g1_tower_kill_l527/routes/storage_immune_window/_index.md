@@ -21,8 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded). Owner: g1's
-valuation species.**
+**Status: open route (tier 0 throughout, author-recorded). This route
+belongs to g1's valuation species.**
 
 ## The window (two proved bracketing lines; exact margins)
 

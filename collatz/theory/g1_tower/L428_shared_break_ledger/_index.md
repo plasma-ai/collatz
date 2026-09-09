@@ -196,7 +196,7 @@ may be read with H1 alone.
 
 **Next:**
 
-1. The re-verification pass on the repaired pooled docket (L577, L578,
+1. The re-verification pass on the repaired package (L577, L578,
    L579, L580, this row).
 2. Mint the demand law on the surviving face — the rank-1 door's bar
    names the currency (even steps and bank churn, never window

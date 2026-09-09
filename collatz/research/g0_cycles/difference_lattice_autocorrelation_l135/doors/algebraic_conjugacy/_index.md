@@ -1,14 +1,13 @@
 ---
 name: research/g0_cycles/difference_lattice_autocorrelation_l135/doors/algebraic_conjugacy
 desc: |
-  Door (walled): make the K rotations of a T-cycle conjugates of ONE
-  algebraic object -- a polynomial dynamics frame or functional
-  equation -- so a height-based input applies once with
-  m-independent heights. Three implementations terminate: polynomial
-  dynamics (2-adic contraction bars Z[X]), the gap-graded
-  multi-Moebius system (the grading IS the word), the difference
-  lattice itself (per-pair bounds trivially true). None of these
-  implementations supplies the desired object; ascent control remains open.
+  Door (walled): make the K T-cycle rotations conjugates of one algebraic
+  object (polynomial dynamics or a functional equation), so a height-based
+  input applies once with m-independent heights. Three implementations
+  terminate: polynomial dynamics (2-adic contraction bars Z[X]), the
+  gap-graded multi-Moebius system (the grading is the word), and the
+  difference lattice (per-pair bounds trivially true). None supplies the
+  desired object; ascent control remains open.
 tags: []
 sources: []
 status: walled

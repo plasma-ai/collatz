@@ -52,12 +52,15 @@ def main() -> int:
     print(f"=== bar_currency_witness.py exit {proc.returncode} ===", flush=True)
     ok = ok and proc.returncode == 0
 
+    results_path = here / "output" / "exit_price_results.json"
     print("=== exit_price_probe.py (default census bounds) ===", flush=True)
-    proc = subprocess.run([sys.executable, "exit_price_probe.py"], cwd=here)
+    proc = subprocess.run(
+        [sys.executable, "exit_price_probe.py", "--output", str(results_path)],
+        cwd=here,
+    )
     print(f"=== exit_price_probe.py exit {proc.returncode} ===", flush=True)
     ok = ok and proc.returncode == 0
 
-    results_path = here / "exit_price_results.json"
     if results_path.exists():
         payload = json.loads(results_path.read_text())
         counts = payload.get("counts", {})
@@ -73,7 +76,7 @@ def main() -> int:
               f"fires={fires}")
         ok = ok and good
     else:
-        print("FAIL  exit_price_results.json not written")
+        print(f"FAIL  {results_path} not written")
         ok = False
 
     print("RESULT", "GREEN" if ok else "RED")

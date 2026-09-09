@@ -8,8 +8,8 @@ W=1 hop equation on real shortcut-T hop data.  It does not prove the imported
 theorems.
 
 Standard library only; all mathematical decisions use integers or
-fractions.Fraction.  ``--output`` defaults to ``results.json`` beside this
-file.  ``--root`` defaults to the current working directory.
+fractions.Fraction.  ``--output`` defaults to ``output/results.json`` relative
+to this file's directory.  ``--root`` defaults to the current working directory.
 """
 
 from __future__ import annotations
@@ -100,7 +100,7 @@ def main() -> int:
     parser.add_argument("--output", type=Path)
     parser.add_argument("--quick", action="store_true")
     args = parser.parse_args()
-    output = args.output or Path(__file__).with_name("results.json")
+    output = args.output or Path(__file__).with_name("output") / "results.json"
 
     checks: dict[str, bool] = {}
     details: dict[str, object] = {}

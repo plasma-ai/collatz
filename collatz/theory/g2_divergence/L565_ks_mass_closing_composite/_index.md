@@ -287,9 +287,6 @@ literature genre (the twist-uniform orbit-l2 line) is disqualified only
 for L568's per-row constant, NOT for this row's tail -- the recorded
 easy/hard polarity inverts in the averaged regime.
 
-**Board-adoption docket** (first named item; owned here, not yet
-executed):
-
 - [ ] Pressure-certificate condition check: whether the up-window count
   2^{0.9502 j} is a transfer-operator/matrix-product quantity; if it
   is, the per-j certificate treadmill collapses to one strict

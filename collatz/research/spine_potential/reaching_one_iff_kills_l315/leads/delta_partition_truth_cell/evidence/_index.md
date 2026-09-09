@@ -21,3 +21,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/delta_partition_truth_cell/evidence/main.py|main.py]]: ...
 
 ***
+
+The single standard-library driver, `main.py`, checks the weld and carry
+identities and block-end splits on 200 seeded random block words, the `(j,1)`
+gap word, and the stripped tower `sigma(w*)`. It also checks the recorded N1(2)
+and delta inequalities, the `(j,1)` delta-hat crossing, the rebuilt THEOREM T
+tower's anchor margins, and the zero-strip lemma; its exit status determines
+success.

@@ -46,3 +46,19 @@ the source verification report (a grade of report shape, not a tier move),
 with its mechanical checker adopted beside it as
 `grading_contract_check.py`. Its default is the adjacent committed
 `component_report.md`; an explicit `--report` selects another report.
+
+The frozen Lot 1 subject named by [component_report.md](component_report.md)
+is retained verbatim as
+[obstruction_draft.md](assets/frozen_subject/obstruction_draft.md), extracted
+from commit `000f274e3b86af8167b2a0700c6a80094d9da96b`, blob
+`c27374189475dba49d8aa3f5c1a76d2594e91736`: the authoring cell's node-memory
+`obstruction_draft.md` (node branch
+`main.collatz.research.bt_d1_d3_cell`).
+The snapshot has 13,757 bytes and SHA-256
+`9d4fe3aed1bbb3afb40430111e476ba97505ed82b3a0a959df742b88d2c7b2eb`.
+It preserves the original filename and scratch-path references; the author's
+absent scratch checks are not recovered by this archive. The five surviving
+component verdicts alone warrant no tier;
+[verification_record.md](../../verification_record.md) records the separate
+full-statement pass at `a5b4ddfd544f175e325795dcfcf16897d5141646` and its
+tier-1 countersign.

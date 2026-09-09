@@ -130,7 +130,7 @@ harder drift towers demand.
 Not an end-to-end L527 kill: an end-to-end WEDGE-FACE closure sketch;
 what remains of the tower horn afterwards is the non-wedge strata
 (strip entropy cell, affine-aperiodic void, drift towers), named and
-owned elsewhere.
+addressed elsewhere.
 
 1. HELD -- L601 (tier 0, read live): L527 iff TIF*. Every link below is
    "nu(w) not a nonnegative integer" or realization-side on a named
@@ -138,29 +138,28 @@ owned elsewhere.
 2. HELD-candidate -- the one-wall complex: the outer wedge wall is one
    pigeonhole (quality 1) read in four instrument vocabularies (shell
    lemma / block-height + LOCK / surplus-demand / exclusion-map link).
-   Owner: the g1 front (the identification is one reconciliation
-   sentence across the four records when any is next audited).
+   The identification is one reconciliation sentence across the four
+   records when any is next audited.
 3. HELD-candidate -- the super-5/3 cone discharge and the (L3, 5/3)
    corridor, as filed on
    [[research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge/_index|pd_free_stratum_discharge]].
-   Owner: as filed.
-4. GAP -- the polynomial slice's value theorem (owner: the g1 front).
+4. GAP -- the polynomial slice's value theorem.
    The degree-m cell d_i = i^2 + 1, g = 1 has every anchor eventually
    pd with rising clearances (exact positional check via L577(B)/(E),
    tier 1 read live), so the Pascal-tower extension is L527-side
    ground; the missing mathematics is a unipotent-tower value theorem
    (spectral radius 1, outside published Mahler admissibility) --
    strictly between the quasi-affine reach and the word-indexed hole.
-5. GAP -- the Pisot skeleton (owner: THIS route; P1-P3 above). Composes
+5. GAP -- the Pisot skeleton (belongs to this route; P1-P3 above). Composes
    with the collar: both lanes aim at the same finite family.
-6. GAP -- the forced collar whole (owner: the digit-forcing program;
+6. GAP -- the forced collar whole (belongs to the digit-forcing program;
    this map only routes). All rays R in (sqrt(L3), L3) -- rational,
    Pisot, or irregular-with-ratio-limit -- are seed-free
    digit-vanishing statements; the collar is the bar's cleanest
    instance family, and any collar instance the bar machinery closes
    rehearses the census word's bar one drift level below.
 7. GAP, the honest boundary -- the sub-collar residue
-   (1 < R <= sqrt(L3)) and the structureless remainder (owner: the
+   (1 < R <= sqrt(L3)) and the structureless remainder (belongs to the
    exclusion map's terminal pose). No value-structure instrument can
    exhaust it (countability wall); the collar's freedom dial reaches
    zero at its edge, so the realization-side principle's cheapest first

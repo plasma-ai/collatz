@@ -116,10 +116,9 @@ exponent pair.
   `evidence/verify/corner_rescope_report.md` --
   no counterexample, missing hypothesis, scope leak, or dependency
   failure; frozen author evidence reproduced, 16 PASS rows).
-  Own-chain composable at tier 0 per the concentration ruling; the
-  SECOND cycle is the row's last audit before the kernel queue and
-  enters pool #7's docket first. No label promotion rides this
-  bullet.
+  Own-chain composable at tier 0 per the concentration ruling.
+  A second independent adversarial audit remains outstanding.
+  No label promotion rides this bullet.
 - The fixed-conductor fence on any residue extension of this
   instrument: the demand a fixed prime p | Delta forces is x-free
   (b_A - S = Delta identically), so counting against the admissible

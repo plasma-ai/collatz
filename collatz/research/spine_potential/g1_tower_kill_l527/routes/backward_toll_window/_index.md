@@ -141,7 +141,7 @@ current-gap carry `e_i` at L604's own site.
   (`d_{i+1} = d_i + 1`, `g ≡ 1` — L614's family) has quadratic
   accumulated deficit against linear fixed-look-back supply in BOTH
   orientations: it resists the forward ceiling and the backward pinch
-  alike. Successor wall to draw (owner: the front): no
+  alike. Successor wall to draw: no
   fixed-look-back window instrument, any prime, any orientation,
   reaches schedules with `δ̂_i / max(d_{i−1}, d_{i+1}) → ∞`. Boundary
   data extending the clause (see the keying resolution below): the

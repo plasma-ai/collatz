@@ -238,8 +238,13 @@ product). `evidence/main.py` runs both evidence legs and fails if either
 fails: exact integers and `Fraction` only, saturation skeletons to
 `N = 200`, certified rational `log2` brackets for every threshold
 collision, and nine planted mutations across the legs that must fire. The
-endpoint leg reads L591's evidence `results.json` for one
-presence-and-green check.
+endpoint leg re-runs L591's `evidence/main.py` as a subprocess and gates
+on its exit code, so the import row's own checks execute live on every
+run; nothing is read from a cached summary. The check runs the row's
+driver rather than comparing copied constants because the leg consumes
+only the row's verdict, not a number. Each leg writes disposable
+`output/results.json` beside itself; the import row's fresh results land
+in `endpoint_law/output/`.
 
 ## Current standing
 

@@ -299,10 +299,12 @@ directory:
 python3 endpoint_law/main.py
 ```
 
-The driver also reads the import row's (L591) evidence results
-(`--import-results` overrides the default in-repo path) for the single
-check that the Phase-A package is present and green — re-run that
-package first for a fully fresh chain.
+The driver also re-runs the import row's (L591) `evidence/main.py` as a
+subprocess and gates on its exit code, so the Phase-A package's own
+checks execute live on every run and nothing is read from a cached
+summary.  `--import-driver` overrides the default in-repo path to that
+driver; its fresh results land in `output/import_row_results.json`
+beside the leg's own output.
 
 The imported lower bound is not numerically tested: its real constant is
 astronomical on all sampled windows.  The driver instead checks its

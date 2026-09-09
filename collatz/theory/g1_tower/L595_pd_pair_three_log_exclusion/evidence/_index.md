@@ -25,6 +25,8 @@ updated: 2026-09-05T00:54:50Z
 
 The pack is a single driver: main.py replays every budget leg the
 card's proof composes with exact integers and fires its mutation
-controls; results.json is the committed record of one run and
-carries no evidentiary weight. The linear-forms import itself is
-consumed as published, never sampled.
+controls. The retained `results.json` is an author run record; cached
+output is not a fresh check and carries no evidentiary weight. New runs
+write disposable output to `output/results.json` by default; a positional
+output path overrides that destination. The linear-forms import itself
+is consumed as published, never sampled.

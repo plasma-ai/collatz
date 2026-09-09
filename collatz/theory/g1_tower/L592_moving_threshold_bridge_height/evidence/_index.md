@@ -35,10 +35,14 @@ controls, over the full battery including the saturation skeletons.
 Two legs, one contract each: deterministic, exact integers or
 `fractions.Fraction` in every mathematical decision, exit 0 = green. The
 top-level `main.py` runs both and fails if either fails. The endpoint leg
-additionally reads L591's evidence `results.json` for one
-presence-and-green check (`--import-results` on the leg overrides the
-default in-repo path) — re-run L591's evidence first for a fully fresh
-chain. The imported lower bound itself is not numerically tested: its real
-constant is astronomical on every finite battery; the legs check the
-specialization algebra, the exact bridge/floor/cap legs, and certified
-threshold collisions, with planted mutations that must fire.
+additionally re-runs L591's `evidence/main.py` as a subprocess
+(`--import-driver` on the leg overrides the default in-repo path) and
+gates on its exit code, so the import row's own checks execute live on
+every run and nothing is read from a cached summary. The imported lower
+bound itself is not numerically tested: its real constant is astronomical
+on every finite battery; the legs check the specialization algebra, the
+exact bridge/floor/cap legs, and certified threshold collisions, with
+planted mutations that must fire. Each leg writes disposable
+`output/results.json` beside itself (zero evidentiary weight; regenerated
+on every run); the import row's fresh results land in
+`endpoint_law/output/import_row_results.json`.

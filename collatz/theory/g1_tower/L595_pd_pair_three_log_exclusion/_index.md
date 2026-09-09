@@ -170,7 +170,7 @@ priority, in any wording.
   monotone δ*(M) — a named positive constant, an explicit onset, and the
   inequality δ*(2^{φ(Q)}) ≤ Q/5 past it. Owed work; no rate display
   returns to this card before it lands, with its own evidence leg.
-- [ ] Primary-source priority pass (scout docket; blocking — the card
+- [ ] Primary-source priority pass (blocking — the card
   asserts nothing about priority until it lands).
 - [ ] The named residue toward the rank-1 door's bar: single-sided low
   returns, pair-max localization, levels → increments (the source route's

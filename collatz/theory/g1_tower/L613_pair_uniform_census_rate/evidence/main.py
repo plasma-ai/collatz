@@ -424,7 +424,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--root", type=Path, default=Path.cwd())
 parser.add_argument("--output", type=Path)
 args = parser.parse_args()
-out = args.output or Path(__file__).with_name("results.json")
+out = args.output or Path(__file__).with_name("output") / "results.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 with open(out, "w") as fh:
     json.dump({"results": results, "failures": failures}, fh, indent=1, default=str)

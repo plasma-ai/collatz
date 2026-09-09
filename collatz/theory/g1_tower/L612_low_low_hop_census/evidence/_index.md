@@ -35,7 +35,8 @@ mode computes the exponent matrix for \(W=1,\ldots,4\), harvests real
 anchor chains from the stated finite seed battery, scans every proper
 subsum on thousands of \(W=1,2\) chains, and exercises wrong-rank,
 twin-carry, word-mutation, false-window, and late-exception controls.
-`--output` changes the destination; the default is beside the driver.
+`--output` changes the destination; the default is `output/results.json`
+under the driver's directory.
 
 The run checks the finite algebraic and combinatorial seams.  It neither
 proves the imported ESS theorem nor infers anything from the finite

@@ -42,7 +42,10 @@ the stated divergent-H1 conditional, but they do kill any derivation of CGN
 from finite joint congruences/equidistribution alone.
 
 Usage:
-  python exit_price_probe.py [--seed-max 100000] [--output results.json]
+  python exit_price_probe.py [--seed-max 100000] [--output PATH]
+
+The default output is ``output/exit_price_results.json`` under this script's
+directory.
 """
 
 from __future__ import annotations
@@ -908,7 +911,10 @@ def main() -> int:
     ap.add_argument("--step-cap", type=int, default=DEFAULT_STEP_CAP)
     ap.add_argument("--output", type=Path, default=None)
     args = ap.parse_args()
-    out_path = args.output or Path(__file__).with_name("exit_price_results.json")
+    out_path = (
+        args.output
+        or Path(__file__).with_name("output") / "exit_price_results.json"
+    )
 
     seeds, corpus = corpus_seeds(args.seed_max)
     counts: Counter[str] = Counter()

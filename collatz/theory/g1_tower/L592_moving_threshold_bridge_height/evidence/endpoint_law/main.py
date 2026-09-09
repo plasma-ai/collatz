@@ -14,9 +14,18 @@ driver checks:
 * both record-margin schedules and the g=1 escape realizer;
 * the tending-vs-unbounded H2 overlap schedules.
 
---import-results names the sibling import row's evidence results.json
-(default: the in-repo path beside this route).  --output defaults beside
-this file.
+Phase A of the law consumes the import row (L591) at its interface C1, so
+this driver re-runs L591's evidence/main.py as a subprocess and gates on
+its exit code: the row's own checks (manifest pins, specialization
+algebra, degeneracy exclusions, negative controls) execute live on every
+run, and nothing is read back from a previously written summary -- a gate
+over cached bytes would certify nothing.  The subprocess is chosen over
+copying L591's constants into assets/ here because this leg consumes no
+numerical value from the row's results, only the fact that its checks
+pass; a copied constant would be a self-comparison, not a check of the
+row.  --import-driver names the row's driver (default: the in-repo
+sibling path); its fresh results land under this leg's output/.
+--output defaults to output/results.json beside this file.
 """
 
 from __future__ import annotations
@@ -24,6 +33,8 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import subprocess
+import sys
 from pathlib import Path
 
 
@@ -421,13 +432,14 @@ def h2_schedules() -> dict[str, object]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--import-results", type=Path,
+        "--import-driver", type=Path,
         default=Path(__file__).resolve().parent
-        / "../../../L591_linear_forms_import_row/evidence/results.json",
+        / "../../../L591_linear_forms_import_row/evidence/main.py",
     )
     parser.add_argument("--output", type=Path, default=None)
     args = parser.parse_args()
-    out_path = args.output or Path(__file__).with_name("results.json")
+    out_path = args.output or Path(__file__).with_name("output") / "results.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
 
     failures = {
         "bridge_identity": 0, "carry_positive_odd": 0,
@@ -578,8 +590,14 @@ def main() -> int:
     countermodels = budget_countermodels()
     h2 = h2_schedules()
 
-    import_result_path = args.import_results
-    import_result = json.loads(import_result_path.read_text())
+    # Phase A: the import row's evidence is re-run live, never read back
+    # from a cached summary; its exit code is the gate.
+    import_driver = args.import_driver
+    import_results = out_path.with_name("import_row_results.json")
+    print(f"--- import row (L591) evidence: {import_driver} ---", flush=True)
+    import_proc = subprocess.run(
+        [sys.executable, str(import_driver), "--output", str(import_results)])
+    print(f"--- import row exit {import_proc.returncode} ---", flush=True)
 
     checks = {name: count == 0 for name, count in failures.items()}
     checks.update({
@@ -596,7 +614,7 @@ def main() -> int:
         ),
         "height_nonuniformity_countermodels": bool(countermodels["all_pass"]),
         "H2_overlap_harness": all(h2["checks"].values()),
-        "phase_A_import_evidence_present_and_passed": bool(import_result["all_pass"]),
+        "phase_A_import_row_evidence_reruns_green": import_proc.returncode == 0,
     })
 
     all_pass = all(checks.values())
@@ -612,13 +630,16 @@ def main() -> int:
         "escape_schedule": escape,
         "budget_countermodels": countermodels,
         "H2_overlap": h2,
+        "import_row": {
+            "driver": str(import_driver), "exit_code": import_proc.returncode,
+            "results": str(import_results),
+        },
         "scope": (
             "The imported linear-forms theorem is not numerically verified; "
             "the real-C sample check only certifies that its genuine bound is "
             "astronomically nonbinding on the finite battery."
         ),
     }
-    out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
 
     for name, good in sorted(checks.items()):

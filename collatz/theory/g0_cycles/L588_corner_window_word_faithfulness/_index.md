@@ -410,9 +410,8 @@ lemma. It is off by default.
 
 **Next** (ranked by what each buys toward L526, not by ease)
 
-1. The audit above, when the verify channel prices it into a docket: this claim
-   is the soundness plank of the return-time census map, so its tier gates that
-   map's r1.
+1. The audit above remains owed: this claim is the soundness plank of the
+   return-time census map, so its tier gates that map's r1.
 2. Extension to \(j\ge J\) needs a different mechanism; the envelope provably
    cannot reach it. Only worth posing if the census turns out to need indices at
    or beyond the horizon.

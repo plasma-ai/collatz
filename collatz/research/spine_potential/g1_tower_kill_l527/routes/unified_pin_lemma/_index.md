@@ -22,8 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded). Owner: the
-L527 front (the consolidation mint decision is the owner's).**
+**Status: open route (tier 0 throughout, author-recorded).**
 
 ## The unification (candidate)
 
@@ -96,7 +95,7 @@ x+1-side mirror is divergence-only; the b = 1 ray degenerates honestly.
 ## What would sharpen it
 
 (i) The consolidation mint — one object, the three carrying entries
-re-pointed — is the owner's decision; evidence owed at mint is the
-battery port (unify check, both directions, mutations). (ii) The
+re-pointed — requires the battery port (unify check, both directions,
+mutations). (ii) The
 event-conditioned charge law above; its first cheap probe is a defect
 census CONDITIONED on cluster boundaries rather than raw N.

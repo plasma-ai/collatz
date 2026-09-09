@@ -413,7 +413,7 @@ every display, degeneracy, and bracket check in exact integers or
 `fractions.Fraction` (specialization algebra, certified near-convergent
 brackets, planted false bounds as negative controls); `--frozen <dir>`
 additionally verifies the frozen source PDFs byte-for-byte (they ride the
-mint packet until the parent places them on the library/_index.md shelf).
+mint packet until the parent places them on the library shelf).
 
 ## Current standing
 
@@ -445,7 +445,7 @@ degenerate-ledger item 3. No novelty assertion is made.
   the frozen shelf (run at the pin above; sources, specializations,
   interfaces, and annotations survived; the degenerate-ledger item-5
   consequence refuted and repaired in place).
-- [ ] Frozen source PDFs placed on the library/_index.md shelf by the parent (the
+- [ ] Frozen source PDFs placed on the library shelf by the parent (the
   pins on this card gate the placement).
 
 **Next:**

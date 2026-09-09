@@ -254,8 +254,8 @@ adversarial verification is owed.
 
 - [x] Statement, self-contained proof on the card, and runnable
   two-leg evidence with three firing mutation controls.
-- [ ] Independent fresh-context adversarial verification (the pooled
-  docket). The first independent cycle discharged refuted-as-stated
+- [ ] Independent fresh-context adversarial verification. The first
+  independent cycle discharged refuted-as-stated
   on the EVIDENCE surface alone: three computed results are ungated
   (`orbit_pairs`, `two_hop_pairs`, and the schedule activity
   predicate each accept deliberate corruption while printing PASS);

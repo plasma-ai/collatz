@@ -8,21 +8,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:36:16Z
-updated: 2026-09-07T06:58:35Z
+updated: 2026-09-09T05:52:38Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/doors
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/_index|..]]
 
-[[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/algebraic_conjugacy/_index|algebraic_conjugacy/]]: Door (walled): make the K rotations of a T-cycle conjugates of ONE
-algebraic object -- a polynomial dynamics frame or functional
-equation -- so a height-based input applies once with
-m-independent heights. Three implementations terminate: polynomial
-dynamics (2-adic contraction bars Z[X]), the gap-graded
-multi-Moebius system (the grading IS the word), the difference
-lattice itself (per-pair bounds trivially true). None of these
-implementations supplies the desired object; ascent control remains open.
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/algebraic_conjugacy/_index|algebraic_conjugacy/]]: Door (walled): make the K T-cycle rotations conjugates of one algebraic
+object (polynomial dynamics or a functional equation), so a height-based
+input applies once with m-independent heights. Three implementations
+terminate: polynomial dynamics (2-adic contraction bars Z[X]), the
+gap-graded multi-Moebius system (the grading is the word), and the
+difference lattice (per-pair bounds trivially true). None supplies the
+desired object; ascent control remains open.
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/doors/ascent_control/_index|ascent_control/]]: Door (open): the exact missing inequality of the separation route.
 Any bound log_2 A <= f(m, K) with f sublinear in K/m collapses the
