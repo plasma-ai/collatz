@@ -36,4 +36,4 @@ records it consumed nowhere on the proof path]]. L413's
 two_log_second_measure and composed_rider_closure research notes name this
 paper as a nearby held source, without consuming its statement.
 
-Read status: unread — no consumer: L413's two_log_second_measure and composed_rider_closure leads name it only as the nearest held text to the unheld Laurent-Mignotte-Nesterenko and Gouillon bounds, and L80's coprime-base-points door instantiates Laurent 2008, not this note; no statement read against the text.
+Read status: unread — no consumer: L413's two_log_second_measure and composed_rider_closure leads name it only as a nearby held source in connection with the Laurent-Mignotte-Nesterenko and Gouillon bounds; the [[library/gouillon_2006_two_logarithms/_index|Gouillon source]] is held, while Laurent-Mignotte-Nesterenko remains unheld. L80's coprime-base-points door instantiates Laurent 2008, not this note; no statement read against the text.

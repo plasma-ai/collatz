@@ -46,5 +46,5 @@ carry-propagation dynamics on base-(3/2) expansions, and it consumes
 them only as a named published wall, difficulty gauge, and fence (the
 sparse-decoupling lead, the AFS tape dichotomy's Z-number calibration,
 L528's shallow-hover fence), never as a lemma; the decoupling map and
-counting were read from Flatto-Lagarias-Pollington and AFS, not from
+counting were read from [[library/flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto-Lagarias-Pollington]] and AFS, not from
 this text — an open prior-art debt named as such; proofs not verified.
