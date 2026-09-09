@@ -9,12 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-09-09T16:34:57Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Berthé–Holton–Zamboni (2006): initial powers of Sturmian sequences
 
 [[library/_index|..]]
+
+[[library/berthe_holton_zamboni_2006_initial_powers/berthe_holton_zamboni_2006_initial_powers.pdf|berthe_holton_zamboni_2006_initial_powers.pdf]]: ...
 
 [[library/berthe_holton_zamboni_2006_initial_powers/proposition_3_3|proposition_3_3]]: The exact prefix power of a primitive word repeated at least twice at
 the start of a Sturmian sequence, from its S-adic digits, with the
@@ -49,7 +51,9 @@ acknowledgements). Page numbers below refer to this copy. The version of
 record was not inspected — the publisher sells it, the free Polish
 digital library does not carry volume 122, and no arXiv version was
 located — so statement numbering and wording in print may differ from
-the preprint. It is not bundled; the copy carries no printed usage
+the preprint. It is bundled as
+[the inspected preprint](berthe_holton_zamboni_2006_initial_powers.pdf);
+the copy carries no printed usage
 notice, and no redistribution license has been verified.
 
 ## Digest and reading status

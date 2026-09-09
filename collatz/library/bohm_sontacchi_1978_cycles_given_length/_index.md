@@ -7,12 +7,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T14:08:18Z
-updated: 2026-09-09T15:03:12Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Böhm–Sontacchi (1978): cycles of given length
 
 [[library/_index|..]]
+
+[[library/bohm_sontacchi_1978_cycles_given_length/bohm_sontacchi_1978_cycles_given_length.pdf|bohm_sontacchi_1978_cycles_given_length.pdf]]: ...
 
 [[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|proposition_5]]: Printed criterion: an integer returns to itself after n shortcut steps
 (a cycle of length dividing n) iff it is the rational
@@ -37,8 +39,10 @@ repository cover; 373,523 bytes; SHA-256
 reached from the
 [catalog record](https://www.bdim.eu/item?id=RLINA_1978_8_64_3_260_0)
 through its PDF link
-(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`). It is not
-bundled; the hash identifies the bytes the reading below used. Its cover
+(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`).
+It is bundled as
+[the inspected digitization](bohm_sontacchi_1978_cycles_given_length.pdf);
+the hash identifies the bytes the reading below used. Its cover
 carries this notice, quoted verbatim: "L’utilizzo e la stampa di questo
 documento digitale è consentito liberamente per motivi di ricerca e
 studio. Non è consentito l’utilizzo dello stesso per motivi commerciali.

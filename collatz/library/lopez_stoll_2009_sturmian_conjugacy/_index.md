@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-09-09T15:38:54Z
+updated: 2026-09-09T19:29:37Z
 ---
 
 # López–Stoll (2009): the conjugacy map over a Sturmian word
@@ -20,6 +20,8 @@ updated: 2026-09-09T15:38:54Z
 B_0 = 3, B_1 = −1, A_1 = 2^{a_1}, A_{k+1} = 2^{q_{k+1} − q_{k−1}} and
 B_{k+1} = 3^{(−1)^{k+1}} 3^{p_{k−1}} c_k, c_k the geometric quotient
 (3^{p_k a_{k+1}} − 2^{q_k a_{k+1}})/(3^{p_k} − 2^{q_k}), as printed.
+
+[[library/lopez_stoll_2009_sturmian_conjugacy/lopez_stoll_2009_sturmian_conjugacy.pdf|lopez_stoll_2009_sturmian_conjugacy.pdf]]: ...
 
 [[library/lopez_stoll_2009_sturmian_conjugacy/theorem_1|theorem_1]]: For irrational α = [0; a_1, a_2, ...] with convergents p_k/q_k, the
 conjugacy-map image of the upper mechanical word 1c_α is the 2-adically
@@ -41,7 +43,9 @@ The inspected copy is the journal's own file
 contents page; 610,903 bytes; SHA-256
 `e6901bbe7b84af724575afd8d1b21674df3ced39c70f8c2aef6ac312d5dedf0b`; 22
 pages; running head "INTEGERS: 9 (2009)" with the journal pagination
-141–162; PDF dated 30 April 2009). It is not bundled; the hash identifies
+141–162; PDF dated 30 April 2009). It is bundled as
+[the inspected journal PDF](lopez_stoll_2009_sturmian_conjugacy.pdf);
+the hash identifies
 the bytes the reading below used. The copy carries no printed usage
 notice, and no redistribution license has been verified. The same
 authors' later items — Integers 12 (2012) #A28 and the unrefereed

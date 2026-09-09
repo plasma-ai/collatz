@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:35:32Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # library/stewart_1975_greatest_prime_factor
 
 [[library/_index|..]]
+
+[[library/stewart_1975_greatest_prime_factor/source.pdf|source.pdf]]: ...
 
 [[library/stewart_1975_greatest_prime_factor/theorem_2|theorem_2]]: Theorem 2: effective large-prime-factor bounds at prime and twice-prime
 cyclotomic indices for fixed coprime positive bases.
@@ -21,7 +23,7 @@ cyclotomic indices for fixed coprime positive bases.
 
 C. L. Stewart, *The greatest prime factor of aⁿ − bⁿ*, Acta Arithmetica 26(4) (1975), 427–433.
 
-[Public bibliographic record](https://doi.org/10.4064/aa-26-4-427-433). Journal scan in facing-page spreads; journal year verified on the printed title page. The inspected encoding is pinned by SHA-256 `5414804cc4594aa0dec7426c90a1f04cd432fe663b4239ee685c36ad7ef86814` (266,683 bytes). Public access is not a redistribution license; the scan is not included here. Page references use printed journal pagination.
+[Public bibliographic record](https://doi.org/10.4064/aa-26-4-427-433). Journal scan in facing-page spreads; journal year verified on the printed title page. The inspected encoding is pinned by SHA-256 `5414804cc4594aa0dec7426c90a1f04cd432fe663b4239ee685c36ad7ef86814` (266,683 bytes). The inspected PDF is retained unchanged as [source.pdf](source.pdf). Page references use printed journal pagination.
 
 ## Digest and reading status
 

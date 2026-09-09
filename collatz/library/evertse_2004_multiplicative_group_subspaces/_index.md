@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:15:07Z
-updated: 2026-09-09T15:38:54Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Evertse (2004): group solutions in a small number of subspaces
@@ -20,6 +20,8 @@ updated: 2026-09-09T15:38:54Z
 definition (1.3) with its {1, ..., r} index set, the ESS count
 e^{(6n)^{3n}(r+1)}, Rémond's 2^{n^{4n^2}(r+1)}, and the GSTE lower bound
 e^{2 r^{1/2} (log r)^{-1/2}} that rules out a group-independent bound.
+
+[[library/evertse_2004_multiplicative_group_subspaces/evertse_2004_multiplicative_group_subspaces.pdf|evertse_2004_multiplicative_group_subspaces.pdf]]: ...
 
 ***
 
@@ -40,7 +42,9 @@ The inspected copy is the arXiv v1 PDF
 (`https://arxiv.org/pdf/math/0312235v1`; 12 pages; 172,344 bytes;
 SHA-256 `faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827`),
 whose first page carries the stamp "arXiv:math/0312235v1 [math.NT]
-11 Dec 2003". It is not bundled; the hash identifies the bytes the reading
+11 Dec 2003". It is bundled as
+[the inspected arXiv PDF](evertse_2004_multiplicative_group_subspaces.pdf);
+the hash identifies the bytes the reading
 below used and matches the pin in L611's evidence manifest
 (`evidence/assets/SHA256SUMS`, under the name
 `evertse_2004_arxiv_math_0312235v1.pdf`) and on L580's evertse_primary_pass

@@ -9,12 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:42:08Z
-updated: 2026-09-09T15:42:08Z
+updated: 2026-09-09T19:29:37Z
 ---
 
 # Rochev (2010): linear independence measures for q-series values
 
 [[library/_index|..]]
+
+[[library/rochev_2010_q_hypergeometric_measures/rochev_2010_q_hypergeometric_measures.pdf|rochev_2010_q_hypergeometric_measures.pdf]]: ...
 
 [[library/rochev_2010_q_hypergeometric_measures/theorem_1|theorem_1]]: Theorem 1 (page 1): for q = q_1/q_2 with |q_1| > |q_2| and points
 alpha_j with alpha_j/alpha_k not in q^Z and alpha_j not in P(0) q^{Z>0},
@@ -36,7 +38,9 @@ asserted. The footnote on page 1 records support by RFBR grant
 (`https://arxiv.org/pdf/1006.5413`, 131,037 bytes, SHA-256
 `1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843`,
 stamp "arXiv:1006.5413v1 [math.NT] 28 Jun 2010"); page numbers below
-refer to it. The file is identified, not bundled; no redistribution
+refer to it. The file is bundled as
+[the inspected arXiv PDF](rochev_2010_q_hypergeometric_measures.pdf);
+no redistribution
 license is verified, and the copy carries no printed usage notice.
 
 **Not the arXiv version of the Izvestiya paper.** This note and

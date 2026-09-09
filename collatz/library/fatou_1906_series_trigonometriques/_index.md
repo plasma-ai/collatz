@@ -8,12 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-09-09T15:23:06Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Fatou (1906): Séries trigonométriques et séries de Taylor
 
 [[library/_index|..]]
+
+[[library/fatou_1906_series_trigonometriques/fatou_1906_series_trigonometriques.pdf|fatou_1906_series_trigonometriques.pdf]]: ...
 
 [[library/fatou_1906_series_trigonometriques/integer_coefficients_lemma|integer_coefficients_lemma]]: Fatou's unnumbered argument of pages 369-370: a rational fraction A/B in
 lowest terms with integer coefficients that expands in a power series with
@@ -38,7 +40,8 @@ pages, the printed pages 335–400 with no cover sheet (printed page n is
 PDF page n − 334). Page 335 carries the imprint "Acta mathematica. 30.
 Imprimé le 23 novembre 1906" and page 369 "Imprimé le 4 décembre 1906".
 The OCR text layer is unreliable for formulas and accents, so the passage
-below was read on the page images. The file is identified, not bundled;
+below was read on the page images. The file is bundled as
+[the inspected scan](fatou_1906_series_trigonometriques.pdf);
 the pages carry no usage notice and no license is inferred. Springer's
 copy of the same DOI was not reachable by the fetch used here.
 

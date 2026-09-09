@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-09-09T15:29:19Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Zudilin (2005): elementary irrationality of Tschakaloff series
@@ -25,6 +25,8 @@ makes I~_n = B_n T_q(z) - A_n with A_n, B_n integers.
 |q| > 1 and gamma = log|q_2|/log|q_1| < gamma_0 = (3 - sqrt 5)/2, T_q(z)
 is irrational and |T_q(z) - a/b| > |b|^{-1 - (sqrt 5 - 1)/(2(gamma_0 -
 gamma)) - eps} for |b| >= b_0(eps).
+
+[[library/zudilin_2005_tschakaloff_irrationality/zudilin_2005_tschakaloff_irrationality.pdf|zudilin_2005_tschakaloff_irrationality.pdf]]: ...
 
 ***
 
@@ -45,7 +47,9 @@ bytes, SHA-256
 `2a2f512086e806c1c4ffc9c4739a3a5683f5b1049b209e1283421d47b681671a`,
 stamp "arXiv:math/0506086v1 [math.NT] 5 Jun 2005"); page numbers below
 refer to it. Neither journal version was inspected. The file is
-identified, not bundled, and no redistribution license is verified; the
+bundled as
+[the inspected arXiv PDF](zudilin_2005_tschakaloff_irrationality.pdf);
+no redistribution license is verified; the
 ramp lead keeps the arXiv TeX source as its own evidence asset
 (`evidence/assets/literature/zudilin_math0506086.tex`), a different
 file from the PDF hashed here.

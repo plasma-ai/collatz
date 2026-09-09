@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:35:32Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # library/schinzel_1967_two_theorems_gelfond
 
 [[library/_index|..]]
+
+[[library/schinzel_1967_two_theorems_gelfond/source.pdf|source.pdf]]: ...
 
 ***
 
@@ -18,7 +20,7 @@ updated: 2026-09-05T08:35:32Z
 
 A. Schinzel, *On two theorems of Gelfond and some of their applications*, Acta Arithmetica 13(2) (1967), 177–236.
 
-[Public bibliographic record](https://doi.org/10.4064/aa-13-2-177-236). Journal scan in facing-page spreads; journal year verified on the printed title page. The inspected encoding is pinned by SHA-256 `6fa976083c6bf2846209d5fa58cc71cca9be04d0cfdb514d6d5c549b08fec9d2` (3,268,911 bytes). Public access is not a redistribution license; the scan is not included here. Page references use printed journal pagination.
+[Public bibliographic record](https://doi.org/10.4064/aa-13-2-177-236). Journal scan in facing-page spreads; journal year verified on the printed title page. The inspected encoding is pinned by SHA-256 `6fa976083c6bf2846209d5fa58cc71cca9be04d0cfdb514d6d5c549b08fec9d2` (3,268,911 bytes). The scan is retained unchanged as [source.pdf](source.pdf). Page references use printed journal pagination.
 
 ## Digest and reading status
 

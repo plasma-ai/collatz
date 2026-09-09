@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-09-09T19:29:37Z
 ---
 
 # commissioning
@@ -169,25 +169,26 @@ expected runtimes; run and iteration limits still cap every step.
 ## Librarian fidelity handoff
 
 A librarian commission names the source scope, reachable primary texts and
-existing records, permitted acquisition and redistribution, intended corpus
-uses, authored surfaces, and completion condition. Follow the
+existing records, permitted acquisition and any public-release scope, intended
+corpus uses, authored surfaces, and completion condition. Follow the
 [library holding policy](../../collatz/library/_index.md) and
 [corpus read-status rules](../../wiki/anatomy.md#library-cards). Acquisition is
 part of INVENTORY and stays within that authority. Missing or inaccessible
-primary text is a named limitation; a catalog entry or private copy does not
-establish a held source or a checked statement.
+primary text is a named limitation; a catalog entry alone does not establish
+held full text. Holding a copy, including a private or purchased copy, adds no
+statement or proof verification credit.
 
 The five core steps produce one reviewable extraction candidate. Preserve exact
-source identity, edition or version, provenance and source bytes where
-permitted; check provenance-grade locations against the source's page images.
-Keep original result labels and one canonical page per extracted result. Read
-status names the statements actually inspected and their depth; `claims checked`
-does not mean `proof verified`. INTEGRATE reconciles source digests, canonical
-results, consuming links, and prospective applications, performs author checks,
-and prepares the handoff. COMMIT freezes the candidate and its required primary
-inputs for the parent after final checks and any hook rewrites. Operational
-manifests and handoff records stay private; retained source and mathematical
-evidence must be reconstructible from the corpus.
+source identity, edition or version, provenance and source bytes under the
+library holding policy; check provenance-grade locations against the source's
+page images. Keep original result labels and one canonical page per extracted
+result. Read status names the statements actually inspected and their depth;
+`claims checked` does not mean `proof verified`. INTEGRATE reconciles source
+digests, canonical results, consuming links, and prospective applications,
+performs author checks, and prepares the handoff. COMMIT freezes the candidate
+and its required primary inputs for the parent after final checks and any hook
+rewrites. Operational manifests and handoff records stay private; retained
+source and mathematical evidence must be reconstructible from the corpus.
 
 Before accepting that candidate as a fidelity-checked extraction, the parent
 commissions the existing Surveyor separately on Codex/Astra at max, using

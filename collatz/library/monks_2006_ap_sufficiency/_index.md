@@ -7,12 +7,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T14:08:18Z
-updated: 2026-09-09T14:08:18Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Monks (2006): arithmetic progressions are sufficient
 
 [[library/_index|..]]
+
+[[library/monks_2006_ap_sufficiency/monks_2006_ap_sufficiency.pdf|monks_2006_ap_sufficiency.pdf]]: ...
 
 ***
 
@@ -25,7 +27,8 @@ Conjecture*, Proceedings of the American Mathematical Society **134**
 Inspected version: the
 [author-posted revision](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf)
 (11 pages, PDF dated 11 August 2005; page numbers below refer to it). The
-inspected file is identified, not bundled: SHA-256
+inspected file is bundled as the
+[author-posted revision](monks_2006_ap_sufficiency.pdf): SHA-256
 `08b71214f38860e8d9f20b721b79746a4c713c5e02be41d7b3c492825a94ec3c`,
 226,333 bytes. The version of record was not inspected. No redistribution
 license has been verified.

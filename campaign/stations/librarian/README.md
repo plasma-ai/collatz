@@ -10,13 +10,11 @@ a new mathematical attack or a general scientific audit.
 Supply one literal `commission` string through a private TOML values file (see
 [station inputs](../README.md) and
 [commissioning](../../guides/commissioning.md)). Name the source list or bounded
-search, permitted acquisition and redistribution, consumer and write scope,
-expected coverage, parent contact and delivery surface, commit authority, and
-actual resources. The template's only default is `work_timeout = "6h"`.
+search, permitted acquisition and any public-release scope, consumer and write
+scope, expected coverage, parent contact and delivery surface, commit authority,
+and actual resources. The template's only default is `work_timeout = "6h"`.
 Holdings follow the policy in
-[the library index](../../../collatz/library/_index.md): paid access is not
-implied, personal copies stay untracked, and new bundled text needs its
-redistribution basis and attribution.
+[the library index](../../../collatz/library/_index.md).
 
 ## Steps
 

@@ -10,12 +10,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-09-09T15:42:08Z
+updated: 2026-09-09T19:29:37Z
 ---
 
 # Rochev (2011): linear independence of q-series values
 
 [[library/_index|..]]
+
+[[library/rochev_2011_q_series_linear_independence/rochev_2011_q_series_linear_independence_english.pdf|rochev_2011_q_series_linear_independence_english.pdf]]: ...
+
+[[library/rochev_2011_q_series_linear_independence/rochev_2011_q_series_linear_independence_russian.pdf|rochev_2011_q_series_linear_independence_russian.pdf]]: ...
 
 [[library/rochev_2011_q_series_linear_independence/theorem_1_1|theorem_1_1]]: Theorem 1.1 (Izv. Math. 75 (2011), pages 179-180): for P(y), Q = 1 and
 points alpha_j with (i)-(ii), the numbers 1, f^{(sigma)}(alpha_j q^k)
@@ -39,9 +43,11 @@ q-рядов*, Izvestiya Rossiiskoi Akademii Nauk, Seriya Matematicheskaya
 
 Both versions are free at Math-Net.Ru, reached from the
 [record page](https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=im&paperid=4062&option_lang=eng).
-The inspected copies are identified, not bundled, and no redistribution
-license has been verified; neither copy carries a printed usage notice
-on the pages read.
+The inspected copies are bundled:
+[English translation](rochev_2011_q_series_linear_independence_english.pdf) and
+[Russian original](rochev_2011_q_series_linear_independence_russian.pdf).
+No redistribution license has been verified; neither copy carries a printed
+usage notice on the pages read.
 
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullteng&option_lang=eng`):

@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:35:32Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # library/bajpai_bennett_2024_effective_sunit_equations
 
 [[library/_index|..]]
+
+[[library/bajpai_bennett_2024_effective_sunit_equations/source.pdf|source.pdf]]: ...
 
 [[library/bajpai_bennett_2024_effective_sunit_equations/theorem_1|theorem_1]]: Theorem 1 effectively bounds projective heights for fixed nondegenerate five-term equations.
 
@@ -23,8 +25,12 @@ three terms: Newman's conjecture*, Acta Arithmetica 214 (2024), 421–458,
 [DOI](https://doi.org/10.4064/aa230725-14-9).
 Inspected version: [arXiv:2308.05162v1](https://arxiv.org/abs/2308.05162v1),
 9 August 2023; the manuscript date is 11 August 2023. This preprint supplies
-the theorem numbering used here. Its arXiv record links a nonexclusive
-distribution license, not an established repository redistribution grant.
+the theorem numbering used here.
+The inspected version is retained unchanged as [source.pdf](source.pdf).
+
+Source pin (SHA-256):
+`be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be`
+(374,531 bytes).
 
 ## Digest and reading status
 

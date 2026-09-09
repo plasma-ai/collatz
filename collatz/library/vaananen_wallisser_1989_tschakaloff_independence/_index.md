@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-09-09T17:00:18Z
+updated: 2026-09-09T19:30:20Z
 ---
 
 # Väänänen–Wallisser (1989): Skolem's theorem for theta series
@@ -24,6 +24,8 @@ reached: the consumers record it at sigma = 0 for f(0) and the
 f(alpha_i), and its extension to the derivatives f^{(s)}(alpha_i),
 s <= sigma, is this card's unverified reading of the abstract and
 Skolem's statement.
+
+[[library/vaananen_wallisser_1989_tschakaloff_independence/vaananen_wallisser_1989_tschakaloff_independence_preview.pdf|vaananen_wallisser_1989_tschakaloff_independence_preview.pdf]]: ...
 
 ***
 
@@ -54,9 +56,9 @@ article as `https://www.digizeitschriften.de/id/365956996_0065|log16`
 non-browser client, so pages 201–212 were not inspected; a browser
 session or institutional access may reach them.
 The ramp lead records a SHA-256 (`420703b1…`) for the scan it read;
-that scan is not committed and was not available here. No
-redistribution license is verified for the preview and it is not
-bundled.
+that scan is not committed and was not available here. The
+[two-page preview](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf)
+is bundled; the card remains unread.
 
 ## Digest and reading status
 

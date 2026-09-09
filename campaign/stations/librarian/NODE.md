@@ -57,7 +57,7 @@ coverage. Report inaccessible or ambiguous material without guessing its text.
 - **Authority.** The commission and current step determine the allowed
   sources, acquisitions, writes, communication, and commit surface. Ceilings
   grant nothing. Source access does not imply paid access, purchases,
-  subscriptions, contact with authors, or redistribution permission.
+  subscriptions, contact with authors, or public redistribution permission.
 - **Sessions.** All five steps share one continuous Codex session within an
   iteration and explicitly use effort `high`. This is an author workflow,
   with no independent reviewer or Fable step hidden in the chain.
@@ -76,11 +76,11 @@ coverage. Report inaccessible or ambiguous material without guessing its text.
   source. An independent report covers only its frozen source, extraction,
   and consumer subjects; internal checks, fingerprints, or an earlier report
   cannot cover later edited bytes.
-- **Homes.** Follow `collatz/library/_index.md` for holdings, attribution, and
-  redistribution. Personal copies and acquisition records stay outside the
-  tracked corpus. Durable citations, coverage, limitations, and result pages
-  must remain readable from an ordinary clone. Commissions, budgets, logs,
-  queues, review dispatches, and recovery notes stay private.
+- **Homes.** Follow `collatz/library/_index.md` for holdings and attribution.
+  Acquisition records stay outside the tracked corpus. Durable citations,
+  coverage, limitations, and result pages must remain readable from an ordinary
+  clone. Commissions, budgets, logs, queues, review dispatches, and recovery
+  notes stay private.
 - **Leaf.** Do not launch children or commission your own independent review.
   The parent commissions a separate fresh-context Astra/max Surveyor after
   receiving the frozen author candidate, owns review acceptance, and assigns

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-09T17:00:18Z
+updated: 2026-09-09T19:29:37Z
 ---
 
 # library
@@ -608,10 +608,15 @@ or version, relationship to the corpus, and reading status. A source without a
 bundled PDF gives its public bibliographic or full-text reference explicitly;
 access to a catalog record does not imply access to the complete text.
 
-Bundled PDFs preserve the source bytes. New full-text additions record their
-redistribution basis and attribution; a freely downloadable paper is not
-automatically licensed for republication. Personal copies and acquisition
-records stay outside the tracked corpus. A digest or extracted result remains
+This private research repository may hold available source PDFs, including
+private and purchased copies. Clearance for public redistribution is not a
+prerequisite for retaining these research copies. Preparing the files and Git
+history for a public release is a separate task before publication.
+
+Bundled PDFs preserve the source bytes and the edition distinctions recorded
+by their cards. Each card records source identity and actual reading coverage;
+holding a copy does not add reading or verification credit. Acquisition
+logs stay outside the tracked corpus, and digests and extracted results remain
 readable without those private records. Source filenames and the frozen
 Garcia–Tal custody dossier retain their exact bytes; text conversions can be
 regenerated from the canonical PDF.

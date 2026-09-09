@@ -9,12 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-09-09T15:13:08Z
+updated: 2026-09-09T19:29:37Z
 ---
 
 # Flatto–Lagarias–Pollington (1995): the range of {ξ(p/q)^n}
 
 [[library/_index|..]]
+
+[[library/flatto_lagarias_pollington_1995_fractional_parts/flatto_lagarias_pollington_1995_fractional_parts.pdf|flatto_lagarias_pollington_1995_fractional_parts.pdf]]: ...
 
 [[library/flatto_lagarias_pollington_1995_fractional_parts/theorem_1_1|theorem_1_1]]: Under (C1) 0 < t ≤ 1/q and (C2) {(p − q)s} ≤ q − pt, the generalized
 Z-number set Z_{p/q}(s, s + t) has at most one member in each unit
@@ -49,7 +51,9 @@ pages; header "ACTA ARITHMETICA LXX.2 (1995)" and journal pagination
 30 November 2006, not a page scan). The same bytes are already held in
 the tree as the mahler_sparse_decoupling lead's evidence asset
 `collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/evidence/assets/literature/flatto_lagarias_pollington_1995_acta70.pdf`
-(identical SHA-256); this card bundles nothing further. The copy carries
+(identical SHA-256); this card also holds a
+[local reading copy](flatto_lagarias_pollington_1995_fractional_parts.pdf).
+The copy carries
 no printed usage notice, and no redistribution license has been verified.
 
 ## Digest and reading status

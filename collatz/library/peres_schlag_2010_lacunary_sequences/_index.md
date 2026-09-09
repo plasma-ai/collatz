@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-09T19:29:37Z
 ---
 
 # Two Erdős problems on lacunary sequences
 
 [[library/_index|..]]
+
+[[library/peres_schlag_2010_lacunary_sequences/source.pdf|source.pdf]]: ...
 
 [[library/peres_schlag_2010_lacunary_sequences/theorem_1_1|theorem_1_1]]: A lacunary positive-integer sequence admits a quantitatively separated multiplier.
 
@@ -23,8 +25,12 @@ Mathematical Society **42** (2010), 295–300,
 [DOI](https://doi.org/10.1112/blms/bdp126). Statement numbering here uses the
 inspected nine-page [arXiv:0706.0223v1](https://arxiv.org/abs/0706.0223v1),
 June 1, 2007, rather than asserting comparison with the final journal text.
-The [primary PDF](https://arxiv.org/pdf/0706.0223v1) is public; no redistribution
-grant was verified, so no PDF is bundled.
+Public PDF: [arXiv:0706.0223v1](https://arxiv.org/pdf/0706.0223v1). The held
+copy of this preprint is [source.pdf](source.pdf).
+
+Source pin (SHA-256):
+`f0c0870c3c678bb3362b50f2895ac92b3fab5872354561c7786dcec9fdb8f6fc`
+(159,080 bytes).
 
 **Read status: claims checked for Theorem 1.1, preprint p. 2**, including
 the positive-integer sequence and difference-graph definitions on p. 1.

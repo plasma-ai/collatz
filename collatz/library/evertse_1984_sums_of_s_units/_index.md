@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:11:17Z
-updated: 2026-09-09T16:34:57Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -20,6 +20,8 @@ updated: 2026-09-09T16:34:57Z
 many integer tuples have vanishing sum, no vanishing proper subsum, gcd 1,
 and prod_k |x_k| prod_{p in S_0} |x_k|_p <= c ||x||^d; tuples composed of
 the primes in S_0 are the case where that left side is 1.
+
+[[library/evertse_1984_sums_of_s_units/evertse_1984_sums_of_s_units.pdf|evertse_1984_sums_of_s_units.pdf]]: ...
 
 [[library/evertse_1984_sums_of_s_units/theorem_1|theorem_1]]: Over a number field K with a finite place set S containing the infinite
 places, and for c > 0, 0 <= d < 1, only finitely many (c, d, S)-admissible
@@ -44,7 +46,9 @@ cover and journal pages 225–244; 1,228,674 bytes; SHA-256
 `5b02e0e31c546f7f8c6c34071b2caa4d7137be24f16d11d483cdcc65377b2f6d`), reached
 from the [catalog record](https://www.numdam.org/item/CM_1984__53_2_225_0/)
 through its PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`).
-It is not bundled; the hash identifies the bytes the reading below
+It is bundled as
+[the inspected digitization](evertse_1984_sums_of_s_units.pdf);
+the hash identifies the bytes the reading below
 used and matches the pin recorded on L580's evertse_primary_pass lead. Its
 cover carries this notice, quoted verbatim: "© Foundation Compositio
 Mathematica, 1984, tous droits réservés. L’accès aux archives de la revue

@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # On the fractional parts of lacunary sequences
 
 [[library/_index|..]]
+
+[[library/dubickas_2006_fractional_parts_lacunary/source.pdf|source.pdf]]: ...
 
 [[library/dubickas_2006_fractional_parts_lacunary/theorem_1|theorem_1]]: A shifted fractional-part bound for lacunary sequences of positive real numbers.
 
@@ -22,8 +24,12 @@ Scandinavica **99** (2006), 136–146,
 [publisher record and DOI](https://doi.org/10.7146/math.scand.a-15004).
 The inspected source is the eleven-page journal PDF, with printed pagination
 136–146 and receipt date July 20, 2005. It is a published edition, not an
-identified arXiv version. No redistribution grant was verified, so no PDF
-is bundled.
+identified arXiv version.
+The inspected version is retained unchanged as [source.pdf](source.pdf).
+
+Source pin (SHA-256):
+`67e47ec0b0a0283bc202b9ef213194337e85408b63ea2cedee23fa4fa1cf5d8c`
+(103,976 bytes).
 
 **Read status: claims checked for Theorem 1, p. 136**, together with the
 positive-real-frequency and fractional-part conventions on that page. The

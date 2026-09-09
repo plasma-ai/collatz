@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # The 3x+1 Problem: An Overview
 
 [[library/_index|..]]
+
+[[library/lagarias_2010_overview/source.pdf|source.pdf]]: ...
 
 ***
 
@@ -21,8 +23,12 @@ Providence, RI (2010), 3–29.
 The inspected [primary full text](https://arxiv.org/pdf/2111.02635v1) is
 [arXiv:2111.02635v1](https://arxiv.org/abs/2111.02635v1), deposited November 4,
 2021; its first page explicitly identifies the 2010 publication. The deposit
-is not evidence of an updated 2021 survey. No PDF is bundled: arXiv's
-nonexclusive distribution license is not a general redistribution grant.
+is not evidence of an updated 2021 survey.
+The inspected version is retained unchanged as [source.pdf](source.pdf).
+
+Source pin (SHA-256):
+`e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b`
+(548,762 bytes).
 
 **Read status: claims checked only for the elementary map conventions in
 Section 1 (PDF p. 1).** The introductory framing was read; other theorems and

@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:35:32Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # library/abram_lagarias_2014_3adic_cantor_intersections
 
 [[library/_index|..]]
+
+[[library/abram_lagarias_2014_3adic_cantor_intersections/source.pdf|source.pdf]]: ...
 
 [[library/abram_lagarias_2014_3adic_cantor_intersections/theorem_1_6|theorem_1_6]]: Theorem 1.6 constructs finite presentations and computes their 3-adic Hausdorff dimensions.
 
@@ -21,9 +23,12 @@ updated: 2026-09-05T08:35:32Z
 William C. Abram and Jeffrey C. Lagarias, *Intersections of multiplicative
 translates of 3-adic Cantor sets*, Journal of Fractal Geometry 1 (2014),
 349–390. Inspected version: [arXiv:1308.3133v1](https://arxiv.org/abs/1308.3133v1),
-14 August 2013, 31 pages. The arXiv record supplies public access and links a
-nonexclusive distribution license; no repository redistribution permission
-is inferred from that access.
+14 August 2013, 31 pages.
+The inspected version is retained unchanged as [source.pdf](source.pdf).
+
+Source pin (SHA-256):
+`9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a`
+(372,071 bytes).
 
 ## Digest and reading status
 

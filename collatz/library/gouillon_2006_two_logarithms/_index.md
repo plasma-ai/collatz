@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-09-09T15:23:06Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Gouillon (2006): explicit lower bounds in two logarithms
@@ -19,6 +19,10 @@ updated: 2026-09-09T15:23:06Z
 non-zero integers b_1, b_2, log|b_1 log alpha_1 - b_2 log alpha_2| >= -7200
 (3.409 + 1.705/D + 0.946 log D) D^4 h log A_1 log A_2, with the printed h,
 b and A_i.
+
+[[library/gouillon_2006_two_logarithms/gouillon_2006_two_logarithms_cedram.pdf|gouillon_2006_two_logarithms_cedram.pdf]]: ...
+
+[[library/gouillon_2006_two_logarithms/gouillon_2006_two_logarithms_numdam.pdf|gouillon_2006_two_logarithms_numdam.pdf]]: ...
 
 ***
 
@@ -40,8 +44,10 @@ reliable text layer; the statements below were nevertheless read on the
 page images. A second copy at Numdam
 (`https://www.numdam.org/item/JTNB_2006__18_1_125_0.pdf`, 607,880 bytes,
 SHA-256 `aaff26d22297f307d32bfcc403b226257673d2c79fc62238a0f64a865d6719a9`)
-has the same cover text and was not read page by page. The file is
-identified, not bundled. Its cover sheet prints this notice, quoted
+has the same cover text and was not read page by page. Both the
+[inspected cedram copy](gouillon_2006_two_logarithms_cedram.pdf) and
+[Numdam alternate](gouillon_2006_two_logarithms_numdam.pdf) are bundled.
+The inspected cedram copy's cover sheet prints this notice, quoted
 verbatim: "© Université Bordeaux 1, 2006, tous droits réservés. L'accès
 aux articles de la revue « Journal de Théorie des Nombres de Bordeaux »
 (http://jtnb.cedram.org/), implique l'accord avec les conditions

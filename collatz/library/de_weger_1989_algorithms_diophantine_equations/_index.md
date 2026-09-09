@@ -8,12 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-09-09T17:00:18Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # de Weger (1989): Algorithms for Diophantine Equations
 
 [[library/_index|..]]
+
+[[library/de_weger_1989_algorithms_diophantine_equations/de_weger_1989_algorithms_diophantine_equations.pdf|de_weger_1989_algorithms_diophantine_equations.pdf]]: ...
 
 [[library/de_weger_1989_algorithms_diophantine_equations/lemma_2_6|lemma_2_6]]: Yu's explicit upper bound on the p-adic valuation
 ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under a Kummer independence condition,
@@ -49,7 +51,9 @@ the 2012 scan that garbles the displays, so the statements below were
 read on the page images. The same bytes are the frozen copy that
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] pins as
 `de_weger_1989_cwi_tract_65.pdf` in its evidence manifest. The file is
-identified, not bundled. The imprint page prints "Copyright © 1989,
+bundled as
+[the inspected CWI scan](de_weger_1989_algorithms_diophantine_equations.pdf).
+The imprint page prints "Copyright © 1989,
 Stichting Mathematisch Centrum, Amsterdam. Printed in the Netherlands";
 no license is inferred from it.
 

@@ -9,12 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:15:07Z
-updated: 2026-09-09T15:38:54Z
+updated: 2026-09-09T19:02:04Z
 ---
 
 # Evertse–Győry (1988): numbers of solutions of weighted unit equations
 
 [[library/_index|..]]
+
+[[library/evertse_gyory_1988_weighted_unit_equations/evertse_gyory_1988_weighted_unit_equations.pdf|evertse_gyory_1988_weighted_unit_equations.pdf]]: ...
 
 [[library/evertse_gyory_1988_weighted_unit_equations/theorem_1|theorem_1]]: For K finitely generated over Q, Γ a finitely generated subgroup of K^*,
 and nonzero coefficients, the weighted unit equation
@@ -37,7 +39,9 @@ cover and journal pages 329–354; 1,891,369 bytes; SHA-256
 `2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0`), reached
 from the [catalog record](https://www.numdam.org/item/CM_1988__66_3_329_0/)
 through its PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`).
-It is not bundled; the hash identifies the bytes the reading below
+It is bundled as
+[the inspected digitization](evertse_gyory_1988_weighted_unit_equations.pdf);
+the hash identifies the bytes the reading below
 used and matches the pin in L611's evidence manifest
 (`evidence/assets/SHA256SUMS`, under the name
 `evertse_gyory_1988_weighted_unit_equations.pdf`) and on L580's
