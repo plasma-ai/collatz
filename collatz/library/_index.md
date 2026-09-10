@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-09T23:45:35Z
+updated: 2026-09-10T01:33:48Z
 ---
 
 # library
@@ -660,6 +660,14 @@ base-(3/2) expansions.
 [[library/maynard_2016_primes_restricted_digits/_index|maynard_2016_primes_restricted_digits/]]: Maynard (2016): infinitely many primes omit any fixed decimal digit —
 circle-method counting inside a digit-constrained set of density x^c with
 power savings.
+
+[[library/mazur_2026_natural_density_log_time/_index|mazur_2026_natural_density_log_time/]]: Version 2 proves, for every f tending to infinity, natural density one of
+positive starts with a raw Collatz iterate below f(N) within C_Coll log N
+steps, C_Coll = 1509503/(5000 log 2) < 436, and the odd-relative Syracuse
+analogue with C_Syr < 145, through a fixed-target rate with exponent
+d < 5/143 from Rhin's measure. Claims checked, proofs not verified. Descent
+below a growing threshold is not convergence to 1; the companion Lean
+package is published externally and is not audited here.
 
 [[library/mazur_2026_positive_density_log_time/_index|mazur_2026_positive_density_log_time/]]: Version 2 reports an explicit positive lower natural density of starts
 reaching 1 in at most 10.46 log n ordinary Collatz steps, with a companion
