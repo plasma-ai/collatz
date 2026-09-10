@@ -75,8 +75,9 @@ Three independent restatements corroborate the statement:
 Digit-level cross-checks: Wu 2003 (Math. Comp. 72, p. 902; held in-tree at
 [[library/wu_2003_linear_independence_logs/wu_2003_linear_independence_logs.pdf|wu_2003_linear_independence_logs.pdf]])
 credits Rhin with the 7.616 linear independence measure for {1, ln 2, ln 3}
-under the same height convention; Zudilin 2004 (arXiv:math/0404523, Theorem 3
-"after Rhin") lists Rhin's six polynomial exponents 0.552418, 0.704324,
+under the same height convention;
+[[library/zudilin_2004_arxiv_rhin/theorem_3|Zudilin 2004 (arXiv:math/0404523, Theorem 3 "after Rhin")]]
+lists Rhin's six polynomial exponents 0.552418, 0.704324,
 0.447582, 0.109072, 0.038934, 0.054368 -- digit-for-digit the list printed under
 Proposition III-1.1 in Wu's thesis (and Zudilin's rescaled quadratics are the
 same polynomials: 17x^2 - 102x + 144 = 9(17z^2 - 34z + 16) under x = 3z). All
@@ -84,7 +85,16 @@ five sources restate one and the same Proposition, and the primary text itself
 is held on the linear-forms shelf and read directly: p. 160 confirms
 inequality (7) at H >= 2 with no threshold, the effectively calculable H0
 attaching only to the asymptotic companion (8). The transcription question is
-closed against the printed original.
+closed against the printed original. Cautions recorded on the Zudilin card:
+the print's order is 0.704324 on (z - 1), 0.552418 on (z - 2/3), 0.447582 on
+(z - 4/3), 0.109072 on (5z - 4), 0.038934 on (17z^2 - 34z + 16) and 0.054368
+on (19z^2 - 36z + 16), so the list above has its first two transposed (the
+rescaling identity is correct); Theorem 3 bounds an irrationality exponent,
+mu(gamma) < 8.616, with finitely many exceptions allowed by definition, and
+is not the effective inequality (7) of Rhin's Proposition that L328 consumes
+-- the ledger uses only the polynomial data, so nothing changes; and this
+page does not say which arXiv version it read, the two agreeing on every
+consumed digit (v2 adds "nonzero" and a Section 4).
 
 ## Candidate families examined and excluded
 

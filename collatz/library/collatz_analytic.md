@@ -39,6 +39,7 @@ Sources in this subject are catalogued individually:
 - [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities]]
 - [[library/bernstein_1994_noniterative_2adic/_index|bernstein_1994_noniterative_2adic]]
 - [[library/bernstein_lagarias_1996_conjugacy_map/_index|bernstein_lagarias_1996_conjugacy_map]]
+- [[library/lopez_stoll_2021_divergent_rational_orbits/_index|López–Stoll (2021, unrefereed arXiv v1): Theorem 1 asserts that a divergent Q_odd trajectory has liminf h/ℓ = ln 2/ln 3, argued through the real-evaluated conjugacy series Φ_R over Sturmian words]] (claims checked; the corpus audits the proof and consumes nothing; no proof verified).
 - [[library/tao_2019_almost_all_orbits/_index|tao_2019_almost_all_orbits]]
 - [[library/bell_miles_ward_2013_polya_carlson_dichotomy/_index|bell_miles_ward_2013_polya_carlson_dichotomy]]
 - [[library/applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1]]

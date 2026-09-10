@@ -89,7 +89,11 @@ upon intersecting the output tape with `L_{3/2}`.
 - **Sign-site:** the lemma is pure numeration arithmetic. In the
   intended Collatz composition, `+1` enters as the forced digit 1
   written at the LSD end at each odd node (`[1·w] = 1/2 + r[w]`, the
-  recorded EVG25 Cor. 3.2 convention); the subsequent even transition
+  recorded EVG25 Cor. 3.2 convention, carded at
+  [[library/eliahou_verger_gaugry_2025_cras/corollary_8|Corollary 8 of the version of record]]
+  -- statement checked against the print, proof not verified; the label
+  Cor. 3.2 is the arXiv version's, which the version of record renumbers
+  to Corollary 8); the subsequent even transition
   feeds it into the carry recurrence. Omitting that write is
   sign-blind.
 - **Non-positional input:** the input is identified, not nominal. The
@@ -146,13 +150,19 @@ proofs.
 
 The doubling direction is an instance of the
 Akiyama–Frougny–Sakarovitch addition/digit-set-conversion carry pattern
-(Israel J. Math. 168 (2008)). The route's survey records no printed
+(Israel J. Math. 168 (2008); carded at
+[[library/akiyama_frougny_sakarovitch_2008/_index|AFS (2008)]]: Proposition
+13 with Figure 4 (a) for addition by digit-set conversion; Section 3.2.3
+for the odometer). The route's survey records no printed
 edit characterization of division by two on `L_{3/2}`; Frougny–Klouda
 (RAIRO-TIA 46 (2012)) treats conversions between sibling rational
 systems, and the capped-withholding determinization technique is
-standard transducer theory (AFS print the odometer's sequentiality).
+standard transducer theory (AFS print the odometer's sequentiality — as
+a prose construction in §3.2.3 with Figure 3, not a numbered statement).
 Subject to independent literature audit (no cited text is held in
-`library/_index.md/`), the new package here is the inverse terminal
+`library/_index.md/` — a clause now stale for AFS, whose print is on the
+card above; Frougny–Klouda remains unheld), the new package here is the
+inverse terminal
 relation, uniqueness of the accepting split, odd-input exclusion after
 external restriction, the exact offset `len ⟨c_m⟩`, and the
 delay-optimal 9-state strict right-sequential realization. No stronger

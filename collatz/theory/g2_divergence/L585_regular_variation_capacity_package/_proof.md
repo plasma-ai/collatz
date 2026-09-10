@@ -18,13 +18,16 @@ Write \(w(x)=x^{-\rho}L(x)\), with \(L\) positive and slowly varying, and
 \(y_x=(2x-1)/3\) on \(x\equiv2\pmod3\).
 
 If \(\rho<1\), choose \(\eta>0\) with \(\rho+\eta<1\).  Potter's lower
-bound (BGT Theorem 1.5.6(i)) gives \(L(x)\ge Cx^{-\eta}\) eventually for
-some \(C>0\).  Hence \(w(x)\ge Cx^{-(\rho+\eta)}\) eventually, and the
-series of \(w\) diverges.
+bound (BGT
+[[library/bingham_goldie_teugels_regular_variation/theorem_1_5_6|Theorem 1.5.6(i)]],
+the \(y = X\) instance of Potter's two-sided bound (i)) gives
+\(L(x)\ge Cx^{-\eta}\) eventually for some \(C>0\).  Hence
+\(w(x)\ge Cx^{-(\rho+\eta)}\) eventually, and the series of \(w\) diverges.
 
 If \(\rho\ge1\), then \(y_x/x\to2/3\).  The uniform convergence theorem for
-slow variation (BGT Theorem 1.2.1), applied on a compact neighborhood of
-\(\{2,2/3\}\), gives
+slow variation (BGT
+[[library/bingham_goldie_teugels_regular_variation/theorem_1_2_1|Theorem 1.2.1]]),
+applied on a compact neighborhood of \(\{2,2/3\}\), gives
 
 \[
 \frac{w(2x)+w(y_x)}{w(x)}

@@ -124,11 +124,15 @@ odd-part-cascade counting flagged there. All five literature sources
 -- Lagarias 1990, Szego 1922 (Sitzungsber. Preuss. Akad. Wiss.
 Berlin (1922), 88-91), Carlson 1921, van der Poorten-Shparlinski
 1996, Bell-Chen 2017 -- are tier-0 context, cited in full with the
-readings on the sibling leads, held nowhere on the shelves; the
-closest holding is
-[[library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|the
-Bell-Lagarias shelf copy, the prior-art reading's consistency
-check]].
+readings on the sibling leads.
+[[library/lagarias_1990_rational_cycles/_index|Lagarias 1990 is carded]],
+with its primary scan externally linked rather than bundled;
+van der Poorten-Shparlinski 1996 is held
+([[library/vdp_shparlinski_1996_glasgow/_index|card]]). Szego 1922,
+Carlson 1921 and Bell-Chen 2017 remain unheld.
+[[library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|The
+Bell-Lagarias shelf copy]] serves as the prior-art reading's
+consistency check.
 
 **What would upgrade it.** The three absorptions the component leads
 already record, executed as one pass: the verified attribution

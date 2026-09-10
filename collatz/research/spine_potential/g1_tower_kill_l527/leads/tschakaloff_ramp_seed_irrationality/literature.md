@@ -58,6 +58,17 @@ Number Theory and Applications* **6** (2006), 85--101.  The latter title
 and metadata were independently confirmed on the journal's publisher
 index, but its full text was not available.
 
+The 1991 paper is carded at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen--Wallisser (1991)]],
+unread there: no copy was opened for the card, and its
+[[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page carries
+the ramp lead's D = 1 transcription and the zbMATH review's statement.
+Cautions carried from the card: the spelling "Walliser" above is the
+card's "Wallisser"; and the statement under Standing below that neither
+the 1991 nor the 2006 primary was fetched is stale -- the ramp lead's
+main page records the 1991 paper as primary-read in full, a reading the
+card does not check.
+
 The official primary
 
 M. Amou, T. Matala-aho, K. Väänänen,

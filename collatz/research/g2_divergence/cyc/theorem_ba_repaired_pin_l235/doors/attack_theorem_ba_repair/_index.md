@@ -33,8 +33,15 @@ because Theorem BA holds, which is what makes the repair load-bearing
 rather than cosmetic.
 
 **Status: dormant.** The proof of Theorem BA on the claim page is the
-classical argument (Khinchin, Continued Fractions, Thm 17) re-derived
+classical argument (Khinchin, Continued Fractions,
+[[library/khinchin_continued_fractions/theorem_17|Thm 17]]) re-derived
 in full; `evidence/main.py` runs an exact battery of the inequality on
 sqrt(2) (decided by integer squaring, no enclosures) and an
 enclosure-certified battery on delta itself. Nothing is wrong; the
 angle is recorded because any future audit of L235 should start here.
+Range caution from the card: Theorem BA is stated for 1 <= q < q_{n+1},
+while the printed Theorem 17 (page 26) asserts best approximation of
+the second kind -- strict inequality for 0 < d <= q_n, with the trivial
+exception alpha = a_0 + 1/2 -- and the extension to q < q_{n+1} is not
+in its statement; the page's own proof carries the claim, so no
+standing change is implied.

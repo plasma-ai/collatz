@@ -39,7 +39,10 @@ two, determined by the continued-fraction data of theta and the
 interval's LENGTH alone -- uniformly in the interval's position, and
 hence in the intercept (N. B. Slater, "Gaps and steps for the
 sequence n theta mod 1", Proc. Cambridge Philos. Soc. 63 (1967)
-1115-1123). And the claim's own mismatch criterion puts (R-b)'s
+1115-1123; carded unread at
+[[library/slater_1967_pcps/three_gap_theorem|the Slater card]], whose
+statement is the Alessandri-Berthe transcription). And the claim's own
+mismatch criterion puts (R-b)'s
 defects in exactly return-time form: a defect against the aligned
 rung comparator occurs only when the comparator's
 half-integer-shifted lattice orbit visits within the accumulated
@@ -51,7 +54,12 @@ interval, so Slater's three-gap return structure at the certified
 supercritical rungs is the off-the-shelf timing instrument for the
 absolute-F0 clause: at most three return values, CF-determined,
 position-uniform -- the uniformity in interval position carrying
-exactly the every-intercept uniformity (R-b) needs.
+exactly the every-intercept uniformity (R-b) needs. Carrier caution:
+the Alessandri-Berthe survey states the theorem for beta in ]0, 1/2[
+and reaches "any interval" of length beta by a density remark, while
+this lead says "any interval" with no length restriction and takes
+position uniformity as part of the theorem; unverified against
+Slater's print either way.
 
 **Named at three removes, connected nowhere.** The corpus already
 speaks three-distance on this ground:
@@ -72,8 +80,8 @@ package names Slater's three-gap return-time theorem as classical
 context and proves a two-value special case, Lemma GS, for its own
 2-adic pricing]]. But the return-time form's uniformity in interval
 position -- the clause that carries (R-b)'s every-intercept
-quantifier -- is connected to (R-b) nowhere, and Slater 1967 is held
-nowhere on the shelves.
+quantifier -- is connected to (R-b) nowhere, and Slater 1967 is
+[[library/slater_1967_pcps/_index|carded unread (no copy held)]].
 
 **What it chains toward.** The same composed closure as the sibling
 (R-b) leads: an absolute-F0 timing lemma kills every W_gamma -- all

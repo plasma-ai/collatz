@@ -88,10 +88,11 @@ and any repulsion-side approach must meet that lead's reopening
 conditions. Nor is it covered by the subgroup-interval-count
 engines:
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|the
-dlog-avoidance lead's published counts (Garaev,
-Cilleruelo-Garaev, Bourgain-Konyagin-Shparlinski,
-Heath-Brown-Konyagin, Shkredov)]] are mod-p/residue-ring native
-and do not name the prime-power x2,x3 effective results.
+dlog-avoidance lead's published counts]]
+([[library/garaev_2018_steklov/_index|Garaev]], Cilleruelo-Garaev,
+Bourgain-Konyagin-Shparlinski, Heath-Brown-Konyagin, Shkredov) are
+mod-p/residue-ring native and do not name the prime-power x2,x3
+effective results.
 
 **Where it chains.** Zone localization at the center gate (the
 windowed-minimum bound): the calibration pins the quantifiers any repulsion

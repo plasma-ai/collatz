@@ -34,15 +34,31 @@ obligations stated; nothing here is a claim of record.** Printed base:
 Akiyama–Frougny–Sakarovitch, Israel J. Math. 168 (2008) 53–91 (the
 3/2-number system: unique finite expansions of integers; the language
 `L_{3/2}` is not context-free; no real's expansion is eventually
-periodic); Frougny–Klouda, RAIRO-TIA 46 (2012) 87–106 (the p-adic side);
-Eliahou–Verger-Gaugry, C. R. Acad. Sci. 363 (2025) 329–336,
-arXiv:2504.13716; Andrieu–Eliahou–Vivion, arXiv:2510.11723 (the
-normality program, with the printed attestation that no implication
-between that web and Collatz is known).
+periodic) (carded at
+[[library/akiyama_frougny_sakarovitch_2008/_index|AFS (2008)]]:
+[[library/akiyama_frougny_sakarovitch_2008/theorem_1|Theorem 1]],
+[[library/akiyama_frougny_sakarovitch_2008/corollary_9|Corollary 9]] and
+[[library/akiyama_frougny_sakarovitch_2008/proposition_26|Proposition 26]],
+the last excepting 0^ω); Frougny–Klouda, RAIRO-TIA 46 (2012) 87–106
+(the p-adic side); Eliahou–Verger-Gaugry, C. R. Acad. Sci. 363 (2025)
+329–336, arXiv:2504.13716 (carded at
+[[library/eliahou_verger_gaugry_2025_cras/_index|Eliahou–Verger-Gaugry (2025)]]);
+Andrieu–Eliahou–Vivion, arXiv:2510.11723 (the normality program, with
+the printed attestation that no implication between that web and
+Collatz is known). Both cards are claims checked with no proof
+verified. Caution on labels, from the EVG card: the Eliahou–Verger-Gaugry
+labels cited below (Prop. 2.2, Prop. 2.6, Cor. 3.2) are the arXiv
+version's, cited beside the journal reference; the version of record
+renumbers them to
+[[library/eliahou_verger_gaugry_2025_cras/proposition_2|Prop. 2]],
+[[library/eliahou_verger_gaugry_2025_cras/proposition_6|Prop. 6]] and
+[[library/eliahou_verger_gaugry_2025_cras/corollary_8|Cor. 8]].
 
 ## The bridge facts (printed, cited)
 
-- **The append-1 law** (Eliahou–Verger-Gaugry, Cor. 3.2): for odd `n`,
+- **The append-1 law** (Eliahou–Verger-Gaugry, Cor. 3.2 =
+  [[library/eliahou_verger_gaugry_2025_cras/corollary_8|Cor. 8 of the version of record]]):
+  for odd `n`,
   `⟨T(n)⟩_{3/2} = ⟨n⟩_{3/2}·1`. An anchor run of depth `d` writes the
   literal block `1^d` onto the base-3/2 tape of the orbit value — the
   sign-site in this coordinate is the forced middle digit `a = 1` at
@@ -63,14 +79,21 @@ between that web and Collatz is known).
   asymmetry, and the numeration literature has banked the contracting
   half. (General-rational caveat: the finite class on Q is larger than
   N — their Prop. 3.17 governs; any consumer carries this.)
-- **The pumping obstruction** (AFS Lemma 8): `uv^k ∈ L_{3/2}` forces
+- **The pumping obstruction** (AFS
+  [[library/akiyama_frougny_sakarovitch_2008/lemma_8|Lemma 8]]):
+  `uv^k ∈ L_{3/2}` forces
   `q^{(k−1)|v|}` to divide `π(uv) − π(u)` — a printed 2-adic valuation
   obstruction, the corpus's two-prime pinch in numeration clothes; it
   is the citation-grade killer for any claimed sequential realizer
   that would pump. Companion receipts: expansions are unique; no
   real's expansion is eventually periodic; the odometer is sequential;
-  and AFS Prop. 10 reads base-3 residues off the LSD end — the two
-  ends of the tape are the two completions.
+  and AFS
+  [[library/akiyama_frougny_sakarovitch_2008/proposition_10|Proposition 10]]
+  reads base-3 residues off the LSD end — the two ends of the tape are
+  the two completions. On the card: the odometer is §3.2.3 (pp. 66–67,
+  prose + Figure 3, no numbered statement), and the eventually-periodic
+  receipt excepts 0^ω
+  ([[library/akiyama_frougny_sakarovitch_2008/proposition_26|Proposition 26]]).
 
 ## The gate: the ÷2 tape lemma
 
@@ -118,7 +141,9 @@ open form.
 five-state rational relation realizes ÷2 on the probe corpus.**
 Doubling on 3/2-expansions is a letter-to-letter carry machine
 (digitwise `a ↦ 2a` composed with the digit-set conversion; the AFS
-addition-transducer mechanism): with the residual invariant
+addition-transducer mechanism — Proposition 13 and Figure 4 (a),
+digested on [[library/akiyama_frougny_sakarovitch_2008/_index|the card]]):
+with the residual invariant
 `N′_k = 2N_k + c_k`, an input digit `a_k` emits `b_k = 2(a_k+c_k) mod 3`
 with carry update `c_{k+1} = (2c_k + 2a_k − b_k)/3`, and the carry
 closure from `c_0 = 0` is exactly `{0, 1, 2}`. Halving is the inverse
@@ -427,6 +452,15 @@ is the Ψ-form's two clauses fused (every realizer `M ≥ 2^{N(V)}`;
 the target, not a reduction; its first probe is clearance-conditioned
 lift-bit window statistics on the explicit cell words (extending the
 door's unconditioned baseline).
+
+Locator caution from
+[[library/akiyama_frougny_sakarovitch_2008/_index|the AFS card]]: the
+`⌈3x/2⌉` integer-part recursion is printed in §4.4 (Remark 32, p. 77:
+`G_{k+1} = ⌈(p/q)G_k⌉` for `p ≥ 2q−1`; Odlyzko–Wilf iterates
+`f_{n+1} = ⌈α f_n⌉`), not in §6; §6 (p. 89) prints only
+`z(3/2)^n = h_n + r_n` with the parity dichotomy for `h_n` and the
+identification of Mahler's expansion with the minimal word `w(h_0)`. The
+"minimal word" clause above matches §6.
 
 ## Ghost verdict and fences
 

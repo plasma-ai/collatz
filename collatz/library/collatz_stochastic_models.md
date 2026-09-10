@@ -39,6 +39,7 @@ Sources in this subject are catalogued individually:
 - [[library/kontorovich_lagarias_2009_stochastic_models/_index|kontorovich_lagarias_2009_stochastic_models]]
 - [[library/terras_1976_stopping_time_problem/_index|terras_1976_stopping_time_problem]]
 - [[library/korec_1994_density_estimate/_index|korec_1994_density_estimate]]
+- [[library/rozier_2017_lower_bound_hypothesis/_index|Rozier (2017): the Lower Bound Hypothesis n ≥ j^{-C} 2^{(1−H(q/j))j} for integers with q odd terms among their first j iterates, its proved fragments Lemma 2.4, Theorem 2.6 and Lemma 6.1, and Lemma 3.1 (LBH implies Collatz)]] (claims checked; proofs not verified).
 
 ## Foundations
 

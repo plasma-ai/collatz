@@ -104,11 +104,23 @@ arXiv:1809.04823's Thm 2.1/Cor 2.2 was inventoried from the source
 against the C₂ maximum principle, with three findings. (1) **No
 failing lemma.** The chain's only deep Diophantine input — the
 vanishing theorem AF derive their condition-(C) supply from — is
-Corvaja–Zannier, Ann. Sci. ENS 38 (2005), Theorem 3, which is PRINTED
+Corvaja–Zannier, *S-unit points on analytic hypersurfaces*, Ann. Sci.
+ENS (4) 38 (2005), no. 1, 76–92, Theorem 3
+([[library/corvaja_zannier_2005_ens/theorem_3|carded, claims checked]]), which is PRINTED
 at an arbitrary place ν of the number field (C_ν-convergent series,
 S-unit points tending to 0 in K_ν, height control; an explicit 2-adic
 instance runs on p. 78), so it needs no transposition at all, and a
 p-adic Masser print is not needed (Masser's role is subsumed).
+Cautions from the card: "an explicit 2-adic instance runs on p. 78" is
+overstated — page 78 carries a parenthetical remark under the
+Corollary of Theorem 1 naming the 2-adic absolute value as admissible,
+not an instance of Theorem 3; on Masser, the print (p. 77) says its
+results are "in a way less general than Masser's (for instance we
+require algebraic coefficients ...)" and more general in allowing
+unstructured S-unit sequences, and whether AF's use subsumes Masser is
+this route's reading of arXiv:1809.04823, not checked; AF's paper is
+not carded, so what they derive from Theorem 3 is not checked either;
+and Proposition 3, cited below, is not read or checked on the card.
 (2) **The analytic surface is three items, all standard swaps**: the
 Cauchy coefficient inequality (⇢ Gauss-norm identity on closed
 polydiscs), geometric tail summation (⇢ the ultrametric inequality),

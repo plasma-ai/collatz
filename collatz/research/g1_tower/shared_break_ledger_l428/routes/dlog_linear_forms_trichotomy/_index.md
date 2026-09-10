@@ -40,8 +40,10 @@ Through the dictionary of
 depth–dlog ruler]], the `g ≡ 1` demand
 `v_2(3^{d_n} m_n + 1) = d_{n+1} + 1` is 2-adic smallness of the linear
 form `d·log 3 − log(−1/m)` in two 2-adic logarithms. Published, effective,
-unconditional bounds (Yu's p-adic linear forms; the two-log 2-adic form of
-Bugeaud–Laurent) cap it:
+unconditional bounds (Yu's p-adic linear forms,
+[[library/yu_1989_linear_forms_padic_logarithms/theorem_1|Theorem 1 of Acta Arith. 53 (1989)]]
+as carried by L591 (B.2)–(B.3); the two-log 2-adic form of Bugeaud–Laurent)
+cap it:
 
 ```
 v_2(3^d·m + (2^g − 1)) <= C·(1 + log m)·(1 + g)·(1 + log d)^κ
@@ -191,11 +193,25 @@ with room.
 The two-log constants are carried by a claim:
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (C.1)–(C.3) carries
 Bugeaud–Laurent 1996 Thm 3 as a hashed primary (the Pink–Ziegler
-verbatim quote — their eq. (8) is the published log isometry
-`ν_p(log_p ξ) = ν_p(ξ − 1)` making the cap literally a pole-repulsion
-radius — remains the corroborating transcription). All three working
-constants are CONFIRMED against (C.2) as printed, at certified brackets
-(widths < 10⁻¹⁸), and all three are razor-thin: the exact range
+transcription
+([[library/pink_ziegler_2018_monatsh/theorem_2|their Theorem 2, a quotation of Bugeaud–Laurent's Corollary 1]])
+— their preprint display ([[library/pink_ziegler_2018_monatsh/equation_8|(8)]])
+is the log isometry `ν_p(log_p ξ) = ν_p(ξ − 1)` for
+`|ξ − 1|_p < p^{−1/(p−1)}` making the cap literally a pole-repulsion
+radius — remains the corroborating transcription). Card cautions on that
+transcription (Pink–Ziegler carded from the preprint only, claims
+checked): for `p = 2` the proviso reads `ξ ≡ 1 mod 4`, and at
+`ν_2(ξ − 1) = 1` the print gives only `≥`; display (8) is a property
+Pink–Ziegler recall from the literature ("see e.g. [15, Chapter 5.1]"),
+not a result of theirs, and "(8)" is the preprint's number, the journal's
+numbering being unverified; Pink–Ziegler quote Bugeaud–Laurent's
+Corollary 1 (as their Theorem 2), not Theorem 3 — L591's (C.1) is
+Theorem 3 with `g`, and L591 records that Corollary 1 replaces `g` by
+`p^f − 1`, so the transcription corroborates the Corollary 1 form; and
+whether Pink–Ziegler's statement is verbatim to the Bugeaud–Laurent print
+was not checked (the Bugeaud–Laurent card holds the primary). All three
+working constants are CONFIRMED against (C.2) as printed, at certified
+brackets (widths < 10⁻¹⁸), and all three are razor-thin: the exact range
 coefficient is `R = b'* − 1/ln 3 = 21300.1669…` (21,300 is the largest
 safe integer; margin 7.8 ppm), the nat-cap is
 `C_nat = 4800·ln 3/(ln 2)⁴ = 22844.6151…` (22,845 a valid round-up,
@@ -364,8 +380,9 @@ composition, no anchor clock, no demand-rate frame).
 **Report of facts (tier 0; retrieval, not verification; to be
 reconciled against L591's carriers).** The p-adic cap family this
 route consumes now has direct-source citable statements, located and
-cross-checked: (i) Yu's 2007 Main Theorem (Forum Math. 19, 187–280;
-primary paywalled) in rational form via two independently published
+cross-checked: (i) Yu's 2007 Main Theorem
+([[library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; unread card, no copy held]])
+in rational form via two independently published
 transcriptions that agree exactly where they overlap —
 Palojärvi–Seppälä, Int. J. Number Theory 19 (2023), 261–291
 (arXiv:2107.00971), Theorem A.2, and the Chim thesis (TU Graz)
@@ -373,15 +390,27 @@ Theorem 1.15 — joint prefactor `1.5315·10^{11}` at
 `(n, d, p) = (2, 1, 2)`, no Kummer condition, `p = 2` admissible,
 cap shape `n·C(n,d,p)·h₁h₂·log B` (`κ = 1`); (ii) Bugeaud–Laurent,
 J. Number Theory 61 (1996), 311–342, Corollaries 1/2 (via the
-agreeing transcriptions in Pink–Ziegler, Monatsh. Math. 185 (2018),
-arXiv:1604.04720, and the same thesis): constant
+agreeing transcriptions in
+[[library/pink_ziegler_2018_monatsh/theorem_2|Pink–Ziegler, Monatsh. Math. 185 (2018), arXiv:1604.04720v1, Theorem 2]]
+and the same thesis): constant
 `48/(log 2)⁴ = 207.95` at `p = 2` on rationals, cap
 `≤ 207.95·h′(α₁)h′(α₂)·H²` (`κ = 2`, smallest constants at `n = 2`);
 (iii) the degenerate ray (`m/m′ = ±3^t`) closes by the elementary
 2-adic lifting-the-exponent identities (`v₂(3^s − 1) = 1` or
 `2 + v₂(s)`; `v₂(3^s + 1) = 2` or `1`). Either print meets an
 `o(a)`-cap interface on bounded-cofactor windows with explicit
-constants.
+constants. Card cautions on (i): the agreement of the two
+transcriptions "exactly where they overlap" is not verified; the
+landed Palojärvi–Seppälä card is unread; the "Chim thesis (TU Graz)"
+is not held and is not the JNT paper; the label "Main Theorem", the
+prefactor `1.5315·10^{11}` and the cap shape are this route's
+transcription, and no numbering of the print is verified. Card
+cautions on (ii): the preprint transcribes only Bugeaud–Laurent's
+Corollary 1, not Corollaries 1/2; `48/(log 2)⁴ = 207.9406… ≈ 207.94`,
+the prefactor of its (10) at `p = 2, f = 1, D = 1`, so the `207.95`
+above rounds up by about 0.01; the `H²` stands for the `B²` of its
+(10)–(11), with `B` floored at 10; and "the same thesis" (the Chim
+thesis) is not held.
 
 **The theta-side boundary, priced exactly (a standing negative).**
 Against the seed-value exclusion itself (`1 + 2M + Θ = 0` on the

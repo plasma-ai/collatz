@@ -38,8 +38,11 @@ width-L3 stratum of the pinch language is exactly the slope-1/L3
 mechanical family, upper and lower codings, stated sign-blind). One
 classical import is named:
 a lower mechanical word of irrational slope is Sturmian --
-aperiodic and 1-balanced -- at every intercept (Morse-Hedlund /
-Lothaire); aperiodicity is re-proved independently in P1 below, so
+aperiodic and 1-balanced -- at every intercept (Morse-Hedlund
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_5_3|§ 4 of the 1940 paper, every pole c]]
+/ Lothaire
+[[library/lothaire_2002_algebraic_combinatorics_words/lemma_2_1_14|Lemma 2.1.14 with Theorem 2.1.5]]);
+aperiodicity is re-proved independently in P1 below, so
 the import is load-bearing only where the plus side's second route
 consumes 1-balance.
 

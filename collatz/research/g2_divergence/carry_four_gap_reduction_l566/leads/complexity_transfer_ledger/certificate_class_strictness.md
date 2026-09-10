@@ -144,7 +144,11 @@ and failure on the full system.  L41/L51 prove impossibility for corresponding
 classes on De Mol's different unary/tag encoding; the transport to the
 mixed-base encoding is explicitly open.  Therefore this obstruction record is
 not a re-derivation of the published result and must not claim that the
-in-tree kills cover YAH's full search space.
+in-tree kills cover YAH's full search space.  The paper is carded at
+[[library/yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule (2021/2023)]]
+(claims checked in the arXiv v3 long version and the CADE author copy; no
+proof or SAT-found certificate verified there); this record reads it only
+through the L41 lead and consumes no numbered statement.
 
 ## Verdict
 

@@ -52,5 +52,10 @@ The held secondary chain remains beside it:
 wu_2000_linear_independence_thesis.pdf (p. 82, Prop. III-1.1),
 waldschmidt_2016_linear_independence_logs.pdf (ch. 12), and
 simons_de_weger_2010_mcycles_bounds.pdf (Lemma 12).
+[[library/mazur_2026_natural_density_log_time/proposition_3_2|Mazur's Proposition 3.2]]
+consumes the same Proposition in the special case (u0, u1, u2) = (0, -p, q)
+as an existential phase gap ||q log2 3|| >= c q^(-13.3), c in (0, 1]
+(claims checked), and its Lean development reconstructs a weaker
+large-height form rather than assuming the printed statement.
 
 Read status: claims checked — the Proposition (p. 160) read directly against the held pages by L328 (the provenance grade on its _index and its source ledger), hypotheses clause by clause: integers u0, u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7) |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the effectively calculable H0 attaching only to the asymptotic companion (8) at 7.616 — exactly the seam L328's fresh-context pass attacked; L116 carries the 13.3 exponent as printed through SdW's Lemma 12; L411's UK-2 import of the measure remains, by that page's own account, unverified against this original (22x slack declared). Proof not verified — L328 consumes the Proposition as published on a single Padé-approximant chain (the single-source rider L413's two_log_second_measure lead prices), and no corpus page checks Rhin's construction.

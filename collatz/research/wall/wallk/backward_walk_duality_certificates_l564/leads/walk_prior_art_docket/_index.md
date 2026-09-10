@@ -36,15 +36,23 @@ closed forms), clause (4) (the census certificate), or clause (5) (the
 minima table). Nearest misses, recorded: A–L 2003's prefix-code
 exhaustiveness is a cylinder cover, not threshold pruning; A–L II's
 inequality system is printed as not adaptable to upper bounds; Rozier's
-LBH is the minima-law SHAPE at the prime 2 (the growth-law route beside
-this lead consumes it as ansatz), and his I_0(2q,q) / Lemma 6.1 results
-are the same species at the other prime. Beside the LBH shape, Rozier's
+LBH ([[library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|his
+Hypothesis 2.3]], carded as a conjecture with its statement checked
+against the journal print) is the minima-law SHAPE at the prime 2 (the
+growth-law route beside this lead consumes it as ansatz), and his I_0(2q,q) /
+[[library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]]
+results (statement checked against the print, proof not verified) are
+the same species at the other prime. Beside the LBH shape, Rozier's
 §5 model-flaws remark (ii) is the one published TRACE of the
 least-representative stall phenomenon — "The values min I0(j, q) and
 min I0(j + 1, q) are often equal, and thus, correlated. For example,
 min I0(50, 30) = min I0(51, 30) = 103" — an observation on his random
-model, no theorem, no rate, no sub-automaton restriction; any filing
-touching stall/waiting-time structure cites it as the published trace.
+model, no theorem, no rate, no sub-automaton restriction (source
+status: page 20 of the journal print, held with the open arXiv v4 and
+read clause by clause on
+[[library/rozier_2017_lower_bound_hypothesis/_index|the Rozier card]]);
+any filing touching stall/waiting-time structure cites it as the
+published trace.
 On the Bernstein/Wirsching half, clauses L563(a)/(c) and L564(1)
 reduce to published statements plus one-step bridges — carried with
 their named homes on the mirror package's published-rebase route —
@@ -82,7 +90,9 @@ PROVES, and any use beyond conjecture priority needs the paper itself.
 
 **Citation obligations minted.** Any future filing that touches (i) the
 walk system cites Banerji 1996; (ii) the minima growth law cites
-Rozier's LBH as the published shape; (iii) the class-tree measure cites
+Rozier's LBH
+([[library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Hypothesis 2.3]])
+as the published shape; (iii) the class-tree measure cites
 the Applegate–Lagarias trees paper §6 (the published ANNEALED form of
 the walk's class transfer — a structural cite; a quenched-vs-annealed
 counting bridge is the named upgrade that would make it an instrument).

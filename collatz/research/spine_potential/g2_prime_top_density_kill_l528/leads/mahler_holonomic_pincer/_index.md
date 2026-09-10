@@ -28,7 +28,9 @@ updated: 2026-09-05T00:54:50Z
 **The pincer shape.** One jaw is held: a divergent orbit's generating
 function is irrational (the corpus's rigidity row; tier read live in
 `collatz/lemmas.md`). Published rationality/rigidity dichotomies (van der
-Poorten–Shparlinski, Bézivin, Schäfke–Singer two-base Mahler) supply the
+Poorten–Shparlinski (bounded-height rationality:
+[[library/vdp_shparlinski_1996_glasgow/lemma_1|Lemma 1]]), Bézivin,
+Schäfke–Singer two-base Mahler) supply the
 other jaw's CLASS: functions satisfying two independent structured
 functional equations are rational. The missing jaw, stated:
 BoundedDepth + Div forces a SECOND, 3-structured functional constraint on an orbit

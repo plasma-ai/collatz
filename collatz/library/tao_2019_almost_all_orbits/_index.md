@@ -55,6 +55,12 @@ needs character decay for inhomogeneous offset-word functionals that the cited
 import does not cover, and
 [[research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|L492's
 reopened spectral program]] prices Tao-adjacent character-sum contraction
-without citing the paper.
+without citing the paper. The natural-density and uniform-clock strengthening
+of this conclusion is carded at
+[[library/mazur_2026_natural_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
+(claims checked; proof not verified): for every f tending to infinity, natural
+density one of positive N have Col^m(N) < f(N) for some m <= C_Coll log N with
+C_Coll = 1509503/(5000 log 2) < 436; the paper reuses Tao's first-passage
+architecture and is consumed by no corpus page.
 
 Read status: unread — the consumed statement is the almost-bounded-values theorem (Col_min(N) < f(N) for almost all N in logarithmic density, for any f tending to infinity), consumed statement-grade by L437 (Step 3 of (alpha-3)) and minted into L433's Ax4/Ax5 and L434's inventory from the arXiv citation and a survey-grade inventory, never read against the held text: L437's convention bridge covers "whichever of the three standard conventions" the theorem carries rather than pinning the paper's, no consuming page or verify record cites a theorem number or page, and L302's reconstruction is cited from memory behind its source fence. L434's headline_decay_pin lead reads Proposition 1.17, Proposition 1.14, Remark 1.18 and Lemma 1.12 against the paper, but as tier-0 context consumed by nothing while the character_sum_import door's pin stays unrecorded. Proofs not verified.

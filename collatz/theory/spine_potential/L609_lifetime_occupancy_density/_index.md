@@ -67,7 +67,10 @@ growth floor of its kind on this route — a superlinear running
 maximum for every divergent orbit, with explicit constants and an
 exact rational sharpness certificate. Against the published
 frontier as surveyed at filing (trivial injectivity's linear floor;
-Rozier's Lower Bound Hypothesis, conjectural; Krasikov-Lagarias
+Rozier's Lower Bound Hypothesis, conjectural — carded as
+[[library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Hypothesis 2.3]],
+statement checked against the print, a hypothesis with nothing to
+verify; Krasikov-Lagarias
 convergent-side density counts), no unconditional individual-orbit
 superlinear growth bound for divergent 3x+1 orbits is recorded;
 this one is divergence-conditioned by necessity (the terminal cycle

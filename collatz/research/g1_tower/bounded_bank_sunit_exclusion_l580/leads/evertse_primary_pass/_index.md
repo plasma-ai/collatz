@@ -27,7 +27,12 @@ The ESS 2002 primary pass owed here at import time is discharged on
 primary is now byte-pinned on the library/_index.md shelf and transcribed with page
 provenance; the carrier reconciles exactly; the GSTE coefficient-class
 and EST rank lower bounds are recorded there with their distinct
-attributions, and Rémond's sharper published constant is named).
+attributions, and Rémond's sharper published constant is named). The
+GSTE coefficient-class remark is the §5 example of
+Evertse–Győry–Stewart–Tijdeman (1988), carded at
+[[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|§5]]
+(claims checked; construction read, not verified; printed constant
+`4 + o(1)` in `s = |S|`, carried on L611 in Evertse 2004's form).
 
 **Report of facts (tier-0; verbatim transcriptions with byte provenance,
 never verification-by-authority). Serves the claim's source-honest
@@ -139,7 +144,12 @@ finiteness).
   What does NOT upgrade: the exceptional hops' heights/onset stay
   ineffective (counts never bound sizes); nothing here conditions on
   the clearance. The known lower-bound construction
-  (Erdős–Stewart–Tijdeman line) blocks only coefficient-CLASS
+  (Erdős–Stewart–Tijdeman line: the EST construction is carded at
+  [[library/erdos_stewart_tijdeman_1988_many_solutions/theorem_4|Erdős–Stewart–Tijdeman (1988), Theorem 4]],
+  claims checked, proof not verified; the coefficient-class fence itself
+  is EGST's §5 example, carded at
+  [[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|§5]],
+  built on EST's Theorem 3) blocks only coefficient-CLASS
   uniformity claims, not this fixed-Γ use. Import requirement: one row
   carrying E–G 1988 (pinned above) + ESS 2002 (own primary pass owed);
   size bounds for the same hops live on

@@ -48,7 +48,12 @@ Sources in this subject are catalogued individually:
 - [[library/waldschmidt_2016_linear_independence_logs/_index|waldschmidt_2016_linear_independence_logs]]
 - [[library/simons_de_weger_2010_mcycles_bounds/_index|simons_de_weger_2010_mcycles_bounds]]
 - [[library/rhin_1987_pade_effective_measures/_index|rhin_1987_pade_effective_measures]]
+- [[library/zudilin_2004_arxiv_rhin/_index|Zudilin (2004): an essay on irrationality measures of π and other logarithms; Section 3.4 prints Rhin's polynomial H_n(z) and Theorem 3 "after Rhin", μ(γ) < 8.616 on Q log 2 + Q log 3, the digit-level cross-check of L328's source ledger]] (both arXiv versions held; claims checked; no proof verified).
 - [[library/bugeaud_laurent_1996_padic_distance_powers/_index|bugeaud_laurent_1996_padic_distance_powers]]
+- [[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989): Theorem 1 bounds ord_P(α_1^{b_1} ⋯ α_n^{b_n} − 1) under the Kummer and coefficient conditions with the constant table C_1(p, n), the print behind de Weger's Lemma 2.6]] (claims checked; proofs not verified).
+- [[library/yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007): p-adic logarithmic forms and group varieties III, named on three routes; its Main Theorem is recorded only in the rational form the dlog trichotomy route takes from Palojärvi–Seppälä and a Chim thesis]] (unread; no copy held).
+- [[library/chim_2025_jnt/_index|Chim (2025): explicit lower bounds for linear forms in two p-adic logarithms, read by one lead from the abstract as a per-prime cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) and named as the log B sharpening of Bugeaud–Laurent's constants]] (unread; no copy held; no numbered statement consumed).
+- [[library/pink_ziegler_2018_monatsh/_index|Pink–Ziegler (2018): effective bounds for u_n + u_m = w p_1^{z_1} ⋯ p_s^{z_s} in a binary recurrence; the dlog trichotomy route consumes display (8) and Theorem 2, a quotation of Bugeaud–Laurent's Corollary 1]] (claims checked in the arXiv preprint only; journal numbering unverified; proofs not verified).
 - [[library/bennett_2001_pillai_exponential_equations/_index|bennett_2001_pillai_exponential_equations]]
 - [[library/mignotte_voutier_2022_three_logs_kit/_index|mignotte_voutier_2022_three_logs_kit]]
 - [[library/laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii]]

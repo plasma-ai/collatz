@@ -33,6 +33,11 @@ through orbit minima; Krasikov-Lagarias's counting bound
 almost-all result gives logarithmic density 0 for every moving
 threshold f(n) -> infinity, and B is the constant-threshold case,
 exactly out of its reach.
+[[library/mazur_2026_natural_density_log_time/theorem_1_1|Mazur's natural-density theorem]]
+(claims checked; proof not verified) upgrades that conclusion to natural
+density zero for the exceptional set of every moving threshold
+f(N) -> infinity, within C_Coll log N raw steps with C_Coll < 436; B
+remains the constant-threshold case outside its reach.
 
 [[library/mazur_2026_positive_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
 gives a fixed c > 0 such that the set of positive starts reaching 1 has

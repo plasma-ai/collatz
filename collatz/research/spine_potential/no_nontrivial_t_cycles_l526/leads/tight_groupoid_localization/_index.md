@@ -63,8 +63,9 @@ Soc. (N.S.) 39 (2008), 191-313, cuts it to the tight spectrum -- the
 boundary the domain filters actually fill. The germs enter as germs,
 affine maps carried with their domains, so the +1 survives as the
 translation part of the groupoid element, never normalized away.
-Tier-0 context throughout; none of the three sources is held on the
-shelves.
+Tier-0 context throughout; of the three sources only the
+Ceccherini-Silberstein--Grigorchuk--de la Harpe paper is held on the
+shelves (carded, see below).
 
 **The amenability layer at the same grade.** T. Ceccherini-Silberstein,
 R. I. Grigorchuk and P. de la Harpe, "Amenability and paradoxical
@@ -72,8 +73,19 @@ decompositions for pseudogroups and for discrete metric spaces", Proc.
 Steklov Inst. Math. 224 (1999), 57-97 (arXiv:1603.04212), prove for
 pseudogroups of partial transformations exactly the dichotomy the
 grave's fence needs: existence of an invariant mean is equivalent to
-the Folner condition, and the Tarski alternative holds -- invariant
-mean or paradoxical decomposition, never both, never neither. So
+the Folner condition
+([[library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_25|Theorem 25]]),
+and the Tarski alternative holds
+([[library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Theorem 7]])
+-- invariant
+mean or paradoxical decomposition, never both, never neither. Both are
+carded at
+[[library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Ceccherini-Silberstein--Grigorchuk--de la Harpe (1999)]]
+with the statements checked against the arXiv post, proofs not
+verified. Hypothesis placement, from the card: both theorems are for
+pseudogroups per Definition 1 (closed under restriction and finite
+gluing); the "Collatz pseudogroup" below is the inverse monoid of
+germs, and the pass to the generated pseudogroup is unstated. So
 "amenable or paradoxical" is well-posed for the Collatz pseudogroup as
 it stands, domains intact: the question the sibling
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side
@@ -107,7 +119,9 @@ two partial isometries, whose reducing-subspace irreducibility that
 lead records as equivalent to the conjecture]]: T1 and T2 are the
 l^2 representation of exactly such a generating pair of partial
 injections (the odd germ n -> 3n + 1 and the even germ n -> n/2 in
-Mori's normalization; with inverses present the C-form and T-form
+Mori's normalization, as printed on
+[[library/mori_2025_collatz_operators/theorem_4_2_7|Theorem 4.2.7's page]];
+with inverses present the C-form and T-form
 generators produce the same inverse monoid, the C odd germ being the
 T odd branch composed with the doubling inverse). The group-theoretic
 face (amenable or paradoxical) and the operator face (reducing

@@ -1705,7 +1705,9 @@ equality `liminf(h/ℓ) = ln2/ln3` for every divergent `Q_odd` trajectory. If
 sound, the strictly-supercritical-liminf integer branch dies at rational
 generality and the residual enemy pinches to the exactly-critical shell
 `liminf p_j = p*`. **AUDITED AND CLOSED DEAD at (T15)** — their proof is
-refuted (their displayed Result 1 is false, with witnesses inside this
+refuted (their displayed Result 1 — the print's Result 4, page 15, carded
+at [[library/lopez_stoll_2021_divergent_rational_orbits/result_4|Result 4]]
+— is false, with witnesses inside this
 route's own enemy class); the equality itself remains open, so the
 strictly-supercritical-liminf branch stays live and Monks–Yazinski's `≥`
 remains the published frontier. Their mechanism does not ride L261's
@@ -1760,7 +1762,10 @@ anchors `ν([1]·[2]^∞) = -7`, `ν([1]^∞) = 1`. Prints
 
 ## (T15) The López–Stoll equality audit: the proof is refuted, and the real-completion bridge is refuted on explicit members of this route's own enemy class
 
-López and Stoll (arXiv:2101.12747, 2021, unrefereed) claim **Theorem 1**: for
+López and Stoll (arXiv:2101.12747, 2021, unrefereed; carded at
+[[library/lopez_stoll_2021_divergent_rational_orbits/_index|López–Stoll (2021)]],
+statements checked against the arXiv print, proofs not verified) claim
+**Theorem 1**: for
 every `ζ ∈ Q_odd` whose `T`-orbit is infinite, `liminf(h/ℓ) = ln2/ln3`. The
 `≥` half is Monks–Yazinski (Discrete Math. 275 (2004) 219–236, Thm 2.7b,
 peer-reviewed) and is imported; the whole novel content is the exclusion of the
@@ -1776,6 +1781,15 @@ The strict branch of their proof reduces to one displayed auxiliary statement:
 
 > **Result 1.** Let `v` be an aperiodic word. If `liminf(h/ℓ) > ln2/ln3`, then
 > the limit `Φ_R(v) < -1` exists, and `Φ_R(v) ∉ Q_odd` holds.
+
+Label caution (from the card): the display quoted here as "Result 1" is the
+print's Result 4 (page 15), carded at
+[[library/lopez_stoll_2021_divergent_rational_orbits/result_4|Result 4]] with
+its Lemmas 23, 24 and 26 — statements checked against the arXiv print, proofs
+not verified; the print's Result 1 (page 12) is a different statement, about
+`Φ_R(1c_α)` for Sturmian words. The label is kept here, at item (iv) of the
+literature block above and in the literature-status line below, as the route
+recorded it.
 
 Here `Φ_R(v) = -Σ_i 2^{a_i}/3^{i+1}` is the **real** sum of the conjugacy
 series over the 1-positions `a_i`, and the *pseudo-trajectory* of a real `x`
@@ -2140,6 +2154,8 @@ Proposed literature-status line:
 > PROOF REFUTED, LEAD CLOSED DEAD.** Their equality `liminf(h/ℓ) = ln2/ln3`
 > on divergent `Q_odd` trajectories is **not** disproved and remains open;
 > their proof fails at a parity/completion bridge (their displayed Result 1
+> — the print's Result 4, page 15, carded at
+> [[library/lopez_stoll_2021_divergent_rational_orbits/result_4|Result 4]] —
 > is false, with witnesses inside this door's own enemy class). Nothing from
 > it is consumable at any rung in either direction; Monks–Yazinski's `≥`
 > stays the published frontier; the strictly-supercritical-liminf branch

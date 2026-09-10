@@ -53,9 +53,10 @@ same authors' *A lower bound for the height of a rational function at
 S-unit points*, Monatsh. Math. 144 (2005), is a different paper, carded
 at
 [[library/corvaja_zannier_2005_height_sunit_points/_index|Corvaja–Zannier
-(2005), Monatshefte]]; their Acta Math. 193 (2004) paper on rational
-approximations to powers of an algebraic number, which that card names,
-is a third, and
+(2005), Monatshefte]]; their
+[[library/corvaja_zannier_2004_powers_algebraic_number/_index|Acta Math.
+193 (2004) paper]] on rational approximations to powers of an algebraic
+number, which that card names, is a third, and
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier
 (2003)]] a fourth.
 

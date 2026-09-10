@@ -127,8 +127,10 @@ directed by Rhin himself, p. 82 Proposition III-1.1 (the page image
 is held at `evidence/assets/wu2000_p82_prop_III_1_1.png` as a
 committed input), Waldschmidt's IMJ-PRG lecture notes ch. 12, and
 Simons-de Weger's published Lemma 12 proof -- plus two digit-level
-cross-checks (Wu 2003; Zudilin 2004: Rhin's six polynomial exponents
-identical across sources). With the primary confirmed by direct
+cross-checks (Wu 2003; [[library/zudilin_2004_arxiv_rhin/_index|Zudilin 2004]]:
+Rhin's six polynomial exponents identical across sources; Zudilin's
+Theorem 3 bounds an irrationality exponent and is not the effective
+inequality (7) consumed here). With the primary confirmed by direct
 read, the residual transcription risk is closed; every named source
 is held at the shelf. Full chain:
 [_proof.md](_proof.md) and

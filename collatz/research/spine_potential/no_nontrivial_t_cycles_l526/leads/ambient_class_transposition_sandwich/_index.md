@@ -36,16 +36,40 @@ dynamics into a group -- bijectivized Collatz dynamics inside
 piecewise-affine permutations with {2,3}-power moduli -- lands in
 the ambient class-transposition group CT_{2,3}(Z). Four
 source-pinned facts place it. Kohl 2017 proves finite generation in
-Theorem 3.2 and gives six explicit generators in Proposition 3.3.
-Since 2 belongs to {2,3}, Corollary 3.7 of Kohl, Math. Z. 264
-(2010), as cited in Kohl 2017, makes CT_{2,3}(Z) itself simple; the
-larger CT(Z) is countable simple but not finitely generated.
-Kohl 2017, Remark 1.4, identifies CT_2(Z) with Higman's G_{2,1} =
+[[library/kohl_2017_collatz_groups/theorem_3_2|Theorem 3.2]] and gives
+six explicit generators in
+[[library/kohl_2017_collatz_groups/proposition_3_3|Proposition 3.3]]
+(carded at [[library/kohl_2017_collatz_groups/_index|Kohl (2017)]];
+statements checked against the author's preprint, proofs not
+verified). Since 2 belongs to {2,3},
+[[library/kohl_2010_residue_class_simple_group/corollary_3_7|Corollary 3.7]]
+of Kohl, Math. Z. 264 (2010), as cited in Kohl 2017, makes CT_{2,3}(Z)
+itself simple -- the 2010 corollary is stated for CT_P(Z) with P a set
+of odd primes and the prime 2 always admitted (2010 Definition 3.6), so
+the corpus's CT_{2,3}(Z) is CT_{{3}}(Z) in 2010 notation and 2017's
+"simple as long as 2 is in P" is the 2010 corollary for P with the
+prime 2 removed (carded at
+[[library/kohl_2010_residue_class_simple_group/_index|Kohl (2010)]];
+statements checked against the author's file, proofs not verified); the
+larger CT(Z) is countable simple but not finitely generated
+([[library/kohl_2010_residue_class_simple_group/theorem_2_3|Theorem 2.3]]
+of 2010).
+Kohl 2017, [[library/kohl_2017_collatz_groups/remark_1_4|Remark 1.4]],
+identifies CT_2(Z) with Higman's G_{2,1} =
 Thompson's group V, with the relations checked in Remark 3.4. Free
 subgroups require a different source: Bleak and Salazar-Diaz,
 Trans. AMS 365 (2013), prove F_2 embeds in V; since CT_2(Z) is a
 subgroup of CT_{2,3}(Z), the ambient group contains F_2 and is
-non-amenable. V-like groups ARE clopen Banach-Tarski: the Cantor set is
+non-amenable. Two cautions from the cards: the "different source" is
+not required -- Kohl 2010, Theorem 4.1 / 1.3(2), embeds F_2 in CT(Z)
+with generators of moduli 2 and 4, so citing Bleak-Salazar-Diaz is
+fine but the necessity claim is inaccurate; and "prove F_2 embeds in
+V" over-credits that paper, whose
+[[library/bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Theorem 1.1]]
+(arXiv version; statement checked, proof not verified, version of
+record unread) gives F_2 = Z * Z at K_1 = K_2 = Z as a fact it records
+as previously observed, while CT_2(Z) = V is Kohl's identification,
+not this paper's. V-like groups ARE clopen Banach-Tarski: the Cantor set is
 homeomorphic to two disjoint clopen copies of itself, no choice
 needed. And unlike CT_2, the two-prime group CT_{2,3}(Z) has no
 underlying tree structure -- two primes, two trees.
@@ -172,5 +196,8 @@ asserted, so no bridge obligation arises.
 is pinned to Kohl 2017, Theorem 3.2 and Proposition 3.3; simplicity
 to Corollary 3.7 of Kohl 2010 as cited in Kohl 2017; CT_2(Z) = V to
 Kohl 2017, Remarks 1.4 and 3.4; and F_2 to Bleak and Salazar-Diaz,
-Trans. AMS 365 (2013). The remaining condition is to file the
+Trans. AMS 365 (2013). All three sources are carded with the pinned
+statements checked against the held copies and no proof verified
+(Bleak-Salazar-Diaz in the arXiv version only), with the attribution
+cautions recorded above. The remaining condition is to file the
 sandwich as a compass clause with the twin fence attached.

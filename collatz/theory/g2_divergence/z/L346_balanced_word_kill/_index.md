@@ -115,9 +115,19 @@ package-level assembly BK-1 with its then-open residue) and
 the BK-2 assembly, Proposition U, Proposition J7 with the
 endpoint-corrected threshold, and the honesty ledger). Two
 classical imports are flagged where used: the
-Morse-Hedlund/Lothaire balanced-word classification, and Weyl
+[[library/morse_hedlund_1940_sturmian_trajectories/_index|Morse-Hedlund]]/[[library/lothaire_2002_algebraic_combinatorics_words/_index|Lothaire]]
+balanced-word classification, and Weyl
 equidistribution inside Lemma H' (discharged without any
-Diophantine hypothesis). Proposition J7's rotation-word setting
+Diophantine hypothesis). The Morse-Hedlund card records the
+conventions under which that import is read here: the 1940 paper's
+"Sturmian" means balanced (its Condition C/S, periodic and skew types
+included) where this page's "Sturmian" means the paper's irrational
+type; the paper's series, trajectories and recurrence function are
+two-sided where the words here are one-sided (its beam theorems
+6.2-6.4 and the ray-of-a-trajectory reading bridge this); and its
+frequency alpha counts b's per cell, the slope here being
+alpha/(1 + alpha), so its formulas agree with the page's only after
+that change of variable. Proposition J7's rotation-word setting
 flags two more -- factor complexity 2n (Alessandri-Berthé) and the
 bounded-remainder characterization placing its words outside the
 balanced stratum (Kesten) -- both held on

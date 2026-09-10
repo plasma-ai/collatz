@@ -20,7 +20,12 @@ Notation: T(n) = n/2 for even n, (3n + 1)/2 for odd n, on all of Z.
 The undirected T-graph joins n to T(n). G_T = <a, b, c> with
 a = tau_{0(2),1(2)}, b = tau_{1(2),2(4)}, c = tau_{1(4),2(6)}, where
 tau_{r1(m1),r2(m2)} interchanges r1 + k m1 with r2 + k m2 and fixes
-everything else. Kohl's maps: r(x) = 2x - 1 on 1(3), 2x - 2
+everything else. Kohl's maps (from the proof of
+[[library/kohl_2017_collatz_groups/proposition_2_2|Proposition 2.2]],
+carded with the statement and its displayed maps checked against the
+author's preprint, proof not verified; the print's s is the two-case
+(n + 2)/2 on 0(2), (n + 1)/2 on 1(2), which is floor(n/2) + 1):
+r(x) = 2x - 1 on 1(3), 2x - 2
 otherwise; s(n) = floor(n/2) + 1; f the length-at-most-three word
 with rf = Tr off 0 mod 6. All identities used below are affine on
 each residue class of a modulus dividing 24, so the machine leg
@@ -89,7 +94,8 @@ n, so the endpoint descends.
 
 Consequences, stated with their directions explicit. A bound on
 sigma_T over any seed set bounds d there, so a global stopping-time
-bound would produce a finite descent set; Kohl's Remark 2.3 that G_T
+bound would produce a finite descent set; Kohl's
+[[library/kohl_2017_collatz_groups/remark_2_3|Remark 2.3]] that G_T
 has none -- asserted there without proof -- therefore transfers back
 to the classical unboundedness of sigma_T. The converse --
 a lower bound on d in terms of sigma_T -- is open, and
@@ -104,7 +110,9 @@ are functions of the fiber-decorated undirected T-graph.
 
 **Scope.** Lead-language support at tier 0: the correspondence and
 the corollaries extend the residue mechanism of Kohl's published
-transitivity proof to Z-scope; the negative-orbit statements and the
+transitivity proof
+([[library/kohl_2017_collatz_groups/proposition_2_2|Proposition 2.2]])
+to Z-scope; the negative-orbit statements and the
 explicit five-word set are not in the paper, and no
 independent-claim value is asserted here -- graduation, if ever
 warranted, is a grading decision for the owning front. The machine

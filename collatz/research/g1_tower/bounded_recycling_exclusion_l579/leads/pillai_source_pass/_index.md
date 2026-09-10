@@ -60,11 +60,15 @@ ladder]].**
   solutions of `0 < x − y < √y` in coprime `{2,...,13}`-integers with
   the reduced box `|ord_2| <= 42, |ord_3| <= 27`; Thm 6.1
   (`C_8 < 5.60·10^27`); Thm 6.2's complete `(2,3,5)` tables. Engines
-  with all constants: Matveev (verbatim in arXiv 1707.07229 §2),
-  Yu 1987 (Lemma 2.6 with `C_1(2,2) = 768523`; Yu 1989 removes the
-  independence condition "with more or less the same constants"),
-  Schinzel 1967 (Lemma 2.5), Waldschmidt 1980 (Lemma 2.4). Rhin 1987 is
-  already in-corpus as L328 (tier 1) — no import needed.
+  with all constants: Matveev (verbatim in arXiv 1707.07229 §2, carded at
+  [[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]];
+  the carrier's restatement is claims checked against the carrier only,
+  Matveev's primary being unread), Yu 1987 (Lemma 2.6 with
+  `C_1(2,2) = 768523`; the print is
+  [[library/yu_1989_linear_forms_padic_logarithms/theorem_1|Yu (1989), Theorem 1]];
+  Yu 1989 removes the independence condition "with more or less the same
+  constants"), Schinzel 1967 (Lemma 2.5), Waldschmidt 1980 (Lemma 2.4).
+  Rhin 1987 is already in-corpus as L328 (tier 1) — no import needed.
 
 ## Mapped onto the assembly (facts a consumer needs)
 

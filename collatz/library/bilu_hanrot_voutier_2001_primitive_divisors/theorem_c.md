@@ -76,4 +76,8 @@ coprime integers α > β ≥ 1, for which b = (α − β)² ≥ 1, is n-defectiv
 at these indices, in agreement with Zsigmondy's range n > 6 recalled on
 page 4; in particular the pair (3, 2) of L75's proof remark,
 (a, b) = (5, 1), is absent. The indices n ≤ 4 and n = 6 belong to
-Theorem 1.3, and Abouzaid's corrections were not inspected.
+Theorem 1.3, and Abouzaid's corrections were not inspected. Abouzaid's
+corrections are carded at
+[[library/abouzaid_2006_jtnb/theoreme_4_1|Théorème 4.1]]; they change the
+n = 3, 4, 6 rows of Table 3 by sign choices and one added row, every added
+row having b < 0.

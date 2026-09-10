@@ -58,7 +58,11 @@ Its SHA-256 is
 The paper is linked rather than bundled. The accompanying
 [formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
 and [version 2 artifact page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
-identify the formal source and its supplied evidence.
+identify the formal source and its supplied evidence. It is a different paper
+from the same author's
+[[library/mazur_2026_natural_density_log_time/_index|natural-density almost-bounded orbits in logarithmic time]]
+(27 pages, version 2 of July 21, 2026), which concerns descent below a growing
+threshold rather than arrival at 1.
 
 **Read status: claims checked.** The extracted statements of Theorem 1.1,
 Corollary 1.2, Proposition 4.2, Proposition 5.3, Lemma 6.1, and Lemma 7.3,

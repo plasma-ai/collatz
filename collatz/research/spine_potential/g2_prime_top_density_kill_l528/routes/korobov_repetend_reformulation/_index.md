@@ -26,13 +26,19 @@ updated: 2026-09-05T00:54:50Z
 **Status: open lead (tier 0; reformulation entry). Implication
 direction: EQUIVALENCE at aligned windows — the reformulated
 statement is the door object, not a weakening. Bridge obligation:
-the window-alignment bookkeeping (Korobov's h′-terms) between
-arbitrary offset windows and repetend-aligned blocks.**
+the window-alignment bookkeeping (Korobov's h′-terms: h′ = least
+non-negative residue of h_2 − h_1 mod m′, properties 1°, 2°, display
+(12); digested on [[library/korobov_1972_sbornik/identity_4|identity_4]])
+between arbitrary offset windows and repetend-aligned blocks.**
 
 ## The reformulation
 
 Korobov 1972 (Mat. Sb. 89(131); Math. USSR-Sb. 18:4 659–676),
-identity (4): occurrences of a designated digit block in the base-q
+[[library/korobov_1972_sbornik/identity_4|identity (4)]] (Russian p. 655
+and, with the window (h_1, h_2] = ([tm/q^n], [(t+1)m/q^n]] fixed in the
+proof of Theorem 1, p. 658; translation pp. 660, 663), carded at
+[[library/korobov_1972_sbornik/_index|Korobov (1972)]]: occurrences of a
+designated digit block in the base-q
 repetend of a/D are IDENTICALLY visits of the ⟨q⟩-walk to a residue
 window mod D. Read backward at q = 2: the windowed ⟨2⟩-coset minimum
 at any odd conductor D is the first-occurrence position of the
@@ -44,14 +50,29 @@ of the center gate: the L419-side transport package).
 
 ## The two-sided published frontier (explicit for the first time)
 
-- Ceiling: Korobov Thm 4 — |Σ_{x<P} e_{p^α}(a q^x)| < 3P^{1−γ/r²},
+- Ceiling: Korobov [[library/korobov_1972_sbornik/theorem_4|Theorem 4]]
+  (Russian p. 666 / translation p. 671; hypotheses (q,p) = (a,p) = 1,
+  α > 12β, P^r = p^α, 1.5 < r < α/(8β)) —
+  |Σ_{x<P} e_{p^α}(a q^x)| < 3P^{1−γ/r²},
   γ = 1/(3·10⁶), nontrivial only from P ≈ e^{M(ln τ)^{2/3}}, M ≤ 165
-  (τ the period); Thm 5 is the block-count version; power windows
+  (τ the period); [[library/korobov_1972_sbornik/theorem_5|Theorem 5]]
+  (669 / 675; α > 16β, 2 < r < α/(8β)) is the block-count version;
+  power windows
   P > τ^ε get 3P^{1−γ₁ε²}. So at 3^α conductors, equidistribution
   (the enemy of repulsion) reaches only exponent-windows longer than
   e^{~175·α^{2/3}}. Edition caveat: the γ constant appears as
   1/(2·10⁶) in one edition and 1/(3·10⁶) in another; the discrepancy
-  is flagged, not resolved — nothing here selects between them.
+  is flagged, not resolved — nothing here selects between them. Card
+  check ([[library/korobov_1972_sbornik/_index|Korobov (1972)]], claims
+  checked on the page images of both editions, proofs not verified): both
+  1972 editions print γ = 1/(3·10⁶) — in Theorem 4 (Russian 666 /
+  English 671), Theorem 5 (669 / 675) and the exponent 1 − 1/(3·10⁶ r²)
+  at the end of Theorem 4's proof (669 / 674), checked at 200 dpi; no
+  1/(2·10⁶) in either, so the "other edition" is not one of these
+  (possibly the 1992 book, unheld). The M ≤ 165 threshold and the
+  P > τ^ε bound match the remarks after the proof (669 / 674–675; the
+  P > τ^ε remark needs α > α_0(β, ε)), and the introduction writes the
+  threshold as P > e^{165 ln^{2/3} τ} (656 / 661).
 - Floor: the two-log lower-bound species holds the extreme short
   end (the record's standing baseline).
 - The door's poly-scale windows sit STRICTLY INSIDE the open gap:
@@ -70,7 +91,8 @@ nothing by itself:
 
 - **Prime powers p^α** — Korobov (above): nontrivial only past
   exp((log m)^{2/3})-scale exponent windows, with the γ edition
-  discrepancy flagged.
+  discrepancy flagged (both held 1972 editions print γ = 1/(3·10⁶); see
+  the card check above).
 - **Smooth 2^a·3^b (and 3^α as the b-pure case)** — Vandehey
   (arXiv:1606.07911, read at source): the modulus-descent
   differencing engine (its Lemma 3.1) iterates only down a SMOOTH

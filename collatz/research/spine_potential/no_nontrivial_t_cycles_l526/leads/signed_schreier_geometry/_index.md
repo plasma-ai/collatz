@@ -40,11 +40,17 @@ signed_schreier_geometry entry; tier 0 by construction.
 Kohl's group G_T = <a, b, c> with a = tau_{0(2),1(2)},
 b = tau_{1(2),2(4)}, c = tau_{1(4),2(6)} (class transpositions,
 each an involution; sources above) is transitive on N_0 exactly when
-the Collatz conjecture holds. The third generator is the sign-site:
+the Collatz conjecture holds
+([[library/kohl_2017_collatz_groups/proposition_2_2|Proposition 2.2]],
+stated as Proposition 1.2 b, carded at
+[[library/kohl_2017_collatz_groups/_index|Kohl (2017)]] with the
+statement checked against the author's preprint, proof not verified).
+The third generator is the sign-site:
 it is the unique generator whose moduli couple 2 and 3, and it
 implements the 3n+1 intertwining. Replacing it by the sign-blind
 tau_{0(3),2(3)} gives the control group G_5, which Kohl 2017,
-Remark 2.3, reports is at least 5-transitive on N_0
+[[library/kohl_2017_collatz_groups/remark_2_3|Remark 2.3]], reports
+is at least 5-transitive on N_0
 (GAP/RCWA-checked) and admits a finite descent set; the same remark
 contrasts this with G_T, which has no such finite set.
 
@@ -118,8 +124,9 @@ either: G_5 balls are larger while their below-seed fraction is
 smaller.
 
 **Reformulation grade: stronger.** Transitivity on N_0 is equivalent
-to full Collatz (Kohl's theorem; the equivalence's residue tables
-are re-verified by the fidelity leg of evidence/main.py), hence
+to full Collatz (Kohl's theorem -- the print labels it Proposition
+1.2 b / Proposition 2.2; the equivalence's residue tables are
+re-verified by the fidelity leg of evidence/main.py), hence
 implies [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|the
 L526 cycle kill]] and
 [[theory/spine_potential/L529_no_divergent_orbit/_index|the L529 divergence

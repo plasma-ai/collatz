@@ -87,7 +87,15 @@ The path, one link per entry:
 3. **Held as source, unminted — the slicing/counting theorems** (Shmerkin's
    L^q inverse-theorem line; Wu's CP-chain proof; Yu's counting refinement,
    which strengthens the bound to box dimension zero of the intersection when
-   the dimensions sum past 1, uniformly over bounded (u, v)). An import claim
+   the dimensions sum past 1, uniformly over bounded (u, v)). Flagged
+   correction from the card at
+   [[library/yu_han_2021_tams_arxiv/_index|Han Yu (2021)]]: "when the
+   dimensions sum past 1" inverts the print's hypothesis; the abstract,
+   Theorem 1.6 and Corollary 1.7 assume dim_H A_2 + dim_H A_3 < 1, and under
+   that hypothesis Corollary 1.7 gives the uniform box-dimension-zero
+   statement the lead describes, so the corrected wording is "when the
+   dimensions sum to less than 1"; for a dimension sum above 1 the paper
+   states no zero-dimension conclusion. An import claim
    must be minted, with its standing established, before this link carries
    warrant; as it stands it is a named source, not a row. What it would give:
    dimension/counting caps on
@@ -147,7 +155,10 @@ The path, one link per entry:
    Trans. AMS 2021) in its windowed band-count form — for closed
    ×2,×3-invariant sets with dimension sum s < 1/2, the occupied dyadic
    scales W of the intersection's distance set satisfy
-   #(W ∩ [k+1, k+N]) = O(N^{27s}) UNIFORMLY in the window position k — the
+   #(W ∩ [k+1, k+N]) = O(N^{27s}) UNIFORMLY in the window position k
+   (transcribed at [[library/yu_han_2021_tams_arxiv/theorem_1_5|Theorem 1.5]],
+   arXiv v2/v3 numbering, TAMS numbering unverified; the print has
+   l = A_2 ∩ (uA_3 + v) with u ≠ 0 and states uniformity in k only) — the
    one published statement that is simultaneously windowed, quantitative,
    and repulsion-directional (few occupied scales), so it survives the
    direction fence that kills equidistribution imports at this gate. Named
@@ -159,7 +170,11 @@ The path, one link per entry:
    too, escape the wall's immunity). Below s = 1/27 the paper's gauge-measure
    kill applies; on 1/2 ≤ s < 1 only an ineffective o(N) (weak-*
    compactness) survives, and the conclusion weakens to the ineffective
-   family kill — still the currency link 5 names.
+   family kill — still the currency link 5 names. Caution from the card:
+   that o(N) is Theorem 1.6, whose object is W(l_{u,v}, a), the sparse
+   index of the intersection near its own points, not Theorem 1.5's
+   distance-set index W(|l − l|); "(weak-* compactness)" describes the
+   proof and was not checked.
 
 What would sharpen this map: an alternative link-4 aggregation whose
 covering profiles land below s = 1/2 (the executed instantiation and its

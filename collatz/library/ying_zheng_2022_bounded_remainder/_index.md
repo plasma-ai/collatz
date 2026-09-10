@@ -45,8 +45,7 @@ inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
 (234,405 bytes, SHA-256
 `d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44`, stamp
 "arXiv:2210.08441v1 [math.NT] 16 Oct 2022"). The copy carries no printed usage
-notice. The consuming route prints a 63-digit string for this file's hash,
-missing one `e` after `d29223ab7afc0fd6b38032e`; the hash above is the file's.
+notice.
 
 ## Digest and reading status
 

@@ -117,8 +117,10 @@ have opposite signs, hence a r_n and b r_{n+1} have EQUAL signs, so
 |q alpha - p| = |a r_n + b r_{n+1}| = |a| |r_n| + |b| |r_{n+1}| >=
 |a| |r_n| >= |q_n alpha - p_n|. QED
 
-(Khinchin, *Continued Fractions*, Theorem 17 is the textbook statement;
-the proof is included so this page stands alone.)
+(Khinchin, *Continued Fractions*,
+[[library/khinchin_continued_fractions/theorem_17|Theorem 17]] is the
+textbook statement for 1 <= q <= q_n; the range q_n < q < q_{n+1} follows
+from his Theorem 16, and the proof is included so this page stands alone.)
 
 ## 4. External inputs (literature pins)
 

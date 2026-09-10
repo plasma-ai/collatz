@@ -35,4 +35,10 @@ walks]], alongside the shelf's Ostrowski-automata line
 Sturmian sequences, numeration, transcendence) makes it the shelf's
 general reference.
 
-Read status: unread — ch. 3's Ostrowski numeration facts (unique digit expansion with `0 <= c_0 <= a_1 - 1`, `0 <= c_j <= a_{j+1}`, and `c_j = a_{j+1}` forcing `c_{j-1} = 0`; the `E(b)` sign-alternating expansion and the `beta` recurrence) are consumed by L187 as classical input cited not re-proved, never read clause by clause against the held text; proofs not verified.
+Read status: claims checked for Theorem 3.9.1 only — the
+[[library/ostrowski_1922_hamburg/_index|Ostrowski card]] records a clause-by-clause page-image check of the statement on printed
+page 106: unique digit expansion with `0 <= c_0 <= a_1 - 1`,
+`0 <= c_j <= a_{j+1}`, and `c_j = a_{j+1}` forcing `c_{j-1} = 0`.
+The `E(b)` sign-alternating expansion and the `beta` recurrence named by
+L187 are not part of Theorem 3.9.1 or of the carrier pages read (printed
+106–107); they remain outside this source check. Proofs not verified.

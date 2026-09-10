@@ -163,8 +163,21 @@ form: M_h := max window count is subadditive, m_h := min is
 superadditive, M_h - m_h <= B, so lim M_h/h = inf = alpha = sup =
 lim m_h/h and m_h >= alpha h - B, M_h <= alpha h + B.) Sturmian =
 1-balanced aperiodic = mechanical with irrational alpha
-(Morse-Hedlund); machine C3: max prefix discrepancy over 40 mechanical
-words x 3000 prefixes = 0.9954 < 1.
+(Morse-Hedlund:
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_5_3|Theorem 5.3 with § 4 of the 1940 paper]],
+in the slope normalization; textbook form
+[[library/lothaire_2002_algebraic_combinatorics_words/theorem_2_1_13|Lothaire Theorem 2.1.13]]);
+machine C3: max prefix discrepancy over 40 mechanical
+words x 3000 prefixes = 0.9954 < 1. The Morse-Hedlund card records the
+conventions this import is read under: the paper's "Sturmian" means
+balanced (Condition C/S, periodic and skew types included) where
+"Sturmian" here means its irrational type; its series, trajectories and
+recurrence function are two-sided where the words here are one-sided (its
+beam theorems 6.2-6.4 and the ray-of-a-trajectory reading bridge this);
+and its frequency alpha counts b's per cell, the slope here being
+alpha/(1 + alpha), so its formulas agree with the page's only after that
+change of variable. The Lothaire card was read on the chapter file, not
+the print edition.
 
 **Lemma H (two-sided height law).** Let x_0 >= 1 have a B-balanced
 word with slope alpha, drift rate s := alpha L3 - 1, and write
@@ -283,10 +296,21 @@ scales.
 **Occurrence input (classical).** Sturmian words of angle alpha are
 linearly recurrent: every factor of length n with q_m <= n < q_{m+1}
 occurs in every window of length n + q_{m+1} + q_m - 1 of every word
-with the same angle (Morse-Hedlund recurrence function). Apply to
+with the same angle (Morse-Hedlund recurrence function:
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_10_1|Theorem 10.1 with display (11.2)]],
+word-independence by
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_7_2|Theorem 7.2]]).
+Apply to
 F = s_m^{a_{m+1}} (length a_{m+1} q_m = q_{m+1} - q_{m-1}): every
 Sturmian word w of angle alpha has an occurrence of F starting at
 some n_0 <= q_{m+1} + q_m + q_{m-1} - 1 < q_{m+1} + 2 q_m.
+
+Caution recorded on the Morse-Hedlund card: "linearly recurrent" overstates
+the print. The paper proves R(n, alpha) = D_{nu+1} + D_nu + n - 1 with (11.3)
+2 + D_nu/(D_{nu+1} - 1) <= R(n, alpha)/n <= 2 + (D_{nu+1} - 1)/D_nu, so
+R(n)/n is bounded only for bounded partial quotients, and its Corollary 11.1
+makes lim sup R(n, alpha)/(n log n) infinite for almost all alpha. The exact
+window used here is correct for every irrational alpha; the phrase is not.
 
 **Theorem J3.** Let a divergent orbit have a Sturmian word of angle
 alpha (slope alpha, s = alpha L3 - 1 in (0, L3 - 1)). Then the
@@ -371,7 +395,11 @@ Machine leg J4 (`checks_gaps.py`): 192/192 (angle, phase,
 scale) cells — pair structure exact (<= 1 boundary singleton per
 window), inter-pair gaps EXACTLY {q_{m+1}, q_{m+1} + q_m} (rho = 0
 shows a -1 boundary artifact from the sampling window, disclosed).
-(Classical context: Slater's three-gap return-time theorem gives <= 3
+(Classical context:
+[[library/slater_1967_pcps/three_gap_theorem|Slater's three-gap return-time theorem]]
+— carded unread, in the held Alessandri-Berthé survey's form, which states
+it for interval length beta in ]0, 1/2[ and reaches "any interval" by a
+density remark — gives <= 3
 values for any interval; the special length eta_m degenerates it to 2
 — the proof above is self-contained best-approximation arithmetic.)
 

@@ -161,8 +161,10 @@ statement. Rochev's later note arXiv:1102.2014 — listed on the ramp
 lead among the instruments whose q-hypothesis forces |q|_∞ ≤ 1 and as
 the burn-guard that fires at w = 2 on h/c > log₂3 − 1 words, and read
 on vw_measure_dividend as "Rochev's own printed finite-place endgame"
-(proof of its Theorem 1) — is neither of these papers and is not held
-here.
+(proof of its Theorem 1) — is neither of these papers; it is carded, with
+its arXiv PDF held, at
+[[library/rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]
+(claims checked; proof not verified).
 
 **Read status: claims checked.** Theorem 1.1 with displays (1.7)–(1.13),
 Remarks 1.1–1.2 and Corollary 1.1 were read clause by clause on the

@@ -24,7 +24,11 @@ Read [[library/terras_1976_stopping_time_problem/_index|Terras]] and
 [[library/everett_1977_iteration/_index|Everett]] for finite descent, then
 [[library/korec_1994_density_estimate/_index|Korec]] and
 [[library/tao_2019_almost_all_orbits/_index|Tao]] for their different descent and
-almost-boundedness conclusions. Compare
+almost-boundedness conclusions. Then read
+[[library/mazur_2026_natural_density_log_time/_index|Mazur's natural-density
+logarithmic-time paper]] for the natural-density and uniform-clock
+strengthening of Tao's conclusion (claims checked; proof not verified; not
+arrival at 1). Compare
 [[library/lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss]] and
 [[library/kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias]]
 to see which assumptions belong to a probabilistic model.

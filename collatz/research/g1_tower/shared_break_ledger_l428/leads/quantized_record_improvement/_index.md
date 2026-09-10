@@ -44,7 +44,11 @@ the second kind; the transplant decomposes componentwise:
   coupling to rung `k+1`. The rotation half is held by published
   instruments (best-approximation uniqueness, Florek–Slater's exact
   three-letter renewal law, effectivized at `L3` by L328); the missing
-  half was the 2-adic coset factor.
+  half was the 2-adic coset factor. Attribution caution: the three gap
+  theorem is carded unread at [[library/slater_1967_pcps/_index|Slater (1967)]],
+  recorded only as the held Alessandri–Berthé survey states it; that
+  survey cites Florek's 1951 Colloq. Math. note as another proof, and the
+  joint attribution "Florek–Slater" is unverified against either print.
 - **QRI-2 (the cluster pigeonhole — the frequency law proper).** While
   the demand ramp crosses rung `k` (L577(C)'s carry branch grows `Q` at
   2 per elapsed step between resets), maintaining the eventually-always

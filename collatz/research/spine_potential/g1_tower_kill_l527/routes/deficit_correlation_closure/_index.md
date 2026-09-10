@@ -408,10 +408,19 @@ Instruments:
   certificate beyond truncation, sharing one hard clause
   (survival-ratio uniformity across states): the quasi-stationary
   route — Champagnat–Villemonais (Probab. Theory Related Fields 164
-  (2016) 243–283) reduces conditioned ergodicity to a minorization
+  (2016) 243–283;
+  [[library/champagnat_villemonais_2016/theorem_1_1|Theorem 1.1 with Assumption (A)]])
+  reduces conditioned ergodicity to a minorization
   (A1) and survival-comparability (A2), both finite checks at fixed
   `(V, k)` on the certificate's own matrix (primitivity; empirical
-  minorization constants swept in the horizon; stability in `k`) — and
+  minorization constants swept in the horizon; stability in `k`) — with
+  three cautions from the card: (A1)/(A2) and Theorem 1.1 were verified
+  in arXiv v1 and v2 only, the PTRF print being unverified; the paper's
+  process is continuous-time (`t ≥ 0`) where the chain here is
+  discrete-time, with no discrete-time restatement in the pages read;
+  and (A2) is a condition for all `t ≥ 0`, so "finite check at fixed
+  `(V, k)`" is this page's claim about its own matrices, not the
+  print's — and
   the second-moment route — Lyons (Ann. Probab. 18 (1990) 931–958) /
   Benjamini–Peres (Ann. Probab. 22 (1994) 219–243) tree second-moment
   with the exact split-node sufficient statistic (branches splitting at
@@ -487,7 +496,10 @@ per-instance tail stays the named unsupplied hard core. Supply-side
 note for the residue tower: Korobov's mod-`p^k` exponential
 sums (Mat. Sb. 89 (1972); Math. USSR-Sb. 18 (1972) 659–676) give
 effective power-saving cancellation for `{a·2^j mod 3^k}` in ranges
-`N ≥ exp(c(k·log 3)^{2/3})` — the one effective printed survivor on
+`N ≥ exp(c(k·log 3)^{2/3})` (a reading of
+[[library/korobov_1972_sbornik/theorem_4|Theorem 4]] at p = 3, q = 2,
+β = 1; the print states the bound 3P^{1−γ/r²} and the e^{M ln^{2/3} τ}
+threshold, not this form) — the one effective printed survivor on
 the residue-ring axis; covers only `k ≤ (log N)^{3/2−ε}` faces.
 
 ## Kill tests / sign story

@@ -38,7 +38,9 @@ one program; the demands themselves live where their carriers live.
 - **D1 (operator).** A stable, range-sensitive quantity of the pair
   (pi, P_+) on l^2(Z) that separates the known 3n - 1 reducing
   subspaces (the twin's inhabited cycle classes) and implies Mori
-  irreducibility non-tautologically; algebra-level data without P_+
+  irreducibility (condition (i) of
+  [[library/mori_2025_collatz_operators/theorem_4_2_7|Theorem 4.2.7]],
+  as printed) non-tautologically; algebra-level data without P_+
   does not count. Sign-site: the range shift e_n -> e_{3n+1}. Home:
   [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]],
   with
@@ -115,7 +117,13 @@ nothing on the other three.
 - *Operator to Schreier (D1 -> D3).* The reducing-subspace lattice of
   the concrete representation is the orbit partition (Mori's Lemma
   4.2.2, as recorded on covariance_flip_no_go); P_+ transports to the
-  positive end and the range shift to tau_{1(4),2(6)}. But the output
+  positive end and the range shift to tau_{1(4),2(6)}. Lemma 4.2.2 is
+  transcribed at
+  [[library/mori_2025_collatz_operators/lemma_4_2_2|the card's Lemma 4.2.2 page]]:
+  the print gives each orbit-class span as a reducing subspace but does
+  not print that every reducing subspace is a sum of class spans, and
+  the lemma is stated for the Collatz map, the 3n − 1 transfer resting
+  on the paper's general Lemma 5.1.7. But the output
   is exactly the component-partition invariant D3's exclusion clause
   forbids, and it carries no G_5 calibration.
 - *D1 -> D3 frontier after the interface audit.* A deletion-form

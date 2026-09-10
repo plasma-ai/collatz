@@ -415,6 +415,16 @@ brackets, planted false bounds as negative controls); `--frozen <dir>`
 additionally verifies the frozen source PDFs byte-for-byte (they ride the
 mint packet until the parent places them on the library shelf).
 
+Shelf pointers for two of the legs. The archimedean quotation carrier's
+Theorem 2 is carded at
+[[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala, Theorem 2]]
+(statement checked against the carrier's print, not against Matveev; the
+carrier gives no proof). On the 2-adic leg, the print behind the tract's
+quotation, Yu, Acta Arith. 53 (1989), Theorem 1
+([[library/yu_1989_linear_forms_padic_logarithms/theorem_1|carded]]), agrees
+with the tract's statement and table; the tract's W is Yu's simplified
+sufficient condition (0.4).
+
 ## Current standing
 
 Proved, tier 0 — author-recorded as an import row: the row's warrant is the

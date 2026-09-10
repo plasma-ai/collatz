@@ -74,7 +74,12 @@ pose.
   periodicity PLUS the out-degree profile at A <= 18 (prediction:
   Nerode-wild but signature-tame). Gated by the published
   Eliahou-Verger-Gaugry 2025 Collatz / base-3/2 dictionary (odd
-  T-step = append digit 1 in base 3/2). Conditionality resolved:
+  T-step = append digit 1 in base 3/2; the dictionary is
+  [[library/eliahou_verger_gaugry_2025_cras/corollary_8|Corollary 8]] of
+  the version of record, arXiv Corollary 3.2, carded at
+  [[library/eliahou_verger_gaugry_2025_cras/_index|Eliahou-Verger-Gaugry (2025)]]
+  with the statement checked against the print, proof not verified).
+  Conditionality resolved:
   the ladder-universality rider reads the universal-ladder lemma at
   tier 1 on the order-gap route's evidence page; the closer leg's
   algebra never needed it. Sign: the alphabet itself -- the +1
@@ -85,7 +90,9 @@ pose.
   Marsault-Sakarovitch signature calculus on a Nerode-wild
   language; the EVG append-dictionary port (the published
   dictionary as coordinate system -- citation to verify at probe
-  time); the anchored-forbidden-prefix design law (the
+  time; the statement is checked against the print on the card's
+  Corollary 8 page linked above, its proof not verified); the
+  anchored-forbidden-prefix design law (the
   Morgenbesser-Steiner-Thuswaldner pattern-equidistribution
   anti-theorem plus the Marsault walls as design constraints the
   forbidden factor must satisfy); the Pascal-adic /

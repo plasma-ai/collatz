@@ -225,7 +225,10 @@ to a per-rung statement at one explicit arc per rung:
    source; the base-case feed).** Bugeaud–Laurent (1996), Cor. 1, at
    (p; α1, α2) = (3; 2, m): ν_3(m·2^s ∓ 1) ≤ 49.44·B²·log 3·max{log m,
    log 3}, with the log B sharpening of Chim (J. Number Theory 266
-   (2025)) — a pointwise repulsion-direction floor at anchored windows,
+   (2025), [[library/chim_2025_jnt/_index|carded, unread]]; the
+   sharpening is stated flatly here, no consumer page cites a numbered
+   statement of Chim, and nothing of the print has been read) — a
+   pointwise repulsion-direction floor at anchored windows,
    covering the f = 1 stratum of L557's factored representatives
    verbatim (L557 tier 1 per the ledger), reaching exp(cn/log S) past
    the Korobov equidistribution ceiling; one fresh two-term S-unit per

@@ -71,11 +71,17 @@ language throughout; every carrier is named at its live ledger tier.
      statement was obtained from Bundschuh's signed zbMATH review plus
      the journal abstract — the paper is paywalled and the
      PRIMARY-SOURCE READ IS OWED before this route consumes it. Shelf
-     verdicts beside it: Nishioka LNM 1631 FAILS at completion
-     (statements over C; its proof skeleton is the engine),
+     verdicts beside it:
+     [[library/nishioka_1996_lnm1631/_index|Nishioka LNM 1631]] FAILS at
+     completion (statements over C; its proof skeleton is the engine),
      Adamczewski–Faverjon/Philippon FAIL at completion as published
      (strongest future transport door), Fernandes FAILS at field
-     (char-p function fields).
+     (char-p function fields). FLAG from the Nishioka card (unread beyond
+     Springer's two-page preview of chapter 5): the evidence script
+     `evidence/padic_mahler_instance.py` (lines 22, 30, 200) checks a
+     hypothesis labelled "Nishioka 1.5.1: m n^2 < rho^2" — a chapter 1
+     statement no card carries and the card could not read; the label and
+     the inequality are unverified.
    - **In-corpus: the denominator collapse (Liouville dissolution).**
      Iterating the functional equation gives approximants
      `B_k(λ) → F₂(λ)` with (all exact, `evidence/

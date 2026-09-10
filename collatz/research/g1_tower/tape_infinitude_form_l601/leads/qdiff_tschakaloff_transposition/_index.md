@@ -180,8 +180,13 @@ and consumed on
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
 ramp lead]] — and Väänänen–Wallisser, J. Number Theory 39 (1991),
 225–236 (primary-read there; measure strength `θ ≈ 48.93` at
-`(2/3, 2, D = 1)`) are PUBLISHED p-adic golden-window prints on the
-exact theta ladder containing the pair; (ii) Bundschuh–Väänänen,
+`(2/3, 2, D = 1)`; carded unread at
+[[library/vaananen_wallisser_1991_jnt/theorem_1|Väänänen–Wallisser (1991), Theorem 1]],
+which carries the ramp lead's `D = 1` transcription and the zbMATH
+review's statement, so the numbering, pages and constants cited here
+rest on the ramp lead's copy, not on the card) are PUBLISHED p-adic
+golden-window prints on the exact theta ladder containing the pair;
+(ii) Bundschuh–Väänänen,
 Compositio Math. 91 (1994), Theorem 2 (`α = −1`) is a published
 in-window 2-adic exponent at exactly `(3,2)` with window
 `(1/2 + π⁻²)⁻¹ = 1.6630` WIDER than this mint's `φ` (neighboring

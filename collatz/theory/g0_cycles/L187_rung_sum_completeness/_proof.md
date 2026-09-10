@@ -20,8 +20,9 @@ p_j/q_j, beta_j = |q_j theta - p_j|, eta_j = q_j theta - p_j =
 (-1)^j beta_j, eps* = beta_18 + beta_21.
 
 **Classical input (cited, not re-proved).** Ostrowski numeration
-(Ostrowski 1922; see Rockett-Szuesz, *Continued Fractions*, or
-Allouche-Shallit, *Automatic Sequences*, ch. 3): every integer
+([[library/ostrowski_1922_hamburg/ostrowski_numeration|Ostrowski 1922]]; see
+Rockett-Szuesz, *Continued Fractions*, or Allouche-Shallit, *Automatic
+Sequences*, ch. 3, Theorem 3.9.1): every integer
 0 < b < q_{m+1} has a unique representation b = sum_{j=0}^{m} c_j q_j
 with 0 <= c_0 <= a_1 - 1, 0 <= c_j <= a_{j+1} for j >= 1, and
 c_j = a_{j+1} forcing c_{j-1} = 0. With that expansion,

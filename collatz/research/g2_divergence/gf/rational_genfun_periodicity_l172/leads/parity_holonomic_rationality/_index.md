@@ -45,7 +45,17 @@ coefficients) is rational (A. J. van der Poorten and I. E.
 Shparlinski, "On linear recurrence sequences with polynomial
 coefficients", Glasgow Math. J. 38 (1996), no. 2, 147-155, stated
 for bounded-height rational coefficient sequences, which subsumes
-finite coefficient sets; quoted as Theorem 1.2 in Bell-Chen 2017).
+finite coefficient sets; quoted as Theorem 1.2 in Bell-Chen 2017). The
+paper's own label is
+[[library/vdp_shparlinski_1996_glasgow/lemma_1|Lemma 1]] (page 148), for
+sequences satisfying its recurrence (1); its main result is an
+unnumbered THEOREM; the Glasgow print is held at
+[[library/vdp_shparlinski_1996_glasgow/_index|the card]]. Its hypothesis
+"a sequence of rationals" carries the standing assumption (1), where
+the D-finiteness enters; bounded height and a finite value set are
+equivalent for rationals, so "subsumes" is an equivalence; and Lemma 1
+concludes eventually periodic where the THEOREM's part (1) concludes
+pure periodic.
 Their proof is precisely the missing leg's shape: a holonomic
 function has finitely many singularities, hence no natural boundary,
 and the finite-coefficient-set dichotomy -- rational, or the unit
@@ -95,7 +105,9 @@ with [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one
 mt1 door, whose named theorem target carries the same analogue
 below radius 1]] -- with no citation held: none of Szego 1922, van
 der Poorten-Shparlinski 1996, Bell-Chen 2017, or Carlson 1921 is
-recorded anywhere on the shelves. The closest holding is
+recorded anywhere on the shelves. van der Poorten-Shparlinski 1996 is
+now held ([[library/vdp_shparlinski_1996_glasgow/_index|card]]); the
+other three remain unheld. The closest holding is
 [[library/bell_miles_ward_2013_polya_carlson_dichotomy/_index|the analytic shelf's
 Bell-Miles-Ward card, the shelf's specimen of pushing the
 Polya-Carlson dichotomy beyond its classical home, hooked
@@ -128,7 +140,9 @@ S0017089500031372; Bell-Chen via arXiv:1606.04986, Chen's copy at
 mmrc.iss.ac.cn/~schen/BC2016.pdf, or UBC cIRcle 1.0364587) file on
 the analytic shelf beside Bell-Lagarias and Bell-Miles-Ward, with
 the Glasgow paper's internal statement number pinned against the
-held PDF at shelving. And annotate the mt2 door's fence with the
+held PDF at shelving (satisfied:
+[[library/vdp_shparlinski_1996_glasgow/lemma_1|Lemma 1, p. 148]]). And
+annotate the mt2 door's fence with the
 Carlson-1921 radius-1-stratum discharge -- a deliberate grade
 correction on that door, per the door law -- so the Rubel gate is
 scoped to the D2 stratum only.

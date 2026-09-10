@@ -38,7 +38,9 @@ prior-art note.
 The [[library/bell_coons_rowland_2013_mahler_dichotomy/theorem_1|Theorem 1 page]]
 records the D-finite rationality statement, attributed by the paper to Bézivin.
 The natural-boundary theorem is contextual reading, not a separately extracted
-analytic theorem.
+analytic theorem. Nishioka's Theorem 5.1.7 is carded unread at
+[[library/nishioka_1996_lnm1631/theorem_5_1_7|Theorem 5.1.7]]; its statement
+is recorded there only through this card and Adamczewski–Bell–Smertnig's.
 
 The practical mechanism is to reduce a function-transcendence question to a
 rationality question inside the Mahler class. Algebraic power series are

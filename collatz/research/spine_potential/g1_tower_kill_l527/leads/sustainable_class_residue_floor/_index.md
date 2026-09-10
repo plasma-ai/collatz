@@ -100,14 +100,26 @@ rational certificate with minimum integer slack 162.
 
 The literature's only proved seed floors stop at criticality: Rozier
 2017 (arXiv 1510.01610) proves the entropy floor for ones-ratios
-`r ≤ r_H ≈ 0.609` on distinct-term windows (Theorem 2.6), the exact
-`min I_0(j,q) = 2^{j−2q}` at `r ≤ 1/2` (Lemma 2.4), and — the one
-printed floor strictly inside the supercritical regime — the
-one-even-letter closed form `min I_0(j, j−1) ≥ 2^{j/(1+log₂3)} − 2`
-(Lemma 6.1, by inverse powers of 2 mod `3^k`); his Lower Bound
-Hypothesis (all ratios, polynomial correction) sits strictly above the
-whole sandwich (LBH ⟹ full Collatz via his Lemma 3.1, whose selection
-consumes the tail and the bitlength lawfully). Between the proved
+`r ≤ r_H ≈ 0.609` on distinct-term windows
+([[library/rozier_2017_lower_bound_hypothesis/theorem_2_6|Theorem 2.6]]),
+the exact `min I_0(j,q) = 2^{j−2q}` at `r ≤ 1/2`
+([[library/rozier_2017_lower_bound_hypothesis/lemma_2_4|Lemma 2.4]]),
+and — the one printed floor strictly inside the supercritical regime —
+the one-even-letter closed form
+`min I_0(j, j−1) ≥ 2^{j/(1+log₂3)} − 2`
+([[library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]], by
+inverse powers of 2 mod `3^k`); his Lower Bound Hypothesis
+([[library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Hypothesis 2.3]];
+all ratios, polynomial correction) sits strictly above the whole
+sandwich (LBH ⟹ full Collatz via his
+[[library/rozier_2017_lower_bound_hypothesis/lemma_3_1|Lemma 3.1]], whose
+selection consumes the tail and the bitlength lawfully). The four
+printed floors and LBH are carded at
+[[library/rozier_2017_lower_bound_hypothesis/_index|Rozier (2017)]] with
+claims checked against the journal print and no proof verified.
+Caution from the card: Theorem 2.6's (12) reaches `r ≤ log₃ 2` under
+its distinct-terms hypothesis, and only its LBH form (14) stops at
+`r_H ≈ 0.609`. Between the proved
 stratum and the conjectural stratum (LBH; Rozier–Terracol Conjectures
 6.1/6.2, each implying full Collatz) the shelf is empty: no printed
 statement is equivalent to, implied by, or between (S_tail) and (S), and

@@ -111,6 +111,11 @@ class, conditional on the filed exclusion law."
 4. Attribution hygiene: parity-vector bijection printed with joint
    Terras/Everett credit in the surveyed record — corpus attributions
    consistent.
+5. Source-list hygiene: Rozier 2017, listed among this lead's sources,
+   is carded at
+   [[library/rozier_2017_lower_bound_hypothesis/_index|Rozier (2017)]]
+   (claims checked, no proof verified); no statement of it is cited in
+   this body.
 
 ## Residual exposures (what could still kill NOVEL)
 
@@ -122,7 +127,12 @@ non-English literature. A forward-citation sweep of Dubickas 2009
 (six citing works) surfaced no above-`κ` exclusion; the one
 above-`κ` complexity movement in print is Stephan 2026 — a PROOF of superlinear
 complexity for a boundary word (wall side, not exclusion), via the
-Subspace Theorem.
+Subspace Theorem. The paper is carded at
+[[library/stephan_2026_steering_word_complexity/_index|Stephan (2026)]]
+(arXiv v2, unrefereed) with
+[[library/stephan_2026_steering_word_complexity/theorem_1_1|Theorem 1.1]]
+transcribed; statement checked against the v2 page images, proof and
+Lean development not verified.
 
 ## What would sharpen this
 

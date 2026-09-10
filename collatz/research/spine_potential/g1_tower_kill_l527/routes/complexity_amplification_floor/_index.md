@@ -33,14 +33,23 @@ digit stream of the negated deposit sum satisfies
 
 p_{bits(nu(w))}(n) ≥ n + 1 for all n.
 
-BRIDGE OBLIGATION (stated, elementary): by Morse–Hedlund, complexity
+BRIDGE OBLIGATION (stated, elementary): by Morse–Hedlund
+([[library/morse_hedlund_1938_symbolic_dynamics/theorem_7_4|Theorem 7.3–7.4 of the 1938 paper]],
+in their one-sided, eventually-periodic form), complexity
 < n+1 at any n forces the stream eventually periodic, hence nu(w)
 rational — so the floor implies the tracked-integrality frontier's
 minimal form (TIF*_min) and MORE: it also kills rational seeds, which
 TIF*_min does not need. The floor is strictly stronger than the
 consumer requires; a proof of the floor discharges the frontier through
 one elementary lemma. Until the bridge lands as its own claim, this is
-two open problems, and both are recorded as open.
+two open problems, and both are recorded as open. Caution from the
+card (claims checked, proof not verified): the print's Theorems
+7.3–7.4 are for two-sided trajectories and conclude periodicity or
+non-periodicity; the one-sided, eventually-periodic form used here (a
+one-sided word with p(n) ≤ n for some n is eventually periodic) is
+Lothaire's Theorem 1.3.13 / Coven–Hedlund, not printed in either
+Morse–Hedlund paper, and the binary bound n + 1 needs both letters to
+occur.
 
 ## The machine datum (maximal complexity amplification)
 

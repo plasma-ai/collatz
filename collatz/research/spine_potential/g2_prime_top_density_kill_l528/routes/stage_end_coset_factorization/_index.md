@@ -184,8 +184,11 @@ inequality: a Baker/Yu lower bound on rep_{3^{O(N)}}(c_N·2^{−N}) at
 tame times consuming the carry's S-unit digit structure
 (c_N = Σ 3^{O−O(i)}2^{A(i−1)}) in place of its height. Its first
 honest case is two-block words (f = 2), where the form has three
-bounded-height multiplicands and Yu's Forum Math. 19 (2007) bound is
-unconditional; the computable crossover where the adaptive union wall
+bounded-height multiplicands and Yu's
+[[library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19 (2007)]]
+bound is unconditional (card unread; this route records only the
+unconditional bound and names no carrier); the computable crossover where
+the adaptive union wall
 (L260/L261) overtakes the Yu bound is either the counterexample shape
 or the induction seam. The kernel-side supporting package (the
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]](b) f = 1

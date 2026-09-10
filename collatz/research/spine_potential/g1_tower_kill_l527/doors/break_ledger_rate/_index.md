@@ -1726,7 +1726,15 @@ produce a resource contradiction, at any `N`.
   rank, while ESS is exponential and superpolynomial-in-`s` lower-bound
   families are reported for the two-term equation
   (Erdős–Stewart–Tijdeman lineage; primary-source check owed —
-  arXiv:1108.3819 surfaced, unread).
+  arXiv:1108.3819 surfaced, unread). The lineage's 1988 primary is
+  carded at
+  [[library/erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]]
+  with
+  [[library/erdos_stewart_tijdeman_1988_many_solutions/theorem_4|Theorem 4]]
+  transcribed (claims checked against the Numdam page images; proof
+  not verified): for `s > s_0(ε)` some set `S` of `s` primes gives
+  `x + y = z` at least `exp((4 − ε)(s/log s)^{1/2})` coprime positive
+  solutions — a lower bound for a chosen `S`, not for every `S`.
 
 **Concrete successor pointer.**
 [[theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]] (tier 1, read

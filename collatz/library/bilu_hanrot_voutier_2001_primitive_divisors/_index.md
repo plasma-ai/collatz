@@ -155,7 +155,11 @@ and Theorem 1.4 were read clause by clause on the page images of report
 pages 3–7; Tables 1–3 are transcribed on the result pages and Table 4 is
 described but not transcribed. The proofs (Sections 2–8 and the appendix)
 were not read, and neither the published version's numbering and tables
-nor Abouzaid's corrections to them were inspected.
+nor Abouzaid's corrections to them were inspected. Abouzaid's
+corrections are carded at
+[[library/abouzaid_2006_jtnb/theoreme_4_1|Théorème 4.1]]; they change the
+n = 3, 4, 6 rows of Table 3 by sign choices and one added row, every added
+row having b < 0.
 
 ## Extracted results
 

@@ -53,7 +53,7 @@ gives the last inequality. QED
 (1 / (k log 2)) * (k / (3 x_min)) = 1 / (3 x_min log 2). QED
 
 **Proof of (iv).** Legendre's criterion (classical; e.g. Khinchin,
-Continued Fractions, Theorem 19): if a real alpha and a fraction p/q in
+*Continued Fractions*, [[library/khinchin_continued_fractions/theorem_19|Theorem 19]]): if a real alpha and a fraction p/q in
 lowest terms satisfy |alpha - p/q| < 1/(2 q^2), then p/q is a convergent
 of alpha. Apply it with alpha = log_2 3 and p/q = n/k: by (iii) the
 distance is below 1 / (3 x_min log 2) <= 1 / (2 k^2) under the stated

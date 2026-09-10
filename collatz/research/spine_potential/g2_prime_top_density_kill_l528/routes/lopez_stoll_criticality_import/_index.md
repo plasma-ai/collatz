@@ -59,7 +59,12 @@ strengths (h = ones among the first ℓ parity letters):
    cycle elements).
 3. **UNPUBLISHED manuscript.** López–Stoll, "The 3x+1 Periodicity
    Conjecture in R" (arXiv 2101.12747, v1 January 2021, no revisions,
-   no journal reference as of this reading), Theorem 1: if the
+   no journal reference as of this reading), Theorem 1 (carded at
+   manuscript standing at
+   [[library/lopez_stoll_2021_divergent_rational_orbits/theorem_1|the card's Theorem 1 page]];
+   statement and displays (12)–(16) checked against the arXiv print,
+   proof not verified and the refutation below not adjudicated by the
+   card): if the
    trajectory of `ζ ∈ Q_odd` is divergent then `liminf h/ℓ` EQUALS
    `ln2/ln3` — the limit symbol in the source's display (14) is
    underlined (`\underline{\lim}`, a liminf, in both the arXiv API
@@ -113,7 +118,9 @@ obstruction.
 **First probe.** Re-derive Lemma 19's lower-bound half exactly (cheap,
 standard) and extract the manuscript's exact statement chain for
 Lemmas 18–26 into a typed obligations list — the checklist the audit
-consumes. The manuscript is public (arXiv 2101.12747); the corpus
+consumes. The manuscript is public (arXiv 2101.12747) and carded at
+[[library/lopez_stoll_2021_divergent_rational_orbits/_index|López–Stoll (2021)]];
+the corpus
 library/_index.md holds the adjacent published pieces (Bernstein–Lagarias 1996
 conjugacy; the Monks–Yazinski statement is quoted with its theorem
 number above).
@@ -139,7 +146,10 @@ never assumed from a manuscript.
 **Verdict: GRAVE. Brick: a theorem-level defect in the source's proof —
 not a refutation of its statement.** The pin: arXiv 2101.12747v1, PDF
 SHA-256
-`e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a`.
+`e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a`
+(the same file is held on
+[[library/lopez_stoll_2021_divergent_rational_orbits/_index|the López–Stoll card]],
+whose reading records that the two quotations below match the print).
 
 In the proof of Theorem 1 (page 29 of the pinned PDF) the manuscript
 argues: "…which implies `Φ_ℝ(v) ∉ Q_odd`. From (15) and (16) it follows

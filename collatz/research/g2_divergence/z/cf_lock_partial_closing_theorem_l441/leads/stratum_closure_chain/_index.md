@@ -74,8 +74,11 @@ every real beta, and every level k, at most one integer O in [0, q_{k+1}) has
 fine defects at one per CF level uniformly in the intercept. Slater's
 return-time theorem (Noel B. Slater, "Gaps and steps for the sequence
 n theta mod 1", Proc. Cambridge Philos. Soc. 63 (1967) 1115-1123 — tier-0
-literature context, held nowhere in-tree) carries the every-gamma uniformity
-the door demands, with the
+literature context, carded unread at
+[[library/slater_1967_pcps/_index|the Slater card]], whose every-interval,
+position-uniform form is the survey's density remark on a theorem stated
+for beta in ]0, 1/2[, unverified against Slater's print) carries the
+every-gamma uniformity the door demands, with the
 [[library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthe survey held on the
 symbolic-dynamics shelf — Pascal Alessandri and Valerie Berthe, "Three
 distance theorems and combinatorics on words", Enseign. Math. (2) 44 (1998)

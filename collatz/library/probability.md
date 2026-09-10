@@ -25,6 +25,13 @@ functional. The bridge question is whether a finite-state model approximates
 the deterministic ensemble with errors controlled as depth and modulus grow.
 A mixing estimate for the model alone does not establish that approximation.
 
+**Conditioning on survival.**
+[[library/champagnat_villemonais_2016/_index|Champagnat–Villemonais]]
+studies uniform exponential convergence to a quasi-stationary distribution for
+absorbed continuous-time Markov processes under conditional minorization and
+survival comparison. The consumed statements were checked in arXiv v2;
+the proofs and journal text were not inspected.
+
 **Trees and harmonic methods.**
 [[library/lyons_peres_2016_probability_trees_networks/_index|Lyons–Peres]]
 organizes branching, random walks, networks, and boundary methods. For inverse
@@ -40,6 +47,12 @@ Identify the sequence of measures, speed, limiting object, and regularity
 hypotheses. For a Collatz application, the useful question is how errors behave
 under conditioning on non-descent and whether the estimate remains informative
 in the exceptional regime that the proof actually needs.
+
+**Regular variation.**
+[[library/bingham_goldie_teugels_regular_variation/_index|Bingham–Goldie–Teugels]]
+provides the Uniform Convergence and Potter theorems for slowly varying
+functions. The two consumed theorem statements were checked in the publisher
+preview; no proof is verified.
 
 **Perturbations.**
 [[library/freidlin_wentzell_2012_random_perturbations/_index|Freidlin–Wentzell]]

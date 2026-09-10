@@ -37,7 +37,11 @@ These are deliberately source-literal constants, not optimized constants.
 ## A. Archimedean source statement
 
 The quotation carrier is Ddamulira–Luca–Rakotomalala, arXiv
-`1707.07229v1`, §2, Theorem 2 (PDF p. 2).  Its statement is the following.
+`1707.07229v1`, §2, Theorem 2 (PDF p. 2), carded at
+[[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]]
+(claims checked against the carrier only; Matveev's primary is unread in
+the corpus, so whether page 2 reproduces his theorem faithfully is not
+established there).  Its statement is the following.
 Let `L` be a real algebraic number field of degree `d_L`.  Let
 `eta_1, ..., eta_l in L` be different from `0, 1`,
 let `d_1, ..., d_l` be nonzero rational integers, and set
@@ -153,7 +157,11 @@ For `p >= 5`, the carrier states
 `C_1(p,n) = C'_1(p,n)(2 + 1/(p-1))^2`.  Its following remark says that
 Yu (1989) removes condition (2.1), with “more or less the same
 constants”; this draft does **not** transfer the printed constants to
-that later independence-free result.
+that later independence-free result.  The print behind the tract's
+quotation, Yu, Acta Arith. 53 (1989), Theorem 1
+([[library/yu_1989_linear_forms_padic_logarithms/theorem_1|carded]]),
+agrees with the tract's statement and table; the tract's W is Yu's
+simplified sufficient condition (0.4).
 
 For `p = 2, L = Q, d = e_P = f_P = 1`, (B.2)
 becomes the exact cap

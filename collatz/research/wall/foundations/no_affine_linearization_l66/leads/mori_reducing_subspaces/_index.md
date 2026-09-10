@@ -29,9 +29,17 @@ n (zero on evens), T2 e_n = e_{n/2} for even n (zero on odds).
 Absence of a nontrivial reducing subspace is equivalent to the
 Collatz conjecture for the two-operator formulation (Thm 4.2.7) and
 for the Cuntz-algebra formulation (Thm 4.3.10), and sufficient for
-the single-operator one (Cor 4.1.3). The explicit range shift
-e_n -> e_{3n+1} is the sign-site: the +1 survives as literal range
-position, so this is a concrete object outside
+the single-operator one (Cor 4.1.3). The paper is carded at
+[[library/mori_2025_collatz_operators/_index|Mori (2025)]], read in
+arXiv v2 (journal numbering unverified), with
+[[library/mori_2025_collatz_operators/corollary_4_1_3|Corollary 4.1.3]],
+[[library/mori_2025_collatz_operators/lemma_4_2_2|Lemma 4.2.2]],
+[[library/mori_2025_collatz_operators/theorem_4_2_7|Theorem 4.2.7]] and
+[[library/mori_2025_collatz_operators/theorem_4_3_10|Theorem 4.3.10]]
+transcribed; the Cuntz formulation acts on the basis indexed by
+N_1 ∪ N_2 through the first-return map, not on the T1, T2 above. The
+explicit range shift e_n -> e_{3n+1} is the sign-site: the +1 survives
+as literal range position, so this is a concrete object outside
 [[theory/wall/foundations/L66_no_affine_linearization/_index|L66's
 abelian-annihilation theorem]] -- and a "sign no-go" for this home
 does not stand as a theorem: what is on record is the weaker risk

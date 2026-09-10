@@ -176,9 +176,15 @@ end-swap n -> -n conjugates the 3n + 1 data to the 3n - 1 data
 inside the same group germ, so no invariant of the abstract group
 type alone can decide the sign) restates the twin-blind horn at the
 ambient group, and it supplies the gap's free non-amenable object --
-F_2 inside CT_{2,3}(Z), via Bleak and Salazar-Diaz -- without posing
-the gap's question. The two entries hunt one gap under one
-amenability kill and one twin-blindness fence.
+F_2 inside CT_{2,3}(Z), via
+[[library/bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Bleak and Salazar-Diaz]]
+-- without posing the gap's question. That citation is carded
+(claims checked in the arXiv version only; proof not verified):
+F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, which the paper
+records as a previously observed fact rather than as its result,
+and CT_2(Z) = V is Kohl's identification, not the paper's. The two
+entries hunt one gap under one amenability kill and one
+twin-blindness fence.
 
 The analytic depth of that amenability kill is recorded on
 [[research/models_computation/b_blindness_theorem_l48/leads/mean_blindness_brick/_index|L48's

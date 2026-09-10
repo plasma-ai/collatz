@@ -164,7 +164,13 @@ base members that make the bounded-depth kill (beta-2) non-vacuous.
 statement-grade external input; the convention bridge in the proof
 (min equality between C- and T-orbits, Syracuse-to-T transfer,
 odd-to-all extension) makes the consumption robust to which orbit
-convention the cited statement carries. Everything else on this page
+convention the cited statement carries. The logarithmic-density
+conclusion consumed here has a natural-density, uniform-clock
+strengthening carded at
+[[library/mazur_2026_natural_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
+(claims checked; proof not verified; no corpus claim adapts it); (alpha-3)
+needs only the logarithmic-density form and does not consume the stronger
+one. Everything else on this page
 is self-contained or cited in-lineage. "Tao-grade inputs" means (a)
 the axioms of L433 and (b) the cited conclusion itself; it does NOT
 mean every conceivable consequence of Tao's proof technique beyond

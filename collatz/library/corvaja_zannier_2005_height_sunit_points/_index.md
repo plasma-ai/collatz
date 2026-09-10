@@ -39,5 +39,9 @@ source]]). These hooks name prospective machinery. L568's
 periodic_conductor_order_import research note reads Corollary 1 and
 consumes its reachable order-to-infinity substatement, with the
 author-recorded scope and outstanding independent check recorded below.
+The same authors' *S-unit points on analytic hypersurfaces*, Ann. Sci.
+ENS 38 (2005), is a different paper, carded at
+[[library/corvaja_zannier_2005_ens/_index|Corvaja–Zannier (2005), ENS]]
+(Theorem 3 claims checked; proofs not verified).
 
 Read status: claims checked — Corollary 1 (Gamma a finitely generated subgroup of G_m^2(Q); for multiplicatively independent pairs (u, v) in Gamma, h((u - 1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the held copy at L568's periodic_conductor_order_import lead, which records why the height form is cited rather than the introduction's integer gcd statement (Theorem 1's exceptional subtorus translates do not arise for multiplicatively independent pairs) and consumes only the reachable ord -> infinity substatement; author-recorded and owed a fresh-context check; the Main Theorem and Theorem 1 are named, not read, by the remaining consumers (L372's bcz_gcd_upper_bound door, L527's valuation_axis_ceiling lead, L526's s_unit_ascent_path route) — the 'Corvaja–Zannier Main-Theorem data point' of L527's band_return_seed_floors route is the Acta Math. 193 (2004) rational-approximation paper, not this one; proofs not verified.

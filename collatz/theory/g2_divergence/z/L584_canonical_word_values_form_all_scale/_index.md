@@ -196,6 +196,16 @@ identity outright (no import consumed as a premise; the published
 initial-powers theorem is cited as prior art for the word side, and
 novelty is claimed ONLY for the exact phase/defect translation and the
 +1-sensitive composition with L261/L363/L346's occurrence input).
+The occurrence input named in the statement is carded (Morse-Hedlund
+recurrence function:
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_10_1|Theorem 10.1, (11.2)]]; the
+shared factor set is
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7]]; statements
+checked against the print, proofs not verified); the pointer stands here
+as a record on the refuted row. The card records that the statement's
+"linearly recurrent" overstates the print (R(n, alpha)/n is bounded only
+for bounded partial quotients), while the exact window named is correct
+for every irrational alpha.
 
 Consumers and consequences of record:
 

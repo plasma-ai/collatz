@@ -47,7 +47,11 @@ inherited per block, never manufactured by the floor.
 ## The floor (the route's first display; mint-sized, carriers fetched)
 
 Published carrier, verbatim (B. Borda, *Remarks on sums of reciprocals of
-fractional parts*, arXiv:2305.07394, p. 4, inside the proof of Theorem 3;
+fractional parts*, arXiv:2305.07394, p. 4, inside the proof of Theorem 3,
+carded at
+[[library/borda_2023_reciprocals_fractional_parts/theorem_3|Borda (2023), Theorem 3]]
+with the page-4 passage transcribed verbatim, claims checked, proof not
+verified;
 PDF SHA-256 `b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455`;
 any irrational α, any K ≥ 0, `q_K ≤ N < q_{K+1}`):
 
@@ -114,9 +118,13 @@ this is linear in X where the summed per-depth certified floor is only
 logarithmic: the count bound prices the k-th cheapest block at
 `k/(8q_{K+1})`, not at the worst case. Inhomogeneous variant at any fixed
 shift γ (moving/shifted targets): Beresnevich–Leong, arXiv:1712.03758
-Corollary 1 (SHA-256
+[[library/beresnevich_leong_2017_inhomogeneous_shifted/corollary_1|Corollary 1]]
+(SHA-256
 `471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8`,
 all constants printed, all irrational α) + Cauchy–Schwarz, one log worse.
+The corollary is carded (claims checked; proof not verified); its sum
+omits the closest index `n*`, whose term is unbounded, and the
+Cauchy–Schwarz step is the route's, not the paper's.
 
 The floor is the only instrument surveyed that survives the adversarial
 clause: it reads the realized depth multiset only (count and range) —
@@ -131,10 +139,20 @@ cheap-window lane is untouched (nothing charges run length).
 
 ## Legendre rigidity (the R → Z_2 bridge; published)
 
-Verbatim (Borda p. 6, via Legendre's theorem, Khinchin *Continued
-Fractions* p. 30): for `q_k ≤ n < q_{k+1}`,
+Verbatim (Borda p. 6, carded at
+[[library/borda_2023_reciprocals_fractional_parts/theorem_4|Borda (2023), Theorem 4]]
+with the page-6 step transcribed, claims checked, proof not verified; via
+Legendre's theorem, Khinchin *Continued Fractions* p. 30
+([[library/khinchin_continued_fractions/theorem_19|Theorem 19]])): for
+`q_k ≤ n < q_{k+1}`,
 
 > If ‖nα‖ < 1/(2n), then … we have q_k | n.
+
+Cautions against the prints: the ellipsis elides Borda's citation "by
+Legendre's theorem [26, p. 30]", so the Khinchin pointer is Borda's; and
+the divisibility form `q_k | n` is Borda's restatement, not Khinchin's
+wording — Theorem 19 says that an irreducible `a/b` with
+`|α − a/b| < 1/(2b²)` is a convergent of α.
 
 At L3: **every block depth whose demand dips below the Legendre line
 `ln2/(2D)` has its depth an exact MULTIPLE of the certified rung `q_k`
@@ -168,9 +186,10 @@ are sub-Legendre, all 11 rung multiples.
    finite-cap statement; the route routes AROUND the staircase via
    L579(iv) self-termination — it prices exits, never the regime.
 3. **Counting oscillates both ways, certified.** The one-sided
-   bounded-remainder criterion (Ying–Zheng arXiv:2210.08441 Theorem 1.2,
+   bounded-remainder criterion (Ying–Zheng arXiv:2210.08441
+   [[library/ying_zheng_2022_bounded_remainder/theorem_1_2|Theorem 1.2]],
    SHA-256
-   `d29223ab7afc0fd6b38032e9e3baded174a2fbe372b4b06fa8f3fdde6798f44` —
+   `d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44` —
    one-sided boundedness of the local discrepancy iff a CF-divisibility
    `k | q_{m+2n}` holds on a parity-anchored tail) certifiably FAILS at
    L3's dyadic windows (odd `q_k` at both parities on the certified
@@ -178,7 +197,11 @@ are sub-Legendre, all 11 rung multiples.
    BOTH directions — no bar design may assume one-sided-bounded
    cheap-depth counts, and no enemy model may assume the reverse.
    (Sharpens the Kesten unbounded-remainder record already held on the
-   quantization support material.)
+   quantization support material.) The criterion is carded (claims
+   checked; proof not verified); as printed it concerns the one-sided
+   interval `[0, c)` of `{jα}` with starting point `θ = 0` and `c = h/k`
+   in lowest terms — the transfer to the symmetric window `‖jα‖ ≤ t` and
+   the choice of a dyadic `k` are the route's steps, not the paper's.
 
 ## The composition target (the route's one open gap, named)
 

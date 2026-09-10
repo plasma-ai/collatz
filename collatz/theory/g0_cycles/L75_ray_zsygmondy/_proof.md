@@ -57,8 +57,9 @@ everything else, effective and unconditional. QED (iii).
 **(iv) (the exact residual gap).** For g = 1 the reduction of (i) is
 empty: a^m - b^m structure exists only through the gcd. The principal
 convergents p_j/q_j of log2 3 satisfy the determinant identity
-p_j q_(j-1) - p_(j-1) q_j = (-1)^(j-1) (classical; Khinchin, Continued
-Fractions, ch. I), so any common divisor of p_j and q_j divides
+p_j q_(j-1) - p_(j-1) q_j = (-1)^(j-1) (classical; Khinchin, *Continued
+Fractions*, [[library/khinchin_continued_fractions/theorem_2|Theorem 2]]),
+so any common divisor of p_j and q_j divides
 (-1)^(j-1), forcing gcd(p_j, q_j) = 1. A principal-convergent pair
 (p_j, q_j) with p_j/q_j > log2 3 is a window pair for every floor its
 direction passes, and has g = 1 — so every principal-convergent pair,
@@ -76,7 +77,9 @@ directly. QED (v).
 **Remark (what [Z]'s backbone carries at this family).** The
 specialization (a, b) = (3, 2) is itself a Lucas pair with
 u_m = 3^m - 2^m literally and vacuous discriminant clause
-((a - b)^2 = 1), so the corrected BHV/Abouzaid tables apply verbatim:
+((a - b)^2 = 1), so the corrected BHV/Abouzaid tables
+([[library/abouzaid_2006_jtnb/theoreme_4_1|Abouzaid's Théorème 4.1]] for
+m = 2, 3, 4, 6, Voutier's Theorem C for 4 < m <= 30, m != 6) apply verbatim:
 u_m has a primitive divisor for every m >= 2 (m > 6 classical, sharp at
 2^6 - 1; 2 <= m <= 30 by absence from the corrected tables; m > 30 by
 total non-defectivity). The general ray case (A, B) = (2^(n_hat),

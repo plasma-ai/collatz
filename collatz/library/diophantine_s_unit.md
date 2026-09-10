@@ -17,7 +17,9 @@ Sources in this subject are catalogued individually:
 
 - [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|bugeaud_corvaja_zannier_2003_gcd_upper_bound]]
 - [[library/corvaja_zannier_2005_height_sunit_points/_index|corvaja_zannier_2005_height_sunit_points]]
+- [[library/corvaja_zannier_2005_ens/_index|Corvaja–Zannier (2005), Ann. Sci. ENS: Theorem 3, S-unit points tending to 0 at a fixed place on which an algebraic-coefficient power series vanishes lie in finitely many cosets on which it vanishes; distinct from the Monatshefte height paper]] (claims checked; proofs not verified).
 - [[library/stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer]]
+- [[library/abouzaid_2006_jtnb/_index|Abouzaid (2006): corrected small-index Lucas and Lehmer defective-pair tables]] (claims checked; proofs unverified).
 - [[library/evertse_1984_sums_of_s_units/_index|evertse_1984_sums_of_s_units]]
 - [[library/evertse_gyory_1988_weighted_unit_equations/_index|evertse_gyory_1988_weighted_unit_equations]]
 - [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group]]

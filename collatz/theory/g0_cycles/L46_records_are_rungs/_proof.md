@@ -28,7 +28,11 @@ package), not re-proved here.
 terms a_0 = 1, a_1 = 1, a_2 = 1, a_3 = 2, ... and convergents
 p_j/q_j, indexed with p_0/q_0 = 1/1, p_1/q_1 = 2/1, p_2/q_2 = 3/2.
 The signed errors are e_j := q_j theta - p_j. Standard facts, used
-freely (all elementary; Khinchin, *Continued Fractions*, sec. 4-6):
+freely (all elementary; Khinchin, *Continued Fractions*, sections 2-4:
+[[library/khinchin_continued_fractions/theorem_2|Theorems 1-2]],
+[[library/khinchin_continued_fractions/theorem_8|4 and 8]],
+[[library/khinchin_continued_fractions/theorem_9|9]] and
+[[library/khinchin_continued_fractions/theorem_13|13]]):
 signs alternate with e_j > 0 for even j (convergent below theta) and
 e_j < 0 for odd j (above); |e_j| strictly decreases; the recurrence
 e_{j+1} = a_{j+1} e_j + e_{j-1} holds; and the basis matrix

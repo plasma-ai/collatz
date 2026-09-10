@@ -39,10 +39,17 @@ missing uniformity from two effective inputs that ARE on the shelf:
 
 1. **Two-variable p-adic valuation caps.** For a fixed prime p, the
    two-log linear-forms bounds in the p-adic metric (Bugeaud-Laurent
-   1996; the Chim 2025 refinement line) cap v_p(2^A - 3^K) by
+   1996; the Chim 2025 refinement line — Chim, J. Number Theory 266
+   (2025), [[library/chim_2025_jnt/_index|carded, unread]]) cap
+   v_p(2^A - 3^K) by
    C(p) * log A * log K with explicit C(p) polynomial in p and in
    1/log p — effective, and uniform in A and K because only the two
-   logarithms 2 and 3 enter the form.
+   logarithms 2 and 3 enter the form. The cap shape read here, the
+   product C(p) log A log K, differs from the single log
+   C(p) log max(A, K) read on
+   [[research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's chim_wild_prime_cap lead]];
+   neither is checked against the print, and no consumer page cites a
+   numbered statement of Chim.
 2. **The uniform size floor.** L328 (tier 1, read live) floors
    log |2^A - 3^K| linearly in A on the near-critical corridor, so
    the total valuation budget sum_p v_p(Delta) * log p grows linearly

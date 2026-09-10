@@ -75,4 +75,8 @@ case α + β a power of 2, the n = 6 entry (m, 4 − m²/3) at m = 3 is
 a check made for this card, not a printed remark. The tables "as
 corrected by Abouzaid 2006" that L75 cites are not inspected here: a
 reader relying on an index 2 ≤ n ≤ 30 must consult the corrections, and
-the published version's tables may differ from the report's.
+the published version's tables may differ from the report's. Abouzaid's
+corrections are carded at
+[[library/abouzaid_2006_jtnb/theoreme_4_1|Théorème 4.1]]; they change the
+n = 3, 4, 6 rows of Table 3 by sign choices and one added row, every added
+row having b < 0.

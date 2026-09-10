@@ -36,8 +36,11 @@ K. Juschenko and N. Monod, "Cantor systems, piecewise translations
 and simple amenable groups", Ann. of Math. (2) 178 (2013), no. 2,
 775-787 (arXiv:1204.2132), Theorem A, prove that the topological
 full group of every minimal Cantor system is amenable. Tier-0
-literature context throughout: cited, not verified here, and held
-nowhere on the shelves.
+literature context throughout: cited, not verified here, and
+carded, statement checked, proof unverified
+([[library/juschenko_monod_2013_cantor_systems_amenable/theorem_a|Theorem A]]
+on the card; the minimality and embedding arguments below are this
+lead's own, not checked there).
 
 **Where the boundary lands.** The +1 map on Z_2 x Z_3 -- the
 closure of Z under the {2,3}-smooth moduli that define the

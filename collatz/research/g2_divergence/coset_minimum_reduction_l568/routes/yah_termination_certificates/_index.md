@@ -40,6 +40,19 @@ is a machine-certified "every nonconvergent trajectory hits
 {2,3,4,6} mod 8", i.o.-free by tail-invariance; their unary-negative
 theorem is the creature test in print). Door-facing conclusions are
 drawn on the door page itself; this route holds the dock at claim level.
+The paper is carded at
+[[library/yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule (2021/2023)]]
+(claims checked in the arXiv v3 long version and the CADE author copy;
+no SAT-found certificate verified there). "Theorem 6" is the CADE
+number: the statement is
+[[library/yolcu_aaronson_heule_2021_automated_collatz/theorem_4_10|arXiv Theorem 4.10]],
+printed as "cannot avoid the residue classes of 2, 3, 4, 6 modulo 8"
+for trajectories of C, and the i.o.-free reading by tail-invariance is
+this route's gloss, not the print's. The unary-negative theorem is
+[[library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_10|arXiv Theorem 3.10]]
+(long version only), stated for Zantema's unary system Z and natural
+matrix interpretations; nonexistence for the mixed-base system T is
+left open in print.
 
 **The mechanism.** Encode the corner all-odd/low-lift quota system
 and the mod-8 demand-restricted system as nondeterministic exact

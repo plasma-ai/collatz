@@ -418,14 +418,21 @@ bank-product identities): the `(x+1)`-clock EVEN-STEP bank product
 stated** — every bank-product identity found in the indexed literature is
 odd-clock. Nearest published kin, to cite wherever a statement here is fixed
 for filing: Crandall 1978 (`C_{q,r}` analysis) and Eliahou 1993–Rozier
-Lemma 2.5 (`T^j(n)/n = 2^{-j} prod(3 + 1/m_k)`) — the odd-clock duals;
+[[library/rozier_2017_lower_bound_hypothesis/lemma_2_5|Lemma 2.5]]
+(`T^j(n)/n = 2^{-j} prod(3 + 1/m_k)`) — the odd-clock duals;
 Kuttler 1994 (`T^k(2^k n - 1) = 3^k n - 1`, the run law's iterated form,
 folklore as recorded); Pan 2000 (the monotone bank functional `D_k`, odd-step
 factor `(3/4)(1 + 1/(3x))`). Also recorded here for the next touch of that
-row: Rozier's Theorem 2.6 mechanism (distinct-values bank cap
+row: Rozier's
+[[library/rozier_2017_lower_bound_hypothesis/theorem_2_6|Theorem 2.6]]
+mechanism (distinct-values bank cap
 `prod(1 + 1/(3m)) = O(j^{1/6})`) is the published sibling of L579(vi)'s
-`log2(N+1)` distinct-values telescope error. No priority risk found;
-tier-0 survey verdict, not a claim of record.
+`log2(N+1)` distinct-values telescope error. Both Rozier statements are
+carded at [[library/rozier_2017_lower_bound_hypothesis/_index|Rozier (2017)]]
+and checked against the journal print, proofs not verified; the `j^{1/6}`
+cap is the harmonic bound of Theorem 2.6's proof (displays (15)–(18)),
+under the theorem's hypothesis that the window's terms are distinct. No
+priority risk found; tier-0 survey verdict, not a claim of record.
 
 ## What this entry deliberately does not do
 

@@ -37,7 +37,10 @@ Nishioka [38, Theorem 5.1.7] for the rational/transcendental dichotomy of
 Mahler functions over any field of characteristic zero; that sentence is the
 field-scope warrant cited by
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
-note, and the dichotomy's own proof is not verified here.
+note, and the dichotomy's own proof is not verified here. Nishioka's
+Theorem 5.1.7 is carded unread at
+[[library/nishioka_1996_lnm1631/theorem_5_1_7|Theorem 5.1.7]]; its statement
+is recorded there only through this card and Bell–Coons–Rowland's.
 
 This is arithmetic structure machinery for an already established Mahler
 series. It separates possible coefficient-height growth into five classes and

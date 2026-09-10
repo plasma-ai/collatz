@@ -84,7 +84,10 @@ carries standing in this tree.
 Cuntz-Li form of Mori's partial isometries --
 V_+ = s_2^*(P_even + u s_3 P_odd), recorded on
 [[research/wall/foundations/no_affine_linearization_l66/leads/covariance_flip_no_go/_index|the
-covariance-flip lead]]; Mori's own operators act on l^2(N), and
+covariance-flip lead]]; Mori's own operators act on l^2(N)
+([[library/mori_2025_collatz_operators/_index|Mori (2025)]], claims
+checked; the (2,3) Cuntz-Li form V_± on l^2(Z) is the corpus's
+construction, not in the paper), and
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]]
 holds the range shift e_n -> e_{3n+1} that is the D1 sign-site -- and
 the reducing-subspace lattice of that concrete representation is the

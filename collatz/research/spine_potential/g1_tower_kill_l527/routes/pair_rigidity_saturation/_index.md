@@ -406,7 +406,20 @@ ever stated in isolation, is assemblable from printed standard moves:
 the mint should present the core as elementary-and-assembled, in the
 toll frame, with the citation set above attached. Both halves of the
 original caution sentence are confirmed: the engine exists in costume,
-the composition with the toll machinery has no print trace.
+the composition with the toll machinery has no print trace. Beukers's
+three lemmas are carded individually at
+[[library/beukers_1981_ramanujan_nagell/_index|Beukers (1981)]] —
+[[library/beukers_1981_ramanujan_nagell/lemma_4|Lemma 4]],
+[[library/beukers_1981_ramanujan_nagell/lemma_6|Lemma 6]] and
+[[library/beukers_1981_ramanujan_nagell/lemma_8|Lemma 8]] (claims
+checked; no proof verified) — named here as one printed costume and
+imported nowhere. Caution from the card: the collective label above
+assigns no label to any single lemma; the card reads Lemma 4 as the
+Padé determinant, Lemma 6 as the gap principle by congruences modulo
+powers of 2, and Lemma 8 as a gap principle running through the units
+of Q(√d) (Lemma 7), not 2-adic; all three concern `x² − D = 2^n`, not
+the `3^n ≡ −a (mod 2^k)` shape, whose statement this route itself
+records as unlocated.
 
 ## Evidence and remaining verification
 

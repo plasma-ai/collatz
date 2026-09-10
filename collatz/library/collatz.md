@@ -41,6 +41,12 @@ support different conclusions.
 [[library/tao_2019_almost_all_orbits/_index|Tao]] give progressively different
 almost-all statements; natural density, logarithmic density, finite descent,
 and almost-boundedness must remain distinct.
+[[library/mazur_2026_natural_density_log_time/theorem_1_1|Mazur's natural-density theorem]]
+(claims checked; proof not verified) strengthens Tao's almost-boundedness to
+natural density one with one clock for every threshold tending to infinity,
+m <= C_Coll log N raw steps with C_Coll = 1509503/(5000 log 2) < 436; it is
+still descent below a growing threshold, not arrival at 1, and is a different
+paper from the positive-density theorem below.
 [[library/mazur_2026_positive_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
 instead gives explicit positive constants c and X0 such that, for every integer
 X >= X0, at least cX positive starts n < X reach 1 within (523/50) log n

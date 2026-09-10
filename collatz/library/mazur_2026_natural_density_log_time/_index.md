@@ -187,23 +187,23 @@ consumes Tao's theorem statement-grade on
 needs only the logarithmic-density conclusion and whose convention bridge
 already covers the Syracuse form]], and models Tao's mechanism on
 [[theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]] and
-[[theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]]; no corpus
-page cites this paper, so every hook here is prospective. The nearest open
-use is
+[[theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]]. L437 cites
+this paper's stronger conclusion as a comparison, without consuming it.
+The nearest open use is
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's density-zero door]],
-which records that Tao's result gives logarithmic density zero for every
-moving threshold while the bad set B is the constant-threshold case outside
-its reach: Theorem 1.1 upgrades the exceptional set of every moving threshold
-to natural density zero, and B stays outside its reach for the same reason.
+which cites Theorem 1.1 for natural density zero of the exceptional set of
+every moving threshold. The bad set B remains the constant-threshold case
+outside its reach.
 On the Diophantine side, Proposition 3.2 consumes
 [[library/rhin_1987_pade_effective_measures/proposition|Rhin's Proposition (page 160, display (7))]]
 in exactly the special case that
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 turns into the explicit measure 1/(360 q^{14.3}) on the distance from log_2 3 to p/q]];
 L328's constant would instantiate the paper's existential c as 1/360, a
 comparison the paper does not make. The [[library/collatz|Collatz guide]]
-and [[library/reading_routes|reading routes]] place Tao's theorem among the
-almost-all results, and the [[research/frontiers|frontier map]] discusses
-only the sibling positive-density paper.
+and [[library/reading_routes|reading routes]] place this paper alongside
+Tao's almost-all theorem, and the [[research/frontiers|frontier map]]
+distinguishes its growing-threshold conclusion from the sibling paper's
+positive-density convergence to 1.
 
 **Read status: claims checked.** Read clause by clause on the page images of
 the held copy: the abstract and the frozen-commit box (page 1); the

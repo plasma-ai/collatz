@@ -36,12 +36,20 @@ conclusion. See [[library/reading_routes|the series reading route]].
 Sources in this subject are catalogued individually:
 
 - [[library/allouche_shallit_2003_automatic_sequences/_index|allouche_shallit_2003_automatic_sequences]]
+- [[library/ostrowski_1922_hamburg/_index|Ostrowski (1922): the original source of the Ostrowski numeration system L187 consumes, read here only as Allouche–Shallit's Theorem 3.9.1]] (unread; no copy held).
 - [[library/alessandri_berthe_1998_three_distance_theorems/_index|alessandri_berthe_1998_three_distance_theorems]]
+- [[library/slater_1967_pcps/_index|Slater (1967): gaps and steps for nθ mod 1; the three-gap return-time theorem recorded as the held Alessandri–Berthé survey states it, with that carrier's hypotheses]] (unread; no copy held).
 - [[library/grepstad_lev_2014_bounded_discrepancy_rotation/_index|grepstad_lev_2014_bounded_discrepancy_rotation]]
 - [[library/kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder]]
 - [[library/hieronymi_terry_2014_ostrowski_addition_automata/_index|hieronymi_terry_2014_ostrowski_addition_automata]]
 - [[library/hieronymi_2021_decidability_sturmian_words/_index|hieronymi_2021_decidability_sturmian_words]]
 - [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic]]
+- [[library/morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938): symbolic dynamics; Theorem 7.3 (P(m + 1) = P(m) for some m forces a period ω ≤ P(m)) and Theorem 7.4 (a non-periodic trajectory on μ symbols has P(n) ≥ n + μ − 1), the complexity theorem the research pages cite as Morse–Hedlund]] (claims checked; proofs not verified).
+- [[library/morse_hedlund_1940_sturmian_trajectories/_index|Morse–Hedlund (1940): Sturmian trajectories; the 1-balance condition, the mechanical-sequence representation (Theorem 5.3) and the recurrency function R(n, α) (Theorem 10.1); the general complexity theorem is cited to the 1938 paper, not printed here]] (claims checked; proofs not verified).
+- [[library/lothaire_2002_algebraic_combinatorics_words/_index|Lothaire (2002), chapter 2: Sturmian words; Theorem 2.1.5 (Sturmian iff balanced aperiodic), Theorem 2.1.13 (iff irrational mechanical) and Proposition 2.1.18, read in the authors' posted chapter file; the complexity theorem is chapter 1's, not held]] (claims checked; proofs not verified).
+- [[library/greenfeld_moreira_zelmanov_2024/_index|Greenfeld–Moreira–Zelmanov (2024): every non-decreasing f with f(n) ≥ n + 1 and f(2n) ≤ f(n)² is asymptotically equivalent to the complexity of a recurrent word (Theorem 1.1), with minimal-subshift realizations (Proposition 1.2)]] (claims checked in both arXiv versions; journal version not held; proofs not verified).
+- [[library/stephan_2026_steering_word_complexity/_index|Stephan (2026): superlinear complexity of the (3/2)^n steering word]] (unrefereed arXiv v2; claims checked; proofs and Lean development unverified here).
+- [[library/nishioka_1996_lnm1631/_index|Nishioka (1996): Mahler Functions and Transcendence]] (unread for the consumed Theorem 5.1.7; its statement is recorded only through two carded carriers).
 
 ## Discrepancy across time indices
 

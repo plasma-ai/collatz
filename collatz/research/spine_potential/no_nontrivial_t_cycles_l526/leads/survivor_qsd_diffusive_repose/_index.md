@@ -67,13 +67,23 @@ tilted i.i.d. — factor `1 + O(10^-17)` at middle-lag scales against
 ## Posed sub-problem and the named bridge obligation
 
 Prove (R) plus the centered-multiplier block-Doeblin lemma powering the
-Champagnat-Villemonais (A1)/(A2) import — uniform QSD convergence at
+Champagnat-Villemonais (A1)/(A2) import
+([[library/champagnat_villemonais_2016/theorem_2_1|Theorem 2.1, (i) ⇒ (iv) with the explicit bound (2.3)]])
+— uniform QSD convergence at
 horizon `C (log p)^2`, all p outside `E_delta`. Landing delivers the
 stratified start-side law `P_x(log2 L_r <= y r) <= 2^(-g(y) r)` modulo
 the smooth-moduli multiplicity input (the sibling's named hole) and the
 divisor-sum assembly. Citations verified at statement level:
 Champagnat-Villemonais, PTRF 164 (2016) and EJP 28 (2023);
-Eberhard-Varju, PTRF 179 (2021). The bridge obligation is named and
+Eberhard-Varju, PTRF 179 (2021). Cautions from the card: the labels
+(A1)/(A2) and Theorems 1.1 and 2.1 are verified in arXiv v1 and v2
+only, the PTRF print unverified (v1's Theorem 2.1 ends "if either (A) or
+(A′)" where v2 keeps "(A′)"; v2 adds the exponential-uniform clause
+after (1.1); display numbers (2.4)/(2.5) differ); the paper's process is
+continuous-time (t ≥ 0) while the object here is a discrete-time chain,
+with no discrete-time restatement in the pages read; and "EJP 28 (2023)"
+is a different Champagnat–Villemonais paper, not carded. The bridge
+obligation is named and
 stated: block-Doeblin for random UNBOUNDED multipliers has no published
 citation — it must be proved, never cited.
 

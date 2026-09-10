@@ -100,20 +100,19 @@ algorithm and the example) and all proofs were not read.
 
 The corpus names the paper on one research page, twice.
 [[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|The
-dlog_linear_forms_trichotomy route]] writes that
+dlog_linear_forms_trichotomy route]] describes
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
-"(C.1)–(C.3) carries Bugeaud–Laurent 1996 Thm 3 as a hashed primary (the
-Pink–Ziegler verbatim quote — their eq. (8) is the published log
-isometry ν_p(log_p ξ) = ν_p(ξ − 1) making the cap literally a
-pole-repulsion radius — remains the corroborating transcription)", and
-later cites "Bugeaud–Laurent, J. Number Theory 61 (1996), 311–342,
+(C.1)–(C.3) as carrying Bugeaud–Laurent 1996 Theorem 3 as a hashed
+primary, with Pink–Ziegler's Theorem 2 as a corroborating transcription
+of Corollary 1. It cites preprint display (8)'s log isometry with its
+proviso, and later cites "Bugeaud–Laurent, J. Number Theory 61 (1996), 311–342,
 Corollaries 1/2 (via the agreeing transcriptions in Pink–Ziegler,
-Monatsh. Math. 185 (2018), arXiv:1604.04720, and the same thesis):
+Monatsh. Math. 185 (2018), arXiv:1604.04720v1, Theorem 2 and the same thesis):
 constant 48/(log 2)⁴ = 207.95 at p = 2 on rationals, cap ≤
 207.95·h′(α₁)h′(α₂)·H² (κ = 2, smallest constants at n = 2)". Against
 the preprint: display (8) holds under the proviso
-|ξ − 1|_p < p^{−1/(p−1)} (for p = 2, ξ ≡ 1 mod 4), which the route's
-sentence does not print, and it is a property of the p-adic logarithm
+|ξ − 1|_p < p^{−1/(p−1)} (for p = 2, ξ ≡ 1 mod 4), and it is a
+property of the p-adic logarithm
 recalled from the literature (the preprint cites its [15, Chapter 5.1]),
 not a result of the paper; the constant 48/(log 2)⁴ is the prefactor of
 (10) at p = 2, f = 1, D = 1, in agreement with the route, but it equals

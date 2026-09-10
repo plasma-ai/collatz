@@ -152,15 +152,24 @@ lower bounds fence what this uniformity can be strengthened to, and they
 are distinct.  (i) ESS p. 3 records the Erdős–Stewart–Tijdeman
 construction giving \(\tilde A(2,r)\ge\exp(c(r/\log r)^{1/2})\), extended
 to \(\tilde A(n,r)\ge\exp(c(n)(r/\log r)^{(n-1)/n})\): the dependence on
-the rank \(r\) cannot be removed.  (ii) The 2004 carrier, pp. 2–3,
-records Győry–Stewart–Tijdeman–Evertse: for every sufficiently large
-\(r\) there is a rank-\(r\) subgroup of \((\mathbb Q^\times)^n\) and
+the rank \(r\) cannot be removed.  The construction's print, Theorem 4 of
+the 1988 paper, is carded at
+[[library/erdos_stewart_tijdeman_1988_many_solutions/theorem_4|Erdős–Stewart–Tijdeman, Theorem 4]]
+(statement checked against the print, proof not verified); this row
+records it through ESS page 3, not from the print.  (ii) The 2004 carrier,
+pp. 2–3, records Győry–Stewart–Tijdeman–Evertse: for every sufficiently
+large \(r\) there is a rank-\(r\) subgroup of \((\mathbb Q^\times)^n\) and
 infinitely many \(\Gamma\)-equivalence classes of coefficient tuples with
 at least \(\exp(2r^{1/2}(\log r)^{-1/2})\) nondegenerate solutions, so
 for \(n\ge3\) there is no bound independent of \(\Gamma\) valid outside
-finitely many coefficient classes.  Neither contradicts
-coefficient-uniformity at fixed \((n,r)\), which is what this row
-imports.  A later Amoroso–Viada sharpening is named in L580's source
+finitely many coefficient classes.  The §5 example is carded at
+[[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|Evertse–Győry–Stewart–Tijdeman, §5]]
+(statement checked against the print, construction not verified); the
+print's constant is \(4 + o(1)\) with \(s = |S|\), and the 2004 carrier's
+\(\exp(2r^{1/2}(\log r)^{-1/2})\) is weaker than the print's
+\(\exp((4+o(1))(s/\log s)^{1/2})\) (implied, not contradicted).  Neither
+contradicts coefficient-uniformity at fixed \((n,r)\), which is what this
+row imports.  A later Amoroso–Viada sharpening is named in L580's source
 lead but is not imported or used here because its primary source is not
 pinned on this row.  The pinned carrier also records, on the same page,
 Rémond's sharper special case (\(n\ge3\)): at most

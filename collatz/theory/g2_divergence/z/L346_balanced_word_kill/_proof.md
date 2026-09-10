@@ -186,9 +186,12 @@ rate 0.048.
 **Theorem BK-2.** No divergent T-orbit has a balanced parity word.
 
 *Proof.* An infinite balanced binary word is either ultimately periodic
-or Sturmian (classical classification, Morse–Hedlund / Coven–Hedlund;
-skew words are ultimately periodic — classical import, Tier 0, e.g.
-Lothaire, Algebraic Combinatorics on Words, ch. 2). Ultimately periodic:
+or Sturmian (classical classification, Morse–Hedlund
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_3_3|§ 3 and Theorem 3.3 of the 1940 paper]]
+/ Coven–Hedlund; skew words are ultimately periodic — classical import,
+Tier 0, textbook form
+[[library/lothaire_2002_algebraic_combinatorics_words/theorem_2_1_5|Lothaire Theorem 2.1.5]]).
+Ultimately periodic:
 Prop R (lemma package; = L11's statement, self-contained proof
 there).
 Sturmian with s < 0: Theorem J1 (lemma package, drift). s = 0
@@ -388,7 +391,15 @@ additions:
   here modulo the package lemmas (P, P±, H, GS, B, Prop R, Facts T/A)
   and two
   classical imports (balanced-word classification; Slater-degenerate
-  return structure already inside the package's GS). Machine-verified at
+  return structure already inside the package's GS). The balanced-word
+  classification is read under the terminology, sidedness and
+  normalization conventions recorded on the Morse-Hedlund card (see the
+  claim card). The Slater structure is carded unread at
+  [[library/slater_1967_pcps/three_gap_theorem|Slater's three-gap theorem]]
+  (the held Alessandri-Berthé survey's transcription, not Slater's
+  print); listing it here among the classical imports sits beside the
+  lemma package's record that Lemma GS is self-contained -- a
+  consumer-side inconsistency recorded, not resolved. Machine-verified at
   every claimed numeric (CH0-CH3, all PASS).
 - Proposition J7: proven on paper; structure + constants + exact
   floors machine-verified (`checks_j7.py`, structure PASS with

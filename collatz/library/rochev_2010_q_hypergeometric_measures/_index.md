@@ -59,9 +59,10 @@ reference [17] cites the note as "arXiv: math/1006.5413v1"; the note has
 one theorem ("Theorem 1") and displays (1.1)–(1.4), (2.1)–(2.12),
 (3.1)–(3.3); and the Izvestiya paper has no arXiv version (the arXiv
 author listing for Igor Rochev, checked 9 September 2026, holds
-0811.1547, 0812.2921, 1006.5413 and 1102.2014). "Theorem 1.1",
-"(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1" belong to the
-Izvestiya paper; the "M-window", the "lane identity
+0811.1547, 0812.2921, 1006.5413 and 1102.2014, the last carded at
+[[library/rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]).
+"Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1"
+belong to the Izvestiya paper; the "M-window", the "lane identity
 θ = (M − 1)/(1 − Mγ)" and the "§4 endgame" belong to this note. The
 corpus never names the note by title: it appears as "arXiv:1006.5413",
 "Rochev 2010" and "Rochev's primary" on the two route pages, neither of

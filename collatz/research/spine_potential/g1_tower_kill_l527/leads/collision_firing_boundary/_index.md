@@ -314,6 +314,9 @@ own shadow lives on the strip route (`strip_complexity_quadratic.py`,
   (a)–(c), T1/T2 survive, being statements about the words alone.
 - **Novelty unresolved.** Elementary combinatorics on words + the fenced
   classical contact (parity-vector bijection; Morse–Hedlund/rotation-word
-  complexity; Dubickas' slope on the cards). The assembled family
-  statement's novelty question must be settled against the literature
-  before any mint.
+  complexity; Dubickas' slope on the cards). The Morse–Hedlund
+  complexity floor is carded at
+  [[library/morse_hedlund_1938_symbolic_dynamics/theorem_7_4|Morse–Hedlund (1938), Theorem 7.4]]
+  (claims checked, proof not verified; stated there for two-sided
+  trajectories). The assembled family statement's novelty question
+  must be settled against the literature before any mint.

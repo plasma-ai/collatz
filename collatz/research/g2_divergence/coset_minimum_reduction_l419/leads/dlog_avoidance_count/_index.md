@@ -30,10 +30,11 @@ primality labels. Exit 0 = green.
 
 **Status: open.** Published anchor (displayed statement transcribed
 from the publisher source; exponents no longer provisional): the
-directly consumable count is M. Z. Garaev, "On Distribution of
+directly consumable count is
+[[library/garaev_2018_steklov/theorem_1|M. Z. Garaev, "On Distribution of
 Elements of Subgroups in Arithmetic Progressions Modulo a Prime",
 Proc. Steklov Inst. Math. 303 (2018), 50-57, DOI
-10.1134/S0081543818080060. For large prime p, a multiplicative
+10.1134/S0081543818080060 (Theorem 1)]]. For large prime p, a multiplicative
 subgroup G of F_p^*, and an arithmetic progression I in F_p,
 
     |G ∩ I| = (1 + o(1)) |G||I|/p + R,
@@ -50,6 +51,22 @@ numerical bound. Multiplying a coset g*G by g^{-1} turns an interval
 into an arithmetic progression, so the display does count a
 prime-field coset; it does NOT apply with a composite integer
 substituted for p.
+
+**Card reading (form and locator cautions).** The display above is the
+abstract's form (|G ∩ I|, (1 + o(1)), |R| < (...) p^{o(1)}, "arithmetic
+progression I ⊂ F_p"); the printed Theorem 1 (Russian original, p. 60)
+reads: for any x_0 in F_p^* and any fixed eps > 0,
+|x_0 G ∩ I| = (1 + O(p^{-eps/2})) |G||I|/p + O(R) with
+R = (|I|^{1/2} + |G|^{1/2} + |I|^{1/2} |G|^{3/8} p^{-1/8}) p^eps, I an
+interval {L+1, ..., L+N} mod p of N < p elements and p a large prime --
+the same content in the paper's ≲ notation, so the coset reading
+derived above by multiplying g*G by g^{-1} is what the theorem already
+states (coset x_0 G, interval I), and the caveats above (o(1),
+p^{o(1)} and the large-p threshold not explicit; prime modulus only)
+are correct. The "publisher source" of the transcription is the
+English Springer version, which is not held: the transcription matches
+the Russian abstract exactly, the page placement of Theorem 1 in the
+translation is unknown, and in the Russian original it is p. 60.
 
 **The reformulation (equivalent).** Given |C ∩ [1, y]| <= E, the
 windowed statement becomes: the window violates the bound only if the

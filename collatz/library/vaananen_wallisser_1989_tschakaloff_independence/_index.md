@@ -135,7 +135,10 @@ and
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
 (the ℓ = 1 qualitative case beside the 1991 measure) cite it at the
 ramp lead's standing. The 1991 companion (J. Number Theory 39,
-225–236) is a separate source.
+225–236) is a separate source, carded at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]];
+that card is unread and carries the ramp lead's D = 1 transcription and
+the zbMATH review's statement.
 
 **Read status: unread.** The SATZ was not read whole: its hypothesis
 clauses through condition (2) were read clause by clause on the page

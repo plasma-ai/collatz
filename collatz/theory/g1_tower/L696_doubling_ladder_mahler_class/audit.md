@@ -153,8 +153,8 @@ predicate.  Thus the proof spends the sign-site.
 The proof consumes no external Mahler-value theorem.  The literature survey was
 used only to bound novelty claims:
 
-- Kumiko Nishioka, *Mahler Functions and Transcendence*, LNM 1631 (Springer,
-  1996), is a general reference with separate chapters on one-variable,
+- [[library/nishioka_1996_lnm1631/_index|Kumiko Nishioka, *Mahler Functions and Transcendence*, LNM 1631 (Springer, 1996)]],
+  is a general reference with separate chapters on one-variable,
   several-variable, and value algebraic-independence theory:
   <https://link.springer.com/book/10.1007/BFb0093672>.
 - Nishioka's 1996 Tohoku paper states general algebraic-independence theorems

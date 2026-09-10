@@ -34,13 +34,28 @@ discharges) and to
 ## The many-solutions bounds against the imports
 
 The corpus's "EST line" resolves to TWO primaries, both now fetched:
-EST 1988 (Compositio 66) and EGST 1988 (Invent. Math. 92). As printed:
+EST 1988 (Compositio 66) and EGST 1988 (Invent. Math. 92). Both are
+carded: EST at
+[[library/erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]]
+with [[library/erdos_stewart_tijdeman_1988_many_solutions/theorem_4|Theorem 4]]
+transcribed, EGST at
+[[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/_index|Evertse–Győry–Stewart–Tijdeman (1988)]]
+with [[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|§5]]
+and Theorems 1–3 transcribed; both claims checked on the page images, no
+proof verified. As printed:
 
 - EST Theorem 4 forces any valid uniform count `Ã(n, r)` to grow at
   least like `exp(c(r/log r)^{1/2})` at `n = 2` and
   `exp(c(n)(r/log r)^{(n-1)/n})` in general — a SHAPE constraint on
   bounds, contacting nothing in L611's import, which evaluates the ESS
-  count at one fixed `(n, r)` and claims no `r`-uniformity.
+  count at one fixed `(n, r)` and claims no `r`-uniformity. Caution
+  against the print: the general-`n` shape
+  `exp(c(n)(r/log r)^{(n-1)/n})` is ESS 2002's page-3 remark, not a
+  theorem of EST (EST Theorem 5's exponent is
+  `s^{1/l}/(log s)^{(l-1)/l}`); the published multivariate extension
+  appears to be Evertse–Moree–Stewart–Tijdeman, Acta Arith. 107 (2003),
+  103–125 (not held); and the printed constant is `4 − ε` (Theorem 4) or
+  `4 + o(1)` (p. 48) where this bullet writes an absolute `c`.
 - EGST §5 shows no bound independent of the group holds for all
   coefficient tuples outside finitely many equivalence classes at
   `n > 2`. The corpus never quantifies over the group: the lattice is
@@ -92,8 +107,9 @@ echoes the counts-not-locates fence.
 
 ## What would sharpen this
 
-Adding the two fetched 1988 primaries (hashes above) and the re-fetched
-byte-identical Evertse constellation to the library shelf; the
+Adding the two fetched 1988 primaries (hashes above; the two are now
+carded, see above) and the re-fetched byte-identical Evertse
+constellation to the library shelf; the
 four-term exponential-Diophantine census named on the hop-ceiling
 route's referee list now has a concrete starting corpus (the 2026
 four-term purely-exponential papers, arXiv:2503.00843 and 2508.17601).

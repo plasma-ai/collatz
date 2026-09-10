@@ -25,12 +25,15 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** Published counts
 (statement shapes verified against the literature; exponents to be
 recomputed before leaning):
-Garaev and Cilleruelo-Garaev subgroup-interval estimates,
+[[library/garaev_2018_steklov/_index|Garaev]] and Cilleruelo-Garaev subgroup-interval estimates,
 Bourgain-Konyagin-Shparlinski multiplicative translates in residue
 rings, Heath-Brown-Konyagin via Stepanov's method, Shkredov energy
 refinements -- upper bounds on the number of coset elements below y,
 nontrivial once the order of 2 mod D is a power of D (author-recorded
-at computed rungs: ord ~ D^0.84 and D^0.90, subgroup index 4).
+at computed rungs: ord ~ D^0.84 and D^0.90, subgroup index 4). Staleness
+caution: this copy says "exponents to be recomputed" while the L419
+twin says "no longer provisional"; the print fixes the exponents 1/2,
+1/2, 3/8, 1/8 as the L419 twin has them.
 
 **Pre-probe copy.** This copy predates the lead's bridge-cost
 probe: the live probed material — the transcribed anchor, the named

@@ -73,7 +73,15 @@ completion. So the sign first exists in the reducing-subspace lattice
 of the concrete representation, which by Mori's Lemma 4.2.2 IS the
 orbit partition: for 3n - 1 that lattice provably contains at least
 three orthogonal reducing subspaces (the cycle classes of 1; 5, 7, 10;
-17, 25, ...); for 3n + 1, deciding it is the conjecture.
+17, 25, ...); for 3n + 1, deciding it is the conjecture. Lemma 4.2.2 is
+transcribed at
+[[library/mori_2025_collatz_operators/lemma_4_2_2|the card's Lemma 4.2.2 page]]:
+the print gives each orbit-class span as a reducing subspace but does
+not print that every reducing subspace is a sum of class spans, and the
+lemma is stated for the Collatz map, the 3n − 1 transfer resting on the
+paper's general Lemma 5.1.7. The (2,3) Cuntz-Li form V_pm on l^2(Z)
+written above is the corpus's construction, not in the paper, whose
+operators act on l^2(N).
 
 **What this re-scopes.** The
 [[research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|nonabelian-home

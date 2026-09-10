@@ -153,8 +153,8 @@ record those fences anticipate. Nothing below changes any standing.
   completion).** For an M-function `f` over a number field `k` and
   algebraic `alpha` with `0<|alpha|<1`, not a pole, `f(alpha)` is
   transcendental or lies in `k(alpha)`, with a decision algorithm:
-  Nishioka, *Mahler Functions and Transcendence*, Springer LNM 1631
-  (1996); Philippon, J. Lond. Math. Soc. (2015); Adamczewski-Faverjon,
+  [[library/nishioka_1996_lnm1631/_index|Nishioka, *Mahler Functions and Transcendence*, Springer LNM 1631 (1996)]];
+  Philippon, J. Lond. Math. Soc. (2015); Adamczewski-Faverjon,
   as Theorem 6.3 of Adamczewski's survey *Mahler's method* (Doc. Math.,
   Mahler Selecta). The complex-value analogue of THEOREM NT is fully
   subsumed by these. The statement here is fenced against that reading --
@@ -182,7 +182,8 @@ record those fences anticipate. Nothing below changes any standing.
   has `u`-coefficient `-c != 0`, so it is never the zero polynomial. The one
   WX06 hypothesis NT does not assume is transcendence of `H` over `C_2(z)`; NT
   assumes only non-rationality. The bridge is the rational/transcendental
-  dichotomy of Mahler functions, Nishioka, LNM 1631 (1996), Theorem 5.1.7,
+  dichotomy of Mahler functions,
+  [[library/nishioka_1996_lnm1631/theorem_5_1_7|Nishioka, LNM 1631 (1996), Theorem 5.1.7 (card unread)]],
   read here in two published forms:
   [[library/bell_coons_rowland_2013_mahler_dichotomy/_index|Bell, Coons and Rowland (2013)]],
   Corollary 8, proves that an algebraic Mahler formal power series is

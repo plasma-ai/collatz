@@ -328,3 +328,15 @@ occurrence **start** by `Lambda` and therefore machine-covers containment in
 `Lambda+N` letters; the length-`Lambda` universal containment is the imported
 L346 recurrence theorem, not a machine result. The exact-point leg now gates
 the filed third and fourth pairs rather than merely printing their booleans.
+The recurrence input behind that step is carded (Morse-Hedlund recurrence
+function: [[library/morse_hedlund_1940_sturmian_trajectories/theorem_10_1|Theorem 10.1, (11.2)]];
+the shared factor set is
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_3_7|Theorem 3.7]]; statements
+checked against the print, proofs not verified). The card records that the
+statement's "linearly recurrent" overstates the print: R(n, alpha)/n is
+bounded only for bounded partial quotients, and Corollary 11.1 of the 1940
+paper makes lim sup R(n, alpha)/(n log n) infinite for almost all alpha; the
+exact window consumed is correct for every irrational alpha, and the paper's
+two-sided series and its frequency normalization (alpha b's per cell,
+against the slope alpha/(1 + alpha) here) are the conventions under which
+its formulas match the page's.

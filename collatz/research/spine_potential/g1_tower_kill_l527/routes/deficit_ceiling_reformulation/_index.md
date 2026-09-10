@@ -181,7 +181,17 @@ void-quality law names. Rozier's Lemma 6.1 is the exact minimal-lift
 dictionary for `1^{j-1}0` cylinders — the `g = 1` staircase slice of
 the periodic deficit law on
 [[research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]],
-to be reconciled there.
+to be reconciled there. LBH, Theorem 2.6 and Lemma 6.1 are carded at
+[[library/rozier_2017_lower_bound_hypothesis/_index|Rozier (2017)]] as
+[[library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Hypothesis 2.3]],
+[[library/rozier_2017_lower_bound_hypothesis/theorem_2_6|Theorem 2.6]] and
+[[library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]] (claims
+checked against the journal print; no proof verified). Two cautions
+from the card: Theorem 2.6's (12) reaches `r ≤ log₃ 2` under its
+distinct-terms hypothesis, and only its LBH form (14) stops at
+`r_H ≈ 0.609`; and the print's Lemma 6.1 lists `n_{j,k}` with the single
+even term at every position `k`, not only the `1^{j-1}0` cylinder read
+here.
 
 ## The dual coordinates — RICH
 

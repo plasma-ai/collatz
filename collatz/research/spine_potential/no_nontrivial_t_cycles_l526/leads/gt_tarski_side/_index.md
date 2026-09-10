@@ -28,7 +28,11 @@ The sibling
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|ambient
 class-transposition sandwich]] pins the two poles: the affine shadow
 Z[1/6] semidirect Z^2 is amenable and Tarski-safe, and the ambient
-CT_{2,3}(Z) contains F_2 through CT_2(Z) = Thompson's V. It records
+CT_{2,3}(Z) contains F_2 through CT_2(Z) = Thompson's V (F_2 in V is
+[[library/bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Bleak-Salazar-Diaz's Theorem 1.1]]
+at K_1 = K_2 = Z, a fact that paper records as previously observed;
+statement checked in the arXiv version, proof not verified; CT_2(Z) = V
+is Kohl's, 2017 Remark 1.4, not that paper's). It records
 nothing about where G_T = <a, b, c> itself -- Kohl's three-involution
 group, generators and action as recorded on the sibling
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|signed_schreier_geometry
@@ -59,7 +63,11 @@ by piecewise translations of a Cantor set are precisely the habitat
 of the extensive-amenability technology: K. Juschenko and N. Monod,
 "Cantor systems, piecewise translations and simple amenable groups",
 Ann. of Math. 178 (2013) 775-787, prove amenability of the
-topological full groups of Cantor minimal systems -- whose commutator
+topological full groups of Cantor minimal systems
+([[library/juschenko_monod_2013_cantor_systems_amenable/theorem_a|Theorem A]],
+carded with the statement checked against the arXiv print, proof not
+verified; the term "extensive amenability" does not occur in that
+paper and belongs to the 2018 work cited next) -- whose commutator
 subgroups, simple by Matui and finitely generated when the system is
 a minimal subshift, are thereby the first finitely generated infinite
 simple amenable groups -- and

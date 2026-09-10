@@ -47,18 +47,22 @@ remaining difficulty a distribution problem at these places and
 the archimedean window]].
 
 **The published instrument.** Kwok Chi Chim, *Lower bounds for
-linear forms in two p-adic logarithms*, Journal of Number Theory
-266 (2025), 295-349, doi 10.1016/j.jnt.2024.07.012, bounds exactly
-the object these windows name: v_p(alpha1^{b1} - alpha2^{b2}) for
-fixed algebraic alpha1, alpha2, with explicit constants of
+linear forms in two p-adic logarithms*
+([[library/chim_2025_jnt/_index|carded, unread; no copy held]]), Journal
+of Number Theory 266 (2025), 295-349, doi 10.1016/j.jnt.2024.07.012,
+bounds exactly the object these windows name: v_p(alpha1^{b1} - alpha2^{b2})
+for fixed algebraic alpha1, alpha2, with explicit constants of
 "reasonable size" and -- per the published abstract -- dependence
 log B on the exponent height in place of the (log B)^2 of
 [[library/bugeaud_laurent_1996_padic_distance_powers/bugeaud_laurent_1996_padic_distance_powers.pdf|the
 held Bugeaud-Laurent 1996, the linear-forms shelf's specialized
 two-variable p-adic instrument]]. Specialized at the pair (2, 3) it
 reads as an effective per-prime cap v_p(2^A - 3^K) <=
-C(p) log max(A, K) for every wild prime p >= 5. The log B shape is
-the sharpest possible:
+C(p) log max(A, K) for every wild prime p >= 5. (That shape is this
+lead's reading of the abstract: mixed_exponent_prime_frontier reads
+the same cap as C(p) log A log K, neither is checked against the
+print, and no page cites a numbered statement of the paper.) The log B
+shape is the sharpest possible:
 [[theory/g0_cycles/L76_ray_padic_rigidity/_index|L76's ray rigidity law --
 lifting the exponent along a ray, v_p(D(g)) = v_p(D(e)) +
 v_p(g/e) at the multiples of the rank of apparition e]] already
@@ -72,9 +76,9 @@ quadratic bound and Yu's C(p) log B linear bound, both effective at
 the pair (2, 3), as its smoothness-cap exit]] -- Chim is a
 constants-grade sharpening in the specialized two-logarithm genre,
 Bugeaud-Laurent's, reaching the log B dependence Yu's general bound
-already prints. No copy is held: the linear-forms shelf has no Chim
-card. Tier-0 context: a published cap calibrates and prices these
-windows, it verifies nothing.
+already prints. No copy is held: the linear-forms shelf's Chim card
+exists but is unread, with no copy behind it. Tier-0 context: a
+published cap calibrates and prices these windows, it verifies nothing.
 
 **What a cap is not.** The O2 door's refutations are untouched by
 this instrument: the door asks whether v_p is COMPUTED from word

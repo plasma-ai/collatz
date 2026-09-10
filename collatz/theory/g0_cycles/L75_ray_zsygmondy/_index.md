@@ -88,9 +88,16 @@ sharp at 2^6 - 1 = 63 = 7 * 9), their complete defective-pair tables for
 2 <= m <= 30 as corrected by Abouzaid 2006 together with their Theorem 1.4
 (every m > 30 totally non-defective), and Stewart's P-form (Stewart 2013,
 display (2)): P(a^m - b^m) >= m + 1 for m > 2, which absorbs the
-(2, 1, 6) exception exactly (P(63) = 7 = 6 + 1). The proof consumes only
-what this backbone carries, and (i) shows the listed exceptions never
-fire for this family in any case.
+(2, 1, 6) exception exactly (P(63) = 7 = 6 + 1). The corrected
+small-index tables are Abouzaid's Théorème 4.1
+([[library/abouzaid_2006_jtnb/theoreme_4_1|carded]]), whose Lucas table has
+no row with (a, b) = (5, 1); the card records that Abouzaid's corrections
+cover only the small indices (Lucas indices 2, 3, 4, 6; Lehmer indices 3,
+4, 5, 6, 8, 10, 12), Voutier's tables for the other indices <= 30 being
+cited there as exhaustive and not corrected, and that "their Theorem 1.4"
+is Bilu-Hanrot-Voutier's (Abouzaid prints no theorem numbered 1.4). The
+proof consumes only what this backbone carries, and (i) shows the listed
+exceptions never fire for this family in any case.
 
 **Level stacking.** At level g, one ray-primitive prime p_e = 1 (mod e)
 is guaranteed for EACH divisor e | g with e >= 2 — apply the lemma at

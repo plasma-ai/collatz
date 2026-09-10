@@ -36,7 +36,14 @@ equivalent to the whole charter conjecture (both horns at once), hence
 STRONGER than
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s single kill —
 proving it would close everything; importing from it costs nothing but
-supplies nothing until restricted.
+supplies nothing until restricted. The paper is carded at
+[[library/yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule (2021/2023)]]
+with the termination equivalence transcribed as
+[[library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_17|Theorem 3.17]]
+(arXiv v3 numbering; CADE Theorem 3), claims checked against the arXiv
+v3 and CADE copies, proof not verified. Caution from the card: the
+title given above is not any version's; the printed title of both
+versions is *An Automated Approach to the Collatz Conjecture*.
 
 ## The demand-bar reading (why it matters for L527)
 
@@ -51,7 +58,15 @@ usable content: their exclusion of the matrix-interpretation class of
 certificates for the Collatz system is a foreign, machine-checked echo
 of the door's (ii)-failure ledger — one more supplier family shown
 structurally unable to carry the demand, from a shelf (automated
-termination) the corpus had not yet assessed.
+termination) the corpus had not yet assessed. The exclusion is carded
+as
+[[library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_10|Theorem 3.10]]
+(long version only, with Theorem 3.8 as its direct form; claims
+checked, proof not verified). Caution from the card: as printed, the
+exclusion is of natural matrix interpretations for Zantema's unary
+system Z and its reversal only, and the authors leave the mixed-base
+system T open, so "for the Collatz system" above is not the print's
+scope.
 
 ## The bridge obligation (cost stated, standing)
 

@@ -50,7 +50,18 @@ step. Both are greedy 2-3-boundary words on opposite sides of a
 Lyapunov divide — which is exactly why the published superlinear
 complexity floor is true for the steering word and false for this
 family (`p_w(K) = O(K² log K)` on the rigid members): the
-entropy-indexed boundary confirmed in a new coordinate.
+entropy-indexed boundary confirmed in a new coordinate. The steering-word
+paper is carded at
+[[library/stephan_2026_steering_word_complexity/_index|Stephan (2026)]]
+(arXiv v2, unrefereed; claims checked, no proof or Lean development
+verified), with the orbit decomposition as
+[[library/stephan_2026_steering_word_complexity/definition_1_2|Definition 1.2]]
+and the superlinear floor as
+[[library/stephan_2026_steering_word_complexity/theorem_1_1|Theorem 1.1]].
+Caution from the card: the expansion at `log(3/2)` per step is the
+paper's Remark 2.13 (page 5), which the source list above omits, and
+the listed Lemma 2.1, Theorem 2.3, Proposition 2.5, Lemmas 2.7–2.8 and
+Lemma 5.5 are not used in this body.
 
 ## The block-composed S-unit identity (the mechanism)
 
@@ -155,7 +166,22 @@ with no height degradation (the Matveev-lane bounds degrade in
 the carry's oddness — the same parity discharge whose omission
 falsified the printed [NKR25] Thm 1.3(i) (the correction is
 machine-checked in the source's formalization): external confirmation
-that the sign-site is load-bearing in this method family. Composed
+that the sign-site is load-bearing in this method family. The Main
+Theorem is carded at
+[[library/corvaja_zannier_2004_powers_algebraic_number/main_theorem|Corvaja–Zannier (2004), Main Theorem]]
+(claims checked; proof not read), its Remark 4.2 specialization at
+[[library/stephan_2026_steering_word_complexity/theorem_4_1|Stephan's Theorem 4.1]],
+and the corrected [NKR25] pair theorem at
+[[library/stephan_2026_steering_word_complexity/theorem_5_3|Theorem 5.3 with Remark 5.4]]
+(claims checked; proofs not verified). Cautions from the
+Corvaja–Zannier card: the printed threshold (1.1) is
+`H(u)^{−ε} q^{−d−ε}`, not `|q|^{−1−ε}` alone, so the height
+`H(u) = max(3^b, 2^a)` enters; the hypothesis `|δqu| > 1` is not
+mentioned here and must hold for each pair used; the print quantifies
+`(q, u) ∈ Z × Γ` with `q` positive only implicitly in `q^{−d−ε}` (the
+`|q|` above is the sign-symmetric reading, applying the theorem to `δ`
+and `−δ`, not a discrepancy, and `M_i ≥ 1` at the instance anyway); and
+the theorem asserts finiteness only, with no effectivity remark. Composed
 candidate (H2-OVERLAP: demand-side only, no H1/TENDING content): for
 every `ε > 0`, every realizer of an admissible rigid word has only
 finitely many blocks with `(1+ε)log₂M_i + ε·a_i < D_{i+1}` — eventually

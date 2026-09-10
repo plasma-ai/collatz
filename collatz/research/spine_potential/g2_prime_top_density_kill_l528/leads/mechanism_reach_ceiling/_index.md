@@ -107,12 +107,23 @@ indices at realistic rates, not an unquantified remainder.
 > and the window is nonempty only if `M < (2^{K_0(gamma,h)} + 1) / h_1`.
 
 *Proof.* Firing at `K` means `2^K + 2 > M * H*_w(p_w(K)) + 1`, i.e.
-`2^K + 1 > M * H*_w(p_w(K))`. `H*_w` is nondecreasing, and Morse-Hedlund gives
-`p_w(K) >= K + 1 >= 2` for an aperiodic word, so
+`2^K + 1 > M * H*_w(p_w(K))`. `H*_w` is nondecreasing, and Morse-Hedlund
+([[library/morse_hedlund_1938_symbolic_dynamics/theorem_7_4|Theorem 7.4 of the 1938 paper at μ = 2]])
+gives `p_w(K) >= K + 1 >= 2` for an aperiodic word, so
 `H*_w(p_w(K)) >= H*_w(2) = h_1` and `2^K + 1 > M * h_1`: the lower edge. The
 upper edge is the corrected cap law with THEOREM 1's `K_0 >= 3`. At
 `M * h_1 = 2^{K_0} + 1` the edges cross, since firing would then require
 `2^K > 2^{K_0}`, i.e. `K > K_0`, contradicting `K < K_0`. ∎
+
+*Caution on the Morse–Hedlund input (from the card).* The print's Theorems
+7.3–7.4 are for two-sided trajectories and conclude periodicity /
+non-periodicity; the one-sided, eventually-periodic form used here (a
+one-sided word with p(n) ≤ n for some n is eventually periodic) is
+Lothaire Theorem 1.3.13 / Coven–Hedlund, not printed in either
+Morse–Hedlund paper, so "aperiodic" above must mean "not eventually
+periodic"; "involving μ generating symbols" means both letters occur,
+which the binary bound n + 1 needs; and the primary print is 1938 (§ 7),
+not 1940. Statement checked on the page images; no proof verified.
 
 **Consequence (what the replacement instrument must supply).** The mechanism
 reaches only realizers of bounded scale, with the bound explicit in

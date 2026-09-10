@@ -42,9 +42,14 @@ this lead records: does that bimodule transport the ORBIT PARTITION
 -- which by Mori's Lemma 4.2.2 (see
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]])
 is exactly the reducing-subspace lattice of his concrete
-representation -- from the blind side to the archimedean side? A
-proved transport would supply the first representation-relative
-invariant candidate that the
+representation -- from the blind side to the archimedean side? Lemma
+4.2.2 is transcribed at
+[[library/mori_2025_collatz_operators/lemma_4_2_2|the card's Lemma 4.2.2 page]]:
+the print gives each orbit-class span as a reducing subspace but does
+not print that every reducing subspace is a sum of class spans, and the
+lemma is stated for the Collatz map, the 3n − 1 transfer resting on the
+paper's general Lemma 5.1.7. A proved transport would supply the first
+representation-relative invariant candidate that the
 [[research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|nonabelian-home
 door]]'s wake condition demands: a rigidity mechanism whose
 conclusion is pointwise on the integer basis or a countable trace.
@@ -290,7 +295,10 @@ home]]). K_1(B) is not computed here and nothing is asserted about it.
 
 The amenability side of this fence is already recorded: the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|odometer
-full-group boundary]] lead reaches the same message by Juschenko-Monod — a
+full-group boundary]] lead reaches the same message by Juschenko-Monod
+([[library/juschenko_monod_2013_cantor_systems_amenable/theorem_a|Theorem A]],
+carded with its statement checked against the print and proof not
+verified; the odometer embedding is that lead's own argument) — a
 translation-only reading stays mean-blind; a sign-seeing instrument must
 consume expansion data. The capacity statement above is the
 operator-K-theoretic half of that message, and it supplies the quantity the

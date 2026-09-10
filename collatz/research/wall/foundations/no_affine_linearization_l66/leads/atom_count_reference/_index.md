@@ -53,10 +53,12 @@ sibling
 lead]] names as the twin's provable reducing subspaces -- against
 zeta_{+1}^real = (1 - u z^2)^{-1}, one atom. And L269(c) proves the
 cycle half of Collatz IS the one-atom identity: the cycle stratum of
-Mori irreducibility, restated with nothing lost as one identity of
-formal power series. The probe posed on this claim and on L526's
-door is therefore a comparison against an already certified finite
-exact target, with the twin separation test built in.
+Mori irreducibility (the two-operator equivalence is carded as
+[[library/mori_2025_collatz_operators/theorem_4_2_7|Theorem 4.2.7]],
+claims checked, proof not verified), restated with nothing lost as one
+identity of formal power series. The probe posed on this claim and on
+L526's door is therefore a comparison against an already certified
+finite exact target, with the twin separation test built in.
 
 **The wiring recorded nowhere.** L269's own
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|Neklyudov

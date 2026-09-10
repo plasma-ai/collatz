@@ -28,9 +28,10 @@ not a theorem).
 the coprime directions — every principal convergent of log2 3, the spine
 of the window — outside Zsygmondy's reach. The strongest classical
 machinery for primitive divisors is Bilu-Hanrot-Voutier 2001 (with
-Abouzaid 2006's corrections): every Lucas or Lehmer number u_m with
-m > 30 has a primitive divisor, with complete defective-pair tables
-below 30. Can that machinery be transported to the g = 1 ladder?
+[[library/abouzaid_2006_jtnb/_index|Abouzaid 2006]]'s corrections to the
+small-index tables): every Lucas or Lehmer number u_m with m > 30 has a
+primitive divisor, with complete defective-pair tables below 30. Can
+that machinery be transported to the g = 1 ladder?
 
 **The wall.** Three obstructions, in increasing order of finality:
 

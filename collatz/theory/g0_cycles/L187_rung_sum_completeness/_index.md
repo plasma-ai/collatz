@@ -69,8 +69,9 @@ continued-fraction coincidence of this instance -- is
 theorem at (mLo, Mc) = (19, 22) re-proves this claim and sharpens its
 original "within one rung" sharpness note to exact attainment.
 
-**Classical input.** Ostrowski numeration (Ostrowski 1922; Rockett-Szuesz,
-*Continued Fractions*;
+**Classical input.** Ostrowski numeration
+([[library/ostrowski_1922_hamburg/_index|Ostrowski 1922 (card unread; statement read in Allouche-Shallit Theorem 3.9.1)]];
+Rockett-Szuesz, *Continued Fractions*;
 [[library/allouche_shallit_2003_automatic_sequences/allouche_shallit_2003_automatic_sequences.pdf|Allouche-Shallit
 ch. 3, the held citation base for exactly these expansion and carry rules]]):
 unique digit expansions b = sum_j c_j q_j with 0 <= c_0 <= a_1 - 1,
@@ -79,7 +80,11 @@ E(b) = b theta - sum_j c_j p_j = sum_j c_j (-1)^j beta_j and the recurrence
 beta_{j+1} = beta_{j-1} - a_{j+1} beta_j. Everything else is elementary
 manipulation plus four certified numeric facts: the continued-fraction tail
 (a_19..a_23) = (1, 15, 1, 9, 2), the sign alternation of q_j theta - p_j,
-eps* > 2.44e-9, and the per-hit ceil identities.
+eps* > 2.44e-9, and the per-hit ceil identities. Reading limit recorded on
+the Ostrowski card: Theorem 3.9.1 and the two carrier pages read contain the
+digit conditions only; the identity for E(b) is its definition and the
+recurrence is derived in [_proof.md](_proof.md) itself, so the carrier
+covers the carry rules, not the expansion identity and recurrence.
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument: a
 window lemma putting E(b) in (-eps*, 0) (the wrap branch dies against

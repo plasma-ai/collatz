@@ -48,8 +48,13 @@ explicit printed exponent
 and effective Λ; Väänänen–Wallisser, J. Number Theory 39 (1991)
 225–236 prints a D-point p-adic linear-independence measure at
 rational q under the identical threshold family (Γ(D,0)), via Stihl
-Padé approximants. The constant-gap closure and the growing-gap
-corridor on the ramp lead import only the qualitative corollaries.
+Padé approximants. The 1991 paper is carded unread at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]];
+its [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page
+carries the ramp lead's `D = 1` transcription and the zbMATH review's
+statement, not a reading of the print. The constant-gap closure and
+the growing-gap corridor on the ramp lead import only the qualitative
+corollaries.
 Instantiating the printed exponent at the ramp lead's own
 hypothesis-checked parameters:
 
@@ -123,7 +128,13 @@ constant-gap enclosures). The publisher abstract confirms archimedean
 AND p-adic cases with a measure given. Still walled: the printed
 measure EXPONENT — the surcharge bit stays on the derivation-audit
 YES; the interlibrary/_index.md scan of Result. Math. 50, 141–153 remains the
-one-fetch confirmation target.
+one-fetch confirmation target. Caution from the card: this paragraph
+treats the paper as walled, though the ramp lead transcribed Theorem 1
+at `D = 1` (as
+[[library/vaananen_wallisser_1991_jnt/theorem_1|the card records it]]),
+and that transcription's exponent `θ = 1 + (1+√5)/(2 − γ(3+√5))`
+already contains the "+1" the surcharge question asks about — a
+comparison of records, not a reading of the print.
 
 The fiber-currency path this route carries, end to end: the tape
 form fixes ν(w)-integrality as the single non-positional input
@@ -145,7 +156,11 @@ finite place the floor comes from the product formula, which charges
 the target row's archimedean height `max(|A₀|, H)` exactly once — the
 archimedean fight's `|nonzero integer| ≥ 1` floor is the only free
 one; (b) Rochev's own printed finite-place endgame (arXiv:1102.2014,
-proof of Thm 1) carries the `(H_w(L)·H(A))^{−1}` factor verbatim;
+proof of [[library/rochev_2011_finite_place_measures/theorem_1|Thm 1]],
+carded with claims checked) carries the `(H_w(L)·H(A))^{−1}` factor
+verbatim — the page-10 display is printed as quoted and holds at every
+place `w`, Archimedean included; the `δ(p) = 1` inference is this
+route's, not the print's;
 (c) the p-adic Dirichlet floor is `H^{−(m+1)}` against `H^{−m}`
 archimedean. Consequently μ = 1 + θ at finite places; at the corridor
 flagship μ ∈ (5.7143, 5.7144) — the mirror of the certified θ

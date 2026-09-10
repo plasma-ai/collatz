@@ -86,6 +86,20 @@ sub-duplication is nevertheless cheap by the resolvent; and the genuinely
 counting-relevant tube floor exists exactly when every finite property
 antichain satisfies the same exponential packing bound.
 
+The statement's BGT is Bingham–Goldie–Teugels, Regular Variation, as cited
+there ([[library/bingham_goldie_teugels_regular_variation/_index|card]];
+[[library/bingham_goldie_teugels_regular_variation/theorem_1_5_6|Theorem 1.5.6]] and
+[[library/bingham_goldie_teugels_regular_variation/theorem_1_2_1|Theorem 1.2.1]] read on the
+publisher preview).  Cautions recorded on the card: the "lower direction" of
+Theorem 1.5.6(i) used in clause 2a is a consequence of the printed two-sided
+ratio bound (y = X fixed), not a printed clause; both theorems are printed
+for positive measurable functions of a real variable on a neighbourhood of
+infinity, and the step to the integer weight w(x) = x^{-rho} L(x)
+(interpolation, or the sequence theory of § 1.9, not held) is not stated on
+this page or its reports; and the preview read is the 1989 paperback's 2001
+digital printing, whose theorem numbers agree with the 2013 online edition
+cited above for the two theorems used, no other edition check being possible.
+
 The proof is [_proof.md](_proof.md).  The primary evidence driver preserves
 the source lead's exact RV, sharpness, and feasibility legs and adds a
 mutation-sensitive assertion leg for the resolvent norm and pointwise

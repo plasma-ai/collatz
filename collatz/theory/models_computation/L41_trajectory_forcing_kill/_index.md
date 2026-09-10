@@ -123,7 +123,22 @@ one-paragraph transitivity argument over an explicit segment. Check
 Lemma N's proof on _proof.md against the max-plus cyclicity theorem it
 cites (used only inside single strongly connected components, where
 irreducibility holds by construction); the dim-3 witness on _proof.md
-shows per-residue rates are genuinely necessary. The (C4)/(C5) kill
+shows per-residue rates are genuinely necessary. The cited theorem is
+carded at
+[[library/baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/theorem_3_112|Baccelli-Cohen-Olsder-Quadrat, Theorems 3.109 and 3.112 with Theorem 3.23]]
+(statements checked against the web edition, proofs not verified),
+with an unresolved source-pointer flag recorded there: Lemma N step
+(1) cites the ch. 3 cyclicity theorem for exact per-residue
+periodicity (A_C^l)_{xy} = lambda_C l + phi(l mod gamma_C); the
+exact-periodicity clause is Theorem 3.112 (p. 150), which requires
+G(A) and G(A^rho) connected -- for cyclicity c > 1 (the dim-3 witness
+block {1, 2}) G(A^rho) is not connected and the first clause gives
+only asymptotic cyclicity; Theorem 3.109 covers rho = 1; the general
+exact statement is standard (Heidergott-Olsder-van der Woude 2006,
+Theorem 3.9, not held) via Theorem 3.109 blockwise, but is not
+printed in BCOQ. The flag concerns which printed statement the
+citation reaches, not Lemma N's mathematics; the proof, tier and
+standing on this page are unchanged by it. The (C4)/(C5) kill
 then composes Lemma N with
 [[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51,
 which excludes every eventually per-residue-affine encoding

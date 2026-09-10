@@ -286,7 +286,10 @@ prefix and concludes a per-orbit seed floor (the admitted ineffective
 shape); the single-hop law is a bank-level floor pricing demanded hop
 types, tautologically true on realized hops — its composition is only
 through the drift identity. Prior art: the t = 1 mechanism is Rozier's
-inverse-powers-of-2 seed floor; the fixed-t generalization (with its
+inverse-powers-of-2 seed floor
+([[library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]],
+carded with claims checked, proof not verified); the fixed-t
+generalization (with its
 exponential degeneration) is
 [[research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]]'s;
 this route re-aggregates the same mechanism against the late window's

@@ -80,15 +80,21 @@ value graduates to its own claim per the anatomy.
   `evidence/`) is the prototype exact
   trade quantum; iterated, it is a deformed Euclidean/Ostrowski
   digit extraction. What must exist: a carry lemma for that
-  extraction. Classical Ostrowski numeration (Rockett-Szusz; Berthe)
-  proves exactly the needed digit-bound shape by positivity
-  induction from a three-term recurrence + positivity + a Wronskian
-  -- ALL of which have exact deformed counterparts in-corpus
+  extraction. [[library/ostrowski_1922_hamburg/ostrowski_numeration|Classical Ostrowski numeration]]
+  (Rockett-Szusz; Berthe) proves exactly the needed digit-bound
+  shape by positivity induction from a three-term recurrence +
+  positivity + a Wronskian -- ALL of which have exact deformed
+  counterparts in-corpus
   ([[theory/g0_cycles/L337_necklace_gcd_package/_index|L337]](N1), the
   A_n/B_n positivity, L618(i)); the deformed carries are
   2-3-monomial-weighted where classical carries are +-1, and
   bounding them needs the corpus theta/gap apparatus -- no published
-  theorem does this step. Fence honesty: this pose answers the
+  theorem does this step. Caution: Ostrowski 1922 is carded unread,
+  its numeration read only in the Allouche-Shallit carrier; the
+  proof-route description here (three-term recurrence + positivity +
+  Wronskian) is not checked against any print; the held carrier's
+  proof runs through the inequality (3.33); Rockett-Szusz and Berthe
+  2001 are not held. Fence honesty: this pose answers the
   area_r door's cut/wrap obituary at its stated reopen clause
   (H_n-geometric subsums align 3-exponents at every scale,
   cut-free) rather than dodging it -- the first mechanism on record

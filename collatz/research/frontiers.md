@@ -56,7 +56,12 @@ admit an arithmetic transport or covering argument reaching prescribed starts;
 the [[library/reading_routes|reading routes]] place that question alongside the
 earlier density and inverse-tree literature. Such a bridge remains to be proved.
 Positive density alone closes neither the cycle target nor either divergence
-horn below.
+horn below. A second Mazur paper,
+[[library/mazur_2026_natural_density_log_time/theorem_1_1|natural-density almost-bounded orbits in logarithmic time]]
+(claims checked; proof not verified; no corpus claim), gives natural density
+one for descent below any f(N) -> infinity within C_Coll log N raw steps,
+C_Coll < 436; it does not reach the fixed target 1, and neither bridge above
+follows from it.
 
 ## The reduction and its kernel interfaces
 

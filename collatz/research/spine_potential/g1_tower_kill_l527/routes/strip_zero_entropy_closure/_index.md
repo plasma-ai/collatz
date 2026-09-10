@@ -338,12 +338,18 @@ machine records under evidence/.
   full zero-entropy class. Standing obligations for `W_F`: the
   recurrent-stream citation or construction — DISCHARGEABLE BY
   CITATION: J. Cassaigne, "Constructing infinite words of intermediate
-  complexity" (DLT 2002, LNCS 2450, 173–184), Theorem 3 with the worked
+  complexity" (DLT 2002, LNCS 2450, 173–184;
+  [[library/cassaigne_2002_intermediate_complexity/_index|carded unread]]),
+  Theorem 3 with the worked
   `ϕ(n) = √n` example gives a uniformly recurrent BINARY word with
   `log₂ p(n) ∼ √n`; seconded (independent method, minimal-subshift
   form) by Greenfeld–Moreira–Zelmanov, arXiv:2408.03403,
-  Proposition 1.2 at `f = ⌈2^{√n}⌉` (binary since `f(1) = 2`,
-  `f ≤ p ≤ nf`). Caveat carried: both prints deliver the exponent form
+  [[library/greenfeld_moreira_zelmanov_2024/proposition_1_2|Proposition 1.2]]
+  at `f = ⌈2^{√n}⌉` (binary since the construction uses an alphabet of
+  size `f(1) = 2`; `f ⪯ p_X ⪯ nf` up to the constants of the asymptotic
+  order). The print's v1 Proposition 1.2 lacks "unbounded", which v2
+  adds; `f = ⌈2^{√n}⌉` satisfies both, and no version is cited here.
+  Caveat carried: both prints deliver the exponent form
   `log₂ p(n) = Θ(√n)` (which is all the fence's collision arithmetic
   consumes); neither delivers `p(n) ≍ 2^{√n}` with constants outside
   the exponent — Cassaigne's introduction states the sharp form was not

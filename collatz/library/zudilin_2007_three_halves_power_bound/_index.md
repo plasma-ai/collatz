@@ -33,8 +33,8 @@ Consumed as a family: [[theory/g0_cycles/L229_w92_window/obstruction_map|the m =
 obstruction map prices exponential fractional-parts bounds ||(3/2)^k|| >= C^k
 and declares that family dead forever for m >= 2 at the corner]] -- this paper
 is the family's record specimen, unnamed there. Name caution: "Zudilin" in
-corpus prose means Zudilin 2004, the digit-level cross-check on L328's
-provenance chain, a different paper.
+corpus prose means [[library/zudilin_2004_arxiv_rhin/_index|Zudilin 2004]],
+the digit-level cross-check on L328's provenance chain, a different paper.
 
 Read status: unread — Theorem 1 (p. 312), the bound `||(3/2)^k|| >=
 0.5803^k` for `k >= K0`, is the one statement the corpus consumes, and

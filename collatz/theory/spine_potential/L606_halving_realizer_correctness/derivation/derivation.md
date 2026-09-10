@@ -423,7 +423,12 @@ splits.)
 - **Sign-site.** This correctness theorem uses no Collatz dynamics.
   When the machine is composed into the shortcut orbit, the map's `+1`
   enters exactly as the forced prepended digit 1 at every odd node
-  (`[1·w] = 1/2 + r[w]`, the recorded EVG25 Cor. 3.2 convention); the
+  (`[1·w] = 1/2 + r[w]`, the recorded EVG25 Cor. 3.2 convention, carded at
+  [[library/eliahou_verger_gaugry_2025_cras/corollary_8|Corollary 8 of the version of record]]
+  -- statement checked against the print, proof not verified; Cor. 3.2 is
+  the arXiv label, renumbered to Corollary 8 in the version of record;
+  the print appends the 1 on the right, so in this page's LSD-first
+  notation the "prepended" digit is the same digit); the
   following even step feeds that digit into (D), and the carry state
   retains its effect. The terminal condition (8) is where a failed
   integrality transfer is rejected. Any later carry-sustainability
@@ -454,10 +459,14 @@ both are armed mutation legs (`M7`, `M8` of
 
 The doubling direction instantiates the Akiyama–Frougny–Sakarovitch
 addition/digit-set-conversion carry mechanism (Israel J. Math. 168
-(2008)); the determinization technique in C2–C3 — bounded-delay output
-with capped withholding of trailing symbols — is standard transducer
-theory, and sequentiality results of this shape are printed in the AFS
-numeration setting (the odometer is sequential). What is new as filed
+(2008); carded at
+[[library/akiyama_frougny_sakarovitch_2008/_index|AFS (2008)]]: Proposition
+13 with Figure 4 (a) for addition by digit-set conversion; Section 3.2.3
+for the odometer); the determinization technique in C2–C3 — bounded-delay
+output with capped withholding of trailing symbols — is standard
+transducer theory, and sequentiality results of this shape are printed in
+the AFS numeration setting (the odometer is sequential — a prose
+construction in §3.2.3, not a numbered statement). What is new as filed
 is the halving package for `L_{3/2}`: the inverse terminal relation
 with its accept condition, uniqueness of the accepting split after
 external restriction, odd-input exclusion, the exact offset

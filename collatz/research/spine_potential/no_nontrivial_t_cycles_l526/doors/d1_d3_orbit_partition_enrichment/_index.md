@@ -43,7 +43,12 @@ Schreier orbit partition (Mori's Lemma 4.2.2 as recorded on
 P_+ to the positive end; the range shift e_n -> e_{3n+1} to the
 mixed-modulus involution tau_{1(4),2(6)}) — but its output is exactly
 the component-partition invariant that D3's four-part exclusion
-forbids, and it carries no G_5 calibration. The push: an
+forbids, and it carries no G_5 calibration. Lemma 4.2.2 is transcribed
+at [[library/mori_2025_collatz_operators/lemma_4_2_2|the card's Lemma 4.2.2 page]]:
+the print gives each orbit-class span as a reducing subspace but does
+not print that every reducing subspace is a sum of class spans, and the
+lemma is stated for the Collatz map, the 3n − 1 transfer resting on the
+paper's general Lemma 5.1.7. The push: an
 orbit-partition ENRICHMENT — more of the operator data (the
 transported P_+ germ paired with the partition, spectral/index data of
 compressions of the odd partial isometry to components,

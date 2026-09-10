@@ -333,7 +333,10 @@ from the page images, not the OCR); **no novelty, priority, or
 verification-tier claim attaches**: the transcendence input is published,
 and the family conclusion already existed on this page as the candidate.
 Companion contact: Väänänen–Wallisser 1991, J. Number Theory 39 (second
-measure-strength print, D-point p-adic, identical `Γ(2,0)`).
+measure-strength print, D-point p-adic, identical `Γ(2,0)`; carded
+unread at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
+transcribed below).
 
 Machine checks for this route — 288/288 independent `(d_0,c,g,N)` cases
 comparing the closed form against the direct cylinder series through
@@ -595,7 +598,13 @@ census of record.**
   live in the ledger). Companion burn-guard: Rochev arXiv 1102.2014
   fires verbatim at `w = 2` on `h/c > log₂3 − 1` words — those words
   fail DIV\*, so the application is vacuous for the kill; recorded
-  against re-derivation-as-progress.
+  against re-derivation-as-progress. The note is carded at
+  [[library/rochev_2011_finite_place_measures/_index|Rochev (2011)]]
+  with
+  [[library/rochev_2011_finite_place_measures/theorem_1|Theorem 1]]
+  transcribed (claims checked, proof not verified): its hypothesis is
+  `|q|_v ≤ 1` at every place other than `w`, which at `K = Q`, `w = 2`,
+  `q = 3^c/2^{c+h}` reads `3^c < 2^{c+h}`, as stated here.
 - **The general-word transfer absence, scoped.** No located print
   states irrationality, non-integrality, or a measure for p-adic values
   of series whose exponent words are constrained only by growth/density
@@ -648,6 +657,18 @@ per-`γ₁` (no printed depth-uniformity; the proof is effective and the
 `3^{d₀·((D+1)l+λ−1)}` — a bookkeepable re-derivation if a consumer ever
 needs one constant across depths). Same two-value boundary as the 1989
 print: `Γ(2) = (5−√17)/4 = 0.2192 < γ` — no `D ≥ 2` form at this pair.
+
+The paper is carded unread at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]]:
+no copy was opened for the card, and its
+[[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page carries
+this lead's `D = 1` transcription above and the zbMATH review's
+general-`D` window, so the theorem numbering, pages and constants above
+rest on this lead's copy, not on the card. Cautions carried from the
+card: the `H` in the measure `H^{−θ−ε}` is undefined in the
+transcription above; and the "Unobtained primary trails standing" list
+above names "VW 1991 full text" while this section says primary-read in
+full.
 
 Retrieval deltas on the surrounding shelf, same sweep, transcription
 level: (i) the Amou–Matala-aho–Väänänen primary (Acta Arith. 127

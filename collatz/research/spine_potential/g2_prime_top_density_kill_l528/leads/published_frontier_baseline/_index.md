@@ -57,17 +57,26 @@ touching these objects is read against.
   the least-representative stall law. The one published TRACE of the
   stall phenomenon is Rozier's LBH paper §5, model-flaws remark (ii)
   (min I0(j,q) = min I0(j+1,q) "often equal, and thus, correlated" —
-  observation only, no theorem, no rate); his Lemma 2.4
-  (min I0(j,q) = 2^{j−2q} for 2q ≤ j) and Lemma 6.1 (q = j−1 explicit
-  with floor 2^{j/(1+ρ)} − 2) are the published floor grammar on
-  unrestricted parity classes. Filings touching stall or waiting-time
-  structure cite these as the published neighbors.
+  observation only, no theorem, no rate); his
+  [[library/rozier_2017_lower_bound_hypothesis/lemma_2_4|Lemma 2.4]]
+  (min I0(j,q) = 2^{j−2q} for 2q ≤ j) and
+  [[library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]]
+  (q = j−1 explicit with floor 2^{j/(1+ρ)} − 2) are the published floor
+  grammar on unrestricted parity classes. The paper is carded at
+  [[library/rozier_2017_lower_bound_hypothesis/_index|Rozier (2017)]],
+  which quotes remark (ii) and transcribes both lemmas; statements checked
+  against the journal print, proofs not verified. Filings touching stall
+  or waiting-time structure cite these as the published neighbors.
 - **(f) Ones-ratio constraints on divergent orbits.** Published:
   Lagarias 1985 relation (2.31) (divergent integer orbits have
   lim inf h/ℓ ≥ log₃2) and Monks–Yazinski DM 275 (2004) Theorem
   2.7(b) (the same bound on all of Q_odd). UNPUBLISHED and unaudited:
   López–Stoll arXiv 2101.12747 Theorem 1 (equality: lim h/ℓ exists
-  and = log₃2 for divergent rational orbits) — carried at manuscript
+  and = log₃2 for divergent rational orbits; caution: the print asserts
+  a lower limit (underlined lim), liminf h/ℓ = log₃2, not the existence
+  of a limit — statement checked against the arXiv print on
+  [[library/lopez_stoll_2021_divergent_rational_orbits/theorem_1|the card's Theorem 1 page]],
+  proof not verified) — carried at manuscript
   standing on
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]],
   whose audit obligation governs any use. No published row exceeds

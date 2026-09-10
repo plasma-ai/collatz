@@ -45,8 +45,17 @@ NECESSARY for those classes over the D/a^n encoding, uniformly --
 but the paper's mixed binary-ternary string encodings are not the
 L17 encoding, so the corpus kills do not yet cover their search
 space. The paper is tier-0 context: cited from print, unaudited
-here, and no shelf holding exists -- the citation above is the
-full pointer.
+here; it is carded at
+[[library/yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu-Aaronson-Heule (2021/2023)]]
+with
+[[library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_17|Theorem 3.17]]
+(the termination equivalence),
+[[library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_10|Theorem 3.10]]
+(no natural matrix interpretations for Zantema's unary system) and
+[[library/yolcu_aaronson_heule_2021_automated_collatz/theorem_4_10|Theorem 4.10]]
+(the mod-8 residue classes) transcribed -- claims checked on the
+arXiv v3 and CADE copies, no proof or SAT certificate verified --
+and the card, not the citation above, is the full pointer.
 
 **What it rests on.** On the corpus side, the kill ladder:
 [[theory/models_computation/L41_trajectory_forcing_kill/_index|L41
@@ -71,10 +80,13 @@ termination prover
 [[research/g0_cycles/marf_checker_benchmarks_l179/doors/nu2_native_termination/_index|L179's
 nu2_native_termination door names as its owed positive lane]] --
 string-mode rather than tuple-mode nu2-native. This lead is the
-corpus's sole record of the paper and the encoding mismatch: no
-page outside L41's subtree names Yolcu or Heule (the corpus's
-Aaronson is Jon Aaronson, ergodic theory -- the Aaronson/Atkinson
-fences on the spine),
+corpus's record of the encoding mismatch: outside L41's subtree
+the paper is named on the pages the card lists (L568's
+yah_termination_certificates route, L527's
+termination_certificate_reading lead and L566's
+certificate_class_strictness note; the corpus's other Aaronson is
+Jon Aaronson, ergodic theory -- the Aaronson/Atkinson fences on
+the spine),
 [[research/models_computation/immortal_tag_configurations_l19/doors/novelty_against_the_literature/_index|L19's
 novelty door still holds the tag-system immortality /
 mortality-problem-tradition literature search open]], and the two

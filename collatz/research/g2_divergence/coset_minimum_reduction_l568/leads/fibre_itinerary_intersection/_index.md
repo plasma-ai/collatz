@@ -121,9 +121,12 @@ present, supplies non-degeneracy wholesale (`ord_{3^r}(2) =
 2*3^{r-1}`).  This is where the 3-power structure of the conductor is
 consumed DIRECTLY -- not as a valuation of `u` (the decided rows have
 `r = 0`) but as the genesis relation itself.  Donor genres for the
-decorrelation, all CV1-allowed: direct counting in the Han Yu style,
-BGK-class composite-modulus subgroup equidistribution at the k-ladder
-level, and the conditioned transfer operator of the carry ledger.
+decorrelation, all CV1-allowed: direct counting in the Han Yu style
+(carded at [[library/yu_han_2021_tams_arxiv/_index|Han Yu (2021)]], whose
+Theorem 1.5 is the windowed band count; named here as a genre, no
+statement consumed), BGK-class composite-modulus subgroup
+equidistribution at the k-ladder level, and the conditioned transfer
+operator of the carry ledger.
 
 **The map (numbered; held links at live tiers, gaps with their home pages).**
 

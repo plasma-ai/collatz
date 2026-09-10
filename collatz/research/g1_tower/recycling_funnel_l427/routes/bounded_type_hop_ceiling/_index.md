@@ -433,8 +433,10 @@ first-ness.
 1. The linear-forms import row (shared with
    [[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the
    trichotomy route]]): Matveev (verbatim with constants, arXiv
-   1707.07229 §2) and/or Tijdeman via de Weger; Yu (2-adic side) if the
-   demand-mirror form is wanted.
+   1707.07229 §2, carded at
+   [[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]],
+   checked against the carrier only) and/or Tijdeman via de Weger; Yu
+   (2-adic side) if the demand-mirror form is wanted.
 2. Referee the one-line application against THEOREM U conventions — the
    gcd-reduction and smoothness bookkeeping are the only leak points
    (the reduced pair must be P-smooth for `P = max(3, largest prime <=
@@ -467,7 +469,10 @@ mathematics. That face is gap g1's, not this route's.
 
 The route's effective-ceiling residue now has a printed-precedent
 candidate. From the fetched EGST primary (Invent. Math. 92 (1988),
-Theorems 2 and 3, pp. 463 and 475; hash on
+Theorems [[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/theorem_2|2]]
+and [[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/theorem_3|3]],
+pp. 463 and 475 — locator caution: both statements are on p. 463, and
+p. 475 carries Theorem 3's proof; hash on
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check]]):
 fixing an odd pair `(m, m′)` and depth offset `d′`, THEOREM U's
 four-term identity reads as the two-unknown S-unit equation
@@ -482,3 +487,8 @@ Theorem-1-vs-Theorems-2/3 split. HONESTY FLAGS: no H1 and no TENDING
 content — this registers on the demand side (L428/L427(b)) only; and
 the S-equivalence normalization must be unwound explicitly on this
 instance before any use (the named first probe; unprobed at filing).
+Card standing: both theorems are carded (claims checked on the page
+images; proofs not verified), and two caveats travel with the link — the
+heights in Theorems 2–3 are the multiplicative `h` of display (5), so
+the ceiling bounds `3^d` and `2^g` themselves, and `s` counts every
+place of S including ∞, as the route's `s = 3` does.

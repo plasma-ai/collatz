@@ -113,16 +113,27 @@ be proved on the level-j tube classes themselves.  The odd inverse branch
 gated x == 2 (mod 3) and R_w(x) = [w(2x) + w(y_x)]/w(x). No positive
 regularly varying integer weight w(x) = x^{-rho} L(x), rho >= 0, is both
 summable and uniformly strictly sub-duplicating (R_w <= 2 - eps at every
-sufficiently large gated x). For rho < 1, Potter's Theorem (BGT Thm
-1.5.6(i), used in the lower direction) gives w(x) >= x^{-(rho+eta)}
+sufficiently large gated x). For rho < 1, Potter's Theorem
+([[library/bingham_goldie_teugels_regular_variation/theorem_1_5_6|BGT Thm 1.5.6(i)]],
+used in the lower direction) gives w(x) >= x^{-(rho+eta)}
 eventually with rho + eta < 1, hence nonsummability. For rho >= 1, the
-uniform convergence theorem (BGT Thm 1.2.1) applies on the fixed compact
+uniform convergence theorem
+([[library/bingham_goldie_teugels_regular_variation/theorem_1_2_1|BGT Thm 1.2.1]]) applies on the fixed compact
 ratio set around {2, 2/3} and gives R_w(x) -> F(rho) = 2^{-rho} + (3/2)^rho.
 F is strictly convex with F(0) = F(1) = 2 and F'(1) = (1/2)log(27/16) > 0,
 so F < 2 exactly on 0 < rho < 1 and F > 2 for rho > 1. At rho = 1 the limit
 is exactly 2, so no fixed deficit survives there either. The power floor
 recorded on the one-object card is therefore the whole regularly-varying
-floor.
+floor. Card cautions on the two imports: the "lower direction" of
+Theorem 1.5.6(i) is a consequence of the printed two-sided ratio bound
+(the case y = X fixed), not a printed clause; both theorems are stated
+for positive measurable functions of a real variable on a neighbourhood
+of infinity, and the passage to the integer weight w(x) = x^{-rho} L(x)
+(by interpolation, or by the book's sequence theory of Section 1.9, not
+held) is not stated here; and the corpus's DOI is the 2013 online
+edition while the held preview is the 1989 paperback's 2001 digital
+printing, the two theorem numbers agreeing between them as far as these
+two theorems go.
 
 **The boundary's second-order sign, fenced.** If L is eventually C^1 with
 delta(x) = -x L'(x)/L(x) > 0, delta -> 0, and additionally

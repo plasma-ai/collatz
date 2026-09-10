@@ -41,8 +41,10 @@ representatives forced large over cut families; equidistribution/counting
   applications. For this ladder's use that is a double death:
   modulus-averaged and enemy-direction.
 - The regime this ladder needs — p = 3 fixed, k → ∞, full-index subgroup
-  ⟨2⟩ (2 is a primitive root mod 3^k) — is Korobov's (1972; book 1992),
-  per Shparlinski's own 2016 open-problems survey (Problem 30 comment).
+  ⟨2⟩ (2 is a primitive root mod 3^k) — is Korobov's (1972, carded at
+  [[library/korobov_1972_sbornik/_index|Korobov (1972)]] with Theorems 4
+  and 5 transcribed, claims checked; book 1992, not held), per
+  Shparlinski's own 2016 open-problems survey (Problem 30 comment).
   Korobov's bounds are equidistribution: at window lengths above the
   ceiling they force small representatives to EXIST, pricing the enemy
   side of the door's value obligation, never the kill side.
@@ -52,9 +54,15 @@ two logarithms at anchored windows: Bugeaud–Laurent (1996), Cor. 1,
 instantiated at (p; α1, α2) = (3; 2, m), gives
 ν_3(m·2^s ∓ 1) ≤ 49.44·B²·log 3·max{log m, log 3} with
 B = max{log(s/h′(m)) + 0.5, 10.99}, the degenerate m = 2^j line handled
-by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349)
-sharpens B² toward log B, extending the floor's reach past the Korobov
-ceiling. Read on this ladder: uniform over adversarially cut families of
+by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349;
+[[library/chim_2025_jnt/_index|carded, unread]]) sharpens B² toward
+log B, extending the floor's reach past the Korobov ceiling. (Caution:
+the Chim sharpening is stated here flatly, but no copy is held, no page
+cites a numbered statement of it, and the consumers disagree on the
+cap's shape — C(p) log max(A, K) on L219's chim_wild_prime_cap lead
+against C(p) log A log K on mixed_exponent_prime_frontier — neither
+checked against the print; the log B claim rests on the published
+abstract.) Read on this ladder: uniform over adversarially cut families of
 anchored windows, it forces least representatives of the stage-end
 cylinder family — the f = 1 stratum of L557's factored normal form
 (L557 tier 1 per the ledger) verbatim — up to exp(cn/log S). Through the

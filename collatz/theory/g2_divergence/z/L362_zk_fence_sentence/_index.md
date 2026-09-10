@@ -151,11 +151,20 @@ NAME the killed class in the corollary -- now filed thin under the
 wall's strips lane at tier 0, so its provenance caveats and
 verification standing likewise travel with any consumption).
 Neither is refiled here.
-The one classical import is Morse-Hedlund/Lothaire (a lower
-mechanical word of irrational slope is Sturmian: aperiodic and
-1-balanced, at every intercept); aperiodicity is independently
+The one classical import is Morse-Hedlund
+[[library/morse_hedlund_1940_sturmian_trajectories/theorem_5_3|§ 4 of the 1940 paper, every pole c]]
+/ Lothaire
+[[library/lothaire_2002_algebraic_combinatorics_words/lemma_2_1_14|Lemma 2.1.14 with Theorem 2.1.5]]
+(a lower mechanical word of irrational slope is Sturmian: aperiodic
+and 1-balanced, at every intercept); aperiodicity is independently
 re-proved in the shared planks, so the import is load-bearing only
-where the plus side's second route consumes 1-balance.
+where the plus side's second route consumes 1-balance. The
+Morse-Hedlund card records that the 1940 paper's "Sturmian" means
+balanced (its irrational type is the sense used here), that its
+series are two-sided where the words here are one-sided, and that
+its frequency alpha counts b's per cell, the slope here being
+alpha/(1 + alpha); the cited statements agree with the page's under
+those conventions, which the page does not otherwise state.
 
 **Fences.** Balanced or Sturmian words at slopes other than 1/L3 are not
 covered. The positive-entropy shallow-horn language and the spray residual are

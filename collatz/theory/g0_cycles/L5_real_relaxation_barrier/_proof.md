@@ -43,7 +43,10 @@ odd).
 
 **Step 2 (upper convergents).** Let p_j/q_j be the continued-fraction
 convergents of α := log_2 3. Classically (Khinchin, *Continued
-Fractions*, ch. I): convergents satisfy |q_j α − p_j| < 1/q_{j+1},
+Fractions*, ch. I: [[library/khinchin_continued_fractions/theorem_9|Theorem 9]],
+[[library/khinchin_continued_fractions/theorem_8|Theorem 8]] and
+[[library/khinchin_continued_fractions/theorem_12|Theorem 12]]): convergents
+satisfy |q_j α − p_j| < 1/q_{j+1},
 they alternate around α, and q_j → ∞. So there are infinitely many j
 with p_j/q_j > α ("upper" convergents), and for these
 0 < p_j − q_j α < 1/q_{j+1} ≤ 1.

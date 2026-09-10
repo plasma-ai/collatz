@@ -40,6 +40,7 @@ Sources in this subject are catalogued individually:
 - [[library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|calegari_dimitrov_tang_2025_holonomy_bounds]]
 - [[library/mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves]]
 - [[library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|calegari_dimitrov_tang_2024_holonomy_bounds]]
+- [[library/khinchin_continued_fractions/_index|Khinchin (1964): Continued Fractions; the elementary convergent theory five tier-1 proofs cite (Theorems 2, 8, 9, 12, 13, 17 and 19)]] (claims checked on the page images of the held 1964 copy; no proof verified).
 
 ## Lacunary avoidance
 
