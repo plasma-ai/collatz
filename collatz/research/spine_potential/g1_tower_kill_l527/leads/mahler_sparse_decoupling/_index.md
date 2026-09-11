@@ -33,6 +33,17 @@ contract form). Serves gap g1 indirectly, through the SUST instrument's
 finitisation currency; the library/_index.md fence stands — import structure,
 never export into Mahler's Z-number problem.**
 
+**Primary-source scope.** [[library/mahler_1968_powers_three_halves/statement_24|Mahler's numbered result (24) and conventions (1)–(2)]]
+record the primary count and recurrences. Result (24) bounds the number of
+positive real Z-numbers $\alpha\leq x$ by $x^{0.7}$ for sufficiently large
+$x$; the nearby parameter sentence introduces $x$ as a positive integer.
+Definition (1) requires confinement in $[0,1/2)$ at every integer $n\geq0$,
+and recurrence (2) assumes an actual Z-number. These statements are claims
+checked against the 1968 primary text; their proofs are not verified. This
+source reading does not establish the integer-seed interpretation, entropy
+attribution, or ghost identification in the comparison below. The
+import-only/no-export fence remains in force.
+
 ## The identification (the ghost in published coordinates)
 
 The [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34 ghost]]'s

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T08:32:32Z
+updated: 2026-09-11T10:15:59Z
 ---
 
 # library
@@ -647,9 +647,8 @@ recurrence function here.
 
 [[library/lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
 
-[[library/mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves/]]: Mahler (1968): Z-numbers -- reals x with frac(x (3/2)^n) < 1/2 for every n
--- number at most x^0.7 below x, reduced to carry-propagation dynamics on
-base-(3/2) expansions.
+[[library/mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves/]]: Mahler (1968): Z-number definition (1), the eventual counting bound (24),
+and the paired integer/fractional-part recurrence (2) under confinement.
 
 [[library/matthews_1992_borel_measures/_index|matthews_1992_borel_measures/]]: Profinite invariant measures and their heuristic relation to integer residue frequencies.
 

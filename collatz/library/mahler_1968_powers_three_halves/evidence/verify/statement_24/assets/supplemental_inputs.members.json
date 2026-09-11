@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "archive": "supplemental_inputs.tar.gz",
+  "custody": "separate selected 12-input custodian supplement; not reviewer-delivered",
+  "member_count": 12,
+  "member_bytes": 165473,
+  "format": "Sorted regular PAX tar entries; uid/gid 0, empty owner/group, mtime 0; recorded file modes; gzip filename empty, mtime 0, level 9. No symbolic or hard links.",
+  "members": [
+    {
+      "path": "git/collatz/library/_index.md",
+      "bytes": 72262,
+      "sha256": "a3529a67db134c0b915c2b7777b846a30df5f52be900d1cfdb1d5b1c3b04a5cc",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected custodial whole-Git input; original return contains slices only",
+      "git_mode": "100644",
+      "git_blob_sha1": "99b1cf5a6e1c25c4b67e2dd854c15509b0159141",
+      "reason": "Supplies the exact complete identity/reconstruction input named by the original INPUT manifest; body remains opaque and adds no read or assessment scope."
+    },
+    {
+      "path": "git/collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md",
+      "bytes": 6389,
+      "sha256": "7a212c4d5425546776dd2e8965192519a2990033a1309b03adcc87de58664552",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected custodial whole-Git input; original return contains slices only",
+      "git_mode": "100644",
+      "git_blob_sha1": "35f80188deca42548e8bc0b59e8baf5922ac10ce",
+      "reason": "Supplies the exact complete identity/reconstruction input named by the original INPUT manifest; body remains opaque and adds no read or assessment scope."
+    },
+    {
+      "path": "operating/NODE.md",
+      "bytes": 20834,
+      "sha256": "18ac9951fad407d826a73c5af8978b449fa7b2694e5103859bc6901427a79400",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/_template.toml",
+      "bytes": 14019,
+      "sha256": "aff61ebb3225a677fcb0f08300c307d797e90e314015c6ab362d62645616da5f",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/config.json",
+      "bytes": 783,
+      "sha256": "25f395b93cb3abfbc9f8de9693e4bf90c94afe6099cbea82b20f715142a3552c",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/skills/fractal/SKILL.md",
+      "bytes": 27428,
+      "sha256": "3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/skills/memory/SKILL.md",
+      "bytes": 2696,
+      "sha256": "897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/skills/radio/SKILL.md",
+      "bytes": 11020,
+      "sha256": "1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/skills/wiki/SKILL.md",
+      "bytes": 5405,
+      "sha256": "d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/steps/00-PREPARE.md",
+      "bytes": 1185,
+      "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/steps/01-WORK.md",
+      "bytes": 2083,
+      "sha256": "b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    },
+    {
+      "path": "operating/steps/02-COMMIT.md",
+      "bytes": 1369,
+      "sha256": "b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84",
+      "mode": "0644",
+      "type": "regular",
+      "custody": "selected accepted actual operating-control body from frozen intake; not an original reviewer keeper",
+      "reason": "Original return retains OPERATING_INPUTS.json and this identity but omits the body. Opaque custody supplies the named input without private runtime paths.",
+      "observed_intake_copy_mode": "0644"
+    }
+  ]
+}

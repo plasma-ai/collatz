@@ -1,0 +1,253 @@
+{
+  "format_version": 1,
+  "archive": "original_return.tar.gz",
+  "custody": "unchanged original reviewer return: 26 keepers plus ready",
+  "member_count": 27,
+  "member_bytes": 1677698,
+  "format": "Sorted regular PAX tar entries; uid/gid 0, empty owner/group, mtime 0; recorded file modes; gzip filename empty, mtime 0, level 9. No symbolic or hard links.",
+  "members": [
+    {
+      "path": "INPUT_IDENTITIES.json",
+      "bytes": 11939,
+      "sha256": "cf65763a0b6fce4fd2cda06fd984100977de9a2774ddb2a0817e4b791cffd5f9",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 16259,
+      "sha256": "be0c0eaecc9fdfdb256c9a5c1364b3d7ef0fe7fb5bc8ca8bbb7f75230a093ce6",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original report/map",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "bytes": 20997,
+      "sha256": "56ab5f7399adae430ba360af34f5bc1dd55f465b74ee33260cc3478347c4cf7b",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original report/map",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "handoff.ready.json",
+      "bytes": 7352,
+      "sha256": "b0e7a3df7a89d6e6c21b90cd1099caf74d79ba1b3ae0abd7e85c47cb2962bd6b",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original ready marker",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/INPUT_MANIFEST.json",
+      "bytes": 14600,
+      "sha256": "95d739e88558601096c3ba88a1d19cee9a87946852496d498db232a8e66ea6b1",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/OPERATING_INPUTS.json",
+      "bytes": 2478,
+      "sha256": "bb48674fbc580200448aafd780de6217b111a70200ff8b0f91b368dfa8e2b4ae",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/excerpts/collatz/library/_index.md.lines_970-1013",
+      "bytes": 2602,
+      "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/excerpts/collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md.lines_34-34",
+      "bytes": 47,
+      "sha256": "2a79cc15d03113c391359cb1bdcff12bbf4f3189efcdba6fa25e81f8b915bb29",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/excerpts/collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md.lines_34-66",
+      "bytes": 2119,
+      "sha256": "d0db6e4fc349430df9d60ab60f588ab6abf95d1fc497d972674897226f34d652",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/excerpts/collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md.lines_35-45",
+      "bytes": 776,
+      "sha256": "ada915a03b795acedaa763c9cdca62fa07b4039d24d4e6cffc9a799f06110f05",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/excerpts/collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md.lines_46-66",
+      "bytes": 1296,
+      "sha256": "803f396e0fa8fe959f46913cd33b14a99cadb4e2ccbf0197712672c7cfce5fd3",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/AGENTS.md",
+      "bytes": 6118,
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/README.md",
+      "bytes": 5631,
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/campaign/AGENTS.md",
+      "bytes": 4498,
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/campaign/guides/verification.md",
+      "bytes": 15686,
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/collatz/library/mahler_1968_powers_three_halves/_index.md",
+      "bytes": 4423,
+      "sha256": "3041a7356f6e5755fd7bd5c9de2c0560efc0ac2868440006577a22bcc1264be7",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/collatz/library/mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf",
+      "bytes": 728960,
+      "sha256": "a91dd636d2d2c7337cc0aa7056126e369fdde87f5a7b81017e4d866349f7883d",
+      "mode": "0444",
+      "type": "regular",
+      "role": "opaque primary image/PDF",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/collatz/library/mahler_1968_powers_three_halves/statement_24.md",
+      "bytes": 5639,
+      "sha256": "fea99fcaafacb1bb529c1122092a0810881f30f07bf54f8621c7bd357d5ef9a8",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/wiki/anatomy.md",
+      "bytes": 21493,
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "keeper_inputs/frozen/wiki/verification.md",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "page_images/page_01.png",
+      "bytes": 51676,
+      "sha256": "9cb168fb85674b0267e6990f846c6d758140cbec4358d73b350ef748ca9627d5",
+      "mode": "0444",
+      "type": "regular",
+      "role": "opaque primary image/PDF",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "page_images/page_02.png",
+      "bytes": 227510,
+      "sha256": "cd7acd31fcf89689bf0cfc926dfeefa8280d4013e5251d1b6a784a40ae06bb9b",
+      "mode": "0444",
+      "type": "regular",
+      "role": "opaque primary image/PDF",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "page_images/page_03.png",
+      "bytes": 229919,
+      "sha256": "03c90bede9dae5ff9aba8adf29e4a3ae6bc97c4d756e5459168664decce1043c",
+      "mode": "0444",
+      "type": "regular",
+      "role": "opaque primary image/PDF",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "page_images/page_10.png",
+      "bytes": 261067,
+      "sha256": "2d888db49c688fc85a5a0177ab691108bf2e9845d94e14d7522f1dc3389920c9",
+      "mode": "0444",
+      "type": "regular",
+      "role": "opaque primary image/PDF",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "page_images/render_inventory.json",
+      "bytes": 2241,
+      "sha256": "92175fc5e6dd59867dbaf1a09721d662a07f7cf112694907d004bdcda1b45a6c",
+      "mode": "0444",
+      "type": "regular",
+      "role": "original identity/keeper product",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "reconstruct_inputs.py",
+      "bytes": 6117,
+      "sha256": "07e516832690da3f6ec112ae759e7fd76601890b85d6ca84b1c2e9589db508bc",
+      "mode": "0444",
+      "type": "regular",
+      "role": "inert original helper",
+      "custody": "exact unchanged original reviewer return"
+    },
+    {
+      "path": "render_pages.py",
+      "bytes": 2117,
+      "sha256": "071f19b6a89f2c3316a24a65d3f8b3dd5746e7f2063b816acc8bade84a7df289",
+      "mode": "0444",
+      "type": "regular",
+      "role": "inert original helper",
+      "custody": "exact unchanged original reviewer return"
+    }
+  ]
+}
