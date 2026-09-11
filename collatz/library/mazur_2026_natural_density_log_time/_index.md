@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-09-10T00:44:46Z
+updated: 2026-09-11T01:37:03Z
 ---
 
 # Mazur (2026): natural-density almost-bounded orbits in logarithmic time
@@ -36,11 +36,15 @@ corpus check. Not an independent fidelity audit.
 
 [[library/mazur_2026_natural_density_log_time/mazur_2026_natural_density_log_time.pdf|mazur_2026_natural_density_log_time.pdf]]: ...
 
+[[library/mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz|proofatlas_checked_source_ca3dd0d63920.tar.gz]]: ...
+
 [[library/mazur_2026_natural_density_log_time/proposition_3_2|proposition_3_2]]: There is c in (0, 1] with ||q log_2 3||_(R/Z) >= c q^(-133/10) for every
 integer q >= 1, i.e. the phase estimate (14) with kappa = 143/10, deduced
 from Rhin's 1987 Proposition (exponent 13.3) in the case (0, -p, q); the
 Lean development reconstructs a weaker large-height form instead of
 assuming it. Claims checked; printed proof read, not verified.
+
+[[library/mazur_2026_natural_density_log_time/source_provenance.json|source_provenance.json]]: ...
 
 [[library/mazur_2026_natural_density_log_time/theorem_1_1|theorem_1_1]]: With C_Syr = 501501/(5000 log 2) < 145 and C_Coll = 1509503/(5000 log 2)
 < 436: for every f tending to infinity along the odds, odd-relative density
@@ -88,7 +92,13 @@ manuscript") and prints "Frozen formal proof commit:
 f386357d453ac4dcf91242b76252d88a5a729906". The companion Lean development is
 recorded on the
 [[library/mazur_2026_natural_density_log_time/formalization|formalization page]];
-its checked-source distribution is not bundled with this card.
+all 605 files of the held checked-source distribution are retained in
+[proofatlas_checked_source_ca3dd0d63920.tar.gz](proofatlas_checked_source_ca3dd0d63920.tar.gz),
+a deterministic corpus packaging of the extracted release, not the original
+publisher ZIP. [source_provenance.json](source_provenance.json) pins the
+archive, source tree, manifest and main file. The formalization page gives the
+byte-reproduction recipe and the remaining build and adaptation limits;
+retaining these bytes does not constitute kernel replay or proof verification.
 
 This is a different paper from the same author's
 [[library/mazur_2026_positive_density_log_time/_index|positive-density convergence paper]]

@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "description": "Corpus packaging of the held extracted ProofAtlas checked-source release, preserving every file byte. This tar.gz is not the original publisher ZIP. Integrity checks establish byte retention, not a Lean build, kernel replay, axiom audit or whole-statement fidelity audit.",
+  "source": {
+    "title": "Natural-Density Almost-Bounded Collatz Orbits in Logarithmic Time",
+    "author": "Lech Mazur",
+    "paper_version": "2",
+    "distribution_name": "natural-density-log-time-collatz-checked-source-ca3dd0d63920",
+    "package_commit": "ca3dd0d63920411213403092aecc6946619eb082",
+    "printed_proof_commit": "f386357d453ac4dcf91242b76252d88a5a729906",
+    "commit_relationship": "Not established by the retained records; source equality, ancestry and derivation between the two commits are not asserted.",
+    "formalization_url": "https://www.proofatlas.ai/formalizations/natural-density-log-time-collatz/",
+    "source_url": "https://proofatlas.ai/sources/natural-density-log-time-collatz/",
+    "license": "Apache-2.0",
+    "notice": "LICENSE and NOTICE are retained unchanged; NOTICE names Advameg, Inc., 2026."
+  },
+  "archive": {
+    "file": "proofatlas_checked_source_ca3dd0d63920.tar.gz",
+    "bytes": 1550748,
+    "sha256": "b791776bfcc55363f0e12290b78425735a12fea8bf9babbcba19fece45eb025f",
+    "uncompressed_tar_bytes": 9185280,
+    "uncompressed_tar_sha256": "86cff594644bde1ac20284b36f0552a293952714a65c7cb658f289ce60ccdd05",
+    "tar_format": "POSIX ustar",
+    "member_paths": "Relative to the extracted distribution root, with no enclosing directory; all 605 regular files, ordered by UTF-8 path bytes. No directory, symlink or other special members.",
+    "member_metadata": {
+      "mode_octal": "0644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 0,
+      "uname": "",
+      "gname": ""
+    },
+    "tar_padding": "512-byte records, two zero end records, then zero padding to a multiple of 10240 bytes, as emitted by Python tarfile in write mode.",
+    "gzip": {
+      "compression_level": 9,
+      "mtime": 0,
+      "filename": "",
+      "header_hex": "1f8b08000000000002ff",
+      "python_version": "3.12.13",
+      "zlib_version": "1.2.12"
+    },
+    "reproduction": "formalization.md#retained-archive-and-byte-reproduction",
+    "compression_boundary": "The compressed SHA-256 identifies the corpus archive bytes produced with the recorded compressor. The uncompressed tar and source-tree hashes identify the normalized packaging and source bytes independently of gzip encoding."
+  },
+  "source_tree": {
+    "file_count": 605,
+    "lean_file_count": 599,
+    "bytes": 8713038,
+    "sha256": "e52490b5f4878108f72f3048cf65bed47c79a1b922856a03f8ad215b240ee87c",
+    "hash_algorithm": "For each of the 604 manifest-listed files and proofatlas-source-manifest.json itself, encode '<lowercase sha256>  <relative POSIX path>\n' as UTF-8. Sort the complete lines bytewise, concatenate them, then take SHA-256. This is hash-line order, not path order."
+  },
+  "manifest": {
+    "path": "proofatlas-source-manifest.json",
+    "schema_version": "public-site-source-bundle-manifest.v2",
+    "bytes": 271631,
+    "sha256": "b5d846a160012e3664ec78c8bfba26c2555f1925672e1363f81fb5e10b0080f1",
+    "listed_file_count": 604,
+    "listed_bytes": 8441407,
+    "scope": "The manifest lists every retained file except itself. Each listed byte count and SHA-256 matches the retained bytes."
+  },
+  "main_source": {
+    "path": "Erdos1135/ND/LogTime/Paper.lean",
+    "module": "Erdos1135.ND.LogTime.Paper",
+    "bytes": 9536,
+    "sha256": "040eae84c87d52a042c53574a44533091e453b3d0f409d81dd5e951ba294012a"
+  },
+  "preserved_records": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 309,
+      "sha256": "78d24afa82e943d2bd65af48accb0a802d1debc12043394e398899fdaacb3a3c"
+    },
+    {
+      "path": "proofatlas-continuation.json",
+      "bytes": 160698,
+      "sha256": "bf143823c24f272158eeeccad715ee0494c919885daeef58ae98ae33794ac83e"
+    },
+    {
+      "path": "proofatlas-evidence/artifact.known-nd-rhin-log-time.paper-package.v002.json",
+      "bytes": 158766,
+      "sha256": "3a81189d689430808fb60f5ead0591b94c635ebb19a9b74bed27cb6b76491c36"
+    },
+    {
+      "path": "proofatlas-evidence/artifact.known-nd-rhin-log-time.raw-sqrt-bracket.v002.json",
+      "bytes": 158790,
+      "sha256": "6d48541aa41bfe3d1a01de2226ee2120695f2991d173186545e35560386adf44"
+    }
+  ],
+  "replay_boundary": {
+    "external_dependencies_included": false,
+    "missing_configuration": [
+      "lakefile.lean or lakefile.toml",
+      "lean-toolchain",
+      "lake-manifest.json"
+    ],
+    "standalone_build_supported": false,
+    "publisher_evidence_toolchain": "leanprover/lean4:v4.30.0-rc2",
+    "publisher_evidence_dependency_lock_sha256": "aa7f99b338983e074e0009a6fe45ff5b326f98249788d4fb45e52020c00b6917",
+    "printed_mathlib_commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+    "configuration_scope": "These pins are reported by the paper or publisher evidence. The missing configuration and external dependency sources prevent reproducing that environment from this archive alone; the named Mathlib commit cannot be checked from the package.",
+    "publisher_evidence_scope": "The bundled publisher evidence reports builds and reviews for the package and raw square-root bracket. Retention and byte checks neither rerun those checks nor confer corpus verification standing."
+  },
+  "native_adaptation_boundary": {
+    "basis": {
+      "corpus_revision": "b761fd5d05184013f7851678bd04dda498db498c",
+      "source_card": "formalization.md",
+      "scope": "The following statement and attribution boundaries reuse the source card's recorded text inspection. They are not an independent mathematical or fidelity audit."
+    },
+    "recorded_endpoints": [
+      "Erdos1135.ND.ndRhinLogTimePaperPackage",
+      "Erdos1135.ND.ndRhinRawCollatzSqrtLogTimeBracket"
+    ],
+    "fixed_exponent": {
+      "d0": "6993/200000",
+      "package_declaration": "Erdos1135.ND.ndRhinLogTimePaperPackage",
+      "specialization_declaration": "Erdos1135.ND.ndRhinLogTimeRate_sameD_6993_200000",
+      "scope": "The recorded package statement fixes d = d0. It does not quantify over 0 < d < 5/143."
+    },
+    "general_exponent": {
+      "declaration": "Erdos1135.ND.ndRhinLogTimeRate_sameD",
+      "source_path": "Erdos1135/ND/LogTime/RhinUnconditional.lean",
+      "fixed_target_declaration": "Erdos1135.ND.ndRhinND31LogTimeBounds_sameD",
+      "hypotheses": "d is real and 0 < d < 5/143",
+      "scope": "Separate source declarations, not among the two declarations for which publisher evidence records are retained."
+    },
+    "other_alignment_boundaries": [
+      "NDM2Bounds uses the never-hit event; the scheduled bound is a separate declaration.",
+      "Transport prefactors and the threshold are existential in the package statement.",
+      "The pointwise raw square-root lower clock and the closed-form clock identities live outside the two recorded statements."
+    ],
+    "l715_attribution": {
+      "repository_path": "lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Attribution/source-map.json",
+      "sha256": "5c8c1c19be87ce0267f0cc22716c08c62f681a98dd5b48baae18fa7d9b71af2e",
+      "source_release_commit": "0aef8b0cfaaf6959500063472f2e328c60df8d54",
+      "recorded_upstream_modules": 383,
+      "same_path_source_hash_matches": 256,
+      "matching_tao_modules": 250,
+      "matching_modules_with_native_proof_adjustments": 45,
+      "scope": "L715 belongs to the sibling positive-density paper. Matching upstream hashes identify shared source modules, not unchanged native proofs or whole-module retention. Its timed bridge retains only collatz_iterate_syracuseValuationTime, the odd-source a = 0 case recorded in formalization.md."
+    },
+    "absent_native_development": [
+      "ND transport, rate and LogTime layers",
+      "ndSyracuseLogTimeConstant and ndCollatzLogTimeConstant",
+      "The Paper.lean endpoints and a native claim adapting or pinning them",
+      "Terras.HasNatDensity and the Rhin reconstruction in L715"
+    ],
+    "remaining_obligations": "Recover a reproducible external environment or adapt the source into the native project; establish the selected statements by kernel checks and independent whole-statement fidelity audit before claiming that warrant. Source retention changes no claim or verification tier."
+  }
+}

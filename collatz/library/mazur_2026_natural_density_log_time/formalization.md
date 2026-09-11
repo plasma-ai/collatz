@@ -59,8 +59,12 @@ files: 599 Lean files under `Erdos1135/` and `FormalConjectures/`, `LICENSE`
 (Apache-2.0), `NOTICE` (naming Advameg, Inc., 2026),
 `proofatlas-continuation.json`, `proofatlas-source-manifest.json` and two
 evidence records under `proofatlas-evidence/`; the 604 files listed by the
-manifest total 8,441,407 bytes. Its identity is fixed here by the following
-records, not by a bundled copy.
+manifest total 8,441,407 bytes. The retained
+[corpus archive](proofatlas_checked_source_ca3dd0d63920.tar.gz) contains all
+605 files unchanged, totaling 8,713,038 bytes including the manifest. This is
+a corpus packaging of the held extracted release, not the original publisher
+ZIP. [source_provenance.json](source_provenance.json) records its exact byte
+identity, packaging recipe and the static boundary for native adaptation.
 
 The source commit `ca3dd0d63920411213403092aecc6946619eb082` is recorded as
 `packageCommit` and `sourceRightsCommit` in the manifest, as
@@ -106,6 +110,101 @@ size and SHA-256 the paper prints, a per-file match that is evidence about
 that one file only. Of the declarations named in the twenty-eight Appendix F
 entries, every one was found in the module the paper names except the
 precursor endpoint of entry (1).
+
+## Retained archive and byte reproduction
+
+The corpus archive has 1,550,748 bytes and SHA-256
+`b791776bfcc55363f0e12290b78425735a12fea8bf9babbcba19fece45eb025f`. Its POSIX
+ustar members use the original relative file paths in bytewise path order,
+with no enclosing directory or directory entries; every member has mode 0644,
+uid/gid and mtime zero, and empty owner/group names. Gzip uses level 9, mtime
+zero and no filename. The provenance record gives the uncompressed tar hash
+and the Python/zlib versions used to encode it. All source bytes, including
+`LICENSE`, `NOTICE`, the manifest, continuation and two publisher evidence
+records, survive this normalization of archive metadata.
+
+From the repository root, the following standard-library recipe checks every
+manifest entry and the full tree, then recreates the normalized tar and gzip
+in memory. It needs no external source directory and executes none of the
+packaged code. Exact gzip reproduction uses the recorded compressor
+(Python 3.12.13, zlib 1.2.12); the source-tree and uncompressed-tar hashes
+also identify the contents independently of gzip encoding.
+
+```sh
+uv run --no-sync python - <<'PY'
+import gzip
+import hashlib
+import io
+import json
+import pathlib
+import tarfile
+
+source_home = pathlib.Path("collatz/library/mazur_2026_natural_density_log_time")
+provenance = json.loads((source_home / "source_provenance.json").read_bytes())
+record = provenance["archive"]
+data = (source_home / record["file"]).read_bytes()
+
+def check(condition, message):
+    if not condition:
+        raise SystemExit(message)
+
+check(len(data) == record["bytes"], "Archive byte count mismatch")
+check(hashlib.sha256(data).hexdigest() == record["sha256"], "Archive hash mismatch")
+with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as archive:
+    members = archive.getmembers()
+    check(all(member.isfile() for member in members), "Non-file member")
+    files = {member.name: archive.extractfile(member).read() for member in members}
+check(len(files) == len(members) == provenance["source_tree"]["file_count"],
+      "Missing or duplicate archive member")
+manifest_name = provenance["manifest"]["path"]
+manifest = json.loads(files[manifest_name])
+listed = {item["path"] for item in manifest["files"]}
+check(len(listed) == len(manifest["files"]) == provenance["manifest"]["listed_file_count"],
+      "Manifest file count mismatch")
+check(set(files) == listed | {manifest_name}, "Manifest file set mismatch")
+check(sum(len(files[name]) for name in listed) == provenance["manifest"]["listed_bytes"],
+      "Manifest byte count mismatch")
+check(sum(map(len, files.values())) == provenance["source_tree"]["bytes"],
+      "Source byte count mismatch")
+records = manifest["files"] + provenance["preserved_records"]
+records += [provenance["manifest"], provenance["main_source"]]
+for item in records:
+    body = files[item["path"]]
+    check(len(body) == item["bytes"], "File byte count mismatch: " + item["path"])
+    check(hashlib.sha256(body).hexdigest() == item["sha256"].removeprefix("sha256:"),
+          "File hash mismatch: " + item["path"])
+lines = sorted(f"{hashlib.sha256(body).hexdigest()}  {name}\n".encode("utf-8")
+               for name, body in files.items())
+check(hashlib.sha256(b"".join(lines)).hexdigest() == provenance["source_tree"]["sha256"],
+      "Source tree hash mismatch")
+stream = io.BytesIO()
+with tarfile.open(fileobj=stream, mode="w", format=tarfile.USTAR_FORMAT) as archive:
+    for name in sorted(files, key=lambda name: name.encode("utf-8")):
+        info = tarfile.TarInfo(name)
+        info.size = len(files[name])
+        info.type = tarfile.REGTYPE
+        info.mode = 0o644
+        info.uid = info.gid = info.mtime = 0
+        info.uname = info.gname = ""
+        archive.addfile(info, io.BytesIO(files[name]))
+tar_bytes = stream.getvalue()
+check(len(tar_bytes) == record["uncompressed_tar_bytes"], "Tar byte count mismatch")
+check(hashlib.sha256(tar_bytes).hexdigest() == record["uncompressed_tar_sha256"],
+      "Tar hash mismatch")
+compressed = io.BytesIO()
+with gzip.GzipFile(fileobj=compressed, mode="wb", filename="", mtime=0,
+                   compresslevel=9) as archive:
+    archive.write(tar_bytes)
+check(compressed.getvalue() == data, "Gzip bytes differ; check the recorded compressor")
+print("605 source files match; deterministic archive reproduced.")
+PY
+```
+
+These are ordinary byte-integrity checks. The text inspection and alignment
+limitations below keep their recorded scope; the retained publisher evidence
+remains publisher evidence. Neither the missing external build configuration
+nor the native ND development described below is supplied by packaging the
+source. No proof standing or verification tier changes with this retention.
 
 ## Two commits, two records
 
