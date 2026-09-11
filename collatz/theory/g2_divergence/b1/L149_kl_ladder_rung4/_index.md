@@ -135,7 +135,12 @@ untruncated ladder's own increments shrink (the reported gamma column in
 gamma_2 = 0.4365880, gamma_3 = 0.6112620, gamma_4 = 0.6891080,
 gamma_5 = 0.7335790, gamma_6 = 0.7608180, gamma_7 = 0.7825670,
 gamma_8 = 0.8031960, gamma_9 = 0.8168300, gamma_10 = 0.8295450,
-gamma_11 = 0.8417560; values through k = 9 from Applegate-Lagarias, k = 10, 11
+gamma_11 = 0.8417560; values through k = 9 attributed to Applegate-Lagarias
+in K-L Table 2; the primary
+[[library/applegate_lagarias_1995_density_bounds_2/table_4_1|1995 Table 4.1]]
+prints different digits at k = 2, 5, 7, 9 and describes numerical approximations;
+its linked extraction is claims checked, with proofs and numerical certificates
+unverified. The values at k = 10, 11 were
 computed by D. Applegate. These are the printed numerical entries, not exact
 supremum or feasibility certificates. If both trends persist, the net certified increment
 turns negative around k ~ 6-7: the truncated K = 1 format plausibly has a finite

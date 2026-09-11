@@ -1,0 +1,364 @@
+{
+  "format_version": 1,
+  "archive": "original_return.tar.gz",
+  "custody": "original review return, unchanged",
+  "member_count": 38,
+  "member_bytes": 3033220,
+  "format": {
+    "tar": "GNU regular files only, sorted names; uid/gid/mtime=0; uname/gname empty",
+    "gzip": "filename empty, mtime=0, level=9",
+    "directory_metadata": "Exact original directory modes or separately assigned supplement modes below; no extra tar directory members. The proposed recovery helper restores these directories."
+  },
+  "members": [
+    {
+      "path": "INPUT_MANIFEST.json",
+      "bytes": 27800,
+      "sha256": "4c1559c4de47bd1c59a9818789b367199caa15632f195b93eb0637fdebcf0f21",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "OPERATING_INPUTS.json",
+      "bytes": 2521,
+      "sha256": "9e9b26f4b3c8064f7575d1c161c956fe47e04984df6ec34533856db2c9fd97d3",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "PRIMARY_TABLE_STRINGS.json",
+      "bytes": 962,
+      "sha256": "e08a1ae10ff8cc2162d1d5e80552c767899cfdea913d5e1d4b4f8929d1d4dfc9",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 18710,
+      "sha256": "090ea3d4820bd2b85965bafbb75f95057a11c7f5a576373c92c88e78f23ac397",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2256,
+      "sha256": "3da179233feb4a8ee8251e9a5758e57d9d84a4a30937391cbf38ccb76fee903e",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "bytes": 18701,
+      "sha256": "7fc1727ad4a7f2067ac419f67c28116e90050232436f2808665d862988f9f838",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "extract_inputs.py",
+      "bytes": 6884,
+      "sha256": "8590320525549417b0fae60a929fb7c6bc7b979958def4be8c066e5c47df79d7",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "handoff.ready.json",
+      "bytes": 20845,
+      "sha256": "8e92b9be8fb0e81f2fa8d1bd60032209a07cb55bea3765b3df2e3f2c5ee93a32",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "images/IMAGE_MANIFEST.json",
+      "bytes": 5387,
+      "sha256": "6de1ffe9c03fbb741957e6aa747c4e68b634168124e9e026172ecab5e5f0fd74",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "images/pdf_page_01.png",
+      "bytes": 294996,
+      "sha256": "e5256824a9afd2ded6b45f15d1bc22db74aa19e71fbb98539272691ed96fec60",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "images/pdf_page_02.png",
+      "bytes": 311434,
+      "sha256": "861604bbccb15696f35d81d3742e84fc554040af8f617525b0d34e2e096990ba",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "images/pdf_page_03.png",
+      "bytes": 337829,
+      "sha256": "19d6c0e642cf9779f7b423f9e6c53b248a028ec2dde11ab5656cdcd7d116b1f0",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "images/pdf_page_04.png",
+      "bytes": 277048,
+      "sha256": "992b8b8f186b0ef83999a985e0602692d272e4ceb6d337475eb62dedf07d4fc8",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "images/pdf_page_06.png",
+      "bytes": 266043,
+      "sha256": "89f649175b04e9d7a623db98c87d40270f7bd8159de342a5696e23a8e6b3b9ba",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "images/pdf_page_10.png",
+      "bytes": 277127,
+      "sha256": "1ff7b54514fbdf6c753e85d613d9ffe4711fb96f3cde685fedf2dcd0e2e8fe68",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/EXTRACTION_IDENTITY.json",
+      "bytes": 17662,
+      "sha256": "631b1f15fbd199a8dc3d0af11a2bffd60c4dbd5d1dcffd460d09c669393c2d76",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/AGENTS.md",
+      "bytes": 6118,
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/README.md",
+      "bytes": 5631,
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/campaign/AGENTS.md",
+      "bytes": 4498,
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/campaign/guides/verification.md",
+      "bytes": 15686,
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md",
+      "bytes": 4976,
+      "sha256": "52baa32ab908b6f53fd4e4e96a19fec55d8d558b9b60be89f622c46f3459c5fe",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/collatz/library/applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf",
+      "bytes": 1050578,
+      "sha256": "2ab512965be88413a1df8a00e94dcef738e152279610c72363066ecfee0eef81",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/collatz/library/applegate_lagarias_1995_density_bounds_2/table_4_1.md",
+      "bytes": 9451,
+      "sha256": "7dd4689ac13117a1c04369af219de3325c0bfb742442e817218dc93d0e75d7f6",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/wiki/anatomy.md",
+      "bytes": 21493,
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/frozen/wiki/verification.md",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_context_1.bin",
+      "bytes": 179,
+      "sha256": "2daca4820a38565f279cc4b89b62984a5d65fcd3cb173e5792bc7ed6686fdbf8",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_context_2.bin",
+      "bytes": 44,
+      "sha256": "c3009ab22a55467831d83dcedb093e1784288655f70b1f4f45b6cee3bf03bfe9",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_context_3.bin",
+      "bytes": 23,
+      "sha256": "51da597853f6cc05fc0bb312a5cbc9fc67576b476ce30e31d654ea5c17a7fafa",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_context_4.bin",
+      "bytes": 23,
+      "sha256": "97def4d70eebef9bbad73a7c88e27364cdea562aa0de4ee0c17987e54de0ca96",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_context_5.bin",
+      "bytes": 45,
+      "sha256": "88a74b7dd97a96545df358fdf7cd8eaecabb034cab3e813d5961df929c8483a8",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_context_6.bin",
+      "bytes": 167,
+      "sha256": "2513d17fda678f962d6f82fa175d3e2bf589d07ab3d960436aa28e94248ccbf6",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_inserted_attribution.bin",
+      "bytes": 365,
+      "sha256": "0ba84c35ccbfb8bceadb0acfd871f4f4fb5a04e31ec86a128b1b9388513c9a34",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_numerical_quote_gamma_2.bin",
+      "bytes": 19,
+      "sha256": "bde60564d6d6034f811a60bf3a6cb07a32057b3a40a78eec8b50c5188fe562e0",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_numerical_quote_gamma_5.bin",
+      "bytes": 19,
+      "sha256": "25568d713733e449b833e305ed46e232bc5408b9622489629970a9933356cf3c",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_numerical_quote_gamma_7.bin",
+      "bytes": 19,
+      "sha256": "dbe76ded7029dbf8abb7514e056c162be847d07e0de6c65fda42357e4466e841",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_numerical_quote_gamma_9.bin",
+      "bytes": 19,
+      "sha256": "4a90e009d21aa249e71d071f390e1d7c7e6873f5cd0e1c4fa21e454f906c1452",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/consumer_read_envelope.bin",
+      "bytes": 922,
+      "sha256": "53867ff495453a9ff231933a0aabd7d35cbf0c9ae1a381f6d029bd47f4ffea9b",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    },
+    {
+      "path": "inputs/slices/holding_policy_body.bin",
+      "bytes": 2602,
+      "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "original review return, unchanged"
+    }
+  ],
+  "directories": [
+    {
+      "path": ".",
+      "mode": "0755"
+    },
+    {
+      "path": "images",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/frozen",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/slices",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/frozen/campaign",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/frozen/collatz",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/frozen/wiki",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/frozen/campaign/guides",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/frozen/collatz/library",
+      "mode": "0755"
+    },
+    {
+      "path": "inputs/frozen/collatz/library/applegate_lagarias_1995_density_bounds_2",
+      "mode": "0755"
+    }
+  ]
+}

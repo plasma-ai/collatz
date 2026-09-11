@@ -1,0 +1,634 @@
+{
+  "format_version": 1,
+  "source_subject": {
+    "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+    "tree": "f30a8ca9a37153047e19173ff55b88fa53f1c39e"
+  },
+  "reported_decision": "Original examiner reports PASS within the selected literal source-facing scope only; this filing proposal supplies no fresh source-fidelity, proof, application or tier verdict.",
+  "archives": {
+    "original_return": {
+      "archive": {
+        "path": "original_return.tar.gz",
+        "bytes": 2747574,
+        "sha256": "bc3bd8bb0c55cc0d0937dc898fb7f3785380bbc064e9d5e086025a3d117ba2f5"
+      },
+      "member_map": {
+        "path": "original_return.members.json",
+        "bytes": 11653,
+        "sha256": "91ac2485a5347d542f5673362139400b0d6cece2450097b170cc3ff5b9db0219"
+      },
+      "tar_bytes": 3072000,
+      "tar_sha256": "46d5387df93a5a30c0decb839f171ed356b1219190e036853c3833469e16a7b5",
+      "member_count": 38,
+      "member_bytes": 3033220
+    },
+    "supplemental_inputs": {
+      "archive": {
+        "path": "supplemental_inputs.tar.gz",
+        "bytes": 62848,
+        "sha256": "7b990ad6125b3e3c6db9234a57913cdba455f2b1c6698856c300e9337fd31975"
+      },
+      "member_map": {
+        "path": "supplemental_inputs.members.json",
+        "bytes": 5187,
+        "sha256": "2277cd3d91e1b8aa4087ecf9745cf01d6e2d12a52a254595169b0420b0802686"
+      },
+      "tar_bytes": 194560,
+      "tar_sha256": "6833280ffc0f57f6a0f5407b3e5a1199f6a4ce8943b5a8832f63dd745d36c6eb",
+      "member_count": 12,
+      "member_bytes": 180261
+    }
+  },
+  "original_input_manifest": {
+    "group": "original_return",
+    "member": "INPUT_MANIFEST.json",
+    "bytes": 27800,
+    "sha256": "4c1559c4de47bd1c59a9818789b367199caa15632f195b93eb0637fdebcf0f21"
+  },
+  "original_operating_manifest": {
+    "group": "original_return",
+    "member": "OPERATING_INPUTS.json",
+    "bytes": 2521,
+    "sha256": "9e9b26f4b3c8064f7575d1c161c956fe47e04984df6ec34533856db2c9fd97d3"
+  },
+  "original_ready_marker": {
+    "group": "original_return",
+    "member": "handoff.ready.json",
+    "bytes": 20845,
+    "sha256": "8e92b9be8fb0e81f2fa8d1bd60032209a07cb55bea3765b3df2e3f2c5ee93a32"
+  },
+  "git_inputs": [
+    {
+      "path": "collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "d737072c4d42dbe40e20ff09447d989324caa014",
+      "bytes": 4976,
+      "sha256": "52baa32ab908b6f53fd4e4e96a19fec55d8d558b9b60be89f622c46f3459c5fe",
+      "group": "original_return",
+      "member": "inputs/frozen/collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "collatz/library/applegate_lagarias_1995_density_bounds_2/table_4_1.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "afc3553828d2402563de96693e75450d579abb4e",
+      "bytes": 9451,
+      "sha256": "7dd4689ac13117a1c04369af219de3325c0bfb742442e817218dc93d0e75d7f6",
+      "group": "original_return",
+      "member": "inputs/frozen/collatz/library/applegate_lagarias_1995_density_bounds_2/table_4_1.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "collatz/library/applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "296680ee5322743a29c9caa10f3510e58ca8851f",
+      "bytes": 1050578,
+      "sha256": "2ab512965be88413a1df8a00e94dcef738e152279610c72363066ecfee0eef81",
+      "group": "original_return",
+      "member": "inputs/frozen/collatz/library/applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "13d9021f335b8ea511a268ca9fd757a2e43786ab",
+      "bytes": 15701,
+      "sha256": "67743e56e3c519b86ea6183dc01405c854a61ee3ec4391d188a9673228884191",
+      "group": "supplemental_inputs",
+      "member": "git/collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "custody": "separate missing whole-Git supplement"
+    },
+    {
+      "path": "README.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "b51acda76e911f8f6883c642c25b87035d8b17ff",
+      "bytes": 5631,
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "group": "original_return",
+      "member": "inputs/frozen/README.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "wiki/anatomy.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7",
+      "bytes": 21493,
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "group": "original_return",
+      "member": "inputs/frozen/wiki/anatomy.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "wiki/verification.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "a9968cd02e2bb63496a7098d83ec50e034640e2b",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "group": "original_return",
+      "member": "inputs/frozen/wiki/verification.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "campaign/AGENTS.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "2f385d9aa115192888a21de35592806cdae04fb3",
+      "bytes": 4498,
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "group": "original_return",
+      "member": "inputs/frozen/campaign/AGENTS.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "campaign/guides/verification.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "c45aa5da368cc4cee09d0c621d4e137019845c43",
+      "bytes": 15686,
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "group": "original_return",
+      "member": "inputs/frozen/campaign/guides/verification.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "AGENTS.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "74e7998b69b0af0652c56eb6b51d13e91bc25289",
+      "bytes": 6118,
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "group": "original_return",
+      "member": "inputs/frozen/AGENTS.md",
+      "custody": "original whole-file member"
+    },
+    {
+      "path": "collatz/library/_index.md",
+      "revision": "c96542d63dfb3cbf34639cbdc60a78319f115da7",
+      "git_mode": "100644",
+      "git_blob_sha1": "8d25b7586af21e388b41984953291e9b8b50e841",
+      "bytes": 72301,
+      "sha256": "c22702eb1c174c1ce566a3dea555ae051ca28ba4aaf7adfae489ea34fe773104",
+      "group": "supplemental_inputs",
+      "member": "git/collatz/library/_index.md",
+      "custody": "separate missing whole-Git supplement"
+    }
+  ],
+  "slices": [
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_read_envelope",
+      "first_line": 133,
+      "last_line": 145,
+      "byte_start": 7239,
+      "byte_end_exclusive": 8161,
+      "bytes": 922,
+      "sha256": "53867ff495453a9ff231933a0aabd7d35cbf0c9ae1a381f6d029bd47f4ffea9b",
+      "full_line_slice": true,
+      "ends_with_LF": true,
+      "line_range_is_covering_only": false,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_read_envelope.bin",
+      "role": "Entire permitted reading envelope; not a whole-envelope assessment grant"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_context_1",
+      "first_line": 133,
+      "last_line": 134,
+      "byte_start": 7239,
+      "byte_end_exclusive": 7418,
+      "bytes": 179,
+      "sha256": "2daca4820a38565f279cc4b89b62984a5d65fcd3cb173e5792bc7ed6686fdbf8",
+      "full_line_slice": true,
+      "ends_with_LF": true,
+      "line_range_is_covering_only": false,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_context_1.bin",
+      "role": "Context only; no mathematical, provenance, numerical, application or tier assessment"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_numerical_quote_gamma_2",
+      "first_line": 135,
+      "last_line": 135,
+      "byte_start": 7418,
+      "byte_end_exclusive": 7437,
+      "bytes": 19,
+      "sha256": "bde60564d6d6034f811a60bf3a6cb07a32057b3a40a78eec8b50c5188fe562e0",
+      "full_line_slice": false,
+      "ends_with_LF": false,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_numerical_quote_gamma_2.bin",
+      "role": "Local consumer quotation only; compare literal strings for reported mismatch, no later-table provenance or numerical validation"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_context_2",
+      "first_line": 135,
+      "last_line": 135,
+      "byte_start": 7437,
+      "byte_end_exclusive": 7481,
+      "bytes": 44,
+      "sha256": "c3009ab22a55467831d83dcedb093e1784288655f70b1f4f45b6cee3bf03bfe9",
+      "full_line_slice": false,
+      "ends_with_LF": true,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_context_2.bin",
+      "role": "Context only; no mathematical, provenance, numerical, application or tier assessment"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_numerical_quote_gamma_5",
+      "first_line": 136,
+      "last_line": 136,
+      "byte_start": 7481,
+      "byte_end_exclusive": 7500,
+      "bytes": 19,
+      "sha256": "25568d713733e449b833e305ed46e232bc5408b9622489629970a9933356cf3c",
+      "full_line_slice": false,
+      "ends_with_LF": false,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_numerical_quote_gamma_5.bin",
+      "role": "Local consumer quotation only; compare literal strings for reported mismatch, no later-table provenance or numerical validation"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_context_3",
+      "first_line": 136,
+      "last_line": 136,
+      "byte_start": 7500,
+      "byte_end_exclusive": 7523,
+      "bytes": 23,
+      "sha256": "51da597853f6cc05fc0bb312a5cbc9fc67576b476ce30e31d654ea5c17a7fafa",
+      "full_line_slice": false,
+      "ends_with_LF": false,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_context_3.bin",
+      "role": "Context only; no mathematical, provenance, numerical, application or tier assessment"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_numerical_quote_gamma_7",
+      "first_line": 136,
+      "last_line": 136,
+      "byte_start": 7523,
+      "byte_end_exclusive": 7542,
+      "bytes": 19,
+      "sha256": "dbe76ded7029dbf8abb7514e056c162be847d07e0de6c65fda42357e4466e841",
+      "full_line_slice": false,
+      "ends_with_LF": false,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_numerical_quote_gamma_7.bin",
+      "role": "Local consumer quotation only; compare literal strings for reported mismatch, no later-table provenance or numerical validation"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_context_4",
+      "first_line": 136,
+      "last_line": 137,
+      "byte_start": 7542,
+      "byte_end_exclusive": 7565,
+      "bytes": 23,
+      "sha256": "97def4d70eebef9bbad73a7c88e27364cdea562aa0de4ee0c17987e54de0ca96",
+      "full_line_slice": false,
+      "ends_with_LF": false,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_context_4.bin",
+      "role": "Context only; no mathematical, provenance, numerical, application or tier assessment"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_numerical_quote_gamma_9",
+      "first_line": 137,
+      "last_line": 137,
+      "byte_start": 7565,
+      "byte_end_exclusive": 7584,
+      "bytes": 19,
+      "sha256": "4a90e009d21aa249e71d071f390e1d7c7e6873f5cd0e1c4fa21e454f906c1452",
+      "full_line_slice": false,
+      "ends_with_LF": false,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_numerical_quote_gamma_9.bin",
+      "role": "Local consumer quotation only; compare literal strings for reported mismatch, no later-table provenance or numerical validation"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_context_5",
+      "first_line": 137,
+      "last_line": 138,
+      "byte_start": 7584,
+      "byte_end_exclusive": 7629,
+      "bytes": 45,
+      "sha256": "88a74b7dd97a96545df358fdf7cd8eaecabb034cab3e813d5961df929c8483a8",
+      "full_line_slice": false,
+      "ends_with_LF": false,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_context_5.bin",
+      "role": "Context only; no mathematical, provenance, numerical, application or tier assessment"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_inserted_attribution",
+      "first_line": 138,
+      "last_line": 143,
+      "byte_start": 7629,
+      "byte_end_exclusive": 7994,
+      "bytes": 365,
+      "sha256": "0ba84c35ccbfb8bceadb0acfd871f4f4fb5a04e31ec86a128b1b9388513c9a34",
+      "full_line_slice": false,
+      "ends_with_LF": true,
+      "line_range_is_covering_only": true,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_inserted_attribution.bin",
+      "role": "Assess only source-facing inserted attribution; starts after line138 semicolon, gamma11 excluded"
+    },
+    {
+      "git_path": "collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md",
+      "label": "consumer_context_6",
+      "first_line": 144,
+      "last_line": 145,
+      "byte_start": 7994,
+      "byte_end_exclusive": 8161,
+      "bytes": 167,
+      "sha256": "2513d17fda678f962d6f82fa175d3e2bf589d07ab3d960436aa28e94248ccbf6",
+      "full_line_slice": true,
+      "ends_with_LF": true,
+      "line_range_is_covering_only": false,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/consumer_context_6.bin",
+      "role": "Context only; preserve P03 qualification and incomplete sentence, do not follow continuation"
+    },
+    {
+      "git_path": "collatz/library/_index.md",
+      "label": "holding_policy_body",
+      "first_line": 971,
+      "last_line": 1014,
+      "byte_start": 69699,
+      "byte_end_exclusive": 72301,
+      "bytes": 2602,
+      "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+      "full_line_slice": true,
+      "ends_with_LF": true,
+      "line_range_is_covering_only": false,
+      "byte_offsets_authoritative": true,
+      "group": "original_return",
+      "member": "inputs/slices/holding_policy_body.bin",
+      "role": "Operating holding-policy body only, after actual separator; catalog/header excluded"
+    }
+  ],
+  "operating_inputs": [
+    {
+      "path": "NODE.md",
+      "bytes": 23565,
+      "sha256": "8898650fed33dd92e402ee434652d3861056fe24c86f47f828787824dd664fe3",
+      "group": "supplemental_inputs",
+      "member": "operating/NODE.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "config.json",
+      "bytes": 795,
+      "sha256": "a067b575962c028d7f236ce2df41a6ca513ffb62aed632d136b7d638930c2336",
+      "group": "supplemental_inputs",
+      "member": "operating/config.json",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "_template.toml",
+      "bytes": 16713,
+      "sha256": "ff15eeed8dd4fad4ea4bf0e18800772997dae7c13b93f66fd2b2ab1419f9cebe",
+      "group": "supplemental_inputs",
+      "member": "operating/_template.toml",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "steps/00-PREPARE.md",
+      "bytes": 1185,
+      "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a",
+      "group": "supplemental_inputs",
+      "member": "operating/steps/00-PREPARE.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "steps/01-WORK.md",
+      "bytes": 2083,
+      "sha256": "b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212",
+      "group": "supplemental_inputs",
+      "member": "operating/steps/01-WORK.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "steps/02-COMMIT.md",
+      "bytes": 1369,
+      "sha256": "b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84",
+      "group": "supplemental_inputs",
+      "member": "operating/steps/02-COMMIT.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "skills/fractal/SKILL.md",
+      "bytes": 27428,
+      "sha256": "3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887",
+      "group": "supplemental_inputs",
+      "member": "operating/skills/fractal/SKILL.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "skills/memory/SKILL.md",
+      "bytes": 2696,
+      "sha256": "897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a",
+      "group": "supplemental_inputs",
+      "member": "operating/skills/memory/SKILL.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "skills/radio/SKILL.md",
+      "bytes": 11020,
+      "sha256": "1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e",
+      "group": "supplemental_inputs",
+      "member": "operating/skills/radio/SKILL.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    },
+    {
+      "path": "skills/wiki/SKILL.md",
+      "bytes": 5405,
+      "sha256": "d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046",
+      "group": "supplemental_inputs",
+      "member": "operating/skills/wiki/SKILL.md",
+      "original_body_missing": true,
+      "frozen_copy_mode": "0444",
+      "historical_observed_deployed_mode": "0o644",
+      "supplement_source_manifest_sha256": "6118f1ee2f4f0e53df198c22e6e01cfae58ce7ed802f1c64d4a76a85462b7b9a"
+    }
+  ],
+  "report_copies": [
+    {
+      "path": "REPORT.md.txt.gz",
+      "original_member": "REPORT.md",
+      "bytes": 7777,
+      "sha256": "961b740894f179ed7e076d669016823ef0bb03cecac3009aa546a674a216227e",
+      "decoded_bytes": 18710,
+      "decoded_sha256": "090ea3d4820bd2b85965bafbb75f95057a11c7f5a576373c92c88e78f23ac397"
+    },
+    {
+      "path": "SOURCE_MAP.md.txt.gz",
+      "original_member": "SOURCE_MAP.md",
+      "bytes": 7830,
+      "sha256": "514ed1ed6535caa46209b59b4e7190f59c305d8d27ba703ea86d57a2a9db9537",
+      "decoded_bytes": 18701,
+      "decoded_sha256": "7fc1727ad4a7f2067ac419f67c28116e90050232436f2808665d862988f9f838"
+    }
+  ],
+  "reading_and_assessment": {
+    "authority": "Exact original INPUT_MANIFEST, REPORT and SOURCE_MAP are retained without alteration; roles below are descriptions of their scope, not newly verified history.",
+    "reported_primary_context_pages": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      10
+    ],
+    "primary_images": 6,
+    "reported_full_source_pages": 2,
+    "consumer_read_envelope": {
+      "first_line": 133,
+      "last_line": 145,
+      "byte_start": 7239,
+      "byte_end_exclusive": 8161,
+      "sha256": "53867ff495453a9ff231933a0aabd7d35cbf0c9ae1a381f6d029bd47f4ffea9b"
+    },
+    "consumer_disjoint_parts": 11,
+    "named_slices_including_envelope_and_holding": 13,
+    "selected_assessment": "Literal sixteen Table 4.1 strings; printed program and disclosed index convention; separately stated theorem/counting/approximation wording; four exact local consumer quotation mismatches. Not the whole reading envelope.",
+    "caption_limit": "The table title is retained at combined two-page-record level, in the digest. The extraction does not reproduce that title in its own table display; its broader caption wording is not silently repaired.",
+    "additional_reported_consumer_coverage": [
+      {
+        "label": "opening_attribution",
+        "byte_start": 7629,
+        "byte_end_exclusive": 7700,
+        "bytes": 71,
+        "sha256": "348822aa8ee1c3f96c3ceb11ce897d31417752c15aad7ce0fb26fd702e7dd473",
+        "verified_opaque": true,
+        "role": "reviewer SOURCE_MAP coverage locator only; no intake assessment"
+      },
+      {
+        "label": "primary_link_mismatch_approximation",
+        "byte_start": 7700,
+        "byte_end_exclusive": 7872,
+        "bytes": 172,
+        "sha256": "840278b2d0a91c2e9e4dc900d33b70a59e073fbfe60de129455ecb02e7688eb8",
+        "verified_opaque": true,
+        "role": "reviewer SOURCE_MAP coverage locator only; no intake assessment"
+      },
+      {
+        "label": "extraction_status_wording",
+        "byte_start": 7872,
+        "byte_end_exclusive": 7963,
+        "bytes": 91,
+        "sha256": "85c97bc4435a9269c02f62239a8a222307ab74e061baa5e9a3f3671cf9ca7670",
+        "verified_opaque": true,
+        "role": "reviewer SOURCE_MAP coverage locator only; no intake assessment"
+      },
+      {
+        "label": "later_k10_11_transition",
+        "byte_start": 7963,
+        "byte_end_exclusive": 7994,
+        "bytes": 31,
+        "sha256": "0a0d0af2bfd05faf3fd7a0b6f977efd8dfb7a60bff365278b4505d2d0dd22ec0",
+        "verified_opaque": true,
+        "role": "reviewer SOURCE_MAP coverage locator only; no intake assessment"
+      }
+    ],
+    "not_established": [
+      "notation or normalization repair",
+      "negative-x domain replacement or signed-to-positive bridge",
+      "source proof or proof algebra",
+      "linear-program feasibility, optimization, certificate, or numerical truth",
+      "effective constants or application transfer",
+      "later K-L table provenance, other numerical context, or historical eligibility",
+      "author or examiner isolation/exposure assertions",
+      "claim tier promotion"
+    ],
+    "exposure": "Original examiner reports six full page-image contexts including incidental proof and other-result material. Original author history and broader exposure remain attributed records, not independent history checks.",
+    "rendered_displayed_read_assessed": "The original report/map distinguish these; packaging never renders, displays or semantically assesses primary bytes."
+  },
+  "mode_policy": {
+    "original_files": "All 38 original regular-file modes remain 0444; the 11 original directory modes, including the return root, remain 0755 in the member map.",
+    "supplemental_files": "The 12 separate frozen supplements preserve 0444 file modes; their new portable directory layout uses 0555. Git source modes and historical deployed modes are separately identified.",
+    "container_files": "Archives/maps are proposed ordinary Git files (100644); archival member modes remain separate.",
+    "fresh_helper_outputs": "Proposed source sets a fresh outer output directory to 0755; reproduced compressed files to 0644; extracted files and group directories to their member-map modes.",
+    "deployment_limit": "A custody-copy mode is not a claim about historical runtime permissions."
+  },
+  "custody_limits": {
+    "separation": "38 original return files, including the unaltered marker, and 12 separate missing-input supplements. No original manifest was rewritten or supplemented in place.",
+    "self_contained": "Relative member routing supplies all selected inputs and exact excerpts. Machine-local paths or invocation identifiers inside original records are historical provenance text, not dependencies to follow.",
+    "not_certified": [
+      "historical eligibility",
+      "subscription isolation",
+      "process closure",
+      "rendering history",
+      "billing",
+      "completeness of private runtime records"
+    ],
+    "administrative_records": "External intake and runtime records remain outside this proposed corpus. Original report and marker fields remain unchanged in the original archive; contradictory external administrative closure fields remain in the separate immutable intake.",
+    "helper_standing": "Adapted custody helper is proposed source only, uncompiled and unexecuted during proposal preparation; separate source review and application authority are required.",
+    "compression": "Decoded tar, member and report bytes are exact for these retained products; no cross-version compressed-byte guarantee.",
+    "trusted_metadata": "Ordinary-clone custody recovery under trusted retained metadata, not a hostile-input or concurrency security boundary.",
+    "output_failure": "Fresh output is nontransactional; a failure may leave a partial directory. No rollback, retry, cleanup or fsync guarantee."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "format_version": 1,
+  "archive": "supplemental_inputs.tar.gz",
+  "member_count": 2,
+  "member_bytes": 83600,
+  "members": [
+    {
+      "path": "whole_git/collatz/library/_index.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 72302,
+      "sha256": "70029cb04782b0e9e9f05db7a36e283ca50047b04b7c46499392c79e866dc110"
+    },
+    {
+      "path": "whole_git/collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 11298,
+      "sha256": "5f88441e92a3a6c6f59038f17483d5f0dfc122fe750965aa9158c4eefe931c50"
+    }
+  ],
+  "directories": [
+    {
+      "path": ".",
+      "mode": "0o555"
+    },
+    {
+      "path": "whole_git",
+      "mode": "0o555"
+    },
+    {
+      "path": "whole_git/collatz",
+      "mode": "0o555"
+    },
+    {
+      "path": "whole_git/collatz/library",
+      "mode": "0o555"
+    },
+    {
+      "path": "whole_git/collatz/theory",
+      "mode": "0o555"
+    },
+    {
+      "path": "whole_git/collatz/theory/g2_divergence",
+      "mode": "0o555"
+    },
+    {
+      "path": "whole_git/collatz/theory/g2_divergence/z",
+      "mode": "0o555"
+    },
+    {
+      "path": "whole_git/collatz/theory/g2_divergence/z/L346_balanced_word_kill",
+      "mode": "0o555"
+    }
+  ],
+  "directory_modes_are_separate_metadata": true,
+  "tar_contains_regular_files_only": true
+}

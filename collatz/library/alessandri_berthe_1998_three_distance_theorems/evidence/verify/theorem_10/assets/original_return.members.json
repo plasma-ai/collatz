@@ -1,0 +1,396 @@
+{
+  "format_version": 1,
+  "archive": "original_return.tar.gz",
+  "member_count": 44,
+  "member_bytes": 2162784,
+  "members": [
+    {
+      "path": "CLAUSE_MAP.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 9872,
+      "sha256": "e2aa488ebfddfc7d97350f607564adefbde14e76156abca1ef255ece6bd0fcd9"
+    },
+    {
+      "path": "CLOSEOUT.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 14665,
+      "sha256": "eb37274246f7f11142a52eefaf0ad58e21dbd7427fda961fdf8fb2715385a949"
+    },
+    {
+      "path": "REPORT.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 17930,
+      "sha256": "1a736a6a9786d5d88b05d42a05f6c2836039a30a8f5d8a1b34bad52944be2d62"
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 23747,
+      "sha256": "132b4623c1a2763c528de5a8f752abf566a898b216849bde005d3129516ae46b"
+    },
+    {
+      "path": "extract_inputs.py",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 7001,
+      "sha256": "c11791e658291cd97f03f11dfd632280760f81344104208c9ef8695382eaa82a"
+    },
+    {
+      "path": "handoff.ready.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 16100,
+      "sha256": "d1806b8d5d6dd47e7d41ea9292b197c1983fd820d65e27dd3cec8a026398fcf6"
+    },
+    {
+      "path": "keeper_inputs/INPUT_IDENTITIES.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 8877,
+      "sha256": "852e15025b9eb980c30148ba7381d5c1c087d0040cb9c15f3ea428a226523631"
+    },
+    {
+      "path": "keeper_inputs/INPUT_MANIFEST.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 16080,
+      "sha256": "8705df4ee919ea8ad09e66a9dff81aab7d10da770660139ea4ba16f9916f36e0"
+    },
+    {
+      "path": "keeper_inputs/excerpts/consumer/consumer_context_130_145.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 1167,
+      "sha256": "a1af74b5ee0693d2ea7fae94b1210ac7d0f3ec47d631b1682ebec0db28373027"
+    },
+    {
+      "path": "keeper_inputs/excerpts/consumer/following_context_through_145.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 551,
+      "sha256": "372180dcbf7166d2389401946b5cf1df725f220bd85e8e12dde728c192df3b28"
+    },
+    {
+      "path": "keeper_inputs/excerpts/consumer/prior_context_130_133.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 240,
+      "sha256": "be6d8e7bd91defba8cba8fb0880f62f2460debe5cf88a372477a7f1b8355769e"
+    },
+    {
+      "path": "keeper_inputs/excerpts/consumer/setting_context_47_57.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 652,
+      "sha256": "29f11937c808d73233c402ef7da14a4b677747c78f556e4f3d102254461673ed"
+    },
+    {
+      "path": "keeper_inputs/excerpts/consumer/source_qualification_only.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 376,
+      "sha256": "ed979bc2fd94ac3d50c5c0437aee8ce366eec4ad6d027de38091575ba0ae6b1a"
+    },
+    {
+      "path": "keeper_inputs/excerpts/holding_policy_body_971_1014.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 2602,
+      "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a"
+    },
+    {
+      "path": "keeper_inputs/git/AGENTS.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 6118,
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970"
+    },
+    {
+      "path": "keeper_inputs/git/README.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 5631,
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493"
+    },
+    {
+      "path": "keeper_inputs/git/campaign/AGENTS.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 4498,
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b"
+    },
+    {
+      "path": "keeper_inputs/git/campaign/guides/verification.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 15686,
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595"
+    },
+    {
+      "path": "keeper_inputs/git/collatz/library/alessandri_berthe_1998_three_distance_theorems/_index.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 5966,
+      "sha256": "8c199639e875158a82358473f970bec82e990ea01c232c1a1c81f50b3daf0eea"
+    },
+    {
+      "path": "keeper_inputs/git/collatz/library/alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 245863,
+      "sha256": "f0ad88b5383e065d475cacab0581a591610c9a18d3b8dd85cf2e9b02cb59ff14"
+    },
+    {
+      "path": "keeper_inputs/git/collatz/library/alessandri_berthe_1998_three_distance_theorems/theorem_10.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 11032,
+      "sha256": "a8b9be3e8a04500be52349cce4d808de8b6a5b59fc889550ba7caa044da8aa30"
+    },
+    {
+      "path": "keeper_inputs/git/wiki/anatomy.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 21493,
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1"
+    },
+    {
+      "path": "keeper_inputs/git/wiki/verification.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+    },
+    {
+      "path": "operating_inputs/NODE.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 22849,
+      "sha256": "a46d5fc092fda261e8733d08c34488155782f4d6e393b1d0c3d635e1e70d33a6"
+    },
+    {
+      "path": "operating_inputs/OPERATING_INPUTS.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 2498,
+      "sha256": "437a16ff0fde1ee0661460e7371b0dd306987c0b9de5973f3d02d531659a30a3"
+    },
+    {
+      "path": "operating_inputs/_template.toml",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 16009,
+      "sha256": "a2b430411a58ec10eb13385f8fe5735ceada8ace347e7c9eb68dd9ffe15536ae"
+    },
+    {
+      "path": "operating_inputs/config.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 791,
+      "sha256": "917cfcc7e160921a9edd268456f3d59867ac458c17fa6f53b3f3d6a9325dea8a"
+    },
+    {
+      "path": "operating_inputs/skills/fractal/SKILL.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 27428,
+      "sha256": "3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887"
+    },
+    {
+      "path": "operating_inputs/skills/memory/SKILL.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 2696,
+      "sha256": "897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a"
+    },
+    {
+      "path": "operating_inputs/skills/radio/SKILL.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 11020,
+      "sha256": "1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e"
+    },
+    {
+      "path": "operating_inputs/skills/wiki/SKILL.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 5405,
+      "sha256": "d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046"
+    },
+    {
+      "path": "operating_inputs/steps/00-PREPARE.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 1185,
+      "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a"
+    },
+    {
+      "path": "operating_inputs/steps/01-WORK.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 2083,
+      "sha256": "b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212"
+    },
+    {
+      "path": "operating_inputs/steps/02-COMMIT.md",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 1369,
+      "sha256": "b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84"
+    },
+    {
+      "path": "primary_images/RENDER_MANIFEST.json",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 10097,
+      "sha256": "41a3d54c298f67a2992b46b202e2e1e40d227b4d3f01b44fa82149824f26a7bc"
+    },
+    {
+      "path": "primary_images/page_001.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 181774,
+      "sha256": "883de1f644b1dadb3fc1d5f763a6b284df0661fe8aa5814f39fd79f233c446ef"
+    },
+    {
+      "path": "primary_images/page_005.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 220914,
+      "sha256": "2cc33b07dc175249f5316dbd288eda6df32962cefcdba0d6376f6382ad661502"
+    },
+    {
+      "path": "primary_images/page_006.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 218075,
+      "sha256": "eef1f7c47aafed822e58dd85d64837f1974a3b98cf656f50372a63aefa5a3cc6"
+    },
+    {
+      "path": "primary_images/page_007.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 203138,
+      "sha256": "2b92f7759d19e2a5baf6d430e50357fff7b54ca4e725cc3d9a94fafdc7c50acb"
+    },
+    {
+      "path": "primary_images/page_008.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 229548,
+      "sha256": "e25b8ed7abab1cecf8688925a358f943668e746f95d6e749b338ace14cfe5f3b"
+    },
+    {
+      "path": "primary_images/page_014.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 190015,
+      "sha256": "be987d13d8ad3807be75061d31497d0c7a211f2532b857252f248433de0fad2a"
+    },
+    {
+      "path": "primary_images/page_015.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 191239,
+      "sha256": "810c0818953df663312de55282c869c591949b8560806852c3dafe35813f0ef0"
+    },
+    {
+      "path": "primary_images/page_016.png",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 162285,
+      "sha256": "c9ca34af79e34e127cad538e6c39ae478b0d66942681fca6efd6d859705c694a"
+    },
+    {
+      "path": "render_selected.py",
+      "type": "regular",
+      "mode": "0o444",
+      "bytes": 2081,
+      "sha256": "0e6710f2837735f9ef3783664ea185fea65ee2b3701ba7ddfeddbe25e9b68c65"
+    }
+  ],
+  "directories": [
+    {
+      "path": ".",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/excerpts",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/excerpts/consumer",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/git",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/git/campaign",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/git/campaign/guides",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/git/collatz",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/git/collatz/library",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/git/collatz/library/alessandri_berthe_1998_three_distance_theorems",
+      "mode": "0o755"
+    },
+    {
+      "path": "keeper_inputs/git/wiki",
+      "mode": "0o755"
+    },
+    {
+      "path": "operating_inputs",
+      "mode": "0o755"
+    },
+    {
+      "path": "operating_inputs/skills",
+      "mode": "0o755"
+    },
+    {
+      "path": "operating_inputs/skills/fractal",
+      "mode": "0o755"
+    },
+    {
+      "path": "operating_inputs/skills/memory",
+      "mode": "0o755"
+    },
+    {
+      "path": "operating_inputs/skills/radio",
+      "mode": "0o755"
+    },
+    {
+      "path": "operating_inputs/skills/wiki",
+      "mode": "0o755"
+    },
+    {
+      "path": "operating_inputs/steps",
+      "mode": "0o755"
+    },
+    {
+      "path": "primary_images",
+      "mode": "0o755"
+    }
+  ],
+  "directory_modes_are_separate_metadata": true,
+  "tar_contains_regular_files_only": true
+}

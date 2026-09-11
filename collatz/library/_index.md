@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T11:43:01Z
+updated: 2026-09-11T12:30:22Z
 ---
 
 # library
@@ -58,8 +58,8 @@ finite-state.
 [[library/applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1/]]: Applegate-Lagarias (1995), part I: Theorem 1.2 gives a target-dependent
 signed predecessor bound; its statement and counting conventions are extracted.
 
-[[library/applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2/]]: Applegate-Lagarias (1995), part II: Krasikov's difference inequalities as a
-nonlinear program mod 3^9, certifying pi_a(x) >= x^0.81.
+[[library/applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2/]]: Applegate–Lagarias (1995), part II: the published .81 counting bound and
+Table 4.1's numerical values through congruence level 9.
 
 [[library/applegate_lagarias_1995_tree_distribution/_index|applegate_lagarias_1995_tree_distribution/]]: Inverse-tree statistics and branching models; Theorem 6.1 checked in the journal edition.
 
