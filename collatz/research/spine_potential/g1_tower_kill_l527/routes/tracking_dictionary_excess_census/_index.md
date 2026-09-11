@@ -147,12 +147,28 @@ demand must run through the bit-level alignment cost, never through size.
    published XOR conjugacy — the discrete derivative on word bits);
    Rozier 2019 Thm 1 (the printed `(x+1)`-clock conjugation — the
    depth/LOCK ledger's citation); López–Stoll 2009 (empirical digit
-   reading of Phi-images, no law). Design fences established by the check:
-   the forecast automaton is infinite-state (exact prefix split
+   reading of Phi-images, no law). Design fences recorded by the check:
+   the forecast automaton is asserted to be infinite-state (exact prefix split
    `Φ(p + 2^N y) = Φ(p) + 2^N 3^{−O(p)} Φ(y)` + the van der Put
-   finiteness criterion) — finite-state instrument proposals are dead;
+   [[library/anashin_2011_van_der_put_automata/theorem_4_2|finiteness criterion
+   (Anashin, Theorem 4.2)]]) — this finite-state exclusion requires the source-to-forecast application stated below;
    and orbit-bit prediction is NC¹-hard at horizon O(log x)
    (Stérin–Woods 2020) — "cheap local forecast" variants are dead.
+
+   Source scope for this finite-state restriction: Theorem 4.2 is read in
+   arXiv:1112.5089v1, manuscript/PDF page 7 (PDF index 6), with its statement
+   and required definitions **claims checked**, not its proof verified.
+   For a specified 1-Lipschitz map from Z_2 to Z_2, it characterizes the
+   existence of a finite reachable initial transducer by two simultaneous
+   requirements: the normalized van der Put coefficients form a finite subset
+   of Q intersect Z_2, and their 2-kernel is finite. Its coefficient `b_m`
+   is not the forecast bit `b_N` above; the source's prime base is 2 here,
+   whereas `p` in the prefix split denotes a prefix. Applying the criterion
+   requires identifying the forecast map and its digit encoding, establishing
+   its 1-Lipschitz applicability, identifying the normalized coefficients and
+   showing failure of one of the two requirements. Any transfer from the map
+   `Φ` in the split to the forecast instrument also needs an argument.
+   The source statement alone does not establish the finite-state restriction.
 
 ## Lens accounting
 

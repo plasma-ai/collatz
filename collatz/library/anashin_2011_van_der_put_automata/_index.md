@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T06:29:32Z
 ---
 
 # library/anashin_2011_van_der_put_automata
@@ -16,11 +16,31 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf|anashin_2011_van_der_put_automata.pdf]]: ...
 
+[[library/anashin_2011_van_der_put_automata/evidence/_index|evidence/]]: ...
+
+[[library/anashin_2011_van_der_put_automata/theorem_4_2|theorem_4_2]]: Anashin's Theorem 4.2: a 1-Lipschitz p-adic map has a finite automaton
+realization exactly when its normalized van der Put coefficients form
+a finite rational p-adic set and have finite p-kernel.
+
 ***
 
 ## Source
 
 [[library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf|anashin_2011_van_der_put_automata.pdf]] is the canonical source.
+
+The held manuscript identifies itself on page 1 as arXiv:1112.5089v1
+[cs.FL], 21 December 2011. Its title and author agree with the citation below.
+The PDF has eleven
+file pages. Inspected manuscript pages 1–4 and 6–7 have the same one-based
+PDF page numbers (zero-based PDF indices 0–3 and 5–6). The journal version
+mentioned below has not been inspected; its pagination is not used here.
+
+The held PDF is 192921 bytes, SHA-256
+`5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219`.
+The finiteness criterion is **Theorem 4.2 (Automata finiteness criterion)**,
+manuscript page 7, PDF page 7 (index 6). The
+[[library/anashin_2011_van_der_put_automata/theorem_4_2|canonical extraction records
+both directions, the coefficient conditions and the source conventions]].
 
 ## Digest and reading status
 
@@ -50,4 +70,36 @@ A1' converse door, live Nerode classes against binding-endpoint atoms]]. (A
 circulating citation of this title
 under arXiv id 1108.4222 is wrong; 1112.5089 is the correct id.)
 
-Read status: unread — no consumer read against the text; the automata-finiteness criterion is held as prospective tooling (the L289/L290 hooks above, L289's transfer-operator-variant door, and the L491/L114/L128 doors each name it as tier-0 literature context, consumed nowhere), and the one page that leans on it — L527's tracking-dictionary-excess-census route, which fences finite-state forecast instruments as dead by invoking "the van der Put finiteness criterion" alongside the exact prefix split — invokes the criterion without a theorem citation, page, or hypothesis check, so no consumed statement has been read against the text; an open prior-art debt.
+The following preserves the historical author-reading account at revision
+`0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`; the independent R2 record below
+has a separate, broader permitted-page contextual read set.
+
+Read status: **claims checked**, limited to Theorem 4.2 and the definitions
+and supporting statements specified in the canonical extraction. Primary page
+images were checked clause by clause for initial/reachable/finite transducers
+and the automaton function (pages 2–3, (1.1)), Theorem 2.2 (page 4), van der Put
+coefficients and normalization (pages 6–7, (3.6)–(3.9) and Theorem 3.1), and the
+p-kernel definition and Theorem 4.2 (page 7). Page 1 confirms source identity;
+only the proof heading and page number were checked on page 8. No source proof
+has been read or verified, and no independent fidelity acceptance is asserted.
+The extraction records a discrepancy between the ball-coset prose before
+(3.8) and the explicit definition/congruence display. Other results and external
+proof dependencies remain outside this coverage.
+
+The [[library/anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2/_index|retained independent R2 review]]
+records a scoped source-statement/convention PASS for that frozen revision. It
+read all selected page images and page-text counterparts, including proof
+context, without verifying proofs. Its F1–F14 comparisons and limits do not
+rewrite the author account above, resolve the printed discrepancy, discharge
+the forecast/application obligations or confer a tier. New retention/status
+text lies outside the reviewed pin and receives no new verdict.
+
+The [[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking-dictionary
+route invokes the criterion to restrict finite-state forecast instruments]],
+alongside an exact prefix split. The source supplies the finite-realization
+criterion; identifying the forecast map, establishing its 1-Lipschitz
+applicability, showing failure of the normalized-coefficient or kernel
+condition, and justifying any transfer from the map in the split remain
+application obligations. The extraction does not establish the route's
+restriction. The other hooks above remain prospective; their source uses
+have not been checked here.
