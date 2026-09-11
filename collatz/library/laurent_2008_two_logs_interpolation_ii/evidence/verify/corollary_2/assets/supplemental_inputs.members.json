@@ -1,0 +1,173 @@
+{
+  "format_version": 1,
+  "archive": "supplemental_inputs.tar.gz",
+  "custody": "separate custodian input supplement; not reviewer-delivered",
+  "member_count": 14,
+  "member_bytes": 172958,
+  "format": "USTAR, only sorted regular members; uid/gid/mtime zero, uname/gname empty; original or explicitly documented frozen-copy modes; gzip empty filename/mtime zero/level 9",
+  "members": [
+    {
+      "path": "OPERATING_INPUTS.json",
+      "bytes": 2481,
+      "sha256": "4e984992ac84e7dd6ce6b275f9e5aac870fa678f37de597eb8074c4e8d894bb8",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted deployed operating manifest from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Binds the ten accepted operating bodies; its hash was named by the original ready/INPUT but its body was not delivered among the 28 keepers."
+    },
+    {
+      "path": "git/collatz/library/_index.md",
+      "bytes": 72347,
+      "sha256": "6c95cf8bf7d822d5f345527aff0b96a13397877f2b0feb91a4ec9699cda3b5a6",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "custodian-extracted whole Git identity copy; not an original reviewer keeper",
+      "source_revision": "dbf627eff7ec6344598667c63f933f33c0348eab",
+      "source_path": "collatz/library/_index.md",
+      "git_blob_sha1": "0f2940bdc010ecac93e6169169e931f0218ec7e3",
+      "git_mode": "100644",
+      "mode_basis": "new frozen identity copy 0444; Git executable mode is independently recorded as 100644",
+      "reason": "Retains the whole object identity for an input originally delivered only as bounded line excerpts; no additional semantic reading or assessment."
+    },
+    {
+      "path": "git/collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md",
+      "bytes": 4906,
+      "sha256": "b59a1d3c860727a14461d3277acd8151668819ec17285d4417239c1b6d8db760",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "custodian-extracted whole Git identity copy; not an original reviewer keeper",
+      "source_revision": "dbf627eff7ec6344598667c63f933f33c0348eab",
+      "source_path": "collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md",
+      "git_blob_sha1": "e98b16243413945458a8e93b7821c6530bbb4077",
+      "git_mode": "100644",
+      "mode_basis": "new frozen identity copy 0444; Git executable mode is independently recorded as 100644",
+      "reason": "Retains the whole object identity for an input originally delivered only as bounded line excerpts; no additional semantic reading or assessment."
+    },
+    {
+      "path": "git/collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md",
+      "bytes": 2888,
+      "sha256": "d79a10078721d3aa2b83927e21f06e0358e1c666c220210252012838af5983fb",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "custodian-extracted whole Git identity copy; not an original reviewer keeper",
+      "source_revision": "dbf627eff7ec6344598667c63f933f33c0348eab",
+      "source_path": "collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md",
+      "git_blob_sha1": "8f2f53e93aa74036dc15f22b06e06ac7a0288c46",
+      "git_mode": "100644",
+      "mode_basis": "new frozen identity copy 0444; Git executable mode is independently recorded as 100644",
+      "reason": "Retains the whole object identity for an input originally delivered only as bounded line excerpts; no additional semantic reading or assessment."
+    },
+    {
+      "path": "operating/NODE.md",
+      "bytes": 22603,
+      "sha256": "8b2273e976925cc36161c5e69159d12193297800129d3a9cc46e2b289f72ae86",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/_template.toml",
+      "bytes": 15760,
+      "sha256": "b319019e1fd184c72e1f4e6b39d42baee677678bcb5ad7e3ac2399ef7247c7ba",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/config.json",
+      "bytes": 787,
+      "sha256": "896c2235ed968037e824edf8ae859cb6b2caaf1c9adaf83c4976ad59294d271c",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/skills/fractal/SKILL.md",
+      "bytes": 27428,
+      "sha256": "3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/skills/memory/SKILL.md",
+      "bytes": 2696,
+      "sha256": "897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/skills/radio/SKILL.md",
+      "bytes": 11020,
+      "sha256": "1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/skills/wiki/SKILL.md",
+      "bytes": 5405,
+      "sha256": "d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/steps/00-PREPARE.md",
+      "bytes": 1185,
+      "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/steps/01-WORK.md",
+      "bytes": 2083,
+      "sha256": "b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    },
+    {
+      "path": "operating/steps/02-COMMIT.md",
+      "bytes": 1369,
+      "sha256": "b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "accepted operating body copied from frozen intake; not an original reviewer keeper",
+      "recorded_deployed_mode": "0644",
+      "mode_basis": "exact frozen intake-copy mode 0444, distinct from original deployed mode",
+      "reason": "Supplies this exact body enumerated by the accepted OPERATING_INPUTS.json without depending on a runtime path."
+    }
+  ]
+}

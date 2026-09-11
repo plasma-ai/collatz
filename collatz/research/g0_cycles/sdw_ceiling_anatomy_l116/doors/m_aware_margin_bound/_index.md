@@ -28,6 +28,11 @@ crossing the margin lower bound Lambda > e^{-13.3(0.46057 + ln K)}
 (A = 13.3, Rhin's two-log estimate) with Lambda < K/(3 z_min).
 Route N2 asks for a margin bound that removes the log_2 K term.
 
+**Comparison source.** [[library/laurent_2008_two_logs_interpolation_ii/corollary_2|Laurent's original Corollary 2 and constants]]
+is available as a statement-only extraction for this genre comparison. It does
+not identify the polynomial model below as Laurent's literal statement or
+verify the crossing calculation, residual window or application here.
+
 **Why constants cannot do it.** Every bound of the
 polynomial type Lambda > (cK)^{-A} -- the shape of all current
 linear-forms-in-two-logs technology, whatever the constants --

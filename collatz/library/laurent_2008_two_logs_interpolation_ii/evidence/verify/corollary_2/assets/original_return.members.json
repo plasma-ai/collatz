@@ -1,0 +1,271 @@
+{
+  "format_version": 1,
+  "archive": "original_return.tar.gz",
+  "custody": "original reviewer return",
+  "member_count": 29,
+  "member_bytes": 1512446,
+  "format": "USTAR, only sorted regular members; uid/gid/mtime zero, uname/gname empty; original or explicitly documented frozen-copy modes; gzip empty filename/mtime zero/level 9",
+  "members": [
+    {
+      "path": "ACTUAL_SOURCE_COVERAGE.json",
+      "bytes": 4708,
+      "sha256": "35dca5a0ee20c80079d43c0c1e61a117f08ad38a63331ea65fc883b2a4a4c44c",
+      "mode": "0444",
+      "type": "regular",
+      "role": "actual rendering/display/reading/assessment coverage",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "INPUT_MANIFEST.json",
+      "bytes": 17352,
+      "sha256": "dd178c2daf72ae80b29c1517ea1516c588b1e587d1f0975e20d813beebd0c3ab",
+      "mode": "0444",
+      "type": "regular",
+      "role": "immutable commissioned input manifest",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 22068,
+      "sha256": "8a3dcec3408f50966ab63db90f8e61bcc8804fa956e23874244d598da54c2859",
+      "mode": "0444",
+      "type": "regular",
+      "role": "focused source-statement fidelity report",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "bytes": 17826,
+      "sha256": "04c71d3cf68b259491f5783a700fb0ccc1fc4182a8f03a925529b7d41a61e27a",
+      "mode": "0444",
+      "type": "regular",
+      "role": "source and exact-input map",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/EXTRACTION_IDENTITIES.json",
+      "bytes": 10603,
+      "sha256": "b4034ed69accf6af8632c2596ab7d0e9e83adaeb178c31c373fa45e769d50f91",
+      "mode": "0444",
+      "type": "regular",
+      "role": "complete allowed extraction identity inventory",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/excerpts/collatz/library/_index.md.lines-972-1015.md",
+      "bytes": 2602,
+      "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/excerpts/collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md.lines-46-51.md",
+      "bytes": 377,
+      "sha256": "bd407c65ca0f8f08cc0176b9fefb181ca025dbba2bbd9599dde9532e0bfd06ee",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/excerpts/collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md.lines-46-69.md",
+      "bytes": 1457,
+      "sha256": "7d96add13f27054cce041e355c69c0713797c7983fd347659447c5b0b1a1b635",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/excerpts/collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md.lines-52-69.md",
+      "bytes": 1080,
+      "sha256": "91a04e22e6c59e15f76333b17d05d9939cb4449ca778c8214d94cd0b0feabedf",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/excerpts/collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md.lines-31-35.md",
+      "bytes": 355,
+      "sha256": "57ee3f6765347990b2c04a5edbd527e1d9ba00bd72ebdc1841f03f23012f1b9e",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/excerpts/collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md.lines-31-43.md",
+      "bytes": 838,
+      "sha256": "6ab6f87a050863e7b678ad69972eb37c930d6f9c167e9b882a4ab4a0b881ab3a",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/excerpts/collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md.lines-36-43.md",
+      "bytes": 483,
+      "sha256": "26609d544f995eb20c87be9bc563fe7db07566609c235062c404bd65fb782af4",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/AGENTS.md",
+      "bytes": 6118,
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/README.md",
+      "bytes": 5631,
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/campaign/AGENTS.md",
+      "bytes": 4498,
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/campaign/guides/verification.md",
+      "bytes": 15686,
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md",
+      "bytes": 4789,
+      "sha256": "ed9412157428b55f67b8157fe61bb9abd5526741ca91127aa985c736b2aa86c3",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/collatz/library/laurent_2008_two_logs_interpolation_ii/corollary_2.md",
+      "bytes": 6939,
+      "sha256": "7db40d2daad02453a346aa1be6d972a85af76a16fa8c35104733260ebf751576",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/collatz/library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf",
+      "bytes": 255863,
+      "sha256": "c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/wiki/anatomy.md",
+      "bytes": 21493,
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "frozen_inputs/git/wiki/verification.md",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "mode": "0444",
+      "type": "regular",
+      "role": "permitted frozen input copy",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "handoff.ready.json",
+      "bytes": 29927,
+      "sha256": "18960036c144cef94c650da979507d905d166a59df5e6f8418232c9f5e530529",
+      "mode": "0444",
+      "type": "regular",
+      "role": "separate original readiness marker",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "primary_pages/RENDER_IDENTITIES.json",
+      "bytes": 1355,
+      "sha256": "b92ffc0c67f878069a269263db44b0bd988cf03c446619f21c0da0b099b184ff",
+      "mode": "0444",
+      "type": "regular",
+      "role": "independently rendered primary image or image identity record",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "primary_pages/page_01.png",
+      "bytes": 297423,
+      "sha256": "87bebc8f4447b420e4d6df10cfd0be28c3e2611c11199223ba1d09661ddd290c",
+      "mode": "0444",
+      "type": "regular",
+      "role": "independently rendered primary image or image identity record",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "primary_pages/page_02.png",
+      "bytes": 240123,
+      "sha256": "2e8749d0812088ccec7edea831c7297dc45ef816c92904ee4e0fc061c971d98a",
+      "mode": "0444",
+      "type": "regular",
+      "role": "independently rendered primary image or image identity record",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "primary_pages/page_03.png",
+      "bytes": 256249,
+      "sha256": "0858ea1f1a7d62217eea45ed3a549e411bb8f6cc224afe7bf312d088697f61e9",
+      "mode": "0444",
+      "type": "regular",
+      "role": "independently rendered primary image or image identity record",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "primary_pages/page_04.png",
+      "bytes": 253811,
+      "sha256": "8a70c7791a83a1941e46ead25d248bebb677a9ccbac6c5154ee4a8b32b88e9d2",
+      "mode": "0444",
+      "type": "regular",
+      "role": "independently rendered primary image or image identity record",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "reconstruct_inputs.py",
+      "bytes": 6691,
+      "sha256": "ac77dc1a04b0ae8e39f2db77265f38339fad7653223147a7101c74ff25c4823e",
+      "mode": "0444",
+      "type": "regular",
+      "role": "executed identity and byte-preserving reconstruction utility",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    },
+    {
+      "path": "render_primary.py",
+      "bytes": 1963,
+      "sha256": "bcf68e483afd83fa37ae96f08a7b0a7a0870e4b9541af8d56b16bc642312945d",
+      "mode": "0444",
+      "type": "regular",
+      "role": "executed selected-page rendering utility",
+      "custody": "exact original reviewer return; readiness marker is separate from its 28 indexed payloads"
+    }
+  ]
+}

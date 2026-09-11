@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T08:00:23Z
+updated: 2026-09-11T08:32:32Z
 ---
 
 # library
@@ -610,8 +610,9 @@ role as part I.
 [[library/laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii/]]: Michel Laurent, *Linear forms in two logarithms and interpolation
 determinants II*, Acta Arithmetica 133(4) (2008), 325-348
 (doi 10.4064/aa133-4-3). Publisher PDF held; title-page bibliographic
-identity inspected. Mathematical statements, constants and proofs remain
-unread; no result extracted.
+identity inspected. Corollary 2, its required definitions and the C2 row
+of Table 1 checked against page images; source proofs and corpus
+applications remain unchecked.
 
 [[library/levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups/]]: Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
 algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi

@@ -43,6 +43,12 @@ superpolynomial-in-k largest-prime-factor bound with extracted
 constants -- would extend the band's coverage template below q1
 and is the natural strengthening target of this claim.
 
+**Source reading.** [[library/laurent_2008_two_logs_interpolation_ii/corollary_2|Laurent's original Corollary 2 and Table 1 constants]]
+records the source hypotheses and general bound. That statement-only reading
+checks neither the specialization and its logarithm comparisons nor the
+uniformity, beta0 and primitive-part assertions below; the source proof remains
+unchecked.
+
 **What the known tools give, and where each stops.** Two-log
 linear-forms bounds give the margin side: Laurent's explicit
 two-logarithm theorem (Acta Arith. 133 (2008), Corollary 2 with
