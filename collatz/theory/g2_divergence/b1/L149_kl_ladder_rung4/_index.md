@@ -110,16 +110,18 @@ precision (J saturation is complete at k = 4); delta lag ~2.2e-3 at delta = 1/32
 (the scan matters: delta = 1/16 would certify only ~0.640214, NOT 41/64 -- the
 lag parameter is load-bearing for this rung's headline); and the dominant term,
 advanced-term truncation ~0.0444, up to the untruncated k = 4 supremum
-~0.689109. That last value equals gamma_4 = 0.6891080 of Krasikov-Lagarias 2003
-(Bounds for the 3x+1 problem using difference inequalities, Acta Arith. 109;
-arXiv collatz/0205002, Table 2, p. 16; [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the
-analytic shelf's held Krasikov-Lagarias 2003 card grounds this frontier
-comparison -- consistency-only, not a proof dependency]]) to all six printed
-decimals -- the third consecutive level of the identity (k = 2: 0.4365884 vs
-0.4365880; k = 3: 0.611262 vs 0.6112620) -- see the open door
+~0.689109. The printed gamma_4 entry in [[library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias Table 2]]
+(held arXiv:math/0205002v1, printed/file page 16) is 0.6891080. Those
+displayed strings differ in the sixth decimal place; they do not support
+agreement at all six places. The k = 2 comparison is 0.4365884 versus
+0.4365880, and the k = 3 comparison is 0.611262 versus 0.6112620. These
+are consistency comparisons with claims-checked numerical source data,
+not proof dependencies or established supremum identities. Source
+feasibility and optimality are not verified by that reading. The identity
+remains a separate mathematical obligation; see the open door
 [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/untruncated_advance/_index|untruncated_advance]]
 at L148, where the identity conjecture is filed as a provable-lemma target; this
-rung contributes its strongest data point. The min-over-lifts penalty stays
+rung supplies another numerical comparison. The min-over-lifts penalty stays
 ~zero at spectrum level: the ENTIRE effectivity price of explicit constants
 remains the truncation, and its cost grows up the ladder (~0.0016 at k = 2,
 ~0.0268 at k = 3, ~0.0444 here).
@@ -128,12 +130,14 @@ remains the truncation, and its cost grows up the ladder (~0.0016 at k = 2,
 geometrically (0.16016 then 0.05859, x0.366 per rung) while the class count
 triples and the constant collapses (~3.7e-3 -> ~3.1e-5 -> ~1.1e-12): the
 certified-vs-gamma_k gap grew 0.0147 -> 0.0292 -> 0.0485 per level while the
-untruncated ladder's own increments shrink (K-L Table 2, complete pin:
+untruncated ladder's own increments shrink (the reported gamma column in
+[[library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Table 2]], printed/file page 16):
 gamma_2 = 0.4365880, gamma_3 = 0.6112620, gamma_4 = 0.6891080,
 gamma_5 = 0.7335790, gamma_6 = 0.7608180, gamma_7 = 0.7825670,
 gamma_8 = 0.8031960, gamma_9 = 0.8168300, gamma_10 = 0.8295450,
 gamma_11 = 0.8417560; values through k = 9 from Applegate-Lagarias, k = 10, 11
-computed by D. Applegate). If both trends persist, the net certified increment
+computed by D. Applegate. These are the printed numerical entries, not exact
+supremum or feasibility certificates. If both trends persist, the net certified increment
 turns negative around k ~ 6-7: the truncated K = 1 format plausibly has a finite
 supremum strictly below the untruncated ladder. The k = 5 system is mechanical
 from here but deliberately unbuilt -- see the dormant door

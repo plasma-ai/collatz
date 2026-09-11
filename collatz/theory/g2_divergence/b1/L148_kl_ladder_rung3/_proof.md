@@ -493,10 +493,13 @@ real x >= m. QED
    ~0.582833; +4.1e-4 window tail (J saturation: at k = 3 deeper
    window blocks are nearly exhausted, unlike at k = 2); +1.2e-3
    delta lag; +2.68e-2 advanced-term truncation, to the untruncated
-   k = 3 supremum ~0.611262 = gamma_3 = 0.6112620 of
-   Krasikov-Lagarias 2003 (Acta Arith. 109; arXiv collatz/0205002,
-   Table 2) to six decimals -- the same identity the k = 2 system
-   shows against gamma_2. The min-over-lifts penalty is ~zero at
+   k = 3 supremum ~0.611262. The printed gamma_3 entry is
+   0.6112620 in [[library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias Table 2]]
+   (held arXiv:math/0205002v1, printed/file page 16). This is a
+   consistency comparison with claims-checked numerical data, not
+   a proof dependency or a certified supremum identity; the analogous
+   k = 2 comparison also leaves the identity question separate.
+   Source feasibility and optimality are not verified by this reading. The min-over-lifts penalty is ~zero at
    spectrum level; the entire effectivity price is the truncation.
    See the doors for the identity conjecture and the k >= 5 fence.
 4. **Sign honesty.** The 3n - 1 analog (branch nodes z == 2 mod 6,

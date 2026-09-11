@@ -106,8 +106,10 @@ needs no word/substitution machinery.
 
 ## Step 4: consume Thm 6.1 (general B -- part (b))
 
-K-L 2003 Thm 6.1, general-target form: for each positive a with 3 not
-dividing a,
+[[library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Krasikov-Lagarias
+Theorem 6.1]] (held arXiv:math/0205002v1, printed/file page 16;
+statement claims checked, source proof not verified), general-target
+form: for each positive a with 3 not dividing a,
 
     pi_a(x) >= x^{0.84}   for all x >= x_0(a),
 
@@ -135,20 +137,29 @@ m'' = C^2(m) lies on a divergent C-orbit, and its T-orbit -- a
 subsequence of C-orbit values, unbounded by L9(c) -- is injective and
 unbounded: m'' lies in NO T-cycle.
 
-K-L 2003 Thm 2.2 defines, for k >= 1 and m in [3^k],
+[[library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Theorem 2.2 and its phi/LP definitions]]
+are in the held arXiv:math/0205002v1, printed/file pages 3-5. The
+system is introduced for k >= 2, with 1 <= lambda <= 2, and the theorem
+ranges over m in [3^k], meaning m == 2 (mod 3). Its direct statement is
+phi_k^m(y) >= Delta_1 c_k^m lambda^y for all y >= 0, where
+Delta_1 = 1/(4 max c_k^m), conditional on a feasible solution.
 
-    phi_k^m(y) := inf{pi*_a(2^y a) : a == m (mod 3^k),
-                      a not in a T-cycle},
+The extraction is partially covered because the printed phi modulus
+and auxiliary LP indices conflict with adjacent definitions. The
+canonical page preserves those conflicts and labels the contextual
+reading used by the following substitution. The earlier audit remains
+about its original import. This extraction does not claim that the
+earlier record reconciles these conflicts or independently accepts the
+new library pages. The source proof and numerical feasible point are
+not verified by the extraction.
 
-and grants: any feasible solution of the paper's linear program with
-principal variables {c_k^m}, 1 <= c_k^m <= C_k^max, satisfies
-phi_k^m(y) >= Delta_1 c_k^m lambda^y for all y >= 0, with
-Delta_1 = 1/(4 max c_k^m). Thm 2.2's operative hypotheses at the
-target are: 3 does not divide m'' (Step 1) and m'' lies in no T-cycle
-(above) -- membership in a residue class mod 3^11 is automatic for
-any such target, and the bound consumed below uses only the LP's own
-constraint c_k^m >= 1, so no class-specific value is load-bearing.
-For the single target a = m'':
+The target conditions needed for the direct application are
+m'' == 2 (mod 3) and exclusion from every T-cycle. The target
+construction must supply both; membership in an arbitrary nonzero
+class modulo 3 is not the theorem's stated domain. The bound below
+uses the principal constraint c_k^m >= 1, without requiring a
+class-specific coefficient value, and retains the feasible-solution
+and textual qualifications above. For the single target a = m'':
 
     pi*_{m''}(2^y m'') >= Delta_1 c lambda^y >= (1/(4 C_max)) lambda^y
     for all y >= 0,
@@ -161,9 +172,11 @@ lambda^y = (x/m'')^{log2 lambda} exactly:
     pi*_{m''}(x) >= (1/(4 C_max)) (x/m'')^{gamma_11}
     for all real x >= m'',
 
-with gamma_11 = log2 lambda_11 ~ 0.84175 and C_max = 98.4009647 (the
-k = 11 feasible-point values, Table 2; numeric-LP grade as flagged in
-the statement). With pi_{m''} >= pi*_{m''} and (a), this proves (c).
+with gamma_11 = log2(1.7922310) and reported C_max = 98.4009647
+from [[library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Table 2's k = 11 numerical data]]
+(printed/file page 16). The parameter and objective values are
+consumed at numeric-LP grade as flagged in the statement; the table
+is not an exact feasible-vector or rounding-error certificate. With pi_{m''} >= pi*_{m''} and (a), this proves (c).
 
 The CYCLE EXCLUSION is where the conditionality bites and why (c) is
 conditional on B_div: if B = B_cyc only, the S_V witness may be a

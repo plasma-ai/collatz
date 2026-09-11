@@ -1,0 +1,218 @@
+# Source map and actual read coverage
+
+**Final source map. Scoped source-fidelity decision: PASS; no proof or numerical certification.**
+
+Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`. The adjacent immutable
+`INPUT_MANIFEST.json` is authoritative for the commissioned set. Its SHA-256 is
+`8ae7820f866750bda25ff3c9e18cadfb175a17e297704d4c2cce10bd4168899d`.
+`EXTRACTION_RECORD.json` records actual extracted bytes and their provenance.
+Every entry below was mechanically identity-checked before any content display.
+
+## Substantive subject and primary inventory
+
+All paths in this table are repository-relative. All four source pages were read
+in full; every permitted consumer excerpt and all nine primary page images
+were read for the commissioned purposes, with detailed coverage below.
+Whole-file sizes and SHA-256 values below are provenance; consumer originals were
+not displayed or written in full. Git modes and blob IDs are in the JSON record.
+
+| Source path | Whole bytes | Whole SHA-256 | Permitted read coverage |
+| --- | ---: | --- | --- |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/_index.md` | 8505 | `2e340a9df808d5a2067a96b3f259feaaf794a9bc0864b0811fbec76d06019514` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1.md` | 3781 | `00cae31ac5596920ce23bb46befd5d19b42c448c6eeb76c62da527bf25e8d6b6` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2.md` | 10891 | `0f65eb3e25ab18382a6773845d2b1fdc8e8f44482a2d457ef3b6e79e27023c32` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2.md` | 5754 | `29264906008086618e985f2201dec760d0c1face0b00a92a4f59bc24ff0ccae6` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf` | 219192 | `e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2` | One-based PDF pages 1–6 and 15–17 only |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 17187 | `bb90b374b7a54ff8ea36cc00682fe2e7673da1d9a9f3df71261891e9aceb4f37` | 134–182 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 10585 | `c7add4d16df6d1f4690941a74a1e2babfcf0d07ac997f6d580bd7cf9a3c42f98` | 60–65; 109–116; 140–179 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 12311 | `9a71ee8bc2d13f6034f7b2fcfb75a5600d604206c89f83fb4b9bf2d8ec1f8588` | 103–117 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 24110 | `30e777699d16bcd9396bc16a888343fe27f8100ed135d44964d0a4c674bbcc32` | 496–504 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 15394 | `daea8aab8b09a1201d013c6b67e4b6dba3da76e42edf0be7d9b269d3e7d25d4e` | 113–127; 133–145 (inclusive original lines) |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 3060 | `49f8c2cd4aee4f460742d7d21e216e8705f8d9bd861994259ca625410c85b3a8` | 22–36 (inclusive original lines) |
+
+## Exact permitted excerpts
+
+Each range is a separate byte-preserving file under `inputs/excerpts/` plus
+its repository source path and `FIRST-LAST.md`. All nine consumer excerpts were
+read within their source-use/context distinction. The holding-policy body was
+read as operating policy.
+
+| Source path | Inclusive lines | Extracted bytes | Extracted SHA-256 | Subject ranges within consumer |
+| --- | --- | ---: | --- | --- |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 134–182 | 3278 | `ae968fc44eebbd183fbc06e8c60bd4f4e3c7610f01ca8c8b5b4e8f5fce0250b2` | 136–146; 148–149; 156–178 |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 60–65 | 379 | `3b079cb98d0a0488263b36f8a0c9143d574807248661cd8b2052ca2d74de862f` | Context only |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 109–116 | 395 | `694176fb4ba96b3f0d7b700cae7d3e8fa5894b98fbd83377ff2165dcc076c803` | 109–112 |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 140–179 | 2222 | `9bbd6d8ed931826fcb46abb32030eaa218958cc690ec2648fd87e4ec19ab2a84` | 140–162; 175–179 |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 103–117 | 1185 | `8b755e02a87be1791101d411de6187dc8ede8b5d5c874a43d26848ab611f05f9` | 103–110 |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 496–504 | 682 | `b24d25d1b957347222e6d255a9e5b7430b559749f3d73213f22c54533ea30f6b` | 496–502 |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 113–127 | 1145 | `24f6e1c6376f227be7ca131f87a68c7e68922389a5c015c54315056dd9e24b20` | 113–121; 124–124 |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 133–145 | 1015 | `7fe9134c9a79f574bb407a67db1759e6a02ccd1933b0e094b21aabcea1481514` | 133–134; 139–140 |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 22–36 | 1046 | `257d8336cb81d56bfae278ef48193365f45a4bc16ea52464ec8c8e07dbfa4763` | 22–36 |
+| `collatz/library/_index.md` | 973–1016 | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` | Operating policy only |
+
+## Actual operating reads
+
+Repository operating document content was read from `inputs/frozen/` or the
+byte-identical private frozen extraction, except the harness-provided root AGENTS.
+General reading links were not followed. No approach-vetting, Lean, claim ledger,
+claim-evidence, or prior-report file was opened. The two named consumer
+`_proof.md` files were read only through their permitted excerpts.
+
+| Repository operating path | Read coverage | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| `README.md` | Full document | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` |
+| `wiki/anatomy.md` | Full document | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` |
+| `wiki/verification.md` | Full document | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` |
+| `campaign/AGENTS.md` | Full document | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` |
+| `campaign/guides/verification.md` | Full document | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` |
+| `AGENTS.md` | Harness-provided instructions; Git file identity/extraction only | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` |
+| `collatz/library/_index.md` | Original lines 973–1016 only, after *** | 72478 | `869747a403b86ed1642ab5c633217829c184909a4eadc16cb42b6eee5ccfb34d` |
+
+All deployed operating identities were checked against the separately commissioned
+`OPERATING_INPUTS.json` (2379 bytes, SHA-256
+`5469fab6f22901dd33ba71924ae8ee4ae8c2cfe9d4410b590e6cfab0532c8182`).
+Paths below are relative to this review node. No agent config or credential file
+was opened. Their bodies remain private operating inputs, outside the mathematical
+input snapshot.
+
+| Deployed path | Actual read coverage | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| `NODE.md` | Full document | 19164 | `8f9eaccc85f9b8730acbd9c645381af355f4cd5e18ec4f10a99f036e842342ff` |
+| `config.json` | Full document | 772 | `642e1fee7de2527ac6f7d5be3ef3a157e46d78da281ac4e24937b95795ee75f9` |
+| `_template.toml` | Whole file hashed and parsed mechanically; displayed top-level keys, values keys, and values.pin only | 12386 | `8c4c1568df73b1b92f1c8f0bb3cf53c17092abea69e557da2e11a1be93e8e922` |
+| `steps/00-PREPARE.md` | Full document | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
+| `steps/01-WORK.md` | Full document | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
+| `steps/02-COMMIT.md` | Full document | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
+| `skills/fractal/SKILL.md` | Full document | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
+| `skills/memory/SKILL.md` | Full document | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
+| `skills/radio/SKILL.md` | Full document | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
+| `skills/wiki/SKILL.md` | Full document | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+
+Additional permitted operating reads: both commissioned manifests in full;
+help for `fractal radio subs`, `fractal node time remaining`,
+`fractal node cost remaining`, `fractal node finish`, and `fractal node stop`;
+own subscription-table JSON at the first and close preparation boundaries and
+WORK entry and close, COMMIT isolation checks, and remaining-resource results
+(including explicit step/run time scopes). The extraction and
+reconstruction code handled only the paths and byte ranges listed above.
+
+## Primary rendering, labels, and actual comparison locations
+
+The independently rendered images are `primary_images/page_NN.png`. Each was
+viewed directly; `RENDER_RECORD.json` records sizes and SHA-256 values.
+Only pages 1–6 and 15–17 were rendered. Whole-page images were displayed, but
+semantic comparison was limited to the purposes/blocks below. No source proof
+was verified. Per-page layout-text aids were generated in private scratch and
+were not displayed or used as authority.
+
+| File page / image | Printed label | Actual reading and comparison use |
+| --- | --- | --- |
+| 1 / `page_01.png` | No visible page numeral | Title, author names, margin arXiv version/date, dated title, abstract target/bound context, Introduction's shortcut-map definition. |
+| 2 / `page_02.png` | 2 | Introduction: `k >= 2`, Applegate–Lagarias (1995), reference [2] attribution, parameter interval and `gamma = log_2 lambda`, untruncated-LP/exponent context. References themselves not opened. |
+| 3 / `page_03.png` | 3 | Main Result definitions of pi/pi*, phi display and neighboring prose, P1–P3, (2.1), typo in following residue prose, (2.2), Proposition 2.1 and (2.3)–(2.6). |
+| 4 / `page_04.png` | 4 | Advanced/retarded definition; program's objective/constraints (2.7)–(2.14), including exact L4 index set and shifts. No verification of the external proof pointer at page top. |
+| 5 / `page_05.png` | 5 | Principal/auxiliary domains, objective/normalization discussion, (2.15), D labels, auxiliary-coordinate source assertions; Theorem 2.2, (2.16)–(2.17), and roadmap at foot. |
+| 6 / `page_06.png` | 6 | Roadmap paragraphs above Section 3: Sections 4–5 roles, Theorem 2.2 proof organization, numerical-data attribution context. Section 3 derivation not examined. |
+| 15 / `page_15.png` | 15 | Heading “Proof of Theorem 2.2” and named Theorems 3.2, 4.1, 5.1 only. No proof rederivation or audit of adjacent proof arguments. |
+| 16 / `page_16.png` | 16 | Theorem 6.1 statement/counting definition; immediate proof's Theorem 2.2, k=11, lambda=1.7922310 inputs; Table 2 introduction, caption, columns, full k=11 row, all ten gamma entries; first mean display at foot. |
+| 17 / `page_17.png` | 17 | Opening second-mean display; paragraph defining lambda_k as a feasibility supremum; numerical/supremum context, including the explicit attainment condition in the final discussion. No lifting/equivalence proof was verified. |
+
+Mechanical PDF-object metadata was inspected using `pdfinfo` and retained in
+`primary_images/PDF_METADATA.txt`: title/version, 21 pages, 219192 bytes,
+Ghostscript producer, creation/modification dates, and other displayed object
+metadata. This was an identity check, not reading additional mathematical pages.
+
+## Source-page clause-group comparisons
+
+In the following tables, source filenames are relative to
+`collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/`.
+Line numbers are those of the full frozen source files. PASS below means
+faithful transcription/attribution/qualification within this focused scope.
+Historical factual assertions about earlier audits or author reading actions
+are identified but receive no independent historical verification.
+
+| Frozen source passage | Primary or permitted-consumer witness | Result and exact limit |
+| --- | --- | --- |
+| `_index.md` 3–6, 19–32; all result-page frontmatter descriptions/citations | Source body comparisons below; PDF 1, 3–5, 16–17 | Summaries preserve the distinctions between the general-target theorem, restricted direct theorem, contextual program, and numerical table. Journal citation inherited and uncompared. |
+| `_index.md` 36–54, 81–86 | PDF 1; PDF object metadata | Held preprint identity, date, size/hash, page count, producer and metadata dates agree. Journal record not independently checked; no journal comparison claimed. |
+| `_index.md` 56–77 | All nine inspected images and their visible labels | Location inventory agrees; nine-page bounded coverage and printed-conflict qualifications are accurate. |
+| `_index.md` 88–101 | PDF 3–5, 16–17 | Theorem 6.1 all positive nonmultiples of three; Theorem 2.2 m=2 mod 3 with cycle-excluding phi; Table 2 data. No theorem/proof transfer inferred. |
+| `_index.md` 103–122 | L83 index 156–178; L83 proof 60–65, 140–179; L148/L149 and certification-door excerpts | Characterizations of source use match the permitted consumer language. Target construction and proof-dependency census not audited. |
+| `_index.md` 124–154 | PDF 1, 3–6, 15–17; L83 selected status language | Statement/data versus partial definitions, named pointers, and proof/feasibility exclusions remain distinct. Older audit/reading-history assertions inherited, not verified. |
+| `theorem_6_1.md` 23–42 | PDF 1 map and PDF 16 Theorem 6.1 | Count, exponent, target domain, even/cycle coverage and unspecified target-dependent threshold agree. Nonnegative iteration convention preserved; no uniform/effective threshold inferred. |
+| `theorem_6_1.md` 44–60 | PDF 16 immediate proof paragraph | Theorem 2.2 and computer-found positive k=11, lambda=1.7922310 point are correctly named. Proof and feasibility unverified. |
+| `theorem_6_1.md` 62–78 | L83 permitted source-use/status excerpts | Earlier scrutiny characterized as inherited interface audit; source/consumer arguments and new-page acceptance excluded. Consumer argument correctness not assessed. |
+| `theorem_2_2.md` 22–55 | PDF 2 system introduction; PDF 3 (2.2), Proposition 2.1; PDF 5 Theorem 2.2, (2.16)–(2.17) | k>=2 contextual; lambda endpoints 1 and 2, m domain, all y>=0, feasibility, coefficient and actual-max denominator preserved. No optimum silently required. |
+| `theorem_2_2.md` 57–88 | PDF 1 map; PDF 3 pi/pi*/phi definitions and surrounding sentences | Positive-start convention explicitly labeled where pi* display omits lower bound; bounded path and cycle exclusion retained. Printed phi modulus 3^j preserved as discrepant; contextual 3^k not passed off as literal. |
+| `theorem_2_2.md` 90–99 | PDF 3 P1–P3, (2.1), following prose and (2.2) | P1 has y>0 in primary; P2/P3 have y>=0. Extraction names the properties and preserves (2.1), its negative-argument issue, and the printed y-versus-m residue typo. No global bridge asserted. |
+| `theorem_2_2.md` 103–122 | PDF 3 Proposition 2.1, (2.3)–(2.6); PDF 4 advanced/retarded paragraph | Residue cases, inequality signs, superscripts, shifts, y>=2, alpha and three-lift minimum agree. Source assertion only, no proof. |
+| `theorem_2_2.md` 124–150 | PDF 4 (2.7)–(2.14), PDF 5 variable domains | Objective, principal bounds and L1–L3 exact formulas agree. Literal L4 m in [3^k] and shifts 3^k / 2*3^k preserved. |
+| `theorem_2_2.md` 152–181 | PDF 5 (2.15) and auxiliary/normalization discussion | Lower-level domain and 3^(k-1) shifts distinctly identified as contextual reconstruction; D/L label mismatch preserved. Source assertions about auxiliary minima, lower bounds and normalization accurately attributed. No reconciled feasible program certified. |
+| `theorem_2_2.md` 183–207 | PDF 3 (2.2)/phi and PDF 5 theorem/L0; L83 index 156–177, proof 140–179; certification door 22–36 | Target-domain, cycle and feasibility qualifications match. Scale-free display explicitly a consumer substitution/weakening. General-target bridge separate; its derivation and consumer construction not assessed. |
+| `theorem_2_2.md` 209–229 | PDF 5–6 roadmap, PDF 15 heading/names; L83 status language | Proof location and three named dependencies match. Partial definition coverage, unresolved program and historical-audit limits explicit. No additional theorem statements or proofs extracted. |
+| `table_2.md` 22–53 | PDF 16 caption/header, k=11 row and gamma column; PDF 2 reference [2] identity context | All printed strings and attribution match. Earlier reference not opened. |
+| `table_2.md` 55–78 | PDF 3–5 definitions; PDF 16–17 means; PDF 2 gamma relation; PDF 17 supremum paragraph | Two mean formulas/normalizers and difference heading match. Supremum notation does not certify numerical equality or attainment; no error/rounding bounds invented. |
+| `table_2.md` 80–87 | PDF 16 immediate proof and table | Correct computer-feasibility provenance; no full coordinates or exact certificate in the packet. No claim about what every unread page might contain. |
+| `table_2.md` 89–110 | L83 source-use, exact-LP door, L148/L149 comparisons | Source data distinguished from conditional consumer input and consumer calculations. k=4 sixth-decimal difference is correctly described as a string comparison. |
+| `table_2.md` 112–119 | Same primary table/means/notation and permitted L83 status excerpts | Reading scope specified; feasibility/proofs and independent acceptance by an older audit explicitly excluded. Historical record not examined. |
+
+## Consumer source-facing subject and supporting context
+
+Full original paths and byte identities are in the inventory above. The aliases
+below shorten the repeated directory names only; they do not widen the read set.
+
+- C83I = `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md`
+- C83P = `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md`
+- C148I = `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md`
+- C148P = `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md`
+- C149I = `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md`
+- Door = `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md`
+
+| Subject lines | Comparison witness | Finding / exclusions |
+| --- | --- | --- |
+| C83I 136–146 | PDF 1, source theorem/table pages and their explicit qualifications | Preprint identity and uncompared journal distinction match. Partial phi/LP coverage and old-audit limits retained. Reading/history assertions are not verdict evidence. |
+| C83I 148–149 | PDF 16 Theorem 6.1; supporting context 150–155 | Correct theorem label/page and general positive-target domain. Context's target/parity construction not proved. |
+| C83I 156–170 | PDF 3(2.2), PDF 4(L0), PDF 5(2.16)–(2.17); canonical theorem page | Correct literal domain, lambda/k context, feasibility and contextual-program qualifiers. Scale-free formula labeled consumer consequence and general-residue bridge separate; no derivation audited. |
+| C83I 171–178 | PDF 16 k=11 row/attribution | Lambda, gamma and objective strings match; logarithm definition separated from printed gamma and feasibility/rounding/optimality unverified. Context 179–182 does not authorize the appendix, references or method-ceiling proof. |
+| C83P 109–112 | PDF 1 and 16 | Correct source/version/location and general-target citation; supporting 114–116 supplies threshold wording. No source-proof efficacy judgment is made from the context phrase “ineffective as published”. |
+| C83P 140–154 | PDF 3–5; canonical source page | Formula, denominator, endpoints, class domain and feasibility match; textual conflicts and inherited-audit limits carried forward. |
+| C83P 156–162 | PDF 3 phi definition/(2.2), PDF 4(L0), PDF 5 theorem | Required 2 mod 3 and every-cycle exclusion identified. Context 60–65 asserts target residue but its construction is not independently established. |
+| C83P 175–179 | PDF 16 Table 2 and permitted C83P 164–174 context | Reported lambda/objective strings and consumer exponent definition correctly attributed and qualified. The last sentence's consumer implication to (c) is outside proof judgment. |
+| C148I 103–110 | PDF 16 gamma_2 / gamma_3; permitted consumer strings | Source gamma_3 = 0.6112620, consumer ~0.611262 consistent at six places; gamma_2 comparison distinguishes 0.4365884 from 0.4365880. No exact supremum/proof-dependency claim from agreement. Context 111–117 effectivity/novelty/penalty claims not assessed. |
+| C148P 496–502 | PDF 16 gamma_3; permitted consumer comparison | Correct digits, citation, numerical-comparison status, unresolved identity/feasibility/optimality. Min-over-lifts/effectivity clause starting later on 502 and 503–504 context not audited. |
+| C149I 113–121,124 | PDF 16 gamma_2–gamma_4; permitted consumer strings | Correct source 0.6891080 versus consumer ~0.689109 and sixth-place difference; k = 2, 3 comparisons and limits explicit. Line 124's source-facing comparison phrase covered; ensuing penalty and contextual 122–123,125–127 claims not audited. |
+| C149I 133–134,139–140 | PDF 16 gamma column and attribution; permitted context 135–138 | Printed gamma sequence and D. Applegate attribution match; no supremum/feasibility certificate asserted. Shrinking-increment calculation and prospective fence/trend clauses are consumer numerical reasoning, not re-executed or validated. |
+| Door 22–36 | PDF 16 k=11/attribution and PDF 3–5 printed program conflict; canonical pages | Correct data and source identity; exact-coordinate/rounding support, program reconciliation and consumer bridge explicitly unestablished. Door remains stated open; no certificate provided by extraction. |
+
+All permitted inclusive ranges were read: C83I 134–182;
+C83P 60–65,109–116,140–179; C148I 103–117; C148P 496–504;
+C149I 113–127,133–145; Door 22–36. Other consumer lines were neither displayed
+nor retained. Subject ranges sharing lines with consumer mathematical prose
+receive source-fidelity judgment only. No target construction, equation chain,
+novelty assertion, trend computation, proof dependency, evidence program or
+consumer result was independently verified.
+
+## Reconstruction checks and unresolved boundaries
+
+Both keeper scripts were executed. The input reconstruction reproduced the
+initial extraction record byte-for-byte, SHA-256
+`024f64d121d996502f431b3c4131919070992bb2bd3f1a762fb2c8d5ef4e2c26`.
+The independent-page renderer reproduced all nine inspected PNG hashes with
+Poppler 26.07.0 at 140 dpi. These mechanical successes do not validate mathematical
+claims. No numerical value was recalculated; differences between decimal strings
+were compared textually only.
+
+The intended phi modulus and fully reconciled auxiliary program remain
+unresolved; the page's local textual evidence supports labeling them contextual,
+not silently adopting them as the source's literal specification. The (2.1)
+negative-argument extension, general-target bridge, exact feasible point,
+source/consumer proofs, numerical calculations, supremum identities, journal
+edition and inherited audit histories remain outside the warrant. No missing
+outside input prevents deciding the fidelity of the explicit distinctions in
+this packet. The complete report records a scoped PASS and no independent tier.
+
+Own frontier, report drafts, extraction/render scripts, retained copies and own
+check records were used as continuation/artifacts, not as author advocacy or
+independent mathematical premises. Final frozen keeper identities, owned-job
+closure and residual inventory are recorded by the atomic handoff manifest.
+The final package adds no mathematical input or post-pin subject coverage.

@@ -133,32 +133,49 @@ different grades, and neither subsumes the other:
 
 **The literature interface (primary-source anchors).** All citations are to the
 map T and the counting objects pi_a, pi*_a as defined in the statement; the
-source is
-[[library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|Krasikov-Lagarias
-2003]] ("Bounds for the 3x+1 problem using difference inequalities", Acta Arith.
-109; arXiv collatz/0205002).
+source is the [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|held Krasikov-Lagarias
+preprint, arXiv:math/0205002v1, dated April 30, 2002]] (journal publication:
+Acta Arith. 109 (2003), 237-258). Locations below refer to that preprint;
+the journal edition has not been compared. Theorem 6.1 and the specified
+Table 2 data are claims checked, not proof or feasibility verified. The
+Theorem 2.2 extraction is partially covered: the held phi/LP definitions
+contain conflicting indices, with literal and contextual readings
+separated on its canonical page. Those qualifications remain part of
+this literature interface. The older claim audit retains its original
+subject; no independent coverage of the new extraction or resolution
+of those conflicts is claimed here.
 
-- **Thm 6.1** (general-target form): for EACH positive a with
+- [[library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Theorem 6.1]]
+  (printed/file page 16, general-target form): for EACH positive a with
   3 not dividing a, pi_a(x) >= x^{0.84} for all sufficiently large
   x >= x_0(a). The hypothesis is exactly "positive a ≢ 0 (mod 3)" --
   no parity, size, or cycle condition. This matters: the bridge
   target m'' takes BOTH parities as the witness varies (m'' is even
   exactly when m == 1 (mod 4)), so even-target coverage of the
   literature input is load-bearing, not incidental.
-- **Thm 2.2** (scale-free internal form): with
-  phi_k^m(y) := inf{pi*_a(2^y a) : a == m (mod 3^k), a not in a
-  T-cycle}, any feasible solution of the paper's linear program with
-  principal variables 1 <= c_k^m <= C_k^max gives
-  phi_k^m(y) >= (c_k^m/(4 max c_k^m)) lambda^y for all y >= 0. Since
-  c_k^m >= 1 is one of the LP's own constraints, the one-line
-  consequence used here is: for every non-cycle target a with
-  3 not dividing a and all real x >= a,
-  pi*_a(x) >= (1/(4 C_k^max)) (x/a)^{log2 lambda}. Only the
-  constraint c_k^m >= 1 is load-bearing -- no class-specific value
-  enters.
-- **Table 2, k = 11 row**: lambda = 1.7922310
-  (gamma_11 = log2 lambda ~ 0.8417560), C_max = 98.4009647,
-  attributed to D. Applegate's computation. The paper's ladder for
+- [[library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Theorem 2.2]]
+  (printed/file page 5, definitions on pages 3-5): the system has k >= 2,
+  1 <= lambda <= 2, and m in [3^k], where [3^k] means m == 2 (mod 3).
+  The canonical page records the phi definition, feasible-solution
+  hypothesis and normalized exponential bound, together with the
+  unresolved printed index conflicts. Using its explicitly contextual
+  phi/LP reading, the scale-free consequence used here is: for a
+  non-cycle target a == 2 (mod 3) and every real x >= a,
+  pi*_a(x) >= (1/(4 C_k^max)) (x/a)^{log2 lambda}, conditional on
+  the required feasible solution. This substitution uses c_k^m >= 1
+  from (L0), without needing a class-specific coefficient value. The
+  chosen target must meet the residue condition as well as cycle
+  exclusion. Extending this same formula to every non-cycle target
+  with 3 not dividing a requires a separate residue-class bridge;
+  it is not a clause of the printed theorem.
+- [[library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Table 2, k = 11 row]]
+  (printed/file page 16): the reported entries are lambda = 1.7922310,
+  gamma = 0.8417560 and C_max = 98.4009647, attributed to D. Applegate.
+  This consumer defines its exponent using log2 of the reported lambda;
+  the printed gamma entry is not an exact logarithm identity or error
+  certificate. Feasibility remains numeric-LP grade; the table does not
+  supply exact feasible-point coordinates or certify optimality.
+  The paper's ladder for
   context: gamma_2 ~ 0.4365880, gamma_3 ~ 0.6112620,
   gamma_9 ~ 0.8168300 (the Applegate-Lagarias 1995 values); the
   k = 2 system is printed in full in the paper's appendix. Method

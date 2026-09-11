@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T02:43:15Z
+updated: 2026-09-11T03:56:46Z
 ---
 
 # library
@@ -583,8 +583,9 @@ scan could be located. Source of the difference inequalities (theta(x) > c
 x^{3/7}) that Applegate-Lagarias II turns into certified exponents and
 krasikov_lagarias_2003 sharpens to x^0.84. Hook...
 
-[[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities/]]: Krasikov-Lagarias (2003): the x^0.84 density lower bound from systems of
-difference inequalities -- the strongest unconditional bound of its kind.
+[[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities/]]: Krasikov-Lagarias: the held 2002 preprint of the 2003 paper, with
+Theorems 6.1 and 2.2, Table 2 numerical data, and explicit reading
+limits for the printed LP definitions and consumer translations.
 
 [[library/lagarias_1985_generalizations/_index|lagarias_1985_generalizations/]]: Lagarias survey; original 1985 publication distinguished from the revised 1996 HTML text.
 

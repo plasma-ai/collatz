@@ -19,13 +19,21 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The gap this door closes: part (c)'s constants ride the k = 11 feasible point of
-the Krasikov-Lagarias linear program (lambda = 1.7922310, C_max = 98.4009647),
-which was computed numerically (attributed to D. Applegate in
-[[library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-paper]]) with no stated exact-arithmetic verification of feasibility. The claim
-honestly consumes the pair at numeric-LP grade; the flag rides the statement
-itself.
+The gap this door addresses is exact support for part (c)'s numerical LP
+input: [[library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Table 2's k = 11 data]],
+lambda = 1.7922310 and C_max = 98.4009647, attributed to D. Applegate in
+the held arXiv:math/0205002v1 preprint (printed/file page 16). The table
+entries are claims checked, but supply no exact feasible-vector or
+rounding-error certificate. The claim consumes them at numeric-LP grade;
+this source extraction does not remove that qualification.
+
+The [[library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Theorem 2.2 extraction]]
+records the program's direct residue-class domain and the conflicting
+printed auxiliary indices on pages 4-5. Its definition coverage is
+partial. Before an exact certificate could support this import, the
+program specification and its correspondence with the invoked theorem
+would need to be reconciled; no reconciliation, certificate or consumer
+bridge is established by the source extraction. The door remains open.
 
 The route: feasibility of a linear program is a finite certificate --
 a single rational feasible point checked against finitely many linear

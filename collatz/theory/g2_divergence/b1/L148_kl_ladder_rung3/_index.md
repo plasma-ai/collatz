@@ -100,13 +100,14 @@ the J = 1 truncated frontier ~0.582833; window tail ~4.1e-4 (J saturation:
 deeper blocks buy almost nothing at k = 3, unlike at k = 2 -- the lift budget
 lives in residue depth, not window depth); delta lag ~1.2e-3; and the dominant
 term, advanced-term truncation ~0.0268, up to the untruncated k = 3 supremum
-~0.611262. That last value equals gamma_3 = 0.6112620 of Krasikov-Lagarias 2003
-(Bounds for the 3x+1 problem using difference inequalities, Acta Arith. 109;
-arXiv collatz/0205002, Table 2; [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic
-shelf's held Krasikov-Lagarias 2003 card grounds this frontier comparison --
-consistency-only, not a proof dependency]]) to all six printed decimals, and the
-same identity holds at k = 2 (0.4365884 vs gamma_2 = 0.4365880) -- see the open
-door
+~0.611262. For comparison, [[library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias Table 2]]
+(held arXiv:math/0205002v1, printed/file page 16) reports gamma_3 =
+0.6112620. The reported values are consistent at the displayed six-place
+precision; at k = 2 the comparison is 0.4365884 versus the printed gamma_2
+entry 0.4365880. These are comparisons with claims-checked numerical data,
+not exact supremum identities or proof dependencies. Source LP feasibility
+and optimality are not verified by that reading; an identity remains a
+separate mathematical obligation. See the open door
 [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/untruncated_advance/_index|untruncated_advance]]
 for the identity conjecture and why the monotone induction cannot consume the
 advanced term. The min-over-lifts penalty is ~zero at spectrum level: the ENTIRE

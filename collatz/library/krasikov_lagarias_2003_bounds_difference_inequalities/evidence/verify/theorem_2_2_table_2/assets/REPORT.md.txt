@@ -1,0 +1,358 @@
+# Focused source-statement fidelity review
+
+**Scoped decision: PASS.** The four frozen source pages and the commissioned
+source-facing consumer passages preserve the held primary's statements and
+numerical strings while explicitly separating contextual readings, consumer
+translations, and unverified material. No fidelity defect was found in that
+scope. This decision awards no tier and certifies no source proof, consumer
+proof or deduction, feasible point, numerical calculation, optimality, or
+supremum identity.
+
+## Subject, reviewer, and exact inputs
+
+Reviewer: the isolated P03R2 CLI Codex review session, node `main.lib_p03r2`.
+The accepted deployed configuration specifies `gpt-6-astra`, effort `max`, with
+no step effort override. This context neither authored nor collaborated on the
+subject and had no previous review or private author context for it.
+
+Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`.
+The complete commissioned inventory is retained as `INPUT_MANIFEST.json`:
+12766 bytes, SHA-256
+`8ae7820f866750bda25ff3c9e18cadfb175a17e297704d4c2cce10bd4168899d`.
+Its commissioned origin is `inputs/P03R2/INPUT_MANIFEST.json` beneath the
+library-buildout run root. `SOURCE_MAP.md` lists every repository path, whole-file
+identity, original inclusive excerpt range, and actual read coverage;
+`EXTRACTION_RECORD.json` additionally records modes, Git blob IDs, and actual
+extracted byte hashes. All four source pages, including their frontmatter and
+descriptive summaries, are included in the fidelity scope. Consumer coverage is confined to
+the specified changed source-use passages; the other permitted lines supply
+context only.
+
+The held primary is
+`collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf`,
+219192 bytes, SHA-256
+`e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2`.
+Only one-based PDF pages 1–6 and 15–17 were rendered and inspected, for source
+identity, statements, necessary definitions, named proof-location/dependency
+pointers, and printed numerical data. Whole-page images were displayed;
+proof-bearing passages on those images were not audited. Page 6 was used for
+the roadmap above Section 3, page 15 for the Theorem 2.2 proof heading and named
+dependencies, and page 17 for means, supremum notation and numerical-standing
+context. Other source pages and every other edition/reference/erratum remained
+unread.
+
+## Independence, operating checks, and exposure
+
+HEAD was confirmed equal to the full pin before any worktree operating contents
+were displayed. All commissioned repository files matched revision, mode, blob
+SHA-1, size and SHA-256. The live repository operating files matched their
+frozen Git bytes; all repository content displayed for the examination came
+from the review's own frozen extraction. Tracked Git status was clean at the
+preparation and WORK entry boundaries. No author worktree, handoff, plans,
+scratch, images, private comparison, messages, activity feed, prior report,
+sibling verdict, external source, credential file, or credential symlink target
+was read. No link from an operating or subject page was followed beyond the
+commissioned packet. No excluded-content exposure was observed.
+
+The separately commissioned `OPERATING_INPUTS.json` was 2379 bytes, SHA-256
+`5469fab6f22901dd33ba71924ae8ee4ae8c2cfe9d4410b590e6cfab0532c8182`.
+Every named deployed file was regular and matched its recorded identity before
+reading. The charter pin and saved initialization `values.pin` matched the
+subject pin and HEAD. The checked configuration records blind/sealed, local,
+no-sync/no-detached operation and zero depth/child/descendant caps. All three
+step headers have no agent, model or effort override. The accepted configuration
+and deployment identities are the evidence for these settings; operator startup
+argv and provider-side identity were not independently inspected. The forbidden
+`.codex/config.toml` was not opened.
+
+Own subscription checks returned `[]`, acting as `main.lib_p03r2`, at
+`2026-09-11T03:07:27Z`, `03:13:16Z`, and the WORK entry boundary `03:16:35Z`.
+All preceded mathematical subject reading. Operating policies, including the
+frozen holding-policy body, had been read before the first native table check.
+The empty table supports the subscription fact; it does not prove what was read.
+No inbox was opened or subscription changed. No Radio/email/other message was
+sent. No worker, subagent, child, detached process, delegation, node
+initialization/start/continue/retry, synchronization, or project edit was used.
+STOP checks used exists-or-symlink semantics and found no marker. Resource checks
+were positive; no extra authority was inferred from remaining headroom.
+At the WORK close boundary, `2026-09-11T03:27:47Z`, the own table again
+returned `[]`, HEAD and tracked cleanliness were unchanged, and the deployed
+operating, retained-input and inspected-image identities still matched.
+The COMMIT entry check at `2026-09-11T03:30:00Z` again found an empty own
+subscription table, the same input/deployment identities and a clean tracked
+worktree. Final keeper content was checked at the delivery paths before sealing.
+
+## Assumptions for this decision
+
+The pinned PDF is the sole primary authority for what the held source prints.
+The commissioned excerpts define the permitted consumer interface, not the
+contents or dependency structure of their unread proofs. Consumer numerical
+results and historical audit/reading assertions are compared only as attributed
+text. No corrected program, consumer target construction, or reported feasible
+point is assumed to be mathematically established by this review.
+
+## Comparisons and findings
+
+### 1. Held identity, edition, and locations
+
+The title-page image gives the authors Ilia Krasikov and Jeffrey C. Lagarias,
+the title *Bounds for the 3x+1 Problem using Difference Inequalities*, the
+arXiv identifier/version `math/0205002v1 [math.NT]`, and April 30, 2002.
+There is no visible printed page numeral on that page. Each other inspected
+file page carries the same printed numeral as its one-based file number.
+The source digest's location table matches the inspected blocks.
+
+Mechanical PDF metadata inspection confirms 21 file pages, producer GPL
+Ghostscript 10.01.2 and November 26, 2024 creation/modification dates. Those
+properties are correctly distinguished from the mathematical version and from
+an original arXiv byte identity. The journal citation *Acta Arithmetica* 109
+(2003), 237–258 is explicitly inherited bibliographic information: this packet
+does not verify it, compare that edition, or import its pagination/corrections.
+No claim of having inspected the journal is made by the reviewed pages.
+
+Locations: source `_index.md` 36–77, 81–86; all result-page source citations;
+PDF 1 and object metadata. The complete passage mapping is in `SOURCE_MAP.md`.
+
+### 2. Theorem 6.1: target coverage and asymptotic threshold
+
+The primary theorem on page 16 counts positive integer starting values
+`1 <= n <= x` reaching each positive target `a` not divisible by 3, and prints
+`pi_a(x) >= x^0.84` for sufficiently large `x >= x_0(a)`. Its target hypothesis
+contains neither parity nor cycle exclusion. The shortcut map on page 1 is
+`n/2` for even `n`, `(3n+1)/2` for odd `n`. The extraction preserves those
+conventions, including even targets and cycle targets, and does not replace the
+unspecified target-dependent threshold with an explicit or uniform one.
+
+The immediate proof paragraph names Theorem 2.2 and a computer-found positive
+feasible solution at `k = 11`, `lambda = 1.7922310`. These pointers match the
+source page. Their mathematical sufficiency, including any extension from the
+direct Theorem 2.2 domain to Theorem 6.1's target domain, was not examined.
+Theorem 6.1's literal statement is the evidence for its stated target coverage.
+
+Locations: `theorem_6_1.md` 23–60; source digest 88–91; the selected L83 citation
+passages; PDF 1 and 16, Theorem 6.1 and the following proof paragraph.
+
+### 3. Theorem 2.2: quantifiers, conventions, and literal conflicts
+
+The printed conditional statement on page 5 has `1 <= lambda <= 2`, a feasible
+solution of `LNT_k(lambda)` with principal variables indexed by `[3^k]`, and
+conclusion `phi_k^m(y) >= Delta_1 c_k^m lambda^y` for every indexed `m` and all
+`y >= 0`, with `Delta_1 = 1/(4 max c_k^m)`. The extraction preserves both
+parameter endpoints, `y = 0`, the actual maximum in the denominator, and
+feasibility rather than optimality. The contextual `k >= 2` comes from the
+system's introduction and Proposition 2.1; the page correctly says it is not
+an extra quantifier literally printed in the theorem sentence.
+
+Page 3 defines `[3^k]` by `m == 2 (mod 3)`. It first discusses phi functions
+for nonzero classes modulo 3 and excludes targets in any cycle. The direct
+Theorem 2.2 index set is narrower than all nonzero classes. The positive-integer
+interpretation of the starting values in `pi*_a`, whose display omits
+`1 <= n`, is explicitly identified as a convention in the extraction. Its
+path restriction runs through every `0 <= i <= j`, rather than just endpoints.
+
+The strongest fidelity attack was silent correction of the source's indices.
+It failed: the following mismatches are displayed and labeled rather than
+concealed.
+
+- The phi display on PDF 3 prints modulus `3^j`; its neighboring prose uses
+  `3^k`. `theorem_2_2.md` 76–88 labels its `3^k` formula contextual and records
+  the printed `j` explicitly.
+- Equation (2.1) prints `phi_k^m(y) = phi_k^(2m)(y-1)` for `m == 1 (mod 3)`.
+  The extraction 90–99 records it as a source relation, explicitly refuses to
+  extend the functions to negative arguments, and records the following
+  source prose's `y == 2 (mod 3)` against the `m` restriction in (2.2).
+- The literal L4 block on PDF 4 says `m in [3^k]` and uses shifts `3^k` and
+  `2*3^k` in (2.13)–(2.14). Page 5's auxiliary-variable domain is `[3^(k-1)]`,
+  with shifts `3^(k-1)` and `2*3^(k-1)` in (2.15). The extraction 145–168
+  retains both forms and explicitly labels the three-lift version a contextual
+  reconstruction. It also correctly notes the page-5 D labels versus page-4 L
+  labels.
+
+The corrected intended program is not settled by this review. Neither the phi
+index replacement nor the reconstructed L4 block is accepted here as an
+authoritatively reconciled specification. This unresolved source reading is
+visible in both the source and consumer pages, as the decision question requires.
+
+### 4. Difference equations, LP variables, and qualifications
+
+The literal formulas in `theorem_2_2.md` 103–181 match PDF 3–5: all three
+residue cases, function/LP inequality directions, shifts in the arguments and
+lambda exponents, lower-level indices, three-lift minimum (2.6), objective
+(2.7), principal bounds (L0), and (2.9)–(2.15), with the explicitly preserved L4
+conflict. The definition of advanced (`beta >= 0`) and retarded (`beta < 0`)
+matches page 4. Positivity, monotonicity and minimization are correctly named
+as source properties; the primary prints P1 for `y > 0`, P2/P3 for `y >= 0`.
+The extraction's shorthand naming of positivity does not replace the separately
+transcribed Theorem 2.2 endpoint `y >= 0`.
+
+Page 5's claims about no auxiliary lower bounds, choosing auxiliary minima with
+the same principal variables, and normalization of the principal minimum are
+reported as source assertions. The extraction does not require an input solution
+to be optimal or its auxiliary coordinates already maximal. It distinguishes
+the actual principal maximum from the objective upper bound. None of these
+source assertions or the difference inequalities was proved in this review.
+
+The Theorem 2.2 proof heading and named Theorems 3.2, 4.1, 5.1 occur on page 15;
+the roadmap spans pages 5–6. The source pages correctly treat them as pointers,
+not extra whole-statement extractions or verified proofs.
+
+### 5. Table 2: literal data, attribution, means, and supremum notation
+
+The caption on page 16 is “NLP Lower Bounds: No truncation of advanced terms”.
+All requested entries match the image. The `k = 11` row is:
+
+| gamma_k | lambda_k | C_k^max | bar_c_(k,k) | bar_c_(k-1,k) | Difference of means |
+| --- | --- | --- | --- | --- | --- |
+| 0.8417560 | 1.7922310 | 98.4009647 | 7.1552344 | 6.7695583 | 0.3856761 |
+
+For `k = 2,...,11`, the printed gamma strings are respectively
+`0.4365880`, `0.6112620`, `0.6891080`, `0.7335790`, `0.7608180`, `0.7825670`,
+`0.8031960`, `0.8168300`, `0.8295450`, `0.8417560`.
+The prose attributes values through `k = 9` to reference [2], named
+Applegate–Lagarias (1995) in the page-2 introduction, and new `k = 10,11`
+computations to D. Applegate. That reference was not opened.
+
+The means in `table_2.md` 61–68 match the displays across pages 16–17:
+`(1/3^(k-1)) sum_{m in [3^k]} c_k^m` and
+`(1/3^(k-2)) sum_{m in [3^(k-1)]} bar_c_(k-1)^m`.
+The last column's label is their difference. No means or differences were
+recalculated. Page 2 gives `gamma = log_2 lambda`; page 17 defines `lambda_k`
+as the supremum of parameters admitting a feasible solution. The table gives
+finite numerical strings, without rounding/error bounds or the full feasible
+coordinates. The extraction does not turn its column heading into a certified
+exact supremum or attainment claim, nor the printed gamma into an exact
+logarithm of the finite printed lambda.
+
+### 6. Consumer source-use passages and coverage claims
+
+L83's selected passages identify the same preprint and source locations, carry
+the printed-index qualifications, and identify the direct Theorem 2.2 target as
+non-cycle and `2 mod 3`. The `x = 2^y a` substitution and coefficient weakening
+are labeled consumer translations with feasibility retained. The source pages
+and L83 distinguish the separate general-residue bridge. The permitted context
+says the constructed application target is `2 mod 3`; this review checks that
+attribution and domain language only. It does not establish that construction,
+cycle exclusion, predecessor inclusion, or the consumer implication.
+
+The L83 and certification-door strings `1.7922310`, `98.4009647`, and the
+reported gamma `0.8417560` match Table 2. L83 explicitly defines its own exponent
+using the logarithm of the reported lambda and disclaims an exact printed-gamma
+identity or rounding certificate. The certification door accurately identifies
+both exact feasible-point support and reconciliation of the invoked program
+as open requirements. The extraction provides no coordinates or certificate.
+
+L148's `0.611262`/`0.6112620` comparison agrees as displayed to six decimal
+places. Its stated `k = 2` comparison is consumer `0.4365884` versus source
+`0.4365880`. L149 explicitly reports consumer `0.689109` versus source
+`0.6891080` and the sixth-decimal difference. Those descriptions match the
+permitted text and image. No consumer number was recalculated. The passages
+call these numerical comparisons, not established supremum identities, and
+leave source feasibility and optimality unverified. The longer gamma sequence
+and Applegate attribution also match the primary. Consumer trend calculations,
+effectivity, novelty, and the stated fence remain outside the verdict, including
+where a source citation shares a line with that contextual prose.
+
+Source-page descriptions that L148/L149 use numbers for consistency, and that
+L83 retains numerical-LP qualifications, agree with the permitted consumer
+passages. This is textual source-use fidelity, not a census of dependencies in
+unread consumer proofs.
+
+### 7. Reading status and inherited standing
+
+No finding relies on a page saying “claims checked” or on an earlier audit.
+The actual primary images and permitted source-use text were compared. The
+source digest distinguishes checked statements/data, partially covered program
+definitions, proof/dependency pointers, unverified feasibility, and unread
+editions/pages. The older L83 audit mentions remain explicitly about the earlier
+import and disclaim independent acceptance of these new pages or reconciliation
+of the conflicts. Those historical assertions were not independently verified;
+no prior report or live dependency-standing ledger was read. This focused
+review neither confirms nor changes any inherited tier or claim standing.
+
+## Coverage, unresolved readings, and limits of the PASS
+
+`SOURCE_MAP.md` supplies the complete clause-group comparison map, including
+descriptive summaries, literal formulas, numerical columns, source-facing uses,
+and every commissioned consumer range. No required source-facing comparison is
+left pending. No essential additional input was needed to decide the fidelity
+of the distinctions actually made on these pages.
+
+The following matters remain unresolved and receive no mathematical warrant:
+the intended phi modulus and fully reconciled L4 specification; extension of
+(2.1) to otherwise undefined arguments; a general-target residue-class bridge;
+source and consumer proof validity; exact feasibility/optimality, decimal error
+bounds, or supremum identities; the journal bibliographic record/edition and
+any erratum; and inherited audit or reading-history assertions. The packet
+openly identifies these limits. PASS concerns that faithful separation, not a
+resolution of those questions.
+
+The neutral verification standard's focused-review contract and its Fractal
+adapter were checked: exact subject and independence facts, permitted and actual
+reads, attacks, witnesses, explicit assumptions, findings, limits, and
+reconstruction are provided. A whole-claim checklist, current dependency-tier
+judgment, structurally different mathematical computation, and independent tier
+award are inapplicable to this commission. There was no LP solve, vector search,
+threshold/logarithm computation, claim-evidence execution, Lean work,
+mathematical experiment, consumer proof rederivation, or external research.
+
+## Retained evidence and reproduction
+
+The `inputs/` tree retains every allowed full file and exact excerpt, including
+the immutable PDF, even if the historical Git object is unavailable. Excluded
+consumer content is not retained. Whole-file consumer hashes remain provenance.
+From an ordinary clone containing the frozen commit:
+
+```sh
+python3 reconstruct_inputs.py /path/to/clone /new/extraction/directory
+```
+
+The adjacent manifest is checked against its commissioned hash. All file and
+excerpt identities are checked before writing; disjoint ranges remain separate.
+The script was executed and reproduced the original extraction record exactly:
+SHA-256 `024f64d121d996502f431b3c4131919070992bb2bd3f1a762fb2c8d5ef4e2c26`.
+This is an identity check, not a mathematical computation.
+
+`primary_images/` retains the nine independently generated and inspected PNGs,
+their page/byte/hash record, and primary-object metadata. Poppler `pdftoppm`
+26.07.0 rendered each allowed page separately at 140 dpi. To regenerate only
+those pages, with Poppler installed, run beside the retained `inputs/` tree:
+
+```sh
+python3 render_primary.py /new/render/directory
+```
+
+The retained renderer was executed and reproduced all nine inspected PNG hashes.
+Image bytes can vary across renderer versions; the immutable PDF identity and
+page restrictions remain authoritative. `pdftotext -layout` also generated
+separate aids for the nine allowed pages in private scratch, but those text
+bodies were not displayed or used as the comparison authority. Visual comparison
+is required to reproduce this review; renderer success alone proves no fidelity.
+
+## Private delivery and closure
+
+This is the completed private filesystem delivery of the scoped examination.
+The report, source map, immutable permitted inputs, inspected images and both
+reproduction scripts form the keeper package. Final checks confirmed their
+recorded identities, the frozen HEAD, unchanged deployed operating identities,
+clean tracked worktree and empty own subscription table. All required checks
+are mechanical identity/coverage checks; the fidelity decision and its limits
+are given above.
+
+All owned extraction and rendering jobs completed successfully; no background
+job or writer remains. Residual private files consist of the review's original
+frozen extraction/excerpts, accepted-manifest copies, operating/identity and
+subscription check records, unused per-page text aids, initial renders, renderer
+reproduction output, and the own continuation/closeout records. They are not
+needed to reconstruct the verdict: the permitted inputs, inspected images and
+reproduction scripts are all retained here. The handoff's residual inventory
+records their paths and identities without making them mathematical premises.
+No original or retained input was repaired or deleted.
+
+`handoff.ready.json` is the completion indicator. It is published atomically only
+after all keeper bytes are frozen, lists each final relative path, size and
+SHA-256, and records owned-job closure and residual files. Native lifecycle
+finish follows publication and manifest verification; no report or keeper bytes
+are changed afterward. Root owns later faithful retention and integration.
+The canonical evidence home remains untouched; no project Git commit, push,
+merge, hook, repository gate, or station validator was run. No post-pin subject
+bytes are covered by this decision.
