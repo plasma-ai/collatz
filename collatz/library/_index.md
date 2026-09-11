@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T07:02:21Z
+updated: 2026-09-11T08:00:23Z
 ---
 
 # library
@@ -964,8 +964,8 @@ is irrational for non-zero rationals q = q_1/q_2 and z with |q| > 1
 and log|q_2|/log|q_1| < (3 - sqrt 5)/2, with a measure, through
 explicit integer forms B_n T_q(z) - A_n.
 
-[[library/zudilin_2007_three_halves_power_bound/_index|zudilin_2007_three_halves_power_bound/]]: Zudilin (2007): the lower bound ||(3/2)^k|| >= 0.5803^k for all large k --
-the state of the art on how close powers of 3/2 sit to integers.
+[[library/zudilin_2007_three_halves_power_bound/_index|zudilin_2007_three_halves_power_bound/]]: Zudilin (2007): an effective exponential lower bound for the distance
+of powers of 3/2 to integers, used as a historical published specimen.
 
 ***
 

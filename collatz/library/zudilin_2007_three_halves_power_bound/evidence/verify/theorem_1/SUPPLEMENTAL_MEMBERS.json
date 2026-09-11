@@ -1,0 +1,90 @@
+{
+  "format_version": 1,
+  "archive": "supplemental_git_objects.tar.gz",
+  "archive_bytes": 38807,
+  "archive_sha256": "f9d337cbf42a6f8e3cd5ceb185a807e00d2d4c9c241d49ecf149a5b3c9d32f6e",
+  "standing": "Separate root custody supplements for three excerpt-only inputs, not original reviewer delivery or expanded review.",
+  "format": {
+    "tar": "USTAR",
+    "gzip": {
+      "mtime": 0,
+      "filename": "",
+      "compresslevel": 9
+    },
+    "member_order": "ASCII/Unicode-codepoint sorted relative POSIX member names",
+    "member_types": "regular files only; no directories, symlinks, hardlinks, devices or PAX headers",
+    "uid": 0,
+    "gid": 0,
+    "uname": "",
+    "gname": "",
+    "mtime": 0,
+    "path_constraints": "No absolute path, NUL, empty/dot/dotdot component or duplicate; member path must equal enumerated relative path; source and every parent beneath declared root must be regular-file/directory, not symlink",
+    "original_modes": "0444",
+    "supplemental_modes": "0644 (from original Git100644)"
+  },
+  "member_count": 3,
+  "member_bytes": 102889,
+  "members": [
+    {
+      "name": "collatz/library/_index.md",
+      "bytes": 72281,
+      "sha256": "1c85d79ec14c881b0dcf63cd354b224fc831c6927997848812ac3541a0eff7d6",
+      "git_blob_sha1": "b9d8023d7e055469d8de56b1837bd27a25977e58",
+      "git_mode": "100644",
+      "mode": "0644",
+      "revision": "8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28",
+      "original_delivery": "not delivered as a whole file; original limited excerpts are in original_return.tar.gz",
+      "reading_limit": "Opaque source identity supplement only; original reviewer reading boundaries remain unchanged",
+      "allowed_excerpt_identity": [
+        {
+          "first_line": 971,
+          "last_line": 1014,
+          "inclusive": true,
+          "bytes": 2602,
+          "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+          "selector": "Only content after the exact *** body separator on actual line970; no frontmatter, generated navigation or bibliography context outside this body."
+        }
+      ]
+    },
+    {
+      "name": "collatz/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md",
+      "bytes": 23926,
+      "sha256": "19b0896f4524eb8c49fe23aaa772e16f81a0442ed76513eb0660d3fd9b345bde",
+      "git_blob_sha1": "49cfea03ed4d4e7a11c9fd0b53d77b8058056f19",
+      "git_mode": "100644",
+      "mode": "0644",
+      "revision": "8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28",
+      "original_delivery": "not delivered as a whole file; original limited excerpts are in original_return.tar.gz",
+      "reading_limit": "Opaque source identity supplement only; original reviewer reading boundaries remain unchanged",
+      "allowed_excerpt_identity": [
+        {
+          "first_line": 327,
+          "last_line": 331,
+          "bytes": 474,
+          "sha256": "8be427e6b832e870dc05ba02dd0b809ea94077fa036d8f7f9193f767ce8873e3",
+          "inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "collatz/theory/g0_cycles/L229_w92_window/obstruction_map.md",
+      "bytes": 6682,
+      "sha256": "c5253ebfb9fb395b0c684c2bde2a35ea34cb4eab323141bc33211396bf4855d3",
+      "git_blob_sha1": "9115032dbebefb2e4b2c0f74f35c0097f6adec23",
+      "git_mode": "100644",
+      "mode": "0644",
+      "revision": "8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28",
+      "original_delivery": "not delivered as a whole file; original limited excerpts are in original_return.tar.gz",
+      "reading_limit": "Opaque source identity supplement only; original reviewer reading boundaries remain unchanged",
+      "allowed_excerpt_identity": [
+        {
+          "first_line": 58,
+          "last_line": 60,
+          "bytes": 438,
+          "sha256": "2ba4a3429d2831ec9ce4d01158de4772d282c4e647681f93c98b8be516e2db1b",
+          "inclusive": true
+        }
+      ]
+    }
+  ]
+}

@@ -327,7 +327,8 @@ Over the 5927 indices `74 ≤ N ≤ 6000`, exact integers throughout:
 - **No generic-frontier claim.** Restricted to generic schedules the schema is
   empty, so it implies no distance-to-integer bound and improves no published
   row (Mahler's Z-number count; Flatto–Lagarias–Pollington's 1/3 corridor;
-  the Habsieger/Zudilin `‖(3/2)^k‖` floors).
+  the Habsieger/[[library/zudilin_2007_three_halves_power_bound/theorem_1|Zudilin 2007]] `‖(3/2)^k‖` floors). The Zudilin link identifies the historical source
+  statement, author-checked only; independent source fidelity is pending.
 - **No height or p-adic Liouville instrument.** For a hypothetical realization
   the integer `I_N = m_0 P_N + C_N = Q_N m_N` is divisible by exactly `2^{H_N}`,
   so the Liouville pinch would need `m_0 + S_N < Q_N/P_N ≍ (N+2)^{-2}`. It fails
