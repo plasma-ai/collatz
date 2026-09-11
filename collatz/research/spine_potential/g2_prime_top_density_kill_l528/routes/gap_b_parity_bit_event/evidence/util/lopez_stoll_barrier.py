@@ -4,9 +4,20 @@
 Statement checked here (see the route's (T15) for the prose):
 
   Real conjugacy series.  For a binary word v with 1-positions d_0 < d_1 < ...,
-  Phi_R(v) := -sum_i 2^{d_i}/3^{i+1}, computed on prefixes by the
-  Halbeisen-Hungerbuehler recursion phi(u0)=phi(u), phi(u1)=3phi(u)+2^{l(u)},
-  Phi_R(u) = -phi(u)/3^{h(u)}.  The pseudo-trajectory of x in R along v iterates
+  Phi_R(v) := -sum_i 2^{d_i}/3^{i+1}. For finite prefixes u, the
+  counting function uses Halbeisen--Hungerbuehler (1997), display (2),
+  held author-copy p. 2 (PDF page 2), with definitions on pp. 1-3:
+  phi({}) = 0, phi(u0)=phi(u), phi(u1)=3phi(u)+2^{l(u)}.
+  Here l(u) is length, h(u) is number of ones (source n(u)),
+  and the source's s_1 is the first bit, at zero-based position 0.
+  Phi_R(u) = -phi(u)/3^{h(u)} is the normalization used here.
+  Its finite-sum identity reindexes source (3); Phi_R is not a
+  definition printed in the inspected source packet.
+  Canonical record (repository-relative):
+  collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md
+  Source standing: claims checked for this definition packet only;
+  no source proof verification or coverage of this program's other claims.
+  The pseudo-trajectory of x in R along v iterates
   T_1(x)=(3x+1)/2, T_0(x)=x/2 by the letters of v, ignoring parity.
 
   (T15-REF)  López--Stoll's displayed Result 1 -- "v aperiodic and
@@ -55,7 +66,7 @@ class MutationFired(Exception):
     """Raised when a red mutation correctly breaks the checked statement."""
 
 
-# --------------------------------------------------------------- paper's phi
+# Halbeisen--Hungerbuehler (1997), (2): finite-word phi; see canonical record above.
 def phi(word: list[int]) -> int:
     val = 0
     for i, b in enumerate(word):

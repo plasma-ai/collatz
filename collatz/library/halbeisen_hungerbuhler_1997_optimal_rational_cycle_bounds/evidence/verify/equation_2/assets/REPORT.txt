@@ -1,0 +1,118 @@
+# Halbeisen–Hungerbühler finite-definition fidelity review
+
+**Decision: PASS, limited to the commissioned finite-definition and source-notation question.** No concrete misstatement, missing finite condition, order/index error, incorrect packet locator, or unlabeled consumer normalization was found in the assessed clauses. The source-fidelity refutation attempt was **refutation-failed** within this scope. This report awards no independent tier and accepts no source proof, cycle result, program correctness claim, or Collatz application.
+
+The source-location map is partial. The global convention for N, exact journal-page correspondence, bibliographic venue/date/catalog provenance, and independent physical page count remain unverified as detailed below. This PASS does not certify those unresolved metadata or convention questions. This is the completed private examination. Its final delivered file identities are carried by `handoff.ready.json`.
+
+## Subject and exact inputs
+
+Reviewer: the isolated CLI Codex / gpt-6-astra context assigned to `main.lib_b045_halbeisen_r2`, assignment `B045_HALBEISEN_R2`, commission `collatz-library-readiness-20260909`. This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
+
+Frozen subject: `6ccffb3482075ce488dab948864c57a68239832c`.
+Tree: `804471e71c43b4ee7b2ea06044af8f90eaf63520`.
+Exact input manifest: `INPUT_MANIFEST.json`, SHA-256 `64c6b13f8aec53b6e1b45c64c17314aa366d9819299ab4a51ab8ea50afc3e7dc`.
+
+The following labels identify exact frozen paths, not linked targets newly inspected:
+
+- **D:** `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`, all lines 1–100.
+- **E:** `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`, all lines 1–165.
+- **P:** the same folder's `halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`, 216615 bytes, SHA-256 `73b79d1fb89c6a766807dbefca40964757d8f06e0e068831fb6499eceb67e553`. Only one-based PDF pages 1–3 were rendered and read.
+- **C:** `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`, only inclusive lines **1–21** and **69–79**, in separately labeled byte-exact files.
+
+`SOURCE_MAP.md` records whole-file identities, actual excerpt hashes, image identities, source positions, all operating reads, and reconstruction instructions. `keeper_inputs/` retains exactly the permitted full inputs and labeled excerpts. Whole-file identity processing of C grants no reading of its omitted lines.
+
+## Eligibility, isolation, and assumptions
+
+This reviewer neither authored nor collaborated on the frozen subject and had not previously built on it. The basis is the context actually available to this reviewer: the commission and harness rules, permitted manifests/operating guidance, the frozen extraction, and this examination's own records. No private author explanation, plan, handoff, page image, earlier report, sibling verdict, or prior comparison was supplied or read. The reviewer created the three page images independently.
+
+Before worktree operating reads, HEAD and its tree matched the full pin. The required input-manifest hash, all eleven Git input identities, and all ten enumerated deployed operating identities matched before semantic reading. The charter's column-zero pin and template pin matched. The deployed template source is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`.
+
+The accepted node configuration matched Codex / gpt-6-astra at `max`, one iteration, no retries or child capacity, `blind:true`, `sealed:true`, `local:true`, `sync:false`, `detached:false`, and **`backstop:false`**. No deployed step overrides agent, provider, model, effort, or detachment. The WORK file specifies 45 minutes; the tighter current timeout reported by the native clock was respected. No configuration was changed.
+
+Own subscription checks at the first native boundary after startup, PREPARE return, WORK entry, WORK return, and COMMIT entry returned empty tables with the correct acting-node watermark. Empty wiring supports isolation; the actual-access inventory below establishes what this reviewer consumed. STOP was absent under exists-or-symlink checks at natural boundaries. No inbox, feed, activity table, unsealing, subscription mutation, message, external research, synchronization, merge, other worktree, or delegation was used.
+
+The operator's pre-init source-base cleanliness and pre-start admission were not reconstructed from private records. The reviewer checked the allowed current identities and settings, not `.codex/config.toml`, credentials, unlisted deployment files, or provider billing. All permitted operating pages were read in PREPARE and remain in this review context. No general reading link was followed. No boundary defect or ungranted semantic exposure was detected.
+
+The comparison assumes only the commissioned ordinary interpretation of finite binary words, composition notation, finite indices, and arithmetic/empty-sum conventions. It does not settle the source's global N convention or supply closure from an adjacent proof.
+
+## Independent restatement of the assessed packet
+
+The source specifies binary-word sets by length and number of ones, writes their unions using its symbol N, and assigns a recursive counting function: the empty-brace base is zero, appending zero preserves the value, and appending one gives three times the preceding value plus two to the preceding length. It separately displays a one-based finite sum whose summand uses the current bit, the number of ones strictly to its right, and the bit's position minus one.
+
+The real maps are x/2 and (3x+1)/2. For the parity-selected recurrence, the starting domain is rationals with odd denominator in lowest terms, with parity determined by the numerator. For a prescribed word, the source separately defines an affine map on real inputs by composing the letter maps with the first letter acting first. The affine map phi_s and counting function varphi are different objects.
+
+The consumer excerpts rename the length and one-count, use zero-based bit positions, and explicitly define their own normalization Phi_R = -varphi/3^(one-count). The finite sum over one-positions is labeled as a reindexing and normalization, not a formula quoted as Phi_R from the source. This is a comparison of finite definitions and notation; no assertion about infinite words follows from it here.
+
+## Clause comparisons and attacks
+
+All page numbers below are independently confirmed printed author-copy labels and equal one-based PDF page numbers. Image filenames refer to the delivered reviewer renderings. Each row states the actual comparison and its limit.
+
+| Check | Frozen clauses and primary location | Finding and comparison limit |
+| --- | --- | --- |
+| Title and authors | D 29–35, 50–55; E 14–22; P1 title/byline, `images/page-01.png` | The printed title and Lorenz Halbeisen / Norbert Hungerbühler match. The literal PDF hash and byte count match. Venue/year/journal/catalog provenance and a fresh physical page count are not certified; see unresolved map below. |
+| Definition label and local locator | D 37–46; E 18–22, 153–157; P2 Section 2 and bottom display (2), `images/page-02.png` | Section heading “Auxiliary results,” display (2), and author-copy/PDF page 2 are correct. There is no separate numbered Definition heading at this introduction. The local page labels 1, 2, 3 are visible in the reviewer images; zero-based PDF indices 0, 1, 2 are the labeled index conversion. |
+| Finite literal sets | E 31–37; P2 opening Section 2 | S_(l,n) consists of 0–1 sequences of length l with exactly n ones. The displayed union for S_l runs n=0 through l; S uses l in N. No positive-only or nonempty-only replacement is silently imposed. |
+| Length, one-count, and concatenation | E 39–43; P3 top line and paragraph immediately below (4), `images/page-03.png` | l(s) is the source's length; n(s) is the number of ones; s followed by barred s is concatenation. Thus the literal s0/s1 notation appends on the right, with l(s) measured before the append. No decomposition theorem is needed for this notation comparison. |
+| All recursion clauses | E 45–62; C 8–12, 69–75; P2 display (2) and P3 first line | Empty braces map to 0; varphi(s0)=varphi(s); varphi(s1)=3 varphi(s)+2^l(s). The continuation says s is arbitrary in S. All three clauses and the pre-append exponent are retained. |
+| Empty word and N ambiguity | E 57–62; P2–3 definition packet and full permitted page context | The displayed empty braces supply the base case. None of the three read pages separately fixes whether the global N includes zero. E preserves both the source's S→N notation and explicit base case and discloses that ambiguity. It does not resolve global domain/codomain closure by appealing to a proof. |
+| Explicit finite expression (3) | E 64–77; P3 top display (3) | The bounds j=1 to l(s), coefficient s_j, exponent s_(j+1)+…+s_l(s) on 3, and exponent j−1 on 2 all match. The “see also [6]” pointer is present. This is transcription/notation fidelity, not proof of equivalence with the recursion or assessment of [6]. |
+| Endpoint and empty-sum conventions | E 72–75, 136–147; P3 display (3) | First-letter position gives exponent 0 on 2; the suffix is strictly to the right. Empty suffix and outer sums are explicitly identified as conventions used in the transcription. They are not falsely described as a separate printed source clause. No arbitrary-word experiment was run. |
+| Real maps and rational parity | E 81–90; C 20–21; P1 Section 1, first paragraph and (1) | Both affine formulas and their real x domain match. The source's odd reduced denominator and numerator parity, rational starting domain, and even/odd branch choices in (1) are accurately summarized. This supplies no parity selector on arbitrary real inputs. |
+| Prescribed-letter composition | E 92–105; C 20–21; P2 Section 2 opening affine definition | The literal composition is g_(s_l)∘…∘g_(s_2)∘g_(s_1), on R→R. E correctly says s_1 acts first for a nonempty word, separately from (1). C's T_0,T_1 formulas use that real-letter convention. No empty-composition extension or pseudo-cycle equivalence is asserted by this review. |
+| Distinct symbols | E 103–105; source P2–3 | Source phi_s denotes the affine function; varphi denotes the count. E separates them and expressly excludes the Lemma 2 formula. C's identifier `phi` is explicitly mapped to the count, not to phi_s. |
+| Literal finite consumer correspondence | E 109–126; C 8–12 and 69–75 | The table's source s_j ↔ `word[j-1]` matches one-based versus zero-based notation. `val = 0`, `enumerate(word)`, and the one-branch text `3 * val + (1 << i)` match the base, prefix-length index, and update for a finite binary word. Source n(u) ↔ h(u)/`sum(word)` is a finite binary one-count identification. This is not an execution, loop-invariant proof, input-validation audit, or all-Python-input correctness ruling. |
+| Attribution and standing boundary | D 57–76; E 24–27, 151–165; C 8–19, 69 | The attributed recursion is actually printed at the named primary location. The clauses identify definition-only reading and exclude source proofs and other program claims. The review does not infer acceptance from the claimed read status or independently certify the author's prior inspection history. No originality or priority claim is made by D 65–66. |
+| Consumer normalization label | D 71–76; E 128–149; C 7–15, 78–79 | The minus sign and denominator 3^h are explicit consumer definitions. E labels them as such, and C says Phi_R is not printed in the inspected source packet. No Phi_R definition is printed on the three viewed pages. The literal `F(-phi(word), 3 ** sum(word))` agrees with the stated normalization tokens; the omitted definition/import of F is not inspected or needed for this notation comparison. |
+| Finite reindexing | E 136–147; C 6–15; source (3) | At a one-position d_i, the source index is j=d_i+1 and exactly h−1−i listed one-positions lie to its right. The retained finite expression is therefore the literal reindexing with 2^d_i and 3^(h−1−i); division by the consumer's 3^h yields the printed denominator 3^(i+1), with the outer minus sign. For h=0 both one-position sums are empty and the normalization is zero, including the empty word. This is only the explicitly authorized finite renaming/reindexing/arithmetic comparison. |
+| Catalog and excluded-result qualifications | D 78–100; E 76–77, 159–165 | D labels this section “Catalog context outside this extraction” and says the cycle, Lemma-9, and L411/L46/L526/L528/L580 uses receive no coverage. E excludes cycle bounds, Lemma 9, other uses, and [6]. Their separation from the finite-definition reading is explicit. No linked result or consumer was inspected or accepted, and the cycle synopsis itself receives no correctness verdict. |
+| Broader consumer framing | C 2–7, 20–21; D 74–76; E 147–149 | Program/real-conjugacy/infinite-word framing is visible in the permitted excerpt, with the source attribution narrowed to finite prefixes and the separate normalization labeled. No convergence, conjugacy, fixture, proof-leg, or application verdict is given. |
+
+The strongest attempted defect was an implicit repair or scope upgrade at the empty word: S and the codomain use N, while the base clause is zero. Inspection of all three allowed pages did not resolve the global convention. The extraction survives this attack because it reproduces the literal notation, preserves the explicit base, and discloses the ambiguity instead of choosing a new global convention. This finding does not establish well-definedness for an unstated global domain.
+
+The other principal attacks were reversal of append/composition order; shifting 2's exponent by one; counting the current one rather than only later ones in 3's exponent; losing the minus sign or first denominator 3 in Phi_R; conflating source phi_s with varphi; restricting the real compositions by rational parity; and treating a finite normalization or catalog hook as a source theorem. The exact rows above show why those attempted defects failed. These were literal comparisons and the expressly permitted finite endpoint/reindexing checks, with no arbitrary-word inputs, computation, or proof-derived warrant.
+
+## Actual access: four separate categories
+
+### 1. Assessed definitions, notation, and source-facing clauses
+
+D 1–100 and E 1–165 were read in full. Their finite source-facing clauses, attribution/coverage wording, and prescribed catalog boundary were assessed as itemized above. C was read only at inclusive 1–21 and 69–79, with both range labels retained. Its finite attribution, count definition, map notation, normalization, and index conversion were compared within those limits.
+
+P1: visible page label, title/byline, Section 1 real maps, rational domain/parity, and (1). P2: visible page label, Section 2 finite sets, real affine composition, and all clauses of (2). P3: visible page label, l(s), (3), and the concatenation/n(s) definitions adjacent to (4). Display (4) provided notation, with no decomposition-result verdict. The three own images were displayed at original resolution and semantically read; their identities and exact locators are in `SOURCE_MAP.md`.
+
+### 2. Other permitted primary context actually read
+
+- **P1:** the abstract's cycle/application claims; contextual text after (1), including the Lagarias [6] pointer; statements labeled (C), (A), (B), and (D); and reference pointers. These were read without accepting or judging their mathematical assertions or following references.
+- **P2:** statement (E), the article's stated aims/application discussion, the pseudo-cycle definition and its conditions, the denominator/parity argument, and Lemma 1. They receive no proof, result, or closure verdict and supply no warrant for this assessment.
+- **P3:** the displayed decomposition relation (4) beyond its assessed notation; Lemma 2's full visible statement and induction proof; the left-shift/orbit and M_(l,n) definitions; and the opening conditional discussion through display (5) at the page foot. None was accepted or used to infer a missing finite-definition assertion. The conditional discussion continues beyond the allowed page context; its continuation and conclusion remain unread and unresolved here.
+
+These are permitted same-page context reads, not contamination and not extra assessment coverage.
+
+### 3. Mechanical processing without semantic coverage
+
+Full Git bytes were obtained by selected-path archive and checked for mode, blob SHA-1, byte count, and SHA-256. Full C and holding-policy-index bytes existed only in memory for identity/excerpt extraction; excluded portions were never displayed or retained whole. The exact `splitlines(keepends=True)` / joined inclusive-range procedure and hashes are retained in the manifest, source map, and reconstruction helper.
+
+The complete PDF was read as bytes for identity and renderer input. Only pages 1–3 were requested for rendering. The three resulting PNGs were subsequently displayed, so none remains an unviewed generated image. No page 4–13 was rendered, displayed, OCR-processed, or text-extracted. No text extraction or OCR was performed on any page. No document-wide metadata inspection or independent page count was performed.
+
+Two own mechanical extractions matched all twelve retained full-file/excerpt outputs; authorized copies were placed in `keeper_inputs/`, and the three viewed images in `images/`. Those copies and hash checks do not add semantic coverage. No mathematical executable evidence was generated. Operating documents were read as operating context, as separately inventoried in the source map.
+
+### 4. Ungranted semantic exposure
+
+**None.** No excluded semantic content was consumed and no wiring or identity defect was detected. The allowed operating pages and their examples were not treated as new mathematical inputs; no links from them were followed.
+
+## Unresolved locations, omissions, and limits
+
+The title/authors and local author-copy labels 1–3 are confirmed. The exact journal-page mapping to 227–239 is **unverified**, with no inferred offset. The retained venue/year/catalog information is explicitly qualified in D 50–55 as source-record metadata; this closed examination does not independently authenticate it. The “13 pages” extent statements in D 29/53 and E 16 were read but were not independently counted: only the permitted three-page source context and full byte identity were used. This is an explicit unverified extent clause, not a claim that all thirteen pages were inspected. These provenance limits leave the finite-definition verdict limited rather than supplying additional bibliographic coverage.
+
+The global N convention remains unresolved in the allowed text; the extraction accurately states that limitation. No missing closure was obtained from Lemma 1, Lemma 2, or their arguments. Expression (3) was compared as a printed expression, not proved from (2). The formula (4), adjacent lemmas, cycle claims, and page-3 conditional continuation receive no result verdict. External [6], other editions, errata, and reference targets were not read.
+
+Historical assertions that an author previously inspected images or checked claims are not independently audited events here. This reviewer independently verifies the displayed finite clauses and their current locator/qualification wording. No inherited standing or L-ID/tier decision is included. No dependency-standing reading is applicable or authorized for this focused definition review.
+
+The omitted C context, the identity/implementation of F, input validation, list mutation behavior, fixtures, consumer execution, infinite series/conjugacy, program correctness, proof legs, evidence/Lean, applications, and novelty were not examined. No source proof or new mathematics was supplied. No source-page repair, canonical-home change, project Git commit, push, merge, hook bypass, repository gate, or station validator was performed.
+
+## Reconstructible delivery
+
+The package contains the exact manifest, a narrowly scoped mechanical reconstruction helper, the authorized full-file/excerpt keeper inputs, the reviewer's page images, this report, and the source map. It can be inspected without author-private context. `SOURCE_MAP.md` gives clone-relative identities and commands to reconstruct the inputs and re-render only pages 1–3. The helper was run against the pinned local Git object and its twelve outputs matched the initial extraction; a separate clean-clone run is not claimed.
+
+All owned commands and writers are synchronous and settled; no background job exists. Final closeout checked the report against the focused-report requirements in the frozen verification standard and its Fractal adapter: exact subject, eligibility/isolation, explicit assumptions, falsifiable literal comparisons, findings and limits, four separate access categories, and reconstructible keeper inputs. This is report validation, not self-grading or a mathematical tier audit.
+
+The final package contains twenty files: this report, the source map, exact input manifest, reconstruction helper, portable rendering record, twelve permitted full-file/excerpt inputs, and three viewed page images. Their content hashes and sizes are checked before freezing their filesystem write permissions. `handoff.ready.json` is published atomically and records that final file set and owned-job closure. Private scratch retains the two extraction copies, rendering copy, operating/access/checkpoint records, and own continuation; these residuals are not additional source evidence or additional delivered claims. The marker records their inventory. No background writer remains. The own-node lifecycle finish is issued only after the frozen package and marker have been checked. Canonical retention and integration belong to the operator; this delivery makes no repository commit.
