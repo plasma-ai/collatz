@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T06:13:10Z
+updated: 2026-09-11T07:02:21Z
 ---
 
 # library
@@ -515,8 +515,8 @@ groups. Read in arXiv:1204.2132v3; cited as tier-0 literature context on
 L526's odometer full-group boundary and Tarski-side leads, and consumed
 by no claim.
 
-[[library/kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder/]]: Kesten (1966): an interval has bounded remainder under rotation by xi
-exactly when its length lies in xi Z + Z.
+[[library/kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder/]]: Kesten (1966), Theorem 4: a nonempty proper half-open interval has bounded
+remainder exactly when its length lies in xi Z + Z.
 
 [[library/khinchin_continued_fractions/_index|khinchin_continued_fractions/]]: Khinchin, Continued Fractions, University of Chicago Press 1964 (Phoenix
 edition, translated from the third Russian edition of 1961): the

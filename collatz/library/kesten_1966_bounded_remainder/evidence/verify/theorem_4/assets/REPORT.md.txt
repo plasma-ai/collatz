@@ -1,0 +1,229 @@
+# Kesten Theorem 4: independent source-statement fidelity review
+
+## Subject, reviewer, and decision
+
+**PASS — scoped source-statement fidelity.** The attempts to refute the fidelity
+of the selected statement, definitions, conventions, attribution, locations,
+and explicit application limits found no concrete mismatch. Here
+**refutation-failed** concerns only that fidelity assertion. It is not a truth,
+proof, historical-verification, application, claim-standing, or tier verdict.
+
+Reviewer: the independent CLI Codex session for `main.lib_b044_kesten_r2`,
+assignment `B044_KESTEN_R2`, commission
+`collatz-library-readiness-20260909`.
+Frozen subject: `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
+
+The full source-page subjects are:
+
+- `collatz/library/kesten_1966_bounded_remainder/_index.md`, lines 1–89
+  (abbreviated **D** below).
+- `collatz/library/kesten_1966_bounded_remainder/theorem_4.md`, lines 1–123
+  (**T**).
+
+The only consumer is
+`collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` (**C**).
+Its inclusive lines **47–57** were read solely for setting and notation;
+inclusive lines **130–140** were separately read, with only Kesten-facing
+attribution, conventions, and explicit application limits assessed. The partial
+sentences at the excerpt boundaries were not completed from neighboring lines.
+
+The sole primary was the held PDF at
+`collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf`,
+3,476,268 bytes, SHA-256
+`a0e9c9103327ac68c5ffbeb6631736594a40bedd46c96675b21c8490fd1870c9`.
+Only original one-based PDF pages **1, 2, and 11** were rendered, displayed,
+or read. The source packet supplies the explicit definitions needed for this
+statement comparison; no proof-derived closure was supplied.
+
+The exact supplied Git-input manifest is retained as `INPUT_MANIFEST.json`:
+13,016 bytes, SHA-256
+`d816c208f46766cd8c00f0fc6923ba979f3646a868166891c8107dd9ccac72d8`.
+Its commissioned original is `inputs/B044_KESTEN_R2/INPUT_MANIFEST.json` under
+the supplied run directory. `OPERATING_INPUTS.json` separately identifies the
+accepted deployment: 2,455 bytes, SHA-256
+`03a4d3bc88ec7f65d0808bbe228ff7feff30bfac2c62434c303b6ed66e5868d5`.
+`SOURCE_MAP.md` gives every input identity, allowed excerpt, actual access,
+comparison location, image identity, and reconstruction procedure.
+
+## What the source explicitly states
+
+On PDF 1's right half the introduction takes a rotation parameter
+\(\xi\in[0,1]\) and \(0\le a<b\le1\). It defines braces as fractional part
+and counts integers \(k\) satisfying \(1\le k\le M\) and
+\(a\le\{k\xi\}<b\). Equation (1.1) subtracts \(M(b-a)\) from that count to
+define \(R(M,\xi,a,b)\). Theorem 4 adds \(b-a<1\), fixes \(\xi\), and says
+that this remainder is bounded in \(M\) if and only if
+\(b-a=\{j\xi\}\) for some integer \(j\), equation (1.2).
+
+This statement has a nonempty proper interval, includes its left endpoint and
+excludes its right endpoint, and specifies no independent initial-phase
+parameter. Footnote 1 expressly says rational rotations constitute a trivial
+case of Theorem 4. The later continued-fraction paragraph's irrational domain
+therefore cannot replace the opening statement's rotation domain in the
+transcription. No rational-case proof or endpoint example was calculated.
+
+The opening page specifies integer counting indices but does not separately
+assign a domain to \(M\). T67–82 faithfully distinguishes this printed wording
+from its own positive-integer counting-horizon convention. This review neither
+settles a broader real-horizon statement nor proves that different horizon
+conventions are equivalent.
+
+## Adversarial comparisons and findings
+
+Each row is a textual fidelity check, not a proof of the printed result.
+
+| Attack or potential defect | Exact subject and primary witness | Finding |
+| --- | --- | --- |
+| Narrow the rotation to irrational values or omit endpoints 0 and 1. | T26, T44–57; C135–137; PDF 1 right, first introduction sentence, Theorem 4, footnote 1. | The extraction retains \([0,1]\), including rational values. The irrational domain appearing later belongs to the continued-fraction context; it is not imported into Theorem 4. |
+| Admit an empty/full interval or change the endpoint convention. | D44–47; T26–36, T44–57; C136–138; PDF 1 introduction and Theorem 4. | \(a<b\), \(b-a<1\), and \(0\le a<b\le1\) retain the nonempty/proper restrictions. The count uses \(a\le\{k\xi\}<b\), exactly as printed. |
+| Start counting at 0, omit integrality, or introduce an independent phase. | T27–36, T104; C137; PDF 1 introduction. | The count is over integers \(1\le k\le M\) at \(\{k\xi\}\). The statement extraction adds no phase parameter. |
+| Change the normalization or sign of the remainder. | T37–42, T105; PDF 1 equation (1.1). | The retained remainder is count minus \(M(b-a)\). |
+| Retain only one implication or restrict the integer multiplier to positive values. | D45–49; T44–63; PDF 1 Theorem 4 and equation (1.2). | Both directions and “some integer j” are preserved. No positivity restriction is added. |
+| Turn an explicit extraction convention into a printed M-domain. | T67–82; PDF 1's definitions and “bounded in M” wording. | The positive-integer horizon is explicitly labeled as the extraction's convention, and the lack of a separate printed M-domain is disclosed. No broader horizon verdict is warranted. |
+| Upgrade parameterwise boundedness to uniformity in intervals, rotations, or phases. | T67–82, T105; PDF 1 Theorem 4. | The constant is allowed to depend on \(\xi,a,b\); no numerical or parameter/phase-uniform bound is attributed to the source. |
+| Use lattice notation to erase the proper-length/domain restrictions. | D67–70; T84–88, T102–103. | The translation from \(\ell=\{j\xi\}\) to \(\ell\in\mathbb Z+\xi\mathbb Z\) is explicitly confined to \(0<\ell<1\). It is a notation translation using fractional part, not a strengthened source theorem. Endpoint restrictions remain stated. |
+| Convert attribution into proof or accept outside references. | D47–49; T59–63; PDF 1 paragraph immediately after (1.2). | The paragraph cites [6] and [10] for earlier sufficiency and [2] for the conjecture confirmed by necessity. The pages report that attribution and explicitly withhold proof/reference inspection. This review verifies what is attributed, not the historical claim or any cited result. |
+| Claim the L346 excerpts supply missing rotation/range/endpoints. | D67–70; T92–103; C47–57 and C130–140. | The dictionary is \(\xi=\alpha\), \(a=1-c,b=1\), length \(c\), requiring \(0<c<1\). The excerpts do not specify \(\alpha\)'s range or irrationality; they mention two-boundary coding without supplying interval endpoints. C138 states the conditional dictionary and its required range. The table describes these limitations accurately. |
+| Treat a change of phase or index origin as already justified. | D69–70; T104–105, T122–123; C138–139. | An explicit bridge is still required. No arbitrary-phase quotation, factor-uniform discrepancy bound, or completed bridge appears in the assessed source clauses. |
+| Treat the statement check as establishing balancedness applicability. | T106, T122–123; C132–139. | C132–133 describes the consumer's intended/claimed use; C138–139 expressly says the phase/index conventions and balancedness application are not verified by the statement check. T106 likewise leaves that inference and the kill unexamined. This is a check of the disclosed limit only; the application receives no verdict. |
+| Misidentify the source or upgrade an inferred page number into an observed header. | D27–35, D39–41; T14–20; C135; PDF 1 right title/byline/journal header and footer; PDF 2 left header; PDF 11 left header. | The title, Harry Kesten byline, Acta Arithmetica XII (1966), Theorem 4, and equation labels match. Journal 194 and 212 are directly visible. The opening journal 193 is still an explicitly labeled inference from its position before 194. Footer 13 remains a footer, not a journal page. C135's p.193 pointer uses that same qualified source location. No full intervening mapping was verified. |
+| Claim proof verification, independent acceptance, or broader catalog reading. | D74–89; T110–123; C135–140. | The pages limit the recorded check to the opening statement packet and retain proof/application exclusions. D87–89 explicitly keeps L527/other uses and L428 outside that source reading. Catalog descriptions at D51–65 were read only for this qualification. No linked target or use was assessed. |
+
+The strongest attempted attack was a domain/convention upgrade: importing the
+neighboring irrational continued-fraction domain, silently assigning the
+positive-integer horizon to the original statement, or interpreting the L346
+dictionary as a completed application. The explicit opening domain and rational
+footnote defeat the first textual objection. T76–82 exposes the second as an
+extraction convention. T101–106 and C138–139 leave the third set of obligations
+open. These findings rely on the printed clauses and retained qualifications,
+not on reconstructing Kesten's proof or proving an application.
+
+A separate endpoint/quantifier attack checked the strict inequalities, initial
+index, signed remainder, iff, and unrestricted integer j directly against the
+larger right-half render. No mismatch was found. The compact source-page
+summaries are read with the fully stated unit-interval and fixed-rotation
+conditions; this verdict does not elevate a title or description into an
+independent theorem without those conditions.
+
+## Coverage, omissions, and unresolved context
+
+Both source pages were read in full. Their author-reported reading history was
+assessed only as a disclosure of scope, not historically verified. It was not
+used to establish either fidelity or independence. This review's actual source
+access is different from the author's reported access and is recorded below.
+
+| Access category | Actual access |
+| --- | --- |
+| Pages rendered | Original PDF 1, 2, 11 only: full sheets at 150 dpi; an additional right-half renderer crop of PDF 1 at 300 dpi. |
+| Pages/crops displayed | All three full-sheet images, both halves, plus the PDF 1 right-half crop, each displayed at original detail. |
+| Text/context read | PDF 1 right opening packet and footnotes, plus neighboring/continued-fraction context; PDF 1 left closing text and bibliography; PDF 2 both halves' introductory/continued-fraction and Theorem 2/3 text/formulas as visual context; PDF 11 left closing mathematical text/bibliography and facing cover as context. No OCR or PDF text extraction. Context was not subjected to a symbol-by-symbol proof or other-result audit. |
+| Clauses/locations semantically assessed | PDF 1 right title/source identity, explicit definitions, Theorem 4, (1.1)/(1.2), rational footnote 1's Theorem 4 qualification, immediate attribution, and footer qualification; PDF 2 journal 194 header; PDF 11 left journal 212 header. |
+| Out-of-packet exposure | None. |
+
+The contextual continued-fraction, neighboring-result, and closing mathematical
+material has no proof/truth warrant from this review. In particular, symbols
+and arguments in the neighboring journal 192 material and the closing journal
+212 argument were not resolved by reading omitted definitions or deriving a
+proof. They are not needed as premises for the statement comparison. References
+visible on the allowed sheets were not followed or independently assessed.
+The broader metric-result statement in footnote 1 and notation discussion in
+footnote 2 were context only; only the explicit rational qualification for
+Theorem 4 was assessed.
+
+Pagination coverage is partial. Journal 193 remains inferred, labels 194 and
+212 were observed, and no intervening journal-page mapping was certified.
+The holding's full byte identity was checked. The global assertions in D27–41
+about an eleven-page file, absence of embedded text throughout it, and
+ICM/matwbn/EuDML acquisition provenance were not independently certified by this
+selected-page examination. Rendering page 11 establishes access to that page;
+it is not a whole-file page census or text-layer audit. An ICM watermark is
+visible, but it does not establish the external accession/provenance chain.
+Those ancillary holding/provenance statements remain outside this scoped PASS.
+The facing journal cover was not used to revise the article's directly printed
+volume/year or to verify edition history.
+
+No source or consumer proof was verified. No numerical experiment, arbitrary-
+phase/index translation, wider M-domain formulation, balanced-stratum application,
+L-ID/tier decision, or dependency-standing read was performed. The ledger and
+all catalog/claim targets remain unread. Alessandri–Berthe wording in C131–134
+and the partial anchor-claims sentence in C140 are context only and receive no
+verdict. There is no missing explicit N/R/fractional-part definition within the
+packet that prevents the commissioned comparison.
+
+## Independence and input control
+
+This session neither authored nor collaborated on the frozen subject and had
+not previously built on it. It read only the commissioned frozen inputs,
+permitted operating material, and its own continuation/outputs. No author
+handoff, private reasoning, prior report, private root note, message, or author
+image was supplied or read. It generated the displayed images itself.
+
+Before any operating content read, own HEAD and the input-manifest hash were
+checked. All 11 Git inputs matched the pinned commit, mode, blob SHA-1, size,
+and SHA-256; all 10 regular deployed operating files matched their manifest.
+The current worktree operating-policy bytes and the rendered charter pin also
+matched. The selected-path archive stayed in memory while excerpt-limited
+files were sliced with `splitlines(keepends=True)` and the named inclusive
+ranges. Only the three permitted slices were written, retaining path/range
+labels and exact byte hashes. No omitted consumer or holding-policy content
+was displayed. Rechecks at the examination boundaries found no identity drift.
+
+The verified deployment records `gpt-6-astra`, effort `max`, CLI agents disabled,
+no per-step model/effort/agent override, `blind: true`, `sealed: true`,
+`local: true`, `sync: false`, `detached: false`, `backstop: false`, and zero
+child/depth/descendant caps. These are configuration observations, not an audit
+of the provider or launcher. Operator-owned pre-start checks were not repeated
+through excluded `.codex/` or credential reads. Own subscription queries were
+empty at the first post-start boundary, the preparation close, and the WORK
+entry before substantive reading, the WORK close, and the final package
+boundary. Empty tables support isolation without proving
+reading history; the actual reads are separately disclosed.
+
+No inbox/activity/process census, broad repository search, external source,
+worker/delegation, message, synchronization, merge, project commit, corpus gate,
+or station validator was used. STOP was checked with exists-or-symlink semantics
+at natural boundaries and was absent. Resource checks were observed without
+extending authority; private continuation retains their operational details.
+
+The initial extraction verifier's unnecessary tar-mode assertion failed because
+the archive header was 0664 while the required Git mode was 100644. The content
+identities matched. Removing only that extra assertion retained the commissioned
+Git-mode check. This mechanical error caused no input drift, excluded exposure,
+or node retry. A truncated early operating display was repaired by complete
+bounded rereads of the affected anatomy and charter documents.
+
+## Reproducibility and delivery
+
+The package retains byte-identical permitted inputs under `inputs/git/`, with
+whole excerpt-limited files replaced by their separate range slices; accepted
+deployed operating documents under `inputs/deployed/`; and the four reviewer-
+created images under `images/`. The root manifests identify every source byte.
+`reconstruct_inputs.py` rebuilds the permitted Git extraction from the exact
+commit and can reproduce the selected-page renders. It performs only mechanical
+identity/extraction/rendering work and supplies no mathematical proof check.
+The source map records the tool version, settings, and actual image hashes.
+The delivered helper was run into fresh own scratch with rendering enabled:
+all 12 allowed full/excerpt input files and all four image hashes reproduced
+exactly. The ten delivered deployed files matched their accepted manifest.
+The recreated images were not additionally displayed.
+
+The report was checked against the focused-review requirements in
+`wiki/verification.md` and `campaign/guides/verification.md`: exact subject,
+independence and actual reads, explicit question and limits, adversarial
+comparisons, qualified findings, and reconstructible inputs are supplied.
+The whole-claim tier checklist, proof re-derivation, mathematical computational
+legs, live dependency grades, and independent grading are not commissioned.
+
+The substantive examination and final package checks are complete. The 31-file
+package contains the report, source map, two exact manifests, reconstruction
+helper, 12 permitted Git full/excerpt inputs, 10 accepted deployed inputs, and
+four reviewer-created images. `handoff.ready.json` identifies the frozen final
+paths, byte counts, and SHA-256 values and is the atomic publication marker.
+
+No owned background writer or job remains active. Private scratch retains the
+reviewer's extraction, access/identity records, original and reproduced renders,
+package checks, and continuation; the handoff marker lists those residual paths.
+They are not additional mathematical keeper inputs. The canonical corpus
+verification home has not been edited. Integration, historical verification,
+and any later claim or tier decision belong to the authorized recipient,
+outside this review.

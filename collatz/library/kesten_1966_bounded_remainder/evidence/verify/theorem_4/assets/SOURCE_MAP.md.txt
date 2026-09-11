@@ -1,0 +1,133 @@
+# Source map: Kesten Theorem 4 fidelity review
+
+Completed and checked source-statement comparison. Decision: PASS within the assessment and limits in REPORT.md. The atomic handoff.ready.json marker identifies the frozen final package.
+
+## Fixed identities
+
+All repository inputs below are pinned to `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
+
+The complete identity manifest is retained byte-for-byte as `INPUT_MANIFEST.json` (13,016 bytes; SHA-256 `d816c208f46766cd8c00f0fc6923ba979f3646a868166891c8107dd9ccac72d8`). The deployed manifest is retained byte-for-byte as `OPERATING_INPUTS.json` (2,455 bytes; SHA-256 `03a4d3bc88ec7f65d0808bbe228ff7feff30bfac2c62434c303b6ed66e5868d5`).
+
+## Subject and primary files
+
+| Repository-relative path | Git mode / blob SHA-1 | Whole bytes / SHA-256 | Actual semantic reading |
+| --- | --- | --- | --- |
+| `collatz/library/kesten_1966_bounded_remainder/_index.md` | `100644` / `fd7056454bc48d93ec5be4d023024aceb5b0cbfa` | 4772 / `10db8e7016c4e65b9b093f9b89b69434e204133c0a67805f154f8926b48d81b6` | Full frozen source page, inclusive lines 1–89. |
+| `collatz/library/kesten_1966_bounded_remainder/theorem_4.md` | `100644` / `bba1ed5bc64284911eb57abebdb8fd105dff8bc1` | 6241 / `3d4f35717c1fb6f94dc7797645e148b9b490983f88d70b82b19f1849415a3120` | Full frozen source page, inclusive lines 1–123. |
+| `collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf` | `100644` / `8b80da59b2d24b3cee7fe5c03d6c06da319cf2c9` | 3476268 / `a0e9c9103327ac68c5ffbeb6631736594a40bedd46c96675b21c8490fd1870c9` | Only original PDF pages 1, 2, 11; exact rendered/read/assessed limits below. Whole-file byte hash only. |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | `100644` / `bd0a73d37b4f59659aa8e876a87af4e4a84754a1` | 11014 / `c3744d892b87410c16af430d26caf8fad1af6bcbccede7bf809add2759053fe2` | Only the separate inclusive ranges 47–57 and 130–140; whole-file identity was mechanical. |
+
+## Byte-preserving excerpt identities
+
+Every range is inclusive. Whole-file identity checking was mechanical and did not display or semantically read omitted lines. The three allowed slices were written as separate labeled files; disjoint consumer ranges were never concatenated.
+
+| Source path | Inclusive lines | Extracted bytes | Actual extracted SHA-256 | Actual semantic reading |
+| --- | --- | --- | --- | --- |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 47–57 | 652 | `29f11937c808d73233c402ef7da14a4b677747c78f556e4f3d102254461673ed` | This exact labeled slice read in full; assessment restricted as commissioned. |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 130–140 | 883 | `5d03161c13bceff6f3f1abe0f16435e3e3bc299d72e3aa4a0fcd0a34f8be4e6a` | This exact labeled slice read in full; assessment restricted as commissioned. |
+| `collatz/library/_index.md` | 973–1016 | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` | Read in full as operating policy only. |
+
+The holding-policy slice is only original lines 973–1016, after the separator identified by the manifest at line 972. No omitted header, navigation, bibliography tail, or separator line was semantically read. Consumer 47–57 is J7 notation context only; only Kesten-facing clauses of 130–140 were assessed. The incomplete final sentence is left incomplete.
+
+## Repository operating inputs
+
+The five required full policy documents were read from the verified frozen extraction; root AGENTS was supplied by the harness and mechanically matched against Git/worktree bytes. The holding-policy body was read only through its allowed slice. General reading links were not followed.
+
+| Repository-relative path | Git mode / blob SHA-1 | Whole bytes / SHA-256 | Reading scope |
+| --- | --- | --- | --- |
+| `README.md` | `100644` / `b51acda76e911f8f6883c642c25b87035d8b17ff` | 5631 / `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | Full frozen document. |
+| `wiki/anatomy.md` | `100644` / `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | 21493 / `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | Full frozen document. |
+| `wiki/verification.md` | `100644` / `a9968cd02e2bb63496a7098d83ec50e034640e2b` | 24138 / `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | Full frozen document. |
+| `campaign/AGENTS.md` | `100644` / `2f385d9aa115192888a21de35592806cdae04fb3` | 4498 / `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | Full frozen document. |
+| `campaign/guides/verification.md` | `100644` / `c45aa5da368cc4cee09d0c621d4e137019845c43` | 15686 / `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | Full frozen document. |
+| `AGENTS.md` | `100644` / `74e7998b69b0af0652c56eb6b51d13e91bc25289` | 6118 / `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | Harness-provided operating instructions; frozen/current file bytes checked mechanically, not separately displayed. |
+| `collatz/library/_index.md` | `100644` / `d40c9f42adcf16d60a384ec66a93772a907b8d49` | 72493 / `fdf8d5d6a2a4328ae9a4c06e54abf3ae0c4c2b1c7c8df0d85d549adf584b61ae` | Only inclusive lines 973–1016. |
+
+## Deployed operating inputs
+
+Paths below are relative to this review’s node directory. Each was verified as a regular file with the accepted identity before any content display, then copied to private scratch and read there in full. No credential or `.codex/` path was inspected. The source template identity is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`; the actual deployed manifest, rather than an assumed template reproduction, supplies these hashes.
+
+| Deployed path | Bytes | SHA-256 | Actual reading |
+| --- | --- | --- | --- |
+| `NODE.md` | 20454 | `277ad4840a3a7bb59b912955da2652c29ed84eb6e50c00f22bf85c9d8182288f` | Full verified copy. |
+| `config.json` | 785 | `96d67a6da0e5041cc564bea2801665f3b3454f7a1c94b40c1f2aeced8861e899` | Full verified copy. |
+| `_template.toml` | 13641 | `4dd7240584a379331c4312ad30d4d9eb690a4e8c55c35887aba6a46b740acc27` | Full verified copy. |
+| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` | Full verified copy. |
+| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` | Full verified copy. |
+| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` | Full verified copy. |
+| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` | Full verified copy. |
+| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` | Full verified copy. |
+| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` | Full verified copy. |
+| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` | Full verified copy. |
+
+Additional permitted text read: the supplied commission/harness context; the full two JSON manifests; command help for `fractal node time remaining`, `cost remaining`, `finish`, and `stop`; own subscription and resource-command results. The identity record, report, source map, reconstruction helper, and frontier are this reviewer’s own outputs. No optional approach-vetting/Lean operating page was opened.
+
+## Primary access: four distinct categories
+
+| Category | Actual coverage |
+| --- | --- |
+| Pages rendered | Original one-based pages 1, 2, 11, full sheets at 150 dpi; page 1 right-half crop at 300 dpi. |
+| Pages/crops displayed | All three full sheets, both halves, and the page 1 right-half crop, at original image detail. |
+| Text/context read | Visual opening statement/definitions/footnotes and neighboring material on page 1; continued-fraction and neighboring Theorem 2/3 material on both halves of page 2; closing mathematical text/bibliography and facing cover on page 11. No OCR or PDF text extraction. Context was read without a symbol-by-symbol proof or other-result audit. |
+| Selected clauses/locations assessed | Page 1 right opening identity, definitions, Theorem 4, (1.1)/(1.2), footnote 1’s rational qualification, immediate attribution, footer 13 qualification; page 2 journal 194 header; page 11 left journal 212 header. |
+| Out-of-packet exposure | None. |
+
+The neighboring journal 192 closing text and references, right-half continued-fraction definition and footnote 2, page 2 body/theorems, and page 11 closing argument/reference list/cover are context only. Definitions absent for that contextual material remain unresolved and are not used as premises. The broader metric claim in footnote 1 is not assessed. No reference was followed. The observed journal 195 header and facing cover details provide no additional assessed pagination or edition warrant. No proof location was independently assessed.
+
+The opening journal 193 is an explicitly preserved inference; journal 194 and 212 are observed labels. No full intervening page mapping was checked. Full-file page count/text-layer assertions and external ICM/matwbn/EuDML provenance are unverified by this selected-page examination and are excluded from the scoped PASS.
+
+## Comparison map
+
+D = source digest `_index.md`; T = `theorem_4.md`; C = the L346 consumer. All line references below refer to the frozen pin and preserve the consumer’s two original inclusive range labels.
+
+| Assessed subject location | Primary/allowed comparison location | Scope/result |
+| --- | --- | --- |
+| D27–35, D39–49; T14–20; C135 | PDF 1 right identity/statement, PDF 2 header 194, PDF 11 left header 212 | Identity and selected locations match; opening 193 remains inferred. External provenance/global structure not certified. |
+| T26–36; C136–137 | PDF 1 introduction | Rotation/interval domains, fractional part, integers, initial index, endpoints match; no phase added. |
+| T37–42, T105 | PDF 1 (1.1) | N minus M times interval length matches. |
+| T44–63; D44–49 | PDF 1 Theorem 4, (1.2), footnote 1, immediate attribution | Proper/nonempty interval, iff, integer j, rational qualification and attribution preserved. |
+| T67–82 | PDF 1 definitions and Theorem 4 wording | Fixed-parameter boundedness retained; positive-integer M is expressly an extraction convention; no real-horizon or uniformity upgrade. |
+| T84–88, T101–103; D67–70 | PDF 1 source length/domain restrictions; C47–57 and C130–140 | Lattice notation and conditional dictionary retain 0 < c < 1 and disclose missing consumer range/endpoints. |
+| T104–106, T122–123; C138–139 | PDF 1 sampling/remainder statement; allowed consumer interface | Index/phase, uniformity, balancedness and kill obligations remain unresolved. No application verdict. |
+| D74–89; T110–123; C135–140 | Selected source packet and the disclosures themselves | Scope/proof/independence exclusions remain explicit; author history not independently verified. |
+| D51–65 and D87–89 | Qualification wording on the full digest only | Catalog hooks remain outside the recorded source reading; no target or application judged. |
+
+C47–57 was read as setting/notation context only, including its standing and claim text; none received a correctness, proof, or standing verdict. Within C130–140, Alessandri–Berthe wording and links, application correctness, historical/claim-proof content, and the incomplete final anchor sentence remain outside the verdict. Omitted adjoining lines were neither displayed nor read.
+
+## Reviewer image identities
+
+Renderer: `pdftoppm version 26.07.0` (Poppler). The canonical PDF was hashed before rendering. Full-page commands used `-f N -l N -r 150 -png -singlefile` for N = 1, 2, 11, separately. The extra page-1 renderer crop used `-f 1 -l 1 -r 300 -x 1755 -y 0 -W 1755 -H 2484 -png -singlefile`. No other PDF page was rendered or text-extracted.
+
+| Keeper image | Source page/region | Bytes | SHA-256 |
+| --- | --- | --- | --- |
+| `images/pdf_page_01.png` | PDF 1, full sheet, 150 dpi | 589453 | `25080d319ea489a7959fa1fa492ae790517a81dfa355ee9fb22e7c8f54e95878` |
+| `images/pdf_page_02.png` | PDF 2, full sheet, 150 dpi | 525020 | `3b0540a54ea0aac9cce70bbb951dcb65c1344976910953846c013ede74862230` |
+| `images/pdf_page_11.png` | PDF 11, full sheet, 150 dpi | 521778 | `cda04a4605bac35dfc89142a427dd58df08bc0468807e22d47820d9e0e6ba045` |
+| `images/pdf_page_01_right_300dpi.png` | PDF 1, right-half crop, 300 dpi; crop rectangle above | 316362 | `68f423acdf9b22c144d15806bfc1185a38993d9a0b8c8015474905b48c62ba6a` |
+
+The complete source-page subjects are read at D1–89 and T1–123. The primary row in the input identity table denotes whole-file byte hashing and only the above page reads, not whole-PDF semantic access. The consumer row denotes mechanical whole-file identity plus only the two allowed slice reads, never full-file semantic reading.
+
+## Retained exact inputs and reconstruction
+
+`inputs/git/` retains every allowed full Git file and, for each excerpt-limited file, only its separately named `.lines-FIRST-LAST.excerpt` files. Paths preserve the original repository path. `inputs/deployed/` retains exactly the ten regular operating files named by OPERATING_INPUTS.json. No credential or other node-private file is included. These copies preserve the original manifest identities, independently of later availability of a private branch.
+
+From an ordinary clone containing the exact subject commit, run:
+
+```sh
+python3 reconstruct_inputs.py --repo /path/to/clone --dest /path/to/fresh_reconstruction --render
+```
+
+The helper validates the supplied immutable manifest hash, uses selected-path `git archive` at the full pin in memory, checks Git mode/blob/size/SHA-256, and writes only authorized full paths or named slices. Excerpts use exactly:
+
+```python
+source_lines = whole_git_bytes.splitlines(keepends=True)
+excerpt = b"".join(source_lines[first_line - 1:last_line])
+```
+
+The optional rendering recreates only the four images above. Renderer/version changes can change PNG bytes; exact PDF bytes, page numbers, resolution, crop, and independent visual comparison define the source comparison. The delivered image hashes identify the images actually displayed. Deployed operating files are preserved directly and checked against their separate manifest; the helper does not reconstruct a node, inspect credentials, start a worker, or use Fractal.
+
+The final report contains the attacks and their results. No mathematical computation, evidence entry point, Lean module, ledger, linked claim, outside source, author image, or prior report was used. No source or corpus file was repaired. The initial tar-header-mode assertion error and bounded reread after an operating-output truncation are disclosed in REPORT.md; neither affected the frozen bytes or expanded access.
+
+The delivered reconstruction helper was executed against the pinned Git object with rendering enabled into fresh own scratch. All 12 permitted full/excerpt files and all four regenerated image byte identities matched the keeper inputs exactly. The regenerated images were not additionally displayed. The ten delivered deployed operating copies also matched their manifest. This is reproducibility of the input/view pipeline, not independent mathematical computation.
+
+Final package checks confirmed all 31 expected regular keeper files, no extra output file or symlink, no whole consumer/holding-policy file in the retained extraction, and exact subject/deployed/image identities. The reconstruction helper bytes are unchanged from its successful rerun. Final checks compared the report and source map against the commissioned focused-review contract without assigning an independent grade or tier.

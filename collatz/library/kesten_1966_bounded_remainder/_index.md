@@ -1,19 +1,24 @@
 ---
 name: library/kesten_1966_bounded_remainder
 desc: |
-  Kesten (1966): an interval has bounded remainder under rotation by xi
-  exactly when its length lies in xi Z + Z.
+  Kesten (1966), Theorem 4: a nonempty proper half-open interval has bounded
+  remainder exactly when its length lies in xi Z + Z.
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T07:02:21Z
 ---
 
 # library/kesten_1966_bounded_remainder
 
 [[library/_index|..]]
 
+[[library/kesten_1966_bounded_remainder/evidence/_index|evidence/]]: Retained source-statement records and exact review inputs.
+
 [[library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf|kesten_1966_bounded_remainder.pdf]]: ...
+
+[[library/kesten_1966_bounded_remainder/theorem_4|theorem_4]]: Kesten's Theorem 4: bounded remainder for a nonempty proper half-open
+interval, with the original counting convention and rotation domain.
 
 ***
 
@@ -21,19 +26,34 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf|kesten_1966_bounded_remainder.pdf]] is the canonical source.
 
-## Digest and reading status
+The held scan contains 11 PDF pages with no embedded text. The opening article
+page, journal p. 193, is the right half of PDF page 1 (zero-based index 0).
+Its image identifies Harry Kesten, *On a conjecture of Erdős and Szüsz related
+to uniform distribution mod 1*, *Acta Arithmetica* XII (1966). The journal
+number 193 is inferred from its position before the inspected p. 194 header;
+the opening page's footer number 13 is not journal pagination. The p. 212
+header is on the left half of PDF page 11 (index 10). Intermediate pages have
+not been inspected. The PDF's SHA-256 is
+`a0e9c9103327ac68c5ffbeb6631736594a40bedd46c96675b21c8490fd1870c9`.
+
+## Digest
 
 Harry Kesten, *On a conjecture of Erdos and Szusz related to uniform
 distribution mod 1*, Acta Arith. 12 (1966) 193-212 (ICM/matwbn digitized scan
 via EuDML doc 204796; two journal pages per sheet, no text layer). The
-one-dimensional floor of bounded-remainder-set theory: R(M, xi, a, b) = N(M, xi,
-a, b) - M(b - a) is bounded in M if and only if b - a = {j xi} for some integer
-j -- necessity, the hard direction, resolving the Erdos-Szusz conjecture via
-continued-fraction analysis. Consumed twice: by
+one-dimensional bounded-remainder characterization is printed as
+[[library/kesten_1966_bounded_remainder/theorem_4|Theorem 4: the canonical statement,
+counting definitions, and convention table]]. For a nonempty proper half-open
+interval in the unit interval, bounded remainder is equivalent to its length
+being a fractional part of an integer multiple of the fixed rotation. The
+statement includes rational rotations. Kesten's paragraph following the theorem
+attributes sufficiency to earlier work and necessity to the resolution of the
+Erdos-Szusz conjecture; this reading does not audit either proof.
+
+The existing corpus hooks name
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's balanced-word kill,
-whose Proposition J7 setting invokes the characterization to place its rotation
-words outside the balanced stratum ([1-c, 1) is bounded-remainder iff c is in
-Z + alpha Z)]], and as the played instrument of
+whose Proposition J7 cites the characterization for its intended exclusion
+from the balanced stratum]], and
 [[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|L527's
 walled Kesten-timetable door, which priced this bounded-remainder machinery
 against the deep-horn timetable and recorded the categorical cofinality-vs-rate
@@ -46,4 +66,51 @@ missing-floor door]]), and g1's s3 giant-O front
 ([[research/g1_tower/u1_residual_collapse_l377/doors/s3_giant_o/_index|L377's s3-giant-O
 door]]).
 
-Read status: unread — the consumed statement is the bounded-remainder characterization (`R(M, xi, a, b)` bounded iff `b - a = {j xi}`, i.e. `[1-c, 1)` bounded-remainder iff `c` in `Z + alpha Z`), invoked by L346's Proposition J7 to place its rotation words outside the balanced stratum, priced and walled at L527's Kesten-timetable door, and named by L428's stretch-exit route as "consumed at statement level pending transcription"; no page records reading it against the scan (no text layer; no page or theorem cited), and the hard necessity direction is what every consumer leans on; proofs not verified.
+For L346, the recorded dictionary uses the interval `[1-c, 1)` and the length
+condition `c` in `Z + alpha Z`. The source's proper-interval hypothesis requires
+`0 < c < 1`; its counting and phase conventions must also be matched. The
+canonical result page separates this dictionary from the unexamined application.
+
+## Reading status
+
+The following reading history records the original author check. The retained
+independent review below has its own, separately disclosed source exposure.
+
+Read status: **claims checked for Theorem 4's opening-page statement packet
+only**. Journal p. 193 supplies the introduction's domains and definitions of
+`N` and `R`, the endpoint inequalities, equations (1.1) and (1.2), both
+implication directions, and footnote (1)'s rational-case qualification. These
+clauses and the following attribution paragraph have been compared against the
+page image. The p. 194 and p. 212 headers were inspected only for pagination.
+The canonical page distinguishes the printed wording from its explicit
+counting-horizon convention and the rotation-lattice notation translation.
+Continued-fraction material and proofs have not been read or verified. These
+author checks confer no independent acceptance.
+
+L346's J7 setting and source-import passage are the identified consumer
+interface. Its balanced-word conclusion and use of necessity have not been
+checked. The existing references to L527 and other uses above remain outside
+this reading coverage; L428's stretch-exit route was previously recorded as
+"consumed at statement level pending transcription" and has not been inspected.
+
+## Retained independent source-statement review
+
+The [[library/kesten_1966_bounded_remainder/evidence/verify/theorem_4/_index|retained independent source-statement review]] returned **PASS for
+the scoped literal Theorem 4 comparison** at the exact original subject. It
+compared the opening definitions, endpoints, rational-rotation qualification,
+immediate attribution, and qualified locations. The original author reading
+above is not historical evidence for that independent comparison.
+
+The examiner reports reading full PDF sheets 1, 2, and 11 and a right-half
+page-1 crop as permitted context, including adjacent material. Its assessment
+was narrower: the opening statement packet and selected page headers. The
+unchanged report distinguishes rendered, displayed, read, and assessed coverage.
+It gives no proof or other-result verdict. The positive-integer horizon remains
+the extraction's explicit convention; opening journal page 193 remains inferred,
+while 194 and 212 are reported observed headers.
+
+The global page-count and text-layer statements and external acquisition
+provenance above remain ancillary author-recorded claims outside that PASS.
+The phase/index bridge, uniformity, wider counting horizon, L346 application and
+all other catalog uses remain unverified. The retained decision covers its
+frozen subject, not these later filing notes or generated navigation.

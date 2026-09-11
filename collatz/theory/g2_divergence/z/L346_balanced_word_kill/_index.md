@@ -131,7 +131,13 @@ that change of variable. Proposition J7's rotation-word setting
 flags two more -- factor complexity 2n (Alessandri-Berthé) and the
 bounded-remainder characterization placing its words outside the
 balanced stratum (Kesten) -- both held on
-the symbolic shelf, whose [[library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthé]] and [[library/kesten_1966_bounded_remainder/_index|Kesten]] cards carry these exact characterizations. Anchor claims are consumed only at their
+the symbolic shelf, whose [[library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthé]] and [[library/kesten_1966_bounded_remainder/theorem_4|Kesten Theorem 4]] pages record these source imports.
+Kesten's Theorem 4 (p. 193) is claims checked for its opening-page statement
+and definitions only: fixed xi in [0,1], 0 <= a < b <= 1, b-a < 1,
+and the count of integers 1 <= k <= M with a <= {k xi} < b.
+The [1-c,1) dictionary requires 0 < c < 1; phase and indexing conventions
+and the balancedness application are not verified by that statement check.
+Kesten's proofs remain unread. Anchor claims are consumed only at their
 stated scope: L260 and
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] for the sign
 and power forms of the pricing
