@@ -1,0 +1,115 @@
+# Source map — Wang 2006 Theorem 1
+
+Scientific examination complete for the commissioned scope: **FAIL** for the omitted explicit integer requirement on rho. This map distinguishes actual content reading from whole-file identity checks.
+
+## Frozen identity
+
+Every repository file below is pinned to `dc4da98f50618f1db8372ddbd4421f532af498c5`; every Git mode is `100644`.
+
+`INPUT_MANIFEST.json`: 11961 bytes; required and observed SHA-256 `ca3f05a6ed0492f4f69f9d19b6f8232f90e410055b45d3c4df447799a2ad3e73`. The delivered reconstruction script uses an adjacent exact copy.
+
+`OPERATING_INPUTS.json`: 2439 bytes; observed SHA-256 `cf0d37dae237d301327556c4ded9db75dae283a531126d36e597e2fd8ec5bef1`. No independently expected manifest digest was supplied; all ten listed regular deployed files were checked individually. An exact copy is delivered.
+
+## Whole repository files
+
+Whole hashes do not authorize excluded content reading. Every size/hash/mode/blob below was checked at the pin. Required current worktree operating files also matched.
+
+| Repository path | Bytes | Git blob SHA-1 | SHA-256 | Actual content read |
+| --- | ---: | --- | --- | --- |
+| `collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md` | 3257 | `7c4e94a5e497d3377ea275c323c2d044741f2530` | `e2cc75433fccdb8cf8500467f020402f16323e5b825e6892bb350188c361de98` | Exactly the four permitted byte fragments below. |
+| `collatz/library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf` | 189744 | `6ad4da64d5c30c7b9219c5c4d943d3335991c6ee` | `0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7` | Only full one-based pages 1–3, visually and via matching page-bounded text aids. |
+| `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md` | 43473 | `23506699cceeec30c9f203ce8cb41b9f97aeb68f` | `b159296bc3cf3303c938eb5e2f5a508769c2cf8264b3b556cd572cfdd7eac181` | Exactly inclusive lines 590–598, with narrower clause assessment. |
+| `README.md` | 5631 | `b51acda76e911f8f6883c642c25b87035d8b17ff` | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | Full frozen operating file; no links followed. |
+| `wiki/anatomy.md` | 21493 | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | Full frozen operating file; no links followed. |
+| `wiki/verification.md` | 24138 | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | Full frozen operating file; no links followed. |
+| `campaign/AGENTS.md` | 4498 | `2f385d9aa115192888a21de35592806cdae04fb3` | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | Full frozen operating file; no links followed. |
+| `campaign/guides/verification.md` | 15686 | `c45aa5da368cc4cee09d0c621d4e137019845c43` | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | Full frozen operating file; no links followed. |
+| `AGENTS.md` | 6118 | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | Harness-supplied content; identity checked without separate display. |
+| `collatz/library/_index.md` | 72229 | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | `3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64` | Only inclusive lines 970–1013; line 969 separator mechanically checked, no surrounding text displayed. |
+
+## Exact excerpts
+
+Byte bounds are zero-based/end-exclusive. Source-card line locators are partial endpoints, not permission to complete their lines. Line slices are one-based/inclusive. All six slices were read in full, subject to their narrower assessment roles.
+
+| Role | Original bounds | Bytes | SHA-256 | Retained path under keeper_inputs |
+| --- | --- | ---: | --- | --- |
+| theorem_1_statement_subject | bytes [1313,2043); partial lines 33–43 | 730 | `17cae98c6bf05fbcb66a778c4e07c5d1e02088c68c4c575194ca9309cd700027` | `excerpts/source_card/theorem_1_statement_subject.utf8` |
+| bibliographic_context | bytes [966,1256); partial lines 29–32 | 290 | `21ac0b5f8deceb5d138605f4e4334af598334ebeecd356c25e6313abef19b059` | `excerpts/source_card/bibliographic_context.utf8` |
+| retained_source_use_label | bytes [2791,3064); partial lines 53–53 | 273 | `291f3bb8c8a11bf00b2b6ff4599a1998bc1e6ab8681b03b17fe85fc2d0a809dc` | `excerpts/source_card/retained_source_use_label.utf8` |
+| retained_reading_debt | bytes [3065,3257); partial lines 55–57 | 192 | `b2a007d62ee594bb106a6e555008334d65444787e40aec6ca6c9169e28122043` | `excerpts/source_card/retained_reading_debt.utf8` |
+| consumer_context | inclusive lines 590–598 | 668 | `930b8bbba0eb1478f44aa9cad47379adf0f1b5f030ef4d0c8cc10775f8a6653b` | `excerpts/consumer/lines_590_598.utf8` |
+| holding_policy | inclusive lines 970–1013 | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` | `excerpts/holding_policy/lines_970_1013.utf8` |
+
+The card statement subject is solely bytes [1313,2043). Other card fragments provide qualification/identity context; no historical reading action, linked target, reduction, second cover or other source use was assessed. No endpoint was completed.
+
+The consumer read set is all nine lines 590–598. Comparison covers only the distinct Wang paper/Theorem 1 attribution and general source-domain/hypothesis record in lines 595–597. The held statement includes the named parameter value n_0=1. The excerpt supplies no general enumeration of source hypotheses. The first-order instantiation, same-leg sufficiency and independently-covered assertions remain unverified applications; the other paper and incomplete mu continuation are unassessed. Prior close, surrounding sentences and consumer definitions were not read.
+
+## Primary pages and assessment locations
+
+| One-based file page | Visible printed locator | Actual full-page reading / selected-statement anchors |
+| --- | --- | --- |
+| 1 | Masthead Jan. 2006, Vol. 22, No. 1, pp. 187–194; DOI; title and sole Tian Qin WANG byline. No standalone folio visible. | Entire page visually read. Notation paragraph gives fixed prime, Q_p, C_p and K. Bottom paragraphs give Q_i, relative primality, Q_0, explicit g_i/g identity, integer rho and (1.1) degree definitions. Other introductory text/notation/footnotes are context only. |
+| 2 | Folio 188 at upper left and running author Wang T.Q. | Entire page visually read. Opening paragraph gives holomorphic/transcendental power series, coefficient domain and radius. Complete Theorem 1, (1.2), (1.3), alpha/g conditions and conclusion precede Theorem 2. Theorem 2, its remark and beginning of section 2 are context only. |
+| 3 | Folio 189 at upper right and running title Mahler Type Functions. | Entire page visually read. Lemmas 2.1–2.5 and associated proof text through the page bottom are context only; no needed selected-statement definition or proof-derived completion was taken from them. |
+
+The source setup and complete Theorem 1 close within pages 1–2. Page 3 was read as commissioned closed context. No page 4+, external reference, other edition, proof verification or other-result assessment occurred. No missing source clause was supplied from proof-derived inference. Contextual results, proofs and proof continuations remain unresolved by this review.
+
+The opening page does not visibly have a separate 187 folio. The article span187–194 and subsequent folios 188/189 are the exact observations; no pagination offset is assumed. The original theorem label and statement end are directly visible on file page 2.
+
+The original own-scratch full-page images were visually read, followed by page-bounded text aids for the same three pages. The retained derivatives below were regenerated by the keeper and are byte-identical to the original read aids. They carry no independent proof warrant.
+
+| Derivative under keeper_inputs | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `renders/page_1.png` | 355593 | `3c754d956c4d7bc78fc4104c7b1584946d6c50eb2e1ad5ba31638cda53bf59ad` |
+| `renders/page_1.txt` | 3235 | `1e6958e12cf3c96ca8c1ffeb24f1c797c4de11a77f5bb433a0f5bb8862e360e6` |
+| `renders/page_2.png` | 377466 | `cc22d52d913761ad5880efa20d3e11aeee41d42c9f3f320e346b19c29386f0ef` |
+| `renders/page_2.txt` | 4731 | `28bc583064fa191e2a6d9c9784f7bccde9e4a08a7a657576ffa70ea0a0912d19` |
+| `renders/page_3.png` | 307465 | `9c6a1918afa5b8c7afda8509763d04343baa9c76b13b4f4479f35a88cdbaa109` |
+| `renders/page_3.txt` | 4769 | `4e4d085133dfc8ddc661dfbc97bd7649ce7700d9e733fdba767127a717e98f8f` |
+
+F1 exact witness: the sentence immediately before (1.1) on file page 1 explicitly makes rho an integer. The card token `ρ ≥ 2` is original bytes [1760,1768), line 40. The inspected card record omits that explicit integrality qualification. This is a transcription witness, not a mathematical counterexample or application verdict.
+
+## Deployed operating identities
+
+All ten files were regular and matched their manifest identities before reading; they were rechecked at WORK and final delivery. Each was read fully from its verified own-scratch copy. Paths below are relative to this examination's native node directory, and these identities are separate from the subject revision.
+
+| Deployed path | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `NODE.md` | 22746 | `c29763cc821cddcc229eb0d8775531e31991f49ee271afd09e1efbe35034cc85` |
+| `config.json` | 779 | `74bc106747a8c86e770f6928a36446e438e1e1107fd637886ff5a934cd045fa4` |
+| `_template.toml` | 15941 | `8fb4c2877984af09c8baffebb0e07fbf3014510641b84d2f56225547b4e96ed4` |
+| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
+| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
+| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
+| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
+| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
+| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
+| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+
+Recorded template: `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. Charter pin matches the full subject revision. Checked configuration records base source-wang-r-dc4da98f, agents disabled, gpt-6-astra/max, blind/sealed, local/no-sync/no-detached, zero child caps, backstop:false, one iteration and commissioned limits. Step frontmatters have no route/effort override. WORK records timeout 45m; actual progress respected the shorter native remaining-time report without assuming extra headroom.
+
+Other operating reading: this reviewer's own frontier, identity/coverage records, partial/final report/map, keeper script and check records; help for `fractal radio subs`, `fractal node time remaining`, `fractal node cost remaining`, `fractal node finish`, and `fractal node stop`. Native read-only queries were confined to own subscriptions and remaining resources. STOP and exact Git/file metadata checks were performed. Installed renderer paths were located; pdftoppm/pdftotext version strings were read. Both report Poppler 26.07.0.
+
+No `.codex/config.toml`, credential/credential-symlink data or metadata, source-base worktree content, inbox/feed/activity, broad process listing, author/root preparation packet, other review report, sibling verdict or external source was read. Optional approach/Lean operating pages were not opened. No general-reading, catalog or reference link was followed. Native examples supplied no additional authority.
+
+## Reconstruct from an ordinary clone
+
+`reconstruct_inputs.py` requires its adjacent exact `INPUT_MANIFEST.json`. It checks the manifest digest, full pin, ten explicitly named Git files, their whole byte sizes/SHA-256/modes/blobs, and every exact excerpt before saving permitted content. `git archive` is consumed in memory. Whole card, consumer and library-index text is never displayed or saved; only authorized slices survive. The primary PDF and six full operating files are saved unchanged. Existing output directories are refused.
+
+Requirements: Python 3, Git, and a clone containing the pinned commit; `--render` additionally needs pdftoppm/pdftotext. Run:
+
+```sh
+python3 /path/to/delivery/reconstruct_inputs.py --repo /path/to/ordinary/clone --out /path/to/new/reconstruction --render
+```
+
+For each N=1,2,3 separately, rendering uses `pdftoppm -f N -l N -singlefile -r 160 -png`; text extraction uses `pdftotext -f N -l N -layout`. No other page is requested. Visually inspect those full images for the reported source comparison. The keeper checks identities and access boundaries; it does not automate the fidelity verdict. Derivative raster/text hashes can depend on Poppler version; canonical PDF and excerpt identities are the stable source anchors.
+
+Executed checks: successful keeper run exited0 with ten whole identities and six exact excerpts verified; only pages 1–3 were rendered/text-extracted. Thirteen saved frozen files/slices plus six derivative aids matched the original inputs/aids byte-for-byte, nineteen matches in total. A negative check added one trailing ASCII space to an own-scratch manifest copy. The keeper rejected it with a nonzero exit and the expected manifest-mismatch message before Git access or output creation. This is a mechanical failure case, not mathematical evidence. `KEEPER_CHECKS.json` and `keeper_inputs/RECONSTRUCTION.json` preserve the check scope. No claim evidence, theorem computation, Lean, repository tests/gates or station validation ran.
+
+## Return and residual state
+
+`REPORT.md` contains the scoped FAIL, exact attacks, correctly retained clauses, attribution comparison, and the distinction from mathematical truth, application sufficiency and inherited standing. Zbl/MR identifiers and historical reading/custody labels remain unchecked qualification metadata, as do the explicitly excluded other sources/results and applications.
+
+The scientific package has passed its final consistency, scope and identity checks. Its frozen final files, sizes and SHA-256 values are inventoried in `handoff.ready.json`, published atomically before the own-node finish request. The keeper writer exited0 and no owned background writer remains. No project commit, source repair or canonical evidence-home edit occurred.
+
+Residual private scratch consists of the original permitted extraction, deployed operating copies, manifests/identity/coverage records, original renders/text aids, and an own altered-manifest test copy with its keeper script. The altered-manifest test input is not a source or durable mathematical asset. The final handoff manifest also records the residual private files and settled owned job. Those private residuals do not expand the assessed inputs or require a later reader to recover author context.

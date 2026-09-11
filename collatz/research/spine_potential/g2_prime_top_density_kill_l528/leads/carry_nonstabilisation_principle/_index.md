@@ -587,15 +587,20 @@ clause applies — `μ(G_{0,2}(128/243)) ≤ 14/(14 − log_2 243) = 2.3044…`
 composed through the proved affine transfer, **the open instance above is
 closed by published prior art**: `T_{pf}(128/243)` is transcendental in
 `Q_2`, so `#supp_2 ν(W_{ε*}) = ∞` and `Φ_j(W_{ε*}) → ∞`. Honest rungs
-carried with the close: the citation read is author-recorded; the Remark's
-transcendence clause rides Wang–Xu [WX06, p. 464] — Adv. Math. (China) 35
-(2006) 463–475, held, its p. 464 Theorem read against the consumed step
-(`m = deg_y P = 1`, conditions (2) reading `d^2 > d` and `d > 1`, the
-nonvanishing hypothesis supplied by `B·C·D ≠ 0` along the orbit) — and the
-same leg is covered independently by the DISTINCT held Wang 2006 paper
-(Acta Math. Sin. Engl. Ser. 22 (2006) 187–194), whose Theorem 1 takes the
-Remark's first-order equation as its `n_0 = 1` case; both reads are
-author-recorded, on the library cards — and its μ clause is stated with
+carried with the close: source-transcription corrections are author-recorded.
+The Remark's alleged transcendence leg cites Wang–Xu [WX06, p. 464] —
+Adv. Math. (China) 35 (2006) 463–475, held, its p. 464 Theorem — whose
+[[library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL]] records the measure-transcription defects.
+The `m = deg_y P = 1` reductions, conditions (2) reading `d^2 > d` and
+`d > 1`, and the proposed sufficiency of `B·C·D ≠ 0` along the orbit
+remain unverified author reasoning. The DISTINCT held Wang 2006 paper
+(Acta Math. Sin. Engl. Ser. 22 (2006) 187–194) has a separate
+[[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]] for an omitted integer qualification.
+The proposed use of its Theorem 1 on the Remark's first-order equation as
+its `n_0 = 1` case, the second-cover claim, and the claimed independence
+of that cover remain unverified author reasoning. Both original FAIL findings
+retain their frozen subjects; these source-transcription corrections supply no
+fresh fidelity, proof or application verdict — and its μ clause is stated with
 verification omitted ("slightly technical, but direct and routine"), the
 same conditional standing `moved_corner_residue_pincer` records for its own
 instance.

@@ -1,0 +1,94 @@
+# Wang 2006 Theorem 1: independent source-statement fidelity review
+
+**Decision: FAIL, limited to explicit source-hypothesis fidelity.** The selected card omits the source's express requirement that \(\rho\) be an integer. The card gives only \(\rho\ge2\). The remaining selected Theorem 1 clauses match the held statement and its necessary explicit definitions. This is a transcription finding, not a disproof of Wang's theorem, proof verification, an application audit, or a tier award.
+
+## Subject, charge, and exact identity
+
+Assignment `B126_WANG_R`, commission `collatz-library-readiness-20260909`. Reviewer: the isolated CLI Codex / gpt-6-astra session for `main.lib_b126_wang_r`, accepted effort `max`. Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
+
+The assessed statement is exactly UTF-8 bytes [1313,2043) of `collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md`, 730 bytes, SHA-256 `17cae98c6bf05fbcb66a778c4e07c5d1e02088c68c4c575194ca9309cd700027`. Three other specified card fragments supply qualification/identity context only. The consumer read set is exactly inclusive original lines 590–598 of `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md`; comparison is restricted to the source-facing clauses in lines 595–597. `SOURCE_MAP.md` preserves every whole-file and excerpt identity, original location, read boundary, and reconstruction route.
+
+The sole primary is the held `wang_2006_padic_transcendence_mahler_values.pdf` in that library directory: 189744 bytes, SHA-256 `0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7`. Only one-based file pages 1–3 were rendered and read. The charge was to find a concrete misstatement, omitted qualification, domain/quantifier error, mistaken attribution, or unsupported source-coverage assertion in the commissioned scope; author-recorded reading labels supplied no warrant.
+
+The required `INPUT_MANIFEST.json` is 11961 bytes with SHA-256 `ca3f05a6ed0492f4f69f9d19b6f8232f90e410055b45d3c4df447799a2ad3e73`, as commissioned. `OPERATING_INPUTS.json` is 2439 bytes with observed SHA-256 `cf0d37dae237d301327556c4ded9db75dae283a531126d36e597e2fd8ec5bef1`. No independently expected digest for this latter manifest was supplied; every deployed file was checked against its listed size and hash.
+
+## Eligibility, isolation, and input custody
+
+This review context has no authorship, collaboration, inherited subject assessment, author-private material, or prior report content. The same isolated reviewer performed preparation and this examination. No author or sibling messages, inbox/feed content, unrelated research, other worktree content, external sources, or reference targets were consumed. There was no delegation or author communication.
+
+Before operating content was displayed, the child worktree HEAD equaled the full subject pin. The rendered column-zero charter pin and recorded template source matched the commission. Every listed repository file's whole size, SHA-256, Git mode and blob ID matched, as did every exact slice. Required current worktree operating files matched their frozen identities. A selected-path `git archive` was consumed in memory; only allowed slices of the card, consumer, and holding-policy page were saved. Their excluded whole text was never displayed or saved. The primary and full permitted operating files were extracted intact. Substantive reading used this reviewer's own verified extraction, and the inputs were rechecked at the WORK and final delivery boundaries.
+
+The deployed configuration records agents disabled, `gpt-6-astra`, effort `max`, blind/sealed isolation, local operation, no synchronization or detached session, zero child caps, and `backstop: false`. The three steps contain no agent/model/provider/effort override. The own-node subscription table was empty at the first checked boundary after startup, again immediately before substantive reading, and at the final delivery boundary. Empty subscriptions support isolation; they do not by themselves establish actual exposure. STOP checks used exists-or-symlink semantics and found no marker. No identity or isolation defect was observed.
+
+The separate source-base worktree, historical start admission, and pre-start project-trust check remain operator responsibilities. This reviewer did not inspect that worktree, `.codex/config.toml`, credentials, or credential metadata, and does not certify those historical actions. The operating identity and configuration findings above are the reviewer's directly checked facts.
+
+## Closed packet and actual reading
+
+The reviewer independently rendered the full permitted PDF pages with `pdftoppm`, one explicitly selected page per invocation, and visually read all three full images. `pdftotext` was then used only on those same individual pages as a text aid. The visual source controlled the comparison where text extraction flattened exponents or produced broken symbols.
+
+- File page 1 visibly gives the article title, sole byline Tian Qin WANG, journal/volume/issue/year, DOI, and article page span **187–194**. No separate page-number folio is visible on this opening page. It is identified by file position, title/byline and printed article metadata, not an assumed page-number offset.
+- File page 2 visibly bears folio **188**. Its opening paragraph completes the analytic setting; the complete original **Theorem 1** follows, including (1.2), (1.3), and the conclusion. Theorem 2 begins immediately afterward, establishing the end of the selected statement.
+- File page 3 visibly bears folio **189**. It was read as required closed context; no additional explicit definition was needed from it to complete the selected statement.
+
+All four exact card fragments and all nine permitted consumer lines were read. The partial endpoints were preserved; missing text was not supplied. Operating reading comprised the two manifests; frozen README, anatomy, verification, campaign verification and AGENTS; only holding-policy lines 970–1013; and the ten deployed operating files listed in `SOURCE_MAP.md`. Root AGENTS was harness supplied and identity checked without a separate display. Required subscription/resource/finish/stop command help was read. No optional approach or Lean operating pages were opened, and no operating-page links were followed.
+
+The full allowed pages also exposed introductory references, other notation, Theorem 2 and its remark, the beginning of the Theorem 1 proof on page 2, and Lemmas 2.1–2.5 with associated proof text through the bottom of page 3. These were read as authorized context, without assessing another result or verifying an argument. Their proof claims and Theorem 2's quantitative clauses remain unresolved by this report. No external reference was followed. No missing hypothesis, definition, conclusion, or application was reconstructed from a proof.
+
+## Clause-by-clause comparison and attempted refutations
+
+The table compares the frozen card with the printed statement, not with whether that statement is mathematically true. “Matches” refers only to the selected wording in this closed packet.
+
+| Clause or attack | Printed location and comparison | Finding |
+| --- | --- | --- |
+| Fixed prime and ambient fields | Page 1, notation paragraph: fixed prime \(p\), \(\mathbb C_p\) as completion of the algebraic closure of \(\mathbb Q_p\), and algebraic number field \(K\subseteq\mathbb C_p\). | Matches the card. No larger field class was substituted. |
+| Function and coefficient setting | Page 2, opening paragraph: holomorphic on a neighborhood of zero with values in \(\mathbb C_p\), transcendental over \(\mathbb C_p(z)\); power-series coefficients \(a_k\in K\) for all nonnegative integer indices. | Card's holomorphic-near-zero, transcendence and “coefficients in K” wording preserves this setting; it gives no finite-index exception. |
+| Radius | Same paragraph defines \(R\) as the convergence radius of \(f\). | Matches. No radius of a different function is used. |
+| Functional equation | Page 2, (1.2): successive powers \(n_0,n_0-1,\ldots,0\) of \(f(z^\rho)\), multiplied by \(Q_i(z,f(z))\), with zero right-hand side. | Matches the full displayed form in the selected card. |
+| Polynomial domains and indices | Page 1: \(Q_i\in K[z,u]\), \(0\le i\le n_0\). Card lists the family from \(Q_0\) through \(Q_{n_0}\). | Matches; the implicit index range in the card is that displayed family. |
+| Relative primality | Page 1 says the polynomials are relatively prime. | Card uses the same condition. No stronger pairwise interpretation or weaker replacement is imposed here. |
+| Nonzero leading polynomial | Page 1 specifies \(Q_0\not\equiv0\). | Matches. This is a polynomial identity condition, not an unprinted pointwise condition. |
+| \(n_0\) domain | The setup and (1.2) use a finite polynomial family and integer power indexing; (1.2) explicitly gives \(n_0\ge1\). | Card retains the same index structure and exact lower bound. The source does not expressly replace this by \(n_0\ge2\). The attempted exclusion of \(n_0=1\) fails on the printed text. Unlike \(\rho\), the source does not add a separate “be an integer” phrase here; no omitted literal phrase is charged for \(n_0\). |
+| \(\rho\) domain | Page 1, directly before (1.1): “Let \(\rho\ge2\) be an integer”. Card says only `ρ ≥ 2`. | **Defect F1: explicit integrality omitted.** |
+| \(m_0\) | Page 1, (1.1), maximum of degrees in \(u\) over \(0\le i\le n_0\). | Card uses degree in \(u\), over the displayed family; no degree in \(z\) is substituted. |
+| \(M_0\) | Same equation defines \(M_0=\max\{\rho,m_0\}\). | Matches. |
+| Strict comparison | Page 2, (1.3): \(M_0n_0^2<\rho^2\). | Matches all factors, exponents and strictness. No boundary equality is admitted. |
+| Algebraic input domain | Theorem 1 says an algebraic number \(\alpha\), in the established p-adic setting. It does not require \(\alpha\in K\) in its statement. | Card's “every algebraic α” preserves the conditional universal reading. No extra \(K\)-membership is inferred from the subsequent proof. |
+| Strict input size | Theorem 1 requires \(0<\lvert\alpha\rvert_p<\min\{1,R\}\). | Matches zero exclusion, both upper restrictions and strictness. |
+| Existence and type of \(g\) | Page 1 explicitly states existence of \(g_i\in K[z,u]\) and nonzero \(g\in K[z]\) with \(g(z)=\sum_{i=0}^{n_0}g_i(z,u)Q_i(z,u)\). | Card's nonzero univariate \(g\) lying in the ideal generated by the \(Q_i\) records that identity in ideal notation. Existence is a source assertion, not a result proved by this review. |
+| Choice of \(g\) | The source introduces an available witness \(g\); it does not specify a unique normalized polynomial. Theorem 1 uses that witness. | Card introduces one \(g\) with the source's stated properties and uses it throughout the orbit condition. It does not replace it by a freshly chosen polynomial at each index. No canonical-choice requirement is missing. |
+| Orbit and all-\(k\) condition | Theorem 1: \(g(\alpha^{\rho^k})\ne0\) for all \(k\ge0\). | Card retains the iterated exponent, nonvanishing, and all nonnegative orbit indices, including zero; no “eventually” or finite check is substituted. |
+| Conclusion | Theorem 1 concludes that \(f(\alpha)\) is transcendental. | Matches. There is no extra conclusion about other orbit values or a transcendence measure in the selected card fragment. |
+
+### F1: exact witness and scope of failure
+
+The source's explicit integer requirement is visibly printed on file page 1, immediately before equation (1.1). The selected card's `ρ ≥ 2` occurs at original UTF-8 bytes [1760,1768), original line 40, inside the permitted statement fragment. Neither that fragment nor the three permitted qualification fragments expressly records \(\rho\in\mathbb Z\).
+
+The strongest attack is therefore a direct missing-hypothesis comparison: the printed requirement consists of integrality **and** the lower bound; the selected transcription records the lower bound. Treating integrality as implicit in “Mahler” terminology or recovering it from the functional equation would supply a qualification the inspected card does not state. The commission asks whether every applicable source condition is transcribed, so this explicit omission warrants the scoped FAIL. The report does not claim that a noninteger example meets every other hypothesis, that Wang's theorem is false, or that this omission invalidates the particular consumer application. Those are separate, unperformed mathematical tasks. Any convention in excluded card bytes is outside this frozen statement assessment and has not been assumed absent from the whole card.
+
+This is a narrow failure of an explicit hypothesis record. It supplies no reason to reject the correctly retained equation, degree comparison, algebraic-input condition, \(g\)-definition, quantifiers, or conclusion. No source-page repair or replacement statement was written.
+
+## Source attribution and the consumer boundary
+
+The primary's opening page identifies the title and sole author Tian Qin Wang, Acta Mathematica Sinica, English Series, volume 22, issue 1, January 2006, pp. 187–194, and the DOI printed in the permitted bibliographic fragment. These identity fields agree. The source also prints a 2005 online-publication date; that does not contradict the card's 2006 journal-issue year. The Zbl and MR identifiers in the card are not established by the three pages and remain unchecked qualification metadata, not necessary Theorem 1 definitions. No catalog lookup or historical custody/reading audit was performed.
+
+Consumer lines 595–597 name the held Acta paper with the matching volume, year and article span, and explicitly refer to **Theorem 1**. The held page 2 does have that separately labeled statement with \(n_0\ge1\). Thus the attribution and use of the name \(n_0=1\) point to this exact theorem and an included parameter value, not to an inferred condition of Theorem 2. This does not assess Theorem 2's fidelity. The different journal citation to the Wang–Xu paper is visible only as consumer/bibliographic context; that other source and its cited theorem remain unassessed.
+
+The nine-line consumer excerpt gives no general enumeration of Wang Theorem 1's hypotheses. The occurrence of \(n_0=1\) sits within an asserted first-order application. Naming that parameter value alone does not document the fixed-prime/field and analytic/coefficient setting, the full polynomial equation and relative-primality/nonzero requirements, integer \(\rho\ge2\), the degree definitions and strict \(M_0n_0^2<\rho^2\) comparison, the algebraic-input size condition, or one suitable nonzero univariate ideal witness \(g\) nonvanishing throughout the specified orbit. Those are the source conditions a proposed port must address. No claim is made that the unread surrounding consumer text fails to address them; no substitution, degree reduction, model construction, or orbit check was attempted here.
+
+In particular, “same leg is covered independently,” “takes the Remark's first-order equation,” and the source-use label's “second cover” are unverified application assertions outside this verdict. The allowed record expressly labels the reads author-recorded and the source proof unverified. The word “independently” supplies no independent-audit credit. The fragmentary claim about a mu continuation, prior close, missing neighboring sentences, and catalog/link targets was not assessed or followed. No historical claim that someone read or checked a theorem was accepted as evidence for fidelity.
+
+## Assumptions, omissions, and decision limits
+
+This review assumes only the commissioned association of the exact held PDF with the named source, whose visible identity fields were checked. It compares what the source states; it does not assume or establish the truth of its theorem or the stated existence result for \(g\). Necessary explicit definition/statement closure was available within pages 1–2, with page 3 read as closed context. There is no missing closure that requires expanding the packet, and no proof-derived premise was needed.
+
+The absence of a standalone folio on opening file page 1 is retained as a pagination qualification, not silently replaced by an assumed offset. The printed article span and visible folios 188 and 189 are the exact observations. The labels and locations needed for this comparison remain identifiable without resolving any unseen page.
+
+The unassessed contextual results and partially visible proof material remain unresolved by design. They do not reduce coverage of the fully available selected statement. All-k and field/domain comparisons concern literal source fidelity only. Source proof text was read solely as the permitted page context; no proof was verified. No counterexample, trajectory, numerical experiment, measure or new constant was constructed or assessed, and no Lean artifact, claim evidence or L-ID/tier was examined. No live or frozen dependency ledger was read: this is a focused source-statement product, not a whole-statement tier audit.
+
+**Final scoped finding: FAIL because of F1.** The other selected literal clauses and the narrow Wang/Theorem 1 attribution survived the stated transcription attacks. Consumer application coverage and mathematical truth remain unverified. The report covers only the frozen revision and exact permitted intervals, not later repairs or the excluded remainder of any page.
+
+## Package and delivery status
+
+This completed examination report and `SOURCE_MAP.md` are at the commissioned private filesystem surface, with exact keeper inputs and a reconstruction/rendering procedure supplied alongside them. The mechanical keeper checks reproduce input identities and page access boundaries; they do not decide the fidelity verdict. Their executed scope is recorded in the source map.
+
+The completed report, source map and keeper package passed the final scope, identity and consistency checks. Their frozen sizes and SHA-256 values are recorded in `handoff.ready.json`, published atomically after the package is frozen. The own-node finish request follows that publication; it is not a further scientific verification. There are no owned background jobs or writers. No project Git commit, push, merge, broad gate, station validator, source repair, or canonical evidence-home edit was made. Root owns faithful retention and integration into `collatz/library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/`.

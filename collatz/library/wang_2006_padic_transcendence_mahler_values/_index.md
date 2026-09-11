@@ -9,12 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T05:58:23Z
 ---
 
 # library/wang_2006_padic_transcendence_mahler_values
 
 [[library/_index|..]]
+
+[[library/wang_2006_padic_transcendence_mahler_values/evidence/_index|evidence/]]: Retained source-statement records and their exact subjects.
 
 [[library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf|wang_2006_padic_transcendence_mahler_values.pdf]]: ...
 
@@ -37,7 +39,7 @@ transcendental over `C_p(z)` with coefficients in `K` and radius of
 convergence `R`. Theorem 1 (p. 188): if `f` satisfies
 `Q_0(z, f(z))·f(z^ρ)^{n_0} + Q_1(z, f(z))·f(z^ρ)^{n_0 - 1} + … +
 Q_{n_0}(z, f(z)) = 0` with `Q_i ∈ K[z, u]` relatively prime, `Q_0 ≢ 0`,
-`n_0 ≥ 1`, `ρ ≥ 2`, `m_0 = max deg_u Q_i`, `M_0 = max{ρ, m_0}`, and
+`n_0 ≥ 1`, integer `ρ ≥ 2`, `m_0 = max deg_u Q_i`, `M_0 = max{ρ, m_0}`, and
 `M_0 · n_0^2 < ρ^2`, then for every algebraic `α` with `0 < |α|_p <
 min{1, R}` and `g(α^{ρ^k}) ≠ 0` for all `k ≥ 0` (where `g ∈ K[z]`, `g ≢ 0`,
 lies in the ideal the `Q_i` generate), `f(α)` is transcendental. Theorem 2
@@ -50,8 +52,10 @@ nonvanishing condition is `B(b^{d^k})·C(b^{d^k}) ≠ 0` for all `k`, weaker
 than the `B·C·D ≠ 0` Bugeaud-Yao assume along the orbit — with the
 coprimality normalization of `A/B` and `C/D` as the one hypothesis to
 carry.
-Read independently against the same step by [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle §7.3, which takes Theorem 1's n_0 = 1 case as the second cover of its transcendence leg]].
+Author-recorded source use: [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle §7.3 proposes Theorem 1's n_0 = 1 case as a second cover of its transcendence leg]]. This application and its claimed independence remain unverified. The [[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]] concerns the selected source transcription, not an application verdict.
 
-Read status: claims checked — Theorem 1 read clause by clause against the
-consumed step (the `n_0 = 1` reduction above), author-recorded and owed a
-fresh-context check; proofs not verified.
+Read status: author-recorded repair of the explicit integer qualification for
+`ρ`, prompted by the [[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]].
+That finding remains FAIL for its frozen subject. This repair has no fresh
+source-fidelity verdict; the `n_0 = 1` reduction and second-cover application
+remain unverified, and source proofs are not verified.

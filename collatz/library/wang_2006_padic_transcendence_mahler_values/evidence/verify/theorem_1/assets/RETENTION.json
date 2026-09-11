@@ -1,0 +1,594 @@
+{
+  "format_version": 1,
+  "kind": "Byte-preserving retention of the original scoped FAIL, separate from author-recorded repair",
+  "original_subject": {
+    "commit": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+    "tree": "85869bd5102441a32d4dc9ba33ce7eeb6cf000e9"
+  },
+  "original_source_card": {
+    "path": "collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md",
+    "bytes": 3257,
+    "sha256": "e2cc75433fccdb8cf8500467f020402f16323e5b825e6892bb350188c361de98",
+    "statement_and_qualification_intervals": [
+      [
+        1313,
+        2043
+      ],
+      [
+        2791,
+        3064
+      ],
+      [
+        3065,
+        3257
+      ],
+      [
+        966,
+        1256
+      ]
+    ],
+    "whole_excluded_body_retained_as_review_input": false
+  },
+  "decision": "FAIL",
+  "decision_applies_to": "Only the original frozen selected fragments; not later source-card repairs or generated filing changes",
+  "original_return_archive": {
+    "path": "assets/original_return.tar.gz",
+    "bytes": 1150612,
+    "sha256": "a1a8986134e9561d07e91dca771545a68851b06cb92a46324a1ffc3ffaa764b4",
+    "member_count": 27,
+    "ready_marker": {
+      "bytes": 13125,
+      "sha256": "d5c5bb22ec9fee2e50f955c72e285aa9f076f372c752edbdb148c217428b174c",
+      "git_blob_sha1": "7f5bd3c7ed02535db43aea3a282e5b3d387c38c2"
+    },
+    "header_normalization": {
+      "tar_format": "USTAR",
+      "member_order": "lexicographic original relative filenames",
+      "members": "regular files only; all original returned files including ready marker; original relative names, bytes and modes preserved",
+      "uid": 0,
+      "gid": 0,
+      "uname": "",
+      "gname": "",
+      "mtime": 0,
+      "gzip_filename": "",
+      "gzip_mtime": 0,
+      "gzip_compression_level": 9,
+      "directory_entries": "omitted; parent paths remain encoded in exact member filenames",
+      "original_records_rewritten": false
+    },
+    "members": [
+      {
+        "original_relative": "INPUT_MANIFEST.json",
+        "retained_archive_member": "INPUT_MANIFEST.json",
+        "original_and_retained_mode": "0444",
+        "bytes": 11961,
+        "sha256": "ca3f05a6ed0492f4f69f9d19b6f8232f90e410055b45d3c4df447799a2ad3e73"
+      },
+      {
+        "original_relative": "KEEPER_CHECKS.json",
+        "retained_archive_member": "KEEPER_CHECKS.json",
+        "original_and_retained_mode": "0444",
+        "bytes": 1832,
+        "sha256": "f07031c3b86bfa25bbb26df0ca7b7246a19133c95499029baf2078aaecbcdc65"
+      },
+      {
+        "original_relative": "OPERATING_INPUTS.json",
+        "retained_archive_member": "OPERATING_INPUTS.json",
+        "original_and_retained_mode": "0444",
+        "bytes": 2439,
+        "sha256": "cf0d37dae237d301327556c4ded9db75dae283a531126d36e597e2fd8ec5bef1"
+      },
+      {
+        "original_relative": "REPORT.md",
+        "retained_archive_member": "REPORT.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 18624,
+        "sha256": "1b8c9a0a634307ff3ef2f68a3ba08efd28422629eb4b7974084938898a1874b2"
+      },
+      {
+        "original_relative": "SOURCE_MAP.md",
+        "retained_archive_member": "SOURCE_MAP.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 15097,
+        "sha256": "1a693ec9f08c915f2c0a84b71ceb9de2382334c13d4466deedd3e6e97a495910"
+      },
+      {
+        "original_relative": "keeper_inputs/RECONSTRUCTION.json",
+        "retained_archive_member": "keeper_inputs/RECONSTRUCTION.json",
+        "original_and_retained_mode": "0444",
+        "bytes": 9590,
+        "sha256": "7da25f3f92071d658a02538293e9241c8837641d91402046dab7cec600c0f3ca"
+      },
+      {
+        "original_relative": "keeper_inputs/excerpts/consumer/lines_590_598.utf8",
+        "retained_archive_member": "keeper_inputs/excerpts/consumer/lines_590_598.utf8",
+        "original_and_retained_mode": "0444",
+        "bytes": 668,
+        "sha256": "930b8bbba0eb1478f44aa9cad47379adf0f1b5f030ef4d0c8cc10775f8a6653b"
+      },
+      {
+        "original_relative": "keeper_inputs/excerpts/holding_policy/lines_970_1013.utf8",
+        "retained_archive_member": "keeper_inputs/excerpts/holding_policy/lines_970_1013.utf8",
+        "original_and_retained_mode": "0444",
+        "bytes": 2602,
+        "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a"
+      },
+      {
+        "original_relative": "keeper_inputs/excerpts/source_card/bibliographic_context.utf8",
+        "retained_archive_member": "keeper_inputs/excerpts/source_card/bibliographic_context.utf8",
+        "original_and_retained_mode": "0444",
+        "bytes": 290,
+        "sha256": "21ac0b5f8deceb5d138605f4e4334af598334ebeecd356c25e6313abef19b059"
+      },
+      {
+        "original_relative": "keeper_inputs/excerpts/source_card/retained_reading_debt.utf8",
+        "retained_archive_member": "keeper_inputs/excerpts/source_card/retained_reading_debt.utf8",
+        "original_and_retained_mode": "0444",
+        "bytes": 192,
+        "sha256": "b2a007d62ee594bb106a6e555008334d65444787e40aec6ca6c9169e28122043"
+      },
+      {
+        "original_relative": "keeper_inputs/excerpts/source_card/retained_source_use_label.utf8",
+        "retained_archive_member": "keeper_inputs/excerpts/source_card/retained_source_use_label.utf8",
+        "original_and_retained_mode": "0444",
+        "bytes": 273,
+        "sha256": "291f3bb8c8a11bf00b2b6ff4599a1998bc1e6ab8681b03b17fe85fc2d0a809dc"
+      },
+      {
+        "original_relative": "keeper_inputs/excerpts/source_card/theorem_1_statement_subject.utf8",
+        "retained_archive_member": "keeper_inputs/excerpts/source_card/theorem_1_statement_subject.utf8",
+        "original_and_retained_mode": "0444",
+        "bytes": 730,
+        "sha256": "17cae98c6bf05fbcb66a778c4e07c5d1e02088c68c4c575194ca9309cd700027"
+      },
+      {
+        "original_relative": "keeper_inputs/frozen/AGENTS.md",
+        "retained_archive_member": "keeper_inputs/frozen/AGENTS.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 6118,
+        "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970"
+      },
+      {
+        "original_relative": "keeper_inputs/frozen/README.md",
+        "retained_archive_member": "keeper_inputs/frozen/README.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 5631,
+        "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493"
+      },
+      {
+        "original_relative": "keeper_inputs/frozen/campaign/AGENTS.md",
+        "retained_archive_member": "keeper_inputs/frozen/campaign/AGENTS.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 4498,
+        "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b"
+      },
+      {
+        "original_relative": "keeper_inputs/frozen/campaign/guides/verification.md",
+        "retained_archive_member": "keeper_inputs/frozen/campaign/guides/verification.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 15686,
+        "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595"
+      },
+      {
+        "original_relative": "keeper_inputs/frozen/collatz/library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf",
+        "retained_archive_member": "keeper_inputs/frozen/collatz/library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf",
+        "original_and_retained_mode": "0444",
+        "bytes": 189744,
+        "sha256": "0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7"
+      },
+      {
+        "original_relative": "keeper_inputs/frozen/wiki/anatomy.md",
+        "retained_archive_member": "keeper_inputs/frozen/wiki/anatomy.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 21493,
+        "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1"
+      },
+      {
+        "original_relative": "keeper_inputs/frozen/wiki/verification.md",
+        "retained_archive_member": "keeper_inputs/frozen/wiki/verification.md",
+        "original_and_retained_mode": "0444",
+        "bytes": 24138,
+        "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+      },
+      {
+        "original_relative": "keeper_inputs/renders/page_1.png",
+        "retained_archive_member": "keeper_inputs/renders/page_1.png",
+        "original_and_retained_mode": "0444",
+        "bytes": 355593,
+        "sha256": "3c754d956c4d7bc78fc4104c7b1584946d6c50eb2e1ad5ba31638cda53bf59ad"
+      },
+      {
+        "original_relative": "keeper_inputs/renders/page_1.txt",
+        "retained_archive_member": "keeper_inputs/renders/page_1.txt",
+        "original_and_retained_mode": "0444",
+        "bytes": 3235,
+        "sha256": "1e6958e12cf3c96ca8c1ffeb24f1c797c4de11a77f5bb433a0f5bb8862e360e6"
+      },
+      {
+        "original_relative": "keeper_inputs/renders/page_2.png",
+        "retained_archive_member": "keeper_inputs/renders/page_2.png",
+        "original_and_retained_mode": "0444",
+        "bytes": 377466,
+        "sha256": "cc22d52d913761ad5880efa20d3e11aeee41d42c9f3f320e346b19c29386f0ef"
+      },
+      {
+        "original_relative": "keeper_inputs/renders/page_2.txt",
+        "retained_archive_member": "keeper_inputs/renders/page_2.txt",
+        "original_and_retained_mode": "0444",
+        "bytes": 4731,
+        "sha256": "28bc583064fa191e2a6d9c9784f7bccde9e4a08a7a657576ffa70ea0a0912d19"
+      },
+      {
+        "original_relative": "keeper_inputs/renders/page_3.png",
+        "retained_archive_member": "keeper_inputs/renders/page_3.png",
+        "original_and_retained_mode": "0444",
+        "bytes": 307465,
+        "sha256": "9c6a1918afa5b8c7afda8509763d04343baa9c76b13b4f4479f35a88cdbaa109"
+      },
+      {
+        "original_relative": "keeper_inputs/renders/page_3.txt",
+        "retained_archive_member": "keeper_inputs/renders/page_3.txt",
+        "original_and_retained_mode": "0444",
+        "bytes": 4769,
+        "sha256": "4e4d085133dfc8ddc661dfbc97bd7649ce7700d9e733fdba767127a717e98f8f"
+      },
+      {
+        "original_relative": "reconstruct_inputs.py",
+        "retained_archive_member": "reconstruct_inputs.py",
+        "original_and_retained_mode": "0444",
+        "bytes": 7025,
+        "sha256": "f5970b7931b42a0872ef8d8432f8d302280f489aa4795ba92195024a0ea726fc"
+      },
+      {
+        "original_relative": "handoff.ready.json",
+        "retained_archive_member": "handoff.ready.json",
+        "original_and_retained_mode": "0444",
+        "bytes": 13125,
+        "sha256": "d5c5bb22ec9fee2e50f955c72e285aa9f076f372c752edbdb148c217428b174c"
+      }
+    ]
+  },
+  "direct_read_copies": [
+    {
+      "original_relative": "REPORT.md",
+      "retained_relative": "assets/REPORT.md.txt",
+      "bytes": 18624,
+      "sha256": "1b8c9a0a634307ff3ef2f68a3ba08efd28422629eb4b7974084938898a1874b2",
+      "byte_identical": true
+    },
+    {
+      "original_relative": "SOURCE_MAP.md",
+      "retained_relative": "assets/SOURCE_MAP.md.txt",
+      "bytes": 15097,
+      "sha256": "1a693ec9f08c915f2c0a84b71ceb9de2382334c13d4466deedd3e6e97a495910",
+      "byte_identical": true
+    }
+  ],
+  "filing_time_supplement": null,
+  "complete_selected_Git_input_coverage": [
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md",
+      "whole_file_identity": {
+        "bytes": 3257,
+        "sha256": "e2cc75433fccdb8cf8500467f020402f16323e5b825e6892bb350188c361de98",
+        "git_blob_sha1": "7c4e94a5e497d3377ea275c323c2d044741f2530",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "theorem_1_statement_subject",
+        "bounds": {
+          "start_byte_zero_based": 1313,
+          "end_byte_exclusive": 2043,
+          "first_line": 33,
+          "last_line": 43
+        },
+        "bytes": 730,
+        "sha256": "17cae98c6bf05fbcb66a778c4e07c5d1e02088c68c4c575194ca9309cd700027",
+        "git_blob_sha1": "ee140dc84e650db2ef43498c2053f22734bda172"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/excerpts/source_card/theorem_1_statement_subject.utf8"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md",
+      "whole_file_identity": {
+        "bytes": 3257,
+        "sha256": "e2cc75433fccdb8cf8500467f020402f16323e5b825e6892bb350188c361de98",
+        "git_blob_sha1": "7c4e94a5e497d3377ea275c323c2d044741f2530",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "bibliographic_context",
+        "bounds": {
+          "start_byte_zero_based": 966,
+          "end_byte_exclusive": 1256,
+          "first_line": 29,
+          "last_line": 32
+        },
+        "bytes": 290,
+        "sha256": "21ac0b5f8deceb5d138605f4e4334af598334ebeecd356c25e6313abef19b059",
+        "git_blob_sha1": "35f1be9c95f03453ac6ae2aa7609291bc37d2802"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/excerpts/source_card/bibliographic_context.utf8"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md",
+      "whole_file_identity": {
+        "bytes": 3257,
+        "sha256": "e2cc75433fccdb8cf8500467f020402f16323e5b825e6892bb350188c361de98",
+        "git_blob_sha1": "7c4e94a5e497d3377ea275c323c2d044741f2530",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "retained_source_use_label",
+        "bounds": {
+          "start_byte_zero_based": 2791,
+          "end_byte_exclusive": 3064,
+          "first_line": 53,
+          "last_line": 53
+        },
+        "bytes": 273,
+        "sha256": "291f3bb8c8a11bf00b2b6ff4599a1998bc1e6ab8681b03b17fe85fc2d0a809dc",
+        "git_blob_sha1": "195f89241ece3e111aba38529291bee3a496cefc"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/excerpts/source_card/retained_source_use_label.utf8"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md",
+      "whole_file_identity": {
+        "bytes": 3257,
+        "sha256": "e2cc75433fccdb8cf8500467f020402f16323e5b825e6892bb350188c361de98",
+        "git_blob_sha1": "7c4e94a5e497d3377ea275c323c2d044741f2530",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "retained_reading_debt",
+        "bounds": {
+          "start_byte_zero_based": 3065,
+          "end_byte_exclusive": 3257,
+          "first_line": 55,
+          "last_line": 57
+        },
+        "bytes": 192,
+        "sha256": "b2a007d62ee594bb106a6e555008334d65444787e40aec6ca6c9169e28122043",
+        "git_blob_sha1": "9ceacbb4a98d0016a344bc904eb419476ee9097e"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/excerpts/source_card/retained_reading_debt.utf8"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "collatz/library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf",
+      "whole_file_identity": {
+        "bytes": 189744,
+        "sha256": "0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7",
+        "git_blob_sha1": "6ad4da64d5c30c7b9219c5c4d943d3335991c6ee",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "primary",
+        "bounds": "permitted full file",
+        "bytes": 189744,
+        "sha256": "0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/frozen/collatz/library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md",
+      "whole_file_identity": {
+        "bytes": 43473,
+        "sha256": "b159296bc3cf3303c938eb5e2f5a508769c2cf8264b3b556cd572cfdd7eac181",
+        "git_blob_sha1": "23506699cceeec30c9f203ce8cb41b9f97aeb68f",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "consumer_lines_590_598",
+        "bounds": {
+          "first_line": 590,
+          "last_line": 598
+        },
+        "bytes": 668,
+        "sha256": "930b8bbba0eb1478f44aa9cad47379adf0f1b5f030ef4d0c8cc10775f8a6653b",
+        "git_blob_sha1": "a0815cb55241f772152bea06999e378ef74a4cac"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/excerpts/consumer/lines_590_598.utf8"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "README.md",
+      "whole_file_identity": {
+        "bytes": 5631,
+        "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+        "git_blob_sha1": "b51acda76e911f8f6883c642c25b87035d8b17ff",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "operating_policy_only",
+        "bounds": "permitted full file",
+        "bytes": 5631,
+        "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/frozen/README.md"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "wiki/anatomy.md",
+      "whole_file_identity": {
+        "bytes": 21493,
+        "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+        "git_blob_sha1": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "operating_policy_only",
+        "bounds": "permitted full file",
+        "bytes": 21493,
+        "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/frozen/wiki/anatomy.md"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "wiki/verification.md",
+      "whole_file_identity": {
+        "bytes": 24138,
+        "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+        "git_blob_sha1": "a9968cd02e2bb63496a7098d83ec50e034640e2b",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "operating_policy_only",
+        "bounds": "permitted full file",
+        "bytes": 24138,
+        "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/frozen/wiki/verification.md"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "campaign/AGENTS.md",
+      "whole_file_identity": {
+        "bytes": 4498,
+        "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+        "git_blob_sha1": "2f385d9aa115192888a21de35592806cdae04fb3",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "operating_policy_only",
+        "bounds": "permitted full file",
+        "bytes": 4498,
+        "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/frozen/campaign/AGENTS.md"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "campaign/guides/verification.md",
+      "whole_file_identity": {
+        "bytes": 15686,
+        "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+        "git_blob_sha1": "c45aa5da368cc4cee09d0c621d4e137019845c43",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "operating_policy_only",
+        "bounds": "permitted full file",
+        "bytes": 15686,
+        "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/frozen/campaign/guides/verification.md"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "AGENTS.md",
+      "whole_file_identity": {
+        "bytes": 6118,
+        "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+        "git_blob_sha1": "74e7998b69b0af0652c56eb6b51d13e91bc25289",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "operating_policy_only",
+        "bounds": "permitted full file",
+        "bytes": 6118,
+        "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/frozen/AGENTS.md"
+        }
+      ]
+    },
+    {
+      "source_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "source_path": "collatz/library/_index.md",
+      "whole_file_identity": {
+        "bytes": 72229,
+        "sha256": "3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64",
+        "git_blob_sha1": "bd517b78def3e91b1ade04f93bd295e759e69fc6",
+        "mode": "100644"
+      },
+      "selected": {
+        "role": "holding_policy_lines_970_1013",
+        "bounds": {
+          "first_line": 970,
+          "last_line": 1013
+        },
+        "bytes": 2602,
+        "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+        "git_blob_sha1": "ad58ff3a6ffb3b0cd3f2ebf5568ac67529a94ea6"
+      },
+      "retained_locations": [
+        {
+          "archive": "original_return.tar.gz",
+          "member": "keeper_inputs/excerpts/holding_policy/lines_970_1013.utf8"
+        }
+      ]
+    }
+  ],
+  "original_operating_metadata_boundary": "Deployed operating manifests remain exact historical identities; native operating files are not added to the scientific packet. No runtime discovery, complete operational closure, historical isolation or actual prior reading is independently certified by this filing.",
+  "original_report_assertions": "Independence, actual exposure, explicit definition closure, publication/folio qualifications and proof/application exclusions remain as stated in the unchanged REPORT and SOURCE_MAP.",
+  "primary_and_helper_handling_by_filing": "Opaque byte custody only; no source image/text semantic reading or original helper execution.",
+  "machine_local_paths_in_original_records": "Historical provenance only. Relative archive members and pinned identities make the selected retained inputs accessible without those paths.",
+  "manifest_rewrite": false,
+  "source_transcription_repair": "Author-recorded documentary correction made separately from this retained FAIL; no favorable source-fidelity or proof/application/tier finding."
+}
