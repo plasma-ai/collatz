@@ -1,12 +1,10 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import
 desc: |
-  Open door [IMPORT-CS]: the abstract character-sum decay import --
-  the Fourier coefficients of the class Syracuse variable decay in
-  the 3-adic digit-block complexity of the frequency, as Tao 2022
-  proves for the Syracuse random variables. Quantifiers NOT pinned;
-  pin from arXiv 1909.03562 before any load-bearing use, together
-  with the beta != 1 transfer rider.
+  Open door [IMPORT-CS]: the source quantifiers are pinned at Tao's
+  Proposition 1.17 in the held arXiv v7. Explicit class-object matching
+  and adoption through the retained beta-scaling argument remain open;
+  source statement reading does not verify the class import.
 tags: []
 sources:
   - https://arxiv.org/abs/1909.03562
@@ -21,38 +19,44 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**The import ([IMPORT-CS]), stated exactly.** The Fourier
-coefficients E[e_{3^m}(xi F_m^1(G))] (with e_q(t) := exp(2 pi i
-t/q)) admit the stabilization/decay that Tao 2022's mechanism proves
-for the Syracuse random variables: decay in the 3-adic digit-block
-complexity of xi. This is system-independent (the class Syracuse
-variable is a universal object once Ax4 exists), so at class level
-it is a citation, not a compliance obligation. Its EXACT QUANTIFIERS
--- which frequencies, which decay rate, uniform in what -- are not
-pinned by the survey-grade inventory this cluster works from; they
-must be pinned from arXiv 1909.03562 (Tao, "Almost all orbits of the
-Collatz map attain almost bounded values") before any load-bearing
-use.
+**The source pin for [IMPORT-CS].**
+[[library/tao_2019_almost_all_orbits/proposition_1_17|Tao's Proposition 1.17]]
+(held arXiv:1909.03562v7, printed/file page 12) supplies the exact
+source frequency range, rate and uniformity. The canonical page
+records the full statement and the source-object definitions on
+pages 5–6 and 9, including chronological offsets and iid positive
+geometric inputs. It also translates the source's negative exponent
+to the positive-sign e_q notation used here. The statement has no
+digit-block hypothesis. Its clauses are author claims checked;
+source proofs are unverified and the publisher edition is unexamined.
 
-**The beta != 1 transfer rider (unproved).** The scaling identity
-|E e_{3^m}(xi F_m^beta)| = |E e_{3^m}((beta xi) F_m^1)| is EXACT
-(pointwise scaling F_m^beta = beta F_m^1 plus the bijection
-xi <-> beta xi of Z/3^m; proved on the claim page). But transferring
-the DECAY statement across that bijection additionally needs:
-"xi <-> beta xi preserves 3-adic digit-block complexity up to O(1)"
--- itself a nontrivial, unproved claim about digit
-structure under unit multiplication (plausible for integer beta with
-bounded carries; not obvious for general unit beta in Z_3^x). The
-pin mandate includes this rider: pin or prove it together with the
-quantifiers before using the import at any beta != 1.
+**The class import remains open.** Identify F_m^1(G) with that
+source law explicitly before adopting the bound as a class input.
+The pin of the source quantifiers is available; the library page
+does not itself establish that class identification or its use in
+the mechanism. The
+[[library/tao_2019_almost_all_orbits/character_sum_scope|scope map]]
+keeps those roles distinct.
 
-**What needs NO import.** Stabilization is the exact algebra of the
-axioms ([[theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]] (L1));
-the TV-non-decay correction (claim T2) shows the
-import cannot be strengthened to any TV-to-uniform statement -- that
-stronger form is machine-refuted, permanently. The door is
-open-by-citation: closing it is reading and pinning, not new
-mathematics, except for the beta-transfer rider, which may need a
-real argument. The text to pin from is held:
-[[library/tao_2019_almost_all_orbits/_index|the analytic shelf carries the
-published paper (tao_2019_almost_all_orbits.pdf)]].
+**The beta transfer.** L434's
+[T4 discussion](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md)
+records the exact identity
+|E e_{3^m}(xi F_m^beta)| = |E e_{3^m}((beta xi) F_m^1)|.
+That consumer argument retains its existing warrant; it has not
+been independently rechecked by this source reading. The selected
+Proposition 1.17 has a primitive-frequency hypothesis, so the former
+digit-block rider is not a hypothesis imported from this proposition.
+Record the intended source-to-class matching and how the retained
+scaling argument supplies the chosen beta clause before claiming the
+class import. Inhomogeneous offset-word functionals remain unsupported
+by the extracted result.
+
+**What this pin does not supply.** L433's stabilization argument and
+L434's T2 TV-non-decay correction retain their existing scope; no
+consumer computation or proof is audited here. The source's
+[[library/tao_2019_almost_all_orbits/proposition_1_14|fine-scale oscillation bound]]
+compares with coset smoothing, not uniformity on the whole group,
+and Tao's total-variation convention is the full l1 difference.
+The [[research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|first-passage/restart implication]]
+remains [GAP-FP]. Recording source quantifiers changes neither the
+claim's standing nor either class-level obligation by itself.

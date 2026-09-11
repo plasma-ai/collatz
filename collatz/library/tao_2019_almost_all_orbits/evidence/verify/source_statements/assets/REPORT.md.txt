@@ -1,0 +1,417 @@
+# Focused Tao source-statement fidelity review
+
+**Decision: PASS within the commissioned source-fidelity scope — refutation-failed.**
+The selected literal statements, definitions, quantifiers, conventions, source
+locations, and source-versus-class qualifications survive the attacks recorded
+below. No concrete transcription defect, omitted necessary condition, or scope
+upgrade was found in the assessed clauses. This is neither a mathematical-truth
+verdict nor verification of a source or consumer proof, and it awards no tier.
+The examination and final delivery checks are complete. This report and its
+retained inputs form the private frozen delivery identified by handoff.ready.json.
+
+## Subject, primary input, and assumptions
+
+Reviewer: the independent Codex review seat `main.lib_p01r`, commission
+`collatz-library-readiness-20260909`, assignment P01R, launch
+`foundation-1743-P01-R-r01`. The accepted route is one CLI Codex session configured
+as `gpt-6-astra`, effort `max`, with no step effort override.
+
+The exact subject is commit `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
+`84e32c39962fcc51f9245dad91a982a33a1efe25`: seven source pages beneath
+`collatz/library/tao_2019_almost_all_orbits/` and fourteen exact byte slices from
+nine consumer files. `SOURCE_MAP.md` enumerates every path, identity, range,
+reading, and assessment boundary. Byte offsets, not line locators, control scope.
+
+The fixed manifest `inputs/P01R/INPUT_MANIFEST.json` has SHA-256
+`b06d8a989df0befbcb6aa9066a3756a6714ae06ce92688ea0c0be3cd29baa81c` and is preserved
+exactly as `keepers/INPUT_MANIFEST.json`. The sole primary input is
+`collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`,
+1,774,306 bytes, SHA-256
+`62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e`, Git blob
+`fa7d7d35360502374b096acfc61013d09481e009`.
+
+The comparison standard is that exact held PDF, not mathematical truth, another
+edition, or a consumer's model. The permitted packet is one-based PDF pages
+1–6 and 9–14. No mathematical premise or inherited warrant is certified by
+assuming that text is the intended comparison source. The necessary explicit
+statement/definition closure for the selected clauses was available in this
+packet; no additional source was needed or acquired.
+
+## Independence, operating identity, and exposure
+
+This reviewer context neither authored nor collaborated on the subject and
+contains no author handoff, private comparison, root private notes, prior review,
+or foreign private material. The examination used its own frozen extraction and
+own rendered images. No link or reference was followed. No inbox, feed, activity,
+other worktree, external research, credential, `.codex/config.toml`, or omitted
+consumer text was inspected. No messages, delegation, subagents, workers,
+synchronization, repair, project Git commit, merge, push, repository gate, station
+validator, evidence program, LP, Lean, or mathematical computation was used.
+
+Before operating-file content reads, worktree HEAD equaled the full pin. All 24
+manifest Git objects passed revision, mode `100644`, type `blob`, byte-count,
+SHA-256, and Git blob SHA-1 checks, with raw `git show` output held in memory.
+For restricted objects only the individually labeled exact slices were written
+or decoded. Fourteen consumer payloads and the allowed library-policy body were
+separately verified. C05E01's partial-line endpoint and C01E02's excluded newline
+were preserved; disjoint slices were never joined into a source file. The six
+full worktree operating-policy files also matched their frozen identities when
+checked opaquely. Recovery checks matched all 66 entries in the private PREPARE
+inventory and the ten accepted deployed operating-file identities.
+
+The separate accepted `OPERATING_INPUTS.json`, preserved in keepers, has observed
+SHA-256 `5d9311e8bbd69b9571a2b60f5cc8ae0eb5af4c4111ef800b9b60e4d1d959517f`.
+The commission names that deployed inventory; it supplies a fixed expected hash
+for INPUT_MANIFEST, not a second independent expected hash for OPERATING_INPUTS.
+The rendered charter pin, template commit, config and exact PREPARE/WORK/COMMIT
+step inventory matched. Config declares `backstop:false`, blind/sealed/local
+operation, no sync or detached mode, zero child/depth/descendant caps, and CLI
+flags `agents.enabled=false`, `features.multi_agent=false`, and
+`features.multi_agent_v2.enabled=false`. These are accepted configuration facts,
+not a provider or process audit. API collaboration tools are advertised but were
+not invoked; no spawn was attempted to test the prohibition. Operator pre-start
+ordering, source-base worktree cleanliness, and credential/config admission are
+not independently re-audited by this reviewer.
+
+Own subscription-table checks returned `[]` at the first post-start boundary,
+closing PREPARE boundary, and WORK entry, respectively watermarked
+2026-09-11T04:46:49Z, 04:53:04Z, and 04:55:56Z, acting as `main.lib_p01r`.
+The first and WORK-entry checks preceded substantive reading. STOP was absent
+under exists-or-symlink checks at reading boundaries. Native own-node time/cost
+commands were checked; work followed the shorter reported remaining clock rather
+than assuming extra time from the static WORK frontmatter. Mechanical flags and
+empty subscriptions support isolation; the actual reading inventory is the
+separate evidence of exposure.
+
+Operating content read: frozen README.md, wiki/anatomy.md,
+wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, and only
+OP_LIBRARY_BODY [69627,72229) from collatz/library/_index.md. Root AGENTS came
+from the harness; its extracted copy was not separately displayed. NODE.md,
+config.json, all three steps, and all four native skills were read from
+identity-checked copies. All parsed `_template.toml` path/commit/values fields,
+including its commission, were read. The manifests were parsed; the initial
+large INPUT_MANIFEST display was partly truncated, but every entry was validated
+and the complete boundaries were read in the charter. Native resource/finish/
+stop help, own subscription/resource outputs, rendering-tool version outputs,
+and the reviewer's own continuation, code, records, report and map were read.
+Operating examples and linked-result prose received no mathematical acceptance.
+
+All seven source-page subjects were read in full. All fourteen consumer slices
+were read exactly. All twelve permitted PDF pages were independently rendered,
+displayed at original image resolution, and read/scanned in full as contextual
+page content; selected clauses were examined carefully. No other PDF pages were
+rendered, displayed, extracted, or read. Page-specific contextual exposure is
+listed in SOURCE_MAP. Poppler 26.07.0 rendered the images at 144 dpi. Text aids
+were generated with page-limited `pdftotext`, but none was semantically read.
+Rendering, display, and contextual reading are recorded separately from assessed
+clauses; none implies proof or whole-paper coverage.
+
+## Clause comparisons and attacks
+
+The source-page line numbers below locate the exact frozen bytes. PDF numbers
+are one-based file pages and visible printed labels. `S_n` below abbreviates the
+source's `Syrac(Z/3^n Z)`; `p_n(Y)` abbreviates its mass function.
+
+### F01 — identity and locations
+
+PDF 1 visibly reads *Almost all orbits of the Collatz map attain almost bounded
+values*, Terence Tao, arXiv:1909.03562v7 [math.PR], 16 Jul 2026. Each displayed
+page's printed label equals its file page: 1,2,3,4,5,6,9,10,11,12,13,14.
+This supports `_index.md` 38–66 and the repeated source identity/location clauses
+in the six other pages. The card explicitly separates the 2022 publisher edition
+from the held arXiv version; the review confirms that qualification, not publisher
+agreement or the journal citation's independent bibliographic accuracy. The
+card's total length of 58 pages is not checked by this page-limited examination.
+
+The listed locations of Definition 1.2, Theorem 1.3, (1.5)–(1.6), Definition 1.7,
+(1.9), (1.22), Lemma 1.12, (1.26)–(1.28), Remark 1.18 and Section 2 notation
+match the images. The page-4 locator is also accurate: Syracuse, affine and
+valuation definitions are visibly there. Not every definition on a selected
+page is transcribed on a canonical result page; no necessary definition used by
+an assessed literal clause was thereby missing.
+
+### F02 — Theorem 1.3, time zero, density, and shortcut convention
+
+`theorem_1_3.md` 23–77 matches PDF 1–3. The source uses
+`ℕ = {0,1,2,...}` and positive integers `ℕ+1`; Col maps positive integers to
+positive integers, with odd branch `3N+1` and even branch `N/2`. The displayed
+orbit includes the starting value, and its minimum/infimum runs over `n in ℕ`.
+Time zero has not been removed.
+
+Definition 1.2 specifies finite nonempty `R subset ℕ+1`, `Log(R)` taking values
+in R, and for `A subset ℕ+1` the probability
+
+`P(Log(R) in A) = (sum_{N in A intersect R} 1/N)/(sum_{N in R} 1/N)`.
+
+Its density limit uses the cutoff `(ℕ+1) intersect [1,x]`, when the limit exists;
+almost all means a logarithmic-density-one set. The subject's expanded harmonic
+ratio retains those domains and the exact denominator. It does not substitute
+natural density, counting normalization, or a lower-density assertion.
+
+PDF 3 states: for any `f:ℕ+1 -> ℝ` with limit `+infinity`,
+`Col_min(N) < f(N)` for logarithmic-density almost all positive N. The subject
+preserves the strict inequality, in contrast to the abstract's weaker `<=`, and
+places the density conclusion after each arbitrary admissible f. No monotonicity,
+pointwise positivity hypothesis, single exceptional set uniform over all f,
+universal assertion for all N, or time bound is added. These are checks of the
+printed clauses, not new consequences proved from them.
+
+`theorem_1_3.md` 81–86 matches the adjacent PDF-3 Col_2 definition: odd branch
+`(3N+1)/2`, even branch `N/2`. The source explicitly states equality of its orbit
+minimum with Col's minimum. The subject labels this a source-stated comparison
+and avoids treating the subscript 2 as an everywhere-second-iterate convention.
+Neither that equality's proof nor a consumer C-to-T bridge is verified.
+
+### F03 — affine offsets and probability-law definitions
+
+`proposition_1_17.md` 23–62 matches PDF 1,4–6,9–10. PDF 4 defines
+`Aff_a:ℝ -> ℝ`, `Aff_a(x)=(3x+1)/2^a` for positive integer a. PDF 5 composes
+`Aff_a1` first and `Aff_an` last and gives
+
+`F_n(a_1,...,a_n) = sum_{j=1}^n 3^(n-j) 2^(-a_[j,n])`,
+`a_[j,k] = sum_{i=j}^k a_i`, for `1 <= j <= k <= n`,
+with `F_n:(ℕ+1)^n -> Z[1/2]` and `Z[1/2]={M/2^a: M in Z, a in ℕ}`.
+
+The index renaming in the outer sum preserves the source's order and inclusive
+intervals; no reversed-offset law or corpus word-functional identification is
+substituted. No composition identity was derived or verified.
+
+Definition 1.7 and its continuation specify `mu>1`, positive-integer geometric
+support, mass `(1/mu)((mu-1)/mu)^(a-1)`, iid n-tuples, and equality in distribution
+notation `equiv`. The displayed Geom(2) mass is `2^(-a)` for positive integer a.
+The subject retains all of these conventions. PDF 9 defines, for `n in ℕ`,
+`S_n equiv F_n(Geom(2)^n) mod 3^n`, using the dyadic-ring reduction homomorphism;
+the source explicitly describes the image of 1/2 as the inverse of 2 modulo the
+power of 3. The subject's inverse-denominator convention matches this text.
+It distinguishes this random residue from a specified integer orbit. PDF 10
+expressly supplies the depth-zero value `0 mod 1` with probability one.
+
+### F04 — Proposition 1.17: sign, frequency domain, depth, and uniformity
+
+`proposition_1_17.md` 66–82 matches PDF 12, display (1.28) and the following
+paragraph, with the absolute-value convention from PDF 13–14:
+
+`for every fixed A>0, there is C_A such that for every integer n>=1 and`
+`every xi in Z/3^n Z not divisible by 3,`
+`|E exp(-2*pi*i*xi*S_n/3^n)| <= C_A n^(-A)`.
+
+The source explicitly says the implied constant is uniform in both n and xi,
+allowing dependence on A. The subject does not change this to a per-frequency
+constant, add a large-n threshold, admit zero/nonprimitive frequencies, include
+depth zero, or invent a numerical constant. Reading the entire printed
+proposition found no digit-block hypothesis. Every assessed absence claim is
+limited to this selected proposition; no whole-paper or successor-literature
+absence is accepted.
+
+Lines 84–89 explicitly label positive-sign `e_q(t)=exp(2*pi*i*t/q)` as a
+translation of the source's negative sign and keep random-law identification
+separate. The sentence proposing `xi -> -xi` is read as the recorded translation
+reason; no sign-reindexing proof, beta transfer or class identification was
+independently checked. The negative-sign source attribution itself is exact.
+
+### F05 — Proposition 1.14: sums, normalization, and comparison law
+
+`proposition_1_14.md` 30–81 matches PDF 11–12 and the PDF-6 definition (1.9).
+For real tuples indexed by `Z/3^n Z`, the subject reproduces
+
+`Osc_(m,n)(c) = sum_Y |c_Y - 3^(m-n) sum_{Y':Y'=Y mod 3^m} c_Y'|`,
+
+with both sums over the source's residue group. For every fixed `A>0`, the bound
+is `Osc_(m,n)(p_n) <= C_A m^(-A)` for integers `1<=m<=n`. The decay parameter is
+m; the average factor is `3^(m-n)`; the congruence is modulo `3^m`; the outside
+sum is unnormalized. The subject retains m=n and excludes an m=0 bound. Section 2
+allows A-dependence and supplies no m- or n-dependence or numerical value.
+
+The PDF-12 continuation expressly identifies the quantity with
+`d_TV(S_n, S_n + Unif(3^m Z/3^n Z))`, with S_n and the added uniform variable
+independent. PDF 6 defines Unif on a finite nonempty set and defines d_TV as the
+full sum of absolute mass differences for variables in the same discrete space.
+The subject preserves the missing one-half factor and the subgroup comparison
+law. It does not quote a whole-group TV-to-uniform estimate. The equality of the
+oscillation and TV expressions is verified only as a source attribution; it was
+not independently derived.
+
+### F06 — Lemma 1.12: inclusive recurrence and initial input
+
+`lemma_1_12.md` 21–51 matches PDF 10. For every `n in ℕ`, including zero, and
+`x in Z/3^(n+1) Z`, the printed recurrence is
+
+`p_(n+1)(x) = [sum_{1<=a<=2*3^n, 2^a*x=1 mod 3}`
+`              2^(-a) p_n((2^a*x-1)/3)] / [1-2^(-2*3^n)]`.
+
+The integer a range includes both endpoints. The congruence is modulo 3, and the
+quotient is expressly viewed in `Z/3^n Z`. The subject retains the weights,
+quotient domain, depth shift and denominator exponent. Its S_n/p_n names are
+explicit aliases of the source objects, not a replacement law. The source's
+initial-condition prose follows the proof and states `S_0=0 mod 1` with
+probability one; the subject attributes it there. No example distribution,
+periodicity, geometric-series argument, or recurrence proof was computed or
+verified. No asymptotic constant has been added to the exact formula.
+
+### F07 — Remark 1.18 and the scale-zero boundary
+
+`remark_1_18.md` 29–51 matches PDF 12's displayed relation and equivalence
+assertion:
+
+`|E exp(-2*pi*i*xi*S_n/3^n)| <= Osc_(n-1,n)(p_n)`
+
+for the preceding depth `n>=1` and frequency xi not divisible by 3. The negative
+sign, absolute value and ordered indices `(n-1,n)` agree. The remark explicitly
+asserts equivalence of Propositions 1.17 and 1.14; the subject attributes that
+assertion to the source instead of claiming an independently checked implication.
+The printed mean-zero/coset and triangle-inequality discussion was read as context
+and attribution, with no assessment of its reasoning.
+
+The subject calls out `Osc_(0,1)` at n=1, interpreting the same formula at scale
+zero, while keeping Proposition 1.14's printed domain `1<=m<=n` separate. It
+explicitly declines to add an m=0 estimate. This is a visible index/domain
+comparison; neither implication of the asserted equivalence, nor a missing
+scale-zero bound, is proved by this review. No unprinted bound was found in the
+subject's qualification.
+
+### F08 — proof pointers and reading-status boundaries
+
+PDF 9 points to Section 3 for Theorem 1.6 and hence Theorem 1.3 from Proposition
+1.11; PDF 12 points to Section 6 for Proposition 1.14 from Proposition 1.17 and
+to Section 5 for the route using Propositions 1.14 and 1.9; PDF 13 points to
+Section 7 for Proposition 1.17. The corresponding pointers in the result pages
+match those announcements. Lemma 1.12's proof visibly follows its statement on
+PDF 10. These checks establish printed location metadata only: no linked
+section was opened and no proof route or implication was audited.
+
+`_index.md` 101–131 and `character_sum_scope.md` 57–88 keep the catalog and
+proposed consumer uses qualified. The explicitly selected reading-status list
+at `_index.md` 133–153 names the five Tao items, excludes proof verification and
+publisher comparison, and labels the earlier comparisons as author checks.
+It does not grant the Mazur hook, L435/L492, L302 reconstruction, or inherited
+consumer assertions acceptance from this selected packet. Historical claims
+about what an author previously read, proved, or recorded are not independently
+certified. No old source, diff, prior proposal, or prior warrant was inspected.
+
+### F09 — exact consumer attributions and applicability qualifications
+
+- **C01E02:** the source pin and source-definition role agree with the selected
+  packet. Ax4/Ax5 are kept as corpus interfaces, not quoted source axioms; their
+  class consequences and mechanism transfer remain unverified. C01E01 is
+  inherited context only, with no model-significance verdict.
+- **C02E01/C02E02:** read solely as inherited class/beta-scaling context; no
+  source or consumer proof, dependence, or consequence verdict is assigned.
+- **C03E01:** the stated headline, Proposition 1.17 location/primitive domain,
+  relation to fine-scale oscillation and rejection of a quoted global-uniform
+  source estimate match the selected text. Explicit qualifications leave
+  [IMPORT-CS] and [GAP-FP] separate. T1/T2 results, tables, model completeness,
+  dependencies and downstream uses are not assessed.
+- **C04E01/C04E02:** the Proposition 1.17 attribution, page/version, primitive
+  condition and proposition-limited absence of a digit-block hypothesis match.
+  New qualifications preserve source/class separation, publisher noncomparison,
+  and unresolved import/inhomogeneous use. Numerical claims, the T4 table,
+  beta-scaling identity and its warrant are context only.
+- **C05E01:** source theorem, page/version, odd/even Col branches, time zero,
+  canonical real-valued f, strict inequality and logarithmic-density attribution
+  agree with PDF 1–3. Its convention/model caveat is explicit. The surrounding
+  boundary theorem and the claim that this is its sole external input are not
+  verified. No byte after the exact partial-line endpoint was read.
+- **C06E01:** the external theorem's f-domain, limit, strict inequality, positive
+  integers, logarithmic density, Col branch formula and time zero agree. The
+  ensuing C-to-T assertion and other bridges remain outside the verdict;
+  nothing below the exact endpoint was read.
+- **C07E01/C07E02/C07E03:** qualification-only context. The visible source fence
+  and stale marker supply no warrant; no L302 reconstruction, history,
+  sigma-variant, proof, fence discharge or tier was assessed.
+- **C08E01/C09E01:** version/page/result attributions, quantifier/definition
+  pointers, explicit sign translation, coset smoothing and full-l1 TV convention
+  agree. Claims of absence are limited to Proposition 1.17. Object matching,
+  the retained conditional beta proposal, adoption, restart, inhomogeneous use,
+  prior history and standing remain separate; none receives acceptance here.
+
+### F10 — strongest attacks and remaining uncertainty
+
+The strongest attempted falsifications were (i) replacing the theorem's strict
+inequality or harmonic normalization, (ii) reversing the chronological offset
+law, (iii) concealing a frequency-dependent constant or a zero/nonprimitive
+frequency in Proposition 1.17, (iv) converting the oscillation average to a
+half-normalized or whole-group TV estimate, (v) moving Lemma 1.12's congruence to
+the wrong modulus or dropping an inclusive endpoint, and (vi) using Remark 1.18
+to smuggle an m=0 bound into Proposition 1.14. Direct image-to-subject comparisons
+found the original clauses and explicit qualifications at each of these sites.
+No proof or numerical experiment was needed or authorized for these attacks.
+
+The whole-page contextual material remains unverified. In particular, PDF 9
+begins mid-result, whose omitted hypotheses and first-passage objects were not
+recovered; no Proposition 1.11 judgment is made. Remark 1.4's reformulation,
+Theorem 1.6 and adjacent deductions, Proposition 1.9, consistency/alternative-law
+identities, Remark 1.13, Remark 1.15's heuristic, Remark 1.16, either implication
+of Remark 1.18, the mechanism narrative, Lemma 2.1 and its proof, and incidental
+numerical examples remain unresolved by this examination. Those limitations do
+not leave a missing definition for the selected literal clauses. The unexamined
+58-page count, journal bibliographic details, historical reading-process claims,
+and all omitted or successor material receive no acceptance.
+
+No dependency standing was read and no live ledger was consulted: this focused
+source-fidelity commission grants neither a dependency-grade nor a tier decision.
+The scoped PASS does not close a class import, application, proof gap or source
+fence and does not cover bytes written after the frozen revision.
+
+## Reconstructible evidence and delivery state
+
+`keepers/frozen/full/` preserves exact permitted full-file inputs, including the
+primary PDF and seven source subjects; `keepers/frozen/excerpts/` preserves only
+the fourteen consumer chunks and OP_LIBRARY_BODY, each separately labeled with
+its source identity, authoritative range and hash. `keepers/INPUT_MANIFEST.json`
+and `keepers/OPERATING_INPUTS.json` preserve the input identities.
+`keepers/IDENTITY_AUDIT.json` records mechanical checks and actual reading scope.
+`keepers/pages/` holds the reviewer's twelve original PNGs, and
+`keepers/PAGE_RECORD.json` records page/image identities, rendering, display,
+reading, text-aid status and tool versions. SOURCE_MAP supplies the precise
+comparison locations and page-specific contextual exposure.
+
+From an ordinary clone containing the exact subject object, the verified input
+reconstruction route is:
+
+```sh
+python3 keepers/extract_frozen.py /path/to/clone keepers/INPUT_MANIFEST.json /new/scratch/destination
+```
+
+The destination must be new. This standard-library tool first validates the
+fixed manifest and all object/range identities, never decodes a restricted whole
+object, and emits no subject contents. It was run once into separate owned
+scratch; all 29 payloads matched the original extraction byte-for-byte. This is
+input reconstruction, not mathematical evidence or proof checking.
+
+To recreate an image, invoke Poppler on the retained PDF with `-f P -l P -r 144
+-singlefile -png`, using one P from exactly `1,2,3,4,5,6,9,10,11,12,13,14` and an
+output stem such as `pdf_01`. No other page is part of the reconstruction's
+reading authority. The actual examination used these per-page commands.
+`pdftotext -f P -l P -layout` generated same-page aids that were not read; they
+remain scratch residuals and are not needed to evaluate the report. Image bytes
+may depend on renderer version; the retained source identities fix the subject.
+
+At the closing WORK check (2026-09-11T05:09:11Z), HEAD and all deployed hashes
+still matched, STOP was absent, and own subscriptions again returned `[]`. All
+29 retained input payloads and twelve retained PNGs passed exact hash/byte checks;
+the source map contained all 24 whole-object and 15 excerpt identities. Native
+remaining time reported 60s and cost $36.9185; no extra work allowance was assumed.
+
+COMMIT recovery matched all 63 files in the WORK inventory. The own subscription
+check at 2026-09-11T05:11:22Z again returned `[]`; HEAD and all ten deployed
+operating identities matched, and STOP was absent. Final report review checked
+subject/independence facts, assumptions, clause attacks, precise source witnesses,
+contextual reading, exclusions, absence of dependency/tier claims, and the
+ordinary-clone reconstruction route. This is delivery quality control, not
+independent grading of the reviewer's own report. A report-formatting error
+introduced during drafting was corrected before freeze: the scalar branch is
+`3N+1`, not a natural-number-set expression. No frozen source byte was repaired
+and no source-fidelity finding changed.
+
+All owned rendering/extraction/copying commands have exited; no background
+writers or workers remain. Residual private scratch consists of operating copies,
+identity/recovery inventories, the initial and replay extractions, text aids,
+page images, this review's continuation records, and delivery-check/lifecycle
+receipts. No canonical corpus path was edited. REPORT.md, SOURCE_MAP.md and every
+retained keeper file are frozen for private handoff; the atomic
+`handoff.ready.json` lists their final relative paths, byte counts and SHA-256
+values, plus residual-file and owned-job closure information. Publication of that
+marker follows the final byte checks and precedes the authorized own-node finish
+request. The lifecycle command receipt is private operating state; it does not
+alter the frozen report or confer any mathematical acceptance. Root owns later
+faithful retention and integration at the proposed canonical record home.

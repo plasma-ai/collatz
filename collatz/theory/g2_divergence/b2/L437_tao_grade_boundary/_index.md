@@ -160,11 +160,15 @@ hide them. The Level-M tight CRT of L435 (a) supplies the O(1)-tight
 base members that make the bounded-depth kill (beta-2) non-vacuous.
 
 **Honesty and scope.** (alpha-3) leans on the classical Tao theorem
-(arXiv 1909.03562, the almost-bounded-values theorem) as its SOLE
-statement-grade external input; the convention bridge in the proof
-(min equality between C- and T-orbits, Syracuse-to-T transfer,
-odd-to-all extension) makes the consumption robust to which orbit
-convention the cited statement carries. The logarithmic-density
+([[library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]],
+held arXiv:1909.03562v7, printed/file page 3) as its SOLE
+statement-grade external input. Its Col map uses 3N+1 on odd N
+and N/2 on even N, with time zero included in the minimum. The
+canonical page pins the real-valued function domain, strict
+inequality and logarithmic-density definition. These source clauses
+are author claims checked, with proofs unverified. The convention
+and model transfers in this proof retain their own warrants; the
+library reading does not audit them. The logarithmic-density
 conclusion consumed here has a natural-density, uniform-clock
 strengthening carded at
 [[library/mazur_2026_natural_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]

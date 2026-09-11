@@ -110,10 +110,15 @@ Then f~ is nondecreasing, f~ <= f, f~ -> infinity, and
 therefore suffices to prove the bad set log-null for monotone f.
 
 **Step 3 (the external theorem, with convention bridge).** The cited
-theorem (arXiv 1909.03562): for any f with f(N) -> infinity, the
-minimum orbit value of N is below f(N) for almost all N in
-logarithmic density. Whichever of the three standard conventions its
-"orbit" carries, the shortcut form follows:
+theorem is [[library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]]
+(held arXiv:1909.03562v7, printed/file page 3): for each
+f: N+1 -> R tending to +infinity, Col_min(N) < f(N) for
+logarithmic-density almost all positive integers N. Here Col is C
+(odd 3N+1, even N/2), and the minimum includes time zero. Thus
+the C-to-T case below matches the source convention; the other
+cases remain convention comparisons. The source statement and
+definitions are author claims checked, not proof verified; this
+source pin does not independently check the following bridges:
 
 - **C vs T.** The T-orbit of n is contained in the C-orbit
   (T collapses each odd step of C with the following halving), and

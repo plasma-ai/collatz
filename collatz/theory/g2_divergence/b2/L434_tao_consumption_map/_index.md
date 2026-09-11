@@ -94,9 +94,9 @@ object by object, against the mechanism of Tao's almost-bounded-values
 theorem (arXiv 1909.03562: min orbit value < f(N) for almost all N in
 logarithmic density, for any f -> infinity;
 [[library/tao_2019_almost_all_orbits/_index|the analytic shelf's held Tao card
-grounds the mechanism being matched -- the import's own quantifiers
-stay unpinned on the character_sum_import door, not consumed
-here]]). The deliverable is the
+records the held arXiv:1909.03562v7 and its exact statement coverage;
+the canonical source pin is available, while class adoption remains
+with the character_sum_import door]]). The deliverable is the
 consumption map (T4): a complete inventory of what the mechanism
 consumes and which axiom feeds each object, so that the distance
 between the class interface and the Tao conclusion is a named, finite
@@ -107,8 +107,11 @@ converges in total variation to the class Syracuse variable
 F_m^beta(G), with explicit error exp(-k/4) + C 2^k N^(-1/2). What
 remains between Ax1-Ax5 and TaoCC is exactly two items, each a door
 below: the first-passage/restart implication [GAP-FP], and the
-character-sum decay import [IMPORT-CS] whose quantifiers are not yet
-pinned from the paper. The per-member verdicts on who satisfies
+character-sum decay import [IMPORT-CS]. The
+[[library/tao_2019_almost_all_orbits/proposition_1_17|canonical Proposition 1.17]]
+pins the source quantifiers on printed/file page 12 of the held v7.
+Its adoption for the class variables remains a separate obligation;
+this source reading closes neither [IMPORT-CS] nor [GAP-FP]. The per-member verdicts on who satisfies
 Ax4/Ax5 are the compliance claim
 [[theory/g2_divergence/b2/L435_tao_axiom_compliance/_index|L435]] (which
 consumes T1's objects and this page's map), and the boundary
@@ -128,9 +131,13 @@ its mod-3 marginal is permanently (0, 1/3, 2/3). Any axiomatization
 or import of the form "the Syracuse residue law is close to uniform
 in TV at its own scale" is FALSE -- machine-refuted, not merely
 unproven -- and T2 exists to keep every downstream consumer honest:
-what decays in Tao's mechanism is finer (character sums at 3-adically
-complex frequencies), with the structured non-uniformity carried at
-the few structured frequencies. Cite T2 before axiomatizing anything
+the selected source bound is
+[[library/tao_2019_almost_all_orbits/proposition_1_17|Proposition 1.17's decay at frequencies not divisible by 3]],
+related by the source to
+[[library/tao_2019_almost_all_orbits/proposition_1_14|fine-scale coset oscillation]].
+Neither statement is a global TV-to-uniform estimate. These source
+clauses are author claims checked; source proofs and the class import
+are not verified by that reading. Cite T2 before axiomatizing anything
 Tao-adjacent.
 
 **Design notes (each choice is load-bearing).** T1 consumes Ax4's

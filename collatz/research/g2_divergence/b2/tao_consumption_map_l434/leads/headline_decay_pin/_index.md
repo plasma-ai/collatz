@@ -1,14 +1,10 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin
 desc: |-
-  Open lead (literature): the [IMPORT-CS] pin exists at headline
-  grade -- Tao 2022's Proposition 1.17: |E e_{3^n}(xi
-  Syrac(Z/3^n Z))| <<_A n^{-A} for every fixed A > 0, uniform in
-  n and in every xi not divisible by 3, with no digit-block
-  condition anywhere in the paper. At that grade the door's
-  beta != 1 digit-complexity rider dissolves: unit scaling
-  preserves the sole hypothesis, so the proved scaling identity
-  transfers the decay to every F_m^beta. Tier-0 context.
+  Open literature lead: canonical statements in held Tao arXiv v7
+  pin primitive-frequency decay and fine-scale mixing. Source clauses
+  are author claims checked; class adoption, restart and inhomogeneous
+  offset-word use remain separate obligations.
 tags: []
 sources: []
 status: open
@@ -22,87 +18,57 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** A literature lead: the pin the [IMPORT-CS] door
-mandates -- which frequencies, which decay rate, uniform in what --
-exists in the published paper at a grade strictly stronger than the
-door's own paraphrase, and the pinned form dissolves the door's
-beta != 1 rider at headline strength. Literature is tier-0 context
-throughout; nothing below asserts standing, and the door's
-quantifiers remain formally unpinned until the door itself records
-the pin.
+**Status: open.** This lead supplies source-statement context for
+[[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|the character_sum_import door]].
+The [[library/tao_2019_almost_all_orbits/character_sum_scope|canonical scope map]]
+separates the inspected source statements from their proposed class use.
+The held object is arXiv:1909.03562v7, dated 16 July 2026; it has not
+been compared with the publisher's 2022 edition.
 
-**The observation.** The
-[[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import
-door paraphrases the import as "decay in the 3-adic digit-block
-complexity of the frequency" and mandates pinning its exact
-quantifiers before any load-bearing use]]. The pinned statement is
-Proposition 1.17 (Decay of characteristic function) of Terence Tao,
-"Almost all orbits of the Collatz map attain almost bounded values",
-Forum of Mathematics, Pi 10 (2022), e12 (arXiv:1909.03562): for
-n >= 1 and xi in Z/3^n Z NOT divisible by 3,
-|E e_{3^n}(xi Syrac(Z/3^n Z))| <<_A n^{-A} for every fixed A > 0,
-with the implied constant uniform in BOTH n and xi -- the paper
-flags this uniformity as the key point, permitting dependence on A
-alone -- and by Remark 1.18 this is equivalent to the fine-scale
-mixing Osc bound of Proposition 1.14, the form the mechanism
-actually consumes (Lemma 1.12 is the recursion feeding both). This
-is strictly stronger than the door's paraphrase: the headline decay
-carries no digit-block condition at all. Indeed no
-digit-block-conditioned statement appears anywhere in the paper --
-the internal mechanism proving Proposition 1.17, Section 7's
-black/white-point renewal analysis, never states decay in terms of
-digit blocks; the digit-block phrasing is the door's own
-survey-grade paraphrase, not an object the paper offers to import.
-Proposition 1.17 itself is the importable form.
+**The source pin.**
+[[library/tao_2019_almost_all_orbits/proposition_1_17|Proposition 1.17]],
+printed/file page 12, gives the primitive-frequency bound with
+uniformity in depth and frequency for each fixed decay exponent.
+Its statement has no digit-block hypothesis. The linked page gives
+all quantifiers and the source random-variable definitions, together
+with the sign translation for the consumer's e_q notation.
+[[library/tao_2019_almost_all_orbits/proposition_1_14|Proposition 1.14]]
+(page 11) is the fine-scale oscillation statement;
+[[library/tao_2019_almost_all_orbits/remark_1_18|Remark 1.18]]
+(page 12) records the source's converse and equivalence assertion;
+[[library/tao_2019_almost_all_orbits/lemma_1_12|Lemma 1.12]]
+(page 10) records the probability recursion. Selected source clauses
+are author claims checked; the source proofs have not been verified.
 
-**The rider dissolves at headline grade.** The door's unproved
-beta != 1 transfer rider -- "xi <-> beta xi preserves 3-adic
-digit-block complexity up to O(1)" -- prices a transfer across a
-digit-structure-conditioned intermediate, and the paper offers none
-to transfer across. At headline grade the sole hypothesis on the
-frequency is that 3 does not divide xi, which multiplication by ANY
-unit beta in Z_3^x preserves; so the exact scaling identity
-|E e_{3^m}(xi F_m^beta)| = |E e_{3^m}((beta xi) F_m^1)| already
-proved on the claim page ([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md), the T4
-[IMPORT-CS] row) transfers Proposition 1.17's decay to every
-F_m^beta with no digit-structure argument. Against the paper's
-actual statement the rider guards a hypothesis that is not there.
+**Class adoption remains explicit.** L434's
+[T4 discussion](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md)
+records the beta-scaling identity for its own functionals. That
+argument retains its existing warrant; the library reading does not
+repeat its proof or independently verify the class transfer. Adopting
+the source bound requires an explicit identification of the class
+law with the source object and a statement of how the retained
+scaling argument is used. A digit-block rider is not a hypothesis of
+the selected Proposition 1.17; this observation alone does not close
+[IMPORT-CS] for the class.
 
-**What it chains toward.** G2': it closes the [IMPORT-CS] half of
-the exactly-named distance between Ax1-Ax5 and TaoCC -- the claim's
-own gap list -- leaving
-[[research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|the
-first-passage/restart implication, the sibling door's open gap]]
-([GAP-FP]) as the sole remaining item before the epoch iteration
-runs at class level, feeding
-[[theory/g2_divergence/b2/L437_tao_grade_boundary/_index|the cluster
-capstone L437, whose boundary results price what Tao-grade inputs
-can and cannot exclude on the divergence face]].
+**Retained conditional proposal.** The prior literature proposal uses the
+recorded beta-scaling identity and preservation of primitive frequencies
+under multiplication by a unit to transfer the source bound, once the
+class law has been identified with the source object. This remains a
+conditional use of the retained argument; the source reading neither
+establishes that identification nor independently verifies the transfer.
 
-**What it rests on.** The door's statement and pin mandate as
-recorded; the claim page's proved beta-scaling identity and the T4
-inventory row naming [IMPORT-CS] ([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md));
-[[library/tao_2019_almost_all_orbits/_index|the analytic shelf holds the
-published paper (tao_2019_almost_all_orbits.pdf), the text this pin
-reads from]]. Proposition 1.17, Proposition 1.14, Remark 1.18, and
-Lemma 1.12 are tier-0 literature context -- cited in prose above,
-consumed by nothing in-tree.
+**What it chains toward.** Once an appropriate class import is
+recorded, [[research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|first passage and restart]]
+([GAP-FP]) remains a separate open implication. The library extraction
+supplies neither that implication nor a proof of TaoCC from Ax1-Ax5.
+[[theory/g2_divergence/b2/L437_tao_grade_boundary/_index|L437]]
+uses the separate headline theorem through its own recorded bridges.
 
-**What would upgrade it.** Record the pin on the
-character_sum_import door -- proposition number, decay n^{-A} for
-every fixed A, uniformity in n and in xi coprime to 3 -- and
-re-prove the one-line unit-scaling transfer in-tree as the door's
-beta clause. Then re-scope
-[[research/g2_divergence/b2/tao_axiom_compliance_l435/doors/inhomogeneous_character_decay/_index|L435's
-inhomogeneous character-decay door]] ([GAP-J2b]) to note the
-constant-offset case is fully covered at pinned grade: the genuinely
-unsupplied residual is the inhomogeneous offset-word family -- no
-published successor covers it, and the 3x+k literature covers
-constant offsets only -- which is that door's existing scope, now
-with a clean boundary.
-
-**Fence.** Navigation and possibility only: literature is tier-0
-context, never verification; nothing here moves standing, asserts a
-tier, or closes the door -- the pin mandate stands until the door
-records the pin, and the claim's directive that any [GAP-FP] attack
-re-pin [IMPORT-CS] first is answered by reading, not waived.
+**Boundary.** Inhomogeneous offset-word functionals are unsupported
+by the extracted import; the existing
+[[research/g2_divergence/b2/tao_axiom_compliance_l435/doors/inhomogeneous_character_decay/_index|inhomogeneous character-decay door]]
+is a prospective route, not a result of this reading. The twelve-page
+packet does not support whole-paper absence claims or conclusions
+about successor literature. No door, tier or independent standing
+is closed or promoted by this source pin.

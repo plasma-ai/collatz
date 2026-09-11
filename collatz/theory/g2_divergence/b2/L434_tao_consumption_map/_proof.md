@@ -59,11 +59,13 @@ unit beta. QED T2.
 The exact truncated tables (evidence, m = 1..4, truncation tail
 accounted) give TV = 0.333..., 0.460..., 0.490..., 0.506...: the
 distance grows. Nothing in this cluster ever imports TV-decay; what
-Tao's mechanism proves is decay of the character sums
-E[e_{3^m}(xi F_m^1(G))] in the 3-adic digit-block complexity of xi,
-with the structured skew above carried at the structured
-frequencies. That import is [IMPORT-CS] (doors), not a theorem of
-this page.
+the selected source states is
+[[library/tao_2019_almost_all_orbits/proposition_1_17|Proposition 1.17's characteristic-function bound]]
+for its Syracuse random residue at frequencies not divisible by 3
+(held arXiv:1909.03562v7, printed/file page 12). The proposition has
+no digit-block hypothesis. Identifying that source law with the class
+variable and adopting the resulting [IMPORT-CS] input remain with
+the door; they are not established by the library statement check.
 
 ## T3: TaoCC is equivalent to its threshold form
 
@@ -214,11 +216,14 @@ is < 1.)
 
 ## T4: the consumption map, row by row
 
-Survey-grade inventory of Tao 2022's mechanism, with the class-level
-object and what feeds it. Mechanism interface details beyond this
-inventory must be re-pinned against arXiv 1909.03562 before any
-load-bearing use (that mandate lives in the character_sum_import
-door).
+Survey-grade inventory of Tao's mechanism, with the class-level
+object and what feeds it. The
+[[library/tao_2019_almost_all_orbits/character_sum_scope|source scope map]]
+pins selected statements in the held arXiv:1909.03562v7, with proofs
+unverified and no comparison to the publisher edition. Source-object
+matching and class adoption remain explicit tasks of the
+character_sum_import door. Mechanism details beyond that selected
+packet remain unexamined by the library extraction.
 
 | Tao object | class-level existence | fed by |
 | --- | --- | --- |
@@ -237,8 +242,13 @@ any xi in Z/3^m, |E e_{3^m}(xi F_m^beta)| = |E e_{3^m}((beta xi)
 F_m^1)| exactly, because F_m^beta = beta F_m^1 pointwise (L433
 (L1b)) and xi <-> beta xi is a bijection of Z/3^m. What is NOT
 proved -- and belongs to the door, not to this claim -- is the decay
-statement itself and its transfer across that bijection (whether
-xi <-> beta xi preserves 3-adic digit-block complexity up to O(1)).
+statement for these class variables and its use across that
+bijection. The selected source Proposition 1.17 imposes a primitive
+frequency condition, with no digit-block hypothesis. The library
+check preserves the scaling identity's existing warrant; it does
+not audit that argument, establish source-to-class object matching,
+or close the import for every beta. Inhomogeneous offset-word
+functionals remain unsupported by this extracted import.
 
 **Minimality (why exactly Ax4 + Ax5).** Drop Ax4: no residue objects
 exist at all -- the class has no 3-adic structure, and the

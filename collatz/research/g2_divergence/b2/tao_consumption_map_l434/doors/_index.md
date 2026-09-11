@@ -8,19 +8,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:49:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T03:47:21Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/doors
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/_index|..]]
 
-[[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import/]]: Open door [IMPORT-CS]: the abstract character-sum decay import --
-the Fourier coefficients of the class Syracuse variable decay in
-the 3-adic digit-block complexity of the frequency, as Tao 2022
-proves for the Syracuse random variables. Quantifiers NOT pinned;
-pin from arXiv 1909.03562 before any load-bearing use, together
-with the beta != 1 transfer rider.
+[[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import/]]: Open door [IMPORT-CS]: the source quantifiers are pinned at Tao's
+Proposition 1.17 in the held arXiv v7. Explicit class-object matching
+and adoption through the retained beta-scaling argument remain open;
+source statement reading does not verify the class import.
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|first_passage_restart/]]: Open door [GAP-FP]: the first-passage/restart implication -- the
 one row of the consumption map with no class-level proof. Prove

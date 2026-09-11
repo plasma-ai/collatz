@@ -10,21 +10,17 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T03:47:21Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/leads
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/_index|..]]
 
-[[research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin/]]: Open lead (literature): the [IMPORT-CS] pin exists at headline
-grade -- Tao 2022's Proposition 1.17: |E e_{3^n}(xi
-Syrac(Z/3^n Z))| <<_A n^{-A} for every fixed A > 0, uniform in
-n and in every xi not divisible by 3, with no digit-block
-condition anywhere in the paper. At that grade the door's
-beta != 1 digit-complexity rider dissolves: unit scaling
-preserves the sole hypothesis, so the proved scaling identity
-transfers the decay to every F_m^beta. Tier-0 context.
+[[research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin/]]: Open literature lead: canonical statements in held Tao arXiv v7
+pin primitive-frequency decay and fine-scale mixing. Source clauses
+are author claims checked; class adoption, restart and inhomogeneous
+offset-word use remain separate obligations.
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer/_index|wegner_offset_transfer/]]: Open lead (literature): a printed constant-offset discharge of
 the [IMPORT-CS] beta != 1 transfer rider -- Wegner
