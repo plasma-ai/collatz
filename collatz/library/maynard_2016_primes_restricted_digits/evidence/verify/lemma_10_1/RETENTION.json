@@ -1,0 +1,73 @@
+{
+  "format_version": 1,
+  "reviewed_subject": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+  "reviewed_tree": "22e5a96adbca053bf26f8ab67747343e84844490",
+  "proposal_base": "fe7b8cb1ca588bfe8110fbe7a23794a8e3167d99",
+  "proposal_base_tree": "8ea880ec41380dc076af7b9162ed1aa7e0addbdd",
+  "original_ready": {
+    "bytes": 14615,
+    "sha256": "c74dd7af642bdae1f4ee93903151d3796cf8f21cac487af289e012224b84abcf"
+  },
+  "artifacts": {
+    "ORIGINAL_RETURN_MEMBERS.json": {
+      "bytes": 16784,
+      "sha256": "4f20a4036e59011a10a81cf777bd3e61b07887223d90ba57eb5b34414d261e4f"
+    },
+    "original_return.tar.xz": {
+      "bytes": 1499716,
+      "sha256": "74ddb643adc305b0caa88e1f64e7bbe13397373fa6817a6764d0605ce088b964"
+    },
+    "SUPPLEMENTAL_GIT_MEMBERS.json": {
+      "bytes": 1573,
+      "sha256": "b14a3a12a4967328c4a36eea88969039f4007169e6d0ae1239f0d8c28174202d"
+    },
+    "supplemental_git.tar.xz": {
+      "bytes": 31680,
+      "sha256": "dc1ffe3aaa74153d8da77d887ec366097c6973b5fa9804d3c70d77c0a20175c4"
+    },
+    "INPUT_RESOLUTION.json": {
+      "bytes": 14118,
+      "sha256": "95c64cb09823e081f0977702a972142877d8f4e9763e63c382d56a6abb7a31bd"
+    },
+    "REPORT.md.gz": {
+      "bytes": 9340,
+      "sha256": "bc750909bc1a49df7dec6787ec6be6e564a1e846146400901cfb8b5abcc90f4b"
+    },
+    "SOURCE_MAP.md.gz": {
+      "bytes": 8845,
+      "sha256": "2dbb80ec7c7b835d6a20ce3b89520aacab2d1b15039631a8d4ed2a92a58575d2"
+    }
+  },
+  "decision": "Original reviewer reports scoped PASS for literal Lemma10.1, necessary explicit definitions/conventions, supported source locators and exact consumer citation/notice; no new verdict by retention.",
+  "no_credit": [
+    "source proof or truth",
+    "main prime theorem or other result",
+    "product/Taylor algebra",
+    "consumer base-power exclusion/application",
+    "decimal/base/fibre transfer",
+    "formal domain closure",
+    "tier change"
+  ],
+  "access_distinction": "Reviewer rendered/displayed/read full selected pages1,5,6,33, including page33 opening proof/Taylor chain as unverified context. Historical author proof-unread reports are not reviewer coverage. Original reports/reading record retain four-way access detail and implicit-domain/source-hypothesis limits.",
+  "metadata_limits": "70-page extent, publication/provenance/redistribution/original-filename preservation and historical author activity remain unverified by the selected examination.",
+  "original_return": {
+    "regular_files_including_ready": 38,
+    "ready_payloads": 37,
+    "original_payload_bytes": 2087080,
+    "original_with_ready_bytes": 2101695,
+    "original_payload_mode": "0o644",
+    "original_ready_mode": "0o600",
+    "original_frozen_intake_copy_mode": "0o444"
+  },
+  "supplemental_git": {
+    "members": 2,
+    "original_handoff_members": false,
+    "authority": "Separately selected whole-file opaque identity copies for standalone input reconstruction; no wider semantic reading or assessment."
+  },
+  "operating_custody": "All ten original OPER bodies and original OPERATING_INPUTS are archived as immutable provenance, not executable station deployment or an accepted replay. No extra operating supplement.",
+  "historical_paths": "Original manifests/reports remain byte-exact and may contain historical absolute paths. INPUT_RESOLUTION and member maps are the portable resolution; those historical paths are never used by custody.py.",
+  "custody_program": "New standard-library custody.py source, unexecuted at proposal preparation. It compares archive/input/excerpt/report identities and optionally writes non-executable copies to a new destination. It never executes archived code and makes no scientific or all-writer claim.",
+  "private_administration": "Dated terminal, admission, actual-GO/stale-label corrections and custody discrepancies are retained separately in the private proposal packet; no runtime/accounting record is replaced or promoted to source-fidelity evidence.",
+  "archive_normalization": "Sorted PAX regular members, declared original modes (supplements100644/0644), uid/gid/mtime zero, empty owner names; .xz preset6. Report gzip duplicates have mtime0. Original bytes are unchanged.",
+  "preparation": "Source/byte proposal only; no application, gate, native action, commit or helper execution."
+}

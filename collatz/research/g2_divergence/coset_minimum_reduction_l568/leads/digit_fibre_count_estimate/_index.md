@@ -339,5 +339,9 @@ averaged-over-conductor — not per-row); the Spiegelhofer and
 Drmota–Müllner–Spiegelhofer Beatty-digit line (single-functional
 equidistribution direction — no constant-factor uppers; CF-hypothesis
 uniformity failure at this family). Source-visible degeneracy note:
-Maynard's Lemma 10.1 hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) is empty
+Maynard's [[library/maynard_2016_primes_restricted_digits/lemma_10_1|Lemma 10.1]] hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) is empty
 at base-power moduli. The four verdicts above stand untouched.
+
+The linked extraction covers the held v2 statement and its immediate definitions
+(printed p. 33; definitions pp. 1, 5–6), with claims checked and proof unread.
+It does not assess the exclusion recorded here.

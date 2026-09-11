@@ -1,0 +1,349 @@
+{
+  "format_version": 1,
+  "reviewed_subject": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+  "reviewed_tree": "22e5a96adbca053bf26f8ab67747343e84844490",
+  "original_group": "original_return.tar.xz",
+  "supplement_group": "supplemental_git.tar.xz",
+  "git_inputs": [
+    {
+      "source_path": "collatz/library/maynard_2016_primes_restricted_digits/_index.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "d3021d1635a1d25a2ea9592b04308884b7f04a1f",
+      "bytes": 4516,
+      "sha256": "e4d4adaf8069668790b62cb9a5c7badb9107acb6a94b941fa2de00ec847151b1",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/_index.md",
+      "semantic_grant": "source_page_subject_full_content",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 4516,
+          "sha256": "e4d4adaf8069668790b62cb9a5c7badb9107acb6a94b941fa2de00ec847151b1",
+          "keeper_path": "keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/_index.md"
+        }
+      ]
+    },
+    {
+      "source_path": "collatz/library/maynard_2016_primes_restricted_digits/lemma_10_1.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "d5b514144b49a19bf7e94ecad6974d93d2b435a5",
+      "bytes": 5790,
+      "sha256": "ab8d49b6430eda1c289f40e725361143d30b009885a31fb271b761d5498db066",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/lemma_10_1.md",
+      "semantic_grant": "source_page_subject_full_content",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 5790,
+          "sha256": "ab8d49b6430eda1c289f40e725361143d30b009885a31fb271b761d5498db066",
+          "keeper_path": "keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/lemma_10_1.md"
+        }
+      ]
+    },
+    {
+      "source_path": "collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "8100cb58873d789b2be8ba9d4be3a1e7febbd067",
+      "bytes": 693499,
+      "sha256": "d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf",
+      "semantic_grant": "primary",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 693499,
+          "sha256": "d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a",
+          "keeper_path": "keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf"
+        }
+      ]
+    },
+    {
+      "source_path": "collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "735ccfb8dbde3a3d9082cdbf76be6856ef46f2b7",
+      "bytes": 19365,
+      "sha256": "b2527e82ab971bd45b3a5af01a2b59bb998544b2bf3ec60139a51fff92fa64df",
+      "archive_group": "supplemental_git",
+      "member": "git/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md",
+      "semantic_grant": "consumer_source_interface_subject_and_narrow_context",
+      "retained_extractions": [
+        {
+          "label": "lines-341-347",
+          "first_line": 341,
+          "last_line": 347,
+          "start_byte": 18892,
+          "end_byte": 19365,
+          "bytes": 473,
+          "sha256": "d208d3852f5d0fcfe3123f5d46892a6d2d2187cd14a02ef4f2b620c89afbe832",
+          "keeper_path": "keeper_inputs/excerpts/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md.lines-341-347.txt"
+        },
+        {
+          "label": "lines-341-344",
+          "first_line": 341,
+          "last_line": 344,
+          "start_byte": 18892,
+          "end_byte": 19155,
+          "bytes": 263,
+          "sha256": "92d5baec8a1eebfd129723835cfe2956f9d0d162ad6128f08e565fdab390353c",
+          "keeper_path": "keeper_inputs/excerpts/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md.lines-341-344.txt"
+        },
+        {
+          "label": "lines-345-347",
+          "first_line": 345,
+          "last_line": 347,
+          "start_byte": 19155,
+          "end_byte": 19365,
+          "bytes": 210,
+          "sha256": "6eb49089b198e35a7b1f24fd418179410cdbad54b730c0016ce5965eec7d7bc3",
+          "keeper_path": "keeper_inputs/excerpts/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md.lines-345-347.txt"
+        },
+        {
+          "label": "citation-line-342",
+          "first_line": 342,
+          "last_line": 342,
+          "start_byte": 18970,
+          "end_byte": 19041,
+          "bytes": 71,
+          "sha256": "875cdaf2e9d037531282f05f5685446a48414b4170fff21fb28c674ea5c6b118",
+          "keeper_path": "keeper_inputs/excerpts/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md.citation-line-342.txt"
+        }
+      ]
+    },
+    {
+      "source_path": "README.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "b51acda76e911f8f6883c642c25b87035d8b17ff",
+      "bytes": 5631,
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/README.md",
+      "semantic_grant": "operating_policy_only",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 5631,
+          "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+          "keeper_path": "keeper_inputs/git/README.md"
+        }
+      ]
+    },
+    {
+      "source_path": "wiki/anatomy.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7",
+      "bytes": 21493,
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/wiki/anatomy.md",
+      "semantic_grant": "operating_policy_only",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 21493,
+          "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+          "keeper_path": "keeper_inputs/git/wiki/anatomy.md"
+        }
+      ]
+    },
+    {
+      "source_path": "wiki/verification.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "a9968cd02e2bb63496a7098d83ec50e034640e2b",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/wiki/verification.md",
+      "semantic_grant": "operating_policy_only",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 24138,
+          "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+          "keeper_path": "keeper_inputs/git/wiki/verification.md"
+        }
+      ]
+    },
+    {
+      "source_path": "campaign/AGENTS.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "2f385d9aa115192888a21de35592806cdae04fb3",
+      "bytes": 4498,
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/campaign/AGENTS.md",
+      "semantic_grant": "operating_policy_only",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 4498,
+          "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+          "keeper_path": "keeper_inputs/git/campaign/AGENTS.md"
+        }
+      ]
+    },
+    {
+      "source_path": "campaign/guides/verification.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "c45aa5da368cc4cee09d0c621d4e137019845c43",
+      "bytes": 15686,
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/campaign/guides/verification.md",
+      "semantic_grant": "operating_policy_only",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 15686,
+          "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+          "keeper_path": "keeper_inputs/git/campaign/guides/verification.md"
+        }
+      ]
+    },
+    {
+      "source_path": "AGENTS.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "74e7998b69b0af0652c56eb6b51d13e91bc25289",
+      "bytes": 6118,
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "archive_group": "original_return",
+      "member": "keeper_inputs/git/AGENTS.md",
+      "semantic_grant": "operating_policy_only",
+      "retained_extractions": [
+        {
+          "label": "full",
+          "bytes": 6118,
+          "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+          "keeper_path": "keeper_inputs/git/AGENTS.md"
+        }
+      ]
+    },
+    {
+      "source_path": "collatz/library/_index.md",
+      "revision": "fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8",
+      "source_mode": "100644",
+      "git_blob_sha1": "76e6b58cd7fe52c83b6338abcc83a2e9dbec5ee1",
+      "bytes": 72287,
+      "sha256": "08c37185a28ffdfc56eaa1be1f93cfc6312f22fe0d61ad770abc731498fdc655",
+      "archive_group": "supplemental_git",
+      "member": "git/collatz/library/_index.md",
+      "semantic_grant": "operating_holding_policy_body_only",
+      "retained_extractions": [
+        {
+          "label": "lines-971-1014",
+          "first_line": 971,
+          "last_line": 1014,
+          "start_byte": 69685,
+          "end_byte": 72287,
+          "bytes": 2602,
+          "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+          "keeper_path": "keeper_inputs/excerpts/collatz/library/_index.md.lines-971-1014.txt"
+        }
+      ]
+    }
+  ],
+  "operating_inputs": [
+    {
+      "manifest_row": {
+        "path": "NODE.md",
+        "bytes": 21211,
+        "sha256": "7e27f117eb3b24685a307ebdd94f25b3694a1160cfd61f900e146f6bf1c7967c"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/NODE.md"
+    },
+    {
+      "manifest_row": {
+        "path": "config.json",
+        "bytes": 785,
+        "sha256": "4ffd986d2e9b3e3ab59a3f276069fe4d6ef65049da8fb29088d2715ab090fb66"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/config.json"
+    },
+    {
+      "manifest_row": {
+        "path": "_template.toml",
+        "bytes": 14391,
+        "sha256": "292c6296f64d47ec25477cb86328d0851b29ba4f878ee62451ba9e02dcd82e6d"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/_template.toml"
+    },
+    {
+      "manifest_row": {
+        "path": "steps/00-PREPARE.md",
+        "bytes": 1185,
+        "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/steps/00-PREPARE.md"
+    },
+    {
+      "manifest_row": {
+        "path": "steps/01-WORK.md",
+        "bytes": 2083,
+        "sha256": "b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/steps/01-WORK.md"
+    },
+    {
+      "manifest_row": {
+        "path": "steps/02-COMMIT.md",
+        "bytes": 1369,
+        "sha256": "b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/steps/02-COMMIT.md"
+    },
+    {
+      "manifest_row": {
+        "path": "skills/fractal/SKILL.md",
+        "bytes": 27428,
+        "sha256": "3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/skills/fractal/SKILL.md"
+    },
+    {
+      "manifest_row": {
+        "path": "skills/memory/SKILL.md",
+        "bytes": 2696,
+        "sha256": "897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/skills/memory/SKILL.md"
+    },
+    {
+      "manifest_row": {
+        "path": "skills/radio/SKILL.md",
+        "bytes": 11020,
+        "sha256": "1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/skills/radio/SKILL.md"
+    },
+    {
+      "manifest_row": {
+        "path": "skills/wiki/SKILL.md",
+        "bytes": 5405,
+        "sha256": "d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046"
+      },
+      "archive_group": "original_return",
+      "member": "operating_inputs/native/skills/wiki/SKILL.md"
+    }
+  ],
+  "boundary": "Whole Git bytes resolve independently of machine paths and the historical commit. Full consumer/catalog bytes provide identity reconstruction only; allowed source/primary/excerpt and assessment limits remain those of original INPUT and reports. No additional OPER supplement: all ten bodies already belong to the original return."
+}
