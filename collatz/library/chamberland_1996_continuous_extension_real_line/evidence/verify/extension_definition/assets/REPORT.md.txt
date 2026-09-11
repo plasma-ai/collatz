@@ -1,0 +1,307 @@
+# Chamberland unnumbered extension definition: focused source fidelity
+
+**Decision: PASS — refutation-failed within the commissioned source-statement
+fidelity scope.** The frozen source pages and the permitted L171 attribution
+clauses survived the literal formula, domain, locator, definition-closure, and
+qualification attacks below. This does not establish an analytic fact, integer
+agreement, dynamics, consumer correctness, a publication mapping, or a tier.
+The substantive examination and final package check are complete. This is the
+final private report; `handoff.ready.json` identifies its frozen bytes and all
+keeper files for retention by the root.
+
+## Subject, question, and reviewer
+
+Reviewer: the independent surveyor session assigned to `B030_CHAMBERLAND_R`,
+node `main.lib_b030_chamberland_r`, commission
+`collatz-library-readiness-20260909`. The reviewer did not author or collaborate
+on the subject and entered without author/collaborator context. No grader is
+commissioned here. This is a focused source-fidelity examination, not a
+whole-statement tier audit, an analytic proof audit, or report grading.
+
+Frozen commit: `61bd1d485388ad7a5cb422a0eb8962c8389674a8`.
+Tree: `b6f737e3319c7c9c29d448d6d8c62fdc26137b65`.
+`INPUT_MANIFEST.json` SHA-256:
+`98e39a83961769810a63b21dbc9c541ef3559209bd971314a63a4905252f53bd`.
+`OPERATING_INPUTS.json` SHA-256:
+`9c041f9ba2abcd44450ffdc507ad7fa23d975c93c2bc32f6a0498991803aaf6f`.
+Exact manifests and permitted frozen input bytes accompany this report.
+
+The two complete source subjects are
+`collatz/library/chamberland_1996_continuous_extension_real_line/_index.md`
+(lines 1–84, called **S** below) and
+`collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md`
+(lines 1–102, called **D**). The consumer path is
+`collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md`
+(called **C**), with only lines 15–19 as limited setting context and lines
+93–100 for source-facing attribution. These excerpts remain separate exact
+byte sequences; no neighboring continuation was read.
+
+The sole primary is
+`collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf`:
+162368 bytes, SHA-256
+`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`.
+Only its one-based file pages 1–2 were rendered, displayed, and read. The
+reviewer's images independently establish printed labels 1 and 2; below,
+**P1** and **P2** mean those file/printed pages. They establish no correspondence
+to journal pagination. `SOURCE_MAP.md` records exact identities, access, image
+artifacts, and clause support; `REPRODUCE.md` gives clone-relative reconstruction.
+
+The question is whether these source records faithfully represent the literal
+unnumbered extension definition, necessary explicit shortcut-map/domain
+conventions, visible held-source identity/locators, and the permitted
+attribution/reading qualifications. I sought a changed coefficient, sign,
+argument, symbol, domain, condition, or locator, a conflation of the two source
+domains, closure borrowed from proof, and a transfer of source attribution into
+consumer proof warrant. Agreement was not presumed.
+
+## Assumptions of the scoped decision
+
+The comparison authority is the sole commissioned held copy at the exact PDF
+hash, not an independently established journal edition. The question concerns
+what its two allowed pages explicitly print, not whether the attributed
+mathematical assertions are true. Source notation is interpreted as the
+commissioned positive integers and the explicitly printed nonnegative real
+interval. No analytic, invariant-domain, or all-integer agreement premise is
+assumed to fill a source gap. Historical author-reading records and inherited
+catalog information are left unverified rather than assumed to be corroborated
+by this examination. No surrounding mathematical premise receives acceptance.
+
+## Independence and boundary checks
+
+The child HEAD, the subject object in the designated input repository, and the
+commissioned clean source-base branch resolve to the full pin and tree. These
+are observed current identities; I did not independently observe the operator's
+historical pre-init/start actions. Source-base access was restricted to the
+expressly commissioned Git identity/cleanliness metadata.
+
+Before reading repository operating pages or subject text, all eleven Git input
+paths matched
+the manifest's revision, Git mode/blob, byte count, and SHA-256; each of the
+three allowed excerpts matched its exact byte identity too. Full-content paths
+came from selected-path `git archive` at the pin. For excerpt-only paths, full
+Git bytes remained opaque in memory: `splitlines(keepends=True)` followed by
+`b''.join(lines[first_line-1:last_line])`. Only the separately labeled spans
+were saved or displayed. The library body selector was also checked by an
+opaque comparison of the specified line 970 separator. Neither the complete
+consumer nor complete library index was written to the extraction or keepers.
+
+All ten named deployed operating files were regular and matched the accepted
+operating manifest before reading. The charter's column-zero pin and recorded
+native pin in `_template.toml` match the subject. The deployed configuration
+has the required exact command
+`codex -c agents.enabled=false -c features.multi_agent=false -c features.multi_agent_v2.enabled=false`,
+`gpt-6-astra`/`max`, `backstop:false`, local/blind/sealed operation, no sync or
+detached mode, and zero child caps. The three accepted steps have no agent,
+provider, model, effort, or detached override. These findings concern the
+accepted deployed files; no host agent configuration or historical launch log
+was inspected. `.codex/config.toml`, credentials, and credential symlink
+contents or hashes were excluded throughout.
+
+Own subscription checks after startup, at PREPARE close, before substantive
+WORK, at WORK close, and at the final delivery boundary returned empty arrays
+identifying this node. STOP checks used
+exists-or-symlink semantics and found no marker; native queries showed remaining
+resources. Frozen inputs, manifests, and deployed identities were rechecked at
+step boundaries without drift. These mechanical facts support isolation but do
+not prove reading history; actual access is itemized separately below.
+
+No private author material, private root notes, other job, prior report, sibling verdict,
+inbox, omitted consumer text, linked proof/evidence, other edition, external
+source, or uncommissioned page was read. No reference or link was followed, no
+Radio/email/other message was sent, and no worker was delegated or launched.
+There was no excluded exposure or observed wiring defect. A combined operating
+text display was truncated and was then reissued completely within the same
+permitted read set; this was not an isolation breach.
+
+## Four distinct coverage records
+
+**Rendered/mechanical.** I rendered exactly P1 and P2 with Poppler
+`pdftoppm 26.07.0`, one page per command, `-singlefile -r 180 -png`, using the
+verified frozen PDF. The 1530 × 1980 PNGs are preserved under `images/` with
+hashes in `SOURCE_MAP.md`. No PDF text extraction or OCR ran and no other PDF
+page was rendered. P1 rendering emitted a nonfatal Type 3 glyph bounding-box
+warning; the required title, map, formulas, domain symbols, and page labels were
+visually readable. The verdict relies on their inspection, not the renderer's
+exit status. Copying the PNGs into the keeper package added no rendering.
+
+**Displayed.** Both complete PNGs were separately displayed using `view_image`
+at original detail. No crop, additional region, or other image was displayed.
+Rendered and displayed sets happen to coincide here; they are recorded
+separately because rendering alone would not be inspection.
+
+**Actually read.** I read all visible text on both pages, including context.
+On P1 this includes title/author, affiliation/address/email block, the entire
+abstract (also its dynamics and conjectural assertions), AMS classifications,
+and the introductory shortcut-map definition. On P2 it includes the opening
+conjecture/iterate notation and historical numerical and cycle claims, citation
+mentions, the entire-function introduction, both defining formula lines, the
+whole following paragraph including invariant-domain/dynamics assertions and
+Figure 1 mention, the rational/2-adic comparison paragraph, and the final
+randomness discussion. The last sentence visibly ends mid-sentence at the page
+boundary; I did not complete it. Those contextual assertions were read, not
+checked for truth or used as proof. The source subjects were read completely,
+and C15–19 and C93–100 were read exactly. All operating/manifest reads are
+listed separately in `SOURCE_MAP.md`.
+
+**Assessed.** Only the literal definition/formula/map/domain, visible
+identity/locator, explicit definition closure, and source-facing qualifications
+listed in the support table were assessed. Adjacent arguments, finite
+verification claims, dynamics and other results supplied no proof-derived
+premise. All contextual language needed for the commissioned clauses was
+readable. The incomplete final sentence remains uncompleted context; no
+assessed clause depends on it.
+
+## Literal restatement and explicit support
+
+P1's abstract explicitly gives `T: Z -> Z`, with odd branch `(3n+1)/2` and
+even branch `n/2`. It displays a squared sine/cosine half-angle form of `f`
+and describes interpolation on `R`. P1's Section 1 instead introduces
+`T: Z+ -> Z+` with even branch `x/2` and odd branch `(3x+1)/2`.
+
+P2 introduces the extension as an “entire function f” and prints the following
+unnumbered two-line display:
+
+\[
+\begin{aligned}
+f(x)&=\frac{x}{2}\cos^2\!\left(\frac{\pi}{2}x\right)
+ +\frac{3x+1}{2}\sin^2\!\left(\frac{\pi}{2}x\right)\\
+&=x+\frac14-\frac{2x+1}{4}\cos(\pi x).
+\end{aligned}
+\]
+
+The following paragraph explicitly writes `R+ = [0,infinity)` (twice), says
+iterates are primarily considered there, and states `f(x)=T(x)` for `x in Z+`.
+These are the printed definitions and assertions being attributed. I did not
+prove equivalence of the display lines, real/complex analyticity, invariance,
+or agreement at any integer. The explicit interval definition itself supplies
+the zero convention; it is not recovered from an invariant-set argument.
+
+| Assessed clause | Frozen subject location | Exact primary support and limit |
+| --- | --- | --- |
+| Title and author | S31, S42–43; D17–18 | P1 title and “Marc Chamberland” line match the title words and author. Typographic capitalization is not a changed mathematical expression. The citation's year/journal/pages receive no verdict. |
+| Held byte identity and item/page locator | S27–38; D18–29; C94 | Full bytes match the commissioned PDF hash/size. Images show P1/printed 1 and P2/printed 2. Section 1 starts on P1; its unnumbered two-line defining display is on P2. No equation/definition number is printed beside it. No journal offset or correspondence is inferred. |
+| Shortcut branches and introduction domain | D33–42; S78–79 | P1 introduction's `T: Z+ -> Z+` and piecewise display have exactly the even `x/2`, odd `(3x+1)/2` branches. C15–16 are only the contextual spelling of the local convention being attributed. No consumer map implementation was opened. |
+| First defining form | D44–54 | P2 first line has coefficients `x/2` and `(3x+1)/2`, a plus sign, squared cosine/sine, and argument `(pi/2)x` in both terms. The extracted display preserves them. P1 abstract independently prints the half-angle form with the square outside each trigonometric parenthesis. No identity was calculated. |
+| Second defining form and formula provenance | S4–5, S46–47, S66–68; D49–53, D74–78; C93–95 | P2 second line is `x + 1/4 - (2x+1)/4 cos(pi x)`. The local spelling exposed in C18 preserves each term and differs in the function name `f_C` versus source `f`. This comparison supports formula attribution, not any adjacent consumer property. |
+| Abstract integer domain versus introduction agreement | S76–84; D56–70, D80–86; C96–98's source-facing clause | P1 abstract explicitly uses `Z -> Z`; P1 introduction uses `Z+ -> Z+`; P2 expressly states equality for `x in Z+`. The records keep these statements separate. Negative integers belong to the abstract's stated domain; I did not derive equality there or at zero. |
+| Nonnegative real study domain | S80; D57–60 | P2 explicitly defines `R+=[0,infinity)` and states its study focus. Zero is included in that real-domain notation, while the positive-integer agreement clause remains separate. No invariant-set proof is needed or checked for this definitional reading. |
+| Attributed “entire” | S46, S64–70; D44, D61–63 | The P2 prose immediately before the display uses that word. D expressly treats it as source terminology and S identifies Section 1 as the speaker. This warrants the attribution only, without checking an analytic theorem. |
+| Explicit closure / no added parameter or theorem hypothesis | D33–63 | P1 explicitly defines `T`; P2 explicitly introduces `f`, prints both forms, and defines the real study domain. The definition contains no free parameter besides its argument or displayed theorem hypotheses. Nothing needed here is supplied by adjacent proof, a consumer assertion, or another page. This does not discharge any application hypothesis. |
+| Reading and source-not-proof qualifications | S61–70, S82–84; D80–102; C95–100 | The frozen prose limits the source reading to definition/map/domains, disclaims proof verification and consumer derivation coverage, and calls the citation attribution rather than a proof dependency. Its historical author-reading account is not independently certified by my primary reading. C98–99's analytic/integer/machine-check claims remain unassessed. |
+
+## Adversarial attacks and outcomes
+
+1. **Literal replacement or convention drift.** I compared each coefficient,
+   denominator, sign, trigonometric exponent and argument in D's two-line display
+   with P2, then compared the second-line formula used for the permitted formula
+   provenance. I checked parity direction and the shortcut division by two
+   against both P1 map presentations. No mismatch was found. This is a
+   transcription/attribution check; the equality between formula forms was
+   accepted only as something the source prints, never analytically proved.
+2. **Unwarranted domain expansion.** I tried the stronger reading that P2's
+   agreement sentence covers zero or negative integers, and the narrower reading
+   that `R+` excludes zero. The explicit source wording defeats both readings:
+   `x in Z+` and `R+=[0,infinity)` are distinct. S76–84 and D56–70 preserve that
+   distinction, and C96–98 correctly reports abstract `Z` versus introduction
+   positive integers. The abstract's broader map domain is not used to validate
+   C's every-integer agreement assertion.
+3. **Missing explicit-definition closure.** I looked for a needed convention
+   that the records could obtain only from neighboring argument or a link. The
+   shortcut map is explicit on P1, both defining forms are explicit on P2, and
+   the real-domain interval is explicit in P2's following paragraph. These close
+   the commissioned definitional questions without borrowing invariance,
+   trigonometric reasoning, or consumer mathematics. No omitted parameter or
+   source theorem hypothesis was found in the literal definition.
+4. **Incorrect item or page attribution.** I checked the title/author, printed
+   numerals, the Section 1 location, and lack of an equation/definition number
+   directly on the images. The held-copy claims under review match. The
+   journal citation cannot be established by those images and the records
+   themselves separate it from held-copy pagination; no mapping is supplied.
+5. **Reading credit or proof warrant transferred from attribution.** I read
+   the qualifications together with the source descriptions and exact C93–100.
+   D102 identifies the comparisons as author checks; S64–70/D90–102 limit their
+   scope; D80–86 and C100 deny that this source citation discharges the consumer
+   argument. C98–99 says the consumer has its own derivations/checks, but I did
+   not verify their existence, execution, or correctness. Historical author
+   reading statements receive no independent retrospective acceptance.
+
+The strongest attacks were domain expansion and proof-warrant transfer: a
+matching formula alone would not defeat either. The explicit separation of
+abstract/introduction conventions and the explicit source-not-proof qualifier
+prevent the overreach within the commissioned bytes. Their presence does not
+prove that every consumer use elsewhere obeys them; no other consumer byte was
+read.
+
+## Unsupported, excluded, and unresolved content
+
+No required source-facing clause was found unsupported after the explicit
+support checks above. This statement excludes historical claims about what the
+author actually read. The source alone cannot reconstruct that history; the
+report assesses the scope and clarity of the recorded qualifications and
+separately reports my actual, broader contextual page reading.
+
+The source records' 18-page count, inherited 1996 journal citation and pages
+495–509, author-hosted Grinnell provenance, and characterization of the embedded
+text layer have not been verified. No PDF page-count inspection, OCR/text
+extraction, catalog lookup, source acquisition, or publication mapping was
+performed. Matching the 162368 bytes and SHA-256 establishes identity to the
+commissioned held file, not those catalog assertions.
+
+S48–60's dynamics and consumer hooks, the attractor coordinates, S61–62's
+in-tree check assertions, D80–86's descriptions of local derivations, and C's
+all-integer/analytic/machine-check language are context or qualifications only.
+Their truth, adequacy, proof location, and verification standing receive no
+verdict. L177/L178 were mentioned only in the allowed source subject and were
+not opened. The incomplete C19 sentence was not continued from omitted bytes.
+Likewise, other results and citation mentions within P1–P2 were read as context
+without following references or checking their claims. No necessary contextual
+source item remains unreadable; the final P2 sentence's continuation remains
+unread and irrelevant to the assessed clauses.
+
+There is no live dependency-standing channel commissioned for this focused
+review and no ledger was read. No claim result is adopted as a proof premise.
+The whole-statement tier checklist, kernel audit, independent mathematical
+computational leg, and repeated-cycle requirements are not this product. No
+source, consumer, or report is promoted or graded by this decision.
+
+## Delivery and reproducibility
+
+`SOURCE_MAP.md` preserves complete input and excerpt identities, exact source
+locations, and actual access. `frozen/` preserves the permitted full Git inputs;
+`excerpts/` preserves only the three exact spans. `images/` contains the two
+reviewer-created page images, and `operating/` contains exact accepted operating
+snapshots for the private handoff. `REPRODUCE.md` reconstructs the allowed bytes
+and renders only P1–P2 from an ordinary clone. These are mechanical procedures,
+not mathematical verification code. No mathematical code or claim evidence was
+run, and no independent proof leg is claimed.
+
+The report was checked against the focused-report requirements in the frozen
+`wiki/verification.md` and `campaign/guides/verification.md`: exact question and
+subject, explicit assumptions, eligibility/isolation and actual access, serious
+attacks with precise support and limits, the absence of a commissioned
+dependency-standing read, and reconstructible keeper inputs. This completeness
+check is not independent grading of this report and awards no tier.
+
+The exact reconstruction helper already passed its extraction check and its
+one-byte-changed-manifest failure check. The final helper hash matches those
+tested bytes. Final package checks compare the report's manifest/image identities
+and all full-input, excerpt, and operating keeper hashes. These mechanical
+checks certify the identified bytes, not the mathematical or historical claims.
+
+All owned rendering, extraction, test, and copy commands completed; no background
+writer or job is open. Residual private scratch consists of the original frozen
+and operating inputs, three excerpts, two original PNGs, identity/access/native
+check records, a byte-only reconstruction directory, and the negative-test
+helper/altered-manifest fixture. That rejected fixture produced no destination
+and is not a keeper input. No pending owned tool session or worker remains.
+
+The final package is frozen by its per-file hashes in the atomically published
+`handoff.ready.json`; no frozen report or keeper is to be changed afterward.
+Lifecycle completion is recorded in the examination's private continuation after
+publication, without changing these report bytes. No project Git commit, source
+repair, canonical verification-home edit, hook, broad gate, merge, or publication
+was performed. The eventual durable record home remains subject to root retention
+selection; the private operating snapshots are not mathematical corpus prose.
+
+The scoped decision is **PASS (refutation-failed for source-statement fidelity
+only)**. It carries no verdict on mathematical truth or inherited standing.

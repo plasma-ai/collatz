@@ -90,11 +90,14 @@ by the rest of the family:
 is annihilable by a slope-faithful deformation -- interpolation decoration, not
 integer-data content.
 
-**Literature.** [[library/chamberland_1996_continuous_extension_real_line/_index|The real-dynamics shelf
-holds Chamberland 1996, the published primary source of the extension f_C this
-family is named for]] -- provenance for the attribution in the statement, not
-a proof dependency: the formula, the integer agreement, and every analytic fact
-used here are re-derived and machine-checked on this page.
+**Literature.** [[library/chamberland_1996_continuous_extension_real_line/extension_definition|Chamberland's
+unnumbered extension definition]] (held-copy printed/PDF pages 1–2) supplies
+attribution for the formula f_C. The definition and map/domain conventions
+are claims checked; source proofs are not verified. The abstract uses
+T: Z -> Z, while the introduction explicitly states agreement on positive
+integers. The formula, agreement for every integer, and every analytic fact
+used here are re-derived and machine-checked on this page; the source
+citation is not a proof dependency.
 
 **Conventions.** The interval is \[-1, 0\]: the heteroclinic connection of the
 extension between the integer fixed points 0 (of T: 0 -> 0 through the even

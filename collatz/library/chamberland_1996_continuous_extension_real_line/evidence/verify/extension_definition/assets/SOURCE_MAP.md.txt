@@ -1,0 +1,171 @@
+# Source and access map — final examination record
+
+Frozen revision: `61bd1d485388ad7a5cb422a0eb8962c8389674a8`.
+All identities below were mechanically checked against the frozen Git bytes or accepted deployed manifest before semantic reading.
+The scoped source-statement fidelity decision is PASS; mathematical truth and inherited standing are not assessed. Paths below are repository-relative unless explicitly described as deployed operating paths.
+
+## Subject and primary identities
+
+| Path | Role / actual access | Bytes | SHA-256 | Git blob SHA-1 |
+| --- | --- | ---: | --- | --- |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/_index.md` | Full content extracted and read; only commissioned source clauses assessed | 4448 | `d75cd2501622394341ebf57ff0cae2ed90d9caee2ee14ed8c6629d88b8967e87` | `af4f8a0aec280effe9702d739a3c8d17103a467b` |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md` | Full content extracted and read; only commissioned source clauses assessed | 4593 | `c2777d628cc8f5be08024ed8b674c57f359108008a2e3393af50342c747ae46b` | `fd4ccde8d245e61cadc040cedefee07700f9c10e` |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf` | Full PDF opaquely hashed/extracted; only file pages 1–2 rendered, displayed, and read | 162368 | `68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a` | `88a413303d531e6bb7dc470cb494b6962d1b3ce5` |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | Whole blob only opaque in memory; exactly two separately labeled excerpts read | 9838 | `76880f4060dcc12f0ac048863eb1fb782f8132aef383b1176d59bfe424bfbfb7` | `7ab4b232fad3102df1cb3b8f86f377214b89f508` |
+
+All four whole-source identities above have Git mode `100644`. No full consumer file is present in the frozen extraction.
+
+## Separately labeled exact excerpts
+
+| Source path | Inclusive lines | Label / actual access | Bytes | Extracted-byte SHA-256 |
+| --- | --- | --- | ---: | --- |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 15–19 | limited setting context only; read exactly, with no verdict on its mathematical assertions | 305 | `88c057924ee97da63f941c58b2e4903d133927d664cce87727b05d9ef6ed2060` |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 93–100 | source-facing attribution assessment only; read exactly; whole-integer/analytic proof and machine-evidence language is context without verdict | 589 | `542d2e6ca113b6dabd612b50cf9c72360412f8bacf6178a269616c3832c97d4b` |
+| `collatz/library/_index.md` | 971–1014 | Holding/extraction policy body only; read in full as operating policy | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` |
+
+The consumer spans remain disjoint and retain their labels. Their Git blob SHA-1 values are `97375f0d04b72765a44ba581f5cd45215574e6b1` (15–19) and `ca52249ecad40dbbedd8a45453f4653c78025975` (93–100). No omitted neighboring consumer line was displayed or read.
+The holding-policy parent file has 72280 bytes, SHA-256 `3c12d4d17201db3b998dc40ab70e93c2360d42bc970bdaa6242069c050c852db`, Git blob `8ef00cef83c391d87635f8a1626e9e4410f751f6`, mode `100644`. Only lines 971–1014 were saved/read; the frontmatter, generated navigation, and all other bytes were processed opaquely only. A closing opaque byte comparison confirmed the exact `***` separator on line 970; that line was not displayed.
+
+## Frozen operating inputs
+
+| Path | Actual semantic read | Bytes (whole file) | Whole-file SHA-256 | Git blob SHA-1 |
+| --- | --- | ---: | --- | --- |
+| `README.md` | Read in full from frozen extraction | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | `b51acda76e911f8f6883c642c25b87035d8b17ff` |
+| `wiki/anatomy.md` | Read in full from frozen extraction | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` |
+| `wiki/verification.md` | Read in full from frozen extraction | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` |
+| `campaign/AGENTS.md` | Read in full from frozen extraction | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | `2f385d9aa115192888a21de35592806cdae04fb3` |
+| `campaign/guides/verification.md` | Read in full from frozen extraction | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | `c45aa5da368cc4cee09d0c621d4e137019845c43` |
+| `AGENTS.md` | Harness-provided instructions read; frozen file only hashed/extracted, not separately displayed | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` |
+| `collatz/library/_index.md` | Only lines 971–1014 read; see separate excerpt identity | 72280 | `3c12d4d17201db3b998dc40ab70e93c2360d42bc970bdaa6242069c050c852db` | `8ef00cef83c391d87635f8a1626e9e4410f751f6` |
+
+All operating Git paths above have mode `100644`. The root AGENTS instructions were supplied by the harness; the table does not assert a separately performed literal comparison between the harness rendering and the frozen file. No links in the operating pages were followed. Optional `wiki/approach_vetting.md`, Lean guidance, authoring guides, and any other repository page were not opened.
+
+## Deployed operating inputs
+
+Paths in this table are relative to the commissioned node directory. Each was checked as a regular file against `OPERATING_INPUTS.json`, copied into this review's scratch, and read there in full.
+
+| Path | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `NODE.md` | 21614 | `fb11c7845d641f2b1dc94799cba987b83dfdbfb04c1c5a5772dac4fe484d7504` |
+| `config.json` | 793 | `3d630c5a24d6c8042abe9d17ca5a01f8cd134379a28e81d55f2cbb53a493925a` |
+| `_template.toml` | 14788 | `03345899f2f5ce641d3381f032de084a607adadbb50f9e6c5dbd1f7c73024d80` |
+| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
+| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
+| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
+| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
+| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
+| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
+| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+
+## Manifests and command documentation actually read
+
+- `INPUT_MANIFEST.json`: read in full; exact copy accompanies the report; SHA-256 `98e39a83961769810a63b21dbc9c541ef3559209bd971314a63a4905252f53bd`.
+- `OPERATING_INPUTS.json`: read in full; exact copy accompanies the report; SHA-256 `9c041f9ba2abcd44450ffdc507ad7fa23d975c93c2bc32f6a0498991803aaf6f`.
+- Native help: `fractal node time remaining --help`, `fractal node cost remaining --help`, `fractal node finish --help`, and `fractal node stop --help`, each read in full. Help is operating context, not subject evidence.
+- Own native subscription and resource results were read; they contain only the commissioned node's subscription metadata and remaining-resource figures. Their private snapshots are outside the source-fidelity warrant.
+- Own generated identity/continuation records are permitted review state. No prior or third-party report was read. Own frontier, access/identity records, current REPORT.md, SOURCE_MAP.md, reconstruction instructions/code, keeper inventories, and the final handoff record were read or checked as this examination's own artifacts. Lifecycle-command results contain only this node's completion metadata; they are not source evidence.
+
+## Primary coverage register
+
+| Category | Actual coverage |
+| --- | --- |
+| Rendered pages / mechanical artifacts | Exactly file pages 1 and 2, one PNG each, 180 dpi; full PDF byte hash/size checks; no PDF text extraction or OCR |
+| Displayed images / regions | Each complete PNG separately through `view_image`, original detail; no crops or other images |
+| Actual primary text or contextual items read | All visible text on both pages, including the context itemized below; final P2 sentence left incomplete at page boundary |
+| Clauses assessed / support | Only the commissioned definition, map/domain, identity/locator, explicit closure, and source-attribution qualifications in the support register below |
+
+The renderer was `pdftoppm 26.07.0`. Each command specified the same page as both
+`-f` and `-l`, with `-singlefile -r 180 -png`. P1 emitted the nonfatal warning
+`Syntax Warning: Bad bounding box in Type 3 glyph`; P2 emitted no warning. All
+required symbols and labels were readable on the actual images. No claimed
+support is based solely on successful rendering. No PDF page-count query ran.
+
+| Keeper image | File / printed page confirmed from image | Dimensions | Bytes | SHA-256 | Displayed / actual text read |
+| --- | --- | --- | ---: | --- | --- |
+| `images/file_page_1.png` | 1 / 1 | 1530 × 1980 | 89850 | `16a372ee0614de42e8a385c2c5310f08ac385777d3c252c18a06c1fa6dd75800` | Entire image displayed; all visible text read |
+| `images/file_page_2.png` | 2 / 2 | 1530 × 1980 | 106519 | `507424920ac111f6127ffd8b8de7f6ce208eceb17cbb3ddfb493b80814182a0c` | Entire image displayed; all visible text read |
+
+The original scratch PNGs and delivered keeper PNGs are byte-identical copies,
+not four separate renders. No reconstructed or converted primary text artifact
+exists. Source images were created and inspected before opening the two source
+subjects and consumer excerpts.
+
+### Actual contextual reading
+
+- **P1:** printed numeral 1; the complete title and Marc Chamberland author line;
+  department, university/address and email block; entire abstract, including the
+  shortcut map, half-angle formula and interpolation wording, negative-Schwarzian
+  and attracting-periodic-orbit assertions, discussion of the unbounded-orbit set
+  U and its measure-zero conjecture; AMS subject classifications; Section 1
+  heading; opening introduction and its positive-integer shortcut-map display.
+- **P2:** printed numeral 2; the opening Collatz statement and iterate notation,
+  historical numerical bound, trivial-cycle observation, period bound and
+  bibliography mentions; entire-function introduction and both unnumbered
+  display lines; all text in the following paragraph, including both literal
+  `R+=[0,infinity)` definitions, invariance assertions, positive-integer equality,
+  study focus, negative-Schwarzian assertion, and Figure 1 mention; next paragraph
+  concerning asymptotic study and rational/2-adic extensions with citations; the
+  closing randomness discussion through its visibly incomplete final sentence.
+
+This is actual reading, including surrounding explanatory assertions. No
+contextual proof, numerical claim, dynamics, other-result statement, or cited
+source was checked or used to establish a missing assessed premise. The last P2
+sentence was not continued on another page. No necessary source item was
+undeciphered; the incomplete sentence is unresolved context only.
+
+## Clause support register
+
+S is the complete source `_index.md`, D is `extension_definition.md`, and C is
+only the two permitted L171 ranges; their full paths and hashes appear above.
+The locators below name visible blocks on the retained page images, not OCR
+line numbers. The corresponding precise comparisons and limits are in REPORT.
+
+| Target location | Clause assessed | Visible support / permitted inference | Explicit limit |
+| --- | --- | --- | --- |
+| S31–34, S42–43; D17–22; C94 | Title, author, held item and file/printed locator | P1 title/author/printed 1 and Section 1 heading; P2 printed 2 and unnumbered double-line defining display | No publication identity or journal correspondence verdict |
+| S29–30; D25–27 | Held byte identity | Opaque full-file byte count and SHA-256 match the commissioned sole PDF | Does not establish 18-page count or acquisition history |
+| D33–42; S78–79 | Introduction map domain and branches | P1 Section 1 `T: Z+ -> Z+`, even `x/2`, odd `(3x+1)/2` | No implementation or integer-agreement proof |
+| D44–54; S4–5, S46–47, S66–68 | Both formula forms and literal second-line quotation | P2 double-line display: half-angle coefficients, squares and arguments; second-line `x+1/4-(2x+1)/4 cos(pi x)` | No algebraic/trigonometric equivalence calculation |
+| D65–70; S76–84; C96–98's source clause | Abstract domain versus introductory agreement | P1 abstract `T: Z -> Z`, parity branches and interpolation on R; P2 equality only for `x in Z+` | No derived all-integer equality, including zero or negative integers |
+| D57–60; S80 | Nonnegative real study domain and zero | P2 first paragraph after display explicitly writes `R+=[0,infinity)` twice and identifies study there | Interval convention only; no invariance theorem checked |
+| D44, D61–63; S64–70 | Attributed word “entire” | P2 sentence introducing the display | No analytic truth verdict |
+| D33–63 | Explicit definitional closure | P1 map definition, P2 definition of f and explicit real interval | No definition borrowed from argument, consumer, or outside page |
+| D74–78; C93–95 | Formula provenance; local name f_C | C18 supplies contextual literal spelling, compared with P2's f display; C15–16 supplies contextual shortcut convention | C15–19 mathematical assertions have no verdict; partial continuation not completed |
+| S61–70, S82–84; D80–102; C95–100 | Reading/proof/source-dependency qualifications | Exact frozen prose limits the reading and identifies attribution rather than consumer proof warrant | Historical author-reading events and local re-derivation/machine-check assertions are not independently verified |
+
+S was read at every line 1–84 and D at every line 1–102, including their metadata,
+links, background, and qualifications. Only the rows above are assessed source
+clauses. C15–19 and C93–100 were displayed and read separately, with their actual
+original line numbers. No consumer statement, proof, or evidence outside those
+spans was inspected.
+
+## Reconstruction and keeper inventory
+
+The handoff preserves `frozen/<repository-path>` for each full-content Git input,
+`excerpts/<repository-path>.lines<FIRST>-<LAST>.txt` for the three permitted
+spans, `operating/<deployed-path>` for all ten accepted operating snapshots, and
+the two images above. The top-level manifests retain the exact complete
+identity specifications. `REPRODUCE.md` and `reconstruct_inputs.py` give a
+clone-relative mechanical reproduction route. The script processes excluded
+consumer/index bytes only opaquely and writes only their permitted excerpts.
+It does not display source text or inspect primary page content. Its optional
+rendering is explicitly limited to pages 1–2; rendering does not reproduce the
+human/model comparison by itself.
+
+## Exclusions and residual uncertainty
+
+The records' 18-page count, inherited publication/year/journal-pagination,
+author-hosted provenance, and text-layer characterization were read as source
+metadata but are unverified here. Historical author-reading accounts remain
+author records. All dynamics/other-result context, L177/L178 hooks, consumer
+all-integer agreement, analytic derivations, machine checks, monotonicity,
+applications, dependency standing, and tiers are outside this verdict. No source
+or consumer proof was verified. All displayed/read primary context is disclosed
+above; its factual truth is not asserted by the source-fidelity decision.
+
+There was no excluded exposure or observed isolation defect. The incomplete P2
+final sentence and C19 continuation were not completed; neither is needed for a
+commissioned clause. No required explicit-definition closure remains missing.
+The scoped decision is PASS. The final report, this map, and the exact keeper
+files are identified by `handoff.ready.json`; no further source reading or
+mathematical assessment occurred during package validation.
