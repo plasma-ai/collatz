@@ -104,11 +104,18 @@ ladder. The first rungs are k = 1, 3, 5, 17, 29, 41, 94, 147, 200,
 positive integer <= V converges to 1 under T. It is consumed only in
 T7, through the dead test of L6: a nontrivial cycle's minimal element
 exceeds V, so n - k theta < k log2(1 + 1/(3V)), and a count k is dead
-whenever delta(k) >= k log2(1 + 1/(3V)). Both floors are published
-machine-verification results (V = 2^68, Barina, J. Supercomputing
-2020; V = 2^71, Barina 2025, converges-to-1 semantics). Nothing here
-upgrades the floors' status: T5 and T6 are unconditional
-continued-fraction combinatorics; T7 says so wherever it is cited.
+whenever delta(k) >= k log2(1 + 1/(3V)).
+[[library/barina_2020_convergence_verification/historical_verification_scope|Barina's historical Section 5 report]]
+covers positive starts strictly below 2^68. Its statement and definitions are
+claims checked; the computation is not independently audited. The source
+uses descent below a start as its stopping criterion and reports convergence
+for the finite range. H(2^68) additionally includes the endpoint, so its use
+requires a separate endpoint-convergence justification and an explicit
+identification of the source and consumer map conventions. The extraction
+supplies no endpoint bridge. The 2^71 choice retains its separate Barina 2025
+attribution, outside the historical extraction's coverage. Both H(V) choices
+remain named hypotheses here. Nothing upgrades the floors' status: T5 and T6
+are unconditional continued-fraction combinatorics; T7 remains conditional.
 
 **How to verify.** Run `evidence/main.py` (well under a second in
 `--quick`, ~6 s full). It re-derives the continued fraction of log2(3)
@@ -151,10 +158,12 @@ T7 certificate confirming the 43 dead rungs with R* live at both floors,
 and edge-case legs at the seed rung, single-rung levels, and the j = 1
 equality -- failed to refute the claim.
 
-**Literature.** [[library/barina_2020_convergence_verification/_index|The cycles shelf's
-Barina card grounds the H(V) floors T7 consumes]] -- the held paper is
-the published 2^68 verification; the 2^71 figure is the same
-project's later record, both consumed as named hypotheses only. The
+**Literature.**
+[[library/barina_2020_convergence_verification/historical_verification_scope|The historical extraction records the strict range and descent semantics]]
+of Barina's unnumbered Section 5 statement, with claims-checked coverage only.
+It leaves the endpoint bridge to H(2^68) unresolved and does not supply the
+later 2^71 floor, whose separate Barina 2025 attribution is retained.
+Both floors are consumed as named hypotheses only. The
 Eliahou-style comparison is consistency-only:
 [[library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|the shelf's Halbeisen-Hungerbuhler
 card records the classical cycle-length-bound neighborhood]], while

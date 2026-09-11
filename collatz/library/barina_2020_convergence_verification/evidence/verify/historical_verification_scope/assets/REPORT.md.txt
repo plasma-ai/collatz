@@ -1,0 +1,130 @@
+# Barina historical verification scope: independent source-statement review
+
+Decision: **PASS**, within the commissioned source-statement scope. The attempted source-fidelity refutation failed: no concrete error was found in the historical statement, necessary explicit definitions, inspected source locations, or the stated source-to-consumer qualifications. This is **refutation-failed for the scoped fidelity question**, not a proof, historical-computation, consumer-application, numerical, or tier verdict. The scoped examination is complete; this report and its exact keeper inputs form the final private delivery.
+
+## Subject, reviewer, and exact scope
+
+Reviewer: the isolated CLI Codex/gpt-6-astra session assigned to `main.lib_b014_barina_r`, assignment `B014_BARINA_R`, under commission `collatz-library-readiness-20260909`. The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
+
+Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
+Frozen tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.
+The exact input manifest is retained at [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json), SHA-256 `73c1417739eeb3be6b51a8f24455580adea223595f1525c2f7bf6c001d0c30b9`. Its commissioned original location was `inputs/B014_BARINA_R/INPUT_MANIFEST.json` under the run directory.
+
+The two full subject pages are `collatz/library/barina_2020_convergence_verification/_index.md` (called **card** below) and `collatz/library/barina_2020_convergence_verification/historical_verification_scope.md` (called **extraction**). Additional interfaces are only these separately retained inclusive excerpts:
+
+- `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md`: lines 31–37, 103–118, and 161–171.
+- `collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md`: lines 139–145.
+
+The sole primary input is `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`: 205829 bytes, SHA-256 `6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`. Only one-based PDF pages **1, 2, 3, 6, 7** were rendered or read. [SOURCE_MAP.md](SOURCE_MAP.md) records every file, range, identity, rendered image, actual contextual read, and assessed clause separately.
+
+In the reviewer's words, the assessed claim is that the held manuscript reports a distributed project's verification of the Collatz conjecture during September 2019–May 2020 for positive integer starts strictly below `2^68`; the source's necessary ordinary/shortcut formulas, convergence convention and stopping terminology are represented accurately; and this statement reading leaves the additional inclusive endpoint and convention identification required by the consumer's H(V) unresolved. The two source pages and allowed consumer clauses must not convert that report into an independent computation or application warrant.
+
+The report assumes neither that the reported computation is correct nor that H(V) holds. It accepts the commissioned file identities as defining the subject and distinguishes visible manuscript information from inherited publication/custody metadata. No dependency standing, later-source truth, source proof, algorithm, endpoint argument, map-equivalence proof, floor formula, numerical consequence, or consumer application is assessed.
+
+## Independence and input controls
+
+Before operating-file content reads, the reviewer checked the child HEAD, commit object, and tree against the full pin. The immutable input manifest hash matched. All twelve allowed Git files matched their declared mode, blob identity, byte length and SHA-256; all five permitted excerpts matched their separate lengths and hashes. `git archive` was restricted to those twelve paths. Whole consumer/index bytes were processed mechanically in memory with `splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])`; only the permitted separately labeled excerpts were persisted and displayed. No omitted neighboring text was read to complete sentences truncated by an excerpt boundary.
+
+All ten deployed operating-file identities matched the separately accepted [OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json), whose observed SHA-256 is `798a8e16de562b7a46b494620d3569d93d2ce141f8ea133a9dce67e4e532dc2c`. The checked charter and recorded template pins matched; the configuration recorded the accepted single Codex/gpt-6-astra route, max effort without step effort overrides, blind/sealed isolation, local operation, sync/detached false, zero delegation caps, and backstop false. Source and operating identities remained unchanged at WORK entry, WORK return, and COMMIT entry.
+
+Own subscription-table checks returned empty arrays at the first boundary after startup, at PREPARE return, immediately before substantive WORK reading, at WORK return, and at COMMIT entry. These checks support channel isolation; they do not establish what was read. The actual exposure inventory supplies that separate record. The global STOP path was absent under exists-or-symlink checks at the reading boundaries.
+
+No author-provided private material or page images, prior report, private root notes, inbox, other worktree, sibling work, external source, citation target or additional PDF page was read. No excluded exposure or wiring defect occurred. No author communication, delegation, web research, synchronization, project commit/merge, broad gate or canonical evidence-home edit occurred. The operator's historical pre-init worktree cleanliness and pre-start credential/project-trust checks were not independently observed; the reviewer did not inspect `.codex/config.toml`, credentials, symlink targets or credential hashes.
+
+## Primary observations and adversarial comparisons
+
+### Identity, edition, and locator substitution
+
+**Attack:** distinguish an inherited journal citation from an inspected journal edition; look for invented page correspondence or a theorem number attached to unnumbered prose.
+
+[Page 1](keeper/primary_render/page_001.png) visibly gives David Barina and *Convergence verification of the Collatz problem*, the Journal of Supercomputing manuscript masthead, a manuscript-number placeholder, received/accepted date placeholders, and the Brno University of Technology Faculty of Information Technology affiliation. It has no printed page numeral. The other inspected images bear manuscript numerals 2, 3, 6, and 7. The selected pages do not visibly authenticate the final journal volume, journal page span, online publication date, or FIT-repository custody.
+
+Card lines 25–38 explicitly call the journal citation and custody inherited and distinguish them from first-page confirmation. Its manuscript locations in lines 46–47 and 58–68 agree with the images. Extraction lines 17–20 correctly locate the historical prose at the end of printed/file page 6, continuing below Table 1 on printed/file page 7, with zero-based indices 5–6. The page-3 displays (1) and (2) label maps, not a finite-verification theorem.
+
+**Finding:** the inspected identity and locator qualifications are faithful. No manuscript-to-journal pagination map is supplied or inferred. The description of the complete file as eight pages is not independently established by these five selected page images; full-file extent and the manuscript/postprint's editorial history are not certified by this visual review. This limitation does not change the checked local page locations. The PDF hash establishes identity to the commissioned bytes, not historical custody or unchangedness relative to an uninspected earlier edition.
+
+### Historical period, project attribution, and literal range
+
+**Attack:** search for a changed month/year, a different project's result, a strict/inclusive substitution, an excluded lower endpoint, or confusion with neighboring performance/path-record claims.
+
+At the bottom of [page 6](keeper/primary_render/page_006.png), Section 5, “Performance Evaluation,” says the presented program runs as part of a distributed computing project and gives the period “From September 2019 to May 2020.” The sentence ends there with verification “for all” and continues on [page 7](keeper/primary_render/page_007.png), immediately below Table 1, with “numbers below 2^68.” The word “below” makes the upper endpoint strict. Sections 1 and 3 explicitly supply the positive-integer domain, so the extraction's `1 <= n < 2^68` expresses the reported domain. Its `1 <= n <= 2^68 - 1` is merely the same integer-range notation; no new bound or computation was calculated.
+
+Card lines 45–53 and 67–68, extraction lines 30–41 and 130, L46 lines 108–112 and 162–165, and L4 lines 139–141 preserve that attribution, historical period where stated, and strict range. The adjacent path-record discussion on page 7 and the unrelated project ranges on page 3 do not supply this statement's warrant.
+
+**Finding:** no date, attribution, lower-domain, endpoint or locator error found. This checks what Barina reports; it does not verify that every reported start was computed correctly or covered.
+
+### Ordinary C, shortcut T, and the meaning of convergence
+
+**Attack:** compare both parity branches and the domain literally, and check whether numerical convergence, an unqualified shortcut theorem, or a proved map equivalence has been substituted for the printed convention.
+
+Section 1 on page 1 states arbitrary positive integer starts and convergence to the cycle passing through 1. Section 3 on [page 3](keeper/primary_render/page_003.png) explicitly repeats that convention and prints:
+
+- Display (1): `C(n) = 3n + 1` for odd n and `C(n) = n/2` for even n.
+- Display (2): `T(n) = (3n + 1)/2` for `n ≡ 1 (mod 2)` and `T(n) = n/2` for `n ≡ 0 (mod 2)`.
+
+The intervening source prose explicitly notes the even outcome of an odd branch and introduces the modified formulation. No proof inference is needed to recover either printed formula or the stated domain/convention.
+
+Extraction lines 45–75 reproduce these branches and explain cycle entry rather than a numerical limit. They also expressly decline to turn the historical sentence into a separate numbered T theorem or an independently audited map-equivalence proof. Card lines 58–66 support the same limited reading. The L46 H(V) wording was read only in the commissioned ranges; its convention-identification obligation remains express in lines 113–115.
+
+**Finding:** literal formulas, parity conditions, positive domain and convergence convention match. This review neither proves ordinary/shortcut equivalence nor identifies all consumer notions through an unprinted argument.
+
+### Descent, glide, total stopping time, and a missing base-case rule
+
+**Attack:** test whether the extraction changes descent below the original start into a trace to 1, confuses the two stopping quantities, or claims every positive start including 1 has a strict-descent certificate.
+
+The first Section 2 paragraph on [page 2](keeper/primary_render/page_002.png) describes the first group as calculating iterates from the initial n and stopping once an iterate drops below n. It names this stopping time or glide. The second group searches for the greatest number of iterates before reaching 1 among starts up to a bound; it names total stopping time or delay. The paragraph states that this work targets the first group. No separate n=1 treatment is specified in that definition paragraph.
+
+Extraction lines 79–91 retain that distinction and separate the described per-start descent test from the range-wide convergence report. Lines 93–98 expressly withhold a universal descent claim, base-case treatment, aggregation proof, algorithm correctness and coverage audit. Card lines 50–53 and 61–75 retain those limits. L46 lines 111–112 distinguish the stopping criterion from the reported finite-range conclusion; L46 lines 162–164 and L4 lines 139–141 refer to the qualified extraction.
+
+**Finding:** the definitions and limits are faithful. Missing explicit base-case treatment and descent-to-range aggregation remain unresolved. They have not been derived from contextual algorithm prose, repaired, or tested. No stopping-time step-count conversion between maps is asserted or verified.
+
+### Inclusive H(V), source warrant, and later provenance
+
+**Strongest attack:** the source omits the endpoint `2^68`, whereas H(2^68) includes it. Seek a sentence that silently uses the historical report to discharge the stronger premise, or uses a source-reading status to warrant the computation or later floor.
+
+The allowed L46 setting context (lines 31–37 and 103–107) explicitly says every positive integer at most V converges to 1 under T. No conditional-floor formula or numerical assertion in that context was verified. Card lines 79–84 and extraction lines 102–115 explicitly identify the endpoint omission, require a separate endpoint justification and convention identification, and provide neither. L46 lines 112–118 and 163–166 carry that same unresolved qualification. Consequently the attempted source-to-consumer upgrade is blocked by the frozen text itself. No endpoint orbit, descent induction or alternative consumer parameter was computed.
+
+Card lines 86–104 and extraction lines 117–121 separate the later publication and additional consumer hooks. The historical card's assertions about the 2025 card's existing coverage, W92*, L227/L230, L9/L83 and other consumer claims were checked only for express separation and absence of warrant transfer. Those targets were not opened or accepted. L46 lines 115–118 and 164–166 preserve separate later attribution and named-hypothesis standing. L4 lines 139–145 say the historical statement does not supply the later `2^71` record and does not extend the later source's coverage; the omitted preceding provenance sentence was not completed or read.
+
+L46's formula and T5/T6/T7 correctness assertions are context only. The Eliahou/Halbeisen and inherited derivation/proof-path remarks in lines 167–171 were read as permitted context and received no verdict. Their truth cannot be inferred from this PASS.
+
+**Finding:** no transferred endpoint, computation, later-source, consumer-application or tier warrant found. H(V), endpoint convergence, convention identification, both numerical choices and all consumer mathematical conclusions remain outside this verdict.
+
+### Claimed reading coverage and proof/computation status
+
+**Attack:** compare the claimed inspected clauses with the primary images instead of accepting “claims checked” as evidence; look for a claim of algorithm, computation, proof or broader-source coverage unsupported by the selected packet.
+
+Every item in card lines 55–68 and extraction lines 125–130 that concerns visible identity, the historical statement and necessary definitions has a direct witness above. Card lines 70–75 and extraction lines 22–26 and 132–138 explicitly limit the extraction to author-recorded source statements and disclaim proof/computation review. The reviewer independently inspected the permitted images; the author's historical viewing activity itself was not observed. No acceptance is inferred from the author-recorded status.
+
+This review read complete permitted pages, including context outside the extraction's assessed coverage. The primary-source inventory in SOURCE_MAP.md records that additional exposure separately; it does not expand the author's record or this verdict. In particular, Table 1, source algorithm/work-check claims, the page-7 path-record result and prediction, and other projects' records were read as context only and remain unverified.
+
+**Finding:** the stated clause coverage is supported and its warrant limits are maintained. No independent tier is awarded, and no prior report or ledger standing was consulted.
+
+## Unresolved matters and decision limits
+
+The scoped PASS does not discharge the following matters:
+
+- The reported historical computation's correctness and completeness, per-start traces, implementation, algorithm/proofs, work-unit checks, and performance or path-record claims.
+- A separate n=1 rule in the inspected stopping-time paragraph; base-case and descent aggregation; endpoint convergence; source/consumer convention identification and map-equivalence proof; inclusive H(V).
+- The later publication, its actual reading coverage, `2^71` provenance truth, additional consumer hooks, floor formulas or either numerical choice, and consumer application truth.
+- Final journal metadata, FIT-repository custody and editorial history; the asserted total eight-page extent is not established solely by the selected visual packet. No extra page or edition was opened to fill those limits.
+
+The page-6 opening fragment depends on omitted preceding context and remains uninterpreted beyond the words visible on that page. All other contextual literature, algorithms, computations, table entries, path-record passages, conclusion and acknowledgement were read but not verified. None supplies a missing definition, closure condition or assessed premise. These limits are explicit; the report does not claim whole-paper coverage or mathematical verification.
+
+## Reproduction and retained evidence
+
+The keeper contains the exact nine fully allowed Git files, five separately labeled excerpts, both identity manifests, the source/read map, and the reviewer's five complete page images. Exact sizes and hashes appear in SOURCE_MAP.md and the keeper manifests. Full consumer files and the full holding-policy index are not retained in the keeper. [READ_COVERAGE.json](keeper/READ_COVERAGE.json) distinguishes rendering, display, actual reading, contextual exposure, and assessment. [RENDER_MANIFEST.json](keeper/RENDER_MANIFEST.json) records the own images and renderer version.
+
+From an ordinary clone containing the subject commit, with Python 3, Git and Poppler's `pdftoppm` installed, run from this report's directory, substituting the clone path and a new output directory:
+
+```sh
+python3 keeper/rebuild_inputs.py --repo /path/to/clone --output /path/to/new_reconstruction --render
+```
+
+The helper verifies the exact manifest, Git tree, mode/blob identities, lengths and SHA-256 values, writes only permitted full files or labeled excerpts, and renders only pages 1, 2, 3, 6, 7. The retained images were generated with pdftoppm 26.07.0 at 200 dpi, 1654 by 2339 pixels; each image was displayed whole at original detail. Reproduction of bytes is mechanical evidence, not an automated fidelity verdict. A changed manifest or any file/excerpt identity mismatch must fail. The successful rebuild matched all fourteen permitted files and all five inspected images byte for byte. Appending one newline to a separate manifest copy caused rejection before output creation. [VALIDATION.json](keeper/VALIDATION.json) records both checks; all owned jobs completed.
+
+The exact ordinary-clone subject can be reconstructed without private author context. Absolute paths in the preserved commissioning manifests are provenance, not runtime dependencies of the helper. Source-fidelity reasoning and comparison witnesses are retained in this report; no mathematical checker was invented for a noncomputational reading task.
+
+## Delivery state
+
+The private delivery consists of REPORT.md, SOURCE_MAP.md, keeper inputs and [CLOSEOUT.json](CLOSEOUT.json). All owned render/rebuild processes and the deliberate failure check have completed; no background writer remains. CLOSEOUT.json records residual private files and owned job closure. `handoff.ready.json` is the completion marker, published atomically only after the final files are frozen; it lists every delivered file with its final path, byte size and SHA-256. The own-node lifecycle finish follows publication. No project Git commit or canonical evidence-home edit is part of this delivery. This report covers only the frozen revision identified above; it does not review any later correction or confer standing on an application.

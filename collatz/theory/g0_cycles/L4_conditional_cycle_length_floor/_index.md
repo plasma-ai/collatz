@@ -136,11 +136,12 @@ charter conventions verbatim.
 Hercher 2023 card grounds both named Hercher inputs -- Corollary 29,
 the program-reliance leg, and the version-stable Corollary-24 fallback
 row -- consumed at their printed statements]];
-[[library/barina_2020_convergence_verification/_index|the same shelf's Barina card grounds
-the verification-floor hypothesis's provenance]] -- the held paper
-documents the verification method, while the 2^71 record consumed as
-hypothesis (i) is the project's later published figure, pinned in
-this claim's sources.
+[[library/barina_2020_convergence_verification/historical_verification_scope|The historical Barina extraction records the earlier strict range below 2^68]]
+and its descent/convergence semantics, with claims-checked statement coverage
+and no computation audit. That historical statement does not supply the
+2^71 record consumed as hypothesis (i); the latter retains the separate later
+publication provenance already named by this claim. The historical extraction
+does not re-examine or extend the later source's coverage.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this claim as
 the area's quantitative frontier: the length floor every window and

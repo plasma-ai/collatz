@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T03:56:46Z
+updated: 2026-09-11T06:13:10Z
 ---
 
 # library
@@ -85,8 +85,8 @@ Ostrowski-automatic sequences, builds the adder recognizing addition in a
 generalized Ostrowski numeration system, and derives decision procedures for
 first-order predicates about such sequences....
 
-[[library/barina_2020_convergence_verification/_index|barina_2020_convergence_verification/]]: Barina (2020): the record computational convergence verification -- the
-printed source behind the corpus's verified-floor input.
+[[library/barina_2020_convergence_verification/_index|barina_2020_convergence_verification/]]: Barina (2020): the historical verification report below 2^68,
+with source maps, descent semantics and an inclusive-endpoint limitation.
 
 [[library/barina_2025_improved_verification_limit/_index|barina_2025_improved_verification_limit/]]: Published computational coverage below 2^71, with algorithms and distributed task accounting.
 

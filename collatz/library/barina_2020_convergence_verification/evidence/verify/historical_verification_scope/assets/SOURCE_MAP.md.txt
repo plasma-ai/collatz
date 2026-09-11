@@ -1,0 +1,238 @@
+# Source map, exact inputs, and actual reading
+
+Decision: PASS for the scoped historical source-statement fidelity comparison described in REPORT.md. This map records permitted and actual reading separately from assessment; no source proof, computation, consumer mathematics or tier is verified. This map is part of the completed private delivery identified by handoff.ready.json.
+
+Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`; tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.
+
+Exact input manifest: [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json), SHA-256 `73c1417739eeb3be6b51a8f24455580adea223595f1525c2f7bf6c001d0c30b9`. Separately accepted deployed operating manifest: [keeper/OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json), observed SHA-256 `798a8e16de562b7a46b494620d3569d93d2ce141f8ea133a9dce67e4e532dc2c`. Absolute deployment paths in those preserved manifests are provenance, not reconstruction requirements.
+
+## Exact Git inputs
+
+All entries below matched the pin, Git mode `100644`, blob SHA-1, raw byte length and SHA-256 before reading. Every whole-file byte grant is restricted by the excerpt/page boundaries below. Full consumer files and the full holding-policy index were handled mechanically in memory only and are not retained.
+
+### `collatz/library/barina_2020_convergence_verification/_index.md`
+
+- Role: `source_page_subject_full_content`.
+- Whole-file bytes: 5788.
+- Whole-file SHA-256: `c789524cffae60053d400ee8d7cd2c85e879e8f402cebadc679ff40d532e2ffe`.
+- Git blob SHA-1: `685d3b71be55869a1da7e9ebce6bcde5edc4a828`.
+- Retained extraction: full permitted file; 5788 bytes; SHA-256 `c789524cffae60053d400ee8d7cd2c85e879e8f402cebadc679ff40d532e2ffe`; [keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md).
+- Actual reading: entire frozen page, including metadata/navigation and qualification-only consumer hooks. Assessment is restricted to commissioned historical source clauses and stated separation/warrant limits; links not followed.
+
+### `collatz/library/barina_2020_convergence_verification/historical_verification_scope.md`
+
+- Role: `source_page_subject_full_content`.
+- Whole-file bytes: 7375.
+- Whole-file SHA-256: `f5b8f1fb1e58e947a5d5b154cb11be8c392a0d07b070ceb56b5d557f9db36a91`.
+- Git blob SHA-1: `33b3ec7c35bbd2ac3e1c1a4d3bfdd34736da318c`.
+- Retained extraction: full permitted file; 7375 bytes; SHA-256 `f5b8f1fb1e58e947a5d5b154cb11be8c392a0d07b070ceb56b5d557f9db36a91`; [keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md).
+- Actual reading: entire frozen page, including metadata/navigation and qualification-only consumer hooks. Assessment is restricted to commissioned historical source clauses and stated separation/warrant limits; links not followed.
+
+### `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`
+
+- Role: `primary`.
+- Whole-file bytes: 205829.
+- Whole-file SHA-256: `6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`.
+- Git blob SHA-1: `9178ae7de4bc50ad6de2bafec292c3d927e73a49`.
+- Retained extraction: full permitted file; 205829 bytes; SHA-256 `6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`; [keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf](keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf).
+- Actual content reading: only one-based page images 1, 2, 3, 6, 7, whole images; no OCR/text extraction. Complete PDF bytes hashed and preserved. No other page body, page-count metadata, or alternate edition inspected.
+
+### `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md`
+
+- Role: `consumer_source_interface_subject_and_narrow_context`.
+- Whole-file bytes: 10997.
+- Whole-file SHA-256: `c4f439fd379e39fa11d60546c393271ef096c41538039cc91346208da2536792`.
+- Git blob SHA-1: `ec7cc46e077278b7a2d9b2910fbe029700a5d827`.
+- Retained extraction: inclusive lines 31–37; 463 bytes; SHA-256 `ad0df270fa786c69edee387136d66f3b3da909bc269766c45ed1cbece960710e`; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37).
+- Retained extraction: inclusive lines 103–118; 1190 bytes; SHA-256 `c3d2c61b76508dc475059c12ba92ff81cf73b8b638fe2921227d44f5670fe701`; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118).
+- Retained extraction: inclusive lines 161–171; 761 bytes; SHA-256 `8d0634013778064fa1ab02a18e7fa03bcfb99ba02ec97f6378e83a07995b9b78`; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171).
+- Actual reading: all listed disjoint excerpts, each displayed with source line numbers; no other line, header, neighboring continuation or linked target read. Clause limits below apply.
+
+### `collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md`
+
+- Role: `consumer_source_interface_subject_and_narrow_context`.
+- Whole-file bytes: 9978.
+- Whole-file SHA-256: `ca99bffb645cd551403bb53393cc11dfef0afc4b3cc195c941971e54c4146f67`.
+- Git blob SHA-1: `a073bb63ebeabf9000ad96d8545ae7663dbb7175`.
+- Retained extraction: inclusive lines 139–145; 522 bytes; SHA-256 `fee4a1557b54ae3b16c4a46e4136dc04f9f085781d0a000090ff3f852756912e`; [keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145](keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145).
+- Actual reading: all listed disjoint excerpts, each displayed with source line numbers; no other line, header, neighboring continuation or linked target read. Clause limits below apply.
+
+### `README.md`
+
+- Role: `operating_policy_only`.
+- Whole-file bytes: 5631.
+- Whole-file SHA-256: `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493`.
+- Git blob SHA-1: `b51acda76e911f8f6883c642c25b87035d8b17ff`.
+- Retained extraction: full permitted file; 5631 bytes; SHA-256 `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493`; [keeper/frozen/README.md](keeper/frozen/README.md).
+- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
+
+### `wiki/anatomy.md`
+
+- Role: `operating_policy_only`.
+- Whole-file bytes: 21493.
+- Whole-file SHA-256: `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1`.
+- Git blob SHA-1: `5da85106aeaf5f07b376d7d226385fb5b82ff3d7`.
+- Retained extraction: full permitted file; 21493 bytes; SHA-256 `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1`; [keeper/frozen/wiki/anatomy.md](keeper/frozen/wiki/anatomy.md).
+- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
+
+### `wiki/verification.md`
+
+- Role: `operating_policy_only`.
+- Whole-file bytes: 24138.
+- Whole-file SHA-256: `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e`.
+- Git blob SHA-1: `a9968cd02e2bb63496a7098d83ec50e034640e2b`.
+- Retained extraction: full permitted file; 24138 bytes; SHA-256 `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e`; [keeper/frozen/wiki/verification.md](keeper/frozen/wiki/verification.md).
+- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
+
+### `campaign/AGENTS.md`
+
+- Role: `operating_policy_only`.
+- Whole-file bytes: 4498.
+- Whole-file SHA-256: `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b`.
+- Git blob SHA-1: `2f385d9aa115192888a21de35592806cdae04fb3`.
+- Retained extraction: full permitted file; 4498 bytes; SHA-256 `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b`; [keeper/frozen/campaign/AGENTS.md](keeper/frozen/campaign/AGENTS.md).
+- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
+
+### `campaign/guides/verification.md`
+
+- Role: `operating_policy_only`.
+- Whole-file bytes: 15686.
+- Whole-file SHA-256: `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595`.
+- Git blob SHA-1: `c45aa5da368cc4cee09d0c621d4e137019845c43`.
+- Retained extraction: full permitted file; 15686 bytes; SHA-256 `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595`; [keeper/frozen/campaign/guides/verification.md](keeper/frozen/campaign/guides/verification.md).
+- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
+
+### `AGENTS.md`
+
+- Role: `operating_policy_only`.
+- Whole-file bytes: 6118.
+- Whole-file SHA-256: `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970`.
+- Git blob SHA-1: `74e7998b69b0af0652c56eb6b51d13e91bc25289`.
+- Retained extraction: full permitted file; 6118 bytes; SHA-256 `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970`; [keeper/frozen/AGENTS.md](keeper/frozen/AGENTS.md).
+- Actual reading: harness-provided root rules. Matching Git/worktree bytes checked mechanically and preserved; frozen copy not separately displayed.
+
+### `collatz/library/_index.md`
+
+- Role: `operating_holding_policy_body_only`.
+- Whole-file bytes: 72287.
+- Whole-file SHA-256: `f34a4427e5dd3d1127ffec80f0048172f943dc524977e026473657f44355dfce`.
+- Git blob SHA-1: `77085b0c56f4ea369889c3695783fb3569e213b7`.
+- Retained extraction: inclusive lines 971–1014; 2602 bytes; SHA-256 `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a`; [keeper/excerpts/collatz/library/_index.md.L971-L1014](keeper/excerpts/collatz/library/_index.md.L971-L1014).
+- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
+
+## Assessed source-page locations
+
+All subject line numbers refer to the exact frozen full files above. The report preserves the reasoning and limits for these comparisons.
+
+| Comparison | Card `_index.md` | `historical_verification_scope.md` | Primary witness |
+| --- | --- | --- | --- |
+| Visible identity versus inherited journal/custody metadata | 25–41, 58–60 | 14–20, 127 | Page 1 masthead/title/author/placeholders/affiliation; inspected page numerals. Total eight-page extent and inherited metadata remain unconfirmed by this visual packet. |
+| Section label, split location, historical project, dates and strict range | 45–53, 67–68 | 17–20, 30–41, 130 | Page 6 Section 5 last paragraph, continuing immediately below Table 1 on page 7 |
+| Positive domain, ordinary and shortcut formulas, cycle-through-1 | 49–50, 58–66 | 45–75, 127, 129 | Page 1 Section 1 and page 3 Section 3, displays (1) and (2) |
+| Stopping time/glide versus total stopping time/delay; author target | 50–53, 61–63 | 79–91, 128 | Page 2 Section 2 opening paragraph |
+| Missing n=1 rule, no universal strict-descent certificate or aggregation/computation proof | 70–75 | 93–98 | The inspected definition paragraph lacks a separate n=1 rule; the subject leaves the obligations unresolved |
+| Inclusive H(V), endpoint and convention gap | 79–84 | 102–115 | Strict source sentence versus exact inclusive L46 context; qualification only, no endpoint/convention proof |
+| Later source and additional consumer separation | 86–104 | 117–121 | The frozen text explicitly withholds historical warrant; referenced targets not assessed |
+| Reading and source-warrant limits | 55–75 | 22–26, 123–138 | Selected image clauses support the declared statement coverage; no proof/computation credit accepted |
+
+## Consumer disjoint ranges and clause roles
+
+| Read inclusive range | Assessed clauses | Context read with no mathematical verdict |
+| --- | --- | --- |
+| L46 31–37 | None | H(V), shortcut T and conditional-bound setting, including the incomplete final sentence |
+| L46 103–118 | Historical attribution, strict range, descent/convergence and unresolved endpoint/convention qualification within 108–118; later attribution only for separation | 103–107 formulas and mathematical consequences; T5/T6/T7 correctness/standing assertions, wherever printed in the excerpt |
+| L46 161–171 | Historical Barina-facing 161–166, including no later-source warrant transfer | Eliahou/Halbeisen and inherited derivation/proof-path remarks 167–171 |
+| L4 139–145 | Historical attribution, strict range, descent/convergence and explicit separation from the later 2^71 provenance (source-facing 139–144) | Later-source truth and consumer hypothesis/application truth; preceding omitted provenance not read |
+
+No formulas or numerical consequences were recomputed. No W92*, L227/L230, L9/L83, later-source card, proof, ledger, evidence or Lean target was opened. Assertions about existing 2025 coverage were checked only for express separation, not authenticated.
+
+## Rendered, displayed, read, and assessed primary material
+
+Primary renderer: `pdftoppm 26.07.0`, 200 dpi, full-page PNG, 1654 × 2339 pixels. Each displayed image below was independently generated from the held frozen PDF and displayed once whole at original detail. No crops, OCR, text extraction, author images or external images were used.
+
+| One-based file page | Printed numeral | Own displayed image | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| 1 | none | [keeper/primary_render/page_001.png](keeper/primary_render/page_001.png) | 319861 | `1d0c3ac0bb0f7e52c580827ab0a2742417aafdfedcabcbc7d8978a277734add0` |
+| 2 | 2 | [keeper/primary_render/page_002.png](keeper/primary_render/page_002.png) | 490760 | `8e2f3232a8759298e16c96be59a3e98d3ea89d7792ec5750092e524daeaaee8b` |
+| 3 | 3 | [keeper/primary_render/page_003.png](keeper/primary_render/page_003.png) | 437064 | `0e0a1936f18653a9008a840a306c14ec036a074ad1de3820ceda31a476a67c5c` |
+| 6 | 6 | [keeper/primary_render/page_006.png](keeper/primary_render/page_006.png) | 482701 | `d3b4261e69d1777aaa872c9c77d49014b704969e0d1e396835fbc9f85e77c505` |
+| 7 | 7 | [keeper/primary_render/page_007.png](keeper/primary_render/page_007.png) | 372869 | `b81e5d91a5545e0ac3ef1075522ae7d06f6bec7f2cad6f613225550d5ece119c` |
+
+Every item visible on each of these five pages was read. The following inventory separates assessed support from contextual reading, including contextual material that gives no assessed support.
+
+### Page 1
+
+**Actual text/items read:** Entire page image: manuscript masthead/number placeholder; title and author; received/accepted placeholders; abstract, including table-size/performance/path-record claims; keywords; complete Section 1 paragraph; FIT/Brno affiliation and printed contact block.
+
+**Assessed clauses:** Visible source identity, absence of printed page numeral, placeholders, positive integer domain, ordinary C parity rule, cycle-through-1 convergence convention.
+
+**Context only and unresolved:** Abstract algorithm, complexity, hardware/performance and path-record assertions; keywords; introductory heuristic/experimental discussion and 2020/10^20 historical comparison; printed citation markers and contact details. No truth assessment or citation following.
+
+### Page 2
+
+**Actual text/items read:** Entire page image: header and printed 2; continued introduction on factorization, undecidability/tag systems, sieve/lookup approach and paper organization; Section 2 first paragraph defining the two verification groups and author target; performance comparison; visible start of Roosendaal paragraph and footnote URL.
+
+**Assessed clauses:** Printed page location; stopping on an iterate below original n; stopping time/glide terminology; contrast with step count to 1 and total stopping time/delay; first-group target; no separate n=1 rule in the inspected definition paragraph.
+
+**Context only and unresolved:** All introduction continuation and algorithm discussion; speed comparison, then-current bound and Roosendaal throughput claim; citations and URL not followed. Partial paragraph ends at the page boundary; no unpermitted page requested.
+
+### Page 3
+
+**Actual text/items read:** Entire page image: title header and printed 3; continued Roosendaal/processor paragraph; BOINC discussion; prior-record and speed literature paragraph; Section 3 opening with C display (1), positive domain/cycle convention, odd-branch explanation, T display (2); following factorization prose; both printed footnote URLs.
+
+**Assessed clauses:** Printed location; exact ordinary C and shortcut T parity displays; positive domain and cycle-through-1 convention; literal source introduction of modified map.
+
+**Context only and unresolved:** All related-work history, BOINC range/search qualification, performance/numerical records and footnote/citation text; factorization prose after display (2). No record, computation, algorithm, equivalence proof or citation assessment.
+
+### Page 6
+
+**Actual text/items read:** Entire page image: author header and printed 6; opening fragment and sieve-compression/size/work-unit discussions; Section 5 heading; CPU/GPU, arithmetic, path records, work-checks, comparison and open-source paragraph; historical project paragraph through its continuation at bottom; printed repository URL.
+
+**Assessed clauses:** Section 5 heading and locator; distributed-project attribution; September 2019–May 2020 wording; historical verification sentence beginning and continuation location.
+
+**Context only and unresolved:** All sieve/compression, algorithm/work-unit, hardware/arithmetic, path-record, independent-work-check and performance/open-source assertions. Opening fragment is unresolved context from an excluded preceding page; no attempt to complete or verify it. URL/citations not followed.
+
+### Page 7
+
+**Actual text/items read:** Entire page image: title header and printed 7; all Table 1 headers, six rows and caption; historical sentence continuation below table; path-record definition, cited prediction, display (7), record assertions and printed starting value; Section 6 conclusion; acknowledgement.
+
+**Assessed clauses:** Printed page location and continuation immediately below Table 1; literal historical bound numbers below 2^68, completing page 6 sentence.
+
+**Context only and unresolved:** All table values, path-record definition/prediction/equation/result/starting-value material, conclusion and acknowledgement. These items provide no assessed proof/computation/algorithm or historical-verification support. References not followed.
+
+The reconstruction helper subsequently rendered the same five pages in a second scratch directory. All five reconstructed image byte strings matched the displayed keeper images; that second set was not displayed and added no semantic reading. This separate rendering event is recorded in READ_COVERAGE.json and VALIDATION.json. No page outside 1, 2, 3, 6, 7 was rendered, displayed, OCR-read or text-extracted.
+
+No explicit definition, closure or application premise was inferred from proof/algorithm/contextual text. The page-6 opening fragment was left unresolved without reading page 5. The source computation, Table 1 performance comparisons, other project histories, path-record passages and conclusion are not verified by this review. No accidental excluded exposure occurred.
+
+## Operating identities, actual reads, and isolation
+
+Template provenance: `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. All ten deployed files below were regular files, identity-checked before native commands and read completely as operating instructions; paths are relative to this review's own node directory. They were checked again at WORK entry, WORK return and COMMIT entry.
+
+| Deployed path | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `NODE.md` | 21365 | `975e9f45f9ba4e5be5c89e99c5319cb995a4ea2f9c5445a7d7532176c975301a` |
+| `config.json` | 783 | `b92edb914052d19cf91edec33763b19f17b69c67ac41ec0edc26c92be82c474d` |
+| `_template.toml` | 14538 | `80d4f2c2d57acb676a6a494ff82d3e5b2fea1bd2eb6b0d1ea7c557004e245ff1` |
+| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
+| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
+| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
+| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
+| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
+| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
+| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+
+Actual operating reads also include both named identity manifests; the full frozen README, anatomy, neutral verification standard, campaign AGENTS and campaign verification adapter; holding-policy index lines 971–1014 only; harness-provided root AGENTS and current commission. Optional general reading links were not followed. An initial combined operating response was truncated/omitted; missing wiki/verification.md, campaign AGENTS, NODE.md middle, all steps and _template.toml content was recovered by bounded redisplays. No substantive or excluded content was involved.
+
+Required native command help read: `fractal radio subs --help`, `fractal node time remaining --help`, `fractal node cost remaining --help`, `fractal node finish --help`, `fractal node stop --help`. Runtime reads were restricted to own subscription table and own remaining resources. No inbox, feed, activity listing, broad process listing, other worktree, credential file or prohibited agent-configuration file was inspected. Own subscription checks at the first post-start boundary, PREPARE return, pre-substantive WORK entry, WORK return and COMMIT entry were empty.
+
+Checked effective settings: full charter and recorded native/template pin; base branch source-barina-r-b8fdc81b; one Codex/gpt-6-astra session, effort max, no agent/model/effort override in any step; zero child/depth/descendant caps; blind/sealed true; local true; sync/detached false; backstop false. Operator pre-init and credential/trust actions were not independently observed. No delegation or author communication occurred.
+
+## Exact reconstruction and mechanical checks
+
+Use [keeper/rebuild_inputs.py](keeper/rebuild_inputs.py) with the exact retained INPUT_MANIFEST.json, an ordinary clone containing the pin, and a new output directory. The command in REPORT.md requires only Python 3, Git and optionally Poppler. The helper uses selected-path git archive, checks the full identities, then uses `bytes.splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])` for each separately labeled inclusive excerpt. It never writes or displays excluded consumer/index content.
+
+The helper was run against the subject clone with rendering enabled. All fourteen permitted output files (nine full files and five excerpts) matched the keeper exactly; all five reconstructed images matched the inspected images. A separate manifest altered by appending one newline failed with `Input manifest identity mismatch` before creating an output directory. [keeper/VALIDATION.json](keeper/VALIDATION.json) records these checks and the closed owned jobs. These are identity/extraction/rendering checks, not verification of the historical computation or an automated source-fidelity verdict.
+
+[keeper/EXTRACTION_IDENTITY.json](keeper/EXTRACTION_IDENTITY.json), [keeper/READ_COVERAGE.json](keeper/READ_COVERAGE.json), and [keeper/RENDER_MANIFEST.json](keeper/RENDER_MANIFEST.json) provide machine-readable exact input and coverage records. No private author artifact or prior session is needed to reconstruct the assessed bytes.
+
+The final private package contains no active background writer. [CLOSEOUT.json](CLOSEOUT.json) records owned job closure and residual private files. `handoff.ready.json` identifies the final frozen files by path, size and SHA-256 and is published atomically after their final checks. Lifecycle finish follows that publication.
