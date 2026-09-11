@@ -1,0 +1,299 @@
+{
+  "format_version": 1,
+  "archive": "original_return.tar.gz",
+  "custody": "original review return, unchanged",
+  "member_count": 23,
+  "member_bytes": 2103497,
+  "format": {
+    "tar": "GNU regular files only, sorted names; uid/gid/mtime=0; uname/gname empty",
+    "gzip": "filename empty, mtime=0, level=9",
+    "directory_metadata": "Preserved separately below; no extra tar directory members."
+  },
+  "members": [
+    {
+      "path": "DELIVERY_CLOSURE.json",
+      "bytes": 14465,
+      "sha256": "b182511a2814489be933f0d9a5561a1a590c523c6491d2dd60abe1adc059ed58",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 15874,
+      "sha256": "2f085281d6131305c9e944e9dd1dadd662ddad5fc2a4d0eb87ab92addf9e8cec",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "bytes": 17346,
+      "sha256": "d5856352ad16b134a960163a335eb74bdc90c3fccddd279adfed531b9d045a5d",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "handoff.ready.json",
+      "bytes": 10632,
+      "sha256": "84a3d732010b30e15f43c0731f9f235000e7f242dbd27baa0fa8147689e0ff18",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": false
+    },
+    {
+      "path": "keepers/INPUT_MANIFEST.json",
+      "bytes": 14446,
+      "sha256": "b43c71b18bb60ab66018c2836edd95f612b5b330b526e623022a35a2a5202c01",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/MECHANICAL_CHECKS.json",
+      "bytes": 2189,
+      "sha256": "850af88101087b18b56386ee52dd7f74c979665ae8b4cdaa65533be0443499bc",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/OPERATING_INPUTS.json",
+      "bytes": 2473,
+      "sha256": "56c0eb3f51ac4d460d32b3084788cddd959584db9c23ef1b8243c04b5594a826",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/excerpts/collatz/library/_index.md.lines-971-1014",
+      "bytes": 2602,
+      "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md.lines-41-51",
+      "bytes": 733,
+      "sha256": "a725e131b328a4abe33b5b6cf30e80e1e228b6a4f8bb0bfd26df76c6eb258d09",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md.lines-41-60",
+      "bytes": 1348,
+      "sha256": "2c7abf0d2189618de20d601154cc196e2ea8e3d592f444f351985eeaf79ff648",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md.lines-52-60",
+      "bytes": 615,
+      "sha256": "388e6fbf0021399dbc82547e9769fe86be947cd07a69e4530799c35c7a67246a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/AGENTS.md",
+      "bytes": 6118,
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/README.md",
+      "bytes": 5631,
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/campaign/AGENTS.md",
+      "bytes": 4498,
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/campaign/guides/verification.md",
+      "bytes": 15686,
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/collatz/library/applegate_lagarias_1995_density_bounds_1/_index.md",
+      "bytes": 4092,
+      "sha256": "de2bd0269520d71481a653c34455fc278969cb39eb8e1cba386853853f1a5bc2",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/collatz/library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf",
+      "bytes": 1344584,
+      "sha256": "9bc0d367b297607f8f080faf0dd43a9edf7b6f6cd7650a4afb0ce3eae0f3ebd6",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/collatz/library/applegate_lagarias_1995_density_bounds_1/theorem_1_2.md",
+      "bytes": 4416,
+      "sha256": "f17281518b4ad5b2140c8dccfa1748a29255e38e2053d90262c393bade2b6ae7",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/wiki/anatomy.md",
+      "bytes": 21493,
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/frozen/wiki/verification.md",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/primary_images/pdf_page_01.png",
+      "bytes": 256845,
+      "sha256": "4a6ac4c96c007ddc7822d598fc21a94039877b29afbe25d5407733cb53989406",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/primary_images/pdf_page_03.png",
+      "bytes": 325948,
+      "sha256": "b5fa6b140dd0766d2c783c3bd0908d96f25d260505feed56a21d5d22d051057a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    },
+    {
+      "path": "keepers/rebuild_packet.py",
+      "bytes": 7325,
+      "sha256": "6b63e1c53339ea6a5e480f3995d7df29de57b9c7f4de8c9d5c90c3ebe292d6b7",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "exact original review-return member",
+      "ready_listed": true
+    }
+  ],
+  "directories": [
+    {
+      "path": ".",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz/library",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz/research",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence/b1",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/excerpts/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/frozen",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/frozen/campaign",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/frozen/campaign/guides",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/frozen/collatz",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/frozen/collatz/library",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/frozen/collatz/library/applegate_lagarias_1995_density_bounds_1",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/frozen/wiki",
+      "mode": "0555"
+    },
+    {
+      "path": "keepers/primary_images",
+      "mode": "0555"
+    }
+  ]
+}

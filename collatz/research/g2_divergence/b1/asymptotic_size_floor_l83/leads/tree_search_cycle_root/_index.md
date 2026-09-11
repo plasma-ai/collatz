@@ -38,20 +38,25 @@ Mathematics of Computation 64(209) (1995) 411-426
 held source on the analytic shelf]]) -- the tree-search ancestor of
 the Krasikov-Lagarias 2003 paper this claim consumes.
 
-- **Route 2's object is Theorem 1.2.** The door asks for "an
-  effective general-target predecessor floor for map T with no cycle
-  condition" that "would substitute directly into Step 5". Theorem
-  1.2 (p. 413) states exactly that shape: for each a ≢ 0 (mod 3)
-  there is a positive constant c_a with pi_a(x) >= c_a x^{0.65} for
-  all x >= |a|. Every nonzero target not divisible by 3 -- no parity,
-  size, or cycle condition -- and the threshold is explicit (all
-  x >= |a|), against K-L Thm 6.1's ineffective x_0(a). Two porting
-  flags, honest: the paper's pi_a counts n with |n| <= x over all
-  integers, so the port owes the one-line audit that negative
-  T-orbits stay negative and the signed count equals the positive
-  count at a positive target; and c_a is displayed nowhere -- the
-  proof is a finite depth-30 tree computation, so the constant is
-  recoverable, not printed.
+- **Route 2's object is Theorem 1.2.**
+  [[library/applegate_lagarias_1995_density_bounds_1/theorem_1_2|Theorem 1.2 supplies a signed predecessor bound]]
+  (printed p. 413, with definitions on p. 411): for each integer
+  $a\not\equiv0\pmod3$, there is $c_a>0$ such that
+  $\pi_a(x)\ge c_a x^{0.65}$ for all $x\ge|a|$.
+  The restriction already excludes zero; there is no positivity,
+  parity, or cycle hypothesis on the target. The canonical extraction
+  specifies the paper's map $T$ and its count of signed integers
+  $n$ with $|n|\le x$ reaching $a$ at some iterate $k\ge0$.
+  Read status: claims checked for the theorem and definitions (1.1)–(1.2)
+  only, by author comparison to page images; the source proof is not verified.
+  This remains a proposed input to the effective general-target floor
+  needed for Step 5. The theorem statement asserts existence of $c_a$;
+  it gives no numerical value or effectivity qualifier. The explicit
+  threshold alone does not supply an effective constant. Direct substitution
+  still requires the signed-to-positive counting bridge for the intended
+  positive target and any effective or numerical constant needed downstream.
+  Neither bridge, nor recovery of a constant from the source computation,
+  is established by the statement extraction.
 - **Route 3 is executed on p. 417.** The door's off-cycle
   re-anchoring -- anchor the T-count at a non-cycle tree vertex
   hanging off the cycle -- is recorded there as "original to this

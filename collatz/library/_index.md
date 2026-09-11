@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T10:15:59Z
+updated: 2026-09-11T11:43:01Z
 ---
 
 # library
@@ -55,8 +55,8 @@ decidability theory.
 Put series of the automaton function -- which 1-Lipschitz maps are
 finite-state.
 
-[[library/applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1/]]: Applegate-Lagarias (1995), part I: tree-search density bounds -- pruned
-backward trees to depth 30 certify pi_a(x) >= x^0.65.
+[[library/applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1/]]: Applegate-Lagarias (1995), part I: Theorem 1.2 gives a target-dependent
+signed predecessor bound; its statement and counting conventions are extracted.
 
 [[library/applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2/]]: Applegate-Lagarias (1995), part II: Krasikov's difference inequalities as a
 nonlinear program mod 3^9, certifying pi_a(x) >= x^0.81.
@@ -841,8 +841,8 @@ two multiplicatively independent bases number more than
 log log n / (log log log n + C) - 1, C effective in the bases;
 Senge–Straus's bounded-digit-sum finiteness follows.
 
-[[library/stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer/]]: Stewart (2013): the greatest prime factor of Lucas and Lehmer numbers grows
-superlinearly -- effective primitive-divisor rank supply.
+[[library/stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer/]]: Stewart (2013), held 2010 preprint: Theorem 1 bounds greatest prime factors
+of homogeneous cyclotomic values, with an effective parameter-dependent threshold.
 
 [[library/tao_2006_structure_randomness/_index|tao_2006_structure_randomness/]]: Tao: structure and randomness survey, held as the December 2005 preprint.
 

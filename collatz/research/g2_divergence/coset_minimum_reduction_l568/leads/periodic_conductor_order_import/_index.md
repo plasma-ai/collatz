@@ -453,10 +453,17 @@ such a structured window-projection estimate.
   pairs is unverified consumer reasoning, not a clause of Corollary 1. This is the nearest matching shape; what it yields here is
   the reachable substatement below, nothing stronger.
 - **Stewart**, *On divisors of Lucas and Lehmer numbers*, Acta Math.
-  211 (2013)
-  ([[library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|held copy]]):
-  effectively, `P(Φ_n(α,β)) > n·exp(log n / (104·log log n))` above
-  an effective threshold — one large prime divisor of a cyclotomic
+  211 (2013); held text arXiv:1008.1274v1 (6 Aug 2010)
+  ([[library/stewart_2013_divisors_lucas_lehmer/theorem_1|Theorem 1, display (7), preprint p. 3]];
+  [[library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|held copy]]):
+  claims checked (author-recorded); source proof not verified.
+  For complex `α,β` with `(α+β)^2` and `αβ` nonzero integers and `α/β`
+  not a root of unity, the theorem bounds `P(Φ_n(α,β))` for positive integers
+  `n > C`, with `C > 0` effectively computable in terms of `ω(αβ)` and
+  the discriminant of `Q(α/β)`. No coprimality condition is imposed.
+  The canonical statement records the bound and notation conventions.
+  The parameter hypotheses and effective-threshold range still require checking
+  for an application. This supplies one large prime divisor of a cyclotomic
   face as the index grows. It does not bound `ord_M(2^S)`:
   divisibility of `Φ_e(3^{Δ/h}, 2^{S/h})` controls the order of the
   *ratio* `3^{Δ/h}/2^{S/h}` modulo a prime, not the order of `2^S`,

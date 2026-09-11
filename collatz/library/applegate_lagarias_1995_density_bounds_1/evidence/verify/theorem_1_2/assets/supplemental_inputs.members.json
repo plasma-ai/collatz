@@ -1,0 +1,186 @@
+{
+  "format_version": 1,
+  "archive": "supplemental_inputs.tar.gz",
+  "custody": "separate supplemental identities, not original review products",
+  "member_count": 12,
+  "member_bytes": 168645,
+  "format": {
+    "tar": "GNU regular files only, sorted names; uid/gid/mtime=0; uname/gname empty",
+    "gzip": "filename empty, mtime=0, level=9",
+    "directory_metadata": "Preserved separately below; no extra tar directory members."
+  },
+  "members": [
+    {
+      "path": "git/collatz/library/_index.md",
+      "bytes": 72328,
+      "sha256": "782ff8b7b928c6e44994e46e46effee09abee9c5bbd5c1211742aa16132f3f79",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separately retained whole-Git identity copy; absent from original review return",
+      "git_path": "collatz/library/_index.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "e193d26d787efca363cb33df0ece4c2c811ea76c"
+    },
+    {
+      "path": "git/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md",
+      "bytes": 7023,
+      "sha256": "55fe98b050fb0159714dce619ed2ca0299a29b4a5695aefbfb0bbc6cdf004b5f",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separately retained whole-Git identity copy; absent from original review return",
+      "git_path": "collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "46a5ad9c1506920d6d7dc79235db623b3236e61c"
+    },
+    {
+      "path": "operating/NODE.md",
+      "bytes": 22080,
+      "sha256": "9fd852a520f7bf4ff2b212edd33553b70524fa6c767dab6bb51a94df11fe8d32",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/_template.toml",
+      "bytes": 15249,
+      "sha256": "740733fcae1a0f87406c65c2f0572ea97fd7ba6f881adfcf9d14bb2bec9637df",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/config.json",
+      "bytes": 779,
+      "sha256": "d49213ec50dee5b497000c16349880304f1cad5708cd1438e0a37a7942cd9422",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/skills/fractal/SKILL.md",
+      "bytes": 27428,
+      "sha256": "3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/skills/memory/SKILL.md",
+      "bytes": 2696,
+      "sha256": "897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/skills/radio/SKILL.md",
+      "bytes": 11020,
+      "sha256": "1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/skills/wiki/SKILL.md",
+      "bytes": 5405,
+      "sha256": "d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/steps/00-PREPARE.md",
+      "bytes": 1185,
+      "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/steps/01-WORK.md",
+      "bytes": 2083,
+      "sha256": "b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    },
+    {
+      "path": "operating/steps/02-COMMIT.md",
+      "bytes": 1369,
+      "sha256": "b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84",
+      "mode": "0444",
+      "type": "regular",
+      "custody": "separate accepted operating-input copy; body absent from original review return"
+    }
+  ],
+  "directories": [
+    {
+      "path": ".",
+      "mode": "0555"
+    },
+    {
+      "path": "git",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz/library",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz/research",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz/research/g2_divergence",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz/research/g2_divergence/b1",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads",
+      "mode": "0555"
+    },
+    {
+      "path": "git/collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root",
+      "mode": "0555"
+    },
+    {
+      "path": "operating",
+      "mode": "0555"
+    },
+    {
+      "path": "operating/skills",
+      "mode": "0555"
+    },
+    {
+      "path": "operating/skills/fractal",
+      "mode": "0555"
+    },
+    {
+      "path": "operating/skills/memory",
+      "mode": "0555"
+    },
+    {
+      "path": "operating/skills/radio",
+      "mode": "0555"
+    },
+    {
+      "path": "operating/skills/wiki",
+      "mode": "0555"
+    },
+    {
+      "path": "operating/steps",
+      "mode": "0555"
+    }
+  ]
+}
