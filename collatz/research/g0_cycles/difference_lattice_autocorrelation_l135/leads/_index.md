@@ -11,7 +11,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T01:51:40Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads
@@ -27,14 +27,10 @@ all-ones specialization; identifying the class as -1 mod 2^k is a
 one-line computation. Verified at source grade, Part B demotes to
 a citation without content change.
 
-[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source/]]: Open lead: L135's Part B provenance rider (the run-start law
-v_2(z + 1) = k has no located printed source) is the Terras 1976
-parity-vector coding theorem at the all-ones word -- an
-object the corpus carries twice at warranted grade (L30(ii)'s
-level-k bijection; L199's window bijection, whose anchor class is
-the all-ones instance). The primary text is held on the collatz
-shelf; reading it either demotes Part B to a citation or
-discharges the rider in-corpus by the one-line specialization.
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source/]]: Open lead: the Terras coding statement is now pinned to Theorem 1.2
+and Corollary 1.3. The searched article pages do not supply a located
+printed run-start specialization. L135's Part B provenance rider and
+its separate in-corpus specialization remain open.
 
 ***
 

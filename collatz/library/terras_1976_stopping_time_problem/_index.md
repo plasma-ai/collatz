@@ -6,14 +6,24 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T01:52:43Z
 ---
 
 # library/terras_1976_stopping_time_problem
 
 [[library/_index|..]]
 
+[[library/terras_1976_stopping_time_problem/evidence/_index|evidence/]]: Retained source-fidelity records and exact review inputs for the Terras article.
+
 [[library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|terras_1976_stopping_time_problem.pdf]]: ...
+
+[[library/terras_1976_stopping_time_problem/theorem_1_2|theorem_1_2]]: Terras Theorem 1.2 and Corollaries 1.3-1.4: finite shortcut-map parity
+vectors distinguish exactly the residue classes modulo 2^k, and finite
+parity prescriptions have natural density 2^-k. Source fidelity reviewed.
+
+[[library/terras_1976_stopping_time_problem/theorems_1_11_and_1_17|theorems_1_11_and_1_17]]: Terras Theorems 1.11 and 1.17: the below-start stopping-time tail has
+a natural-density limit at every positive integer k, equal to the
+auxiliary coefficient-stopping tail, and tends monotonically to zero.
 
 ***
 
@@ -21,17 +31,50 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|terras_1976_stopping_time_problem.pdf]] is the canonical source.
 
+Riho Terras, *A stopping time problem on the positive integers*, Acta Arith. 30
+(1976), 241-252. The held ICM/matwbn scan has seven landscape PDF sheets and no
+text layer. Printed p. 241 is on the right of PDF page 1; pp. 242-251 occupy
+PDF pages 2-6 in pairs; p. 252 is on the left of PDF page 7. The other halves
+of the first and last sheets belong to neighboring articles. The source's
+SHA-256 is
+`2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89`.
+
 ## Digest and reading status
 
-Riho Terras, *A stopping time problem on the positive integers*, Acta Arith. 30
-(1976) 241-252 (ICM/matwbn digitized scan via EuDML doc 205476; two journal
-pages per sheet, no text layer). Works with the shortcut map T = (3^X(n)
-n + X(n))/2, introduced here -- the map convention is pinned from this primary
-text. Proves the stopping time chi(n) possesses a well-defined limiting
-distribution F(k) = lim (1/m) mu{n <= m : chi(n) >= k} with F(k) -> 0: almost
-all n in natural density have finite stopping time, via the coefficient stopping
-time and the uniform distribution of parity vectors over residue classes mod
-2^k. The founding text of the density family. Consumed where
+**Read status: claims checked, for the listed clauses only.** The author
+compared the extraction with page images; [[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/_index|the separate source-fidelity review]]
+found no required correction in the frozen statements or reviewed application
+presentation. Its verdict does not audit source proofs, consumer proofs,
+consumer standing, or the inherited Corpus context assertions below. The
+checked clauses are the shortcut-map and stopping-time definitions on p. 241;
+the encoding notation, Theorem 1.2, Corollary 1.3 and the natural-density
+clause of Corollary 1.4, equation (3), on pp. 242-243;
+the coefficient and auxiliary stopping-time definitions in Theorem 1.1,
+Definition 1.5 and Definition 1.10 on pp. 242-244; and the statements of
+Theorems 1.11 and 1.17 on pp. 244 and 246. Proof locations are recorded with
+the extracts; their proofs have not been audited here.
+
+The paper uses the shortcut map, taking one division by 2 at each step. Its
+finite parity words give the exact residue coding recorded in
+[[library/terras_1976_stopping_time_problem/theorem_1_2|Theorem 1.2 and its coding corollaries]].
+The stopping-time tail has a natural-density limit for every fixed positive
+integer k, and those limits tend monotonically to zero, as recorded in
+[[library/terras_1976_stopping_time_problem/theorems_1_11_and_1_17|Theorems 1.11 and 1.17]].
+Stopping means falling strictly below the starting value; it is not a time to
+reach 1.
+
+Printed pp. 241-252 were also visually searched for the run-start
+specialization requested by
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|L135's source lead]].
+No explicit identification of the all-ones word with the residue
+-1 modulo 2^k, or statement of the run-start law v_2(z + 1) = k, was located.
+The extract supplies the general coding statement, not a located printed
+run-start specialization. The lead's in-corpus specialization and L135's rider
+remain separate obligations.
+
+## Corpus context
+
+The paper is attributed where
 [[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205 rebuilds exactly this
 certificate family as the wallb door program's measure instrument, re-deriving
 the density-1 finite-stopping-time statement constructively]] -- the q in {5, 9}
@@ -59,4 +102,7 @@ L135's Part B run-start rider -- the coding theorem at the all-ones word]] and
 ccchallenge_pipeline lead cites the held scan in its source row]] -- open
 leads, nothing yet consumed at warranted grade.
 
-Read status: unread — no statement consumed at warranted grade: L205 and L64 cite the scan for attribution only (L205 re-derives the density-1 finite-stopping-time statement itself; L64 takes only the T-convention namesake), L32 cites the theorem as comparison only, and the limiting-distribution theorem, the coefficient stopping time and the parity-vector coding theorem have not been read against the scan (no text layer); L135's terras_run_start_source lead names that read — the coding-theorem clause pinned by page and display — as its upgrade condition still to be run.
+These source reads do not change the standing of any consumer. L205 re-derives
+its mathematical inputs; L64 uses the source for the map convention's
+attribution only; the comparison and prospective roles above remain qualified
+as stated.

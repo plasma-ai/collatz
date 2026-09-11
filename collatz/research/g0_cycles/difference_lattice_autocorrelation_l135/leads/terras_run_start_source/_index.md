@@ -1,14 +1,10 @@
 ---
 name: research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source
 desc: |-
-  Open lead: L135's Part B provenance rider (the run-start law
-  v_2(z + 1) = k has no located printed source) is the Terras 1976
-  parity-vector coding theorem at the all-ones word -- an
-  object the corpus carries twice at warranted grade (L30(ii)'s
-  level-k bijection; L199's window bijection, whose anchor class is
-  the all-ones instance). The primary text is held on the collatz
-  shelf; reading it either demotes Part B to a citation or
-  discharges the rider in-corpus by the one-line specialization.
+  Open lead: the Terras coding statement is now pinned to Theorem 1.2
+  and Corollary 1.3. The searched article pages do not supply a located
+  printed run-start specialization. L135's Part B provenance rider and
+  its separate in-corpus specialization remain open.
 tags: []
 sources: []
 status: open
@@ -45,18 +41,20 @@ corpus already carries twice.
 its windowed form, x mod 2^(k+d) <-> (length-k parity word,
 endpoint mod 2^d), whose anchor class C_n = {x == 2^n - 1 mod 2^n}
 is exactly the all-ones instance]] -- both tier 1 on their live
-cards. On the literature side the primary text is Riho Terras, "A
-stopping time problem on the positive integers", Acta Arithmetica
-30 (1976), 241-252, the parity-vector engine's founding paper, and
-the corpus library/_index.md already holds it:
-[[library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|the
-held Terras 1976 scan]] on
-[[library/terras_1976_stopping_time_problem/_index|the Terras 1976 card, whose digest attributes the parity-vector engine -- the distribution of parity vectors over residue classes mod 2^k -- to this text]]. No lemma-precise modern restatement of the run-start
-specialization is located -- tier-0 context -- so the primary text
-is the decisive read. The card's own hunt line through
-[[theory/wall/adelic/L219_halo_law/_index|L219's Bernstein--Lagarias
-attribution of the underlying isometry]] stands as a second,
-independent path to a printed source.
+cards. On the literature side,
+[[library/terras_1976_stopping_time_problem/theorem_1_2|Terras Theorem 1.2
+and Corollary 1.3]] now pin the finite-word coding statement to printed
+pp. 242-243 of the
+[[library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|held
+1976 article]]. The
+[[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/_index|independent
+source-fidelity review]] found no required correction in that extraction.
+Both the extraction and review report that visual searches of printed
+pp. 241-252 did not locate an explicit all-ones-word identification with
+-1 modulo 2^k or the requested run-start statement v_2(z + 1) = k.
+This is a bounded search result, not a claim of absence throughout the
+literature. The review does not verify L30, L199, or L135, and does not
+discharge this rider.
 
 **What it buys toward G0.** Either endpoint closes the rider: a
 printed statement of the run-start law (or of the coding theorem
@@ -70,11 +68,9 @@ spread/ascent-control route behind the m-log ceiling
 triangulation, and both record that the run-start law is a
 specialization of an object the corpus holds twice.
 
-**Upgrade condition.** Read the held Terras 1976 PDF -- a scan
-with no text layer, so as page images or converted once up front
--- and pin the coding-theorem clause by page and display. If the
-printed form states the run-start specialization, cite it on L135
-and demote Part B; if not, file the one-line L30(ii)/L199
-specialization as the in-corpus discharge and record the printed
-absence on the card. Either way the Part B rider item on L135's
-roadmap closes.
+**Upgrade condition.** The primary-text read and coding-clause location are
+complete. The remaining in-corpus step is to file and review the specialization
+from the coding bijection with the exact run endpoint condition, then update
+L135's rider only to the extent warranted by that retained argument. A separately
+located printed specialization could instead support the citation route.
+Neither route has been completed by the source extraction or fidelity review.
