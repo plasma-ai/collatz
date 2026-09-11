@@ -22,9 +22,12 @@ restricting the choice of strategy.
 
 Read [[library/terras_1976_stopping_time_problem/_index|Terras]] and
 [[library/everett_1977_iteration/_index|Everett]] for finite descent, then
-[[library/korec_1994_density_estimate/_index|Korec]] and
-[[library/tao_2019_almost_all_orbits/_index|Tao]] for their different descent and
-almost-boundedness conclusions. Then read
+[[library/korec_1994_density_estimate/theorem_1|Korec's Theorem 1]] for natural-density-one
+power descent: for each fixed real theta > log 3 / log 4, a density-one set of
+positive starting values y has T^k(y) < y^theta for some k >= 0 under the
+shortcut map (endpoint excluded; claims checked; proof not verified).
+This is not a pointwise convergence result. Read
+[[library/tao_2019_almost_all_orbits/_index|Tao]] for almost-boundedness. Then read
 [[library/mazur_2026_natural_density_log_time/_index|Mazur's natural-density
 logarithmic-time paper]] for the natural-density and uniform-clock
 strengthening of Tao's conclusion (claims checked; proof not verified; not

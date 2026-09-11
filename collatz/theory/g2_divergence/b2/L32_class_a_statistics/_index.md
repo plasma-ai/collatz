@@ -101,8 +101,11 @@ statements. Nothing here says anything about every x; the exceptional
 sets are exactly where the area's witnesses live, and no
 "almost all" to "all" upgrade is made or implied. For genuine T the
 classical theorems are stronger (Terras 1976 / Everett 1977: density-1
-finite stopping time; Korec 1994: a.e. dip below n^theta for every
-theta > log 3 / log 4 ~ 0.7924); the content of this claim is the
+finite stopping time; Korec 1994,
+[[library/korec_1994_density_estimate/theorem_1|Theorem 1]]: for each fixed real
+theta > log 3 / log 4, a natural-density-one set of positive n has
+T^k(n) < n^theta for some k >= 0, with the endpoint excluded
+(claims checked; proof not verified)); the content of this claim is the
 axiomatic sufficiency, not the constants, and the classical results are
 cited only as comparison, never consumed
 (the stochastic-models shelf's held [[library/terras_1976_stopping_time_problem/_index|Terras 1976]] and [[library/korec_1994_density_estimate/_index|Korec 1994]] cards ground the comparison -- consistency-only, not proof dependencies).
