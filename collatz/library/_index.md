@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-10T01:33:48Z
+updated: 2026-09-11T02:43:15Z
 ---
 
 # library
@@ -607,12 +607,10 @@ role as part I.
 [[library/lagarias_weiss_1992_stochastic_models/_index|lagarias_weiss_1992_stochastic_models/]]: Original probabilistic-model source for trajectory heuristics; no deterministic theorem imported.
 
 [[library/laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii/]]: Michel Laurent, *Linear forms in two logarithms and interpolation
-determinants II*, Acta Arith. 133 (2008) 325-348 (doi 10.4064/aa133-4-3). No
-file held: Acta Arithmetica's open digitized archive ends before this volume
-(the impan download endpoint refuses it), and no arXiv, HAL, or author-page
-copy could be located. The sharpest general two-logarithm lower bounds:
-refines the 1994 interpolation-determinant method, its Corollary 2 carrying
-the constant table (beta0 -> 1 uniformly) that...
+determinants II*, Acta Arithmetica 133(4) (2008), 325-348
+(doi 10.4064/aa133-4-3). Publisher PDF held; title-page bibliographic
+identity inspected. Mathematical statements, constants and proofs remain
+unread; no result extracted.
 
 [[library/levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups/]]: Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
 algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi
