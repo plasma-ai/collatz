@@ -1,0 +1,561 @@
+{
+  "archive": {
+    "bytes": 221507,
+    "format": "PAX tar, sorted safe original-relative regular-file members; original file modes preserved; uid/gid/mtime zero, uname/gname empty; gzip level 9, empty filename, zero mtime; parent directories implicit.",
+    "git_blob_sha1": "2f6c29954efb704e1577f5b355fabbba4c4992a0",
+    "git_mode": "100644",
+    "path": "assets/original_return.tar.gz",
+    "sha256": "d1207f261c98ab5814e586a7b046d452a8d5168ad15a19c3bf292bda8fcd70fa"
+  },
+  "completion_marker_count": 1,
+  "files": [
+    {
+      "byte_identical": true,
+      "member_bytes": 18911,
+      "member_git_blob_sha1": "79b27dc22fefc66e57d44ac2b017ec6378581e71",
+      "member_mode": "0444",
+      "member_sha256": "ef7415e486a01a1743c0ddf385e68dcbc69e7e4be3e27b7ec711ed06bbacca3a",
+      "original_bytes": 18911,
+      "original_mode": "0444",
+      "original_relative_path": "INPUT_MANIFEST.json",
+      "original_sha256": "ef7415e486a01a1743c0ddf385e68dcbc69e7e4be3e27b7ec711ed06bbacca3a",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "INPUT_MANIFEST.json"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 2434,
+      "member_git_blob_sha1": "b760099b07fb476295a34572a22dbcdb68b8e595",
+      "member_mode": "0444",
+      "member_sha256": "13c9d761d8bb33917901d428f561c645d8c7e0137fa3f4abea48c5001ea6060f",
+      "original_bytes": 2434,
+      "original_mode": "0444",
+      "original_relative_path": "OPERATING_INPUTS.json",
+      "original_sha256": "13c9d761d8bb33917901d428f561c645d8c7e0137fa3f4abea48c5001ea6060f",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "OPERATING_INPUTS.json"
+    },
+    {
+      "byte_identical": true,
+      "direct_human_copy": {
+        "byte_identical": true,
+        "bytes": 15051,
+        "git_blob_sha1": "f9f8b3d14e053df3f22e9792ec1b5c7b3f5e9d06",
+        "path": "assets/REPORT.md.txt",
+        "sha256": "b0836eb4dec07d316af234c1de7aa3900e3c4f8b942a9a25c200119c02470a9a"
+      },
+      "member_bytes": 15051,
+      "member_git_blob_sha1": "f9f8b3d14e053df3f22e9792ec1b5c7b3f5e9d06",
+      "member_mode": "0444",
+      "member_sha256": "b0836eb4dec07d316af234c1de7aa3900e3c4f8b942a9a25c200119c02470a9a",
+      "original_bytes": 15051,
+      "original_mode": "0444",
+      "original_relative_path": "REPORT.md",
+      "original_sha256": "b0836eb4dec07d316af234c1de7aa3900e3c4f8b942a9a25c200119c02470a9a",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "REPORT.md"
+    },
+    {
+      "byte_identical": true,
+      "direct_human_copy": {
+        "byte_identical": true,
+        "bytes": 15815,
+        "git_blob_sha1": "a96d72bbf0c89ce77bf62abdb3fe0a38dbb01a93",
+        "path": "assets/SOURCE_MAP.md.txt",
+        "sha256": "abefd9c764d892de22b7e817b6bc31d098fff84fe158dbc04608031571f01faf"
+      },
+      "member_bytes": 15815,
+      "member_git_blob_sha1": "a96d72bbf0c89ce77bf62abdb3fe0a38dbb01a93",
+      "member_mode": "0444",
+      "member_sha256": "abefd9c764d892de22b7e817b6bc31d098fff84fe158dbc04608031571f01faf",
+      "original_bytes": 15815,
+      "original_mode": "0444",
+      "original_relative_path": "SOURCE_MAP.md",
+      "original_sha256": "abefd9c764d892de22b7e817b6bc31d098fff84fe158dbc04608031571f01faf",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "SOURCE_MAP.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 8075,
+      "member_git_blob_sha1": "d21ee13777cbace155b5e2ef35d11ec7c03ddd9f",
+      "member_mode": "0444",
+      "member_sha256": "b923876823e2d76cc38658863854153a702b3c2d18b8af442f318f36b84149d1",
+      "original_bytes": 8075,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/EXTRACTION.json",
+      "original_sha256": "b923876823e2d76cc38658863854153a702b3c2d18b8af442f318f36b84149d1",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/EXTRACTION.json"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 2602,
+      "member_git_blob_sha1": "ad58ff3a6ffb3b0cd3f2ebf5568ac67529a94ea6",
+      "member_mode": "0444",
+      "member_sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+      "original_bytes": 2602,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/excerpts/collatz/library/_index.md/970-1013.txt",
+      "original_sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/excerpts/collatz/library/_index.md/970-1013.txt"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 608,
+      "member_git_blob_sha1": "33636508201a399eb37e046be2bc3c8e386f63b6",
+      "member_mode": "0444",
+      "member_sha256": "a32eca7509a900fe054ebcef40a8aae2134bfa5b37652259a965dbe639cc1d86",
+      "original_bytes": 608,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/excerpts/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md/431-439.txt",
+      "original_sha256": "a32eca7509a900fe054ebcef40a8aae2134bfa5b37652259a965dbe639cc1d86",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/excerpts/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md/431-439.txt"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 6118,
+      "member_git_blob_sha1": "74e7998b69b0af0652c56eb6b51d13e91bc25289",
+      "member_mode": "0444",
+      "member_sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "original_bytes": 6118,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/AGENTS.md",
+      "original_sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/AGENTS.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 5631,
+      "member_git_blob_sha1": "b51acda76e911f8f6883c642c25b87035d8b17ff",
+      "member_mode": "0444",
+      "member_sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "original_bytes": 5631,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/README.md",
+      "original_sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/README.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 4498,
+      "member_git_blob_sha1": "2f385d9aa115192888a21de35592806cdae04fb3",
+      "member_mode": "0444",
+      "member_sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "original_bytes": 4498,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/campaign/AGENTS.md",
+      "original_sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/campaign/AGENTS.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 15686,
+      "member_git_blob_sha1": "c45aa5da368cc4cee09d0c621d4e137019845c43",
+      "member_mode": "0444",
+      "member_sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "original_bytes": 15686,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/campaign/guides/verification.md",
+      "original_sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/campaign/guides/verification.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 2614,
+      "member_git_blob_sha1": "949c705b80f609f186c9b35eb511613187f0aa02",
+      "member_mode": "0444",
+      "member_sha256": "5d8b66bdf4bdb6fd890a8c7d243d716792666bb037899be1343d0e478ac170d9",
+      "original_bytes": 2614,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md",
+      "original_sha256": "5d8b66bdf4bdb6fd890a8c7d243d716792666bb037899be1343d0e478ac170d9",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 108570,
+      "member_git_blob_sha1": "4c0f0947164ae24bb75424634343511ef9269171",
+      "member_mode": "0444",
+      "member_sha256": "e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054",
+      "original_bytes": 108570,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf",
+      "original_sha256": "e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 21493,
+      "member_git_blob_sha1": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7",
+      "member_mode": "0444",
+      "member_sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "original_bytes": 21493,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/wiki/anatomy.md",
+      "original_sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/wiki/anatomy.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 24138,
+      "member_git_blob_sha1": "a9968cd02e2bb63496a7098d83ec50e034640e2b",
+      "member_mode": "0444",
+      "member_sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "original_bytes": 24138,
+      "original_mode": "0444",
+      "original_relative_path": "frozen_inputs/full/wiki/verification.md",
+      "original_sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "frozen_inputs/full/wiki/verification.md"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 17196,
+      "member_git_blob_sha1": "fc49c1a23814465ce65d9f07f4df16f8118b7daa",
+      "member_mode": "0444",
+      "member_sha256": "2978086cf3b9848bfbcf88a78b71b600537f35806157fa34331edfd9834c778a",
+      "original_bytes": 17196,
+      "original_mode": "0444",
+      "original_relative_path": "handoff.ready.json",
+      "original_sha256": "2978086cf3b9848bfbcf88a78b71b600537f35806157fa34331edfd9834c778a",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "handoff.ready.json"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 2021,
+      "member_git_blob_sha1": "6ad5442a72e4f5e3088e04589f722b06d9ec9901",
+      "member_mode": "0444",
+      "member_sha256": "91430f836972c4038ac1b566f50d886db4f4dd8ffee19e7fb128a92a3879aa7d",
+      "original_bytes": 2021,
+      "original_mode": "0444",
+      "original_relative_path": "primary_page_1/RENDERING.json",
+      "original_sha256": "91430f836972c4038ac1b566f50d886db4f4dd8ffee19e7fb128a92a3879aa7d",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "primary_page_1/RENDERING.json"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 119608,
+      "member_git_blob_sha1": "7a8363329fdc5597f00594cd1c45ff1ebe72cc63",
+      "member_mode": "0444",
+      "member_sha256": "e2d2d43f74a88a211594cb3936f75c24317e3b8bfc3335af246434fbfcf2374f",
+      "original_bytes": 119608,
+      "original_mode": "0444",
+      "original_relative_path": "primary_page_1/page_1.png",
+      "original_sha256": "e2d2d43f74a88a211594cb3936f75c24317e3b8bfc3335af246434fbfcf2374f",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "primary_page_1/page_1.png"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 4504,
+      "member_git_blob_sha1": "7328efbb5f20781662ddaca6ef9d00a0686bbb3a",
+      "member_mode": "0444",
+      "member_sha256": "f28b0890c918edb53aea1953f31df0386930879cd2caf6c573788023d337e1cb",
+      "original_bytes": 4504,
+      "original_mode": "0444",
+      "original_relative_path": "primary_page_1/page_1.txt",
+      "original_sha256": "f28b0890c918edb53aea1953f31df0386930879cd2caf6c573788023d337e1cb",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "primary_page_1/page_1.txt"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 544,
+      "member_git_blob_sha1": "8752a3609618a66ef37be57d14be66ce5f72e449",
+      "member_mode": "0444",
+      "member_sha256": "b1fb5337bc51f5b1a70741348e79a6fa2232fb5e12c1a29cefd2d7c60ff7920b",
+      "original_bytes": 544,
+      "original_mode": "0444",
+      "original_relative_path": "primary_page_1/pdfinfo.txt",
+      "original_sha256": "b1fb5337bc51f5b1a70741348e79a6fa2232fb5e12c1a29cefd2d7c60ff7920b",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "primary_page_1/pdfinfo.txt"
+    },
+    {
+      "byte_identical": true,
+      "member_bytes": 6848,
+      "member_git_blob_sha1": "f8da1131298a87b20f197cbcef02dd9aa47217b0",
+      "member_mode": "0444",
+      "member_sha256": "aa697f7009c884dceb8fdffce1ea6b006d40ddfaae819b881a608115889d4516",
+      "original_bytes": 6848,
+      "original_mode": "0444",
+      "original_relative_path": "reconstruct_inputs.py",
+      "original_sha256": "aa697f7009c884dceb8fdffce1ea6b006d40ddfaae819b881a608115889d4516",
+      "retained_archive": "assets/original_return.tar.gz",
+      "retained_member": "reconstruct_inputs.py"
+    }
+  ],
+  "helper_status": "Original helper is opaque historical data, never executed for filing. Original reproduction assertions and dependencies remain reviewer assertions; retained snapshots are readable without running a helper or rendering primary pages.",
+  "historical_paths": "Machine-local references inside originals are historical provenance only. The new relative map and retained bytes do not require original private directories.",
+  "inputs": [
+    {
+      "bytes": 2614,
+      "git_blob_sha1": "949c705b80f609f186c9b35eb511613187f0aa02",
+      "git_mode": "100644",
+      "path": "collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md",
+      "permitted_selections": [
+        {
+          "bytes": 2614,
+          "git_blob_sha1": "949c705b80f609f186c9b35eb511613187f0aa02",
+          "original_return_members": [
+            "frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "5d8b66bdf4bdb6fd890a8c7d243d716792666bb037899be1343d0e478ac170d9",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "full_source_card_read_allowed_named_statement_status_clause_subject",
+      "sha256": "5d8b66bdf4bdb6fd890a8c7d243d716792666bb037899be1343d0e478ac170d9",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 108570,
+      "git_blob_sha1": "4c0f0947164ae24bb75424634343511ef9269171",
+      "git_mode": "100644",
+      "path": "collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf",
+      "permitted_selections": [
+        {
+          "bytes": 108570,
+          "git_blob_sha1": "4c0f0947164ae24bb75424634343511ef9269171",
+          "original_return_members": [
+            "frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "primary_closed_page_packet",
+      "sha256": "e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 38776,
+      "git_blob_sha1": "9325746fa7fc90c840d192b70d3b4df4cdd1033d",
+      "git_mode": "100644",
+      "path": "collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md",
+      "permitted_selections": [
+        {
+          "bytes": 608,
+          "git_blob_sha1": "33636508201a399eb37e046be2bc3c8e386f63b6",
+          "original_return_members": [
+            "frozen_inputs/excerpts/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md/431-439.txt"
+          ],
+          "scope": {
+            "first_line": 431,
+            "last_line": 439,
+            "source_byte_end_exclusive": 23206,
+            "source_byte_start": 22598
+          },
+          "sha256": "a32eca7509a900fe054ebcef40a8aae2134bfa5b37652259a965dbe639cc1d86",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "one_consumer_excerpt_source_attribution_subject_and_context_only",
+      "sha256": "34347ea4ac0679068a79fd35ac5b4b1f8b1aca798c380b888316d2515271215c",
+      "whole_file_identity_only": true
+    },
+    {
+      "bytes": 5631,
+      "git_blob_sha1": "b51acda76e911f8f6883c642c25b87035d8b17ff",
+      "git_mode": "100644",
+      "path": "README.md",
+      "permitted_selections": [
+        {
+          "bytes": 5631,
+          "git_blob_sha1": "b51acda76e911f8f6883c642c25b87035d8b17ff",
+          "original_return_members": [
+            "frozen_inputs/full/README.md"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "operating_policy_only",
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 21493,
+      "git_blob_sha1": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7",
+      "git_mode": "100644",
+      "path": "wiki/anatomy.md",
+      "permitted_selections": [
+        {
+          "bytes": 21493,
+          "git_blob_sha1": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7",
+          "original_return_members": [
+            "frozen_inputs/full/wiki/anatomy.md"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "operating_policy_only",
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 24138,
+      "git_blob_sha1": "a9968cd02e2bb63496a7098d83ec50e034640e2b",
+      "git_mode": "100644",
+      "path": "wiki/verification.md",
+      "permitted_selections": [
+        {
+          "bytes": 24138,
+          "git_blob_sha1": "a9968cd02e2bb63496a7098d83ec50e034640e2b",
+          "original_return_members": [
+            "frozen_inputs/full/wiki/verification.md"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "operating_policy_only",
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 4498,
+      "git_blob_sha1": "2f385d9aa115192888a21de35592806cdae04fb3",
+      "git_mode": "100644",
+      "path": "campaign/AGENTS.md",
+      "permitted_selections": [
+        {
+          "bytes": 4498,
+          "git_blob_sha1": "2f385d9aa115192888a21de35592806cdae04fb3",
+          "original_return_members": [
+            "frozen_inputs/full/campaign/AGENTS.md"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "operating_policy_only",
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 15686,
+      "git_blob_sha1": "c45aa5da368cc4cee09d0c621d4e137019845c43",
+      "git_mode": "100644",
+      "path": "campaign/guides/verification.md",
+      "permitted_selections": [
+        {
+          "bytes": 15686,
+          "git_blob_sha1": "c45aa5da368cc4cee09d0c621d4e137019845c43",
+          "original_return_members": [
+            "frozen_inputs/full/campaign/guides/verification.md"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "operating_policy_only",
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 6118,
+      "git_blob_sha1": "74e7998b69b0af0652c56eb6b51d13e91bc25289",
+      "git_mode": "100644",
+      "path": "AGENTS.md",
+      "permitted_selections": [
+        {
+          "bytes": 6118,
+          "git_blob_sha1": "74e7998b69b0af0652c56eb6b51d13e91bc25289",
+          "original_return_members": [
+            "frozen_inputs/full/AGENTS.md"
+          ],
+          "scope": {
+            "whole_file": true
+          },
+          "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "operating_policy_only",
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "whole_file_identity_only": false
+    },
+    {
+      "bytes": 72229,
+      "git_blob_sha1": "bd517b78def3e91b1ade04f93bd295e759e69fc6",
+      "git_mode": "100644",
+      "path": "collatz/library/_index.md",
+      "permitted_selections": [
+        {
+          "bytes": 2602,
+          "git_blob_sha1": "ad58ff3a6ffb3b0cd3f2ebf5568ac67529a94ea6",
+          "original_return_members": [
+            "frozen_inputs/excerpts/collatz/library/_index.md/970-1013.txt"
+          ],
+          "scope": {
+            "first_line": 970,
+            "last_line": 1013,
+            "source_byte_end_exclusive": 72229,
+            "source_byte_start": 69627
+          },
+          "sha256": "6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a",
+          "supplement_required": false
+        }
+      ],
+      "revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+      "role": "operating_holding_policy_body_only",
+      "sha256": "3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64",
+      "whole_file_identity_only": true
+    }
+  ],
+  "keeper_count": 20,
+  "kind": "Complete immutable source-fidelity return preserved in an opaque archive",
+  "mapping_rule": "Every ready-indexed original plus ready is retained byte-for-byte with exact relative filename and mode. REPORT.md and SOURCE_MAP.md have unchanged .txt copies. No original manifest or helper is rewritten.",
+  "member_count": 21,
+  "operating_input_manifest_sha256": "13c9d761d8bb33917901d428f561c645d8c7e0137fa3f4abea48c5001ea6060f",
+  "original_completion_marker_sha256": "2978086cf3b9848bfbcf88a78b71b600537f35806157fa34331edfd9834c778a",
+  "reviewed_input_manifest_sha256": "ef7415e486a01a1743c0ddf385e68dcbc69e7e4be3e27b7ec711ed06bbacca3a",
+  "reviewed_subject_revision": "dc4da98f50618f1db8372ddbd4421f532af498c5",
+  "reviewed_subject_tree": "85869bd5102441a32d4dc9ba33ce7eeb6cf000e9",
+  "schema_version": 2,
+  "total_original_payload_bytes": 402965
+}

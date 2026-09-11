@@ -1,0 +1,164 @@
+# Source map: BCZ principal Theorem / Remark (5)
+
+Final source map. The full card and sole consumer excerpt were read from the frozen extraction; only full PDF file page 1 was rendered and read. The accompanying atomic handoff.ready.json fixes the final report, map and keeper identities.
+
+All source byte intervals below are zero-based and half-open; source line ranges are one-based and inclusive.
+Every frozen file below is at commit `dc4da98f50618f1db8372ddbd4421f532af498c5`, tree `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
+Whole-file and excerpt identities were independently checked from Git bytes.
+
+## Frozen file identities
+
+| Repository-relative path | Role | Bytes | SHA-256 | Git blob SHA-1 | Mode |
+| --- | --- | ---: | --- | --- | --- |
+| `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md` | full_source_card_read_allowed_named_statement_status_clause_subject | 2614 | `5d8b66bdf4bdb6fd890a8c7d243d716792666bb037899be1343d0e478ac170d9` | `949c705b80f609f186c9b35eb511613187f0aa02` | `100644` |
+| `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf` | primary_closed_page_packet | 108570 | `e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054` | `4c0f0947164ae24bb75424634343511ef9269171` | `100644` |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | one_consumer_excerpt_source_attribution_subject_and_context_only | 38776 | `34347ea4ac0679068a79fd35ac5b4b1f8b1aca798c380b888316d2515271215c` | `9325746fa7fc90c840d192b70d3b4df4cdd1033d` | `100644` |
+| `README.md` | operating_policy_only | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | `100644` |
+| `wiki/anatomy.md` | operating_policy_only | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | `100644` |
+| `wiki/verification.md` | operating_policy_only | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | `100644` |
+| `campaign/AGENTS.md` | operating_policy_only | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | `2f385d9aa115192888a21de35592806cdae04fb3` | `100644` |
+| `campaign/guides/verification.md` | operating_policy_only | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | `100644` |
+| `AGENTS.md` | operating_policy_only | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | `100644` |
+| `collatz/library/_index.md` | operating_holding_policy_body_only | 72229 | `3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | `100644` |
+
+## Exact range identities
+
+- Card paragraph on source line 43: bytes [1862,2613), 751 bytes; actual SHA-256 `e50fc997e5c39f016a99e51fc798f55cbbab6e91f16cd42b01d49f4235a0b895`.
+- Card statement on source line 43: bytes [1894,2074), 180 bytes; actual SHA-256 `60a3c868a3a4947e587b6138d6c90758b0393d8b132221e67eba386f741db24d`.
+- `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`: inclusive lines 431–439, bytes [22598,23206), 608 bytes; actual SHA-256 `a32eca7509a900fe054ebcef40a8aae2134bfa5b37652259a965dbe639cc1d86`; excerpt Git blob SHA-1 `33636508201a399eb37e046be2bc3c8e386f63b6`.
+- Consumer fidelity subject only: bytes [22598,23055), 457 bytes; actual SHA-256 `e66d97dcb2b663a350a9990d20ea600cb62b7d6bf135a4c940414b76ede9b5e0`. The excerpt remainder [23055,23206), 151 bytes, is application-boundary context only.
+- `collatz/library/_index.md`: inclusive lines 970–1013, bytes [69627,72229), 2602 bytes; actual SHA-256 `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a`; excerpt Git blob SHA-1 `ad58ff3a6ffb3b0cd3f2ebf5568ac67529a94ea6`.
+
+The holding-policy excerpt is only the body after the `***` separator on line 969; the separator, frontmatter, and navigation were not displayed. Restricted full files were handled opaquely for identities and selection. They were never written to either extraction directory.
+
+## Actual external-input reading
+
+| Input | Actual reading |
+| --- | --- |
+| `INPUT_MANIFEST.json` | Entire manifest, including its quoted card status/statement and consumer prefix; no primary-content verdict from these quotations. |
+| `OPERATING_INPUTS.json` | Entire deployed identity manifest. |
+| `README.md` | Full frozen text. General corpus references seen only as permitted operating context; links not followed. |
+| `wiki/anatomy.md` | Full frozen text. |
+| `wiki/verification.md` | Full frozen text; tail reread to recover tool-output truncation. |
+| `campaign/AGENTS.md` | Full frozen text; reread to recover tool-output truncation. |
+| `campaign/guides/verification.md` | Full frozen text. |
+| `AGENTS.md` | Harness-provided operating text; frozen and working-copy bytes verified mechanically, not separately displayed. |
+| `collatz/library/_index.md` | Only frozen lines 970–1013, exactly the permitted body excerpt. |
+| BCZ source card | Full frozen text, source lines 1–43, read for identity, the named statement, and honest qualifications. No linked target followed. |
+| BCZ PDF | Full file page 1 only, through own full-page rendering and page-restricted raw text. Structural pdfinfo metadata read; pages 2–4 not rendered or semantically read. |
+| Consumer | Exactly inclusive source lines 431–439, bytes [22598,23206), read from the frozen excerpt. Only prefix [22598,23055) assessed; remainder boundary context only. |
+
+No links were followed. No `wiki/approach_vetting.md`, Lean guide, ledger, other source, primary page outside file page 1, consumer line outside 431–439, prior report, inbox, author material, or private operator note was opened.
+
+## Deployed operating identities and reading
+
+`OPERATING_INPUTS.json`: 2,434 bytes, observed SHA-256 `13c9d761d8bb33917901d428f561c645d8c7e0137fa3f4abea48c5001ea6060f`. The commission names this separate accepted deployed manifest; no independent manifest hash was supplied. Each listed regular file matched its accepted identity before its copied bytes were read.
+
+Paths in the following table are relative to this review node. Every listed file was read in full from its identity-checked copy.
+
+| Node-relative operating path | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `NODE.md` | 19839 | `7728e2f082024dcb3599c4af506af2fb412af6d9298768ebb38099d967a9c70e` |
+| `config.json` | 777 | `ee960e5998e48f8ae52e0119cba44147bfc827408ec01f99daa603657000165c` |
+| `_template.toml` | 13048 | `a6351eea612477b34d7882fa4c5ac82f5709c5a61acacec984195ca7cee9e61a` |
+| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
+| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
+| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
+| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
+| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
+| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
+| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+
+No step supplies an agent/model/effort override; WORK alone supplies a 45-minute timeout. Effective configuration is blind/sealed, local, no-sync, no-detached, zero children/descendants, `backstop:false`, CLI Codex/gpt-6-astra with max effort. Configuration agreement does not independently certify operator pre-start actions or provider internals. The excluded agent config and credential paths were not inspected.
+
+## Permitted command and self-produced material exposure
+
+The reviewer read help for `fractal radio subs`, `fractal node time remaining`, `fractal node cost remaining`, `fractal node finish`, and `fractal node stop`; its own subscription table at the first post-start, PREPARE closing, WORK pre-reading, WORK closing, and final delivery boundaries (all empty); and its own remaining time/cost outputs. Before freezing this record, only help for finish/stop had been invoked; the commissioned own-node finish request follows readiness publication. No message channel, activity or process listing was read. Git operations were restricted to HEAD/pin/tree identities, selected paths in `git archive`, and those paths in `git ls-tree`.
+
+The reviewer also authored/inspected its own reconstruction helper, identity/configuration records, rendering outputs/records, coverage notes, this report/map, and private continuation. PDF commands used were pdfinfo, pdftoppm and pdftotext, restricted to file page 1 for rendering/text and page-specific metadata; version output was read. The local image viewer displayed only the own full-page-1 image. These are self-produced operational artifacts, not additional author inputs. No mathematical computation or proof check occurred.
+
+## Reconstruct the assessed bytes from an ordinary clone
+
+Use a clone containing the full pinned commit, the delivered manifest and helper, and a new destination directory. From the delivery directory:
+
+```sh
+python3 reconstruct_inputs.py --repo /path/to/clone --manifest INPUT_MANIFEST.json --dest /path/to/new_packet
+```
+
+The helper requires Python 3 and Git, verifies the pinned manifest and tree, requests only its ten allowed Git archive paths, and checks whole-file size/SHA-256/blob/mode. For every allowed excerpt it uses `splitlines(keepends=True)` followed by `b"".join(lines[first_line-1:last_line])`, validates exact source offsets and excerpt identities, and writes only that range. It also checks the named card substrings and consumer prefix. Failed identities raise an exception and produce a nonzero exit; a partial destination must not be treated as a complete packet.
+
+The exact delivered helper was run successfully for this review. `frozen_inputs/EXTRACTION.json` records its actual output identities. Full-content files are under `frozen_inputs/full/<repository-relative-path>`; the consumer is under `frozen_inputs/excerpts/<consumer-path>/431-439.txt`; holding policy is under `frozen_inputs/excerpts/collatz/library/_index.md/970-1013.txt`. The PDF is preserved whole only as an opaque exact input; permitted semantic access remains file page 1.
+
+Working examination reads use the initial private frozen extraction, which has the same verified bytes. The delivered reconstruction does not rely on that scratch location or an author working tree. These mechanics establish identity only; they do not answer the fidelity question.
+
+## Primary page, edition and exact locators
+
+The PDF's four-file-page count was mechanically confirmed with `pdfinfo -f 1 -l 1`.
+File page 1 is letter-sized (612 × 792 points) and visibly carries printed footer
+**1**. Its title is *An upper bound for the G.C.D. of a^n − 1 and b^n − 1.*;
+its byline is Y. Bugeaud, P. Corvaja, U. Zannier. These visible identifiers match
+the card's title and author surnames/initials. The card's lines 26–28 record an
+author copy converted from posted PostScript and Math. Z. 243 (2003), 79–84.
+The selected page does not independently establish that acquisition history,
+journal citation, or an edition/version date. The PDF's pgcd1.dvi title and
+conversion metadata do not supply a manuscript publication date. Journal-to-held
+page mapping remains unconfirmed, and no offset is inferred.
+
+| Primary locator, all on full file page 1 | Own raw-text lines | Read / assessment boundary |
+| --- | --- | --- |
+| Title and byline at page top | 1–2 | Source identity only; formula glyphs read from image. |
+| Opening discussion through the purpose paragraph | 4–26 | Full permitted context; no previous-result, example, or proof verdict. |
+| Principal Theorem and strict displayed inequality | 27–29 | Assessed against the named card statement and consumer prefix. |
+| Proof-strategy sentence beneath the theorem | 30–31 | Read as context, not checked or used as a derivation. |
+| Remarks (1)–(4), including adjacent argument text | 32–51 | Full permitted context; no truth/proof/other-result verdict, no inferred definition closure. |
+| Remark (5), final paragraph above footer | 52–54 | Assessed only for its stated method-relative ineffectivity and n₀(a,b,ε), n > n₀. |
+| Printed footer 1 | 55 | Visually confirmed. |
+
+These line numbers index the delivered **raw** `primary_page_1/page_1.txt`,
+using `splitlines()`, and are not journal or PDF-native line labels. Text
+extraction loses minus signs, ≥, ε and some ligatures and is not a faithful
+formula transcription. REPORT.md's exact wording/math witnesses were checked
+against the actual own image; no PDF/source page was repaired. The principal
+Theorem and Remark (5) labels locate the passages independently of text-layout
+variations. The full page, including its adjacent results and proof text, was
+read; it was not cropped to the assessment locators.
+
+The source uses “multiplicatively independent” without a stand-alone formal
+definition. Both named subject clauses retain that exact hypothesis term, so no
+replacement definition or equivalence is consumed by this fidelity comparison.
+Remark (1)'s “otherwise one can write” argument remains unverified context and
+was not converted into definition evidence. The source's parameter domains and
+n₀(a,b,ε) declaration used in the comparison are explicit. The large integer n
+convention appears in the page's prose; the theorem does not separately print
+n's domain. The REPORT preserves these limits.
+
+## Own rendering identities and reruns
+
+Only file page **1** was rendered and read; other-page exposure is **none**.
+The image is an uncropped 160-DPI rendering. The delivered RENDERING.json
+records the source identity, file-page/printed-page distinction, Poppler
+versions, output hashes, and clone-relative reproduction commands.
+
+| Own derived artifact | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `primary_page_1/page_1.png` | 119608 | `e2d2d43f74a88a211594cb3936f75c24317e3b8bfc3335af246434fbfcf2374f` |
+| `primary_page_1/page_1.txt` | 4504 | `f28b0890c918edb53aea1953f31df0386930879cd2caf6c573788023d337e1cb` |
+| `primary_page_1/pdfinfo.txt` | 544 | `b1fb5337bc51f5b1a70741348e79a6fa2232fb5e12c1a29cefd2d7c60ff7920b` |
+
+The renderer, extractor and metadata tool all reported version 26.07.0. From the
+delivery directory, select a new output directory and use the following recipe.
+It never requests any other PDF page:
+
+```sh
+mkdir new_page_1
+pdfinfo -f 1 -l 1 frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf
+pdftoppm -f 1 -l 1 -singlefile -r 160 -png frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf new_page_1/page_1
+pdftotext -f 1 -l 1 -layout frozen_inputs/full/collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf new_page_1/page_1.txt
+```
+
+Rendering/tool-version differences can change derived output bytes. The frozen
+PDF hash and visible source passages are the authoritative subject identities;
+the listed image hash identifies exactly what this reviewer viewed. PDF metadata
+output may also vary with the local time zone. Actual invocations succeeded;
+the equivalent clone-relative recipe avoids dependency on private scratch.
+No mathematical evidence or proof program is part of this reproduction.

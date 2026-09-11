@@ -433,19 +433,24 @@ such a structured window-projection estimate.
   ([[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf|held copy]]):
   for fixed multiplicatively independent integers `a, b ≥ 2` and
   every `ε > 0`, `gcd(a^n - 1, b^n - 1) < exp(εn)` for all
-  sufficiently large `n` — with the threshold explicitly ineffective
-  (their Remark 5). Fixed bases, one common exponent: it does not
+  sufficiently large `n`. Their Remark 5 says their method does not
+  compute the threshold; the retained
+  [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/verify/theorem_remark_5_source_fidelity/_index|source-fidelity review]]
+  accepts this method-relative qualification only. Fixed bases, one common exponent: it does not
   directly cover `(3^Δ - 2^S)/G | 2^m - 1` with the three exponents
   `Δ, S, m` varying independently.
 - **Corvaja–Zannier**, *A lower bound for the height of a rational
   function at S-unit points*, Monatsh. Math. 144 (2005)
   ([[library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf|held copy]]):
-  the operative statement is **Corollary 1 — the height form, valid
-  for all multiplicatively independent pairs in a finitely generated
-  subgroup `Γ ⊂ G_m^2(Q)`** (cite it, not the introduction's integer
-  gcd statement: at the height form the exceptional-translate worry
-  of their Theorem 1 does not arise for multiplicatively independent
-  pairs). This is the nearest matching shape; what it yields here is
+  the cited statement is **Corollary 1 — the height form, for
+  multiplicatively independent pairs in a finitely generated subgroup
+  `Γ ⊂ G_m^2(Q̄)`**, where `Q̄` denotes the algebraic closure of `Q`.
+  The retained
+  [[library/corvaja_zannier_2005_height_sunit_points/evidence/verify/corollary_1_source_fidelity/_index|source-fidelity review]]
+  reports this domain correction; its overall result remains INCOMPLETE
+  because explicit definition closure was not established in the selected
+  pages. The claimed absence of exceptional translates for independent
+  pairs is unverified consumer reasoning, not a clause of Corollary 1. This is the nearest matching shape; what it yields here is
   the reachable substatement below, nothing stronger.
 - **Stewart**, *On divisors of Lucas and Lehmer numbers*, Acta Math.
   211 (2013)

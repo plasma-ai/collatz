@@ -1,0 +1,132 @@
+# Source map: CZ Corollary 1 source fidelity
+
+Frozen commit: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
+Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
+
+All offsets are zero-based, with exclusive upper byte bounds. Line numbers are one-based and inclusive. Full-content files were extracted through selected-path Git archive; excerpt-restricted whole blobs were handled opaquely through Git cat-file and only named line ranges were retained.
+
+## Git input identities
+
+| Path | Role | Mode | Git blob SHA-1 | Bytes | SHA-256 |
+| --- | --- | --- | --- | ---: | --- |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` | full_source_card_read_allowed_named_statement_status_clause_subject | `100644` | `a08d21e5ff94f36a5db56c3c731364c0d3f3ae00` | 3037 | `37d945c0f08029ef9fc11ca14b2992fa74d6f9a954062392d601be7d56ab5084` |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf` | primary_closed_page_packet | `100644` | `c379344094be81c070bc76d20bed642148fef7a2` | 191501 | `bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83` |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | one_consumer_excerpt_source_attribution_subject_and_context_only | `100644` | `9325746fa7fc90c840d192b70d3b4df4cdd1033d` | 38776 | `34347ea4ac0679068a79fd35ac5b4b1f8b1aca798c380b888316d2515271215c` |
+| `README.md` | operating_policy_only | `100644` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` |
+| `wiki/anatomy.md` | operating_policy_only | `100644` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` |
+| `wiki/verification.md` | operating_policy_only | `100644` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` |
+| `campaign/AGENTS.md` | operating_policy_only | `100644` | `2f385d9aa115192888a21de35592806cdae04fb3` | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` |
+| `campaign/guides/verification.md` | operating_policy_only | `100644` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` |
+| `AGENTS.md` | operating_policy_only | `100644` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` |
+| `collatz/library/_index.md` | operating_holding_policy_body_only | `100644` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | 72229 | `3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64` |
+
+## Exact excerpt and subject ranges
+
+| Source path | Inclusive lines | Whole-file byte range | Extracted bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` (paragraph) | 47 | [2074,3036) | 962 | `2e7a15e084dd5badf9fed9f2f0f7f56cc5b78968cfc0f5eb5581ffd3e052e3a1` |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` (statement) | 47 | [2106,2289) | 183 | `1ff6990d0eb1284eeea740cb1eb046e0a1569b3c33efc83885f7234a008540ef` |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 440–449 | [23206,23915) | 709 | `b906349e0ff2285b62aa11adb34798f20edb8a7cb0ca44ed8cef770cd0f37cba` |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` (fidelity prefix only) | within 440–449 | [23206,23802) | 596 | `f1a303105073f9876632ac2b55351ddba4852739db33e64bc88ae00b21f5abde` |
+| `collatz/library/_index.md` | 970–1013 | [69627,72229) | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` |
+
+The holding policy begins after the exact `***` separator at line 969. No header or generated navigation outside lines 970–1013 was displayed. The consumer prefix ends within the allowed ten-line excerpt; its remaining 113 bytes are context only. All table identities were actually checked, including the excerpt blob SHA-1 values retained in INPUT_MANIFEST.json.
+
+## Actual reading coverage
+
+- Full mandatory Git operating reads: README.md; wiki/anatomy.md; wiki/verification.md; campaign/AGENTS.md; campaign/guides/verification.md. These were read in PREPARE in this same review context; their verified copies remained available during WORK.
+- Holding-policy operating read: collatz/library/_index.md, inclusive lines 970–1013 only. The manifest identifies line 969 as the preceding body separator; it and all excluded navigation were not displayed.
+- Root AGENTS.md: harness-provided instructions. Its frozen Git file was checked opaquely and extracted without a separate content display.
+- INPUT_MANIFEST.json and OPERATING_INPUTS.json: read in full. The former includes exact statement/status/prefix quotations; their exposure before the first subscription observation is disclosed in REPORT.md.
+- All ten deployed operating files in the next table were read from verified copies, including the rendered charter, full template record, config, all three steps and all four native skills. The config was also displayed during verification. Truncated operating displays were recovered from the same verified copies.
+- Native command help: fractal radio subs; fractal node time remaining; fractal node cost remaining; fractal node finish; fractal node stop. Own subscription and resource observations, STOP and Git identity observations were read. No other mailbox or activity surface was queried.
+- Full permitted source card: all 47 lines, with only the pinned statement/attribution assessed; all other catalog hooks and status claims are qualification only.
+- Sole consumer: inclusive lines 440–449 only. Only [23206,23802) was assessed; remaining excerpt bytes are application-boundary context only. Full excluded consumer bytes were obtained opaquely only for identity/range work and were never displayed or retained as a whole file.
+- Primary: PDF metadata and all of own full-page images and own layout text for file pages 1, 2, 3 and 4. Page 2's same full image was viewed again to confirm its visible footer. Printed labels are 1, 2, 3, 4 respectively. No other file page was rendered, text-extracted or read. Journal mapping is unconfirmed; no offset is inferred.
+- Page 1 context includes title/author/arXiv identity, abstract, introduction and Theorem 1. Page 2 includes its commentary, Corollary 1 and adjacent commentary, Main Theorem and proof-strategy text. Page 3 includes strategy continuation, acknowledgements, section-2 definitions, Subspace Theorem, Lemma 1 and proof reference. Page 4 includes Lemma 2 and its proof, Proposition 1, its proof outline and the partial proof within that page. Contextual results and proofs receive no mathematical truth or correctness assessment.
+- Own examination files read: frontier, partial report/map for replacement and cross-checking, own identity/rendering/boundary records and reproduction helper/output identities. No other examination's continuation or report was read.
+- No links or references were followed. No other source/consumer files, author material, inbox/feed, sibling verdicts, old source versions, other worktrees, credentials, external research, or broad process/repository search was read. Exposure outside the closed primary/consumer packet: none.
+
+## Deployed operating identities
+
+OPERATING_INPUTS.json SHA-256: `8c837a5502963fb3c0144a49a47ef32a96626386fb68f86f53dab942c7f562c2`. Paths below are relative to this review node directory, not additional corpus subjects.
+
+| Path | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `NODE.md` | 20334 | `8279023f765134ec8c4d5bc1265d13d1ea6087019797de5caf69dbc0b08b2117` |
+| `config.json` | 775 | `e68e73a8cdf81f6c3320bdf2bb4590ef7cdcfaa2896aed7f23acf51160b99bbf` |
+| `_template.toml` | 13542 | `c8a59167ffea49a569f99f69560f0a583c47b3affde802fb61f1d82dd14e56d6` |
+| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
+| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
+| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
+| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
+| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
+| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
+| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+
+## Own generated rendering identities
+
+Each PNG covers its entire selected file page at 150 dpi. All four complete page images and the complete four-page layout text were read in WORK. The hashes fix this reviewer's own generated witnesses; the canonical PDF fixes the source.
+
+| Output | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `page-01.png` | 452053 | `e3daf9be10bbc838046aaeb35388c644171ed46594480eaa5c730df8a8769564` |
+| `page-02.png` | 304576 | `f62e06146a1fcb1b48689e5b2d19f78401c7d929b07d1cff5562e9be8625a383` |
+| `page-03.png` | 338379 | `ffedc614e67c51e672b80ceeeb8bc46bb7cee7d022770a3523e0567ffeb9f45b` |
+| `page-04.png` | 336199 | `43c9c716306ebb221101ac92d11895b112bdd7c3928aae737d8e2597f879b565` |
+| `pages_1_4.txt` | 18552 | `5da130435fda49faa6a262cf80c6cb48a360d718f0531189abb2e5eb80636d48` |
+
+## Reconstructing the assessed bytes
+
+Use an ordinary clone containing the full pinned commit and this delivered RECONSTRUCT.py beside the unchanged INPUT_MANIFEST.json. Run:
+
+```sh
+python3 RECONSTRUCT.py /path/to/ordinary_clone /path/to/new_private_extraction
+```
+
+The destination must not already exist. The script verifies the fixed manifest SHA-256, pinned tree, each Git mode/blob/size/SHA-256, and exact named subranges. It extracts only the allowed full-content files and permitted line ranges, does not display source content, and emits checks.json. It never writes the excluded whole consumer or whole holding index. It performs no mathematical check. The initial extraction used the same Git/archive and byte-preserving procedure; the delivered script is a standalone reconstruction helper. It was run successfully against the pinned local clone into a fresh private destination, with all ten input records and exact subranges matching and exit status 0. This is a mechanical reproduction check only.
+
+To reproduce the page preparation, use the frozen PDF under the new extraction and explicitly limit both tools to file pages 1–4:
+
+```sh
+pdftoppm -f 1 -l 4 -r 150 -png /path/to/frozen_source.pdf /path/to/private_render/page
+pdftotext -f 1 -l 4 -layout -enc UTF-8 /path/to/frozen_source.pdf /path/to/private_render/pages_1_4.txt
+```
+
+No mathematical evidence execution, proof checking, source repair, or excluded page read is part of this reconstruction. Renderer versions can affect generated image/text hashes; the canonical PDF hash fixes the source. Semantic witnesses and observed printed labels are recorded below; unresolved explicit definition closure remains a limitation of the final INCOMPLETE return.
+
+## Semantic witness map
+
+All primary witnesses below are inside full permitted file pages 1–4. Text locations `p:l` count lines within each form-feed-delimited page of the retained `source_pages/pages_1_4.txt`, without modifying its bytes. The visible overbar on Q is absent from that text conversion; consult the PNG/PDF for the base field.
+
+| Assessed item | Exact primary location | Subject location / finding |
+| --- | --- | --- |
+| Source identity and held edition | File/printed page 1, title, author line and arXiv margin (text 1:1–2, 1:12) | Card lines 26–28; visible arXiv v2, 22 Apr 2004. Journal citation remains card metadata; no journal mapping. |
+| Γ base field and finite generation | File/printed page 1, “More precisely” paragraph and Theorem 1 opening (1:39–40, 1:50–52); Corollary 1 inheritance at 2:14 | Card statement [2106,2289), offending `G_m^2(Q)` at [2158,2166); consumer prefix [23206,23802), offending substring [23602,23610). Source prints Q-bar. |
+| Independence and fixed group | File/printed page 2, Corollary 1 (2:14–17) and source commentary after (1.3) (2:27) | Named card statement and consumer prefix; matching predicate and fixed-Γ scope, with no varying-group uniformity established. |
+| Ratio, projective coordinates, asymptotic and max-height limit | File/printed page 2, complete Corollary 1 prose and unnumbered display (2:14–17) | Card statement [2106,2289); literal formula matches. |
+| Explicit scalar height and absolute-value convention | File/printed page 3, section-2 definitions paragraph (3:25–29) | Scalar H=exp(h) and absolute Weil-height product found; no convention verification undertaken. |
+| Explicit multiplicative projective height | Same paragraph, point/local-norm/projective-H sentences (3:29–34) | Projective H product is explicit. The general lowercase projective h relation is not explicit in the packet. |
+| Adjacent two-coordinate height identity | File/printed page 2, final proof-strategy paragraph and display (2:45–56) | Read as permitted context; not verified or extended to three coordinates to close h(1:u:v). |
+| Group/dependence context | File/printed page 1, final sentences of “More precisely” paragraph (1:41–44); file/printed page 4, Lemma 2 statement (4:1–3) | Source's proper-subgroup characterization and `(K^×)^2` point notation recorded. No proof inference supplies additional definitions. |
+| Exceptional-set attribution | File/printed page 1, Theorem 1 terminal clause (1:58–59); file/printed page 2, Corollary 1 and commentary around (1.3) (2:13–28) | Direct Corollary: independent-pair asymptotic. Source commentary: finite exceptions depending on epsilon and Γ. Exact consumer/card translated-subtorus parenthesis: consumer reasoning, validity unassessed. |
+| Source/application boundary | Consumer inclusive lines 440–449; prefix ends after “pairs). ” within line 448 at whole-file byte 23802 | Last 113 bytes of permitted excerpt and all excluded application/proof content receive no verdict. |
+
+## Delivered keeper inputs
+
+These are exact copies of the already-verified frozen source inputs or this review's own generated page witnesses. They add no read permission. In particular, the full held PDF is retained opaquely as a source input, while primary semantic exposure remains pages 1–4 only. No mathematical keeper or proof code was produced.
+
+| Delivered relative path | Bytes | SHA-256 | Role |
+| --- | ---: | --- | --- |
+| `inputs/source_card.md` | 3037 | `37d945c0f08029ef9fc11ca14b2992fa74d6f9a954062392d601be7d56ab5084` | Exact frozen subject/primary input |
+| `inputs/consumer_lines_440_449.md` | 709 | `b906349e0ff2285b62aa11adb34798f20edb8a7cb0ca44ed8cef770cd0f37cba` | Exact frozen subject/primary input |
+| `inputs/held_source.pdf` | 191501 | `bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83` | Exact frozen subject/primary input |
+| `source_pages/page-01.png` | 452053 | `e3daf9be10bbc838046aaeb35388c644171ed46594480eaa5c730df8a8769564` | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/page-02.png` | 304576 | `f62e06146a1fcb1b48689e5b2d19f78401c7d929b07d1cff5562e9be8625a383` | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/page-03.png` | 338379 | `ffedc614e67c51e672b80ceeeb8bc46bb7cee7d022770a3523e0567ffeb9f45b` | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/page-04.png` | 336199 | `43c9c716306ebb221101ac92d11895b112bdd7c3928aae737d8e2597f879b565` | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/pages_1_4.txt` | 18552 | `5da130435fda49faa6a262cf80c6cb48a360d718f0531189abb2e5eb80636d48` | Own generated full-page witness/text; pages 1–4 only |
+
+The identical offending eight-byte substring `G_m^2(Q)` has SHA-256 `7c034a5216de6cdb4052c4144892a1be9bce8a65dfe0472d21346ca27f71e575` at both located subject ranges. Those positions were mechanically checked against the frozen card and permitted consumer excerpt.
+
+The overall report is INCOMPLETE because explicit lowercase projective-height definition closure is unconfirmed inside the packet. The source-domain mismatch and completed comparisons are retained separately from that limit. No source proof, height/gcd equivalence, exceptional-set geometry, application or reachable consequence was checked.

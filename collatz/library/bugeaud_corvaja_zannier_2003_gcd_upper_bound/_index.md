@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-11T05:35:34Z
 ---
 
 # library/bugeaud_corvaja_zannier_2003_gcd_upper_bound
@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 [[library/_index|..]]
 
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf|bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf]]: ...
+
+[[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/_index|evidence/]]: ...
 
 ***
 
@@ -40,4 +42,4 @@ wall's wild-places obstruction, whose per-word route is a factorization black
 box at corner scale -- nothing computes v_p(Delta) for Delta = 2^p' - 3^q']].
 All three prospective: only L372's door names this machinery.
 
-Read status: claims checked — the Theorem (multiplicatively independent integers a, b >= 2, every epsilon > 0, n sufficiently large, gcd(a^n - 1, b^n - 1) < exp(epsilon n)) and Remark (5)'s ineffectivity clause read against the held copy at L568's periodic_conductor_order_import lead, which records the hypothesis walk and the exact non-fit (fixed bases, one shared exponent) it consumes; author-recorded and owed a fresh-context check; every other consumer (L372's bcz_gcd_upper_bound door and demand_set frontier lead, L219's chim_wild_prime_cap lead, L526's s_unit_ascent_path route, L527's clearance_carry_perimeter_rail and band_return_seed_floors routes, L527's valuation_axis_ceiling lead) names the theorem's shape only; proof not verified.
+Read status: claims checked — the Theorem (multiplicatively independent integers a, b >= 2, every epsilon > 0, n sufficiently large, gcd(a^n - 1, b^n - 1) < exp(epsilon n)) and Remark (5)'s ineffectivity clause read against the held copy at L568's periodic_conductor_order_import lead, which records the hypothesis walk and the exact non-fit (fixed bases, one shared exponent) it consumes; the [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/verify/theorem_remark_5_source_fidelity/_index|retained scoped source-fidelity PASS]] covers the named clauses at revision `dc4da98f50618f1db8372ddbd4421f532af498c5`, with Remark (5) interpreted only as saying that the authors' method does not compute the threshold. This filing makes that qualification explicit and receives no new verdict; an expanded standalone definition of multiplicative independence, proofs and applications remain unverified; every other consumer (L372's bcz_gcd_upper_bound door and demand_set frontier lead, L219's chim_wild_prime_cap lead, L526's s_unit_ascent_path route, L527's clearance_carry_perimeter_rail and band_return_seed_floors routes, L527's valuation_axis_ceiling lead) names the theorem's shape only; proof not verified.

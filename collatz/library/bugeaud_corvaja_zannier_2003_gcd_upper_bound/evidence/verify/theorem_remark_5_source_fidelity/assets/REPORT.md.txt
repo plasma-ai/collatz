@@ -1,0 +1,210 @@
+# BCZ principal Theorem and Remark (5): source-statement fidelity
+
+Decision: **PASS — focused source-statement fidelity only.** The named card
+statement and consumer attribution preserve the held theorem's hypotheses,
+quantifiers and strict bound. No source-wording mismatch was established.
+The consumer's “threshold explicitly ineffective” is a compressed paraphrase of
+Remark (5): the authors' method does not compute the threshold. It is not a
+verbatim source formulation or a source statement that every possible method
+must fail. This report grants no mathematical-truth, proof-correctness, consumer
+application, or tier verdict.
+
+## Subject and independence
+
+Reviewer: the isolated CLI Codex/gpt-6-astra surveyor session for assignment
+B033_BCZ_R, node main.lib_b033_bcz_r. This is a focused examination charged to
+refute source fidelity, neither report grading nor a whole-statement audit.
+
+Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
+Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
+The supplied `INPUT_MANIFEST.json` is 18,911 bytes, SHA-256
+`ef7415e486a01a1743c0ddf385e68dcbc69e7e4be3e27b7ec711ed06bbacca3a`.
+The accompanying `SOURCE_MAP.md` gives every exact input identity, excerpt range,
+actual read, mechanical check, source locator, and reconstruction instruction.
+
+The card subject is the existing 180-byte substring [1894,2074), within the
+751-byte line-43 status paragraph [1862,2613), of
+`collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md`.
+The consumer subject is only the 457-byte attribution prefix [22598,23055) of
+`collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
+Only its inclusive lines 431–439 were read; bytes [23055,23206) were read as
+application-boundary context and receive no verdict. The sole primary input is
+`collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf`:
+108,570 bytes, SHA-256
+`e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054`.
+Only full PDF file page 1 was rendered and read.
+
+This review context has neither authored nor collaborated on the subject and
+contains no prior author/collaborator analysis of it. The allowed input manifest
+itself quotes the card status/statement and consumer prefix; these were seen
+before primary reading and were treated as the subject to test, not support for
+it. All substantive reads used this review's own frozen extraction.
+
+Own HEAD equaled the full subject pin before operating reads. STOP was checked
+with exists-or-symlink semantics and was absent at the recorded boundaries.
+All ten frozen file identities and all ten deployed operating-file identities
+matched before reading. The rendered pin and accepted effective configuration
+matched: CLI Codex/gpt-6-astra, max effort, no step agent/model/effort override,
+blind/sealed/local operation, no sync or detached operation, zero child caps,
+and `backstop:false`. Own subscription checks after startup, at the preparation
+boundary, immediately before substantive work, at WORK close, and at the
+final delivery boundary returned `[]`, attributed to this node. These are
+boundary observations, not proof of all historical reads.
+
+No inbox, feed, activity listing, other job, author/private material, prior
+report, excluded primary page, linked source, or external research was read.
+No communication, subscription change, synchronization, delegation, node
+initialization or restart occurred. No credential or `.codex/config.toml` was
+inspected. Operator pre-init/pre-start acts and provider internals were not
+independently reconstructed; own post-start HEAD and the supplied accepted
+operating identities were checked. No isolation defect or excluded exposure was
+observed.
+
+## Primary witnesses and edition boundary
+
+The own full-page rendering shows the title “An upper bound for the G.C.D. of
+a^n − 1 and b^n − 1.” and the byline “Y. Bugeaud   P. Corvaja   U. Zannier”.
+The footer is printed **1**. Mechanical PDF metadata confirms four file pages.
+The visible title and author surnames/initials agree with the card's identity.
+The page has no visible publication year, journal citation, or manuscript
+version date. The card records an author copy converted from posted PostScript
+and Math. Z. 243 (2003), 79–84; this closed packet does not independently verify
+that acquisition provenance or journal pagination. No journal-to-held-page
+mapping or offset is inferred. PDF conversion metadata is not an edition date.
+
+The following witnesses are transcribed from the image, with mathematical
+symbols represented in plain text and line breaks normalized. The raw
+`pdftotext` output loses some minus signs, relation symbols and ligatures; it is
+retained only as a locator and was not used to override the visible page.
+
+Principal **Theorem**, full file page 1, below the introductory paragraphs:
+
+> Let a, b be multiplicatively independent integers ≥ 2, and let ε > 0.
+> Then, provided n is sufficiently large, we have
+>
+> G.C.D.(a^n − 1, b^n − 1) < exp (εn).
+
+**Remark (5)**, same full file page, final paragraph above the footer:
+
+> Due to the ineffectivity of the auxiliary results from Diophantine
+> Approximation needed in the proof below, our method does not allow to compute
+> an integer n₀ = n₀(a, b, ε) such that our inequality holds for n > n₀.
+
+These are source-statement witnesses. Their truth, the cited auxiliary results,
+and any reasoning supporting them were not verified.
+
+## Clause comparisons and attacks
+
+Interpretive premises of this source-only comparison: the unchanged source
+term “multiplicatively independent” is compared as that same named hypothesis,
+without substituting a formal characterization; and the consumer's explicit
+reference to Remark (5) identifies the scope of its ineffectivity attribution.
+Neither the theorem nor any proof or application is assumed true or certified.
+
+| Attack on the retained attribution | Source witness and result | Direct wording or paraphrase |
+| --- | --- | --- |
+| Integer-domain weakening or a missing lower bound | The theorem explicitly requires integers ≥ 2. Both named retained clauses preserve this domain. No mismatch. | The card's `>=` and the consumer's `≥` are typography variants of the source's relation. |
+| Replacing multiplicative independence with a weaker condition | The theorem and both subjects use “multiplicatively independent”. Neither subject substitutes coprimality, a non-power condition, or another hypothesis. No substitution was found. | The named hypothesis is retained directly; no expanded definition is certified here. |
+| Treating the bases as varying with the exponent or imposing a uniform threshold over bases | The theorem first says “Let a, b ...”; Remark (5) explicitly writes n₀(a, b, ε). The consumer's “fixed” makes that parameter order explicit. Neither subject asserts a threshold independent of a or b. | “Fixed” is a faithful parameter/quantifier paraphrase, not a word printed in the theorem. |
+| Introducing separate exponents | The displayed source uses the same n in a^n − 1 and b^n − 1, and in εn. Both subjects do the same. | Direct display fidelity; no consequence about the application is assessed. |
+| Weakening or strengthening the ε and large-n quantifiers | “Let ε > 0. Then, provided n is sufficiently large” supplies the arbitrary positive ε before the large-n condition. The card's “every epsilon > 0, n sufficiently large” and the consumer's “every `ε > 0`” followed by “for all sufficiently large `n`” preserve that order. | Faithful quantifier paraphrase; these exact universal phrases are not verbatim in the theorem. |
+| Changing the comparison, signs, or exponential expression | The visible display is G.C.D.(a^n − 1, b^n − 1) < exp(εn), with strict `<`. Both subjects preserve it. | `gcd` for `G.C.D.`, ASCII powers/minus signs, and spelling `epsilon` for ε are notation changes only. |
+| Suppressing allowed threshold dependence or overstating it | Remark (5) names an integer n₀ = n₀(a, b, ε), with the inequality holding for n > n₀. No argument is dropped in this report, and neither subject asserts uniformity. The notation permits dependence on all three inputs; it does not assert that each dependence is indispensable. | The parameter list and strict threshold condition are direct source wording. |
+| Attributing an absolute impossibility of computing a threshold | Remark (5) says “our method does not allow to compute”, attributing this to ineffectivity of the auxiliary results used below. The card refers to that remark's ineffectivity clause; the consumer explicitly points to “their Remark 5”. No all-methods impossibility claim appears in the subject prefix. | “Threshold explicitly ineffective” is compressed, method-relative attribution, not a quotation or an absolute noncomputability statement. |
+
+The strongest attack was the last one. The consumer omits the literal words
+“our method” from its summary, so the exact qualification must remain visible
+in a faithful account of what the source says. Its explicit parenthetical
+reference to the authors' Remark (5) supports the method-relative reading.
+I do not turn that shorthand into an all-methods impossibility claim and then
+attribute that stronger claim to either the consumer or BCZ. An unqualified
+assertion that no method can compute a threshold would be unsupported by this
+packet. The assessed wording does not make that assertion. This distinction is
+part of the PASS's scope, not a proof of any form of ineffectivity.
+
+No counterexample search, numerical experiment, proof inference, proof repair,
+or mathematical consequence was used in these comparisons.
+
+## Definitions and full-page contextual reading
+
+The packet explicitly supplies the integer-base domain, ε > 0, and the integer
+threshold n₀(a, b, ε). The theorem does not separately print a domain for n;
+the page's opening discussion explicitly uses positive integer n and later
+speaks of integers n. Both retained clauses preserve the source's shared
+large-integer-exponent convention rather than substitute a different domain.
+
+The page uses “multiplicatively independent” without a stand-alone formal
+definition. This examination leaves that same source term unchanged. No
+expanded characterization was supplied by either named subject, so none is
+needed to decide the fidelity of that unchanged hypothesis. Remark (1)'s
+“otherwise one can write” discussion is part of another argument; it was not
+used as a definition, an equivalence, or a verified result. The meaning or
+correctness of a newly expanded independence criterion is not established by
+this report. Likewise, spelling `G.C.D.` as `gcd` introduces no alternate gcd
+convention. No necessary new definition was imported or closed by proof
+inference for the actual comparison.
+
+The whole allowed page was read: title/byline, opening divisibility and
+Hadamard-quotient discussion, references and polynomial analogy as printed,
+purpose paragraph, principal theorem, the proof-strategy sentence immediately
+below it, all of Remarks (1)–(5), and footer. Contextual arguments and adjacent
+result statements received no truth, proof, or other-result verdict. In
+particular the proof-strategy equivalence sentence and Remark (1)'s assertions
+remain unevaluated; no definition or conclusion was taken from their reasoning.
+References printed on page 1 were not followed. There is no unresolved source
+location or glyph in the two assessed clauses after visual reading. The
+unverified contextual assertions and absent expanded formal definition above
+are not silently certified by this limited fidelity verdict.
+
+## Standing, omissions, and dependency boundary
+
+The full frozen card was read for identity and qualification, including its
+“author-recorded and owed a fresh-context check” and “proof not verified”
+standing. Those frozen qualifications were neither edited nor elevated. This
+report records only its specific source-fidelity examination; it does not
+accept other catalog descriptions, audit named consumers, or discharge all
+inherited review debt. In particular no proof of the theorem was checked.
+
+The consumer excerpt's application/non-fit discussion after byte 23055 was read
+only as the permitted boundary context. There is no verdict on its moving-base
+non-fit, exceptional-set reasoning, nearest matching shape, reachable
+consequence, or L568 order-to-infinity proof. No consumer premises or live
+claim ledger were read or used; no dependency-tier ruling is commissioned.
+
+Actual primary pages read: **[1] only**, by own complete rendering and own
+page-restricted text extraction. Exposure to primary pages 2–4: **none**.
+No evidence program, Lean code, repository gate, station validator, project Git
+commit, push, merge, source-page repair or canonical verification-home edit was
+performed. No broader mathematical or bibliographic acceptance follows.
+
+## Reproduction and delivery state
+
+The delivered `reconstruct_inputs.py` was run successfully. It reconstructs only
+the ten manifest paths from the full pin, verifying whole-file byte count,
+SHA-256, Git blob/mode, the exact allowed line/byte ranges, card substrings and
+consumer prefix. Restricted whole-file bytes are handled opaquely, never
+printed or written. Working copies of the named inputs were hashed opaquely
+for identity; substantive reading used only the frozen packet.
+
+`frozen_inputs/EXTRACTION.json` records the reconstructed identities.
+`primary_page_1/` retains the actual full-page image, raw text, PDF metadata and
+clone-relative rendering instructions with tool versions and hashes. The
+source map gives concrete reruns. These checks establish input and reading
+identity; they do not constitute mathematical evidence or a proof check.
+
+The completed report, source map and keepers form the final private delivery.
+Their byte identities are fixed by the accompanying atomic `handoff.ready.json`
+inventory; that marker lists every final path, byte count and SHA-256. The
+report and keeper bytes are made read-only before marker publication. Final
+checks compare actual keeper bytes with the pinned manifest and rendering
+identities, and confirm the exact attribution ranges and report scope.
+
+All owned commands have completed; there is no owned background writer, child,
+or unsettled job. The marker records the remaining own private scratch files
+and continuation path. Those residual files hold only permitted frozen/deployed
+copies, own rendering outputs, mechanical records and continuation; they are
+not additional mathematical evidence or dependencies of the delivered subject.
+No project Git commit or canonical-home edit is part of this delivery. The
+own-node finish request follows readiness publication; no terminal lifecycle
+state is certified by the report at freeze. Root owns faithful retention and
+integration into the canonical verification home.

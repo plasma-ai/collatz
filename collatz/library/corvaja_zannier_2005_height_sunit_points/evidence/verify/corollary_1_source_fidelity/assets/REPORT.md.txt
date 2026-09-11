@@ -1,0 +1,275 @@
+# CZ Corollary 1 source-statement fidelity report
+
+**Scoped decision: INCOMPLETE, with a confirmed exact-domain mismatch.**
+The held source uses \(\Gamma\subset\mathbf G_m^2(\overline{\mathbf Q})\);
+both reviewed texts write `G_m^2(Q)`. The named Corollary's finite-generation,
+independence, fixed-group limit and displayed asymptotic wording were located
+and compared. Explicit definition closure for the lowercase projective height
+in that display was not found within the closed four-page packet. The
+commission requires a limited INCOMPLETE return in that situation.
+
+The exceptional-translated-subtorus parenthesis is **consumer reasoning**, not
+a direct clause of Corollary 1 or an explicit geometric assertion in the
+permitted source commentary. Its mathematical validity was not assessed.
+This is source fidelity only: no mathematical truth, proof correctness,
+independent tier, consumer application, or whole-route acceptance is claimed.
+
+## Subject, reviewer, and exact scope
+
+Reviewer: the isolated CLI Codex context `main.lib_b041_cz_r`, assignment
+`B041_CZ_R`, under commission `collatz-library-readiness-20260909`.
+This context did not author, collaborate on, or previously build on the subject.
+
+Frozen commit: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
+Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
+INPUT_MANIFEST.json SHA-256:
+`019b871d43d12a254efe0b74e61cec14ec92608508e1d6ad71b30ddf2acf2c27`.
+OPERATING_INPUTS.json SHA-256:
+`8c837a5502963fb3c0144a49a47ef32a96626386fb68f86f53dab942c7f562c2`.
+
+The existing card is
+`collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md`.
+Its fidelity statement is exactly bytes [2106,2289), within the status
+paragraph [2074,3036) on line 47. The card was read in full for source identity
+and honest qualification. Other catalog hooks were not mathematical subjects.
+
+The sole consumer is
+`collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
+Only inclusive lines 440–449 were read: whole-file bytes [23206,23915),
+709 bytes, SHA-256
+`b906349e0ff2285b62aa11adb34798f20edb8a7cb0ca44ed8cef770cd0f37cba`.
+Only prefix [23206,23802), 596 bytes, SHA-256
+`f1a303105073f9876632ac2b55351ddba4852739db33e64bc88ae00b21f5abde`,
+is a fidelity subject. The other 113 excerpt bytes are application-boundary
+context; their assertions received no verdict.
+
+The sole primary is
+`collatz/library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf`,
+191501 bytes, SHA-256
+`bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83`.
+Full file pages 1–4 were read from this review's own full-page renders and own
+layout text. No other PDF page was rendered, text-extracted, or read.
+SOURCE_MAP.md records all source, excerpt, operating and rendering identities,
+actual exposure, and reconstructible witnesses.
+
+## Restatement of the assessed attribution
+
+The card attributes to Corollary 1 an asymptotic for multiplicatively
+independent pairs in a single finitely generated subgroup written as
+`G_m^2(Q)`: the scalar height of `(u - 1)/(v - 1)` is asymptotic to
+`h(1 : u : v)` as `max{h(u), h(v)}` tends to infinity.
+The consumer prefix calls that height form valid for all such independent
+pairs and explains its choice with a translated-subtorus parenthesis.
+This review compares that attribution; it does not extract a new result or
+supply the consumer's reachable order-to-infinity argument.
+
+## Primary identity and locations
+
+The title and author names on file page 1 match the card: Pietro Corvaja and
+Umberto Zannier, *A lower bound for the height of a rational function at S-unit
+points*. The visible arXiv margin reads `math/0311030v2`, `[math.NT]`, and
+`22 Apr 2004`. The printed footer labels on file pages 1, 2, 3 and 4 are
+respectively 1, 2, 3 and 4. The held PDF contains 18 file pages by an independent
+metadata check. The 2005 journal citation is card metadata; no journal edition
+was inspected and no journal-to-held-page mapping or offset is inferred.
+
+Source locations below refer to those file/printed pages. Parenthesized
+`p:l` references identify lines of the retained, page-separated own layout
+text; they are navigation aids, not substitutes for the page images. In
+particular, that text conversion drops the overbar on Q. The base-field
+finding rests on the visible source typography.
+
+## Clause comparisons and attempted refutations
+
+| Clause / attack | Source witness | Finding and limit |
+| --- | --- | --- |
+| Lost base-field notation | Page 1, introduction paragraph beginning “More precisely” and Theorem 1 opening; page 2, Corollary 1 opening (1:40, 1:50; 2:14) | **Exact-domain match fails.** The source visibly has Q-bar. Corollary 1 says “Let Γ be as before.” Both subjects have unbarred Q. |
+| Group versus subgroup; finite generation | Page 1, Theorem 1 opening; page 2, Corollary 1 opening | The finitely generated group Γ contained in the stated torus is inherited by Corollary 1. The card and prefix retain the finite-generation and subgroup restrictions. No extra rank, cyclicity, or algebraic-subgroup assertion is attributed to Γ. |
+| Independence restriction or an “all” overstatement | Page 2, Corollary 1 (2:14–17) | The source explicitly restricts to multiplicatively independent pairs `(u,v)` in Γ. The card and prefix retain this restriction. “All” in the prefix is consistent with the family covered by the asymptotic; it supplies neither a pointwise equality nor an exception-free inequality for every height. |
+| Changing Γ during the limit / unsupported uniformity | Corollary 1 opening and its same-Γ pair quantifier; following commentary after (1.3) (2:14–17, 2:27) | The limit is within the Γ fixed at the start. The source commentary's finite set depends on epsilon and Γ. Neither reviewed wording introduces a varying-group limit or a uniform rate over groups. No such stronger statement is warranted here. |
+| Ratio, coordinate order, projective argument, and limit variable | Page 2, Corollary 1 prose and unnumbered display (2:14–17) | The card matches the displayed `h((u-1)/(v-1)) ~ h(1:u:v)` and `max{h(u),h(v)} -> infinity`. It has not replaced the ratio by a gcd, the three projective coordinates by two, the maximum by one coordinate, or an asymptotic by equality. Formula transcription is checked; full height-definition closure is limited below. |
+| Exceptional translated subtori attributed as a source clause | Corollary 1 and commentary around (1.3), with page 1's subgroup/translate wording for context | The geometric parenthesis is not a Corollary clause. The relevant explicit source commentary mentions a finite exceptional set depending on epsilon and Γ. The consumer's explanatory parenthesis is classified as consumer reasoning, without verifying its geometry. |
+| Source claim conflated with reachable order-to-infinity consequence | Exact prefix end [23802) on consumer line 448; remaining excerpt lines 448–449 | The attribution can be separated exactly at the pinned byte boundary. The remainder and the card's reachable-consequence mentions are qualification/context only. No reachable consequence or proof was assessed. |
+
+### Confirmed domain discrepancy
+
+The literal substring `G_m^2(Q)` occurs at card bytes [2158,2166) and
+consumer bytes [23602,23610). Each is within its commissioned fidelity subject.
+The source's Γ domain is instead visibly
+\(\mathbf G_m^2(\overline{\mathbf Q})\), inherited from Theorem 1 by Corollary 1.
+The exact-source description therefore narrows the written domain. This does
+not show that a rational-point specialization is false, and no proof of that
+specialization was undertaken. It does prevent recording unbarred Q as the
+source's exact base field without identifying the change of scope.
+
+The strongest successful fidelity attack was checking the rendered field glyph
+rather than trusting plain text extraction. The own layout text represents the
+barred field as Q; the primary images preserve the bar. No explanation of how
+the card acquired its spelling is inferred.
+
+## Explicit definitions found, and unclosed convention
+
+At page 3, the definitions paragraph after the heading `§2 Proofs`
+(3:25–34) explicitly supplies:
+
+- K as a number field, M_K as its places, M_0 as its finite places, and a finite
+  S containing all archimedean places; O_S denotes the ring of S-integers and
+  O_S^× its unit group, called S-units.
+- Absolute values indexed by places, normalized with respect to K so that the
+  product formula holds and the stated absolute Weil-height formula applies.
+- For a scalar x, the relation
+  \(H(x)=\exp(h(x))=\prod_\mu\max\{1,|x|_\mu\}\).
+- For an affine coordinate tuple, the local maximum norm; for a projective
+  point \(\mathbf x=(x_1:\cdots:x_n)\), the multiplicative height
+  \(H(\mathbf x)=\prod_\mu\max\{|x_1|_\mu,\ldots,|x_n|_\mu\}\).
+
+These are the source's explicit conventions, read where they occur even though
+the section is headed “Proofs.” Their definitions were recorded; their
+well-definedness, normalization consequences and surrounding proofs were not
+verified. No local-degree formula, height/gcd comparison, or coordinate
+invariance proof was added.
+
+The packet does **not explicitly give the general relation between lowercase
+projective h and projective H**, in particular the three-coordinate
+`h(1:u:v)` used by Corollary 1. Page 2's final proof-strategy paragraph
+(2:45–56) explicitly writes a two-coordinate identity
+`h(f(u,v)) = h(p(u,v):q(u,v))` and a following sum of local logarithms.
+Those lines were read as allowed context. They were not verified, nor extended
+to three coordinates by inference. The scalar `H=exp(h)` relation and the
+projective H product are recorded separately; the familiar notational extension
+to a logarithmic projective height is not substituted for an explicit definition
+that the commission demands.
+
+Thus literal asymptotic transcription and the scalar convention are checked,
+but complete identification of the projective lowercase height remains
+**unresolved under the explicit-closure rule**. This is a limitation of the
+commissioned packet-level verdict, not a claim that the paper's height notation
+is mathematically wrong. It is sufficient to require the overall INCOMPLETE
+return even though a source-domain discrepancy has been found.
+
+For group terminology, page 1's introduction (1:43–44) explicitly characterizes
+multiplicative dependence by membership in some proper algebraic subgroup of
+\(\mathbf G_m^2\). Page 4's Lemma 2 statement (4:3) describes `(u,v)` in
+`(K^×)^2` as an algebraic point of that torus. These are explicit permitted
+context locations. No elementary integer-relation definition of multiplicative
+independence or explicit componentwise group-law definition was found in this
+packet. The matching formal predicate and source characterization are recorded;
+no equivalence proof or stronger group-convention closure is claimed. In
+particular, the argument in Lemma 2's proof was not used to fill a definition.
+
+## Attribution of the translated-subtorus parenthesis
+
+Corollary 1 itself gives the independent-pair asymptotic; it has no direct
+clause stating that Theorem 1's exceptional translates do not arise. The
+following source commentary, around display (1.3), describes an essentially
+equivalent inequality with a finite exceptional set depending on epsilon and Γ.
+That finite-set sentence is **source commentary**. Its equivalence claim and
+inequality were not checked or used to derive a new comparison.
+
+The consumer's sentence about the exceptional-translate “worry,” and the card's
+matching parenthesis, are **consumer reasoning about the choice of source
+formulation**. Neither is an explicit geometric nonoccurrence assertion made by
+Corollary 1 or by the selected source commentary. Page 1's introduction mentions
+subgroups “or translates,” while its subsequent dependence characterization
+speaks of proper algebraic subgroups. It supplies no direct license to silently
+identify those wordings. No exceptional-set argument, example, counterexample,
+or application was constructed or evaluated here.
+
+The source wording does support reporting an asymptotic on the stated
+independent-pair family without adding a translated-subtorus exclusion to the
+Corollary's text. Reporting that textual fact must remain distinct from proving
+the geometric parenthesis or accepting the consumer's intended use.
+
+## Independence, operating checks, and actual exposure
+
+No private author/root notes, author worktree contents, prior source version,
+handoff, prior report, sibling verdict, message channel, or external research
+was read. No children, subagents, delegated reviewers or detached workers were
+created. No repository-wide search, broad process listing, synchronization,
+merge or message send was performed. The frozen subject was not edited.
+
+HEAD and tree were verified before operating content was opened. The deployed
+charter, configuration, template record, all three steps and four native skills
+matched the accepted byte counts and hashes before reading, and were rechecked
+at WORK entry. The full rendered pin matches the subject. The accepted
+configuration has blind/sealed/local true, sync/detached/backstop false, zero
+child caps, the specified CLI Codex route, gpt-6-astra and max effort, without a
+step effort override. The configured base branch matches the commission.
+Operator pre-start source-base and credential/trust checks were not independently
+inspected; other worktrees and `.codex/config.toml` stayed excluded.
+
+The own subscription table was observed empty after startup before primary or
+standalone subject reading, again at the preparation boundary, and at WORK
+entry immediately before those reads, and at the pre-delivery boundary. The first observation's watermark was
+`as of 2026-09-11T04:50:37Z (acting as main.lib_b041_cz_r)`.
+Required manifests and operating documents preceded that first query. The input
+manifest was read in full and contains quoted card statement/status and consumer
+prefix bytes; those permitted embedded quotations were therefore exposed before
+the first table observation. They were not compared to a primary source at
+that stage. This timing is disclosed rather than treating the later empty table
+as a retrospective measurement of earlier wiring. No unexpected subscription
+or excluded-content exposure was observed. No inbox, feed or activity listing
+was queried. Eligibility facts concern this context; unseen operator activity
+has not been independently audited.
+
+All substantive inputs were read from the verified frozen extraction. Whole
+consumer/index blobs were handled opaquely for identity/range extraction, with
+only permitted lines written or displayed. The holding-policy read was confined
+to inclusive lines 970–1013. The complete commissioned operating read list and
+its recovered truncated displays are recorded in SOURCE_MAP.md; no general
+reading links were followed. PDF pages 1–4 were each read in full as images and
+text, including all adjacent result and proof text. Context exposure includes
+Theorem 1, Main Theorem, proof-strategy paragraphs, acknowledgements, Subspace
+Theorem, Lemmas 1 and 2, and the Proposition 1 statement and partial proof lying
+within those pages. None receives a truth, proof-correctness or other-result
+verdict. There was no exposure outside the closed source/consumer packet.
+
+STOP was checked with exists-or-symlink semantics at natural boundaries, and
+native remaining time/cost were read. No observed stop condition caused an
+expansion or additional run. Identity, hashing, rendering, text location and
+file reconstruction were the only computations. No mathematical evidence
+program, Lean task, repository gate or station validator was executed.
+
+## Standing, omissions, and scoped decision
+
+The card's author-recorded, fresh-context-owed and proof-unverified
+qualifications remain intact. This focused report does not discharge all
+inherited debt, accept Theorem 1/Main Theorem, assess any other catalog hook, or
+upgrade a result's tier. No dependency ledger was read because no proof audit or
+live dependency-standing channel is commissioned. Adjacent statements and
+contextual source identities were not consumed as independently verified
+mathematical premises.
+
+Completed coverage consists of the exact source-domain comparison, the named
+hypothesis and limit wording, literal formula transcription, explicit scalar
+and multiplicative projective definitions, and the attribution/context boundary.
+The lowercase projective-height definition is unclosed; elementary independence
+and group-law definitions were not independently completed beyond the explicit
+source terminology recorded above. No inference from proof text is supplied
+in their place. Theorem proofs, exceptional-set arguments, consumer non-fit,
+nearest-shape assessment, reachable consequence and order-to-infinity proof
+are excluded and receive no verdict.
+
+**INCOMPLETE** is the overall source-only decision, with a confirmed exact-domain
+mismatch and the checked fragments retained. No mathematical statement is called
+refuted-as-stated, and no proof is called verified or defective. No favorable
+whole-statement or whole-route conclusion follows from the limited checks.
+
+## Reproduction and delivery
+
+SOURCE_MAP.md, the fixed manifests and RECONSTRUCT.py identify how to rebuild
+the exact inputs from an ordinary clone containing the frozen commit. The
+mechanical reconstruction helper was run successfully into a new private
+extraction, checking all ten permitted Git input records and exact ranges.
+It supplies no mathematical warrant. Exact source-card bytes, consumer excerpt,
+held PDF, and the own four-page images/text are preserved under `inputs/` and
+`source_pages/`; their roles and hashes are listed in SOURCE_MAP.md.
+
+This is a limited terminal return because explicit definition closure is not
+available inside the authorized packet. No scope expansion is requested or
+performed. The final report, map and keeper bytes are identified by the
+atomically published handoff.ready.json after freezing; the commission requires
+the own stop lifecycle command for this INCOMPLETE return. No project Git commit, canonical-home edit, push or merge is
+part of delivery. All owned tool jobs complete synchronously; no background
+writer or delegated job remains. Private residual extraction, rendering and
+mechanical-check files remain in this examination's own scratch only.
