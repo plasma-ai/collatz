@@ -2,11 +2,11 @@
 name: research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60
 desc: |
   Door (open): extend the corner-cell exclusion from 2^58 to 2^60.
-  The census is already certified (47,934,314,122 candidates) and
-  the certificate discipline is unchanged; what is missing is the
-  kill scan over one contiguous subrange of about 2^30 integers plus
-  a re-audited whole-slice accounting. Pure compute at roughly 46x
-  the 2^58 workload; no new mathematics.
+  The census is certified (47,934,314,122 candidates), but the
+  reported gap has no retained exact endpoints or checked remainder
+  coverage. Completion needs those records or certificates for the
+  portion beyond L369. The retained bounded scanner covers 2^50 and
+  2^54 only; the whole-rung census ratio is not a measured runtime.
 tags: []
 sources: []
 status: open
@@ -20,21 +20,35 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.**
+**Status: open; exact completion inputs are unavailable.** The retained
+material reports a gap of 1,073,741,855 integers, but gives no exact
+endpoint pair or endpoint inclusion convention, and no complete surviving
+scan/accounting record for the purported scanned remainder. The length
+does not identify a runnable interval or establish the remainder's coverage.
+These inputs must be recovered before a bounded completion can be specified.
 
 **The approach.** Run the identical DIP/BUDGET certificate scan over
 the 2^60 candidate census. The census itself (47,934,314,122
 candidates) is certified from the same edges and keep test as the
-2^58 slice, and the whole-slice accounting identity holds on the
-scanned portion; the only gap is a contiguous subrange of
-1,073,741,855 integers that was never scanned. Completing it is a
-compiled-engine workload — the candidate count is 46x the 2^58
-census, and scan cost scales roughly quadratically in the slice
-height — with no new mathematics: the certificates, the depth cap
-analysis (n <= K - 172), and the constants all transfer verbatim.
+2^58 slice. The source reports whole-slice accounting on a scanned
+remainder and a contiguous gap of 1,073,741,855 integers, but the
+endpoint and remainder records needed to check that report are missing.
+The
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/_index|bounded compiled scanner and separate certificate checker]]
+provide complete 2^50 and 2^54 cases only; they supply no larger-rung
+kill or remainder-coverage result. Completing the 2^60 scan is a
+compiled-engine workload using the same certificates, depth guard
+(n <= K - 172), and constants. The whole-rung census is about 46 times
+the 2^58 census; after reusing L369's exclusion, 46,891,826,020
+additional candidates still need coverage unless checked remainder records
+establish more. A census ratio does not determine certificate depths,
+throughput, or the cost of completing an unidentified gap.
 
 **Why it matters.** Each rung pushes the corner-cell exclusion floor
 by a factor 4 in habitable height. The full habitable window is
-about 2^73.9 above the floor (the closing price of L230), so rungs
-alone do not close the cell — see the sibling full_window door —
-but 2^60 is the next step and its computational cost is known.
+between 2^72 and 2^73 above the floor at L230's specified closing
+ceiling. Reaching that ceiling would close m = 92 under the hypotheses
+of its window reduction; see the
+[[research/g0_cycles/corner_slice_2e58_l369/doors/_index|exact endpoint and
+census calculation]]. The 2^60 rung is a smaller extension whose complete
+certificate workload has not been measured by the retained small cases.

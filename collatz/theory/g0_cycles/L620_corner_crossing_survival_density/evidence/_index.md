@@ -29,6 +29,6 @@ updated: 2026-09-05T00:54:50Z
 
 Both engines run standalone from the repo root on a stock Python 3
 (standard library only) and must exit 0 with their expected terminal
-lines. The two engines share no code; their printed `sigma_1 = p/q` and
-`sigma_2 = p/q` rationals must agree exactly — that agreement is the
+lines. The two engines share no code; their printed `shat_1 = p/q` and
+`shat_2 = p/q` rationals must agree exactly — that agreement is the
 in-tree cross-implementation check.

@@ -152,6 +152,14 @@ mathematically required despite the genre's independent dead status.
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620]] records its
 repaired threshold event and certified probability brackets at tier 0; the
 repaired whole statement has not received an independent audit.
+[[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718 counts
+exact depth-two firing in the r = 20 band]] and leaves 84429716461
+candidates outside that event.
+[[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719
+proves a threshold from bounded positive starts and crossing position]],
+with a uniform depth-85 corollary. These author-recorded partial results
+preserve the finite/Haar distinction; neither clears the band or the
+remaining corner window.
 
 ## G1: no tower-horn divergence
 

@@ -95,17 +95,25 @@ identity at every rung, re-kills the full 2^50 and (with `--full`)
 positive and mutation controls.
 [[theory/g0_cycles/L369_corner_slice_2e58/_proof|_proof]]
 gives the complete soundness chain.
+The retained
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/_index|bounded
+compiled scanner and separately implemented checker]] also provide complete
+witness pairs for the 2^50 and 2^54 slices. Their replay validates every
+candidate certificate and the whole-slice partition; these author checks
+neither replay the 2^58 machine record nor enlarge the claim.
 
 **Standing.** Proved at the stated slice. The kill labels
 (DIP vs BUDGET) are certificates, not canonical: a candidate may
 admit both, and which fires first is engine-order dependent — the
 census totals and the empty survivor set are the invariants. The
 2^60 slice has a certified census (47,934,314,122 candidates) but
-its kill run is incomplete — a contiguous subrange of about 2^30
-integers was never certified — so nothing is asserted there (see the
+its kill run is incomplete. The source reports a contiguous gap of
+1,073,741,855 integers, but the retained material supplies neither its exact
+endpoints and inclusion convention nor checked coverage of the purported
+remainder. Nothing is asserted at 2^60 (see the
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|rung_2e60]]
 door). Clearing the cell's entire habitable window would close
-m = 92 outright (L230 prices the equivalent floor raise); the
+m = 92 under the hypotheses of L230's window reduction; the
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window]]
 door records the scale gap.
 Holding at tier 1: an independent fresh-context refutation campaign --
@@ -129,31 +137,25 @@ window the W92* crown leaves open]].
 
 ## Roadmap
 
-- [x] Bottom 2^58 of the corner cell's habitable window cleared:
-  certified census of 1,042,488,102 candidates, zero survivors,
-  exact whole-slice accounting — unconditional at the cell, m-free,
-  consuming only the cycle equation (L2).
-- [x] Tier 1: an independent fresh-context refutation campaign
-  (constants rebuilt bit-for-bit, census recounted at three rungs,
-  2^50 slice re-killed by an independent engine) failed to refute.
-- [x] Boundary kept honest: the 2^60 analogue is NOT asserted; its
-  census is certified but the kill run has a ~2^30 unscanned gap.
-- [ ] Complete the 2^60 kill run — pure compute, no new mathematics:
-  [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|rung_2e60]].
-- [ ] Clear the cell's entire habitable window and close m = 92
-  outright — a 10^11 scale gap over the completed record:
-  [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window]].
+- [ ] Complete the 2^60 exclusion with exact coverage beyond L369:
+  [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|the rung
+  page records the missing completion inputs]].
+- [ ] Clear the cell through the closing ceiling, retaining the window
+  hypotheses needed for an m = 92 conclusion:
+  [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|the full
+  window page records the finite-count and mechanism obligations]].
 
 **Next:**
 
-1. The 2^60 rung: census already certified, certificates transfer
-   verbatim, only the ~2^30 contiguous subrange and a re-audited
-   accounting are missing — the next fully-priced step at a known
-   cost (~46x the 2^58 workload, compiled engine).
-2. The full window needs a mechanism, not enumeration — and both
-   recorded routes are now priced on the door: route (i)'s exchange
-   rate is measured (L620's survival-density law — depth buys
-   density, never a change of growth exponent), and route (ii)'s
+1. The 2^60 certificates and constants transfer, but finishing only the
+   reported gap requires its exact endpoints and checked remainder records.
+   Without them, complete certificates must cover the 46,891,826,020
+   candidates above the held slice. The roughly 46-fold whole-rung census
+   ratio is not a measured runtime or a price for that unidentified gap.
+2. The full-window door compares finite-cylinder computation with mechanisms
+   using more of the closure equation. L620's provisional Haar alpha-test
+   probabilities do not by themselves give a finite band's firing count;
+   the threshold event and endpoint accounting remain essential. Route (ii)'s
    crossing-language sector is reduced to the moving-conductor decay
    obligation recorded on the corner_window door's
    moving_cofactor_saturation_wall and universal_crossing_collision

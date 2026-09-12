@@ -122,6 +122,16 @@ certification, re-derivation of the unreduced direction (which loosens,
 the correct erratum direction), the converse guard, and the 3n-1 twin —
 failed to refute the claim.
 
+**Partial Lean coverage.** The
+[clause-(i) fragment](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/README.md)
+formalizes the rational product identity for positive-length, nonzero integer
+shortcut traversals. Its product ranges over odd positions, preserving
+multiplicity under repeated traversals; rotations and negative cycles are
+included. It bridges the finite traversal to L2's integer iterates and odd-step
+count. The retained correspondence checks are author checks. Clauses (ii)-(v)
+and an independent whole-statement fidelity audit are outside this fragment,
+so the claim remains at tier 1.
+
 **Literature.** Consistency-only:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds
 the Theorem 27 this page's frontier calibration reads]] -- the

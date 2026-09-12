@@ -124,29 +124,41 @@ fraction `4/7 + 2.18e-6` is `sigma_1`, and the recorded "about 46x per 4x
 height rung" is the exact constant `3^{log_{3/2} 4} = 42.7847…`, of which
 `46` is one ladder step.
 
-**What it prices.** Because the certificate is `alpha_nu > 1` and the phase
-law is `r`-independent, the killed density is a constant in `r`: depth buys
-density, never a change of growth exponent. The exchange rate is explicit —
-a depth-`nu` cut leaves `sigma_nu` of the candidates and must read
-`≈ 4.39 nu` bits of phase, so at any resolving modulus the surviving-class
-count goes as `2^{(4.39 − c) nu}` with the decay rate `c` in `[0.21, 0.47]`
-on every available reading. It grows in all of them. That is the
-quantitative form of the door's route (i) question. At depth 3 the exchange
-is now exact: the filtered growth coefficient is `46·sigma_3 ≤ 3.0462 > 1`
-(with the exact census constant, `42.7847·sigma_3 ≤ 2.8333 > 1`), and the
-depth-3 candidate-reduction cap is `1/sigma_3 ≤ 15.11x` against the door's
-required `~10^11x` — no crossover. The same constants are the calibration
-standard behind the full_window door's fixed-density fence on route (ii):
-an aggregate whose survival factor is a constant in `r` (as every bounded
-depth-`nu` cut is, by part (D)) never changes the census growth exponent
-and is pre-killed as a closer.
+**What it quantifies.** The phase law makes the Haar alpha-test survival
+probability sigma_nu independent of r. Certificate firing also needs H_nu,
+which depends on K-r: its Haar mass is `1-tau_nu`, not `1-sigma_nu`.
+Neither quantity is an exact finite-band proportion without a proved
+cylinder decomposition and endpoint control.
+
+The measured `≈4.39 nu` bits of phase description and the decay readings
+`c` in `[0.21, 0.47]` motivate the full_window door's scale concern. They
+do not give a uniform resolving modulus, a bound on every class-tree
+algorithm, or a finite candidate-reduction cap. The certified sigma_3
+bracket does bound the *Haar alpha-test* reduction by `1/sigma_3 < 15.11`.
+Its product with either 46 or the smooth census-growth constant is greater
+than one; applying either product to a finite residual is an additional
+claim, not part (D). Likewise multiplying a census law by a positive
+constant survival factor preserves its exponent, but part (D) does not
+establish that factor for each finite band.
+
+[[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718 supplies
+one exact finite instance]] at r = 20: all candidate profiles satisfy H_2,
+and `452598119648` of `537027836109` candidates fire. Its nonempty
+complement and its endpoint correction remain explicit.
+[[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719
+supplies a bounded-start position criterion for H_nu]], with a uniform
+depth-85 corollary and a separately conditional full-profile-cylinder
+bound. Both results are author-recorded; neither audits L620's repaired
+whole statement or closes the full window.
 
 **Conventions.** Two floors appear at this cell (the analytic
 `T = 1/(e^Lambda − 1)` and the rational `F = T(1 − (2/3)^K)`); as in L369
 every statement here uses `F`, and the two differ by relative `(2/3)^K`,
-far below every margin in play. `sigma_nu` is a Haar (periodic) density in
-the phase; finite-band counts differ from it by endpoint terms bounded by
-the number of classes counted.
+far below every margin in play. `sigma_nu` is an infinite Haar probability
+in the phase. For a specified finite disjoint family of residue cylinders,
+the exact interval count differs from its periodic-density prediction by
+less than the number of cylinders. An omitted infinite family requires
+its own finite-occupancy bound; small Haar mass alone supplies none.
 
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
@@ -163,12 +175,12 @@ and checks the band population law against L369's certified `r = 20` count
 (agreement `6.4e-13` relative) and the growth constant against L369's
 certified census ladder. Then run `evidence/sigma3_exact.py` (~2 min): an
 independent implementation (no shared code with `main.py`) that recomputes
-`sigma_1`, `sigma_2` by its own accumulation — the printed `sigma_k = p/q`
+`shat_1`, `shat_2` by its own accumulation — the printed `shat_k = p/q`
 rationals must agree between the two engines — and computes the `sigma_3`
 bracket by the direct six-fold sum with exact dyadic accumulators and
-one-sided truncation, validates Lemma E's depth-3 DP lower bound against
-the exact value (deficit `5.141e-6`, the DP's grid loss, positive as it
-must be), prints the depth-3 pricing rows, and carries two planted
+one-sided truncation, checks consistency of Lemma E's depth-3 DP lower
+bound with the computed upper bound (the lower endpoint exceeds the DP
+bound by about `5.141e-6`), prints scoped Haar-law comparisons, and carries two planted
 controls plus a `--mutate` mode (every admissibility shift deepened one
 bit) that must exit 1. Then run `evidence/bracket_check.py` (~30 s):
 the certified-bracket enumeration — `shat_1`/`shat_2` re-derived from
@@ -208,7 +220,8 @@ rigorous depth-3 DP lower bound `0.066215276111` (exact minus DP
 `= 5.141e-6 > 0`). The `sigma_nu` values for `nu >= 4` are not asserted
 exactly: rigorous lower bounds for `nu = 4..20` exist by Lemma E (the
 monotone fixed-point bucketing; `sigma_4 >= 0.033544504`,
-`sigma_20 >= 9.028e-5`) and are what the door's pricing rests on; they are
+`sigma_20 >= 9.028e-5`). These support the door's Haar-law comparisons;
+finite counts still require cylinder and endpoint accounting. They are
 bounds, not values, and the statement above does not assert them.
 
 ## Roadmap
@@ -220,8 +233,8 @@ bounds, not values, and the statement above does not assert them.
   `sigma_4 >= 0.033544504`, `sigma_20 >= 9.028e-5`).
 - [x] `sigma_3` bracketed one-sidedly with exact tail allowance `5/2^51`
   (displayed width `3e-15`) by the direct six-fold sum
-  (`evidence/sigma3_exact.py`), Lemma E's depth-3 bound validated against
-  it, depth-3 pricing rows recorded.
+  (`evidence/sigma3_exact.py`), Lemma E's depth-3 bound cross-checked against
+  it, depth-3 Haar-law comparisons recorded.
 - [x] Non-author audit executed (verify pool 10, lot 4:
   REFUTED-AS-STATED on the three grounds named in Standing; surviving
   fragments by name) and the statement repaired at the owner's pen —
@@ -229,10 +242,14 @@ bounds, not values, and the statement above does not assert them.
   certified brackets with lawful truncated displays, width annotation
   replaced by the exact `5/2^51` allowance; `evidence/bracket_check.py`
   added as the brackets' real-enumeration leg.
-- [ ] A finite-band certified firing mass `1 - tau_nu` at the corner
-  (endpoint-error bookkeeping per the corrected (D)) — named future
-  work; nothing computes `1 - tau_nu` today and no consumer currently
-  needs it.
+- [x] One finite-band certificate count at r = 20 and depth two,
+  with uniform H_2 and exact endpoints, is retained in L718 at tier 0.
+  This is a finite integer count, distinct from the Haar mass `1-tau_2`.
+- [ ] A finite cylinder decomposition and residual treatment for any
+  broader band or depth where a finite exclusion is claimed. L718 leaves
+  `84429716461` candidates outside its depth-two event; it does not clear
+  that band. L719's bounded-start threshold does not provide the missing
+  decomposition or residual exclusion.
 - [ ] `sigma_4` and beyond as certified brackets — the eight-fold sum is
   ~20G iterations at comparable caps; a remainder, not a debt: Lemma E's
   DP bound stands as the depth-4 statement.
@@ -249,7 +266,8 @@ bounds, not values, and the statement above does not assert them.
    variational bound gives `0.2113` bits per crossing (heuristic), Monte
    Carlo `0.3362` (measured), the bucketed DP `0.4724` (rigorous but
    depressed by grid loss). All lie far below the `4.39` bits per crossing
-   description cost, so the door's pricing holds in every reading; a proof
-   would upgrade it from measurement to theorem.
+   measured description cost. Proving a decay rate would settle a Haar-law
+   question; finite cost and coverage would still require a specified
+   construction, uniform bounds, and endpoint control.
 2. `sigma_4` exact by the eight-fold sum, if a consumer ever needs the
    depth-4 constant at more than Lemma E's precision.

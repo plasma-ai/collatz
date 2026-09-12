@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-07T12:59:53Z
+updated: 2026-09-12T00:50:34Z
 ---
 
 # theory/g0_cycles
@@ -497,6 +497,19 @@ Proved; map: shortcut T_d + C bridge.
 uniformly in their length and circuit parameters. The proof combines
 Wronskian transfer, L328 width control, and Hercher's published
 small-minimum exclusion at its recorded source standing.
+
+[[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718_finite_depth_two_corner_band/]]: L718 (finite depth-two corner band, tier 0): exactly
+452,598,119,648 of band 20's 537,027,836,109 first-order
+candidates fire the depth-two L620(B) certificate. An exhaustive
+finite cylinder count and a uniform threshold bound leave
+84,429,716,461 candidates outside this event. Author-recorded;
+L620(B) is consumed provisionally. No whole-band clearance.
+
+[[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719_bounded_start_position_threshold/]]: L719 (bounded-start position threshold, tier 0): the crossing
+guard 6 j_nu + 150 <= K-r implies H_nu for positive first-order
+corner-band integers below 2^75, uniformly through depth 85.
+Full-profile cylinder bounds and a Haar tail estimate are
+conditional on L620(C); exclusion uses L620(B)'s provisional rule.
 
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73_divisor_lattice_structure/]]: L73 (divisor-lattice structure): any prime p dividing any member of
 {2^n - 3^k} is coprime to 6, and the family's divisibility by p is

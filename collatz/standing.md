@@ -494,3 +494,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L715 | [explicit positive density log time](theory/g2_divergence/L715_explicit_positive_density_log_time/_index.md) | g2_divergence | proved | 2 | `Collatz.L715.claim` |
 | L716 | [sw positive density second basin](theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index.md) | g2_divergence | proved | 0 |  |
 | L717 | [one defect uck exclusion](theory/g0_cycles/L717_one_defect_uck_exclusion/_index.md) | g0_cycles | proved | 0 |  |
+| L718 | [finite depth two corner band](theory/g0_cycles/L718_finite_depth_two_corner_band/_index.md) | g0_cycles | proved | 0 |  |
+| L719 | [bounded start position threshold](theory/g0_cycles/L719_bounded_start_position_threshold/_index.md) | g0_cycles | proved | 0 |  |

@@ -1,23 +1,26 @@
 ---
 name: research/g0_cycles/corner_slice_2e58_l369/doors/full_window
 desc: |
-  Door (open): clear the corner cell's entire habitable window and close
-  m = 92 outright. The window top is ~2^74 above the cell floor, census
-  ~5.6 * 10^20 -- beyond rung-by-rung enumeration; needs the class-tree
-  DP at scale or a bottom-slice mechanism killing whole bands. Both
-  routes are quantified: (i)'s exchange rate measured (L620); (ii)'s
-  crossing sector collapsed to one interval-avoidance obligation for
-  the moving-modulus tail target at the corner (mcld_program, open).
+  Open full-window programme: 563389222690813436909 first-order
+  candidates up to the conditional closing endpoint, whose height above
+  the cell floor lies between 2^72 and 2^73. L718 counts exact depth-two
+  certificate firing in one finite band; L719 supplies a bounded-start
+  threshold. Complete coverage, the residual, and a justified cost at
+  full-window scale remain open.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-12T00:50:34Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/_index|..]]
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/_index|leads/]]: Leads of the full_window door: bounded, explicitly finite attacks on
+single corner bands that test the door's band-kill laws against exact
+integer counts rather than Haar densities.
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/two_crossing_band_kill|two_crossing_band_kill]]: Lead (worked instance, tier 0): explicit forty-cylinder family in
 every corner-cell band, excluded whole by one closed-form
@@ -25,20 +28,22 @@ exact-integer certificate consuming the second crossing, zero members
 scanned. Demonstrated at r = 20 (heights inside (2^60, 2^62) above
 the cell floor): forty periodic classes kill
 171,492,287,507 / 537,027,836,109 first-order candidates, periodic
-density 327/1024. Superseded as law by L620; retained as the door's
-calibration: 77.09% of the exact depth-2 kill.
+density 327/1024. L718's complete finite depth-two event shows this
+family is 37.89% of all firing candidates and 77.09% of the additional
+candidates caught beyond depth one.
 
 ***
 
 **Status: open.**
 
-**The prize.** By the m = 92 window theorems, a nontrivial 92-cycle
-must have its minimum inside a single certified window at this cell
-(L229), and raising the verified no-cycle floor to the closing price
-X* (L230) excludes it outright. The slice exclusions of this claim
-attack the same window from below: clearing the whole habitable
-height — about 2^73.9 above the cell floor — would close m = 92
-without any floor raise.
+**The prize.** Under the window and closing hypotheses of
+[[theory/g0_cycles/L230_w92_closing_price/_index|L230]], including its
+C2/C7/C8 and L183 premises, excluding every possible cycle minimum through
+`X* = 17233559145553948757361` would close the remaining m = 92 corner
+window. The height `X* - F` lies strictly between `2^72` and `2^73`.
+The slice exclusions attack that window from below. The
+[[research/g0_cycles/corner_slice_2e58_l369/doors/_index|composition and
+endpoint calculation]] states the closing implications and their scope.
 
 **The scale gap.** The first-order band population is
 N_r = F/(2 * 3^(r+1)) + O(1), since b_r - b_(r+1) = F q^r (1-q) +
@@ -48,10 +53,11 @@ to height H above the floor grows as H^(log_(3/2) 3) = H^2.7095...,
 with exact per-4x-rung constant 3^(log_(3/2) 4) = 4^(log_(3/2) 3)
 = 42.7847... (L620); the certified ladder's own per-4x ratios
 (45.04, 39.82, 45.98, 42.29) oscillate around it, so the "about
-46x" reading is one ladder step rather than the constant. The scan
-cost scales as the census; the census to the window top is of
-order 5.6 * 10^20 candidates, and direct enumeration is out by a
-factor of about 10^11 over the completed 2^58 record.
+46x" reading is one ladder step rather than the constant. The exact
+first-order census through X* is `563389222690813436909`, between
+`5*10^11` and `6*10^11` times L369's `1042488102` candidates. This is
+a population ratio. It does not measure runtime or the cost of a class
+certificate, which depends on the retained construction and checks.
 
 **The flicker structure of the residual.** The first-order
 candidates carry exact structural laws — consequences of the
@@ -84,62 +90,69 @@ sharper forms:
   candidates surviving the first-jump law is 4/7 + 2.18 * 10^-6,
   not 4/7 — the "= 4/7 exactly" reading is refuted at the sixth
   digit.
-- *Depth-nu kill fraction.* The first-jump law's surviving fraction
-  4/7 + 2.18 * 10^-6 is sigma_1 in L620's notation, and the ladder
-  is exact where computed: sigma_2 = 0.157216648326406..., so
-  consuming the second crossing kills 0.842783351673594... of a
-  band's first-order candidates, and sigma_3 is bracketed exactly
-  in [0.066220417180682, 0.066220417180685]. Any hand-built
-  cylinder table at depth 2 is a proper sub-family of this — the
-  40-cylinder 327/1024 family of the recorded worked instance
-  ([[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/two_crossing_band_kill|two_crossing_band_kill]])
-  captures 77.09% of what the second crossing actually kills — so
-  a route (ii) candidate must be checked against 1 - sigma_nu
-  before it counts as anything new. The certificate at
-  bounded depth is exactly alpha_nu > 1: no per-row K - r threshold
-  table is load-bearing (L620 (B)).
-- *Census precision.* The 5.63 * 10^20 first-order census to the
-  window top is meaningful to its leading eight digits only: the
-  window top enters as an eight-digit truncation of the
-  closing-price ratio (the constant X* of L230, re-certified in
-  exact arithmetic where consumed, L374), and longer census prints
-  merely encode that truncation convention.
+- *Haar probabilities and finite firing.* L620 brackets the infinite
+  Haar alpha-test survival probabilities: sigma_1 = 0.571430752324108...
+  and sigma_2 = 0.157216648326405... at the displayed truncated precision,
+  with sigma_3 in [0.066220417180682, 0.066220417180685]. The certificate
+  also needs H_nu; its Haar firing mass is `1 - tau_nu`, bounded above
+  by `1 - sigma_nu`. These probabilities are not finite-band counts.
+  [[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718 counts
+  the exact depth-two event at r = 20]]: `452598119648` of
+  `537027836109` candidates fire, leaving `84429716461` outside that
+  event. It proves H_2 for every integer candidate in that band and
+  retains endpoint counts for a complete finite cylinder decomposition.
+  The forty-cylinder worked family excludes `171492287507`, about
+  37.89% of that full firing count and 77.09% of the additional
+  `222444503947` candidates caught beyond depth one.
+- *Threshold scope.* [[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719
+  proves H_nu from a crossing-position bound]] for positive odd starts
+  below `2^75`: `6 j_nu + 150 <= K - r` suffices. Its depth-85 corollary
+  is uniform over the stated bands. A cylinder fixing the entire
+  crossing profile gives a further conditional position bound. Neither
+  result removes H_nu on unrestricted Haar profiles or proves that a
+  proposed family covers every candidate.
+- *Census precision.* The exact integer endpoint X* gives the full
+  first-order count above; all its digits are meaningful. A count using
+  a truncated closing-price ratio instead certifies only that specified
+  truncated interval. The endpoint convention must accompany a count.
 
-**Escape routes.** Either (i) the class-tree DP — the certificate
-inequalities are monotone over letter cylinders, so whole classes
-can be killed at internal nodes with an exact budget-cut/dip-cut/
-per-integer accounting partition, which shifts cost from candidate
-count toward surviving-class count; its exchange rate is now
-measured, and it does not turn favourable. A depth-nu cylinder cut
-leaves exactly the fraction sigma_nu of a band's first-order
-candidates (L620) and must read about 4.39 nu bits of 2-adic
-phase, while sigma_nu falls only about 2^(-c nu) with c in
-[0.21, 0.47] on every available reading (0.2113 from the
-large-deviation variational bound, 0.3362 from Monte Carlo over
-nu = 17..20, 0.4724 from a rigorous but grid-depressed bucketed
-DP); so at any common resolving modulus the surviving-class count
-goes as 2^((4.39 - c) nu) with exponent in [3.92, 4.18] and grows
-with depth in every reading. Concretely at r = 20 (population
-2^38.97): the DP's node count first matches plain enumeration at
-nu ~ 9.6, where the rigorous bound sigma_10 >= 2.481 * 10^-3 caps
-the candidate-count reduction at 403x against the 10^11 this door
-needs; even at twice that depth the cap is 11,077x, so no
-bounded-depth cut of depth <= 20 comes within 7.0 orders of
-magnitude. Closing the band outright needs
-sigma <= 1.86 * 10^-12, i.e. depth nu >~ 147 at resolving modulus
-~2^644, far past the band width 2^60, where every class holds at
-most one member and the DP is enumeration. Depth buys density,
-never frontier size; and because the killed density is
-r-independent, an r-fixed-density cut never changes the census
-growth exponent — the fixed-density pre-kill any route (ii)
-candidate is checked against first. (Measurement: exact-arithmetic
-Monte Carlo, N = 4 * 10^6, anchored on the exact sigma_1, sigma_2
-of L620; the reduction caps are rigorous lower bounds on sigma_nu
-from the monotone bucketing; the asymptotic rate itself is a
-large-deviation computation, not a theorem.) Or (ii) a genuinely
-new mechanism that excludes entire bands without per-candidate
-scans, consuming the closure congruence x Delta = S(w) beyond its
-first crossing. Route (ii)'s crossing-language sector is now
+**Escape routes.** Route (i) uses a class-tree DP: certificate
+inequalities over letter cylinders can exclude whole classes through
+an exact budget-cut/dip-cut/per-integer accounting partition. This shifts
+work from candidate count toward the size of a checked class construction.
+L718 supplies one finite-band example, not a complete full-window algorithm.
+
+The available measurements motivate a scale concern. Exact-arithmetic
+Monte Carlo with N = 4 * 10^6, anchored on L620's certified low-depth
+brackets, measured about `4.39 nu` bits of phase description. Readings
+of sigma_nu decay gave `0.2113` bits per crossing from a heuristic
+large-deviation calculation, `0.3362` over nu = 17..20 in Monte Carlo,
+and `0.4724` from a grid-depressed monotone-bucketing lower bound.
+Combining those readings with one common resolving modulus suggests
+class counts behaving like `2^((4.39-c) nu)`. This is a model of the
+measured construction, not a uniform modulus bound or a lower bound on
+every possible algorithm.
+
+For r = 20, that model puts an enumeration crossover near nu = 9.6
+and extrapolates depth near 147 and a modulus near `2^644` to reach
+sigma below `1/537027836109`, about `1.86e-12`. L620's lower bounds
+sigma_10 >= 2.481e-3 and sigma_20 >= 9.028e-5 bound the corresponding
+Haar alpha-test reductions by about 403 and 11077; transferring such
+bounds to a finite band requires endpoint and omitted-cylinder control.
+Even a finite expected count below one does not certify an empty residual.
+A class with modulus greater than the interval width may contain one
+integer, and average description length does not bound every class.
+L719 shows that a full-profile cylinder with ell <= 644 at r = 20
+would satisfy the threshold. Constructing a covering family with that
+uniform bound, counting its finite occupants, and treating its residual
+remain separate obligations. Multiplying a smooth census law by an
+assumed positive constant survival fraction preserves its exponent;
+that observation alone does not establish the survival fraction or
+runtime of a finite computation.
+
+Route (ii) seeks a mechanism excluding entire bands without per-candidate
+scans, consuming the closure congruence x Delta = S(w) beyond its first
+crossing. Route (ii)'s crossing-language sector is now
 narrowed by theorem at the corner's own constants (the
 corner_window door's
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]

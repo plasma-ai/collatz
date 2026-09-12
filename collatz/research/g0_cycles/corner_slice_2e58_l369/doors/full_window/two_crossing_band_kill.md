@@ -7,8 +7,9 @@ desc: |
   scanned. Demonstrated at r = 20 (heights inside (2^60, 2^62) above
   the cell floor): forty periodic classes kill
   171,492,287,507 / 537,027,836,109 first-order candidates, periodic
-  density 327/1024. Superseded as law by L620; retained as the door's
-  calibration: 77.09% of the exact depth-2 kill.
+  density 327/1024. L718's complete finite depth-two event shows this
+  family is 37.89% of all firing candidates and 77.09% of the additional
+  candidates caught beyond depth one.
 tags: []
 sources: []
 status: open
@@ -62,24 +63,34 @@ proof or the count.
 
 **Verdict — why this is a lead and not a route (ii) instrument.**
 
-1. *It is a proper sub-family.* The exact depth-2 kill density is
-   `1 - sigma_2 = 0.842783351673594...` (L620); this family, plus the
-   first-jump law it sits inside, totals `0.747905185`. The forty cylinders
-   are **77.09%** of what the second crossing actually kills. The exact law
-   needs no table.
-2. *Its threshold is not load-bearing.* `K - r >= 13` and the four rational
-   margins are the `nu = 2, delta_2 = 1` instance of L620 (B)'s single
-   criterion `alpha_nu > 1`.
+1. *It is a proper sub-family.*
+   [[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718's
+   finite count at r = 20]] gives `C_1 = 230153615701` and
+   `C_2 = 452598119648`. These forty cylinders all survive depth one,
+   so their `171492287507` members are about **77.09%** of
+   `C_2 - C_1 = 222444503947`, and about **37.89%** of C_2 itself.
+   The separate Haar comparison is `(327/1024)/(sigma_1-sigma_2)`.
+   L620's `1-sigma_2` is an infinite Haar alpha-test probability;
+   the finite firing count requires the threshold and interval endpoints.
+2. *Its threshold is explicitly proved.* `K - r >= 13` and the four
+   rational margins certify this family through L620(B)'s displacement
+   identity, using only `delta_2 >= 1`. The margins justify dropping the
+   threshold check on these rows. The condition `alpha_nu > 1` alone
+   does not suffice on arbitrary profiles; L620(B) retains H_nu.
 3. *Its mechanism is in-tree.* L369's BUDGET certificate at the same depth
    `n = s+h` already kills every reachable instance (checked on 14 real
    small-cell instances; BUDGET dominates the certificate on 10 of them and
    is marginally dominated on 4, killing all 14). What the family gains is
    evaluation cost — a class-level closed form with no orbit walk — not
    exclusion power.
-4. *It cannot change the growth exponent.* The killed density is
-   `r`-independent, so the filtered census keeps the exponent
-   `log_{3/2} 3 = 2.7095...`; the filtered growth coefficient is
-   `46 sigma_2 = 7.232 > 1` and there is no crossover to enumeration scale.
+4. *Its periodic density does not settle scale.* The fixed family has
+   r-independent periodic density `327/1024`; its finite count differs
+   from that proportion by endpoint terms. Multiplying the smooth census
+   law by a positive constant leaves its exponent `log_{3/2} 3` unchanged.
+   That comparison explains why this family alone is not a full-window
+   exclusion. It does not price another algorithm, identify sigma_2 with
+   a finite residual, or prove that every possible cylinder construction
+   has the same cost.
 
 **Scope note that must ride with this content.** The *exclusion* holds for
 every `1 <= r <= K-13` unconditionally — it needs only `E(x) <= N q^r` and

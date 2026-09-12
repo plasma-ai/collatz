@@ -11,12 +11,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:04:40Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-12T00:50:34Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence
 
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|..]]
+
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/_index|bounded_scanner/]]: Exact C/GMP DIP/BUDGET scanner and separate Python checker for the complete
+2^50 and 2^54 corner slices. Retained per-candidate witnesses replay forced
+orbits; distinct enumeration geometries check exact coverage and whole-slice
+accounting. No 2^58 or 2^60 kill scan is included.
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/main.py|main.py]]: ...
 

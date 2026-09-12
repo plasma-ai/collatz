@@ -46,8 +46,13 @@ their recorded scopes. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|repaired card]]
 retains the threshold event, certified brackets, and safe width and remains
 proved at tier 0. Its repaired whole statement needs its own independent pass.
-Finite-band firing mass additionally needs finite-cylinder endpoint errors;
-the exponential decay rate remains unproved. Both obligations remain open.
+[[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718 supplies
+an exact finite depth-two count at r = 20]], including H_2 and endpoint
+errors, at tier 0. Its residual is nonempty. Broader finite-band exclusions
+still need their own complete cylinder and residual treatment;
+[[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719's
+bounded-start threshold]] does not supply that coverage. The exponential
+decay rate and repaired whole-statement audit remain open.
 
 **Theta dual expansion.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta page]]

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:33:58Z
+updated: 2026-09-12T00:09:29Z
 ---
 
 # research/g0_cycles
@@ -62,14 +62,11 @@ enumeration over x == 3 (mod 4) prefixes loses no cycle element, not
 only no minimum. Its novelty against the literature is unassessed;
 author-recorded only.
 
-[[research/g0_cycles/corner_slice_2e58_l369/_index|corner_slice_2e58_l369/]]: Pushing L369's exclusion above the certified 2^58 slice. The 2^60 rung
-is compute only: its census of 47,934,314,122 candidates is certified
-and a contiguous ~2^30 subrange is unscanned. Clearing the whole
-habitable window (about 2^74 above the floor, 10^11 times the 2^58
-record) would close m = 92 outright; it needs the class-tree DP at
-scale, whose measured exchange rate stays unfavourable, or a mechanism
-killing whole bands without enumeration, calibrated on one
-forty-cylinder instance.
+[[research/g0_cycles/corner_slice_2e58_l369/_index|corner_slice_2e58_l369/]]: Corner-cell exclusion interfaces: L369's candidate partition and
+certificate coverage, L620's conditional firing rule and finite-band
+counts, and L3's product identity. Records the remaining coverage and
+verification obligations. The bounded-start threshold supplement is
+author-recorded; the repaired L620 phase law remains provisional.
 
 [[research/g0_cycles/cycle_valuation_balance_l77/_index|cycle_valuation_balance_l77/]]: Turning L77's valuation balance into an exclusion. The one door is the
 imbalance input: a true, sign-explicit statement that the odd parts of

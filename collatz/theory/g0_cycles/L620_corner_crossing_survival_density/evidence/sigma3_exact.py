@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """L620 evidence, second engine: sigma_3 by the direct six-fold exact sum
-with one-sided tail brackets, plus the depth-3 pricing rows.
+with one-sided tail brackets, plus scoped Haar-law comparisons.
 
 Independent implementation lineage from main.py (no shared code): main.py
-computes sigma_1/sigma_2 by its own accumulation; this engine recomputes
-both by a different code path and prints them in the same `sigma_k = p/q`
+computes the shat_1/shat_2 partial sums by its own accumulation; this engine
+recomputes both by a different code path in the same `shat_k = p/q`
 format, so an auditor can diff the printed rationals across the two
 engines. sigma_3 is new here: the six-fold sum over
 (g, d, h1, e, h2, f) with exact dyadic accumulators and one-sided
@@ -142,12 +142,12 @@ def main() -> None:
     # ---- depth 1 and 2 at the comparison caps (90, 140) ------------------
     s1 = sigma1_fraction(90)
     check("ANCHOR-sigma1", Fraction(4, 7) < s1 <= Fraction(4, 7) + Fraction(219, 10**8),
-          f"sigma_1 - 4/7 = {float(s1 - Fraction(4, 7)):.6e} (recorded: +2.18e-6)")
+          f"shat_1 - 4/7 = {float(s1 - Fraction(4, 7)):.6e} (recorded: +2.18e-6)")
     s2 = Fraction(sigma2_scaled(90, 140), 1 << SC)
-    print(f"sigma_1 = {s1.numerator}/{s1.denominator}")
-    print(f"sigma_2 = {s2.numerator}/{s2.denominator}")
-    print(f"sigma_1 = {float(s1):.15f}")
-    print(f"sigma_2 = {float(s2):.15f}")
+    print(f"shat_1 = {s1.numerator}/{s1.denominator}")
+    print(f"shat_2 = {s2.numerator}/{s2.denominator}")
+    print(f"shat_1 rounded for display = {float(s1):.15f}")
+    print(f"shat_2 rounded for display = {float(s2):.15f}")
 
     # ---- planted controls -------------------------------------------------
     # survivor plant: (g,d,h1,e,h2,f) = (4,1,1,1,1,1): alpha_3 <= 1 and the
@@ -184,12 +184,13 @@ def main() -> None:
     slack3 = Fraction(1, 2 ** (G3 + 1)) + Fraction(1, 2 ** H1) + Fraction(1, 2 ** H2)
     s3_hi = s3_lo + slack3
     s2_same = Fraction(acc2_same, 1 << SC)
-    print(f"\nsigma_3 in [{float(s3_lo):.15f}, {float(s3_hi):.15f}]  "
-          f"(bracket {float(slack3):.1e})")
+    print(f"\nsigma_3 lower/upper bounds rounded for display: "
+          f"{float(s3_lo):.15f}, {float(s3_hi):.15f}")
+    print(f"exact tail allowance = {slack3}")
     print(f"sigma_3 lower value as exact dyadic rational: {s3_lo}")
     slack2_same = Fraction(1, 2 ** (G3 + 1)) + Fraction(1, 2 ** H1)
     check("CONS-depth2", s2_same <= s2 <= s2_same + slack2_same,
-          f"same-caps sigma_2 brackets the (90,140) value "
+          f"same-caps depth-two sum and its tail bound bracket shat_2 at (90,140) "
           f"(diff {float(s2 - s2_same):.2e} <= slack {float(slack2_same):.2e})")
     check("MONO", s3_hi < s2 < s1, "sigma_3 < sigma_2 < sigma_1 strictly")
     dp3 = Fraction("0.066215276111")
@@ -197,14 +198,17 @@ def main() -> None:
           f"Lemma E DP lower bound 0.066215276111 <= sigma_3 upper "
           f"(exact - DP = {float(s3_lo - dp3):.3e}, expected small positive)")
 
-    # ---- the pricing rows at depth 3 --------------------------------------
-    print("\n=== pricing at depth 3 (exact sigma_3) ===")
-    print(f"depth-3 alpha-test pass mass       >= {float(1 - s3_hi):.15f}")
-    print(f"residual after depth 3            <= {float(s3_hi):.15f}")
-    print(f"filtered growth coefficient 46*sigma_3     <= {float(46 * s3_hi):.6f}  (>1: no crossover)")
-    print(f"with the exact census constant 42.7847*sigma_3 <= {float(Fraction(427847, 10000) * s3_hi):.6f}")
-    print(f"depth-3 candidate-reduction cap 1/sigma_3  <= {float(1 / s3_lo):.4f}x  "
-          f"(the full_window door needs ~1e11x)")
+    # ---- Haar-law comparisons at depth 3 ----------------------------------
+    print("\n=== depth-3 Haar alpha-test bounds (not finite-band counts) ===")
+    print(f"1 - s3_hi lower-bounds the Haar alpha-test pass mass; "
+          f"rounded value {float(1 - s3_hi):.15f}")
+    print(f"s3_hi upper-bounds sigma_3; rounded value {float(s3_hi):.15f}")
+    print(f"46*s3_hi, rounded for comparison = {float(46 * s3_hi):.6f}")
+    print(f"42.7847*s3_hi, rounded for comparison = {float(Fraction(427847, 10000) * s3_hi):.6f}; "
+          "42.7847 is a rounded census-growth constant")
+    print(f"1/s3_lo upper-bounds the Haar alpha-test reduction; "
+          f"rounded value {float(1 / s3_lo):.4f}")
+    print("Finite counts and runtime require a cylinder construction and endpoint accounting.")
     print(f"DP(B=14) had sigma_3 >= 0.066215276111; exact deficit "
           f"{float(s3_lo - dp3):.3e} ({float((s3_lo - dp3) / s3_lo):.2e} relative)")
 

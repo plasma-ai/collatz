@@ -9,7 +9,7 @@ Rebuilds every consumed constant and re-derives every displayed number:
                  threshold, against brute-force cell arithmetic at real cells.
   3. Theorem D -- shat_1/shat_2 partial sums (certified-bracket data for
                  sigma_1/sigma_2, geometric tails 2^-91 / 2^-91 + 2^-140);
-                 sigma_1 must equal the recorded 4/7 + 2.18e-6, and the
+                 shat_1 must match the recorded display near 4/7 + 2.18e-6, and the
                  dmax(g) pattern must first fail at g = 11 with dmax = 7.
   4. Band law  -- N_r = F/(2*3^{r+1}) + O(1), checked against the certified
                  r = 20 count; and the census growth constant 3^{log_(3/2) 4}
@@ -115,7 +115,7 @@ check(ident_ok, f"difference identity exact on {seen} real (cell, band, x) insta
 check(thresh_ok, "depth-bounded threshold implies the kill on every instance where it applies")
 
 # -------------------------------------------------------------- 3. Theorem D
-print("3. Theorem D: sigma_1 and sigma_2 exactly")
+print("3. Theorem D: exact partial sums shat_1 and shat_2")
 
 
 def dmax_first(E: int) -> int:
@@ -127,10 +127,10 @@ dm = {g: dmax_first(1 + g) for g in range(G_CAP + 1)}
 s1 = sum(Fraction(1, 2 ** (g + 1)) * (1 - Fraction(1, 2 ** dm[g]))
          for g in range(G_CAP + 1) if dm[g] >= 1)
 slack = Fraction(1, 2 ** (G_CAP + 1))
-print(f"     sigma_1 = {s1}")
-print(f"     sigma_1 - 4/7 = {float(s1 - Fraction(4,7)):.6e}  (recorded 4/7 + 2.18e-6)")
+print(f"     shat_1 = {s1}")
+print(f"     shat_1 - 4/7 = {float(s1 - Fraction(4,7)):.6e}  (recorded 4/7 + 2.18e-6)")
 check(Fraction(4, 7) < s1 <= Fraction(4, 7) + Fraction(219, 10**8),
-      "sigma_1 lies in (4/7, 4/7 + 2.19e-6] -- matches the recorded constant")
+      "shat_1 lies in (4/7, 4/7 + 2.19e-6] -- finite partial-sum check")
 first_bad = next(g for g in range(G_CAP + 1) if dm[g] != g // 2 + 1)
 check((first_bad, dm[first_bad]) == (11, 7),
       "dmax(g) = floor(g/2)+1 first fails at g = 11 with dmax = 7")
@@ -149,13 +149,13 @@ for g in range(G_CAP + 1):
                 inner += Fraction(1, 2**h) * (1 - Fraction(1, 2**em))
             pow3h *= 3
         s2 += wg * Fraction(1, 2**d) * inner
-print(f"     sigma_2 = {s2}")
-print(f"     depth-2 alpha-test pass mass = {float(1 - s2):.15f}")
+print(f"     shat_2 = {s2}")
+print(f"     1 - shat_2, rounded for display = {float(1 - s2):.15f}")
 check(Fraction(15721, 100000) < s2 < Fraction(15723, 100000),
-      "sigma_2 = 0.15721664832... (depth-2 kill 0.84278335167...)")
+      "shat_2 lies in (0.15721, 0.15723); infinite sigma_2 also needs the tail bounds")
 check(1 - s2 > Fraction(327, 1024) + (1 - s1),
-      "the depth-2 alpha-test pass mass strictly exceeds first-jump-law + 327/1024")
-check(46 * s2 > 1, "filtered growth coefficient 46*sigma_2 > 1: no enumeration crossover")
+      "1 - shat_2 strictly exceeds 1 - shat_1 + 327/1024")
+check(46 * s2 > 1, "arithmetic comparison 46*shat_2 > 1; no finite-runtime conclusion")
 
 # --------------------------------------------------------------- 4. band law
 print("4. band population law and the census growth constant")
