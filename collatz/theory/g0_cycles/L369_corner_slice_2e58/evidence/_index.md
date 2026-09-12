@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:04:40Z
-updated: 2026-09-12T00:50:34Z
+updated: 2026-09-12T04:28:47Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence
@@ -24,6 +24,12 @@ orbits; distinct enumeration geometries check exact coverage and whole-slice
 accounting. No 2^58 or 2^60 kill scan is included.
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/main.py|main.py]]: ...
+
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/_index|symbolic_certificates/]]: Forced-prefix DIP/BUDGET partitions of the complete retained 2^50 and
+2^54 corner slices, with a binary-refinement producer, separate exact
+checker and planted-fault controls. Both residual occupancies are zero;
+161 and 37027 certificate objects represent 332 and 581384 candidates.
+No larger exclusion or tier is asserted.
 
 ***
 

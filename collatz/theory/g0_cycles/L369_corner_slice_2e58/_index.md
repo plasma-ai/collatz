@@ -102,6 +102,19 @@ witness pairs for the 2^50 and 2^54 slices. Their replay validates every
 candidate certificate and the whole-slice partition; these author checks
 neither replay the 2^58 machine record nor enlarge the claim.
 
+
+The retained
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/_index|symbolic finite-prefix producer and separate checker]]
+also partition both complete 2^50 and 2^54 odd slices into exact PINCH
+supports and uniform DIP/BUDGET cylinders. The separate checker returns
+`ACCEPT COMPLETE` with exit 0 and residual occupancy zero for each manifest;
+161 and 37027 certificate objects represent 332 and 581384 retained candidate
+witnesses respectively. This is object compression, not a saving in the
+stored bytes of the delivered formats. These author-recorded products use
+the soundness in proof sections 3--5 and the shared numerical derivation;
+they do not replay the 2^58 kill record, enlarge the exclusion, consume
+conditional ALPHA annotations, or change L369's tier.
+
 **Standing.** Proved at the stated slice. The kill labels
 (DIP vs BUDGET) are certificates, not canonical: a candidate may
 admit both, and which fires first is engine-order dependent — the

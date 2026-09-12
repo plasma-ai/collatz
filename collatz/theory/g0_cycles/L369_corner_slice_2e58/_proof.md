@@ -69,7 +69,7 @@ length: s_1 = v_2(x + 1).
 
 **The pinch.** Keeping only the t = 1 term of the expansion,
 
-(2/3)^{s_1} - (2/3)^K <= eta (1 - (2/3)^K), i.e. (2/3)^{s_1} <=
+(2/3)^{s_1} - (2/3)^K <= eta (1 - (2/3)^K), hence (2/3)^{s_1} <=
 eta + (2/3)^K (1 + eta). (*)
 
 Real closeness to the floor (small eta) therefore forces 2-adic

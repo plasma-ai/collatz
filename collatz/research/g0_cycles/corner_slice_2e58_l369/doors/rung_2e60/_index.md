@@ -11,12 +11,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-12T04:29:52Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/_index|..]]
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/_index|leads/]]: Finite certificate approaches to the unclosed 2^60 corner-slice door.
+The retained symbolic-prefix lead checks two smaller slices, measures
+witness compression and records what a bounded extension must supply.
 
 ***
 
