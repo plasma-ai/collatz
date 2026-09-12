@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-12T03:12:03Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -95,8 +95,9 @@ part (C)'s law by direct enumeration.
 [[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620 — refuted-as-stated on the
 narrow universal bounded-depth survival clause with the stated core
 surviving by name, the owner-executed whole-statement repair at the
-pinned commit, and the repaired statement's independent verification
-gap. No tier is asserted; L620 remains tier 0.
+pinned commit, the repaired statement's independent verification gap,
+and a focused assessment of part (B). No tier is asserted; L620
+remains tier 0.
 
 ***
 

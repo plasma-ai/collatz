@@ -1,0 +1,21 @@
+MUTATION PLANTED: threshold (this run must exit 1)
+1. identity leg (route J jumps, exact Fraction)
+  PASS  displacement identity exact on 882 (cell, band, x, nu) instances, nu in 1..3
+2. level leg (route L bookkeeping and the truncation)
+  PASS  route J P_nu equals route L level sum on 872 proper-prefix instances
+  PASS  P_nu <= S(w_K) - N on the same 872 proper-prefix instances
+  FAIL  H_nu fails on every one of 10 instances with j_nu >= K (not a proper prefix)
+3. threshold leg
+  PASS  3^(K-r) = (2^D-1) 3^E 2^(K-r) never holds (equality case vacuous for K > r)
+  FAIL  H_nu implies E_nu < K - r on every instance where H_nu holds
+  PASS  E(x) = x Delta - N <= N q^r on all 882 band candidates (upper edge used)
+  FAIL  firing implies P_nu > N q^r and P_nu > E(x) on all 634 firing instances
+4. soundness leg (route W word enumeration, route O orbit return)
+  PASS  route W finds the real cycle element x = 1 at every cell (m, 2m), m <= amax/2
+  FAIL  no firing certificate lands on a route-W cycle element (13 firing of 36 small-cell instances)
+  FAIL  no firing candidate returns to itself after K odd steps with A halvings (634 instances, route O)
+5. witness leg: cell (3,6), x = 1, nu = 2
+  PASS  alpha_2 = 14/9 > 1, P_2 = 18 < N q^0 = 19, j_2 = 2 < K = 3, and x = 1 is a cycle minimum
+  FAIL  the certificate does not fire on this real cycle minimum (H_2 fails: 27/8 < 27)
+
+RESULT: FAIL (6 leg(s)): ['H_nu fails on every one of 10 instances with j_nu >= K (not a proper prefix)', 'H_nu implies E_nu < K - r on every instance where H_nu holds', 'firing implies P_nu > N q^r and P_nu > E(x) on all 634 firing instances', 'no firing certificate lands on a route-W cycle element (13 firing of 36 small-cell instances)', 'no firing candidate returns to itself after K odd steps with A halvings (634 instances, route O)', 'the certificate does not fire on this real cycle minimum (H_2 fails: 27/8 < 27)']

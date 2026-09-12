@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T23:24:34Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-12T03:12:03Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/evidence
@@ -24,6 +24,9 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/main.py|main.py]]: ...
 
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/sigma3_exact.py|sigma3_exact.py]]: ...
+
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/_index|verify/]]: Independent assessments and runnable verification legs for L620.
+The focused conditional-certificate assessment carries no tier.
 
 ***
 

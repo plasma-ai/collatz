@@ -27,6 +27,8 @@
   "Collatz.G0Cycles.L375_C1Kernel.Proof",
   "Collatz.G0Cycles.L375_C1Kernel.Statement",
   "Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecks",
+  "Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecksPositive",
+  "Collatz.G0Cycles.L3_CycleProductIdentity.Positive",
   "Collatz.G0Cycles.L3_CycleProductIdentity.Product",
   "Collatz.G0Cycles.L3_CycleProductIdentity.Traversal",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.BudgetIdentity",

@@ -4,8 +4,9 @@ desc: |
   Non-author adversarial disposition for L620 — refuted-as-stated on the
   narrow universal bounded-depth survival clause with the stated core
   surviving by name, the owner-executed whole-statement repair at the
-  pinned commit, and the repaired statement's independent verification
-  gap. No tier is asserted; L620 remains tier 0.
+  pinned commit, the repaired statement's independent verification gap,
+  and a focused assessment of part (B). No tier is asserted; L620
+  remains tier 0.
 tags: []
 sources: []
 created: 2026-08-04T00:00:00Z
@@ -43,3 +44,32 @@ L620 remains tier 0, author-recorded, on the generated ledger. The repaired
 whole statement has not received a non-author audit. The independent verdict
 on the earlier statement establishes the refutation and the named surviving
 fragments; it does not verify the author-executed repair.
+
+## Focused assessment of part (B)
+
+The [focused report](evidence/verify/conditional_certificate/report.md)
+assesses the displacement identity and conditional crossing certificate in
+part (B) at revision `ff6c9f2dc4fef9b086b544c458139bb2a8865095`. Its disposition
+is **refutation-failed for (B) under the stated assumptions**. It assumes L2's
+cycle equation and L369's band and crossing expansion, with their retained
+standing, and does not independently re-verify those premises.
+
+The report re-derives the displacement identity, the integrality gap and the
+proper-prefix truncation. Its
+[independent checker](evidence/verify/conditional_certificate/l620b_independent_check.py)
+compares orbit jumps, crossing levels and admissible words using exact
+arithmetic, with actual cycle-return fixtures and failing mutation controls.
+The report retains a concrete witness showing why the threshold hypothesis
+cannot be dropped, distinguishes the identity from the exclusion conclusion,
+and records the tested cells and untested corner cell. Reproduction commands
+and the exact frozen-subject hashes accompany the checker.
+
+The [editorial note](evidence/verify/conditional_certificate/EDITORIAL_NOTE.md)
+records the filing changes. In particular, the reviewer performed a
+subscription-table check that returned an empty table despite the commission's
+communication prohibition; the operating guide requested that check. This
+departure is disclosed in the report, and the check exposed no message content.
+
+The assessment does not cover parts (A), (C), (D), the Haar law, or downstream
+uses of (B). It awards no tier. The repaired whole-statement verification gap
+remains, and L620 remains tier 0.

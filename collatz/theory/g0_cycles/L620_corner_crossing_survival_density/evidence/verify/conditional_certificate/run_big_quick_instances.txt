@@ -1,0 +1,64 @@
+1. identity leg (route J jumps, exact Fraction)
+  PASS  displacement identity exact on 1068 (cell, band, x, nu) instances, nu in 1..3
+2. level leg (route L bookkeeping and the truncation)
+  PASS  route J P_nu equals route L level sum on 1058 proper-prefix instances
+  PASS  P_nu <= S(w_K) - N on the same 1058 proper-prefix instances
+  PASS  H_nu fails on every one of 10 instances with j_nu >= K (not a proper prefix)
+3. threshold leg
+  PASS  3^(K-r) = (2^D-1) 3^E 2^(K-r) never holds (equality case vacuous for K > r)
+  PASS  H_nu implies E_nu < K - r on every instance where H_nu holds
+  PASS  E(x) = x Delta - N <= N q^r on all 1068 band candidates (upper edge used)
+  PASS  firing implies P_nu > N q^r and P_nu > E(x) on all 755 firing instances
+4. soundness leg (route W word enumeration, route O orbit return)
+  PASS  route W finds the real cycle element x = 1 at every cell (m, 2m), m <= amax/2
+  PASS  no firing certificate lands on a route-W cycle element (2 firing of 36 small-cell instances)
+  PASS  no firing candidate returns to itself after K odd steps with A halvings (755 instances, route O)
+5. witness leg: cell (3,6), x = 1, nu = 2
+  PASS  alpha_2 = 14/9 > 1, P_2 = 18 < N q^0 = 19, j_2 = 2 < K = 3, and x = 1 is a cycle minimum
+  PASS  the certificate does not fire on this real cycle minimum (H_2 fails: 27/8 < 27)
+
+Commissioned instances
+- nu = 1 firing at cell K=15601: 3 shown
+    cell=(15601,24727) r=0 x=91603 nu=1 jumps=[(2, 2)] D=2 E=2 alpha=4/3 beta=3 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91605 nu=1 jumps=[(1, 6)] D=6 E=1 alpha=42 beta=63 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91607 nu=1 jumps=[(3, 3)] D=3 E=3 alpha=56/27 beta=7 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+- nu = 3 firing at cell K=15601: 3 shown
+    cell=(15601,24727) r=0 x=91603 nu=3 jumps=[(2, 2), (5, 1), (6, 1)] D=4 E=6 alpha=1868/729 beta=15 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91605 nu=3 jumps=[(1, 6), (3, 5), (6, 9)] D=20 E=6 alpha=67436954/729 beta=1048575 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91607 nu=3 jumps=[(3, 3), (6, 2), (7, 1)] D=6 E=7 alpha=13240/2187 beta=63 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+- delta_nu >= 2 firing: 3 shown
+    cell=(15601,24727) r=0 x=91603 nu=1 jumps=[(2, 2)] D=2 E=2 alpha=4/3 beta=3 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91605 nu=1 jumps=[(1, 6)] D=6 E=1 alpha=42 beta=63 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91605 nu=2 jumps=[(1, 6), (3, 5)] D=11 E=3 alpha=17006/27 beta=2047 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+- x at the upper band edge b_r, firing: 4 shown
+    cell=(11,18) r=1 x=3 nu=1 jumps=[(2, 3)] D=3 E=1 alpha=14/3 beta=7 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(11,19) r=0 x=1 nu=2 jumps=[(1, 1), (2, 1)] D=2 E=2 alpha=14/9 beta=3 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(41,65) r=0 x=173 nu=1 jumps=[(1, 2)] D=2 E=1 alpha=2 beta=3 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(41,65) r=0 x=173 nu=2 jumps=[(1, 2), (2, 1)] D=3 E=2 alpha=34/9 beta=7 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+- x at the upper band edge b_r, silent: 2 shown
+    cell=(3,5) r=0 x=7 nu=1 jumps=[(3, 1)] D=1 E=3 alpha=8/27 beta=1 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,5) r=0 x=7 nu=2 jumps=[(3, 1), (4, 2)] D=3 E=4 alpha=40/27 beta=7 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+- alpha > 1 but H fails (certificate silent): 4 shown
+    cell=(3,5) r=0 x=7 nu=2 jumps=[(3, 1), (4, 2)] D=3 E=4 alpha=40/27 beta=7 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,5) r=0 x=7 nu=3 jumps=[(3, 1), (4, 2), (5, 3)] D=6 E=5 alpha=2152/243 beta=63 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,6) r=0 x=1 nu=2 jumps=[(1, 1), (2, 1)] D=2 E=2 alpha=14/9 beta=3 proper=True H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,6) r=0 x=1 nu=3 jumps=[(1, 1), (2, 1), (3, 1)] D=3 E=3 alpha=74/27 beta=7 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+- depth-nu prefix not a proper prefix (j_nu >= K): 3 shown
+    cell=(3,5) r=0 x=7 nu=1 jumps=[(3, 1)] D=1 E=3 alpha=8/27 beta=1 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,5) r=0 x=7 nu=2 jumps=[(3, 1), (4, 2)] D=3 E=4 alpha=40/27 beta=7 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,5) r=0 x=7 nu=3 jumps=[(3, 1), (4, 2), (5, 3)] D=6 E=5 alpha=2152/243 beta=63 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+- cell (3,6) x = 1 (a real cycle minimum), nu = 1..3: 3 shown
+    cell=(3,6) r=0 x=1 nu=1 jumps=[(1, 1)] D=1 E=1 alpha=2/3 beta=1 proper=True H=True fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,6) r=0 x=1 nu=2 jumps=[(1, 1), (2, 1)] D=2 E=2 alpha=14/9 beta=3 proper=True H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(3,6) r=0 x=1 nu=3 jumps=[(1, 1), (2, 1), (3, 1)] D=3 E=3 alpha=74/27 beta=7 proper=False H=False fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+- alpha_1 <= 1 (alpha-test survivor): 3 shown
+    cell=(15601,24727) r=0 x=91609 nu=1 jumps=[(1, 1)] D=1 E=1 alpha=2/3 beta=1 proper=True H=True fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91611 nu=1 jumps=[(2, 1)] D=1 E=2 alpha=4/9 beta=1 proper=True H=True fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+    cell=(15601,24727) r=0 x=91615 nu=1 jumps=[(5, 2)] D=2 E=5 alpha=32/81 beta=3 proper=True H=True fires=False sign(P-Nq^r)=- E(x)<=Nq^r=True
+- cell (306,485), r >= 3, firing: 3 shown
+    cell=(306,485) r=3 x=1183 nu=2 jumps=[(5, 1), (9, 3)] D=4 E=6 alpha=1220/729 beta=15 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(306,485) r=3 x=1183 nu=3 jumps=[(5, 1), (9, 3), (10, 2)] D=6 E=7 alpha=3268/729 beta=63 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+    cell=(306,485) r=3 x=1199 nu=2 jumps=[(4, 1), (5, 2)] D=3 E=2 alpha=10/3 beta=7 proper=True H=True fires=True sign(P-Nq^r)=+ E(x)<=Nq^r=True
+
+RESULT: PASS (all legs green)
+exit=0

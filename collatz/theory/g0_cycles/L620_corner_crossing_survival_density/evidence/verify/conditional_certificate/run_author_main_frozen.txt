@@ -1,0 +1,23 @@
+1. Lemma A: beta_nu = 2^{D_nu} - 1
+  PASS  telescoping identity on 19530 crossing profiles (depth <= 6, jumps <= 5)
+2. Lemma B: exact difference identity and the depth-bounded threshold
+  PASS  difference identity exact on 37 real (cell, band, x) instances
+  PASS  depth-bounded threshold implies the kill on every instance where it applies
+3. Theorem D: exact partial sums shat_1 and shat_2
+     shat_1 = 12743331606184609748033514804623616194531923/22300745198530623141535718272648361505980416
+     shat_1 - 4/7 = 2.180896e-06  (recorded 4/7 + 2.18e-6)
+  PASS  shat_1 lies in (4/7, 4/7 + 2.19e-6] -- finite partial-sum check
+  PASS  dmax(g) = floor(g/2)+1 first fails at g = 11 with dmax = 7
+     shat_2 = 23630719572194738435405320846899209571683946844423987695802133904342312851124340856382078074735434643030071637/150306725297525326584926758194517569752043683130132471725266622178061377607334940381676735896625196994043838464
+     1 - shat_2, rounded for display = 0.842783351673594
+  PASS  shat_2 lies in (0.15721, 0.15723); infinite sigma_2 also needs the tail bounds
+  PASS  1 - shat_2 strictly exceeds 1 - shat_1 + 327/1024
+  PASS  arithmetic comparison 46*shat_2 > 1; no finite-runtime conclusion
+4. band population law and the census growth constant
+  PASS  N_20 = F/(2*3^21) agrees with the certified count to 6.36e-13 relative
+  PASS  growth constant 3^(log_(3/2)4) = 42.7847 lies in (42.74, 42.83)
+     certified ladder ratios per 4x height: 45.04, 39.82, 45.98, 42.29
+  PASS  the certified ladder ratios bracket the exact constant (so '46x' is one step)
+
+ALL CHECKS PASSED
+python3   0.73s user 0.01s system 98% cpu 0.751 total
