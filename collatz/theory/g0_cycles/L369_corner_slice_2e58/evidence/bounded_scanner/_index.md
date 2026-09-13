@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T23:36:59Z
-updated: 2026-09-11T23:36:59Z
+updated: 2026-09-13T04:56:25Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner
@@ -18,6 +18,10 @@ updated: 2026-09-11T23:36:59Z
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/contract|contract]]: Computational contract for the bounded corner scanner: exact finite domains,
 certified constants, certificate semantics, complete candidate and interval
 accounting, independent checker implementation, and larger-rung limitations.
+
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/_index|h55_inputs/]]: Complete ordered h55 PINCH-complement inputs with 3,841,302 exact DIP/BUDGET
+witnesses, a separately computed congruence census, rejection controls,
+reproducible construction, and explicit incomplete-input semantics.
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/main.py|main.py]]: ...
 
