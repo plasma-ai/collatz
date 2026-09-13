@@ -122,20 +122,26 @@ certification, re-derivation of the unreduced direction (which loosens,
 the correct erratum direction), the converse guard, and the 3n-1 twin —
 failed to refute the claim.
 
-**Partial Lean coverage.** The
-[clauses-(i)-(ii) fragment](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/README.md)
-formalizes the rational product identity for positive-length, nonzero integer
-shortcut traversals. Its product ranges over odd positions, preserving
+**Lean coverage.** The
+[five-clause construction](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/README.md)
+gives universal kernel proofs of (i)-(v) for positive-length, nonzero integer
+shortcut traversals. The odd-position product and actual odd-step count retain
 multiplicity under repeated traversals; rotations and negative cycles are
-included. It bridges the finite traversal to L2's integer iterates and odd-step
-count. For positive traversals with at least one odd step, it also proves every
-factor exceeds 1, the natural-number power comparison, and all three
-comparisons of the logarithmic bound in (ii). The minimum is attained among
-the displayed traversal values; the odd-step count preserves multiplicity.
-No least-period, distinct-values, or minimum-start assumption is added.
-The retained correspondence checks are author checks. Clauses (iii)-(v) and
-an independent whole-statement fidelity audit are outside this fragment, so
-the claim remains at tier 1.
+included, and the tail after closure is unrestricted. The minimum is attained
+among the displayed values. For positive traversals with at least one odd
+step, the declarations prove the factor and natural-power comparisons, the
+complete logarithmic chain, and its strict real approximation form. The exact
+window `2 k^2 <= 3 x_min log 2` gives literal rational equality of n/k with a
+continued-fraction convergent; reduction may lower its denominator. A kernel
+proof of `3 log 2 > 2` supplies the `k^2 <= x_min` corollary. On negative
+traversals the positive odd count is derived, each factor lies in (0,1), and
+the natural-power comparison reverses. No coprimality, least-period,
+distinct-values, or minimum-start assumption is added. These are plain
+`Collatz` declarations with author correspondence checks; there is no L3
+statement/claim triple or independent whole-statement fidelity audit. The
+Lean README preserves the limitation that the retained examination summary
+does not link its primary historical report or exact subject. The claim
+remains at tier 1.
 
 **Literature.** Consistency-only:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds
