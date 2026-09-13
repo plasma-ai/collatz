@@ -1,8 +1,9 @@
-# L3 clauses (i)–(ii): cycle product and positive bounds
+# L3 clauses (i)–(v): cycle product, approximation, and sign
 
-This fragment proves the rational telescoping product identity and the
-positive-cycle inequalities in
-[L3's clauses (i) and (ii)](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/_proof.md).
+These modules prove the five clauses of
+[L3's argument](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/_proof.md):
+the rational telescoping product, positive-cycle inequalities, approximation
+form, convergent window, and negative-cycle sign flip.
 For a shortcut traversal on nonzero integers,
 `x₀, …, xₙ = x₀`, with n steps and k odd steps, it proves
 
@@ -12,13 +13,24 @@ For a shortcut traversal on nonzero integers,
       \left(1+\frac{1}{3x_j}\right).
 \]
 
-The kernel scope is **clauses (i) and (ii)**. Clause (ii) additionally assumes
-that every displayed value is positive and that k ≥ 1; its full logarithmic
-chain is stated below. L3's approximation form, Legendre convergent window,
-and negative-cycle inequalities in clauses (iii)-(v) are outside this fragment.
-The declarations live in plain `namespace Collatz`; there is no L3 statement/claim triple or
-independent fidelity-audit file. This author-written correspondence account
-and the author checks confer no independent verification tier.
+The universal kernel declarations cover **clauses (i)–(v)** on actual
+positive-length shortcut traversals. Clauses (ii)–(iv) assume positive displayed
+values and k ≥ 1; (iv) adds its stated window. Clause (v) assumes displayed
+values at most -1 and derives its positive odd count. The declarations live in
+plain `namespace Collatz`; there is no L3 statement/claim triple or independent
+fidelity-audit file. This author-written correspondence account and the author
+checks confer no independent verification tier. L3 remains at tier 1, with the
+historical examination limitation disclosed below.
+
+| Source clause | Principal declaration in `Collatz` |
+| --- | --- |
+| Product identity (i) | `shortcut_cycle_product_of_traversal` |
+| Positive factors and powers (ii-a) | `shortcut_positive_cycle_of_traversal` |
+| Positive logarithmic chain (ii-b) | `shortcut_positive_cycle_log_bounds_of_traversal` |
+| Approximation (iii) | `shortcut_positive_cycle_approximation_of_traversal` |
+| Exact convergent window (iv) | `shortcut_positive_cycle_convergent_of_traversal` |
+| Simpler sufficient window (iv) | `shortcut_positive_cycle_convergent_of_square_le_min`, using `two_lt_three_mul_log_two` |
+| Negative factors and powers (v) | `shortcut_negative_cycle_of_traversal` |
 
 The principal displayed-traversal theorem in [Product.lean](Product.lean) is:
 
@@ -138,8 +150,135 @@ These theorems are conditional statements about actual positive shortcut
 traversals. They assert neither the existence of another positive cycle nor
 a transport of the log bounds to a charter-map traversal. The new minimum
 definition also makes sense at n=0, but both principal theorems retain n>0
-through `IsNonzeroTCycleTraversal`. The results remain a fragment of L3:
-clauses (iii)-(v) have no kernel conclusion here.
+through `IsNonzeroTCycleTraversal`. The subsequent modules consume these same
+interfaces to prove clauses (iii)–(v).
+
+## Real approximation: clause (iii)
+
+[Approximation.lean](Approximation.lean) divides the retained logarithmic
+chain by positive `(k : ℝ) * Real.log 2`:
+
+```lean
+theorem shortcut_positive_cycle_approximation_of_traversal (X : ℕ → ℤ) (n k : ℕ)
+    (h : IsNonzeroTCycleTraversal X n)
+    (hk : shortcutTraversalOddCount X n = k)
+    (hkpos : 0 < k) (hpos : ∀ j ≤ n, 0 < X j) :
+    0 < (n : ℝ) / k - Real.logb 2 3 ∧
+      (n : ℝ) / k - Real.logb 2 3 <
+        1 / (3 * (shortcutTraversalMin X n : ℝ) * Real.log 2)
+```
+
+| Prose clause (iii) | Formal correspondence |
+| --- | --- |
+| `log_2 3` | Mathlib's `Real.logb 2 3` is defined as `Real.log 3 / Real.log 2`. |
+| `n/k` and its error | The explicit real cast of n makes this real division; k is the actual natural odd-step count cast to the reals. |
+| Division by `k log 2` | `hkpos` and `Real.log_pos` prove the denominator positive. Field algebra identifies the resulting quotient with the displayed error. |
+| Strict lower and upper bounds | The first strict inequality of (ii) gives the positive quotient. Its middle non-strict comparison followed by its final strict comparison supplies the strict upper bound after division. |
+| Minimum denominator | The retained attained minimum is positive by `shortcutTraversalMin_pos`. The cancelled upper expression is exactly `1 / (3 * x_min * log 2)`. |
+
+Only the positive-cycle log API and real field/order laws are needed here.
+All finite-prefix, rotation, repeated-traversal, and count conventions remain
+those of (i)–(ii).
+
+## Literal convergents: clause (iv)
+
+[Convergents.lean](Convergents.lean) states the precise window as a non-strict
+real inequality and concludes an equality in the rationals:
+
+```lean
+theorem shortcut_positive_cycle_convergent_of_traversal (X : ℕ → ℤ) (n k : ℕ)
+    (h : IsNonzeroTCycleTraversal X n)
+    (hk : shortcutTraversalOddCount X n = k)
+    (hkpos : 0 < k) (hpos : ∀ j ≤ n, 0 < X j)
+    (hwin : 2 * (k : ℝ) ^ 2 ≤
+      3 * (shortcutTraversalMin X n : ℝ) * Real.log 2) :
+    ∃ j : ℕ, (n : ℚ) / k = (Real.logb 2 3).convergent j
+```
+
+The simpler sufficient condition has the same conclusion and preceding
+hypotheses, with the final hypothesis replaced by:
+
+```lean
+(hsq : (k : ℤ) ^ 2 ≤ shortcutTraversalMin X n)
+```
+
+Its declaration is `shortcut_positive_cycle_convergent_of_square_le_min`.
+The integer square is the prose's k²; casting it to the reals preserves its
+value. `two_lt_three_mul_log_two` proves `2 < 3 * Real.log 2` from Mathlib's
+kernel-proved rational bound `Real.log_two_gt_d9`, supplied by
+`Mathlib.Analysis.Complex.ExponentialBounds`. Multiplication by the positive
+minimum proves the exact window from the simpler condition. This is an exact
+proof from a certified enclosure, with no floating-point logarithm evaluation.
+
+| Prose clause (iv) | Formal correspondence |
+| --- | --- |
+| Exact window `2 k² ≤ 3 x_min log 2` | `hwin` uses that comparison verbatim, including its non-strict endpoint. The strict error from (iii) remains strict after the reciprocal comparison. |
+| A possibly unreduced traversal ratio | Set `q = (n : ℚ) / k`. `shortcut_ratio_den_dvd` uses `Rat.den_dvd` and `Rat.divInt_eq_div` to show `q.den ∣ k`; `shortcut_ratio_den_le` derives `q.den ≤ k` from k > 0. |
+| Passing to lowest terms | A rational already has a reduced denominator. `Rat.den_pos` proves it positive, and squaring `q.den ≤ k` gives `1/(2 k²) ≤ 1/(2 q.den²)`. Reduction therefore loosens the threshold. No coprimality or `q.den = k` premise is added. |
+| The Legendre distance | Positivity of the approximation error gives `|log_2 3 - n/k| = n/k - log_2 3`. Real casts commute with the rational quotient. |
+| Literal convergent equality | `shortcut_ratio_eq_convergent_of_abs_lt` invokes `Real.exists_rat_eq_convergent` for the rational q, giving `∃ j, q = (Real.logb 2 3).convergent j` in ℚ. |
+
+The exact pinned Mathlib interfaces are:
+
+```lean
+Real.exists_rat_eq_convergent :
+  ∀ {ξ : ℝ} {q : ℚ}, |ξ - (q : ℝ)| < 1 / (2 * (q.den : ℝ) ^ 2) →
+    ∃ j, q = ξ.convergent j
+
+Real.exists_convs_eq_rat :
+  ∀ {ξ : ℝ} {q : ℚ}, |ξ - (q : ℝ)| < 1 / (2 * (q.den : ℝ) ^ 2) →
+    ∃ j, (GenContFract.of ξ).convs j = (q : ℝ)
+```
+
+The first is the interface consumed by the proof. `Real.convergent` has type
+`ℝ → ℕ → ℚ`; Mathlib's `Real.convs_eq_convergent` proves that its real cast
+equals `(GenContFract.of ξ).convs j`. The author checks exercise that bridge.
+Neither Legendre interface requires an irrationality or coprimality assumption
+on its inputs. The dependency is fixed by the project's
+[Mathlib lock](../../../lake-manifest.json).
+
+The source proof cites Khinchin's Theorem 19 for the same implication direction.
+Its [source card](../../../../collatz/library/khinchin_continued_fractions/theorem_19.md)
+records that the statement was checked and the proof was not read. The Lean
+construction uses Mathlib's kernel proof of Legendre, not a proof inferred from
+that source card. It asserts neither the converse of Legendre nor equality
+between the reduced denominator and the traversal count.
+
+## Negative cycles: clause (v)
+
+[Negative.lean](Negative.lean) keeps the actual traversal and count equality,
+and adds only the source's negative-prefix hypothesis:
+
+```lean
+theorem shortcut_negative_cycle_of_traversal (X : ℕ → ℤ) (n k : ℕ)
+    (h : IsNonzeroTCycleTraversal X n)
+    (hk : shortcutTraversalOddCount X n = k)
+    (hneg : ∀ j ≤ n, X j ≤ -1) :
+    0 < k ∧
+      (∀ j ∈ shortcutTraversalOddPositions X n,
+        (0 : ℝ) < 1 + 1 / (3 * (X j : ℝ)) ∧
+          1 + 1 / (3 * (X j : ℝ)) < 1) ∧ (2 : ℕ) ^ n < 3 ^ k
+```
+
+| Prose clause (v) | Formal correspondence |
+| --- | --- |
+| All displayed values at most -1 | `hneg` quantifies only over `j ≤ n`. The proved `negative_iff_start` and `negative_iff_before_return` interfaces identify it with a negative start and with negativity before the closing endpoint, respectively. The tail remains free. |
+| A nonempty product | `IsNonzeroTCycleTraversal.oddCount_pos` derives the positive actual odd count from L2's `oddStepsZ_pos_of_periodic`, using the retained return and count bridges. The count equality then gives k > 0. There is no new positive-count or nonempty-product input. |
+| Each factor in (0,1) | `shortcut_negative_factor_bounds` proves the stronger rational bracket `[2/3,1)` for every integer x ≤ -1. The negative denominator is justified before reversing the division comparison. The proof transports positivity and the strict upper bound separately to the reals. |
+| `2^n < 3^k` | The nonempty rational product of positive factors below 1 is below 1. Rewriting by clause (i) and multiplying by positive `3^k` gives the rational power comparison, then a cast gives the displayed ℕ comparison. |
+
+The count derivation consumes L2's actual-traversal consequence (a); its proof
+uses the additive cycle equation to rule out zero odd steps. This dependency
+is additional to the step, count, and sign interfaces consumed by (i)–(ii).
+The negative power comparison itself follows the source's multiplicative
+argument through clause (i), rather than using L2's negative power theorem as
+a replacement for the factor argument.
+
+The source's statement that the positivity consequences do not transfer means
+that the hypotheses for (ii)–(iv) fail and the factor and power signs reverse.
+It does not assert that every negative cycle ratio fails to be a convergent.
+The author checks prove that the negative fixed point's ratio 1 is the zeroth
+convergent of `Real.logb 2 3`, while its power comparison is `2 < 3`.
 
 ## Author checks and verification
 
@@ -152,7 +291,9 @@ independent e² < 8 certification, re-derivation of the unreduced direction,
 the converse guard, and the 3n-1 twin. This citation reports the page's retained
 summary, which does not identify the exact reviewed inputs or link the primary
 assessment. It does not assert an independent audit of the declarations in this
-directory, nor extend their kernel scope to clauses (iii)-(v).
+directory. The five-clause correspondence above is author-recorded; an
+independent whole-statement fidelity audit and any L3 claim-surface adoption
+remain separate from these kernel constructions.
 
 [AuthorChecks.lean](AuthorChecks.lean) contains exact kernel computations on
 the positive cycle, its rotation, the negative cycles through -1, -5, and -17,
@@ -178,11 +319,36 @@ author fixtures, with no independent fidelity warrant. Their inputs are small
 literal traversals; no generator, external certificate, or floating-point
 logarithm computation is used.
 
+[AuthorChecksCompletion.lean](AuthorChecksCompletion.lean) applies the
+approximation theorem to the same base, rotation, and repeated prefixes. It
+applies both convergent-window theorems on actual satisfying inputs, including
+the equality `k² = x_min = 1` for the simpler condition. On the repeated
+positive traversal n=4, k=2, the minimum is still 1: both sufficient windows
+fail, although 4/2 equals the convergent 2 from the base fixture. The checks
+prove both the failed window hypotheses and that rational equality, and
+compute reduced denominators strictly smaller than the displayed counts.
+A separate generic Legendre-interface fixture uses the unreduced ratio 6/4
+and the real number 301/200 with nonzero error; it exercises denominator
+reduction without claiming that this number or ratio describes a T-cycle.
+
+The negative checks apply the theorem to the cycles through -1, -5, and -17,
+the repeated traversal through -5, and the rotation
+`-7 → -10 → -5 → -7` with a zero tail. They check the derived count, factor
+range, reversed natural power comparison, the lower factor endpoint, failed
+positive hypotheses, and incorrect counts. Imported author checks retain
+zero-period, zero-start, and closure rejection probes. A prose-shaped universal
+application explicitly transcribes all five clauses with finite step and
+nonzero hypotheses; positivity and k > 0 are scoped only to (ii)–(iv).
+These checks supplement the universal proofs and do not supply an independent
+fidelity warrant. All fixtures are small literal values or defined iterates;
+there is no generated certificate or external computation to reproduce.
+
 From `lean/`, the focused author checks are:
 
 ```sh
 lake build Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecks
 lake build Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecksPositive
+lake build Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecksCompletion
 ```
 
 The full kernel build and universal axiom audit are:
