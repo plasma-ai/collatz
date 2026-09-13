@@ -9,15 +9,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-12T04:28:47Z
-updated: 2026-09-12T04:28:47Z
+updated: 2026-09-13T04:58:24Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/_index|..]]
 
-[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/_index|checker/]]: Exact independent validation of symbolic finite-prefix partitions of the
-two retained corner slices, with complete self-made manifest controls,
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/_index|checker/]]: Exact validation of symbolic finite-prefix partitions for h50/h54 wire v1
+and h55 wire v2, with self-made controls, complete input-stream checks,
 isolated endpoint and depth controls, and explicit residual accounting.
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/_index|producer/]]: Exact binary-refinement producer for the two retained corner slices:
