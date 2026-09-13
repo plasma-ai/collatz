@@ -1,4 +1,11 @@
-"""Bound one subprocess at a time and retain its identity and actual return."""
+"""Bound one subprocess group and retain its identity and actual disposition.
+
+Every post-spawn operation is inside the cleanup boundary. ``closed`` means
+the direct child was reaped and its dedicated process group was observed
+absent. Failed creation/custody or unobserved group closure stays unknown.
+Cleanup allows two seconds for TERM and two more for KILL, beyond the job
+deadline. A failed receipt write cannot bypass cleanup or certify closure.
+"""
 
 import json
 import os
@@ -37,6 +44,32 @@ class Execution:
             'elapsed_seconds': time.monotonic() - self.started, 'events': self.events,
         }, indent=2) + '\n')
 
+    @staticmethod
+    def group_exists(process_group):
+        try:
+            os.killpg(process_group, 0)
+        except ProcessLookupError:
+            return False
+        return True
+
+    @classmethod
+    def close_group(cls, process):
+        # A leader that already exited may have left live group members.
+        for signum in (signal.SIGTERM, signal.SIGKILL):
+            try:
+                os.killpg(process.pid, signum)
+            except ProcessLookupError:
+                pass
+            deadline = time.monotonic() + 2
+            while True:
+                reaped = process.poll() is not None
+                if reaped and not cls.group_exists(process.pid):
+                    return
+                if time.monotonic() >= deadline:
+                    break
+                time.sleep(0.01)
+        raise TimeoutError('child/process-group closure unobserved after TERM/KILL')
+
     def run(self, name, command, allowed=(0,), ceiling=3600):
         seconds = min(self.remaining(), ceiling)
         command = ['nice', '-n', '10', *map(str, command)]
@@ -44,31 +77,49 @@ class Execution:
         stderr_path = self.directory / f'{name}.stderr.txt'
         started = time.monotonic()
         with stdout_path.open('w') as stdout, stderr_path.open('w') as stderr:
-            process = subprocess.Popen(command, stdout=stdout, stderr=stderr,
-                                       env=self.environment, start_new_session=True)
-            event = {'name': name, 'pid': process.pid, 'process_group': process.pid,
+            event = {'name': name, 'pid': None, 'process_group': None,
                      'launched_unix_seconds': time.time(), 'timeout_seconds': seconds,
-                     'command': command, 'returncode': None, 'closed': False}
+                     'command': command, 'returncode': None, 'closed': False,
+                     'custody': 'unknown'}
             self.events.append(event)
+            # Persist an honest unknown before attempting creation. If Popen
+            # raises without returning a handle, custody cannot be established.
             self.save()
-            print(f'{name}: PID {process.pid}, timeout {seconds}s', flush=True)
+            process = None
             try:
-                code = process.wait(timeout=seconds)
-            finally:
-                if process.poll() is None:
-                    try:
-                        os.killpg(process.pid, signal.SIGTERM)
-                    except ProcessLookupError:
-                        pass
-                    try:
-                        process.wait(timeout=2)
-                    except subprocess.TimeoutExpired:
-                        os.killpg(process.pid, signal.SIGKILL)
-                        process.wait()
-                event.update({'returncode': process.returncode,
-                              'elapsed_seconds': time.monotonic() - started,
-                              'closed': process.poll() is not None})
+                process = subprocess.Popen(command, stdout=stdout, stderr=stderr,
+                                           env=self.environment, start_new_session=True)
+                event.update(pid=process.pid, process_group=process.pid)
                 self.save()
+                print(f'{name}: PID {process.pid}, timeout {seconds}s', flush=True)
+                code = process.wait(timeout=seconds)
+            except BaseException as error:
+                event['error'] = f'{type(error).__name__}: {error}'
+                raise
+            finally:
+                # Delay installed TERM/INT/ALRM exceptions until bounded
+                # cleanup and the final receipt attempt have completed.
+                previous_mask = None
+                try:
+                    previous_mask = signal.pthread_sigmask(
+                        signal.SIG_BLOCK, {signal.SIGTERM, signal.SIGINT, signal.SIGALRM})
+                finally:
+                    try:
+                        try:
+                            if process is not None:
+                                self.close_group(process)
+                                event.update(pid=process.pid, process_group=process.pid,
+                                             returncode=process.returncode, closed=True,
+                                             custody='closed')
+                        except BaseException as error:
+                            event['cleanup_error'] = f'{type(error).__name__}: {error}'
+                            raise
+                        finally:
+                            event['elapsed_seconds'] = time.monotonic() - started
+                            self.save()
+                    finally:
+                        if previous_mask is not None:
+                            signal.pthread_sigmask(signal.SIG_SETMASK, previous_mask)
         if code not in allowed:
             raise ValueError(f'{name} exited {code}: {stderr_path.read_text()[-2000:]}')
         print(f'{name}: exit {code}, {event["elapsed_seconds"]:.3f}s', flush=True)

@@ -72,9 +72,23 @@ def load_manifest(path):
 
 
 def schema(manifest):
+    check(type(manifest) is dict, 1, 'manifest', 'expected a JSON object')
+    version2 = manifest.get('format') == 'symbolic_prefix_certificates/2'
     keys(manifest, {'format', 'slice', 'constants', 'dip', 'budget', 'pinch',
-                    'residual', 'totals', 'conclusion'}, 'manifest')
-    check(manifest['format'] == 'symbolic_prefix_certificates/1', 1, 'format', 'wrong format')
+                    'residual', 'totals', 'conclusion'}
+         | ({'input_binding'} if version2 else set()), 'manifest')
+    check(manifest['format'] in ('symbolic_prefix_certificates/1', 'symbolic_prefix_certificates/2'),
+          1, 'format', 'wrong format')
+    if version2:
+        binding = manifest['input_binding']
+        keys(binding, {'metadata_sha256', 'witnesses_sha256', 'metadata_bytes',
+                       'witnesses_bytes', 'records'}, 'input_binding')
+        for key in ('metadata_sha256', 'witnesses_sha256'):
+            check(type(binding[key]) is str and re.fullmatch(r'[0-9a-f]{64}', binding[key]) is not None,
+                  1, 'input_binding.' + key, 'expected lowercase SHA-256')
+        for key in ('metadata_bytes', 'witnesses_bytes'):
+            count(binding[key], 'input_binding.' + key)
+        decimal(binding['records'], 'input_binding.records')
     cell = manifest['slice']
     keys(cell, {'h', 'lower_exclusive', 'upper_inclusive', 'odd_integers'}, 'slice')
     count(cell['h'], 'slice.h')
@@ -137,6 +151,10 @@ def schema(manifest):
     decimal(manifest['conclusion']['residual_occupancy'], 'conclusion.residual_occupancy')
     check(type(manifest['conclusion']['unconditional_exclusion']) is bool,
           1, 'conclusion.unconditional_exclusion', 'expected a JSON boolean')
+    if version2:
+        from .h55_input import OBJECT_LIMIT
+        check(sum(len(manifest[kind]) for kind in KINDS) <= OBJECT_LIMIT,
+              1, 'manifest', 'h55 orbit object limit exceeded')
 
 
 @dataclass(frozen=True, slots=True)
@@ -296,14 +314,51 @@ def retained_membership(manifest, context, orbit_rows, h):
     return matrix
 
 
-def validate(manifest, context=None):
+def retained_membership_v2(manifest, context, orbit_rows, input_meta, input_witnesses):
+    """Validate the actual h55 pair and consume its complete support membership."""
+    from .h55_input import exact_equal, preflight, verify_stream
+
+    check(input_meta is not None and input_witnesses is not None, 9, 'input_binding',
+          'v2 requires caller-supplied metadata and witness paths')
+    try:
+        case = preflight(input_meta, input_witnesses, context)
+        check(exact_equal(manifest['input_binding'], case.binding), 9, 'input_binding',
+              'actual metadata/witness bytes or complete record count differ')
+        expected = case.domain.candidates
+        check(sum(support.occupancy() for _, _, support, _ in orbit_rows) == expected,
+              9, 'retained', 'orbit occupancy differs from complete h55 candidate count')
+        check(int(manifest['totals']['pinch']) == case.domain.pinched, 9, 'pinch',
+              'PINCH occupancy differs from exact h55 complement')
+        members = {}
+        for kind, _, support, _ in orbit_rows:
+            for x in range(support.first(), support.upper + 1, 1 << support.m):
+                check(x not in members, 9, support.label, 'candidate has multiple orbit supports')
+                members[x] = kind
+        check(len(members) == expected, 9, 'retained', 'wrong unique h55 orbit population')
+        report = verify_stream(case, context, members)
+        return report
+    except (OSError, UnicodeError, ValueError) as error:
+        if isinstance(error, ValidationFailure):
+            raise
+        raise ValidationFailure(9, 'retained', str(error)) from error
+
+
+def validate(manifest, context=None, *, input_meta=None, input_witnesses=None):
     """Run all nine stages in order. This author check confers no independent standing."""
     schema(manifest)  # 1
     if context is None:
-        context = load_context()
+        try:
+            context = load_context()
+        except (OSError, UnicodeError, ValueError) as error:
+            raise ValidationFailure(2, 'constants', str(error)) from error
     h = manifest['slice']['h']
-    check(h in EXPECTED, 2, 'slice', 'only h = 50 and h = 54 are supported')
-    upper = context.upper(h)
+    version2 = manifest['format'] == 'symbolic_prefix_certificates/2'
+    if version2:
+        check(h == 55, 2, 'slice', 'v2 requires exactly h = 55')
+        upper = context.F + (1 << 55)
+    else:
+        check(h in EXPECTED, 2, 'slice', 'only h = 50 and h = 54 are supported')
+        upper = context.upper(h)
     check(manifest['constants'] == context.wire(), 2, 'constants', 'fresh derivation differs')
     check(manifest['slice'] == {'h': h, 'lower_exclusive': str(context.F),
                                 'upper_inclusive': str(upper), 'odd_integers': str(1 << (h - 1))},
@@ -321,7 +376,10 @@ def validate(manifest, context=None):
         validate_depth(kind, depth, context.K, support.label)
         check(support.occupancy() > 0, 4, support.label, 'empty orbit support')
         if kind == 'residual':
-            validate_alpha(obj, support, data, context)
+            if version2:
+                check(obj['alpha'] is None, 4, support.label, 'h55 forbids nonnull ALPHA annotations')
+            else:
+                validate_alpha(obj, support, data, context)
             continue
         endpoint = support.first() if kind == 'dip' else support.last()
         endpoint_data = recompute(endpoint, depth)
@@ -365,7 +423,15 @@ def validate(manifest, context=None):
             if context.F < previous <= upper:
                 check(not context.keep(z, previous), 8, support.label,
                       'preceding in-slice member also passes keep inequality')
-    retained = retained_membership(manifest, context, orbit_rows, h)  # 9
+    if version2:
+        input_report = retained_membership_v2(manifest, context, orbit_rows,
+                                               input_meta, input_witnesses)  # 9
+        retained = input_report['membership']
+    else:
+        retained = retained_membership(manifest, context, orbit_rows, h)  # 9
     residual = int(totals['residual'])
-    return {'accept': 'ACCEPT COMPLETE' if residual == 0 else f'ACCEPT PARTIAL residual={residual}',
-            'retained': retained}
+    result = {'accept': 'ACCEPT COMPLETE' if residual == 0 else f'ACCEPT PARTIAL residual={residual}',
+              'retained': retained}
+    if version2:
+        result['input_replay'] = input_report
+    return result

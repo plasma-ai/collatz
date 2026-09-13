@@ -6,7 +6,7 @@ desc: |
   witnesses, a separately computed congruence census, rejection controls,
   reproducible construction, and explicit incomplete-input semantics.
 created: 2026-09-13T04:56:25Z
-updated: 2026-09-13T04:56:25Z
+updated: 2026-09-13T07:39:59Z
 ---
 
 # Exact h55 numerical inputs
@@ -18,6 +18,8 @@ enumeration, DIP/BUDGET/S wire semantics, checker acceptance, bounded
 discovery, incomplete custody, controls, and reproduction commands.
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/main.py|main.py]]: ...
+
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/test_execution.py|test_execution.py]]: ...
 
 ***
 
@@ -70,3 +72,21 @@ replays them in a separate checker process, and publishes the pair together by
 one directory rename. It refuses an existing destination. Construction takes
 about a minute on the measured workstation; allow several minutes elsewhere.
 Intermediate files and incomplete prefixes stay under ignored `output/`.
+
+The [process runner](util/execution.py) protects receipt and diagnostic setup
+after child creation. An execution event is `closed` only after the direct
+child is reaped and its dedicated process group is observed absent, including
+members surviving the leader. Failed creation or unobserved custody retains
+an unknown disposition. Cleanup allows two seconds after TERM and two more
+after KILL beyond the job deadline; interrupted work remains incomplete.
+The [bounded process controls](test_execution.py) exercise injected receipt,
+diagnostic and signal failures, unknown custody, and an exited leader with a
+surviving group member. They perform no numerical census or witness discovery:
+
+```sh
+uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/test_execution.py
+```
+
+The optional `--legacy-source` argument takes a historical runner file for
+the same injected receipt failure; the outer test guard closes that deliberately
+exposed fixture. `--report` retains exact source hashes and process observations.

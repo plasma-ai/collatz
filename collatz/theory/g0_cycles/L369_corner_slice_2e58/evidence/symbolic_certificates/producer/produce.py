@@ -1,7 +1,9 @@
 """Construct one exact finite-prefix partition, then run the producer self-check.
 
-Discovery uses only PINCH classes and binary 2-adic refinement. Retained
-per-integer witnesses are first opened by validation, after construction.
+Discovery uses PINCH classes and binary 2-adic refinement; h55 additionally
+clips supports at exact BUDGET cutoffs and refines known singletons directly.
+H55 binds the supplied input bytes before discovery and replays their records
+only during validation. V1 first opens its fixed inputs during validation.
 All decisions use Python integers. The default limits are 3000 odd blocks
 and 2^22 examined nonempty classes; exhaustion emits forced residual leaves.
 """
@@ -177,15 +179,30 @@ def encoded(manifest):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--h', type=int, choices=(50, 54), required=True)
+    parser.add_argument('--h', type=int, choices=(50, 54, 55), required=True)
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--class-limit', type=int, default=CLASS_LIMIT)
     parser.add_argument('--max-depth', type=int, default=CAP)
     parser.add_argument('--report', type=Path,
                         help='optional diagnostics file, outside the fixed manifest schema')
+    parser.add_argument('--input-meta', type=Path, help='required complete h55 input metadata (v2 only)')
+    parser.add_argument('--input-witnesses', type=Path, help='required complete h55 gzip input (v2 only)')
+    parser.add_argument('--object-limit', type=int, help='h55 retained orbit-object cap, at most 1000000')
+    parser.add_argument('--manifest-byte-limit', type=int, help='h55 exact output cap, at most 134217728')
+    parser.add_argument('--no-budget-clipping', action='store_true', help='h55 binary-only fallback')
     args = parser.parse_args()
+    if args.h == 55:
+        if args.input_meta is None or args.input_witnesses is None:
+            parser.error('--h 55 requires --input-meta and --input-witnesses')
+    elif (args.input_meta is not None or args.input_witnesses is not None
+          or args.object_limit is not None or args.manifest_byte_limit is not None
+          or args.no_budget_clipping):
+        parser.error('input bindings and h55 tuning options require --h 55')
     # A timeout is incomplete execution, never a partial certificate by itself.
     signal.alarm(1100)
+    if args.h == 55:
+        from util.h55_production import run_h55
+        return run_h55(args)
     from util.validate import ValidationFailure, validate
     try:
         context = load_context()
