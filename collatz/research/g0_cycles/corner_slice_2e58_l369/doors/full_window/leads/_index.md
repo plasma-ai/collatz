@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T23:16:00Z
-updated: 2026-09-11T23:41:47Z
+updated: 2026-09-13T04:24:28Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads
@@ -21,6 +21,14 @@ The threshold H_2 holds throughout the band by explicit integer bounds;
 84,429,716,461 candidates remain outside this certificate event.
 The forty-cylinder instance is recovered, while sigma_2, tau_2 and the
 finite firing fraction remain distinct.
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/_index|finite_band_depth3/]]: Lead (tier 0, author-recorded): the depth-three crossing certificate on
+corner band r = 20 counted exactly. Extending L718's depth-two cylinders
+by one run and jump, 137,670 further phase cylinders bring the firing
+count to 501,465,628,781 of 537,027,836,109 candidates, 48,867,509,133 new
+at the third crossing. The threshold H_3 holds throughout the band by
+explicit integer bounds; 35,562,207,328 candidates remain outside this
+certificate event, an exact residual with no omitted tail.
 
 ***
 

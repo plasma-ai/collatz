@@ -496,3 +496,4 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L717 | [one defect uck exclusion](theory/g0_cycles/L717_one_defect_uck_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L718 | [finite depth two corner band](theory/g0_cycles/L718_finite_depth_two_corner_band/_index.md) | g0_cycles | proved | 0 |  |
 | L719 | [bounded start position threshold](theory/g0_cycles/L719_bounded_start_position_threshold/_index.md) | g0_cycles | proved | 0 |  |
+| L720 | [finite depth three corner band](theory/g0_cycles/L720_finite_depth_three_corner_band/_index.md) | g0_cycles | proved | 0 |  |

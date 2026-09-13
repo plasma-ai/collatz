@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-12T00:50:34Z
+updated: 2026-09-13T12:23:03Z
 ---
 
 # theory/g0_cycles
@@ -510,6 +510,9 @@ guard 6 j_nu + 150 <= K-r implies H_nu for positive first-order
 corner-band integers below 2^75, uniformly through depth 85.
 Full-profile cylinder bounds and a Haar tail estimate are
 conditional on L620(C); exclusion uses L620(B)'s provisional rule.
+
+[[theory/g0_cycles/L720_finite_depth_three_corner_band/_index|L720_finite_depth_three_corner_band/]]: L720: exact depth-three firing and nonfiring counts on corner band 20,
+with a uniform threshold and local cycle-equation exclusion; tier 0.
 
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73_divisor_lattice_structure/]]: L73 (divisor-lattice structure): any prime p dividing any member of
 {2^n - 3^k} is coprime to 6, and the family's divisibility by p is
