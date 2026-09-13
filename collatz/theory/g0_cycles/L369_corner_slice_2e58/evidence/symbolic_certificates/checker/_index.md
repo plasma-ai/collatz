@@ -1,13 +1,13 @@
 ---
 name: theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker
 desc: |
-  Exact independent validation of symbolic finite-prefix partitions of the
-  two retained corner slices, with complete self-made manifest controls,
+  Exact validation of symbolic finite-prefix partitions for h50/h54 wire v1
+  and h55 wire v2, with self-made controls, complete input-stream checks,
   isolated endpoint and depth controls, and explicit residual accounting.
 tags: []
 sources: []
 created: 2026-09-12T00:00:00Z
-updated: 2026-09-12T04:28:47Z
+updated: 2026-09-13T04:58:24Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker
@@ -16,26 +16,38 @@ updated: 2026-09-12T04:28:47Z
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/check.py|check.py]]: ...
 
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/h55_contract|h55_contract]]: The h55 wire-v2 consumer: exact input binding, complete candidate-stream and
+witness replay, unconditional partition semantics, self-made controls,
+numerical premises, resource bounds and construction provenance.
+
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/main.py|main.py]]: ...
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/test_controls.py|test_controls.py]]: ...
 
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/test_h55.py|test_h55.py]]: ...
+
 ***
 
 [check.py](check.py) validates one complete UTF-8 JSON manifest of format
-`symbolic_prefix_certificates/1`. Acceptance establishes a disjoint partition
+`symbolic_prefix_certificates/1` for h50/h54 or
+`symbolic_prefix_certificates/2` for h55. Acceptance establishes a disjoint partition
 of the specified odd slice into PINCH, DIP, BUDGET, and residual supports, with
 all certificate and accounting obligations checked. A zero residual certifies
 whole-slice exclusion at the specified cell. A positive residual is a valid
 partial partition and certifies no complete exclusion through that manifest.
 The validity test imposes no target residual size.
 
-The checker is independently implemented from the symbolic certificate
-contract and the public premises below. It imports no producer, bounded-scanner
-enumeration, orbit, or certificate-checking implementation. Its only shared
-mathematical code is the required constant derivation. The retained fixtures
-here are constructed by [build_fixtures.py](util/build_fixtures.py), not obtained
-from a certificate producer. The mathematical meaning of the certificates is
+The v1 baseline was independently implemented from the symbolic certificate
+contract and the public premises below. The executable checker calls no producer,
+bounded-scanner enumeration, orbit, or certificate-checking implementation. Its
+only shared mathematical computation is the required constant derivation.
+The h55 extension has a separate
+[construction-provenance limitation](h55_contract.md): its construction context
+read census and orbit helper bodies in the explicitly shared numerical kernel,
+so it does not claim the commissioned strict implementation isolation.
+The retained fixtures here are constructed by
+[build_fixtures.py](util/build_fixtures.py) for v1 and
+[build_h55_fixtures.py](util/build_h55_fixtures.py) for h55. The mathematical meaning of the certificates is
 supplied by [L369 proof sections 3–5 and 7](../../../_proof.md).
 
 ## Inputs, map, and domain
@@ -55,17 +67,20 @@ production process. It obtains `T220=floor(T'*2^220)`, the lower numerator
 delivered constant and the adapter's actual SHA256 with this fresh result.
 It does not construct the astronomical powers in the definition of T'.
 
-| h | Odd slice | Odd integers | Retained candidates | PINCH complement |
+| h | Odd slice | Odd integers | Retained candidates | PINCH occupancy |
 | --- | --- | --- | --- | --- |
 | 50 | `(11235001691093021257301,11235002816992928099925]` | 562949953421312 | 332 | 562949953420980 |
 | 54 | `(11235001691093021257301,11235019705491530739285]` | 9007199254740992 | 581384 | 9007199254159608 |
+| 55 | `(11235001691093021257301,11235037719890040221269]` | 18014398509481984 | 3841302 | 18014398505640682 |
 
-No other height or conclusion outside these two slices is supported. All
+Wire v1 accepts only h50/h54; wire v2 accepts only h55. No other height is
+supported. The h55 candidate count is recomputed from exact progressions in
+each replay, rather than selected from the v1 count table. All
 mathematical decisions use Python integers; the fixture construction and
 comparison tests also use exact `Fraction` arithmetic. No floating-point
 quantity affects acceptance.
 
-The public retained inputs are
+The v1 public retained inputs are
 [case_2e50.json](../../bounded_scanner/assets/case_2e50.json),
 [case_2e50.tsv.gz](../../bounded_scanner/assets/case_2e50.tsv.gz),
 [case_2e54.json](../../bounded_scanner/assets/case_2e54.json), and
@@ -79,6 +94,13 @@ those records' candidate membership is the public premise. Candidate labels
 describe the retained witnesses and need not match the new manifest's
 certificate choices.
 
+The [h55 input and partition contract](h55_contract.md) specifies the additional
+v2 binding object, caller-supplied input paths, full typed metadata comparison,
+independently enumerated complete candidate membership, and fresh D/B witness
+replay. Every S record has no pointwise exclusion credit. Nonnull ALPHA is
+forbidden in h55. The retained h55 input and manifests are self-made checker
+controls, not another implementation's production result.
+
 ## Wire interface and ordered checks
 
 A decimal string matches `0|[1-9][0-9]*` in ASCII, with no sign or leading
@@ -87,8 +109,9 @@ numbers, nonstandard JSON constants, duplicate keys at any nesting level,
 trailing JSON data, absent keys, and extra keys are rejected. Decimal strings
 have no Python decimal-conversion size limit.
 
-Every key in the following table is required; no unlisted key is allowed.
-Object key order is immaterial.
+Every key in the following v1 table is required; no unlisted key is allowed.
+V2 retains these objects and adds exactly the `input_binding` object specified
+in the h55 contract. Object key order is immaterial.
 
 | Object | Keys |
 | --- | --- |
@@ -190,7 +213,8 @@ checker verifies
 At the preceding member, if in the slice, it verifies failure of that
 inequality. All arithmetic is exact, including ceiling and alignment.
 
-An ALPHA annotation is conditional on L620(B), using the embedded statistic
+The following ALPHA rules apply only to v1; h55 requires `alpha: null` and a
+zero annotated total. An ALPHA annotation is conditional on L620(B), using the embedded statistic
 and guard. It contributes no unconditional exclusion. The band edges are
 `b_r=floor(T'*(1+(2/3)^r))` for r=1..201, with b_200=b_201=F.
 The occupied intersection with band r is
@@ -367,15 +391,15 @@ individual predicates that production bounds can make redundant.
 ## Rerun
 
 Run these commands from the repository root using its prepared local `.venv`.
-The production checker command accepts exactly one manifest path:
+The v1 production command accepts exactly one manifest path:
 
 ```sh
 uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/check.py collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/valid_complete_2e50.json
 ```
 
-The full author-control suite includes both slices' partial fixtures, complete
-and annotated small fixtures, every required fault, isolated controls, and
-fresh fixture-byte regeneration:
+The full author-control suite includes the v1 partial, complete and annotated
+fixtures, the h55 complete and partial fixtures, input-stream faults, isolated
+controls, and byte-exact regeneration of the v1 fixtures:
 
 ```sh
 uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/main.py
@@ -388,14 +412,17 @@ without rewriting them:
 uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/util/build_fixtures.py --check
 ```
 
-The suite takes about a few seconds on a prepared environment. There is no
-quick mode: the full retained candidate stream for each tested slice is
-consumed. `build_fixtures.py` without `--check` regenerates the retained fixture
+The v1-only `test_controls.py` suite takes a few seconds; the aggregate suite
+includes multiple complete h55 replays and takes several minutes. There is no
+quick mode: the full candidate stream for each accepted fixture is consumed.
+`build_fixtures.py` without `--check` regenerates the retained v1 fixture
 files under this checker's `assets/`; it is not the production checker.
 No successful cached transcript is an acceptance input.
 
 For other manifests, work scales with total delivered prefix length, the
-number of related clipped-support pairs, and retained-candidate lookups over
-the present exponent levels. No limit on the number of manifest objects is
-silently imposed. Extremely large malformed inputs may exhaust external
-resources; interruption or resource exhaustion is not an acceptance verdict.
+number of related clipped-support pairs, and candidate lookups over the present
+exponent levels. V1 imposes no silent object-count limit. The h55 limits are
+1000000 orbit objects, a 128 MiB manifest and at most 6000000 input candidates
+before any candidate walk. Extremely large malformed inputs may exhaust
+external resources; interruption or resource exhaustion is not an acceptance
+verdict.
