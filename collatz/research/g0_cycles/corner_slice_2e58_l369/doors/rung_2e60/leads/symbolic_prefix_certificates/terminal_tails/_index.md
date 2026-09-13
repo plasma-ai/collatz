@@ -213,3 +213,9 @@ it is not a large-input implementation. The generator and checker share
 the literal first-threshold helper, while support checks replay the
 unexpanded recurrences and every actual member. Their agreement is an
 author check, not source-separated production review.
+
+
+[[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index|L722 carries this terminal-tail soundness and attainment theorem at author tier 0]],
+including only the retained h50 numerical construction. The
+[combined result](../combined_result.md) compares its 96 objects and 4516
+parameters with the fixed-word minima in their different cost units.

@@ -130,3 +130,9 @@ uv run --no-sync python collatz/research/g0_cycles/corner_slice_2e58_l369/doors/
 The useful finite next step remains a complete congruence construction with
 exact endpoints, proper-prefix bounds, and an explicit residual. The
 conditional Haar decay bound can inform that question; it cannot discharge it.
+
+
+[[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|L723 carries the conditional moment upper bound]],
+while [[theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index|L724 carries the direct rational-phase and threshold obstructions without an L620 premise]].
+Both are author tier 0. The [combined result](combined_result.md) relates
+them to the exact finite products and the remaining coverage obligation.

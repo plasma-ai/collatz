@@ -28,9 +28,10 @@ These are exact optima within the fixed PINCH and uniform DIP/BUDGET language,
 not bounds on every possible Collatz certificate or on a variable-word tail
 construction.
 
-The retained h50 and h54 products below attain both bounds and pass the
-separate consumer. The theorem also applies at h55, but a new h55 product
-must still meet its explicit input-binding and complete-stream contract.
+The retained h50, h54 and h55 products attain both bounds and pass the
+separate consumer. Both complete h55 families share one checked incompatible
+basis and satisfy the exact input-binding and complete-stream contract.
+[[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|L721 carries the fixed-word theorem and its checked finite instances at author tier 0]].
 
 The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/_index|parent lead supplies the support grammar, extremal inequalities, safe PINCH partition, and first-certificate forcing bound]].
 All constants, map conventions, and legal depth restrictions remain those of
@@ -138,7 +139,7 @@ If its word passes DIP anywhere above F, then `B=2^c_n-3^n>0` and
 Here `c_j<=c_n-(n-j)` proves the first bound. Since B is a positive
 integer, `Bx>=x>F>R_n` for every x above F. Thus this word passes DIP
 on its whole in-slice residue class, with either endpoint or any clipping.
-This extends the parent's shallow-word bound by one bit. At h=56 the same
+The parent uses this same bound through h55. At h=56 the same
 coarse estimate would allow `2^20 3^34>F`; it would no longer prove
 uniformity. No extension beyond the admitted heights is asserted.
 
@@ -216,23 +217,39 @@ and soundness argument.
 
 ## Retained products and replay
 
-| h | candidates | minimum objects | minimum letters | constructed singletons | manifest bytes | basis bytes | retained input-pair bytes |
+| h | candidates | minimum objects | minimum letters | constructed singletons | decoded manifest bytes | stored manifest bytes | stored basis bytes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 50 | 332 | 153 | 6953 | 112 | 41547 | 1417 | 26416 |
-| 54 | 581384 | 27960 | 1362548 | 22717 | 6824984 | 220467 | 4803324 |
+| 50 | 332 | 153 | 6953 | 112 | 41547 | 41547 | 1417 |
+| 54 | 581384 | 27960 | 1362548 | 22717 | 6824984 | 6824984 | 220467 |
+| 55 original producer | 3841302 | 122317 | 6045462 | 103896 | 30070513 | 30070513 | 943356 shared |
+| 55 clipped alternative | 3841302 | 122317 | 6045462 | 102337 | 30070791 | 3859223 gzip | same basis |
 
-The exact manifests are [h50](evidence/assets/clipped_2e50.json) and
-[h54](evidence/assets/clipped_2e54.json). Their incompatible bases are
-[h50](evidence/assets/clipped_2e50.basis.json.gz) and
-[h54](evidence/assets/clipped_2e54.basis.json.gz). The basis records only
-canonical offsets; its checker recomputes each first legal depth and bit
-requirement. Different same-size optimal partitions can have different
-singleton and byte counts. No optimum for those two quantities is claimed.
+The exact clipped manifests are [h50](evidence/assets/clipped_2e50.json),
+[h54](evidence/assets/clipped_2e54.json) and the
+[compressed h55 alternative](evidence/assets/clipped_2e55.json.gz).
+The original h55 producer family remains in L369's symbolic-certificate
+assets. The incompatible bases are [h50](evidence/assets/clipped_2e50.basis.json.gz),
+[h54](evidence/assets/clipped_2e54.basis.json.gz) and
+[the one shared h55 basis](evidence/assets/clipped_2e55.basis.json.gz).
+Only canonical offsets are stored; the checker recomputes every first legal
+depth and bit requirement. At h55 it also establishes 86911 isolated vertices
+and the depth 177/exponent 261 witness. These force lower bounds; the constructed
+singleton counts remain upper examples, not singleton optima.
 
-Compared with the parent's retained 161/37027-object construction, these
-families reduce both object and letter counts. Both manifests, even before
-adding their optimum witnesses, remain larger than the stored per-integer
-input pairs. A smaller certificate count has not established a storage win.
+The [h55 binding record](evidence/assets/clipped_2e55.binding.json) makes the
+format/input_binding transformation reversible to the exact frozen unbound
+bytes. All mathematical fields are unchanged. The
+[parent's combined result](../combined_result.md) records the separate input
+pair, storage, first-depth, isolation and mandatory traversal costs. The h50
+and h54 optimum JSON files still exceed their stored input pairs of 26416 and
+4803324 bytes. Compressing one h55 JSON component does not remove its input
+pair or establish an encoded-size optimum.
+
+The [exact capped h55 family](evidence/assets/capped_2e55.json) has 5 DIP,
+37 BUDGET and 22 residual objects. Both actual production consumers retain
+its 2969225 residual occupancy. It is a useful partial partition, outside the
+complete-family minimization problem; pointwise input witnesses add no
+symbolic exclusion credit to its residual.
 
 Run from the repository root:
 
@@ -240,16 +257,19 @@ Run from the repository root:
 uv run --no-sync python collatz/research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/evidence/main.py
 ```
 
-The default entry point checks both complete finite partitions, recomputes
-the incompatible bases with a literal block walk using the normalized-budget
-increment identity, proves equality of both upper and lower costs, and calls
-the separate symbolic consumer on both manifests. That consumer still
-traverses all 332 and 581384 retained records respectively. The `--quick`
-mode uses h50 and retains the structural controls. An exhaustive comparison
-on 4096 small abstract graphs checks the greedy graph rule; faults include
-a duplicated basis point, a compatible pair falsely labelled independent,
-a missing support, and a mismatched slice. These are author checks, not a
-whole-method independent examination.
+The default entry point checks all retained h50/h54/h55 complete packages,
+recomputes each incompatible basis by a literal block walk using the
+normalized-budget increment identity, verifies equality of upper and lower
+costs, checks singleton pressure and the h55 depth witness, and calls the
+separate symbolic consumer. The h55 alternative uses that same basis. Its
+reversible binding and both full production consumers are checked, as are
+both consumers of the exact capped partial family. Each full h55 input pass
+traverses 3841302 records and 134989325 odd blocks. The expected default runtime
+is several minutes; --quick checks h50 and retains structural controls.
+The exhaustive 4096 small-graph comparisons and targeted faults test the
+implemented mechanism; the general optimum follows from the proof above.
+The checker construction did not meet strict construction isolation; these
+remain author/shared-premise checks, not independent whole-method examination.
 
 The [constructor](evidence/construct.py) regenerates a manifest and its
 compressed incompatible basis. For example, from the repository root:
@@ -264,7 +284,7 @@ BUDGET numerator is zero. It then determines the first firing exactly.
 Candidate residues are ordered by reversed low bits, so each congruence
 class occupies one interval in that order. Successor links remove each
 candidate once during the greedy partition. These are descriptions of the
-implemented work, not an empirical complexity extrapolation from the two
+implemented work, not an empirical complexity extrapolation from the three
 retained sizes. The h55 CLI requires both caller-supplied immutable input
 paths; its binding is identity, and consumer acceptance remains a separate
 obligation.

@@ -349,6 +349,59 @@ def check_basis(c, witness):
     return {'object_lower_bound': count, 'letter_lower_bound': weight}
 
 
+
+def check_pressure(c, witness):
+    """Count all isolated vertices once a matched upper proves basis maximality.
+
+    Any isolated vertex belongs to every maximum independent set, since
+    otherwise it could be added. Potential neighbors of a basis point x lie
+    in its full minimal forced class, clipped to the exact PINCH complement.
+    Exhaust that class, or stop at a verified compatible neighbor. Each listed
+    isolate forces one singleton regardless of the maximality argument.
+    """
+    h = witness['h']
+    top = c['F'] + (1 << h)
+    points = [c['F'] + decimal(offset) for offset in witness['offsets']]
+    bounds = {x: first_by_budget_increment(x, c) for x in points}
+    width, geometric, isolated, pairs = 0, 0, 0, 0
+    literal_blocks = sum(n for _, n in bounds.values())
+    maximum_depth = max(n for _, n in bounds.values())
+    maximum_bits = max(b for b, _ in bounds.values())
+    for x in points:
+        b, _ = bounds[x]
+        z = valuation(x + 1)
+        require(b >= z + 1, 'minimal forced class does not fix exact z')
+        lower = max(c['F'], cutoff(c, z) - 1)
+        period, residue = 1 << b, x % (1 << b)
+        first = residue + ((lower - residue) // period + 1) * period
+        count = occupancy(residue, b, lower, top)
+        require(count >= 1, 'basis point missing from minimal forced class')
+        width += b >= h
+        geometric += count == 1
+        neighbor = False
+        for y in range(first, top + 1, period):
+            if y == x:
+                continue
+            pairs += 1
+            require(pairs <= 6_000_000, 'isolation check incomplete at pair cap')
+            if y not in bounds:
+                bounds[y] = first_by_budget_increment(y, c)
+                literal_blocks += bounds[y][1]
+            by, _ = bounds[y]
+            if (x - y) % (1 << max(b, by)) == 0:
+                neighbor = True
+                break
+        isolated += not neighbor
+    return {
+        'isolated_vertices': isolated, 'width_forced_singletons': width,
+        'minimal_class_singletons': geometric,
+        'tested_candidate_pairs': pairs, 'distinct_pointwise_replays': len(bounds),
+        'literal_odd_blocks': literal_blocks,
+        'maximum_first_depth_in_basis': maximum_depth,
+        'maximum_first_bits_in_basis': maximum_bits,
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--h', type=int, choices=(50, 54, 55), required=True)

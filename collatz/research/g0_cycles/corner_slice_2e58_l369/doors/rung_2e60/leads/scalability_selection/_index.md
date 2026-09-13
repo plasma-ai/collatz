@@ -177,3 +177,16 @@ and no tier promotion**. The
 This assessment uses retained baseline sources and the bounded checks
 described here. A separately supplied attainment result must be assessed
 with its own exact inputs, coverage checks and standing.
+
+
+## Realization of the retained h50 tail discriminator
+
+The separate [[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index|L722 h50 product realizes the 96-object terminal-tail lower bound]]
+with a complete 332-member partition and a matching incompatible basis. Its
+4516 valuation parameters include 4420 exact-prefix letters and 96 terminal
+thresholds. This settles the 152-object comparison in that grammar using
+that product's own retained evidence. The public 20-check/341-start assessment
+here remains an assessment of necessary graph bounds and endpoint limitations.
+Only the five-file public assessment and the separately checked retained
+h50 tail family support this comparison. No other construction is used
+or validated by it.

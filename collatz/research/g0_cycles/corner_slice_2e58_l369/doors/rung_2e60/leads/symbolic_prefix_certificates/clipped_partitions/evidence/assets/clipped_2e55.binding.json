@@ -1,0 +1,35 @@
+{
+  "format": "clipped_upper_binding_record/1",
+  "source_unbound": {
+    "sha256": "fb607f1b3fd2f06624511f99a5d4b519b56f130ee36c2f8c70649f39a99517ab",
+    "bytes": 30070534,
+    "format": "clipped_prefix_partition/unbound"
+  },
+  "bound_file": {
+    "path": "clipped_2e55.json.gz",
+    "compressed_sha256": "f965467a0ddc7476acad5c733db0cc082da032ac349667f7b467d93ee235617e",
+    "compressed_bytes": 3859223,
+    "decoded_sha256": "612f8871c2237745044b403cbd0a0812048ef35613dbc98454eeaf7b3681ec24",
+    "decoded_bytes": 30070791
+  },
+  "mathematical_fields_sha256": "3c39e207c377a7f90d671a3aabb980ec1b77a7a3216da524abbf564ee86a3911",
+  "transformation": "Only format and input_binding change; original bytes are recovered by removing input_binding, restoring source format and serializing with original key order, ASCII, compact separators and one final newline.",
+  "input_binding": {
+    "metadata_sha256": "0b3fcb3fcee79680400341f783fbd0612be625c5211290bd490ccafe01673b32",
+    "witnesses_sha256": "959d3a6872bb87f059318a7b60d49393c3a5173af3fef5e43d80c34213d5ac33",
+    "metadata_bytes": 24826,
+    "witnesses_bytes": 30573343,
+    "records": "3841302"
+  },
+  "shared_basis": {
+    "path": "clipped_2e55.basis.json.gz",
+    "sha256": "db5d8bec425a5f2791ccd240bd76e16b4c1d2c8f1cd6c1a5f4af6b6ebc62078b",
+    "compressed_bytes": 943356,
+    "decoded_bytes": 2440078
+  },
+  "capped_family": {
+    "path": "capped_2e55.json",
+    "sha256": "5e2151d305d4da216df8014fcd36ceda0264daa7e0e15024321d6a314c071734",
+    "bytes": 18346
+  }
+}

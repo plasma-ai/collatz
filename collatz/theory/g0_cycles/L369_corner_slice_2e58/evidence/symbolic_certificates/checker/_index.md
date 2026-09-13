@@ -97,9 +97,14 @@ certificate choices.
 The [h55 input and partition contract](h55_contract.md) specifies the additional
 v2 binding object, caller-supplied input paths, full typed metadata comparison,
 independently enumerated complete candidate membership, and fresh D/B witness
-replay. Every S record has no pointwise exclusion credit. Nonnull ALPHA is
-forbidden in h55. The retained h55 input and manifests are self-made checker
-controls, not another implementation's production result.
+replay. Every S record has no pointwise exclusion credit. The metadata maximum
+depth counts D/B records only, and is zero on an all-S stream. Nonnull ALPHA
+is forbidden in h55. Files under this checker's `assets/h55/` are self-made
+controls. The separate producer family and complete input pair have their
+own corpus homes and actual acceptance checks; the
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/combined_result|combined finite result records the two complete families, capped residual and exact input interface]].
+Those shared-premise checks do not repair the strict construction isolation
+limitation or confer an independent tier.
 
 ## Wire interface and ordered checks
 

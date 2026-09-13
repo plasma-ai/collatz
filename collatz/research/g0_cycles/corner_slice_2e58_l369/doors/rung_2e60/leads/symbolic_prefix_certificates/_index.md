@@ -2,16 +2,16 @@
 name: research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates
 title: Symbolic finite-prefix certificates for the retained slices
 desc: |
-  Zero-residual forced-prefix partitions of the retained 2^50 and 2^54
-  corner slices, checked by a separate implementation: 161 and 37027
-  DIP/BUDGET cylinders for 332 and 581384 witnesses. Exact coverage,
-  endpoint soundness, compression limits and a bounded extension proposal.
-  No increased exclusion height or new tier.
+  Complete fixed-word partitions through h55, matching object and letter
+  minima, a separate h50 terminal-tail optimum, and an exact nonzero
+  residual family. Finite crossing exclusions and phase obstructions
+  delimit the remaining coverage gap. Author composition with no increased
+  held exclusion height or new verification tier.
 tags: []
 sources: []
 status: open
 created: 2026-09-12T04:28:47Z
-updated: 2026-09-13T05:22:21Z
+updated: 2026-09-13T13:21:26Z
 ---
 
 # Symbolic finite-prefix certificates for the retained slices
@@ -22,6 +22,10 @@ updated: 2026-09-13T05:22:21Z
 BUDGET persistence, uniform shallow DIP and interval trimming attain the
 bounds for the admitted slices. Exact finite construction
 within the fixed DIP/BUDGET grammar; author-recorded, with no new tier.
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/combined_result|combined_result]]: Fixed-word minima through h55, a separate h50 terminal-tail optimum,
+exact depth-three band exclusions, and the remaining finite-coverage gap.
+Composed author results with explicit input, grammar and standing limits.
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/evidence/_index|evidence/]]: Exact author checks of the phase-scope argument and finite endpoint accounting.
 
@@ -35,22 +39,22 @@ A scoped author argument for changing the finite certificate language.
 
 ***
 
-The retained [producer and separate checker](../../../../../../../theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/_index.md)
-answer the finite question affirmatively on both specified slices. Each
-manifest partitions the whole odd slice into PINCH classes and forced-prefix
-DIP/BUDGET cylinders, with residual occupancy zero. The separate checker
-returns `ACCEPT COMPLETE`, exit 0, on each retained manifest. The 332 and
-581384 per-integer witnesses are represented by 161 and 37027 certificate
-objects respectively; the byte comparison below limits what this object
-compression says about storage.
+The [producer and separate checker](../../../../../../../theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/_index.md)
+retain complete PINCH/DIP/BUDGET partitions at h50, h54 and h55. The
+original h50/h54 products use 161/37027 orbit objects; the clipped fixed-word
+optima use 153/27960, and both retained h55 families attain 122317 objects
+and 6045462 explicit letters. The separate terminal-tail grammar attains 96
+objects on h50. These finite improvements have precise grammar and cost
+units; they imply neither a general compression law nor complete coverage
+of the larger target.
 
-The [[theory/g0_cycles/L369_corner_slice_2e58/_index|held L369 exclusion already
-covers both slices inside its larger 2^58 slice]]. This family supplies
-compression evidence and a reusable construction/checking pair. It does not
-increase that exclusion height, clear another band, or establish the
-surrounding m = 92 conclusion. The composition and product acceptance here
-are author-recorded and confer no new tier. A bounded extension is proposed
-below; no larger slice is certified by these products.
+The [combined result](combined_result.md) gives the exact numerical products,
+shared-basis custody, nonzero residual, depth-three band result, contribution
+interfaces and remaining gaps. The proof below supplies the common fixed-word
+semantics. The [[theory/g0_cycles/L369_corner_slice_2e58/_index|held L369 exclusion already covers all three slices within its larger 2^58 interval]].
+The composition is author-recorded. The checker construction did not meet
+strict construction isolation; its checks are author/shared-premise evidence,
+with no retroactive independent label or whole-statement tier upgrade.
 
 ## Exact finite statement
 
@@ -65,7 +69,7 @@ The map is the shortcut map, grouped between successive odd values:
 
 Here K counts odd blocks and A counts halvings. The rational floor called F
 on the surrounding research pages is T' here; F here is its integer floor.
-For each `h in {50,54}` put `U_h=F+2^h` and
+For each `h in {50,54,55}` put `U_h=F+2^h` and
 
     S_h = {x in Z : x is odd and F < x <= U_h}.
 
@@ -187,12 +191,12 @@ slices; it does not relax their constants or domain.
 The use of a primitive DIP example is unavoidable here. Two distinct
 members of one support in S_h differ by a positive multiple of `2^m`
 strictly smaller than `2^h`. Thus a support with two members has
-`m<=h-1<=53`, hence `c_n<=52`. If B is positive, `3^n<2^52`, so
-`n<=32`. Positivity of every letter gives
+`m<=h-1<=54`, hence `c_n<=53`. If B is positive, `3^n<2^53`, so
+`n<=33`. Positivity of every letter gives
 
     R_n <= 2^(c_n-n)(3^n-2^n)
         < 2^c_n (3/2)^n
-        <= 2^20 3^32 = 1943032497545508028416 < F.
+        <= 2^20 3^33 = 5829097492636524085248 < F.
 
 Since B is a positive integer, every x in such a support satisfies
 `Bx>=x>F>R_n`. If B is nonpositive, none dips. A singleton has only one
@@ -229,7 +233,7 @@ by testing x_min. Clipping to the cutoff certifies its first member and
 leaves the other three unresolved at this prefix; it says nothing about
 their later certificates.
 
-In the two accepted manifests, every orbit object has `u=U_h` and its
+In the original h50/h54 manifests, every orbit object has `u=U_h` and its
 lower clip is the kept boundary of its exact-z PINCH class. For all 161
 and 37025 delivered BUDGET objects respectively, the largest member of
 the residue class in the whole S_h does not exceed its integer cutoff.
@@ -301,7 +305,7 @@ candidate witnesses. Cylinder count alone is not the cost of that replay.
 
 The
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/_index|retained
-witness pairs supply a complete per-integer fallback on both slices]].
+witness pairs supply a complete per-integer fallback on h50 and h54]].
 For each witnessed candidate x, reconstruct its certified word through
 the retained depth n. Choose `m=c_n+1`, `a=x mod 2^m`, and clip the
 support to `(x-1,x]`. This is a nonempty singleton with canonical odd
@@ -310,8 +314,9 @@ extremal members. The depths meet the contract's guards. Different
 candidates give disjoint singleton intervals; the fixed PINCH classes
 cover their complement.
 
-Thus, under the retained witness premise, a finite complete family exists
-in this representation. That observation neither constructs an independently
+The complete h55 input has the same pointwise fallback after actual
+input-stream verification. Thus, under the retained witness premise, a finite
+complete family exists in this representation. That observation neither constructs an independently
 produced manifest nor shows useful compression. A positive residual in a
 valid manifest measures what its particular construction left uncertified.
 It does not show a cycle, refute L369, or establish an impossibility of
@@ -390,7 +395,11 @@ or retained scanner orbit/certificate implementation. Both implementations
 share the required certified-constant derivation and public input semantics;
 this is implementation independence, not a new whole-statement audit.
 
-The object format and acceptance interface are `symbolic_prefix_certificates/1`.
+The original h50/h54 object format is `symbolic_prefix_certificates/1`.
+The h55 amendment uses `symbolic_prefix_certificates/2` with the exact
+complete input pair bound by hashes, byte sizes and record count. The
+[combined result](combined_result.md) records its separate full-input checks
+and the two complete and one partial h55 products.
 The checker owns the acceptance decision. The producer's author validator
 and discovery heuristics are not substitutes for the following product
 replay, and a successful producer summary is not an acceptance input.
@@ -414,9 +423,9 @@ The exact manifest SHA-256 values are:
 | 50 | `5e521fda4d6811375989004a781bb3239b8f53beb43b084fcc97b7382efd36e5` |
 | 54 | `a1f416a90f086dad663cc3f92f0d3e9517a94abc56b4278f1f6c175af2e29100` |
 
-Both commands completed with empty stderr. All 34 checker control tests
-passed via the following command, exit 0 with stdout
-`All symbolic checker author controls pass.`:
+The aggregate checker entry point runs 34 v1 controls and 20 h55 controls,
+54 in total. It exits 0 with stdout `All symbolic checker author controls pass.`
+when every control passes:
 
 ```sh
 uv run --no-sync python -B collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/main.py
@@ -496,44 +505,28 @@ from both byte columns; this table does not claim to compare the total
 size of the two software/evidence collections. The retained witness pairs
 remain required inputs to this checker's acceptance command.
 
-## Product dispositions and bounded proposal
+## Composed result and remaining target
 
-| Contribution | Disposition | Mathematical limit |
+The h55 extension has exact input identity, complete-stream verification,
+complete upper families and a shared matching lower basis. It retains a
+second, capped family with 2969225 residual candidates; input witnesses do
+not erase that residual. The [combined result](combined_result.md) distinguishes
+objects, singleton pressure, letters, encoded sizes and mandatory traversal,
+and provides the actual default replay for every retained comparison.
+
+| Contribution | Retained result | Scope and standing |
 | --- | --- | --- |
-| Producer manifests and construction | Accepted with limitations | Both complete finite partitions pass the separate checker; object compression is measured, while storage compression and optimality are not established. |
-| Separate checker and controls | Accepted with limitations | The fixed contract, both product replays and all controls pass. The shared constant derivation remains an explicit premise; this is no whole-statement independent audit or tier warrant. |
-| Focused L620(B) assessment | Filed with qualifications | The focused report below records its exact assumptions, checks and limitations. It contributes nothing to the unconditional residual or verification tier. |
+| [[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|Fixed-word clipping and lower witnesses]] | Simultaneous object/letter minima at h50, h54 and h55; h55 depth/exponent and singleton bounds | Author tier 0; fixed PINCH/DIP/BUDGET grammar, no singleton or encoded-size optimum |
+| [[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index|Terminal-tail clipping]] | h50 minimum 96 objects and 4516 valuation parameters | Author tier 0; separate grammar, no retained h54/h55 tail construction |
+| [[theory/g0_cycles/L720_finite_depth_three_corner_band/_index|Finite depth-three band construction]] | 501465628781 of 537027836109 first-order r=20 candidates fire | Author tier 0; uniform finite H, 35562207328 nonfiring, no whole-band closure |
+| [[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|Conditional moment bound]] | Exponential upper bound on alpha-test survival | Author tier 0; geometric-law premise only, no finite-coverage or exact-exponent implication |
+| [[theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index|Direct phase obstructions]] | Persistent rational alpha phase and a positive-Haar H failure cylinder | Author tier 0; no L620 premise or finite integer survivor inferred |
 
-The symbolic route deserves a **bounded extension proposal**: test one next
-slice, h = 55, after separately specifying and checking its numerical and
-retained-witness inputs. The reason is the complete h = 54 partition with
-581384 candidates represented by 37027 uniform certificates, together with
-an independently implemented consumer that checks exact finite coverage.
-The limitation is substantial: 28817 of those objects are singletons, the
-stored manifest is larger than the retained witness pair, and candidate
-traversal remains part of the checker. These measurements do not justify
-a large scan or a complexity extrapolation.
-
-The proposal has three mathematical obligations:
-
-1. Specify the single new odd slice and independently check its exact PINCH
-   complement and retained input identity. The current fixed contract accepts
-   only h = 50 and 54; supporting h = 55 requires a separately approved
-   domain/input amendment. No such amendment is made here.
-2. Keep the same forced-prefix, extremal certificate and exact-partition
-   semantics. A bounded construction must emit its unresolved supports and
-   exact residual occupancy when its class or depth limit is reached.
-3. Compare certificate objects, singleton pressure, delivered prefix length,
-   manifest bytes and retained-witness traversal on that explicit domain.
-   Accept only the actual complete or partial result; no ALPHA annotation,
-   estimated occupancy or undocumented fallback may erase a residual.
-
-This is a proposal, not a launch or a larger-domain conclusion. It would
-still operate within L369's already-held 2^58 interval. The
-[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|2^60 door
-still lacks complete coverage and the exact reported-gap inputs]]. The two
-measured sizes here neither clear that gap nor predict the number of
-objects, time or storage needed to clear it.
+The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|2^60 door still requires complete coverage and the exact reported-gap inputs]].
+The [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full-window route still requires a finite exclusion of every occupied candidate]].
+Changing the certificate language can reduce a finite representation cost;
+it does not fill these coverage gaps. The current products justify no
+asymptotic complexity law or Collatz conclusion.
 
 ## Focused L620(B) assessment
 
@@ -552,3 +545,10 @@ no message content. The departure remains part of the assessment's limits.
 L620 remains tier 0 and provisional. Neither this assessment nor any
 conditional ALPHA annotation changes its statement, dependencies or standing,
 and neither contributes to the unconditional residual-zero result above.
+
+
+The [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|separate frozen repaired-statement examination now has its exact report, keeper and executable package retained]].
+Its report records refutation-failed on (A)–(D), a refuted universal Scope
+gloss and unverified numerical DP provenance. Filing it changes no findings,
+read set or grade. The [combined result](combined_result.md) keeps this record
+separate from the author moment bound and direct threshold obstruction.

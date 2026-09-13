@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-13T12:23:03Z
+updated: 2026-09-13T14:11:58Z
 ---
 
 # theory/g0_cycles
@@ -513,6 +513,14 @@ conditional on L620(C); exclusion uses L620(B)'s provisional rule.
 
 [[theory/g0_cycles/L720_finite_depth_three_corner_band/_index|L720_finite_depth_three_corner_band/]]: L720: exact depth-three firing and nonfiring counts on corner band 20,
 with a uniform threshold and local cycle-equation exclusion; tier 0.
+
+[[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|L721_clipped_fixed_word_partitions/]]: Matching finite upper families and incompatible bases attain object and explicit-letter minima in the fixed DIP/BUDGET grammar.
+
+[[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index|L722_clipped_terminal_tail_partitions/]]: A final-valuation tail grammar has matching greedy lower bounds and clipped upper families; h50 attains 96 objects and 4516 parameters.
+
+[[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|L723_conditional_alpha_survival_bound/]]: An inverse-square-root moment gives an explicit geometric upper bound on alpha-test survival under L620(C) only.
+
+[[theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index|L724_phase_threshold_coverage_obstructions/]]: A rational 2-adic alpha survivor and a positive-Haar threshold obstruction do not imply occupied finite integer survivors.
 
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73_divisor_lattice_structure/]]: L73 (divisor-lattice structure): any prime p dividing any member of
 {2^n - 3^k} is coprime to 6, and the family's divisibility by p is

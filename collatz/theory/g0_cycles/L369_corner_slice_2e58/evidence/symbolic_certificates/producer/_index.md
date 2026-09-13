@@ -260,3 +260,16 @@ uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence
 
 To regenerate the retained control inputs from the h = 50 manifest, run the
 same command with `--write-fixtures`. It then executes the full control suite.
+
+
+## Matching lower bounds and residual comparison
+
+[[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|L721's separately retained incompatible basis proves that the h55 family's122317 objects and 6045462 letters attain the fixed-word minima]].
+The original numerical asset and its construction metadata remain unchanged.
+A frozen clipped alternative attains the same costs with 102337 singleton
+objects instead of 103896, without a singleton optimality claim. The
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/combined_result|combined result retains the shared basis, exact binding, separate storage sizes and actual consumers]].
+It also retains the exact capped family with 2969225 residual candidates;
+those candidates keep their residual ownership even though the input pair
+contains pointwise witnesses. None of these author checks supplies an
+independent tier or changes the historical construction provenance.

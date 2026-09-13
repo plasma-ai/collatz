@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-12T03:11:47Z
-updated: 2026-09-12T03:12:03Z
+updated: 2026-09-13T13:21:26Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify
@@ -17,6 +17,10 @@ updated: 2026-09-12T03:12:03Z
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|conditional_certificate/]]: Focused no-tier assessment of L620(B) at revision ff6c9f2d, with
 exact independent checks, threshold and mutation witnesses, frozen
 subject hashes and filing provenance.
+
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|repaired_statement/]]: Unchanged independent examination of the repaired four-part L620 statement,
+with exact subject bytes and runnable keeper legs. The report separately
+refutes a universal Scope gloss and leaves DP numerical provenance unverified.
 
 ***
 
