@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-12T04:28:47Z
-updated: 2026-09-13T04:58:24Z
+updated: 2026-09-13T12:52:54Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates
@@ -20,8 +20,8 @@ updated: 2026-09-13T04:58:24Z
 and h55 wire v2, with self-made controls, complete input-stream checks,
 isolated endpoint and depth controls, and explicit residual accounting.
 
-[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/_index|producer/]]: Exact binary-refinement producer for the two retained corner slices:
-forced DIP and BUDGET cylinders, clipped PINCH classes, finite residual
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/_index|producer/]]: Exact finite-prefix producers for the retained h50/h54 slices and the h55
+extension: uniform DIP/BUDGET certificates, exact PINCH and residual
 accounting, sufficient manifests, and discriminating author controls.
 
 ***

@@ -1,18 +1,24 @@
 ---
 name: theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer
 desc: |
-  Exact binary-refinement producer for the two retained corner slices:
-  forced DIP and BUDGET cylinders, clipped PINCH classes, finite residual
+  Exact finite-prefix producers for the retained h50/h54 slices and the h55
+  extension: uniform DIP/BUDGET certificates, exact PINCH and residual
   accounting, sufficient manifests, and discriminating author controls.
 tags: []
 sources: []
 created: 2026-09-12T02:58:47Z
-updated: 2026-09-12T02:58:47Z
+updated: 2026-09-13T05:00:26Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/_index|..]]
+
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/check.py|check.py]]: ...
+
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/h55_contract|h55_contract]]: The h55 producer contract: complete input binding, exact BUDGET cutoff
+clipping, singleton containment, bounded exhaustive residual partitions,
+nine-stage author replay, and reproducible representation measurements.
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/main.py|main.py]]: ...
 
@@ -20,7 +26,21 @@ updated: 2026-09-12T02:58:47Z
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/test_controls.py|test_controls.py]]: ...
 
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/test_h55.py|test_h55.py]]: ...
+
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/test_h55_input.py|test_h55_input.py]]: ...
+
 ***
+
+The [h55 contract and construction](h55_contract.md) extends the producer to
+one additional slice with explicit input-byte binding, exact BUDGET clipping,
+and bounded output size. The [retained h55 manifest](../assets/producer_2e55.json)
+has zero residual, 122317 orbit objects and 6045462 stored prefix letters.
+Its full author replay requires the actual complete numerical input pair;
+[h55 measurements](../assets/producer_2e55_metadata.json) retain its source/input
+identities and separate discovery/check costs. The remaining sections describe
+the preserved h50/h54 v1 path;
+`main.py` keeps that legacy replay scope, including under `--quick`.
 
 The retained [h = 50 manifest](../assets/producer_2e50.json) and
 [h = 54 manifest](../assets/producer_2e54.json) have residual occupancy zero.
