@@ -90,9 +90,10 @@ load-bearing on this band: stopping the `h` chain at an empty exact
 `(g, d, h)` class drops exactly `141` candidates (one depth-two firing, `3`
 depth-three firings and `137` residual members) while the residue checks,
 disjointness and the `f_0` formula all still pass; the exhaustion identities
-below detect it directly, and the evidence plants that defect as a control. Consequently there is no omitted tail of nonzero
-occupancy, and the residual is the exact integer `N_20 - C_3`. No Haar
-probability is substituted for an integer count.
+below detect it directly, and the evidence plants that defect as a control.
+Consequently there is no omitted tail of nonzero occupancy, and the residual
+is the exact integer `N_20 - C_3`. No Haar probability is substituted for an
+integer count.
 
 **Lemma 1' (profile invariance, third level).** Fix `(g, d, h, e)` exactly.
 For `p >= 1`, `t >= p` iff `3^h u' - 1 == -2^e mod 2^{e+p}`: the right side
@@ -209,8 +210,8 @@ its actual odd-map orbit, `c_j = a_1 + ... + a_j`, `c_0 = 0`, and
 `S(w_x) = sum_{j=0}^{K-1} 3^{K-1-j} 2^{c_j}`. Since
 `N = sum_{j=0}^{K-1} 3^{K-1-j} 2^j`, L369's crossing expansion reads
 `S(w_x) - N = sum_{j=0}^{K-1} 3^{K-1-j} 2^j (2^{D(j)} - 1)` with
-`D(j) = c_j - j >= 0` the crossing excess accumulated before position `j`,
-which increases only at the crossings, by `delta_i` at `j_i`. Since
+`D(j) = c_j - j >= 0` the crossing excess after the first `j` letters,
+which increases only at the crossings, by `delta_i` at `j = j_i`. Since
 `G(j_i) = sum_{m=j_i}^{K-1} 3^{K-1-m} 2^m`, regrouping gives
 `P_3 = sum_j 3^{K-1-j} 2^j (2^{min(D(j), D_3)} - 1)`, a termwise lower
 bound: `P_3 <= S(w_x) - N`. If the orbit of `x` were a cycle at the cell, its

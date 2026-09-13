@@ -150,8 +150,10 @@ and check the retained witness; they never accept a saved PASS banner.
 `--max-cylinders` sets a hard limit from 1 through 1,000,000, counting
 both a firing cylinder and its whole-prefix support when applicable.
 `--max-seconds` defaults to 300; a positive `STEP_LIMIT_SECONDS` further
-clamps it with time reserved for the partial-state write. A cap, wall-clock
-limit or SIGTERM exits 2 and saves complete processed records to
+clamps it to 90% of that launch allowance. The clamp does not deduct time
+already spent by the caller. A caller starting later must set `--max-seconds`
+below its actual remaining allowance, reserving time for the partial-state
+write. A cap, wall-clock limit or SIGTERM exits 2 and saves complete records to
 `--partial-output` (default `evidence/output/partial.json.gz`, ignored).
 The file identifies the exact unclassified set as the phase interval
 minus the union of the processed supports, and marks validation incomplete.
