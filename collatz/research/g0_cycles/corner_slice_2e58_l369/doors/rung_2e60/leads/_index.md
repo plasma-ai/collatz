@@ -7,12 +7,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-12T04:28:47Z
-updated: 2026-09-12T04:28:47Z
+updated: 2026-09-13T05:29:12Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|..]]
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/scalability_selection/_index|scalability_selection/]]: A finite route choice for corner certificates: necessary word and tail
+resolution, exact singleton pressure, endpoint counterexamples, and a
+152-object finite discriminator with a dominant-band transfer obstruction.
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/_index|symbolic_prefix_certificates/]]: Zero-residual forced-prefix partitions of the retained 2^50 and 2^54
 corner slices, checked by a separate implementation: 161 and 37027
