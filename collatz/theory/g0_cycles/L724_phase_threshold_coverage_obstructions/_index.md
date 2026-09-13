@@ -6,12 +6,15 @@ tags: []
 sources: []
 id: L724
 statement: |
-  For rational 2-adic odd-map profiles and alpha as defined in
-  _proof.md: (a) at r=5, x=-8531/8019 has g=3 and exact word
+  For odd units x of Z_2, use T_odd(x)=(3x+1)/2^(v_2(3x+1))
+  whenever 3x+1 is nonzero, and the finite defined crossing profiles
+  and alpha of _proof.md. (a) At r=5, the rational unit
+  x=-8531/8019 has g=3 and exact word
   1^8 2(1 1 2)^infinity; every crossing jump is 1, every later gap
   is 3, and alpha_nu<16/33<1 for every finite nu>=1.
-  (b) Fix integers K>r>=0 and d=K-r. Inside x=-1 mod 2^(r+1),
-  normalized Haar measure of x=-1 mod 2^K is 2^(-(d-1))>0.
+  (b) Fix integers K>r>=0 and d=K-r. Normalize Haar measure on
+  the full phase cylinder {x in Z_2 : x=-1 mod 2^(r+1)} to mass
+  one. Its subcylinder x=-1 mod 2^K has measure 2^(-(d-1))>0.
   Every finite defined crossing profile in this cylinder fails
   H_nu: (3/2)^d>=(2^D_nu-1)3^E_nu, at every nu>=1.
   Phases lacking such a finite profile cannot supply a firing

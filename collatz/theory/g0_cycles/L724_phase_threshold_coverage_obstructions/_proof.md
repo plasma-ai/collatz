@@ -17,14 +17,26 @@ E_j=h_0+...+h_(j-1). For nu>=1 define
 alpha_nu=sum_(j=0)^(nu-1)2^D_j(2^delta_(j+1)-1)q^E_(j+1).
 ```
 
-For x=-1 mod 2^(r+1), put
-g=v_2(x+1)-(r+1) when finite and h_0=1+g. In its odd-map word,
-non-one letters define crossings, delta_i is that letter minus 1, and
-h_i>=1 for i>=1 is the gap to the next crossing in odd blocks.
-The map on rational 2-adic units with odd denominator is evaluated by
-exact rational arithmetic, whenever 3x+1 is nonzero. The following
-arguments use only these definitions and the Haar measure of nested
-residue classes. No independence law or other result is assumed.
+The phase space is the odd units of Z_2. For such an x with 3x+1
+nonzero, put a=v_2(3x+1) and T_odd(x)=(3x+1)/2^a. Then a is a
+finite positive integer and T_odd(x) is again an odd unit. Iterate
+this map only while it is defined.
+
+For r>=0 and x=-1 mod 2^(r+1), put
+g=v_2(x+1)-(r+1) when finite and h_0=1+g. The first r valuation
+letters are then ones. In the remaining odd-map word, non-one letters
+define crossings, delta_i is that letter minus 1, and h_i>=1 for
+i>=1 is the gap to the next crossing in odd blocks.
+A finite crossing profile is used only when all iterates and valuation
+letters needed for its nu crossings are defined. If g is not finite,
+or a required crossing does not exist, there is no such finite profile
+and hence no finite certificate at that depth.
+
+Haar measure below is normalized on the full phase cylinder
+{x in Z_2 : x=-1 mod 2^(r+1)}. Exact rational arithmetic is used
+only for the rational witness in (a). The following arguments use
+only these definitions and the Haar measure of nested residue classes.
+No independence law or other result is assumed.
 
 ## A phase that never passes the alpha test
 
