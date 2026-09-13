@@ -11,12 +11,27 @@ tags: []
 sources: []
 status: open
 created: 2026-09-12T04:28:47Z
-updated: 2026-09-12T04:28:47Z
+updated: 2026-09-13T05:22:21Z
 ---
 
 # Symbolic finite-prefix certificates for the retained slices
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/_index|..]]
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/_index|clipped_partitions/]]: A greedy incompatible witness set bounds certificate objects and letters.
+BUDGET persistence, uniform shallow DIP and interval trimming attain the
+bounds for the admitted slices. Exact finite construction
+within the fixed DIP/BUDGET grammar; author-recorded, with no new tier.
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/evidence/_index|evidence/]]: Exact author checks of the phase-scope argument and finite endpoint accounting.
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/phase_scope|phase_scope]]: An elementary exponential upper bound on Haar alpha-test survival, a
+persistent 2-adic phase, and a positive-measure cylinder where the
+thresholded certificate never fires. Exact finite coverage remains separate.
+
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/terminal_tails/_index|terminal_tails/]]: Interval clipping realizes a 96-object terminal-tail partition of the
+332-start h50 PINCH complement, with a matching incompatible basis.
+A scoped author argument for changing the finite certificate language.
 
 ***
 
@@ -324,6 +339,17 @@ neither a common forced prefix nor a uniform inequality across the
 component. A measured count can be assessed against this bound without
 assuming that all compatible candidates can be merged.
 
+The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/_index|interval-clipping extension strengthens this to a matching incompatible witness set and clique partition]].
+It proves an exact object floor, together with a letter lower bound.
+BUDGET persistence, uniform shallow DIP, and interval trimming construct a
+legal complete family attaining both bounds for the admitted slices.
+This is an author-recorded result within the fixed certificate grammar;
+it does not optimize storage or remove required retained-witness traversal.
+
+The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/terminal_tails/_index|terminal-tail extension changes the last-letter requirement and attains a separate 96-object floor on h50]].
+That finite construction uses a distinct grammar and explicit coverage
+checks; the fixed-word lower bound does not apply to it.
+
 ## Conditional ALPHA annotations
 
 An ALPHA annotation belongs to a residual leaf and leaves its whole
@@ -337,6 +363,13 @@ forced crossing profile, every occupied band intersection, first-order
 membership for every member, the exact alpha inequality and
 `6j_nu+150<=K-r`. The band intersections must cover the entire leaf.
 No Haar law from L620(C) enters these checks.
+
+The [phase-scope argument](phase_scope.md) gives a conditional exponential
+upper bound on Haar alpha-test survival, while distinguishing it from the
+thresholded certificate. A positive-measure late-crossing cylinder fails H
+at every depth, even though it contains no examined finite-band integer.
+Thus even almost-everywhere alpha growth cannot replace the finite partition
+and proper-prefix checks.
 
 Annotated occupancy is reported separately and never contributes to
 unconditional closure. A zero-residual manifest has no residual or ALPHA
