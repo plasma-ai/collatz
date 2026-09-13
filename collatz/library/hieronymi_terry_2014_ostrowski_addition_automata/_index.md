@@ -6,12 +6,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-13T19:28:50Z
 ---
 
 # library/hieronymi_terry_2014_ostrowski_addition_automata
 
 [[library/_index|..]]
+
+[[library/hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account|addition_recognizability_statement_account]]: Theorem B and selected explicit definitions in the held Hieronymi–Terry
+arXiv v2 copy, with literal wording questions and unresolved prerequisites.
 
 [[library/hieronymi_terry_2014_ostrowski_addition_automata/hieronymi_terry_2014_ostrowski_addition_automata.pdf|hieronymi_terry_2014_ostrowski_addition_automata.pdf]]: ...
 
@@ -21,7 +24,19 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/hieronymi_terry_2014_ostrowski_addition_automata/hieronymi_terry_2014_ostrowski_addition_automata.pdf|hieronymi_terry_2014_ostrowski_addition_automata.pdf]] is the canonical source.
 
+The held PDF is Philipp Hieronymi and Alonza Terry Jr., *Ostrowski numeration
+systems, addition and finite automata*. Its file/printed page 1 carries the
+strip `arXiv:1407.7000v2 [math.LO] 8 Oct 2015` and the separate footer
+`Date: October 15, 2018.` The footer says that a version of the paper will
+appear in the *Notre Dame Journal of Formal Logic*. The journal publication
+cited below is a separate, unexamined edition; identical text or pagination is
+not asserted. The held file has 17 file pages, 156617 bytes, and SHA256
+`443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb`.
+
 ## Digest and reading status
+
+The following catalog summary and its other prospective hooks remain
+unexamined against the primary text:
 
 Philipp Hieronymi and Alonza Terry Jr., *Ostrowski numeration systems, addition
 and finite automata*, arXiv:1407.7000v2 (2015; published Notre Dame J. Form.
@@ -43,4 +58,42 @@ models area's survivor-automaton growth-law door (L68), the program this adder
 is held for]], with [[theory/models_computation/L21_fixed_level_obstruction/_index|its
 Beatty dip law (L21), the staircase substrate beneath that program]].
 
-Read status: unread — no consumer; the three-pass Ostrowski addition algorithm and the quadratic-base automaton-recognizability theorem are held as candidate tooling for L229's zero-bin-automaton door and L68's ndk-growth-law door, which name the shelf as held inputs and consume nothing from it; the card's summary is not a read against the text.
+The canonical
+[[library/hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account|Theorem B statement account]]
+records the literal theorem, selected explicit definitions and unresolved
+prerequisites without a Collatz application.
+
+Read status: claims checked for the literal Theorem B and the selected explicit
+definition/notation clauses in that account, by author clause comparison only.
+The regions read and compared directly with the held copy are listed below;
+bibliographic and introductory wording and page-10 setup retain the narrower
+roles stated there. This is not whole-source coverage, dependency completeness,
+independent source-fidelity acceptance or proof verification.
+The addition algorithm, its correctness and running time, Theorem A and its
+consequences, and all proof arguments remain unread/unverified.
+
+| File page | Printed page | Selected region read and compared |
+| --- | --- | --- |
+| 1 | 1 | Title, authors, version/date strip, and document-date/journal-appearance footer; continued-fraction notation, (1.1), representation and rho notation, ending after “we write $\rho_a(N)$ for this word”. |
+| 2 | 2 | Introductory addition wording through the pointer to Theorem B, as wording context only; the pre-Theorem-A alphabet/base and $V_a$ paragraph; quadratic-number footnote 1. |
+| 3 | 3 | Theorem B; the Notation paragraph ending before Section 2. |
+| 10 | 10 | Section 3 opening notation setup only; immediate finite-alphabet/word preface and Definition 3.1; convolution/zero-padding paragraph and Definition 3.2. |
+| 11 | 11 | Definition 3.3 only, stopping before “In this section we will prove”. |
+
+The page-10 setup is notation-location context, not proof warrant. The
+recognizable-language equivalence interposed between Definition 3.1 and the
+convolution paragraph is not covered. Page-2 and page-10 alphabet conventions
+remain separately attributed, with no identification or mathematical comparison.
+No dependency-completeness claim is made. Open wording questions include the
+page-1 summation/word indexing, Definition 3.1's word-typed deterministic
+transition clause, and the unspecified side on which zeros are added in the
+convolution paragraph. These are unresolved reading obligations, not repaired
+definitions or source-proof findings.
+
+The exact citation in
+[[theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
+(lines 201–205 of the cited page at revision
+`345444af43d907a6f5046a83cb12d469b1a6ff90`) calls this adder a held input for
+the named door, not grounding consumed by that page. No application or model
+bridge is established here. The other catalog hooks retain their unexamined
+standing.

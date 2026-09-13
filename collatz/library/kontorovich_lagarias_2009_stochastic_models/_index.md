@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-13T19:28:50Z
 ---
 
 # library/kontorovich_lagarias_2009_stochastic_models
@@ -16,11 +16,51 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]]: ...
 
+[[library/kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|rrw_statement_locators]]: Literal Section 4 RRW statements in the held Kontorovich–Lagarias survey,
+selected definitions, and a separate two-segment prediction with open
+construction and application dependencies.
+
 ***
 
 ## Source
 
 [[library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]] is the canonical source.
+
+## Held-copy identity and page locations
+
+The held title page names Alex V. Kontorovich and Jeffrey C. Lagarias,
+*Stochastic Models for the 3x + 1 and 5x + 1 Problems*. Its arXiv strip reads
+`arXiv:0910.1944v1 [math.NT] 11 Oct 2009`; the document date is October 7,
+2009. This held version is distinct from the AMS 2010 publication attribution
+retained below; equivalence of their pagination is not assumed.
+
+The unchanged PDF has 66 file pages, 823579 bytes, and SHA256
+`9648fd7c2164f824f183cba8eab385edb9bf32179a757b1b1f7963a3eb5af70c`.
+The visible page labels agree with one-based file pages 1, 10, and 23–26 at the
+following selected locations:
+
+| File and visible page | Selected source locations |
+| --- | --- |
+| 1 | Title, authors, arXiv strip, and document date. |
+| 10 | Definitions 2.4 and 2.5, displays (2.9) and (2.10). |
+| 23 | Section 4 attribution; Section 4.1 model paragraph and (4.1); Section 4.2 statistics notation and attribution. |
+| 24 | Theorems 4.1 and 4.2, displays (4.2)–(4.7), and the attribution between them. |
+| 25 | Section 4.3 maximum-excursion statistic and cited-result attribution. |
+| 26 | Theorems 4.3 and 4.4, displays (4.9)–(4.11), and the attribution between them; separately, the descriptive two-segment paragraph after (4.12) and before Section 4.4. |
+
+The [[library/kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|RRW
+statement account preserves literal Theorems 4.1–4.4, their selected definitions
+and attributions, and a separate descriptive two-segment prediction]]. Read
+status for that account: **claims checked, author comparison only**, for the
+quoted clauses of Theorems 4.1–4.4 and selected definition/model/statistic text
+at the locations above. The separately labeled two-segment passage was compared
+as source prediction/discussion; its Figure 4.4 reference, numerical values,
+and empirical comparison were not validated. The account records the unresolved
+underlying walk, stopping-time and $\sigma_\infty$ definitions and the absence
+of a deterministic-transfer or consumer-application check. No source proof or
+original cited work was checked. This bounded author account adds exact
+locations and quotations without extending the earlier record below to
+whole-source, independent-fidelity, proof, or application coverage.
 
 ## Digest and reading status
 

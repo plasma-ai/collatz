@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-13T19:28:50Z
 ---
 
 # library/mignotte_voutier_2022_three_logs_kit
@@ -15,27 +15,87 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/mignotte_voutier_2022_three_logs_kit/mignotte_voutier_2022_three_logs_kit.pdf|mignotte_voutier_2022_three_logs_kit.pdf]]: ...
 
+[[library/mignotte_voutier_2022_three_logs_kit/three_log_bound_statement_account|three_log_bound_statement_account]]: Mignotte–Voutier Theorem 2.1: literal source statement, printed
+conventions and notation, and unresolved definition boundaries.
+
 ***
 
 ## Source
 
 [[library/mignotte_voutier_2022_three_logs_kit/mignotte_voutier_2022_three_logs_kit.pdf|mignotte_voutier_2022_three_logs_kit.pdf]] is the canonical source.
 
-## Digest and reading status
+## Holding and edition
 
 Maurice Mignotte and Paul Voutier, with an appendix by Michel Laurent,
-*A kit for linear forms in three logarithms*, arXiv:2205.08899v3
-(2023; 44 pp.). A worked technique — with publicly shared code — for
-extracting explicit lower bounds for problems reducible to linear
-forms in three complex logarithms of algebraic numbers, producing
-constants significantly sharper than the general Baker-Matveev
-bounds, with worked examples. Held for
+*A kit for linear forms in three logarithms*,
+[arXiv:2205.08899v3](https://arxiv.org/abs/2205.08899v3). The held PDF's
+first page displays the version date 29 September 2023 and paper date
+October 2, 2023. It contains 44 file pages; file pages 1–5 carry printed
+page numbers 1–5. The `2022` in this source's directory and filename is a
+bibliographic home name, not the held edition's date. The held file is
+530726 bytes, SHA256
+`b33893efa658c0e2f6ca967b0e188d27ab37eae04f140a402570009ba1e5321c`.
+
+## Digest and reading status
+
+The catalog characterizes the kit as a worked technique, with publicly shared
+code and examples, for explicit lower bounds on forms in three complex
+logarithms of algebraic numbers. Its descriptions of constants as
+“significantly sharper” than general Baker–Matveev bounds and as the
+“sharpest explicit three-log constants published” remain unverified catalog
+characterizations. The selected reading does not establish those comparisons,
+the examples, or the shared code.
+
+The catalog holds the source for
 [[research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary/_index|L427's
 above-fence-boundary door, which records that an unfenced analogue
 of PW-2 -- an inhomogeneous form of the L328 genre, the shape of the
-collar O*L3 - log2(u) -- is nothing the corpus has]]: this kit
-carries the sharpest explicit three-log constants published.
-Prospective -- the door names no supplier and nothing consumes the
-kit.
+collar O*L3 - log2(u) -- is nothing the corpus has]]. This catalog hook
+remains prospective: the catalog records no named supplier or carried use
+there. The door itself has not been re-examined in this source account.
 
-Read status: unread — no consumer: L427's above_fence_boundary door, L580's two_completion_bank_pinch lead (its THREE-LOG next step asks to extract constants "from a held three-log bound", not yet done), L413's two-log leads, and L591's import row name the kit only as the sharpest three-log bench, never substituted for a carried statement; no statement read against the text.
+Read status: **claims checked**, limited to the literal Theorem 2.1 in
+section 2.3, file/printed page 5; its incorporated section 2.1 conventions on
+pages 3–4 and section 2.2 notation on pages 4–5; and footnote 1 as source
+wording. These clauses were compared to the held page images by the author.
+The
+[[library/mignotte_voutier_2022_three_logs_kit/three_log_bound_statement_account|canonical Theorem 2.1 account preserves the hypotheses, disjunction, notation and unresolved definitions]].
+The theorem does not supply an unconditional lower bound: it concludes
+either the lower-bound branch or at least one of (2.14) or (2.15).
+
+Other selected reading covers title, version, date and abstract identity on
+file/printed page 1, sections 1.2–1.3's process/use restrictions on page 2,
+and section 1.6's main-statement, proof and parameter locators on page 3.
+The source proof is unread. This is author comparison, not independent
+statement-fidelity examination; it does not cover numerical examples,
+shared code, the appendix, comparative bounds, or other results. Neighboring
+text visible in full-page renderings was not studied as additional results
+or strategy.
+
+The existing catalog names L427's above_fence_boundary door, L580's
+two_completion_bank_pinch lead, L413's two-log leads, and L591's import row as
+prospective hooks, without a carried application of this source result. Only
+two citation excerpts from
+[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch/_index|L580's lead, whose three-log constants and cutoff remain an open task]]
+were inspected: one states that no constants have been extracted there, and the
+other begins its THREE-LOG next step. That application task is not discharged
+by extracting the source statement. The other named hooks have not been
+re-examined.
+
+The account preserves unresolved conventions: `h` has no explicit definition
+or height normalization in the selected regions; `D` is identified with the
+number-field degree only in the conditional wording of footnote 1, without
+a separate definition or spelled-out field/degree convention; and
+multiplicative/linear independence and roots of unity are named without
+formal definitions. The source specifies logarithm determinations and the
+meaning of complex powers but does not separately define the logarithm or
+state its base there. The theorem gives the inequalities for `a_i` and the
+ranges in the cardinality sets without separate domain sentences for `a_i`
+or the unindexed `r,s,t`. The account retains that wording and distinguishes
+it from the explicit integer domains for indexed notation in section 2.2.
+The process terms “degenerate” and “non-degenerate” are not formally defined
+in the selected process paragraphs. Other standard symbols are transcribed
+without adding a formal glossary; the complete convention map identifies
+them and the source cross-references. No outside convention or result is
+imported to manufacture closure. Source-stated relations and footnote
+consequences are transcribed without independent proof or calculation.
