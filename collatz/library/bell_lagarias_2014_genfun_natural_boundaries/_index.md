@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-14T20:41:40Z
 ---
 
 # library/bell_lagarias_2014_genfun_natural_boundaries
@@ -16,29 +16,70 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|bell_lagarias_2014_genfun_natural_boundaries.pdf]]: ...
 
+[[library/bell_lagarias_2014_genfun_natural_boundaries/inverse_orbit_natural_boundary_interface|inverse_orbit_natural_boundary_interface]]: Bell–Lagarias Theorems 1.1–1.4: inverse-orbit rationality, natural
+boundaries, exact exceptional-target qualifications, and the missing
+bridge to a forward value-set indicator.
+
 ***
 
 ## Source
 
 [[library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|bell_lagarias_2014_genfun_natural_boundaries.pdf]] is the canonical source.
 
+The held edition is [arXiv:1408.6884v1](https://arxiv.org/abs/1408.6884v1).
+The first file page identifies Jason P. Bell and Jeffrey C. Lagarias and bears
+the arXiv date 28 August 2014; its internal date line reads 22 August 2014,
+v4.3. These are two labels within the same held edition. The PDF contains
+15 physical file pages. Page references for this holding use one-based file
+pages; the first page visibly carries printed page number 1. The journal
+citation below is the existing bibliographic record, not a claim that the
+held bytes are the published journal edition.
+
 ## Digest and reading status
 
 Jason P. Bell and Jeffrey C. Lagarias, *3x+1 Inverse Orbit Generating Functions
 Almost Always Have Natural Boundaries*, arXiv:1408.6884v1 (2014; published Acta
-Arith. 170 (2015) 101-120; 15 pp.). For the 3x+k map, the generating functions
-of backward orbits are shown to have the unit circle as natural boundary for
-almost all starting points (for k = 1, all points except the orbit of 1 are
-conditional on the 3x+1 conjecture). A no-go for analytic-continuation attacks
-through inverse-orbit generating functions: it marks where the analytic door is
-walled. Consumed directly:
+Arith. 170 (2015) 101-120; 15 pp.). The main inverse-orbit statements are
+[Theorems 1.1–1.4 and their definitions](inverse_orbit_natural_boundary_interface.md),
+read against this held edition. Theorem 1.1 characterizes rationality for a
+finite set-union of backward orbits. Theorem 1.4 asserts a unit-circle natural
+boundary for all but finitely many positive inverse targets for each fixed
+integer k congruent to +1 or -1 modulo 6. For k=1, Theorem 1.2 is unconditional
+outside the four possible exceptions m=1,2,4,8: those four functions are
+rational if the 3x+1 conjecture is true, and all four have a natural boundary
+if it is false. For k=-1, Theorem 1.3 gives a natural boundary for every
+positive target. This obstruction concerns the specified inverse-orbit
+series; the forward-indicator comparison below supplies no application
+of these conclusions to a forward orbit.
+
+Consumed directly in the separate Section 7 account:
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172 resolves this
 paper's section-7 open problem (Corollary C3) and links this PDF as its primary
 source]], with the novelty scan recorded on
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|its
-prior_art_positioning door]]. Context:
+prior_art_positioning door]]. Comparison:
 [[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|L180's
-ap_dichotomy_indicator door]] runs the same Polya-Carlson dichotomy engine at
-radius exactly 1 on a forward-orbit object.
+ap_dichotomy_indicator door]] states a Pólya–Carlson dichotomy at radius exactly
+1 for a forward value-set indicator in its lines 24–28. The
+[inverse-orbit interface](inverse_orbit_natural_boundary_interface.md)
+distinguishes that indicator from both the inverse sets and the forward
+sequence series, and lists the missing hypotheses for any transfer. The
+comparison is limited to that paragraph; its proof and AP equivalence are
+not assessed here.
 
-Read status: claims checked — the consumed statement is the Section 7 open problem on the forward-orbit generating functions h_{k,n} (with its easy half, eventually periodic orbit implies rational h_{k,n}), read directly from the held PDF and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty scan records "a direct read of section 7 from the paper PDF"); L172's fresh-context verifier flagged the family scope k == +-1 (mod 6) from the quoted passage, with no re-read of the PDF recorded on its part. The paper's natural-boundary theorems (its main results) are not consumed and were not read against the text -- summary grade only. Proofs not verified (there is no proof to check behind an open problem; C3 supplies the missing implication itself).
+## Reading coverage
+
+**Inverse-orbit account:** claims checked, author-recorded — Theorems 1.1–1.4
+(file pp. 3–4); the map, integer domains, forward/backward sets and positive
+coefficient convention (file pp. 1–3, (1.1), (1.3), (1.5)); the recalled
+Pólya–Carlson Theorem 2.2 (file p. 6); and the definition/radius passage for
+(7.2) (file p. 14) solely for the object dictionary. These statements were
+read and the extraction compared clause by clause against page images.
+File p. 5 supplies contextual effectivity and proof-section pointers.
+[Detailed coverage and unresolved source/application limits](inverse_orbit_natural_boundary_interface.md)
+identify the neighboring material not extracted. No source proof is verified
+and no independent statement-fidelity acceptance is asserted.
+
+**Existing Section 7 record:**
+
+Read status: claims checked — the consumed statement is the Section 7 open problem on the forward-orbit generating functions h_{k,n} (with its easy half, eventually periodic orbit implies rational h_{k,n}), read directly from the held PDF and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty scan records "a direct read of section 7 from the paper PDF"); L172's fresh-context verifier flagged the family scope k == +-1 (mod 6) from the quoted passage, with no re-read of the PDF recorded on its part. Proofs not verified (there is no proof to check behind an open problem; C3 supplies the missing implication itself).
