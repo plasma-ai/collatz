@@ -31,9 +31,12 @@
   "Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecksCompletion",
   "Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecksPositive",
   "Collatz.G0Cycles.L3_CycleProductIdentity.Convergents",
+  "Collatz.G0Cycles.L3_CycleProductIdentity.Definitions",
   "Collatz.G0Cycles.L3_CycleProductIdentity.Negative",
   "Collatz.G0Cycles.L3_CycleProductIdentity.Positive",
   "Collatz.G0Cycles.L3_CycleProductIdentity.Product",
+  "Collatz.G0Cycles.L3_CycleProductIdentity.Proof",
+  "Collatz.G0Cycles.L3_CycleProductIdentity.Statement",
   "Collatz.G0Cycles.L3_CycleProductIdentity.Traversal",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.BudgetIdentity",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Cap",
@@ -565,6 +568,8 @@
   "Collatz.L1.claim",
   "Collatz.L2.statement",
   "Collatz.L2.claim",
+  "Collatz.L3.statement",
+  "Collatz.L3.claim",
   "Collatz.L17.statement",
   "Collatz.L17.claim",
   "Collatz.L18.statement",
@@ -643,6 +648,18 @@
    "decls":
    [{"role": "statement", "name": "Collatz.L2.statement"},
     {"role": "claim", "name": "Collatz.L2.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256Unfolded": "7a4695d6a9c6f7e57bf259ebadcbfdb0f52d548b91b7267498be410159506163",
+    "sha256": "08edb4c60a955e194d8647935faae6d8c2dbda2f3a9794001a2f7bed3489c1ff",
+    "pretty":
+    "Collatz.L3.productIdentity ∧\n  Collatz.L3.positiveCycleBound ∧\n    Collatz.L3.approximationForm ∧ Collatz.L3.convergentWindow ∧ Collatz.L3.negativeFlip"},
+   "module": "Collatz.G0Cycles.L3_CycleProductIdentity.Statement",
+   "id": "L3",
+   "depends": [],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L3.statement"},
+    {"role": "claim", "name": "Collatz.L3.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
    {"sha256Unfolded": "5a648eda92be6b49405e784cd85c507c779eee7e129fe7d6814ae0057ed8c230",

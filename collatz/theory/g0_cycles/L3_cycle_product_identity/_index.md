@@ -26,6 +26,7 @@ statement: |
   positivity consequences (ii)-(iv) do not transfer. [map: shortcut T]
 status: proved
 tier: 1
+lean: Collatz.L3.claim
 depends_on:
   - L1
   - L2
@@ -136,9 +137,14 @@ continued-fraction convergent; reduction may lower its denominator. A kernel
 proof of `3 log 2 > 2` supplies the `k^2 <= x_min` corollary. On negative
 traversals the positive odd count is derived, each factor lies in (0,1), and
 the natural-power comparison reverses. No coprimality, least-period,
-distinct-values, or minimum-start assumption is added. These are plain
-`Collatz` declarations with author correspondence checks; there is no L3
-statement/claim triple or independent whole-statement fidelity audit. The
+distinct-values, or minimum-start assumption is added. The existing
+`Collatz` declarations are assembled as `Collatz.L3.claim`, whose type is
+`Collatz.L3.statement`, the conjunction of five named clause propositions in
+[Statement.lean](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean).
+The traversal, count and minimum definition bodies are preserved in an L3-local
+[Definitions.lean](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean)
+leaf. Author correspondence checks accompany the construction; there is no
+independent whole-statement fidelity audit. The
 Lean README preserves the limitation that the retained examination summary
 does not link its primary historical report or exact subject. The claim
 remains at tier 1.

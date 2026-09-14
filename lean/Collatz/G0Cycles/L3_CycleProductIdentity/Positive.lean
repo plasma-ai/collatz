@@ -20,12 +20,6 @@ repeated visits. Clauses (iii)-(v) and a whole L3 claim surface are not asserted
 
 namespace Collatz
 
-/-- The least value of the displayed prefix `X 0, ..., X n`. Including the
-closing endpoint makes this definition total even when `n = 0`; public cycle
-theorems still require the retained positive-return-length predicate. -/
-def shortcutTraversalMin (X : ℕ → ℤ) (n : ℕ) : ℤ :=
-  (Finset.range (n + 1)).inf' Finset.nonempty_range_add_one X
-
 /-- The traversal minimum is a lower bound at every displayed position. -/
 theorem shortcutTraversalMin_le (X : ℕ → ℤ) {n j : ℕ} (hj : j ≤ n) :
     shortcutTraversalMin X n ≤ X j :=

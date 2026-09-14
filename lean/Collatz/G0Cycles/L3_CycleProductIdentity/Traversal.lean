@@ -1,3 +1,4 @@
+import Collatz.G0Cycles.L3_CycleProductIdentity.Definitions
 import Collatz.G0Cycles.L2_CycleEquationAdmissibility.Proof
 import Mathlib.Algebra.Ring.Int.Parity
 
@@ -11,13 +12,6 @@ endpoint of the displayed finite prefix are unconstrained.
 -/
 
 namespace Collatz
-
-/-- A displayed shortcut traversal `X 0, ..., X n = X 0` on nonzero integers.
-Only indices through `n` are constrained. There is no primitivity, distinctness,
-positivity, or minimum-rotation hypothesis. -/
-abbrev IsNonzeroTCycleTraversal (X : ℕ → ℤ) (n : ℕ) : Prop :=
-  0 < n ∧ (∀ j ≤ n, X j ≠ 0) ∧
-    (∀ j < n, X (j + 1) = collatzTZ (X j)) ∧ X n = X 0
 
 /-- L2's parity indicator detects odd integers, including negative integers. -/
 theorem parityZ_eq_one_iff_odd (x : ℤ) : parityZ x = 1 ↔ Odd x := by
@@ -59,15 +53,6 @@ theorem isNonzeroTCycleTraversal_iterate_iff (x : ℤ) (n : ℕ) :
   · rintro ⟨hx, hn, hper⟩
     exact ⟨hn, fun j _ => iterate_collatzTZ_ne_zero hx j,
       fun j _ => Function.iterate_succ_apply' collatzTZ j x, by simpa using hper⟩
-
-/-- Odd step positions of a displayed traversal. Filtering positions, rather
-than values, preserves multiplicity on repeated traversals. Index `n` is absent. -/
-def shortcutTraversalOddPositions (X : ℕ → ℤ) (n : ℕ) : Finset ℕ :=
-  (Finset.range n).filter fun j => X j % 2 = 1
-
-/-- The number of odd steps in the displayed finite prefix. -/
-def shortcutTraversalOddCount (X : ℕ → ℤ) (n : ℕ) : ℕ :=
-  (shortcutTraversalOddPositions X n).card
 
 /-- Membership spells out exactly the odd-step range in the prose clause. -/
 theorem mem_shortcutTraversalOddPositions (X : ℕ → ℤ) (n j : ℕ) :

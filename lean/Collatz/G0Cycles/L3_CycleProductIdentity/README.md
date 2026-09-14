@@ -16,11 +16,51 @@ For a shortcut traversal on nonzero integers,
 The universal kernel declarations cover **clauses (i)–(v)** on actual
 positive-length shortcut traversals. Clauses (ii)–(iv) assume positive displayed
 values and k ≥ 1; (iv) adds its stated window. Clause (v) assumes displayed
-values at most -1 and derives its positive odd count. The declarations live in
-plain `namespace Collatz`; there is no L3 statement/claim triple or independent
-fidelity-audit file. This author-written correspondence account and the author
-checks confer no independent verification tier. L3 remains at tier 1, with the
-historical examination limitation disclosed below.
+values at most -1 and derives its positive odd count. The construction
+declarations live in plain `namespace Collatz` and are assembled as
+`Collatz.L3.claim : Collatz.L3.statement` in [Proof.lean](Proof.lean).
+There is no independent fidelity-audit file. This author-written correspondence
+account and the author checks confer no independent verification tier. L3
+remains at tier 1, with the historical examination limitation disclosed below.
+
+## Registration and semantic definitions
+
+[Statement.lean](Statement.lean) defines five named propositions in
+`namespace Collatz.L3`: `productIdentity`, `positiveCycleBound`,
+`approximationForm`, `convergentWindow`, and `negativeFlip`. Their full
+conjunction is `statement`; `claim` has exactly that named type. Clause (ii)
+includes the factor and natural-power comparisons and every comparison in the
+logarithmic chain. Clause (iv) includes both sufficient-window implications.
+[Proof.lean](Proof.lean) assembles the existing proofs by conjunction; their
+hypotheses and mathematical arguments are unchanged.
+
+[Definitions.lean](Definitions.lean) contains the unchanged definitions
+`Collatz.IsNonzeroTCycleTraversal`, `Collatz.shortcutTraversalOddPositions`,
+and `Collatz.shortcutTraversalOddCount` from [Traversal.lean](Traversal.lean),
+and `Collatz.shortcutTraversalMin` from [Positive.lean](Positive.lean).
+Their declaration names and bodies are preserved. Traversal imports this leaf
+and retains L2's proof import for its existing lemmas; Positive receives the
+minimum through its Product/Traversal imports.
+
+The custom definitions needed to read the statement are those four and
+`Collatz.collatzTZ` in
+[L2's statement file](../L2_CycleEquationAdmissibility/Statement.lean).
+No author proof file is required to recover their meaning. The minimum uses
+`Finset.inf'` on `Finset.range (n+1)` with the Mathlib proof argument
+`Finset.nonempty_range_add_one`; it takes no additional hypothesis. Closure
+duplicates `X 0`, so this is also the minimum before return, as the existing
+`IsNonzeroTCycleTraversal.exists_min_before_return` proves. The position filter
+and its cardinality exclude the closing index and preserve repeated visits.
+The map, finite indices, sign conditions, count equality and rational/real
+casts remain explicit in these definitions and the named propositions.
+
+Statement imports Definitions and Mathlib's logarithm-base and
+continued-fraction interfaces. Its non-corpus operations are finite products,
+integer remainder/division, the finite minimum and cardinality, ordinary
+arithmetic and casts, `Real.log`, `Real.logb`, and
+`Real.convergent : ℝ → ℕ → ℚ`. No custom proof argument, fixture or generated
+certificate enters the statement. L2's statement file also contains unrelated
+declarations, which this semantic definition closure does not consume.
 
 | Source clause | Principal declaration in `Collatz` |
 | --- | --- |
@@ -148,7 +188,7 @@ fragment.
 
 These theorems are conditional statements about actual positive shortcut
 traversals. They assert neither the existence of another positive cycle nor
-a transport of the log bounds to a charter-map traversal. The new minimum
+a transport of the log bounds to a charter-map traversal. The minimum
 definition also makes sense at n=0, but both principal theorems retain n>0
 through `IsNonzeroTCycleTraversal`. The subsequent modules consume these same
 interfaces to prove clauses (iii)–(v).
@@ -292,8 +332,8 @@ the converse guard, and the 3n-1 twin. This citation reports the page's retained
 summary, which does not identify the exact reviewed inputs or link the primary
 assessment. It does not assert an independent audit of the declarations in this
 directory. The five-clause correspondence above is author-recorded; an
-independent whole-statement fidelity audit and any L3 claim-surface adoption
-remain separate from these kernel constructions.
+independent whole-statement fidelity audit remains separate from this kernel
+registration.
 
 [AuthorChecks.lean](AuthorChecks.lean) contains exact kernel computations on
 the positive cycle, its rotation, the negative cycles through -1, -5, and -17,
@@ -358,8 +398,9 @@ lake build
 lake exe audit --check
 ```
 
-The manifest records these modules, without an L3 claim row. It is generated
-by `lake exe audit --emit` after the full build when the module list changes.
+The manifest records these modules and the L3 statement/claim surface. It is
+generated by `lake exe audit --emit` after the full build when that surface or
+the module list changes.
 Compilation and axiom hygiene do not independently establish correspondence
 with the prose; the account above and the consumed definition bodies remain
 part of what a reader must inspect.
