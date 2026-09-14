@@ -18,6 +18,9 @@ from .._helpers import run_git, write_claim, write_page
 
 __all__ = [
     'test_gate_passes_a_healthy_tree_with_visible_skips',
+    'test_wiki_lint_failure_reports_issues_before_advisory_notes',
+    'test_wiki_lint_command_errors_keep_their_diagnostics',
+    'test_wiki_lint_advisory_notes_do_not_fail_the_gate',
     'test_gate_fails_on_a_stale_ledger_leg',
     'test_gate_collects_root_tests_and_package_doctests_only',
     'test_missing_pytest_configuration_requires_a_present_test_scope',
@@ -201,6 +204,84 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     assert not any(leg.failed for leg in legs)
     # the wiki legs ran update --check then lint, per root present
     assert stub_binaries['wiki'] == 4
+
+
+def test_wiki_lint_failure_reports_issues_before_advisory_notes(
+    tmp_path: pathlib.Path,
+    stub_binaries: dict[str, int],
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Keep an actionable issue when later issues and notes exceed the summary."""
+    (tmp_path / 'wiki').mkdir()
+    runner = tools.core.gate._run_binary
+    issue = 'library/example.md:59: Hyphen dangle: rejoin the wrapped line.'
+
+    def lint(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if name == 'wiki' and args[0] == 'lint':
+            return subprocess.CompletedProcess(
+                (name, *args),
+                1,
+                stdout=issue + '\n' + 'Another hard issue.\n' * 100,
+                stderr='unrelated.md: advisory description note\n' * 100,
+            )
+        return runner(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.gate, '_run_binary', lint)
+    leg = next(leg for leg in run_gate(tmp_path) if leg.name == 'wiki wiki')
+    assert leg.failed
+    assert issue in leg.detail
+    assert 'unrelated.md' not in leg.detail
+    assert len(leg.detail) < 600
+
+
+@pytest.mark.parametrize(('returncode', 'stdout'), [(1, ''), (2, 'Preparing wiki\n')])
+def test_wiki_lint_command_errors_keep_their_diagnostics(
+    tmp_path: pathlib.Path,
+    stub_binaries: dict[str, int],
+    monkeypatch: pytest.MonkeyPatch,
+    returncode: int,
+    stdout: str,
+) -> None:
+    """An absent issue report must still expose a command's stderr failure."""
+    (tmp_path / 'wiki').mkdir()
+    runner = tools.core.gate._run_binary
+
+    def lint(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if name == 'wiki' and args[0] == 'lint':
+            return subprocess.CompletedProcess(
+                (name, *args), returncode, stdout=stdout, stderr='Invalid wiki settings'
+            )
+        return runner(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.gate, '_run_binary', lint)
+    leg = next(leg for leg in run_gate(tmp_path) if leg.name == 'wiki wiki')
+    assert leg.failed
+    assert 'Invalid wiki settings' in leg.detail
+
+
+def test_wiki_lint_advisory_notes_do_not_fail_the_gate(
+    tmp_path: pathlib.Path,
+    stub_binaries: dict[str, int],
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """The exit status remains authoritative when lint returns only notes."""
+    (tmp_path / 'wiki').mkdir()
+    runner = tools.core.gate._run_binary
+
+    def lint(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if name == 'wiki' and args[0] == 'lint':
+            return subprocess.CompletedProcess(
+                (name, *args),
+                0,
+                stdout='No issues found (30 notes).',
+                stderr='Advisory description note\n' * 30,
+            )
+        return runner(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.gate, '_run_binary', lint)
+    leg = next(leg for leg in run_gate(tmp_path) if leg.name == 'wiki wiki')
+    assert leg.state == 'PASS'
+    assert leg.detail == ''
 
 
 def test_gate_fails_on_a_stale_ledger_leg(

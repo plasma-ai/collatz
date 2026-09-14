@@ -137,7 +137,7 @@ def run_gate(
         legs.append(
             LegResult(f'wiki {name}', 'PASS')
             if lint.returncode == 0
-            else LegResult(f'wiki {name}', 'FAIL', f'lint: {_tail(lint)}')
+            else LegResult(f'wiki {name}', 'FAIL', f'lint: {_lint_detail(lint)}')
         )
 
     # reference linter
@@ -384,6 +384,16 @@ def _run_binary(name: str, *args: str, cwd: Path) -> subprocess.CompletedProcess
             args=(name, *args), returncode=127, stdout=f'{name} unavailable', stderr=''
         )
     return subprocess.run([binary, *args], cwd=cwd, capture_output=True, text=True)
+
+
+def _lint_detail(result: subprocess.CompletedProcess, limit: int = 500) -> str:
+    """Keep wiki issues visible ahead of advisory notes and later findings."""
+    # Wiki exits 1 for issues on stdout; advisory notes use stderr. Command
+    # errors exit 2. Use that contract without parsing the prose report.
+    if result.returncode != 1 or not result.stdout.strip():
+        return _tail(result)
+    text = ' '.join(result.stdout.split())
+    return text[:limit] + (' ...' if len(text) > limit else '')
 
 
 def _tail(result: subprocess.CompletedProcess, limit: int = 200) -> str:
