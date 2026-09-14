@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-09-09T19:02:04Z
+updated: 2026-09-14T20:27:00Z
 ---
 
 # de Weger (1989): Algorithms for Diophantine Equations
@@ -20,6 +20,10 @@ updated: 2026-09-09T19:02:04Z
 [[library/de_weger_1989_algorithms_diophantine_equations/lemma_2_6|lemma_2_6]]: Yu's explicit upper bound on the p-adic valuation
 ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under a Kummer independence condition,
 as quoted with its constant table on pages 31-32 of the tract.
+
+[[library/de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|sunit_census_statement_interfaces]]: Labelled S-integer bounds and census statements from CWI Tract 65,
+with prime sets, exponent conventions, table scope, dependencies and
+a comparison with the L579 citation; missing source clauses remain explicit.
 
 ***
 
@@ -112,8 +116,12 @@ input read by
 bounded_type_hop_ceiling route]] and
 [[research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the
 pillai_source_pass lead]], which also names Theorems 5.1, 5.5, 6.1 and
-6.2 as finished censuses and Chapter 3's inhomogeneous lattice reduction
-as transportable machinery, statements this card has not read;
+6.2 in its bounds-and-censuses citation. The
+[statement interfaces](sunit_census_statement_interfaces.md) distinguish the
+four labelled statements, their exact domains and the limited scope of their
+printed tables, and compare only that lead's six-line citation. Chapter 3's
+inhomogeneous lattice reduction, also named as transportable machinery,
+remains unread here;
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
 cycle_lineage_prior_pass lead]] names the same reduction technology, and
 [[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
@@ -129,10 +137,24 @@ the following remark (pages 31–32), the height definition (page 24) and
 the Tijdeman quotation of page 102 were read clause by clause on the page
 images of the CWI scan; L591's transcription (B.1)–(B.2) and its table
 match the print. Section 2.4 quotes the lemma from Yu [1987] without
-proof, and Yu's proof is not verified here. Theorems 5.1, 5.5, 6.1 and
-6.2 and the algorithms of Chapter 3, named by research pages, are unread
-for this card.
+proof, and Yu's proof is not verified here.
 
-## Extracted result
+The [S-integer statement interfaces](sunit_census_statement_interfaces.md)
+add clause-by-clause image reading of Theorems 5.1, 5.5, 6.1 and 6.2,
+their local domain/exponent definitions, and the specified bounds and table
+headers on printed pages 102–103, 106–109, 114–118, 120 and 127–129
+(file pages 109–114, 119–123, 125 and 132–134), together with the
+valuation definition on printed 28 / file 35. This is author statement
+reading, not proof verification. Theorem 6.1's printed `C_1 = U/6·t`
+leaves a grouping issue explicit in that account; its imported Lemma 2.6
+constants are retained by reference, not re-extracted. The original numerical
+example at the missing end of Section 5.2 and the missing Theorem 5.2(a)
+remain unread. The readable quotation on printed 108 gives a starting bound
+`X < 1.35·10^36`, without supplying a direct comparison of the consumer's
+literal `C_2 < 1.35·10^36` display. Chapter 3 algorithms and all four
+selected theorem proofs remain unverified; no census has been rerun.
+
+## Extracted results
 
 - [[library/de_weger_1989_algorithms_diophantine_equations/lemma_2_6|Lemma 2.6 (Yu): the explicit p-adic linear-forms bound]].
+- [Theorems 5.1, 5.5, 6.1 and 6.2: exact S-integer statement interfaces](sunit_census_statement_interfaces.md), including the numerical-bound/census distinction and the qualified comparison with the L579 citation.
