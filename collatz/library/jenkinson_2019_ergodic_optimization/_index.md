@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-14T20:53:27Z
 ---
 
 # library/jenkinson_2019_ergodic_optimization
@@ -15,11 +15,24 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/jenkinson_2019_ergodic_optimization/jenkinson_2019_ergodic_optimization.pdf|jenkinson_2019_ergodic_optimization.pdf]]: ...
 
+[[library/jenkinson_2019_ergodic_optimization/subaction_maximizing_measure_interface|subaction_maximizing_measure_interface]]: Jenkinson's maximum-average and revelation interface, with labeled source
+statements, subaction inequalities, expanding-map qualifications, and the
+unresolved bridge to component-level annihilation.
+
 ***
 
 ## Source
 
 [[library/jenkinson_2019_ergodic_optimization/jenkinson_2019_ergodic_optimization.pdf|jenkinson_2019_ergodic_optimization.pdf]] is the canonical source.
+
+The held PDF visibly identifies Oliver Jenkinson, *Ergodic Optimization in
+Dynamical Systems*, arXiv:1712.02307v1 [math.DS], 6 December 2017. It has
+26 physical file pages. Printed and file-page numbers agree on the inspected
+pages 1–3, 8–11 and 21–25. The holding is the arXiv version; the journal citation
+below is bibliographic context, not a second inspected edition. Its SHA256 is
+`afcf144a2c407f10e682e1d6bf1fa1022b1d69281d2b8a9858f31bf1ac6cc4d3`.
+The local PDF opens without a password and the selected page images are readable.
+No alternate edition or external reference text has been inspected.
 
 ## Digest and reading status
 
@@ -39,4 +52,28 @@ component-level-blindness door, which names a coboundary-style annihilation
 argument as the machinery its component calculus needs -- the
 subaction / Mane-Conze-Guivarc'h toolkit this survey carries]].
 
-Read status: unread — no consumer; the subaction / Mane-Conze-Guivarc'h toolkit and the maximizing-measure LP frame are named as prospective tooling for L142 + L112's LP hook, L529's derandomization-transfer door, and L143's component-level-blindness door, none of which consume a statement of the survey; nothing in the tree records a read of any of its statements against the text.
+**Read status: claims checked for the selected maximum-average and revelation
+interface.** The
+[[library/jenkinson_2019_ergodic_optimization/subaction_maximizing_measure_interface|canonical statement account gives the definitions, attainment and support conclusions, and the unresolved L143 bridge]].
+Its checked scope is Definition 2.1 and Propositions 2.2–2.3 with their §2
+setting (pp. 1–3), Definitions 5.1–5.2, the continuous coboundary and
+invariant-integral condition (4), and Proposition 5.3 with its subordination consequence
+(pp. 8–9). The account explicitly annotates the source's implicit nonempty-set
+reading and Proposition 5.3's unsubscripted measure symbol.
+
+Theorem 6.2 and Corollary 6.3 (p. 10) are transcribed as survey statements,
+with the expanding-map and regularity convention left explicitly unresolved;
+they are not fully specified application theorems here. The normalized
+subaction inequality (7) and asserted construction (6) on p. 11 were read as
+source assertions, without checking their proof. Footnotes 8–9 identify the
+sub-action and Mañé–Conze–Guivarc'h terminology. Selected bibliography entries
+on pp. 21–25 identify uninspected external dependencies. Other survey results
+remain outside this statement coverage; no source proof is verified.
+
+The three existing corpus hooks remain recorded as prospective. The L143 comparison covers
+only the paragraph beginning “What opening it would take,” through “and should
+expect” (lines 41–47). It supplies neither a dynamical model satisfying the
+source hypotheses nor an implication from vanishing invariant integrals to
+component/sign annihilation. The source account names those missing bridges;
+it establishes no Collatz application. The other hooks retain their existing
+prospective records and have not been reassessed.
