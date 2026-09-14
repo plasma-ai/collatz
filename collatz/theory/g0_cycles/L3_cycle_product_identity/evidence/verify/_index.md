@@ -1,0 +1,30 @@
+---
+name: theory/g0_cycles/L3_cycle_product_identity/evidence/verify
+desc: |
+  Retained independent examination and grading records for L3,
+  with their exact subjects, keepers and disclosed filing editions.
+tags: []
+sources: []
+created: 2026-09-14T09:17:23Z
+updated: 2026-09-14T09:17:23Z
+---
+
+# theory/g0_cycles/L3_cycle_product_identity/evidence/verify
+
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/_index|..]]
+
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|lean_fidelity/]]: L3's independent whole-statement semantic fidelity examination,
+accepted distinct grade, frozen subject and unchanged keepers.
+Portable filing changes are disclosed; the claim remains at tier 1.
+
+***
+
+The
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|whole-statement Lean fidelity record]]
+retains the independent examination, accepted distinct grade, exact subject
+and rerunnable keepers. L3 remains at tier 1 pending the separate destination
+gate and eligible promotion decision.
+
+The older refutation-campaign summary on L3's claim page still does not link
+its primary historical report or exact reviewed inputs. The new fidelity
+record documents its own subject and does not supply those missing records.

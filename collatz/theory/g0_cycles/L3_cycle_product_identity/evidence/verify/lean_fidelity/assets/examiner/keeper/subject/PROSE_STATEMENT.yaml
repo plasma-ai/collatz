@@ -1,0 +1,14 @@
+statement: |
+  For the shortcut map T(x) = x/2 (x even), (3x+1)/2 (x odd) on the
+  nonzero integers, let x_0, ..., x_n = x_0 be a T-cycle traversal
+  of period n with k odd steps. (i) Product identity: 2^n / 3^k =
+  prod over odd x_j (0 <= j < n) of (1 + 1/(3 x_j)). (ii) Positive
+  cycles: if all x_j > 0 and k >= 1, every factor exceeds 1, so
+  2^n > 3^k, and with x_min := min_j x_j: 0 < n log 2 - k log 3 <=
+  k log(1 + 1/(3 x_min)) < k / (3 x_min) (natural logs).
+  (iii) Approximation form: 0 < n/k - log_2 3 < 1 / (3 x_min log 2).
+  (iv) Convergent window: if moreover 2 k^2 <= 3 x_min log 2 -- in
+  particular whenever k^2 <= x_min -- then n/k equals a
+  continued-fraction convergent of log_2 3. (v) Negative cycles: if
+  all x_j <= -1, every factor lies in (0, 1), so 2^n < 3^k, and the
+  positivity consequences (ii)-(iv) do not transfer. [map: shortcut T]

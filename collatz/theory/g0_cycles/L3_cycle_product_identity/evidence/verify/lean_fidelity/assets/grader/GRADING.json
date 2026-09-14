@@ -1,0 +1,83 @@
+{
+  "kind": "L3_fidelity_report_grading",
+  "grader": "main.l3_fidelity_grader (Claude Fable 5.1, fresh blind sealed node session)",
+  "report_graded": {
+    "REPORT.md_sha256": "1376373d60b3f89efb8358355832d55b978634bfd099f898dcd85af5250bc964",
+    "REPORT.json_sha256": "c9225086cc21691f4cac4df0761580370c1e3dcbb9f50472049df9c2a81d9255",
+    "reviewer": "main.l3_fidelity_examiner",
+    "report_verdict": "refutation-failed"
+  },
+  "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+  "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
+  "canonical_origin": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "target": "Collatz.L3.claim : Collatz.L3.statement",
+  "verdict_form": "acceptance",
+  "required_corrections": [],
+  "void_claims": [],
+  "per_claim_results": {
+    "pass": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],
+    "not_verifiable_not_verdict_bearing": [32],
+    "void": []
+  },
+  "eligibility": {
+    "examiner_eligible_as_disclosed": true,
+    "grader_distinct_from_author_and_reviewer": true,
+    "excluded_exposure_found": false,
+    "examiner_actual_read_count_verified": 31
+  },
+  "coverage_per_clause": {
+    "shared_scope": "whole",
+    "i": "whole",
+    "ii": "whole",
+    "iii": "whole",
+    "iv": "whole",
+    "v": "whole",
+    "conjunction": "whole"
+  },
+  "correspondence_checks": {
+    "declaration_hashes_match_SUBJECT_ORIGIN": 11,
+    "line_citations_match_surface": true,
+    "int_emod_euclidean_kernel_confirmed": true,
+    "real_convergent_is_simple_cf_convergent": true,
+    "logb_is_log_ratio": true,
+    "discrepancies_found": 0
+  },
+  "reruns": {
+    "surface_elaboration": {"command": "cd lean && lake env lean Surface.lean", "exit": 0},
+    "lean_keeper": {"command": "cd lean && lake env lean <keeper>/FidelityChecks.lean", "exit": 0, "axioms_printed_as_reported": true},
+    "python_keeper": {"command": "python3 <keeper>/check.py", "exit": 0},
+    "mutation_controls_rejected": [
+      "wrong_k_positive_repeated", "wrong_cf_first_coefficient", "wrong_product_negative_three",
+      "nonclosed_negative_three", "wrong_min_positive_primitive", "wrong_convergent_8",
+      "invalid_positive_traversal_added", "subject_byte_mutation", "lean_prefix_mutation",
+      "lean_negative_odd_remainder_to_minus_one"
+    ]
+  },
+  "warranted_standing": {
+    "kernel_warrant": "whole",
+    "tier_supported_by_combined_evidence": 2,
+    "tier_asserted_by_grader": null,
+    "current_tier_in_standing": 1,
+    "dependency_reading": {
+      "revision": "fcd0043caac56042c2b44944163ba2b878e224c9",
+      "kernel_depends": [],
+      "page_declared": {"L1": "proved tier 2", "L2": "proved tier 2"},
+      "stale_marks": false
+    },
+    "axiom_audit_evidence": "dated receipt projection (collatz gate --lean --strict, exit 0) at a92459ad / lean subtree 0f32ab72; not a clean-checkout gate citation",
+    "filing_conditions_for_root": [
+      "cite a clean-checkout gate at the adopted revision run by a non-author",
+      "bind the five bare-namespace shared definitions to the adopted revision (manifest sha256Unfolded does not track them); SUBJECT_ORIGIN.json hashes confirmed at a92459ad",
+      "name reviewer and grader on the claim card; file report, keeper and grading under evidence/verify/"
+    ],
+    "fallback_if_gate_not_cited": "present tier 1 with whole-statement fidelity finding recorded"
+  },
+  "actual_read_count": 17,
+  "unresolved_items": [],
+  "limits": [
+    "examiner commission, session history and primary isolation records not supplied; independence graded as disclosed",
+    "canonical checkout excluded; surface-to-canonical link rests on root-supplied SUBJECT_ORIGIN.json and manifest row, cross-checked internally",
+    "no Lean check executed on the canonical tree",
+    "grading only; no second examination, no proof verification, no tier assertion, no metadata edits"
+  ]
+}

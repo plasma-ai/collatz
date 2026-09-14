@@ -1,0 +1,176 @@
+{
+  "kind": "L3_retained_fidelity_identity_bindings",
+  "version": 1,
+  "target": "Collatz.L3.claim : Collatz.L3.statement",
+  "source_origin_revision": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "integration_basis_revision": "fcd0043caac56042c2b44944163ba2b878e224c9",
+  "integration_basis_tree": "8f2009e146ff823038b73bd9f6a9bbdf93bbe416",
+  "examined_subject_revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+  "examined_subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
+  "reviewer": "main.l3_fidelity_examiner",
+  "grader": "main.l3_fidelity_grader (Claude Fable 5.1, fresh blind sealed node session)",
+  "standing": "Accepted whole-statement fidelity finding; claim retained at tier 1",
+  "defining_source_files": {
+    "lean/Collatz/G0Cycles/L2_CycleEquationAdmissibility/Statement.lean": {
+      "bytes": 9568,
+      "sha256": "614ef7e637f173d145d5ac37feadb15884506b6617a54818f85c02cb3258dc06"
+    },
+    "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean": {
+      "bytes": 1903,
+      "sha256": "3b4bc4347e0ebc9bf368747abcba3495b1710562dadf58dc06dd6105d18dfed6"
+    },
+    "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean": {
+      "bytes": 3941,
+      "sha256": "9e6a102d74bf5cad818c7f97ec2ccaa82f81953a0f171c231e849b51eabcc8d0"
+    }
+  },
+  "lean_environment_files": {
+    "lean/lean-toolchain": {
+      "bytes": 29,
+      "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed"
+    },
+    "lean/lake-manifest.json": {
+      "bytes": 3158,
+      "sha256": "bb1e31065771f43e895b1f8325a3cf2aa6d05ae4a9e8a3d03213329085b460ce"
+    }
+  },
+  "original_fixture_identity": {
+    "path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/main.py",
+    "bytes": 7827,
+    "sha256": "02848ecb03e758abe30226c77122f688cc5472c11f36c8561573dce9cd283c70",
+    "integration": "unchanged separate entrypoint"
+  },
+  "retained_assets": {
+    "FILING.json": {
+      "bytes": 6441,
+      "sha256": "63b2747ad53ffc24e3d938ab067d7f0847c62f9375fc6032a214f40e30501907"
+    },
+    "environment/lake-manifest.json": {
+      "bytes": 3158,
+      "sha256": "bb1e31065771f43e895b1f8325a3cf2aa6d05ae4a9e8a3d03213329085b460ce"
+    },
+    "environment/lean-toolchain": {
+      "bytes": 29,
+      "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed"
+    },
+    "examiner/ACTUAL_READS.json": {
+      "bytes": 15047,
+      "sha256": "2bf84cb86b09a6b95ba4fadd3213362d9918abec5a4c4040429f3a46f78bbfd6"
+    },
+    "examiner/REPORT.json": {
+      "bytes": 3653,
+      "sha256": "c9225086cc21691f4cac4df0761580370c1e3dcbb9f50472049df9c2a81d9255"
+    },
+    "examiner/REPORT.md": {
+      "bytes": 34855,
+      "sha256": "f837862ab1695ffe6a450dd89a4751c0b31c3ba8187ba3bf66f6809c9139bf91"
+    },
+    "examiner/RETENTION.json": {
+      "bytes": 16639,
+      "sha256": "fde26b2cb10a5d7eb4b5262ea4e8171fac6753af45d42736785fd05bc9dbb3e9"
+    },
+    "examiner/keeper/FidelityChecks.lean": {
+      "bytes": 6877,
+      "sha256": "0b9809b4d054adc906d80e683dd47b883ea8392c84e6a65a3d1744f71a07f7a7"
+    },
+    "examiner/keeper/README.md": {
+      "bytes": 5844,
+      "sha256": "a55f833ae31a072e778477d86afd3002a5d620b591ae593f23b66bbef76f2711"
+    },
+    "examiner/keeper/check.py": {
+      "bytes": 6826,
+      "sha256": "b61d9b2ce71b9ae561300f14181dbff39c0f9c2fca6207f652757999ed051f4c"
+    },
+    "examiner/keeper/subject/ASSIGNMENT_DRAFT.md": {
+      "bytes": 2556,
+      "sha256": "fe6b7da50709050b0987f6f23fcab3c5aa2f4cd4b6cd1f5286a4dd4ebc7af56e"
+    },
+    "examiner/keeper/subject/FORMAL_SURFACE.lean": {
+      "bytes": 3072,
+      "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f"
+    },
+    "examiner/keeper/subject/PROSE_STATEMENT.yaml": {
+      "bytes": 868,
+      "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00"
+    },
+    "examiner/keeper/subject/SUBJECT_ORIGIN.json": {
+      "bytes": 3882,
+      "sha256": "74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7"
+    },
+    "examiner/keeper/subject/TIER_LAW.md.txt": {
+      "bytes": 1751,
+      "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
+    },
+    "examiner/keeper/subject/VERIFICATION_POLICY.md.txt": {
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+    },
+    "examiner/keeper/witnesses.json": {
+      "bytes": 1608,
+      "sha256": "73d697285c58a25cf5463ff964a0379e2e8530c1d239fd711b60f8f360f4e531"
+    },
+    "grader/ACTUAL_READS.json": {
+      "bytes": 9831,
+      "sha256": "e9477c675db569237e6ac52ec1e4d723b45e9af5a379a33f58221ad68cf7ad81"
+    },
+    "grader/GRADING.json": {
+      "bytes": 3888,
+      "sha256": "853a70ca821aa494f46045ff47345ecbd3d0600e408d57a98ce6e0ff2e629bb3"
+    },
+    "grader/GRADING.md": {
+      "bytes": 16871,
+      "sha256": "9f45f8a054e71e8968aa99d034e2a638f8dec63d746bc05b341339ddabf9c5de"
+    },
+    "grader/RETENTION.json": {
+      "bytes": 18788,
+      "sha256": "0f60b7e75f9a92d332c2356dac8b34caf5590fcb7701dae56432f9421080d7ab"
+    },
+    "grading_inputs/DEPENDENCY_STANDING.json": {
+      "bytes": 1664,
+      "sha256": "8cf2ef8c772f5cb9ee15332b07f6ce9efa429cae9c50b5f4b96cec80bda5c31e"
+    },
+    "grading_inputs/DEPENDENCY_STANDING_CURRENT.json": {
+      "bytes": 1990,
+      "sha256": "e258cf0eb3227c50da39c1f8e421977fdb1349d71ad581dea17ca1bc0073340e"
+    },
+    "grading_inputs/FORMAL_SURFACE.lean": {
+      "bytes": 3072,
+      "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f"
+    },
+    "grading_inputs/KERNEL_AUDIT_HISTORY.json": {
+      "bytes": 1882,
+      "sha256": "192dbf287b3e84282ce5c39d32f6835d47a55b38847b32978159adab15cd525f"
+    },
+    "grading_inputs/KERNEL_SURFACE.json": {
+      "bytes": 1702,
+      "sha256": "579f53ca0998a8a80647de025709bba80b761eb86a8bbf45c09c4cc76bb09cbc"
+    },
+    "grading_inputs/PROSE_STATEMENT.yaml": {
+      "bytes": 868,
+      "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00"
+    },
+    "grading_inputs/SUBJECT_ORIGIN.json": {
+      "bytes": 3882,
+      "sha256": "74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7"
+    },
+    "grading_inputs/TIER_LAW.md.txt": {
+      "bytes": 1751,
+      "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
+    },
+    "grading_inputs/VERIFICATION_POLICY.md.txt": {
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+    }
+  },
+  "limits": [
+    "Whole defining-file identities are conservative editorial guards against namespace/import drift; they add no independent scientific verdict.",
+    "The declaration bodies, prose field and recorded kernel row are checked against the frozen subject. Matching generated metadata is not a fresh kernel audit.",
+    "The environment files pin packages; the driver does not certify entire installed dependency trees.",
+    "The nested main.py runs unchanged finite Python evidence and two standalone Lean keeper elaborations. It does not build the repository or audit Collatz.L3.claim.",
+    "The older campaign summary still lacks its primary historical report and exact historical subject.",
+    "Any tier change requires a separate eligible non-author decision and a cited clean-checkout gate at the adopted revision."
+  ],
+  "filing_map": "FILING.json",
+  "keeper_execution": "Stage exact bytes under original names in an owned TemporaryDirectory; do not run the archived keeper tree directly.",
+  "historical_provenance": "Explicit role-relative structural metadata is rendered only for original report identity, never as an executable command or active external dependency."
+}

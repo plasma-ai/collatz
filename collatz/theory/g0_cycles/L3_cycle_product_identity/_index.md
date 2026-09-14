@@ -113,6 +113,15 @@ certified enclosure), the window-edge integer isqrt(2^71), the sign flips
 (v) on all three negative cycles with exact factor-range checks, and a
 mutation check. Runtime under a second.
 
+The separate
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|fidelity evidence entrypoint]]
+binds the retained report editions, frozen subject and current declarations,
+then runs the unchanged Python keeper and the two standalone Lean checks.
+Its default checks six explicit traversal witnesses, eight continued-fraction
+convergents and the keeper's named definition bridges. It does not run the
+repository build or the claim axiom audit; the original fixture entrypoint
+above remains separate.
+
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md)
 (Legendre's criterion cited classically), with green machine
 evidence. Holding at tier 1: an independent fresh-context refutation
@@ -143,11 +152,19 @@ distinct-values, or minimum-start assumption is added. The existing
 [Statement.lean](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean).
 The traversal, count and minimum definition bodies are preserved in an L3-local
 [Definitions.lean](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean)
-leaf. Author correspondence checks accompany the construction; there is no
-independent whole-statement fidelity audit. The
-Lean README preserves the limitation that the retained examination summary
-does not link its primary historical report or exact subject. The claim
-remains at tier 1.
+leaf. The
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|retained whole-statement fidelity examination and accepted distinct grade]]
+record the independent Codex examiner `main.l3_fidelity_examiner` and Claude
+Fable 5.1 grader `main.l3_fidelity_grader`. The accepted finding covers the
+shared scope, all five clauses and their conjunction: (iii)-(iv) inherit the
+positive-cycle and k >= 1 hypotheses, repeated visits retain multiplicity,
+and negative nontransfer concerns the loss of the positive deductions;
+negative cycle ratios may still be convergents. Exact subject, declaration,
+report and grade identities accompany the record. The older campaign summary
+in Standing still lacks its primary historical report and exact reviewed
+inputs. This new fidelity finding is separate from that historical limitation.
+L3 remains at tier 1 pending a cited non-author clean-checkout gate at the
+adopted revision and a separate eligible promotion decision.
 
 **Literature.** Consistency-only:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds
@@ -162,9 +179,11 @@ through which every verification floor constrains cycle shape]].
 
 ## Roadmap
 
-Closed -- nothing open; the hinge identity is proved and calibrated,
+The mathematical claim is closed: the hinge identity is proved and calibrated,
 and the frontier beyond its convergent window (iv) belongs to the
-Hercher-style block arguments, not to this card.
+Hercher-style block arguments, not to this card. The accepted whole-statement
+fidelity finding is retained at the present tier 1; destination verification
+and any eligible promotion remain separate obligations.
 
 - [x] Proved; holding at tier 1 by an independent fresh-context
   refutation campaign (5n+1 stress, independent enclosures, converse

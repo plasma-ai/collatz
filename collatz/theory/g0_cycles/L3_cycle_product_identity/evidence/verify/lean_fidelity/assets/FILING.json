@@ -1,0 +1,132 @@
+{
+  "kind": "L3_exact_input_filing_and_keeper_reconstruction",
+  "version": 1,
+  "path_base": "Paths in this object are relative to this assets directory; original names are labels resolved by this map.",
+  "archive_names": {
+    "examiner/keeper/subject/TIER_LAW.md": "examiner/keeper/subject/TIER_LAW.md.txt",
+    "examiner/keeper/subject/VERIFICATION_POLICY.md": "examiner/keeper/subject/VERIFICATION_POLICY.md.txt",
+    "grading_inputs/TIER_LAW.md": "grading_inputs/TIER_LAW.md.txt",
+    "grading_inputs/VERIFICATION_POLICY.md": "grading_inputs/VERIFICATION_POLICY.md.txt"
+  },
+  "keeper_files": {
+    "FidelityChecks.lean": {
+      "filed_path": "examiner/keeper/FidelityChecks.lean",
+      "original_identity": {
+        "bytes": 6877,
+        "sha256": "0b9809b4d054adc906d80e683dd47b883ea8392c84e6a65a3d1744f71a07f7a7"
+      }
+    },
+    "README.md": {
+      "filed_path": "examiner/keeper/README.md",
+      "original_identity": {
+        "bytes": 5844,
+        "sha256": "a55f833ae31a072e778477d86afd3002a5d620b591ae593f23b66bbef76f2711"
+      }
+    },
+    "check.py": {
+      "filed_path": "examiner/keeper/check.py",
+      "original_identity": {
+        "bytes": 6826,
+        "sha256": "b61d9b2ce71b9ae561300f14181dbff39c0f9c2fca6207f652757999ed051f4c"
+      }
+    },
+    "subject/ASSIGNMENT_DRAFT.md": {
+      "filed_path": "examiner/keeper/subject/ASSIGNMENT_DRAFT.md",
+      "original_identity": {
+        "bytes": 2556,
+        "sha256": "fe6b7da50709050b0987f6f23fcab3c5aa2f4cd4b6cd1f5286a4dd4ebc7af56e"
+      }
+    },
+    "subject/FORMAL_SURFACE.lean": {
+      "filed_path": "examiner/keeper/subject/FORMAL_SURFACE.lean",
+      "original_identity": {
+        "bytes": 3072,
+        "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f"
+      }
+    },
+    "subject/PROSE_STATEMENT.yaml": {
+      "filed_path": "examiner/keeper/subject/PROSE_STATEMENT.yaml",
+      "original_identity": {
+        "bytes": 868,
+        "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00"
+      }
+    },
+    "subject/SUBJECT_ORIGIN.json": {
+      "filed_path": "examiner/keeper/subject/SUBJECT_ORIGIN.json",
+      "original_identity": {
+        "bytes": 3882,
+        "sha256": "74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7"
+      }
+    },
+    "subject/TIER_LAW.md": {
+      "filed_path": "examiner/keeper/subject/TIER_LAW.md.txt",
+      "original_identity": {
+        "bytes": 1751,
+        "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
+      }
+    },
+    "subject/VERIFICATION_POLICY.md": {
+      "filed_path": "examiner/keeper/subject/VERIFICATION_POLICY.md.txt",
+      "original_identity": {
+        "bytes": 24138,
+        "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+      }
+    },
+    "witnesses.json": {
+      "filed_path": "examiner/keeper/witnesses.json",
+      "original_identity": {
+        "bytes": 1608,
+        "sha256": "73d697285c58a25cf5463ff964a0379e2e8530c1d239fd711b60f8f360f4e531"
+      }
+    }
+  },
+  "original_input_names": {
+    "examiner/REPORT.md": "examiner/REPORT.md",
+    "examiner/REPORT.json": "examiner/REPORT.json",
+    "examiner/ACTUAL_READS.json": "examiner/ACTUAL_READS.json",
+    "examiner/keeper/FidelityChecks.lean": "examiner/keeper/FidelityChecks.lean",
+    "examiner/keeper/README.md": "examiner/keeper/README.md",
+    "examiner/keeper/check.py": "examiner/keeper/check.py",
+    "examiner/keeper/subject/ASSIGNMENT_DRAFT.md": "examiner/keeper/subject/ASSIGNMENT_DRAFT.md",
+    "examiner/keeper/subject/FORMAL_SURFACE.lean": "examiner/keeper/subject/FORMAL_SURFACE.lean",
+    "examiner/keeper/subject/PROSE_STATEMENT.yaml": "examiner/keeper/subject/PROSE_STATEMENT.yaml",
+    "examiner/keeper/subject/SUBJECT_ORIGIN.json": "examiner/keeper/subject/SUBJECT_ORIGIN.json",
+    "examiner/keeper/subject/TIER_LAW.md": "examiner/keeper/subject/TIER_LAW.md.txt",
+    "examiner/keeper/subject/VERIFICATION_POLICY.md": "examiner/keeper/subject/VERIFICATION_POLICY.md.txt",
+    "examiner/keeper/witnesses.json": "examiner/keeper/witnesses.json",
+    "grading_inputs/DEPENDENCY_STANDING.json": "grading_inputs/DEPENDENCY_STANDING.json",
+    "grading_inputs/DEPENDENCY_STANDING_CURRENT.json": "grading_inputs/DEPENDENCY_STANDING_CURRENT.json",
+    "grading_inputs/FORMAL_SURFACE.lean": "grading_inputs/FORMAL_SURFACE.lean",
+    "grading_inputs/KERNEL_AUDIT_HISTORY.json": "grading_inputs/KERNEL_AUDIT_HISTORY.json",
+    "grading_inputs/KERNEL_SURFACE.json": "grading_inputs/KERNEL_SURFACE.json",
+    "grading_inputs/PROSE_STATEMENT.yaml": "grading_inputs/PROSE_STATEMENT.yaml",
+    "grading_inputs/SUBJECT_ORIGIN.json": "grading_inputs/SUBJECT_ORIGIN.json",
+    "grading_inputs/TIER_LAW.md": "grading_inputs/TIER_LAW.md.txt",
+    "grading_inputs/VERIFICATION_POLICY.md": "grading_inputs/VERIFICATION_POLICY.md.txt"
+  },
+  "archive_identities": {
+    "examiner/keeper/subject/TIER_LAW.md.txt": {
+      "original_input_name": "examiner/keeper/subject/TIER_LAW.md",
+      "bytes": 1751,
+      "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
+    },
+    "examiner/keeper/subject/VERIFICATION_POLICY.md.txt": {
+      "original_input_name": "examiner/keeper/subject/VERIFICATION_POLICY.md",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+    },
+    "grading_inputs/TIER_LAW.md.txt": {
+      "original_input_name": "grading_inputs/TIER_LAW.md",
+      "bytes": 1751,
+      "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
+    },
+    "grading_inputs/VERIFICATION_POLICY.md.txt": {
+      "original_input_name": "grading_inputs/VERIFICATION_POLICY.md",
+      "bytes": 24138,
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
+    }
+  },
+  "execution": "The integrator driver copies the ten exact keeper files into TemporaryDirectory under their original names and verifies each size/hash before executing only that staged keeper and Lean files. Historical command text is reconstructed only for report identity; it is never an execution source.",
+  "individual_reruns": "Frozen keeper README and portable report commands require a tree reconstructed using keeper_files, or use the default staging driver.",
+  "substance": "No original keeper source, scientific input, graded-original report, or grade argument is edited by this filing-name map."
+}

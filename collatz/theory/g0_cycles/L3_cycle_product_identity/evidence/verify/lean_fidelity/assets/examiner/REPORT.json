@@ -1,0 +1,94 @@
+{
+  "verdict": "refutation-failed",
+  "product": "whole-statement semantic fidelity examination",
+  "reviewer": "main.l3_fidelity_examiner",
+  "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+  "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
+  "canonical_origin": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "target": "Collatz.L3.claim : Collatz.L3.statement",
+  "coverage": "whole semantic statement; actual claim proof and axiom audit excluded",
+  "coverage_per_clause": {
+    "shared_scope": {
+      "coverage": "whole",
+      "result": "refutation-failed",
+      "notes": "Finite traversal, period counter-reading, integer map, nonzero domain, visits and casts examined."
+    },
+    "i": {
+      "coverage": "whole",
+      "result": "refutation-failed",
+      "formal_part": "productIdentity"
+    },
+    "ii": {
+      "coverage": "whole",
+      "result": "refutation-failed",
+      "formal_part": "positiveCycleBound"
+    },
+    "iii": {
+      "coverage": "whole",
+      "result": "refutation-failed",
+      "formal_part": "approximationForm",
+      "interpretation": "Inherits positivity and k>=1 from ii."
+    },
+    "iv": {
+      "coverage": "whole",
+      "result": "refutation-failed",
+      "formal_part": "convergentWindow",
+      "notes": "Both sufficient conditions, their connection and ordinary rational-valued simple CF meaning examined."
+    },
+    "v": {
+      "coverage": "whole",
+      "result": "refutation-failed",
+      "formal_part": "negativeFlip",
+      "interpretation": "Nontransfer warns against extending positive deductions; it is not universal nonconvergence or a negation of vacuous window implications."
+    },
+    "conjunction": {
+      "coverage": "whole",
+      "result": "refutation-failed",
+      "formal_part": "statement"
+    }
+  },
+  "actual_read_count": 31,
+  "actual_read_count_scope": "Distinct external input files beyond the six frozen subject files; duplicate reads, byte-identical copies and examiner-generated outputs excluded.",
+  "generic_source_file_count": 12,
+  "operating_input_file_count": 19,
+  "known_excluded_exposure": false,
+  "subscription_table_empty_at_prepare": true,
+  "semantic_mismatches_found": [],
+  "false_counter_readings": [
+    {
+      "reading": "No negative cycle ratio is a convergent of log_2(3).",
+      "witnesses": [
+        "[-1,-1]: n/k=1, convergent 0",
+        "[-5,-7,-10,-5]: n/k=3/2, convergent 2"
+      ]
+    },
+    {
+      "reading": "Clause iii holds without the inherited positivity hypothesis.",
+      "witness": "[-1,-1]: 1-log_2(3)<0"
+    }
+  ],
+  "unresolved_items": [],
+  "limits": [
+    "No author proof, actual claim theorem/type check, or claim axiom audit was supplied or inspected.",
+    "Canonical origin is a commissioned provenance fact; the canonical checkout was excluded.",
+    "Actual proof dependencies and current tiers not assessed; no live ledger read authorized.",
+    "Whole fidelity uses the contextual readings stated in REPORT.md; a universal negative-cycle nonconvergence claim is false and not included.",
+    "Finite probes cover six explicit traversal witnesses and eight CF convergents, not all cycles or indices."
+  ],
+  "checks": {
+    "surface_elaboration": "passed",
+    "lean_keeper": "passed",
+    "python_keeper": "passed",
+    "wrong_count_mutation": "rejected",
+    "wrong_cf_mutation": "rejected",
+    "wrong_negative_remainder_lean_mutation": "rejected",
+    "claim_axiom_audit": "not supplied; not performed",
+    "keeper_printed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "tier_asserted": null,
+  "grading": "Reserved for a later distinct grader"
+}

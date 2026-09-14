@@ -1,0 +1,115 @@
+{
+  "log_terms": 40,
+  "cf_terms": 8,
+  "expected_cf_coefficients": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    1,
+    5
+  ],
+  "expected_cf_convergents": [
+    "1",
+    "2",
+    "3/2",
+    "8/5",
+    "19/12",
+    "65/41",
+    "84/53",
+    "485/306"
+  ],
+  "cycles": [
+    {
+      "name": "positive_primitive",
+      "values": [
+        1,
+        2,
+        1
+      ],
+      "k": 1,
+      "minimum": 1,
+      "product": "4/3"
+    },
+    {
+      "name": "positive_repeated",
+      "values": [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "k": 2,
+      "minimum": 1,
+      "product": "16/9"
+    },
+    {
+      "name": "positive_rotated",
+      "values": [
+        2,
+        1,
+        2
+      ],
+      "k": 1,
+      "minimum": 1,
+      "product": "4/3"
+    },
+    {
+      "name": "negative_fixed",
+      "values": [
+        -1,
+        -1
+      ],
+      "k": 1,
+      "minimum": -1,
+      "product": "2/3"
+    },
+    {
+      "name": "negative_three",
+      "values": [
+        -5,
+        -7,
+        -10,
+        -5
+      ],
+      "k": 2,
+      "minimum": -10,
+      "product": "8/9"
+    },
+    {
+      "name": "negative_rotated",
+      "values": [
+        -10,
+        -5,
+        -7,
+        -10
+      ],
+      "k": 2,
+      "minimum": -10,
+      "product": "8/9"
+    }
+  ],
+  "invalid_traversals": [
+    [
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      2
+    ]
+  ],
+  "negative_controls": {
+    "wrong_distinct_value_product": "4/3",
+    "wrong_positive_repeated_k": 1,
+    "wrong_negative_remainder": -1,
+    "wrong_cf_first_coefficient": 2
+  }
+}

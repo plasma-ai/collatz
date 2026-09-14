@@ -19,9 +19,12 @@ values and k ≥ 1; (iv) adds its stated window. Clause (v) assumes displayed
 values at most -1 and derives its positive odd count. The construction
 declarations live in plain `namespace Collatz` and are assembled as
 `Collatz.L3.claim : Collatz.L3.statement` in [Proof.lean](Proof.lean).
-There is no independent fidelity-audit file. This author-written correspondence
-account and the author checks confer no independent verification tier. L3
-remains at tier 1, with the historical examination limitation disclosed below.
+The [retained independent fidelity examination and accepted distinct grade](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
+cover the complete frozen five-clause proposition and its prose. This
+author-written correspondence account and the author checks confer no
+independent verification tier. L3 remains at tier 1 pending the separate
+non-author destination gate and eligible promotion; the older examination
+summary's missing primary report remains a distinct historical limitation.
 
 ## Registration and semantic definitions
 
@@ -322,18 +325,29 @@ convergent of `Real.logb 2 3`, while its power comparison is `2 < 3`.
 
 ## Author checks and verification
 
-The accessible examination basis is the
-[Standing paragraph on L3's page](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/_index.md)
-and the source proof. Standing records an independent fresh-context whole-claim
-refutation campaign that failed to refute clauses (i)-(v): 5n+1 stress with
-independent rational atanh enclosures and certified convergent windows, an
-independent e² < 8 certification, re-derivation of the unreduced direction,
-the converse guard, and the 3n-1 twin. This citation reports the page's retained
-summary, which does not identify the exact reviewed inputs or link the primary
-assessment. It does not assert an independent audit of the declarations in this
-directory. The five-clause correspondence above is author-recorded; an
-independent whole-statement fidelity audit remains separate from this kernel
-registration.
+The [Standing paragraph on L3's page](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/_index.md)
+records an older independent fresh-context whole-claim refutation campaign:
+5n+1 stress with independent rational atanh enclosures and certified convergent
+windows, an independent e² < 8 certification, re-derivation of the unreduced
+direction, the converse guard, and the 3n-1 twin. That historical summary still
+does not identify the exact reviewed inputs or link its primary assessment.
+
+The separate [current fidelity record](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
+retains the independent Codex examination by `main.l3_fidelity_examiner` and
+the accepted distinct grade by `main.l3_fidelity_grader` (Claude Fable 5.1).
+The grade covers the shared scope, clauses (i)-(v), their consequence sentences
+and their conjunction at the frozen subject. It retains the positive
+hypotheses of (iii)-(iv), the traversal's multiplicities, and the reading of
+negative nontransfer as loss of positive deductions, allowing negative
+convergent ratios. The source bindings cover all eleven bare definition and
+proposition bodies, including the five shared definitions that the generated
+L3 statement hash does not unfold. The retained driver checks these identities
+and runs the unchanged finite Python keeper and standalone Lean surface and
+keeper. These checks do not substitute for the adopted revision's non-author
+clean-checkout gate. The claim stays at tier 1 until the separate eligible
+promotion decision. The correspondence account above remains author-written;
+the new independent finding does not fill in the older campaign's missing
+primary report.
 
 [AuthorChecks.lean](AuthorChecks.lean) contains exact kernel computations on
 the positive cycle, its rotation, the negative cycles through -1, -5, and -17,

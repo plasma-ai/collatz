@@ -1,0 +1,179 @@
+{
+  "kind": "L3G_grader_actual_reads_portable_edition",
+  "node": "main.l3_fidelity_grader",
+  "pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+  "scope_note": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original hash, byte count and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The original scope note and every changed field are recorded in RETENTION.json.",
+  "hash_only_touches": [
+    {
+      "path": "SUBJECT_PROVENANCE.json",
+      "sha256": "ed94cb0ec8885be428e9a9f57f9d5a2720eb4663b51ae3fc2bee8384abd6c69a",
+      "purpose": "identity comparison with the examiner's disclosed provenance read; content not read",
+      "namespace": "grader_environment_record",
+      "availability": "Identity-only provenance comparison; body not read by the grader and not retained."
+    }
+  ],
+  "updated": "2026-09-14T08:18:47Z",
+  "reads": [
+    {
+      "path": "README.md",
+      "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
+      "bytes": 5631,
+      "purpose": "commissioned operating page",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
+      "bytes": 6118,
+      "purpose": "commissioned operating page",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+    },
+    {
+      "path": "wiki/anatomy.md",
+      "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
+      "bytes": 21493,
+      "purpose": "commissioned operating page (corpus law, evidence contract, tier law)",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+    },
+    {
+      "path": "wiki/verification.md",
+      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
+      "bytes": 24138,
+      "purpose": "commissioned operating page (report contract, grading, checklist); byte-identical to input VERIFICATION_POLICY.md",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise.",
+      "retained_copy": "../examiner/keeper/subject/VERIFICATION_POLICY.md.txt"
+    },
+    {
+      "path": "campaign/AGENTS.md",
+      "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
+      "bytes": 4498,
+      "purpose": "commissioned operating page",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+    },
+    {
+      "path": "campaign/guides/verification.md",
+      "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
+      "bytes": 15686,
+      "purpose": "commissioned operating page (Fractal audit adapter; grader packet and filing recipe)",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+    },
+    {
+      "path": "lean/README.md",
+      "sha256": "6a44e6db7c5f5f726a692fb94d42bd4835738c8754c659369890b8453cdd1041",
+      "bytes": 8865,
+      "purpose": "allowed operating page when required: warrant model, claim surface triple, manifest, clean-checkout gate rule",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+    },
+    {
+      "path": "wiki/lean_authoring.md",
+      "sha256": "2f995a47b27146ae4aa6460436427c57868b4dcda938e6e5773ea21d04865ad8",
+      "bytes": 21344,
+      "purpose": "allowed operating page when required: only the 'Statement fidelity and data discipline' section (lines 278-end) was read; headings listed by grep",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+    },
+    {
+      "path": "lean/Surface.lean",
+      "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f",
+      "bytes": 3072,
+      "purpose": "allowed generic support; byte-identical to frozen FORMAL_SURFACE.lean; elaborated with `lake env lean Surface.lean` (exit 0)",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise.",
+      "retained_copy": "../examiner/keeper/subject/FORMAL_SURFACE.lean"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed",
+      "bytes": 29,
+      "purpose": "environment identity (leanprover/lean4:v4.32.0-rc1)",
+      "namespace": "examined_repository",
+      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "availability": "Observed repository-relative identity; operating identities add no mathematical premise.",
+      "retained_copy": "../environment/lean-toolchain"
+    },
+    {
+      "path": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
+      "sha256": "abc84df69b88508535f62fd151f496b3587000aca07e5e3a2f098ce3ffb6b87d",
+      "bytes": 25561,
+      "purpose": "generic definition read (grep for 'convergent' and lines 312-332): recursive definition of Real.convergent via floor/fract/inverse",
+      "namespace": "mathlib",
+      "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
+      "availability": "Pinned public dependency; package revisions are retained in ../environment/lake-manifest.json."
+    },
+    {
+      "path": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+      "sha256": "b32ca555817ca6cda34b9701e6ca51196ab88b9c923db8ee3fbd66fbb4be52b7",
+      "bytes": 25116,
+      "purpose": "generic definition read (lines 38-48): Real.logb b x = log x / log b",
+      "namespace": "mathlib",
+      "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
+      "availability": "Pinned public dependency; package revisions are retained in ../environment/lake-manifest.json."
+    },
+    {
+      "path": "Mathlib/Data/Int/Init.lean",
+      "sha256": "6cb0bd197ee00b411779ecfa29cb3a2ea78d76e7040edc67eb6b43b519532ea7",
+      "bytes": 14638,
+      "purpose": "generic lemma read (lines 274-284): Int.emod_two_eq_zero_or_one",
+      "namespace": "mathlib",
+      "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
+      "availability": "Pinned public dependency; package revisions are retained in ../environment/lake-manifest.json."
+    },
+    {
+      "path": "Mathlib/NumberTheory/DiophantineApproximation/ContinuedFractions.lean",
+      "sha256": "f5c6a6d95455e9edee0a0f7f8fe9448df43f3ee7944da75da2fff4d714325b9b",
+      "bytes": 2002,
+      "purpose": "generic bridge read (lines 30-46): Real.convs_eq_convergent",
+      "namespace": "mathlib",
+      "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
+      "availability": "Pinned public dependency; package revisions are retained in ../environment/lake-manifest.json."
+    },
+    {
+      "path": "NODE.md",
+      "sha256": "66b946a9a686693d9022f1b8974e0c0b5d1dc082e199d742edc6b30a6e1b7c5d",
+      "bytes": 15915,
+      "purpose": "rendered charter (operating input; pin line checked against HEAD)",
+      "namespace": "grader_environment_record",
+      "availability": "Observed identity and purpose only; private operational body is not retained or needed to rerun the scientific checks."
+    },
+    {
+      "path": "steps/00-PREPARE.md",
+      "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a",
+      "bytes": 1185,
+      "purpose": "rendered PREPARE step (operating input)",
+      "namespace": "grader_environment_record",
+      "availability": "Observed identity and purpose only; private operational body is not retained or needed to rerun the scientific checks."
+    },
+    {
+      "path": "tmp/OPERATING_INPUTS_L3G.json",
+      "sha256": "15a6bb910383cfb9a1e3fdad39492a2028b6f55dab62f8c1ad30dc4756866d3c",
+      "bytes": 14153,
+      "purpose": "operating-file identity manifest; all eleven admitted operating-file hashes and all 22 input hashes verified",
+      "namespace": "grader_environment_record",
+      "availability": "Observed identity and purpose only; private operational body is not retained or needed to rerun the scientific checks."
+    }
+  ],
+  "actual_read_count": 17,
+  "portable_edition": {
+    "original_identity": {
+      "bytes": 5630,
+      "sha256": "c7f121459c072321924285123b4b07b1d63032abfec465af866326d1c4fa95b1"
+    },
+    "classification": "path namespaces and availability metadata only"
+  }
+}

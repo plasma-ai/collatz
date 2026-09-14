@@ -1,0 +1,30 @@
+## Tiers
+
+Tier is the kind of scrutiny a claim has survived, warranted by this tree alone:
+
+- **2:** the named Lean declaration exists here, passes the axiom audit
+  (`propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`),
+  and faithfully renders the claim's whole statement, confirmed by a non-author
+  statement audit.
+- **1:** the claim survived independent, fresh-context adversarial verification
+  charged to refute it.
+- **0:** the claim is recorded by its author.
+
+Never assert a tier the tree cannot warrant. Never promote your own work. A Lean
+declaration proving only a fragment is a **partial kernel warrant**: the claim
+keeps its evidence-earned tier and its standing prose explicitly names the
+covered scope. A populated `lean` field is not whole-statement coverage.
+
+Independent review is commissioned only when pivotal mathematical uncertainty
+plainly threatens substantial wasted downstream effort on a credible route to a
+meaningful result. A promising route, candidate gap closure, or reuse makes a
+statement eligible for review; none is an automatic trigger. Shared provisional
+work keeps its explicit dependencies and inherited qualifications without
+creating an audit requirement. Dedicated formalization follows independent
+mathematical verification; Lean may be used earlier when it helps discovery. A
+proof or disproof of Collatz must receive whole-conclusion independent scrutiny
+before it is presented as an accepted solution. Intermediate complete arguments
+may be retained as author-recorded proofs without automatically commissioning
+review. The [[verification|independent verification contract]] distinguishes
+focused reviews for research decisions from whole-statement audits that warrant
+a tier.

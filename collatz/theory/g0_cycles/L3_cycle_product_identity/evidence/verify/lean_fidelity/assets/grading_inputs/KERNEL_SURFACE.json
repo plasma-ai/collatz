@@ -1,0 +1,52 @@
+{
+  "kind": "exact_L3_generated_manifest_row",
+  "revision": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "tree": "4376b3cd1a24c5f14b5dcc58527126c2b013f0b7",
+  "lean_subtree": "0f32ab72d7f60c2457d3353d3829a7e0601ff312",
+  "source": {
+    "repository_path": "lean/Manifest.json",
+    "bytes": 72645,
+    "sha256": "a79d6b4588ff89de6cd0ae53adde67faa28bada97c3d71c61aa3fff01b9748a7",
+    "selector": "claims row with id L3; copied without field edits"
+  },
+  "row": {
+    "statement": {
+      "sha256Unfolded": "7a4695d6a9c6f7e57bf259ebadcbfdb0f52d548b91b7267498be410159506163",
+      "sha256": "08edb4c60a955e194d8647935faae6d8c2dbda2f3a9794001a2f7bed3489c1ff",
+      "pretty": "Collatz.L3.productIdentity ∧\n  Collatz.L3.positiveCycleBound ∧\n    Collatz.L3.approximationForm ∧ Collatz.L3.convergentWindow ∧ Collatz.L3.negativeFlip"
+    },
+    "module": "Collatz.G0Cycles.L3_CycleProductIdentity.Statement",
+    "id": "L3",
+    "depends": [],
+    "decls": [
+      {
+        "role": "statement",
+        "name": "Collatz.L3.statement"
+      },
+      {
+        "role": "claim",
+        "name": "Collatz.L3.claim"
+      }
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "declarations_present": [
+    "Collatz.L3.statement",
+    "Collatz.L3.claim"
+  ],
+  "printing_configuration": {
+    "ppWidth": 100,
+    "ppOptions": {
+      "pp.universes": false,
+      "pp.notation": true,
+      "pp.funBinderTypes": true,
+      "pp.fullNames": true,
+      "pp.explicit": false
+    }
+  },
+  "scope": "Recorded kernel surface and axioms at the pinned revision. This extraction executes no Lean check, proves no semantic fidelity and assigns no new standing."
+}

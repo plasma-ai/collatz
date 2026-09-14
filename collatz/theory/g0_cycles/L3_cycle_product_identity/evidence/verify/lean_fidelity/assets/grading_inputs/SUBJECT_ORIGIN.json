@@ -1,0 +1,92 @@
+{
+  "kind": "L3_frozen_statement_and_definition_provenance",
+  "revision": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "prose_source": {
+    "path": "collatz/theory/g0_cycles/L3_cycle_product_identity/_index.md",
+    "field": "statement",
+    "bytes": 868,
+    "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00"
+  },
+  "formal_declarations": [
+    {
+      "name": "collatzTZ",
+      "source_path": "lean/Collatz/G0Cycles/L2_CycleEquationAdmissibility/Statement.lean",
+      "declaration_sha256": "20de25f78a2a939de9cda0495ad75d88c8c6dc0b555d518391219dc61e250598",
+      "first_line": 66,
+      "bytes": 80
+    },
+    {
+      "name": "IsNonzeroTCycleTraversal",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean",
+      "declaration_sha256": "035881ad0b6a6486d7daebff68e9338d12759d7a0daeebd1522e5ba36a9c50ed",
+      "first_line": 22,
+      "bytes": 170
+    },
+    {
+      "name": "shortcutTraversalOddPositions",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean",
+      "declaration_sha256": "6f1e7d8ffbacbdfac866893ce6f474b7b6ec68c493873d40d5e6033c84bab723",
+      "first_line": 28,
+      "bytes": 125
+    },
+    {
+      "name": "shortcutTraversalOddCount",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean",
+      "declaration_sha256": "8b9d2c84984c8970b9ec8f6befdee6ef1732a83df436a3954387a207eeeb4bfe",
+      "first_line": 32,
+      "bytes": 110
+    },
+    {
+      "name": "shortcutTraversalMin",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean",
+      "declaration_sha256": "90dc33e57470d6cb8d82c1ceed9cd3bdd7df08b4293154a18a5e5dea56fdbb87",
+      "first_line": 38,
+      "bytes": 124
+    },
+    {
+      "name": "productIdentity",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean",
+      "declaration_sha256": "efbe935c0c9e6cbd6bf926b710b74e935e22c1fc5a4bd823a638e02b5c4c70f0",
+      "first_line": 23,
+      "bytes": 253
+    },
+    {
+      "name": "positiveCycleBound",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean",
+      "declaration_sha256": "ce048b905ad65390b1041bcffd8ca7a43bf45052333a0ce8dfe8490233c3c6e6",
+      "first_line": 31,
+      "bytes": 660
+    },
+    {
+      "name": "approximationForm",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean",
+      "declaration_sha256": "88050d383a393a5bd405002894c64868d2a366688df260d1a66a12b6f05b275c",
+      "first_line": 45,
+      "bytes": 331
+    },
+    {
+      "name": "convergentWindow",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean",
+      "declaration_sha256": "3fc9e468283d07b14c5e0760f57df0b46290d8052a865401572cb6ca99b3e84d",
+      "first_line": 56,
+      "bytes": 459
+    },
+    {
+      "name": "negativeFlip",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean",
+      "declaration_sha256": "dbfb75da55b7ff826e068c4c503f5b01ebf05bce87ba88d997300fdb47946489",
+      "first_line": 67,
+      "bytes": 362
+    },
+    {
+      "name": "statement",
+      "source_path": "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean",
+      "declaration_sha256": "3ccf75c381fde2e9f8217873c0bb5620088ce4d490fc65a07d2ad64600320a5d",
+      "first_line": 79,
+      "bytes": 125
+    }
+  ],
+  "extraction": "Canonical declaration bodies copied, doc/private explanatory material excluded; namespaces preserved. Collatz proof-bearing imports replaced with the explicit needed definitions and generic Mathlib imports. No claim proof or author rationale supplied.",
+  "target_declaration": "Collatz.L3.claim : Collatz.L3.statement",
+  "task": "Compare the complete natural-language statement to the complete formal proposition. This packet itself contains no proof of that proposition."
+}

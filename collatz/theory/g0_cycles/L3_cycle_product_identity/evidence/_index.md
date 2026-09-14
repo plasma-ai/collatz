@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-14T09:17:23Z
 ---
 
 # theory/g0_cycles/L3_cycle_product_identity/evidence
@@ -15,6 +15,9 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g0_cycles/L3_cycle_product_identity/_index|..]]
 
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/main.py|main.py]]: ...
+
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/_index|verify/]]: Retained independent examination and grading records for L3,
+with their exact subjects, keepers and disclosed filing editions.
 
 ***
 
