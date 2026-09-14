@@ -6,12 +6,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-14T12:01:01Z
 ---
 
 # library/hieronymi_2021_decidability_sturmian_words
 
 [[library/_index|..]]
+
+[[library/hieronymi_2021_decidability_sturmian_words/decidability_statement_account|decidability_statement_account]]: Theorem A: decidability of the common first-order theories of Sturmian
+word structures, with the explicit signatures and parameter conventions.
 
 [[library/hieronymi_2021_decidability_sturmian_words/hieronymi_2021_decidability_sturmian_words.pdf|hieronymi_2021_decidability_sturmian_words.pdf]]: ...
 
@@ -38,4 +41,25 @@ growth-law door, the program this decidability layer is held for]],
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21's Beatty dip law
 beneath it]]) — no page consumes this source.
 
-Read status: unread — no consumer; the decidability theorem for first-order Sturmian statements with slope quantification, and the Pecan re-derivations, are held as the decidability layer above the Hieronymi-Terry adder for the same L229 and L68 doors, which consume nothing from it; the card's summary is not a read against the text.
+Read status: **claims checked for Theorem A and its explicit statement definitions
+only**, as recorded in the [Theorem A statement
+account](decidability_statement_account.md). The word, signature, structure and class
+definitions on printed 12:2 (file page 2), Theorem A and footnote 2 on 12:3 (file page
+3), its immediately following fixed-slope qualification and footnote 3, and the opening
+indexing notation on 12:5 (file page 5) were compared with the held page images. The
+statement concerns the common theories of the two classes; its signature has
+natural-number variables and a unary word function. The distinct slope-domain structure
+and Theorem C sentence on 12:3–12:4 were read only to delimit the broader
+slope-quantification language in the digest above. This is author-recorded statement
+coverage, not proof verification or independent acceptance. Automata, encodings, Pecan
+re-derivations, further results and corpus applications remain unassessed; the
+prospective hooks above gain no grounding from this reading.
+
+The edition covered is the held 38-page PDF, visibly labeled *Logical Methods in
+Computer Science*, Volume 20, Issue 3 (2024), pp. 12:1–12:38, DOI
+`10.46298/LMCS-20(3:12)2024`, submitted August 31, 2022 and published August 5, 2024.
+Its title-page identity and abstract, and the sentence on 12:5 calling it an extended
+version of a CSL 2022 paper, were read for provenance and scope. The arXiv identifier in
+the bibliography above does not establish a version suffix or equality of preprint and
+journal text. The account distinguishes the abstract's uniformity summary from the
+literal theorem and retains that edition limitation.
