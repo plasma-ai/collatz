@@ -3,11 +3,12 @@ name: theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity
 desc: |
   L3's independent whole-statement semantic fidelity examination,
   accepted distinct grade, frozen subject and unchanged keepers.
-  Portable filing changes are disclosed; the claim remains at tier 1.
+  Portable filing changes, the clean gate and eligible non-author
+  tier-2 promotion decision are retained with their disclosed limits.
 tags: []
 sources: []
 created: 2026-09-14T09:17:23Z
-updated: 2026-09-14T09:17:23Z
+updated: 2026-09-14T10:31:27Z
 ---
 
 # theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity
@@ -15,6 +16,9 @@ updated: 2026-09-14T09:17:23Z
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/_index|..]]
 
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/main.py|main.py]]: ...
+
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index|promotion/]]: L3's completed non-author clean gate and eligible tier-2 promotion
+decision at dcf6bc8f, with exact pins and disclosed portable projections.
 
 ***
 
@@ -29,11 +33,39 @@ conjunction. The [examiner report](assets/examiner/REPORT.md), its
 [exact structured grade](assets/grader/GRADING.json) retain the reasoning,
 scope and qualifications.
 
-**L3 remains at tier 1.** The accepted fidelity finding is recorded here.
-A cited clean-checkout gate at the adopted revision, run by a non-author,
-and a separate eligible promotion decision remain necessary for a tier change.
-This integrator filing supplies no new mathematical examination or kernel
-audit.
+**L3 is filed at tier 2** under
+[Fable's eligible non-author decision](promotion/DECISION.json), which applies
+the retained whole-statement fidelity finding and accepted distinct grade
+after confirming the grader's filing conditions at
+`dcf6bc8f01071fde76845f9088e3c036245c3a62`. Root files that decision
+mechanically; this filing adds no examination or verification run.
+
+## Clean gate and promotion
+
+The [exact portable clean-gate summary](promotion/CLEAN_GATE_SUMMARY.md.txt)
+and [structured gate record](promotion/CLEAN_GATE_RECORD.json) retain the
+completed non-author check at that revision, whose Lean subtree is
+`bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. The clean build and audit
+passed for 11,333 constants, 557 modules and 32 claims. The refusal self-test
+stamp was fresh; the full refusal suite was not rerun. The gate alone grants
+no promotion authority.
+
+The
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index|promotion filing]]
+retains Fable's decision and
+its [explicit portable projection](promotion/PROJECTION.json). Its scientific,
+tier, filing-condition, validity, role-disclosure and disclosed-limit sections
+are unchanged. Only routing and machine-local locations are projected out.
+Fable's operator role, distinct sessions and shared model family with the
+grader remain disclosed. The exact statement and Lean field, pinned Lean
+subtree, existing assets and BINDINGS.json must remain unchanged under the
+decision's validity predicate.
+
+These records are outside assets/. The existing assets, BINDINGS.json,
+FILING.json and main.py remain byte-identical. The entrypoint does not bind
+or execute the new promotion records. Historical tier-1 and pending-filing
+descriptions in the frozen inputs describe their original dates; the current
+decision is recorded separately here.
 
 ## Exact subject and interpretation
 
@@ -84,6 +116,7 @@ that older record by implication.
 | Grader ACTUAL_READS.json | Disclosed portable edition; all 17 observed rows, hashes, byte counts, purposes and ordering preserved, plus its separate hash-only touch |
 | Nine supplied scientific grading inputs | Exact bytes, including subject, kernel and dependency metadata; the two policy copies are filed as .md.txt |
 | Lean environment files | Exact pinned toolchain and package manifest, with the nine package revisions |
+| Clean gate and promotion | Exact gate summary and disclosed portable gate/decision records outside the unchanged assets directory |
 
 The sealed original examiner REPORT.md has SHA-256
 `1376373d60b3f89efb8358355832d55b978634bfd099f898dcd85af5250bc964`;
@@ -178,7 +211,8 @@ its named map/minimum bridges and concrete examples; it contains and imports
 no proof of `Collatz.L3.claim`. Matching the generated L3 row establishes an
 identity, not a fresh kernel audit, and checking environment files does not
 certify the entire installed dependency trees. The repository build and
-universal claim axiom audit remain separate destination checks.
+universal claim axiom audit are separate from this driver; their completed
+non-author clean gate at the pinned revision is recorded above.
 
 The existing `L3_cycle_product_identity/evidence/main.py` remains the separate
 claim fixture entrypoint. Its source and checks are unchanged by this filing.

@@ -25,7 +25,7 @@ statement: |
   all x_j <= -1, every factor lies in (0, 1), so 2^n < 3^k, and the
   positivity consequences (ii)-(iv) do not transfer. [map: shortcut T]
 status: proved
-tier: 1
+tier: 2
 lean: Collatz.L3.claim
 depends_on:
   - L1
@@ -123,14 +123,22 @@ repository build or the claim axiom audit; the original fixture entrypoint
 above remains separate.
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md)
-(Legendre's criterion cited classically), with green machine
-evidence. Holding at tier 1: an independent fresh-context refutation
-campaign — a
-5n+1 stress on its three genuine cycles with independent rational atanh
-enclosures and certified convergent windows, an independent e^2 < 8
+(Legendre's criterion cited classically). Tier 2 is warranted by
+[Fable's eligible non-author promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
+for `Collatz.L3.claim : Collatz.L3.statement` at revision
+`dcf6bc8f01071fde76845f9088e3c036245c3a62`, with the retained
+whole-statement fidelity examination and distinct accepted grade, and the
+[completed non-author clean gate](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY.md.txt).
+This page files that decision; the statement, Lean field, dependencies,
+Lean subtree and existing evidence assets are unchanged.
+
+An earlier independent fresh-context refutation campaign failed to refute
+the claim: a 5n+1 stress on its three genuine cycles with independent rational
+atanh enclosures and certified convergent windows, an independent e^2 < 8
 certification, re-derivation of the unreduced direction (which loosens,
-the correct erratum direction), the converse guard, and the 3n-1 twin —
-failed to refute the claim.
+the correct erratum direction), the converse guard, and the 3n-1 twin.
+Its primary historical report and exact reviewed inputs are not retained;
+the present fidelity finding and promotion decision do not supply them.
 
 **Lean coverage.** The
 [five-clause construction](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/README.md)
@@ -163,8 +171,17 @@ negative cycle ratios may still be convergents. Exact subject, declaration,
 report and grade identities accompany the record. The older campaign summary
 in Standing still lacks its primary historical report and exact reviewed
 inputs. This new fidelity finding is separate from that historical limitation.
-L3 remains at tier 1 pending a cited non-author clean-checkout gate at the
-adopted revision and a separate eligible promotion decision.
+The [non-author clean gate record](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_RECORD.json)
+records the successful build and axiom audit at `dcf6bc8f`, with Lean subtree
+`bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. Fable's
+[separate promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
+finds the grader's filing conditions met and warrants tier 2 while that Lean
+subtree, the statement and Lean field, and the retained evidence identities
+remain unchanged. The exact decision preserves the disclosed independence,
+role and interpretation limits. Fable was the lifecycle operator, distinct
+from the examiner, grader and author; the decision discloses the shared model
+family with the grader. The gate checked refusal-stamp freshness and did not
+rerun the full refusal suite.
 
 **Literature.** Consistency-only:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds
@@ -181,13 +198,13 @@ through which every verification floor constrains cycle shape]].
 
 The mathematical claim is closed: the hinge identity is proved and calibrated,
 and the frontier beyond its convergent window (iv) belongs to the
-Hercher-style block arguments, not to this card. The accepted whole-statement
-fidelity finding is retained at the present tier 1; destination verification
-and any eligible promotion remain separate obligations.
+Hercher-style block arguments, not to this card. The retained whole-statement
+fidelity finding, completed non-author clean gate and eligible non-author
+promotion decision warrant the filed tier 2 at the exact subject above.
 
-- [x] Proved; holding at tier 1 by an independent fresh-context
-  refutation campaign (5n+1 stress, independent enclosures, converse
-  guard, 3n-1 twin).
+- [x] Proved at tier 2: the whole-statement fidelity examination and accepted
+  distinct grade, non-author clean gate and separate promotion decision are
+  retained with their exact subject and disclosed limits.
 - [x] Evidence green: the exact product identity on all four known
   cycles, certified-enclosure approximation and convergent checks, the
   negative sign flips.

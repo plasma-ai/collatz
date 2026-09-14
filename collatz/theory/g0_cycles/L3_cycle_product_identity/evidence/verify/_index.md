@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T09:17:23Z
-updated: 2026-09-14T09:17:23Z
+updated: 2026-09-14T10:31:27Z
 ---
 
 # theory/g0_cycles/L3_cycle_product_identity/evidence/verify
@@ -15,7 +15,8 @@ updated: 2026-09-14T09:17:23Z
 
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|lean_fidelity/]]: L3's independent whole-statement semantic fidelity examination,
 accepted distinct grade, frozen subject and unchanged keepers.
-Portable filing changes are disclosed; the claim remains at tier 1.
+Portable filing changes, the clean gate and eligible non-author
+tier-2 promotion decision are retained with their disclosed limits.
 
 ***
 

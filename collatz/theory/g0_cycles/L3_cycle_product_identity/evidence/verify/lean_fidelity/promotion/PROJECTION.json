@@ -1,0 +1,187 @@
+{
+  "kind": "L3_promotion_portable_filing_transformations",
+  "decision_source": {
+    "original_name": "FABLE_L3_NON_AUTHOR_PROMOTION_DISPOSITION_W52_266.json",
+    "bytes": 28376,
+    "sha256": "af864af4b666be90b8a7527f3c9637eb7e0a3876cc5b01891b53b6d8148f13eb"
+  },
+  "portable_decision": {
+    "file": "DECISION.json",
+    "bytes": 28083,
+    "sha256": "7bde8183fb9ecb0f9c8169ad66056c48c21cf3c6fc8e246a6a18be6de7d0535b"
+  },
+  "unchanged_sections": [
+    "decision",
+    "tier_law_applied",
+    "prong_2_whole_statement_fidelity_audit",
+    "grader_filing_conditions_status",
+    "subject_continuity_verified_by_fable",
+    "disclosed_limits_preserved",
+    "independence_and_role_disclosure",
+    "validity_predicate",
+    "root_filing",
+    "not_asserted"
+  ],
+  "preservation_meaning": "All JSON values, strings, numeric types and ordering within arrays in these sections are unchanged. All other values are also unchanged except the explicitly listed routing/location projections and added _portable_filing metadata. JSON serialization is a filing edition, not a new decision.",
+  "decision_transformations": [
+    {
+      "json_pointer": "/issuer",
+      "operation": "replace",
+      "retained_value": "Fable (Claude Fable 5.1 session; captain seat of the Collatz pre-run)",
+      "reason": "Remove the Radio participant routing identifier; issuer model/session and role retained."
+    },
+    {
+      "json_pointer": "/requested_by",
+      "operation": "remove",
+      "reason": "Remove the routing request: Radio sequence and thread locator. The root and issuer role declarations remain exact in independence_and_role_disclosure."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/cwd",
+      "operation": "replace",
+      "retained_value": "repository_root",
+      "reason": "Replace the machine-local checkout location by its repository-root role."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/execution_receipt/path",
+      "operation": "remove",
+      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/execution_receipt/source_identity_label",
+      "operation": "add",
+      "retained_value": "EXECUTION_RECEIPT.json",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/gate_result/path",
+      "operation": "remove",
+      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/gate_result/source_identity_label",
+      "operation": "add",
+      "retained_value": "GATE_RESULT.json",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/input_pins/path",
+      "operation": "remove",
+      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/input_pins/source_identity_label",
+      "operation": "add",
+      "retained_value": "INPUT_PINS.json",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/packet_manifest/path",
+      "operation": "remove",
+      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/packet_manifest/source_identity_label",
+      "operation": "add",
+      "retained_value": "MANIFEST.json",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/portable_summary/path",
+      "operation": "remove",
+      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/portable_summary/source_identity_label",
+      "operation": "add",
+      "retained_value": "PORTABLE_CHECK_SUMMARY.md",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/report/path",
+      "operation": "remove",
+      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/report/source_identity_label",
+      "operation": "add",
+      "retained_value": "REPORT.md",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/root_intake/path",
+      "operation": "remove",
+      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
+    },
+    {
+      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/root_intake/source_identity_label",
+      "operation": "add",
+      "retained_value": "ROOT_L3_CLEAN_GATE_INTAKE_W52_264.json",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/fable_execution_of_retained_evidence/cwd",
+      "operation": "replace",
+      "retained_value": "repository_root (canonical checkout at HEAD dcf6bc8f, tracked status clean before and after)",
+      "reason": "Replace only the machine-local checkout prefix; preserve the exact parenthetical revision and tracked-state qualification."
+    },
+    {
+      "json_pointer": "/fable_execution_of_retained_evidence/output_log/path",
+      "operation": "remove",
+      "reason": "Remove the private raw-log location; preserve the original artifact name, byte count and digest. Its body is not a corpus dependency and was not opened."
+    },
+    {
+      "json_pointer": "/fable_execution_of_retained_evidence/output_log/source_identity_label",
+      "operation": "add",
+      "retained_value": "main_py_dcf6bc8f_rerun.log",
+      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
+    },
+    {
+      "json_pointer": "/_portable_filing",
+      "operation": "add",
+      "retained_value": {
+        "original_name": "FABLE_L3_NON_AUTHOR_PROMOTION_DISPOSITION_W52_266.json",
+        "original_identity": {
+          "bytes": 28376,
+          "sha256": "af864af4b666be90b8a7527f3c9637eb7e0a3876cc5b01891b53b6d8148f13eb"
+        },
+        "transformation_record": "PROJECTION.json",
+        "edition": "Portable projection of the issued non-author decision; no scientific, tier, condition, validity, role-disclosure or disclosed-limit section is rewritten.",
+        "source_identity_labels": "Original artifact names and hashes identify supplied records; they are not file locators or additional private dependencies.",
+        "historical_tense": "Current-tier and outstanding-filing descriptions in the original decision describe its issuance. This corpus filing implements the authorized decision and citations."
+      },
+      "reason": "Add exactly the disclosed integrator filing metadata; this final operation is part of the complete replay sequence."
+    }
+  ],
+  "added_integrator_metadata": "/_portable_filing",
+  "original_locations": "Omitted rather than encoded or used as dependencies. The complete issued source is identified above; no original location or command is reconstructed or executed by this filing.",
+  "exact_gate_summary": {
+    "file": "CLEAN_GATE_SUMMARY.md.txt",
+    "original_name": "PORTABLE_CHECK_SUMMARY.md",
+    "bytes": 1789,
+    "sha256": "88b67997d1a686416cb4571242bba30acba7bd9c47a6d64d82fff784771b03bc",
+    "change": "Filename only; exact original bytes. The .md.txt archival suffix avoids wiki rewriting."
+  },
+  "gate_record": {
+    "file": "CLEAN_GATE_RECORD.json",
+    "bytes": 6031,
+    "sha256": "38d5750bc7e7d6b993a2ed92bc9c7e16689c76bea42014183a5f4008e41fb6c4",
+    "prior_portable_record_identity": {
+      "bytes": 5796,
+      "sha256": "527c595b60418d0496febb2ec2db41c0f126f2993c0646b20c845ba07bdecdee"
+    },
+    "changes": [
+      "/filing/exact_summary now names CLEAN_GATE_SUMMARY.md.txt",
+      "/tool_and_environment_pins/retained_environment_files now points to ../assets/environment from this outside-assets directory",
+      "/filing/filing_location_note added to disclose the filename and location mapping"
+    ],
+    "unchanged": "Every gate result, subject, role, tool/environment pin, scope, qualification and original input identity is unchanged."
+  },
+  "existing_corpus_inputs": "No existing asset, BINDINGS.json, FILING.json, keeper, evidence entrypoint or Lean file is changed by this filing.",
+  "operation_semantics": {
+    "sequence": "Apply decision_transformations in order to the parsed original decision. The sequence is complete and includes the final /_portable_filing addition; apply no implicit extra changes.",
+    "json_pointer": "Slash-separated object-member path with JSON Pointer ~1 and ~0 decoding.",
+    "remove": "Require the member to exist, then delete it. No retained_value is specified.",
+    "replace": "Require the member to exist, then assign retained_value at that same pointer.",
+    "add": "Require the parent object to exist and the member to be absent, then insert retained_value at that pointer."
+  }
+}

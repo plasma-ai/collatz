@@ -1,0 +1,130 @@
+{
+  "kind": "portable_non_author_clean_committed_revision_lean_gate_record",
+  "version": 1,
+  "result": "PASS",
+  "subject": {
+    "commit": "dcf6bc8f01071fde76845f9088e3c036245c3a62",
+    "repository_tree": "626c2f03e251a1e01eb23d6e57b884d2eb178800",
+    "lean_subtree": "bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7",
+    "commit_title": "Retain L3 whole-statement fidelity examination and grade"
+  },
+  "execution": {
+    "argv": [
+      "./lean/scripts/gate.sh",
+      "--clean",
+      "dcf6bc8f01071fde76845f9088e3c036245c3a62"
+    ],
+    "working_directory_role": "repository_root",
+    "started_at": "2026-09-14T09:49:06.185962+00:00",
+    "ended_at": "2026-09-14T09:56:26.765906+00:00",
+    "exit": 0,
+    "elapsed_seconds": 440.571253,
+    "gate_script": {
+      "repository_path": "lean/scripts/gate.sh",
+      "git_blob": "643e3fc83124d5a9497b9e0cb9e1bdaca235fdc1",
+      "bytes": 2706,
+      "sha256": "74c9198982b9c16a6a8f1032f223620fb3413c31f090b4c6107b343be991bc41",
+      "working_tree_matches_committed": true
+    },
+    "canonical_tracked_tree_clean_before": true,
+    "canonical_tracked_tree_clean_after": true,
+    "canonical_head_unchanged": true,
+    "gate_script_unchanged": true
+  },
+  "validator_role_as_declared": "Reviewer performed earlier L3 preparation/operator-source review, not L3 proof or Lean source authorship; this is only the non-author clean revision gate.",
+  "checks": {
+    "clean_archive_binary_cache": {
+      "passed": true,
+      "cached_files_decompressed": 8446,
+      "files_downloaded": 0,
+      "mathlib_proof_module_source_build_indications": [],
+      "cache_tool_bootstrap_compiled": true
+    },
+    "kernel_build": {
+      "passed": true,
+      "jobs": 9212,
+      "evidence": "Build completed successfully (9212 jobs).",
+      "L3_modules_compiled": 12
+    },
+    "audit": {
+      "passed": true,
+      "constants": 11333,
+      "modules": 557,
+      "claims": 32,
+      "evidence": "audited 11333 constants in 557 modules, 32 claims: AUDIT PASS",
+      "includes_axiom_hygiene_claim_surface_and_manifest_freshness": true
+    },
+    "selftest_stamp": {
+      "fresh": true,
+      "expected_digest": "32ee9a7b3b2aaa321cff258a094e178bc3d835fec3956ad4acf2eded14d7eb18",
+      "evidence": "self-test stamp fresh",
+      "full_refusal_suite_rerun": false
+    }
+  },
+  "warnings_retained_in_source_record": 105,
+  "tool_and_environment_pins": {
+    "toolchain": "leanprover/lean4:v4.32.0-rc1",
+    "lean_version": "Lean (version 4.32.0-rc1, arm64-apple-darwin24.6.0, commit b4812ae53eea93439ad5dce5a5c26591c31cb697, Release)",
+    "lake_version": "Lake version 5.0.0-src+b4812ae (Lean version 4.32.0-rc1)",
+    "dependency_manifest": {
+      "repository_path": "lean/lake-manifest.json",
+      "git_blob": "ff050c1a6550621448b70b4a221f487185073194",
+      "bytes": 3158,
+      "sha256": "bb1e31065771f43e895b1f8325a3cf2aa6d05ae4a9e8a3d03213329085b460ce"
+    },
+    "audit_manifest": {
+      "repository_path": "lean/Manifest.json",
+      "git_blob": "5104fdd62eaf0cf26d6a2ad88de10a093f7f7d4c",
+      "bytes": 72645,
+      "sha256": "a79d6b4588ff89de6cd0ae53adde67faa28bada97c3d71c61aa3fff01b9748a7"
+    },
+    "selftest_surface_digest": "32ee9a7b3b2aaa321cff258a094e178bc3d835fec3956ad4acf2eded14d7eb18",
+    "packages": {
+      "mathlib": "79aee35d9696d759b73eed71d7dde666750bc35e",
+      "plausible": "f3c7bd5061bd81b4480295c524d4f245c8b7e4e2",
+      "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "importGraph": "41f407a8e85b0fdc00910633a8f14754139b63f4",
+      "proofwidgets": "e4952ae2afde0dd2868b313356d1ce00da677bd9",
+      "aesop": "24fa6b3599743c23e6debd53d5fd09ebfa587d29",
+      "Qq": "7a62bd13860cd39ac98da16ffc8c24d601353f69",
+      "batteries": "9647daaa8c0bc688fcfcb04252c864b859b51f57",
+      "Cli": "406ebb8c8e2f7e852a1b47764b42494022ce652c"
+    },
+    "retained_environment_files": {
+      "toolchain": "../assets/environment/lean-toolchain",
+      "dependency_manifest": "../assets/environment/lake-manifest.json"
+    }
+  },
+  "scope": "Non-author committed-revision clean build/audit/stamp gate only; no new fidelity examination, no tier/standing/source/ledger edit, no promotion decision.",
+  "promotion_authority_granted": false,
+  "filing": {
+    "exact_summary": "CLEAN_GATE_SUMMARY.md.txt",
+    "exact_summary_original_name": "PORTABLE_CHECK_SUMMARY.md",
+    "original_input_identities": {
+      "PORTABLE_CHECK_SUMMARY.md": {
+        "bytes": 1789,
+        "sha256": "88b67997d1a686416cb4571242bba30acba7bd9c47a6d64d82fff784771b03bc"
+      },
+      "EXECUTION_RECEIPT.json": {
+        "bytes": 2328,
+        "sha256": "07832b7e26179766bf31d2c823e6499f8d2bcbe84cde40db94fd43f098644e91"
+      },
+      "INPUT_PINS.json": {
+        "bytes": 12865,
+        "sha256": "7936f4b1d7c841478265d688c1c5ff3cec6eff524722355689d17e941b8b2444"
+      },
+      "GATE_RESULT.json": {
+        "bytes": 1862,
+        "sha256": "1a07d94f86d8601ec7ce6bef97c03c2ec1aa9d98967dfd9c29c105c4c4e0ea5c"
+      },
+      "MANIFEST.json": {
+        "bytes": 1762,
+        "sha256": "7fa1218c8e1ec09ab46aa817242d29964e346365bc46de6b10135db69e8493c9"
+      }
+    },
+    "original_input_names_are": "Identity labels for the supplied frozen packet, not active file locators or additional corpus dependencies.",
+    "projection": "Structured scientific result, subject/tool pins, declared validator role and execution facts copied from the named inputs. The portable summary is retained byte-for-byte. Original machine-local working/executable/log paths, full PATH and selector records, unrelated executable inventory and raw log bodies are omitted.",
+    "limitation": "This record files an already completed check. Matching its bytes does not execute the gate, establish freshness at another revision, perform a new fidelity examination or grant promotion.",
+    "filing_location_note": "Filed outside the unchanged checked assets directory. The .md.txt suffix preserves the exact summary bytes through wiki regeneration; the original filename is recorded above."
+  }
+}
