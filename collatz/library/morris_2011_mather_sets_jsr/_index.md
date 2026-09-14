@@ -7,12 +7,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-14T20:23:09Z
 ---
 
 # library/morris_2011_mather_sets_jsr
 
 [[library/_index|..]]
+
+[[library/morris_2011_mather_sets_jsr/maximal_growth_mather_interface|maximal_growth_mather_interface]]: Morris v1, Theorem 2.1, Proposition 2.2 and Theorem 2.3: variational
+growth, maximising measures and Mather sets, with exact hypotheses and
+the unresolved periodic-versus-aperiodic consumer interface.
 
 [[library/morris_2011_mather_sets_jsr/morris_2011_mather_sets_jsr.pdf|morris_2011_mather_sets_jsr.pdf]]: ...
 
@@ -41,4 +45,37 @@ survival spectral gap]], companion to
 truncated spectral ladder]] — held inputs, unconsumed by those
 pages' proofs.
 
-Read status: unread — no consumer; the Mather-set structure theory for maximal-growth matrix products is held as the prospective ergodic-optimization frame for L47's exact-rate door, L492's survival spectral gap, and L495's close-the-sup door, none of which consume a statement of the paper; nothing in the tree records a read of any of its statements against the text.
+Read status: **claims checked, selected scope only** — an author comparison
+of Theorem 2.1 (page 4), Proposition 2.2 (pages 4–5), and Theorem 2.3(1),
+(2), (4), (5) (page 5), with their explicit definitions on pages 1–4.
+Theorem 2.3(3)'s formula and recurrence qualifier were compared, but an
+explicit source definition of recurrence remains unlocated, so that clause
+has incomplete definition coverage. Source proofs and consumer applications
+have not been verified. The existing hooks above remain prospective.
+
+The canonical
+[[library/morris_2011_mather_sets_jsr/maximal_growth_mather_interface|maximal-growth and Mather-set interface]]
+states the original labelled results, their norm and measure hypotheses,
+the exact coverage limits, and the missing identifications for L47's
+periodic-versus-aperiodic comparison. It supplies no comparison inequality.
+
+## Held edition and selected interface
+
+The first page identifies Ian D. Morris, *Mather sets for sequences of matrices
+and applications to the study of joint spectral radii*, with the strip
+`arXiv:1109.4615v1 [math.DS] 21 Sep 2011`. The canonical PDF has 31 physical
+file pages and 432947 bytes; its SHA256 is
+`a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5`.
+The bibliographic 2013 publication recorded above is a separate edition whose
+equality with this held v1 has not been checked.
+
+Printed and physical file page numbers agree on inspected pages 1–6. The
+selected interface consists of the growth and norm conventions on pages 1–2,
+the index space, invariant measures and cocycle on page 3, Theorem 2.1 and the
+maximising-measure/extremality definitions on page 4, Proposition 2.2 across
+pages 4–5, and Theorem 2.3, including its definition of the Mather set and five
+properties, on page 5. Page 6, before Section 3, places their proofs in
+Section 4 and identifies preparatory Section 3 and appendix dependencies.
+Those proofs have not been verified. No assertion about a particular periodic
+product or a particular aperiodic sequence follows here for L47; the exact
+matrix and measure identifications remain to be supplied.
