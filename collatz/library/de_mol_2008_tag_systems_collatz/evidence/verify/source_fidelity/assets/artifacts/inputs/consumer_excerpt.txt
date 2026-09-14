@@ -1,0 +1,8 @@
+De Mol's three-symbol construction, parity displays and stated step counts
+appear in section 2.1 of the held 22 October 2007 manuscript (PDF pp. 7-8).
+The [[library/de_mol_2008_tag_systems_collatz/theorem_2_1|page-located source account]]
+records claims-checked provenance (source proofs not verified), including the
+printed C versus displayed C-prime (= T) discrepancy and the n = 1 halt
+endpoint under the source's length convention (PDF p. 2). This is not a proof
+dependency: the exact word inventories, first arrivals and composition are
+supplied by the self-contained argument here. 

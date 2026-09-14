@@ -1,0 +1,20 @@
+---
+name: library/de_mol_2008_tag_systems_collatz/evidence
+desc: Retained source-comparison inputs, focused review and custody-only entry point.
+tags: []
+sources: []
+created: 2026-09-14T06:29:28Z
+updated: 2026-09-14T06:30:38Z
+---
+
+# library/de_mol_2008_tag_systems_collatz/evidence
+
+[[library/de_mol_2008_tag_systems_collatz/_index|..]]
+
+[[library/de_mol_2008_tag_systems_collatz/evidence/main.py|main.py]]: ...
+
+[[library/de_mol_2008_tag_systems_collatz/evidence/verify/_index|verify/]]: Independent focused source-attribution assessment with exact examined inputs and limits.
+
+***
+
+The entry point checks the retained scientific inputs and scope metadata. It does not verify a source proof. The focused review and its qualifications are retained below.

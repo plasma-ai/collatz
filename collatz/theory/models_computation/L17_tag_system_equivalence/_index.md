@@ -108,11 +108,16 @@ D-trajectory dependent in the area quantifies through this bridge's
 inventory]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
-the simulation and its correctness are due to De Mol (2008), re-derived here in
-full because the area builds on the exact inventory, conventions, and counts
-rather than on the bare equivalence — the
-[[library/de_mol_2008_tag_systems_collatz/_index|computation shelf's held De Mol 2008 card
-records that provenance]], not a proof dependency. Machine evidence green in
+De Mol's three-symbol construction, parity displays and stated step counts
+appear in section 2.1 of the held 22 October 2007 manuscript (PDF pp. 7-8).
+The [[library/de_mol_2008_tag_systems_collatz/theorem_2_1|page-located source account]]
+records claims-checked provenance (source proofs not verified). It distinguishes
+the printed name C from its own interpretation of the displayed outputs as
+C-prime (= corpus T), and derives its n = 1 halt-endpoint qualification from
+the source's length convention (PDF p. 2). Those identifications and endpoint
+qualifications are interpretations, not additional printed theorem clauses.
+This is not a proof dependency: the exact word inventories, first arrivals
+and composition are supplied by the self-contained argument here. Machine evidence green in
 both modes. Holding at tier 1: an independent fresh-context refutation campaign
 ran its own raw 2-tag simulator (list-plus-head-pointer semantics, distinct from
 the author engine) word-by-word to n <= 2000 with per-step invariants,

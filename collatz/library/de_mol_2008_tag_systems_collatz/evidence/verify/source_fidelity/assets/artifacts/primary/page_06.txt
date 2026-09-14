@@ -1,0 +1,67 @@
+The 3n + 1-problem is the problem to determine for any n ∈ N, whether C(n)
+will end in a loop C(4) = 2, C(2) = 1, C(1) = 4, after a finite number of
+iterates.
+The well-known 3n + 1-problem is one of those problems from number the-
+ory for which the statement of the problem is as simple as the problem is
+intractable. A survey on the 3n + 1 problem can be found in [15], [16], where
+[16] is a more recent and seriously extended version of [15]. An annotated
+bibliography can be found via Arxiv [17]. Although the general consensus is
+that C(n) will always end in the same loop after a finite number of iterates
+for arbitrary n, no proof has yet been found. A nice illustration of the diffi-
+culties involved with the 3n + 1-problem is given by the following quote by
+Kakutani: 3
+
+    For about a month everybody at Yale worked on it, with no result. A similar
+    phenomenon happened when I mentioned it at the University of Chicago.
+    A joke was made that this problem was part of a conspiracy to slow down
+    mathematical research in the U.S.
+
+In [22] Pascal Michel considers generalized functions of C, called Collatz-like
+functions and proved that some of these functions can be reduced to Turing
+machines in between the known solvable and universal classes. These functions
+are based on the following equivalent form of the 3n + 1-function:
+
+      C 0 (2m) = m,
+      C 0 (2m + 1) = 3m + 2.
+
+
+Given integers d ≥ 2; a0 , a1 , ..., ad−1 ; r0 , r1 , ..., rd−1 ; x ∈ N a Collatz-like func-
+tion is defined as follows: 4
+               
+               
+               
+               
+                m0     If n ≡ 0 mod d
+               
+               
+                        If n ≡ 1 mod d
+               
+               
+                 m1
+      G(n) =      .
+                ..
+               
+               
+               
+               
+               
+               
+                    d−1 If n ≡ (d − 1) mod d
+               m
+               
+
+
+
+where mi is either undefined or denotes an operation of the following form:
+      ai (n − i)
+                 + ri
+           d
+3 Quoted in [16] from a private conversation dated 1981, Kakutani describing what
+happened after he circulated the problem around 1960
+4 It should be noted that Michel further extends these functions to functions of
+
+pairs of integers.
+
+
+                                            6
+

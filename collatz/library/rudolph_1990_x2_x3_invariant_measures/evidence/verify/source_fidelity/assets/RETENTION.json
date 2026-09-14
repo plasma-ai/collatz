@@ -1,0 +1,979 @@
+{
+  "kind": "focused source-fidelity scientific retention",
+  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
+  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "comparison": "Literal source attribution only; no mathematical proof or tier warrant.",
+  "allowed_pdf_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "report_and_map": "Verbatim. Later live source-card edits are not subjects of these examinations.",
+  "metadata_policy": "Metadata editions disclose mechanical path/tool-location changes and omit runtime-only commissioning identities. Original scientific observations, read coverage, independence attestations, input identities, source snapshots and consumer slice bytes are preserved. Original metadata hashes identify provenance; reconstructing the scientific comparison needs no private branch, original manifest, launch record or session artifact.",
+  "original_metadata_identities": {
+    "INPUT_IDENTITIES.json": {
+      "bytes": 19275,
+      "sha256": "bb7c27225ded674d10cfb35101dbcfac5e01540abda1d0de9c68518b29ca8b42"
+    },
+    "PRIMARY_READ_RECORD.json": {
+      "bytes": 86767,
+      "sha256": "1e30bf62108289146c89604fb47e13b06a13669e935f2fd2c67279cae1197374"
+    }
+  },
+  "maintenance_changes": [
+    {
+      "file": "INPUT_IDENTITIES.json",
+      "pointer": "/input_manifest",
+      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain",
+      "original_value_sha256": "294e5c3b0722854877fd12b3e8dbd43bd68a5f2df1b844703646d61b5c6df371"
+    },
+    {
+      "file": "INPUT_IDENTITIES.json",
+      "pointer": "/operating_manifest_identity",
+      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain",
+      "original_value_sha256": "d1ae48583d6ae1a49f75a9a49b4cb1da49e2d95cdad50fd64dfc9560861872b3"
+    },
+    {
+      "file": "INPUT_IDENTITIES.json",
+      "pointer": "/operating_input_identity_checks",
+      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain",
+      "original_value_sha256": "e659e75a5b1678c07b3e9085d46f0d3098f5f0f537764b701de92a9220dc19a3"
+    },
+    {
+      "file": "INPUT_IDENTITIES.json",
+      "pointer": "/operating_binding_note",
+      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain",
+      "original_value_sha256": "d24566a9cdbaf43bb7790a24993dcd951015e4397f510bd0a694dca9a8ff9a7b"
+    },
+    {
+      "file": "INPUT_IDENTITIES.json",
+      "pointer": "/operating_custody_limit",
+      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain",
+      "original_value_sha256": "4e4e751ed88fb322e429fcc11c828676e7681ffe73566fc5886b749008b88b8f"
+    },
+    {
+      "pointer": "/source_accounts/0/snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "0c829ae31858f274f16726b41ed7d8ebbe0712b3df0f10cc6c92dfc5a77ad00a",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/source_accounts/0/working_snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "0c829ae31858f274f16726b41ed7d8ebbe0712b3df0f10cc6c92dfc5a77ad00a",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/source_accounts/1/snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "67fc0f36fff16b5ca09b95f80b441e6d0e3157822669ac1378eefce7b8566490",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/source_accounts/1/working_snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "67fc0f36fff16b5ca09b95f80b441e6d0e3157822669ac1378eefce7b8566490",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/source_accounts/2/snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "fede4618083678dea4fb9b5da8938b83141166996f3dfb1afe034c2c6425f4db",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/source_accounts/2/working_snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "fede4618083678dea4fb9b5da8938b83141166996f3dfb1afe034c2c6425f4db",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/primary_holding/snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "5bd82956faccf17dbc77f87031cc459ac0e44e40066b680a5e31e9f2f3c100ae",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/primary_holding/working_snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "5bd82956faccf17dbc77f87031cc459ac0e44e40066b680a5e31e9f2f3c100ae",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/consumer/snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "a37dae1e3f17559a6e458c46253f2e62ebca948139a342f929e1fd799251dece",
+      "new_value": "artifacts/subject/consumer_excerpt.txt",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/consumer/working_snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "a37dae1e3f17559a6e458c46253f2e62ebca948139a342f929e1fd799251dece",
+      "new_value": "artifacts/subject/consumer_excerpt.txt",
+      "file": "INPUT_IDENTITIES.json"
+    },
+    {
+      "pointer": "/primary/snapshot",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "5bd82956faccf17dbc77f87031cc459ac0e44e40066b680a5e31e9f2f3c100ae",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/0/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "98cfff73730c29c4aaff0fc0be27e6c37ee7cfd63eebbf7a2acfe811af7f79ab",
+      "new_value": "artifacts/primary_views/page_1.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/0/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "98cfff73730c29c4aaff0fc0be27e6c37ee7cfd63eebbf7a2acfe811af7f79ab",
+      "new_value": "artifacts/primary_views/page_1.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/1/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "14ad6bf1be41254e49e934d47da4ea33a983b2e930b57aa3a2639f32b0d0c463",
+      "new_value": "artifacts/primary_views/page_1.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/1/actual_display_arguments/cmd",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "de19453632b2d7cfe8edc796561ec5bfd3a26be00b3d96b33c477f651fbd525e",
+      "new_value": "cat artifacts/primary_views/page_1.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/2/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "afd1554f4790e822ac14c6dbc6dbd928c28cefeb8022dc346f23fbcbcd99628d",
+      "new_value": "artifacts/primary_views/page_2.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/2/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "afd1554f4790e822ac14c6dbc6dbd928c28cefeb8022dc346f23fbcbcd99628d",
+      "new_value": "artifacts/primary_views/page_2.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/3/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "5add738229d680b039d5fb189a33dd62e6c31613e5880e08461828d0eedf8c2f",
+      "new_value": "artifacts/primary_views/page_2.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/3/actual_display_arguments/cmd",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "64e22fb0e9d75f6cbac5d0d3e4d4269763d11f0a7416bc86dd9d001cffac34ee",
+      "new_value": "cat artifacts/primary_views/page_2.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/4/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c8ddd52e5881d73d811dde7879e4c8b93aedd5a22eb42c5234376bed7fcfd411",
+      "new_value": "artifacts/primary_views/page_3.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/4/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c8ddd52e5881d73d811dde7879e4c8b93aedd5a22eb42c5234376bed7fcfd411",
+      "new_value": "artifacts/primary_views/page_3.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/5/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "965e722856be2700a2612f75700d9da2ea0f8045370448b47987ddd94a83a117",
+      "new_value": "artifacts/primary_views/page_3.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/5/actual_display_arguments/cmd",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "0df0bae93b6226d4a077a96308703bd38397232700fbf28b3817d3a5bd431ea6",
+      "new_value": "cat artifacts/primary_views/page_3.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/6/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c2e842f02640039580e01ba789813fd0ea3d2a40c623bfe85eb6d667c0e42dcb",
+      "new_value": "artifacts/primary_views/page_4.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/6/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c2e842f02640039580e01ba789813fd0ea3d2a40c623bfe85eb6d667c0e42dcb",
+      "new_value": "artifacts/primary_views/page_4.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/7/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "1ade70de36632946e54c66f8cf1528047d4e1e751fc376537a471b89ddd8bcbd",
+      "new_value": "artifacts/primary_views/page_4.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/7/actual_display_arguments/cmd",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "527bf1675bfbcc66d9a07943fb849977143c334753dd638c132e3ea7f327ecbc",
+      "new_value": "cat artifacts/primary_views/page_4.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/8/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "6e2e5270d079abc2c9f685445ddde509d81820deb75b1a2ae1bb6e016d9255ca",
+      "new_value": "artifacts/primary_views/page_5.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/8/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "6e2e5270d079abc2c9f685445ddde509d81820deb75b1a2ae1bb6e016d9255ca",
+      "new_value": "artifacts/primary_views/page_5.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/9/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "d8d240a985d2938980f42d607334630be276c3f67e7acaa3bd19c3786952e619",
+      "new_value": "artifacts/primary_views/page_5.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/9/actual_display_arguments/cmd",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "ae0e81e9a3f1de46474b096f5fd6f11d4c2afbde7b30abe1172fd50ef1461a21",
+      "new_value": "cat artifacts/primary_views/page_5.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/10/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "fd6f67d9230cba5e1404870b93950178e446cfda323a0e4c7aac5aee0499d01b",
+      "new_value": "artifacts/primary_views/page_10.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/10/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "fd6f67d9230cba5e1404870b93950178e446cfda323a0e4c7aac5aee0499d01b",
+      "new_value": "artifacts/primary_views/page_10.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/11/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "e0cfb43f55c174e133c94a658d14bbf2a3fa7188ec2586cd1bb1dc6456274abe",
+      "new_value": "artifacts/primary_views/page_10.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/11/actual_display_arguments/cmd",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "63595ac75074f208c347ff3589e5ad6e989bcc15fddc8c81bec559881ef147e8",
+      "new_value": "cat artifacts/primary_views/page_10.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/12/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "75ea532b7ff0f2d339d58e5c5d2b219c1a835f820f8eb7cd34361bd2b684d2e0",
+      "new_value": "artifacts/primary_views/page_11.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/12/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "75ea532b7ff0f2d339d58e5c5d2b219c1a835f820f8eb7cd34361bd2b684d2e0",
+      "new_value": "artifacts/primary_views/page_11.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/13/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "76e28a438f4365de75e5448822d48e36083a13e7f181ed2371e74f6e6f573494",
+      "new_value": "artifacts/primary_views/page_11.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/13/actual_display_arguments/cmd",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b6a40576a6ad35b1f7b72ebb368b5a5ed0193ff96828b1fca5b217daae234b72",
+      "new_value": "cat artifacts/primary_views/page_11.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/14/working_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "e6aa0ff09e2a157c3352f2af3532bfbaab8274bb604796c426f95857d1e3cfa6",
+      "new_value": "artifacts/primary_views/page_5_measure_class_detail.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/own_primary_artifacts/14/actual_display_arguments/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "e6aa0ff09e2a157c3352f2af3532bfbaab8274bb604796c426f95857d1e3cfa6",
+      "new_value": "artifacts/primary_views/page_5_measure_class_detail.png",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/page_count_metadata/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "2d561fa6fd238e10e1e81d07f031008d9e4149ee3de08b1dd1fb5904a6b5a17f",
+      "new_value": "pdfinfo",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/page_count_metadata/argv/1",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "702297ca61463f54b01983ce30a8f655416e2aee3ab379af3841c706d7e446a3",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/selected_tools/tools/pdftotext/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/selected_tools/tools/pdftoppm/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/selected_tools/tools/pdfinfo/path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "2d561fa6fd238e10e1e81d07f031008d9e4149ee3de08b1dd1fb5904a6b5a17f",
+      "new_value": "pdfinfo",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/selected_tools/own_output_path",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "4a2685d094417881373ca84f8544b6492e332b83b85a5a7bd7ed0a5bfce12dc3",
+      "new_value": "artifacts",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/observed_version_commands/0/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/observed_version_commands/1/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/observed_version_commands/2/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "2d561fa6fd238e10e1e81d07f031008d9e4149ee3de08b1dd1fb5904a6b5a17f",
+      "new_value": "pdfinfo",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/0/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/0/argv/9",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/0/argv/10",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "5f5179924f74778ef901cec534dbb6b820616ceadef9c360bce19be0a0503fc4",
+      "new_value": "artifacts/primary_views/page_1",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/0/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "2114c2d3aec90e630528cf606e294eb6475a62c5b3175c5c082eb0094f7bfe95",
+      "new_value": "pdftoppm -f 1 -l 1 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/1/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/1/argv/6",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/1/argv/7",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "db02eee91fc93871e1b5107e3750e050ac423e28bab6092ee0f6e68e5cfe48bb",
+      "new_value": "artifacts/primary_views/page_1.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/1/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "d8888606a917378d6de5d0177c8b4e381b8aebbd8091e87246f1ff8f72839d52",
+      "new_value": "pdftotext -f 1 -l 1 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/2/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/2/argv/9",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/2/argv/10",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b2e596d2d4abc4fb2ac82e11e02a47d948af8dcf225e1bef823a4155e8ed5053",
+      "new_value": "artifacts/primary_views/page_2",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/2/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "e5344f791e5253f159d14e8aeb8ee8aa08dc93e2d4a083af706d8382e7e01f73",
+      "new_value": "pdftoppm -f 2 -l 2 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/3/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/3/argv/6",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/3/argv/7",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "ff6c6dc465d823e2291225b38e52fc022b8a437ec154abdbb87eb6b355ea42aa",
+      "new_value": "artifacts/primary_views/page_2.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/3/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "1281780cbcd882ee5b85a534130e6a23cbc2cef8f6ab897629d55822831dbf18",
+      "new_value": "pdftotext -f 2 -l 2 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/4/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/4/argv/9",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/4/argv/10",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "315585fd556d49c21ab2025cdf48dcbb7e071a8b8fbb707420758c31877befab",
+      "new_value": "artifacts/primary_views/page_3",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/4/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "e7102972b74267db368051518df0c6d093a8580267182b7e598a81ad1a4966ed",
+      "new_value": "pdftoppm -f 3 -l 3 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/5/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/5/argv/6",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/5/argv/7",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "d454006344b8ef99be17ef582141bdfb76e8b72a2eabd8f0ffaa62a8afc20eb7",
+      "new_value": "artifacts/primary_views/page_3.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/5/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "e694863b9379d4a747a3ba951891c35b58c2a54fd25aaff24fd4d265ceaadbd6",
+      "new_value": "pdftotext -f 3 -l 3 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/6/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/6/argv/9",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/6/argv/10",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "668463befaa8b23754ec329ddc70dd3f0ab1ca7faf2ab6b74a91991a0100f134",
+      "new_value": "artifacts/primary_views/page_4",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/6/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "63bf18b786cadf315f6e763a5e9d95b8ec2ecf8b6c3bd778e02268b629167bc0",
+      "new_value": "pdftoppm -f 4 -l 4 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/7/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/7/argv/6",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/7/argv/7",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "ea92f1482588f89e66990eefd28815f037ba74f9591daaea1d4b3b23a1d799fe",
+      "new_value": "artifacts/primary_views/page_4.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/7/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "5acb0dbff8c800e47757c2bf81a67d18145b6ca3c0e6c8d67242bf7c6829d209",
+      "new_value": "pdftotext -f 4 -l 4 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/8/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/8/argv/9",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/8/argv/10",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "ba084f8092ba776301a5a9b5a44199bd3a00c44ae24b599232604725a49b658d",
+      "new_value": "artifacts/primary_views/page_5",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/8/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "d89c3637756909d4c1e97ccd5a5f4cd17524954a858c50fffb7cb83373a6b516",
+      "new_value": "pdftoppm -f 5 -l 5 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/9/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/9/argv/6",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/9/argv/7",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "3ff75a349ad44fed818334222b92ac4f2a262bdd4dc9bed092e6c04a2e716003",
+      "new_value": "artifacts/primary_views/page_5.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/9/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "acc5babc3a40c85cbc6d76dbff41c828d13ec5d6c8aef7190e3f3dcc602108fc",
+      "new_value": "pdftotext -f 5 -l 5 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/10/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/10/argv/9",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/10/argv/10",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "dac8181647c292f50349b1f19e25c7a60d5fb02884da4561c487812289879db3",
+      "new_value": "artifacts/primary_views/page_10",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/10/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "d80e4d84473883167eae41df5d3bea44d219c46aa41ef7b2ebfe5aafb77a220e",
+      "new_value": "pdftoppm -f 10 -l 10 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/11/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/11/argv/6",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/11/argv/7",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "96eb1dfb18affb4e11a24787f83374bbf0e3d58bae79bc7e3972b1a3273eb266",
+      "new_value": "artifacts/primary_views/page_10.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/11/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "75008fc8fc8af19ba13d84aeccc314b7bb2cb084628362be31b235ac8111cfcb",
+      "new_value": "pdftotext -f 10 -l 10 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/12/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/12/argv/9",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/12/argv/10",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "6e301a0855745c95bfb547742a29769cc43a547f22eebf5ecf023fbe460e83cf",
+      "new_value": "artifacts/primary_views/page_11",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/12/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "e4314bd7059e67fef4e86ee4db9bbcfdcda86611cf51ff9c04d157d70d06321f",
+      "new_value": "pdftoppm -f 11 -l 11 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/13/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
+      "new_value": "pdftotext",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/13/argv/6",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/13/argv/7",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "f76ea55b07ec45441fb77e13c8a00e5607d23f8521bba32bae43e30a0269b8d5",
+      "new_value": "artifacts/primary_views/page_11.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/13/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "583bc7338a28738d45514f53fb8bf7d58cae64b7922033ab2da007da8b03f97b",
+      "new_value": "pdftotext -f 11 -l 11 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11.txt",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/14/argv/0",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
+      "new_value": "pdftoppm",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/14/argv/17",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "48cc325fe356d0ef10f5761757e28ec8c74e8bb45c47230c6e7c1b873155e672",
+      "new_value": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/14/argv/18",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "30581f63373704cc2d2f91e3d1c91b746e332e8df91c46d09c2ff77ba9141eb0",
+      "new_value": "artifacts/primary_views/page_5_measure_class_detail",
+      "file": "PRIMARY_READ_RECORD.json"
+    },
+    {
+      "pointer": "/primary_commands_actually_used/14/command",
+      "operation": "mechanical path rebasing; tool basename retained",
+      "original_value_sha256": "f4612f9ec98ad8e865eaa58b70253d61f96e94d7d4ed33297907a5524366d9bd",
+      "new_value": "pdftoppm -f 5 -l 5 -r 400 -x 200 -y 2150 -W 2200 -H 650 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5_measure_class_detail",
+      "file": "PRIMARY_READ_RECORD.json"
+    }
+  ],
+  "omitted": [
+    "Launch/process/usage records, operating manifests, inboxes, private session artifacts and original input-manifest scaffolding.",
+    "Whole consumer object; only its opaque Git identity and the exact assessed slice are retained."
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "standing": "verbatim independent focused review",
+      "bytes": 17013,
+      "sha256": "f26bdc960dcfdec56b2960cc89e11f234c494cb7339a981704b3478e9c6cc17c"
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "standing": "verbatim independent focused review",
+      "bytes": 28506,
+      "sha256": "38ee8453ff81ae5eb5deed061790da2fe0a5ab194a879bcafe55737d2aca56f1"
+    },
+    {
+      "path": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "standing": "exact examined input; selected PDF pages only were assessed",
+      "bytes": 5981,
+      "sha256": "848bc63bdbb6c26a70aca63d538a8aa141c46ff86eaa8ed7f61689678de0410c"
+    },
+    {
+      "path": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "standing": "exact examined input; selected PDF pages only were assessed",
+      "bytes": 10021,
+      "sha256": "2ca4639c1e5c649b67e278f31c24079f6ed3f608c0834bf28c6cd06e2babed66"
+    },
+    {
+      "path": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "standing": "exact examined input; selected PDF pages only were assessed",
+      "bytes": 4280,
+      "sha256": "6db8ee187711a75593cb563119e94df98c460848e1cc62fc51e1b0652b7afaad"
+    },
+    {
+      "path": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+      "standing": "exact examined input; selected PDF pages only were assessed",
+      "bytes": 463520,
+      "sha256": "9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85"
+    },
+    {
+      "path": "artifacts/subject/consumer_excerpt.txt",
+      "standing": "exact examined consumer slice; whole object deliberately omitted",
+      "bytes": 779,
+      "sha256": "6b8198fdc769ebf331c1d73d03d0c445182b7794af04e35ab09fc4c9c252f224"
+    },
+    {
+      "path": "artifacts/primary_views/page_1.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 138615,
+      "sha256": "5fd7a9bd67a7e8b90c631562cab801c09212d32ca67398e101924b59c5c6fad5"
+    },
+    {
+      "path": "artifacts/primary_views/page_1.txt",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 2949,
+      "sha256": "b11a0b5e116a978b172e8251800982c18e8be5d9e67da06efe23befcd2e0c1b4"
+    },
+    {
+      "path": "artifacts/primary_views/page_2.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 141124,
+      "sha256": "c30e4f372d3183eeb0bd24bdc7e7ded3912773eaedf3e34fd4ee7cd1854765db"
+    },
+    {
+      "path": "artifacts/primary_views/page_2.txt",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 3177,
+      "sha256": "714f5adb20063cfeb841d9831bc111169a92f5dac37e1eac0b97dad90b8f2e4d"
+    },
+    {
+      "path": "artifacts/primary_views/page_3.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 115844,
+      "sha256": "df161905ec50462667ce4fad155028911cd14ac407267bf7462994de6a5b452c"
+    },
+    {
+      "path": "artifacts/primary_views/page_3.txt",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 2833,
+      "sha256": "7d689862b4591f62f4f0f4b33f24cd006ea30ce8f307946fcd9f49870f3d5e47"
+    },
+    {
+      "path": "artifacts/primary_views/page_4.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 120730,
+      "sha256": "4bc20ae36e9ce876312b9c34bf497bb8eb16d2b86df4b318f06094d9b7d68357"
+    },
+    {
+      "path": "artifacts/primary_views/page_4.txt",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 2781,
+      "sha256": "20d62d666a202e4fd57eef10c0ce98b9f4373c23a758aac98a5370a24c7210bc"
+    },
+    {
+      "path": "artifacts/primary_views/page_5.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 122804,
+      "sha256": "4cfae820f452d970a99facce8daf16a4bb4fde1173a98cf2d4d09e14c3b95678"
+    },
+    {
+      "path": "artifacts/primary_views/page_5.txt",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 3035,
+      "sha256": "ec4bd312e77f8d2806dee46547ce03627941c7ecc548d53014b7012031672808"
+    },
+    {
+      "path": "artifacts/primary_views/page_10.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 113781,
+      "sha256": "34cf1cd4bb6e327960e93de4c12206f65f62d43cb3310d5dd325796542865400"
+    },
+    {
+      "path": "artifacts/primary_views/page_10.txt",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 2469,
+      "sha256": "8d9c9074e81beb057565fb10668a97fd4961bf426a92d1c706201e7313198cd6"
+    },
+    {
+      "path": "artifacts/primary_views/page_11.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 134022,
+      "sha256": "bc0b6979a95a095d83015fe1bd6279f74ef68b4c438a3161b4d8c84f77bf6e79"
+    },
+    {
+      "path": "artifacts/primary_views/page_11.txt",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 3196,
+      "sha256": "a626d8c2ad2c2638d4bbf72830f9b9065bdc8c5be9875c33c584e5c44f17fab5"
+    },
+    {
+      "path": "artifacts/primary_views/page_5_measure_class_detail.png",
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
+      "bytes": 219332,
+      "sha256": "e9a750f97a39d3cb496187052267c6e56ee606a91dc19eaa956d4619d99ed54e"
+    },
+    {
+      "path": "INPUT_IDENTITIES.json",
+      "standing": "disclosed portable metadata edition",
+      "bytes": 7529,
+      "sha256": "184dbf314955409e5ee6b8e32231d6700bef9ca52ece153a3bf4c577c55c5d14"
+    },
+    {
+      "path": "PRIMARY_READ_RECORD.json",
+      "standing": "disclosed portable metadata edition",
+      "bytes": 81541,
+      "sha256": "862e3b91486e69f2e9aedaf054c507c8c128c6acefd96de192249dd116c236a0"
+    }
+  ]
+}

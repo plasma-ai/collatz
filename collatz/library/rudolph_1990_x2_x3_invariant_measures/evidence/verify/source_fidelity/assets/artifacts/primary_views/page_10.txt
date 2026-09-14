@@ -1,0 +1,47 @@
+             404                                                  D. J. Rudolph
+
+             Proof. Let j>t # y2 be the two points of the definition and — i0 the first index with
+
+
+             We know that 8(y, n) is invariant under a shift, mod 1, by
+                                                     an = <p{T-n{y2))-<p{T-%yi))
+                                                         _ "         p2(-i,Q)-yi(-i,o)
+                                                            i=\           p
+              If n>i0, as j'2(-io,0)^i'i(-io,C), by Lemma 4.3, an is a fraction, in least terms,
+             with denominator >2"~i°+1. Thus the group of shifts (mod 1) preserving 8(y, n) is
+             of order at least 2"~'0+1, and its minimal element dn < l/2"~'0+1. For any continuous
+             / on [0,1), /(0) =/(!), this forces
+
+                                                       lim [ fd(8(y,n)) =
+             and hence the result.                                                              D
+             THEOREM 4.5. If fi-a.e. ye  Y is symmetric, then fi = m is Lebesgue measure.
+             Proof. Let Ra represent addition of a (mod 1) on [0,1) and let fj. = <p{jl).
+               T0-invariance of /A implies
+
+
+
+             For /I-a.e. j , as y is symmetric,
+
+
+             converges weakly in n to m. Hence /x = m.                                         D
+               Thus what remains to be seen is that if /2-a.e. y is not symmetric, then T and S
+             are of zero entropy.
+                Let dK be the minimal T and S invariant cr-algebra for which all the functions
+             8(y,n) are measurable.
+                Now 8(y, n) determines 8(y, k),k<n and 8(T'k{y), n -k) for k< n by Lemma
+             4.1.
+                If GCD(p, q) = \, 8{y,n) determines 8(S'(y),n) for all leZ.
+                Hence letting 3€n be the minimal cr-algebras for which 8(2n + l,T'"(y)) is
+             measurable, the $fn's are S-invariant and refine in n to 3€.
+             LEMMA 4.6. IfGCD(p,    q) = \, then the action ofS on 3€n is periodic, i.e. there is ajn
+             and for all Ae%n, SJ-(A) = A
+             Proof. Let jn be such that
+                                                            qi"t = t mod (pln+i)
+             for all 0< t<p2n+1. By Lemma 4.1, (iv), for /I-a.e. y,
+
+
+             and SJ" is the identity on
+
+
+https://doi.org/10.1017/S0143385700005629 Published online by Cambridge University Press
+

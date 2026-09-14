@@ -1,0 +1,690 @@
+{
+  "kind": "F2_DM_PRIMARY_READ_RECORD",
+  "delivery_status": "COMPLETE_WITH_FINDINGS",
+  "reviewer": "fresh Codex surveyor, main.f2_dm_source_fidelity_v2, selected gpt-6-astra/max",
+  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
+  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "primary": {
+    "path": "collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+    "git_mode": "100644",
+    "git_blob_sha1": "1da97eb3c4251f5ded5f0a31d02aa50d80309462",
+    "bytes": 196655,
+    "sha256": "72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc",
+    "matches_manifest": true
+  },
+  "allowed_file_pages_1_based": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "total_file_pages_metadata": 17,
+  "rendered_file_pages_1_based": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "displayed_image_file_pages_1_based": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "text_extracted_file_pages_1_based": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "actually_read_file_pages_1_based": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "assessed_file_pages_1_based": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "assessment_is_full_page_proof_verification": false,
+  "page_coverage": [
+    {
+      "file_page_1_based": 1,
+      "printed_page_label": null,
+      "rendered": true,
+      "text_extracted": true,
+      "image_displayed": true,
+      "text_aid_displayed": true,
+      "actually_read": "full page as permitted context, including incidental content",
+      "assessed_coverage": [
+        "title",
+        "author",
+        "submission footer and date",
+        "absence of printed numeric page label"
+      ],
+      "context_only_read": [
+        "affiliation",
+        "abstract",
+        "keywords",
+        "email footnote"
+      ],
+      "source_map_rows": [
+        "L01",
+        "L02",
+        "L04",
+        "C02"
+      ],
+      "image": "artifacts/primary/page_01.png",
+      "text_aid": "artifacts/primary/page_01.txt",
+      "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
+    },
+    {
+      "file_page_1_based": 2,
+      "printed_page_label": "2",
+      "rendered": true,
+      "text_extracted": true,
+      "image_displayed": true,
+      "text_aid_displayed": true,
+      "actually_read": "full page as permitted context, including incidental content",
+      "assessed_coverage": [
+        "section 1.1 finite alphabet and mu",
+        "shift number v in N",
+        "associated production words and empty-word provision",
+        "append-leftmost-production then delete first v",
+        "produced-word length-based halt definition",
+        "printed page label"
+      ],
+      "context_only_read": [
+        "historical introduction",
+        "general indexed rule display notation not separately asserted in account",
+        "post-definition periodic/divergent statement",
+        "bottom example opening read without calculation"
+      ],
+      "source_map_rows": [
+        "L04",
+        "L10",
+        "L11",
+        "L12",
+        "L13",
+        "L14",
+        "L15",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I12",
+        "I13",
+        "I14",
+        "C06"
+      ],
+      "image": "artifacts/primary/page_02.png",
+      "text_aid": "artifacts/primary/page_02.txt",
+      "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
+    },
+    {
+      "file_page_1_based": 5,
+      "printed_page_label": "5",
+      "rendered": true,
+      "text_extracted": true,
+      "image_displayed": true,
+      "text_aid_displayed": true,
+      "actually_read": "full page as permitted context, including incidental content",
+      "assessed_coverage": [
+        "section 2 opening C:N->N",
+        "C even and odd formula clauses",
+        "printed page label"
+      ],
+      "context_only_read": [
+        "opening continuation about tag systems and universality",
+        "research context and references",
+        "footnotes"
+      ],
+      "source_map_rows": [
+        "L04",
+        "L16",
+        "L17",
+        "L18",
+        "I01",
+        "I08",
+        "I09",
+        "C05"
+      ],
+      "image": "artifacts/primary/page_05.png",
+      "text_aid": "artifacts/primary/page_05.txt",
+      "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
+    },
+    {
+      "file_page_1_based": 6,
+      "printed_page_label": "6",
+      "rendered": true,
+      "text_extracted": true,
+      "image_displayed": true,
+      "text_aid_displayed": true,
+      "actually_read": "full page as permitted context, including incidental content",
+      "assessed_coverage": [
+        "C-prime formula pair",
+        "source equivalent-form wording",
+        "printed page label"
+      ],
+      "context_only_read": [
+        "3n+1 problem and printed cycle wording, read without evaluation",
+        "historical/literature discussion and quotation",
+        "general Collatz-like-function definition and footnotes"
+      ],
+      "source_map_rows": [
+        "L04",
+        "L19",
+        "L20",
+        "L21",
+        "I01",
+        "I08",
+        "I09",
+        "C05"
+      ],
+      "image": "artifacts/primary/page_06.png",
+      "text_aid": "artifacts/primary/page_06.txt",
+      "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
+    },
+    {
+      "file_page_1_based": 7,
+      "printed_page_label": "7",
+      "rendered": true,
+      "text_extracted": true,
+      "image_displayed": true,
+      "text_aid_displayed": true,
+      "actually_read": "full page as permitted context, including incidental content",
+      "assessed_coverage": [
+        "section 2.1 heading",
+        "complete Theorem 2.1 sentence",
+        "post-theorem domain, repetition, circle-arrow, alphabet, unary wording",
+        "all three production rules",
+        "both parity forms and four arrows",
+        "explicit odd-output parenthetical equality as printed",
+        "C and T_C names",
+        "printed page label"
+      ],
+      "context_only_read": [
+        "opening generalization/universality/history paragraph"
+      ],
+      "source_map_rows": [
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L08",
+        "L09",
+        "L22",
+        "L23",
+        "L24",
+        "L25",
+        "L26",
+        "L27",
+        "L28",
+        "L29",
+        "L30",
+        "L31",
+        "L32",
+        "L33",
+        "I01",
+        "I04",
+        "I05",
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I10",
+        "I11",
+        "I15",
+        "I16",
+        "I17",
+        "C01",
+        "C02",
+        "C03",
+        "C05"
+      ],
+      "image": "artifacts/primary/page_07.png",
+      "text_aid": "artifacts/primary/page_07.txt",
+      "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
+    },
+    {
+      "file_page_1_based": 8,
+      "printed_page_label": "8",
+      "rendered": true,
+      "text_extracted": true,
+      "image_displayed": true,
+      "text_aid_displayed": true,
+      "actually_read": "full page as permitted context, including incidental content",
+      "assessed_coverage": [
+        "opening C_T/C(n) names and even/odd count wording",
+        "attributed even/odd scanning-erasure explanation, as text only",
+        "last section 2.1 paragraph C_n, finite reach-1 wording, T_C target alpha, reachability phrasing",
+        "boundary before section 2.2",
+        "printed page label"
+      ],
+      "context_only_read": [
+        "general modulo explanation and additive-complement definition, no derivation checked",
+        "universality mention",
+        "minimal-condition/Maslov remark",
+        "entire visible section 2.2 opening, Theorem 2.2 and following paragraph, no verdict"
+      ],
+      "source_map_rows": [
+        "L04",
+        "L22",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38",
+        "L39",
+        "I01",
+        "I09",
+        "I11",
+        "I12",
+        "I13",
+        "I14",
+        "I15",
+        "I17",
+        "I18",
+        "C01",
+        "C02",
+        "C05",
+        "C06"
+      ],
+      "image": "artifacts/primary/page_08.png",
+      "text_aid": "artifacts/primary/page_08.txt",
+      "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
+    }
+  ],
+  "tools": {
+    "renderer": "pdftoppm, Poppler 26.07.0",
+    "extractor": "pdftotext, Poppler 26.07.0",
+    "metadata": "pdfinfo, Poppler 26.07.0",
+    "display": "functions.exec calling tools.view_image with default high detail, then image(data URL), in page pairs [1,2], [5,6], [7,8]",
+    "text_display": "cat of own selected-page text files only",
+    "account_display": "nl -ba on full frozen S and T files; cat of exact raw consumer excerpt",
+    "orchestration": "Python standard-library subprocess invoked the selected Poppler programs separately for each explicit allowed page; no separate extraction/rendering helper file, OCR or alternate primary was used"
+  },
+  "commands_actually_used": [
+    {
+      "argv": [
+        "pdfinfo",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf"
+      ],
+      "exit_code": 0,
+      "stdout_file": "artifacts/primary/pdfinfo.txt",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftotext",
+        "-f",
+        "1",
+        "-l",
+        "1",
+        "-layout",
+        "-enc",
+        "UTF-8",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_01.txt"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "1",
+        "-l",
+        "1",
+        "-r",
+        "150",
+        "-singlefile",
+        "-png",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_01"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftotext",
+        "-f",
+        "2",
+        "-l",
+        "2",
+        "-layout",
+        "-enc",
+        "UTF-8",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_02.txt"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "2",
+        "-l",
+        "2",
+        "-r",
+        "150",
+        "-singlefile",
+        "-png",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_02"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftotext",
+        "-f",
+        "5",
+        "-l",
+        "5",
+        "-layout",
+        "-enc",
+        "UTF-8",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_05.txt"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "5",
+        "-l",
+        "5",
+        "-r",
+        "150",
+        "-singlefile",
+        "-png",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_05"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftotext",
+        "-f",
+        "6",
+        "-l",
+        "6",
+        "-layout",
+        "-enc",
+        "UTF-8",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_06.txt"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "6",
+        "-l",
+        "6",
+        "-r",
+        "150",
+        "-singlefile",
+        "-png",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_06"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftotext",
+        "-f",
+        "7",
+        "-l",
+        "7",
+        "-layout",
+        "-enc",
+        "UTF-8",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_07.txt"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "7",
+        "-l",
+        "7",
+        "-r",
+        "150",
+        "-singlefile",
+        "-png",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_07"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftotext",
+        "-f",
+        "8",
+        "-l",
+        "8",
+        "-layout",
+        "-enc",
+        "UTF-8",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_08.txt"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "8",
+        "-l",
+        "8",
+        "-r",
+        "150",
+        "-singlefile",
+        "-png",
+        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "artifacts/primary/page_08"
+      ],
+      "exit_code": 0,
+      "stdout_file": null,
+      "stderr": ""
+    }
+  ],
+  "command_provenance": "artifacts/PRIMARY_COMMANDS.json is the portable edition of the actual selected-page commands. Only paths/tool locations were rebased; parameters and scientific scope are unchanged. RETENTION.json records the original metadata identity and every path change.",
+  "own_primary_artifacts": [
+    {
+      "path": "artifacts/primary/pdfinfo.txt",
+      "bytes": 420,
+      "sha256": "0a9ba52eed922d15a77bc3cc8e744912fd31c3444d33eb5b6b8dc48f87ff0206",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_01.txt",
+      "bytes": 1463,
+      "sha256": "c4dc2ad9558a45d160bb9aa081c936303efabed2da0a5deff4f1caf6ea61ebc5",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_01.png",
+      "bytes": 190713,
+      "sha256": "3eca703c9d5fe6d7b42df43a9064acc7eeed8e01b74afa5dc2f65165943bc2ee",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_02.txt",
+      "bytes": 2063,
+      "sha256": "e3dbb7e4766068c50d58a45fc65479b4a954bf83078614c41623daa9d4ff609c",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_02.png",
+      "bytes": 257450,
+      "sha256": "05a577757d0c571f56642216ae6c4ecf8d3b6ab42258086fcb8107e727e6b767",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_05.txt",
+      "bytes": 2573,
+      "sha256": "691602c03601be1ef6010400b79144f144615aa9d2204917e9a374343904e771",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_05.png",
+      "bytes": 325507,
+      "sha256": "cd44c8b83f7a6cee90c967e027f126eb5b3b06975c5a030dd12e9808ef91b2d9",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_06.txt",
+      "bytes": 2457,
+      "sha256": "9bde7e1a1f7a819f55325843682cad5f6a4838030b5bf621a65ecba725038072",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_06.png",
+      "bytes": 258075,
+      "sha256": "f50fe95caf40d215b07a81b3932ecf87d5b4a5fd9a58fd6f038c46f653b16edd",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_07.txt",
+      "bytes": 2106,
+      "sha256": "6934ff8b3eb75b58a1dd42712d3aa5cb6b89eef45e4d5fe473c1b0d1088c5066",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_07.png",
+      "bytes": 234503,
+      "sha256": "6b708dc86deb5500a6d09d90fc974c29105c15af68f251f997808f6af15a2a06",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_08.txt",
+      "bytes": 3345,
+      "sha256": "91f07a4d876d295bf424ea264007bd67ad9b9ccfe2cf3d93fdac640e6b3e4011",
+      "regular_file": true
+    },
+    {
+      "path": "artifacts/primary/page_08.png",
+      "bytes": 371793,
+      "sha256": "c81d6212d1c30be9415cf371aa1327f2f8b48ec0566ba3fc95b49fffc2b4bb6c",
+      "regular_file": true
+    }
+  ],
+  "source_markdown_read": {
+    "S": "entire 4255-byte frozen source card, lines 1-83",
+    "T": "entire 9310-byte frozen theorem account, lines 1-180",
+    "treatment": "Reviewed authored artifact; exposition and reading labels were not used as evidence of mathematical truth or historical verification."
+  },
+  "consumer_read": {
+    "bytes": 588,
+    "sha256": "f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc",
+    "full_relative_interval_read": [
+      0,
+      588
+    ],
+    "assessed_relative_interval": [
+      0,
+      447
+    ],
+    "context_only_relative_interval": [
+      447,
+      588
+    ],
+    "whole_object_interval": [
+      5756,
+      6344
+    ],
+    "exact_slice_materialized_without_decode_reencode": true,
+    "raw_file_unchanged": true,
+    "added_linefeed": false,
+    "whole_consumer_displayed": false,
+    "extra_consumer_bytes_displayed_or_searched": false,
+    "location_method": "Within-excerpt byte searches and splitlines retained raw newlines; no surrounding bytes used. All display/locator decoding operated on this permitted excerpt only, with no rewritten input."
+  },
+  "interpretive_limits": [
+    "N zero membership and final C_n meaning were not filled in.",
+    "C-prime/shortcut identification and corpus dictionary were classified, with no algebraic or external L17-definition verification.",
+    "Enabled-input and n=1/time-zero/no-following-block conclusions remain unverified inferences; even elementary arithmetic was not evaluated.",
+    "Source explanation was compared to its attributed summary without checking that explanation.",
+    "Theorems 2.2/2.3 and universality receive no verdict."
+  ],
+  "access_or_symbol_limitations": [
+    "Required statements and definitions were readable.",
+    "Text extraction on page 2 contains U+000F for the empty-word epsilon glyph; image used instead.",
+    "Text extraction on page 6 shows the prime as 0; image confirms a prime.",
+    "Images preserve T_C, C_T and C_n subscripts, which linear text flattens.",
+    "Page 1 has no printed numeric label.",
+    "Full-page rendering is recorded separately from actual reading and clause-level assessment; no inference of proof verification from either."
+  ],
+  "independence": {
+    "same_fresh_examination_as_prepare": true,
+    "no_author_or_prior_review_aids_used": true,
+    "no_excluded_content_exposure_reported": true,
+    "no_excluded_mathematical_steps_performed": true,
+    "no_message_or_inbox_read": true,
+    "no_subagents": true,
+    "no_dependency_ledger_or_proof_read": true,
+    "historical_author_read_or_previous_review_isolation_certified": false
+  },
+  "missing_required_literal_comparisons": [],
+  "retention_edition": {
+    "kind": "portable scientific metadata edition",
+    "original_metadata_identity": {
+      "bytes": 25745,
+      "sha256": "1c4012ba5fd1999cc4b4d78654e1e704c68759a96ceba1d8eb4bc60b6534695e"
+    },
+    "maintenance": "RETENTION.json",
+    "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
+  }
+}

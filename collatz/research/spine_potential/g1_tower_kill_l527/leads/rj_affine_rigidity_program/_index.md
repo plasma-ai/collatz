@@ -225,8 +225,18 @@ Haar weak-* behavior contradicts H1 through an unbounded-coherence event or a
 uniform tail estimate, never through one finite sufficient cylinder. Until
 both AIR+ and nonlocal avoidance are proved, the program is two open problems.
 
-Rudolph's theorem requires joint invariance, semigroup ergodicity, and positive
-entropy for a semigroup element. Tal's survey states that theorem and Host's
+Rudolph's p=2, q=3 circle statement (printed p. 395 / PDF p. 1; measure
+conventions in section 3, printed p. 399 / PDF p. 5) applies to a Borel
+probability measure invariant under both multiplier maps and ergodic for
+their generated semigroup: positive entropy for at least one generator
+forces Lebesgue measure. The broader wording
+"positive entropy for a semigroup element" is not supported by the inspected
+source scope and would need a separately justified formulation. The
+[[library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9|primary source account]]
+distinguishes this circle statement from the lifted Theorem 4.9 (printed
+p. 405 / PDF p. 11) and retains its notation and point-mass qualifications.
+Its statements are claims checked; source proofs are not verified.
+Tal's survey states that theorem and Host's
 pointwise \(q^k\)-equidistribution theorem for positive-entropy ergodic
 \(\times p\)-invariant measures. Neither accepts \((AB)_+\) instead of its
 invariance hypotheses. Targeted searches located no Collatz-carry affine/skew

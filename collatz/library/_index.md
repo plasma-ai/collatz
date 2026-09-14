@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T12:30:22Z
+updated: 2026-09-14T06:29:28Z
 ---
 
 # library
@@ -319,8 +319,10 @@ log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 ··· A_l
 integers -- the frozen quotation carrier of L591's archimedean leg, checked
 here against the carrier only.
 
-[[library/de_mol_2008_tag_systems_collatz/_index|de_mol_2008_tag_systems_collatz/]]: De Mol (2008): a small tag system computing the Collatz function, and the
-general two-way simulation between tag systems and Collatz-like functions.
+[[library/de_mol_2008_tag_systems_collatz/_index|de_mol_2008_tag_systems_collatz/]]: De Mol (2008), held 22 October 2007 manuscript: Theorem 2.1's three-symbol
+tag construction, shortcut-valued displays, step counts and reachability
+target. Printed map names are distinguished from the account's interpretation;
+focused source comparison retained, source proofs unverified.
 
 [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|de_mol_2009_solvability_boundaries_tag_systems/]]: De Mol (2009): survey of the boundaries of solvability and unsolvability in
 tag systems, with computer-experimental results on very small tag systems.
@@ -799,8 +801,9 @@ q/j ≤ r_H ≈ 0.609) and Lemma 6.1 (I_0(j, j−1) explicit, floor
 
 [[library/rozier_terracol_2026_paradoxical_behavior/_index|rozier_terracol_2026_paradoxical_behavior/]]: Coefficient contraction can coexist with finite orbit growth; finiteness would imply Collatz.
 
-[[library/rudolph_1990_x2_x3_invariant_measures/_index|rudolph_1990_x2_x3_invariant_measures/]]: Rudolph (1990): a measure invariant and ergodic under x2 and x3 with
-positive entropy is Lebesgue.
+[[library/rudolph_1990_x2_x3_invariant_measures/_index|rudolph_1990_x2_x3_invariant_measures/]]: Rudolph (1990): jointly x2/x3-invariant circle probability measures,
+ergodic for the generated semigroup; positive entropy for either
+generator forces Lebesgue measure.
 
 [[library/salehi_golsefidy_varju_2012_expansion_perfect_groups/_index|salehi_golsefidy_varju_2012_expansion_perfect_groups/]]: Salehi Golsefidy-Varju (2012): expansion in perfect groups -- the general
 super-approximation theorem for square-free moduli.

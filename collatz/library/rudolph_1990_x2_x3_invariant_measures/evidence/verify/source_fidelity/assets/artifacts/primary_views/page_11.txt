@@ -1,0 +1,48 @@
+                                          x2 and x3 invariant measures and entropy                             405
+
+             COROLLARY 4.7. The dynamical system (S, 3if, p.) has rational pure point spectrum on
+             all its ergodic components and hence h^(S, %€) = 0.
+                On each algebra %?„, (S,3€n) is periodic, hence on each ergodic component is a
+             finite rotation. Thus on the ergodic components of (5, 3€), we have a rational pure
+             point spectrum. In fact, as (T, 5) acts ergodically on 3€, all components have the
+             same point spectrum, and so all components are isomorphic.                        •
+             LEMMA 4.8. If /2-a.e. ye. Y is not symmetric then
+
+                                                        T(P)c2ifv V T-'(P).
+                                                                         i= 0
+
+              The map <p{y) is V^=o T~'(P) measurable. Suppose y is such that knowing (p{y)
+            and 8{T"(y),2n + \) for all n is not enough to determine the element of T(P)
+            containing y, i.e. is not enough to determine <p(T~l(y)). This means, for all n > 0
+            there are points y^ and y2 with
+            (1) <p(Pi) = <p{y2) = <p{y) a n d
+            (2) 5{T"{yx),2n + \) = 8{T"{y2),2n + \) but
+            (3) <f{T-\y,))^<p{T-\y2)).
+              Among the points satisfying (1), call pi and y2 n-equivalent if they satisfy (2).
+            These equivalence classes are closed and nested in n. There are only p choices for
+            (piT'1 (_?,)) so we can intersect over a sequence of equivalence classes to obtain a
+            pair of points yv, y2 satisfying (1), (2) and (3) for all n. This forces y to be symmetric.
+            Hence the result.                                                                         •
+            THEOREM 4.9. IfGCD(p, q) = 1 and fie Jtobut                            fi^m, then h^(T, P) = h^S, P) = 0.
+             Proof. As GCD(p, q) = \, the symmetric points for (L have measure 0. Thus
+                                       M r, P) = M
+                                                                             A P V T-\P)y^€ )d(L
+                                                    = hfi(T, %) by Lemma 4.8.
+            But now
+
+
+
+
+                                                      =rMr\K(T,p) = h(s,p).                                      n
+                                                        log(p)
+            COROLLARY 4.10. If \i eJi0,                n^m, then both To and So are /i-a.s. invertible.
+            Proof. As h^T, P) = 0, for xe [0,1) <p~1{x) is /i-a.e. a single point.
+                                                         To1W = <pr-V"'(x).                                       •
+               This completes our work. We are left with two questions. How far can this work
+            be extended from GCD(p, q) = \ toward the general non-lacunary subgroup? Are
+            there 0-entropy non-atomic invariant measures? On the first question we can make
+            a trivial extension.
+
+
+https://doi.org/10.1017/S0143385700005629 Published online by Cambridge University Press
+

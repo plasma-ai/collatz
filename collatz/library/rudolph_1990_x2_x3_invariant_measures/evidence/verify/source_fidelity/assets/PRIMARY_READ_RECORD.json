@@ -1,0 +1,1455 @@
+{
+  "kind": "F2_RJ_PRIMARY_READ_RECORD",
+  "stage": "WORK_COMPLETE",
+  "reviewer_node": "main.f2_rj_source_fidelity_v2",
+  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
+  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "primary": {
+    "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "bytes": 463520,
+    "sha256": "9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85",
+    "git_mode_and_blob": "100644 blob bcdb0c3a68917923e850c63d5f5dff152b706f09\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "snapshot_regular_file": true,
+    "snapshot_filesystem_mode": "0444",
+    "check": "MATCH",
+    "content_displayed": false,
+    "git_extraction_argv": [
+      "git",
+      "cat-file",
+      "blob",
+      "6655b1716df715c0c7e36b51b1c4d3f763bec682:collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf"
+    ],
+    "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "content_display_note": "Whole PDF not displayed; only admitted file pages rendered/read."
+  },
+  "allowed_file_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "rendered_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "displayed_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "actually_read_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "assessed_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "text_extracted_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "incidental_permitted_context_actually_read": [
+    {
+      "page": 1,
+      "context": "Introduction references and overview prose were exposed/read as context; no external theorem, non-lacunary definition, component argument or equivalence was assessed."
+    },
+    {
+      "page": 2,
+      "context": "Factor/entropy overview displayed and read as source text only; no derivation, entropy equality or conclusion checked."
+    },
+    {
+      "page": 3,
+      "context": "Other interval formulas and Lemma 2.1 with proof were exposed as context; no algebra, coding construction or proof was verified."
+    },
+    {
+      "page": 4,
+      "context": "Lemma 2.2 proof text, Corollary 2.3 and proof, Lemmas 2.4/2.5 were exposed/read as context; no consequences or proofs received a verdict."
+    },
+    {
+      "page": 5,
+      "context": "Preceding proof continuation, Lemma 3.1/Corollary 3.2 proofs and Lemma 3.3 were exposed as context; only the explicitly named definition/statement wording was compared. No proof was checked."
+    },
+    {
+      "page": 10,
+      "context": "Full-page text aid exposed the preceding proof, symmetric-point theorem/proof and factor/periodicity material as context. No symmetric-point, factor, periodicity, entropy or other theorem assertion received a verdict."
+    },
+    {
+      "page": 11,
+      "context": "Corollary 4.7, Lemma 4.8, their supporting text and the two source proofs were exposed/read as source context only; no derivation, formula chain, equivalence, inverse or other proof was checked."
+    }
+  ],
+  "source_accounts_actually_read": [
+    {
+      "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "line_span_1_based": [
+        1,
+        109
+      ],
+      "coverage": "full frozen Markdown, including metadata and context, displayed with nl -ba"
+    },
+    {
+      "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "line_span_1_based": [
+        1,
+        200
+      ],
+      "coverage": "full frozen Markdown, including metadata and context, displayed with nl -ba"
+    },
+    {
+      "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "line_span_1_based": [
+        1,
+        91
+      ],
+      "coverage": "full frozen Markdown, including metadata and context, displayed with nl -ba"
+    }
+  ],
+  "consumer_excerpt_actually_read": true,
+  "own_primary_artifacts": [
+    {
+      "path": "artifacts/primary_views/page_1.png",
+      "bytes": 138615,
+      "sha256": "5fd7a9bd67a7e8b90c631562cab801c09212d32ca67398e101924b59c5c6fad5",
+      "file_page_1_based": 1,
+      "kind": "full page render",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_1.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_1.png",
+        "detail": "original"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_1.txt",
+      "bytes": 2949,
+      "sha256": "b11a0b5e116a978b172e8251800982c18e8be5d9e67da06efe23befcd2e0c1b4",
+      "file_page_1_based": 1,
+      "kind": "full selected-page text aid",
+      "displayed": true,
+      "display_tool": "exec_command cat",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_1.txt",
+      "actual_display_arguments": {
+        "cmd": "cat artifacts/primary_views/page_1.txt"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_2.png",
+      "bytes": 141124,
+      "sha256": "c30e4f372d3183eeb0bd24bdc7e7ded3912773eaedf3e34fd4ee7cd1854765db",
+      "file_page_1_based": 2,
+      "kind": "full page render",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_2.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_2.png",
+        "detail": "original"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_2.txt",
+      "bytes": 3177,
+      "sha256": "714f5adb20063cfeb841d9831bc111169a92f5dac37e1eac0b97dad90b8f2e4d",
+      "file_page_1_based": 2,
+      "kind": "full selected-page text aid",
+      "displayed": true,
+      "display_tool": "exec_command cat",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_2.txt",
+      "actual_display_arguments": {
+        "cmd": "cat artifacts/primary_views/page_2.txt"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_3.png",
+      "bytes": 115844,
+      "sha256": "df161905ec50462667ce4fad155028911cd14ac407267bf7462994de6a5b452c",
+      "file_page_1_based": 3,
+      "kind": "full page render",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_3.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_3.png",
+        "detail": "original"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_3.txt",
+      "bytes": 2833,
+      "sha256": "7d689862b4591f62f4f0f4b33f24cd006ea30ce8f307946fcd9f49870f3d5e47",
+      "file_page_1_based": 3,
+      "kind": "full selected-page text aid",
+      "displayed": true,
+      "display_tool": "exec_command cat",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_3.txt",
+      "actual_display_arguments": {
+        "cmd": "cat artifacts/primary_views/page_3.txt"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_4.png",
+      "bytes": 120730,
+      "sha256": "4bc20ae36e9ce876312b9c34bf497bb8eb16d2b86df4b318f06094d9b7d68357",
+      "file_page_1_based": 4,
+      "kind": "full page render",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_4.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_4.png",
+        "detail": "original"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_4.txt",
+      "bytes": 2781,
+      "sha256": "20d62d666a202e4fd57eef10c0ce98b9f4373c23a758aac98a5370a24c7210bc",
+      "file_page_1_based": 4,
+      "kind": "full selected-page text aid",
+      "displayed": true,
+      "display_tool": "exec_command cat",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_4.txt",
+      "actual_display_arguments": {
+        "cmd": "cat artifacts/primary_views/page_4.txt"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_5.png",
+      "bytes": 122804,
+      "sha256": "4cfae820f452d970a99facce8daf16a4bb4fde1173a98cf2d4d09e14c3b95678",
+      "file_page_1_based": 5,
+      "kind": "full page render",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_5.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_5.png",
+        "detail": "original"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_5.txt",
+      "bytes": 3035,
+      "sha256": "ec4bd312e77f8d2806dee46547ce03627941c7ecc548d53014b7012031672808",
+      "file_page_1_based": 5,
+      "kind": "full selected-page text aid",
+      "displayed": true,
+      "display_tool": "exec_command cat",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_5.txt",
+      "actual_display_arguments": {
+        "cmd": "cat artifacts/primary_views/page_5.txt"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_10.png",
+      "bytes": 113781,
+      "sha256": "34cf1cd4bb6e327960e93de4c12206f65f62d43cb3310d5dd325796542865400",
+      "file_page_1_based": 10,
+      "kind": "full page render",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_10.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_10.png",
+        "detail": "original"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_10.txt",
+      "bytes": 2469,
+      "sha256": "8d9c9074e81beb057565fb10668a97fd4961bf426a92d1c706201e7313198cd6",
+      "file_page_1_based": 10,
+      "kind": "full selected-page text aid",
+      "displayed": true,
+      "display_tool": "exec_command cat",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_10.txt",
+      "actual_display_arguments": {
+        "cmd": "cat artifacts/primary_views/page_10.txt"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_11.png",
+      "bytes": 134022,
+      "sha256": "bc0b6979a95a095d83015fe1bd6279f74ef68b4c438a3161b4d8c84f77bf6e79",
+      "file_page_1_based": 11,
+      "kind": "full page render",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_11.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_11.png",
+        "detail": "original"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_11.txt",
+      "bytes": 3196,
+      "sha256": "a626d8c2ad2c2638d4bbf72830f9b9065bdc8c5be9875c33c584e5c44f17fab5",
+      "file_page_1_based": 11,
+      "kind": "full selected-page text aid",
+      "displayed": true,
+      "display_tool": "exec_command cat",
+      "note": "No other PDF page was decoded by this command.",
+      "working_path": "artifacts/primary_views/page_11.txt",
+      "actual_display_arguments": {
+        "cmd": "cat artifacts/primary_views/page_11.txt"
+      }
+    },
+    {
+      "path": "artifacts/primary_views/page_5_measure_class_detail.png",
+      "bytes": 219332,
+      "sha256": "e9a750f97a39d3cb496187052267c6e56ee606a91dc19eaa956d4619d99ed54e",
+      "file_page_1_based": 5,
+      "kind": "own renderer crop of permitted page",
+      "displayed": true,
+      "display_tool": "view_image detail=original",
+      "crop_at_dpi_400": {
+        "x": 200,
+        "y": 2150,
+        "width": 2200,
+        "height": 650
+      },
+      "working_path": "artifacts/primary_views/page_5_measure_class_detail.png",
+      "actual_display_arguments": {
+        "path": "artifacts/primary_views/page_5_measure_class_detail.png",
+        "detail": "original"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "row_id": "A01",
+      "subject_locator": "T 17–22, 26–27: fixed p=2, q=3 and retained coprimality; S 23–25",
+      "primary_or_account_witness": "11/405, Theorem 4.9 begins `If GCD(p,q)=1`. The account expressly presents a fixed special case.",
+      "result": "MATCH",
+      "limit": "No arbitrary-base theorem is assessed; no need to reconstruct the source proof.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "A02",
+      "subject_locator": "T 30: `\\widehat\\mu\\in\\widehat{\\mathcal M}_0`",
+      "primary_or_account_witness": "11/405, Theorem 4.9 visibly prints hats on both the measure and class, with class subscript 0.",
+      "result": "MATCH",
+      "limit": "Meaning of the class is compared separately below.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "A03",
+      "subject_locator": "T 31: `\\widehat\\mu\\ne\\widehat m`",
+      "primary_or_account_witness": "11/405, theorem prints `\\hat\\mu\\ne\\hat m`.",
+      "result": "MATCH",
+      "limit": "Identifying the hatted m with a particular lift is a separate interpretation, I01.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "A04",
+      "subject_locator": "T 33, 38–40: entropy subscripts retain the lifted measure",
+      "primary_or_account_witness": "11/405, theorem has `h_{\\hat\\mu}(T,P)=h_{\\hat\\mu}(S,P)=0`.",
+      "result": "MATCH",
+      "limit": "Source entropies have not been calculated.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "A05",
+      "subject_locator": "T 33, 37–40: both T and S, and P in both terms",
+      "primary_or_account_witness": "11/405, the same line contains both T and S and explicitly retains P.",
+      "result": "MATCH",
+      "limit": "No replacement by circle-map entropy or total entropy is inferred.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "A06",
+      "subject_locator": "T 33: both displayed partition entropies equal zero",
+      "primary_or_account_witness": "11/405, the theorem's complete conclusion ends `=0`.",
+      "result": "MATCH",
+      "limit": "A match to a printed conclusion does not establish that conclusion.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "A07",
+      "subject_locator": "T 21–22, 38–40; S 54–59, 84–85: numbered versus circle wording",
+      "primary_or_account_witness": "11/405 has lifted measure, shifts and P; 1/395 abstract has original T0,S0 and no P.",
+      "result": "MATCH",
+      "limit": "The correspondence or equivalence of these formulations is not proved.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B01",
+      "subject_locator": "T 44–50; K 46–51: original domain and multiplier maps",
+      "primary_or_account_witness": "1/395 abstract defines multiplication by p and q mod 1 on `[0,1)`; 2/396 Section 2 names `T0(x)` and `S0(x)` likewise.",
+      "result": "MATCH",
+      "limit": "`R/Z` is the account's declared circle representation, not a literal source symbol.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B02",
+      "subject_locator": "S 4–6, 61–64; T 45, 53–58; K 46–52: Borel probability, both invariances",
+      "primary_or_account_witness": "5/399 Section 3: space of all `T0 and S0 invariant borel probability measures on [0,1)`. Abstract 1/395 says Borel and both invariances but does not itself say probability.",
+      "result": "MATCH",
+      "limit": "The account correctly identifies Section 3 as supplying the explicit probability convention.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B03",
+      "subject_locator": "T 57; K 51: pushforward equations",
+      "primary_or_account_witness": "1/395 abstract and 5/399 explicitly say invariance under both original maps.",
+      "result": "MATCH",
+      "limit": "Pushforward notation is explanatory rendering of the stated invariances, not source transcription or a new invariance law.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B04",
+      "subject_locator": "S 5, 62; T 60, 63–64; K 54–55: generated-semigroup ergodicity",
+      "primary_or_account_witness": "1/395 abstract: `ergodic for the semigroup they generate`; 5/399 identifies the extreme points of the joint invariant class as ergodic measures.",
+      "result": "MATCH",
+      "limit": "The invariant-set characterization is separated in I05.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B05",
+      "subject_locator": "T 63–64: separate ergodicity is not a source hypothesis",
+      "primary_or_account_witness": "The abstract's complete hypothesis on 1/395 requires ergodicity for the generated semigroup, without separate generator-ergodicity clauses.",
+      "result": "MATCH",
+      "limit": "No implication between joint and separate ergodicity is proved.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B06",
+      "subject_locator": "S 61–63; T 66–74: outside Lebesgue, zero entropy under both original maps",
+      "primary_or_account_witness": "1/395 abstract: if the measure is not Lebesgue, `both T0 and S0 have entropy zero`.",
+      "result": "MATCH",
+      "limit": "The dichotomy is compared to this explicit sentence, not derived from Theorem 4.9.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B07",
+      "subject_locator": "S 4–6, 63–64; T 75–82, 165–167: positive entropy for at least one generator",
+      "primary_or_account_witness": "1/395 introduction: `If either of the relatively prime pair has positive entropy ... then μ is Lebesgue measure.`",
+      "result": "MATCH",
+      "limit": "No arbitrary semigroup-element entropy implication is asserted by this comparison.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B08",
+      "subject_locator": "T 83–85: no atomic classification of the zero-entropy alternative",
+      "primary_or_account_witness": "1/395 describes the atomic-or-Lebesgue conjecture; 2/396 says another method is needed for the 0-entropy case; 11/405 explicitly asks whether there are `0-entropy non-atomic invariant measures`.",
+      "result": "MATCH",
+      "limit": "These exact statements support the open-status attribution; no conclusion about existence is reached.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "B09",
+      "subject_locator": "T 83: measure-theoretic entropy terminology",
+      "primary_or_account_witness": "1/395 introduction uses positive entropy `with respect to μ`; 11/405 subscripts entropy by the measure.",
+      "result": "MATCH",
+      "limit": "The label is explanatory terminology. No full definition of entropy or equivalence of entropy notions is verified.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D01",
+      "subject_locator": "T 91–95: equal-interval labels and endpoints in the fixed pair",
+      "primary_or_account_witness": "2/396: `I_j=[j/(pq),(j+1)/(pq)]`, `j=0,...,pq−1`, and alphabet `Σ=(0,1,...,pq−1)`.",
+      "result": "MATCH",
+      "limit": "The six labels are the commissioned fixed-pair specialization; no other bases assessed.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D02",
+      "subject_locator": "T 144–148: closed endpoints versus the word disjoint",
+      "primary_or_account_witness": "2/396 prints two closed square brackets while the preceding prose says `pq disjoint intervals`.",
+      "result": "MATCH",
+      "limit": "The account reports the visible tension rather than proving disjointness or silently changing endpoint brackets.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D03",
+      "subject_locator": "T 95–98: follower direction for T and matrix entry",
+      "primary_or_account_witness": "2/396 defines `F_T(i)={j:i∈L_T(j)}` and says its elements are the subscripts of intervals covered by `T0(I_i)`; `a_{i,j}=1 iff j∈F_T(i)`.",
+      "result": "MATCH",
+      "limit": "No transition matrix is computed; no inverse direction is substituted.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D04",
+      "subject_locator": "T 97–98: S followers and matrix",
+      "primary_or_account_witness": "2/396 similarly defines `F_S(i)` and `b_{i,j}=1 iff j∈F_S(i)`.",
+      "result": "MATCH",
+      "limit": "The account's analogous definition follows explicit source wording, not a derived symmetry argument.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D05",
+      "subject_locator": "T 103: one-sided arrays and nonnegative indices",
+      "primary_or_account_witness": "3/397: `N={0,1,2,...}` and `Y⊆Σ^{N²}` consists of arrays `M_T-allowed on rows` and `M_S allowed on columns`.",
+      "result": "MATCH",
+      "limit": "No claim that a coding construction satisfies these constraints is independently proved.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D06",
+      "subject_locator": "T 104: two-sided arrays",
+      "primary_or_account_witness": "4/398: `\\hat Y⊆Σ^{Z²}` is the doubly infinite arrays with the same row and column rules.",
+      "result": "MATCH",
+      "limit": "No closure or inverse-limit property is derived from this definition.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D07",
+      "subject_locator": "T 105: shift directions and reuse on both spaces",
+      "primary_or_account_witness": "3/397 calls T the left shift and S the down shift on Y; 4/398 reuses those names and directions on `\\hat Y`.",
+      "result": "MATCH",
+      "limit": "The word invertible in the account is classified separately, I06.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D08",
+      "subject_locator": "T 113–114, 144–145: one-sided coding map and Lemma 2.2",
+      "primary_or_account_witness": "3/397 ends with Lemma 2.2's `natural almost 1-1 conjugation` and a φ(y) display; 4/398 continues `between (S,T,Y) and (S0,T0,[0,1))`.",
+      "result": "MATCH",
+      "limit": "This is a statement/notation comparison, not a proof of conjugacy.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D09",
+      "subject_locator": "T 144–145: exactly one-to-one off V and two-to-one on V",
+      "primary_or_account_witness": "3/397 explicitly gives two representations on V; 4/398 final sentence of Lemma 2.2's proof says `φ is 1-1 off of V and precisely 2-1 on V`.",
+      "result": "MATCH",
+      "limit": "The decisive explicit assertion is partly in a proof paragraph, which is permitted as wording. Its reasoning is not checked.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D10",
+      "subject_locator": "T 146–148: two consistent boundary choices",
+      "primary_or_account_witness": "3/397 boundary-coding prose says choosing the interval to the left/right must always choose left/right to satisfy the transition rules.",
+      "result": "MATCH",
+      "limit": "No unique coding, endpoint case, or consistency is established independently.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D11",
+      "subject_locator": "T 138–142: exceptional set V",
+      "primary_or_account_witness": "2/396 prints `V={x∈[0,1):x=t/(p^n q^m), t,n,m∈Z}`.",
+      "result": "MATCH",
+      "limit": "The account renames the integer exponents and specializes p,q; no rational-set membership is calculated.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D12",
+      "subject_locator": "T 112–115, 119–120: first-quadrant restriction and circle image",
+      "primary_or_account_witness": "4/398 names `\\hatφ(\\hat y)∈Y` as restriction to the first quadrant and `φ(\\hat y)` as its image in `[0,1)`.",
+      "result": "MATCH",
+      "limit": "The account's r and π names are explicitly explanatory; their identities are not literal source displays.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D13",
+      "subject_locator": "T 119–124; S 86–90: printed projection-notation tension",
+      "primary_or_account_witness": "4/398 immediately follows that distinction with `T0\\hatφ=\\hatφ T`, `S0\\hatφ=\\hatφ S`.",
+      "result": "MATCH",
+      "limit": "The visible use of the restriction symbol with original maps is accurately disclosed. No typed repair is certified.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D14",
+      "subject_locator": "T 106: circle class `\\mathcal M`",
+      "primary_or_account_witness": "5/399 first paragraph defines `\\mathcal M` as all joint original-map invariant Borel probabilities on `[0,1)`.",
+      "result": "MATCH",
+      "limit": "Weak compactness or convexity mentioned by the source receives no verdict.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D15",
+      "subject_locator": "T 107: `\\mathcal M_0`, extreme points and ergodic measures",
+      "primary_or_account_witness": "5/399: `The extreme points, M0, are the ergodic measures.`",
+      "result": "MATCH",
+      "limit": "The extreme-point/ergodic identification is compared as an explicit assertion, not proved.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D16",
+      "subject_locator": "T 108: description of the joint lifted probability class",
+      "primary_or_account_witness": "5/399 after Corollary 3.2: `Let M be the T and S invariant borel probability measures on \\hat Y`.",
+      "result": "MATCH",
+      "limit": "The table's class **symbol** differs; I07 addresses this explicitly instead of certifying a literal hatted-M definition.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D17",
+      "subject_locator": "T 109, 153–154: lifted ergodic class and zero exception",
+      "primary_or_account_witness": "5/399 same sentence names `\\hat M_0`, `the ergodic ones, excluding the point mass at 0`.",
+      "result": "MATCH",
+      "limit": "The source wording is preserved without resolving which symbolic-zero representation it intends. No point-mass evaluation.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D18",
+      "subject_locator": "T 36–37, 110: partition P",
+      "primary_or_account_witness": "5/399: `Let P be the partition of \\hat Y according to symbol \\hat y(0,0)`.",
+      "result": "MATCH",
+      "limit": "The finite alphabet explains the account's finite-partition terminology; no entropy identity is derived.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D19",
+      "subject_locator": "T 150–151: Lemma 3.1's class and exceptional points",
+      "primary_or_account_witness": "5/399: `If μ∈M and x∈V, x≠0 then μ(x)=0`.",
+      "result": "MATCH",
+      "limit": "Account's singleton notation is explanatory. No invariance argument or point mass is evaluated.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D20",
+      "subject_locator": "T 128–129, 151–153: Corollary 3.2's restriction and unique lift",
+      "primary_or_account_witness": "5/399: `Any measure μ∈M with μ(0)=0 lifts to a unique T and S invariant borel probability measure on \\hat Y`.",
+      "result": "MATCH",
+      "limit": "The exclusion is retained; the correspondence and uniqueness are not independently established.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D21",
+      "subject_locator": "T 126–129: inverse-limit wording",
+      "primary_or_account_witness": "5/399 Corollary 3.2 proof explicitly states `\\hat Y is the inverse limit of Y under the action of (TS)`.",
+      "result": "MATCH",
+      "limit": "This explicit description may be compared despite its placement in a proof. The claimed inverse-limit construction is not verified.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D22",
+      "subject_locator": "T 129–130: ergodic measures lift to ergodic measures",
+      "primary_or_account_witness": "2/396 introduction says any invariant and ergodic Borel measure on `[0,1)` lifts to an invariant, ergodic Borel measure on the symbolic cover.",
+      "result": "MATCH",
+      "limit": "No combination with the unique-lift clause or zero exception is proved.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "D23",
+      "subject_locator": "T 130–132: Lebesgue and projection notation",
+      "primary_or_account_witness": "10/404 Theorem 4.5 says `μ=m is Lebesgue measure`; its opening proof line says `μ=φ(\\hat μ)`.",
+      "result": "MATCH",
+      "limit": "Only these explicit notation clauses receive a verdict. The symmetric-point hypothesis/conclusion and the proof do not.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "K01",
+      "subject_locator": "K 17–21: location, fixed pair, no repeated coprimality clause",
+      "primary_or_account_witness": "11/405 Corollary 4.10 follows Theorem 4.9 and its line has no GCD clause.",
+      "result": "MATCH",
+      "limit": "Retaining the fixed-pair/coprimality context is disclosed; no arbitrary-base corollary is reviewed.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "K02",
+      "subject_locator": "K 28, 33–38: unhatted μ in hatted `\\mathcal M_0`",
+      "primary_or_account_witness": "11/405 visibly prints `μ∈\\hat M_0`.",
+      "result": "MATCH",
+      "limit": "The account retains the source ambiguity rather than transcribing an unhatted class as literal.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "K03",
+      "subject_locator": "K 28: excluded unhatted m",
+      "primary_or_account_witness": "11/405 corollary prints `μ≠m`, without hats on these two measures.",
+      "result": "MATCH",
+      "limit": "The source line is not made consistently lifted or consistently circle-typed here.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "K04",
+      "subject_locator": "K 30, 35–36: original maps T0 and S0",
+      "primary_or_account_witness": "11/405 prints `both T0 and S0`.",
+      "result": "MATCH",
+      "limit": "Original maps have not been replaced by invertible two-sided shifts.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "K05",
+      "subject_locator": "K 30, 56–59: μ-almost-sure qualifier",
+      "primary_or_account_witness": "11/405 ends `are μ-a.s. invertible`; 1/395 abstract also says `μ-almost surely invertible`.",
+      "result": "MATCH",
+      "limit": "No global-invertibility claim is source-supported; measurable inverse unpacking is I08.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "K06",
+      "subject_locator": "K 42–59: separate circle attribution with joint hypotheses",
+      "primary_or_account_witness": "1/395 abstract states the original-map almost-sure conclusion under both invariances and generated-semigroup ergodicity, outside Lebesgue; 5/399 supplies probabilities.",
+      "result": "MATCH",
+      "limit": "This source attribution is independent of repairing the printed corollary's class glyph. No equivalence proof is attempted.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "K07",
+      "subject_locator": "K 33–38; S 86–90: notation ambiguity identified",
+      "primary_or_account_witness": "5/399 puts `\\hat M_0` in the lifted setup; 11/405 uses it with unhatted μ,m and original maps.",
+      "result": "MATCH",
+      "limit": "Describes the visible mismatch of notation. No erratum or intended corrected theorem is accepted.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P01",
+      "subject_locator": "S 31–36: author, title and journal edition",
+      "primary_or_account_witness": "File 1 header: `Ergod. Th. & Dynam. Sys. (1990), 10, 395–406`; title `×2 and ×3 invariant measures and entropy`; author `DANIEL J. RUDOLPH`.",
+      "result": "MATCH",
+      "limit": "Journal abbreviation expanded by the account; no other edition consulted.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P02",
+      "subject_locator": "S 33–34: receipt and revision dates",
+      "primary_or_account_witness": "1/395: `Received 8 September 1987 and revised 22 October 1989`.",
+      "result": "MATCH",
+      "limit": "Visible metadata only, not publication-history research.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P03",
+      "subject_locator": "S 35–36: DOI and CUP footer",
+      "primary_or_account_witness": "1/395 footer contains `https://doi.org/10.1017/S0143385700005629` and `Published online by Cambridge University Press`.",
+      "result": "MATCH",
+      "limit": "Link not opened.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P04",
+      "subject_locator": "S 40–41: file length, hash and page count",
+      "primary_or_account_witness": "Opaque pinned Git/byte checks give 463520 bytes and the selected SHA-256; selected pdfinfo gives 12 pages.",
+      "result": "MATCH",
+      "limit": "No unselected page was decoded.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P05",
+      "subject_locator": "S 70, 78–79; T 44; K 42: file 1 / printed 395",
+      "primary_or_account_witness": "Own file-1 image shows article range 395–406 in the journal header; file 2 carries 396.",
+      "result": "MATCH",
+      "limit": "File 1 has no separate running 395 glyph; the precise visible basis is the article header.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P06",
+      "subject_locator": "S 71, 78–79; T 91, 126: file 2 / 396",
+      "primary_or_account_witness": "Own file-2 image running header shows 396.",
+      "result": "MATCH",
+      "limit": "No other passage coverage follows from pagination.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P07",
+      "subject_locator": "S 72; T 103: file 3 / 397",
+      "primary_or_account_witness": "Own file-3 image running header shows 397.",
+      "result": "MATCH",
+      "limit": "Same limit.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P08",
+      "subject_locator": "S 73; T 104, 119: file 4 / 398",
+      "primary_or_account_witness": "Own file-4 image running header shows 398.",
+      "result": "MATCH",
+      "limit": "Same limit.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P09",
+      "subject_locator": "S 74, 78–79; T 106–110; K 44: file 5 / 399",
+      "primary_or_account_witness": "Own file-5 image running header shows 399.",
+      "result": "MATCH",
+      "limit": "Same limit.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P10",
+      "subject_locator": "S 75; T 130–132; K 76: file 10 / 404",
+      "primary_or_account_witness": "Own file-10 image running header shows 404.",
+      "result": "MATCH",
+      "limit": "Only the named Lebesgue/projection wording is substantively compared.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "P11",
+      "subject_locator": "S 76, 78–79; T 17; K 17: file 11 / 405",
+      "primary_or_account_witness": "Own file-11 image running header shows 405 and both selected numbered results.",
+      "result": "MATCH",
+      "limit": "No result following onto file 12 is included.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I01",
+      "subject_locator": "T 36, 130–133: `\\hat m` is the lift of Lebesgue probability",
+      "primary_or_account_witness": "11/405 uses `\\hat m`; 10/404 explicitly names unhatted m as Lebesgue and `μ=φ(\\hat μ)`; 5/399 states a conditional unique lift.",
+      "result": "UNRESOLVED",
+      "limit": "The account assembles these passages to identify a lifted m. No direct definition of `\\hat m` as the unique Lebesgue lift was found in this packet. Checking the assembled identification would require the lift/zero-mass correspondence excluded here. This is not a claim that the identification is false.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I02",
+      "subject_locator": "T 112–115, 118–124: r, φ, π and π=φ∘r",
+      "primary_or_account_witness": "4/398 explicitly supplies restriction and circle-image descriptions but mixes symbols in the next display.",
+      "result": "MATCH",
+      "limit": "Declared explanatory names/composition. They are not presented as the printed consistently typed display. No correctness of a repaired construction is certified.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I03",
+      "subject_locator": "T 116–117: πT=T0π, πS=S0π and `π_*\\hat μ=μ`",
+      "primary_or_account_witness": "4/398 printed display uses `\\hatφ`; 10/404 gives projection wording.",
+      "result": "UNRESOLVED",
+      "limit": "The account clearly labels the naming explanation, but its consistent commuting/pushforward identities require a correspondence beyond a literal transcription. No typed repair or lift proof was performed.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I04",
+      "subject_locator": "T 61; K 54–55: semigroup written `{T0^a S0^b:a,b≥0}`",
+      "primary_or_account_witness": "1/395 says generated semigroup; 2/396 names the multiplier maps.",
+      "result": "MATCH",
+      "limit": "Declared explanatory description of the named semigroup, not a claimed literal source formula or entropy statement about every element. No additional result is inferred.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I05",
+      "subject_locator": "T 61–64: invariant-set characterization introduced by “Equivalently”",
+      "primary_or_account_witness": "1/395 says generated-semigroup ergodicity; 5/399 identifies ergodic measures, but neither prints this full measurable-set/modulo-null-set characterization.",
+      "result": "UNRESOLVED",
+      "limit": "An explanatory equivalence, not explicitly supplied in this packet. No proof of its equivalence or joint/separate ergodicity implication is commissioned.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I06",
+      "subject_locator": "T 105: the two-sided shifts are invertible",
+      "primary_or_account_witness": "4/398 defines doubly infinite arrays and left/down shifts; 2/396 mentions a Z² subshift.",
+      "result": "UNRESOLVED",
+      "limit": "Invertibility of those shifts is an explanatory consequence here; no independent inverse or preservation argument is performed. It is not substituted for the original-map conclusion.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I07",
+      "subject_locator": "T 98–108: hatted `\\mathcal M` in the dictionary",
+      "primary_or_account_witness": "The 5/399 defining line actually prints **unhatted** `\\mathcal M`, followed by hatted `\\mathcal M_0`; own 400-dpi crop makes the distinction clear. The table uses `\\widehat{\\mathcal M}`.",
+      "result": "UNRESOLVED",
+      "limit": "There is a concrete glyph difference. The table's announcement that its notation “separates the spaces and the maps” supports an explanatory-normalization reading; it does not explicitly identify this particular source spelling change. Do not cite the table symbol as literal source transcription. This is not a demonstrated false definition or a mismatch in Theorem 4.9 itself.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I08",
+      "subject_locator": "K 56–59: measurable inverse up to almost-sure equality",
+      "primary_or_account_witness": "1/395 and 11/405 say `μ-almost surely invertible`, but do not print this expanded measurable-inverse definition.",
+      "result": "UNRESOLVED",
+      "limit": "Conventional explanatory unpacking, not an independently checked consequence. The retained almost-sure rather than global qualifier matches (K05).",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I09",
+      "subject_locator": "T 156–157: δ0 fixes support and has zero entropies",
+      "primary_or_account_witness": "2/396 defines the original maps; 5/399 refers to a fixed point and excludes the point mass at 0 in the lifted ergodic wording. No explicit δ0 entropy computation appears in the packet.",
+      "result": "UNRESOLVED",
+      "limit": "Author's boundary reasoning. No map evaluation, entropy calculation or deduction is performed here.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I10",
+      "subject_locator": "T 157–161; K 62–66: every other jointly ergodic circle measure has no atom at zero, so it falls under the unique lift",
+      "primary_or_account_witness": "5/399 explicitly supplies only the zero-at-zero hypothesis and the excluded-point-mass wording; 2/396 states ergodic lifting.",
+      "result": "UNRESOLVED",
+      "limit": "The account combines these into a boundary case analysis. That implication is not explicitly supplied by the compared statements and remains outside source-only assessment.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I11",
+      "subject_locator": "K 61–62: δ0 satisfies invertibility because both maps fix zero",
+      "primary_or_account_witness": "Original maps are defined on 2/396 and the general almost-sure assertion is on 1/395.",
+      "result": "UNRESOLVED",
+      "limit": "The particular example and its stated reason are not evaluated; no inverse is deduced.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I12",
+      "subject_locator": "T 148, 152–154, 160–161; K 66–68: no global endpoint uniqueness, no all-measures unique lift, no extra non-atomicity assumption",
+      "primary_or_account_witness": "3–4/397–398 explicitly retain two boundary representations; 5/399 Corollary 3.2 assumes μ(0)=0; the abstract's hypotheses do not impose non-atomicity.",
+      "result": "MATCH",
+      "limit": "Literal limitations/hypothesis comparisons only. No classification of all atomic measures or selection over zero is proved.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I13",
+      "subject_locator": "S 64–66; T 165–171; K 89–91: arbitrary semigroup-element positive entropy is not supplied by this extraction",
+      "primary_or_account_witness": "1/395's positive-entropy sentence concerns `either of the relatively prime pair`; no compared statement in the seven pages explicitly states the broader hypothesis.",
+      "result": "MATCH",
+      "limit": "The source account expressly preserves this as an attribution limit. Mathematical truth of the broader implication remains UNRESOLVED, not refuted and not absent from all literature.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "I14",
+      "subject_locator": "T 74–85; K 42–59: separately cited circle statements versus derivation from lifted formula",
+      "primary_or_account_witness": "1/395 directly supplies the two original-map zero-entropy and almost-sure-invertibility statements and the positive-entropy introduction sentence.",
+      "result": "MATCH",
+      "limit": "Their attribution can be compared directly without proving positive/zero-entropy/invertibility/lift equivalences. The source's word “Equivalently” receives no mathematical endorsement.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C01",
+      "subject_locator": "C original lines 228–229, relative `[0,144)`: p=2,q=3 and circle/measure-convention locators",
+      "primary_or_account_witness": "1/395 original-map abstract/introduction and 5/399 probability convention; account T 19–22, 44–58.",
+      "result": "MATCH",
+      "limit": "Fixed-pair attribution only.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C02",
+      "subject_locator": "C lines 229–231, relative `[72,288)`: Borel probability, both multiplier invariances, joint semigroup ergodicity",
+      "primary_or_account_witness": "1/395 and 5/399 explicitly supply these qualifications; T 53–64 retains them.",
+      "result": "MATCH",
+      "limit": "No separate generator-ergodicity assumption or consumer invariance proof is inferred.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C03",
+      "subject_locator": "C lines 231–232, relative `[217,333)`: at least one generator has positive entropy, yielding Lebesgue",
+      "primary_or_account_witness": "1/395 introduction uses either of the relatively prime pair; T 75–82, 165–171 separates that condition.",
+      "result": "MATCH",
+      "limit": "No proof of the source implication.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C04",
+      "subject_locator": "C lines 232–234, relative `[288,478)`: broader semigroup-element wording explicitly unsupported here",
+      "primary_or_account_witness": "The consumer itself quotes and disclaims the broader phrase; this agrees with T 165–171 and the narrower primary sentence on 1/395.",
+      "result": "MATCH",
+      "limit": "It is not an affirmative broader source attribution. No entropy implication is tested.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C05",
+      "subject_locator": "C lines 235–237, relative `[478,712)`: account distinguishes circle statement from lifted Theorem 4.9 and its page",
+      "primary_or_account_witness": "T 21–40 and 44–85 visibly separate them; 11/405 numbered line has lifted measure, shifts and P.",
+      "result": "MATCH",
+      "limit": "No equivalence or circle transport is established.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C06",
+      "subject_locator": "C line 237, relative `[636,712)`: retains notation and point-mass qualifications",
+      "primary_or_account_witness": "T 30–40, 109, 119–124, 150–161 preserve the numbered theorem's symbols and explicit zero/lift restrictions.",
+      "result": "MATCH",
+      "limit": "This supports the focused preservation claim. It does not certify every explanatory glyph or derived point-mass claim; I01–I11 remain applicable.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C07",
+      "subject_locator": "C line 238, relative `[712,779)`: `claims checked; source proofs are not verified`",
+      "primary_or_account_witness": "The frozen accounts explicitly declare these limits: S 47–51; T 183–200; K 72–82.",
+      "result": "MATCH",
+      "limit": "MATCH concerns consistency of the stated attribution boundary. Historical performance of author checks and existence of any other proof audit are NOT_ASSESSED. This report does not use the label as its warrant.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "C08",
+      "subject_locator": "C whole relative `[0,779)`: does the slice present the circle source as establishing a separate consumer law?",
+      "primary_or_account_witness": "It states source hypotheses, conclusion, distinction and limitations; it contains no asserted consumer law or claimed proof of one.",
+      "result": "MATCH",
+      "limit": "No surrounding consumer argument, status, affine relation, AIR+, H1, integer-origin or Collatz fact is assessed.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "N01",
+      "subject_locator": "S 42–43, 47–51, 68–82; T 183–191, 196–200; K 72–76, 81–82",
+      "primary_or_account_witness": "Accounts describe historical reading, text searches, proof standing and holding access.",
+      "result": "NOT_ASSESSED",
+      "limit": "Own selected-page readability and exact identities are recorded; neither historical author access nor unencrypted-file status is certified. No author aids, intervening pages or prior records were read.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "N02",
+      "subject_locator": "T 193–195; K 78–80",
+      "primary_or_account_witness": "Proofs visibly follow the selected results on 11/405.",
+      "result": "NOT_ASSESSED",
+      "limit": "Their locations were observed; dependency use and proof validity receive no verdict. No proof from another page was sought.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "N03",
+      "subject_locator": "S 94–109; T 173–179; K 84–91",
+      "primary_or_account_witness": "Descriptions of consumer use, open obligations, prospective claims and other sources.",
+      "result": "NOT_ASSESSED",
+      "limit": "Context only outside C's exact excerpt. No consumer fact, countermodel, AIR+, H1, integer-origin bridge, claim standing or external result was adjudicated.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    },
+    {
+      "row_id": "N04",
+      "subject_locator": "Other results and proofs encountered on file pages 1–5,10,11",
+      "primary_or_account_witness": "Full selected pages were permitted contextual reads.",
+      "result": "NOT_ASSESSED",
+      "limit": "Only the rows above receive findings. No proof, entropy computation, coding deduction, point-mass evaluation, source theorem equivalence, or mathematical refutation was carried out.",
+      "basis": "Primary image for literal source glyph/wording; own full-page text aid for location/context; frozen account/excerpt for authored wording. I07 additionally uses page_5_measure_class_detail.png."
+    }
+  ],
+  "page_count_metadata": {
+    "pages": 12,
+    "argv": [
+      "pdfinfo",
+      "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf"
+    ],
+    "exit_code": 0,
+    "output_selection": "Only the Pages: field was displayed or retained; all other metadata output was processed opaquely."
+  },
+  "selected_tools": {
+    "tools": {
+      "pdftotext": {
+        "path": "pdftotext",
+        "role": "text extraction of the admitted pages only",
+        "exit": 0,
+        "stream": "stderr",
+        "first_line": "pdftotext version 26.07.0",
+        "version": "pdftotext version 26.07.0",
+        "status": "observed"
+      },
+      "pdftoppm": {
+        "path": "pdftoppm",
+        "role": "page rendering of the admitted pages only",
+        "exit": 0,
+        "stream": "stderr",
+        "first_line": "pdftoppm version 26.07.0",
+        "version": "pdftoppm version 26.07.0",
+        "status": "observed"
+      },
+      "pdfinfo": {
+        "path": "pdfinfo",
+        "role": "PDF metadata",
+        "exit": 0,
+        "stream": "stderr",
+        "first_line": "pdfinfo version 26.07.0",
+        "version": "pdfinfo version 26.07.0",
+        "status": "observed"
+      }
+    },
+    "page_limited_operations": "only the admitted one-based file pages named in FINAL_INPUTS_MANIFEST.json (admitted_pdf_pages_1_based); extraction/rendering output only under the private unit root working/ directory",
+    "own_output_path": "artifacts",
+    "gs": "not selected; not observed",
+    "helper_files": []
+  },
+  "observed_version_commands": [
+    {
+      "argv": [
+        "pdftotext",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stderr_first_line": "pdftotext version 26.07.0"
+    },
+    {
+      "argv": [
+        "pdftoppm",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stderr_first_line": "pdftoppm version 26.07.0"
+    },
+    {
+      "argv": [
+        "pdfinfo",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stderr_first_line": "pdfinfo version 26.07.0"
+    }
+  ],
+  "exposure_note": "Only the three frozen account pages, the 779-byte consumer slice, and own images/text aids for file pages 1,2,3,4,5,10,11 were scientifically read. No other primary page or edition, author image/text aid, linked research/proof, prior review, inbox, peer, external source or mathematical evidence program was accessed. Incidental permitted source proofs were encountered as text, without checking, reproducing or extending their arguments.",
+  "limits": [
+    "Text extraction loses hats, subscripts and displayed formulas; the primary images supplied the decisive symbol comparisons.",
+    "The printed projection display and Corollary 4.10 retain notation ambiguities; no repair or erratum was checked.",
+    "The lifted measure-class dictionary uses a different class glyph from the page-399 defining line; this is classified as an attribution/normalization issue without judging the class mathematically.",
+    "Interpretations needing lift correspondence, entropy equivalence, point-mass reasoning, measurable inverses or invariant-set characterization remain unresolved as mathematics.",
+    "No historical author access/coverage claim, external review isolation, source proof, application or tier is certified."
+  ],
+  "consumer_coverage": {
+    "relative_bytes": [
+      0,
+      779
+    ],
+    "original_bytes": [
+      12013,
+      12792
+    ],
+    "original_lines_1_based": [
+      228,
+      238
+    ],
+    "raw_materialization_unchanged": true,
+    "whole_consumer_content_read": false,
+    "methods": [
+      "cat exact raw excerpt",
+      "Python splitlines(keepends=True) on exact excerpt only to label offsets; snapshot not modified"
+    ]
+  },
+  "primary_commands_actually_used": [
+    {
+      "operation": "render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "1",
+        "-l",
+        "1",
+        "-r",
+        "200",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_1"
+      ],
+      "command": "pdftoppm -f 1 -l 1 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1",
+      "exit_code": 0,
+      "page": 1
+    },
+    {
+      "operation": "text extraction",
+      "argv": [
+        "pdftotext",
+        "-f",
+        "1",
+        "-l",
+        "1",
+        "-layout",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_1.txt"
+      ],
+      "command": "pdftotext -f 1 -l 1 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1.txt",
+      "exit_code": 0,
+      "page": 1
+    },
+    {
+      "operation": "render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "2",
+        "-l",
+        "2",
+        "-r",
+        "200",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_2"
+      ],
+      "command": "pdftoppm -f 2 -l 2 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2",
+      "exit_code": 0,
+      "page": 2
+    },
+    {
+      "operation": "text extraction",
+      "argv": [
+        "pdftotext",
+        "-f",
+        "2",
+        "-l",
+        "2",
+        "-layout",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_2.txt"
+      ],
+      "command": "pdftotext -f 2 -l 2 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2.txt",
+      "exit_code": 0,
+      "page": 2
+    },
+    {
+      "operation": "render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "3",
+        "-l",
+        "3",
+        "-r",
+        "200",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_3"
+      ],
+      "command": "pdftoppm -f 3 -l 3 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3",
+      "exit_code": 0,
+      "page": 3
+    },
+    {
+      "operation": "text extraction",
+      "argv": [
+        "pdftotext",
+        "-f",
+        "3",
+        "-l",
+        "3",
+        "-layout",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_3.txt"
+      ],
+      "command": "pdftotext -f 3 -l 3 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3.txt",
+      "exit_code": 0,
+      "page": 3
+    },
+    {
+      "operation": "render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "4",
+        "-l",
+        "4",
+        "-r",
+        "200",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_4"
+      ],
+      "command": "pdftoppm -f 4 -l 4 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4",
+      "exit_code": 0,
+      "page": 4
+    },
+    {
+      "operation": "text extraction",
+      "argv": [
+        "pdftotext",
+        "-f",
+        "4",
+        "-l",
+        "4",
+        "-layout",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_4.txt"
+      ],
+      "command": "pdftotext -f 4 -l 4 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4.txt",
+      "exit_code": 0,
+      "page": 4
+    },
+    {
+      "operation": "render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "5",
+        "-l",
+        "5",
+        "-r",
+        "200",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_5"
+      ],
+      "command": "pdftoppm -f 5 -l 5 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5",
+      "exit_code": 0,
+      "page": 5
+    },
+    {
+      "operation": "text extraction",
+      "argv": [
+        "pdftotext",
+        "-f",
+        "5",
+        "-l",
+        "5",
+        "-layout",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_5.txt"
+      ],
+      "command": "pdftotext -f 5 -l 5 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5.txt",
+      "exit_code": 0,
+      "page": 5
+    },
+    {
+      "operation": "render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "10",
+        "-l",
+        "10",
+        "-r",
+        "200",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_10"
+      ],
+      "command": "pdftoppm -f 10 -l 10 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10",
+      "exit_code": 0,
+      "page": 10
+    },
+    {
+      "operation": "text extraction",
+      "argv": [
+        "pdftotext",
+        "-f",
+        "10",
+        "-l",
+        "10",
+        "-layout",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_10.txt"
+      ],
+      "command": "pdftotext -f 10 -l 10 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10.txt",
+      "exit_code": 0,
+      "page": 10
+    },
+    {
+      "operation": "render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "11",
+        "-l",
+        "11",
+        "-r",
+        "200",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_11"
+      ],
+      "command": "pdftoppm -f 11 -l 11 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11",
+      "exit_code": 0,
+      "page": 11
+    },
+    {
+      "operation": "text extraction",
+      "argv": [
+        "pdftotext",
+        "-f",
+        "11",
+        "-l",
+        "11",
+        "-layout",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_11.txt"
+      ],
+      "command": "pdftotext -f 11 -l 11 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11.txt",
+      "exit_code": 0,
+      "page": 11
+    },
+    {
+      "operation": "detail render",
+      "argv": [
+        "pdftoppm",
+        "-f",
+        "5",
+        "-l",
+        "5",
+        "-r",
+        "400",
+        "-x",
+        "200",
+        "-y",
+        "2150",
+        "-W",
+        "2200",
+        "-H",
+        "650",
+        "-png",
+        "-singlefile",
+        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "artifacts/primary_views/page_5_measure_class_detail"
+      ],
+      "command": "pdftoppm -f 5 -l 5 -r 400 -x 200 -y 2150 -W 2200 -H 650 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5_measure_class_detail",
+      "exit_code": 0,
+      "page": 5
+    }
+  ],
+  "page_coverage": [
+    {
+      "file_page": 1,
+      "printed_locator": "395 (article header 395–406; no separate running page number)",
+      "visual_assessment": "Title, author, journal/year/page range, receipt/revision dates, DOI footer, complete abstract and positive-entropy introduction wording.",
+      "incidental_context": "Introduction references and overview prose were exposed/read as context; no external theorem, non-lacunary definition, component argument or equivalence was assessed."
+    },
+    {
+      "file_page": 2,
+      "printed_locator": "396",
+      "visual_assessment": "Lift overview sentence, original maps/domain, V formula, closed interval endpoints versus disjoint prose, follower and transition definitions, alphabet.",
+      "incidental_context": "Factor/entropy overview displayed and read as source text only; no derivation, entropy equality or conclusion checked."
+    },
+    {
+      "file_page": 3,
+      "printed_locator": "397",
+      "visual_assessment": "One-sided arrays, N convention, shift directions, boundary representation prose, Lemma 2.2 statement start and coding notation.",
+      "incidental_context": "Other interval formulas and Lemma 2.1 with proof were exposed as context; no algebra, coding construction or proof was verified."
+    },
+    {
+      "file_page": 4,
+      "printed_locator": "398",
+      "visual_assessment": "Lemma 2.2 statement continuation and explicit final 1–1/2–1 wording, V* definition as context, two-sided arrays, restriction/circle-image naming and printed intertwining display.",
+      "incidental_context": "Lemma 2.2 proof text, Corollary 2.3 and proof, Lemmas 2.4/2.5 were exposed/read as context; no consequences or proofs received a verdict."
+    },
+    {
+      "file_page": 5,
+      "printed_locator": "399",
+      "visual_assessment": "Section 3 measure definitions, Lemma 3.1 literal line, Corollary 3.2 literal line and explicit inverse-limit description in its proof, lifted class/excluded-point-mass wording, P. Higher-resolution detail checks the unhatted M versus hatted M_0 glyphs.",
+      "incidental_context": "Preceding proof continuation, Lemma 3.1/Corollary 3.2 proofs and Lemma 3.3 were exposed as context; only the explicitly named definition/statement wording was compared. No proof was checked."
+    },
+    {
+      "file_page": 10,
+      "printed_locator": "404",
+      "visual_assessment": "Only m identified as Lebesgue in Theorem 4.5 and mu=phi(hat mu) in its opening proof line, plus page locator.",
+      "incidental_context": "Full-page text aid exposed the preceding proof, symmetric-point theorem/proof and factor/periodicity material as context. No symmetric-point, factor, periodicity, entropy or other theorem assertion received a verdict."
+    },
+    {
+      "file_page": 11,
+      "printed_locator": "405",
+      "visual_assessment": "Complete literal Theorem 4.9 and Corollary 4.10 lines including hats, maps and P; final explicit open zero-entropy/non-atomic question; proof locations only.",
+      "incidental_context": "Corollary 4.7, Lemma 4.8, their supporting text and the two source proofs were exposed/read as source context only; no derivation, formula chain, equivalence, inverse or other proof was checked."
+    }
+  ],
+  "actually_read_coverage_rule": "Page lists mean that assessed passages on each page were actually read. All seven full text aids were displayed and read as contextual text; their garbled mathematical glyphs were not treated as authoritative. Full images were displayed and visually inspected for the regions listed. This does not claim a complete visual reading of every incidental proof glyph. Rendering, displaying, reading and assessing are distinct; no proof verification occurred.",
+  "completion_status": "All required literal comparisons completed; interpretation classifications remain limited as recorded.",
+  "retention_edition": {
+    "kind": "portable scientific metadata edition",
+    "original_metadata_identity": {
+      "bytes": 86767,
+      "sha256": "1e30bf62108289146c89604fb47e13b06a13669e935f2fd2c67279cae1197374"
+    },
+    "maintenance": "RETENTION.json",
+    "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
+  }
+}

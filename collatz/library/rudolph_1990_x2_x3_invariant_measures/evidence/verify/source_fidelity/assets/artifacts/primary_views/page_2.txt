@@ -1,0 +1,49 @@
+            396                                                 D. J. Rudolph
+
+            2-dimensional subshift of finite type. We lift this to its inverse limit, a Z2-subshift
+            of finite type. Let T and S be the left and down shifts, corresponding to xp and
+            xq, respectively.
+               Any invariant and ergodic borel measure fi on [0,1) lifts to an invariant, ergodic
+            borel measure (L on this symbolic cover.
+               Using the origins of these shifts of finite type as maps of [0,1) we show that for
+            any such /2, and any T and S invariant factor algebra X, that
+              (i) hfi(T, X) = [log (/>)/log (q)-]hfi(S, X).
+               To complete the theorem we show how, under the assumption that /x is not
+            Lebesgue measure, to construct such an algebra X with
+             (ii) hfi(T, X) = h^T), i.e. (T, X) is a full entropy factor and
+            (iii) (S, X) has rational, pure point spectrum, hence
+                                                                hfi(S,X) = 0.
+              Facts (i), (ii) and (iii) of course say ha(S) = hfi(T) = 0.
+              The existence of the factor (S, X) hints tantalizingly at the possibility of proving
+            the full conjecture. A simple corollary of the argument, though, is that X is trivial.
+            Some other method is needed for the 0-entropy case.
+
+
+            2. 77ie symbolic representation
+            At this point we make no restrictions on p and q other than that they are ^ 1 .
+            Whenever GCD(p, q) = 1 is needed, it will be explicitly stated. Let T0(x) and S0(x)
+            be px mod 1 and qx mod 1 on [0,1) respectively. Let
+
+                                  =                                                        and
+                                                           PI
+              We build a symbolic version of (To, So) acting on [0,1) by partitioning it into pq
+            disjoint invervals
+
+                                                                          j=        0,...,pq-l.
+
+            These form a Markov partition for both To and So.
+                In fact To 1(Ii) consists of p disjoint intervals, each contained in one of p distinct
+            7/s. Let LT(i) be the subscripts of these p distinct 7/s.
+                Similarly So'(/() consists of q distinct intervals, each contained in one of q distinct
+            7/s. Let Ls(i) be the subscripts of these q distinct 7,'s.
+                We define FT(i) = {j: ie LT(j)} and similarly Fs(i) = {j: ie Ls(j)}. As To(7,)
+            covers exactly p of the lh FT(i) also consists of exactly p elements, the subscripts
+            of these Ij. Similarly Fs(i) consists of q subscripts for each i. In these definitions
+            L stands for 'leader' and F for 'follower'.
+                To both To and So we associate (0, l)-transition matrices; MT = [atJ] where aUi = 1
+            iff je FT(i), Ms = [&,-_,] where bu = 1 iffy € Fs(i). Let 2 = ( 0 , 1 , . . . , pq -1), the state
+            space of these processes.
+
+
+https://doi.org/10.1017/S0143385700005629 Published online by Cambridge University Press
+

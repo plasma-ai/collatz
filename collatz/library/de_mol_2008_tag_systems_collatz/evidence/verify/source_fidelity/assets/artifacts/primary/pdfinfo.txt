@@ -1,0 +1,17 @@
+Creator:         TeX
+Producer:        MiKTeX pdfTeX-1.21a
+CreationDate:    Mon Oct 22 07:10:15 2007 MDT
+Custom Metadata: yes
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           17
+Encrypted:       no
+Page size:       595.276 x 841.89 pts (A4)
+Page rot:        0
+File size:       196655 bytes
+Optimized:       no
+PDF version:     1.4

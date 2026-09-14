@@ -1,0 +1,140 @@
+{
+  "kind": "F2_DM_INPUT_IDENTITIES",
+  "stage": "FINAL_INPUT_IDENTITIES; completed focused source-fidelity classification",
+  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
+  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "selected_pdf_pages_1_based": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "source_objects": [
+    {
+      "path": "collatz/library/de_mol_2008_tag_systems_collatz/_index.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "ef4a79f06b8f9b4274a8955c94adc83ceaf54990",
+      "bytes": 4255,
+      "sha256": "1491ded5ab2c1533a820b5ecb06e706813003f152e536883b70bb72798da8983",
+      "matches_manifest": true
+    },
+    {
+      "path": "collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "bfb5d15a29b4b607500fbe47ac2a39b70bb55446",
+      "bytes": 9310,
+      "sha256": "4471d4adf46a09565832e96731dc37de450e192a2184dbf5a98669e3adb00318",
+      "matches_manifest": true
+    },
+    {
+      "path": "collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+      "git_mode": "100644",
+      "git_blob_sha1": "1da97eb3c4251f5ded5f0a31d02aa50d80309462",
+      "bytes": 196655,
+      "sha256": "72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc",
+      "matches_manifest": true
+    }
+  ],
+  "consumer": {
+    "whole_object_opaque": {
+      "path": "collatz/theory/models_computation/L17_tag_system_equivalence/_index.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "5e8cc7f36858bc2f7f9c92a25f5e65612c4ae515",
+      "bytes": 10104,
+      "sha256": "4ed2421e04929ab2b88a34b856ba7ee322fdde24510f09faf60982c1acd4fb47",
+      "matches_manifest": true
+    },
+    "slice_start_byte_inclusive": 5756,
+    "slice_end_byte_exclusive": 6344,
+    "bytes": 588,
+    "sha256": "f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc",
+    "assessed_relative_bytes_half_open": [
+      0,
+      447
+    ],
+    "context_only_relative_bytes_half_open": [
+      447,
+      588
+    ],
+    "line_labels_from_manifest_only": [
+      111,
+      118
+    ],
+    "raw_installed_slice_equals_git_slice": true,
+    "newline_normalization": false,
+    "outside_slice_displayed_or_written": false,
+    "whole_object_content_displayed": false,
+    "excerpt_displayed_and_read": true,
+    "assessed_coverage": "Attribution/source wording only, relative [0,447); [447,588) context only"
+  },
+  "snapshots": [
+    {
+      "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md",
+      "bytes": 4255,
+      "sha256": "1491ded5ab2c1533a820b5ecb06e706813003f152e536883b70bb72798da8983",
+      "regular_file": true,
+      "read_only_mode": "0o444",
+      "delivery_path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md",
+      "content_read": "full frozen Markdown",
+      "whole_file_content_displayed": true
+    },
+    {
+      "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md",
+      "bytes": 9310,
+      "sha256": "4471d4adf46a09565832e96731dc37de450e192a2184dbf5a98669e3adb00318",
+      "regular_file": true,
+      "read_only_mode": "0o444",
+      "delivery_path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md",
+      "content_read": "full frozen Markdown",
+      "whole_file_content_displayed": true
+    },
+    {
+      "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+      "bytes": 196655,
+      "sha256": "72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc",
+      "regular_file": true,
+      "read_only_mode": "0o444",
+      "delivery_path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+      "content_read": "only file pages 1,2,5,6,7,8 rendered, displayed and read; other pages opaque",
+      "whole_file_content_displayed": false,
+      "displayed_pdf_file_pages_1_based": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "path": "artifacts/inputs/consumer_excerpt.txt",
+      "bytes": 588,
+      "sha256": "f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc",
+      "regular_file": true,
+      "read_only_mode": "0o444",
+      "delivery_path": "artifacts/inputs/consumer_excerpt.txt",
+      "content_read": "full 588-byte raw excerpt; [0,447) assessed; [447,588) context only",
+      "whole_file_content_displayed": true
+    }
+  ],
+  "verification_method": "Exact selected-commit tree and exact-path Git mode/blob checks; raw captured Git object lengths and SHA-256; byte equality of source snapshots with Git objects; opaque whole-consumer identity followed only by raw [5756,6344) slicing and exact equality with installed and retained excerpts; regular-file and copied-artifact checks. Source Markdown and raw excerpt were read at their permitted scopes; PDF display/read/assessment was confined to file pages 1,2,5,6,7,8. Final package checks repeated the input identities without exposing outside-slice consumer bytes or additional PDF content.",
+  "final_input_verification": {
+    "selected_commit_tree_checked": true,
+    "all_four_git_object_identities_checked": true,
+    "working_and_delivery_source_snapshots_equal_git_bytes": true,
+    "consumer_raw_slice_matches_git_and_installed_excerpt": true,
+    "consumer_outside_slice_remained_opaque": true,
+    "retained_input_manifest_matches_installed_bytes": true
+  },
+  "retention_edition": {
+    "kind": "portable scientific metadata edition",
+    "original_metadata_identity": {
+      "bytes": 5992,
+      "sha256": "fc9183fb5033070a339979a237e01aa84d7c381608fad30a82b8e4235e4ef18d"
+    },
+    "maintenance": "RETENTION.json",
+    "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
+  }
+}

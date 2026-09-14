@@ -1,0 +1,142 @@
+{
+  "kind": "F2_RJ_INPUT_IDENTITIES",
+  "stage": "WORK_COMPLETE",
+  "reviewer_node": "main.f2_rj_source_fidelity_v2",
+  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
+  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "source_accounts": [
+    {
+      "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "bytes": 5981,
+      "sha256": "848bc63bdbb6c26a70aca63d538a8aa141c46ff86eaa8ed7f61689678de0410c",
+      "git_mode_and_blob": "100644 blob 953aa16344decbe6199e290ac4d28f2e03d20e92\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "snapshot_regular_file": true,
+      "snapshot_filesystem_mode": "0444",
+      "check": "MATCH",
+      "content_displayed": true,
+      "git_extraction_argv": [
+        "git",
+        "cat-file",
+        "blob",
+        "6655b1716df715c0c7e36b51b1c4d3f763bec682:collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md"
+      ],
+      "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "working_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
+      "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+    },
+    {
+      "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "bytes": 10021,
+      "sha256": "2ca4639c1e5c649b67e278f31c24079f6ed3f608c0834bf28c6cd06e2babed66",
+      "git_mode_and_blob": "100644 blob 8c76f21430fa864a7aebad352675d0109fffb727\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "snapshot_regular_file": true,
+      "snapshot_filesystem_mode": "0444",
+      "check": "MATCH",
+      "content_displayed": true,
+      "git_extraction_argv": [
+        "git",
+        "cat-file",
+        "blob",
+        "6655b1716df715c0c7e36b51b1c4d3f763bec682:collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md"
+      ],
+      "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "working_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
+      "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+    },
+    {
+      "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "bytes": 4280,
+      "sha256": "6db8ee187711a75593cb563119e94df98c460848e1cc62fc51e1b0652b7afaad",
+      "git_mode_and_blob": "100644 blob ce3c07a3f4be94b1550c9b4be97576f080391a04\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "snapshot_regular_file": true,
+      "snapshot_filesystem_mode": "0444",
+      "check": "MATCH",
+      "content_displayed": true,
+      "git_extraction_argv": [
+        "git",
+        "cat-file",
+        "blob",
+        "6655b1716df715c0c7e36b51b1c4d3f763bec682:collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md"
+      ],
+      "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "working_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
+      "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+    }
+  ],
+  "primary_holding": {
+    "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "bytes": 463520,
+    "sha256": "9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85",
+    "git_mode_and_blob": "100644 blob bcdb0c3a68917923e850c63d5f5dff152b706f09\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "snapshot_regular_file": true,
+    "snapshot_filesystem_mode": "0444",
+    "check": "MATCH",
+    "content_displayed": false,
+    "git_extraction_argv": [
+      "git",
+      "cat-file",
+      "blob",
+      "6655b1716df715c0c7e36b51b1c4d3f763bec682:collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf"
+    ],
+    "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "working_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "content_display_note": "Only admitted file pages were rendered/read."
+  },
+  "admitted_pdf_pages_1_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "consumer": {
+    "whole_object_opaque": {
+      "path": "collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index.md",
+      "bytes": 16006,
+      "sha256": "91cc2450fb37ebd7a42fe69fccc27bc6071b9a6e40a2d6b0ff2850ae90a7f5d8",
+      "git_mode_and_blob": "100644 blob 305a0d54fc4ac6787bdf84505092005d5e841990\tcollatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index.md"
+    },
+    "slice_start_byte_inclusive": 12013,
+    "slice_end_byte_exclusive": 12792,
+    "bytes": 779,
+    "sha256": "6b8198fdc769ebf331c1d73d03d0c445182b7794af04e35ab09fc4c9c252f224",
+    "assessed_relative_bytes": [
+      0,
+      779
+    ],
+    "context_only_relative_bytes": [],
+    "first_line_1_based": 228,
+    "last_line_1_based": 238,
+    "copy_rule": "Raw bytes; no decode/reencode or newline normalization.",
+    "assessment_limit": "Compare attribution/source wording only. DM context tail marks the local-proof boundary and does not authorize proof correctness review; RJ source-proof disclaimers describe account standing, not fresh verification.",
+    "installed_raw_excerpt": "tmp/inputs/consumer_excerpt.txt",
+    "whole_object_check": "MATCH (opaque hash and mode/blob only)",
+    "excerpt_check": "MATCH (raw byte equality to pinned Git slice and supplied excerpt)",
+    "snapshot": "artifacts/subject/consumer_excerpt.txt",
+    "snapshot_regular_file": true,
+    "snapshot_filesystem_mode": "0444",
+    "content_displayed": true,
+    "whole_object_written": false,
+    "whole_object_decoded": false,
+    "whole_object_searched": false,
+    "delivery_snapshot": "artifacts/subject/consumer_excerpt.txt",
+    "working_snapshot": "artifacts/subject/consumer_excerpt.txt",
+    "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+  },
+  "note": "Exact working extraction and byte-identical delivery snapshots verified. All three Markdown pages and exact consumer excerpt were read; primary access remained restricted to pages 1,2,3,4,5,10,11. Whole consumer remained opaque except the slice.",
+  "retention_edition": {
+    "kind": "portable scientific metadata edition",
+    "original_metadata_identity": {
+      "bytes": 19275,
+      "sha256": "bb7c27225ded674d10cfb35101dbcfac5e01540abda1d0de9c68518b29ca8b42"
+    },
+    "maintenance": "RETENTION.json",
+    "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
+  }
+}
