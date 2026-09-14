@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-14T20:11:40Z
 ---
 
 # library/calegari_dimitrov_tang_2024_holonomy_bounds
@@ -15,6 +15,9 @@ updated: 2026-09-05T00:54:50Z
 [[library/_index|..]]
 
 [[library/calegari_dimitrov_tang_2024_holonomy_bounds/calegari_dimitrov_tang_2024_holonomy_bounds.pdf|calegari_dimitrov_tang_2024_holonomy_bounds.pdf]]: ...
+
+[[library/calegari_dimitrov_tang_2024_holonomy_bounds/log_plane_statement_inventory|log_plane_statement_inventory]]: Bounded locator inventory for an effective logarithmic-plane measure in
+CDT 2024, physical pages 1–12; Theorem C and unexamined navigation pointers.
 
 ***
 
@@ -48,3 +51,35 @@ full development lands" is now a reading task against this held text
 (read it for a named (mu, kappa, q0) in the (ln 2, ln 3) plane) that
 the holonomy ICM lead records as open — an open prior-art debt named
 as such; proofs not verified.
+
+
+## Bounded locator coverage
+
+The title and author line on physical page 1 agree with the citation above.
+The visible margin strip reads arXiv:2408.15403v2 [math.NT], 16 Sep 2024.
+Physical pages 1–12 have printed page numbers 1–12, respectively; the
+218-page extent remains holding metadata, beyond this page-mapping check.
+
+No original source-named effective bound with (mu, kappa, q0) for the
+(ln 2, ln 3) plane was located in the permitted visible statement, definition,
+and navigation material on physical pages 1–12. This is partial locator
+coverage. The unexamined remainder of this paper and the broader L328 re-check
+remain open; this is no conclusion about the 2025 installment or the literature.
+
+Theorem C, beginning on printed/file page 4 and ending on page 5, is a nearby
+qualitative statement about products of logarithms. Its statement was read;
+it supplies no named (mu, kappa, q0) bound there. The contents lists section 14,
+“Products of two logarithms,” at printed page 174 and section 15.3,
+“Quantitative aspects of linear independence,” at printed page 196. These are
+unexamined navigation pointers, not located complete statements of an effective
+measure. No parameters were specialized and no consumer application was assessed.
+
+Read status for the requested effective logarithmic-plane bound remains unread:
+no such statement has been located and checked. The bounded locator inspection
+does not discharge the re-check charge or verify any proof.
+
+
+The [[library/calegari_dimitrov_tang_2024_holonomy_bounds/log_plane_statement_inventory|bounded
+statement inventory]] records Theorem C's literal hypotheses and conclusions,
+the inspected page map, and the unexamined pointers. It supplies locator
+coverage for the open re-check, not an effective measure for the consumer.
