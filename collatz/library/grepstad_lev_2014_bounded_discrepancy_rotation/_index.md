@@ -7,12 +7,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-14T10:55:37Z
 ---
 
 # library/grepstad_lev_2014_bounded_discrepancy_rotation
 
 [[library/_index|..]]
+
+[[library/grepstad_lev_2014_bounded_discrepancy_rotation/bounded_remainder_characterization_statement_account|bounded_remainder_characterization_statement_account]]: Corollary 3 of Grepstad–Lev, arXiv:1404.0165v2: the bounded-remainder
+characterization, its rotation and equidecomposition conventions, and
+the unresolved zero-measure endpoint of the printed statement.
 
 [[library/grepstad_lev_2014_bounded_discrepancy_rotation/grepstad_lev_2014_bounded_discrepancy_rotation.pdf|grepstad_lev_2014_bounded_discrepancy_rotation.pdf]]: ...
 
@@ -31,9 +35,10 @@ multi-dimensional theory of bounded remainder sets: constructs a
 class of d-dimensional parallelepipeds of bounded remainder
 (extending Hecke-Ostrowski), and characterizes the Riemann-measurable
 bounded remainder sets as those equidecomposable to such
-parallelepipeds by rigid motions from a natural restricted family.
-BRS theory characterizes which address sets admit uniform drift
-control under rotation -- here by log2(3). Every hook is prospective
+parallelepipeds using translations by vectors in $\mathbb Z\alpha+\mathbb Z^d$.
+Prospectively, BRS theory may help determine whether address sets have bounded
+rotation discrepancy for $\log_2(3)$; no such application is established here.
+Every hook is prospective
 -- candidate machinery, consumed nowhere yet:
 [[theory/wall/foundations/L44_obstruction_stratification/_index|L44's
 regime-II kill on the bounded-discrepancy stratum, named open
@@ -47,4 +52,26 @@ tool]], and
 s3-giant-O door, read as an aperiodic-address war rather than a
 constant hunt]].
 
-Read status: unread — no consumer; the parallelepiped construction and the equidecomposability characterization of Riemann-measurable bounded remainder sets are named as prospective instrument only (L377's s3-giant-O door, L526's corner-displacement leads, the wall's L44/L265/L321 fronts), consumed by no proof path; the card's summary is not a read against the text.
+Read status: **claims checked**, limited to Corollary 3 and the statement and
+definition clauses in the
+[[library/grepstad_lev_2014_bounded_discrepancy_rotation/bounded_remainder_characterization_statement_account|Corollary 3 account of the exact bounded-remainder and equidecomposition conventions]].
+The account records the printed statement on file/printed page 3, definitions
+in §§1.1–1.3, 2.1 and 4.1 (pages 1–3, 6, 7 and 19), and the statement-level
+roles of Theorems 1, 2 and Corollary 2. The zero-measure endpoint remains
+unresolved as stated below. The parallelepiped construction is unread and no
+source proof has been verified. This is author-recorded reading, not
+independent acceptance. The existing hooks (L377, L526 and the wall's
+L44/L265/L321 fronts) remain prospective.
+
+The held text identifies itself as arXiv:1404.0165v2 [math.DS], 22 October
+2014, with an internal date of 21 October 2014 on its first page. It has 39
+file pages. The inspected printed page numbers 1–3, 6, 7 and 19 match the file
+page numbers; the locators here refer to this preprint, not the journal edition.
+The journal citation above is inherited bibliography and was not checked
+against a journal copy.
+
+Corollary 3 has no explicit positive-measure hypothesis as printed. Its
+parallelepiped definition after Theorem 1 requires linearly independent
+spanning vectors, while Corollary 2 assumes positive measure. The zero-measure
+endpoint is unresolved in this account; the printed statement is retained
+without an amendment.
