@@ -12,12 +12,17 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-15T01:15:13Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator
 
 [[research/g2_divergence/gf/pinning_package_l180/doors/_index|..]]
+
+[[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/backward_union_transfer|backward_union_transfer]]: A nonrepeating positive T1 forward orbit meets each finite complete
+backward union in a finite prefix, excluding agreement up to a
+polynomial. An infinite backward completion gives one conditional
+transfer with an unresolved rational correction.
 
 ***
 
