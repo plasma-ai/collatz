@@ -60,6 +60,59 @@ times]] constrain how strong a pointwise bound can be.
 paradoxical segments]] is a separate sufficient condition: the bridge would
 prove this finiteness, not assume coefficient contraction equals actual descent.
 
+## From positive walks to sharp parity-prefix counts
+
+Start with the
+[[library/hikawa_2026_parity_vector_structures/_index|Hikawa parity-vector account]]
+for the strict-prefix language, the shortcut-map convention, and the
+distinction between length and weight counts. Its selected primary HTML
+matches the positive-weight definitions used in the
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]];
+the exact v2.1 PDF comparison remains open. Existence of a positive cyclic
+rotation gives the cycle bound; uniqueness is unnecessary and false in
+general. The empty word must be handled separately when forming a
+generating identity.
+
+The
+[[library/janssen_van_leeuwaarden_2017_spitzer_identity/_index|Janssen–van Leeuwaarden manuscript]]
+provides a related positive-walk transform. The research argument supplies
+its own applicability bridge: splitting at the unique minimum, retaining
+length and weight as separate markers, and projecting the formal logarithm
+onto positive excess. Uniform binomial estimates and a summable convolution
+bound then give the $k^{-3/2}$ correction. This proof retains the translated
+lattice; irrational slope does not turn a two-point increment law into a
+nonlattice law.
+
+The
+[[library/caravenna_2005_positive_local_limit/theorem_2|Caravenna lattice statement]]
+does accommodate a translated lattice, but its stated additive error does
+not supply the bounded-height estimate needed after tilting. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct ballot and renewal toolkit]]
+proves that estimate using shifted minima and three independent blocks.
+Its
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/renewal_profiles|renewal law]]
+identifies the complete excess distribution and both phase profiles.
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/phase_transfer|first-crossing phase transform]]
+composes the weight/length dictionary with those profiles, including the
+reversed one-sided convention and the exceptional empty-seed mass.
+
+For explicit constants, the
+[[library/robbins_1955_stirling_formula/_index|Robbins factorial remainder bounds]]
+feed the
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|finite-to-infinite coefficient estimate]].
+Exact finite checks then yield all-length upper constants, a uniform
+endpoint tail, and boundary mass. The lower binomial argument separately
+gives the rational floor $(193/100)^{k-23}$.
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/fluctuations|phase refinement]]
+and
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine arithmetic connection]]
+show what the count preserves and what additional input descent needs.
+They remain author-recorded derivations. Source attribution, a matched
+application, and independent verification are distinct forms of support.
+
 ## From rational cycles to height and divisibility restrictions
 
 Start with [[library/lagarias_1990_rational_cycles/theorem_2_1|the rational

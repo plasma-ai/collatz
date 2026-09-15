@@ -1,16 +1,14 @@
 ---
 name: research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate
 desc: |
-  Dormant door: what "the dominant eigenvalue of the survival
-  structure" can honestly mean. The transfer structure is an
-  aperiodic two-matrix cocycle, not a single matrix; the growth
-  rate of N_m(k) is a Lyapunov quantity. Holds the C-finiteness
-  question for N_3, the entropy-form rate conjecture, and the
-  periodic-approximant program (owned by sibling claims), with the
-  effective-Diophantine input named as the missing ingredient.
+  Exact-rate interpretation after the author sharp-survival proof:
+  the entropy rate and non-C-finiteness have direct combinatorial
+  arguments. Unbounded ladder norms differ from boundary-seeded
+  counts; finite-family language lifts and periodic approximants
+  still require their own comparison bridges.
 tags: []
 sources: []
-status: dormant
+status: open
 created: 2026-07-23T17:00:00Z
 updated: 2026-09-15T01:59:40Z
 ---
@@ -29,54 +27,81 @@ comparison and consumer identifications still missing for L47.
 
 ***
 
-**Dormant** (nothing wrong; the honest algebraic results live in
-sibling claims, and nobody is pushing the questions below).
+## The boundary-seeded rate
 
-**The obstruction.** The driving word s is the characteristic
-Sturmian word of slope log_m 2, which is irrational -- so the
-transfer structure is a genuine COCYCLE: products
-M_{s_k} ... M_{s_2} along an aperiodic word. No fixed finite matrix
-generates the sequence N_m(k) by its powers, and the growth rate of
-N_m(k) is a Lyapunov/large-deviation quantity of the cocycle, not
-any single matrix's Perron root.
+The [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]
+gives an author proof of
 
-**Open questions this door holds.**
+$$
+N_3(k)=\Theta(k^{-3/2}r^k),\qquad
+r=2^{H(\log_3 2)}<2.
+$$
 
-- **C-finiteness of N_3.** Whether ANY fixed matrix or linear
-  recurrence with constant coefficients generates the exact
-  sequence N_3(k) is open in both directions -- nonexistence is NOT
-  asserted; the aperiodicity of s blocks only the transfer-matrix
-  construction above, not every conceivable recurrence.
-- **Entropy-form rate conjecture (working heuristic, not a
-  claim).** For m = 3 the expected rate is 2^{H(log_3 2)} with H
-  the binary entropy in log_2 units -- an entropy, not an algebraic
-  number; for m = 5 the rate is exactly 2 with positive surviving
-  fraction
-  ([[theory/models_computation/L493_m5_survival_lower_bound/_index|L493]]).
-  The dichotomy is the criticality of log_m 2 vs 1/2 (subcritical
-  needed-ones-density at m = 5, supercritical at m = 3).
-- **Periodic-vs-aperiodic comparison.** The rational-slope periodic
-  approximants (continued-fraction convergents of log_m 2) have
-  genuine Perron data converging to the true rate; certified
-  two-sided brackets and the approximant family are sibling-cluster
-  claims (the CF spectral family and truncated ladder pages, with
-  the m = 3 rate pinned two-sidedly by the growth floor and upper
-  bound claims). No inequality between any periodic root and the
-  aperiodic rate is proved anywhere in the corpus. The missing
-  input has a name: effective Diophantine control on the slope --
-  [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
-  (held in g1_tower) bounds every CF-denominator step of
-  log_2 3 effectively -- control that transfers elementarily to
-  the slope log_m 2 at m = 3, the reciprocal of log2 3, whose CF
-  prepends a zero to log2 3's -- which is the shape of ingredient an
-  effective periodic-vs-aperiodic comparison would consume. Caveat
-  from the reopening record on
-  [[theory/models_computation/L492_survival_spectral_gap/_index|L492]]:
-  Lyapunov-rate effectivity for non-commuting Sturmian-driven
-  cocycles demands more than discrepancy control -- there is no
-  effective Kingman theorem to lean on.
+It proves both existence of the exponential rate and failure of every
+eventual constant-coefficient recurrence. Its
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/fluctuations|phase profile]]
+also shows that $k^{3/2}N_3(k)/r^k$ has no single limit. These are
+author-recorded derivations; L47's and the finite bounds' independent
+standing does not transfer to them. The entropy value is therefore
+supported by a proof here, beyond the former heuristic.
 
-**What opening it would take.** Either a proof or refutation of
-C-finiteness for N_3 (pure combinatorics on words is the likely
-terrain), or an effective comparison mechanism consuming L328, which
-L492's reopening record gates behind its own cheap kill computation.
+The generating identity follows from splitting words at their minimum.
+It needs no effective irrationality estimate. For m = 5 the positive
+surviving fraction and rate 2 remain the separate result of
+[[theory/models_computation/L493_m5_survival_lower_bound/_index|L493]].
+The distinction is whether the required ones density $\log_m2$ lies
+above or below $1/2$.
+
+## Which operator is being measured
+
+L47's $M_0,M_1$ act on an unbounded excess ladder. The count starts at
+$g_1=(1,0,\ldots)$; it is not an unrestricted operator norm. For every
+specified product of $k$ steps, sufficiently high starting excess prevents
+any path loss. Its unrestricted $\ell^1$ norm is consequently $2^k$,
+even though the boundary-seeded count has rate $r<2$.
+
+The non-C-finiteness conclusion rules out a scalar realization
+$u^TA^kv$ by a fixed finite matrix, because Cayley-Hamilton would give
+a constant-coefficient recurrence. Aperiodicity alone would not prove
+that exclusion. Conversely, the language lift linked above concerns an
+already specified finite matrix family and retains its own author
+standing. It supplies no identification of that family with the actual
+unbounded survival ladder.
+
+## Remaining comparison questions
+
+Periodic slope approximants and finite ladder truncations can still be
+useful for effective finite bounds and boundary profiles. To consume
+their Perron data, a comparison must specify the truncation, initial
+state, loss at the artificial boundary, and the order of limits. No such
+comparison follows from the entropy calculation alone.
+
+The reopening record on
+[[theory/models_computation/L492_survival_spectral_gap/_index|L492]]
+retains the warning that discrepancy control does not by itself give
+effective growth estimates for noncommuting products. An application of
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328's effective irrationality bound]]
+to periodic approximation would need that additional mechanism. A
+different, explicit use of L328 is available in the
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine first-failure bound]]:
+it controls the carry threshold needed to turn a coefficient failure into
+actual descent for sufficiently large starts.
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective refinement supplies explicit all-length constants and a 193/100 rational floor]].
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|local endpoint theorem]]
+gives a direct ballot bound and a uniform renewal expansion. Its
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/renewal_profiles|renewal law connects the length and weight phase profiles]]
+while preserving their one-sided values and identifying the optimal
+terminal-excess tail. These additions keep author standing.
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/phase_transfer|exact first-crossing phase transform]]
+and
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/residual_life|conditional failure law]]
+connect the two projections to averaged residue extensions, while retaining
+the obstruction to a continuation bound uniform over individual cylinders.
+The next questions are the source and claim integration of the author
+proof, optimization of those constants where it serves a finite
+certificate, and a concrete finite-dimensional comparison if operator
+methods are pursued further.

@@ -83,8 +83,9 @@ identification: the b-blindness theorem
 inspection of this construction; the all-k growth bounds and the m = 3 vs m = 5
 spectral gap ([[theory/models_computation/L493_m5_survival_lower_bound/_index|L493]],
 [[theory/models_computation/L492_survival_spectral_gap/_index|L492]]) are weight and
-census arguments on the (ii) recursion; and the honest "dominant eigenvalue"
-question becomes a cocycle Lyapunov-rate question (see the
+census arguments on the (ii) recursion. The operators act on an unbounded
+excess ladder, and growth of the boundary-seeded count must be distinguished
+from unrestricted operator norms (see the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]]
 door). The multiplier m enters ONLY through the driving word; the additive
 constant b enters nowhere, which is the seed of L48.
@@ -165,8 +166,13 @@ for this claim in this tree.
   proved recursion plus cross-DP agreement through k = 40).
 - [ ] The deeper semantic-coverage verification designs, unexecuted:
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/semantic_depth/_index|semantic_depth]].
-- [ ] The honest growth-rate question (Lyapunov rate, C-finiteness of N_3, the
-  entropy conjecture, periodic approximants):
+- [x] A separate author argument derives
+  $N_3(k)=\Theta(k^{-3/2}2^{kH(\log_3 2)})$, its phase profile, and
+  non-C-finiteness:
+  [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp_survival]].
+  These conclusions carry author standing, not this claim's tier 1.
+- [ ] Any finite-dimensional or periodic approximation method still owes
+  its boundary-seed and operator comparison:
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]].
 - [ ] No Lean declaration exists for this claim in this tree.
 
@@ -175,9 +181,9 @@ for this claim in this tree.
    implementation, raw-map sweeps at higher k, the (5, -1) corner,
    per-level g_j(0) pinning -- the ready-made program for any further
    verification pass.
-2. Attack the exact_rate questions, starting with C-finiteness of
-   N_3 (open in both directions); the named missing ingredient is an
-   effective-Diophantine input on log_m 2.
+2. Complete source and claim integration of the sharp-survival argument,
+   retaining its author standing. Further operator methods must supply
+   the explicit comparison described in exact_rate.
 
 ## Research
 

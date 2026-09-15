@@ -113,6 +113,17 @@ window [19/10, r3] has B(3, 512)^(1/512) sitting near 2^(477/512)
 endpoint is claimed to be the true rate -- no limit existence is
 claimed on either row of the pair.
 
+A separate
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|author argument identifies the entropy rate and sharp polynomial correction]].
+It also proves non-C-finiteness. Those asymptotic results have author
+standing; the finite, explicit inequalities on this row retain their
+existing tier-1 warrant and remain useful as effective certificates.
+The same research argument's
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective refinement proves the all-length floor (193/100)^(k-23)]]
+at author standing. It also supplies explicit boundary-excess mass for
+the window method. These additions do not change this row's statement
+or inherited verification warrant.
+
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the survival-spectra lane this claim floors from
 below: the anti-descent half of the m = 3 growth-window pinning]].
@@ -162,14 +173,15 @@ refuted. No Lean declaration exists for this claim in this tree.
 - [x] The port of the m = 5 positive-fraction mechanism is refuted --
   [[research/models_computation/m3_survival_growth_floor_l497/doors/port_the_death_ledger/_index|port_the_death_ledger]]
   (walled; the brick is L498's theorem).
-- [ ] Push the certified lower rate above 19/10 --
+- [ ] Improve the explicit finite-window lower certificate above 19/10 --
   [[research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window/_index|beat_the_worst_window]]
-  (dormant; any target rate must be stated against the window [19/10, r3]).
+  (the asymptotic rate is separately identified at author standing;
+  finite certificates remain bounded by the inherited upper rate r3).
 
 **Next:**
 
-1. Longer windows (the door's route 1): nothing new to prove, strictly
-   better constants, diminishing returns.
+1. Longer windows (the door's route 1): reuse the proved mechanism and
+   certify any proposed improvement by its actual integer inequality.
 2. Frequency-weight the blocks with certified rational cell-length
    bounds via three-distance structure (route 2) -- the honest form of
    the ergodic-frequency gain; the door names the in-tree certified CF

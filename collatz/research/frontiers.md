@@ -63,6 +63,60 @@ one for descent below any f(N) -> infinity within C_Coll log N raw steps,
 C_Coll < 436; it does not reach the fixed target 1, and neither bridge above
 follows from it.
 
+## Sharp prefix survival and arithmetic descent
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]
+gives author-recorded proofs of
+$N_3(k)=\Theta(k^{-3/2}r^k)$, $r=2^{H(\log_3 2)}$, and the
+corresponding independently defined fixed-weight order. Its exact
+positive-word generating identity preserves the strict boundary and the
+length/weight distinction. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/fluctuations|phase profiles]]
+show why neither normalization has a single constant prefactor; the
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/renewal_profiles|renewal endpoint law]]
+gives a weighted total-variation error, the optimal $e q^e$ limiting tail
+with $q=(1-\log_3 2)/\log_3 2$,
+and an exact interpretation of both phase profiles through strict and
+non-strict height potentials. Its
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct positive-walk proof]]
+retains the translated lattice, specified starting height, and a uniform
+endpoint remainder. The critical exponential moment has order $k$.
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/phase_transfer|first-crossing transform]]
+also connects the phase profiles directly, retaining left limits under
+reversed phase orientation and the empty-seed correction. Its
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/residual_life|conditional failure law]]
+has an exact residue-extension interpretation, but high-excess cylinders
+refute a decaying continuation bound uniform over individual prefixes.
+The two-height local estimate restores the sharp order on each bounded
+height range, with its height dependence explicit.
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective refinement]]
+supplies explicit constants and the all-length floor
+$N_3(k)\ge(193/100)^{k-23}$, with exact finite certificates for its
+upper bounds and a proved recurrence bootstrap.
+These conclusions retain author standing; the inherited L47/L492/L497
+certificates do not confer independent verification on them.
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine interface]]
+uses L328's effective irrationality bound to control the additive carry
+at a first coefficient failure. It also identifies the unique extremal
+word, giving an exact finite threshold calculation without L328.
+It bounds starts up to $X$ which never
+descend below themselves by
+$O(X^{H(\log_3 2)}/(\log X)^{3/2})$. The counted set is defined by
+comparison with each start's own value. Residue positions and compatibility
+with a fixed positive integer remain necessary for an all-orbits argument;
+positive $3n-1$ cycles exhibit the information absent from the counts.
+
+The source account's exact v2.1 page reconciliation and the research
+argument's independent scrutiny remain separate obligations. Optimizing
+the effective constants and constructing finite-ladder comparison bridges
+remain possible refinements. An unrestricted excess-ladder norm is $2^k$ at horizon $k$,
+so it cannot be identified with the boundary-seeded rate $r<2$.
+
 ## The reduction and its kernel interfaces
 
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 2:

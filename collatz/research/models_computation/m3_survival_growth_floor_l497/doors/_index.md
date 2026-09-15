@@ -11,14 +11,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:47:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-15T06:53:01Z
 ---
 
 # research/models_computation/m3_survival_growth_floor_l497/doors
 
 [[research/models_computation/m3_survival_growth_floor_l497/_index|..]]
 
-[[research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window/_index|beat_the_worst_window/]]: Dormant door: push the certified lower rate above 19/10. The
+[[research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window/_index|beat_the_worst_window/]]: Finite-certificate refinements beyond the lower rate 19/10. The
 floor pays twice for uniformity -- it charges every position the
 WORST window and starts every window at the worst admissible
 excess -- so the two named routes are frequency-weighting the

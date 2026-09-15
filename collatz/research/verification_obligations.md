@@ -169,6 +169,71 @@ statement remains tier 0. Its source-scope ruling and exact dependencies belong
 in its whole-row pass; the claimed ledger conclusion cannot be detached from
 those hypotheses.
 
+## Sharp survival and its source interface
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival sketch]]
+contains author-recorded proofs of the length and weight orders, phase
+fluctuations, and terminal-excess estimates. Independent scrutiny has not
+been performed. Its whole mathematical scope includes the formal minimum
+factorization, both coefficient projections, uniform endpoint remainders,
+the convolution argument with oscillating coefficients, and the claimed
+nonzero phase jumps and $O(n^{-1/2})$ profile errors. Finite evidence checks the exact identities and
+arithmetic examples; it does not certify the asymptotic assertions.
+The [effective refinement](models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds.md)
+adds an analytic recurrence bootstrap whose explicitly listed finite
+obligations are rerunnable certificates. Its upper constants also consume
+Robbins' factorial remainder bounds at the source's recorded read standing.
+The universal conclusion requires both the certificate and its written
+finite-to-infinite argument.
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|local positive-walk toolkit]]
+additionally uses a summable binomial sign error, shifted minimum
+factorization, a linear ladder-height potential, three independent blocks,
+and the endpoint coefficient recurrence. Its uniform error must retain
+the strict height cutoff. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/renewal_profiles|complete renewal law]]
+then gives the weighted total-variation estimate, optimal endpoint tail,
+critical moment, and exact phase identities. The weight identity includes
+renewal atoms, whereas the length identity excludes its endpoint atom.
+These are author proofs; finite word checks do not supply independent
+standing or certify numerical local-error constants.
+The two-height upper bound uses both shifted outer blocks and the same
+middle atom estimate; summing its fair-letter tilt yields the continuation
+bound uniform on each bounded interval of starting heights.
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/phase_transfer|direct phase transform]]
+uses the exact future-loss tail, uniform profile errors and one-sided
+limits on a dense orbit. Its ceiling convention, reversed phase direction
+and empty half-mass must all be retained. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/residual_life|conditional first-failure law]]
+then supplies weighted distribution errors and a critical moment prefactor
+via a Cesaro-tail argument. Its residue interpretation averages over all
+surviving prefixes; the high-excess cylinder obstruction prevents replacing
+that average by a uniform individual bound. These also remain author proofs.
+
+The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|descent-count consequence]]
+also requires the exact affine/residue realization, the first-failure
+threshold, L328 at its inherited scope, and the precise never-descending
+set being counted. No exclusion of every positive integer exceptional
+orbit is asserted. These listed scopes do not commission an examination.
+The exact extremal-threshold formula additionally uses the coordinatewise
+latest possible positions of the one bits. Its maximum over words must
+remain distinct from an optimized cutoff for realized positive integers.
+
+The
+[[library/hikawa_2026_parity_vector_structures/_index|Hikawa account]]
+separately needs exact v2.1 PDF/page-image reconciliation of the selected
+HTML definitions and conjecture. The research generating identities prove
+their explicitly defined counts without importing that source's proof.
+The
+[[library/janssen_van_leeuwaarden_2017_spitzer_identity/_index|Spitzer account]]
+records selected statement inspection and a read analytic proof, with its
+printed sign defects; the survival proof uses its own minimum factorization.
+
 ## Reconstruction and literature gaps
 
 **N2 and N6 are distinct obligations.** The L528 entry-ceiling candidate

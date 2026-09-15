@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-15T06:53:55Z
 ---
 
 # research/models_computation
@@ -300,14 +300,13 @@ and the observation that its operator is exactly Tao's Lemma 1.12
 recursion (arXiv:1909.03562), whose Proposition 1.17 is a published
 partial shadow for the kill test.
 
-[[research/models_computation/survival_sturmian_cocycle_l47/_index|survival_sturmian_cocycle_l47/]]: Around the survival cocycle: verification designs beyond the semantic
-sweep (the class sweep against the actual maps stops at k <= 18): a
-from-definitions DP, raw-map sweeps at higher k, the (5,-1) corner,
-per-level g_j(0) pinning; and the growth-rate question -- the rate of
-N_m(k) is a Lyapunov quantity of an aperiodic cocycle, with
-C-finiteness of N_3 open in both directions, an entropy-form rate
-heuristic, and the periodic-vs-aperiodic comparison lacking an
-effective Diophantine input.
+[[research/models_computation/survival_sturmian_cocycle_l47/_index|survival_sturmian_cocycle_l47/]]: Around the survival cocycle: verification beyond the semantic sweep,
+independent prefix DPs, raw-map comparisons, and boundary-mass checks.
+The sharp-survival argument derives the
+entropy rate, k^(-3/2) correction, endpoint phase profile, and
+failure of C-finiteness at author standing. The actual unbounded
+ladder still needs a bridge before finite-matrix norm machinery
+can describe its boundary-seeded rate.
 
 [[research/models_computation/tag_system_equivalence_l17/_index|tag_system_equivalence_l17/]]: One walled refutation program against the exact simulation:
 word-by-word falsification of the segment inventories with

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-14T06:29:28Z
+updated: 2026-09-15T09:05:00Z
 ---
 
 # library
@@ -213,6 +213,11 @@ included.
 [[library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|calegari_dimitrov_tang_2025_holonomy_bounds/]]: Calegari-Dimitrov-Tang (2025): arithmetic holonomy bounds for effective
 Diophantine approximation -- the modern frontier for effectivity upgrades to
 log 2 / log 3 irrationality measures.
+
+[[library/caravenna_2005_positive_local_limit/_index|caravenna_2005_positive_local_limit/]]: Caravenna's conditioned local limit theorem: held 2005 arXiv version,
+with the strict event, normal-domain hypothesis and translated-lattice
+statement checked. Its boundary error is compared with the stronger
+uniform endpoint estimate proved in the survival toolkit.
 
 [[library/cassaigne_2002_intermediate_complexity/_index|cassaigne_2002_intermediate_complexity/]]: Cassaigne (2002), DLT 2002, LNCS 2450, pages 173–184: unread, no free
 copy located. The strip_zero_entropy_closure route records its Theorem 3
@@ -499,9 +504,17 @@ decidable, with automated proofs via Ostrowski automata.
 [[library/hieronymi_terry_2014_ostrowski_addition_automata/_index|hieronymi_terry_2014_ostrowski_addition_automata/]]: Hieronymi-Terry (2015): addition in quadratic Ostrowski numeration systems
 is recognizable by a finite automaton.
 
+[[library/hikawa_2026_parity_vector_structures/_index|hikawa_2026_parity_vector_structures/]]: Hikawa's parity-vector preprint: selected primary HTML definitions
+inspected, with a provisional length/weight dictionary. Exact v2.1
+PDF and page-image comparison remains blocked; no proof audit claimed.
+
 [[library/hindry_silverman_2000_diophantine_geometry/_index|hindry_silverman_2000_diophantine_geometry/]]: Hindry and Silverman (2000): height conventions, S-unit equations, and finiteness versus effectivity.
 
 [[library/iwaniec_kowalski_2004_analytic_number_theory/_index|iwaniec_kowalski_2004_analytic_number_theory/]]: Iwaniec and Kowalski: characters, exponential sums, and sieve methods.
+
+[[library/janssen_van_leeuwaarden_2017_spitzer_identity/_index|janssen_van_leeuwaarden_2017_spitzer_identity/]]: Janssen and van Leeuwaarden, Spitzer's identity for discrete random walks:
+held 2017 manuscript, selected transform statements checked. The survival
+specialization is proved separately by a minimum factorization.
 
 [[library/jarczyk_2014_iterative_roots/_index|jarczyk_2014_iterative_roots/]]: Jarczyk (2014): survey of existence and non-existence of iterative roots
 (fractional iterates) of real and complex functions.
@@ -768,6 +781,9 @@ probabilistic, symbolic, and analytic bridge questions for Collatz research.
 logarithms of small rationals via Pade approximation -- the proposition
 Simons-de Weger's Lemma 12 consumes, and the effectivity pattern behind log
 2 / log 3 measures.
+
+[[library/robbins_1955_stirling_formula/_index|robbins_1955_stirling_formula/]]: Robbins (1955), A Remark on Stirling's Formula: primary factorial
+remainder bounds used to certify explicit survival constants.
 
 [[library/robert_2000_padic_analysis/_index|robert_2000_padic_analysis/]]: Robert (2000): p-adic topology, continuous-function expansions, and analytic prerequisites.
 

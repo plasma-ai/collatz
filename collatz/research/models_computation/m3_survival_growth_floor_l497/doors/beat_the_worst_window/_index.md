@@ -1,7 +1,7 @@
 ---
 name: research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window
 desc: |
-  Dormant door: push the certified lower rate above 19/10. The
+  Finite-certificate refinements beyond the lower rate 19/10. The
   floor pays twice for uniformity -- it charges every position the
   WORST window and starts every window at the worst admissible
   excess -- so the two named routes are frequency-weighting the
@@ -21,17 +21,25 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Dormant.** The certified floor 19/10 sits visibly below
+**Finite-certificate scope.** The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]
+derives the exact entropy rate and polynomial correction at author
+standing. This door retains methods for explicit finite-window lower
+certificates; determining the asymptotic rate no longer depends on them.
+Its [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective refinement]]
+also gives the all-length floor $N_3(k)\ge(193/100)^{k-23}$ at
+author standing. This direct estimate uses a binomial lower bound and
+exact rational comparisons, without enlarging the window calculation.
+The certified floor 19/10 sits visibly below
 the certificate's own data -- B(3, 512)^(1/512) is near 2^(477/512)
 (display ~1.907) and the upper wall of the pair is r3 ~ 1.932 -- so
 there is real room, and two identified relaxations to consume.
 
-**Route 1: longer windows.** The same mechanism at larger L cannot
-decrease B^(1/L) below any occurring rate and empirically climbs
-toward it. Cost grows roughly like L^3 in the DP (more blocks, each
-longer, with wider vectors); the certificate stays a single integer
-inequality. This is the mechanical route: nothing new to prove,
-strictly better constants, diminishing returns.
+**Route 1: longer windows.** Reusing the mechanism at larger L can
+produce a stronger lower certificate, but an improvement must be checked;
+monotonicity of B^(1/L) for arbitrary increasing L is not assumed.
+Cost grows roughly like L^3 in the DP (more blocks, each longer, with
+wider vectors); the certificate remains a single integer inequality.
 
 **Route 2: frequency-weight the blocks.** The floor charges every
 position the worst block, but the blocks occur with Sturmian visit
@@ -84,8 +92,16 @@ to colsum_0 at every window boundary (shift monotonicity's worst
 case), but the actual excess vector at a boundary is spread upward,
 where column sums are strictly larger. Any improvement must certify
 a lower bound on the mass above a threshold excess uniformly over
-positions -- a statement about the cocycle's excess profile that
-nothing in this cluster provides.
+positions. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/endpoint_profile|author terminal-excess argument supplies eventual uniform positive mass at every fixed excess]],
+and hence above a fixed threshold, for the actual boundary-seeded
+distribution. The
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective version supplies mass at least 1/(512 times 3^h) at excess h for k at least 10(h+1)]].
+Its equation (11) gives the exact resulting finite minimum of weighted
+column sums. At $h=1$ and $L\ge2$ the gain over the worst-column floor
+is at least $1/1536$. A competitive evaluation or optimization of that
+particular window minimum remains separate from the stronger direct
+all-length floor above.
 
 **Ceiling.** The pair's upper wall r3 (see
 [[theory/models_computation/L498_m3_survival_upper_bound/_index|L498]])
