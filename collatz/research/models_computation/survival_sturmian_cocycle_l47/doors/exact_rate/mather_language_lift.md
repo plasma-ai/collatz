@@ -176,6 +176,16 @@ vectors supported in block \(u\). Hence for a compatible edge sequence
 \(\|B_{e^{(n)}}\cdots B_{e^{(1)}}\|=\|A_{\lambda(e^{(1)})\cdots\lambda(e^{(n)})}\|\),
 and the norm is \(0\) for an incompatible one.
 
+An [exploratory Lean construction](evidence/assets/matrix_lift_lemmas34_correspondence.md)
+formalizes the block-product and Euclidean norm identities of Lemmas 3–4,
+including the actual finite-prefix domains and the empty, singleton,
+incompatible and vanishing-product cases. The
+[Lean source](evidence/assets/matrix_lift_lemmas34.lean) remains outside the
+accepted Lean import closure. Its standalone signature and axiom checks do not
+constitute an independent whole-statement fidelity audit or change a
+verification tier. The language and growth-rate arguments below retain their
+present author-recorded standing.
+
 **Lemma 5 (paths and words).** A compatible sequence (a **path**)
 \(e^{(1)},\dots,e^{(n)}\) satisfies \(e^{(i)}_j=\lambda(e^{(i+j-1)})\) for
 \(i+j-1\le n\), so it is determined by the word

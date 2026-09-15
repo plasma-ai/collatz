@@ -10,12 +10,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-15T01:59:40Z
+updated: 2026-09-15T12:54:42Z
 ---
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate
 
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/_index|..]]
+
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/evidence/_index|evidence/]]: ...
 
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift|mather_language_lift]]: Finite-memory language lift for the Morris variational interface: a
 first-letter-labelled higher-block graph with one matrix block per edge
