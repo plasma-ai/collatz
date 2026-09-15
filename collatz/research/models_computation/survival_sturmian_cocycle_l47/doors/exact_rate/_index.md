@@ -12,12 +12,20 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-15T01:59:40Z
 ---
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate
 
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/_index|..]]
+
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift|mather_language_lift]]: Finite-memory language lift for the Morris variational interface: a
+first-letter-labelled higher-block graph with one matrix block per edge
+reproduces the constrained finite-length norm suprema of the memory-m
+outer language exactly. Morris Theorem 2.1 applies, and the outer rates
+decrease to the constrained rate. Records the zero-growth case, the
+absence of a uniform memory bound over all languages, and the periodic
+comparison and consumer identifications still missing for L47.
 
 ***
 
