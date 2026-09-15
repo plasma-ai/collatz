@@ -13,12 +13,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-15T01:40:56Z
 ---
 
 # research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass
 
 [[research/g1_tower/bounded_recycling_exclusion_l579/leads/_index|..]]
+
+[[research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/census_domain_adapters/_index|census_domain_adapters/]]: Exact value and exponent interfaces for de Weger's six-prime inequality
+and ordered-prime signed equation, with reversible representations,
+named hypothesis failures, and a bounded synthetic adapter check.
 
 ***
 
@@ -54,12 +58,51 @@ ladder]].**
   for S-integers `x > y >= 3`, `x − y > y/(log y)^c` with `c` computable
   from `max(p_i)` only — a per-pair gap theorem with no two-solution
   hypothesis anywhere.
-- **de Weger, CWI Tract 65** (read: §1.1, §2.4, ch. 5–6): explicit
-  constants for the S-unit forms (Thm 5.1: `C_2 < 1.35·10^36` for
-  `{2,...,13}`, δ = 1/2); the finished censuses — Thm 5.5's exactly 605
-  solutions of `0 < x − y < √y` in coprime `{2,...,13}`-integers with
-  the reduced box `|ord_2| <= 42, |ord_3| <= 27`; Thm 6.1
-  (`C_8 < 5.60·10^27`); Thm 6.2's complete `(2,3,5)` tables. Engines
+- **de Weger, CWI Tract 65.** The lead originally declared
+  `read: §1.1, §2.4, ch. 5–6`; this is a historical reading declaration,
+  not chapter-wide coverage established by the
+  [[library/de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|selected statement account]].
+  That account records author reading of the specified statements,
+  definitions and table headers, with proofs and censuses unverified.
+  For positive coprime S-integer pairs over a fixed set of at least two
+  primes satisfying `0 < x-y < y^δ`, `0 < δ < 1`, Thm 5.1 bounds the
+  maximum prime exponent `X = max_p ord_p(xy) < C_2`. For exactly
+  `{2,3,5,7,11,13}` and δ = 1/2, the readable opening of Thm 5.5's proof
+  quotes `X < X_0 = 1.35·10^36`. The original example lies in missing
+  printed pages 104–105; the literal `C_2 < X_0` display is not checked.
+  Thm 5.5 source-reports exactly **605** ordered pairs with
+  `0 < x − y < √y`, `gcd(x,y) = 1`, and positive six-prime integer
+  values with nonnegative exponents (including the integer 1).
+  Its signed coordinates are `e_p = ord_p(x/y)`; coprimality gives
+  `|e_p| = ord_p(xy)` and `X = max_p |e_p|`.
+  The source-reported reduced search box is componentwise
+  `|e_p| <= (42,27,18,15,12,11)` in that prime order. This necessary
+  search condition is distinct from the smaller presentation box
+  `ord_p(xy) <= (19,12,8,7,5,5)`, containing **571** of the asserted
+  solutions; Table III prints the remaining **34**, not all 605.
+  Thm 6.1 concerns normalized positive, pairwise coprime S-integers
+  `x+y=z` over a fixed set of at least three primes and bounds
+  `m(xyz) <= C_8`, where `m` is the maximum prime
+  exponent. Its quoted `C_8 < 5.60·10^27` example uses the **six-prime**
+  set above; the `{2,3,5}` example instead quotes `C_8 < 3.98·10^17`.
+  These numerical quotations are not recalculated bounds or censuses.
+  Thm 6.2 concerns `x ± y = wz`, with `x=p_0^x_0`, `y=p_1^x_1`,
+  `z=p^u`, and the ordered roles `(p,p_0,p_1)=(2,3,5),(3,2,5),(5,2,3)`.
+  It requires `x_0,x_1,u >= 0`, signed integer `w`, `|w| <= 10^6`,
+  and `p` not dividing `w`, including when `u=0`. Both equation signs
+  are allowed; the sign before `y` is separate from the sign of `w`,
+  and neither `x>y` nor `w>0` is imposed. The source reports totals
+  **291/412/570** for `p=2/3/5`, respectively. Table I's asserted
+  completeness covers only `u >= 3`; the `u <= 2` cases are included
+  in those totals and have separate `(x_0,x_1)` bounds
+  `(14,9)/(23,10)/(25,15)`, respectively. These are not tables for
+  arbitrary `{2,3,5}`-integer triples. No quotient-by-symmetry count
+  convention is inferred here. Missing Thm 5.2(a), the original `C_2`
+  example, the printed `U/6*t` grouping in Thm 6.1, and imported
+  constant definitions remain unresolved. The
+  [[research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/census_domain_adapters/_index|finite domain adapters]]
+  check row hypotheses and reconstruction on declared synthetic inputs;
+  they verify no source theorem, published census, or Collatz bridge. Engines
   with all constants: Matveev (verbatim in arXiv 1707.07229 §2, carded at
   [[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]];
   the carrier's restatement is claims checked against the carrier only,
