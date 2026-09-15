@@ -119,6 +119,15 @@ corpus it names]].
   verdicts into a closure over the proved balanced-word kill; the composition
   still owes independent verification of its pieces, the rotation-constant
   bound, and the open full-family leg.
+- [ ]
+  [[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing]]
+  (the steady-drift door): closing its bar P5 -- no positive integer
+  realizes an infinite unit-gap depth-{2,3} germ -- would exclude exactly
+  the unit-gap depth-{2,3} `(2+ε_j, 1)` sub-family of the horn's
+  bounded-run corner words at `V = 3` (one named sub-shape of H2, not the
+  horn itself), and its rung (ii) would establish that exclusion only on
+  a named germ class, inside the sub-family, that strictly contains the
+  steering counterfamily's germs.
 - [ ] Dormant:
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|unexplored_leads_div_carry]],
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|unexplored_leads_shallow_hover]].

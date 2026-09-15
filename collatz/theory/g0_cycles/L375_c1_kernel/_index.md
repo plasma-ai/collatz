@@ -79,10 +79,14 @@ instance it needs, derived self-contained.
 Knight, "Collatz High Cycles Do Not Exist" -- preprint HAL
 hal-04261183 (2023); published in Discrete Mathematics, volume 349,
 issue 3, article 114812 (2026);
-[[library/knight_2026_high_cycles/_index|held on the cycles shelf as the
-named prior art this novelty boundary is drawn against]] -- proves
-the positive-cycle balanced-necklace exclusion at the eligible
-abelianization. (The
+[[library/knight_2026_high_cycles/theorem_5_4|Theorem 5.4 in the held
+HAL v1 preprint, with its definitions and unresolved boundary]] -- states
+that no high cycle consists of integers. The source orders positive rational
+cycles by their minima with both length k and odd-term count x fixed.
+The extraction is partial: the trivial-cycle boundary is unresolved, and
+its correspondence with a positive-cycle balanced-necklace exclusion at
+eligible abelianization has not been established. This is a source-use
+limitation on the comparison, not a proof dependency. (The
 bibliographic record here is the corrected one: volume 349 is a
 2026 volume; a "349(3), 2025" citation of the same paper is wrong.)
 What this claim delivers relative to that record: the coprimality

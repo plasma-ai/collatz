@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Green gate for the steady_drift_return_residual lead: runs the thirteen
+"""Green gate for the steady_drift_return_residual lead: runs the fifteen
 drivers with pinned arguments and requires each one's printed verdict
 line; exit 0 = green.
 
@@ -68,6 +68,18 @@ LEGS = [
      ["PASS pb4: ledger identity mod 2^3000, Pade degrees 1..24, "
       "60 parameter cells, 24 prefix forms, 40 short-form witnesses, "
       "64 real-place factors, mutations detected 5/5"]),
+    (["sum_modulus_selection.py",
+      str(OUT / "sum_modulus_selection.json")],
+     ["PASS sum_modulus_selection: 1620 congruences, 1620 order checks, "
+      "1020 witnesses, 268 jump levels, exhaustive r<=4, "
+      "certificates at r=4,8,16,24, skew witnesses 3/3, "
+      "interior witnesses 4/4, CM certificates 20/20, SH bounds 3/3, "
+      "EF28 1/1, mutations detected 2/2"]),
+    (["coprime_sp_separation.py",
+      str(OUT / "coprime_sp_separation.json")],
+     ["PASS coprime_sp_separation: fixed pair determinant, m=1..9, "
+      "exact SP and failed SR2 at m=5..9, coprimality certificates 9/9, "
+      "modular gcds 6/6, mutations detected 3/3"]),
 ]
 
 fails = 0

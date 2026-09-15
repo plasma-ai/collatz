@@ -1,24 +1,22 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence
 desc: |
-  Exact stdlib-only drivers for the return system, zero-run laws,
-  instrument walls, two-shell weld, Theorem W and the PB4 verdict.
-  main.py is the green gate: it runs the thirteen drivers with pinned
-  args, reports
-  to a temp directory outside evidence/, and exits 0 iff every
-  driver does, verdict lines printed. Legs: cylinder tree, steering
-  counterfamily, zero-run census, run calculus, switch renewal,
-  3-adic memory, CRT and adaptive walls, weld packets, brute audit,
-  Theorem W, PB4 verdict.
+  Fifteen exact stdlib drivers cover the return system, zero-run
+  laws, instrument walls, two-shell weld, Theorem W, PB4, modular
+  selection and coprime separation. main.py runs pinned arguments
+  with reports outside evidence/ and requires every exit code and
+  verdict. Computational scopes are finite; proofs are on the leads.
 tags: []
 sources: []
 created: 2026-08-01T01:50:00Z
-updated: 2026-09-07T10:54:44Z
+updated: 2026-09-09T01:47:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/coprime_sp_separation.py|coprime_sp_separation.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/exact_word_tools.py|exact_word_tools.py]]: ...
 
@@ -50,6 +48,8 @@ updated: 2026-09-07T10:54:44Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/resolve_check.py|resolve_check.py]]: ...
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/sum_modulus_selection.py|sum_modulus_selection.py]]: ...
+
 ***
 
 The green gate, run from anywhere with any Python 3 interpreter (no
@@ -57,7 +57,7 @@ third-party dependencies):
 
     python3 <path>/main.py
 
-`main.py` runs the thirteen drivers below with pinned arguments, pointing
+`main.py` runs the fifteen drivers below with pinned arguments, pointing
 every output report at a fresh `tempfile.mkdtemp()` directory and running
 each driver with that directory as its working directory, so nothing writes
 into `evidence/` at run time (bytecode caching is disabled with `-B`). It
@@ -173,6 +173,36 @@ The drivers and their verdict lines:
   directory outside evidence/. The proofs of irrationality, TP, TW, and
   the conditional real-separation criterion SR
   are on the lead, not supplied by these finite checks.
+
+- `sum_modulus_selection.py <out>/sum_modulus_selection.json` — the
+  sum-modulus criterion of the `sum_modulus_selection` lead: the forced
+  value's denominator (SM0) for every admissible seed below `10^5`; the
+  congruence `N_Q = 128^(2r) Q(1) (mod 115)` and the 2-adic order
+  `v_2(N_Q F_2 - N_P) >= 7(3r+1)` on the full integer kernel bases of five
+  source families at `r = 1..24` (1620 vectors); failure of the forced
+  relation on the 1020 vectors with `115 !| Q(1)`; Lemma J at all 268 jump
+  levels `r <= 40` over `F_5` and `F_23`; the exhaustive `r <= 4` trap
+  census; LLL spanning certificates and effective realizer bounds at
+  `r = 4, 8, 16, 24`; twenty minor spanning certificates (CM); three
+  exact conditional prefix bounds (SH); the displayed inverse-circulant
+  certificate for the finite exact-SP modular obstruction EF28;
+  periodic controls; two mutations must fail.
+  Required line: `PASS sum_modulus_selection: 1620 congruences, 1620 order checks, 1020 witnesses, 268 jump levels, exhaustive r<=4, certificates at r=4,8,16,24, skew witnesses 3/3, interior witnesses 4/4, CM certificates 20/20, SH bounds 3/3, EF28 1/1, mutations detected 2/2`.
+  Runtime: about two minutes. The criterion's proofs and Lemma J are on
+  that lead, not supplied by these finite checks.
+
+- `coprime_sp_separation.py <out>/coprime_sp_separation.json` — Theorem
+  CS's two fixed Padé pairs and determinant; the even-residue factors;
+  expanded pairs at `m=1..9`, with exact degree, formal order, norm,
+  remainder valuation, real evaluation, SR2 ratio and modular witness.
+  Coprimality certificates are checked at all nine levels and modular
+  polynomial gcds independently at `m=1..6`. Exact SP membership and failed
+  SR2 are required at `m=5..9`, and the stronger SP coefficient box at
+  `m=9`. Three mutations must fail.
+  Required line: `PASS coprime_sp_separation: fixed pair determinant, m=1..9, exact SP and failed SR2 at m=5..9, coprimality certificates 9/9, modular gcds 6/6, mutations detected 3/3`.
+  Runtime: a few seconds. The all-`m` coprime counterexample is proved on
+  the `coprime_sp_separation_obstruction` lead; these finite checks do not
+  supply its unbounded conclusion or any whole-class germ exclusion.
 
 All scopes are finite identity, census and prefix checks only; no driver
 asserts an infinite exclusion and none carries an L528 conclusion.

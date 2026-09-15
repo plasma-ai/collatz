@@ -803,6 +803,13 @@ Mint, hold, and intake decisions on this page's audited material
   `−1/24` ratio is for the rational pre-denominator-clearing Lemma-4.2
   matrix; clearing rows by `d_2, d_3, d_4 = (2, 6, 12)` multiplies the
   determinant by 144, giving ratio `−6` — both normalizations checked.
+
+  Source scope: the
+  [[library/palojarvi_seppala_2022_padic_linear_form/lemmas_4_2_5_1|partial transcription of Lemmas 4.2 and 5.1]]
+  records the coefficient definitions and distinguishes the rational precursor
+  rows from the paper's denominator-scaled `B` rows. It preserves the printed
+  determinant formula and its unresolved normalization correspondence; it does
+  not verify this probe's matrix entries, numerical identities, or verdict.
   The probe isolates the real obstruction: every
   `α = q − 1` with `q = 3^d/2^{d+g}` has `v_3(α) = 0` (identically —
   `v_3(q) > 0` forces it), and 266,240 bounded scalar-rescaling checks
@@ -821,6 +828,7 @@ Mint, hold, and intake decisions on this page's audited material
   coordinate as lever (c) defines it — never an Archimedean distance —
   and no Padé-transplant material is pursued until the
   re-pose's target metric is stated here.
+
 - **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate

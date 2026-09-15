@@ -234,6 +234,22 @@ no importable engine below the kill's strength).
    at `128/243` remains the scalar input. The conditional criterion SR
    (§7d) gives a sufficient real lower bound on selected denominators for
    the positive-seed problem; the needed infinite selection remains open.
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/coprime_sp_separation_obstruction/_index|Theorem CS]]
+   disproves automatic SR2 from coprimality: on one aperiodic Thue–Morse
+   source, exact-SP coprime pairs with nonzero remainders fail SR2 at
+   unbounded indices. The source is outside QP and TW but was already
+   excluded; this is a proved limitation, not a new germ exclusion.
+   The sum-modulus lead
+   ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index|sum_modulus_selection]])
+   gives an alternative selection at the primes dividing `115 = 243 − 128`: a
+   realizer forces `115 | Q(1)` on every budgeted SP kernel polynomial,
+   witnesses with `115 ∤ Q(1)` exist at infinitely many levels for every
+   aperiodic source word (Lemma J), and the whole-class exclusion is
+   reduced to sufficient height control on sets spanning the full kernel
+   at those levels. The minor bound CM gives finite prefix bounds only;
+   EF28 shows that a full, untrapped level need not contain an exact-SP
+   modular witness. CS's pairs pass the modular test despite failing SR2
+   (tier 0 throughout).
    These remain short of the door's rung
    (ii). The remaining ground excludes these established classes as well
    as the previously closed instances. In particular,

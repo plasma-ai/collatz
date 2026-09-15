@@ -1,32 +1,28 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual
 desc: |
-  P5 on unit-gap depth-{2,3} germs: exact return system, lift criterion,
-  seven scoped walls, and conserved-offset window. Candidate proofs
-  exclude the quadratic-progression pair-balanced class, including
-  PB4's off-collision-face germ; an effective PB4 prefix bound yields
-  a Padé-window exclusion for arbitrary depth germs. Universal short
-  forms leave evaluation nonvanishing open. P5 and rung (ii) remain open. All results tier 0.
+  P5 on unit-gap depth-{2,3} germs: return system, lift criterion,
+  scoped walls and conserved-offset window. Candidate proofs exclude
+  quadratic-progression pair-balanced germs and sufficiently strong
+  PB4 windows. Coprime exact-SP pairs can fail real separation at
+  unbounded indices; modular witnesses exist at unbounded levels but
+  need height control. P5 and rung (ii) remain open. All results tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T01:50:00Z
-updated: 2026-09-07T10:58:13Z
+updated: 2026-09-09T01:52:00Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/_index|evidence/]]: Exact stdlib-only drivers for the return system, zero-run laws,
-instrument walls, two-shell weld, Theorem W and the PB4 verdict.
-main.py is the green gate: it runs the thirteen drivers with pinned
-args, reports
-to a temp directory outside evidence/, and exits 0 iff every
-driver does, verdict lines printed. Legs: cylinder tree, steering
-counterfamily, zero-run census, run calculus, switch renewal,
-3-adic memory, CRT and adaptive walls, weld packets, brute audit,
-Theorem W, PB4 verdict.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/_index|evidence/]]: Fifteen exact stdlib drivers cover the return system, zero-run
+laws, instrument walls, two-shell weld, Theorem W, PB4, modular
+selection and coprime separation. main.py runs pinned arguments
+with reports outside evidence/ and requires every exit code and
+verdict. Computational scopes are finite; proofs are on the leads.
 
 ***
 
@@ -1716,12 +1712,46 @@ nonvanishing argument on a substantive class beyond QP/TW. This is a
 finite-polynomial real-value selection problem. No such selection has
 been proved for all pair-balanced sources, much less all P5 germs.
 
+**A coprime obstruction within SP's exact feasible set.**
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/coprime_sp_separation_obstruction/_index|Theorem CS]]
+constructs, on the fixed aperiodic Thue–Morse source, coprime integer pairs
+at `r=5*2^m-1`, `m>=5`, meeting SP's exact degree, order and cubic norm
+bounds. Both `Q(alpha)` and the evaluated 2-adic remainder are nonzero,
+yet their SR2 ratios tend to zero. At `m>=9` they also meet the denominator
+coefficient box of SP's construction. Thus coprimality alone does not
+make SR2 automatic, even on that exact feasible set; a selection among
+good coprime pairs remains open. The source lies outside QP and TW, but
+its exclusion was already recorded on the carry lead. CS is a new proved
+limitation, not a new subclass exclusion. Its proof is elementary and
+does not consume U; its standing is author-recorded tier 0.
+
+**An alternative modular selection.**
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index|The sum-modulus lead]]
+records that a realizer's forced value `beta_z` has denominator exactly
+`115 = 243 - 128` and that `alpha = 1 (mod 115)`, so the forcing step after
+(SP1) makes `115 | Q(1)` for every SP kernel polynomial inside the 2-adic
+budget (Criterion SM there, tier-0 candidate, consuming U). A budgeted
+kernel polynomial with `115 !| Q(1)` is therefore another sufficient
+selection. Such polynomials exist without height control at infinitely
+many levels for every aperiodic source word (Lemma J, via linear-complexity
+jumps). What remains open is a short witness or a short set spanning the
+full kernel at enough usable levels. The elementary minor bound CM gives
+finite prefix bounds, but not the required asymptotic height. Proposition
+EF28 supplies one full, untrapped level with no exact-SP modular witness,
+so full rank and absence of a trap alone do not settle that finite-level
+selection. CS's pairs themselves have `Q(1)` prime to 115: they meet SM
+while failing SR2. SR, SN and NF retain their stated scopes.
+
 **Finite evidence.** The existing exact driver checks (SR2) on its forty
 selected SP witnesses, normalization margins for `r=1..64`, all 64
 factors `G_h`, `h=1..64`, and the transformed order/height and real-ratio
 bounds at `r=64,128,256`. A constant-coefficient perturbation must break
 each factor's evaluated identity. These checks give no infinite sequence
 of SR certificates, and the periodic rows are arithmetic controls only.
+The two additional exact drivers check the modular criterion, jump levels,
+minor bounds and EF28 certificate, and the CS construction at `m=1..9`.
+They are pinned in `evidence/main.py`; their finite domains do not replace
+the proofs or settle the remaining whole-class selection.
 
 ## 8. Carrier standing of the Φ-equivalence
 

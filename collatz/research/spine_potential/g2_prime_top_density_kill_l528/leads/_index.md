@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-07T11:44:11Z
+updated: 2026-09-15T17:46:51Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -100,6 +100,13 @@ eventually-periodic codes (L260's kill); THEOREM C raw-column
 carry annihilation; THEOREM A a first aperiodic forcing class;
 THEOREM D discharges L647's A1/B1 on unit-gap words, depths >= 2;
 THEOREM E strictly enlarges A's class. All candidate/tier 0.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/coprime_sp_separation_obstruction/_index|coprime_sp_separation_obstruction/]]: Coprime integer Padé pairs for one aperiodic Thue–Morse source meet
+SP's exact degree, order, and cubic norm bounds at unbounded indices,
+have nonzero denominators and 2-adic remainders, but their SR2 real
+separation ratios tend to zero. The denominators are also units at
+1 modulo 115. This refutes automatic real separation from
+coprimality; choosing good pairs remains open. Tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
 word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
@@ -382,12 +389,20 @@ a THEOREM lands: no all-odd tail is eventually constant depth 2
 toward (H) is refuted as stated; the periodic bridge is
 corrected to the reduced conductor M_pi; successor filed.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: P5 on unit-gap depth-{2,3} germs: exact return system, lift criterion,
-seven scoped walls, and conserved-offset window. Candidate proofs
-exclude the quadratic-progression pair-balanced class, including
-PB4's off-collision-face germ; an effective PB4 prefix bound yields
-a Padé-window exclusion for arbitrary depth germs. Universal short
-forms leave evaluation nonvanishing open. P5 and rung (ii) remain open. All results tier 0.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: P5 on unit-gap depth-{2,3} germs: return system, lift criterion,
+scoped walls and conserved-offset window. Candidate proofs exclude
+quadratic-progression pair-balanced germs and sufficiently strong
+PB4 windows. Coprime exact-SP pairs can fail real separation at
+unbounded indices; modular witnesses exist at unbounded levels but
+need height control. P5 and rung (ii) remain open. All results tier 0.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index|sum_modulus_selection/]]: Sum-modulus selection for the aperiodic pair-balanced exclusion: a
+realizer forces the 2-adic seed series to a rational with denominator
+exactly 115 = 243 - 128, and 128/243 is 1 modulo 115, so every SP
+kernel polynomial in the 2-adic budget has 115 | Q(1). Criterion SM
+is an alternative to real separation SR2; Lemma J gives infinitely many
+witness levels for every aperiodic source word; the gap is the height
+of a spanning set of kernel vectors. All tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
 whose entropy is capped by exact count -- A_300^10000 < 2^2358300

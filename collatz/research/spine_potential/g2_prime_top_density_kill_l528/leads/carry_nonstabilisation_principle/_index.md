@@ -667,6 +667,13 @@ Both statements stand.
    gives a sufficient condition for the positive-seed subproblem by
    selecting denominators with an explicit real lower bound; that
    selection is not established.
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/coprime_sp_separation_obstruction/_index|Theorem CS]]
+   now gives coprime exact-SP pairs for the already excluded Thue–Morse
+   source with nonzero remainders but failed real separation at unbounded
+   indices. This limits a selection mechanism, not this page's completed
+   exclusions. The alternative
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index|modular criterion SM]]
+   has infinitely many witness levels but still needs height control.
 2. The wall-SEVEN placement is therefore: *the pair-balanced family is not
    contained in the face* (an existence statement, now constructive — see
    `collision_face_ceiling` Theorem PB4, which names an explicit aperiodic

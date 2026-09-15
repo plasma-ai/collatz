@@ -239,7 +239,10 @@ produces independent value graduates to its own claim.
   design; a proposal to retry must first name which obstruction site
   changed. Maynard restricted-digits imports die at the pressure
   lane; Pila–Wilkie is a rename of the Baker carve-out; the
-  Salehi-Golsefidy–Varjú expansion genre dies because `Aff(Z[1/6])`
+  Salehi-Golsefidy–Varjú expansion genre
+  ([[library/salehi_golsefidy_varju_2012_expansion_perfect_groups/theorem_1|Theorem 1's
+  source conditions]]; partial extraction, consumer correspondence unassessed)
+  dies because `Aff(Z[1/6])`
   is solvable, not perfect — no expansion machinery attaches, and the
   surviving question is where a weighted operator beats its group
   quotient; thin-orbit imports are renames; Tauberian imports are

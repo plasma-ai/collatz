@@ -181,6 +181,30 @@ order and height do not automatically give this real lower bound, even
 after exact denominator zeros are excluded. This obstruction leaves
 coprime-pair selection and other direct nonvanishing arguments open.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/coprime_sp_separation_obstruction/_index|Theorem CS]]
+now proves that coprimality alone also fails: on the fixed aperiodic
+Thue–Morse source, coprime pairs meet SP's exact bounds at unbounded
+indices, have nonzero denominator values and 2-adic remainders, but their
+SR2 ratios tend to zero. This is a proved limitation at tier 0, independent
+of the seed identity. It leaves a choice among good coprime pairs open.
+The source is outside QP and TW; its exclusion was already known, so no
+new subclass exclusion is claimed.
+
+**The selection at the primes dividing 115.**
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index|The sum-modulus lead]]
+gives an alternative to the real lower bound: a realizer forces the seed series to a
+rational with denominator exactly `115 = 243 − 128`, and `128/243 ≡ 1
+(mod 115)`, so every SP kernel polynomial inside the 2-adic budget must
+have `115 | Q(1)` (Criterion SM, tier-0 candidate). A kernel polynomial with
+`115 ∤ Q(1)` exists at infinitely many levels for every aperiodic source
+word (Lemma J there). A sufficient remaining input is height control on
+a set spanning the full kernel at infinitely many such levels. The minor
+bound CM yields explicit finite prefix bounds (Corollary SH), but grows
+too quickly to give the unbounded conclusion. Proposition EF28 gives a
+full, untrapped level whose exact-SP feasible set contains no modular
+witness. CS's pairs, by contrast, pass the modular test while failing
+SR2. Rung (ii) is still not met: the class is pair-balanced.
+
 TP bounds disagreement with PB4, which need not be departure from the
 alphabet `{2,3}`. TW's finite-prefix universality does not establish the
 required inclusion of the steering counterfamily's infinite germs.
