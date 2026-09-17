@@ -188,7 +188,7 @@ check(fat > sharp["beta"] + 20, "control: inflating B by 1e9 moves the ceiling f
 # stratum (rung 13(e)) = {baseline word} U {ladders with j_1 >= 238 (>=123 boundary)}
 # (a) baseline: V1 kill needs 0 < 2^alpha - 1 < 2^(A-74) <= Delta: exponent arithmetic
 check(0 < ALPHA < A - 74, "sliver baseline case: V1's sandwich 0 < 2^alpha - 1 < 2^(A-74) (exponents)",
-      f"alpha = {ALPHA} < A - 74 = {A - 74}; kill also carried at tier 1 by L371(iii)/(iv)")
+      f"alpha = {ALPHA} < A - 74 = {A - 74}; kill also carried at tier 0 by L371(iii)/(iv)")
 # (b) ladder case: floors exceed the {beta} ceiling (sliver closures are {beta}-crown)
 check(123 > sharp["beta"] and 238 > sharp["beta"],
       "sliver ladder case: 13(e) floors 238/123 both exceed the rung-15 {beta} ceiling",

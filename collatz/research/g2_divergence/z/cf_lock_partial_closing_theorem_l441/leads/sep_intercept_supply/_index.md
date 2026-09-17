@@ -2,7 +2,7 @@
 name: research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/sep_intercept_supply
 desc: |
   Open lead: the (R-b) door fences its timing machinery as literature
-  "NOT consumed in-tree" -- but the tree holds it at tier 1: L381's
+  "NOT consumed in-tree" -- but the tree holds it at tier 0: L381's
   LEMMA SEP (at most one O per CF level with ||O alpha - beta|| <
   theta_k/2, every real beta) and THEOREM PW-2 (floor 1/114 below
   q_217 ~ 1.31e106, <= 217 exceptions per beta) are the
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** An in-tree supply identification: the counting machinery a
-door fences off as literature already stands in the corpus at tier 1,
+door fences off as literature already stands in the corpus at tier 0,
 consumed by nothing on this face.
 
 **The observation.** The
@@ -91,7 +91,7 @@ supply instead. And the sibling
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing/_index|record_family_timing
 lead carries the geography navigation — first entrances on the record family,
 three areas naming one three-distance object]]: that lead names WHERE defects
-can sit; this one names the tier-1 machinery that COUNTS them.
+can sit; this one names the tier-0 machinery that COUNTS them.
 
 **What it rests on.** The endpoint pages as they stand: the door's statement
 and fence sentence; this claim's mismatch criterion and quadratic bound

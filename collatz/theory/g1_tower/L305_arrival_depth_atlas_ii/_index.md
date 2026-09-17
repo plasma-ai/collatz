@@ -67,7 +67,7 @@ statement: |
   iff prof[j] = 3 v(x_j); Phi = x^24 2^(15 v) at pd points;
   stretches use the STRICT-INTERIOR convention g = b - a - 1]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T21:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -150,8 +150,9 @@ Phi comparisons, CRT lifts of the engineered words, and exact
 critical-line and wall comparisons -- all integer arithmetic, no
 floats, nothing read from committed output.
 
-**Standing.** Proved as a computational census: every frozen exact
-count reproduces on re-execution (raw/distinct/fence counts, the
+**Standing.** Proved as a computational census, author-recorded at
+tier 0: every frozen exact count reproduces on re-execution
+(raw/distinct/fence counts, the
 ledger identity on every stretch, the spectra, the strata, the
 9/108 table row for row, the wall discrepancies). The ledger
 identity's evidentiary role is calibrated honestly: it and the
@@ -187,13 +188,16 @@ that the tower ledger and forge consume]].
 
 ## Roadmap
 
-- [x] Proved as a computational census, holding at tier 1: every
-  frozen exact count reproduces on re-execution (the ledger identity
-  on all 1,435,282 stretches, the spectra, the strata, the 9/108
-  table row for row, the wall discrepancies). No record of that
-  verification (revision, scope, verdict) is retained in this
-  repository; the tier rests on this card's assertion until a record
-  is filed under `evidence/verify/` or the tier is revised.
+- [x] Proved as a computational census, author-recorded at tier 0:
+  every frozen exact count reproduces on re-execution (the ledger
+  identity on all 1,435,282 stretches, the spectra, the strata, the
+  9/108 table row for row, the wall discrepancies). Re-execution of the
+  author's own census is author evidence and warrants no tier.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; no such review of this claim is described or
+  recorded here.
 - [x] The ledger identity's evidentiary role calibrated: an
   anchor-independent theorem of the profile recurrence; the
   falsifiable census content is the pd set, the counts, the strata,

@@ -95,5 +95,6 @@ checks, in order:
 **What the run cannot establish.** The arbitrary-`E` quantifier of
 statement (iii) is a structural implication, proved in `_proof.md` by
 contraposition and not machine-checkable; L167's Farkas closure is
-cited at tier 1 and is not re-derived here; and no leg here bears on a
-`q = 5, 9` decrease kill, which the statement does not claim.
+cited at tier 0 (author-recorded) and is not re-derived here; and no leg
+here bears on a `q = 5, 9` decrease kill, which the statement does not
+claim.

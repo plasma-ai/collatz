@@ -22,7 +22,7 @@ C4  UNIFORM SMALLNESS.  (x_n - x_0)/D_n < 720*x0*n^(133/10)*(2/3)^n for every
     all orbits, carrying no information that separates divergent from
     convergent, and no occupancy/counting statement over the family can bite.
 
-C3  BRACKET CLOSURE.  The two faces 1 <= h_n (tier 2, L260(T3)) and
+C3  BRACKET CLOSURE.  The two faces 1 <= h_n (tier 0, L260(T3)) and
     h_n < 2^{j+1}/g_n (D7a, archimedean) are the entire inequality content of
     the D7 event, so the construction adds no arithmetic constraint on the
     valuation word.
@@ -146,12 +146,12 @@ def main():
 
     # ---------------------------------------------------------------- C3
     # The bracket is two-sided and tight to a factor 2^{j+1}: nothing between
-    # the tier-2 floor h>=1 and the archimedean cap is asserted by D7.
+    # the tier-0 floor h>=1 and the archimedean cap is asserted by D7.
     tight = [(w[0], w[1], w[4], 1 << (w[2] + 1)) for w in wit]
     check("C3 the D7 event's entire inequality content is 1 <= h_n < 2^{j+1}",
           all(1 <= h < cap for (_, _, h, cap) in tight),
           f"{len(tight)} witnesses, all inside the bracket; floor is L260(T3) "
-          f"(tier 2), cap is x_n in B_j")
+          f"(tier 0), cap is x_n in B_j")
 
     # ---------------------------------------------------------------- C4
     # (x_n-x_0)/D_n < 720*x0*n^(133/10)*(2/3)^n for EVERY positive odd orbit and

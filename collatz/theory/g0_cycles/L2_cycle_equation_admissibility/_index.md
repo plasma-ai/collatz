@@ -30,7 +30,7 @@ statement: |
   an actual positive cycle is not claimed sufficient from
   integrality alone. [map: shortcut T]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L2.claim
 depends_on: []
 created: 2026-07-23T16:35:50Z
@@ -105,21 +105,15 @@ realizer with word length <= 14 is parity-faithful). Runtime well under a
 second (`--quick` trims the exhaustive ranges).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
-with green machine evidence. Holding at tier 2: an independent
-fresh-context refutation review — an
-integral-realizer scan of all parity words to n = 17 (exactly 59 nonzero
-integral realizers, all parity-faithful, all rotations or multiples of
-true cycles), the formal-orbit identity exhaustive to n = 12 with two
-independent rho implementations, and both directions of clause (c) to n =
-13 — failed to refute the claim; and the declaration named in the `lean:`
-field exists in the Lean corpus, passes the axiom audit (propext,
-Classical.choice, Quot.sound; no sorry, no native_decide), and renders the
-whole statement faithfully, confirmed by a non-author statement audit. No
-record of that statement audit (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
-Chaining the kernel forms of L1 and
-L2 requires the cycle-encoding bridge noted on
+with green machine evidence. The declaration named in the `lean:` field,
+`Collatz.L2.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its
+module's `Fidelity.lean` carries the author's restatement pins. No independent
+whole-statement fidelity audit is retained (no report, grade or decision record
+with subject revision, scope and verdict), and no other independent
+verification record is retained under `evidence/verify/`, so the card is
+author-recorded (tier 0). Chaining the kernel forms of L1 and L2 requires the
+cycle-encoding bridge noted on
 [[theory/g0_cycles/L1_cycle_bijection/_index|L1]].
 
 **Literature.** Consistency-only, as the fidelity notes state: the
@@ -137,18 +131,16 @@ argument of the area operates]].
 
 ## Roadmap
 
-Closed -- nothing open; a tier-2 kernel-warranted engine whose
-realizability caveat is part of the statement, not a gap.
+The mathematics is closed; a kernel-held engine whose realizability caveat is
+part of the statement, not a gap. The open item is the fidelity-audit record.
 
-- [x] Proved; tier 2: the declaration `Collatz.L2.claim` passes the
-  axiom audit and renders the whole statement faithfully, confirmed by
-  a non-author statement audit. No record of that statement audit
-  (revision, scope, verdict) is retained in this repository; the tier
-  rests on this card's assertion until a record is filed under
-  `evidence/verify/` or the tier is revised.
-- [x] Survived an independent fresh-context refutation review
-  (integral-realizer scan to n = 17, exhaustive formal-orbit and
-  rho-bound checks).
+- [x] Proved; the declaration `Collatz.L2.claim` passes the axiom audit.
+- [ ] Tier 2: the kernel declaration and its axiom audit are in place; what is
+  missing is an independent whole-statement fidelity audit of `Collatz.L2.claim`
+  under the verification contract, with its report (subject revision, paths,
+  verdict), a distinct grader's accepted grade, the non-author clean gate and,
+  where one applies, the promotion decision record retained under
+  `evidence/verify/`.
 - [x] Evidence green: orbit formula, cycle equation on all four known
   cycles, rho bounds and sharpness exhaustive to n <= 12, the 2-adic
   integral-realizer scan.

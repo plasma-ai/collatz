@@ -51,8 +51,8 @@ future tier promotion.**
 Compose the escape-time complexity floor (Theorem A,
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]],
 tier 0, standing on
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (proved, tier 2
-read live) and L29(i) (proved, tier 1 read live): `p_w(N) >= tau(N)` on
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (proved, tier 0
+read live) and L29(i) (proved, tier 0 read live): `p_w(N) >= tau(N)` on
 distinct-value orbits, where `tau(N)` is the escape clock and `p_w` the
 word's factor complexity) with the post-FLOOR value pin. On any
 divergent orbit realizing a word whose anchor profile obeys
@@ -241,8 +241,8 @@ sawtooth's word-level `(RES)` countermodel role.
   sign-symmetric, but the VALUE PIN is plus-lane — on `3x - 1` the bank
   factors are `1 - u_j` and no twin FLOOR is filed; the argument
   breaks, as it must, exactly at the bank pin. Positivity consumed
-  through L379's plus-lane bracket (tier 1 read live) and FLOOR.
-- **Ghost (L34, tier 1 read live)**: consumed input the ghost lacks —
+  through L379's plus-lane bracket (tier 0 read live) and FLOOR.
+- **Ghost (L34, tier 0 read live)**: consumed input the ghost lacks —
   genuine integer values (words-to-residues bijection and value
   distinctness); the ghost ray has no residue structure.
 
@@ -290,13 +290,13 @@ result, the transfer a failed approach). The lemma: fix a prefix
 `j`, put `m = n_min(j)`, `alpha = log2(3/2)`; if
 `K + p_w(K) <= N_j` and the `m`-orbit values at positions
 `0, ..., p_w(K)` are pairwise distinct, then the pigeonhole
-collision (L260(T1), tier 2 read live) inverts to
+collision (L260(T1), tier 0 read live) inverts to
 `m + 1 >= (2^K + 2) 2^{-alpha p_w(K)}`, hence
 `Phi_j > (2^K + 2) 2^{-alpha p_w(K)} - 1`. Two exact blocks: on a
 positive-entropy word `p_w(K) >= 2^{hK}` makes
 `K - alpha p_w(K) -> -infinity`, so the bound is weaker than
 `m >= 1` — high factor complexity PREVENTS the collision instead of
-forcing the anchor upward; and L29's value distinctness (tier 1
+forcing the anchor upward; and L29's value distinctness (tier 0
 read live) belongs to one fixed divergent orbit, while the
 `n_min(j)` are moving finite-prefix minimizers not known divergent,
 which need not inherit it. This walls the COLLISION MECHANISM's

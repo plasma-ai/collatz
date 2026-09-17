@@ -95,11 +95,12 @@ closure of `m = 92`.
 
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
-cycle equation required of a cycle at the cell, at tier 2]].
+cycle equation required of a cycle at the cell, at tier 0 (author-recorded,
+kernel declaration retained)]].
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 supplies the
 tie-audited edges, first-order band form and nonnegative crossing
-expansion, at tier 1]]; only those ingredients are consumed, not a larger
-slice exclusion.
+expansion, at tier 0 (author-recorded)]]; only those ingredients are
+consumed, not a larger slice exclusion.
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620(B)
 supplies the displacement identity and conditional crossing certificate,
 provisionally at tier 0]]. The Haar law and probability brackets in

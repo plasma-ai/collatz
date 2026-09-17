@@ -53,7 +53,7 @@ statement: |
   window-form coincidences occur exactly on the 3^Z lattice
   (u_1/u_2 = 3^t with nu_1 = nu_2 and O_1 - O_2 = t). [map: T (plus)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L328, L376]
 created: 2026-07-23T23:00:57Z
 updated: 2026-09-05T00:54:50Z
@@ -154,7 +154,7 @@ equal-delta lattice.
 
 ## Current standing
 
-Proved, with the proofs complete on
+Proved, author-recorded at tier 0, with the proofs complete on
 [[theory/g1_tower/L381_u2_collar/_proof|_proof]] and every constant
 re-derived by the evidence here. The claim consumes
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (the certified CF
@@ -189,7 +189,10 @@ sentence, recorded on
 [[theory/g1_tower/L381_u2_collar/collar_map|collar_map]]), and the
 per-class calculus, plus an additional independent pass at full
 re-run depth — all confirmed. Those records bind nothing here: this
-page's standing rests on the proofs and the re-run evidence here.
+page's standing rests on the proofs and the re-run evidence here,
+which is author evidence; no report, grade or verification record of
+an independent review of this claim is retained in this repository,
+so no tier is warranted.
 One source machine record was recorded NOT HONORED — zero-byte
 output; its unique content is carried only where independently
 corroborated, and nothing on this page or its evidence descends
@@ -203,13 +206,14 @@ reduction target the funnel leaves standing]].
 
 ## Roadmap
 
-- [x] Proved (tier 1): PW-2 with the certified constant
-  c* = 1/112.789, the K5/R off-fiber kills, LEMMA LOCK's determinism
-  regime, and the BD floors through 10^105; evidence green (20
-  checks). No record of that verification (revision, scope, verdict)
-  is retained in this repository; the tier rests on this card's
-  assertion until a record is filed under `evidence/verify/` or the
-  tier is revised.
+- [x] Proved, author-recorded at tier 0: PW-2 with the certified
+  constant c* = 1/112.789, the K5/R off-fiber kills, LEMMA LOCK's
+  determinism regime, and the BD floors through 10^105; evidence green
+  (20 checks).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the earlier passes this card recounts as history left none.
 - [x] The three-log comparator is replaced below the fence: the
   benchmark threshold collapses to 47.2 bits, uniform in height off
   the fiber.

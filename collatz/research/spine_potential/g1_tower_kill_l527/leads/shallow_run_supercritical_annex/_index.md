@@ -78,7 +78,7 @@ E-U prices a different window class with a different floor: a **depth-2-run
 window** `(j,r)` — `r` consecutive depth-2 blocks, parity pattern `(110)^r` —
 against the banked surplus, through
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T3)'s exact defect floor
-(tier 2: agreement with `(110)^∞` to length `3r` forces `2^{3r} ≤ x + 5`)
+(tier 0: agreement with `(110)^∞` to length `3r` forces `2^{3r} ≤ x + 5`)
 composed with confinement_digit_ledger's Lemma E0 block ledger (tier 0,
 candidate). The firing functional is
 
@@ -196,7 +196,7 @@ inputs, at their exact recorded rungs:
   independent repair cycle; only the repaired two-channel form is consumed
   here, and R2's wedge-wide kill is **conjectured** on its own page and is
   not consumed at all.
-- **High-tier inputs**: L260 (tier 2; T3's defect floor) and L577 (tier 1;
+- **High-tier inputs**: L260 (tier 0; T3's defect floor) and L577 (tier 1;
   the family's pd/H1 reading). Every other object composed is tier 0.
 - The "only L528-side instrument aimed at L527-shaped ground" reading is the
   join page's own record (carry_nonstabilization_principle supplies no L527

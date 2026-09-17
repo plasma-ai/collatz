@@ -27,7 +27,7 @@ statement: |
   families are outside this claim's scope, and a discharge by new
   pointwise exit arithmetic is not excluded. [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L26, L28, L31, L37, L38]
 created: 2026-07-23T13:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -110,22 +110,22 @@ candidate), [[theory/spine_potential/L37_vt_transition_structure/_index|L37]]
 (symbol determinacy and reading depths), and
 [[theory/spine_potential/L38_schema_v2_reduction/_index|L38]] (the schema
 whose (O1) it defeats); the density half is conditional on L31.
-Holding at tier 1: an independent fresh-context refutation review
--- the forcing/no-fire/growth/gauge battery re-run at every cycle
+Author-recorded at tier 0. An independent fresh-context refutation
+review -- the forcing/no-fire/growth/gauge battery re-run at every cycle
 phase for L = 1..8 with a self-designed exact deviation law and a
 per-phase ledger probe, a cycle census over |n| <= 10^5 finding only
 the three known negative cycles (max excursion ~3.4 x 10^8), the
 preimage-of-1 quantifier checked exactly with CRT planting realizing
 every residue mod 3, 5, 7, and 15 (144 checks), a self-designed
 fake-cycle probe over 18 perturbed cycle words, and a full re-run
-audit of the evidence legs -- failed to refute the claim.
-[_proof.md](_proof.md) states the depth ledger per phase
-(max_j (s_j + t_j + 1)), with tightness at d_L - 1 exactly at
-max-t-closing phases. No Lean
-declaration for this claim exists in this tree, and no tier is
-asserted on kernel grounds. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is revised.
+audit of the evidence legs -- is described here as having failed to
+refute the claim; no report, grade or verification record of that
+review is retained in this repository, so it warrants no tier, and the
+claim stands as author-recorded until a record is filed under
+`evidence/verify/`. [_proof.md](_proof.md) states the depth ledger per
+phase (max_j (s_j + t_j + 1)), with tightness at d_L - 1 exactly at
+max-t-closing phases. No Lean declaration for this claim exists in this
+tree, and no tier is asserted on kernel grounds.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim in the certificate stratum as the first kill past
@@ -138,8 +138,11 @@ capstone's never-fire horn]].
 - [x] Proved in [_proof.md](_proof.md): both recharge cycles' shadows
   never fire S_gb, every gauged potential grows geometrically along
   the non-firing windows, and the congruence prong of the (O1) kill
-  is unconditional; holding at tier 1 by an independent fresh-context
-  adversarial review.
+  is unconditional.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Evidence green: exact cycle closure and profiles, rule silence
   at every phase, shadow forcing with exact growth, depth-ledger
   sharpness, CRT realization, the checker rejection, mutation legs.

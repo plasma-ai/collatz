@@ -707,7 +707,7 @@ Each reduced integer is strictly positive, and by rung 8's `Delta > 2^(A-74) =
 impossible. □
 
 The first row has an independent kill: its word has `rho = 3^K - 2^K`, hence
-`x = F`, and `L371(iii)`/`(iv)` (tier 1) exclude an integral closure there.
+`x = F`, and `L371(iii)`/`(iv)` (tier 0) exclude an integral closure there.
 
 **Consequence.** Every corner-window closure on a census crown has at least one
 ladder jump.

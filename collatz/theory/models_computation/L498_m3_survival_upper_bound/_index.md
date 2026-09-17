@@ -39,7 +39,7 @@ statement: |
   asserts no lower bound on N3(k) and no existence of
   lim N3(k)^(1/k). [map: T-form shortcut; b-blind]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L47, L48]
 created: 2026-07-23T16:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -119,9 +119,10 @@ by the finite sweep; see [_proof.md](_proof.md).
 **Standing.** Proved (see [_proof.md](_proof.md)); the proof is
 five steps of explicit rational arithmetic around the two integer
 inequalities. Machine evidence green in quick and full modes.
-Holding at tier 1: an independent fresh-context refutation review
-re-derived the whole chain from the statement text before reading the
-proof (endpoint relaxation, an exact Chernoff-tilt instance at
+Author-recorded at tier 0. An independent fresh-context refutation
+review is described here as having re-derived the whole chain from the
+statement text before reading the proof (endpoint relaxation, an exact
+Chernoff-tilt instance at
 x = 41/24, and the 65th-power reduction to the hinge 3^41 < 2^65 --
 an analytic derivation covering all k >= 1, confirming the for-every-k
 quantifier is uniform rather than finite verification in disguise),
@@ -129,20 +130,21 @@ checked the endpoint relaxation and the bound itself by exact bigint
 through k = 600 against its own DP counts (12.5x the page's own
 range), re-verified all three 65th-power certificates by independent
 cross-multiplication, and found the scope clause honest -- nothing
-refuted. No Lean declaration exists for this claim in this tree. No record of
-that verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+refuted; no report, grade or verification record of that review is
+retained in this repository, so it warrants no tier, and the claim
+stands as author-recorded until a record is filed under
+`evidence/verify/`. No Lean declaration exists for this claim in this
+tree.
 
 ## Roadmap
 
 - [x] Proved: N3(k)^65 <= R^k for every k >= 1, with r3 = R^(1/65)
   isolated in (19319/10000, 1932/1000); the never-dip class density
   decays geometrically at an exact rational ratio bound.
-- [x] Tier 1: an independent review re-derived the whole chain
-  analytically from the statement before reading the proof, confirming
-  the for-every-k quantifier uniform, and checked the bound by exact
-  bigint through k = 600.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Evidence green in quick and full modes.
 - [ ] A strictly better certified upper rate --
   [[research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|tighten_the_relaxation]]

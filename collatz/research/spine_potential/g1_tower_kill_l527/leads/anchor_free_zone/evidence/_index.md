@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The single leg re-derives the free zone from its two tier-1 inputs and
+The single leg re-derives the free zone from its two tier-0 inputs and
 exercises the subsumption test end to end in exact integer arithmetic:
 every displayed count, window, bracket, census figure, and attainability
 result is asserted against the checker's expected vector, so a drift in

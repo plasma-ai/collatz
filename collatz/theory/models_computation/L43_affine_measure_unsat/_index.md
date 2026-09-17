@@ -46,7 +46,7 @@ statement: |
   statement. [map: 3n+1 shortcut T on a^n; D' side per L42's 3n-1
   shortcut T']
 status: proved
-tier: 1
+tier: 0
 depends_on: [L18, L42]
 created: 2026-07-23T18:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -123,10 +123,11 @@ exact: every arithmetic step is over Q, the simplex is deterministic
 and terminating, and every UNSAT verdict carries an independently
 re-checked Farkas dual, so the assumed base reduces to the encoding
 argument (_proof.md, "Exact encoding") plus the word-level simulators — both
-of which the evidence re-validates rather than assumes. Holding at
-tier 1: an independent fresh-context refutation review re-derived
-the transition relation on L18's canonical states from the
-statement text alone, reproduced the system shapes exactly with its
+of which the evidence re-validates rather than assumes.
+Author-recorded at tier 0. An independent fresh-context refutation
+review is described here as having re-derived the transition
+relation on L18's canonical states from the statement text alone,
+reproduced the system shapes exactly with its
 own encoder before author contact (20 rows/9 vars plain, 44
 rows/18 vars mod-2), decided all four systems UNSAT with its own
 exact-rational simplex and self-verified Farkas certificates
@@ -139,10 +140,13 @@ exactly the statement's seven rows under family renumbering, and
 the D' plain core is the hand-checkable two-corner pair — confirmed
 the D' soundness gate, and ran an original mod-3/mod-4 refinement
 extension (64 rows/27 vars and 92 rows/36 vars, both UNSAT with
-verified certificates) beyond the committed grid. The review also
+verified certificates) beyond the committed grid, and as having
 observed that the committed duals refute the decrease rows even
-over free coefficients — stronger than the statement requires. The
-honest dependencies are
+over free coefficients — stronger than the statement requires; no
+report, grade or verification record of that review is retained in
+this repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`.
+The honest dependencies are
 [[theory/models_computation/L18_regular_over_approximation/_index|L18]]
 for the parameter table (re-validated in-run against the simulator,
 so the computation is self-contained given the tag conventions) and
@@ -153,10 +157,7 @@ formulation of the core carried mistranslated T1/T7 parity labels
 and was refutable as stated; the corrected core is the one above,
 and the evidence keeps the catch falsifiable by exhibiting an exact
 SAT witness for the mistranslated set (doors). No Lean declaration
-is planned for this row; kernel status: not formalized. No record of that
-verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+is planned for this row; kernel status: not formalized.
 
 ## Roadmap
 
@@ -164,11 +165,10 @@ the tier rests on this card's assertion until a record is filed under
   independently verified Farkas duals, the 7-constraint core
   hand-checkable on [_proof.md](_proof.md), the parity-welding
   post-mortem, and the D' soundness gate with its contrasting core.
-- [x] Tier 1: an independent fresh-context review reproduced the
-  system shapes from the statement text alone, decided all four
-  systems with its own simplex and certificates, re-derived the
-  cores, and extended the ladder to mod-3/mod-4 UNSAT beyond the
-  committed grid.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes left none.
 - [x] The earlier mistranslated-core formulation disclosed and kept falsifiable
   by an exact SAT witness; adversarial program walled at
   [[research/models_computation/affine_measure_unsat_l43/doors/refute_the_unsat/_index|refute_the_unsat]].

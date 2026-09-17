@@ -45,7 +45,7 @@ statement: |
   under the same factoring proviso (phi rational-valued with W's
   order agreeing on the values).
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L17
   - L18
@@ -127,9 +127,13 @@ controls; it is not the proof.
 
 ## Standing
 
-Proved; holding at tier 1: an independent fresh-context residue-verifier pass
-charged to refute it left all three clauses standing (3/3 not refuted, zero
-findings). No Lean declaration is planned for this claim. The statement's class
+Proved; author-recorded at tier 0. An independent fresh-context
+residue-verifier pass charged to refute it is described here as having left
+all three clauses standing (3/3 not refuted, zero findings); no report, grade
+or verification record of that pass is retained in this repository, so it
+warrants no tier, and the claim stands as author-recorded until a record is
+filed under `evidence/verify/`. No Lean declaration is planned for this
+claim. The statement's class
 boundary is exact: one fixed modulus M, finitely many residue classes,
 polynomial pieces of bounded degree, values factoring through Q_{>=0}.
 Everything outside that boundary — non-integer growth exponents,
@@ -138,10 +142,7 @@ non-factoring measures — is explicitly NOT covered and lives behind the
 [[research/models_computation/polynomial_trajectory_impossibility_l90/doors/escape_the_trajectory_class/_index|escape_the_trajectory_class]]
 door. The finiteness of the class system is load-bearing three times over
 (finite degree multiset, finite leading-coefficient extrema, finitely many
-classes at the endgame). No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+classes at the endgame).
 
 ## Roadmap
 
@@ -149,8 +150,11 @@ revised.
   per-residue-polynomial encoding trajectory, for any degree and any
   modulus; K1' closes the polynomial-refinement ladder, K3' transfers
   the boundary to MS macro-step certificates.
-- [x] Tier 1: survived the independent fresh-context residue-verifier
-  pass charged to refute it (3/3 clauses not refuted, zero findings).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the residue-verifier pass this card describes
+  left none.
 - [x] Evidence green in quick and full modes: chain families, the
   primitive-root flood, coprime-to-3 closure, the mirror sign datum,
   and mutation controls.

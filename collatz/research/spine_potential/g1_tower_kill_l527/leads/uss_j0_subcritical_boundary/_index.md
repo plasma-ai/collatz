@@ -44,8 +44,8 @@ Nothing here closes L527 or L528.
 
 **Standings consumed (the rung, exactly).** The orbit-level horn partition is
 kernel-held (`Collatz.L527.h1_iff_not_h2`, orbit-indexed — see the scope note
-below). L260 T1 is tier 2, consumed only inside USS-J0's I.5-L527 sketch,
-which remains a candidate. L647's ledger row is tier 1, but the storage
+below). L260 T1 is tier 0, consumed only inside USS-J0's I.5-L527 sketch,
+which remains a candidate. L647's ledger row is tier 0, but the storage
 identity A1 is consumed at its **tier-0 candidate** standing — both g2p pages
 disclose this explicitly — and on the H1 stratum of `U` outside L647's corner
 class entirely (the fence below).
@@ -174,9 +174,9 @@ consumption of A1 is OUTSIDE L647's corner class: at unit gaps the
 `H2_V`-word clause reads `3d_{j+1} ≤ 2 + 5V` and fails cofinally as depths
 diverge — uss_j0_unified_join records that the corner class excludes every H1
 word of `U`. There A1 is consumed at its bare-identity/USS-J0-hinge tier-0
-standing, never under L647's tier-1 row. On the bounded-depth stratum (the
+standing, never under L647's tier-0 row. On the bounded-depth stratum (the
 g2p families, corner ground at `H2_2`/`H2_3`) it is likewise consumed at the
-tier-0 candidate standing both g2p pages disclose. L647's tier-1 row warrants
+tier-0 candidate standing both g2p pages disclose. L647's tier-0 row warrants
 the boundedness equivalence on its corner class; it warrants A1's standing
 nowhere.
 
@@ -189,7 +189,7 @@ nowhere.
 - The join is consumable only after TAIL TRANSPORT (USS-J0's named one-page
   obligation, unwritten); `w*`'s one-letter shift lives inside it.
 - The I.5-L527 direction of the join is a candidate with a recorded proof
-  sketch (L260 T1, tier 2, consumed inside it), never a held link.
+  sketch (L260 T1, tier 0, consumed inside it), never a held link.
 - Sign-site: inherited whole from the cited pages — the TRANSFER's positive
   deposit stream and (VL)'s per-block `+2^{p_J}` gain; no new use of the
   `+1` is made here.

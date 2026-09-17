@@ -45,7 +45,7 @@ statement: |
   rationals; L51 then excludes all eventually per-residue-affine
   encoding trajectories with values in Q_{>=0}.
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L17
   - L51
@@ -158,18 +158,22 @@ is the prose.
 Proved; the proof is self-contained on _proof.md given L17 (i)
 and (ii) for the segment facts and L51 for the (C4)/(C5)
 composition, with the classical max-plus cyclicity theorem cited for
-the within-component normal form. Holding at tier 1: an independent
-fresh-context review re-grounded (I)/(II) with its own frozen RLE
-simulator for every n in 2..2001, re-derived the C1 kill with its
-own encoder (838 distinct step pairs, exact LP over Q>=0 unsat with
-the Farkas certificate verified by a standalone checker), re-ran
-the C2 affine grid and the C3 d = 2 grid in full with zero
-survivors, audited the Baccelli cyclicity citation against its
-actual irreducibility hypothesis and independently machine-verified
-the dim-3 sharpness witness, and ran an original arctic-semiring
-leg (exact d = 1 unsat plus a 120k-candidate d = 2 search, zero
-surviving measures) that corroborates (C4) without passing through
-Lemma N. Zero precision notes. No Lean declaration is planned for
+the within-component normal form. Author-recorded at tier 0. An
+independent fresh-context review is described here as having
+re-grounded (I)/(II) with its own frozen RLE simulator for every n
+in 2..2001, re-derived the C1 kill with its own encoder (838
+distinct step pairs, exact LP over Q>=0 unsat with the Farkas
+certificate verified by a standalone checker), re-run the C2 affine
+grid and the C3 d = 2 grid in full with zero survivors, audited the
+Baccelli cyclicity citation against its actual irreducibility
+hypothesis and independently machine-verified the dim-3 sharpness
+witness, and run an original arctic-semiring leg (exact d = 1 unsat
+plus a 120k-candidate d = 2 search, zero surviving measures) that
+corroborates (C4) without passing through Lemma N, with zero
+precision notes; no report, grade or verification record of that
+review is retained in this repository, so it warrants no tier, and
+the claim stands as author-recorded until a record is filed under
+`evidence/verify/`. No Lean declaration is planned for
 this claim; nothing here has kernel status. A trap for a
 hand-checker: a single-rate reduction does NOT suffice for the
 (C4)/(C5) kill -- the reducible dim-3 witness on _proof.md refutes it,
@@ -178,21 +182,17 @@ direction of the L51 dependency is load-bearing here: L41's
 (C4)/(C5) consume L51, not conversely. L51's main claim depends
 only on L17 segment facts and step-closure (its page-level row adds
 L18 and L41 via the corollaries K1 and K2), so the composition is
-acyclic at lemma granularity. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+acyclic at lemma granularity.
 
 ## Roadmap
 
 - [x] Proved on [_proof.md](_proof.md): the forcing clauses (I)/(II)
   from the L17 segment inventories, the (C1)-(C3) kills by forced
   monotonicity, and the (C4)/(C5) kills by Lemma N composed with L51.
-- [x] Tier 1: an independent fresh-context review re-grounded
-  (I)/(II) on its own simulator, re-derived the C1 kill with a
-  verified Farkas certificate, re-ran the C2/C3 grids with zero
-  survivors, audited the cyclicity citation, and corroborated (C4)
-  by an original arctic leg that bypasses Lemma N.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] The single-rate route refuted (reducible dim-3 witness) and walled by
   Lemma N at
   [[research/models_computation/trajectory_forcing_kill_l41/doors/single_rate_reduction/_index|single_rate_reduction]].

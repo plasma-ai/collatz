@@ -49,7 +49,7 @@ statement: |
   admissible certificate data and the gap is genuine, not
   definitional). [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L24, L26, L31, L37, L38, L39]
 created: 2026-07-23T13:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -135,7 +135,7 @@ the scattered-witness reachability probe, the density-window integer
 equivalence, the tiling-bound repair witness, and mutation legs.
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
-machine legs are green in both modes. Holding at tier 1: an
+machine legs are green in both modes. Author-recorded at tier 0. An
 independent fresh-context refutation review -- Lemma A rebuilt on
 258 residue classes (every odd class mod 2 through 2^8 plus deep
 specials, periods up to 113) with in-class shadow members realizing
@@ -161,8 +161,12 @@ every offset and length while the naive whole-period bound fails
 31,026 times, a padding gadget correctly rejected by the
 admissibility checker (a blinded mutant accepts it -- the
 biconditional is load-bearing), and CRT planting of 78 members into
-odd and mixed moduli verified by direct iteration -- failed to
-refute the claim. [_proof.md](_proof.md) carries the domain remark at
+odd and mixed moduli verified by direct iteration -- is described
+here as having failed to refute the claim; no report, grade or
+verification record of that review is retained in this repository, so
+it warrants no tier, and the claim stands as author-recorded until a
+record is filed under `evidence/verify/`. [_proof.md](_proof.md)
+carries the domain remark at
 -1 (t is undefined there; a -1-landing pair is forced equal, so the
 cylinder converse never reads it). No Lean declaration for this
 claim exists in this tree, and no tier is asserted on kernel
@@ -183,9 +187,7 @@ case-i density prong it inherits from L39 (conditional there,
 conditional here). The route-2 open question -- a genuinely new
 pointwise exit bound discharging (O1) -- lives on L39's page and is
 not resolved by L62; the doors record what was attacked and what
-remains open. No record of that verification (revision, scope, verdict)
-is retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is revised.
+remains open.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's capstone: the
@@ -197,9 +199,12 @@ more-than-symbols design space as the live directions]].
 
 - [x] Proved; the proof is [_proof.md](_proof.md) and the machine legs
   are green in both modes.
-- [x] Tier 1: an independent fresh-context refutation review (Lemma A
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes (Lemma A
   rebuilt on 258 classes, a 65-configuration dichotomy battery, tiling
-  and CRT planting attacks) failed to refute the claim.
+  and CRT planting attacks) left none.
 - [x] L39's route 1 (class-adaptive escape) is closed for finite residue
   partitions of any moduli; the adversarial battery is preserved as evidence
   legs behind the walled

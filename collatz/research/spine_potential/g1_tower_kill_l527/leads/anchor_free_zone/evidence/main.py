@@ -1,7 +1,7 @@
 # 3.14
 """The ANCHOR FREE ZONE and its executable subsumption test.
 
-Two rows already on this tree, both tier 1 `proved`, pin every anchor of every
+Two rows already on this tree, both tier 0 `proved`, pin every anchor of every
 positive T-orbit into a half-plane of the (O, d) diagram:
 
   (F1) L308 (TL3) elapsed-clock integer form (a):

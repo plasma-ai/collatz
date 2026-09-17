@@ -39,7 +39,7 @@ statement: |
   [map: Level-M mixed-offset systems in shortcut normalization;
   genuine T (j = 1, b = +1) and T_minus (j = 1, b = -1) are members]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L32
 created: 2026-07-23T20:40:00Z
@@ -124,35 +124,40 @@ recorded attack -- hunting a Lemma-M break at depths and levels beyond
 the machine-checked range -- is preserved as a walled door: the
 induction is uniform in k and j, and the degenerate control shows the
 (Nd) hypothesis is exactly where the theorem would break if it could.
-The claim holds at tier 1: an independent fresh-context refutation
-review -- the statement audited clause-by-clause against the row of
-record (the tight all-depths Ax3 confirmed as inherited, not silently
-strengthened; the depends_on [L32] edge matched exactly), every proof
-step re-derived hostilely (level-map well-definedness, both injectivity
-cases including the automatic j = 1 instance of (Nd), the word-count
-induction, the axiom bookkeeping, the cycle arithmetic by hand, and the
-one-directional L32 consumption checked for circularity), the evidence
-mutation-tested for teeth (corrupted cycle element, degenerate table
-swap, and a shifted-offset variant all caught; one surviving probe
-traced and shown a provable semantic no-op), and four original attacks
-(exhaustive T_minus orbit classification to 10^6 with stray-cycle
-detection, Lemma M at untested mixed j = 3 and j = 4 systems by an
-independent full-period counting method, a degenerate j = 3 teeth
-control, and L32's finite-N counting display instantiated on T_minus
-at 10^6) -- failed to refute the claim. The review's one precision
-finding (machine coverage of mixed systems stopped at j = 2) is
-repaired in the evidence as it stands: the leg-1 sweep now includes a
-genuinely mixed j = 3 system. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review -- the statement audited
+clause-by-clause against the row of record (the tight all-depths Ax3
+confirmed as inherited, not silently strengthened; the depends_on [L32]
+edge matched exactly), every proof step re-derived hostilely (level-map
+well-definedness, both injectivity cases including the automatic j = 1
+instance of (Nd), the word-count induction, the axiom bookkeeping, the
+cycle arithmetic by hand, and the one-directional L32 consumption
+checked for circularity), the evidence mutation-tested for teeth
+(corrupted cycle element, degenerate table swap, and a shifted-offset
+variant all caught; one surviving probe traced and shown a provable
+semantic no-op), and four original attacks (exhaustive T_minus orbit
+classification to 10^6 with stray-cycle detection, Lemma M at untested
+mixed j = 3 and j = 4 systems by an independent full-period counting
+method, a degenerate j = 3 teeth control, and L32's finite-N counting
+display instantiated on T_minus at 10^6) -- that failed to refute the
+claim. The review's one precision finding (machine coverage of mixed
+systems stopped at j = 2) is repaired in the evidence as it stands: the
+leg-1 sweep now includes a genuinely mixed j = 3 system. No record of
+that review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open: the no-go, its tier-1 scrutiny, and the walling of its
-lone recorded attack
+Nothing mathematical is open: the no-go, the described scrutiny, and the
+walling of its lone recorded attack
 ([[research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/doors/untested_level_break/_index|untested_level_break]],
 (Nd) shown sharp by the degenerate control) are folded into the standing prose.
+Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 
 ## Research
 

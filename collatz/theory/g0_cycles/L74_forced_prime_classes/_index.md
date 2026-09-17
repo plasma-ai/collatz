@@ -26,7 +26,7 @@ statement: |
   enters; the facts reach shortcut-T cycles only through the cycle
   equation x_min * D = rho, named per part by every consumer.]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L73
 created: 2026-07-23T16:50:00Z
@@ -116,17 +116,13 @@ every part and every cell of the table on the grid 3 <= n <= 40,
 witnesses 73 and 65 and the negative-cycle fixtures.
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); machine evidence green. Holding at tier 1: an
-independent fresh-context refutation review — a 25,740-pair
-congruence sweep, the full 8-cell forcing table on a disjoint
-factorized grid, achievability exactness, and hypothesis tightness
-(n >= 3 necessary) — failed to refute the claim. The statement is existential
-where it must be: the no-forcing claim in (iv) says "consistent with all
-prime factors = 1 (mod 8), witness 73" — it does NOT claim k-even cousins
-never carry small classes. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+[_proof.md](_proof.md); machine evidence green. The statement is
+existential where it must be: the no-forcing claim in (iv) says
+"consistent with all prime factors = 1 (mod 8), witness 73" — it does
+NOT claim k-even cousins never carry small classes. Author-recorded
+(tier 0): no independent verification record (revision, scope, verdict)
+is retained under `evidence/verify/`; the standing rests on the proof
+and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall: the forced residue classes of the
@@ -134,14 +130,15 @@ denominator's prime divisors, the band's first sign-asymmetric input]].
 
 ## Roadmap
 
-Closed — nothing open; the forcing table is complete in both signs, the
-escape cell (k even, n odd) carries its witness, and the class-naming
-transport dead end is recorded.
+The mathematics is closed; the forcing table is complete in both signs,
+the escape cell (k even, n odd) carries its witness, and the
+class-naming transport dead end is recorded. The open item is the
+independent verification record.
 
 - [x] Proved: elementary residue arithmetic plus one Jacobi-symbol
   argument; machine evidence green on the grid with complete
   factorizations and the witnesses 73 and 65.
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review (25,740-pair sweep, the full 8-cell table on a disjoint
-  grid, achievability exactness, hypothesis tightness) failed to
-  refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.

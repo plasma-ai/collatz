@@ -51,7 +51,7 @@ for the stage-doubled word), all asserted at run time.
   majorant premise `2·3^{κ_j} ≤ 3j·2^{κ_j}`; the whole series asserted `< 31`,
   and `31/ln 2 < 45` certified via `e < 27183/10000` and
   `27183^31 < 2^45·10^124`.
-- **(D) L379's filed f-bracket, two-sided** (tier 1), re-verified, together
+- **(D) L379's filed f-bracket, two-sided** (tier 0), re-verified, together
   with the comparison against the reset-toll floor term `(1/2)·2^g/A` —
   printing the count of blocks where the two coincide (exactly the `g = 1`
   blocks).

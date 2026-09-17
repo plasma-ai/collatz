@@ -21,7 +21,7 @@ updated: 2026-07-30T09:16:32Z
 tier 0.
 
 This dossier composes L618(i)–(iii) (tier 0 candidate), L372/Theorem CG
-(tier 1), L375(i) (tier 2), L337(N1/N6) (tier 0), and the candidate
+(tier 0), L375(i) (tier 0), L337(N1/N6) (tier 0), and the candidate
 (S1)/(S2) size package of
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/s1_size_lemma|s1_size_lemma]]
 (the proof consumes its (S1)/(S2)/Corollary D edges). The latter is cited at

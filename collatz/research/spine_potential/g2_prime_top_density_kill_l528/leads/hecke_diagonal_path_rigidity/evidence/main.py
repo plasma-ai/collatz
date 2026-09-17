@@ -632,7 +632,7 @@ def run(output_dir: Path) -> int:
             "verdict": "KILL" if drift_kill else "PASS",
             "separated_required_seeds": high_drift_separated,
             "theorem_source": (
-                "L31 tier 1 supplies the shortcut-side divergent floor "
+                "L31 tier 0 supplies the shortcut-side divergent floor "
                 "liminf beta >= log(2)/log(3); this driver does not rederive it"
             ),
         },

@@ -34,7 +34,7 @@ statement: |
   T(n) = n/2 (n even), (3n+1)/2 (n odd); nothing here asserts
   anything about the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -132,34 +132,41 @@ axioms every witness in the b2 lane poisons]].
 recorded attack -- allocating Ax3's full C2 N^(1/2) slack to every heavy
 word to inflate the heavy-itinerary mass -- fails structurally and is
 preserved as a walled door with the proof's depth-restriction analysis
-as the brick. The claim holds at tier 1: an independent fresh-context
-refutation review -- the statement audited clause-by-clause against
-the row of record (axioms, exact rates, the derived-from-axioms-alone
-pin, and the fenced membership remark all faithful), every load-bearing
-proof step re-derived hostilely (the rational arithmetic, the
-elementary exponential-moment bound with its thin-but-real room above
-1/200, the unroll, both covering and counting passes of part (i), and
-both thresholds of part (ii) including the no-ceiling-absorption
-pitfall), the evidence mutation-tested for teeth (three corruptions,
-all caught), and four original attacks (an independent heavy-word
-certification to depth 600 including all depth-multiple-of-20 boundary
-cases, a pointwise covering sweep on genuine T to 2 x 10^5 across
-depths up to 12, the part (i) counting display instantiated on genuine
-T at N = 10^6, and a corrupted-constant control producing 13625
-counterexamples to confirm the sweeps would catch a real failure) --
-failed to refute the claim. The review upgraded one inheritance: the
-old record discharged the exponential-moment bound by citing Hoeffding
-1963, while this page carries the self-contained discharge on-page,
-verified sound. No record of that verification (revision, scope, verdict)
-is retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is revised.
+as the brick. The claim is recorded by its author (tier 0). This card
+describes a fresh-context refutation review -- the statement audited
+clause-by-clause against the row of record (axioms, exact rates, the
+derived-from-axioms-alone pin, and the fenced membership remark all
+faithful), every load-bearing proof step re-derived hostilely (the
+rational arithmetic, the elementary exponential-moment bound with its
+thin-but-real room above 1/200, the unroll, both covering and counting
+passes of part (i), and both thresholds of part (ii) including the
+no-ceiling-absorption pitfall), the evidence mutation-tested for teeth
+(three corruptions, all caught), and four original attacks (an
+independent heavy-word certification to depth 600 including all
+depth-multiple-of-20 boundary cases, a pointwise covering sweep on
+genuine T to 2 x 10^5 across depths up to 12, the part (i) counting
+display instantiated on genuine T at N = 10^6, and a corrupted-constant
+control producing 13625 counterexamples to confirm the sweeps would
+catch a real failure) -- that failed to refute the claim. The review
+upgraded one inheritance: the old record discharged the
+exponential-moment bound by citing Hoeffding 1963, while this page
+carries the self-contained discharge on-page, verified sound. No record
+of that review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-The delivered axiomatics, the tier-1 scrutiny, and the walling of the strongest
-recorded attack
+The delivered axiomatics, the described scrutiny, and the walling of the
+strongest recorded attack
 ([[research/g2_divergence/b2/class_a_statistics_l32/doors/c2_slack_allocation/_index|c2_slack_allocation]])
-are folded into the standing prose. Dormant:
+are folded into the standing prose. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
+
+Dormant:
 
 - [ ] Sharpen the shipped constants (rate toward D(11/20 || 1/2), dip exponent
   toward log 3 / log 4, tighter thresholds) --

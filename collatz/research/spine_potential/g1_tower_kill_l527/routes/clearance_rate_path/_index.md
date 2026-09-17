@@ -38,19 +38,20 @@ this kill as its first gap in chain order is accurate.
 ## The chain
 
 1. **HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], the
-   spine iff (tier 2).** The charter conjecture is equivalent, in the
+   spine iff (tier 0).** The charter conjecture is equivalent, in the
    kernel, to the three kills, and the kernel-held partition
    (`Collatz.L527.h1_iff_not_h2`) makes this front's horn exactly not-H2 —
    the link that makes this map's target the conjecture's tower front and
-   not a map-local artifact. The tier-2 row certifies L315's own statement;
-   no tier rides the open shells.
+   not a map-local artifact. L315's row (tier 0, kernel proof,
+   no retained audit) covers only its own statement; no tier rides the open
+   shells.
 
 2. **HELD — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]], the
    anchor-clearance reduction (tier 1, read live).** H1 holds iff the clearance
    `Q_r → ∞` along pd anchors (TENDING); pd is positional on the anchor
    stream; the clearance obeys the one-block carry/reset recursion; the
    stream is THEOREM U's
-   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, behind
+   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0, behind
    it). Every later link speaks this vocabulary. Initial-segment fence
    carried. Consumers selecting "the next pd anchor" cite L577's clause
    (F) — pd-anchor recurrence, unconditional — never the kernel fact
@@ -62,7 +63,7 @@ this kill as its first gap in chain order is accurate.
    live) over [[theory/g1_tower/L521_lock_pinch_package/_index|L521]],
    [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134]],
    [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]], and
-   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (all tier 1,
+   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (all tier 0,
    fences carried).** At pd anchors `Q <= 5d`; on every positive-clearance
    witness window `Q <= 3(log2 x_e + 1) + 3η − 5E − c·O` (`c = 5 − 3·L3`,
    certificate `2^5 > 3^3`); on a divergent tail the even-step budget
@@ -85,7 +86,7 @@ this kill as its first gap in chain order is accurate.
    irrationality measure for `log₂3` is silent at every late anchor
    (the anchor ratio `d_r/O_r` is bounded away from `log₂3` with margin
    tending to 1 — the free zone's dead-route certificate; walling brick
-   L308(TL3) + L521's LOCK, both tier 1).
+   L308(TL3) + L521's LOCK, both tier 0).
 
 4. **HELD — the demand fragments (tier 0, read live).** Freshness has
    a cost, never free: `gcd(m, m') | 2^g − 1` per hop

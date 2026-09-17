@@ -101,7 +101,7 @@ score discrepancy.
 
 ## Map
 
-1. HELD -- L685's shell (tier 0) or L315's two-horn assembly (tier 2):
+1. HELD -- L685's shell (tier 0) or L315's two-horn assembly (tier 0):
    L529 read on words.
 2. HELD -- L683 (tier 2): convergent reciprocal sums on divergent
    orbits.

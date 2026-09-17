@@ -107,7 +107,8 @@ site: it has no positive-integer data satisfying the orbit-derived
 open hypothesis, the ghost answer is conditional on the same bridge
 and must not be advertised as discharged.
 
-L260/L261 (tier 2) are priced by totality: the ESS theorem counts all
+L260 (tier 0) and L261 (tier 2) are priced by totality: the ESS theorem counts
+all
 unit-equation solutions in the fixed rank-six group at once; it does
 not select an adaptive word profile.  L321 (tier 1) remains priced
 because the final route conclusion would be an all-orbit,

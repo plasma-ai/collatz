@@ -32,7 +32,7 @@ statement: |
   m <= 91 local minima) is unconditional at the published floor and
   version-stable; m >= 93 is not free. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L1
   - L119
@@ -107,32 +107,24 @@ demonstrates the falls-below-start exclusion shape exhaustively at a toy
 floor. Runtime a few seconds.
 
 **Standing.** The conditional implication is proved (the derivation is
-elementary given the pins). Holding at tier 1: an independent
-fresh-context refutation review —
-exact re-derivation of the bridge arithmetic (margin exactly 4/3), a
-continued-fraction mechanism probe reproducing the K-threshold 1.375e11 as
-the convergent denominator 137528045312 together with the stall integers,
-an exclusion-logic rebuild with 3n-1 twin control (non-fallers exactly {1,
-5, 17}), and an own-enclosure inequality chain — failed to refute the
-claim. The conditionality is dual and must be stated wherever the
-conclusion is used; the unconditional fallback K > 7.20·10^10 (the
-version-stable all-m row of Hercher's Corollary 24) needs only the
-published floor, not the 2^71 hypothesis, but shares the program-reliance
-character of the underlying case analyses. The m ≥ 92 clause carries its
-own provenance: Theorem 23's iteration consumes Corollary-19-grade C++
-case analyses (the same program-reliance character) and the printed-false
-Theorem 21, repaired as Theorem 21′ — the machine-checked consumer map
-of [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] covers Theorem
-23, so the clause stands on the repaired statement; and the "m ≥ 93 is
-not free" clause is the performed stall of
-[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]], consumed, not
-merely cited. The charter-map form of the floor is not a second
-computation but a transfer:
-[[theory/g0_cycles/L1_cycle_bijection/_index|L1's odd-element-preserving
-bijection]] carries the odd-element bound between the shortcut and
-charter conventions verbatim. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is revised.
+elementary given the pins). The conditionality is dual and must be stated
+wherever the conclusion is used; the unconditional fallback K > 7.20·10^10 (the
+version-stable all-m row of Hercher's Corollary 24) needs only the published
+floor, not the 2^71 hypothesis, but shares the program-reliance character of the
+underlying case analyses. The m ≥ 92 clause carries its own provenance: Theorem
+23's iteration consumes Corollary-19-grade C++ case analyses (the same
+program-reliance character) and the printed-false Theorem 21, repaired as
+Theorem 21′ — the machine-checked consumer map of
+[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] covers Theorem 23, so
+the clause stands on the repaired statement; and the "m ≥ 93 is not free" clause
+is the performed stall of
+[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]], consumed, not merely
+cited. The charter-map form of the floor is not a second computation but a
+transfer: [[theory/g0_cycles/L1_cycle_bijection/_index|L1's
+odd-element-preserving bijection]] carries the odd-element bound between the
+shortcut and charter conventions verbatim. Author-recorded (tier 0): no
+independent verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Literature.** [[library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card grounds both named Hercher inputs -- Corollary 29,
@@ -151,9 +143,9 @@ barrier computation downstream consumes]].
 
 ## Roadmap
 
-The proved implication, its tier warrant, and the m-vs-K correction are
-recorded in the prose above. The open work is the two reliance legs plus
-one walled push:
+The proved implication, its author-recorded standing, and the m-vs-K correction
+are recorded in the prose above. The open work is the two reliance legs plus one
+walled push:
 
 - [x] The next-m-increment push is walled by the performed
   [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119 stall]] — reopening costs

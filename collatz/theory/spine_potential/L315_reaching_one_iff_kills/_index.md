@@ -5,8 +5,9 @@ desc: |
   the conjunction of the three kills -- G0 (no nontrivial T-cycles,
   L526), G1 (tower kill, L527), and G2' (top-density kill, L528).
   The program's three-front decomposition as one claim; the
-  equivalence is kernel-proved (`Collatz.L315.claim`, tier 2) while
-  all four component targets stay open. Proved; map: C/T.
+  equivalence is kernel-proved (`Collatz.L315.claim`; author-recorded
+  at tier 0, no fidelity audit retained) while all four component
+  targets stay open. Proved; map: C/T.
 tags: []
 sources: []
 id: L315
@@ -18,7 +19,7 @@ statement: |
   and (G2') no divergent positive T-orbit has a bounded-depth pd
   subsequence (the L528 statement). [map: C/T]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L315.claim
 depends_on: [L526, L527, L528, L529, L25]
 created: 2026-07-23T20:35:00Z
@@ -63,16 +64,19 @@ two orbit atoms it needs (the cycle through 1; the orbit pigeonhole
 dichotomy) live in the claim's namespace, and no amortization apparatus
 is consumed -- the equivalence layer is anchor-free.
 
-**Standing.** Proved, holding at tier 2: the declaration named in the
-`lean:` field is kernel-proved, type-checks against its statement shell,
-passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
-no native_decide), and renders the whole statement faithfully, confirmed
-by a non-author statement audit. No record of that statement audit
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised. The four component targets it
-relates -- the charter conjecture and the three kills -- all remain
-open; the tier is the equivalence's, never theirs.
+**Standing.** Proved, and author-recorded at tier 0: the declaration
+named in the `lean:` field, `Collatz.L315.claim`, is kernel-proved,
+type-checks against its statement shell, and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). Its
+kernel statement is literally `CollatzConjectureC <-> (L526.statement /\
+L527.statement /\ L528.statement)`: the equivalence between the charter
+conjecture and the conjunction of the L526, L527 and L528 statement
+shells. No independent whole-statement fidelity audit of that declaration
+is retained in this repository, so the kernel proof does not raise the
+tier, and the claim stands as author-recorded until a fidelity-audit
+record and grade are filed under `evidence/verify/`. The four component
+targets it relates -- the charter conjecture and the three kills -- all
+remain open; the standing is the equivalence's, never theirs.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the program's three-front decomposition: the
@@ -81,12 +85,14 @@ chapter's three kill shells, which stay open by design]].
 
 ## Roadmap
 
-- [x] The equivalence proved, holding at tier 2: `Collatz.L315.claim`
-  is kernel-proved, passes the axiom audit, and renders the whole
-  statement faithfully, confirmed by a non-author statement audit. No
-  record of that statement audit (revision, scope, verdict) is retained
-  in this repository; the tier rests on this card's assertion until a
-  record is filed under `evidence/verify/` or the tier is revised.
+- [x] The equivalence proved: `Collatz.L315.claim` is kernel-proved and
+  passes the axiom audit.
+- [ ] Tier 2: needs a record filed under `evidence/verify/` of an
+  independent whole-statement fidelity audit of `Collatz.L315.claim`
+  against the statement of record -- the subject revision and paths, the
+  reviewer's report with its verdict, a separate grader's grade, and the
+  clean-checkout Lean gate run by a non-author at promotion. Until then
+  the card is author-recorded at tier 0.
 - [x] The assembly is anchor-free: the
   [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] bridges
   forward, the orbit pigeonhole plus the kernel-proved horn partition

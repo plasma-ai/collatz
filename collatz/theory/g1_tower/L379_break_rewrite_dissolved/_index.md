@@ -69,7 +69,7 @@ statement: |
   + 6). All statements are cycle or mantissa-return statements;
   nothing here claims anything about divergent orbits. [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -168,18 +168,21 @@ realization constructor with prescribed deficits run forward on the
 raw map; the mantissa-1 fiber notes; and a planted-defect negative
 control. Exact integer and Fraction arithmetic throughout.
 
-**Current standing.** Proved: every displayed inequality and
-identity above is re-derived in _proof.md and machine-checked by
-`evidence/main.py` (exit 0). Verification
+**Current standing.** Proved, author-recorded at tier 0: every
+displayed inequality and identity above is re-derived in _proof.md
+and machine-checked by `evidence/main.py` (exit 0). Verification
 history, recorded honestly: in the earlier record the row survived
 multiple refutation-charged adversarial passes, then an additional
 independent pass at full re-derivation depth with fresh
 implementations on disjoint routes; the load-bearing warrant is the
-re-derivation and the re-run evidence here, not that history. The
-statement's scope
-discipline is deliberate: S/K-dagger, the thresholds, and E1/E2/E3
-are cycle or mantissa-return statements — no claim about divergent
-orbits rides this row.
+re-derivation and the re-run evidence here, not that history, and
+that warrant is author evidence — no report, grade or verification
+record of an independent review of this claim is retained in this
+repository, so no tier is warranted. The consumed measures L376 and
+L328 are author-recorded as well. The statement's scope discipline
+is deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are cycle
+or mantissa-return statements — no claim about divergent orbits
+rides this row.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim as the depth side's identity theorem: what depth production is
@@ -189,13 +192,14 @@ depth law]].
 
 ## Roadmap
 
-- [x] Proved (tier 1): THEOREM U with the factor window and equality
-  characterization, the five dagger promotions, the certified
-  thresholds 80/662, and the EIM splices E1/E2/E3 (the first
-  cycles-side consumption of L328); evidence green. No record of that
-  verification (revision, scope, verdict) is retained in this repository;
-  the tier rests on this card's assertion until a record is filed under
-  `evidence/verify/` or the tier is revised.
+- [x] Proved, author-recorded at tier 0: THEOREM U with the factor
+  window and equality characterization, the five dagger promotions, the
+  certified thresholds 80/662, and the EIM splices E1/E2/E3 (the first
+  cycles-side consumption of L328); evidence green.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the earlier passes this card recounts as history left none.
 - [x] The break-rewrite obstruction is dissolved, with the
   hop-boundary convention stated explicitly; the predecessor pass
   record and the certified 41/24 twin repair are folded on

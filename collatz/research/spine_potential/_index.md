@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/spine_potential
@@ -113,7 +113,7 @@ descent, integrality floor) sharing one cycle clause; keyhole and
 tape-coordinate restatements of the conjecture; and leads that
 classify no-go mechanisms and conditional external inputs. All of it
 is tier-0 research that inherits nothing from the equivalence's
-tier-2 standing.
+own standing (kernel-proved, tier 0).
 
 [[research/spine_potential/renormalized_value_identity_l92/_index|renormalized_value_identity_l92/]]: Approaches around L92's renormalized value identity: the dormant
 all-window sharpening (strengthen the prefix-band hypothesis to every

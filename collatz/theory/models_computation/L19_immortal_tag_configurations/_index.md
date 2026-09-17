@@ -50,7 +50,7 @@ statement: |
   [map: tag system D; no claim about T beyond what enters through
   L17 in clause (iii)(b)]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L17
   - L18
@@ -150,26 +150,26 @@ to a step-closed superset of the encodings]].
 **Standing.** Proved: the periodicity claims are exact finite computations
 reproduced in full on [_proof.md](_proof.md), the census is an exhaustive finite
 scan with its method stated, and the R-avoidance argument is self-contained
-given L18's shapes. Machine evidence green in both modes. Holding at tier 1: an
-independent fresh-context refutation review re-simulated both cycles
-word-by-word on its own engine, re-classified all 265,719 words of length <= 11
-with independent first-hit semantics (exact agreement, census extended
-exhaustively through length 14), re-implemented R from L18's statement text and
-re-checked all 44 on-cycle words and the two-pattern split, audited the
-corollary logic and the dependency boundary, and ran an original pump-family
-attack -- whose one discovery, the third cycle above, is a scope sharpening
-rather than a refutation, the census horizon holding exactly as stated. The
-attack program run to ground is recorded at the
+given L18's shapes. Machine evidence green in both modes. Author-recorded at
+tier 0. An independent fresh-context refutation review is described here as
+having re-simulated both cycles word-by-word on its own engine, re-classified
+all 265,719 words of length <= 11 with independent first-hit semantics (exact
+agreement, census extended exhaustively through length 14), re-implemented R
+from L18's statement text and re-checked all 44 on-cycle words and the
+two-pattern split, audited the corollary logic and the dependency boundary,
+and run an original pump-family attack -- whose one discovery, the third cycle
+above, is a scope sharpening rather than a refutation, the census horizon
+holding exactly as stated; no report, grade or verification record of that
+review is retained in this repository, so it warrants no tier, and the claim
+stands as author-recorded until a record is filed under `evidence/verify/`.
+The attack program run to ground is recorded at the
 [[research/models_computation/immortal_tag_configurations_l19/doors/refute_the_witnesses/_index|refute_the_witnesses]]
 door; the unsearched literature question is held open at the
 [[research/models_computation/immortal_tag_configurations_l19/doors/novelty_against_the_literature/_index|novelty_against_the_literature]]
 door, and the [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|computation shelf holds De
 Mol's 2009 solvability-boundaries survey for that charged search]] — a held
 input to the open door, not grounding for the claim. No kernel formalization
-exists or is named for this claim. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+exists or is named for this claim.
 
 ## Roadmap
 
@@ -177,11 +177,13 @@ revised.
   reproduced in full on [_proof.md](_proof.md); the census is
   exhaustive through length 11; R-avoidance holds by the repaired
   two-pattern criterion (repair disclosed in the fidelity note).
-- [x] Tier 1: an independent fresh-context review re-simulated both
-  cycles, re-classified all words through length 14, re-implemented R
-  from L18's statement text, and audited the corollary logic; its one
-  discovery (the period-120 third cycle) is a scope sharpening, not a
-  refutation.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes (both cycles
+  re-simulated, all words re-classified through length 14, R
+  re-implemented from L18's statement text, the period-120 third cycle
+  found as a scope sharpening) left none.
 - [x] Machine evidence green in both modes, with mutation falsifiability;
   refutation program walled at
   [[research/models_computation/immortal_tag_configurations_l19/doors/refute_the_witnesses/_index|refute_the_witnesses]].

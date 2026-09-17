@@ -27,8 +27,9 @@ the certified C1 = 0 ceiling sits at least 0.001062 below
 gamma_3 = 0.6112620. The inequality is exact, but its right-hand
 side is the Krasikov-Lagarias level-3 value AS PUBLISHED -- a
 six-decimal literature constant, not a certificate of this corpus.
-The statement is therefore arithmetic about a quoted number, one
-warrant tier below the theorem it decorates.
+The statement is therefore arithmetic about a quoted number; it carries
+no warrant of its own, and the theorem it decorates is itself
+author-recorded (tier 0).
 
 **What upgrading it needs.** A certified LOWER bound on the
 untruncated level-3 Perron value exceeding 0.6102 -- the open

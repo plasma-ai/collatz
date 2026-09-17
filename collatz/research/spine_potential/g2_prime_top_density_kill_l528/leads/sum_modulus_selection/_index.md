@@ -484,7 +484,7 @@ exclusion on the aperiodic pair-balanced class. This says nothing about
 the periodic twin code `(110)^oo`, which is outside that class.
 *Ghost.* Deleting the `+1` deletes U and the
 forced value; SM has no content on the deposit-free class, so it reads
-deposits, not drift. *Creature.* Periodic codes are L260's (tier 2). SM is
+deposits, not drift. *Creature.* Periodic codes are L260's (tier 0). SM is
 consistent with them in both directions: for `xi = 0^oo` every kernel
 vector is `(1-z)h`, `Q(1) = 0`, and SM is silent, as it must be since `F_2 =
 243/115` has denominator 115 (U2(iii) on the carry lead excludes that seed

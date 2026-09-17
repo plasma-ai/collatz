@@ -21,7 +21,7 @@ band.  This word carries both.
 
 Scope, stated in the artifact so it cannot be lost: this is a WORD-level
 object.  Nothing here asserts Delta | S(W), an integer closing start, or the
-MCLD survivor congruence.  L118(B) (tier 1, read live) realizes the word as
+MCLD survivor congruence.  L118(B) (tier 0, read live) realizes the word as
 integer orbit segments and explicitly not as a cycle.  It kills the block-
 law/band route to (TC); it says nothing about L526.
 

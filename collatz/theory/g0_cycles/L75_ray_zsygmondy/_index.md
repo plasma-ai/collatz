@@ -35,7 +35,7 @@ statement: |
   pure arithmetic; the window is the shortcut-T cycle window through
   x_min * D = rho, named per part by every consumer.]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L3, L73]
 created: 2026-07-23T16:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -146,23 +146,17 @@ bound]] used in the external-input provenance.
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 divisor-lattice ray program and its coprime-direction boundary]].
 
-**Standing.** Proved by the argument in [_proof.md](_proof.md) on the
-classical external input [Z]; machine evidence green. Holding at
-tier 1: an independent fresh-context refutation review — exhaustive
-existence over 319 (direction, level) cells, the continued fraction
-of log_2 3 rebuilt from a certified enclosure, the exceptional pairs
-re-excluded, and the citation backbone diffed against the source
-ledger — failed to refute the claim. The g = 1 gap is
-stated as THE gap, not papered over: the lemma covers exactly the
-imprimitive part of the window. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+**Standing.** Proved by the argument in [_proof.md](_proof.md) on the classical
+external input [Z]; machine evidence green. The g = 1 gap is stated as THE gap,
+not papered over: the lemma covers exactly the imprimitive part of the window.
+Author-recorded (tier 0): no independent verification record (revision, scope,
+verdict) is retained under `evidence/verify/`; the standing rests on the proof
+and evidence named here.
 
 ## Roadmap
 
-The proved ray theorem and its scrutiny are folded into Standing.
-The sole residual is:
+The proved ray theorem and its author-recorded standing are folded into
+Standing. The sole residual is:
 
 - [ ] The g = 1 residual gap: the coprime directions — every principal
   convergent, the window's spine — lie outside (i)-(iii); primitive-divisor

@@ -43,7 +43,7 @@ statement: |
   (n, k) or integer cycles. [map: shortcut T; rational ladder-rung
   cycle model, scope in-statement]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L6]
 created: 2026-07-23T17:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -131,23 +131,17 @@ only log2(3), ln 2, and 2^{-1/k} need enclosures. The k = 29
 non-claim guard and the x_min = x_0 observation are checked
 explicitly.
 
-**Standing.** Proved. The registry statement and the source proof
-agree; the one reconciliation to record is dependency honesty: the
-proof's only load-bearing citation is the L6 realization — the
-ladder-rung vocabulary is shared with L46 but no novel L46 theorem
-(records = rungs, threshold propagation, the conditional
-certificate) enters, so the sweep description "every ladder rung
-k <= 10^5" is self-contained here. The open sharpening is the
-x_min = x_0 observation above; nothing downstream in this cluster
-consumes it.
-Holding at tier 1: an independent fresh-context refutation review -- a
-fully independent pipeline (own theta enclosure, CF ladder, closed-form
-R_k realization, exact k-th-power legs to k <= 971) and a rotation probe
-confirming the base-point qualifier has teeth -- failed to refute the
-claim. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is
-revised.
+**Standing.** Proved. The registry statement and the source proof agree;
+the one reconciliation to record is dependency honesty: the proof's only
+load-bearing citation is the L6 realization — the ladder-rung vocabulary
+is shared with L46 but no novel L46 theorem (records = rungs, threshold
+propagation, the conditional certificate) enters, so the sweep
+description "every ladder rung k <= 10^5" is self-contained here. The
+open sharpening is the x_min = x_0 observation above; nothing downstream
+in this cluster consumes it. Author-recorded (tier 0): no independent
+verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named
+here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the octave law pinning rung-word
@@ -159,9 +153,10 @@ floor test it supports]].
 - [x] Proved at every ladder rung k >= 2; machine evidence green on all
   35 rungs k <= 10^5, strict rational comparisons on the safe side of
   certified enclosures.
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review (a fully independent pipeline, a rotation probe confirming
-  the base-point qualifier) failed to refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] The k = 29 non-claim guarded explicitly: the element multiset is
   grid-close but not provably grid-ordered.
 - [ ] The x_min = x_0 sharpening: observed exactly at every swept rung

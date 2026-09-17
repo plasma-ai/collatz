@@ -75,7 +75,7 @@ i.e. `log₂(x_t + 5) ≥ 3j`. For `w = 10` (`O=1, L=2, c=1`, fixed point `+1`),
 **Standing against the corpus (cite, do not re-mint).** The mechanism is filed
 and proved: [[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]](3) —
 an eventually periodic parity word with an expanding block is realized by no
-positive orbit whatsoever, tier 1, its proof carrying the explicit iterate bound
+positive orbit whatsoever, tier 0, its proof carrying the explicit iterate bound
 `m = v₂(s₀)+1` — and [[theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]],
 which records the 2-adic valuation drop along a repeated affine block as *the
 template for every itinerary-forces-orbit argument in the area*. This page adds
@@ -352,7 +352,7 @@ without a filed driver.
 ## THEOREM V — the varying-pattern defect floor (the law's fixed-point form)
 
 **Standing: tier 0, candidate proof awaiting adversarial audit.** The consumed
-rows keep their own standing: L260 (tier 2) through THEOREM A's bound; I.1,
+rows keep their own standing: L260 (tier 0) through THEOREM A's bound; I.1,
 I.5, THEOREM A, and Lemma E0 of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
 (tier 0; Lemma E0 optional).

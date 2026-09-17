@@ -82,7 +82,7 @@ in scope, since the prior art covers only (3, 1, 1) on Q[(2)] while
 Steps 4-6 are uniform in (a, k, sigma). The in-corpus anchor is
 untouched either way:
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260's schedule
-rigidity holds the back half's rigidity object at tier 2 on the 3n+1
+rigidity holds the back half's rigidity object at tier 0 on the 3n+1
 diagonal, independent of any citation check]].
 
 **Consistency and the sweep.** Two checks agree.

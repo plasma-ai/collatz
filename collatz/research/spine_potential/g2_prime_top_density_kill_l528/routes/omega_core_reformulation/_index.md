@@ -30,7 +30,7 @@ L528. Bridge obligation, both directions priced:
 - *Forward (G2'-omega ⟹ L528), mintable now.* pd is a countable
   intersection of clopen horizon conditions — closed in Z_2; depth <= V is
   clopen; Z_2 is compact; Lambda is
-  [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](iii)'s object (tier 1; stated on
+  [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](iii)'s object (tier 0; stated on
   the charter map — the T-side transport is part of the mint). Cofinally
   many depth-<=V pd times give a 2-adic accumulation point in
   P_V = {x pd, v2(x+1) <= V}. One page.
@@ -38,7 +38,7 @@ L528. Bridge obligation, both directions priced:
   depth for ~(3/5)m steps (each T-step consumes one digit); a pd point of
   depth <= V forces v2(T^k x + 1) <= V + (2/3)k; with
   [[theory/g1_tower/L521_lock_pinch_package/_index|L521]](e)'s depth-rate ceiling
-  (tier 1), an integer y approaching a shallow pd point beyond scale
+  (tier 0), an integer y approaching a shallow pd point beyond scale
   m ≈ V + 2 + 20.4(log2 y + 1 + eta~) is itself pd or its orbit spikes to
   depth > V + (2/5)(m − V − 2) within ≈ 12.24(log2 y + 1 + eta~) steps —
   ramp structure, L396's CARRY terrain. The margin 5/3 − L3 > 0 is
@@ -49,7 +49,7 @@ invariant, so subsystem tools apply where nothing applies to a bare time
 subsequence. The periodic stratum of P_V is repelled by held rows:
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]'s NPT
 alternative (tier 1) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]
-T3's floor shape (tier 2) price approach to a periodic pd point at
+T3's floor shape (tier 0) price approach to a periodic pd point at
 2^m <= d·y + a, with d = 1 exactly at realized cycles — the trivial-cycle
 pole absorbed through the (x+1)-lock. The single residual is the APERIODIC
 stratum at logarithmic window rate — the same kernel-pointwise object as the
@@ -73,4 +73,4 @@ the window seam is the weakest joint).
 2^v <= x + 1 on the periodic stratum, and eta~ in the horizon cap. Twin
 scoping: divergence-only; the twin transports with its cycles as the
 exception inhabitants. Ghost: the mechanism consumes the words-to-residues
-bijection and realizer arithmetic, which the ghost ray (L34, tier 1) lacks.
+bijection and realizer arithmetic, which the ghost ray (L34, tier 0) lacks.

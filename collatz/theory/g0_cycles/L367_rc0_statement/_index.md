@@ -32,7 +32,7 @@ statement: |
   a kill: the unbalanced middle between the Hercher end (m <= 91)
   and the Christoffel end remains open.
 status: proved
-tier: 1
+tier: 0
 depends_on: [L1, L3, L46, L119, L153, L183, L186, L224, L229, L230, L237, L238, L245, L337, L346, L349, L351, L375]
 created: 2026-07-23T21:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -167,23 +167,20 @@ cycle-equation, word, and finite-census lanes that RC-0 composes]].
 
 ## Standing
 
-Proved at the stated scope, with the register kept honest: RC-0 is
-a statement-of-target claim. The proved content is the statement
-itself (fund-once, both charts, equivalence, discharge mapping),
-the Christoffel-end exclusion, and the R* kill certificate; the
-conditional clauses hold under premise stacks named in-statement
-(the external verification floor at 2^71, the Hercher-repair chain
-carried by L119 and L183, the corner-window stack carried by L229
-and L230). Clauses whose named sources were not rebuilt in this
-tree are carried at recorded standing and are not re-priceable
-in-tree; the _proof.md's register of source standing draws the line
-clause by clause. Nothing here closes the cycle face: the unbalanced
-middle between the two dead ends is nonempty as a word class, and
-closing it is downstream work that RC-0 prices but does not
-perform. The claim holds at tier 1 by independent adversarial
-verification. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion until a
-record is filed under `evidence/verify/` or the tier is revised.
+Proved at the stated scope, with the register kept honest: RC-0 is a
+statement-of-target claim. The proved content is the statement itself
+(fund-once, both charts, equivalence, discharge mapping), the Christoffel-end
+exclusion, and the R* kill certificate; the conditional clauses hold under
+premise stacks named in-statement (the external verification floor at 2^71, the
+Hercher-repair chain carried by L119 and L183, the corner-window stack carried
+by L229 and L230). Clauses whose named sources were not rebuilt in this tree are
+carried at recorded standing and are not re-priceable in-tree; the _proof.md's
+register of source standing draws the line clause by clause. Nothing here closes
+the cycle face: the unbalanced middle between the two dead ends is nonempty as a
+word class, and closing it is downstream work that RC-0 prices but does not
+perform. Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests on the
+proof and evidence named here.
 
 The corner cell (K, N) = (205632218873398596256,
 325919355854421968365) and its window constants are certified on

@@ -4,7 +4,7 @@ desc: |
   The claim's lead folder: observations --
   deep-rung certification, (R-a) over L188's 202-term CF ladder;
   record-family timing, (R-b) to three-distance first-entrance
-  geography; SEP intercept supply, tier-1 SEP/PW-2 counting as the
+  geography; SEP intercept supply, tier-0 SEP/PW-2 counting as the
   (R-b) machinery; Slater return times, the F0 clause's
   return-time shape; Ostrowski floor transport, the
   exactly-additive floors as the absolute-F0 source; stratum
@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads
@@ -50,7 +50,7 @@ g2/z or wall page outside this claim's lead folder references
 L217.
 
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/sep_intercept_supply/_index|sep_intercept_supply/]]: Open lead: the (R-b) door fences its timing machinery as literature
-"NOT consumed in-tree" -- but the tree holds it at tier 1: L381's
+"NOT consumed in-tree" -- but the tree holds it at tier 0: L381's
 LEMMA SEP (at most one O per CF level with ||O alpha - beta|| <
 theta_k/2, every real beta) and THEOREM PW-2 (floor 1/114 below
 q_217 ~ 1.31e106, <= 217 exceptions per beta) are the
@@ -107,7 +107,7 @@ against L217's geography family and this claim's engineered 12-cell
 intercept battery. The SEP intercept-supply lead reads the same
 (R-b) door's fence -- classical machinery "NOT consumed in-tree" --
 against the tree itself: L381's LEMMA SEP and THEOREM PW-2, with
-the Baker-Davenport amplifier, already hold at tier 1 the
+the Baker-Davenport amplifier, already hold at tier 0 the
 every-intercept near-solution counting the mismatch criterion needs
 at general gamma, with L188's floor tables and L217's geography
 carrying the margin bookkeeping; where the record-family lead names

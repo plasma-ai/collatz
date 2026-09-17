@@ -187,7 +187,7 @@ the additive part of the forced residue (Lane B), and the
 (2^{g_i} - 1) telescope weights are the normalized deposits of the
 seed series (Lane A). Ghost: the statements are about residues and
 2-adic addresses of actual integers -- ghost-separating by
-construction (L34, tier 1, read live: the ray's abstract points carry
+construction (L34, tier 0, read live: the ray's abstract points carry
 no 2-adic address); the conclusion is realizer exclusion through
 L601's iff, never a re-coordinatization. Twin: the forced stream
 negates at c = -1 and the series algebra runs verbatim with re-signed

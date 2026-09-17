@@ -115,5 +115,6 @@ class of G(A_C^rho), on which A_C^rho is strongly connected with
 critical cyclicity 1; that block reduction is not printed in this book.
 This is recorded as a finding about which printed statement L41's
 citation reaches, not as a gap in Lemma N's mathematics, and it is not
-adjudicated here. L41 consumes the theorem at proof level; its tier-1
-record says the citation's irreducibility hypothesis was audited.
+adjudicated here. L41 consumes the theorem at proof level; its standing
+paragraph says the citation's irreducibility hypothesis was audited, but
+no record of that review is retained (L41 is tier 0).

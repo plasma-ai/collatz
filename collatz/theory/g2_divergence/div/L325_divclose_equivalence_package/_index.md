@@ -114,9 +114,9 @@ agreement, not a dependency -- the proof here is self-contained).
 The growth-cap context this statement deliberately omits (the old
 clause (d)): an unconditional cap ln P_p <= 1/2 + (1/6) ln p on
 divergent orbits is known separately -- the quantified drift floor
-[[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii) (tier 1; the
-filed form is sharper, 1/2 + (1/6) ln k_p in the odd count
-k_p <= p, on pairwise-distinct odd values as divergence supplies) --
+[[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii) (tier 0,
+author-recorded; the filed form is sharper, 1/2 + (1/6) ln k_p in the odd
+count k_p <= p, on pairwise-distinct odd values as divergence supplies) --
 so reciprocal sums grow at most logarithmically and the floor asks
 bounded, not just log;
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] cuts

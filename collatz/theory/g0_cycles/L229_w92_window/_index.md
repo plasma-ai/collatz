@@ -32,7 +32,7 @@ statement: |
   2's Cor-5 cap 92/Lambda(q') = 1.033620e24 < xbar_max(90) leaves no
   floor uncovered -- no second window exists. [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L227, L228, L119, L183]
 created: 2026-07-23T17:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -138,21 +138,15 @@ Simons-de Weger card grounds C7, the printed ceiling band]].
 endgame this theorem is the headline of: one exponent pair, one
 window, and the floor raise that would empty it]].
 
-**Standing.** Proved; the proof is [_proof.md](_proof.md) and the
-machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation review -- a quantitative window attack
-certifying the lower end 3.74500056e21 in both rounding directions, X*
-re-derived exactly, the true 12.15% premise margin, the closure-chain gaps,
-and the m2 = 90 branch -- failed to refute the claim. The claim consumes L227,
-L228, L119, and L183; C2 and C7 are non-claim corpus pins named in
-the statement. What this theorem does NOT assert: that a 92-cycle
-exists (the window is a trap for a hypothetical object), or that the
-window can be emptied with current inputs -- emptying it is exactly
-L230's closing price, and the residue of the m = 92 program beyond
-this machinery is recorded on this claim's doors. No record of that
-verification (revision, scope, verdict) is retained in this repository; the
-tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+**Standing.** Proved; the proof is [_proof.md](_proof.md) and the machine leg is
+green at both precisions. The claim consumes L227, L228, L119, and L183; C2 and
+C7 are non-claim corpus pins named in the statement. What this theorem does NOT
+assert: that a 92-cycle exists (the window is a trap for a hypothetical object),
+or that the window can be emptied with current inputs -- emptying it is exactly
+L230's closing price, and the residue of the m = 92 program beyond this
+machinery is recorded on this claim's doors. Author-recorded (tier 0): no
+independent verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
 
 ## Roadmap
 

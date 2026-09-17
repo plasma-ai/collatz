@@ -44,7 +44,7 @@ stated one.
 ## Why this re-opens closed-looking ground
 
 The impossibility stratum
-([[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]], tier 1,
+([[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]], tier 0,
 with the bounded-read and margin-form kills recorded beside it) closed
 certificate families with LOCAL reads, uniform margins, or bounded
 2-adic depth. The duality's quantifier shape -- vanishing margins,

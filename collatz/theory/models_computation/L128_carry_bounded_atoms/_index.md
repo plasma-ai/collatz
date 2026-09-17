@@ -53,7 +53,7 @@ statement: |
   every rig with m in {3, 5} and every fixed C >= 1.
   [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T18:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -169,9 +169,10 @@ observations (a decision signal, never a criterion); the decision itself is
 L114's theorem. A fresh-context refutation program against the bundle is
 recorded walled at the
 [[research/models_computation/carry_bounded_atoms_l128/doors/refute_the_atoms/_index|refute_the_atoms]]
-door. Holding at tier 1: an independent fresh-context verification pass
-(exact arithmetic, checker frozen before any author surface was read) attacked
-the A1' converse itself with a clamped survival-interval calculus that
+door. Author-recorded at tier 0. An independent fresh-context verification
+pass (exact arithmetic, checker frozen before any author surface was read) is
+described here as having attacked the A1' converse itself with a clamped
+survival-interval calculus that
 enumerates binding endpoints directly — at sixteen (rig, C) cells, beyond the
 committed grid and into composite m via (7, +1) and (9, +1), every cut between
 adjacent reachable values is separated by an explicit suffix, zero
@@ -184,22 +185,28 @@ exact worst-margin deltas (zero violations) while proving the one-sided form
 false independently, certified Nerode floors at least 27/720/974 and 25/214/738
 for the D chains, reproduced all six effective-endpoint tables exactly by a
 structurally different construction, and machine-verified all six cycles of
-Lemma E at every rotation. The coverage-DP deepening over a fixed-C automaton is
-walled by L114 (no such automaton exists at any fixed C); per-level exact DP and
-budgets growing with depth remain the live route (L114's open door). No Lean
-declaration exists for this claim in this tree. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+Lemma E at every rotation; no report, grade or verification record of that
+pass is retained in this repository, so it warrants no tier, and the claim
+stands as author-recorded until a record is filed under `evidence/verify/`. A
+checker preserved under L114's `evidence/verify/` was written from the
+statement text of L114 and L128 and certifies the part (D) floors named above;
+it names L114 as its subject and is not a record for this claim. The
+coverage-DP deepening over a fixed-C automaton is walled by L114 (no such
+automaton exists at any fixed C); per-level exact DP and budgets growing with
+depth remain the live route (L114's open door). No Lean declaration exists for
+this claim in this tree.
 
 ## Roadmap
 
 - [x] Bundle proved (A1 one-directional, A2, B, two-sided C, D, E)
   with the honesty ledger explicit — the refuted one-sided Lemma C
   recorded, the A/B sandwich honestly skipped at its two infeasible
-  cells; holding at tier 1 (independent fresh-context review,
-  checker frozen before any author surface was read, sixteen
-  (rig, C) cells including composite m).
+  cells.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes (checker frozen before any author
+  surface was read, sixteen (rig, C) cells including composite m) left none.
 - [x] Evidence green in quick and full modes: certified Nerode
   chains with complete separation matrices, effective-endpoint
   tables, four cycle certificates, mutation probes.

@@ -8,8 +8,8 @@ desc: |
   Phi_j <= B infinitely often stabilizes the cylinder-minimum
   ladder to one positive realizer, which NT drives divergent;
   conversely B1 pins Phi_j on every realized divergent orbit.
-  Coherence-lemma-free; no i.o./all slack. Independently survived;
-  tier 1.
+  Coherence-lemma-free; no i.o./all slack. Recorded by its author;
+  tier 0.
 tags: []
 sources: []
 id: L647
@@ -75,7 +75,7 @@ statement: |
   named with exhibits. [map: T, shortcut clock; anchor-block
   coordinates (L577); q = 3^{D_j} conductor face; plus lane only]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L10
   - L115
@@ -110,31 +110,31 @@ only; exit 0 = green.
 
 ***
 
-**Tier 1; independently survived a fresh-context adversarial cycle.** An
-isolated fresh-context verification at pin 9b36b5b9 attacked A1's wrap
-condition, the nested-cylinder stabilization limit, strict Phi
-monotonicity, both directions, the plus-lane scope, all five evidence legs,
-and every dependency. Its verdict was refutation-failed. MASTER and the
-prefix cylinders consume
-[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]];
-the finite-bank/anchor package consumes
+**Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author
+(tier 0). A fresh-context verification of this claim at subject revision
+9b36b5b9 attacked A1's wrap condition, the nested-cylinder stabilization
+limit, strict Phi monotonicity, both directions, the plus-lane scope, all
+five evidence legs, and every dependency, and returned refutation-failed.
+Its report survives only in git history: the verifier's tracked `report.md`
+at commit 6a6cf3af6 (the sections headed L647), removed from the tree at
+c38df5acb; no grade was filed and nothing is retained under
+`evidence/verify/`, so it confers no tier. MASTER and the prefix cylinders
+consume
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]
+(the statement's gloss "tier 1 read live" on L10(a')/L115(i) records the
+ledger as it stood when the statement was filed; both premises are consumed
+at the standing on their own cards); the finite-bank/anchor package consumes
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the tiers
-recorded in the live ledger. A1 and B1 are local mechanisms rederived by the
-verifier rather than unverified external premises. That verification is
-recorded only in this card's prose (pin 9b36b5b9, its scope above and its
-ruling quoted below); no report, independent legs or grader judgment are
-filed under `evidence/verify/`, so the tier rests on this card's record
-until one is filed or the tier is revised.
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the
+standings recorded in the live ledger. A1 and B1 are local mechanisms
+re-derived in that report rather than unverified external premises.
 
-Verification record: an isolated fresh-context verification, target pin
-9b36b5b9. Exact ruling:
-“refutation-failed — A1's wrap condition,
-the nesting/stabilization limit, strict Phi monotonicity, both implications,
-the plus-lane scope, the five-leg gate, and every load-bearing dependency
-survived the attacks.”
+The verdict section of that report reads: “refutation-failed — A1's wrap
+condition, the nesting/stabilization limit, strict Phi monotonicity, both
+implications, the plus-lane scope, the five-leg gate, and every load-bearing
+dependency survived the attacks.”
 
 **Significance.** The corner kill becomes a computable word law with
 no orbit quantifier remaining: boundedness of one word-computable
@@ -171,10 +171,14 @@ exact plus integrality at every hop.
   globally bounded depth Phi_j -> infinity iff Z_j -> infinity — with
   the exact caution that the route's augmented minimum n_min^+(j)
   differs from this claim's plain n_min(j) by exactly t_j 2^{N_j}.
-  The composition did not itself discharge the verify debt; that
-  debt was discharged separately by the fresh-context cycle recorded below.
-- [x] Independent fresh-context adversarial verification survived (pin
-  9b36b5b9); tier 1 warranted. The open mathematical gap remains
+  The composition did not itself discharge the verify debt, and the
+  fresh-context verification described in Standing has no retained
+  record.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The report at
+  commit 6a6cf3af6 (verdict refutation-failed at subject revision 9b36b5b9)
+  is history-only and ungraded. The open mathematical gap remains
   repulsion/unboundedness of Phi on every corner word, not verification of
   this equivalence.
 

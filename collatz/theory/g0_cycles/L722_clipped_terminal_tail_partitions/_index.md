@@ -47,7 +47,7 @@ object. This is a separate grammar from an exact forced word. The
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/terminal_tails/_index|h50 tail construction and its remaining scaling question]]
 retain the actual 332-member product. Only h50 has a retained construction.
 The finite constants and certificate predicates consume
-[[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 at tier 1]]. The elementary graph, persistence and
+[[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 at tier 0 (author-recorded)]]. The elementary graph, persistence and
 trimming arguments are proved locally; L721's numerical conclusion is not
 a premise. No Haar law is consumed.
 

@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -39,7 +39,7 @@ Sec.-7 sweep re-run: negative.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass/]]: Open lead: four recorded links compose so one absorption pass
 hardens the whole gf lane. The verified Lagarias-1990 reading
-plus L260's tier-2 anchor reduce the entry claim's only open
+plus L260's tier-0 anchor reduce the entry claim's only open
 door to its sweep-refresh task; the vdP-Shparlinski/Szego
 reading upgrades the divergence signature to non-holonomic,
 natural-boundary pi_n, Carlson scoping the Rubel gate to D2

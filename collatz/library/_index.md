@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # library
@@ -539,7 +539,7 @@ remainder exactly when its length lies in xi Z + Z.
 
 [[library/khinchin_continued_fractions/_index|khinchin_continued_fractions/]]: Khinchin, Continued Fractions, University of Chicago Press 1964 (Phoenix
 edition, translated from the third Russian edition of 1961): the
-elementary convergent theory five tier-1 proofs cite -- Theorem 2 (the
+elementary convergent theory five corpus proofs cite -- Theorem 2 (the
 determinant identity), Theorems 8, 9, 12 and 13 (position, error bounds
 and growth of the convergents), Theorem 17 (convergents are best
 approximations of the second kind) and Theorem 19 (Legendre's
@@ -756,7 +756,7 @@ over very small subgroups (the BGK original is reference-only).
 
 [[library/ostrowski_1922_hamburg/_index|ostrowski_1922_hamburg/]]: Ostrowski, Bemerkungen zur Theorie der Diophantischen Approximationen,
 Abh. Math. Sem. Univ. Hamburg 1 (1922) 77-98: the original source of the
-Ostrowski numeration system L187 (tier 1) consumes -- every non-negative
+Ostrowski numeration system L187 (tier 0) consumes -- every non-negative
 integer is uniquely sum b_i q_i over the convergent denominators of an
 irrational alpha, with 0 <= b_0 < a_1, 0 <= b_i <= a_{i+1} and
 b_i = a_{i+1} forcing b_{i-1} = 0 -- read here only as Allouche-Shallit's

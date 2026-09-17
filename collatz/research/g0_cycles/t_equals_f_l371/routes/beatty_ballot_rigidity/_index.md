@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 
 The exact lattice form of the cycle-minimum schedule constraint at
 convergent cells, filed on
-[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 1, read live) because
+[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 0, read live) because
 it is the T = F strip machinery's schedule side sharpened to its
 integer skeleton -- the continuous deviation floor of the
 schedule-deviation lead upgraded by a lattice trichotomy and a
@@ -125,7 +125,7 @@ teeth at word level.
 (i) **The certified evidence leg**: exact-integer CF-ladder check of
 the record inequality min_{j<E_n}{cj} > 2 delta_n(c-1) over all upper
 n <= 45 on the certified 530-term ladder of
-[[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (tier 1), every check
+[[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (tier 0), every check
 exit-determining. (ii) **Independent re-derivation** of the
 barrier-equality trichotomy. Then mint as the rigid substrate (id from
 the parent's block). What the substrate makes well-posed: the
@@ -200,7 +200,7 @@ The two evidence legs above landing green, then a non-author audit of
 the minted substrate. Literature position (as checked to date):
 the three-distance/record machinery is textbook CF theory (Sos; van
 Ravenstein; Alessandri-Berthe), and
-[[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]] (tier 1)
+[[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]] (tier 0)
 carries the two-sided inhomogeneous theory for theta -- the record
 argument here is the one-sided homogeneous cousin, no statement
 overlap, and the certified ladder is directly reusable as the evidence

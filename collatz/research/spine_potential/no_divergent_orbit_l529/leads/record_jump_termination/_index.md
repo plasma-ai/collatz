@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Tier 0 throughout. **Implication direction: equivalent.**
 **Bridge obligation:**
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 1, read
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 0, read
 live at writing) plus infinite Ramsey for pairs (the Podelski–Rybalchenko
 transition-invariant gluing, classical) — one short lemma if promoted.
 
@@ -55,7 +55,7 @@ SPACE-boundedness, the full conjecture its termination, the delta exactly
 the cycle question.
 
 **Separations that make this non-rename.** The recorded termination walls
-(L41/L51/L90, tier 1) quantify over single strictly-decreasing measures for
+(L41/L51/L90, tier 0) quantify over single strictly-decreasing measures for
 the tag step and kill syntactic certificate classes; here both the relation
 (record pairs — free increase inside excursions) and the certificate class
 (finite disjunctions, Ramsey-glued) differ. Warning carried with the lead:

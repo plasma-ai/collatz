@@ -382,7 +382,7 @@ is enumerated. Being a structural wall (branch (ii)), this lead is exempt from
 the door's fixed bar (it excludes nothing) and changes only the assessment of
 what survives.
 
-Relation to in-tree prior art: L59 (proved, tier 1) already records that its
+Relation to in-tree prior art: L59 (proved, tier 0) already records that its
 unipotent transfer identity "holds for arbitrary weights … and excludes nothing
 by itself". R4 extends that recorded judgment from the within-block identity to
 the composed 92-block oriented comparison and supplies the cousin-rig

@@ -60,7 +60,7 @@ statement: |
   exists, carries at least one check moved by mu. [map: Syr;
   3n-1 falsifier in-statement]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L24, L38]
 created: 2026-07-23T13:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -152,7 +152,7 @@ identity on three maps, the parity-word correspondence (pointwise and
 cell-exhaustive, both signs of representative), the 3n-1 cycles and
 their mirror images, the b-blind transport tables with both verdicts
 realized, the falsifier orbit, the mu data-level sanity checks, and
-three mutation-falsifiability probes. Holding at tier 1: an
+three mutation-falsifiability probes. Author-recorded at tier 0. An
 independent fresh-context refutation review -- the conjugacy
 identity re-swept across five step data with cross-sign cell
 determinism to k <= 12; the parity-word correspondence checked
@@ -167,17 +167,17 @@ mixed moduli, a three-family b-blind transport rebuild to k <= 12,
 the finite-depth cell-closure fact with its unbounded-horizon
 boundary witness, a genuinely b-reading split control, and the
 Example run end-to-end with a direction witness; and three external
-evidence mutations caught -- failed to refute the claim. The
-statement's assembly clause is scoped to the range the assembly
-lemma proves,
+evidence mutations caught -- is described here as having failed to
+refute the claim; no report, grade or verification record of that
+review is retained in this repository, so it warrants no tier, and the
+claim stands as author-recorded until a record is filed under
+`evidence/verify/`. The statement's assembly clause is scoped to the
+range the assembly lemma proves,
 the b-blind letter carries its fixed-finite-depth reading scope, the
 evidence's conjugacy leg determines each affine branch from two
 points rather than restating coefficients, and its b-reading control
 reads the step-data sign as a genuine dialect sentence. No Lean
-declaration exists for this claim in this tree. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+declaration exists for this claim in this tree.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's outer fence: the mirror
@@ -187,9 +187,12 @@ ingredient dialect must see]].
 ## Roadmap
 
 - [x] The theorem and both corollaries proved on
-  [[theory/spine_potential/L143_negation_mirror_transfer/_proof|_proof]];
-  holding at tier 1 by an independent fresh-context adversarial
-  review. No Lean declaration exists for this claim in this tree.
+  [[theory/spine_potential/L143_negation_mirror_transfer/_proof|_proof]].
+  No Lean declaration exists for this claim in this tree.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Machine evidence green in quick and full modes: conjugacy on
   three maps, the parity-word correspondence, the falsifier census,
   the b-blind transport tables with both verdicts realized, mutation

@@ -35,7 +35,7 @@ probe and its candidate H1 proof.
 Consumed at live tiers: L601 (tier 0), L577 (tier 1); the band-to-digit
 exclusion law is a candidate proof on the height_complexity_collision
 lead (its own adversarial audit is this route's standing gate, and
-L260(T1), tier 2, is consumed inside it).**
+L260(T1), tier 0, is consumed inside it).**
 
 ## Would-deliver
 

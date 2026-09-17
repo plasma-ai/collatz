@@ -44,7 +44,7 @@ statement shells; no tier rides any of them.
 
 1. **HELD -- [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]],
    the kernel two-horn assembly (kernel-held auxiliary of L315's proof module,
-   on the standard axiom trio; L315's tier-2 row certifies its own three-kill
+   on the standard axiom trio; L315's tier-0 row certifies its own three-kill
    statement, which is a different proposition; no tier transfer to any
    component target).**  L315's Lean proof module proves the auxiliary theorem
    `Collatz.L315.noDivergentOrbit_iff_kills :
@@ -53,18 +53,18 @@ statement shells; no tier rides any of them.
    third divergence shape: land the repaired tending-depth horn L527 and the
    bounded-depth-subsequence horn L528, and L529 follows in the kernel.  The
    warrant for this link must be read precisely, because the row and the
-   declaration are not the same statement: the ledger's tier 2 rides
+   declaration are not the same statement: the ledger's row for L315 rides
    `Collatz.L315.claim`, whose content is the four-part iff (every positive
-   C-orbit reaches 1 iff G0, G1 and G2' all hold), and tier 2's whole-statement
-   fidelity audit is an audit of *that*.  What holds this link is the auxiliary
-   declaration itself, which elaborates with exactly the displayed statement on
-   `[propext, Classical.choice, Quot.sound]` and nothing else -- kernel-held, and
-   not tier-2-audited as a statement in its own right.  All three shells remain
-   open, and no tier rides any of them.
+   C-orbit reaches 1 iff G0, G1 and G2' all hold), and no retained
+   whole-statement fidelity audit covers *that* (the row is tier 0).  What holds
+   this link is the auxiliary declaration itself, which elaborates with exactly
+   the displayed statement on `[propext, Classical.choice, Quot.sound]` and
+   nothing else -- kernel-held, and not audited as a statement in its own right.
+   All three shells remain open, and no tier rides any of them.
 
 2. **HELD -- [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] and
    [[theory/g1_tower/L521_lock_pinch_package/_index|L521]], the pd manufacture and
-   window-price instruments (tier 1, with L305 fenced to its stated finite
+   window-price instruments (tier 0, with L305 fenced to its stated finite
    censuses/engineered prefixes and L521's divergent clauses fenced to anchored
    windows).**  Both rows use the same shortcut map, depth
    \(a_k=v_2(T^k(n)+1)\), attained \(D_3\), and pd predicate as L527.  L305
@@ -93,7 +93,7 @@ statement shells; no tier rides any of them.
    freshness and the scoped LOCK clause of
    [[theory/g1_tower/L381_u2_collar/_index|L381]] to show that H1 forces
    re-anchorings at a rate incompatible with L305/L521's budget.  L378--L381
-   and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] are tier 1, but
+   and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] are tier 0, but
    their closing conclusions are cycle, mantissa-return, or conditional
    statements; L379 says expressly that it proves nothing about divergent
    orbits.  L428 is open and has had no whole-statement adversarial pass, so it
@@ -355,12 +355,13 @@ than FaceDIV needs, at FLOOR's price, a price L683 (tier 2) has now paid.
 ## Composed warrant and adjacent-seam audit
 
 The contiguous held prefix ends immediately before entry 3.  Its minimum live
-tier is 1, set by L305/L521 at tier 1, with all qualifications from
+tier is 0, set by L305/L521 at tier 0, with all qualifications from
 entry 2: it warrants only the exact horn assembly and the listed local H1
 prices.  Entry 1 does not raise that minimum, and its warrant is stated in its
 own entry rather than assumed from L315's row: the link rests on a kernel-held
-auxiliary declaration, while the tier-2 row certifies L315's own three-kill
-statement.  The prefix warrants **nothing** about L527, L528, or L529.  The later
+auxiliary declaration, while L315's row (tier 0, kernel proof without a
+retained audit) covers only its own three-kill statement.  The prefix warrants
+**nothing** about L527, L528, or L529.  The later
 held islands have minima tier 1 (entry 4) and tier 0 (entries 5 and 7); gaps
 prevent any of them from extending the prefix.
 
@@ -435,7 +436,7 @@ map.
 
 ## Wall and ghost answer
 
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] and
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0) and
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2) kill fixed periodic and
 the certified near-periodic schedule mechanisms at their stated scopes; they
 explicitly leave the aperiodic bulk.  [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]]
@@ -443,7 +444,7 @@ explicitly leave the aperiodic bulk.  [[theory/wall/strips/L321_twin_strip_finit
 no gap above is posed as another fixed-profile, continued-fraction-only, or
 sign-blind strip argument.
 
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] (tier 1) supplies the
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] (tier 0) supplies the
 ghost answer.  Ax1--Ax3 admit an abstract divergent ray, so statistics,
 two-branch drift geometry, and itinerary equidistribution alone cannot close
 this map.  The held arithmetic and every designed gap here are required to

@@ -42,27 +42,27 @@ stack is the pinning stack — and diverge at every gap.
 
 ## The chain
 
-1. **HELD — [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 2).** T-cycles
+1. **HELD — [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 0).** T-cycles
    and charter cycles determine each other with odd elements preserved, so
    a return-time frame built on the Syracuse odd map speaks for the charter
    target.
 2. **HELD — [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]
-   (tier 2).** The orbit formula and minimum rotation (odd minimum,
+   (tier 0).** The orbit formula and minimum rotation (odd minimum,
    q_1 = 0, rho > 0) make cycles exactly the descent-threshold equality
    points — the reformulation this map rides.
 3. **HELD — [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]]'s
    m >= 92 clause with
    [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]/[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]]
-   (tier 1, conditional on their stated legs).** No nontrivial cycle below
+   (tier 0, conditional on their stated legs).** No nontrivial cycle below
    the m = 92 band; the ladder stalls at the corner. In return-time
    reading, every sub-corner cell's threshold sits below the verified
    floor.
 4. **HELD — [[theory/g0_cycles/L227_w92_cor5_population/_index|L227]]/[[theory/g0_cycles/L228_w92_width_kill/_index|L228]]/[[theory/g0_cycles/L229_w92_window/_index|L229]]/[[theory/g0_cycles/L230_w92_closing_price/_index|L230]]
-   (tier 1, conditional).** One exponent pair, one window, an exact
+   (tier 0, conditional).** One exponent pair, one window, an exact
    closing price: the census gets a finite domain of 2999134612042387894158
    live odd integers.
 5. **HELD — [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]] +
-   [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 1).** The bottom 2^58
+   [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 0).** The bottom 2^58
    slice cleared, the crossing-time expansion, the exact per-word budget
    functional, and the closed strip below the threshold — the census's
    cheapest stratum is already dead and its accounting discipline exists.

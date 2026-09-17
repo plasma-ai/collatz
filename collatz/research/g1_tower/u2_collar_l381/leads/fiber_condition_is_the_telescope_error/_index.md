@@ -75,7 +75,7 @@ of the window. ∎
 At `u = 1` PW-2's exceptional set is EMPTY, so off-fiber-ness is free and
 (ii)+(iii) run backwards to give `X ≤ 164.5·O·H ≤ 164.5·O·E`.
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]]'s filed threshold is
-`X_f < 57·2^{0.53}·O·E = 82.2·O·E`. The identity reproduces the tier-1
+`X_f < 57·2^{0.53}·O·E = 82.2·O·E`. The identity reproduces the tier-0
 row's headline threshold within a factor 2.001 — the factor being exactly
 L376's dedicated constant 57 against PW-2's 114 (and `H` against `E`).
 
@@ -125,5 +125,5 @@ the certificate AND meet K5's value hypothesis are decided exactly
 ON fiber, 0 OFF fiber — they are the single pair `113 → 85`
 (`O = E = H = 1`, `m_A = 57`, `m_B = 43`) reached from 35 seeds, at the
 certificate's boundary. The run doubles as an adversarial consistency
-test of the tier-1 row L381: no existing anchor pair is declared
+test of the tier-0 row L381: no existing anchor pair is declared
 impossible by K5.

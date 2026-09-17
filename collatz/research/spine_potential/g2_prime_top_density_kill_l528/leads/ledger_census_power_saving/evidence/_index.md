@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/evidence
 desc: |
   Exact-integer drivers for the ledger-census power saving:
-  ledger_census.py (the tier-1-only replacement chain),
+  ledger_census.py (the proved-rows-only replacement chain),
   exponent_sharpening.py (the optimal Chernoff tilt and the sharp
   s > 138/139 reach), ks_ledger_discharge.py (the L565 CONCLUSION
   discharge chain), reach_separation.py (the calibrated dyadic-block

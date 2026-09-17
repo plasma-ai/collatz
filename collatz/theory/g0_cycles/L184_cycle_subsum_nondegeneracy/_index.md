@@ -34,7 +34,7 @@ statement: |
   amplifier hypothesis consuming nondegeneracy must consume
   solutionhood/sign. [map: odd T and twin U]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L2
 created: 2026-07-23T17:00:00Z
@@ -104,23 +104,18 @@ falsifiability battery. Quick mode runs in well under a second; the
 full run takes seconds.
 
 **Standing.** Proved, both parts. The claim is k-uniform and
-twin-symmetric; nothing here is conditional on box ceilings (the
-finite boxes are defense in depth for the two closed-form proofs, and
-part B's existence claim is witnessed explicitly). The k = 1 tightness
-of the 2^(k-1) floor means the quantitative form cannot be improved
-uniformly in k at its bottom instance. The boundary-sharpness part
-calibrates hypothesis design downstream: any nondegeneracy input to a
-counting argument must be anchored to the cycle equation (or its sign
-structure) rather than to cycle-shaped data, since the latter admits
-the explicit degenerate families cataloged here.
-Holding at tier 1: an independent fresh-context refutation review --
-an independent census and subsum recount reproducing all 8 + 27 box
-solutions with exact tie sets, sign swap, and min-subsum floor, plus
-twin, valuation, and k = 1 boundary legs -- failed to refute the
-claim. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is
-revised.
+twin-symmetric; nothing here is conditional on box ceilings (the finite
+boxes are defense in depth for the two closed-form proofs, and part B's
+existence claim is witnessed explicitly). The k = 1 tightness of the
+2^(k-1) floor means the quantitative form cannot be improved uniformly
+in k at its bottom instance. The boundary-sharpness part calibrates
+hypothesis design downstream: any nondegeneracy input to a counting
+argument must be anchored to the cycle equation (or its sign structure)
+rather than to cycle-shaped data, since the latter admits the explicit
+degenerate families cataloged here. Author-recorded (tier 0): no
+independent verification record (revision, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence
+named here.
 
 **Literature.** [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|The s-unit
 shelf's Evertse-Schlickewei-Schmidt card holds the uniform counting
@@ -137,10 +132,13 @@ any S-unit counting route over cycle equations must consume]].
 - [x] Both parts proved, k-uniform and twin-symmetric, by two
   independent proofs (sign; sign-blind valuations); evidence green
   in exact integer arithmetic.
-- [x] Tier 1: an independent fresh-context refutation review
-  survived.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 
-Closed -- nothing open; the quantitative floor is tight at k = 1,
-the boundary is witnessed explicitly, and the claim's remaining role
-is calibrating downstream hypothesis design (any nondegeneracy input
-must consume solutionhood/sign).
+The mathematics is closed; the quantitative floor is tight at k = 1, the
+boundary is witnessed explicitly, and the claim's remaining role is
+calibrating downstream hypothesis design (any nondegeneracy input must
+consume solutionhood/sign). The open item is the independent
+verification record.

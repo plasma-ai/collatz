@@ -81,7 +81,7 @@ statement: |
   A >= 907. [map: accelerated odd map T_eps, both signs; class
   levels 3^k]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15, L16, L57, L88, L132, L133, L152, L153, L162]
 created: 2026-07-23T22:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -202,35 +202,31 @@ Machine evidence green end to end.
 The open flanks -- MI-1 in the pinned grammar, the
 affine-refinement case, the cover half -- are doors, not claims.
 
-Holding at tier 1: an
-independent fresh-context refutation review -- fidelity checked
-against the old proof page's full statement (the row's is
-truncated): the (I) Hypothesis MI conjunction preserved verbatim
-with the audit-mandated forced/proposal split and the
-hypothesis-not-theorem fencing loud in-statement, (II)'s proved
-package and (III)'s MI-1 pinned-grammar target matched including
-the A >= 907 conditional instance via L162, the L153
-corrected-scope caution confirmed carried; the proved package
-re-derived hostilely (both fixed-point computations, the one-line
-telescoping chain identity, the corrected dichotomy from
-3-indivisibility of T_eps images, the witness equivalence both
-directions, flank-map citations at their stated grades; no
-circularity -- L162 is consumed only for MI-1's conditional G3
-factor and cites L151 only for the grammar definition); both
-evidence modes green with negative controls (the 3-power-tail
-counterexamples that killed the original L153 reading) and red-fast
-mutation teeth; and five original attacks (the chain identity
-property-tested on 400 random chains both signs in exact rationals,
-the dichotomy exhaustive on odd starts to 3001 including
-3-divisible ones, all four named relations re-derived from
-independent orbit machinery, an independent -1 cycle census finding
-exactly the three known cycles, and an in-box +1 witness sweep
-finding zero non-root closed chains) -- failed to refute the claim.
-No second-route keeper was flagged: the evidence already carries an
-independent census and the tail counterexamples. No record of that
-verification (revision, scope, verdict) is retained in this repository; the
-tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- fidelity checked against the old proof page's full
+statement (the row's is truncated): the (I) Hypothesis MI conjunction
+preserved verbatim with the audit-mandated forced/proposal split and the
+hypothesis-not-theorem fencing loud in-statement, (II)'s proved package
+and (III)'s MI-1 pinned-grammar target matched including the A >= 907
+conditional instance via L162, the L153 corrected-scope caution
+confirmed carried; the proved package re-derived hostilely (both
+fixed-point computations, the one-line telescoping chain identity, the
+corrected dichotomy from 3-indivisibility of T_eps images, the witness
+equivalence both directions, flank-map citations at their stated grades;
+no circularity -- L162 is consumed only for MI-1's conditional G3 factor
+and cites L151 only for the grammar definition); both evidence modes
+green with negative controls (the 3-power-tail counterexamples that
+killed the original L153 reading) and red-fast mutation teeth; and five
+original attacks (the chain identity property-tested on 400 random
+chains both signs in exact rationals, the dichotomy exhaustive on odd
+starts to 3001 including 3-divisible ones, all four named relations
+re-derived from independent orbit machinery, an independent -1 cycle
+census finding exactly the three known cycles, and an in-box +1 witness
+sweep finding zero non-root closed chains) -- that failed to refute the
+claim. No second-route keeper was flagged: the evidence already carries
+an independent census and the tail counterexamples. No record of that
+review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
@@ -244,6 +240,10 @@ tier rests on this card's assertion until a record is filed under
 - [ ]
   [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_cover_half/_index|close_the_cover_half]]
   -- sufficiency's residual-emptiness half, exactly L56's depth-uniformity gap.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 
 **Next:**
 1. Attack MI-1's exact three-part residual (<=-constant G1 atoms, G2

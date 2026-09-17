@@ -24,7 +24,7 @@ updated: 2026-07-31T05:30:00Z
 
 **Ladder label:** route-resident supporting lemma, tier-0 candidate proof
 awaiting adversarial audit.  It depends on
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1) and
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0) and
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 0).
 It proves the finite-degeneracy implication for any separately supplied
 uniform coefficient bounds.  It does not assert the route's refuted
@@ -94,7 +94,7 @@ pair \((b,t)\).
 
 ### 1. Effective conductor prefix
 
-L328 (tier 1) states, for all \(A,K\geq1\),
+L328 (tier 0) states, for all \(A,K\geq1\),
 \[
  \left|\alpha-\frac AK\right|>
  \frac1{360K^{143/10}}.

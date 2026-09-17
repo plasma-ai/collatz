@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T05:41:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads
@@ -30,7 +30,7 @@ tree.
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/lemma_ep_class_kill/_index|lemma_ep_class_kill/]]: The assembled EP kill (candidate, tier 0): eventually periodic
 corner words have no positive-integer realizer — L260's T2 sign
-law (tier 2) applied to the supercritical tail seed — with
+law (tier 0) applied to the supercritical tail seed — with
 n_min(j) and Phi_j diverging at the maximal order Theta(2^{N_j});
 class characterization and every-V non-emptiness in-statement.
 After this mint the non-archimedean obligation class reads

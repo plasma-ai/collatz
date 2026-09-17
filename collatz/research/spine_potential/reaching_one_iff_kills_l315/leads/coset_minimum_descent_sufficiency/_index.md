@@ -318,7 +318,7 @@ proves the stronger L529 statement, no divergent positive \(T\)-orbit.
 
 ### Pillar conclusion
 
-L315 (proved, tier 2) states that the full Collatz conjecture is equivalent to
+L315 (proved, tier 0) states that the full Collatz conjecture is equivalent to
 the conjunction of the L526, L527, and L528 kills.  CERT-CYCLE, CERT-G1, and
 CERT-G2 establish that conjunction.  Therefore
 
@@ -327,8 +327,8 @@ CERT-G2 establish that conjunction.  Therefore
  \tag{10}
 \]
 
-The only load-bearing imported theorem is L315 at tier 2.  L260 (proved,
-tier 2) fixes the shared shortcut-map and carry conventions and is a comparison
+The only load-bearing imported theorem is L315 at tier 0.  L260 (proved,
+tier 0) fixes the shared shortcut-map and carry conventions and is a comparison
 read, but Lemmas P and X re-prove the finite composition used here.  L568 and
 L690--L692 (proved, tier 0) are prior coordinate/dictionary reads, not warrant.
 L601 (proved, tier 0) is not used.  L419 and the compositions ladder are not
@@ -547,7 +547,7 @@ nonzero.  Stdlib only, exact integers.
 If the Collatz conjecture is true, then \(K_{\rm cmd}\) holds.
 
 *Candidate proof.*  Fix \(z\ge3\).  The hypothesis is the charter form
-\(\mathrm{CollatzConjectureC}\); L25 (proved, tier 2) transfers C-reaching-one
+\(\mathrm{CollatzConjectureC}\); L25 (proved, tier 0) transfers C-reaching-one
 to T-reaching-one, so \(z\)'s shortcut orbit reaches \(1\).  Follow its finite
 word until the endpoint is \(1\).  Append one or more copies of the two-letter
 word \(10\), which is the
@@ -580,7 +580,7 @@ Combining Lemmas S and C,
 \]
 
 The converse's load-bearing imported theorems are L25 and L315, both at
-tier 2.
+tier 0.
 
 This closes the strict weakening loop at the level of logical strength.  If a
 successor \(K'\) satisfied both \(K_{\rm cmd}\Rightarrow K'\) and
@@ -726,7 +726,7 @@ tier law — one refutation pass, not independent fresh-context verification
    conductor-coset form of the descent target are the delta, the
    equivalence mechanism is not.  A reading of (14) as a new route to
    Collatz-equivalence overstates it.
-2. **The converse's imports are L25 and L315, both tier 2** (named in §10).
+2. **The converse's imports are L25 and L315, both tier 0** (named in §10).
 3. **\(K_B\) is dead universally, at a single seed:** by Lemma M coset
    minima are odd, and at \(z=3\) no odd integer lies strictly between
    \(1\) and \(3\).  The walling brick is Lemma M — an in-tree candidate

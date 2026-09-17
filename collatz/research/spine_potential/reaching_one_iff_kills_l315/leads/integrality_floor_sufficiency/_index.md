@@ -5,7 +5,7 @@ desc: |
   cyclic spread floor for affine carries modulo 2^p-3^k with
   geometric persistence of the tape seed's binary digits on DIV*. It
   weakens to the base nonvanishing/infinite-support pair K; a
-  cylinder argument and L260/L315 at tier 2 give the candidate
+  cylinder argument and L260/L315 at tier 0 give the candidate
   certificate K^s => K => Collatz. Repetition invariance attains a
   15/37 upper bound on any universal spread-floor constant; the
   universal floor and both strengthened prongs remain open.
@@ -57,7 +57,7 @@ A_w(x)=\frac{3^k x+c_w}{2^p}.
 \tag{2}
 \]
 
-This is L260(T1)'s convention (tier 2). Call the profile **subcritical**
+This is L260(T1)'s convention (tier 0). Call the profile **subcritical**
 when
 
 \[
@@ -376,10 +376,10 @@ Assume \(K_0\), and let \(n\ge1\) satisfy \(T^p(n)=n\). Let \(w\) be the first
 \(p\) parity letters and \(k=|w|_1\).
 
 1. If \(k=0\), then \(T^p(n)=n/2^p\ne n\), so \(k\ge1\).
-2. L260(T2), tier 2, says that no positive integer realizes a supercritical
+2. L260(T2), tier 0, says that no positive integer realizes a supercritical
    periodic schedule, and equality \(3^k=2^p\) is impossible. Hence
    \(2^p>3^k\), exactly the sign side quantified by \(K_0\).
-3. L260(T1), tier 2, gives the unique fixed point
+3. L260(T1), tier 0, gives the unique fixed point
    \(n=c_w/(2^p-3^k)=c_w/\Delta\). Thus \(\Delta\mid c_w\).
 4. If \(w\) is not trivial, this contradicts \(K_0\). If it is a rotation of
    \((10)^m\), L260(T1)'s unique 2-adic realizer of the infinite word is \(1\)
@@ -434,7 +434,7 @@ Together, \(K^{\mathrm s}\Rightarrow K\).
 
 ### Pillar conclusion
 
-L315 (tier 2, kernel declaration Collatz.L315.claim) states
+L315 (tier 0, kernel declaration Collatz.L315.claim) states
 
 \[
 \mathrm{CollatzConjectureC}
@@ -451,7 +451,7 @@ CERT-A, CERT-B, and CERT-C therefore give the conditional chain
 \]
 
 This is an author-recorded candidate proof. Its load-bearing corpus rows are
-only L260 and L315, both at tier 2. L568 and L690--L692 are coordinate
+only L260 and L315, both at tier 0. L568 and L690--L692 are coordinate
 context at tier 0; L601 supplies notation only. L419, refuted as stated, is
 not used. No Stewart/Yu/Bugeaud-type anchored effective bound is imported.
 
@@ -470,7 +470,7 @@ discarding it.
 
 The \(+1\) enters at each odd letter in \(c_w\) and \(C_N\). More explicitly,
 for the signed odd branch \((3x+c)/2\), \(c\in\{+1,-1\}\),
-L260(T2-sigma), tier 2, gives
+L260(T2-sigma), tier 0, gives
 
 \[
 x_w(c)=\frac{c\,c_w}{2^p-3^k}.
@@ -521,7 +521,7 @@ equality is impossible. Hence DIV* forces \(3^a>2^q\).
 
 If \(\nu(w)\) were a nonnegative integer, Lemma 1 would make \(w\) its actual
 parity word. The seed cannot be zero because its all-zero word fails DIV*.
-L260(T2), tier 2, excludes a positive integer realizing an eventually
+L260(T2), tier 0, excludes a positive integer realizing an eventually
 supercritical periodic schedule. Therefore \(\nu(w)\) is not a nonnegative
 integer. It is nevertheless a rational 2-adic integer: the eventually
 periodic word has a rational fixed-point tail, and a finite prefix applies
@@ -1018,7 +1018,7 @@ explicitly:
 \]
 
 *Candidate proof.*  The forward direction is this card's filed
-\(K\Rightarrow\) Collatz chain (via L315, proved, tier 2).  For the
+\(K\Rightarrow\) Collatz chain (via L315, proved, tier 0).  For the
 reverse, suppose no positive orbit diverges and \(K_1\) failed: the failing
 word \(w\) has DIV* (9) and \(\nu(w)\) a nonnegative integer with finite
 binary support.  \(\nu(w)=0\) is impossible — Lemma 1's converse would
@@ -1054,7 +1054,7 @@ the card stays **tier 0**.
 **Facts of record.**
 
 1. **Cell grades:** \(K_0\Longleftrightarrow\) L526's cycle kill
-   (iff-component, via L260 T1–T2 at tier 2, kernel-shaped now);
+   (iff-component, via L260 T1–T2 at tier 0, kernel-shaped now);
    \(K_1\Longleftrightarrow\) no divergent positive \(T\)-orbit
    (iff-component — forward filed, reverse in §13, self-contained route
    kernel-shaped now; identifying it with the existing L601 tape

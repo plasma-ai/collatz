@@ -95,6 +95,6 @@ is untouched (the recursion descends A, never decodes a candidate's
 valuations); no kernel, no aggregate. If anyone upgrades the
 generator to a membership decider at the corner, the
 extraordinary-claim calibration burden fires at that moment.
-L5/L118/L167 (tier 1, read live from `collatz/lemmas.md`) unengaged: no
+L5/L118/L167 (tier 0, read live from `collatz/lemmas.md`) unengaged: no
 real relaxation, no local-blindness violation, no template
 conclusion.

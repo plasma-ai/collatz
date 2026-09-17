@@ -51,7 +51,7 @@ fences overstates it:
   empty. Only an EFFECTIVE abc surrogate (an explicit constant at one fixed
   η) yields a numerical range.
 - **Dominated asymptotically by held arithmetic.**
-  [[theory/wall/foundations/_index|The wall's]] consumed Rhin measure (L328, tier 1
+  [[theory/wall/foundations/_index|The wall's]] consumed Rhin measure (L328, tier 0
   read live) already gives the unconditional polynomial-loss bound
   T < 540 · K^{13.3}; every fixed-η abc bound is exponential in K and loses
   to it from some K on (K = 829 at the illustrative constants). The rider

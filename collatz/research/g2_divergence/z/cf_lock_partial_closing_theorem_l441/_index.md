@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441
@@ -30,7 +30,7 @@ the exact price of closing the face in full.
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|leads/]]: The claim's lead folder: observations --
 deep-rung certification, (R-a) over L188's 202-term CF ladder;
 record-family timing, (R-b) to three-distance first-entrance
-geography; SEP intercept supply, tier-1 SEP/PW-2 counting as the
+geography; SEP intercept supply, tier-0 SEP/PW-2 counting as the
 (R-b) machinery; Slater return times, the F0 clause's
 return-time shape; Ostrowski floor transport, the
 exactly-additive floors as the absolute-F0 source; stratum

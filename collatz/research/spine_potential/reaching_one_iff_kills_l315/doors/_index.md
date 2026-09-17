@@ -33,7 +33,8 @@ the recycling funnel behind it. Ways in on L527's doors.
 
 ***
 
-The equivalence itself is kernel-proved (tier 2); what remains is
+The equivalence itself is kernel-proved (tier 0, no independent fidelity
+audit retained); what remains is
 exactly the three conjuncts, and these doors record where each
 front's next advance lies. The fronts are not symmetric: the
 top-density front holds the center gate (the coset-minimum bound)

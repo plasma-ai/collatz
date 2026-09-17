@@ -30,7 +30,7 @@ pd-guard violation mutation.
 ***
 
 **Status: open. Tier 0 throughout; consumed at live tiers: L577
-(tier 1), L578, L596, L600, L601, L610–L614 (tier 0), L379 (tier 1,
+(tier 1), L578, L596, L600, L601, L610–L614 (tier 0), L379 (tier 0,
 fenced to the hop identity). The machine face is
 [evidence/probe_complement.py](evidence/probe_complement.py) — 25 finite
 checks, exact integers, stdlib only, exit 0 = green, including the

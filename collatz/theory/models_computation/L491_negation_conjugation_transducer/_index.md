@@ -42,7 +42,7 @@ statement: |
   NOT claimed: count coincidence does not imply fusion. [map:
   shortcut T_{m,b}; LSB-first residue words mod 2^l]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T18:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -140,9 +140,10 @@ the principle fails; mutation legs prove a corrupted transducer and
 a carry-less negation would each be caught.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); the proofs are self-contained
-one-page arguments. Holding at tier 1: an independent fresh-context verification
-pass, its implementation frozen before any author surface was read, swept
-the conjugation and word-transport identities far beyond the committed grid (m
+one-page arguments. Author-recorded at tier 0. An independent fresh-context
+verification pass, its implementation frozen before any author surface was
+read, is described here as having swept the conjugation and word-transport
+identities far beyond the committed grid (m
 to 999, b to +-999999 against the statement's all-odd-b quantifier, 200-bit
 random inputs, length-40 word transport), verified the one-step affine identity
 at negative and random 64-bit t — the door-flagged quantifier trap — computed
@@ -153,24 +154,23 @@ principle as a general lemma on 4,270 instances including 4,000 adversarial
 random state assignments, and found a real-rig converse witness (ext-state mod 2
 on (3, 1) at length 2) showing the sufficient-only scoping is honest on the live
 rig itself; both mutation controls caught; the dependency audit confirmed
-depends_on [] with the one-step form proved in-page. The
+depends_on [] with the one-step form proved in-page. No report, grade or
+verification record of that pass is retained in this repository, so it
+warrants no tier, and the claim stands as author-recorded until a record is
+filed under `evidence/verify/`. The
 [[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument]]
 door catalogs where an attacker should start; the review executed its
-opening moves. No Lean declaration exists for this claim in this tree. No
-record of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+opening moves. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved on [_proof.md](_proof.md): the conjugation, the class
   descent, the relation involution, transducer correctness, and the
   sufficient-only fusion principle.
-- [x] Tier 1: an independent frozen fresh-context review swept far
-  beyond the committed grid (m to 999, b to +-999999, 200-bit
-  inputs), established the fusion principle on 4,270 instances, and
-  found a real-rig converse witness confirming the sufficient-only
-  scoping is honest.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] The sign-instrument null map recorded and walled (every kill Tier-0-capped
   negative knowledge) at
   [[research/models_computation/negation_conjugation_transducer_l491/doors/sign_instrument_nulls/_index|sign_instrument_nulls]].

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -35,7 +35,7 @@ deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; both inputs tier-1): every anchor of a
+[[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; both inputs tier-0): every anchor of a
 positive realized orbit obeys 2^{d_r+O_r} <= 3^{O_r}(M+1), so the
 14/41 depth strip, the conductor-floor region, and every
 effective-irrationality face for log2 3 are EMPTY late, each in an
@@ -449,7 +449,7 @@ Tier 0.
 liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed
 nu(w) to have infinitely many nonzero binary digits -- TIF*'s
 obligation discharged on the sub-kappa stratum, H1 removed
-(carriers: L260(T1) tier 2, L29(i) tier 1). Grammar-side per
+(carriers: L260(T1) tier 0, L29(i) tier 0). Grammar-side per
 tail_fed_floor_instrument's steer. The rotation join extends the
 kill to two-boundary rotation words at every drift s in (0, 1/2),
 conditional on the escape-floor's audit debt. Tier 0.

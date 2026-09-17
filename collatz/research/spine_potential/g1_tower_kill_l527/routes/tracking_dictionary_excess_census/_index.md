@@ -189,7 +189,7 @@ from [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s ledger row
 (cylinder ledger `2^N x_N = 3^{O_N} n + C_N`, seed
 `ν(w) = lim(−C_N 3^{−O_N})`); [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
 (tier 1, read live) carries the H1 schedule in TENDING form; L379's
-THEOREM U (tier 1, fenced to the hop identity) is quoted from L601's
+THEOREM U (tier 0, fenced to the hop identity) is quoted from L601's
 card. For a finite word `u`: `o(u) = Σu_j`, odd carry
 `K(u) = Σ_{j<|u|} u_j 2^j 3^{o(u_{>j})}` (so
 `C_{t+h} = 3^{o(u)}C_t + 2^t K(u)`, `K(1^L) = 3^L − 2^L`).

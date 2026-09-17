@@ -92,7 +92,7 @@ kl_certificate_nexus lead, which names the in-tree LP machinery
 (L137, L282, L278) that would produce the point]].
 
 **Chains toward.** A tree-internal separation firms this claim --
-the wall's format-gap theorem, a tier-2 row -- as a datum
+the wall's format-gap theorem, a tier-0 row -- as a datum
 G2'-killer pricing can consume without the quoted-constant caveat;
 and it moves the record 0.84-shape floor of L83(c) toward the
 certified grade the b1 B-floor chapter trades in --

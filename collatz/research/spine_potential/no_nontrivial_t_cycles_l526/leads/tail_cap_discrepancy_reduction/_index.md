@@ -71,8 +71,8 @@ it on every word and every split of five cells.
 
 - *Floor.* `S(P) >= 3^f - 2^f`: the cell-`(f,n)` spectrum minimum, attained
   at `q_i = i` and summing geometrically. This is carried by L2(c)'s left
-  inequality (tier 2 — read live) at the prefix cell, and equally by
-  L371(ii)'s spectrum bottom (tier 1); it holds for every prefix word,
+  inequality (tier 0 — read live) at the prefix cell, and equally by
+  L371(ii)'s spectrum bottom (tier 0); it holds for every prefix word,
   whether or not `q_0 = 0`.
 - *Band.* `S(w) = xΔ <= (767/500) 3^K` for every live corner target — the
   same held window input the tier-1 corner corollary itself consumes
@@ -153,7 +153,7 @@ lower edge for `λ > 1.71`. **They do not — and the failure is total.**
 Driver: `evidence/block_law_dichotomy.py` (39/39, exit 0; planted cap
 control `--control cap` exits 1 failing exactly the band rows).
 Scope: words and real fixed points only — neither family asserts
-`Δ | S(W)` or an integer closing start; L118(B) (tier 1) realizes the
+`Δ | S(W)` or an integer closing start; L118(B) (tier 0) realizes the
 words as integer orbit segments, explicitly never as cycles.
 
 ## The band forbids the strip (the lead finding)
@@ -391,13 +391,13 @@ dead, on the do-not-reopen list.
 
 ## Fences
 
-L5 (tier 1): every argument here is positional — the identity reads the
+L5 (tier 0): every argument here is positional — the identity reads the
 block positions of the carry sum — and L5's own statement records that
 position-using arguments are not barred; nothing consumes a bare
-Archimedean bound and nothing is excluded. L118 (tier 1): the
+Archimedean bound and nothing is excluded. L118 (tier 0): the
 counterwords are words; L118(B) realizes them as integer orbit segments and
 explicitly not as cycles; nothing asserts `Δ | S(W)`, an integer closing
-start, or the MCLD survivor congruence. L167 (tier 1): no decrease
+start, or the MCLD survivor congruence. L167 (tier 0): no decrease
 certificate, no MARF-class shape. Residual cells `k_r ∈ {1, 2}` are
 outside the filed (TC) reduction's scope (`f_r >= 2`, `k_r >= 3`) — a
 pre-existing boundary, restated so it is not read as covered.

@@ -132,10 +132,10 @@ unnecessary ambiguity; the direct inequality is safer.
 
 ## Imported rows and hypothesis check
 
-- **L260(T1), proved tier 2:** length-K parity words correspond bijectively
+- **L260(T1), proved tier 0:** length-K parity words correspond bijectively
   to residues modulo `2^K`.  In the firing proof, two equal length-K factors
   at positions `i<j` therefore give `2^K | x_j-x_i`.
-- **L29(i), proved tier 1:** an unbounded positive charter-map orbit tends
+- **L29(i), proved tier 0:** an unbounded positive charter-map orbit tends
   to infinity and has pairwise distinct values.  On the divergent residual
   class, the elementary charter-to-shortcut subsequence bridge transfers
   distinctness to the shortcut orbit.  Outside that class, pairwise

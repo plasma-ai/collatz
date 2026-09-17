@@ -40,7 +40,7 @@ statement: |
   a^n iff the charter orbit of n reaches 1. [map: T computed
   natively by D; bridge to C in clause (iv)]
 status: proved
-tier: 1
+tier: 0
 lean: Collatz.L17.claim
 depends_on: []
 created: 2026-07-23T16:30:00Z
@@ -125,19 +125,22 @@ n = 1 case; those are this claim's own pinning, credited as such in Remark 1 of
 the proof.
 This is not a proof dependency: the exact word inventories, first arrivals
 and composition are supplied by the self-contained argument here. Machine evidence green in
-both modes. Holding at tier 1: an independent fresh-context refutation review
-ran its own raw 2-tag simulator (list-plus-head-pointer semantics, distinct from
-the author engine) word-by-word to n <= 2000 with per-step invariants,
-re-checked the composition clause to n <= 1000 plus the classical flyers, and
-machine-checked the T/C interleaving decomposition to n = 200,000 — ten times
-the page's range — hand-deriving both directions of the iff; the author proof
-matched at all three declared joints and the statement carries the old row
-without deviation. The refutation program run to ground against the claim is
-recorded at the
+both modes. Author-recorded at tier 0. An independent fresh-context refutation
+review is described here as having run its own raw 2-tag simulator
+(list-plus-head-pointer semantics, distinct from the author engine)
+word-by-word to n <= 2000 with per-step invariants, re-checked the composition
+clause to n <= 1000 plus the classical flyers, and machine-checked the T/C
+interleaving decomposition to n = 200,000 — ten times the page's range —
+hand-deriving both directions of the iff, with the author proof matching at
+all three declared joints and the statement carrying the old row without
+deviation; no report, grade or verification record of that review is retained
+in this repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`. The
+refutation program run to ground against the claim is recorded at the
 [[research/models_computation/tag_system_equivalence_l17/doors/refute_the_simulation/_index|refute_the_simulation]]
-door. No record of that verification (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+door. The kernel declaration `Collatz.L17.claim` described below exists and
+passes the axiom audit; no independent whole-statement fidelity audit of it
+is retained, so it does not raise the tier.
 
 **Kernel surface.** The Lean triple `Collatz.L17.statement` /
 `Collatz.L17.claim` (module
@@ -169,10 +172,15 @@ n = 7 (11 shortcut iterates vs 16 charter iterates to 1).
 
 - [x] Proved by the self-contained argument in
   [_proof.md](_proof.md) (De Mol's simulation re-derived in full for
-  the exact inventory, conventions, and counts); holding at tier 1
-  (independent fresh-context review with its own raw simulator,
-  matched at all three declared joints, interleaving checked to
-  n = 200,000).
+  the exact inventory, conventions, and counts).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes (its own raw
+  simulator, matched at all three declared joints, interleaving checked
+  to n = 200,000) left none. Tier 2 would further need an independent
+  whole-statement fidelity audit of `Collatz.L17.claim` with its own
+  record and grade.
 - [x] Machine evidence green in both modes, with mutation
   falsifiability of the harness.
 - [x] Refutation program run to ground and walled at

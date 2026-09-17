@@ -88,7 +88,7 @@ statement: |
   x/2 for even; v(x) = v_2(x+1); D3(x) = max_k (3 v(T^k x) - 2k)
   attained; pd iff D3 = 3v; Phi_pd(x) = x^24 2^(15 v(x))]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L29, L63]
 created: 2026-07-23T22:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -171,14 +171,18 @@ saturated hop 61 -> 23, the 27-orbit depth-5 germ descent).
 
 ## Current standing
 
-Proved. Clauses (a), (d), (e) are unconditional exact arithmetic;
+Proved, author-recorded at tier 0: the battery below is the author's
+own machine evidence, and no report, grade or verification record of
+an independent review of this claim is retained in this repository.
+Clauses (a), (d), (e) are unconditional exact arithmetic;
 clause (b) consumes exactly two external facts, cited in the
 statement (L29(1): unbounded = divergent; L63(ii): eta~_N = O(log N)
 on divergent orbits -- and the eps > eps_B route needs neither);
 clause (c) is a direct corollary of (b). Both consumed rows stand in
 the wall area ([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]]
-tier 1, [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] tier 1),
-so the depends_on edges resolve in-tree; the consumption is also
+and [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]], both
+author-recorded at tier 0), so the depends_on edges resolve in-tree;
+the consumption is also
 carried inline in the statement so clause (b) reads
 self-contained; the L29(1)
 reading is also the divergence dichotomy
@@ -205,13 +209,15 @@ tower-shaped divergence scenario the ledger and forge confront]].
 
 ## Roadmap
 
-- [x] Proved (tier 1): clauses (a)/(d)/(e) unconditional exact
-  arithmetic; (b) consumes exactly L29(1) and L63(ii), both tier 1
-  in-tree; the battery replays every clause with frozen counts
-  reproduced. No record of that verification (revision, scope,
-  verdict) is retained in this repository; the tier rests on this
-  card's assertion until a record is filed under `evidence/verify/` or
-  the tier is revised.
+- [x] Proved, author-recorded at tier 0: clauses (a)/(d)/(e)
+  unconditional exact arithmetic; (b) consumes exactly L29(1) and
+  L63(ii), both author-recorded in-tree; the battery replays every
+  clause with frozen counts reproduced.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; no such review of this claim is described or
+  recorded here.
 - [x] The divergence hypothesis of (b) is pinned necessary by the
   committed witness x_s = 2^20 - 1; the repair stays load-bearing in
   the evidence.

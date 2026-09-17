@@ -49,7 +49,7 @@ statement: |
   reading is closed; making the rotations conjugate in another
   structure (a functional equation) remains open. [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L116
 created: 2026-07-23T16:30:00Z
@@ -156,25 +156,20 @@ cycles, and the tower-shaped profile-blindness witness. Runtime is
 seconds (`--quick` trims the random-word count).
 
 **Standing.** Proved: every identity is re-derived in
-[_proof.md](_proof.md) and machine-verified by the evidence. Holding
-at tier 1: an independent fresh-context refutation review -- all
-six identities re-derived by hand, degenerate all-odd words and
-sign/zero coverage probed, 300/300 arbitrary tuples failing the
-sign-uniform relations, and an extreme word at y ~ 4.3e-12 --
-failed to refute the claim. Part (B)
+[_proof.md](_proof.md) and machine-verified by the evidence. Part (B)
 rests additionally on one printed input -- [SdW] Lemma 12 (the
 linear-forms bound whose input heights depend on K alone; SdW = the
 Simons--de Weger ceiling lineage, as consumed by Hercher,
 arXiv:2201.00406v3 = JIS 26 art. 23.3.5) -- consumed as printed, not
-re-proved here. Within the catalog, (A) is a theorem of this page;
-(B) is the argued consequence of (A), the profile-blindness witness,
-and that printed input. The doors record the two residual algebraic
-directions (functional equation: open; norm-form reading: closed)
-and the joint-local profile question, since answered by
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]. No record
-of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+re-proved here. Within the catalog, (A) is a theorem of this page; (B)
+is the argued consequence of (A), the profile-blindness witness, and
+that printed input. The doors record the two residual algebraic
+directions (functional equation: open; norm-form reading: closed) and
+the joint-local profile question, since answered by
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]].
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Literature.** Part (B)'s one printed input is shelf-held:
 [[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
@@ -196,8 +191,10 @@ uniform-cancellation route]].
   the catalog is profile-blind (tower witness), so the re-aim
   stands -- profile constraints or an m-aware margin bound, never a
   re-packaged linear-forms application.
-- [x] Tier 1: an independent fresh-context refutation review
-  survived.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x]
   [[research/g0_cycles/rotation_identity_catalog_l117/doors/norm_form_reading/_index|norm_form_reading]]
   walled (prose judgment);

@@ -47,7 +47,7 @@ identification: one condition under two names, the sufficiency
 ladder's ONE shared cycle clause) — asserts \(\Delta\nmid c_w\) for
 every nontrivial word \(w\) of length \(p\) with \(k\ge1\) ones and
 \(\Delta=2^p-3^k>0\). Lemma H on the anchor card (§10, candidate
-proof over L260(T1)/(T2), tier 2) makes it exactly equivalent to
+proof over L260(T1)/(T2), tier 0) makes it exactly equivalent to
 L526's cycle kill.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner_window]]
@@ -122,7 +122,7 @@ consumed at its recorded rung:
   name the archimedean, char-0 p-adic, or torsion-smallness place it
   consumes.
 
-Behind the local walls stand the L526 tree's standing tier-1
+Behind the local walls stand the L526 tree's standing tier-0
 blindness rows, read live:
 [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (Archimedean
 relaxation), [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]
@@ -153,14 +153,14 @@ The covering step, stated explicitly: every cycle word has
 decomposition contains at least one odd letter (and a power
 \(w=v^r\) only lowers the cycle's own odd count below \(k\)). A
 \(K_C\) failure at a cell with \(k\le91\) would therefore give, via
-L260(T1)'s word-to-cycle realizer (tier 2; \(x_w=c_w/\Delta\) a
+L260(T1)'s word-to-cycle realizer (tier 0; \(x_w=c_w/\Delta\) a
 positive integer whose orbit closes along \(w\), nontrivial since
 \(x_w\notin\{1,2\}\)), a nontrivial positive \(m\)-cycle with
 \(m\le k\le91\) — excluded by Hercher's \(m\le91\), published ground
 held on [[library/collatz_cycles|the collatz cycles shelf]]
 and consumed in-tree through the
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]]/[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]
-chain (L119 tier 1). So \(K_C\) stands proved on every cell with
+chain (L119 tier 0). So \(K_C\) stands proved on every cell with
 \(k\le91\), and a bounded-\(k\) scan filed as a \(K_C\) partial is a
 false-novelty defect in exactly the sense defined by the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/_index|one_defect_uck_rung
@@ -193,10 +193,10 @@ prevents provably dead poses, in both directions.
 
 **Rung, stated plainly.** The weld is definitional, exact on its
 committed finite support. Transferred fences at their recorded
-rungs: relative_phase_wall and L5/L118/L167 tier 1; the door
+rungs: relative_phase_wall and L5/L118/L167 tier 0; the door
 amendments, carry_collapse's kill test, the full-modulus
 reformulation, and the function-field fence tier 0, author-recorded
-with runnable witnesses. Lemma H rides L260(T1)/(T2) (tier 2) at
+with runnable witnesses. Lemma H rides L260(T1)/(T2) (tier 0) at
 the anchor card's candidate standing. No tier motion is implied for
 \(K_C\) itself — the deliverable is the identification and its
 transferred obstructions, not warrant.

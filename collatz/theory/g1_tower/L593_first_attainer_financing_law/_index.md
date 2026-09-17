@@ -99,8 +99,8 @@ first-attainer identity
 ## How to verify
 
 The identities are elementary from L577(A)/(C)/(E)'s repaired forms,
-[[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]](b) (tier 1,
-strict-interior convention) for the join, and [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s kernel-held
+[[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]](b) (tier 0,
+author-recorded; strict-interior convention) for the join, and [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s kernel-held
 `d3_isGreatest` for attainment; the two repairs carry their exact
 counterexample seeds inside the statement. `evidence/main.py` runs
 `probe_cluster.py` at the two exhaustive bounds of record and requires the
@@ -133,8 +133,8 @@ the raw first attainer on every role including that face, with its own
 firing mutation control. Tier stays 0: the row consumes L577 at its
 live tier 1 (the batch dependency-ordered verify pass ran and booked
 it; this row's own tier assertion is a separate act). Row citations read
-live tiers: L577 and L578 tier 1, L305 tier 1, L428 open (machinery
-citation).
+live tiers: L577 and L578 tier 1, L305 tier 0 (author-recorded), L428 open
+(machinery citation).
 
 ## Roadmap
 

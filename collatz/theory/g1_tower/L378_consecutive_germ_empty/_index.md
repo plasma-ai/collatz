@@ -25,7 +25,7 @@ statement: |
   mantissa — and every nontrivial positive T-cycle has at least two
   deep points. [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -111,11 +111,12 @@ states — see
 [[research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure/_index|the open
 door]]. The long-range zero law is walled by the polynomial-quantum ceiling —
 see [[research/g1_tower/consecutive_germ_empty_l378/doors/long_range_zero_law/_index|the
-walled door]]. No Lean declaration for this claim exists in this tree. Holding
-at tier 1: an independent fresh-context adversarial pass charged to refute the
-row failed to do so. No record of that verification (revision, scope, verdict)
-is retained in this repository; the tier rests on this card's assertion until a
-record is filed under `evidence/verify/` or the tier is revised.
+walled door]]. No Lean declaration for this claim exists in this tree.
+Author-recorded at tier 0: an independent fresh-context adversarial pass
+charged to refute the row is described here as having failed to do so, but no
+report, grade or verification record of that pass is retained in this
+repository, so it warrants no tier, and the claim stands as author-recorded
+until a record is filed under `evidence/verify/`.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim on the return side's germ face: the one zero law of the
@@ -148,6 +149,10 @@ where they occurred.
 - [x] Evidence green: every structural step swept exactly, the zero
   law exhausted below 2^24 on this tree, the fenced-quantum
   constants re-derived.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the adversarial pass this card describes left none.
 - [x] The long-range face is priced, never forbidden: the rate law
   |F| <= 18.14 E X^{-1/2} on [fenced_quantum.md](fenced_quantum.md);
   the zero-law extension is walled at

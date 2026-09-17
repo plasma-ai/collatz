@@ -52,8 +52,9 @@ count is claimed minimal. They do not optimize singleton count, serialized bytes
 or compulsory retained-witness traversal. The
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/_index|clipping method and exact products]]
 explain those distinctions. [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 supplies the fixed
-constants and sound finite predicates at tier 1]]; its held 2^58 exclusion
-already contains these instrument slices. This result increases no height.
+constants and sound finite predicates at tier 0 (author-recorded)]]; its held
+2^58 exclusion already contains these instrument slices. This result
+increases no height.
 
 The pointwise certifiability hypothesis is satisfied on these retained
 domains: with the fixed floor and PINCH predicate, X_50 and X_54 are subsets

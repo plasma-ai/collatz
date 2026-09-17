@@ -252,7 +252,7 @@ the fence and the eventually-always quantifier verbatim.
 - L334 (tier 1): (DL-0) `L ≥ d+1`, (DL-1) escalation, (DL-2) the exact
   step laws, (DL-4) headroom contraction, (DL-6) the infinite undercut
   forcing.
-- L379 (tier 1): THEOREM U's per-hop identity `m_{u+1}2^{D_{u+1}+g_u} =
+- L379 (tier 0): THEOREM U's per-hop identity `m_{u+1}2^{D_{u+1}+g_u} =
   3^{D_u}m_u + (2^{g_u}−1)` and the run law `v_2(T(x)+1) = v_2(x+1) − 1`.
 - L683 (tier 2): full actual-orbit reciprocal-sum convergence on
   divergent orbits. Used only in (C) and in the telescope (v)'s

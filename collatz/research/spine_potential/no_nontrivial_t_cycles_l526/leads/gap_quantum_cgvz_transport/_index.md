@@ -64,4 +64,4 @@ every quantum candidate 3^a·2^b through the carry monomials; a
 bounded law's decision-relevant use would still have to consume the
 displacement (the route's fence). Twin: both signs run; the (7,11)
 zero gaps are degenerate quanta and the recorded control.
-L5/L118/L167 (tier 1, read live) unengaged by a measurement.
+L5/L118/L167 (tier 0, read live) unengaged by a measurement.

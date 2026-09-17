@@ -42,7 +42,7 @@ statement: |
   linked to divergence (existence side only; nothing is claimed
   from nonexistence). Stage 2 (mixed words) open [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L26]
 created: 2026-07-23T12:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -155,27 +155,30 @@ mutation falsifiability of both checkers.
 door. The family-line recurrence question downstream of the dual contract is
 open on its deep-cofinal germ-(-1) face, held by the
 [[research/spine_potential/entry_sequence_realizer_l93/doors/family_entry_recurrence/_index|family_entry_recurrence]]
-door. Holding at tier 1: an independent fresh-context refutation review --
-(V1) exhaustion over a 127-word battery on the Syracuse map plus 108 words on
-each of the cousin maps (3,-1), (5,1), (3,5), (7,3), with 4-lift residue
-determination; engineered pairs stressing (V2), (V3), and (V4); a realizer
-replay on the review's own word V = (1, 1, 2) at its own depths (3, 5, 8, 13)
-including the sigma-divisible schedule boundary, the class pinned with
-per-letter uniqueness to modulus 2^43; a self-designed illegal-connector
-blindness control (a probe reading the connector letter detects the exit break
-exactly where (V3) places it); generalized gap-word connectors matching the
-single-letter construction; the L = 1 interface tiling against
+door. Author-recorded at tier 0. An independent fresh-context refutation
+review -- (V1) exhaustion over a 127-word battery on the Syracuse map plus
+108 words on each of the cousin maps (3,-1), (5,1), (3,5), (7,3), with 4-lift
+residue determination; engineered pairs stressing (V2), (V3), and (V4); a
+realizer replay on the review's own word V = (1, 1, 2) at its own depths
+(3, 5, 8, 13) including the sigma-divisible schedule boundary, the class
+pinned with per-letter uniqueness to modulus 2^43; a self-designed
+illegal-connector blindness control (a probe reading the connector letter
+detects the exit break exactly where (V3) places it); generalized gap-word
+connectors matching the single-letter construction; the L = 1 interface
+tiling against
 [[theory/spine_potential/L37_vt_transition_structure/_index|L37]] checked exactly; an
-x_W grounding and sign audit; and three external evidence mutations, each caught
-at exit 1 -- failed to refute the claim, and confirmed the dual contract reads
-existence-only. The x_W sign parenthetical is scoped exactly (negative exactly
-when b > 0; the sign is not load-bearing) in the statement, conventions, and
+x_W grounding and sign audit; and three external evidence mutations, each
+caught at exit 1 -- is described here as having failed to refute the claim
+and as having confirmed that the dual contract reads existence-only; no
+report, grade or verification record of that review is retained in this
+repository, so it warrants no tier, and the claim stands as author-recorded
+until a record is filed under `evidence/verify/`. The x_W sign
+parenthetical is scoped exactly (negative exactly when b > 0; the sign is
+not load-bearing) in the statement, conventions, and
 [_proof.md](_proof.md), and the (V1) injectivity step is worded for general
-subclass differences. No kernel formalization is named for this claim; no Lean
-declaration for it exists in this tree, and no tier is asserted on any such
-account. No record of that verification (revision, scope, verdict) is retained
-in this repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+subclass differences. No kernel formalization is named for this claim; no
+Lean declaration for it exists in this tree, and no tier is asserted on any
+such account.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's falsifier rig: the stage-1
@@ -187,11 +190,13 @@ shadow entries is allowed to claim]].
 - [x] Stage 1 (fixed word) proved by the self-contained argument in
   [_proof.md](_proof.md); the machine legs are green and both checkers
   mutation-falsifiable.
-- [x] Tier 1: an independent fresh-context refutation review ((V1)
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes ((V1)
   exhaustion over word batteries on the Syracuse and four cousin maps,
-  engineered transport pairs, a realizer replay with a blindness
-  control) failed to refute the claim and confirmed the dual contract
-  reads existence-only.
+  engineered transport pairs, a realizer replay with a blindness control)
+  left none.
 - [x] The stage-1 refutation route is walled -- the brick is a theorem
   ([[research/spine_potential/entry_sequence_realizer_l93/doors/refute_stage_one_exactness/_index|refute_stage_one_exactness]]).
 - [ ] Stage 2, mixed word sequences: cross-word phase compatibility at handoff

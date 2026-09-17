@@ -28,7 +28,7 @@ of [[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary
 entropy wall. The free-filler family is parametrized by choice
 sequences `c ∈ {100,010}^∞` over the filler slots. By the parity-vector
 bijection ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1),
-tier 2 per its ledger row), two family words first differing at letter
+tier 0 per its ledger row), two family words first differing at letter
 `n` have 2-adic seeds agreeing mod `2^n` and differing at bit `n` — so
 `c ↦ ν(w(c))` embeds the choice tree isometrically in `Z_2`, and the
 family's seed set `S[(D_i)]` is an explicit Cantor set with free digit

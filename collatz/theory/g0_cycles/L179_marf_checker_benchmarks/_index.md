@@ -61,7 +61,7 @@ statement: |
   alpha < 0, the 0 mod 4 branch forces alpha >= delta). [map:
   honest 2-branch T and its 3n-1 twin]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L167
 created: 2026-07-23T18:20:00Z
@@ -134,31 +134,20 @@ x0 = 71, and the two-window infeasibility at member magnitudes up
 to 2^80; and mutation controls (a true certificate admits no
 witness; corrupting a class margin breaks the certification).
 
-**Standing.** Proved at the stated scope: every verdict in
-the statement is re-derived here by exact arithmetic. The
-supporting checker around those verdicts carries its soundness
-contract in prose (_proof.md section 1): refutation paths are
-witness-exact and claim-bearing; the prover's PASS path is
-incomplete by design and honest about UNDECIDED (arithmetic that
-cannot be completed exactly parks the class rather than skipping
-the check); the bitvector-search lane is a candidate generator
-whose outputs are re-verified exactly and is never claim-bearing --
-it is accordingly not rebuilt here. Doors:
-single positive-use lane (tuple-mode termination certification
-beyond GCD) open; basin certification walled by the transported
-L167 kill. Holding at tier 1: an independent fresh-context
-refutation review — the seven-class guard derivation re-derived
-line by line with every margin recomputed by hand and
-145^8 < 2^11 * 71^8 verified, an exact independent sweep on
-(64, 2e6] (double the evidence cap) with zero violations, the
-alpha-only two-window clash re-derived with members above 2^100,
-all five Stein slacks hand-expanded, an independent basin audit
-(peak 2188 exact) and A_J transport re-verified at four (J, K)
-cells, and the catch-and-skip hazard confirmed structurally absent,
-with all three evidence modes exit 0 — failed to refute the claim. No
-record of that verification (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a
-record is filed under `evidence/verify/` or the tier is revised.
+**Standing.** Proved at the stated scope: every verdict in the statement
+is re-derived here by exact arithmetic. The supporting checker around
+those verdicts carries its soundness contract in prose (_proof.md
+section 1): refutation paths are witness-exact and claim-bearing; the
+prover's PASS path is incomplete by design and honest about UNDECIDED
+(arithmetic that cannot be completed exactly parks the class rather than
+skipping the check); the bitvector-search lane is a candidate generator
+whose outputs are re-verified exactly and is never claim-bearing -- it
+is accordingly not rebuilt here. Doors: single positive-use lane
+(tuple-mode termination certification beyond GCD) open; basin
+certification walled by the transported L167 kill. Author-recorded (tier
+0): no independent verification record (revision, scope, verdict) is
+retained under `evidence/verify/`; the standing rests on the proof and
+evidence named here.
 
 **Statement provenance and reconciliation.** The registry row and
 the source proof page agree on the five benchmark verdicts and the
@@ -178,9 +167,9 @@ derivation (each class: reads determined or adversely bounded by
 residue arithmetic, the log ratio enveloped by a monotone rational
 bound, the margin certified by one power comparison), which the
 brute-force sweep cross-checks. The source's Tier-1 label belongs
-to the old verification economy and is not carried; this page's
-tier stands on re-derived proof, re-run evidence, and the
-fresh-context refutation review recorded in Standing.
+to the old verification economy and is not carried; this page is
+author-recorded (tier 0): its standing rests on re-derived proof and
+re-run evidence.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the MARF fence's instrument record: the exact-arithmetic
@@ -192,9 +181,10 @@ benchmark verdicts]].
 - [x] All five benchmark verdicts and the S7 PASS addendum
   re-derived by exact arithmetic (no floats on any verdict path);
   evidence green.
-- [x] Tier 1: an independent fresh-context refutation review
-  survived (guard derivation re-derived line by line, independent
-  sweep to 2e6, basin audit, A_J transport).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x]
   [[research/g0_cycles/marf_checker_benchmarks_l179/doors/basin_certificates/_index|basin_certificates]]
   walled -- the L167 kill transported to the twin: the class cannot express

@@ -62,7 +62,7 @@ statement: |
   mu_+(r, E) < 2^E on every realized +1 class. [map: charter C at
   q = 3, INTO-1 odd domain, full extraction, ORBIT words]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L213.claim
 depends_on: [L212]
 created: 2026-07-23T20:20:00Z
@@ -138,13 +138,11 @@ theorems are uncapped; the caps fence only the enumeration.
 the wr2 family's glue theorem: the rho-preserving correspondence that grades
 C2'b into a proved Direction A and an exactly-located open Direction B\]\].
 
-**Standing.** Proved (see [_proof.md](_proof.md)), tier 2: the kernel triple
-below passes the axiom audit and renders the whole statement faithfully in
-seventeen named parts, each confirmed by a non-author statement audit. No
-record of that statement audit (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised. The claim carries the full
-kernel triple: `Collatz.L213.claim` proves `Collatz.L213.statement`
+**Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author (tier
+0): the kernel triple below passes the axiom audit, and no independent
+whole-statement fidelity audit of its seventeen named parts is retained, so the
+kernel proof does not lift the card above author-recorded. The claim carries the
+full kernel triple: `Collatz.L213.claim` proves `Collatz.L213.statement`
 (`lean/Collatz/Wall/L213_LastLetterShift/`, Statement/Proof/Fidelity beside the
 retained shift engine `Shift.lean` and the census leaf `Census.lean`), rendering
 the whole statement in seventeen named parts -- Lemma L(i) as the card's set
@@ -158,53 +156,56 @@ congruence implication at every (E, rho, c) -- the proof page's own reduction;
 Phi's injectivity is word-level injectivity of the last-letter bump plus
 value-track uniqueness over a fixed word (chains are their words, via the L212
 tower); the blocked floor keeps its chain hypotheses fidelity-style though the
-bound is word arithmetic; the lattice pinning is subtraction-free
-(`rho + t 3^r = mu_-`, `t >= 1`); the census is a kernel-decided walk sweep
-(`decide +kernel` over all 6195 in-cap words through the L224 reflection layer)
-at the statement's own caps; C2'b itself is defined, never asserted. On every
-+1-source pairing the sign-variance of per-class minima is an exact
-E-relabeling: the "pure relabeling" reading of C2'b holds unconditionally in
-Direction A. Combined with the completion congruence (forced disjointness at
-fixed (r, E)), the value-free sign-variance picture at q = 3 is: forced apart
-pointwise, glued back by the canonical shift, in one direction as a theorem.
-Direction B is open as posed here and is taken up by
-[[theory/wall/chains/L216_direction_b_confinement/_index|L216]]; a certified blocked
-undercut anywhere would be residual value-free sign content of the highest
-grade. Machine evidence green in quick and full modes (the extended sweep and
-undercut hunt run in full mode; quick covers the primary caps). Holding at tier
-1: an independent fresh-context refutation review re-derived Lemma L for r \<=
-8 by direct order computation with the downward transfer s \<= r and congruence
-minimality, ran its own canonicity sweep showing delta = 3^{r-1} is the UNIQUE
-shift in [1, 3^{r-1} + 3] carrying the full rho-set S-property at r = 2, 3,
-exhausted S.1/S.2/S.3/S+/Corollary B at r \<= 4, E \<= 20 with partner classes
-out to E' = 47 through an independent forward-replay realization predicate
-(never the L212 tower), reproduced the page's inventory exactly -- 422 chains,
-89 unblocked/333 blocked, 29 + 31 in-range pairs, the exact 9 high classes, 555
-blocked chains with 0 undercuts by both enumeration and an original lattice-peel
-candidate route -- re-ran the evidence green, and caught both planted mutants (a
-delta_3 := 3^r substitution and a Phi shift of delta + 2). The review also
-confirmed the census is robust to E \<= 24 and that r = 5 high classes -- (5,5),
-(5,7), (5,9), (5,10) -- exist just outside the enumerated scope, consistent with
-the stated fence. This page carries no doors: its open residue is Direction B
-itself, taken up by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]] and
-closed through r \<= 6 by [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]], whose
+bound is word arithmetic; the lattice pinning is subtraction-free (`rho + t 3^r
+= mu_-`, `t >= 1`); the census is a kernel-decided walk sweep (`decide +kernel`
+over all 6195 in-cap words through the L224 reflection layer) at the statement's
+own caps; C2'b itself is defined, never asserted. On every +1-source pairing the
+sign-variance of per-class minima is an exact E-relabeling: the "pure
+relabeling" reading of C2'b holds unconditionally in Direction A. Combined with
+the completion congruence (forced disjointness at fixed (r, E)), the value-free
+sign-variance picture at q = 3 is: forced apart pointwise, glued back by the
+canonical shift, in one direction as a theorem. Direction B is open as posed
+here and is taken up by
+[[theory/wall/chains/L216_direction_b_confinement/_index|L216]]; a certified
+blocked undercut anywhere would be residual value-free sign content of the
+highest grade. Machine evidence green in quick and full modes (the extended
+sweep and undercut hunt run in full mode; quick covers the primary caps). This
+card also describes a fresh-context refutation review that re-derived Lemma L
+for r \<= 8 by direct order computation with the downward transfer s \<= r and
+congruence minimality, ran its own canonicity sweep showing delta = 3^{r-1} is
+the UNIQUE shift in [1, 3^{r-1} + 3] carrying the full rho-set S-property at r =
+2, 3, exhausted S.1/S.2/S.3/S+/Corollary B at r \<= 4, E \<= 20 with partner
+classes out to E' = 47 through an independent forward-replay realization
+predicate (never the L212 tower), reproduced the page's inventory exactly -- 422
+chains, 89 unblocked/333 blocked, 29 + 31 in-range pairs, the exact 9 high
+classes, 555 blocked chains with 0 undercuts by both enumeration and an original
+lattice-peel candidate route -- re-ran the evidence green, and caught both
+planted mutants (a delta_3 := 3^r substitution and a Phi shift of delta + 2).
+The review also confirmed the census is robust to E \<= 24 and that r = 5 high
+classes -- (5,5), (5,7), (5,9), (5,10) -- exist just outside the enumerated
+scope, consistent with the stated fence. No record of that review (revision,
+scope, verdict, grade) is retained under `evidence/verify/`, so it confers no
+tier. This page carries no doors: its open residue is Direction B itself, taken
+up by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]] and closed
+through r \<= 6 by [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]], whose
 r7 frontier door is the live continuation.
 
 ## Roadmap
 
 - [x] Proved ([_proof.md](_proof.md)); Direction A of C2'b is an equality
   theorem with no enumeration anywhere; machine evidence green in both modes.
-- [x] Tier 1: an independent fresh-context refutation review (Lemma L
-  re-derived to r \<= 8, an independent forward-replay realization predicate,
-  the exact inventory reproduced, both planted mutants caught) failed to refute.
-- [x] Full kernel triple: `Collatz.L213.claim` renders the whole statement
-  (Lemma L with canonicity, Theorem S, Theorem S+, Corollary B with lattice
-  pinning and the nine-class census); the shift engine `towerOK_lastMod_iff`
-  (with `directionA` and `last_letter_parity`) stays load-bearing beside the
-  triple; whole-statement fidelity confirmed by non-author audit -- tier 2.
-  No record of that audit (revision, scope, verdict) is retained in this
-  repository; the tier rests on this card's assertion until a record is filed
-  under `evidence/verify/` or the tier is revised.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader. The review described in Standing has
+  none.
+- [x] Full kernel triple: `Collatz.L213.claim` packages the statement in
+  seventeen named parts (Lemma L with canonicity, Theorem S, Theorem S+,
+  Corollary B with lattice pinning and the nine-class census) and passes the
+  axiom audit; the shift engine `towerOK_lastMod_iff` (with `directionA` and
+  `last_letter_parity`) stays load-bearing beside the triple.
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L213.claim`, a retained
+  record under `evidence/verify/` of an independent whole-statement fidelity
+  audit (subject revision, paths, verdict) graded by a separate grader.
 - [ ] Direction B as posed here -- taken up by
   [[theory/wall/chains/L216_direction_b_confinement/_index|L216]], closed through r \<=
   6 by [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]]; the live continuation is

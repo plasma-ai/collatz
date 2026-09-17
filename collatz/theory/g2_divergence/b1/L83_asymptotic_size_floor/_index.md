@@ -56,7 +56,7 @@ statement: |
   specific divergent-minimum choice of m. The single existential
   in the opening line is the weakest common form.
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L9
 created: 2026-07-23T21:12:00Z
@@ -244,42 +244,43 @@ and the quantifier note are stated in the claim itself, not
 discovered in the proof. Dependency L9 is filed in this corpus; the
 Krasikov-Lagarias 2003 source is in the corpus library.
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- the statement matched verbatim to the row of
-record on all three parts (per-part map naming, the in-statement
-numeric-LP provenance flag, the single-root/ineffective honesty on
-(b), the B_div conditionality and cycle exclusion on (c), and the
-quantifier note verified as honest clarification), with the
-[L9]-only dependency discipline confirmed (L81 not consumed, the
-bridge re-run at the T-target per Remark 2); every proof step
-re-derived (the oddness forcing, the residue-2 bridge with its
-parity split making even-target literature coverage load-bearing,
-the two-case bridge with the {1, 4, 2} cycle, sigma_T = infinity
-from orbit-minimality, and both literature consumptions' hypothesis
-discharge, with the twin-sign remark hand-checked); both evidence
-modes green with three mutation probes convicting red and the
-not-machine-checkable legs honestly scoped; both doors mapped
-one-to-one onto the statement's two honesty qualifications; and an
-original literature-interface audit against the primary source in
-the corpus library -- the sharpest threat for a literature-import
-claim -- verifying Theorem 6.1 verbatim (no parity condition,
-threshold unspecified), Theorem 2.2's exact conclusion with
-Delta_1 = 1/(4 max c), the inf-over-non-cycle-targets definition,
-the LP normalization constraint, the Table 2 k = 11 digits, and the
-Applegate numeric-computation attribution supporting the provenance
-flag -- failed to refute the claim. No harness keeper was flagged:
-the audit is process, and the filed evidence already covers the
-arithmetic side exhaustively. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review -- the statement matched verbatim to the
+row of record on all three parts (per-part map naming, the in-statement
+numeric-LP provenance flag, the single-root/ineffective honesty on (b),
+the B_div conditionality and cycle exclusion on (c), and the quantifier
+note verified as honest clarification), with the [L9]-only dependency
+discipline confirmed (L81 not consumed, the bridge re-run at the
+T-target per Remark 2); every proof step re-derived (the oddness
+forcing, the residue-2 bridge with its parity split making even-target
+literature coverage load-bearing, the two-case bridge with the {1, 4, 2}
+cycle, sigma_T = infinity from orbit-minimality, and both literature
+consumptions' hypothesis discharge, with the twin-sign remark
+hand-checked); both evidence modes green with three mutation probes
+convicting red and the not-machine-checkable legs honestly scoped; both
+doors mapped one-to-one onto the statement's two honesty qualifications;
+and an original literature-interface audit against the primary source in
+the corpus library -- the sharpest threat for a literature-import claim
+-- verifying Theorem 6.1 verbatim (no parity condition, threshold
+unspecified), Theorem 2.2's exact conclusion with Delta_1 = 1/(4 max c),
+the inf-over-non-cycle-targets definition, the LP normalization
+constraint, the Table 2 k = 11 digits, and the Applegate
+numeric-computation attribution supporting the provenance flag -- that
+failed to refute the claim. No harness keeper was flagged: the audit is
+process, and the filed evidence already covers the arithmetic side
+exhaustively. No record of that review (revision, scope, verdict, grade)
+is retained under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-The delivered bridge, both literature consumptions, and the tier-1
+The delivered bridge, both literature consumptions, and the described
 scrutiny (including the primary-source interface audit) are folded
-into the standing prose. The doors:
+into the standing prose. The verification record and the doors:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [ ] Discharge the constants' provenance flag: exact-arithmetic certification
   of a K-L LP feasible point --
   [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact_lp_certification]].

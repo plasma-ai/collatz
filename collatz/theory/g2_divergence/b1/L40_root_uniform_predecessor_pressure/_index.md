@@ -23,7 +23,7 @@ statement: |
   absolute (independent of m). No exceptional roots, no averaging,
   no convergence input. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -143,43 +143,48 @@ size floors stand on]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
-Holding at tier 1: an
-independent fresh-context refutation review -- the filed statement
-matched to the registry row exactly (theta = 9/40, c = 1/4, K = 1
-absolute, no exceptional roots), Lemmas A-E and the 3-step theorem
-re-derived by hand (the inverse-step mod-6 classification, the k0
-table, the mod-9 window 3-cycle {1, 4, 7} under x4, odd-parent
-uniqueness via v_2, fixed-depth injectivity forced by
-(parent, exponent) uniqueness, and the certificates 2^14 <= 3^9 and
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the filed statement matched to the registry row
+exactly (theta = 9/40, c = 1/4, K = 1 absolute, no exceptional roots),
+Lemmas A-E and the 3-step theorem re-derived by hand (the inverse-step
+mod-6 classification, the k0 table, the mod-9 window 3-cycle {1, 4, 7}
+under x4, odd-parent uniqueness via v_2, fixed-depth injectivity forced
+by (parent, exponent) uniqueness, and the certificates 2^14 <= 3^9 and
 22^9 <= 2^80), the empty depends_on confirmed honest, both evidence
-modes green with the arrival-point integer reduction checked correct
-for the real-x quantifier and the three negative controls confirmed
-real (the 29/128 frontier must-fail, the sterile-root analytic
-violation, the 3n - 1 mirror), teeth confirmed by mutation (c = 1
-goes red on root 7), and four original attacks (adversarial
-worst-exponent-chain roots m = 7, 13, 19, 25 with min real-x margin
-~3.76 against the analytic floor ~3.43; fresh-region sweeps at roots
-never probed to 2^24; Lemma E injectivity stress to depth 14, beyond
-the harness's 12; an independent frontier sweep q <= 200 confirming
-the best certifiable exponent 12/53 sits under the cap, so 9/40 is
-engineered honestly against the certificate) -- failed to refute the
-claim. No precision findings. The refinement program that this page's slack
-inventory calls for -- class-tracked states, min-over-lifts,
-exact-rational Perron certificates -- is exactly the ladder whose
-first rung is
-[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]] (the
-27/64 lift, consuming this page's Lemmas A, B, D as substrate), with
-L148 and L149 above it in this area. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+modes green with the arrival-point integer reduction checked correct for
+the real-x quantifier and the three negative controls confirmed real
+(the 29/128 frontier must-fail, the sterile-root analytic violation, the
+3n - 1 mirror), teeth confirmed by mutation (c = 1 goes red on root 7),
+and four original attacks (adversarial worst-exponent-chain roots m = 7,
+13, 19, 25 with min real-x margin ~3.76 against the analytic floor
+~3.43; fresh-region sweeps at roots never probed to 2^24; Lemma E
+injectivity stress to depth 14, beyond the harness's 12; an independent
+frontier sweep q <= 200 confirming the best certifiable exponent 12/53
+sits under the cap, so 9/40 is engineered honestly against the
+certificate) -- that failed to refute the claim. No precision findings.
+The refinement program that this page's slack inventory calls for --
+class-tracked states, min-over-lifts, exact-rational Perron certificates
+-- is exactly the ladder whose first rung is
+[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]]
+(the 27/64 lift, consuming this page's Lemmas A, B, D as substrate),
+with L148 and L149 above it in this area. No record of that review
+(revision, scope, verdict, grade) is retained under `evidence/verify/`,
+so it confers no tier; the retained second-route check under
+[[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|L81's
+evidence/verify/]] re-checks only this page's two certificates 2^14 <=
+3^9 and 22^9 <= 2^80 as its L40 interface echo, a fragment that warrants
+no tier for the whole row.
 
 ## Roadmap
 
-The delivered floor, its tier-1 scrutiny, and the ladder graduation
-(L52, L148, L149) are folded into the standing prose. Two dormant
-doors remain:
+The delivered floor, the described scrutiny, and the ladder graduation
+(L52, L148, L149) are folded into the standing prose. The verification
+record and two dormant doors remain:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [ ]
   [[research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors/count_more_of_the_tree/_index|count_more_of_the_tree]]
   dormant: uncounted ray mass, even nodes, and union-over-levels slack remain

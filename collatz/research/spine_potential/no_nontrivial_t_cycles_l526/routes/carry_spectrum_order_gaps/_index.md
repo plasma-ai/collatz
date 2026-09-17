@@ -29,7 +29,7 @@ and asks for a ONE-SIDED gap bound there.
 
 ## Mechanism
 
-Via L2 (tier 2, read live from `collatz/lemmas.md`) a cycle at cell
+Via L2 (tier 0, read live from `collatz/lemmas.md`) a cycle at cell
 (K, A) is exactly a word w with S(w) = x·Delta for an admissible x, so
 the containment demand is: no element of the spectrum equals any
 admissible target. Order the spectrum; for each target x·Delta define
@@ -37,7 +37,7 @@ its two one-sided gaps — the distances to the nearest spectrum
 elements above and below. Containment holds at a target if and only if
 both gaps of the half-open kind are nonzero; a proved LOWER bound on
 the upper-gap order statistic near the targets, uniform over the
-corner window's admissible x (window rows L371/L369, tier 1, at their
+corner window's admissible x (window rows L371/L369, tier 0, at their
 stated hypotheses), is an oriented comparison at the full modulus in
 exactly the sense the corner_window door's p-adic depth wall leaves
 open: no absolute values (the gap is signed one-sided data at the
@@ -209,14 +209,14 @@ its own page.
 
 ## Adjacent in-tree strata, distinguished
 
-The Ostrowski/three-distance stratum (L188, tier 1, with L46/L187) is
+The Ostrowski/three-distance stratum (L188, tier 0, with L46/L187) is
 the ladder machinery below the strip; this route consumes its bottom
 rungs only as controls — the object here is the near-target gap, which
 those rows do not address. The unit-defect spectrum of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|order_carrier_omission_path]]
 is a different object (attainable defects of |S mod Delta|, not gap
 order statistics at the multiples). The staircase spectrum window
-carriers are L371/L369 (tier 1, read live).
+carriers are L371/L369 (tier 0, read live).
 
 ## Lens, twin, fences
 
@@ -230,7 +230,7 @@ valuation decoder and any invertible-small-modulus read (the p-adic
 depth wall binds by construction); non-enumerative by pose (the
 interval-cover and counting-saturation walls are engaged only if a
 cover is built — none is); no carry form of S-degree <= 2 appears
-(carry-collapse gate unengaged). L5/L118/L167 (tier 1): no real
+(carry-collapse gate unengaged). L5/L118/L167 (tier 0): no real
 relaxation, no local-blindness violation, no template conclusion — the
 demand is an exact integer order statistic.
 

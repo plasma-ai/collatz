@@ -41,7 +41,7 @@ statement: |
   (Terras 1976), cited as context, not asserted here. [map:
   shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L20]
 created: 2026-07-23T16:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -130,15 +130,19 @@ nonemptiness at every k <= 40, append-1-never-dips with zero exceptions across
 all survivor states, realized dip levels exactly the Beatty set, per-class
 threshold audit against exact orbit values, the n = 1 tight-point data, and
 mutation probes (a parent-level survival test and a shifted Beatty law are both
-caught). Holding at tier 1: an independent fresh-context review counted with
-two semantics of its own — a parity-word DP and materialized class enumeration
-via independent affine tracking, whose agreement at every k <= 24 re-proves the
-Terras bijection on the range — recomputed the full k = 1..40 obstruction table
-and diffed it row-by-row against the retired evidence (all 40 rows identical, so
-this page's anchors-only compression lost nothing), re-ran the Beatty window in
-exact integers to k <= 24 with the equality case pinned at exactly (0, 1) for
+caught). Author-recorded at tier 0. An independent fresh-context review is
+described here as having counted with two semantics of its own — a parity-word
+DP and materialized class enumeration via independent affine tracking, whose
+agreement at every k <= 24 re-proves the Terras bijection on the range —
+recomputed the full k = 1..40 obstruction table and diffed it row-by-row
+against the retired evidence (all 40 rows identical, so this page's
+anchors-only compression lost nothing), re-run the Beatty window in exact
+integers to k <= 24 with the equality case pinned at exactly (0, 1) for
 a <= 200, and audited the threshold clause per first-dip class against exact
-orbits. A refutation program against the dip law and the count table is recorded
+orbits; no report, grade or verification record of that review is retained in
+this repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`. A
+refutation program against the dip law and the count table is recorded
 walled at the
 [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law]]
 door. The [[library/dynamics_symbolic|symbolic shelf's Ostrowski-automata
@@ -146,10 +150,7 @@ holdings name this page's Beatty dip law as the substrate they would ground]] �
 a prospective hook through
 [[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|L68's
 ndk_growth_law door, which this dip law feeds]], not grounding consumed by this
-proof. No Lean declaration exists for this claim in this tree. No record of that
-verification (revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+proof. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
@@ -157,10 +158,10 @@ or the tier is revised.
   DP for the exact counts to k = 40, the two-line exact-integer dip
   law pinning first dips to the Beatty levels, and the threshold form
   with n = 1 as the realized obstruction.
-- [x] Tier 1: an independent fresh-context review recounted with
-  two semantics of its own, recomputed and diffed the full k = 1..40
-  table, re-ran the Beatty window in exact integers, and audited the
-  threshold clause per first-dip class.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes left none.
 - [x] Machine evidence green in both modes with mutation probes; refutation
   program walled at
   [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law]].

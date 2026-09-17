@@ -37,7 +37,7 @@ statement: |
   absorbs any fixed offset), and no realizability claim is made
   for words above the threshold
 status: proved
-tier: 1
+tier: 0
 depends_on: [L63]
 created: 2026-07-23T20:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -118,35 +118,34 @@ falsifiable on manufactured data in both the k_p = 0 and k_p >= 1
 branches. The limits in (ii)-(iii) are calculus with no
 computational content to certify; the evidence page says exactly
 what is and is not machine-checked.
-Holding at tier 1: an independent fresh-context refutation review
-re-derived (i)-(iv) — the k_p <= p bridge used in the safe
-direction, no dropped log 6, the threshold constant re-deriving
-exactly, and the fence correctly disclaiming equality and above —
-re-ran the evidence green under a mutation audit, and pressed two
-attack legs without refutation: a threshold word-family leg
-(Beatty families with gamma < alpha excluded for every n_0 up to
-2^100 + 3 with violation cuts scaling as predicted; at-threshold
-floor-rider absorption verified, so there is no bite for large n_0;
-the above-threshold log-rate rider biting in the reachable
-(n_0/N)^6 window), and an original 2-adic min-realizer lifting leg
-on exact minimal realizers of distinct-value words to depth 2048 —
-where the cycle word (001)^m realizes its minimum at n_0 = 4 with
-the floor violated there, witnessing that the distinct-values
-hypothesis (iv) is load-bearing, while the floor holds on every
-minimal realizer of a distinct-value word. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests
-on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review that re-derived (i)-(iv) — the k_p <= p bridge used in
+the safe direction, no dropped log 6, the threshold constant re-deriving
+exactly, and the fence correctly disclaiming equality and above — re-ran
+the evidence green under a mutation audit, and pressed two attack legs
+without refutation: a threshold word-family leg (Beatty families with
+gamma < alpha excluded for every n_0 up to 2^100 + 3 with violation cuts
+scaling as predicted; at-threshold floor-rider absorption verified, so
+there is no bite for large n_0; the above-threshold log-rate rider
+biting in the reachable (n_0/N)^6 window), and an original 2-adic
+min-realizer lifting leg on exact minimal realizers of distinct-value
+words to depth 2048 — where the cycle word (001)^m realizes its minimum
+at n_0 = 4 with the floor violated there, witnessing that the
+distinct-values hypothesis (iv) is load-bearing, while the floor holds
+on every minimal realizer of a distinct-value word. No record of that
+review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation review
-  re-derived (i)-(iv), re-ran the evidence green under a mutation
-  audit, and pressed two attack legs without refutation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes; the evidence page
   says exactly what is and is not machine-checked.
 
-Closed -- nothing open; the threshold is out of reach of this mechanism by the
-claim's own fence, and the continuation past it is recorded on L63's
+Nothing mathematical is open; the threshold is out of reach of this mechanism
+by the claim's own fence, and the continuation past it is recorded on L63's
 [[research/wall/drift/quantified_drift_floor_l63/doors/sharpen_the_squeeze/_index|sharpen_the_squeeze]]
 door.

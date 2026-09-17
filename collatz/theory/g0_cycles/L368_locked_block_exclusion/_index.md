@@ -41,7 +41,7 @@ statement: |
   25 an honest negative (no backchain death within 2.5e8 steps);
   j = 21/22 exact upgrades are not credited. [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -118,19 +118,20 @@ parameters. Then read [_proof.md](_proof.md), which is self-contained: the
 integer exclusion needs only secs 2-6; Lambda/E/S need only the map facts
 re-proved in sec 7.
 
-**Standing.** Proved, with the proof re-derived from scratch on
-this page and every machine leg re-run here. The lock frontier rows are
-bookkeeping of record, not premises: the exclusion theorem is uniform in j
-and consumes no lock certificate. The frontier grades are kept honest --
-"exact" certifies the locked cycle's Christoffel system exactly; the death
-half of those locks is interval grade; j = 21/22 exact upgrades were run
-but never credited (progress lines only, no PASS record), and they stay
-uncredited here; j = 25 is a negative (no death found within the recorded
-cap), not a claim either way. Re-running the deepest frontier certificates
-step-for-step requires compiled big-integer arithmetic (the record's
-route); the evidence here re-derives every lock through j = 13 exactly and
-corroborates the deep frontier at the recorded parameters (closure, slope,
-in-blockness at sampled rotations).
+**Standing.** Proved, with the proof re-derived from scratch on this page and
+every machine leg re-run here. The lock frontier rows are bookkeeping of record,
+not premises: the exclusion theorem is uniform in j and consumes no lock
+certificate. The frontier grades are kept honest -- "exact" certifies the locked
+cycle's Christoffel system exactly; the death half of those locks is interval
+grade; j = 21/22 exact upgrades were run but never credited (progress lines
+only, no PASS record), and they stay uncredited here; j = 25 is a negative (no
+death found within the recorded cap), not a claim either way. Re-running the
+deepest frontier certificates step-for-step requires compiled big-integer
+arithmetic (the record's route); the evidence here re-derives every lock through
+j = 13 exactly and corroborates the deep frontier at the recorded parameters
+(closure, slope, in-blockness at sampled rotations). Author-recorded (tier 0):
+no independent verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front: the unconditional,
@@ -139,12 +140,11 @@ exclusion that widens the front beyond the W92* crown]].
 
 ## Roadmap
 
-- [x] Single-block exclusion proved unconditional, uniform in j and in
-  cycle length -- the Poincare import eliminated, not repaired; tier 1 by
-  independent adversarial verification. No record of that verification
-  (revision, scope, verdict) is retained in this repository; the tier rests
-  on this card's assertion until a record is filed under `evidence/verify/`
-  or the tier is revised.
+- [x] Single-block exclusion proved unconditional, uniform in j and in cycle
+  length -- the Poincare import eliminated, not repaired.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [x] Lock trichotomy settled as a dichotomy (Theorems Lambda, E, S);
   twin inventory exactly {1} and {5, 7}.
 - [x] Lock frontier recorded at honest grades: j = 17-20/23 exact, j = 24

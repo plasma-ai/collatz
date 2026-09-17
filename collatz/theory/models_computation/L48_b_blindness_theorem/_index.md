@@ -50,7 +50,7 @@ statement: |
   descent -- the threshold layer, not the survival layer, is where
   +1 vs -1 lives. [map: shortcut cousin family T_{m,b}]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L47]
 created: 2026-07-23T17:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -143,21 +143,21 @@ the class descent; (iii) is a direct computation plus the b = -1
 threshold vacuity. Machine evidence green in quick and full modes.
 The consequence clause of (iii) is a meta-statement about what
 survival-derived proofs can establish, not an orbit statement; it is
-stated as such. Holding at tier 1: an independent fresh-context
-refutation review machine-checked the clause (ii) involution on a
-grid well beyond the page's own legs (m in {3, 5, 7, 9, 11} times
-b in {1, 3, 5, 7}, k in {1, 2, 3, 6, 10, 12} -- the |b| > 1
-involution had never been machine-run), confirmed the m = 3 mod-4
-split and disjointness
+stated as such. Author-recorded at tier 0. An independent
+fresh-context refutation review is described here as having
+machine-checked the clause (ii) involution on a grid well beyond the
+page's own legs (m in {3, 5, 7, 9, 11} times b in {1, 3, 5, 7},
+k in {1, 2, 3, 6, 10, 12} -- the |b| > 1 involution had never been
+machine-run), confirmed the m = 3 mod-4 split and disjointness
 through k = 13, re-derived the T_{3,-1} cycle and its never-dip
 prefix to k = 999 with an independent implementation plus the exact
-periodic argument, audited the conjugation identity on both branches,
-and confirmed the k = 999 evidence leg is a genuine runtime
-re-derivation (no stored artifacts) -- and found nothing. No Lean
-declaration exists for this claim in this tree. No record of that
-verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+periodic argument, audited the conjugation identity on both
+branches, and confirmed the k = 999 evidence leg is a genuine
+runtime re-derivation (no stored artifacts) -- and found nothing; no
+report, grade or verification record of that review is retained in
+this repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`.
+No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
@@ -165,10 +165,10 @@ the tier rests on this card's assertion until a record is filed under
   by inspection, the class-level negation involution with the m = 3
   disjointness, and the honest-consequence fence with the
   threshold-layer vacuity argument.
-- [x] Tier 1: an independent fresh-context review machine-checked
-  the involution on a grid well beyond the page's own legs (including
-  the never-run |b| > 1 cases), re-derived the T_{3,-1} cycle to
-  k = 999 independently, and found nothing.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Machine evidence green in both modes; label discipline for the
   "b-blind" reading stated and binding on the cluster.
 - [ ] The scope boundary against the spine-side certificate-level kill (L143)

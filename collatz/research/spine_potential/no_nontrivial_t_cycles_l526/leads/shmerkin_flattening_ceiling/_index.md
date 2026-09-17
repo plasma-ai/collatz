@@ -95,6 +95,6 @@ all. Twin: at (7,11) the census (330) exceeds |Delta'| (139), so any
 census-margin ceiling is > 1 there — the mechanism correctly refuses
 to certify exactly where cycles exist: certificate shape, not a
 router. Carry-collapse unengaged (the L^q moment is degree q >= 3 in
-the carry coordinates). L5/L118/L167 (tier 1, read live from
+the carry coordinates). L5/L118/L167 (tier 0, read live from
 `collatz/lemmas.md`): no real relaxation, no local-blindness violation,
 no template conclusion.

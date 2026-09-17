@@ -47,7 +47,7 @@ statement: |
   conditional claim; the all-K tail of (iii) consumes L328.
   [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L2, L328]
 created: 2026-07-23T18:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -165,21 +165,12 @@ rational log enclosures rather than floating-point evaluation, so no clause
 carries a numerics rider. Runtime: seconds in `--quick`, a few minutes in
 the default full run (the K <= 10^5 sweep and K <= 60 all-A reduction audit).
 
-**Standing.** Proved by the self-contained arguments in
-[_proof.md](_proof.md) and re-verified green here. The strip closure is
-triply redundant by design -- a size argument, a word-geometry seal, and
-portable per-cell integer certificates. Holding at tier 1: an
-independent fresh-context refutation review -- the T/F identities
-re-derived exactly with the strict gap, the two-word spectrum exhausted
-on small cells, the clause-(iii) exceptions shown inhabited and complete
-in both signs, E*(m, K) brute-forced, the L328 split checked honest
-(K* = 99, the K <= 1e5 sweep certified), all nine corner/spine/q_45
-residues with ord = 40609 and the b1 ladder reproduced exactly, and all
-three 17218217 modexp residues recomputed to a match, with both evidence
-modes exit 0 -- failed to refute the claim. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or
-the tier is revised.
+**Standing.** Proved by the self-contained arguments in [_proof.md](_proof.md)
+and re-verified green here. The strip closure is triply redundant by design -- a
+size argument, a word-geometry seal, and portable per-cell integer certificates.
+Author-recorded (tier 0): no independent verification record (revision, scope,
+verdict) is retained under `evidence/verify/`; the standing rests on the proof
+and evidence named here.
 
 ## Roadmap
 

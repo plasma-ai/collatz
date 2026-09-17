@@ -290,19 +290,20 @@ ascent while \(x_1=x\) contradicts item 1's strict conclusion.
 
 The cycle/odd-map conventions agree with
 [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] and
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 2 live); L2's
-minimum rotation is what makes the pre-descent frame automatic at a cycle
-minimum. The crossing-time identity is also part of
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (both
+author-recorded, tier 0, with retained kernel declarations); L2's minimum
+rotation is what makes the pre-descent frame automatic at a cycle minimum. The
+crossing-time identity is also part of
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]], and the corner-threshold
-formulas agree with [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (both tier 1
-live). The corner window's certified integer floor and its odd population are
-already on the record in
-[[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]] (tier 1 live); item 3
-re-derives both independently and agrees to the last digit
-(floor 11235001691093021257301, population 2999278727230463750030), which is a
-cross-check rather than a new constant. These are all contextual reads, not
-premises: the proof re-derives the expansion and the threshold formula, and the
-evidence re-certifies every explicit constant.
+formulas agree with [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (both
+author-recorded, tier 0). The corner window's certified integer floor and its
+odd population are already on the record in
+[[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]] (tier 0,
+author-recorded); item 3 re-derives both independently and agrees to the last
+digit (floor 11235001691093021257301, population 2999278727230463750030),
+which is a cross-check rather than a new constant. These are all contextual
+reads, not premises: the proof re-derives the expansion and the threshold
+formula, and the evidence re-certifies every explicit constant.
 
 \(X_\ast\) is restated as an explicit integer rather than imported from the
 conditional m = 92 window chain L227–L230, so none of that chain's hypotheses

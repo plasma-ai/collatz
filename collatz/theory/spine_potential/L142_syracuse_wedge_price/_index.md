@@ -54,7 +54,7 @@ statement: |
   (ii) (or an equivalent 6-specific input) has its conclusion
   inhabited by 5x+1 data [map: Syr, 5n+1 mirror in-statement]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L142.claim
 depends_on: [L92, L112]
 created: 2026-07-23T13:20:00Z
@@ -137,13 +137,13 @@ Machine evidence green in quick and full modes; the certificates, the
 identity sweep on three maps, the deficit sweep, the zero-hit
 natural-rate scan with its armed 5x+1 control, the reversal data, the
 episode composition, and the per-floor certificate machinery are all
-checked in exact integer arithmetic. Holding at tier 2: an independent
-fresh-context refutation review -- all four clauses re-derived from
-scratch, with the per-floor draws recovered by an independent
-smallest-exponent search (floor 3 admits both (7, 4) and (40, 23),
-floor 81 admits 8/5, every draw strictly above log2 3); the cleared
-span identity confirmed exactly on 62,105 spans across (3, 1) orbits
-extended through the value 1, the (5, 1) orbit of 7, five (3, -1)
+checked in exact integer arithmetic. Author-recorded at tier 0. An
+independent fresh-context refutation review -- all four clauses
+re-derived from scratch, with the per-floor draws recovered by an
+independent smallest-exponent search (floor 3 admits both (7, 4) and
+(40, 23), floor 81 admits 8/5, every draw strictly above log2 3); the
+cleared span identity confirmed exactly on 62,105 spans across (3, 1)
+orbits extended through the value 1, the (5, 1) orbit of 7, five (3, -1)
 orbits including both nontrivial cycles, and negative seeds; the
 deficit sweep over 670,599 off-base non-descending spans (all odd
 seeds below 6000 plus the long-excursion champions) with zero
@@ -163,8 +163,10 @@ non-convergent orbits coexisting; the composition (iv) re-run under
 both the maximal-charge and tie-truncated bookings on 102,428 spans
 (81,794 episode-carrying); a self-designed hypothesis-violation
 battery in which each (iv) hypothesis dropped singly breaks exactly
-as claimed; and three external evidence mutations caught -- failed to
-refute the claim. The review's one evidence-precision finding is
+as claimed; and three external evidence mutations caught -- is
+described here as having failed to refute the claim; no report, grade
+or verification record of that review is retained in this repository,
+so it warrants no tier. The review's one evidence-precision finding is
 folded in: the composition rig now evaluates the tie condition
 at the exit block itself (the documented episode convention) rather
 than accumulating it over the ride -- a change with no effect on any
@@ -179,11 +181,11 @@ episode-budget composition) as the conjunction of eight named parts
 in the claim folder's `Statement.lean`, proved in `Proof.lean` with
 the Syracuse bridge and orbit-window pins in `Fidelity.lean`. It
 passes the axiom audit (propext, Classical.choice, Quot.sound; no
-sorry, no native_decide) and renders the whole statement faithfully,
-confirmed by a non-author statement audit. No record of that statement
-audit (revision, scope, verdict) is retained in this repository; the
-tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+sorry, no native_decide) and is written to render the whole statement,
+but no independent whole-statement fidelity audit of it is retained in
+this repository, so the kernel proof does not raise the tier. The claim
+stands as author-recorded until a review record or a fidelity-audit
+record and grade are filed under `evidence/verify/`.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's price side: the quarter-bit
@@ -193,13 +195,15 @@ into the LP hook]].
 ## Roadmap
 
 - [x] All four clauses proved on
-  [[theory/spine_potential/L142_syracuse_wedge_price/_proof|_proof]]; holding
-  at tier 2 -- the kernel declaration `Collatz.L142.claim` (eight named
-  parts) passes the axiom audit and renders the whole statement
-  faithfully, confirmed by a non-author statement audit. No record of
-  that statement audit (revision, scope, verdict) is retained in this
-  repository; the tier rests on this card's assertion until a record is
-  filed under `evidence/verify/` or the tier is revised.
+  [[theory/spine_potential/L142_syracuse_wedge_price/_proof|_proof]]; the
+  kernel declaration `Collatz.L142.claim` (eight named parts) passes the
+  axiom audit.
+- [ ] Tier 2: needs a record filed under `evidence/verify/` of an
+  independent whole-statement fidelity audit of `Collatz.L142.claim`
+  against the statement of record -- the subject revision and paths, the
+  reviewer's report with its verdict, a separate grader's grade, and the
+  clean-checkout Lean gate run by a non-author at promotion. Until then
+  the card is author-recorded at tier 0.
 - [x] Machine evidence green in quick and full modes; the review's
   one evidence-precision finding (tie evaluation at the exit block)
   folded in with no booking changed.

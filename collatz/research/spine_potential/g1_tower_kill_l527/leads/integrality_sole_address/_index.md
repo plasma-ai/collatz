@@ -154,8 +154,8 @@ proposed route; no affordability or existence statement follows.
 ## Standing disclosures
 
 Tier 0 throughout; no promotion of own work. Consumes L577, L578, L600,
-L601 (tier 0), L379/L30/L96/L34 (tier 1, cited at their filed standing,
-L379 fenced to the hop identity). Does **not** consume NBT-Q, any L610
+L601 (tier 0), L96 (tier 1) and L379/L30/L34 (tier 0, cited at their filed
+standing, L379 fenced to the hop identity). Does **not** consume NBT-Q, any L610
 numerical bound, or any L591 face. **No novelty is claimed:** L600/L601
 already own the obstruction class and its integrality address, the ray is
 L34's, the backward kit is Krasikov–Lagarias via L96, and the corpus-wide

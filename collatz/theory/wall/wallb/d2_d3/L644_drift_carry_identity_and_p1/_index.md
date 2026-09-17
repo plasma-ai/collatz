@@ -220,7 +220,8 @@ only at d_j = 2), and the density floor (now carries its exact
 as drafted and is replaced by the per-arm bounds displayed.
 
 **Wall-custody pricing.**
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] /
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0,
+author-recorded, kernel declaration retained) /
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2): (K) is a
 word-and-ledger condition, not a CF-ladder decision — it prices the
 supercritical corridor these separators govern and claims nothing
@@ -237,8 +238,8 @@ c_j, e_j, d_j; nothing here is a divergence-only claim.
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 dock respected: no canonical-word / band-narrow / near-Sturmian
 form is derived; (K) is a ledger inequality on (j, D_j, b).
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1):
-not consumed.
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
+author-recorded): not consumed.
 
 **What is explicitly NOT claimed.** No door closure: P+ is closed
 only on the e_k >= 1 side; the e_k <= 0 side and the whole

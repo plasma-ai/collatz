@@ -33,7 +33,7 @@ statement: |
   an exhaustive certified box scan over |m| <= 10, |n| <= 14. No
   statement consumes SdW Lemma 7. [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L119]
 created: 2026-07-23T16:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -98,23 +98,17 @@ gate (the mirrored pinning admits the realized 3n-1 cycles at
 (K, A) = (1, 1), (2, 3), (7, 11) -- nothing is excluded).
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
-machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation review -- an exact floor-sum strip walk with
-per-member re-checks from a scratch-built 1e-250 delta enclosure (exactly
-nine members, A-values and margins reproduced), independent Cramer bounds,
-box completeness, and the twin census -- failed to refute the claim.
-Every constant of record --
-the nine-row table with its (m, n) decompositions, eps(K) and
-Lambda_K enclosures to every printed digit, the box bounds 8.833 and
-11.60 -- reproduces from the certified chain. The claim consumes L119
-(C8, the ladder stall) as its only claim-shaped input; C2 and C7 are
-non-claim corpus pins named in the statement. The width kill on rows
-2-9 is [[theory/g0_cycles/L228_w92_width_kill/_index|L228]]'s business, not
-this page's: L227 asserts the
-population and nothing about survival. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests
-on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+machine leg is green at both precisions. Every constant of record -- the
+nine-row table with its (m, n) decompositions, eps(K) and Lambda_K
+enclosures to every printed digit, the box bounds 8.833 and 11.60 --
+reproduces from the certified chain. The claim consumes L119 (C8, the
+ladder stall) as its only claim-shaped input; C2 and C7 are non-claim
+corpus pins named in the statement. The width kill on rows 2-9 is
+[[theory/g0_cycles/L228_w92_width_kill/_index|L228]]'s business, not
+this page's: L227 asserts the population and nothing about survival.
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Literature.** The two non-claim pins are shelf-grounded:
 [[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card
@@ -132,11 +126,14 @@ exponent pairs]].
 
 ## Roadmap
 
-Closed -- nothing open; the population is proved Lemma-7-free at its
-stated conditionality (C2/C7/C8), and survival is L228's business.
+The mathematics is closed; the population is proved Lemma-7-free at its
+stated conditionality (C2/C7/C8), and survival is L228's business. The
+open item is the independent verification record.
 
-- [x] Proved; holding at tier 1 by an independent fresh-context
-  refutation review (exact floor-sum strip walk from a scratch-built
-  enclosure, independent Cramer bounds, box completeness, twin census).
+- [x] Proved at the stated conditionality (C2/C7/C8).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] Evidence green at both precisions; every constant of record
   reproduces from the certified chain.

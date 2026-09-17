@@ -40,7 +40,7 @@ statement: |
   with 3x + 1 = 0; in that case -1/3 itself lies in Lambda (and
   C(-1/3) = 0) [map: C on Z_2]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -116,29 +116,28 @@ most-recent-odd valuation bookkeeping along thousands of orbits, and
 the funnel-point identities for -1/3 are all checked in exact integer
 arithmetic. The unbounded horn has no computational shadow (no
 divergent orbit is known); for (ii)-(iv) the warrant is the proof.
-Holding at tier 1: an independent fresh-context refutation review
-re-derived all four clauses from scratch (including the reverse
-inclusion of (iii) and the index-escape step of (iv)), re-ran the
-evidence green with both evidence mutants caught, and pressed four
-attack legs without refutation — a CRT back-solver realizing
-arbitrary exact valuation schedules for the first t odd terms
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review that re-derived all four clauses from scratch
+(including the reverse inclusion of (iii) and the index-escape step of
+(iv)), re-ran the evidence green with both evidence mutants caught, and
+pressed four attack legs without refutation — a CRT back-solver
+realizing arbitrary exact valuation schedules for the first t odd terms
 against (iv)'s bookkeeping and bridge on engineered orbits; a
 Lambda-exactness and full-invariance check (both inclusions, with
 isolation) across 6012 eventually periodic 2-adic orbits including
 negative seeds and the rational cycles through -1/3 and 1/5; the
 long-transient dichotomy and distinctness sweep to 2^200 + 3 with
-Mersenne climbs to k = 60; and the exhaustive branch-continuity
-audit to k = 14, where the even branch loses exactly one level of
-modulus, sharpness witnessed. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+Mersenne climbs to k = 60; and the exhaustive branch-continuity audit to
+k = 14, where the even branch loses exactly one level of modulus,
+sharpness witnessed. No record of that review (revision, scope, verdict,
+grade) is retained under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation review
-  re-derived all four clauses from scratch, caught both evidence
-  mutants, and pressed four attack legs without refutation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes; the unbounded
   horn has no computational shadow (no divergent orbit is known) — for
   (ii)-(iv) the warrant is the proof.

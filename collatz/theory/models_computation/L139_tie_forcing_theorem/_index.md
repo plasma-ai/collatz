@@ -39,7 +39,7 @@ statement: |
   (the MS class of L138) has an eventually per-residue-polynomial
   boundary trajectory. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L17, L18, L138]
 created: 2026-07-23T17:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -154,16 +154,20 @@ filing carries the tightened scoping: depends_on lists L17, L18, and L138, with
 only Corollary MS load-bearing on any of them. The sign of the additive constant
 enters the mechanism exactly once (the -1 self-loop, Step 3 of the proof); for
 the 3n-1 rig's shortcut the self-loop sits at +1 and the identical argument runs
-with +1 in place of -1 — the evidence's sign probe pins this. Holding at tier 1:
-an independent fresh-context refutation review re-derived the full proof by
-hand (the growth comparisons, the -1 self-loop degree kill's leading-coefficient
+with +1 in place of -1 — the evidence's sign probe pins this. Author-recorded
+at tier 0. An independent fresh-context refutation review is described here as
+having re-derived the full proof by hand (the growth comparisons, the -1
+self-loop degree kill's leading-coefficient
 argument, the flood, the CRT walk induction), ran its own walkthrough on 29
 moduli extending the committed 20-modulus grid (W up to 1024, odd parts up to
 343), re-derived F1-F3 by hand with attainment witnesses and machine-checked
 them to 10^6, audited Corollary S verbatim at every downstream consumption site
 including the refinement-convention seam, and ran an original exhaustive LP
 survivor search (empty at P = 4 and P = 8) plus a 3-divisibility consistency
-probe on the weakness example. Zero findings on this claim's surfaces. The prior
+probe on the weakness example, with zero findings on this claim's surfaces; no
+report, grade or verification record of that review is retained in this
+repository, so it warrants no tier, and the claim stands as author-recorded
+until a record is filed under `evidence/verify/`. The prior
 corpus recorded per-residue affine/polynomial impossibility results for strict
 tag-step measures
 ([[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]],
@@ -179,17 +183,17 @@ door; the naive strengthening "weak monotonicity forces all rates to zero" is
 walled at the
 [[research/models_computation/tie_forcing_theorem_l139/doors/collapse_all_rates/_index|collapse_all_rates]]
 door by the weakness example. No Lean declaration exists for this claim in this
-tree. No record of that verification (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+tree.
 
 ## Roadmap
 
 - [x] Proved, self-contained elementary number theory (only
-  Corollary MS consumes L138 and the tag-system context); holding at
-  tier 1 (independent fresh-context review: full hand
-  re-derivation, 29 off-grid moduli, downstream Corollary S audits,
-  zero findings).
+  Corollary MS consumes L138 and the tag-system context).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes (full hand re-derivation, 29
+  off-grid moduli, downstream Corollary S audits, zero findings) left none.
 - [x] Evidence green in quick and full modes, including the v_2-step
   facts F1-F3 consumed by L140 and both mutation probes.
 - [x] Attack program walled at
@@ -198,8 +202,9 @@ under `evidence/verify/` or the tier is revised.
   [[research/models_computation/tie_forcing_theorem_l139/doors/collapse_all_rates/_index|collapse_all_rates]]
   by the machine-checked weakness example.
 
-Closed — nothing open; tie location is the strongest conclusion at
-this hypothesis level, and both doors are walled.
+Closed on the mathematics — tie location is the strongest conclusion at
+this hypothesis level, and both doors are walled; open only on standing,
+where no verification record is filed.
 
 ## Research
 

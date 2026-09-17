@@ -31,7 +31,7 @@ statement: |
   in the standing prose at inform grade and is not part of this
   claim.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T21:25:00Z
 updated: 2026-09-05T00:54:50Z
@@ -128,30 +128,33 @@ unrestricted where this statement pins both to (0, 1]. The
 restriction is checkability-only, not load-bearing -- the proof uses
 only lambda >= 1, and the lemma holds outside the stated ranges
 (verified at c = 3, theta = 1/2, S = Z+); every in-corpus consumer
-(theta = 9/40, 27/64; c <= 1) sits inside it. The claim holds at
-tier 1: an independent fresh-context refutation review matched the
-filed inequality, constant, threshold, and mandatory fencing to the
-row of record; re-derived all three proof steps by hand (pullback
-exactness, the floor bookkeeping including the -1, the re-anchoring
-via phi(q) >= q); confirmed the evidence green both modes with three
-mutation probes convicting red and fast; and mounted a
+(theta = 9/40, 27/64; c <= 1) sits inside it. The claim is recorded by
+its author (tier 0). This card describes a fresh-context refutation
+review that matched the filed inequality, constant, threshold, and
+mandatory fencing to the row of record; re-derived all three proof steps
+by hand (pullback exactness, the floor bookkeeping including the -1, the
+re-anchoring via phi(q) >= q); confirmed the evidence green both modes
+with three mutation probes convicting red and fast; and mounted a
 property-based refutation attempt on the lemma itself -- 25
 adversarially tight instances (extremal sets at the floor, maximal
 one-sided distortions, N swept at integer resolution from the exact
-threshold) plus ledger certificates re-verified exhaustively to 10^6
--- that failed to refute the claim. No second-route harness is
-filed: the review's instances are property-random and the primary
-evidence already covers the chain shape. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or
-the tier is revised.
+threshold) plus ledger certificates re-verified exhaustively to 10^6 --
+that failed to refute the claim. No second-route harness is filed: the
+review's instances are property-random and the primary evidence already
+covers the chain shape. No record of that review (revision, scope,
+verdict, grade) is retained under `evidence/verify/`, so it confers no
+tier.
 
 ## Roadmap
 
 The delivered lemma, its inform-grade tandem consequence, and the
-tier-1 scrutiny are folded into the standing prose. One editorial
-item stands:
+described scrutiny are folded into the standing prose. The
+verification record and one editorial item stand:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [ ] Declared editorial narrowing stands: c and theta pinned to
   (0, 1] where the row leaves both unrestricted (checkability-only;
   the proof uses only lambda >= 1).

@@ -68,7 +68,7 @@ statement: |
   log2/log6. [map: C; the T bridge is named in (a)/(a'); (a')
   consumes the Terras parity bijection (literature input)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L9]
 created: 2026-07-23T20:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -154,7 +154,7 @@ bounded-residue attacks on B-words as dead on arrival.
 
 **Cross-area alias.** (a')'s one-class-per-prefix law is an object other
 areas hold under their own names:
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A) (tier 1)
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A) (tier 0)
 states it on T-words as the cylinder normal form -- a circuit pattern's
 joint local system is exactly one class mod 2^{n(w)} and nothing more]];
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection
@@ -214,29 +214,33 @@ constraint builds on]].
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
 The two statement repairs above are repairs of WORDING relative to an
 earlier form of the claim; the mathematics proved here is the corrected
-form, and nothing in this corpus consumes the refuted readings. Holding
-at tier 1: an independent fresh-context refutation review -- the
-statement audited clause-by-clause against the row of record with the
-two declared repairs given the hardest scrutiny, the proof re-derived
-hostilely part by part, the evidence mutation-tested for teeth, and
-original attacks pressed beyond the filed evidence (the finite-k window
-inequality instantiated on real orbit segments across three floors with
-exact-arithmetic near-violation checks; adversarially tight Cap-2
-packings; realization stress past the evidence's word-length cap; the
-properness mechanism verified independently) -- failed to refute the
-claim. The review's one precision finding, a prose-only reliance of
-the properness step on another claim's expanding-word analysis, is
-repaired: the proof now carries the two-line residue-class witness
-inline and consumes nothing beyond its declared dependencies. No record of
-that verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+form, and nothing in this corpus consumes the refuted readings. Recorded
+by its author (tier 0). This card describes a fresh-context refutation
+review -- the statement audited clause-by-clause against the row of
+record with the two declared repairs given the hardest scrutiny, the
+proof re-derived hostilely part by part, the evidence mutation-tested
+for teeth, and original attacks pressed beyond the filed evidence (the
+finite-k window inequality instantiated on real orbit segments across
+three floors with exact-arithmetic near-violation checks; adversarially
+tight Cap-2 packings; realization stress past the evidence's word-length
+cap; the properness mechanism verified independently) -- that failed to
+refute the claim. The review's one precision finding, a prose-only
+reliance of the properness step on another claim's expanding-word
+analysis, is repaired: the proof now carries the two-line residue-class
+witness inline and consumes nothing beyond its declared dependencies. No
+record of that review (revision, scope, verdict, grade) is retained
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open on this row: the delivered clause set, the two hardened
-statement repairs, the cousin calibration, and the tier-1 scrutiny are folded
-into the standing prose above. The excursion-pricing successor work lives on
-L9's
+Nothing mathematical is open on this row: the delivered clause set, the two
+hardened statement repairs, the cousin calibration, and the described
+scrutiny are folded into the standing prose above. The excursion-pricing
+successor work lives on L9's
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
-door, whose re-aimed invariant is stated in this claim's language.
+door, whose re-aimed invariant is stated in this claim's language. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.

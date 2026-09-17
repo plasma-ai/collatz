@@ -38,7 +38,7 @@ statement: |
   Level-M mixed-offset systems in shortcut normalization; the
   class-A contrast member is abstract]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L32
   - L33
@@ -134,36 +134,39 @@ ghost]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md). The two open
 doors (Q1, Q5) are the claim's live frontier, both sign-sensitive by
-design. The claim holds at tier 1: an independent fresh-context
-refutation review -- the filed (i)/(ii)/(iii) audited as a faithful
-expansion of the row of record (the satisfiability phrasing MORE
-careful than the row's compression; the historic dependency repair
-carried in depends_on), all four proof steps re-derived as a hostile
-reviewer (the block composition F(x) = (3^a x + R)/2^p with integer R
-and denominator exactly 2^p; the contraction case's limsup bound plus
-bounded-integer-orbit pigeonhole; the rigidity case's 2-adic kill --
-D = 3^a - 2^p odd, the orbit forced onto c = -R/D which is then a
-positive integer; the parity exclusion of 3^a = 2^p including a = 0),
-part (iii)'s consumption of L34(b)/Lemma M/L32 checked legitimate and
-acyclic, both evidence modes green with the implicit negative
-controls reviewed, and two original attacks on the untested region (a
-fresh adversarial j = 3 system with mixed odd offsets (5, -1, 7, 3):
-625 realized rigidity-case blocks with zero violations of the 2-adic
-dwell bound, and an independent escape hunt on the fresh system, all
-orbits n <= 3000 entering cycles) -- failed to refute the claim; a
-follow-up pass confirmed the evidence's teeth by mutation (a
-composition-accumulator mutant with the wrong 2-power in R exits
-nonzero against direct iteration). No precision findings of
-substance. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is
-revised.
+design. The claim is recorded by its author (tier 0). This card
+describes a fresh-context refutation review -- the filed (i)/(ii)/(iii)
+audited as a faithful expansion of the row of record (the satisfiability
+phrasing MORE careful than the row's compression; the historic
+dependency repair carried in depends_on), all four proof steps
+re-derived as a hostile reviewer (the block composition F(x) = (3^a x +
+R)/2^p with integer R and denominator exactly 2^p; the contraction
+case's limsup bound plus bounded-integer-orbit pigeonhole; the rigidity
+case's 2-adic kill -- D = 3^a - 2^p odd, the orbit forced onto c = -R/D
+which is then a positive integer; the parity exclusion of 3^a = 2^p
+including a = 0), part (iii)'s consumption of L34(b)/Lemma M/L32 checked
+legitimate and acyclic, both evidence modes green with the implicit
+negative controls reviewed, and two original attacks on the untested
+region (a fresh adversarial j = 3 system with mixed odd offsets (5, -1,
+7, 3): 625 realized rigidity-case blocks with zero violations of the
+2-adic dwell bound, and an independent escape hunt on the fresh system,
+all orbits n <= 3000 entering cycles) -- that failed to refute the
+claim; a follow-up pass confirmed the evidence's teeth by mutation (a
+composition-accumulator mutant with the wrong 2-power in R exits nonzero
+against direct iteration). No precision findings of substance. No record
+of that review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-The delivered rigidity dichotomy, the named boundary, and the tier-1
-scrutiny are folded into the standing prose. The doors:
+The delivered rigidity dichotomy, the named boundary, and the described
+scrutiny are folded into the standing prose. The verification record
+and the doors:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [ ] Q1: does any Level-M system have a provably divergent orbit (necessarily
   aperiodic-itinerary)? --
   [[research/g2_divergence/b2/periodic_itinerary_rigidity_l35/doors/q1_level_m_divergent_orbit/_index|q1_level_m_divergent_orbit]].

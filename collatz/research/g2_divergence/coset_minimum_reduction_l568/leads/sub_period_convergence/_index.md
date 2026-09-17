@@ -35,7 +35,7 @@ open question is a short-segment statement about the same cyclic
 walk.
 
 **The g0 localization.**
-[[theory/g0_cycles/L85_two_shift_normal_form/_index|L85 (proved, tier 1)
+[[theory/g0_cycles/L85_two_shift_normal_form/_index|L85 (proved, tier 0)
 reduces spike counting exactly to the finite box S_k(p) of
 vanishing sums along <2,3>-orbit walks and proves the ONLY
 remaining obstruction is corner-vs-box equidistribution BELOW the

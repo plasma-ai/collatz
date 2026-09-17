@@ -27,7 +27,7 @@ j > 100000, currently riding the analytic per-level estimate at recorded
 standing) re-read in the volume register. A level-j window class is a
 residue tube of Haar measure 2^(-j)
 (the words-to-residues bijection of
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]], tier 2, cited); the
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]], tier 0, cited); the
 KS-mass sum is literally dwell-charge times tube-volume -- a
 mass-transport bound. Inverse Collatz branches duplicate mass (preimages
 2x always, (2x-1)/3 on one residue class -- branching factor 4/3 per odd

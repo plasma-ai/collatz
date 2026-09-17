@@ -205,7 +205,7 @@ to a per-rung statement at one explicit arc per rung:
    D_{k−1}/D_k → 0, divergent gaps) hold on every cofinal increasing
    subsequence of expanded principal/intermediate convergents from the
    Farey-interval bound plus the held effective irrationality measure
-   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1 per
+   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0 per
    the ledger) alone.
    Candidate conclusion (general form): any integer-pair ladder with
    divergent exponents and exponent gaps, D_k → ∞, and

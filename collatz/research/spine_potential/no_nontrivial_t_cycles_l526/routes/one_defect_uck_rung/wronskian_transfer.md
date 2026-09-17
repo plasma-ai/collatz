@@ -44,7 +44,7 @@ Since `rho > 0`, "positive integer" is divisibility. A positive integer
 [the closure page](uniform_closure.md): a negative 2-adic valuation cannot
 return to an integer, and an even integer iterate would make the next one
 nonintegral. Thus every iterate is odd with the specified exact exponent.
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2, tier 2, supplies
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2, tier 0, supplies
 the shortcut-map cycle equation and its necessity/realizability caveat]];
 the sufficiency bridge for these positive exponent words is proved here,
 not inferred from a stronger reading of L2's statement.
@@ -338,7 +338,7 @@ Dirichlet approximation. The composition on the closure page supplies a
 complete candidate proof of the full family target, at author-recorded standing.
 
 The held inputs and their exact source qualifications are stated there:
-L328 is tier 1; Hercher's Theorem 23 is used as published at claims-checked
+L328 is tier 0; Hercher's Theorem 23 is used as published at claims-checked
 library standing; L587 is open and unused. The proof requires independent
 scrutiny before any higher standing is claimed. There is no new claim ID
 or theory page without a maintainer allocation.

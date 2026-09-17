@@ -49,7 +49,7 @@ statement: |
   discrimination lives in order/positivity data. [map: honest
   2-branch T]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T18:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -131,19 +131,9 @@ doors: the surviving
 (open — what a non-uniform proof must consume, and the concrete observable that
 would move the verdict) and the
 [[research/g0_cycles/face_b_idempotent_types_l168/doors/congruence_skeleton/_index|congruence_skeleton]]
-(walled — sign-blind by the exact twin mirror). Holding at tier 1: an
-independent fresh-context refutation review — the statement re-implemented
-from its text alone and exhausted over ALL 2^L windows for L = 3..12,
-kappa = 3..min(L, 10), both maps (affine law, squaring data, characterization)
-with zero mismatches; the anchor facts recomputed at kappa = 3..12; an
-independent multiplicity census of orbit(2^b - 1) to b = 512 meeting the bound
-exactly at kappa in {6, 8} including the vacuous b = 32 edge, with the
-twin-climb and predecessor grids and a kappa = 7 equality consistent with the
-zero-extra claim; and an independent kappa = 8 miner finding eps_8 as the only
-mined type, with both evidence modes exit 0 — failed to refute the claim. No
-record of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+(walled — sign-blind by the exact twin mirror). Author-recorded (tier 0): no
+independent verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Statement provenance and reconciliation.** The registry row and
 the proof page agree on the claim; one correction from the source's
@@ -160,10 +150,8 @@ witness. The measured-equality, null-consistency, and
 squaring-stability figures are measurements on stated finite
 samples (window lengths capped at 40 and 104), descriptive beyond
 the proved bounds. No inherited label binds here — tiers are warranted
-by this tree alone, and this page's tier stands on its own
-re-derivation, green
-evidence, and the fresh-context refutation review recorded in
-Standing.
+by this tree alone, and this page is author-recorded (tier 0): its
+standing rests on its own re-derivation and green evidence.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim beside the MARF fence: the Face-B idempotent run-types supplying
@@ -175,9 +163,9 @@ orbit-uniform strengthening refuted]].
 - [x] Formalization, the idempotency characterization, the anchor
   lemma (kappa >= 4), and the refutation of the orbit-uniform
   strengthening proved; evidence green.
-- [x] Tier 1: an independent fresh-context refutation review
-  survived (all 2^L windows exhausted for L = 3..12, both maps,
-  zero mismatches).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [x]
   [[research/g0_cycles/face_b_idempotent_types_l168/doors/congruence_skeleton/_index|congruence_skeleton]]
   walled — the entire congruence skeleton is sign-blind by the exact twin

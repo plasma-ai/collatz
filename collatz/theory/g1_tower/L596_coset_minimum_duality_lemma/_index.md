@@ -164,9 +164,10 @@ inversion, giving `M_6(4) = 59` as the unique minimum of
 `[365, 319, 131, 472, 59]` and `M_16(9) = 1768513`; a forward scan giving
 `R2(6,1,12) = 663`), with 65,536 anchors checked exactly and zero
 two-sign errors. Any tier is asserted on independent verification, never
-by the author; the validity premises read live at tier 1 (L379 THEOREM U,
-L561(e), L557(c)); L568 and L579 are terminology/identification-target
-citations only, not validity premises. Adoption history: adopted onto
+by the author; the validity premises read live (L379 THEOREM U at tier 0,
+author-recorded; L561(e) and L557(c) at tier 1); L568 and L579 are
+terminology/identification-target citations only, not validity premises.
+Adoption history: adopted onto
 L428's ladder after a challenge pass of record (the identity
 machine-walked, both exhibits verified, two-sign completeness held),
 same-chain.

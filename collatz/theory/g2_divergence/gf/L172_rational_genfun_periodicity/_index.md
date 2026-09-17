@@ -136,7 +136,8 @@ tracked by the open door
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]];
 the novelty framing of the Bell-Lagarias resolution is unaffected either way.
 Whatever that door's literature verdict, the corpus already holds the back
-half's rigidity object at tier 2 on the 3n+1 diagonal:
+half's rigidity object on the 3n+1 diagonal, author-recorded at tier 0 with
+its kernel declaration `Collatz.L260.claim` retained:
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260's schedule rigidity (T1)
 proves that an eventually periodic parity word forces an eventual cycle, via
 the unique 2-adic realizer of the period-composite affine map -- the same

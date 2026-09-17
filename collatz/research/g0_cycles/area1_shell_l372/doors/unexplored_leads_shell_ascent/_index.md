@@ -134,8 +134,8 @@ value graduates to its own claim per the anatomy.
   admitted trades.
 - **The x0 tower reformulation (the mirror duality).** Per-cell
   realized-cycle form of L526 as windowed class avoidance at fixed
-  shallow conductors (direction: equivalent per cell given L2 at
-  tier 2 plus the window rows at tier 1; outward bridge = the
+  shallow conductors (direction: equivalent per cell given L2 and
+  the window rows, all at tier 0; outward bridge = the
   finite-orbit lemma; rides the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/_index|x0_pin_sieve]]
   route). The duality worth the record: the area_r door's UC_mS

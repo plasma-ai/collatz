@@ -58,7 +58,7 @@ statement: |
   p >= 6^((694/1000) K/sqrt(B)) hits at most one window direction
   among k <= K, with per-direction count bounded by (iii).
 status: proved
-tier: 1
+tier: 0
 depends_on: [L3, L73, L75, L76, L78]
 created: 2026-07-23T17:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -164,45 +164,37 @@ to bound straddling primes.
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 divisor-lattice counting lane whose collinearity engine is L79]].
 
-**Standing.** Proved. Three reconciliations from the source corpus
-are recorded here. First, the registry row listed only L76 as a
-dependency; the page load-bearingly consumes L3 (the window cone is
-L3's multiplicative window clause after logs, and the ratio form is
-L3's ratio clause verbatim -- an equivalence that was
-machine-verified when the citation was normalized), L73 (the
-divisor-lattice dictionary behind every hit statement), L75 (window
-membership depends only on n/k, so W_B is a union of full rays),
-and L78 (the terminology rule, the relation shapes, and the
-sup-norm minimum behind (iv)(b)) -- all five are listed; the short
-row line was a row defect, not a mathematical one. Second, this page is
-the unique statement of this lemma in this repository; no duplicate
-claim exists. Third, clause (ii) is complementary to L3's convergent
-clause (each window ratio is a continued-fraction convergent of
-log_2 3): (ii) is a statement about the JOINT set of window pairs,
+**Standing.** Proved. Three reconciliations from the source corpus are
+recorded here. First, the registry row listed only L76 as a dependency;
+the page load-bearingly consumes L3 (the window cone is L3's
+multiplicative window clause after logs, and the ratio form is L3's
+ratio clause verbatim -- an equivalence that was machine-verified when
+the citation was normalized), L73 (the divisor-lattice dictionary behind
+every hit statement), L75 (window membership depends only on n/k, so W_B
+is a union of full rays), and L78 (the terminology rule, the relation
+shapes, and the sup-norm minimum behind (iv)(b)) -- all five are listed;
+the short row line was a row defect, not a mathematical one. Second,
+this page is the unique statement of this lemma in this repository; no
+duplicate claim exists. Third, clause (ii) is complementary to L3's
+convergent clause (each window ratio is a continued-fraction convergent
+of log_2 3): (ii) is a statement about the JOINT set of window pairs,
 proved independently by the determinant argument, and the two are
-consistent -- distinct convergents have unit-type minors, so (i)
-forbids two of them from being window pairs below K0. Scope notes:
-the statement concerns the positive-side window only; the identical
-determinant argument runs on the mirrored negative-side window and
-is equally true there, which is admissible for a counting statement
-(it excludes nothing, so there is no proves-too-much test to fire);
-on the known negative-side cycle fixtures every collinearity
-statement is vacuous, since each fixture is a single (n, k) pair
-and L79 constrains sets of hits sharing a prime. The claim has no
-doors: it is a finished counting input whose consumers live
-downstream (the effectivity bridge L80 and the capstone window
-clusters), and the giant-prime contrapositive is part of the claim
-itself, not an unbuilt input. No Lean declaration for this claim
-exists in this tree.
-Holding at tier 1: an independent fresh-context refutation review --
-the ln 2 > 693/1000 certificate re-derived at a different artanh point,
-the K0 boundary checked exactly at both floors, a fully independent
-window enumeration with the determinant bound strict on every pair, and
-per-prime runs observing the stronger |H_p| | det divisibility on every
-independent hit pair -- failed to refute the claim. No record of that
-verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+consistent -- distinct convergents have unit-type minors, so (i) forbids
+two of them from being window pairs below K0. Scope notes: the statement
+concerns the positive-side window only; the identical determinant
+argument runs on the mirrored negative-side window and is equally true
+there, which is admissible for a counting statement (it excludes
+nothing, so there is no proves-too-much test to fire); on the known
+negative-side cycle fixtures every collinearity statement is vacuous,
+since each fixture is a single (n, k) pair and L79 constrains sets of
+hits sharing a prime. The claim has no doors: it is a finished counting
+input whose consumers live downstream (the effectivity bridge L80 and
+the capstone window clusters), and the giant-prime contrapositive is
+part of the claim itself, not an unbuilt input. No Lean declaration for
+this claim exists in this tree. Author-recorded (tier 0): no independent
+verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named
+here.
 
 ## Roadmap
 

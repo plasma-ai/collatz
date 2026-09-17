@@ -102,10 +102,10 @@ L372's master condition
 Cond+(j):   q_j - q_{j-1} >= 3.2 Q_j + 12
 ```
 
-holds -- by L372 (tier 1) that is `j = 5` and every `j >= 7` (`7 <= j <= 13`
-numerically, every `j >= 14` from L328) -- for every rotation of `s_j`, every
-absolute seam `s` (wrap included), both signs of `delta`, and every magnitude
-`mu` with
+holds -- by L372 (tier 0, author-recorded) that is `j = 5` and every `j >= 7`
+(`7 <= j <= 13` numerically, every `j >= 14` from L328) -- for every rotation
+of `s_j`, every absolute seam `s` (wrap included), both signs of `delta`, and
+every magnitude `mu` with
 
 ```
 mu <= mu_max(j) := (q_j - q_{j-1} - 2 Q_j - 7) / (2 log_3 2) ,
@@ -131,13 +131,13 @@ of the integers has a parity word in the single-seam shell of any such
 magnitude.
 
 **Scope honesty, stated in the claim.** For `mu = 1` this is L372 clause (i)
-(already tier 1); the content here is a proof of it that never uses L372's
-Regime W. For `mu >= 2` every moved word is **letter-invalid** -- the letters of
-`s_j` are 1 and 2, so a `+-mu` move drives a letter to `<= 0` -- hence the
-cycle corollary above is **vacuous for `mu >= 2`**: the exclusion removes no
-candidate word, no cell and no integer. Its value is closing the formal shell
-demanded by the `two_defect_frontier` door, and repricing the metric-area
-ladder.
+(already filed, tier 0); the content here is a proof of it that never uses
+L372's Regime W. For `mu >= 2` every moved word is **letter-invalid** -- the
+letters of `s_j` are 1 and 2, so a `+-mu` move drives a letter to `<= 0` --
+hence the cycle corollary above is **vacuous for `mu >= 2`**: the exclusion
+removes no candidate word, no cell and no integer. Its value is closing the
+formal shell demanded by the `two_defect_frontier` door, and repricing the
+metric-area ladder.
 
 ## Mechanism
 
@@ -168,7 +168,7 @@ which is where `mu_max(j)` comes from.
 
 ## Dependencies
 
-`L328` and `L372` only, both tier 1 live:
+`L328` and `L372` only, both author-recorded (tier 0) live:
 
 - [[theory/g0_cycles/L372_area1_shell/_index|L372]] (4) (the one-step Wronskian)
   and `gcd(D_{j-1}, D_j) = 1`;

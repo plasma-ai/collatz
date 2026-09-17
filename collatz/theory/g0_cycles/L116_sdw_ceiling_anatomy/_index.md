@@ -44,7 +44,7 @@ statement: |
   the +1 input must enter through tower realizability or floor
   growth. [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -212,26 +212,19 @@ against the tower ceiling ~1.48e22 at the same m), the range-split
 bootstrap certificates, and the floor-window crossover enclosure.
 Runtime is seconds.
 
-**Standing.** Proved (parts A-C as stated). Holding at tier 1: an
-independent fresh-context refutation review -- constant-identity and
-rounding-budget re-quantification, a from-scratch cousin audit
-(-1/-5/-17), integrality-input stress that surfaced and repaired the
-part-B floor-hypothesis statement, m = 1 validity of the five steps, and
-the printed range labels and erratum enclosures re-checked against
-v1.44 -- failed to refute the claim. The anatomy is a
-theorem about the printed chain; the flat-case ceiling holds above
-any published verification floor (x_min >= 3.3e4 suffices,
-floor-free at c* < 12.72), matching the floor discipline the page
-applies to every other conditional input; the residual gap is
-exactly quantified. The three
-doors carry what remains: killing the towers (which
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] proves cannot
-be done by the joint local layer -- any kill must consume the
+**Standing.** Proved (parts A-C as stated). The anatomy is a theorem
+about the printed chain; the flat-case ceiling holds above any
+published verification floor (x_min >= 3.3e4 suffices, floor-free at
+c* < 12.72), matching the floor discipline the page applies to every
+other conditional input; the residual gap is exactly quantified. The
+three doors carry what remains: killing the towers (which
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] proves
+cannot be done by the joint local layer -- any kill must consume the
 closure congruence), growing the floor past linear, or an m-aware
-margin bound no current linear-forms technology provides. No record of
-that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+margin bound no current linear-forms technology provides.
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Literature.** The printed chain this anatomy dissects is
 shelf-held:
@@ -254,9 +247,10 @@ must consume]].
 - [x] Parts A-C proved: the anatomy reading of the printed chain,
   the flat-case ceiling above any published verification floor
   (floor-free at c* < 12.72), the residual gap quantified exactly.
-- [x] Tier 1: an independent fresh-context refutation review
-  survived (the part-B floor-hypothesis statement repaired in the
-  process, as disclosed above).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] Evidence green: every constant of record enclosed two-sidedly
   in exact arithmetic; both errata folded in corrected form.
 - [ ] [[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill/_index|tower_kill]]

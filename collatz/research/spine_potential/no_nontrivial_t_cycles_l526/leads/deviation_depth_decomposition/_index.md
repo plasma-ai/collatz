@@ -35,7 +35,7 @@ explicitly parameterized obligation family.
 
 ## The identity
 
-Via L2 (tier 2, read live from `collatz/lemmas.md`) the containment
+Via L2 (tier 0, read live from `collatz/lemmas.md`) the containment
 demand at cell (K, A) concerns the carry spectrum near the targets
 t = x·|Delta|. Pull t back through the spectrum's parity peel along
 its own membership chain: after p levels with j odd branches the
@@ -119,4 +119,4 @@ evaded). The FA term is the p-adic depth wall's banned decoder,
 named and quarantined — any use of [D] toward a bound must consume
 only the deviation obligations. No S-degree <= 2 carry form appears;
 no real relaxation, no local-blindness violation, no template
-conclusion (L5/L118/L167, tier 1, read live).
+conclusion (L5/L118/L167, tier 0, read live).

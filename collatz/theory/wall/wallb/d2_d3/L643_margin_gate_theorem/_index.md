@@ -127,7 +127,8 @@ the repaired L645 coverage. This is an author-recorded dependency
 repair, not a tier move; the fresh whole-row cycle remains owed.
 
 **Wall-custody pricing.**
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] /
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0,
+author-recorded, kernel declaration retained) /
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2): G2 confines
 the pre-gate word to the margin's orbit word — the CF-ladder
 terrain prices only the post-gate layer now; no archimedean input

@@ -39,13 +39,13 @@ navigation, never standing.
 ## The chain
 
 1. **Held -- [[theory/g0_cycles/L1_cycle_bijection/_index|L1]], the cycle
-   bijection (tier 2).** Charter-map cycles and T-cycles determine
+   bijection (tier 0).** Charter-map cycles and T-cycles determine
    each other, odd elements preserved, so the kill statement's T-side
    frame is the sanctioned one and every later link speaks it. This
    is the link that makes the map's target the charter conjecture's
    cycle front and not a map-local artifact.
 2. **Held -- [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
-   the cycle equation and admissibility (tier 2).** A T-cycle
+   the cycle equation and admissibility (tier 0).** A T-cycle
    traversal satisfies the exact equation
    x_0 (2^n - 3^k) = rho_n, positive cycles force 2^n > 3^k, and the
    admissible position sets are bracketed exactly. Every corner
@@ -56,7 +56,7 @@ navigation, never standing.
    m >= 92 clause with the
    [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] /
    [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] certified
-   stall and repair (tier 1, conditional on their stated legs).**
+   stall and repair (tier 0, conditional on their stated legs).**
    The m <= 91 exclusion reads off L4's
    unconditional-at-the-published-floor clause, and the ladder's
    certified stall at m = 92 -- even at X_0 = 2^71 - 1 -- reads off
@@ -73,14 +73,14 @@ navigation, never standing.
    [[theory/g0_cycles/L228_w92_width_kill/_index|L228]],
    [[theory/g0_cycles/L229_w92_window/_index|L229]], and
    [[theory/g0_cycles/L230_w92_closing_price/_index|L230]], the m = 92
-   corner pinned and its closing price computed (tier 1, conditional
+   corner pinned and its closing price computed (tier 0, conditional
    on C2/C7/C8 + Theorem 21' as stated hypotheses).** Every nontrivial
    positive cycle at the band frontier is pinned to the corner cell
    (q', p') = (205632218873398596256, 325919355854421968365) with
    minimal element in L229's single window, and L230 gives the
    cell's closing price exactly: the least floor X* whose width test
    excludes it. The composed warrant through this held prefix is the
-   minimum of its links -- tier 1, conditional -- and warrants nothing
+   minimum of its links -- tier 0, conditional -- and warrants nothing
    about the target while the gaps below stand open.
 5. **Gap g1 -- kill the corner cell (owner:
    [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|the
@@ -308,7 +308,7 @@ navigation, never standing.
    [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier
    door]]), and the single-seam ray is closed at EVERY magnitude by
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-   (candidate proof, tier-1 inputs only) and shown cycle-vacuous
+   (candidate proof, tier-0 inputs only) and shown cycle-vacuous
    above magnitude 1. The straddle residual this gap named is
    closed per-configuration by the repaired bridge (7357/7357 at
    j = 7, all 2514 resisting straddles included; the instrument is

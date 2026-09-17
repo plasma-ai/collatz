@@ -33,7 +33,7 @@ statement: |
   proved; minimality of the modulus in the 2*3^j scale is not
   claimed in general and is machine-witnessed for D <= 6. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L12, L13]
 created: 2026-07-23T20:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -158,22 +158,21 @@ downstream loses its exactness]].
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] (branching law,
 level bookkeeping) and
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]](c) (ray
-absorption for the 3-divisible children). Holding at tier 1: an
-independent fresh-context refutation review -- the statement audited
-against the row of record with the depth-D rigidity clause given
-separate scrutiny and the minimality caveat checked against its
-recorded scoping, the proof re-derived hostilely (the inline valuation
-identity verified in all residue cases; the rigidity induction's
-load-bearing non-adjacency of O-edges traced through the level
-bookkeeping), the evidence mutation-tested for teeth, and original
-attacks pressed past the filed ranges (child enumeration at 10^12
-scale; equidistribution at h = 5, 6 on windows of 729 consecutive
-children; rigidity sufficiency at D = 9, 10 with minimality witnesses
+absorption for the 3-divisible children). Recorded by its author (tier
+0). This card describes a fresh-context refutation review -- the
+statement audited against the row of record with the depth-D rigidity
+clause given separate scrutiny and the minimality caveat checked against
+its recorded scoping, the proof re-derived hostilely (the inline
+valuation identity verified in all residue cases; the rigidity
+induction's load-bearing non-adjacency of O-edges traced through the
+level bookkeeping), the evidence mutation-tested for teeth, and original
+attacks pressed past the filed ranges (child enumeration at 10^12 scale;
+equidistribution at h = 5, 6 on windows of 729 consecutive children;
+rigidity sufficiency at D = 9, 10 with minimality witnesses
 independently re-found at every D = 2..8; the parity factor shown
-genuinely necessary) -- failed to refute the claim, with no precision
-findings. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion until
-a record is filed under `evidence/verify/` or the tier is revised.
+genuinely necessary) -- that failed to refute the claim, with no
+precision findings. No record of that review (revision, scope, verdict,
+grade) is retained under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
@@ -183,6 +182,10 @@ a record is filed under `evidence/verify/` or the tier is revised.
 - [ ] The phase-as-coordinate exact system -- the open
   [[research/g2_divergence/c1/odd_children_rotation_l14/doors/phase_tower_exact_system/_index|phase_tower_exact_system]]
   door.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 
 **Next:**
 

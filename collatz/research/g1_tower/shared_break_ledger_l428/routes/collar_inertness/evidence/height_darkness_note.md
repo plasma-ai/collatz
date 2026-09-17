@@ -80,7 +80,7 @@ number of S-unit terms of SUB-LINEAR height at events the clearance law
 must finance — the same-mantissa cap (section 5) is the k = 2 existence
 proof that such collapses exist, and the one mechanism visible for forcing
 them is exact-repeat/quasi-repeat structure that the freshness rows (L378,
-L381, tier 1) currently only forbid rather than exploit; or (beta) a
+L381, tier 0) currently only forbid rather than exploit; or (beta) a
 published effective position statement at full height (condition 3.ii). A
 future lead citing this angle must state which condition it discharges.
 

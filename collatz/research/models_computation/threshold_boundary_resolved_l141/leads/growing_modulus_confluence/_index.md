@@ -83,7 +83,7 @@ descent certificate would consume is itself (GM) material.
 
 **What the confluence buys.** Any monovariant discharge of the
 charter routes through
-[[theory/spine_potential/L24_windowed_descent_schema/_index|L24's tier-2
+[[theory/spine_potential/L24_windowed_descent_schema/_index|L24's tier-0
 kernel interface: a certificate supplies format-agnostic (W, Phi, m)
 data and L24, verified once, converts it into global convergence]].
 All four formalisms are instantiations of that one interface, so a

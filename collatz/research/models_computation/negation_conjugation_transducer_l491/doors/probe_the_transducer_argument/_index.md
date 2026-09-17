@@ -2,9 +2,9 @@
 name: research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument
 desc: |
   Open door (attack catalog): the catalog's opening moves were
-  executed by the independent fresh-context verification recorded
-  on the claim page, which holds at tier 1 on that record; the
-  remaining entries stand for any deeper pass. Where an attacker
+  executed by the fresh-context review the claim page describes; no
+  record of that review is retained, and the claim is author-recorded
+  (tier 0); the remaining entries stand for any deeper pass. Where an attacker
   should start: the s = 0 corner of the two's-complement argument,
   the class-descent induction, the tensor convention of the
   relation identity, and the right-uniqueness bookkeeping of the
@@ -27,8 +27,9 @@ independent fresh-context verification recorded on the claim page
 (its implementation frozen before any author surface was read) --
 the negative-t quantifier probe, the every-input transducer
 match, the set-difference involution, and the real-rig converse
-witness -- and the claim holds at tier 1 on that record. The
-remaining entries stand for any deeper pass. For the next attacker,
+witness -- and no record of that review is retained; the claim is
+author-recorded (tier 0). The remaining entries stand for any deeper
+pass. For the next attacker,
 the sharpest entry points:
 
 - **The s = 0 corner of Step 4.** The two's-complement carry

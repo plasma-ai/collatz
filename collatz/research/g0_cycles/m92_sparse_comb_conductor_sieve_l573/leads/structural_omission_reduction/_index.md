@@ -32,8 +32,8 @@ decide, never exit codes alone.
 ***
 
 **Standing: everything below is tier 0.** No tier is asserted for any statement
-authored here. Consumed at their ledger tiers: L1/L2/L375 (tier 2);
-L371/L369/L229/L230/L370/L372/L45/L5/L118/L167 and **L240** (tier 1);
+authored here. Consumed at their ledger tiers: L1/L2/L375 (tier 0);
+L371/L369/L229/L230/L370/L372/L45/L5/L118/L167 (tier 0) and **L240** (tier 1);
 L573/L574/L575/L618/L619 (proved|0, this chain's own tier-0 ground) and
 L221 (proved|0). The corner window
 rides its stated stack verbatim — conditional on C2 (verified floor
@@ -184,7 +184,7 @@ has its fixed point in `(T, X*]` (the fixed point IS the cycle element), so the
 restricted admissible class loses no cycle.
 
 Both inequalities are exact integer comparisons. The floor `T` is licensed by
-L371(iii)/(iv) (tier 1): no cycle element lies in `[F, T + H*]` at the corner.
+L371(iii)/(iv) (tier 0): no cycle element lies in `[F, T + H*]` at the corner.
 **Novelty, honestly assessed:** the mechanism is L221's rigidity (proved|0) and
 the arithmetic is L240's (tier 1); the increment is only the floor substitution,
 and it is elementary. It is recorded because the `p' + 0` threshold is not on
@@ -282,7 +282,7 @@ either (i) enlarge the conductor by a factor above `332245213` — the walled
 lead's reopening condition 2 — or (ii) replace the window-population bound by a
 bound on *cell-consistent* realizable completions (exactly K odd steps among A).
 Residue information cannot supply (ii): a bound below 1 there is the kill, and
-L118 (tier 1) is the reason prefix predicates cannot see the tail that decides
+L118 (tier 0) is the reason prefix predicates cannot see the tail that decides
 cell-consistency. **[Prose judgment on the "any argument" scope: the arithmetic
 is exact, the methodological quantifier is a judgment, not a theorem.]**
 
@@ -307,7 +307,7 @@ this, "a demand mod p^2 reintroduces x mod p, it stops being a class predicate"
 — and evaluating them for an individual candidate requires `b_A`, i.e. the whole
 length-`A` word, `A = 325919355854421968365` shortcut steps. No candidate's full
 word is computable; the sieve's handles stop at prefix depth `k <= 122`, and
-L118 (tier 1) is the theorem that prefix data cannot see the tail. This is the
+L118 (tier 0) is the theorem that prefix data cannot see the tail. This is the
 structural reason the fixed-conductor route had to be posed as a *reach* theorem
 over completions in the first place, and the reason the counting cannot be
 evaded by evaluating more of the word. **[Accounting, not an instrument: the

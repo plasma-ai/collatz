@@ -31,7 +31,7 @@ sub-problem below), and until it is minted and audited nothing on this
 page supports anything.
 
 Setting, fixed by
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 2, read
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 0, read
 live): cell (K, A), Delta = 2^A - 3^K, word = carry exponents
 0 = c_0 < c_1 < ... < c_{K-1} <= A - 1, S(w) = sum_{j<K} 3^{K-1-j} 2^{c_j},
 demand Delta | S(w), x = S/Delta. Corner cell
@@ -49,7 +49,7 @@ run over ALL residues mod K exactly once, for every word (complete-residue
 rigidity: the word only chooses the 2-power lifts). For the ceiling word
 the sum telescopes to (g^K - 1)/(g - 1) = 1/(g - 1): a UNIT mod Delta --
 the numerator 2 - 1 is the +1 of 3x+1, and this one line re-derives the C1
-coprimality law ([[theory/g0_cycles/L375_c1_kernel/_index|L375]], tier 2;
+coprimality law ([[theory/g0_cycles/L375_c1_kernel/_index|L375]], tier 0;
 [[theory/g0_cycles/L337_necklace_gcd_package/_index|L337]](N5), tier 0). Every
 candidate cycle word must therefore move a unit to zero.
 
@@ -120,7 +120,7 @@ homes under this entry's evidence/ when the carrier mints).
   meet-in-the-middle): ZERO hits; necklace-corrected expectation ~0.89,
   P(zero) ~ 0.41. The word manifold mod Delta is Poisson-clean at the
   necklace level: no statistical or equidistribution lever exists, exactly
-  as [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 1)
+  as [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 0)
   predicts. Any bite must be exact algebra. Bookkeeping corollary:
   word-level hit counts at the corner carry a hidden factor K ~ 2^67.5;
   every counting instrument must count necklaces.
@@ -198,17 +198,17 @@ no residue sweep, no floor raise -- the kill lives in one algebraic
 omission statement in a fixed order. The chain, in map grammar (held
 tiers read live; the map asserts navigation, never standing):
 
-1. HELD -- [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 2). The
+1. HELD -- [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 0). The
    T-side frame: positive T-cycles are the object, the corner pair is
    the frontier's normal form. Sanctions every T-side statement below.
 2. HELD -- [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]
-   (tier 2). The cycle equation and x = S/Delta: every object on this
+   (tier 0). The cycle equation and x = S/Delta: every object on this
    route is arithmetic on this row. What the link yields: the kill
    reduces to word-level integrality, the demand Delta | S(w).
 3. HELD -- [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] /
    [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] with
    [[theory/g0_cycles/L227_w92_cor5_population/_index|L227]]--[[theory/g0_cycles/L230_w92_closing_price/_index|L230]]
-   (tier 1, conditional as stated: C2/C7/C8 + Theorem 21'). The band
+   (tier 0, conditional as stated: C2/C7/C8 + Theorem 21'). The band
    frontier pinned to the m = 92 corner cell with its window and
    closing price -- the same pinning stack the map of record consumes;
    every conditional carried verbatim, none discharged here.
@@ -241,20 +241,20 @@ tiers read live; the map asserts navigation, never standing):
    link matures only through link 5.
 
 The composed warrant covers the held prefix only (links 1-3, minimum
-tier 1, conditional as stated); the map entry itself is tier-0 and a
+tier 0, conditional as stated); the map entry itself is tier-0 and a
 chain with open gaps warrants nothing about the target.
 
 ## Fences
 
 Answered by name; the wall and door grammar per the corpus law.
 
-- [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 1): the
+- [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 0): the
   route consumes divisibility at the full modulus, not counting; the
   Poisson verdict above is this fence honored, not evaded.
-- [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] (tier 1): the
+- [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] (tier 0): the
   modulus is Delta -- cell-growing, never a fixed-modulus local
   predicate; the predicate is the closure congruence itself.
-- [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] (tier 1):
+- [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] (tier 0):
   no monotone certificate is proposed.
 - Covariance/saturation: the candidate scaling x -> cx sends
   gamma -> c gamma; "gamma integral" at c* = Delta holds for every word
@@ -321,7 +321,7 @@ small-subgroup exponential-sum territory (Bourgain-Konyagin-Shparlinski
 2012; Kowalski 2024; library-held), replacing anchored Baker-genre
 counting entirely. The deposit-size window
 (3^r - 2^r)/x_min <= D <= 3^r 2^{E-r}/x_min (both edges elementary from
-the tier-1 identity pair, the floor from verification as context) pins
+the held identity pair, the floor from verification as context) pins
 the classical cycle regime deep-lossy down the CF fan of log2(3), which
 is exactly the small-subgroup arena; the window's lower edge is a
 conductor floor no anchored engine supplies.

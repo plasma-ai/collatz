@@ -100,7 +100,7 @@ statement: |
   (v)(D). This package is stratification, not wall consumption —
   it localizes the wall [map: C on Z_2]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L30, L31, L45]
 created: 2026-07-23T21:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -203,18 +203,18 @@ the exact Beatty-floor Sturmian generator with the all-window discrepancy sweep
 and the t <= 2 interior box, the v = 1 frequency bracket at log2(4/3), the
 alphabet-box boundaries at W = 1, 2, the crash witness (100)^inf, cylinder
 tightness mod 2^{E+1}, and the congruence-lifted shadow integer following
-s(alpha) inside the exact linear envelopes. Holding at tier 1: an independent
-fresh-context refutation review re-derived (i)-(vi) by hand — the per-term
-affine coefficients, the odd-denominator/Z_2 uniqueness, the suffix multipliers
-M/2, 3M/4, 9M/8 with suffix-code block distinctness, the cylinder modulus
-2^{E+1}, the Sturmian telescope with both induction steps, the alphabet boxes,
-the stratum frequency f = 3 - 1/alpha = log2(4/3), and the -5/+5 mirror pair —
-re-ran the evidence green with the realization checked by running C on the
-rational and two planted mutants (an inverted sign, truncated germ suffixes)
-both caught, and pressed three attack legs without refutation: an exhaustive
-realization hunt through word length 16 finding zero misrealizations or sign
-contradictions; a germ atlas certifying the all-suffix closure horizon (worst
-closure exactly 5, so the statement's bound is attained), a block-atlas
+s(alpha) inside the exact linear envelopes. Recorded by its author (tier 0).
+This card describes a fresh-context refutation review that re-derived (i)-(vi)
+by hand — the per-term affine coefficients, the odd-denominator/Z_2 uniqueness,
+the suffix multipliers M/2, 3M/4, 9M/8 with suffix-code block distinctness, the
+cylinder modulus 2^{E+1}, the Sturmian telescope with both induction steps, the
+alphabet boxes, the stratum frequency f = 3 - 1/alpha = log2(4/3), and the -5/+5
+mirror pair — re-ran the evidence green with the realization checked by running
+C on the rational and two planted mutants (an inverted sign, truncated germ
+suffixes) both caught, and pressed three attack legs without refutation: an
+exhaustive realization hunt through word length 16 finding zero misrealizations
+or sign contradictions; a germ atlas certifying the all-suffix closure horizon
+(worst closure exactly 5, so the statement's bound is attained), a block-atlas
 collision hunt through m = 5, positive-integer shadows at every depth, and the
 (100)^inf sup-window value D = 1 - alpha; and an original integer-cycle
 inventory in which the integer-valued realizations through period 18 recover
@@ -222,13 +222,12 @@ exactly the four known integer C-cycles ({1, 4, 2}, {-1, -2}, the -5 five-cycle,
 the -17 period-18 cycle) with nothing missing or extra, while all 15037
 non-integer periodic points are denominator-stable (coprime to 6) over a full
 period — rational cycles are permanently non-integer. The layering with
-[[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]] is acyclic from both
-ends: this proof consumes L45 only at the (v)(D) tightness target (the constant
-re-derived on-page), the negation-conjugacy definition, and the (v,t)
+[[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]] is acyclic
+from both ends: this proof consumes L45 only at the (v)(D) tightness target (the
+constant re-derived on-page), the negation-conjugacy definition, and the (v,t)
 dictionary, while L45's proof consumes this claim nowhere. No record of that
-verification (revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+review (revision, scope, verdict, grade) is retained under `evidence/verify/`,
+so it confers no tier.
 
 ## Roadmap
 
@@ -236,10 +235,10 @@ or the tier is revised.
   infiniteness with the atlas caveat, the discrepancy identity
   M(w) = 6^{D(w)} with the marginal Sturmian stratum, and the
   two-regime theorem with exact envelopes and alphabet boxes.
-- [x] Holding at tier 1 — a fresh-context review re-derived
-  (i)-(vi) by hand, re-ran the evidence green with both planted
-  mutants caught, and pressed three attack legs (including the
-  integer-cycle inventory through period 18) without refutation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes.
 - [ ]
   [[research/wall/foundations/obstruction_stratification_l44/doors/regime_ii_kill/_index|regime_ii_kill]]

@@ -36,7 +36,7 @@ statement: |
   sign is what forbids positive expanding fixed points for 3n+1.
   [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L9, L10]
 created: 2026-07-23T20:35:00Z
 updated: 2026-09-05T00:54:50Z
@@ -125,27 +125,32 @@ d = 1, phi(5) = 5 exactly).
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
-Holding at tier 1: an independent fresh-context refutation review --
-the statement audited against the row of record including the exact
-dependency-consumption spec (L9 distinct-values only, L10 admissibility
-only, the affine composition and rho recursion derived inline, so the
-sub-clause dependency graph is acyclic), the proof re-derived hostilely
-including rotation/concatenation invariance of expanding-ness, the
-evidence mutation-tested for teeth, and original attacks pressed at
-scale (composition verified on random starts up to 2^70; the proof's
-valuation bound tested against every expanding block prefix on real
-orbits, where the champion n = 2^17 - 1 exactly saturates it; cousin
-multiplier and contracting-boundary probes) -- failed to refute the
-claim. The review's one observation, that the evidence's later legs
-consume the same recursion its first leg anchors against direct
-C-stepping, is recorded here as the anchoring structure of the
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the statement audited against the row of record
+including the exact dependency-consumption spec (L9 distinct-values
+only, L10 admissibility only, the affine composition and rho recursion
+derived inline, so the sub-clause dependency graph is acyclic), the
+proof re-derived hostilely including rotation/concatenation invariance
+of expanding-ness, the evidence mutation-tested for teeth, and original
+attacks pressed at scale (composition verified on random starts up to
+2^70; the proof's valuation bound tested against every expanding block
+prefix on real orbits, where the champion n = 2^17 - 1 exactly saturates
+it; cousin multiplier and contracting-boundary probes) -- that failed to
+refute the claim. The review's one observation, that the evidence's
+later legs consume the same recursion its first leg anchors against
+direct C-stepping, is recorded here as the anchoring structure of the
 harness; the anchor was mutation-verified to have teeth. No record of
-that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+that review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open: a self-contained constraint lemma with its
-cousin calibration stated in-statement and no funded doors; the
-delivered clauses and tier-1 scrutiny are folded into Standing.
+Nothing mathematical is open: a self-contained constraint lemma with
+its cousin calibration stated in-statement and no funded doors; the
+delivered clauses and the described scrutiny are folded into
+Standing. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.

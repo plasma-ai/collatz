@@ -38,7 +38,7 @@ CONDITIONAL on the filed exclusion law's own tier-0 rung
 band_to_digit_transfer lead, whose transfer identity is a different
 instrument).** [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
 (tier 1) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
-(tier 2) are cited at their live rows and not re-proved.
+(tier 0) are cited at their live rows and not re-proved.
 
 > **Carrier.** The fence's THEOREM 1/(F) is THE carrier for this family's
 > kill. Corollary 3 is the Π-subfamily specialization, not the family's
@@ -200,7 +200,7 @@ door's missing object inherits that bar.
 `F_w(K) = H*_w(p_w(K))/2^K` (the fence's firing functional). Labels: tier 0
 throughout; every cell's warrant carries its conditionality inline.** The
 exclusion-law carrier (`height_complexity_collision`, consuming L260(T1),
-tier 2) and the fence's THEOREM 1/Corollaries INFORM — no cell asserts their
+tier 0) and the fence's THEOREM 1/Corollaries INFORM — no cell asserts their
 content at a tier.
 
 > **(B1) The exact partition (unconditional, a dichotomy of the

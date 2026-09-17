@@ -36,7 +36,7 @@ statement: |
   do NOT close the m = 94 wide cells (measured power-law tails,
   alpha ~ 0.31). [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L2, L119, L183, L238, L369]
 created: 2026-07-23T19:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -136,24 +136,10 @@ classification door]]. The one-scheme kill numbering used here (K1-K6 plus the
 K7 addendum and the K8-K10/NS harvest) is the primary filing's; the FIFO
 conventions are settled by naming the denominator with every filed number.
 
-Holding at tier 1: an independent fresh-context refutation review
-— a self-designed ray-parity leg (anti-merge iff k odd, merge iff k
-even, N odd), a 44-check exact-integer battery re-deriving K6's
-decisive inequality with both sides exact (margin 0.25), K5 at
-j = 2/3/4, the non-extension fence, the m94 residual edge and its
-count 442,119,144,905,105,480,540, K7's gap-4/47/unique-point orbit
-kill, the spine-2 margin 1,013,975,117,323,197, the spine-4 EMPTY
-arithmetic, the FIFO duty/raw denominators with exact mass
-conservation and 99.0208/99.4831/0.4721152069643317 recovered from
-one frontier integer, and the tower floors at two precisions; the
-'[L183] only' conditionality of the ladder closures attacked and
-surviving (the Thm-21' pinch valid for every m >= 2, the sub-92
-windows nesting in the m = 93 census window, m = 1 classical);
-evidence --quick exit 0 and --full exit 0 (spine-3 full census,
-3,928,423 killed, zero survivors) — failed to refute the claim. No record of
-that verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+Evidence `--quick` and `--full` both exit 0 (the spine-3 full census: 3,928,423
+killed, zero survivors). Author-recorded (tier 0): no independent verification
+record (revision, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here.
 
 ## Roadmap
 

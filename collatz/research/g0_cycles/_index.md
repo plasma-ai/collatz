@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-12T00:09:29Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/g0_cycles
@@ -37,7 +37,8 @@ certificate-prime route, impractical by the saturation law; and
 leads reading the two-defect residue and g2_divergence's
 coset-minimum gate as one 4-term S-unit family.
 
-[[research/g0_cycles/c1_kernel_l375/_index|c1_kernel_l375/]]: L375 is closed at tier 2, so this collection holds no open
+[[research/g0_cycles/c1_kernel_l375/_index|c1_kernel_l375/]]: L375 is proved and kernel-declared but tier 0 (no independent
+fidelity audit is retained), so this collection holds no open
 question: its one entry, the dormant kernel_port door, records the
 executed Lean port path -- the floor-defined Christoffel words, the
 coprimality law at every rotation, the loophole cells, and the

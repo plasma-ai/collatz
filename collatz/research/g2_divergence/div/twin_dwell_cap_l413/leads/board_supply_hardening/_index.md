@@ -52,7 +52,7 @@ link below hardens exactly one.
 
 *Link 1 -- the twin inventory (in-corpus, statement work).*
 [[theory/g0_cycles/L368_locked_block_exclusion/_index|L368(vi) proves,
-unconditionally and uniformly in j at its recorded tier 1, that
+unconditionally and uniformly in j at its recorded tier 0, that
 the only in-block cycles of the 3n-1 twin are {1} in B_0 and
 {5, 7} in B_2]]. Consumed alongside this claim, that twin rigidity
 closes the named open item -- the twin in-block cycle inventory

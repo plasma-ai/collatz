@@ -28,7 +28,7 @@ statement: |
   intentional deviation of form, not content. [map: 2-adic neighbor
   valuations of odd qv]
 status: proved
-tier: 2
+tier: 0
 depends_on: []
 created: 2026-07-24T00:52:00Z
 updated: 2026-09-05T00:54:50Z
@@ -84,40 +84,37 @@ exactly one sign, and the owner is read off a single congruence in qv
 mod 4 — the kernel-checked ownership collapse the door-1 swap machinery
 consumes]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)) and kernel-checked,
-holding at tier 2: the declaration named in the `lean:` field exists
-in the Lean corpus -- the conjunction of the dichotomy and owner
-parts, delivered under lean/Collatz/Wall/L244_FirstLetterDichotomy/
-with statement-fidelity pins in `Fidelity.lean` -- passes the axiom
-audit (propext, Classical.choice, Quot.sound; no sorry, no
-native_decide), and renders the whole statement faithfully, confirmed
-by non-author statement audit. The scrutiny record also carries two
-additional independent non-author statement audits of the same
-content: a joint-build statement-side verification including the
+**Standing.** Proved (see [_proof.md](_proof.md)) and kernel-checked;
+recorded by its author (tier 0): the declaration named in the `lean:`
+field exists in the Lean corpus -- the conjunction of the dichotomy and
+owner parts, delivered under
+lean/Collatz/Wall/L244_FirstLetterDichotomy/ with statement-fidelity
+pins in `Fidelity.lean` -- and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide); no
+independent whole-statement fidelity audit of it is retained, so the
+kernel proof does not lift the card above author-recorded. This card
+describes three non-author statement audits of the same content -- a
+statement audit, a joint-build statement-side verification including the
 domain-fixedness rider, and a full unfolding audit reducing both
 declarations to mathlib primitives and matching the dichotomy to its
 statement (the form deviation disclosed) and the owner form to the
-collapse congruence verbatim. No record of those statement audits
-(revision, scope, verdict), nor the scrutiny record said to carry
-them, is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the
-tier is revised. This claim folder's
-own machine leg is a bounded exact-arithmetic recheck of both
+collapse congruence verbatim -- none of which has a retained record
+(revision, scope, verdict, grade), so they confer no tier. This claim
+folder's own machine leg is a bounded exact-arithmetic recheck of both
 displays over an explicit finite window in both signs.
 
 ## Roadmap
 
-Closed — nothing open; a kernel-checked tier-2 valuation dichotomy
+Nothing mathematical is open; a kernel-checked valuation dichotomy
 with no doors.
 
-- [x] Proved and kernel-checked at tier 2: both Lean declarations
-  pass the axiom audit and render the whole statement faithfully,
-  confirmed by non-author statement audit (plus two further
-  independent statement audits, including a full unfolding audit).
-  No record of those statement audits (revision, scope, verdict) is
-  retained in this repository; the tier rests on this card's
-  assertion until a record is filed under `evidence/verify/` or the
-  tier is revised.
+- [x] Proved and kernel-checked: both Lean declarations pass the axiom
+  audit.
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L244.claim`, a
+  retained record under `evidence/verify/` of an independent
+  whole-statement fidelity audit (subject revision, paths, verdict)
+  graded by a separate grader. The three statement audits described in
+  Standing have none.
 - [x] The explicit-disjunction form deviation is disclosed as form,
   not content.
 - [x] The machine leg rechecks both displays in exact arithmetic

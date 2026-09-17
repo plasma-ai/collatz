@@ -113,7 +113,7 @@ tier: 1
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair
@@ -126,7 +126,7 @@ induction, the corrected self-contained exclusion sub-ledger
 inside their scope), AP-tail survival and the natural-density-zero
 corollary, twin transport of every price, and the s4/s4b BAR
 verdict at q = 3 off an upper-natural-density-zero exceptional set,
-citing tier-1 L167 for the Farkas closure only.
+citing L167 (author-recorded, tier 0) for the Farkas closure only.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index|evidence/]]: Machine evidence for L571: the affine identity and label transport
 at members ~2^180 for all six (q, c) and odd M in {3, 5, 7, 9, 15},
@@ -171,19 +171,19 @@ corroboration a verifier can check the narrowed clause against, never an input:
 this row imports nothing from those pages.
 [[theory/models_computation/L491_negation_conjugation_transducer/_index|L491 proves
 the conjugation `T_{m,-b}(-x) = -T_{m,b}(x)` — `(q, c)` here is its `(m, b)` —
-and its prefix-relation involution at tier 1: residues negated by `neg_l` with
-moduli and counts unchanged, the mechanism clause (iv)'s layer transport
-instantiates on the AP layers]].
-[[theory/models_computation/L48_b_blindness_theorem/_index|L48's clause (ii), at tier
-1, is the set-level precedent for the narrowed wording: the `(m, -b)` never-dip
-set is the exact mod-`2^k` negation of the `(m, b)` set — counts equal while
-the sets are disjoint at `m = 3`, `k >= 2`]]. And
-[[theory/models_computation/L70_negation_pairing_law/_index|L70's deviation law, at
-tier 1, is the recorded boundary theory for how per-rig maps differ while
-counts agree: the sign of `b` localized to the one exceptional class `s = 0`,
-deviations `Delta in {-1, 0, +1}`]] — exactly the failure mode behind the
-predecessor's refuted "identical" wording, which clause (iv) narrows to
-per-`(q, c)` bijectivity.
+and its prefix-relation involution, author-recorded at tier 0: residues
+negated by `neg_l` with moduli and counts unchanged, the mechanism clause
+(iv)'s layer transport instantiates on the AP layers]].
+[[theory/models_computation/L48_b_blindness_theorem/_index|L48's clause (ii),
+author-recorded at tier 0, is the set-level precedent for the narrowed wording:
+the `(m, -b)` never-dip set is the exact mod-`2^k` negation of the `(m, b)`
+set — counts equal while the sets are disjoint at `m = 3`, `k >= 2`]]. And
+[[theory/models_computation/L70_negation_pairing_law/_index|L70's deviation law,
+author-recorded at tier 0, is the recorded boundary theory for how per-rig maps
+differ while counts agree: the sign of `b` localized to the one exceptional
+class `s = 0`, deviations `Delta in {-1, 0, +1}`]] — exactly the failure mode
+behind the predecessor's refuted "identical" wording, which clause (iv) narrows
+to per-`(q, c)` bijectivity.
 
 **How to verify.** Read `_proof.md` in order: Lemma 4 (scaling) is the pivot —
 every price in Lemma 5 is one application of it, and the corrected compound row
@@ -194,19 +194,19 @@ future edit that conflates them turns the suite red rather than passing quietly.
 
 **Standing.** Tier 1 — the verification paragraph below carries the warrant.
 The proposition is stated whole and its
-proof is self-contained relative to one cited row: tier-1 L167, for the
-certificate system and the Farkas closure. It imports nothing from the tier-0
-exclusion ledger L204 — deliberately, since L204's compound `K = 1` row is false
-as displayed and its verification is not warranted at any tier above 0. This row
-does not repair L204 and does not speak for it: L204's own standing is settled on
-its own card. Both predecessors remain refuted as stated, permanently: L249
-(imported false price), and
-[[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]], whose statement
-(iv) called the six word<->class bijections identical — the one clause this row
-narrows; every other clause of L560 survived its independent verification, and
-the adopted refutation harness beside L560's evidence re-runs against this row's
-subject matter unchanged. The surviving fragments of both are restated here with
-proof rather than cited.
+proof is self-contained relative to one cited row: L167 (author-recorded,
+tier 0), for the certificate system and the Farkas closure. It imports nothing
+from the tier-0 exclusion ledger L204 — deliberately, since L204's compound
+`K = 1` row is false as displayed and its verification is not warranted at any
+tier above 0. This row does not repair L204 and does not speak for it: L204's
+own standing is settled on its own card. Both predecessors remain refuted as
+stated, permanently: L249 (imported false price), and
+[[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]], whose
+statement (iv) called the six word<->class bijections identical — the one clause
+this row narrows; every other clause of L560 survived its independent
+verification, and the adopted refutation harness beside L560's evidence re-runs
+against this row's subject matter unchanged. The surviving fragments of both are
+restated here with proof rather than cited.
 
 **Tier 1.** The whole statement survived the independent batch
 fresh-context adversarial verification (its L571 section of the report

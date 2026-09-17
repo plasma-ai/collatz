@@ -181,7 +181,7 @@ never empty. The two block conditions combine into the single congruence
 multiplier and exact 2-power division, so each block cuts exactly one nested
 refinement class; the realizing seed is `x_0 = 2^{delta_0} m_0 - 1`. This is
 the anchor-coordinate form of the parity-prefix realization the corpus already
-holds at tier 1 ([[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′);
+holds at tier 0 ([[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′);
 the local Terras bijection of
 [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]](i)) — the
 `(d,g)` prefix is the run-form parity word `1^{delta_0}0^{gamma_0}...`, and
@@ -260,7 +260,7 @@ lead's evidence.
 
 **Fence 3 progress — injection 2 (the even-bank floor): CLOSED, in
 both directions at the ledger level.** The floor law is true and its lower
-comparison is L379's f-bracket, already filed (tier 1, L379's own row;
+comparison is L379's f-bracket, already filed (tier 0, L379's own row;
 L579(vi) carries it) and sharper at `g = 1`; the bank it bounds is
 ledger-capped, `Σ_j u_j ≤ (2/(x_{r_0}+1))·Σ_j 2^{−R_j}`, converging
 geometrically whenever the slope excess is linear — **on this route's own

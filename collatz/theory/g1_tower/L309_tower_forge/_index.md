@@ -54,7 +54,7 @@ statement: |
   and no divergence modeling is claimed (both members descend).
   [map: T(x) = (3x+1)/2 for odd x, x/2 for even]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L305, L308, L521]
 created: 2026-07-23T21:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -111,10 +111,12 @@ drain m'^15 2^g <= m^15 (certificate 3^5 < 2^8).
 
 ## Current standing
 
-Both exhibits stand as filed: all machine legs green on
-re-derivation with the frozen pins reproduced exactly (seed bits
-201/231, interior fd-odd 104, interior pd 15, post-horizon depths
-8/12, post-horizon descent steps 1,243/1,224). The claim is fence data with
+Both exhibits stand as filed, author-recorded at tier 0: all machine
+legs green on re-derivation with the frozen pins reproduced exactly
+(seed bits 201/231, interior fd-odd 104, interior pd 15, post-horizon
+depths 8/12, post-horizon descent steps 1,243/1,224); rebuilding the
+author's own exhibits is author evidence, and no independent review of
+this claim is described or recorded here. The claim is fence data with
 its obstruction named: horizon ~ seed bits (1 pinned bit per
 planted step, independently recomputing the lane's price on a new
 construction), plus LOCK-mortality above the value wall regardless
@@ -141,13 +143,15 @@ tower ledger names]].
 
 ## Roadmap
 
-- [x] Proved by construction (tier 1): both members rebuilt
-  deterministically from their schedules and verified in vivo; all
-  frozen pins reproduced exactly (seed bits 201/231, interior
-  fd-odd 104, post-horizon depths 8/12, descent steps 1,243/1,224). No
-  record of that verification (revision, scope, verdict) is retained
-  in this repository; the tier rests on this card's assertion until a
-  record is filed under `evidence/verify/` or the tier is revised.
+- [x] Proved by construction, author-recorded at tier 0: both members
+  rebuilt deterministically from their schedules and verified in vivo;
+  all frozen pins reproduced exactly (seed bits 201/231, interior
+  fd-odd 104, post-horizon depths 8/12, descent steps 1,243/1,224).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; no such review of this claim is described or
+  recorded here.
 - [x] Wall classification certified: F1's rate 2/3 is LOCK-mortal
   above log2(62/41); F2's rate 1/2 is engineering-limited only.
 - [x] The post-horizon label repair is disclosed in the statement

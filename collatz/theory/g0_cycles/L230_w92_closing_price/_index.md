@@ -30,7 +30,7 @@ statement: |
   wsum(q', 91) < 1/(X* - 1)); independent implementations agree on
   the integer to the last digit. [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L228, L229, L119, L183]
 created: 2026-07-23T17:25:00Z
 updated: 2026-09-05T00:54:50Z
@@ -114,19 +114,14 @@ arithmetic, the m2 = 91 premise at floor X* itself, and the context
 prints 2^73.8676 and 7.30x.
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
-machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation review -- a scope attack on the iff clause, an
-independent nine-digit two-ended enclosure of W = 5.80263190e-23, and the
-two-sided transition certified (kill at X*, stall at X* - 1) with the
-2^73.8676 and 7.30x context prints reproduced -- failed to refute the
-claim. The claim consumes L228,
-L229, L119, and L183; C2 and C7 are non-claim corpus pins named in the
+machine leg is green at both precisions. The claim consumes L228, L229,
+L119, and L183; C2 and C7 are non-claim corpus pins named in the
 statement. The residue -- what remains of m = 92 if the raise is never
 procured -- is the target recorded on L229's
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue]]
-door. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion until
-a record is filed under `evidence/verify/` or the tier is revised.
+door. Author-recorded (tier 0): no independent verification record
+(revision, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here.
 
 ## Roadmap
 

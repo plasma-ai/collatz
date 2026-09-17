@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -73,7 +73,7 @@ inhabit one open cell.
 cyclic spread floor for affine carries modulo 2^p-3^k with
 geometric persistence of the tape seed's binary digits on DIV*. It
 weakens to the base nonvanishing/infinite-support pair K; a
-cylinder argument and L260/L315 at tier 2 give the candidate
+cylinder argument and L260/L315 at tier 0 give the candidate
 certificate K^s => K => Collatz. Repetition invariance attains a
 15/37 upper bound on any universal spread-floor constant; the
 universal floor and both strengthened prongs remain open.

@@ -54,9 +54,10 @@ only the endpoint. From the definition, 3^O n_E + c_u = 2^E ≡ 0
 (mod 2^N) since E >= N. Any x realizing u satisfies
 3^O x + c_u ≡ 0 (mod 2^N), whose solution set is a single residue
 class mod 2^N (3^O is odd); by
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 2 — its
-honesty clause records the parity-vector bijection as folklore) the set
-of length-N-word-u realizers is ALSO a single residue class mod 2^N.
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 0,
+author-recorded, its kernel declaration retained — its honesty clause records
+the parity-vector bijection as folklore) the set of length-N-word-u realizers
+is ALSO a single residue class mod 2^N.
 The realizer class satisfies the congruence, so the two classes
 coincide; n_E lies in the congruence class, hence realizes u. Its
 endpoint 2^{E−N} (with E − N >= 2) halves to 1, so the orbit converges.

@@ -42,7 +42,7 @@ integer table settles every block 3 <= j <= 4499 import-free
 (q <= 3001), and
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 supplies the
 whole j >= 95 range through its polynomial measure
-EIM(14.3, 360, 1), at its recorded tier 1]] -- far more than the leg
+EIM(14.3, 360, 1), at its recorded tier 0]] -- far more than the leg
 needs at deep blocks, and the leg's sole supplier for j >= 4500.
 [[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger excludes the two-log Baker genre

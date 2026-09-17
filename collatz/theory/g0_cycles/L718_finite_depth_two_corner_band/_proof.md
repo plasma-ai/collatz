@@ -28,10 +28,10 @@ Corner cell `K = 205632218873398596256`, `A = 325919355854421968365`,
 `b_r = floor(F(1 + q^r))`, band `r` the interval `(b_{r+1}, b_r]`, and its
 first-order candidates the `x == -1 mod 2^{r+1}` there, as in
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369, which supplies the
-band form, the tie-audited edges and the crossing expansion at tier 1]]. At
-`r = 20` the edges are `b_21 = 11237254149094126013277` and
-`b_20 = 11238380378094678391265`; writing `x = 2^21 v - 1`, the candidates are
-exactly the phases `v` in the integer interval
+band form, the tie-audited edges and the crossing expansion at tier 0,
+author-recorded]]. At `r = 20` the edges are `b_21 = 11237254149094126013277`
+and `b_20 = 11238380378094678391265`; writing `x = 2^21 v - 1`, the candidates
+are exactly the phases `v` in the integer interval
 
     5358340334460319 <= v <= 5358877362296427,   N_20 = 537027836109.
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/models_computation/negation_conjugation_transducer_l491
@@ -22,7 +22,8 @@ updated: 2026-09-07T06:00:46Z
 [[research/models_computation/negation_conjugation_transducer_l491/doors/_index|doors/]]: Doors of L491: the open program to make the sufficient-only fusion
 principle earn its keep on state notions with no fixed-point
 boundary analysis, the standing attack catalog (its opening
-moves executed by the independent tier-1 verification), and the
+moves executed by the review the claim page describes, of which
+no record is retained), and the
 walled sign-instrument null map -- the graded map of instrument
 classes that cannot read the sign on the transducer/valuation
 terrain.

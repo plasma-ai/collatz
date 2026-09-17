@@ -41,7 +41,7 @@ statement: |
   approximation; the consumption line is stated for the G1 u=1 lane,
   whose own provenance rides with the reduction, not with this claim]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -176,33 +176,33 @@ derivation from Rhin's Proposition to EIM(14.3, 360, 1) is exact and
 machine-certified end to end, and the source theorem itself is
 consumed as published under the load-bearing, primary-confirmed
 provenance grade above -- trusted as published on a single
-Pade-approximant chain, one method, one primary, one derivation
-(the single-source rider the two_log_second_measure lead prices).
-The claim consumes no Collatz mathematics and no other claim in this
-corpus; the consumption line's depth-reduction formula (including
-its 53/100 constant) is consumed as conditional arithmetic whose
-provenance rides with the G1 u=1 reduction, not with this measure
--- what is certified here is the arithmetic OF the consumption:
-the threshold value, its interval, and the safe rounding direction
-53/100 > log2(1/ln 2). The claim has survived an independent
-fresh-context adversarial verification charged to refute it, which
-attacked the provenance chain (own transcription of the pinned page
-image; the H0 restriction attaches only to the asymptotic 7.616
-companion, never to the H >= 2 bound; a web contradiction hunt came
-back empty), re-derived the weakest seams (the q0 = 1 / H >= 2
-hypothesis seam, the kappa bracket two-sidedly, the window floors as
-raw bignum comparisons), and rebuilt the machine evidence from
-scratch before reading the original -- refutation failed on every
-surface, zero defects. Its strongest checks are folded into
-`evidence/main.py`. That pass is the tier-1 warrant of record for
-this claim -- an independent, fresh-context adversarial verification
-charged to refute it, exactly the scrutiny the tier law names, with
-its checks folded into the evidence above.
-Nothing above tier 1 rests on it: promotion beyond runs only through
-the kernel. The known sharpening (an asymptotic exponent
-7.6155 with no printed validity threshold, expected kill gain to
-roughly 2^173 if a threshold were ever computed) is a bench note, not
-a defect: [sources_and_sharpening.md](sources_and_sharpening.md).
+Pade-approximant chain, one method, one primary, one derivation (the
+single-source rider the two_log_second_measure lead prices). The
+claim consumes no Collatz mathematics and no other claim in this
+corpus; the consumption line's depth-reduction formula (including its
+53/100 constant) is consumed as conditional arithmetic whose
+provenance rides with the G1 u=1 reduction, not with this measure --
+what is certified here is the arithmetic OF the consumption: the
+threshold value, its interval, and the safe rounding direction
+53/100 > log2(1/ln 2). The claim is author-recorded at tier 0. An
+independent fresh-context adversarial verification charged to refute
+it is described here as having attacked the provenance chain (own
+transcription of the pinned page image; the H0 restriction attaches
+only to the asymptotic 7.616 companion, never to the H >= 2 bound; a
+web contradiction hunt came back empty), re-derived the weakest seams
+(the q0 = 1 / H >= 2 hypothesis seam, the kappa bracket two-sidedly,
+the window floors as raw bignum comparisons), and rebuilt the machine
+evidence from scratch before reading the original, with refutation
+failing on every surface and zero defects; its strongest checks are
+folded into `evidence/main.py`, which is now the author's evidence.
+No report, grade or verification record of that pass is retained in
+this repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`.
+Promotion to tier 2 would run only through the kernel. The known
+sharpening (an asymptotic exponent 7.6155 with no printed validity
+threshold, expected kill gain to roughly 2^173 if a threshold were
+ever computed) is a bench note, not a defect:
+[sources_and_sharpening.md](sources_and_sharpening.md).
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim as the area's quantitative backbone: the anchored depth law
@@ -211,14 +211,16 @@ stack every return-side kill is priced against]].
 
 ## Roadmap
 
-- [x] Proved (tier 1): the derivation from Rhin's Proposition to
-  EIM(14.3, 360, 1) is exact and machine-certified end to end --
-  triple-route L3 certification, both planted negative controls, and
-  the consumption threshold (294.03, 294.05) by two unrelated routes.
-  No record of that verification (revision, scope, verdict) is
-  retained in this repository; the tier rests on this card's assertion
-  until a record is filed under `evidence/verify/` or the tier is
-  revised.
+- [x] Proved, author-recorded at tier 0: the derivation from Rhin's
+  Proposition to EIM(14.3, 360, 1) is exact and machine-certified end
+  to end -- triple-route L3 certification, both planted negative
+  controls, and the consumption threshold (294.03, 294.05) by two
+  unrelated routes.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the verification this card describes left
+  none.
 - [x] Provenance grade stated and load-bearing: the Proposition is
   consumed as published under the primary-plus-corroboration chain
   with two digit-level cross-checks; residual transcription risk

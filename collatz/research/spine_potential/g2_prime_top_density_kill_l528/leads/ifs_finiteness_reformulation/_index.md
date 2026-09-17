@@ -79,7 +79,7 @@ membership with `z ∈ Z_{≥1}` is exactly "all block depths of `z − 1` stay 
   coincide; the real limit is negative; hence no positive realizer — a
   one-line re-derivation of L260-T2's restriction to the family (recorded
   as a coherence check of the frame, never as new ground; L260 holds at
-  tier 2 read live).
+  tier 0 read live).
 
 ## The finiteness upgrade (the attack-surface change; the only new step)
 
@@ -180,7 +180,7 @@ finiteness input — not more local joint-cover bookkeeping.
   depth-2 increment is `(z−4)/8`, vanishing at the inhabited `z = 4` —
   the transported schema fails there with an integral witness, and the
   twin's global cardinality is neither needed nor claimed.
-- **Ghost (L34, tier 1 read live):** `V` is built from the concrete
+- **Ghost (L34, tier 0 read live):** `V` is built from the concrete
   deposits of one 2-adic object; the ghost carries no seed, no `ν`, no
   attractor — a mechanism phrased on `V ∩ Z` cannot run on it.
 

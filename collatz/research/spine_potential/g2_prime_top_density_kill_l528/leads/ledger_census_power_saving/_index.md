@@ -4,8 +4,9 @@ desc: |
   Lead: the per-window census upgrades the FORCED convergent ledger
   from exponent 1 to a power saving — sum (2^{N_j}/3^{D_j})^s <
   infinity for every s > 138/139 (sharp Chernoff exponent) on every
-  divergent positive T-orbit. Carried by MASTER + FLOOR (tier 2)
-  only, no L647 bank consumed; no band-lock at any c < 139/138.
+  divergent positive T-orbit. Carried by MASTER (tier 0 through
+  L10/L115) and FLOOR (tier 2) only, no L647 bank consumed; no
+  band-lock at any c < 139/138.
   Strongest consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely —
   L565's CONCLUSION with no L565 hypothesis, retiring its financing
   schema. Tier 0; c = 2 survives, no kill language.
@@ -13,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T22:19:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving
@@ -21,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/evidence/_index|evidence/]]: Exact-integer drivers for the ledger-census power saving:
-ledger_census.py (the tier-1-only replacement chain),
+ledger_census.py (the proved-rows-only replacement chain),
 exponent_sharpening.py (the optimal Chernoff tilt and the sharp
 s > 138/139 reach), ks_ledger_discharge.py (the L565 CONCLUSION
 discharge chain), reach_separation.py (the calibrated dyadic-block
@@ -66,13 +67,13 @@ gives only `M_n/n → ∞`, with no power saving.
 
 ## Why the carrier matters (the tier repair)
 
-The chain consumes only rows at tier 1 or above plus the dossier instantiation:
+The chain consumes only proved ledger rows plus the dossier instantiation:
 
 - **MASTER**, `2^{N_j} x_{r_j} = 3^{D_j} n + c_j` — L647's CONVENTIONS, Terras
   vocabulary via
   [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′) and
   [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]](i), both
-  tier 1;
+  tier 0;
 - the **deposit recursion** `c_{j+1} = 3^{d_{j+1}}c_j + 2^{N_j}(3^{d_{j+1}}−2^{d_{j+1}})`
   — L647's CONVENTIONS, definitional;
 - **FLOOR** — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 2;
@@ -95,7 +96,7 @@ Write `Γ_j = c_j/3^{D_j} ≥ 0`.
 3. With `B_j = Γ_j + n` and `a_j = 1/x_{r_j}`, steps 1–2 give
    `B_{j+1} ≤ B_j(1+a_j)`. FLOOR makes `Σ_j a_j < ∞` (anchors are odd orbit
    points), so `Γ_∞ ≤ (n+Γ_0)Π_j(1+a_j) < ∞` — the bank bound, obtained here
-   from tier-1 rows by discrete Gronwall rather than assumed.
+   from proved rows by discrete Gronwall rather than assumed.
 4. Hence `ρ_j ≤ R` forces `x_{r_j} ≤ (n+Γ_∞)2^R =: X_R`. Anchors are distinct
    orbit values (a repeat makes the tail periodic, contradicting divergence),
    so `#{j : ρ_j ≤ R} ≤ A(X_R) ≤ C(1+log₂X_R)X_R^{δ2}` by the census.
@@ -168,8 +169,9 @@ The instrument sees exactly the **non-summable** ledger words at some
 - Plus lane only: FLOOR's calibration is plus-lane, and no twin counterpart is
   filed. The twin gap is recorded, not closed.
 - The wall separators enter by citation only
-  ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/L261 tier 2,
-  L321 tier 1): this lead consumes none of their exclusion content because it
+  ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] tier 0,
+  L261 tier 2, L321 tier 1): this lead consumes none of their exclusion content
+  because it
   excludes no divergent orbit outright — it constrains every divergent orbit's ledger.
 - The ghost calibration is unchanged: a constant-stride ghost satisfies FLOOR
   and the census. What this lead adds is a *forced law on realized integer

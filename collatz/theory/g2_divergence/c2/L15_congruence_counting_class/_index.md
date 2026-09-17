@@ -30,7 +30,7 @@ statement: |
   k = 3, 1093/2500 at k = 4 -- lower bounds on gamma*_k, not
   estimates. [map: T_eps shortcut, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:15:00Z
 updated: 2026-09-05T00:54:50Z
@@ -145,25 +145,24 @@ scrutiny (the first version failed when c_0 > 0; the repaired proof forces
 c_0 = 0 first) and the anchor axiom (vii) added after the same scrutiny exposed
 the all-zero-model vacuity -- both lessons are preserved on this page and in
 L16's standing. The certificate table is machine-verified end to end, and the
-claim holds at tier 1: an independent fresh-context refutation review -- the
-statement audited clause-by-clause against the row of record (wording pins
-included), every load-bearing proof step re-derived hostilely (the lift
-trichotomy, retrace injectivity, the error term, all three soundness steps with
-the iteration constants re-done by hand, and the repaired two-phase level-1
-argument), the evidence mutation-tested for teeth, and four original attacks (a
-fully independent re-derivation of all three certificates by enumeration with a
-tight-truncation check showing gamma + 10^-4 is NOT certified, the
-witness-composition reduction on real tree data, the anchor instantiated at tree
-level for five bases, and an extended level-1 certificate hunt beyond the filed
-caps) -- failed to refute the claim. The review's one precision finding (the
-reduction leg never ran at the witness composition itself) is repaired in the
-evidence as it stands. The open direction of the ladder itself lives behind
+claim is recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the statement audited clause-by-clause against the row of
+record (wording pins included), every load-bearing proof step re-derived
+hostilely (the lift trichotomy, retrace injectivity, the error term, all three
+soundness steps with the iteration constants re-done by hand, and the repaired
+two-phase level-1 argument), the evidence mutation-tested for teeth, and four
+original attacks (a fully independent re-derivation of all three certificates by
+enumeration with a tight-truncation check showing gamma + 10^-4 is NOT
+certified, the witness-composition reduction on real tree data, the anchor
+instantiated at tree level for five bases, and an extended level-1 certificate
+hunt beyond the filed caps) -- that failed to refute the claim. The review's one
+precision finding (the reduction leg never ran at the witness composition
+itself) is repaired in the evidence as it stands. The open direction of the
+ladder itself lives behind
 [[research/g2_divergence/c2/congruence_counting_class_l15/doors/raise_the_certified_ladder/_index|the
 raise-the-certified-ladder door]]: push k and the search caps, chase the sup
-question sup_k gamma*_k = 1. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+question sup_k gamma*_k = 1. No record of that review (revision, scope, verdict,
+grade) is retained under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
@@ -172,6 +171,10 @@ revised.
   -- higher k, bigger caps, the sup question sup_k gamma*_k = 1.
 - [ ] Mixed-level growth soundness is NOT claimed (wording pin 2): the
   restated mixed anchor is open.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader. The review described in Standing has
+  none.
 
 **Next:**
 1. Push the k = 4 floor past the k = 3 cap 0.7875 -- the door's next

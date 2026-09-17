@@ -43,7 +43,7 @@ within rotation orbits of raw cycle words — is exactly falsified
 (`evidence/probe.py --max-A 21`, `evidence/assets/closure_fibers.json`, formulation in
 `evidence/formulation.md`): exhaustion of the forward toy fibers
 (5,8), (8,13), (13,21), the twins (2,3), (7,11), and the L371(iii)
-family (K,K) for K <= 10 (fixtures read live; L371 tier 1, L2 tier 2)
+family (K,K) for K <= 10 (fixtures read live; L371 tier 0, L2 tier 0)
 shows every inhabited fiber decomposes into necklaces of size dividing
 the period, and an involution on an odd necklace has a fixed point.
 The same arithmetic kills the mechanism at the actual forward corner:

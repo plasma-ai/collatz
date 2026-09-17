@@ -28,7 +28,7 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
 
 ## The map
 
-1. **Frame (held, tier 2, read live).**
+1. **Frame (held, tier 0, read live).**
    [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] makes the
    conjecture the three kills; this map prosecutes G1 = L527 only.
 
@@ -100,7 +100,7 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
 
 The only non-positional input consumed is integrality/bit-support of ν(w) —
 the realization layer, the terminal form's one live distinguisher. Ghost
-([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 1 read
+([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 0 read
 live): every object here (ν, forecast bits, v2(x+1), the alignment
 congruence) is cylinder-computed; ghost sizes are decreed, so the map does
 not parse on the ghost — and a retreat of link 4 to sizes alone would die
@@ -123,7 +123,7 @@ Strassmann companion's fresh-context walk; and any composition making the
 ## Link-by-link assessment and the link-5 instrument (3.17)
 
 The map is one of this shell's live end-to-end maps (tier 0
-throughout, links read live). Link 1 held (L315, tier 2, read live);
+throughout, links read live). Link 1 held (L315, tier 0, read live);
 link 2 held at its stated rung (L601's card with its owed
 re-verification traveling); link 3's fallback structure confirmed
 (the map's spine survives on L601's PROPOSITION if the dictionary mint

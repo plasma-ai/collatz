@@ -96,7 +96,7 @@ statement: |
   with 7 odd values: 6^7 = 279936 > 262144 = 2^18) [map: C;
   shortcut T named in the (iii)(e) recoding]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L29, L30]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -192,28 +192,26 @@ form; the convergent 1/3 tail; the C/T recoding ledger with the
 interpolation gap; the 0-run/valuation identity; cycle facts and the
 reversed 3n-1 comparisons; and the full battery of integer power
 certificates behind every constant, including the rigidity room.
-Holding at tier 1: an independent fresh-context refutation review
-re-derived (i)-(vi) against the proof (the constant collapses exact —
-3 · 2 · (4/3) = 8 and 3 · 2 · (10/9) = 20/3 — and the upper-edge
-argument of (iv) sound, with the statement matching the proof's
-strength), re-ran the evidence green with both planted evidence
-mutants caught (a corrupted 6^23 digit and a weakened ceiling), and
-pressed three attack legs without refutation — a chain fuzzer
-checking the algebra, ceiling, floor chain, and envelope at every
-C-step exhaustively to 6000 plus the path records, twenty-five
-128-bit giants run 600 steps, and extremal shapes; a
-certificate-and-cousins leg recomputing every power certificate
-digit-for-digit (including 2^60 > 6^23) with four
-10^5-denominator truncations and the 3n-1 cycles through 1, 5, 17
-under the reversed comparison 3^a > 2^e with rho_p < 0; and an
-original drought-orbit mutation leg building backward orbits that
-reach a 2^m window late with every prefix statement intact —
-vindicating the (v)(a) caveat that no per-window floor exists —
-while zero-slack mutations of the constants (8 to 7, k + 3 to
-k + 2, k + 1 to k) all break on explicit witnesses. No record of that
-verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review that re-derived (i)-(vi) against the proof (the
+constant collapses exact — 3 · 2 · (4/3) = 8 and 3 · 2 · (10/9) = 20/3 —
+and the upper-edge argument of (iv) sound, with the statement matching
+the proof's strength), re-ran the evidence green with both planted
+evidence mutants caught (a corrupted 6^23 digit and a weakened ceiling),
+and pressed three attack legs without refutation — a chain fuzzer
+checking the algebra, ceiling, floor chain, and envelope at every C-step
+exhaustively to 6000 plus the path records, twenty-five 128-bit giants
+run 600 steps, and extremal shapes; a certificate-and-cousins leg
+recomputing every power certificate digit-for-digit (including 2^60 >
+6^23) with four 10^5-denominator truncations and the 3n-1 cycles through
+1, 5, 17 under the reversed comparison 3^a > 2^e with rho_p < 0; and an
+original drought-orbit mutation leg building backward orbits that reach
+a 2^m window late with every prefix statement intact — vindicating the
+(v)(a) caveat that no per-window floor exists — while zero-slack
+mutations of the constants (8 to 7, k + 3 to k + 2, k + 1 to k) all
+break on explicit witnesses. No record of that review (revision, scope,
+verdict, grade) is retained under `evidence/verify/`, so it confers no
+tier.
 
 ## Roadmap
 
@@ -222,11 +220,11 @@ filed under `evidence/verify/` or the tier is revised.
   2^60 > 6^23, the load-bearing caveats, and the discriminating
   cousin displays, every constant behind an exact integer
   certificate.
-- [x] Holding at tier 1 — an independent fresh-context refutation
-  review re-derived (i)-(vi), re-ran the evidence green with both
-  planted mutants caught, and pressed three attack legs without
-  refutation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes.
 
-Closed — nothing open; the boundary-condition package is complete,
-and the caveats (v) are fences on consumers, not gaps here.
+Nothing mathematical is open; the boundary-condition package is
+complete, and the caveats (v) are fences on consumers, not gaps here.

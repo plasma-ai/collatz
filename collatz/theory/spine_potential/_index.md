@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # theory/spine_potential
@@ -76,8 +76,9 @@ potential family itself survives. Proved; map: Syr.
 the conjunction of the three kills -- G0 (no nontrivial T-cycles,
 L526), G1 (tower kill, L527), and G2' (top-density kill, L528).
 The program's three-front decomposition as one claim; the
-equivalence is kernel-proved (`Collatz.L315.claim`, tier 2) while
-all four component targets stay open. Proved; map: C/T.
+equivalence is kernel-proved (`Collatz.L315.claim`; author-recorded
+at tier 0, no fidelity audit retained) while all four component
+targets stay open. Proved; map: C/T.
 
 [[theory/spine_potential/L37_vt_transition_structure/_index|L37_vt_transition_structure/]]: L37 ((v,t)-transition structure): trailing-ones t is read off
 exactly t+1 low bits; the spine t >= 2 is deterministic (v = 1, t
@@ -306,13 +307,14 @@ leave live: a mechanism tracking the orbit's actual entry sequence within an
 explicit budget.
 
 **What stands.** The interface stratum is complete: L24 and L25 are proved by
-self-contained arguments with green machine evidence and hold at tier 2 -- the
-declarations named in their `lean:` fields exist in the Lean corpus, pass the
-axiom audit, and render the statements faithfully, confirmed by non-author
-statement audits. The three-front decomposition
-([[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]) is kernel-proved
-at tier 2, relating the charter conjecture to the three kill shells, which
-remain open by design. The certificate stratum is closed through its capstone:
+self-contained arguments with green machine evidence and are author-recorded
+(tier 0) -- the declarations named in their `lean:` fields exist in the Lean
+corpus and pass the axiom audit, and no independent whole-statement fidelity
+audit of either is retained. The three-front decomposition
+([[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]) is
+kernel-proved (`Collatz.L315.claim`) and author-recorded at tier 0 on the same
+terms, relating the charter conjecture to the three kill shells, which remain
+open by design. The certificate stratum is closed through its capstone:
 the framework theorem ([[theory/spine_potential/L26_schema_v1_reduction/_index|L26]]),
 its emptiness theorem
 ([[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]]), the excursion
@@ -331,8 +333,8 @@ lock-in ([[theory/spine_potential/L112_germ_channel_lockin/_index|L112]]), the S
 wedge price ([[theory/spine_potential/L142_syracuse_wedge_price/_index|L142]]), and the
 negation-mirror transfer -- the family line's outer fence
 ([[theory/spine_potential/L143_negation_mirror_transfer/_index|L143]]) -- are proved,
-the wedge price additionally kernel-checked at tier 2. All filed claims carry
-green machine evidence.
+the wedge price additionally kernel-checked (`Collatz.L142.claim`), all of them
+author-recorded at tier 0. All filed claims carry green machine evidence.
 
 **What remains.** No claim of the area is unfiled. What remains is
 carried on the claims' own pages: the three kill shells and the

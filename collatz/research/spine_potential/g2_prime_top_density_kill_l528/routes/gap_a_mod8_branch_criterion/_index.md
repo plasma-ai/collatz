@@ -2176,7 +2176,7 @@ a positive-integer realizer exists
 The exact shift `n_min^+(j)=n_min(j)+t_j2^N_j` remains part of the
 composition; no stepwise identification of `Phi_j` and `Z_j` is made.
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-strict monotonicity of `Phi_j` (tier 1, read live) removes the subsequence
+strict monotonicity of `Phi_j` (tier 0, read live) removes the subsequence
 slack.  Composing `(E-DICT)` with the already filed corner equivalence gives
 
 ```
@@ -3533,7 +3533,7 @@ survey and the Bernstein-Lagarias 2-adic conjugacy.  No novelty is claimed for
 that core.  The corner laws are elementary 2-adic/3-adic valuation identities
 on a `{1,2}`-depth gap-one restriction of the shortcut map; C, D, F and G are
 elementary exact consequences of those laws; E is explicitly a composition of
-the moved-corner DICT dictionary (tier 0) and L647 (tier 1, read live).  No
+the moved-corner DICT dictionary (tier 0) and L647 (tier 0, read live).  No
 published theorem is load-bearing and none is claimed.  The filing's
 contribution is the explicit composition with the mod-8 branch criterion, the
 forced `u`-coordinate, the pullback-safe suffix form, the value-coordinate

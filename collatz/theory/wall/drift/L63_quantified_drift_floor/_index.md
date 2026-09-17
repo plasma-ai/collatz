@@ -54,7 +54,7 @@ statement: |
   (ii); the -1 system cannot dip at all: the decay budget's
   direction consumes the sign of the additive constant
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -168,34 +168,34 @@ certificates with the nontrivial realizer, and the mirror floor with
 its attained boundary. The one classical input, the
 harmonic-integral bound H_m <= 1 + log m, is cited, not
 machine-checked; everything else in the certificate chain is checked
-exactly. Holding at tier 1: an independent fresh-context refutation
-review re-derived all five clauses from scratch (including the
-telescoping identity, the sorted-values packing argument with its
-equality case, the log chain, and the mirror boundary carve-out),
-re-ran the evidence green with both planted evidence mutants caught
-(a shifted packing bound and a lost halving count), and pressed four
-attack legs without refutation -- the identity in both forms at
-every cut of fourteen engineered seeds including cuts inside 18-,
-34-, and 60-step halving runs, with the exact (iii)/(iv) display
-certificate decided two-sidedly by rational enclosures of e^3; a
-packing-cap sweep over every distinct-prefix cut to n_0 <= 30000
-with the equality census and the headline shape certified for ALL
-k <= 5000; a crash-stratum squeeze on the valuation-spike family
-with a minimum-slack sweep and the full 3n-1 mirror including the
-orbit-of-8 boundary; and an original 2-adic germ-class realizer
-solver that computes, with no floor input, the minimal realizers of
-arbitrary golden-mean words -- including linear-decay families and
-the page's own (100)^12 witness 2^25 + 1, reproduced independently
--- and confirms the floor and cap survive on every lifted realizer. No record
-of that verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+exactly. Recorded by its author (tier 0). This card describes a
+fresh-context refutation review that re-derived all five clauses from
+scratch (including the telescoping identity, the sorted-values packing
+argument with its equality case, the log chain, and the mirror boundary
+carve-out), re-ran the evidence green with both planted evidence mutants
+caught (a shifted packing bound and a lost halving count), and pressed
+four attack legs without refutation -- the identity in both forms at
+every cut of fourteen engineered seeds including cuts inside 18-, 34-,
+and 60-step halving runs, with the exact (iii)/(iv) display certificate
+decided two-sidedly by rational enclosures of e^3; a packing-cap sweep
+over every distinct-prefix cut to n_0 <= 30000 with the equality census
+and the headline shape certified for ALL k <= 5000; a crash-stratum
+squeeze on the valuation-spike family with a minimum-slack sweep and the
+full 3n-1 mirror including the orbit-of-8 boundary; and an original
+2-adic germ-class realizer solver that computes, with no floor input,
+the minimal realizers of arbitrary golden-mean words -- including
+linear-decay families and the page's own (100)^12 witness 2^25 + 1,
+reproduced independently -- and confirms the floor and cap survive on
+every lifted realizer. No record of that review (revision, scope,
+verdict, grade) is retained under `evidence/verify/`, so it confers no
+tier.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation review
-  re-derived all five clauses from scratch, caught both planted
-  evidence mutants, and pressed four attack legs without refutation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes; the cap (ii) is
   tight (the orbit of 3 attains C(3) = 128/81 exactly), and the mirror
   boundary (v) stands in its corrected form.

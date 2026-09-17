@@ -47,7 +47,7 @@ statement: |
   PredTree(m) = {n in Z_{>=1} : the C-orbit of n passes through m}.
   [map: C, with the T and Syr bridges of part (0) in-statement]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -132,25 +132,29 @@ the orbit-minimum bridge every divergence claim in the area stands on]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes,
-and holding at tier 1: an independent fresh-context refutation review
--- statement audited clause-by-clause against the row of record, the
-proof re-derived hostilely part by part, the evidence mutation-tested
-for teeth, the honesty prose audited against the recorded attack
-history, and an original off-floor prefix attack (the map bridge
-exercised on fixed-step orbit prefixes not cut at 1, across random,
-small, and floor-boundary seeds) -- failed to refute the claim. The
-review's two evidence-precision findings (a tautological cut-at-1
-minima comparison; an over-broad cousin-cycle check description) are
-repaired in the evidence as it stands. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+and recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- statement audited clause-by-clause against the row
+of record, the proof re-derived hostilely part by part, the evidence
+mutation-tested for teeth, the honesty prose audited against the
+recorded attack history, and an original off-floor prefix attack (the
+map bridge exercised on fixed-step orbit prefixes not cut at 1, across
+random, small, and floor-boundary seeds) -- that failed to refute the
+claim. The review's two evidence-precision findings (a tautological
+cut-at-1 minima comparison; an over-broad cousin-cycle check
+description) are repaired in the evidence as it stands. No record of
+that review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-The delivered structure theory and its tier-1 scrutiny are folded into
-Standing. One mathematical gap remains:
+The delivered structure theory and the described scrutiny are folded
+into Standing. The verification record and one mathematical gap
+remain:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [ ] Prove density(B) = 0 through the predecessor-tree decomposition of (d) --
   [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
   (re-aimed; the residue-class/scaled-cutoff format is closed inside it).

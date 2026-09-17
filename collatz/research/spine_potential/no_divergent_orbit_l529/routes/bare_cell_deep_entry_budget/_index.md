@@ -4,7 +4,7 @@ desc: |
   Open route: the deep-entry floor of the three-cell partition's
   posed sub-problem discharged NT-free on the bare cells -- the
   LOCK and the D3 tent pay the height and time readings, and an
-  excursion join of held tier-1 rows forces the mean entry-depth
+  excursion join of held tier-0 rows forces the mean entry-depth
   floor 1/(log2 3 - 1) with a pointwise budget, a growth-graded
   floor, and a bounded-depth cap. The posed sub-problem is the
   mint of the repaired statement; the every-cut form is refuted.
@@ -35,8 +35,8 @@ live ledger read at writing time. The posed mint (the repaired F2
 restatement) remains to be made.
 Composition note: the three readings that share `1/(log2 3 − 1)` are not
 independent — they are one budget read three ways. The archimedean growth
-budget is exact and already held (L31(i)–(ii) log accounting, tier 1;
-L521's IDENTITY, tier 1; L11's affine-block mechanism, tier 1), and each
+budget is exact and already held (L31(i)–(ii) log accounting, tier 0;
+L521's IDENTITY, tier 0; L11's affine-block mechanism, tier 0), and each
 reading spends it against a different 2-adic demand: entry depth here,
 block divisibility on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]],
@@ -59,7 +59,7 @@ debt is statement recovery. Every reading consistent with the recorded
 descriptors is payable on the bare divergent set:
 
 - **(R1) Height floor.** `2^{a_k} <= T^k(n)+1`, equality iff Mersenne — the
-  LOCK, carried at tier 1 on
+  LOCK, carried at tier 0 on
   [[theory/g1_tower/L521_lock_pinch_package/_index|L521]] with the entry reading
   in its (d2) clause. Hypotheses: positivity + integrality only.
 - **(R2) Entry time bound.** From D3-totality (L194), `3·a_k <= 2k + D3(x_0)`
@@ -72,7 +72,7 @@ descriptors is payable on the bare divergent set:
   `Σ entry depths = O` (odd-step count) is exact; at arbitrary cuts the
   correct forms are the count identity `N = O - O^{t>=2}` and the halving
   budget `e >= O + N - 2` (the `+2` sharp). With
-  [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) (tier 1;
+  [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) (tier 0;
   bank [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]](ii),
   edge [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]](iii)) this
   forces, on every divergent positive orbit, the mean entry-depth floor

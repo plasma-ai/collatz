@@ -48,9 +48,9 @@ increment double-pays
 clause]]; by
 [[theory/g0_cycles/L117_rotation_identity_catalog/_index|L117's (R1),
 whose mod-D form makes the rotation orbit a multiplicative
-<2,3>-orbit (proved, tier 1)]] the floor covers every rotation of
+<2,3>-orbit (proved, tier 0)]] the floor covers every rotation of
 the rung word, with rho and D the kernel objects of
-[[theory/g0_cycles/L375_c1_kernel/_index|L375 (tier 2)]]. The G2'-side
+[[theory/g0_cycles/L375_c1_kernel/_index|L375 (tier 0)]]. The G2'-side
 record of this link is
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/_index|L568's
 rho-coset identification lead, this entry's companion]].
@@ -70,7 +70,7 @@ two-defect frontier door's fence]] demands that an extension past
 area 3 consume a sign input "which no S-unit size argument
 supplies by itself."
 [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184's
-proper-subsum floor (proved, tier 1): the minimum modulus of a
+proper-subsum floor (proved, tier 0): the minimum modulus of a
 proper nonempty subsum equals min_i T_i >= 2^(k-1), forced by the
 equation's single-positive-term sign structure, not by cycle
 shape]] -- on this claim's ladder consulted elsewhere only by the
@@ -85,7 +85,7 @@ clause says cycle shape alone never supplies.
 **Link 4 -- the G0 target instance.** The M92 window --
 [[theory/g0_cycles/L229_w92_window/_index|L229's W92*: every 92-cycle of
 the shortcut map has (K, K+L) = (q', p') and x_min in one
-certified window (proved, tier 1)]], reduced by
+certified window (proved, tier 0)]], reduced by
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
 corner reduction theorem to a finite word-realization statement at
 the corner cell, 6.52 bits of slack (proved, tier 1)]] -- is a

@@ -113,10 +113,10 @@ regime on [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]]).
   bounded-mantissa tail exclusion is gap-free, and a non-increasing tail
   is bounded by its first term; per fixed `M` its isolation consequence
   even kills finite runs past an ineffective prefix. The marginal content
-  here is EFFECTIVITY and shape: elementary + L328 (tier 1) where L580 is
-  Evertse-lineage ineffective; explicit `D0 = 99`, explicit value cap, no
-  prefix; per-hop (NBT-F) and per-run (NBT-Q) displays L580 has nothing
-  like. The same elementary+effective vs. ineffective trade the corpus
+  here is EFFECTIVITY and shape: elementary + L328 (tier 0, author-recorded)
+  where L580 is Evertse-lineage ineffective; explicit `D0 = 99`, explicit
+  value cap, no prefix; per-hop (NBT-F) and per-run (NBT-Q) displays L580 has
+  nothing like. The same elementary+effective vs. ineffective trade the corpus
   records between L579 and L580, now on the non-increasing stratum.
 - **L579(iv)/(v)** need bounded gaps; these claims have no gap hypothesis
   (the crash reads the landing depth only; `g` is free). Conversely L579
@@ -153,10 +153,10 @@ says they are.
 steps (2)–(4) read per-hop; NBT-Q's items (1)–(4) carry their arguments
 in the statement (bank units, minimality of `E`, backward induction,
 exact iterates). Consumed rows:
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1 — the
-measure at `(A_n, d_n)`),
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1,
-fenced), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier read live — divergence dichotomy), and
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
+author-recorded — the measure at `(A_n, d_n)`),
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 0,
+author-recorded, fenced), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier read live — divergence dichotomy), and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](A)(D) (tier 1,
 repaired). No gap hypothesis anywhere; no L580 consumption (the
 positioning above is comparative only). `evidence/main.py` composes the

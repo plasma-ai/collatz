@@ -32,7 +32,7 @@ computed exactly, with controls that must behave differently.
 
 **Where this points.** [[theory/g1_tower/L428_shared_break_ledger/_index|L428]] (open, no
 tier) states its headline as an equivalence: via THEOREM U
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to hop
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0, fenced to hop
 identity and cycle-side ledger), `H1` is equivalent to the anchor stream
 `(m_k, d_k)` self-tuning into ever-deeper 2-adic cosets, coset depths tending to
 infinity — and adds that each step is one line from a proved row. This lead

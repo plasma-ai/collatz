@@ -61,7 +61,7 @@ statement: |
   arrival schedule, and asserts nothing about which spans occur;
   the bound is germ-relative (strength varies with q, |r|)
 status: proved
-tier: 1
+tier: 0
 depends_on: [L63]
 created: 2026-07-23T20:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -145,34 +145,32 @@ ride-of-3 equality case (P_S = C(3) = 128/81 attained exactly --
 the cap is sharp on a real span), every (iv) certificate as an
 exact integer or rational comparison including the base-balance
 identity computed from the orbit itself, and the 5x+1 mirror
-identity. Holding at tier 1: an independent fresh-context
-refutation review re-derived clauses (i)-(v) from scratch with
-every (iv) certificate digit-exact, re-ran the evidence green with
-both risk-direction mutations caught, and pressed three attack legs
-without refutation: a transport grid of roughly 23000 span-x-germ
-instances including a 128-bit giant and the 5x+1 mirror; scope
-controls confirming the base balance is exactly 1, that a
-repeated-value span VIOLATES the cap (16/9 > 40/27, so distinctness
-is load-bearing), that odd-rich evasion at every depth excludes no
-schedule -- exactly as (v) says -- and that germ-uniformity
-readings are refused; and an original equality-seam leg showing the
-ledger display is attained with zero slack at EVERY span (an RHS-1
-strengthening is refuted), the packing cap is attained exactly on
-the ride of 3, and the de-logged log shape holds float-free to
-k = 1500. One statement-vs-proof note stands: the stated log shape
-log P_S <= 1/2 + (1/6) log k_S is a benign weakening of the proof's
-sharper log(k_S - 1) form -- the statement is the committed claim
-and the slack direction is safe. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+identity. Recorded by its author (tier 0). This card describes a
+fresh-context refutation review that re-derived clauses (i)-(v) from
+scratch with every (iv) certificate digit-exact, re-ran the evidence
+green with both risk-direction mutations caught, and pressed three
+attack legs without refutation: a transport grid of roughly 23000
+span-x-germ instances including a 128-bit giant and the 5x+1 mirror;
+scope controls confirming the base balance is exactly 1, that a
+repeated-value span VIOLATES the cap (16/9 > 40/27, so distinctness is
+load-bearing), that odd-rich evasion at every depth excludes no schedule
+-- exactly as (v) says -- and that germ-uniformity readings are refused;
+and an original equality-seam leg showing the ledger display is attained
+with zero slack at EVERY span (an RHS-1 strengthening is refuted), the
+packing cap is attained exactly on the ride of 3, and the de-logged log
+shape holds float-free to k = 1500. One statement-vs-proof note stands:
+the stated log shape log P_S <= 1/2 + (1/6) log k_S is a benign
+weakening of the proof's sharper log(k_S - 1) form -- the statement is
+the committed claim and the slack direction is safe. No record of that
+review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation review
-  re-derived clauses (i)-(v) with every (iv) certificate digit-exact,
-  caught both risk-direction mutations, and pressed three attack legs
-  without refutation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes; the ledger
   display is attained with zero slack at every span, and the packing
   cap is attained exactly on the ride of 3.

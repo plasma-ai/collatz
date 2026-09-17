@@ -131,7 +131,7 @@ per the relative_phase_wall's surviving demand. Twin: answered
 positively (the inhabited twin phase returns HIT; recorded above). The
 route names no divisor of Delta (fixed-conductor fence respected), uses
 no expected count (counting-saturation respected), and makes no real
-relaxation or local-profile inference (L5/L118/L167 respected, tier 1
+relaxation or local-profile inference (L5/L118/L167 respected, tier 0
 read live). The p-adic depth-fence check once owed at the owning
 front's intake (the quotient reads the full modulus at the literal
 coset, not a p-adic decode or a small invertible modulus) is mooted by

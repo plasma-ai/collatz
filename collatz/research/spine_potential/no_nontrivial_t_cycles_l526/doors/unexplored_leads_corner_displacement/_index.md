@@ -107,7 +107,7 @@ pose.
   budget walk -- the closure funnel forces Ostrowski-word tracking
   that collides with
   [[theory/g0_cycles/L46_records_are_rungs/_index|L46]] block-additivity
-  (tier 1). Direction: STRONGER than the corner demand, weaker
+  (tier 0). Direction: STRONGER than the corner demand, weaker
   than L526; bridge obligation: a new forcing lemma
   (carry-perturbed orbits, not exact (3/2)-orbits). Sign: the
   budget pair (f, b) from x+1. Not probed.

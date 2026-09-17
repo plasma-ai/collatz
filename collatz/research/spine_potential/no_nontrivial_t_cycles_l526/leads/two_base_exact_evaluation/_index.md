@@ -63,4 +63,4 @@ a magnitude summary, per the relative_phase_wall's surviving demand
 (the corner_window door's sixth amendment). Twin fibers are the built-in
 positive controls, and the probe's controls passed. No divisor named,
 no expected count consumed, no real relaxation (L5/L118/L167 respected,
-tier 1 read live from `collatz/lemmas.md`).
+tier 0 read live from `collatz/lemmas.md`).

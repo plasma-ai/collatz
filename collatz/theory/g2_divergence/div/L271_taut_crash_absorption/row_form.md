@@ -90,16 +90,16 @@ starting at a cycle-minimal block boundary (non-descending, since
 every later block start is at least the cycle minimum). A type-D
 orbit at c = +1 is unbounded, and -- consuming the corpus refinement
 that unbounded c = +1 orbits tend to infinity
-([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (i), tier 1,
-stated on the charter map C: unbounded iff n_k -> infinity; the
-bridge to T is one line -- a T-orbit's values are exactly the
-charter orbit's odd terms, so only finitely many T-values sit below
-any bound once the charter orbit tends to infinity) -- has a tail
-running-minimum block boundary from
-which every w-block window is non-descending and all-distinct. So
-every basin-avoiding orbit of either type possesses, for every w, a
-window whose occupation vector satisfies rows R1/R2/R6 (plus R7 for
-type D): case-LP infeasibility would kill the case outright.
+([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (i), tier 0,
+author-recorded, stated on the charter map C: unbounded iff
+n_k -> infinity; the bridge to T is one line -- a T-orbit's values are
+exactly the charter orbit's odd terms, so only finitely many T-values
+sit below any bound once the charter orbit tends to infinity) -- has a
+tail running-minimum block boundary from which every w-block window is
+non-descending and all-distinct. So every basin-avoiding orbit of
+either type possesses, for every w, a window whose occupation vector
+satisfies rows R1/R2/R6 (plus R7 for type D): case-LP infeasibility
+would kill the case outright.
 
 (iii) **No all-climb escape at c = +1 (Lemma W).** K consecutive
 climb steps force the start into the class -c mod 2^{K+1} (the
@@ -128,13 +128,13 @@ and window-relative prefix ratios R_j = 3^j / 2^{e_j}:
 p^{1/6}), hence > p^{5/6} (1000/1649)/x_start. The derivation
 consumes the window-relative renormalized-increase identity
 ([[theory/spine_potential/L92_renormalized_value_identity/_index|L92]] (i'),
-tier 1, at (a, b) = (3, 1) with x_0 = x_start -- the factors
-1 + 1/(3 x_j) exceed 1, so the y_j increase), the
+tier 0, author-recorded, at (a, b) = (3, 1) with x_0 = x_start -- the
+factors 1 + 1/(3 x_j) exceed 1, so the y_j increase), the
 distinct-odd-value packing bound
-([[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii), tier 1:
-E_p <= 1/2 + (1/6) log k_p on pairwise-distinct odd values -- the
-all-distinct window supplies the hypothesis), and the certified
-enclosure e^{1/2} < 1649/1000 (one integer comparison,
+([[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii), tier 0,
+author-recorded: E_p <= 1/2 + (1/6) log k_p on pairwise-distinct odd
+values -- the all-distinct window supplies the hypothesis), and the
+certified enclosure e^{1/2} < 1649/1000 (one integer comparison,
 e < 2.719201; the corridor lineage this row replays is filed at
 [[theory/g2_divergence/b1/L189_regime1_window_discrepancy/_index|L189]] and
 [[theory/wall/wallb/d1/L225_bs4_corridor_bar/_index|L225]]): the renormalized values

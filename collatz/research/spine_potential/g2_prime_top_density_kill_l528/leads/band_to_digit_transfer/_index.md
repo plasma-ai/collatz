@@ -493,7 +493,7 @@ complexity. For a gap-one anchor schedule, `d_j ∈ {1,2}`, `g_j = 1`,
 **Proof.** Fix `K` and put `P = p_w(K) ≤ 2^K`. Among the `P+1` positions
 `0,…,P` two, `i < j`, carry the same length-`K` factor of `w`. Parity
 words of length `K` correspond bijectively to residues mod `2^K`
-([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 2), so
+([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 0), so
 `2^K | x_j − x_i`. Distinctness gives `x_j ≠ x_i`, hence
 `2^K ≤ |x_j − x_i| ≤ max(x_i,x_j) − 1 = max(x_i+1, x_j+1) − 2 ≤ Φ(j) − 2
 ≤ Φ(P) − 2`. ∎

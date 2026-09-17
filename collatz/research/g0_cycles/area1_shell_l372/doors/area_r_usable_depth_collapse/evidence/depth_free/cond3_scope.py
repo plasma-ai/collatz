@@ -10,7 +10,7 @@ Cond_3 (the selector's (H1) scoping clause) fails at level j iff a_j <= 2.
     every j >= 15 from L328's denominator interface (three applications, safe
     constants log2 3 > 158/100 and log2 49 < 6, threshold L0 = 17 reached at
     n = 13).  Together: for EVERY j >= 8, Cond_3 fails <=> a_j <= 2,
-    conditional only on L328 (ledger tier 1).
+    conditional only on L328 (ledger tier 0).
 
 Exact integers only; the Cond_3 second disjunct is decided from a certified
 bracket for log_2 3 (decimal route) plus exact bit lengths, never a float

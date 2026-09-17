@@ -43,7 +43,7 @@ cycle inventory to one integer line -- per tight hop
 {5, 7, 10} on T_-, while the plus lane is strictly infeasible at
 every d >= 2. Behind both,
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260's supercritical
-sign theorem (tier 2 on its live page) rules that the integer
+sign theorem (tier 0 on its live page) rules that the integer
 realizers of supercritical periodic schedules are exactly the 3n-1
 cycles, its census realizing the (1, 1, 0)-rotation family at
 {-5, -7, -10}]]. The identification is verbatim, not analogical:

@@ -61,7 +61,7 @@ statement: |
   everything else is self-contained. [map: exact (3x+c)/2^e steps,
   letters = 2-adic exponents]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -165,51 +165,37 @@ mod 17218217 from scratch.
 
 ## Standing
 
-Proved, with the machine layer re-run green here. Statement scope
-worth keeping exact: the shell theorem starts at j = 3 because
-levels j <= 2 are the |D| = 1 loophole cells (1,1), (1,2), (2,3)
-hosting the three classical cycles; the (7,11) twin 17-cycle lives
-at a non-convergent cell and its word sits at area 4, so both known
-non-loophole phenomena are consistent with -- and explained by --
-the theorem's boundary. The EIM enters only to make "every j" a
-theorem: any finite range of j is EIM-free arithmetic on three
-consecutive convergent denominators. Holding at tier 1: an
-independent fresh-context refutation review — an independently
-built CF/word/rho stack identifying the corner pair as convergent
-43, superset shell scans at j = 3..8 with zero hits, a known-cycle
-probe (five cycles satisfying x D = c rho, the 17-cycle at the
-non-convergent cell (7, 11)), the Wronskian ladder exact at
-j = 1..12, the EIM closure arithmetic re-derived by hand (76.791,
-7528.5, 3297.5, margin ~28,283), an exhaustive j-split, Theorem K's
-level list and Theorem CG's gcd table (90 of 91 pairs trivial, the
-unique nontrivial (4, 11) = 23), and 17218217 | D_43 with residue
-5853653 cross-checking L371 plus rho(s_43) mod p != 0 via an
-independent ladder — failed to refute the claim; the full
-default-mode evidence run (all deep legs, the CG table to j = 16)
-passes 93 checks with exit 0. One display constant in a
-source derivation chain (an intermediate bound of the closure
-arithmetic, 76.79 as printed) rounds the true value 76.791 down;
-the corrected constant leaves the final closure inequality intact
-with margin ~28,000 at the q_12 threshold, and the evidence here
-checks the corrected chain. The two-defect corner/straddle family
-past the shell (the statement's clause (ii) names it "4-term S-unit"
--- a historical misnomer: the collapsed object is three monomials,
-five with the unit conductor expanded; the exact object and the
-repair record are on
+Proved, with the machine layer re-run green here. Statement scope worth
+keeping exact: the shell theorem starts at j = 3 because levels j <= 2
+are the |D| = 1 loophole cells (1,1), (1,2), (2,3) hosting the three
+classical cycles; the (7,11) twin 17-cycle lives at a non-convergent
+cell and its word sits at area 4, so both known non-loophole phenomena
+are consistent with -- and explained by -- the theorem's boundary. The
+EIM enters only to make "every j" a theorem: any finite range of j is
+EIM-free arithmetic on three consecutive convergent denominators. The
+full default-mode evidence run (all deep legs, the CG table to j = 16)
+passes with exit 0. One display constant in a source derivation chain
+(an intermediate bound of the closure arithmetic, 76.79 as printed)
+rounds the true value 76.791 down; the corrected constant leaves the
+final closure inequality intact with margin ~28,000 at the q_12
+threshold, and the evidence here checks the corrected chain. The
+two-defect corner/straddle family past the shell (the statement's clause
+(ii) names it "4-term S-unit" -- a historical misnomer: the collapsed
+object is three monomials, five with the unit conductor expanded; the
+exact object and the repair record are on
 [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|the
-two-defect frontier door]]) is closed whole at every convergent
-level by [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
-staircase-normalization dossier, tier 0 pending its independent
-audit; the previously recorded "92.8/76.0 percent single-unit
-closure at j = 7/8" carried no runnable derivation and is repaired
-as unsupported on the door (the reconstructions give 94.5/96.7
-whole-cyclic, rising not falling).
-A companion antipode-law generalization (every conductor
-m | 2^p - 3^q) exists in the earlier record as its Theorem W; it is
-not credited by this claim and is recorded here only as lineage. No
-record of that verification (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a record
-is filed under `evidence/verify/` or the tier is revised.
+two-defect frontier door]]) is closed whole at every convergent level by
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s
+staircase-normalization dossier, tier 0 pending its independent audit;
+the previously recorded "92.8/76.0 percent single-unit closure at j =
+7/8" carried no runnable derivation and is repaired as unsupported on
+the door (the reconstructions give 94.5/96.7 whole-cyclic, rising not
+falling). A companion antipode-law generalization (every conductor m |
+2^p - 3^q) exists in the earlier record as its Theorem W; it is not
+credited by this claim and is recorded here only as lineage.
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled
@@ -227,8 +213,11 @@ S-unit family]].
 ## Roadmap
 
 - [x] Shell theorem proved uniformly in j, inverse-free, consulting no
-  prime of D_j; the stratum's per-prime obstruction retired; tier 1 by
-  an independent fresh-context refutation review.
+  prime of D_j; the stratum's per-prime obstruction retired.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] Overshoot bank proved (Theorems U/K/S/CG/M) with the certificate
   saturation law; 17218217 | D_43, the first known prime of the
   fence-cell conductor, verified with full rank.

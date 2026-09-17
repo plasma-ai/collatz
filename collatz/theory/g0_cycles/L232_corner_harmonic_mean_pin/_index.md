@@ -29,7 +29,7 @@ statement: |
   1.723356e22 < 2^73.87, so the cycle spans at least 65 bits
   internally (max/min > 2^65). [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L229]
 created: 2026-07-23T17:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -100,22 +100,17 @@ mirrored enclosure admits the cycle, and the Lemma 1/1' identities
 hold exactly on the trivial cycle and all three twin cycles).
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
-machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation review -- an extremal two-end attack (the
-attainable range of the reciprocal sum is (3L, 3(e^L - 1)], with 2.379x
-headroom at the claimed end), a no-element-at-the-floor certificate
-re-deriving L229's lower end, a rigorous 0.51 tail factor, and an own-walker
-twin gate -- failed to refute the claim. The pin is a size constraint,
+machine leg is green at both precisions. The pin is a size constraint,
 not a count reduction: it removes no otherwise-realizable word. The
 window's upper end used by the spread clause equals X* + 1 up to the
-print's rounding, where X* is the closing floor price recorded on
-L230, the w92 closing price claim — the spread clause reads only
-L229's stated window, so its dependency set is exactly L229's. On the
-3n-1 twin the mirrored machinery realizes rather than excludes: the
-identity finds the realized cycles' harmonic means exactly. No record
-of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+print's rounding, where X* is the closing floor price recorded on L230,
+the w92 closing price claim — the spread clause reads only L229's stated
+window, so its dependency set is exactly L229's. On the 3n-1 twin the
+mirrored machinery realizes rather than excludes: the identity finds the
+realized cycles' harmonic means exactly. Author-recorded (tier 0): no
+independent verification record (revision, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence
+named here.
 
 **Literature.** [[library/barina_2020_convergence_verification/_index|The cycles shelf's
 Barina card grounds the C2 floor pin the pin clause consumes]] --
@@ -129,14 +124,16 @@ hypothetical corner cycle]].
 
 ## Roadmap
 
-Closed — nothing open; a size pin at the fixed corner cell, consumed by
-the (M92+) target rather than extended here.
+The mathematics is closed; a size pin at the fixed corner cell, consumed
+by the (M92+) target rather than extended here. The open item is the
+independent verification record.
 
 - [x] Proved (pin clause: corner cell + C2 floor pin only; spread
-  clause: exactly L229's window conditionality); holding at tier 1 by
-  an independent fresh-context refutation review (extremal two-end
-  attack, no-element-at-the-floor certificate, rigorous tail factor,
-  own-walker twin gate).
+  clause: exactly L229's window conditionality).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] Evidence green at both precisions, including the twin gate on
   exact rationals — the mirrored machinery admits every realized 3n-1
   cycle.

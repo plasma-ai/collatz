@@ -5,7 +5,7 @@ desc: |
   liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed
   nu(w) to have infinitely many nonzero binary digits -- TIF*'s
   obligation discharged on the sub-kappa stratum, H1 removed
-  (carriers: L260(T1) tier 2, L29(i) tier 1). Grammar-side per
+  (carriers: L260(T1) tier 0, L29(i) tier 0). Grammar-side per
   tail_fed_floor_instrument's steer. The rotation join extends the
   kill to two-boundary rotation words at every drift s in (0, 1/2),
   conditional on the escape-floor's audit debt. Tier 0.
@@ -51,7 +51,7 @@ page discharges TIF*'s obligation on one stratum. Conventions as on L601:
 seed: if `ν(w)` has finitely many nonzero binary digits it equals some
 `n ∈ Z_{≥0}`; for every `N` the prefix-compatible cylinder residue
 equals `n mod 2^N`, and the length-`N` parity-vector bijection
-([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 2) says
+([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 0) says
 the first `N` parities of the orbit of this SAME `n` equal `w[0..N)` —
 the only inverse-limit step, with no seed changing with `N`. (2) `DIV*`
 makes that seed positive and divergent: `n = 0` forces the all-zero word
@@ -60,7 +60,7 @@ exact identity `x_N = P_N(n + S_N)` with
 `P_N(1+S_N) ≤ x_N ≤ n·P_N(1+S_N)` makes `DIV*` equivalent to
 `x_N → ∞` for this fixed seed. (3) Escape-time factors are distinct: a
 divergent deterministic integer orbit has pairwise distinct values
-([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 1,
+([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 0,
 via the orbit inclusion); equal length-`N` factors before
 `τ(N) = min{j : x_j + 1 > 2^N}` force `2^N | x_j − x_i` (L260(T1)) with
 `|x_j − x_i| ≤ 2^N − 2`, impossible — so `p_w(N) ≥ τ(N)`, with position

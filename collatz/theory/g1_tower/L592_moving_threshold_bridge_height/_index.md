@@ -259,21 +259,22 @@ in `endpoint_law/output/`.
 Proved, tier 0 — author-recorded, at rung candidate proof,
 IMPORT-CONDITIONAL on the `u ≠ 1` face (L591's interface C1); the `u = 1`
 face runs on [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
-(tier 1) alone and carries no astronomical constant. An independent
-fresh-context adversarial pass, charged to refute and reading only bytes
-at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived the endpoint
-laws, the height recurrences, and both moving thresholds on structurally
-disjoint routes (target-first reverse hop ledger; right-Riemann `log 2`
-brackets) and refuted no displayed theorem; its two findings are repaired
-here — the proof page's threshold-onset note carries the exact
+(tier 0, author-recorded) alone and carries no astronomical constant. An
+independent fresh-context adversarial pass, charged to refute and reading
+only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived the
+endpoint laws, the height recurrences, and both moving thresholds on
+structurally disjoint routes (target-first reverse hop ledger; right-Riemann
+`log 2` brackets) and refuted no displayed theorem; its two findings are
+repaired here — the proof page's threshold-onset note carries the exact
 `K_3(200 C_3) = 2` certificate with the evidence's lower surrogate named,
 and the evidence's `H_0^M` search helper fails loudly on cap exhaustion
-instead of returning the cap. Tier stays 0: the batch dependency-ordered pass over the consumed rows
-has run and L577/L578/L579/L580 hold tier 1 (read live), but this row's
-own tier gate — the roadmap's tier-assertion item: the consumed-row leg
-plus the L591 interface — is not adjudicated for this card, and the
-`u ≠ 1` face stays import-conditional (L591's interface C1). No novelty
-assertion of any kind (L580's external-novelty flag remains blocking).
+instead of returning the cap. Tier stays 0: the batch dependency-ordered
+pass over the consumed rows has run and L577/L578/L579/L580 hold tier 1
+(read live), but this row's own tier gate — the roadmap's tier-assertion
+item: the consumed-row leg plus the L591 interface — is not adjudicated for
+this card, and the `u ≠ 1` face stays import-conditional (L591's interface
+C1). No novelty assertion of any kind (L580's external-novelty flag remains
+blocking).
 
 ## Roadmap
 

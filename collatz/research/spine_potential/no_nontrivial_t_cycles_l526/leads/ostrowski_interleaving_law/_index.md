@@ -93,4 +93,4 @@ monomials of the spectrum elements the merge orders. Twin: exact
 evaluates per-candidate membership (no decoder; the p-adic depth wall
 unengaged); no S-degree <= 2 carry form appears; no real relaxation,
 no local-blindness violation, no template conclusion (L5/L118/L167,
-tier 1, read live from `collatz/lemmas.md`).
+tier 0, read live from `collatz/lemmas.md`).

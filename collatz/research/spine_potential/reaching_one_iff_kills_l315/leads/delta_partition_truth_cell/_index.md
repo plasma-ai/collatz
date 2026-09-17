@@ -238,12 +238,12 @@ author-recorded, and nothing here promotes it.
   proved) and is not consumed.
 - **bridge_nu_integrality** B0/B1/B2: tier 0, one hostile grading cycle;
   A1 is consumed at tier-0 candidate standing, as that card and L647's
-  bank fence it. L647's row itself is tier 1, but nothing here rides the
-  tier-1 row beyond what the anchor card's own chain already consumes.
+  bank fence it. L647's row itself is tier 0, but nothing here rides the
+  tier-0 row beyond what the anchor card's own chain already consumes.
 - **Proved substrate, read live through the cited cards' chains, never
   strengthened here:** L683 (tier 2) and L325 (tier 1) through the anchor
-  card's Lemma F; L647's MASTER (tier 1 through L10/L115) through its
-  Lemma B1 and the realizer split; L260(T1) (tier 2) where that card
+  card's Lemma F; L647's MASTER (tier 0 through L10/L115) through its
+  Lemma B1 and the realizer split; L260(T1) (tier 0) where that card
   cites it; L577 (tier 1, schedule statement only) on the bridge's
   window schedule.
 - **Open and conjectured inputs, named:** \(K_A\) itself is undecided;

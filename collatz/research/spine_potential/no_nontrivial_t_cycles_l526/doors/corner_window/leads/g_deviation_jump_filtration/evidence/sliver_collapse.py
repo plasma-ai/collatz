@@ -20,7 +20,7 @@ jump-free baseline word or a ladder whose first jump obeys j_1 >= 94.
 
 Rung 14(a): the baseline word is dead (its row Delta | 3^K - 2^K reduces to
 Delta | 2^alpha - 1 with 0 < 2^alpha - 1 < 2^(A-74) < Delta; independently
-killed at tier 1 by L371(iii)/(iv)).
+killed at tier 0 by L371(iii)/(iv)).
 
 Rung 15: every closure on crown {beta} has j_1 <= 73 + ceil(log2(a + b B))
 with a = 3, b = 2 -- and on the bottom stratum the budget B is SMALLER than

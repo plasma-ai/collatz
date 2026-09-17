@@ -845,9 +845,10 @@ certification form is refuted by measurement
 ([[theory/g0_cycles/L374_m92_free_kills/_index|L374]]). The C1 kernel
 packages — the loophole-word classification checked with zero
 informal imports — landed in the kernel:
-[[theory/g0_cycles/L375_c1_kernel/_index|L375]] stands at tier 2, its
-declaration passing the universal axiom audit and rendering the
-whole statement. Its exclusion terrain has prior art — Knight,
+[[theory/g0_cycles/L375_c1_kernel/_index|L375]] is author-recorded
+(tier 0): its declaration passes the universal axiom audit, and no
+independent whole-statement fidelity audit of it is retained. Its
+exclusion terrain has prior art — Knight,
 "Collatz High Cycles Do Not Exist" (HAL hal-04261183; Discrete
 Mathematics 349(3), art. 114812, 2026) proves the positive-cycle
 balanced-necklace exclusion at the eligible abelianization — with
@@ -882,8 +883,10 @@ no longer among the remains: the area's three `lean:` declarations —
 the cycle bijection and cycle equation
 ([[theory/g0_cycles/L1_cycle_bijection/_index|L1]],
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]) and the C1
-packages ([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) — stand at
-tier 2 in the corpus's Lean tree.
+packages ([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) — pass the
+axiom audit in the corpus's Lean tree; their cards are
+author-recorded (tier 0) until an independent whole-statement
+fidelity audit of each is retained.
 
 **Results carried without a claim folder of their own.** Several
 author-recorded results that once framed this area have no claim
@@ -921,9 +924,9 @@ winding completion have no consumer here, and the flag-free
 corner-exclusion composition was composed over inputs not filed
 here — the rebuilt corner exclusions stand on their own
 certificates. One uncommissioned warrant is flagged upward: an
-AM-SUB threshold-law re-mint on the rebuilt tier-1 base of
-[[theory/g0_cycles/L371_t_equals_f/_index|L371]] was asked for, and no
-such mint exists in this tree.
+AM-SUB threshold-law re-mint on the rebuilt base of
+[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (author-recorded,
+tier 0) was asked for, and no such mint exists in this tree.
 
 **Unexecuted reopenings.** Two specced reopening programs targeting this area
 were never run and are recorded as explicit dispositions. **The fork-B

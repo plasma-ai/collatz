@@ -399,7 +399,7 @@ theorem (`q_j < (a_j+1)q_{j-1}`); the converse is exact on
 `8 <= j <= 117` and proved for every `j >= 15` from three applications
 of L328's interface (safe constants `log_2 3 > 158/100`,
 `log_2 49 < 6`; threshold `L0 = 17`, reached at `n = 13`). Rung:
-**candidate proof, conditional on L328 (ledger tier 1)** — the only
+**candidate proof, conditional on L328 (ledger tier 0)** — the only
 inputs are L328 and the finite check. Consequence, with (C) and (D)
 (both one-way, sufficient): the HR half of DE(b) *follows from* "for
 every index `j` with `a_j <= 2` there is a digit `>= 3` in

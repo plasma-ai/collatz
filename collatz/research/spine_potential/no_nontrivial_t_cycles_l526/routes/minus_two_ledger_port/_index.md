@@ -98,7 +98,7 @@ sums -- each checked).
 Consequences for the bridge: the producer u, v CANNOT be residue-level
 functionals of x. A producer must consume integrality/Archimedean
 input; the one identified coupling is the strip smallness of
-[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 1): window elements are
+[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 0): window elements are
 their own residues mod Delta, so any forced multiplicative structure
 mod Delta on window elements upgrades to exact integer equations. No
 producer mechanism is in hand. Twin-cell mining confirms the lemma's

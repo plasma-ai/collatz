@@ -86,7 +86,7 @@ Poisson-clean -- recorded on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|order_carrier_omission_path]])
 leave no survivor counts to separate -- every accessible plus-side count
 is zero, exactly as
-[[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 1) predicts
+[[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 0) predicts
 for any counting statistic. No character twist changes a zero census.
 Reopen condition: an exact (non-statistical) consumption inequality in
 the quadratic order -- which is half (1)'s ledger statement, still open

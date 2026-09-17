@@ -3,7 +3,7 @@ name: research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/
 desc: |
   The assembled EP kill (candidate, tier 0): eventually periodic
   corner words have no positive-integer realizer — L260's T2 sign
-  law (tier 2) applied to the supercritical tail seed — with
+  law (tier 0) applied to the supercritical tail seed — with
   n_min(j) and Phi_j diverging at the maximal order Theta(2^{N_j});
   class characterization and every-V non-emptiness in-statement.
   After this mint the non-archimedean obligation class reads
@@ -32,8 +32,8 @@ realizing the word at +5.
 
 **Status: open.  Tier 0 (author-recorded).**  A mintable kill on
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-ladder (row read live at tier 1), riding the sign law of
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 2, read
+ladder (row read live at tier 0), riding the sign law of
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0, read
 live).  The statement below is a candidate with an assembly-level
 proof sketch and exact finite evidence; nothing has a non-author
 audit.
@@ -72,7 +72,7 @@ every `V`:** at `V = 1`, `(2,1)^inf` (ledger `(8/9)^j` exactly; seed
 
 **Why it kills (the assembly).**  The tail seed of a supercritical
 period is a NEGATIVE rational with odd denominator — exactly L260's T2
-sign law (tier 2; `c_P > 0` and `2^{N_P} - 3^{D_P} < 0`) — while any
+sign law (tier 0; `c_P > 0` and `2^{N_P} - 3^{D_P} < 0`) — while any
 realizer would have to be a positive integer in every prefix cylinder;
 the pre-period transports the negative tail seed by an affine map with
 positive coefficients, preserving the contradiction, and the cylinder

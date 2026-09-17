@@ -100,11 +100,11 @@ For (c), a nonzero multiple of \(2^l\) has absolute value at least
 \(2^l\ge2^j\), contrary to the block-width inequality.
 
 **Reconciliation with L135.** Clause (A) of
-[[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135]] (tier 1)
-already factors \(v_2(x-x')\) as the common parity-prefix length of the two
-forward words.  That clause and (a) compute the same quantity in different
-registers and neither contains the other; composing them reads the parity
-agreement length off the \(+1\) depths, which is the form the DEEP branch
+[[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135]] (tier 0,
+author-recorded) already factors \(v_2(x-x')\) as the common parity-prefix
+length of the two forward words.  That clause and (a) compute the same quantity
+in different registers and neither contains the other; composing them reads the
+parity agreement length off the \(+1\) depths, which is the form the DEEP branch
 consumes.  Nothing here re-proves or re-tiers L135.
 
 **Direct derivation of (d).** Read the fixed word backwards.  For one letter
@@ -147,19 +147,19 @@ length-\(E\) T-parity word \(1\,0^{v_1-1}\cdots 1\,0^{v_r-1}\), with
 scale past the budget]]; the two proofs run the same affine-bijection
 mechanism, this page backward through inverse letters, L199's forward on
 T-branches.  The unrefined bijection is
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A) (g0, tier 1):
-the joint local system of a circuit pattern is exactly its parity-word
-cylinder, one class mod 2^(n(w)) and nothing more]], and the same
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A) (g0, tier 0,
+author-recorded): the joint local system of a circuit pattern is exactly its
+parity-word cylinder, one class mod 2^(n(w)) and nothing more]], and the same
 realization clause on C-words is
-[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a') (tier 1):
-each admissible finite C-prefix is realized by exactly one residue class
-mod 2^t]].  The navigation point: re-basing (d)/(e) on the in-tree tier-1
-bijection would replace this card's quoted, author-recorded link in the supply
-chain feeding L566's DEEP branch and L567's witness (i) with a tier-1 filed
-one, and would import
-L199's class-forced-versus-sporadic vocabulary, exactly the fence a DEEP
-consumer needs when it prices sporadic realizers.  Aliasing asserts
-navigation, never standing; nothing here lifts this claim above tier 0.
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a') (tier 0,
+author-recorded): each admissible finite C-prefix is realized by exactly one
+residue class mod 2^t]].  The navigation point: re-basing (d)/(e) on the
+in-tree bijection would replace this card's quoted, author-recorded link in the
+supply chain feeding L566's DEEP branch and L567's witness (i) with an in-tree
+filed one, and would import L199's class-forced-versus-sporadic vocabulary,
+exactly the fence a DEEP consumer needs when it prices sporadic realizers.
+Aliasing asserts navigation, never standing; nothing here lifts this claim above
+tier 0.
 
 **Sign-site.** The \(+1\) enters at the pinch itself: depth is
 \(d(x)=v_2(x+1)\), so the pole of the plus lane is the first register in the
@@ -177,8 +177,8 @@ recorded schedule bookkeeping.  The depth and
 mantissa convention is consumed from
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]], which
 stands at tier 0.  The parity-word reading in clause (a) is consumed from
-L135, which stands at tier 1; citing it does not lift this claim above
-tier 0.  The statement text was reworded to remove predecessor
+L135, which stands at tier 0 (author-recorded); citing it does not lift this
+claim above tier 0.  The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
 independent verification.

@@ -41,5 +41,5 @@ Run `python3 main.py` (or `--full` for the 2^54 slice kill); exit 0
 2^50 slice from scratch; it reads none of the retained products in this
 directory. The bounded scanner, its h55 input record and the symbolic
 certificates each carry their own rerun commands on their pages. All three
-are author-recorded checks inside the 2^58 exclusion L369 holds at tier 1;
+are author-recorded checks inside the 2^58 exclusion L369 holds at tier 0;
 none raises it or changes the tier.

@@ -43,7 +43,7 @@ statement: |
   FO(N, +, V_2) / synchronized two-track lsd-first 2-automata over
   the committed INTO-1 odd-chain domain at q = 3, fixed r]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:54:11Z
 updated: 2026-09-05T00:54:50Z
@@ -168,9 +168,10 @@ modes. The realized-set characterization, the four companion
 lemmas, and all machine instances (r <= 4, both signs) are this
 claim; the uniform-in-r sentence is excluded by construction, and
 PREPEND(r) at general r is a named conjecture routed to the area
-that owns the r >= 7 residual. Holding at tier 1: an independent
-fresh-context verification pass, frozen before author contact,
-verified Lemma REG against backward-walk simulation on 23,872
+that owns the r >= 7 residual. Author-recorded at tier 0. An
+independent fresh-context verification pass, frozen before author
+contact, is described here as having verified Lemma REG against
+backward-walk simulation on 23,872
 word/sign pairs at r <= 5 and E <= 22 — beyond the committed grid
 — with zero mismatches, re-derived R-a, R-b, TWIN-DISJ, the
 load-bearing (16, 1)-versus-(16, 11) witness and the positivity
@@ -186,22 +187,21 @@ decided CYC-A completely at m <= 7 with the three known 3n - 1
 cycles as exactly the witnesses, re-derived every _proof.md section-9
 figure, and caught all four planted mutations. Its census also
 established that the walk clause's oddness check is dead code —
-the fact now recorded in the statement parenthetical. No Lean
-declaration is planned for this claim. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+the fact now recorded in the statement parenthetical. No report,
+grade or verification record of that pass is retained in this
+repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`. No
+Lean declaration is planned for this claim.
 
 ## Roadmap
 
 - [x] Proved on [_proof.md](_proof.md): Lemma REG with the
   load-bearing register equality and both convention pins, plus the
   companion lemmas R-a, R-b, TWIN-DISJ, and CYC-A.
-- [x] Tier 1: an independent frozen fresh-context review verified
-  Lemma REG on 23,872 pairs beyond the committed grid, rebuilt the
-  deciders in a different architecture reproducing the minimized
-  counts exactly, confirmed all eight prepend equalities uncapped,
-  and caught all four planted mutations.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes left none.
 - [x] Machine evidence green in both modes; the two historical near-misses
   preserved as mutation legs and the refutation program walled at
   [[research/models_computation/per_r_buchi_definability_l274/doors/refute_the_definability/_index|refute_the_definability]].

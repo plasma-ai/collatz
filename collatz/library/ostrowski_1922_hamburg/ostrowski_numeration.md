@@ -66,7 +66,7 @@ proof with (3.33) on the text layer of pages 106–107; that proof is not
 verified here.
 
 [[theory/g0_cycles/L187_rung_sum_completeness/_proof|L187's proof]]
-(tier 1) consumes the system for theta = log_2 3 as "every integer
+(tier 0) consumes the system for theta = log_2 3 as "every integer
 0 < b < q_{m+1} has a unique representation b = sum_{j=0}^{m} c_j q_j
 with 0 <= c_0 <= a_1 - 1, 0 <= c_j <= a_{j+1} for j >= 1, and
 c_j = a_{j+1} forcing c_{j-1} = 0", citing Ostrowski 1922 with

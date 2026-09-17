@@ -100,17 +100,17 @@ diversity only.
 
 ## End-to-end map (navigation only; lead language throughout)
 
-1. HELD — L1, L2 (tier 2, read live; scope: positive T-cycles and
+1. HELD — L1, L2 (tier 0, read live; scope: positive T-cycles and
    their cycle-equation stratum). Any nontrivial cycle presents as an
    admissible word with the exact closure demand; the per-rotation
    grouped forms are algebraic rearrangements of that demand, one per
    block start. The link supplies the object this route's kill test
    evaluates.
-2. HELD — L371 (tier 1, read live; scope: every cycle cell, both
+2. HELD — L371 (tier 0, read live; scope: every cycle cell, both
    signs). The T = F identity pins each rotation's minimum to the
    floor data, which is what makes the all-positive grouped reading
    exact at every block start rather than an inequality heuristic.
-3. HELD — L119 (tier 1, read live; scope: its own stated Hercher
+3. HELD — L119 (tier 0, read live; scope: its own stated Hercher
    floor), with the corner window's recorded m = 92 sharpening
    carried as tier-0 context (door page authoritative). The link
    delivers: only m >= 92 strata remain for the bulk instrument.
@@ -148,7 +148,7 @@ route adds no counting; its censuses are exhaustive, not expected.
 ## The m = 3 corner rung — exact standing
 
 The m = 3 instance of sub-problem (a) is subsumed at the corner:
-[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] (tier 1, read live)
+[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] (tier 0, read live)
 carries m <= 91 there, and its `unconditional_corner_m_floor` lead
 (tier 0) reaches m >= 92 X*-free from L2 + the run law + Theta alone —
 so an elementary m = 3 undershoot kill removes no live window minimum

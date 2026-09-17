@@ -53,7 +53,7 @@ statement: |
   MS class of D' is EMPTY: no macro-step certificate exists.
   [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L17, L18]
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -170,17 +170,21 @@ table, both of which the evidence re-validates on the ranges it uses. Machine
 evidence green in quick and full modes: segment structure (target, step count,
 one-strict-row-last), nextpure totality, the construction's full case analysis
 (7.5 million steps in full mode), the D' E(5) cycle with per-segment strict-row
-structure, and the mutation probes. Holding at tier 1: an independent
-fresh-context refutation review re-derived the canonical tables from raw 2-tag
-queue semantics alone and diffed every canonical successor on a 40x40 box for
+structure, and the mutation probes. Author-recorded at tier 0. An independent
+fresh-context refutation review is described here as having re-derived the
+canonical tables from raw 2-tag queue semantics alone and diffed every
+canonical successor on a 40x40 box for
 both systems, reproduced the construction at full scale (53.5 million steps with
 the exact per-segment parity step law and single-re-entry checks), re-derived
 the proof by hand (segment inventory guards, the (1) => (2) transitivity walk,
 well-foundedness on W x {0,1}, nextpure totality, the halted-words argument),
 verified the D' cycle at exactly 20 word steps, and ran an original scope probe
 confirming the D' mirror kill needs only irreflexivity and transitivity — the
-quantifier over exotic well-founded target orders is sound. Zero findings on
-this claim's surfaces. A refutation program against the localization —
+quantifier over exotic well-founded target orders is sound, with zero
+findings on this claim's surfaces; no report, grade or verification record of
+that review is retained in this repository, so it warrants no tier, and the
+claim stands as author-recorded until a record is filed under
+`evidence/verify/`. A refutation program against the localization —
 independent steppers, independent segment inventory, an independent
 re-verification of the E(5) cycle — is recorded walled at the
 [[research/models_computation/ms_localization_theorem_l138/doors/refute_localization/_index|refute_localization]]
@@ -189,18 +193,18 @@ per-residue-affine impossibility
 ([[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]) is
 superseded: L139's Corollary S gives the unconditional kill, and
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]] decides the
-shapes through it. No Lean declaration exists for this claim in this tree. No
-record of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+shapes through it. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved, self-contained over L17's segment inventory and L18's
-  canonical table; holding at tier 1 (independent fresh-context
-  review: tables re-derived from raw 2-tag semantics, the
-  construction reproduced at 53.5 million steps, the exotic-order
-  scope probe sound, zero findings).
+  canonical table.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes (tables re-derived from raw 2-tag
+  semantics, the construction reproduced at 53.5 million steps, the exotic-order
+  scope probe sound, zero findings) left none.
 - [x] Evidence green in quick and full modes, including the D' E(5)
   cycle and both mutation probes.
 - [x] Refutation program walled at

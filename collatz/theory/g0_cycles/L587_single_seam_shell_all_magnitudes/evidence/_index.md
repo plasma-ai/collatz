@@ -69,6 +69,6 @@ probe asserts, and what each assertion is worth:
 | 7 | `Cond+(j)` holds at the tested levels | the uniform hypothesis is not assumed silently |
 
 It does **not** certify the infinite `Cond+` tail — that is L372's clause,
-consumed at tier 1 — and it does not extend to `j in {3,4,6}`, where `Cond+`
-fails and the `mu=2` closure is by exhaustive scan (with the recorded `j=3`
-formal exception).
+consumed at tier 0 (author-recorded) — and it does not extend to
+`j in {3,4,6}`, where `Cond+` fails and the `mu=2` closure is by exhaustive
+scan (with the recorded `j=3` formal exception).

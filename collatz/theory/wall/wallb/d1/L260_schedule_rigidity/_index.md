@@ -123,7 +123,7 @@ statement: |
   from 2^60 - 5. [map: T; q = 3 committed domain, sign law
   q-uniform]
 status: proved
-tier: 2
+tier: 0
 depends_on: []
 created: 2026-07-24T01:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -217,88 +217,85 @@ sign, so a killer that reads the periodic cores is reading the sign of c
 transport across instead of consuming]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); kernel-checked and
-holding at tier 2. The declaration named in the `lean:` field exists
-in the Lean corpus: the packaged 23-conjunct claim delivered under
-lean/Collatz/Wall/L260_ScheduleRigidity/ (statement in
+recorded by its author (tier 0). The declaration named in the `lean:`
+field exists in the Lean corpus: the packaged 23-conjunct claim
+delivered under lean/Collatz/Wall/L260_ScheduleRigidity/ (statement in
 `Statement.lean` with named part defs, fidelity pins in
 `Fidelity.lean`), re-runnable in-corpus, passing the axiom audit
-(propext, Classical.choice, Quot.sound; no sorry, no native_decide)
-and rendering the whole statement faithfully, confirmed by a
-non-author statement audit. No record of that statement audit
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised. This page's own evidence is
-the fresh integer harness below. Four disclosed delivery
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
+independent whole-statement fidelity audit of it is retained, so the
+kernel proof does not lift the card above author-recorded. This page's
+own evidence is the fresh integer harness below. Four disclosed delivery
 nuances, all fidelity-preserving: (i) the packaged floor is the
 unreduced primary form 2^l <= (q^k - 2^p) x + c_w; the lowest-terms
-d x + a form is the swept companion `defect_floor_reduced` with
-explicit odd-gcd hypotheses (identical at the (1,1,0)^inf tight
-case); (ii) rigidity is packaged at s = 0, the eventual form being
-its instance at x_s; (iii) T1's 2-adic uniqueness is delivered in
-residue-tower form with NO Z_2-completion declaration — the tower is
-the inverse-limit content; (iv) T2, the kill, and the floor are
-stated q-uniformly, a strengthening over the q = 3 committed domain,
-and the kernel tight family covers ALL l >= 3, strengthening the
-machine caps. Consumer note (part of the record): the per-window
-DEFECT-COUNT corollary's maximal-block/segment composition lives
-PROSE-SIDE on this page — the kernel delivery is the growth ledger,
-the block cap, and the abstract pigeonhole; a consumer citing L260
-for the defect-count corollary composes those pieces prose-side. The
-c = -1 census is formalized on the equivalent
-c = +1-at-negative-integers side (this page's own derivation route).
-Verification record: an independent full-census verification (17
-checks, own machinery, refutation attempts including a hunt for a
-positive supercritical realizer over all 8190 words) and an
-independent tandem census
-attack (realizer sets reproduced exactly) both returned refutation
-failed, with the honesty clause verified AS STATED — the H2-vs-T3
-gap is stated, not papered. An independent
-fresh-context refutation review pressed three attack legs without
-refutation. A blind statement-only reproduction (adopted runnable
-as [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/_index|verify/]])
-rebuilt every pinned numeric on its own machinery — the 8190-word
-census with both realizer sets, per-member own-rotation realization
-and p-step closure, tight witnesses l in [3, 60] and l = 180 by
-2-adic AND letterwise legs, the 1447-block window, the q in {5, 9}
-censuses, the sigma block, and parity consistency to depth 26. A
-mutation battery ran six mutant families (exponent rule, strict
-floor, shrunk phase bound, sign-law overreach, 17-cycle
-denominator/length, window 1446/second-60) and rejected each by an
-explicit integer witness. An own-design window attack re-derived
-the per-window corollary from the two exact legs on the ALL-ONES
-profile — the profile where bare zero-agreement positions actually
-occur — and the floor held verbatim (worst window: 47 defects
-against a floor of 0.23), then swept a 65-window adversarial
-(x_s, N) grid under a certified rational L3 enclosure
-(3^53 > 2^84, 3^306 < 2^485) verifying the growth ledger and the
-per-block floor at every step: no refutation. Fidelity legs: the
-area chapter's cite maps clause-for-clause at matching strength
-("on a positive orbit" carries T1's hypothesis; "minus sign" reads
-the sign law, not a census overreach); the L157 cells (1, 1),
-(2, 3), (7, 11) and the 139-up-to-sign factor check out; the
-negation conjugacy is self-contained in _proof.md; the
-Z_2-vs-residue-tower gap is exactly delivery nuance (iii); the
-unreduced and reduced floors coincide at the (1, 1, 0) tight case.
-Doors judged: the aperiodic-bulk door stands as filed — the
-review confirmed it is exactly the honesty clause's residue, and
-nothing new opens. What remains of G2' — adaptive profiles
-and the aperiodic bulk of the entropy class — is the open door
+d x + a form is the swept companion `defect_floor_reduced` with explicit
+odd-gcd hypotheses (identical at the (1,1,0)^inf tight case); (ii)
+rigidity is packaged at s = 0, the eventual form being its instance at
+x_s; (iii) T1's 2-adic uniqueness is delivered in residue-tower form
+with NO Z_2-completion declaration — the tower is the inverse-limit
+content; (iv) T2, the kill, and the floor are stated q-uniformly, a
+strengthening over the q = 3 committed domain, and the kernel tight
+family covers ALL l >= 3, strengthening the machine caps. Consumer note
+(part of the record): the per-window DEFECT-COUNT corollary's
+maximal-block/segment composition lives PROSE-SIDE on this page — the
+kernel delivery is the growth ledger, the block cap, and the abstract
+pigeonhole; a consumer citing L260 for the defect-count corollary
+composes those pieces prose-side. The c = -1 census is formalized on the
+equivalent c = +1-at-negative-integers side (this page's own derivation
+route). Described scrutiny, none of it with a retained record (revision,
+scope, verdict, grade), so none of it confers a tier: a full-census
+verification (17 checks, own machinery, refutation attempts including a
+hunt for a positive supercritical realizer over all 8190 words) and a
+tandem census attack (realizer sets reproduced exactly) both returned
+refutation failed, with the honesty clause verified AS STATED — the
+H2-vs-T3 gap is stated, not papered. A fresh-context refutation review
+pressed three attack legs without refutation. A blind statement-only
+reproduction (retained runnable under
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/_index|evidence/verify/]]
+as a reviewer harness, without a report or grade) rebuilt every pinned
+numeric on its own machinery — the 8190-word census with both realizer
+sets, per-member own-rotation realization and p-step closure, tight
+witnesses l in [3, 60] and l = 180 by 2-adic AND letterwise legs, the
+1447-block window, the q in {5, 9} censuses, the sigma block, and parity
+consistency to depth 26. A mutation battery ran six mutant families
+(exponent rule, strict floor, shrunk phase bound, sign-law overreach,
+17-cycle denominator/length, window 1446/second-60) and rejected each by
+an explicit integer witness. An own-design window attack re-derived the
+per-window corollary from the two exact legs on the ALL-ONES profile —
+the profile where bare zero-agreement positions actually occur — and the
+floor held verbatim (worst window: 47 defects against a floor of 0.23),
+then swept a 65-window adversarial (x_s, N) grid under a certified
+rational L3 enclosure (3^53 > 2^84, 3^306 < 2^485) verifying the growth
+ledger and the per-block floor at every step: no refutation. Fidelity
+legs: the area chapter's cite maps clause-for-clause at matching
+strength ("on a positive orbit" carries T1's hypothesis; "minus sign"
+reads the sign law, not a census overreach); the L157 cells (1, 1), (2,
+3), (7, 11) and the 139-up-to-sign factor check out; the negation
+conjugacy is self-contained in _proof.md; the Z_2-vs-residue-tower gap
+is exactly delivery nuance (iii); the unreduced and reduced floors
+coincide at the (1, 1, 0) tight case. Doors judged: the aperiodic-bulk
+door stands as filed — the review confirmed it is exactly the honesty
+clause's residue, and nothing new opens. What remains of G2' — adaptive
+profiles and the aperiodic bulk of the entropy class — is the open door
 below.
 
 ## Roadmap
 
-- [x] Proved and kernel-checked at tier 2: the packaged 23-conjunct
-  Lean claim passes the axiom audit and renders the whole statement
-  faithfully by non-author statement audit, with all four delivery
-  nuances disclosed as fidelity-preserving. No record of that
-  statement audit (revision, scope, verdict) is retained in this
-  repository; the tier rests on this card's assertion until a record
-  is filed under `evidence/verify/` or the tier is revised.
-- [x] The scrutiny record is deep: independent full-census
-  verification, tandem census attack, fresh-context refutation
-  review, a blind statement-only reproduction adopted as
-  verify/, a six-family mutation battery, and an own-design
-  window attack — all without refutation.
+- [x] Proved and kernel-checked: the packaged 23-conjunct Lean claim
+  passes the axiom audit, with all four delivery nuances disclosed as
+  fidelity-preserving.
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L260.claim`, a
+  retained record under `evidence/verify/` of an independent
+  whole-statement fidelity audit (subject revision, paths, verdict)
+  graded by a separate grader. Tier 1 needs a report of an independent
+  fresh-context refutation review with the same identity and a grade;
+  the retained reviewer harness under `evidence/verify/` is a leg, not a
+  report.
+- [x] The described scrutiny is deep: full-census verification, tandem
+  census attack, fresh-context refutation review, a blind statement-only
+  reproduction retained as the reviewer harness under
+  `evidence/verify/`, a six-family mutation battery, and an own-design
+  window attack — all without refutation, none with a retained record.
 - [x] The wrong-object dependency cite on T2's negation-conjugacy
   step is reclassified non-load-bearing; the mathematics rests on
   this claim's own census and kernel legs.

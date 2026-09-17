@@ -36,7 +36,7 @@ Both retain their proper-prefix and remaining-tail guards. The affine
 offset R_n and budget debt W_n obey different recurrences and are kept
 separate in the proof and consumers.
 
-The [[theory/g0_cycles/L369_corner_slice_2e58/_index|tier-1 L369 result supplies the finite constants, safe PINCH predicate and DIP/BUDGET soundness]].
+The [[theory/g0_cycles/L369_corner_slice_2e58/_index|tier-0 L369 result supplies the finite constants, safe PINCH predicate and DIP/BUDGET soundness]].
 Containment, exact support occupancy, pairwise disjointness and total
 occupancy prove a finite partition. PINCH and the uniform certificate
 inequalities then exclude cycle minima on its certified part. All three

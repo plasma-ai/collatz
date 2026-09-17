@@ -46,7 +46,7 @@ statement: |
   offsets delta_eps(u, m) = log2(1 - eps 2^-m / u) and their
   generation-2 composites]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:29:23Z
 updated: 2026-09-05T00:54:50Z
@@ -132,8 +132,9 @@ exact integer path for on-lattice values, fail-loud precision cap),
 its own first-entrance record walk, and exact-rational criterion
 evaluators; nothing is read from committed output.
 
-**Standing.** Proved as a computational verdict: the battery
-re-executes exactly as frozen and reproduces VERDICT NEGATIVE --
+**Standing.** Proved as a computational verdict, author-recorded at
+tier 0: the battery re-executes exactly as frozen and reproduces
+VERDICT NEGATIVE --
 zero fires on every target criterion, the exact pooled C5 counts
 (2076/4018 target zeros vs 8478/16523 control zeros, z = 0.406), the
 49/49 twin resolutions inside the predicted magnitude-split band,
@@ -184,13 +185,16 @@ exactly as designed returned VERDICT NEGATIVE, and the census plateau
 it was suspected of explaining is fully accounted for by anchor
 shadowing; one hardening item remains open below.
 
-- [x] Proved as a computational verdict, holding at tier 1: the verdict
-  reproduces end to end on re-execution -- zero fires on every target
-  criterion, C5 z = 0.406 far from the bar, 49/49 twin resolutions
-  inside the predicted band. No record of that verification (revision,
-  scope, verdict) is retained in this repository; the tier rests on
-  this card's assertion until a record is filed under
-  `evidence/verify/` or the tier is revised.
+- [x] Proved as a computational verdict, author-recorded at tier 0: the
+  verdict reproduces end to end on re-execution -- zero fires on every
+  target criterion, C5 z = 0.406 far from the bar, 49/49 twin
+  resolutions inside the predicted band. Re-execution of the author's
+  own battery is author evidence and warrants no tier.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; no such review of this claim is described or
+  recorded here.
 - [x] Side yields recorded: exactly on-lattice composite offsets
   (log2(9/8) = 2 alpha - 3) and the C6 neighbor-clustered calibration
   datum.

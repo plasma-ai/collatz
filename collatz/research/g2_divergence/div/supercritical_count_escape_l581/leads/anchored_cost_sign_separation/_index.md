@@ -48,7 +48,7 @@ O_a = sum_{j<a} w_j, u_a = 3^{-O_a} in Z_2, the affine channel
 tier 1), the anchored predictor q_a = n + 2^a z_a with z_a = -u_a x_a,
 and the anchored cost Z[a, a+d_a) = the Hamming defect of q_a's bits
 against the word over the descending run. Carriers:
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 2) for
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 0) for
 the realizer-residue identification,
 [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1 (depth-run law),
 L334 Lemma DL-2 with its twin clause, and the elementary index-2
@@ -114,8 +114,8 @@ recorded on that door beside this note.
 No divergence kill; no progress on PF-H2-minus or L528; no claim that
 the mirror's divergence-only FLOOR analog is true or false; no claim
 that Z+ >= 1 per deep run funds anything (the finite-word fence and its
-LATE-PHASE-COMPLETION gap are untouched). The separators L260/L261
-(tier 2) and L321 (tier 1) remain the obstacle to be met.
+LATE-PHASE-COMPLETION gap are untouched). The separators L260
+(tier 0), L261 (tier 2) and L321 (tier 1) remain the obstacle to be met.
 
 ## Verification record
 

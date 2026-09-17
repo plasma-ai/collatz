@@ -85,7 +85,8 @@ with exactly-periodic tails being
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] NPT terrain
 -- or in the aperiodic supercritical bulk with bounded -1-commitment at pd
 times and cofinal tame returns. That bulk is exactly what
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/L261 (tier 2) and
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0), L261
+(tier 2) and
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1) describe: the
 wall separators delimit this face's residual precisely, and the deciding
 functional must be built from quantities that flip with the carry sign (the

@@ -114,7 +114,7 @@ is a 32nd-power residue modulo every prime divisor of the corner Delta
 -- verified at p = 17218217 (square, quartic, and 32nd-power legs) and
 at every prime divisor of five small corner-parity cells. This extends
 the quadratic-symbol law of
-[[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] (tier 1) to the
+[[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] (tier 0) to the
 full divisor structure of (K, A). Consequences: prime divisors of the
 corner Delta are restricted to p == 7 (mod 8) or p == 1 (mod 2^j) with
 2 a 2^{min(j,5)}-th power residue -- heuristic eligible-prime density

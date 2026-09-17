@@ -25,7 +25,7 @@ updated: 2026-07-31T05:30:00Z
 **Ladder label:** route-resident supporting lemma, tier-0
 computer-assisted candidate proof awaiting independent adversarial audit.  It
 consumes
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1).
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0).
 
 ## Statement
 

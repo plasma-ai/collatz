@@ -37,7 +37,7 @@ statement: |
   1. [map: tag system D; the shortcut map T enters through the L17
   bridge in clause (delta)]
 status: proved
-tier: 1
+tier: 0
 lean: Collatz.L18.claim
 depends_on:
   - L17
@@ -120,19 +120,22 @@ termination-certificate program and its impossibility results work
 over]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
-Machine evidence green in both modes. Holding at tier 1: an independent
-fresh-context review triangulated membership with its own scanning parser and
-regex on all 3^L words of length <= 10, re-ran closure and (gamma) on every
-R-word of length <= 40, and re-derived the (delta) step-count formulas from
-scratch, checking them against raw simulation on all R-words of length <= 24
-plus large-parameter words; two undeclared strengthenings surfaced (the
-exhaustive halted-set clause and the exact step-count form of (delta)) — both
-machine-verified true and ruled benign. The attack program run to ground against
-the claim is recorded at the
+Machine evidence green in both modes. Author-recorded at tier 0. An
+independent fresh-context review is described here as having triangulated
+membership with its own scanning parser and regex on all 3^L words of length
+<= 10, re-run closure and (gamma) on every R-word of length <= 40, and
+re-derived the (delta) step-count formulas from scratch, checking them
+against raw simulation on all R-words of length <= 24 plus large-parameter
+words, with two undeclared strengthenings surfaced (the exhaustive halted-set
+clause and the exact step-count form of (delta)), both machine-verified true
+and ruled benign; no report, grade or verification record of that review is
+retained in this repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`. The attack
+program run to ground against the claim is recorded at the
 [[research/models_computation/regular_over_approximation_l18/doors/refute_the_invariant/_index|refute_the_invariant]]
-door. No record of that verification (revision, scope, verdict) is retained
-in this repository; the tier rests on this card's assertion until a record
-is filed under `evidence/verify/` or the tier is revised.
+door. The kernel declaration `Collatz.L18.claim` described below exists and
+passes the axiom audit; no independent whole-statement fidelity audit of it
+is retained, so it does not raise the tier.
 
 **Kernel surface.** The Lean triple `Collatz.L18.statement` /
 `Collatz.L18.claim` (module
@@ -167,10 +170,12 @@ the seg-sum 30 along the T-orbit of 6).
 - [x] Proved: all four clauses (alpha)-(delta) by the self-contained
   argument on [_proof.md](_proof.md) (five-case closure analysis,
   reachability induction, exact phase analysis of (delta)).
-- [x] Tier 1: an independent fresh-context review re-triangulated
-  membership, re-ran closure and the (gamma) table, and re-derived
-  the (delta) step-count formulas; two undeclared strengthenings
-  machine-verified true and ruled benign.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
+  Tier 2 would further need an independent whole-statement fidelity audit
+  of `Collatz.L18.claim` with its own record and grade.
 - [x] Machine evidence green in both modes, with mutation
   falsifiability (broken productions, corrupted table row, truncated
   language).

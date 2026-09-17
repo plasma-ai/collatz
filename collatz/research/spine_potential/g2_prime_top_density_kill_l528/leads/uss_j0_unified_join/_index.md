@@ -54,7 +54,7 @@ This is the anchor-coordinate form of the minimal tape demand on the
 [[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]] (tier 0) is
 the bare iff with no ledger machinery attached, and
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]
-(tier 1) attaches the machinery only on its CORNER class, whose `H2_V`-word
+(tier 0) attaches the machinery only on its CORNER class, whose `H2_V`-word
 clause excludes every H1 word of `U` (depths → ∞ make `3d_{j+1} ≤ 2 + 5V`
 cofinally false). The unit-gap grammar is the one place currently known
 where the L527-side residual gets L647-grade coordinates for free.
@@ -84,7 +84,7 @@ The identification, both directions: I.5-L528 is held in-lead (confinement
 I.5, tier 0). **I.5-L527 (candidate, proof sketch recorded):** L527
 restricted to orbits with `U`-tails ⟺ every H1 word of `U` has `ν` of
 infinite binary support — consumption: L601 (0.1) + positionality (tier 0),
-cylinder uniqueness (L260 T1, tier 2), block growth (elementary), L577(F)'s
+cylinder uniqueness (L260 T1, tier 0), block growth (elementary), L577(F)'s
 pd recurrence (tier 1). **Bridge obligation named: TAIL TRANSPORT** (an
 orbit enemy's word need only be eventually in `U`; the ledger applies from
 the tail anchor — one page, standard, must be written before the join is
@@ -126,7 +126,7 @@ an identity of mechanisms, not an analogy.
 > support.
 
 Proof = confinement THEOREM E's verbatim, with two named obligations:
-(i) L260(T3)'s defect floor is word-general (tier 2, read live);
+(i) L260(T3)'s defect floor is word-general (tier 0, read live);
 (ii) the anchor size pin and `ρ_j ≥ 0` hold verbatim on `U` (the transfer
 clause, tier 0). One page to write; cheap to audit. **The certified
 candidate family** (design: depth-2 filler `F_i` blocks + one insertion of
@@ -179,7 +179,7 @@ first boundary where the join statement acquires a corner-word clause.
   P6). USS-J0 is twin-FALSE at its first periodic member; the aperiodic
   bulk inherits the sign-dependence through the ladder's positivity
   (`G_J > 0` needs positive deposits).
-- **Ghost (L34, tier 1 read live):** everything here is valuations and
+- **Ghost (L34, tier 0 read live):** everything here is valuations and
   residues of actual integers built from one concrete 2-adic seed; the
   mechanisms cannot be stated on the ghost. E-U additionally consumes an
   integer defect floor with no ghost analog.

@@ -48,7 +48,7 @@ the H2 hypothesis must enter through a non-budget channel.
 **The map.**
 
 1. HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]
-   (tier 2): the spine iff; L528 is the top-density horn. Identical to
+   (tier 0): the spine iff; L528 is the top-density horn. Identical to
    entry 1 of the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|map
    of record]].

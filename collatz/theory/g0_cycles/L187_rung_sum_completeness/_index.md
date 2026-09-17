@@ -27,7 +27,7 @@ statement: |
   (support {17, 20}) attains delta = eps* exactly, and strict <
   excludes it.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T16:21:07Z
 updated: 2026-09-05T00:54:50Z
@@ -101,21 +101,16 @@ exactly the 159 pairs. A direct exhaustive scan cross-checks the
 enumerator at small caps, and a widened-bar mutation confirms the harness
 can falsify.
 
-**Standing.** Proved. The registry sharpness form (exact attainment at
-q_21 - q_18) supersedes the weaker "within one rung of best possible"
-sharpness of the original writeup, via the general floor theory of L188;
-both the exact-attainment identity and the strict exclusion are checked in
-evidence. The claim classifies above-side margins delta(b) < eps* on
-b < q_22 only; nothing is asserted for larger b, for the below side, or
-for bars above eps* -- at general caps the pure-odd hit-set shape fails,
-see L188's even-site floors.
-Holding at tier 1: an independent fresh-context refutation review --
-an independent DP ladder reproducing the 159-pair hit set, a basis-strip
-enumeration with no Ostrowski machinery reproducing it again, and the
-exact sharpness witness re-verified -- failed to refute the claim. No record
-of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+**Standing.** Proved. The registry sharpness form (exact attainment at q_21 -
+q_18) supersedes the weaker "within one rung of best possible" sharpness of the
+original writeup, via the general floor theory of L188; both the
+exact-attainment identity and the strict exclusion are checked in evidence. The
+claim classifies above-side margins delta(b) < eps* on b < q_22 only; nothing is
+asserted for larger b, for the below side, or for bars above eps* -- at general
+caps the pure-odd hit-set shape fails, see L188's even-site floors.
+Author-recorded (tier 0): no independent verification record (revision, scope,
+verdict) is retained under `evidence/verify/`; the standing rests on the proof
+and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the Hercher-capstone stratum: the completeness theorem that
@@ -127,18 +122,18 @@ search transcript]].
 - [x] Proved, with the exact-attainment sharpness form; the evidence
   re-enumerates every sub-eps* hit in [1, q_22) independently of
   the proof's telescope argument.
-- [x] Tier 1: an independent fresh-context refutation review
-  survived (two independent enumerations reproduce the 159-pair hit
-  set).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [x]
   [[research/g0_cycles/rung_sum_completeness_l187/doors/raise_the_bar/_index|raise_the_bar]]
   walled -- the bar is exactly attained at q_21 - q_18 (L188's anchor floor
   F(17) at cap 22).
 
-Closed -- nothing open; the instance is classified completely below
-eps*, and general caps are
-[[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]'s
-territory.
+The mathematics is closed; the instance is classified completely below eps*, and
+general caps are
+[[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]'s territory.
+The open item is the independent verification record.
 
 ## Research
 

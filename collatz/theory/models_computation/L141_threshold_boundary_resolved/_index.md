@@ -40,7 +40,7 @@ statement: |
   and stated in the proof. NECESSITY: any MS boundary that exists
   at all satisfies (GM). [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L138, L139]
 created: 2026-07-23T19:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -110,9 +110,10 @@ mechanically, checks the DC1 sign layer exactly, and carries
 mutation probes for each.
 
 **Standing.** Proved; the proof is a re-derivation, and no prior
-corpus's verification outcome is carried as evidence. Holding at
-tier 1: an independent fresh-context refutation review
-re-derived the absorption lemma with its own proof (no silent
+corpus's verification outcome is carried as evidence.
+Author-recorded at tier 0. An independent fresh-context refutation
+review is described here as having re-derived the absorption lemma
+with its own proof (no silent
 bound: finitely many finite thresholds fold every configuration)
 and machine-folded 20 random threshold forms exactly, re-derived
 the descent-certificate identity by hand and machine-verified it
@@ -127,7 +128,10 @@ on the D' cycle that refuted an earlier wording of the DC1
 coverage clause — cycle phases 7 and 10 are matched by short
 valid certificates, so the certificate escape is at the cycle
 minimum, exactly as the DC1 section states; the theorem content
-held throughout. The proved
+held throughout. No report, grade or verification record of that
+review is retained in this repository, so it warrants no tier, and
+the claim stands as author-recorded until a record is filed under
+`evidence/verify/`. The proved
 content is the split resolution: the (c-finite) emptiness theorem,
 the collapse criterion, and the necessity statement. The
 (c-infinite) fence is not a theorem and is not claimed as one: it
@@ -154,20 +158,20 @@ certificate at any length (the phases 7 and 10 dip and are matched
 by short certificates; the failure at the minimum suffices);
 consistently, MS(D') is empty outright by
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]'s
-COROLLARY (D' mirror), so no D' shape decision arises. No record of that
-verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+COROLLARY (D' mirror), so no D' shape decision arises.
 
 ## Roadmap
 
 - [x] The split resolution proved: (c-finite) empty, the collapse
   criterion, and the necessity statement; the (c-infinite) fence is
-  an exact obstruction record, deliberately not a theorem. Holding
-  at tier 1 (independent fresh-context review: absorption lemma
-  re-proved, 2046-word identity check, the (GM) honesty claim
-  pressed step by step, a DC1 coverage-clause wording refuted and
-  repaired with the theorem content intact).
+  an exact obstruction record, deliberately not a theorem.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes (absorption lemma re-proved,
+  2046-word identity check, the (GM) honesty claim pressed step by step, a DC1
+  coverage-clause wording refuted and repaired with the theorem content intact)
+  left none.
 - [x] Evidence green in quick and full modes; the dependency
   under-recording (L138 missing from the source registry) tightened
   here.

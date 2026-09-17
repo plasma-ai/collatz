@@ -45,7 +45,7 @@ statement: |
   (value-pinned anchoring, depth-uniform anchor control). [map: R1
   element models (abstract); uniform in level and sign]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L88]
 created: 2026-07-23T21:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -134,31 +134,28 @@ E-runs are unconstrained, and everything this page asserts reads
 argument and is kept as part of the statement. Machine evidence green
 end to end.
 
-Holding at tier 1: an
-independent fresh-context refutation review -- the filed statement
-matched to the row (the entailment with the exact forced formula,
-the pre-O scoping in-statement, the framing as eliminated by
-promotion rather than refutation, the ceiling self-improvement with the
-transported base named, the value/anchor rescope; the free-standing
-corollary repair honored with no Tier-0 cite load-bearing;
-depends_on [L88] minimal), both theorem legs re-derived hostilely
-(the availability law verified to be the true tree's exactly -- O's
-built-in doubling makes O(E^t m) the odd child of 2^(t+1) m, which
-exists iff the R1 formula holds -- and the ceiling's
-prefix-conditioned slot induction checked sound), both evidence
-modes green with a free-word negative control and red-fast mutation
-teeth, and five original attacks (the availability law verified
-from scratch on odd m <= 2001 both signs, parity forcing and dead
-cone exhaustively per class, an independent free-word violation
-device, the ceiling exercised on the real tree by backward
-enumeration from roots both signs -- a leg the filed evidence runs
-only on abstract fragments -- and the ~2^d improvement confirmed
-strictly real) -- failed to refute the claim. No second-route
-keeper was flagged: the claim is elementary and the evidence
-adequate. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is
-revised.
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the filed statement matched to the row (the
+entailment with the exact forced formula, the pre-O scoping
+in-statement, the framing as eliminated by promotion rather than
+refutation, the ceiling self-improvement with the transported base
+named, the value/anchor rescope; the free-standing corollary repair
+honored with no Tier-0 cite load-bearing; depends_on [L88] minimal),
+both theorem legs re-derived hostilely (the availability law verified to
+be the true tree's exactly -- O's built-in doubling makes O(E^t m) the
+odd child of 2^(t+1) m, which exists iff the R1 formula holds -- and the
+ceiling's prefix-conditioned slot induction checked sound), both
+evidence modes green with a free-word negative control and red-fast
+mutation teeth, and five original attacks (the availability law verified
+from scratch on odd m <= 2001 both signs, parity forcing and dead cone
+exhaustively per class, an independent free-word violation device, the
+ceiling exercised on the real tree by backward enumeration from roots
+both signs -- a leg the filed evidence runs only on abstract fragments
+-- and the ~2^d improvement confirmed strictly real) -- that failed to
+refute the claim. No second-route keeper was flagged: the claim is
+elementary and the evidence adequate. No record of that review
+(revision, scope, verdict, grade) is retained under `evidence/verify/`,
+so it confers no tier.
 
 ## Roadmap
 
@@ -166,6 +163,10 @@ revised.
   [[research/g2_divergence/c2/rd_entailment_elimination_l132/doors/entail_the_slot_budget_delta/_index|entail_the_slot_budget_delta]]
   -- is the residual O(d) base delta accounting slack or a genuine enrichment
   axis?
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 
 **Next:**
 1. Re-do the slot bound with the telescoped size product along the

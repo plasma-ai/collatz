@@ -129,7 +129,7 @@ Block \(j\) is the guard run \(1^{D_j}\) followed by the gadget region
 > form, and every finite binary word occurs in \(w^*\) infinitely often.
 >
 > **Corollary (candidate proof).** With \(Q\) the parity-vector map (L260(T1),
-> tier 2) and \(\xi^* = Q^{-1}(w^*)\): \(\xi^*\) satisfies positional H1 and
+> tier 0) and \(\xi^* = Q^{-1}(w^*)\): \(\xi^*\) satisfies positional H1 and
 > enters every nonempty finite residue cylinder infinitely often. Hence no
 > nonempty event decided at any finite 2-adic level satisfies "hits \(E\)
 > infinitely often \(\Rightarrow\neg\)H1" on the positional/2-adic universe.
@@ -190,7 +190,7 @@ Haar" coincide at finite level. ∎
 remains the stronger *object* — it also lies in `DIV* ∩ H1` with polynomial
 positional height and controlled appearance, none of which \(w^*\) claims.
 \(w^*\) is the cheaper *proof*: the identical corollary from L577 (tier 1)
-and L260(T1) (tier 2) alone, with no tier-0 input in the chain. Promoting the
+and L260(T1) (tier 0) alone, L260 the only author-recorded input. Promoting the
 O-NEW wall through \(w_{FS}\) costs an audit of the whole corridor
 construction; through \(w^*\) it costs checking the four displays above.
 

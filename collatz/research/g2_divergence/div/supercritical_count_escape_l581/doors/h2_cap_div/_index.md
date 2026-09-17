@@ -94,7 +94,8 @@ is carried by proof and the mechanism space is charted below.
    convergent-realizer battery (L582's completions), the creature
    (pure-coasting) witness, the twin one-liner (forcing fails
    vacuously at c = -1), the geometric-tower realizer; and the wall
-   separators are named at their standing (L260/L261 tier 2, L321 tier 1).
+   separators are named at their standing (L260 tier 0, L261 tier 2, L321
+   tier 1).
 
 **The enemy space, charted (what a countermodel must survive).**
 Seed/gap-only excursion charges are dead as a family (the

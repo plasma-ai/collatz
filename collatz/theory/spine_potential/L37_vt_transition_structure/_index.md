@@ -29,7 +29,7 @@ statement: |
   positive odd integers exactly; over negative odds the exceptions
   are exactly -1 and its preimages -(2^v+1)/3, v odd. [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T12:04:02Z
 updated: 2026-09-05T00:54:50Z
@@ -92,22 +92,22 @@ and proves the harness falsifiable by mutation (a shifted class formula
 and a false spine must and do produce detections).
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation review -- re-derivation of all five parts including the (ii)
-converse case split and the exact two-direction pinning of (iv), an
-exhaustive scan of (i)-(v) over all odd n to 2^18 with tiling exactness
-checked to period 2^12 against an exact uncovered-count formula, the
-negative-odds exception set verified to 2^16, a cousin-map boundary scan
-over a <= 25, |b| <= 25 with an a - b = 2 blindness control, an
-independent spine-word closed form with exact branch exit, a
-landing-class modulus minimality probe (half-modulus lifts flip symbols;
-the image is pinned mod 2^(t'+1) and no deeper), and external mutation
-tests of the harness -- failed to refute the claim. Depends on no other
+[_proof.md](_proof.md), and author-recorded at tier 0. An independent
+fresh-context refutation review -- re-derivation of all five parts
+including the (ii) converse case split and the exact two-direction pinning
+of (iv), an exhaustive scan of (i)-(v) over all odd n to 2^18 with tiling
+exactness checked to period 2^12 against an exact uncovered-count formula,
+the negative-odds exception set verified to 2^16, a cousin-map boundary
+scan over a <= 25, |b| <= 25 with an a - b = 2 blindness control, an
+independent spine-word closed form with exact branch exit, a landing-class
+modulus minimality probe (half-modulus lifts flip symbols; the image is
+pinned mod 2^(t'+1) and no deeper), and external mutation tests of the
+harness -- is described here as having failed to refute the claim; no
+report, grade or verification record of that review is retained in this
+repository, so it warrants no tier, and the claim stands as author-recorded
+until a record is filed under `evidence/verify/`. Depends on no other
 claim. No Lean declaration for this claim exists in this tree, and no
-tier is asserted on kernel grounds. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+tier is asserted on kernel grounds.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's shared frame: the
@@ -116,13 +116,17 @@ argument of the stratum reads]].
 
 ## Roadmap
 
-Closed -- nothing open; five exact congruence facts with both doors
-walled, consumed downstream as the area's shared (v, t)-alphabet.
+Closed on the mathematics -- five exact congruence facts with both doors
+walled, consumed downstream as the area's shared (v, t)-alphabet; open
+only on standing, where no verification record is filed.
 
-- [x] All five parts proved in [_proof.md](_proof.md); holding at
-  tier 1 by an independent fresh-context adversarial review
-  (exhaustive scan to 2^18, tiling exactness to period 2^12, the
-  cousin-map boundary scan, the modulus minimality probe).
+- [x] All five parts proved in [_proof.md](_proof.md).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes (exhaustive
+  scan to 2^18, tiling exactness to period 2^12, the cousin-map boundary
+  scan, the modulus minimality probe) left none.
 - [x] Evidence green: every part exhaustive in range, on both signs, on
   (3,1)/(3,-1)/(5,1) where the scope admits it; harness
   mutation-falsifiable.

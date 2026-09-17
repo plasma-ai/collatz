@@ -73,13 +73,15 @@ all candidates individually.
 
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
-necessary cycle equation for the actual orbit word, at tier 2]].
+necessary cycle equation for the actual orbit word, at tier 0
+(author-recorded, kernel declaration retained)]].
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 supplies the fixed
 cell, tie-audited band edges, first-order candidate form and nonnegative
-crossing expansion, at tier 1]]. Its larger-slice exclusion is not needed
-for this local result. The required depth-three displacement implication
-is proved here. L620(C)/(D) and L719 appear only as separately qualified
-comparisons in the research account; none is a logical premise.
+crossing expansion, at tier 0 (author-recorded)]]. Its larger-slice
+exclusion is not needed for this local result. The required depth-three
+displacement implication is proved here. L620(C)/(D) and L719 appear only
+as separately qualified comparisons in the research account; none is a
+logical premise.
 
 ## How to verify
 

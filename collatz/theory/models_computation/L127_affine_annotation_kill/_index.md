@@ -58,7 +58,7 @@ statement: |
   thresholds are a b = +1 phenomenon). [map: certificate words
   over cousin rigs T_{m, b} (annotation layer)]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L108
 created: 2026-07-23T17:40:00Z
@@ -162,9 +162,10 @@ sibling claim. The TYPE gate and the composite leg-(iii) status
 under three binding caveats — the only content
 behind this page's depends_on) are standing assessments recorded in
 _proof.md secs. 5-6; the lemma itself never uses L108. Machine
-evidence green in quick and full modes. Holding at tier 1: an
-independent fresh-context verification pass, frozen before any
-author surface was read, rebuilt the base layer from scratch (its
+evidence green in quick and full modes. Author-recorded at tier 0.
+An independent fresh-context verification pass, frozen before any
+author surface was read, is described here as having rebuilt the
+base layer from scratch (its
 own Terras bijection with CRT lifting, prefix identity and rho
 recursion, two-ones closed form and stratum identity to j <= 13,
 thresholds by exact inequality) and ran its own bucket search over
@@ -180,20 +181,22 @@ b = -1 degenerate-stratum boundary now recorded in the statement —
 its first heavy pools landed all-degenerate strata and correctly
 found no certificate until both g parities were probed, the
 distinct-slopes clause doing real work. The dependency audit
-confirmed sections 1-4 clean of L108. No Lean declaration is
-planned for this claim. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+confirmed sections 1-4 clean of L108. No report, grade or
+verification record of that pass is retained in this repository, so
+it warrants no tier, and the claim stands as author-recorded until a
+record is filed under `evidence/verify/`. No Lean declaration is
+planned for this claim.
 
 ## Roadmap
 
 - [x] Proved for every rig (m odd >= 3, b = +-1), self-contained in
-  sections 1-4; holding at tier 1 (independent fresh-context
-  review rebuilt the base layer from scratch, found certificates
-  at three moduli beyond the committed grid across eight rigs, and
-  surfaced the b = -1 degenerate-stratum boundary now in the
-  statement).
+  sections 1-4.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes (the base layer rebuilt from
+  scratch, certificates at three moduli beyond the committed grid across eight
+  rigs, the b = -1 degenerate-stratum boundary surfaced) left none.
 - [x] Evidence green in quick and full modes: exact infeasibility
   per modulus with the 2x2-subgrid honesty leg, the mod-4 census to
   level 16, and mutation legs.

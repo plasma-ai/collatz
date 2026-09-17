@@ -34,7 +34,7 @@ certifications: L614's saturation word lands in the residual cell
 record.** Consumed at live tiers:
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, fenced —
 its initial-segment and TENDING-form fences carried verbatim),
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 2, inside
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 0, inside
 the cylinder bijection),
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own
 chain — the seed/terminating-expansion equivalence is L601's, cited never

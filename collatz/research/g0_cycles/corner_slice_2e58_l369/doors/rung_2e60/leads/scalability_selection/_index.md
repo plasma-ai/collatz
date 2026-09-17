@@ -114,7 +114,7 @@ The unconditional target uses
 with the shared certified-constant construction in section 7. The odd map
 and integer floor are stated in the derivation. Its 332 starts lie inside
 the already-held
-[[theory/g0_cycles/L369_corner_slice_2e58/_index|tier-1 L369 exclusion at exactly height 2^58]].
+[[theory/g0_cycles/L369_corner_slice_2e58/_index|tier-0 L369 exclusion at exactly height 2^58]].
 The local checks do not replay that billion-candidate record.
 
 The finite-band alternative provides a useful model comparison:

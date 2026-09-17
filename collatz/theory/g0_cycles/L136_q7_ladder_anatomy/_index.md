@@ -57,7 +57,7 @@ statement: |
   the true need is delta^m-scale, verification cost 2^(0.66 m).
   [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L2, L3, L5, L116, L183]
 created: 2026-07-23T16:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -195,20 +195,14 @@ consumed by the ceiling and F' calculations.
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 published per-m exclusion ladder and its two escape lanes]].
 
-**Standing.** Proved: the proofs re-derived on this page's
-terms and the evidence green. External inputs consumed at printed
-strength and not re-proved here: the Q7 round formula's constants
-(Hercher Thm 21 as repaired by L183, Lemma 22, Thm 23), [SdW]
-Lemma 12 in printed form, and the ceiling range anatomy as pinned by
-L116. The claim's tier is capped by those citations, as everywhere in
-the ladder family.
-Holding at tier 1: an independent fresh-context refutation review --
-M_1 = 18823 and C certified two-sided independently, the calibration
-outputs classified against an independent exact CF ladder, and the F'
-constants of record confirmed -- failed to refute the claim. No record of
-that verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+**Standing.** Proved: the proofs re-derived on this page's terms and the
+evidence green. External inputs consumed at printed strength and not re-proved
+here: the Q7 round formula's constants (Hercher Thm 21 as repaired by L183,
+Lemma 22, Thm 23), [SdW] Lemma 12 in printed form, and the ceiling range anatomy
+as pinned by L116. The claim's tier is capped by those citations, as everywhere
+in the ladder family. Author-recorded (tier 0): no independent verification
+record (revision, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here.
 
 ## Roadmap
 

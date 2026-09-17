@@ -8,7 +8,7 @@ desc: |
   tape-coordinate restatements of the conjecture; and leads that
   classify no-go mechanisms and conditional external inputs. All of it
   is tier-0 research that inherits nothing from the equivalence's
-  tier-2 standing.
+  own standing (kernel-proved, tier 0).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -370,7 +370,7 @@ mechanically.
    survives the size rule, using gcd(K_{j-m,j}, D_j) = gcd(D_{j-m},
    D_j) — the clause is conductor coprimality and carries no other
    information. Universal gcd claims are forbidden: (j, m) = (11, 7)
-   has gcd 23, and L372(iii) Theorem CG (tier 1) already states it is
+   has gcd 23, and L372(iii) Theorem CG (tier 0) already states it is
    the unique nontrivial cross-level gcd through j = 16; the divisor
    law is L337(N6): gcd(D_i, D_j) | gcd(2^d - 1, 3^d - 1) at
    d = |p_i q_j - p_j q_i|. The independently computed coprimality
@@ -411,7 +411,7 @@ mechanically.
   has ~16.91 M bits against |D_14|'s 16,785,897. Reopen condition:
   any proved Archimedean bound on the normalized cofactor.
 - **The universal all-depth gcd clause is dead** — walling brick: a
-  theorem (L372(iii) Theorem CG, tier 1; exact instance
+  theorem (L372(iii) Theorem CG, tier 0; exact instance
   gcd(K_{4,11}, D_11) = 23 at m = 7). Any depth selector must dodge
   cross-conductor common factors explicitly.
 - **Cut selection / wrap transport is dead as a source of size
@@ -504,10 +504,10 @@ mechanically.
 ## Research record (the original lead, kept whole)
 
 **Standing: candidate derivation awaiting adversarial audit;
-author-recorded, tier 0.** Imports: L372 (tier 1) for (S), (V), θ and
+author-recorded, tier 0.** Imports: L372 (tier 0) for (S), (V), θ and
 the rotation transport; L337(N2) (tier 0; the closed form also appears
-as identity (4) inside L372's tier-1 proof dossier) for the adjacent
-Wronskian; L375(i) (tier 2) for gcd(rho, D) = 1; L576's Lemmas C1/N/AC
+as identity (4) inside L372's proof dossier) for the adjacent
+Wronskian; L375(i) (tier 0) for gcd(rho, D) = 1; L576's Lemmas C1/N/AC
 for the collapse and normalization; nothing else. Not a proof of any
 shell theorem, of L526, or of the conjecture.
 

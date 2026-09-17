@@ -1072,7 +1072,7 @@ step after every odd run (with `n_j` the least positive member of the
 prefix cylinder modulo `2^{N_j}`); an **L647 package** is the stronger
 object in
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-statement (proved, tier 1, read live): NT, the convergent ledger
+statement (proved, tier 0, read live): NT, the convergent ledger
 `sum_j 2^{-rho_j} < infinity`, and `H2_V`. No assertion below imports
 ledger convergence for a bare binary-depth gap-one word — the all-depth-one
 fence at the end of this section is exactly why.
@@ -1154,7 +1154,7 @@ binary-depth gap-one word (realizer 1, NT and the ledger both false)
 composition on the bare word class.
 
 **(D3v) DEAD — "divergence forces `Phi_j -> infinity`" as an insertable
-lemma.** The obstruction is a THEOREM, not prose judgment: L647 (tier 1)
+lemma.** The obstruction is a THEOREM, not prose judgment: L647 (tier 0)
 states outright that, on its package, bounded `Phi` is equivalent to one
 positive divergent realizer — so the proposed monotonicity lemma IS the
 corner nonexistence target in disguise, and (per BUD above) the budget
@@ -1571,8 +1571,8 @@ decomposition `Γ*(w) = Γ_u + (2^{N_u}/3^{D_u})·(-x*(v))`, with
 2-adic and the real limit, so `ν(w) = -Γ*(w)` is an explicit rational,
 strictly negative on the plus lane — no positive integer, indeed no positive
 rational with odd denominator, realizes `w`. This is exactly the banked
-ground read in Γ coordinates — L260 T1/T2 (tier 2: rigidity, and the
-supercritical sign theorem "even eventually") and L11(3) (tier 1) — cited,
+ground read in Γ coordinates — L260 T1/T2 (tier 0: rigidity, and the
+supercritical sign theorem "even eventually") and L11(3) (tier 0) — cited,
 never re-proved; periodic words are never critical (`3^{D_P} != 2^{N_P}` by
 parity), so the trichotomy is exhaustive. Consequence, exact: **(CC) — and
 with it GAP B's integer branch in this coordinate — is equivalent to its
@@ -2608,7 +2608,7 @@ Suppose a gap-one word contains depth-2 runs \((j_m,r_m)\) such that
 \]
 
 If \(n\) realized the word, its orbit would agree with \((110)^\infty\)
-for \(3r_m\) tape steps.  L260(T3), tier 2, gives
+for \(3r_m\) tape steps.  L260(T3), tier 0, gives
 
 \[
  2^{3r_m}\le x_{N_{j_m}}+5.

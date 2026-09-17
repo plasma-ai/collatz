@@ -33,7 +33,7 @@ can, when used only with the positive-cycle product identity over
 \(\mathbb R\) and a lower floor on the cycle entries, exclude all
 nontrivial cycles uniformly in \(k\).
 
-**Proof.**  L5 (proved, tier 1) says more precisely that for every floor
+**Proof.**  L5 (proved, tier 0) says more precisely that for every floor
 \(B\ge1\), infinitely many integer pairs \((E,k)\), with
 \(\Lambda>0\), admit real \(x_1=\cdots=x_k\ge B\) satisfying the exact cycle
 product identity.  Those same integer pairs obey every true lower bound on

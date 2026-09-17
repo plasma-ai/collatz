@@ -171,7 +171,7 @@ consumer, never by any all-coset count of this family.
 **The map -- where this sits on an end-to-end path.**
 
 1. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]
-   (tier 2 at its ledger row): Collatz iff G0, G1, G2'; the face at
+   (tier 0 at its ledger row): Collatz iff G0, G1, G2'; the face at
    stake is L528.
 2. [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
    (tier 0 at its ledger row): the unconditional dictionary; IF an

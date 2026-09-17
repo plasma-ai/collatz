@@ -21,7 +21,7 @@ statement: |
   relaxation of the true degree-2 program, not an absolute
   impossibility theorem for degree 2.
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L281
 created: 2026-07-23T19:03:50Z
@@ -103,16 +103,18 @@ certifies basis fidelity.
 
 ## Standing
 
-Proved at the grid, with the scope fence stated. All sixteen
-instances have been re-decided green in this corpus with exact
-Motzkin certificates and exact provenance pins — the dead-leaf count
-of every instance matches the recorded verdict table (m = 0 band
-under `--quick`, the full grid including all eight m = 2 instances
-under `--full`). Provenance: the source decision
-decided all sixteen instances with exact certificates and recorded
-the verdict table this evidence pins against; one CUT generator at
-(1, 2) sits beyond the enumerated coverage of the original audit and
-is re-registered here from its full specification.
+Proved at the grid, with the scope fence stated. All sixteen instances
+have been re-decided green in this corpus with exact Motzkin
+certificates and exact provenance pins — the dead-leaf count of every
+instance matches the recorded verdict table (m = 0 band under `--quick`,
+the full grid including all eight m = 2 instances under `--full`).
+Provenance: the source decision decided all sixteen instances with exact
+certificates and recorded the verdict table this evidence pins against;
+one CUT generator at (1, 2) sits beyond the enumerated coverage of the
+original audit and is re-registered here from its full specification.
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the degree-2 engine's plain-block decision layer: all sixteen
@@ -121,12 +123,13 @@ the registered family basis]].
 
 ## Roadmap
 
-- [x] Proved at the grid (tier 1): all sixteen instances DEATH with
-  exact Motzkin certificates over Q(L3), re-decided green here with
-  dead-leaf counts pinned to the recorded verdict table. No record of
-  that verification (revision, scope, verdict) is retained in this
-  repository; the tier rests on this card's assertion until a record is
-  filed under `evidence/verify/` or the tier is revised.
+- [x] Proved at the grid: all sixteen instances DEATH with exact Motzkin
+  certificates over Q(L3), re-decided green here with dead-leaf counts
+  pinned to the recorded verdict table.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] The scope fence is stated as part of the theorem: death relative
   to the pre-registered family basis, not an absolute degree-2
   impossibility.

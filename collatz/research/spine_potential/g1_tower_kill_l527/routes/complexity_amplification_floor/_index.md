@@ -76,7 +76,7 @@ mint).
 
 Sign-site: the stream is bits of the negated deposit sum — C_N-defined
 and identically zero at c = 0 (L146 P3, tier 1 read live). Ghost: the
-ghost has no stream (L34, tier 1). Twin: mirrored on x − 1,
+ghost has no stream (L34, tier 0). Twin: mirrored on x − 1,
 divergence-side, honest.
 
 ## What would sharpen it

@@ -221,7 +221,7 @@ class (the L34 ghost's class); an instrument that merely fails there is
 reading drift, not deposits. *Creature:* periodic depth codes are dead
 on the plus lane by
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s sign law
-(tier 2), and no periodic-core answer extrapolates to the adaptive
+(tier 0), and no periodic-core answer extrapolates to the adaptive
 aperiodic bulk
 ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]'s
-honesty clauses, tier 2).
+honesty clauses; L260 tier 0, L261 tier 2).

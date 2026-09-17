@@ -269,7 +269,7 @@ print(f"""
       bounded-remainder condition on the halving necklace: the (n_r, f_r)
       trajectory stays in a strip of width {d_hi-d_lo:.4f} bits about the
       slope-log2(3) line.  That is the same family as L367's Christoffel
-      clause (tier 1: no nontrivial positive T-cycle has a 1-balanced halving
+      clause (tier 0: no nontrivial positive T-cycle has a 1-balanced halving
       necklace at any slope) -- weaker than 1-balance, so no kill follows, but
       it places (TC) inside an in-tree barrier family instead of leaving it as
       an unowned new theorem.

@@ -16,7 +16,7 @@ statement: |
   (b) F^{m(n)}(n) != t and Phi(F^{m(n)}(n)) < Phi(n). Then for every
   n in S there is a k >= 0 with F^k(n) = t. [map: abstract]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L24.claim
 depends_on: []
 created: 2026-07-23T11:43:30Z
@@ -73,33 +73,38 @@ non-well-founded value order must and do produce counterexamples), plus a
 converse-witness check that the interface is non-vacuous on the charter map.
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), and holding at tier 2: an independent fresh-context
-refutation review -- re-derivation of the proof, exhaustive finite-model
-searches beyond the evidence ranges including designs of its own, large
-randomized model sweeps, and mutation tests of the harness -- failed to
-refute the claim. The declaration named in the `lean:` field exists in the
-Lean corpus (statement in the claim folder's `Statement.lean` with named
-part defs, proof by the minimal-counterexample argument in `Proof.lean`,
-statement-fidelity pins in `Fidelity.lean`), passes the axiom audit
-(propext, Classical.choice, Quot.sound; no sorry, no native_decide), and
-renders the whole statement faithfully, confirmed by a non-author
-statement audit. No record of that statement audit (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+[_proof.md](_proof.md), and author-recorded at tier 0. An independent
+fresh-context refutation review -- re-derivation of the proof, exhaustive
+finite-model searches beyond the evidence ranges including designs of its
+own, large randomized model sweeps, and mutation tests of the harness -- is
+described here as having failed to refute the claim; no report, grade or
+verification record of that review is retained in this repository, so it
+warrants no tier. The declaration named in the `lean:` field,
+`Collatz.L24.claim`, exists in the Lean corpus (statement in the claim
+folder's `Statement.lean` with named part defs, proof by the
+minimal-counterexample argument in `Proof.lean`, statement-fidelity pins in
+`Fidelity.lean`) and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); it is written to render the whole
+statement, but no independent whole-statement fidelity audit of it is
+retained, so the kernel proof does not raise the tier. The claim stands as
+author-recorded until a review record or a fidelity-audit record and grade
+are filed under `evidence/verify/`.
 
 ## Roadmap
 
-Closed -- nothing open; a proof-checked interface equivalent to
-convergence, with no certificate-side content of its own to extend.
+Closed on the mathematics -- a proof-checked interface equivalent to
+convergence, with no certificate-side content of its own to extend; open
+only on standing, where no verification record is filed.
 
 - [x] Proved by the self-contained minimal-counterexample argument in
-  [_proof.md](_proof.md); holding at tier 2 -- the kernel declaration
-  `Collatz.L24.claim` passes the axiom audit and renders the whole
-  statement faithfully, confirmed by a non-author statement audit. No
-  record of that statement audit (revision, scope, verdict) is retained
-  in this repository; the tier rests on this card's assertion until a
-  record is filed under `evidence/verify/` or the tier is revised.
+  [_proof.md](_proof.md); the kernel declaration `Collatz.L24.claim`
+  passes the axiom audit.
+- [ ] Tier 2: needs a record filed under `evidence/verify/` of an
+  independent whole-statement fidelity audit of `Collatz.L24.claim`
+  against the statement of record -- the subject revision and paths, the
+  reviewer's report with its verdict, a separate grader's grade, and the
+  clean-checkout Lean gate run by a non-author at promotion. Until then
+  the card is author-recorded at tier 0.
 - [x] Evidence green: the exhaustive finite-model search, the two
   zero-cost weakenings, mutation falsifiability, and the converse
   non-vacuity witness.

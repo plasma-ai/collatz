@@ -51,10 +51,10 @@ f(p) = p^beta forces return counts R_j >~ j^{1/beta - 2}.
 - **The full ceiling.** (X-SUB-full): every divergent positive T-orbit
   has Sigma_{j<=y} V_j = O(y) -- equivalently O(log X) odd points
   below X. By the occupancy dictionary this is EQUIVALENT, modulo the
-  score dichotomy (tier 0, its held inputs tier 1/2 -- see
+  score dichotomy (tier 0, its held inputs at their ledger tiers -- see
   [[research/spine_potential/no_divergent_orbit_l529/leads/realized_score_dichotomy/_index|realized_score_dichotomy]]),
   to "E-SUB is seedless": the whole band in one orbit-side sentence,
-  and exactly the ghost's own count (L34, tier 1: the ray has O(log N)
+  and exactly the ghost's own count (L34, tier 0: the ray has O(log N)
   points below N).
 
 **The honest price.** FLOOR (L683, tier 2, read live) gives
@@ -81,7 +81,7 @@ non-anchored lane is the 2-adic digit/coset geometry).
 
 1. **The sub-linear ghost calibration (the first cheap probe; decides
    the route's floor).** Build the L34(d)-style ghost ray at profile
-   p^{1/3} and decide its L32 class-A membership (tier 1 rows, read
+   p^{1/3} and decide its L32 class-A membership (tier 0 rows, read
    live). Either verdict re-prices the band: membership means the
    band's kill MUST consume an input the ghost lacks beyond the
    axioms' slack (naming exactly which occupancy statements are
@@ -97,7 +97,7 @@ non-anchored lane is the 2-adic digit/coset geometry).
 
 ## Map (the band's death, end to end)
 
-1. HELD -- L315 (tier 2, read live): L529 read on words through the
+1. HELD -- L315 (tier 0, read live): L529 read on words through the
    three-kill decomposition.
 2. HELD -- L683 (tier 2, read live): FLOOR on every divergent positive
    T-orbit.
@@ -147,7 +147,7 @@ return law's rho > 0, L146(P3) tier 1), and the fence arithmetic
 spends L683 (tier 2) and L147(c) (tier 1). Ghost: the ladder's
 statements count DISTINCT INTEGERS in dyadic blocks and consume the
 exact return identity -- block capacity over actual integers is the
-input the ghost ray's abstract points lack (L34, tier 1); the
+input the ghost ray's abstract points lack (L34, tier 0); the
 calibration probe makes this fence quantitative before the route
 spends on rungs. Twin: the occupancy dictionary transports (identity
 side), but FLOOR has no twin counterpart (L683's scope note) and the

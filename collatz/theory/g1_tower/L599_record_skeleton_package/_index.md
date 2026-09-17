@@ -142,7 +142,7 @@ verbatim, never restated),
 bracket, cited), [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]
 (the `D3`/pd definitions), and
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U
-(tier 1, fenced to the hop identity). L29(i) enters (d)'s
+(tier 0, author-recorded, fenced to the hop identity). L29(i) enters (d)'s
 divergent-orbit qualification as a bare-id read. `evidence/main.py` is
 an independent implementation checking (a)–(g) in exact integers with
 four mutation controls, every `Q_i = 0` anchor included — plus-lane

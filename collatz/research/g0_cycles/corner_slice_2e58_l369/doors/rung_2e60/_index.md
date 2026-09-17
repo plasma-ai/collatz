@@ -50,7 +50,7 @@ and the
 which
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/combined_result|both the producer and the separate checker accept]].
 These three finite products (h50, h54, h55) are author-recorded checks that
-confer no tier; all lie inside the 2^58 exclusion L369 holds at tier 1.
+confer no tier; all lie inside the 2^58 exclusion L369 holds at tier 0.
 [[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|L721 records
 their fixed-word object and letter minima]] and
 [[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index|L722 records

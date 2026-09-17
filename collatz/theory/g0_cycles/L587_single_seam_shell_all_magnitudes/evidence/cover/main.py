@@ -23,7 +23,7 @@ Assertions, in order:
   6. every word of magnitude mu >= 2 is letter-invalid (the vacuity fact).
 
 Exit 0 iff all of it passes.  It does not certify the infinite Cond+ tail; that
-is L372's, consumed at tier 1.
+is L372's, consumed at tier 0 (author-recorded).
 """
 
 import argparse

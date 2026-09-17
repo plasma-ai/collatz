@@ -34,7 +34,7 @@ reconciliation driver (reconcile_46075.py); outputs under output/.
 serving the upper-bound half of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate]]
 (`|V_2(q)| ≤ C·q·2^{−2L}`, absolute C; the lower-bound/supply half is
-out of scope here). Wall pricing unchanged (L260/L261 tier 2, L321
+out of scope here). Wall pricing unchanged (L260 tier 0, L261 tier 2, L321
 tier 1 — ledger rows); sign-site: the +1 enters at the fiber carry
 `u = −q mod 2^{kS}` with q riding `3^Δ − 2^S`; the page's unit-falsity
 witness (u = +1 admits `2^Δ − 1` members, u = −1 exactly zero) is the

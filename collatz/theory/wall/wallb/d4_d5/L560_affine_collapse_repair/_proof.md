@@ -7,7 +7,7 @@ desc: |
   inside their scope), AP-tail survival and the natural-density-zero
   corollary, twin transport of every price, and the s4/s4b BAR
   verdict at q = 3 off an upper-natural-density-zero exceptional set,
-  citing tier-1 L167 for the Farkas closure only.
+  citing L167 (author-recorded, tier 0) for the Farkas closure only.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
@@ -314,18 +314,19 @@ Now let `E` have upper natural density `0`. By Lemma 11 `E` contains no AP-tail,
 so by Lemma 10 every killer layer of Lemma 5 — each an AP — retains realizations
 above every threshold, in particular above `n_0`. Every inequality of L167's
 system (C1)–(C4) is therefore witnessed off `E` at arbitrarily large arguments,
-and L167's Farkas combination — cited at tier 1, not re-proved here, including
-its `K = 1` compound closure through the fifth family — closes on those
-witnesses to contradict the assumed decrease. Hence no such `(R, delta, n_0)`
-exists. QED
+and L167's Farkas combination — cited at tier 0 (author-recorded), not re-proved
+here, including its `K = 1` compound closure through the fifth family — closes
+on those witnesses to contradict the assumed decrease. Hence no such
+`(R, delta, n_0)` exists. QED
 
 **What is imported and what is proved here.** Imported: L167's certificate
-system and Farkas closure (tier 1), including the `K = 1` compound closure that
-uses the fifth family — L167 states that family by its parameter congruence
-`z == -inv(3) mod 2^(t+1)` and asserts no density for it, so nothing imported
-here carries the defective price. Proved here: the affine identity and transport
-(Lemmas 1–3), the entire corrected price sheet (Lemmas 4–8), non-eating and
-survival (Lemmas 9–11), and the verdict (Theorem 12).
+system and Farkas closure (tier 0, author-recorded), including the `K = 1`
+compound closure that uses the fifth family — L167 states that family by its
+parameter congruence `z == -inv(3) mod 2^(t+1)` and asserts no density for it,
+so nothing imported here carries the defective price. Proved here: the affine
+identity and transport (Lemmas 1–3), the entire corrected price sheet
+(Lemmas 4–8), non-eating and survival (Lemmas 9–11), and the verdict
+(Theorem 12).
 
 ## 5. Fences
 

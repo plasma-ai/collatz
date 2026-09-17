@@ -64,7 +64,7 @@ statement: |
   gradings; the witness pairs share their x-window (same u,
   adjacent x). [map: C backward tree; affine filtration]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L133, L152, L14, L36, L55]
 created: 2026-07-23T21:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -162,31 +162,29 @@ obstruction: the filtration's growth proved real at its first rung,
 beside L152's lattice-depth leg]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md) with machine-verified witnesses. The claim holds
-at tier 1: an independent fresh-context refutation review matched
-the filed statement to the old statement of record clause-for-clause
-(including the note that the registry row's five-state census
-parenthetical is evidence inventory, not statement content --
-carried on the census-constancy door with the audit-corrected
+[_proof.md](_proof.md) with machine-verified witnesses. The claim is
+recorded by its author (tier 0). This card describes a fresh-context
+refutation review that matched the filed statement to the old statement
+of record clause-for-clause (including the note that the registry row's
+five-state census parenthetical is evidence inventory, not statement
+content -- carried on the census-constancy door with the audit-corrected
 figures); re-derived the substitution algebra, the reduction to the
 first free coordinate, every witness integer, the uniform-in-even-K
-child-scale stability, and the mod-3 anatomy by hand; confirmed
-39/40 checks green both modes with a 4/4 mutation battery convicting
-red in under 0.25 s (including the crippled-bucket-key probe showing
-the one-generation-exactness scan has real teeth); verified full door
+child-scale stability, and the mod-3 anatomy by hand; confirmed 39/40
+checks green both modes with a 4/4 mutation battery convicting red in
+under 0.25 s (including the crippled-bucket-key probe showing the
+one-generation-exactness scan has real teeth); verified full door
 coverage (all blocked items and the successor recipe present with
-provenance); and mounted original
-attacks (clean-room re-verification of both witness pairs with K(v)
-computed by direct maximum, an even-K family scan K = 4..64 showing
-every even K is a full witness with zero sigma_1 flips, and an
-independent census of the x = 100003 box) that failed to refute the
-claim. One provenance finding is folded in (the
-census-constancy door now attributes its third attack recipe as
-corpus synthesis, not inherited record). No second-route
-harness is filed: the review's legs are census and enumeration
-echoes of the filed evidence. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is revised.
+provenance); and mounted original attacks (clean-room re-verification of
+both witness pairs with K(v) computed by direct maximum, an even-K
+family scan K = 4..64 showing every even K is a full witness with zero
+sigma_1 flips, and an independent census of the x = 100003 box) that
+failed to refute the claim. One provenance finding is folded in (the
+census-constancy door now attributes its third attack recipe as corpus
+synthesis, not inherited record). No second-route harness is filed: the
+review's legs are census and enumeration echoes of the filed evidence.
+No record of that review (revision, scope, verdict, grade) is retained
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
@@ -202,6 +200,10 @@ until a record is filed under `evidence/verify/` or the tier is revised.
 - [ ]
   [[research/g2_divergence/c1/affine_filtration_growth_l163/doors/g_induction/_index|g_induction]]
   -- the g -> g+1 witness step for every g.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 
 **Next:**
 1. Run the census_constancy kill-or-confirm sweep -- the sharpest

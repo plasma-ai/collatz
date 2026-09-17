@@ -41,7 +41,7 @@ the cell
 Here K counts odd steps, A counts all shortcut steps, and F is L369's
 rational floor `T'`. The held exclusion is exactly
 `x_min not in (F,F+2^58]`, supplied by
-[[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 at tier 1]].
+[[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 at tier 0]].
 The program decision is to retain that boundary. The candidate-accounting
 interface, the cycle-identity correspondence and the bounded-start firing
 supplement supply no complete certificate coverage for a larger slice.
@@ -163,7 +163,7 @@ rotation, or minimality of n is needed. At `n=0` it extends to the empty
 product identity; an actual cycle traversal still has positive length.
 
 The corresponding additive expansion is
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's tier-2 cycle
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's tier-0 cycle
 equation]],
 
     x_0 (2^n-3^k) = rho_n,

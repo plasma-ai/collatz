@@ -249,9 +249,8 @@ through the strippable unit 2-power and the exact 3-valuation.
 Twin: excludes nothing alone (sign-blind by design); it acquires
 exclusion force only inside the frame where rho-term positivity and
 `Delta > 0` cell selection enter; the twin's (7,11) cell is
-off-ladder. Fences: L5/L118 (tier 1, read live) answered at assembly
--- the law is never consumed alone, only jointly with the closure
-divisibility; L167 clean (no descent language); the area_r door's
-obituary is REOPENED at its stated condition, never violated;
-Bajpai-Bennett untouched (no S-unit theorem invoked -- bare ladder
-arithmetic).
+off-ladder. Fences: L5/L118 (read live, both author-recorded at
+tier 0) answered at assembly divisibility; L167 clean (no descent
+language); the area_r door's obituary is REOPENED at its stated
+condition, never violated; Bajpai-Bennett untouched (no S-unit
+theorem invoked -- bare ladder arithmetic).

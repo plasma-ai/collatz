@@ -68,4 +68,4 @@ The lattice basis alone is sign-blind; the phase enters only through
 the chosen translated coset, and the probed version never reached a
 phase-consuming decider. Twin: rides identically (recorded above), as
 routing must. No divisor named, no expected count, no real relaxation
-(L5/L118/L167 respected, tier 1 read live from `collatz/lemmas.md`).
+(L5/L118/L167 respected, tier 0 read live from `collatz/lemmas.md`).

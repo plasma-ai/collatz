@@ -46,7 +46,7 @@ injection the `(d,g)` ledger cannot see. What it rests on:
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](C), (D);
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi); **L379's
 two-sided f-bracket, carried verbatim in
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s own row (tier 1)**;
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s own row (tier 0)**;
 and, as the filed kin of the dichotomy mechanism,
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
 (tier 1). What would upgrade it: `kill(FD)` of
@@ -56,8 +56,8 @@ into a permanent kill of the injection (see **The surviving corner**);
 nothing else moves it.
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
-and composes on L577/L579 (tier 1) and L379/L325 (tier 1, cited never
-re-proved). Nothing on this page claims a verification tier. The page's
+and composes on L577/L579/L325 (tier 1) and L379 (tier 0), cited never
+re-proved. Nothing on this page claims a verification tier. The page's
 content is filed formulas composed in a few lines; its value is the closure
 and the identification, not the algebra.
 
@@ -99,7 +99,7 @@ coordinate.
 
 ## (b) The cap
 
-With L379's filed upper f-bracket `u_j < 1/x_{r_{j+1}}` (tier 1; L579(vi)
+With L379's filed upper f-bracket `u_j < 1/x_{r_{j+1}}` (tier 0; L579(vi)
 carries it into the telescope's error term), (a) gives
 
 > `Σ_{j≥0} u_j ≤ (2/(x_{r_0}+1)) · Σ_{j≥1} 2^{−R_j}`, hence

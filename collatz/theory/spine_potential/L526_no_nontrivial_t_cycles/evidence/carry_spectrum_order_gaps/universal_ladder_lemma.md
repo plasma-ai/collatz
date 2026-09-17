@@ -25,20 +25,20 @@ only.
 
 **Independent review, verdict of record: REFUTATION-FAILED — survived
 whole** (disjoint keeper harness, 105 cells, exact corner margins, all eight
-rungs; consumed premises L2 (tier 2) and L369/L370/L371 (tier 1), no
-load-bearing tier-0 citation; the corner line `T > t_0` is a harmless
-non-load-bearing strengthening of the sufficient `T ≥ t_0`). Consequence of
-record: the shape layer is decision-empty at the demand and decision content
-migrates to the DISPLACEMENT layer. The reviewer's report moves no tier, and
-no grader's record is retained in this repository; this page carries the
-verdict and no standing beyond it. The reviewer's noted repair is executed:
-the author engine now refuses `python3 -O` (its `assert` gates are
-load-bearing under the ordinary invocation). The report of record and the
-disjoint keeper harness behind this verdict are adopted at
+rungs; consumed premises L2 (then tier 2) and L369/L370/L371 (then tier 1), no
+load-bearing tier-0 citation at that filing; the corner line `T > t_0` is a
+harmless non-load-bearing strengthening of the sufficient `T ≥ t_0`).
+Consequence of record: the shape layer is decision-empty at the demand and
+decision content migrates to the DISPLACEMENT layer. The reviewer's report
+moves no tier, and no grader's record is retained in this repository; this
+page carries the verdict and no standing beyond it. The reviewer's noted
+repair is executed: the author engine now refuses `python3 -O` (its `assert`
+gates are load-bearing under the ordinary invocation). The report of record
+and the disjoint keeper harness behind this verdict are adopted at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/_index|evidence/verify/]]:
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/universal_ladder/verify_universal_ladder.py|verify_universal_ladder.py]]
-with its three planted controls, so the verdict's executable leg re-runs
-from this tree.
+with its three planted controls, so the verdict's executable leg re-runs from
+this tree.
 
 ## Statement
 

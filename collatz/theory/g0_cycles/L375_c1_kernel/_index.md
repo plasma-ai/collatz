@@ -28,7 +28,7 @@ statement: |
   or [1,2] -- the hosts of the three classical cycles, all attained.
   [map: exact (3x+1)/2^e steps, letters = 2-adic exponents]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L375.claim
 depends_on: []
 created: 2026-07-23T17:40:00Z
@@ -124,44 +124,39 @@ factor 139), and mutation legs showing both hypotheses (reduced
 slope, Christoffel shape) are load-bearing.
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), with green evidence. Holding at tier 2: an
-independent fresh-context refutation review — the rotation
-quantifier exhausted verbatim on small cells and the corner cell,
-the |2^p - 3^q| = 1 classification re-derived elementarily (mod 8
-and mod 3, with no hidden Catalan/Mihailescu input), a
-letters-convention and lean-crispness audit, and a self-designed
-calibration leg, with both evidence modes re-run to exit 0 —
-failed to refute the claim; and the declaration named in the `lean:`
-field exists in the Lean corpus, passes the axiom audit (propext,
-Classical.choice, Quot.sound; no sorry, no native_decide), and
-renders the whole statement faithfully -- the floor-defined
-Christoffel words and the loophole classification included --
-confirmed by a non-author statement audit. No record of that statement
-audit (revision, scope, verdict) is retained in this repository; the
-tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised. The executed port path is
-recorded on the
+[_proof.md](_proof.md), with green evidence. The declaration named in
+the `lean:` field, `Collatz.L375.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); its module's `Fidelity.lean` carries the author's
+restatement pins, the floor-defined Christoffel words and the loophole
+cells included. No independent whole-statement fidelity audit is
+retained (no report, grade or decision record with subject revision,
+scope and verdict), and no other independent verification record is
+retained under `evidence/verify/`, so the card is author-recorded
+(tier 0). The executed port path is recorded on the
 [[research/g0_cycles/c1_kernel_l375/doors/kernel_port/_index|kernel_port]]
 door.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim as the exclusion front's kernel landing: the
-loophole-word classification standing at tier 2 in the corpus's
-Lean tree, its prior-art boundary disclosed]].
+claim as the exclusion front's kernel landing: the loophole-word
+classification kernel-held in the corpus's Lean tree and author-recorded
+(tier 0) pending an independent whole-statement fidelity audit, its
+prior-art boundary disclosed]].
 
 ## Roadmap
 
-Closed -- nothing open; kernel-checked at tier 2 with the port
-landed and the prior-art boundary disclosed.
+The mathematics is closed: kernel-checked, with the port landed and the
+prior-art boundary disclosed. The open item is the fidelity-audit
+record.
 
 - [x] Proved floors-free, both signs, with the loophole cells
   classified elementarily; evidence green in both modes.
-- [x] Tier 2: the named Lean declaration passes the axiom audit and
-  a non-author statement audit confirms whole-statement fidelity. No
-  record of that statement audit (revision, scope, verdict) is
-  retained in this repository; the tier rests on this card's
-  assertion until a record is filed under `evidence/verify/` or the
-  tier is revised.
+- [ ] Tier 2: the kernel declaration and its axiom audit are in place;
+  what is missing is an independent whole-statement fidelity audit of
+  `Collatz.L375.claim` under the verification contract, with its report
+  (subject revision, paths, verdict), a distinct grader's accepted
+  grade, the non-author clean gate and, where one applies, the
+  promotion decision record retained under `evidence/verify/`.
 - [x] Novelty bounded against Knight's published exclusion; what
   this page adds (C1 at every rotation, both signs, powers, the
   loophole cells) is stated exactly.

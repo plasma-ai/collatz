@@ -92,7 +92,7 @@ statement: |
   the survival DP, not convergence mechanisms. [map: shortcut T;
   cousin rigs b-blind with semantic re-verification as stated]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L497
   - L498
@@ -200,9 +200,10 @@ subsequence) and does not cover E >= 7. The m = 5 death series
 does not exhaust (the ledger keeps positive survivor mass in the
 limit), so no forcing of late death terms exists there and no
 anti-coverage statement is claimed — a subcritical phenomenon.
-Holding at tier 1: an independent fresh-context verification
-pass (exact arithmetic throughout) reproduced the fragment
-ladder from the statement text alone with the exact ledger identity
+Author-recorded at tier 0. An independent fresh-context
+verification pass (exact arithmetic throughout) is described here
+as having reproduced the fragment ladder from the statement text
+alone with the exact ledger identity
 at every level to k = 1500 for eight E values at both multipliers,
 rebuilt the block family by an independent factor-scan construction
 (513 and 257 blocks exactly), re-derived all sixteen quoted rate
@@ -218,18 +219,21 @@ the window mechanism can never place any E >= 8 below 19/10 — the
 genuinely undecided zone is exactly E = 7, whose exact bracket
 still straddles 19/10 at L = 1024. That probe strengthens and never
 contradicts the statement: nothing here asserts E in {7,...,11},
-and the uniformity failure at E0 = 12 stands. No
-Lean declaration is planned for this claim; kernel status: none. No record
-of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+and the uniformity failure at E0 = 12 stands. No report, grade or
+verification record of that pass is retained in this repository, so
+it warrants no tier, and the claim stands as author-recorded until a
+record is filed under `evidence/verify/`. No Lean declaration is
+planned for this claim; kernel status: none.
 
 ## Roadmap
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
-  witnessed uniformity failure at E0 = 12; holding at tier 1
-  (independent fresh-context review, exact arithmetic, ledger
-  identity to k = 1500, all sixteen certificate cells re-derived).
+  witnessed uniformity failure at E0 = 12.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes (exact arithmetic, ledger
+  identity to k = 1500, all sixteen certificate cells re-derived) left none.
 - [x] Evidence green in quick and full modes: truncation recounts in
   all four rigs, window certificates with threshold extremality, the
   J1 = 18409 integer crossing, both witnesses, mutation probes.

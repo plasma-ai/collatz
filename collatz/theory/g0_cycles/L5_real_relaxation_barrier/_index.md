@@ -28,7 +28,7 @@ statement: |
   or the positional structure of rho. Position-using arguments are
   NOT barred. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L2
   - L3
@@ -105,21 +105,14 @@ explicit convergent with k ≥ 6·2^71, and runs floor and sign controls
 (the floor genuinely binds; lower convergents admit no positive real
 solution). Runtime a few seconds.
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), with green machine evidence. Holding at
-tier 1: an independent fresh-context refutation review —
-re-derivation of the witness formula (x* = 1 exactly on the floor at (2,
-1), B = 1), certified-decisive verdicts at B = 2^71 on all 29 upper
-convergents with exactly one flip, at rung k = 137528045312, the Cor-29
-threshold convergent, and the negative-side twin mirror — failed to
-refute the claim. The barrier excludes nothing itself —
-for the 3x−1 cousins the analogous relaxation is also satisfiable, and
-cousins do have cycles, so there is no proves-too-much exposure. Two
-doors record the approaches shaped by the barrier: the full-orbit-chain
-sharpening (open) and the S-unit/subspace recast of the cycle equation
-(walled). No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion until
-a record is filed under `evidence/verify/` or the tier is revised.
+**Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
+with green machine evidence. The barrier excludes nothing itself — for the 3x−1
+cousins the analogous relaxation is also satisfiable, and cousins do have
+cycles, so there is no proves-too-much exposure. Two doors record the approaches
+shaped by the barrier: the full-orbit-chain sharpening (open) and the
+S-unit/subspace recast of the cycle equation (walled). Author-recorded (tier 0):
+no independent verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation stratum's barrier: the proof that no
@@ -128,9 +121,11 @@ shapes where every downstream hunt must go]].
 
 ## Roadmap
 
-- [x] The barrier proved elementary and self-contained; tier 1 by an
-  independent fresh-context refutation review, with the
-  proves-too-much exposure checked against the 3x−1 cousins.
+- [x] The barrier proved elementary and self-contained, with the proves-too-much
+  exposure checked against the 3x−1 cousins.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [x] Downstream confirmations recorded layer by layer (L116, L117,
   L118, L136); the K-threshold/first-witness rung coincidence at
   k = 137528045312 certified.

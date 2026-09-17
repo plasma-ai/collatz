@@ -126,3 +126,15 @@ under convention 9: its vehicle and freeze lines name the reviewer and
 the author branch by role, and its dependency-check command is written
 against the parent commit it read; the pinned commit, read surface,
 findings and verdict are unchanged.
+
+**Statement rewording after the audit.** The claim's `statement:` field
+was reworded once after the fidelity audit: the map bracket's citation
+gloss "L260(T1), tier 2" now reads "L260(T1)", dropping the cited
+premise's stale tier. The audited text is the statement at the fidelity
+report's pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
+identical to the statement at revision
+`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`, the last before the
+rewording; the reworded statement is mathematically identical to it —
+no hypothesis, conclusion, quantifier, convention or constant changed —
+so the audit's object is unchanged, and the Lean statement
+`Collatz.L582.claim` is untouched.

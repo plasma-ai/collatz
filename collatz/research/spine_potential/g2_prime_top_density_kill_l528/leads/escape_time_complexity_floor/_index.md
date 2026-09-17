@@ -51,14 +51,14 @@ length-`N` factors); `O_j` counts odd letters among the first `j`;
 
 **Proof.** Let `0 ≤ i < j < τ(N)` with `w[i..i+N) = w[j..j+N)`.
 Length-`N` parity words correspond bijectively to residues mod `2^N`
-([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 2), so
+([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 0), so
 `2^N | x_j − x_i`. Distinctness gives `x_j ≠ x_i`, so `2^N ≤ |x_j − x_i|`.
 Both values are positive integers, so
 `|x_j − x_i| ≤ max(x_i, x_j) − 1 < max(x_i+1, x_j+1)`, and minimality of
 `τ(N)` gives `max(x_i+1, x_j+1) ≤ 2^N`. Chaining yields `2^N < 2^N`. ∎
 
 On a divergent positive orbit the distinctness hypothesis is
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 1), via the
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 0), via the
 orbit inclusion — every shortcut-`T` iterate is a charter-`C` iterate, so a
 divergent `T`-orbit sits inside a divergent `C`-orbit — and `τ(N)` is finite
 for every `N`.
@@ -76,7 +76,7 @@ values. This is what makes the law machine-checkable on convergent orbits.
 **Corollary A1.** An odd shortcut step multiplies `U := x+1` by exactly
 `3/2`; an even one sends `U` to `(U+1)/2 < U`. Hence
 `x_j + 1 ≤ (x₀+1)2^{αj}` — L260's per-window growth ledger
-`2^o(x_j+1) ≤ 3^o(x_s+1)`, tier 2 — so every `j ≤ (N−C)/α` has
+`2^o(x_j+1) ≤ 3^o(x_s+1)`, tier 0 — so every `j ≤ (N−C)/α` has
 `x_j + 1 ≤ 2^N`, and
 
 > `p_w(N) ≥ τ(N) ≥ 1 + ⌊(N−C)/α⌋ > κ(N − log₂(x₀+1))`.
@@ -124,10 +124,10 @@ collision argument, so that lead is not a proof edge. This page supplies the
 third reading. **The common object is the archimedean growth budget, not a new
 identity**: the affine bookkeeping through which all three are read is held —
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]](i)–(ii)
-(exact orbit algebra and log accounting, tier 1),
-[[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s IDENTITY (tier 1), and
+(exact orbit algebra and log accounting, tier 0),
+[[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s IDENTITY (tier 0), and
 [[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]]'s affine-block
-mechanism (tier 1).
+mechanism (tier 0).
 
 **Corollary B2 (a depth ceiling multiplies the slope).** Write the word in
 run form `1^{a₁}0^{b₁}1^{a₂}0^{b₂}⋯`: the `a_r` are excursion entry depths
@@ -146,7 +146,7 @@ comparisons:
 
 The `A = 1` row re-derives, NT-free and from the growth budget alone, that a
 divergent orbit cannot have every excursion of depth 1 — an instance of
-[[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) (tier 1).
+[[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) (tier 0).
 
 **One inequality carries Theorem A, Corollary A1, and the repetition law.**
 With `Φ` any nondecreasing envelope satisfying `x_n + 1 ≤ Φ(n)` on a
@@ -204,7 +204,7 @@ to within `√(2j+1)`; on a divergent orbit
 `G = limsup_j (O_j·log₂3 − j)/j` **exactly** — the growth rate is a word
 statistic. The lower half is the shortcut-pole analog of
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]](i)'s
-`n_k ≥ 3^{a(k)}n_0/2^{e(k)}` (tier 1). Theorem B's `o(j)` step is closed:
+`n_k ≥ 3^{a(k)}n_0/2^{e(k)}` (tier 0). Theorem B's `o(j)` step is closed:
 `log₂Q_j ≤ ½log₂(2j+1)`, no Cesàro averaging, no divergence hypothesis.
 
 > **Finite floor criterion (word-intrinsic).** On a distinct-value prefix

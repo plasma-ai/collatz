@@ -54,7 +54,7 @@ whole-window computation currently leans on sampling.
 
 Model: depth-h census classes are parity words of length h
 ([[theory/g0_cycles/L118_joint_local_blindness/_index|L118]](A) dictionary,
-tier 1); class measure fair iid bits; kills the EXACT pair of
+tier 0); class measure fair iid bits; kills the EXACT pair of
 [[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]] (tier 0):
 word-descent 2^k > 3^{f_k}, and the budget inequality with its exact
 integer recursion and threshold (D+1)/t_0 = 0.533916916026502614...

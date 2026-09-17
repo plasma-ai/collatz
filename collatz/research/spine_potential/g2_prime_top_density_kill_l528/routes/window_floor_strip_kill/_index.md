@@ -71,12 +71,12 @@ Compose WINDOW-FLOOR with the realized height law of the post-FLOOR corner
 (NT ∧ H2 ∧ convergent ledger). **Height carrier (repaired):** MASTER —
 `2^{N_j}x_{r_j} = 3^{D_j}n + c_j`, hence `x_{r_j} = 2^{ρ_j}(n + Γ_j)` with
 `Γ_j = c_j/3^{D_j}` and `Γ_∞ < ∞` by discrete Gronwall over FLOOR — carried
-by L10(a′)/L115(i), both tier 1, so the composition rests on tier-1 ground
+by L10(a′)/L115(i), both tier 0, so the composition rests on tier-0 ground
 (see ledger_census_power_saving). Fallback carrier: L379's plus-lane
 f-bracket with L647's anchor factorization and finite bank — correct, but
 cited at TIER-0 COMPOSITION grade (inside L647 those items sit in the
 HYPOTHESES BANK labeled "FORCED PACKAGE, tier-0 compositions", not in the
-tier-1 CLAIM). The original citation here — L146 P3 deposit positivity as
+CLAIM itself). The original citation here — L146 P3 deposit positivity as
 the height carrier — was WRONG twice over (L146(P3) is the orbit-affine
 presentation, not the forward anchor factorization; and the composition
 needs the upper bound `P_j ≤ P_∞`/`Γ_j ≤ Γ_∞`, not positivity, which yields

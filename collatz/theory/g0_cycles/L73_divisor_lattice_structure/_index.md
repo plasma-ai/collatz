@@ -26,7 +26,7 @@ statement: |
   enters; the facts feed shortcut-T cycle windows through the cycle
   equation x_min * D = rho, which every consumer names per part.]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T16:32:49Z
 updated: 2026-09-05T00:54:50Z
@@ -92,18 +92,12 @@ on the full grid 1 <= n <= 40, 1 <= k <= 25, for every prime of every |D|
 fundamental-domain point count certifying the lattice index wherever
 ord_p(2) * ord_p(3) <= 2 * 10^5.
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); machine evidence green. Holding at tier 1: an
-independent fresh-context refutation review — re-derivation of all
-six clauses, a disjoint verification grid (n = 41..90, k = 26..60,
-779 primes) with the lattice index certified three independent ways
-and clause-(iv) membership via a constructed basis — failed to refute
-the claim. The mod-p^2 lifting
-refinement (Wieferich-type dichotomy per prime) is recorded as a dormant
-door, not developed. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+**Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
+machine evidence green. The mod-p^2 lifting refinement (Wieferich-type dichotomy
+per prime) is recorded as a dormant door, not developed. Author-recorded (tier
+0): no independent verification record (revision, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence named
+here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the divisor-lattice wall's opening: the exact rank-2 lattice
@@ -115,9 +109,9 @@ builds on]].
 - [x] Proved: all six clauses by self-contained group theory and
   quadratic reciprocity; machine evidence green on the full grid
   n <= 40, k <= 25 with complete factorizations.
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review (disjoint grid, 779 primes, the lattice index certified
-  three independent ways) failed to refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [ ]
   [[research/g0_cycles/divisor_lattice_structure_l73/doors/mod_p2_lifting/_index|mod_p2_lifting]]
   (dormant): the mod-p^2 lifting lattice and its Wieferich-type dichotomy per

@@ -18,7 +18,7 @@ updated: 2026-07-30T09:16:32Z
 
 **Standing: author-recorded, tier 0, audit open.**  This is a candidate proof
 awaiting adversarial audit.  It composes L618(i),(iii)
-(author-recorded tier 0), L372/Theorem CG (tier 1), and L375(i) (tier 2) at
+(author-recorded tier 0), L372/Theorem CG (tier 0), and L375(i) (tier 0) at
 their live ledger standing.  It does not promote any row.
 
 ## Precise result

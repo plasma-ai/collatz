@@ -42,9 +42,9 @@ predecessor is even; \(m\) is their number.
 The point of the statement is not the number —
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] and
 [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]] already carry
-\(m \ge 92\) at tier 1 — but its hypothesis list. This derivation consumes
+\(m \ge 92\) at tier 0 — but its hypothesis list. This derivation consumes
 **only** [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]'s cycle
-equation (tier 2), the \(+1\) run law, and \(\Theta\) computed at the cell.
+equation (tier 0), the \(+1\) run law, and \(\Theta\) computed at the cell.
 It does not consume:
 
 - the verification floor \(X_0 = 2^{71} - 1\) (C2);
@@ -259,7 +259,7 @@ Prints `RESULT PASS`, exit 0. Deterministic, stdlib only. What it checks:
 
 The conclusion is **already published** (Hercher 2023, \(m \le 91\);
 Simons–de Weger 2005 for smaller \(m\)) and already in-tree at
-L119/L4, tier 1 — L4's row states \(m \ge 92\) outright, "unconditional at
+L119/L4, tier 0 — L4's row states \(m \ge 92\) outright, "unconditional at
 the published floor". Nothing here beats the frontier. What it does is
 drop the published floor and the two literature legs at the one cell the
 corner map needs, and it is offered on exactly that ground.

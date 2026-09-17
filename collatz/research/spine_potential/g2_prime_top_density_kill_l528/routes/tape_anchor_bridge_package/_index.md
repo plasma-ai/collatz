@@ -34,11 +34,11 @@ semantics, all machine-verified from this directory (`evidence/main.py`,
 exit 0, < 1 s). Consumed rows at live tiers: L601 (tape identity, tier 0),
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] where cited by
 the tape side (tier 0), the anchor-layer lifting fence L10(a′)/L115(i)
-(tier 1 both), the coset-floor identity carried on
+(tier 0 both), the coset-floor identity carried on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
 (tier 0), L268(a) (tier 1),
 [[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16]]
-(tier 1), and — the load-bearing consumption —
+(tier 0), and — the load-bearing consumption —
 [[research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
 (tier 0). This entry asserts transport, never standing.
 
@@ -106,7 +106,7 @@ rungs are L568's `−b/D` objects at S-unit conductors — the cross-front
 integrality reduction in this vocabulary WOULD follow from L568's named
 inventory plus its named-missing windowed coset-minimum bound, and
 neither exists there. On the
-twin every rung negates exactly (`C → −C`, `ν⁻ = −ν`, L16 tier 1), and
+twin every rung negates exactly (`C → −C`, `ν⁻ = −ν`, L16 tier 0), and
 the constant word's twin rung `+1` is realized by the `5 → 7 → 10 → 5`
 cycle — the ladder is sign-honest rung by rung. The `+1` enters as the
 Mersenne weights in the tape functional and the bridge's `−1` constant at

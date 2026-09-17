@@ -621,23 +621,30 @@ corner, the certified pinch band, and cofinal supercritical excursions —
 routing the face without closing it — what a composed closure still owes
 is priced on their doors.
 
-**What stands, what remains.** The area's ledger holds 132 claims
-across twelve theme lanes: 127 proved and five refuted as stated
-([[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]] and the
+**What stands, what remains.** The area's ledger holds 141 claims
+across twelve theme lanes: 135 proved and six refuted as stated
+([[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]], the
 four registry-defective predecessors L416--L419, each kept on the ledger with
-its refutation and qualified successor; L161's mathematical successor is
+its refutation and qualified successor, and
+[[theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+kept with its refutation and its remint
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]];
+L161's mathematical successor is
 [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]).
-One hundred three of them hold at tier 1 — an independent fresh-context
-verification standing — and the offset-sum telescope
-([[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]) is
-additionally kernel-checked at tier 2, while twenty-eight rows hold at
-tier 0: the four registry-defective predecessors L416--L419 named above,
-and twenty-four author-recorded filings not yet through the verification
-ceremony — the earlier filings
+Eighty-four of them hold at tier 1 — an independent fresh-context
+verification standing — and two hold at tier 2 — a kernel proof with an
+independent whole-statement fidelity audit — the finite-word convergent
+completion
+([[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]])
+and the explicit positive-density log-time theorem
+([[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]),
+while fifty-five rows hold at tier 0: the five refuted rows L416--L419 and
+L584 named above, and fifty author-recorded filings. Twenty-eight of the
+fifty have not been through the verification ceremony — the earlier filings
 [[theory/g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]],
 [[theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|L278]],
-and [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]], and the
+and [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]], the
 DIV/CARRY composition layer
 ([[theory/g2_divergence/div/L341_spray_window_census/_index|L341]],
 [[theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413]],
@@ -646,12 +653,22 @@ DIV/CARRY composition layer
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]],
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]],
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]],
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]), and the
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]), the
 source-registry claim group
 ([[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]]
 through [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]])
 together with the gap-forced cheapness floor
-[[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546]].
+[[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546]], and
+the later filings
+[[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]],
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
+[[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] and
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]].
+The other twenty-two are proved rows whose cards describe an independent
+review of which no record is retained, so each stands author-recorded until
+one is filed: L9--L16, L32--L35, L40, L53, L83, L132, L151, L153 (whose
+kernel proof `Collatz.L153.claim` stands without a retained fidelity audit),
+L162, L163, L433 and L647.
 What stands, taken together: exact structure theory of the bad set
 and its parity words; a certified power-law floor ladder with its
 exponent-complete fence; a poisoned-class no-go corpus running from

@@ -86,7 +86,7 @@ pass added: consecutive deep points (v >= 2) never form a germ
 return (L378, unconditional), read jointly with the frozen bank and
 DL-5 as a pincer -- the germ face is polynomially thin and never
 consecutive above the certified threshold; consecutive-scale events
-are entirely bank-face. L378 stands proved at tier 1,
+are entirely bank-face. L378 stands proved at tier 0,
 unconditional; only the joint pincer read -- L378 composed with
 the frozen bank and DL-5 -- is carried as a constraint candidate,
 not a minted plank.

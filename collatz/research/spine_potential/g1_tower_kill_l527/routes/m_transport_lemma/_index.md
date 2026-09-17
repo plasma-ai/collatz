@@ -89,7 +89,7 @@ Sign-site (machine-demonstrated): deleting the +2^t term retargets the
 identical machinery at the 0 fixed point, where the event is free — the
 +1 selects WHICH fixed point costs; the inhomogeneity 2^g − 1 is
 identically zero at c = 0. Ghost: cylinder-computed quantities do not
-parse (L34, tier 1). Twin: the 2^g + 1 mirror is open with no cycle
+parse (L34, tier 0). Twin: the 2^g + 1 mirror is open with no cycle
 content.
 
 ## What would sharpen it

@@ -29,7 +29,7 @@ statement: |
   eps chain): no floor, ceiling, ladder, or width input.
   [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -92,21 +92,15 @@ prints, the consistency window 1/eps_43 = 7.7875e21 in
 (q_42 + q_43, q_43 + q_44), and Lambda(q') > 0.
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
-machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation review -- a first-kind semiconvergent sweep
-(all 219 semiconvergents below q_43: min ||l delta|| = eps_42 exactly at l
-= q_42), a constructive m = 2 two-upper-split search (cheapest upper block
-38.25x over the eps_43 budget), unconditionality and overflow checks, and
-the 17-cycle twin with mirrored duty realized -- failed to refute the
-claim. `depends_on` is empty by
+machine leg is green at both precisions. `depends_on` is empty by
 design: the claim consumes no other claim -- the pinned CF facts are
 restated and certified locally, deliberately narrower than the window
 machinery's dependency set. C2 the corpus pin (the verified floor) is
 NOT consumed here; the label "composite C2" is the historical name of
-this corollary, distinct from that pin. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests
-on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+this corollary, distinct from that pin. Author-recorded (tier 0): no
+independent verification record (revision, scope, verdict) is retained
+under `evidence/verify/`; the standing rests on the proof and evidence
+named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the first of the two corner corollaries sharpening the W92*
@@ -115,12 +109,15 @@ blocks must carry both signs]].
 
 ## Roadmap
 
-Closed -- nothing open; an unconditional duty at the fixed corner cell,
-consumed by the (M92+) target rather than extended here.
+The mathematics is closed; an unconditional duty at the fixed corner
+cell, consumed by the (M92+) target rather than extended here. The open
+item is the independent verification record.
 
 - [x] Proved from pinned CF facts only (no floor, ceiling, ladder, or
-  width input; `depends_on` empty by design); holding at tier 1 by an
-  independent fresh-context refutation review (semiconvergent sweep,
-  constructive m = 2 split search, twin duty realized).
+  width input; `depends_on` empty by design).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] Evidence green at both precisions: exactly the pinned CF facts
   the proof consumes, certified.

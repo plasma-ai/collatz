@@ -50,7 +50,7 @@ statement: |
   level (finite-data; no uniformity in j is claimed). [map: shortcut
   T_{m,b}; base-2 LSB-first canonical encodings, last letter 1]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L129]
 created: 2026-07-23T16:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -153,37 +153,38 @@ a corrupted closure must break the checks).
 **Standing.** Proved at the stated finite horizons (see [_proof.md](_proof.md)):
 the isomorphism claim is a machine-checked statement about specific finite
 automata, re-established from scratch by this page's evidence on every run.
-Holding at tier 1: an independent fresh-context review built the one-step
-transducers by a different derivation entirely (linear-form carry DFAs with
-exact integer carries against the pending-bit shifter here), reproduced the
-minimal sizes 9/9/11 and every |R_j| table row exactly on its own composition
-ladder, checked its minimal automata against an exhaustive orbit oracle to
-n = 131,072, closed a three-route isomorphism triangle at all 17 (rig, k) pairs,
-and reproduced the 400k-subset wall at exactly the stated levels under an
-independent implementation — the wall clause's only machine corroboration, since
-this page records it as prose. Its two precision notes (the m = 5 growth-ratio
-wording, now carried as the exact climb; the wall clause's prose-only status)
-are folded in. The wall is honest: k <= 6/6/5 is where the certified
+Author-recorded at tier 0. An independent fresh-context review is described
+here as having built the one-step transducers by a different derivation
+entirely (linear-form carry DFAs with exact integer carries against the
+pending-bit shifter here), reproduced the minimal sizes 9/9/11 and every |R_j|
+table row exactly on its own composition ladder, checked its minimal automata
+against an exhaustive orbit oracle to n = 131,072, closed a three-route
+isomorphism triangle at all 17 (rig, k) pairs, and reproduced the 400k-subset
+wall at exactly the stated levels under an independent implementation — the
+wall clause's only machine corroboration, since this page records it as prose;
+no report, grade or verification record of that review is retained in this
+repository, so it warrants no tier, and the claim stands as author-recorded
+until a record is filed under `evidence/verify/`. Its two precision notes (the
+m = 5 growth-ratio wording, now carried as the exact climb; the wall clause's
+prose-only status) are folded in. The wall is honest: k <= 6/6/5 is where the
+certified
 algebra-free anchor stops, and the gap to the algebra route's k <= 18 horizon is
 real -- closing it needs either a bounded intermediate representation for the
 composition ladder or a smarter composition strategy, and per-class affine
 decomposition is not an option (it reintroduces the algebra whose independence
 is the point); see the
 [[research/models_computation/transducer_dk_rederivation_l67/doors/close_the_algebra_free_gap/_index|close_the_algebra_free_gap]]
-door. No Lean declaration exists for this claim in this tree. No record of
-that verification (revision, scope, verdict) is retained in this repository;
-the tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+door. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved at the certified horizons (k <= 6/6/5): the algebra-free
   D_k^A is isomorphic to B_k per reached k, with the exact |R_j| tables
   and the documented 400k compose wall.
-- [x] Tier 1: an independent review built the one-step transducers by
-  a different derivation, closed a three-route isomorphism triangle at
-  all 17 (rig, k) pairs, and reproduced the wall at exactly the stated
-  levels; precision notes folded in.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] The refutation surface (encoding bridge, shared error, data rows, oracle
   coverage) ran and failed --
   [[research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a/_index|refute_route_a]]

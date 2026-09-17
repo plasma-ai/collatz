@@ -35,7 +35,7 @@ statement: |
   ordering facts beyond the scales do not transport.
   [map: T_eps shortcut, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15]
 created: 2026-07-23T20:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -164,26 +164,25 @@ small levels, and the barrier follows from them plus L15's soundness applied on
 the T_{-1} side. The original vacuity defect and its anchor-axiom repair are
 recorded above as permanent method lessons -- the vacuity-lesson block IS this
 page's statement-repair declaration; there is no separate repair marker. The
-claim holds at tier 1: an independent fresh-context refutation pass -- the
-repaired falsifier corollary re-derived as a hostile reviewer (the pullback
-preserves the class-blind anchor precisely because it names no residue; cycle
-arithmetic hand-checked around the full 11-cycle; Lemma E's consumption of L15
-soundness at bases 5 and 17 verified legitimate), the statement audited against
-row and page of record, the evidence mutation-tested for teeth, and five
-original attacks (certificate transport at k = 5 beyond the filed range, mixed
-isomorphism with integer children at (5, 3) and (3, 4), the B1 boundary
-machine-instantiated on the actual pullback model from real tree data, Lemma E's
-aggregate inequality instantiated on real cousin-tree data at four scales to
-2e6, and the basin census extended to 4e6) -- failed to refute the claim. Open
-directions live behind
+claim is recorded by its author (tier 0). This card describes a fresh-context
+refutation pass -- the repaired falsifier corollary re-derived as a hostile
+reviewer (the pullback preserves the class-blind anchor precisely because it
+names no residue; cycle arithmetic hand-checked around the full 11-cycle; Lemma
+E's consumption of L15 soundness at bases 5 and 17 verified legitimate), the
+statement audited against row and page of record, the evidence mutation-tested
+for teeth, and five original attacks (certificate transport at k = 5 beyond the
+filed range, mixed isomorphism with integer children at (5, 3) and (3, 4), the
+B1 boundary machine-instantiated on the actual pullback model from real tree
+data, Lemma E's aggregate inequality instantiated on real cousin-tree data at
+four scales to 2e6, and the basin census extended to 4e6) -- that failed to
+refute the claim. Open directions live behind
 [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/positive_density_for_cousin_trees/_index|the
 positive-density door]] (upgrade the barrier from co-completeness to density
 claims) and
 [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/mixed_moduli_growth_anchor/_index|the
 mixed-anchor door]] (restate the anchor so growth soundness extends to mixed
-moduli). No record of that verification (revision, scope, verdict) is retained
-in this repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+moduli). No record of that review (revision, scope, verdict, grade) is retained
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
@@ -193,6 +192,10 @@ filed under `evidence/verify/` or the tier is revised.
 - [ ]
   [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/mixed_moduli_growth_anchor/_index|mixed_moduli_growth_anchor]]
   -- transfer holds at mixed moduli; growth soundness does not.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader. The review described in Standing has
+  none.
 
 **Next:**
 1. Prove a positive-density lower bound for tree_{-1}(5) (or

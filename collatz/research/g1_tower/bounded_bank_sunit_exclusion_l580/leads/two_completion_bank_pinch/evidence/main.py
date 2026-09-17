@@ -16,7 +16,7 @@ m*2^A - m*3^d = 2^g - 1 > 0, so
 
 Two completions squeeze Lambda from opposite sides:
 
-  * ARCHIMEDEAN (below).  L328 (tier 1) gives |log2(3) - p/q| > 1/(360 q^14.3)
+  * ARCHIMEDEAN (below).  L328 (tier 0) gives |log2(3) - p/q| > 1/(360 q^14.3)
     for all integers p and all q >= 1.  With p = A, q = d,
         Lambda = log2 * d * (A/d - log2 3) > log 2 / (360 d^13.3).
   * 2-ADIC (above).  g = v_2(3^d m - 1) is capped: by LTE when m is a power
@@ -405,7 +405,7 @@ def main() -> int:
             s["source_reaches_one"] for s in all_sols
         ),
         "python": platform.python_version(),
-        "archimedean_input": "L328 (tier 1): |log2(3)-p/q| > 1/(360 q^14.3)",
+        "archimedean_input": "L328 (tier 0): |log2(3)-p/q| > 1/(360 q^14.3)",
         "two_adic_input": "LTE (3-power mantissa) / BL96 Thm 3 (otherwise)",
         "rows": rows,
         "headline_m_equals_one": {

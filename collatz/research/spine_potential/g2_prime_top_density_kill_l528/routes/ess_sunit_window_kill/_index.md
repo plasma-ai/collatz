@@ -110,7 +110,7 @@ pair and its complementary triple are used jointly (the pair M1+M3 is
 realizable at every rung and closes only through its triple — see the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/degenerate_tree_lemma|degenerate-tree lemma]]).
 The resulting explicit prefix is K≤max{7,2G(max{B,S})}, where
-G(C)=max{q≥1: 3^{10q}<(1440C)^{10}q^{143}}, consuming L328 (tier 1).
+G(C)=max{q≥1: 3^{10q}<(1440C)^{10}q^{143}}, consuming L328 (tier 0).
 Together with the conductor-monotonicity candidate and
 S=B(1+2^c), this gives the arithmetic finite-event consequence at
 author grade, hence the abstract full initial-anchor joint-window
@@ -285,7 +285,7 @@ the route the same way, per the anchor barrier.
 
 ## Map (held links labeled with live tiers; gaps named with owners)
 
-1. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2) — the
+1. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 0) — the
    decomposition frame: the kill reduces to the face split.
 2. [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
    (tier 0) + [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]

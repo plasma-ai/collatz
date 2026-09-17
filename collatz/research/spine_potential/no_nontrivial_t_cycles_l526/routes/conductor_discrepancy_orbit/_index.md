@@ -73,7 +73,7 @@ of exactly q_r + a_{r+2} consecutive integers:
 
 The derivation (evidence/orbit_probe/, derivation section of the
 compression record) imports only the balanced-necklace property of the
-standard word carried by L372 (tier 1, read live): the q_r prefix
+standard word carried by L372 (tier 0, read live): the q_r prefix
 states of s_r are distinct and pairwise within q_r, hence an interval;
 whole s_r blocks have increment 0 and whole s_{r+1} blocks increment
 epsilon = q_r·p_{r+1} - p_r·q_{r+1} in {-1, +1}; the union over
@@ -218,8 +218,8 @@ needs the digit stream, exactly as above.
 
 Lens: joint -- the orbit identity is a finite-place object consumed
 ONLY together with the Archimedean realized window (carriers L371/L372,
-tier 1, read live); the identity alone is twin-neutral and spends no
-+1. Sign-site: rho > 0 and D_j > 0 (Delta > 0 cells; L2, tier 2) make
+tier 0, read live); the identity alone is twin-neutral and spends no
++1. Sign-site: rho > 0 and D_j > 0 (Delta > 0 cells; L2, tier 0) make
 the window comparison two-sided; the +1 enters through the window's
 carriers. Twin: measured, not argued -- the 3x-1 17-cycle stays
 inhabited at pin 17 through every divisor of every tested conductor.

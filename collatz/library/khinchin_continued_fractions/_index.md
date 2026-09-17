@@ -4,7 +4,7 @@ title: "Khinchin (1964): Continued Fractions"
 desc: |
   Khinchin, Continued Fractions, University of Chicago Press 1964 (Phoenix
   edition, translated from the third Russian edition of 1961): the
-  elementary convergent theory five tier-1 proofs cite -- Theorem 2 (the
+  elementary convergent theory five corpus proofs cite -- Theorem 2 (the
   determinant identity), Theorems 8, 9, 12 and 13 (position, error bounds
   and growth of the convergents), Theorem 17 (convergents are best
   approximations of the second kind) and Theorem 19 (Legendre's
@@ -130,7 +130,7 @@ of the number, Gauss's problem and Kuz'min's theorem, average values)
 were not read beyond their headings.
 
 The corpus consumes the elementary convergent theory, for theta = log_2 3
-or a general irrational alpha, on five tier-1 proofs.
+or a general irrational alpha, on five proofs.
 [[theory/g0_cycles/L3_cycle_product_identity/_proof|L3's proof of (iv)]]
 applies Legendre's criterion as "Khinchin, Continued Fractions, Theorem
 19", exactly the printed Theorem 19.

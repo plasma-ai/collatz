@@ -43,7 +43,7 @@ conductors, per L557(c)) — would pay the tower cell through the financing
 leg (L577 → L379 A-dagger → L521 → L578/L579, terminating at the demand
 rate law) and the deep cell through the index-3 kernel-stratum weld, with
 the bounded-depth cell prosecuted bare (F1 free via
-[[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) t1; the F2
+[[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) t0; the F2
 piece on the
 [[research/spine_potential/no_divergent_orbit_l529/routes/bare_cell_deep_entry_budget/_index|bare-cell budget route]]).
 FLOOR, the face freeze with its choice of reading, and the analytic tail

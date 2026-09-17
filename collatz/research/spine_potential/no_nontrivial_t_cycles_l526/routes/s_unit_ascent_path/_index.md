@@ -44,21 +44,21 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
 ## The chain
 
 1. **Held — [[theory/g0_cycles/L1_cycle_bijection/_index|L1]], the cycle
-   bijection (tier 2).** Positive charter-map cycles and shortcut-T
+   bijection (tier 0).** Positive charter-map cycles and shortcut-T
    cycles determine each other with odd elements preserved and the
    trivial cycle corresponding, so excluding every nontrivial shortcut
    cycle proves exactly L526 and, through L315, supplies the G0
    conjunct. No stepwise orbit identity across the two maps is
    inferred.
 2. **Held — [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
-   the exact cycle equation (tier 2).** Every positive T-cycle supplies
+   the exact cycle equation (tier 0).** Every positive T-cycle supplies
    positive integers A, K, an admissible word w, and
    x_0 (2^A - 3^K) = rho(w) with 2^A - 3^K > 0. A global proof that
    gcd(rho(w), 2^A - 3^K) < 2^A - 3^K for every nontrivial cycle-shaped
    word excludes every such cycle — this is where the route consumes
    the integrality defect Delta = 2^A - 3^K > 0.
 3. **Held — [[theory/g0_cycles/L375_c1_kernel/_index|L375]], Christoffel-base
-   coprimality and the loophole cells (tier 2).** At every reduced
+   coprimality and the loophole cells (tier 0).** At every reduced
    slope in the corridor, every rotation of the lower Christoffel word
    has gcd(rho, D) = 1, and concatenation powers can support integer
    cycles only for the three classical |D| = 1 words. This supplies the
@@ -68,12 +68,12 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    links need is carried inside L372.
 4. **Held — [[theory/g0_cycles/L368_locked_block_exclusion/_index|L368]] and
    [[theory/g0_cycles/L372_area1_shell/_index|L372]], the closed initial
-   shells (tier 1, in their stated scopes).** L368 excludes positive
+   shells (tier 0, in their stated scopes).** L368 excludes positive
    cycles wholly contained in one dyadic block; L372 excludes every
    seam/wrap rotation with one signed unit height defect at every
    convergent level j >= 3, consuming L328 only for its tail. These are
    complementary low-complexity closures, not a partition of all cycle
-   words. The composed held prefix carries tier 1 and warrants nothing
+   words. The composed held prefix carries tier 0 and warrants nothing
    about the target while the gaps below stand.
 5. **Gap — close the complete metric area-2 shell (owner:
    [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|the
@@ -81,7 +81,7 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    The single-seam component is landed stronger than posed:
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
    (candidate proof awaiting audit, `depends_on: [L328, L372]` —
-   tier-1 inputs only) closes it at EVERY magnitude
+   tier-0 inputs only) closes it at EVERY magnitude
    mu <= mu_max(j), not just mu = 2, with every mu >= 2 word
    letter-invalid — zero cycle-exclusion content above the unit
    case, and the shell's true difficulty index shown to be the seam
@@ -185,7 +185,7 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    must emit an explicit numerical threshold; a verified
    falls-below-start certificate through that threshold — or an
    exhaustive exact word certificate derived from it — closes the
-   finite complement. L4 is tier 1 only as a conditional implication on
+   finite complement. L4 is proved only as a conditional implication on
    its named computational inputs and does not promise its present
    2^71 floor exceeds the future threshold. First step: threshold
    extraction, then a kernel-audited floor matched to that exact

@@ -224,7 +224,7 @@ repeat forces an eventually periodic, hence bounded, forward orbit). The
 firing condition of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
 (candidate proof; its own input is
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 2) then forces
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 0) then forces
 `2^K + 2 ≤ M·H*_w(p_w(K)) + 1` for every `K ≥ 1`, which (F) contradicts at some
 `K`. The passage from "no nonnegative integer realizes `w`" to the tape
 statement is the elementary direction of the CYLINDER EQUIVALENCE on
@@ -578,7 +578,7 @@ leg mutation-controlled; 22 checks, 5 mutations fired, 0 failures, exit 0.
 ## Novelty, and what is owed
 
 The **mechanism is entirely filed and is not new here** — Theorem A / the
-firing condition, resting on L260(T1) (tier 2). Corollary 4 is the filed
+firing condition, resting on L260(T1) (tier 0). Corollary 4 is the filed
 Corollary A1, i.e. the published Dubickas slope. What this page adds:
 (α) the `G = 0` branch of the growth grading, where the floor is exponential
 rather than linear; (β) Lemma 1 and the `M`-uniform positional form (F), with

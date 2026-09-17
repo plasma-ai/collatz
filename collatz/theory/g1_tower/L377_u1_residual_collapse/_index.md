@@ -44,7 +44,7 @@ statement: |
   LEMMA LD (the exact depth identity
   E = (L3 - 1) O + Lambda/ln2 + (d_A - d_B)). [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L376]
 created: 2026-07-23T20:48:00Z
 updated: 2026-09-05T00:54:50Z
@@ -147,7 +147,10 @@ censuses reproduced by multiple further independent implementations,
 a pre-registered hostile pass on SQ (44/44), and a full re-derivation
 of every lemma and both theorems by hand — all confirmed, none of it
 registry-sense commissioned verification, and none of it load-bearing
-here: the warrant is this tree's proofs and evidence.
+here: the warrant is this tree's proofs and evidence, which is author
+evidence, so the claim is author-recorded at tier 0; no report, grade
+or verification record of an independent review of this claim is
+retained in this repository.
 The companion objects (LEMMA R, PW-Q/X, LD) were verified at
 harness-re-run plus hand-proof depth and ride here as named
 statements: their full per-line promotion is open work. The GU
@@ -162,13 +165,14 @@ square-root-of-height cost law]].
 
 ## Roadmap
 
-- [x] Proved (tier 1): the three lemmas and both theorems
-  re-derived; the 2^32 and 2^40 censuses recomputed exhaustively,
-  the 2^88 zero census upgraded to a certified inequality (kill
-  extends to O <= 1.54e12). No record of that verification (revision,
-  scope, verdict) is retained in this repository; the tier rests on this
-  card's assertion until a record is filed under `evidence/verify/` or the
-  tier is revised.
+- [x] Proved, author-recorded at tier 0: the three lemmas and both
+  theorems re-derived; the 2^32 and 2^40 censuses recomputed
+  exhaustively, the 2^88 zero census upgraded to a certified inequality
+  (kill extends to O <= 1.54e12).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the earlier passes this card recounts as history left none.
 - [x] The 485-row census at 2^71 is carried on source-program
   triple implementation plus exact spot verification of its extremal
   rows — history plus spot warrant, not a fresh exhaustive

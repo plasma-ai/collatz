@@ -136,7 +136,7 @@ and bounded ⟺ eventually constant (a jump `2^N > B` is impossible) ⟺ the
 length-`N` prefix is one residue class mod `2^N` — the two lifts `r`, `r+2^N` have
 endpoints differing by the odd `3^{O_N}`, hence opposite parities, so exactly
 one continues (this is
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 2, and its
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 0, and its
 one-step specialization is re-proved here) — and that class is `R_N`. If
 `R_N = r` eventually then `r ≡ R_N (mod 2^N)` for all `N`, so `r` realizes `w`;
 conversely a realizer `r ≥ 0` has `R_N = r` once `2^N > r`. For 2: `r = 0`

@@ -81,7 +81,7 @@ statement: |
   covered by (ii): at coprime window pairs the theorem makes no
   primitive-part size assertion.
 status: proved
-tier: 1
+tier: 0
 depends_on: [L3, L73, L75, L76, L79]
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -188,68 +188,56 @@ a proof dependency.
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 divisor-lattice window band whose ray effectivity L80 closes]].
 
-**Standing.** Proved. Reconciliations with the source corpus:
-the registry row compressed the dependency line to the ray
-machinery (L75, L76); the page load-bearingly consumes L3 (the
-window interval I_B is the ratio clause of the cycle product
-identity), L73 (the order-divisibility link behind the congruence
-content of (ii)), and L79 (the exact K0 radii compared in (iii)
-and the collinearity/straddle thresholds consumed by (iv)) -- all
-five are listed here; the short row line was a row defect, not a
-mathematical one. The source corpus printed the beta0 enclosure
-with upper endpoint 0.999999999676 -- a round-to-nearest display of
-the exact bound 0.9999999996760306..., which as an enclosure
-endpoint must round outward; the interval here carries 677, the
-lower (load-bearing) endpoint is unchanged, and no downstream
+**Standing.** Proved. Reconciliations with the source corpus: the
+registry row compressed the dependency line to the ray machinery (L75,
+L76); the page load-bearingly consumes L3 (the window interval I_B is
+the ratio clause of the cycle product identity), L73 (the
+order-divisibility link behind the congruence content of (ii)), and L79
+(the exact K0 radii compared in (iii) and the collinearity/straddle
+thresholds consumed by (iv)) -- all five are listed here; the short row
+line was a row defect, not a mathematical one. The source corpus printed
+the beta0 enclosure with upper endpoint 0.999999999676 -- a
+round-to-nearest display of the exact bound 0.9999999996760306..., which
+as an enclosure endpoint must round outward; the interval here carries
+677, the lower (load-bearing) endpoint is unchanged, and no downstream
 figure moves, since only the lower bound feeds theta. The frontier
-citation in (iii) is
-consistency-only, deliberately not a dependency: the corridor
-q0(2^68) = 7.2057*10^10 reproduces the leading digits of the
-published unconditional cycle-length bound K > 7.20*10^10
-(Hercher), and at 2^71 the published conditional K > 1.375*10^11
-is stronger than the bare corridor because it consumes exclusion
-machinery on top -- no clause of L80 depends on either published
-figure's truth. That citation survives the in-corpus repair audit
-of Hercher's Theorem 21
+citation in (iii) is consistency-only, deliberately not a dependency:
+the corridor q0(2^68) = 7.2057*10^10 reproduces the leading digits of
+the published unconditional cycle-length bound K > 7.20*10^10 (Hercher),
+and at 2^71 the published conditional K > 1.375*10^11 is stronger than
+the bare corridor because it consumes exclusion machinery on top -- no
+clause of L80 depends on either published figure's truth. That citation
+survives the in-corpus repair audit of Hercher's Theorem 21
 ([[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]], the Hercher
-Thm 21' repair): the
-conditional figure's source (Corollary 29 there) does not consume
-the repaired step at all, and the repaired-window rerun reproduces
-the printed unconditional ladder identically, so the consistency
-cross-check stands on audited ground. Provenance of (i): the
-intrinsic-prime clause has a classical ancestor -- Stewart's Lemma
-1 (Acta Math. 211 (2013), p. 5, itself citing an earlier Stewart
-lemma) states that for Lucas pairs, Phi_n carries at most one
-non-primitive prime divisor, to the first power, all others
-== +-1 (mod n), sharpened to == 1 (mod n) for coprime integer
-pairs -- but the proof here is self-contained (LTE plus Mobius),
-asserts the stronger exact-apparition form on rays, and invokes no
-literature on the path; the classical statement is provenance, not
-input. Zsygmondy's theorem is likewise nowhere used: existence at
-g >= 2 with XY even follows already from (i) (X + Y odd has an odd
-prime factor of rank exactly 2), and (ii) is strictly stronger
-where it applies. Scope notes: (ii) is silent at g = 1 -- the
-coprime base points, which by (iii) constitute ALL of the window
-below k = q1 at the real floors, so the theorem's bite starts at
-k = 2 q0; that gap is the open door of this claim. The greatest
-prime factor of D(g) is not improved by (ii) (mass, not max). The
-mirrored window has its own q0 by the same method; it is not
-computed here because no consumer exists. No Lean declaration for
-this claim exists in this tree.
-Holding at tier 1: an independent fresh-context refutation review --
-an independent cyclotomic battery (polynomial-coefficient route against
-the Mobius quotient, 326 classified instances, the theta-form probed at
-the exact max-admissible rational and both theta <= 0 corners), a
-300-bit floor-structure re-derivation, and an ln2-free beta0 enclosure
--- failed to refute the claim. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+Thm 21' repair): the conditional figure's source (Corollary 29 there)
+does not consume the repaired step at all, and the repaired-window rerun
+reproduces the printed unconditional ladder identically, so the
+consistency cross-check stands on audited ground. Provenance of (i): the
+intrinsic-prime clause has a classical ancestor -- Stewart's Lemma 1
+(Acta Math. 211 (2013), p. 5, itself citing an earlier Stewart lemma)
+states that for Lucas pairs, Phi_n carries at most one non-primitive
+prime divisor, to the first power, all others == +-1 (mod n), sharpened
+to == 1 (mod n) for coprime integer pairs -- but the proof here is
+self-contained (LTE plus Mobius), asserts the stronger exact-apparition
+form on rays, and invokes no literature on the path; the classical
+statement is provenance, not input. Zsygmondy's theorem is likewise
+nowhere used: existence at g >= 2 with XY even follows already from (i)
+(X + Y odd has an odd prime factor of rank exactly 2), and (ii) is
+strictly stronger where it applies. Scope notes: (ii) is silent at g = 1
+-- the coprime base points, which by (iii) constitute ALL of the window
+below k = q1 at the real floors, so the theorem's bite starts at k = 2
+q0; that gap is the open door of this claim. The greatest prime factor
+of D(g) is not improved by (ii) (mass, not max). The mirrored window has
+its own q0 by the same method; it is not computed here because no
+consumer exists. No Lean declaration for this claim exists in this tree.
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 ## Roadmap
 
-The four delivered clauses and their scrutiny are folded into
-Standing. One mathematical gap remains:
+The four delivered clauses and their author-recorded standing are folded
+into Standing. One mathematical gap remains:
 
 - [ ]
   [[research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index|coprime_base_points]]

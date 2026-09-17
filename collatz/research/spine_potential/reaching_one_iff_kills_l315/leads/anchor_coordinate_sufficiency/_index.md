@@ -188,7 +188,7 @@ This proves Lemma F. \(\square\)
 
 *Candidate proof.* Since \(N_j\ge2j\to\infty\), eventually
 \(2^{N_j}>(n+1)P_\infty\). Then (F2) gives
-\(0<x_{r_j}<3^{D_j}\). [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s MASTER identity (tier 1 through L10/L115)
+\(0<x_{r_j}<3^{D_j}\). [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s MASTER identity (tier 0 through L10/L115)
 gives \(x_{r_j}\equiv c_j2^{-N_j}\pmod{3^{D_j}}\), so the anchor itself is
 the least positive representative in (3). Dividing (F2) by \(R_j\) yields
 
@@ -224,8 +224,8 @@ need to decide which horn an orbit occupies.
 
 Let \(n\ge1\) satisfy \(T^p(n)=n\), and let \(w\) be its \(p\)-letter parity
 word with \(k\) ones. If \(k=0\), then \(T^p(n)=n/2^p\ne n\). Thus \(k\ge1\).
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T2), tier 2, excludes positive realizers on the supercritical side and
-also records \(3^k\ne2^p\), so \(\Delta=2^p-3^k>0\). L260(T1), tier 2, gives
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T2), tier 0, excludes positive realizers on the supercritical side and
+also records \(3^k\ne2^p\), so \(\Delta=2^p-3^k>0\). L260(T1), tier 0, gives
 the unique fixed point
 
 \[
@@ -238,7 +238,7 @@ and \(2\), again by L260(T1). Therefore \(n\in\{1,2\}\), exactly L526.
 
 ### Pillar conclusion
 
-[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2, `Collatz.L315.claim`) states that the charter conjecture is
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 0, `Collatz.L315.claim`) states that the charter conjecture is
 equivalent to the conjunction of the [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]], [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] kills. CERT-D and
 CERT-E therefore give the author-recorded candidate proof
 
@@ -248,8 +248,8 @@ CERT-E therefore give the author-recorded candidate proof
 \tag{5}
 \]
 
-The load-bearing proved rows are L260, L315, and L683 (tier 2), L325
-(tier 1), and L647's MASTER identity (tier 1 through L10/L115). The forced
+The load-bearing proved rows are L683 (tier 2), L325 (tier 1), L260 and
+L315 (tier 0), and L647's MASTER identity (tier 0 through L10/L115). The forced
 package and B1 composition are reproved in Section 3 at this page's own tier-0
 candidate standing rather than imported from L647's tier-0 bank. L379 and
 L577 are context but are not load-bearing. L419 is refuted as stated and is
@@ -265,7 +265,7 @@ besides NT and the convergent ledger, for some fixed \(V\ge0\) it required
 \tag{H2V}
 \]
 
-L647 (tier 1) proves that forbidding bounded \(\Phi\) on this class kills the
+L647 (tier 0) proves that forbidding bounded \(\Phi\) on this class kills the
 moved-corner set carrying \(H2_V\). It does **not** say that every divergent
 orbit satisfies an \(H2_V\) condition. Indeed L315 separates exactly the other
 possibility as L527: pd checkpoint depths tending to infinity. Thus the
@@ -429,8 +429,8 @@ than as a hypothesis: (10.1) defines \(\nu_j\) and (10.2) is immediate.)
 induction \(x\mapsto(3x+1)/2\), \(x\mapsto x/2\) with \(c\mapsto3c+2^t\) at the
 odd step at elapsed time \(t\); it uses no positivity, so for **any** integer
 seed \(n\) whose parities follow the \(j\)-prefix,
-\(2^{N_j}x_{r_j}=3^{D_j}n+c_j\). L647 records this at tier 1 (through
-L10(a')/L115(i)) in its positive-seed form, and L260(T1) (tier 2) records both
+\(2^{N_j}x_{r_j}=3^{D_j}n+c_j\). L647 records this at tier 0 (through
+L10(a')/L115(i)) in its positive-seed form, and L260(T1) (tier 0) records both
 the affine composition shape \(A_w(x)=(3^{D}x+c)/2^{N}\) and the bijection of
 length-\(\ell\) words with residues mod \(2^\ell\). So the seeds following the
 \(j\)-prefix are one residue class mod \(2^{N_j}\), that class is contained in
@@ -479,7 +479,7 @@ every positive \(T\)-periodic point is \(1\) or \(2\).
 
 *Candidate proof.* CERT-E is one direction. Conversely, suppose \(\Delta\mid
 c_w\) for a nontrivial \(w\) with \(k\ge1\) and \(\Delta=2^p-3^k>0\). Then
-\(x_w=c_w/\Delta\) is a positive integer, and by L260(T1) (tier 2) it is the
+\(x_w=c_w/\Delta\) is a positive integer, and by L260(T1) (tier 0) it is the
 unique 2-adic realizer of \(w^\infty\) and the fixed point of \(A_w\); so
 \(T^p(x_w)=x_w\) and \(x_w\)'s parity word is \(w^\infty\). If every positive
 periodic point were \(1\) or \(2\), then \(w^\infty\in\{(10)^\infty,
@@ -501,7 +501,7 @@ finitely many pd times satisfies \(P\) vacuously.) \(\square\)
 \(\mathrm{CollatzConjectureC}\).
 
 *Candidate proof.* \(\Rightarrow\) is Sections 3–4. For \(\Leftarrow\), L315
-(tier 2) gives L526, L527 and L528 from the conjecture; L526 gives \(K_C\) by
+(tier 0) gives L526, L527 and L528 from the conjecture; L526 gives \(K_C\) by
 Lemma H; L527 and L528 give no divergent positive orbit by Lemma I, and Lemma G
 contrapositively turns that into \(K_A\). \(\square\)
 
@@ -529,7 +529,7 @@ contrapositively turns that into \(K_A\). \(\square\)
    normalization contributes a bounded remainder. That is the sharp form of the
    coordinate, and it is what an attack on either clause has to move.
 
-**Priority.** The mechanism in Lemma G is L647's mechanism (a) (tier 1), which
+**Priority.** The mechanism in Lemma G is L647's mechanism (a) (tier 0), which
 states for any word that \(\Phi_j\le B\) infinitely often forces one positive
 integer to realize the whole word; L647 runs it on the \(H2_V\)-restricted
 corner class. What is recorded here is its pairing with the \(H2_V\)-free
@@ -566,8 +566,9 @@ the card stays **tier 0**.
 
 **Facts of record.**
 
-1. **The equivalence stands at tier-1-dependent candidate standing, never
-   above it:** L325 and L647's MASTER (both tier 1) are load-bearing
+1. **The equivalence stands at candidate standing dependent on its proved
+   inputs, never above it:** L325 (tier 1) and L647's MASTER (tier 0) are
+   load-bearing
    through Lemmas F and B1.  Kernel routing therefore internalizes L325's
    inverse-scale identity and L647's MASTER ingredients before kernel use;
    their needed pieces have short displayed derivations.
@@ -577,7 +578,7 @@ the card stays **tier 0**.
    archimedean divergence statement into an integer ladder, discharging an
    analytic hypothesis by integrality/pigeonhole with no equidistribution
    and no anchored engine.  Its mechanism is L647's mechanism (a)
-   (tier 1); the novelty is the pairing with the \(H2_V\)-free forced
+   (tier 0); the novelty is the pairing with the \(H2_V\)-free forced
    package — a composition, filed as one.
 3. **The \(H2_V\)-only route is a failed approach with an explained gap:**
    [[research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_horn_split/_index|anchor_horn_split]]

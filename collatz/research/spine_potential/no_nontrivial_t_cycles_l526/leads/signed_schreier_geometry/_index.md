@@ -105,7 +105,7 @@ fiber-decorated undirected T-graph, data the dynamics already
 carries. Ball and descent profiles are also finite-level word
 statistics: leg (b) of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|the
-GGT symbolic instrument graves]], via L30 (tier 1), fences every
+GGT symbolic instrument graves]], via L30 (tier 0), fences every
 such statistic as carrying no Collatz content. They therefore serve
 only as calibration against G_5 and the negative control, never as a
 separating invariant. Quantitatively, the per-step edge lifts cost

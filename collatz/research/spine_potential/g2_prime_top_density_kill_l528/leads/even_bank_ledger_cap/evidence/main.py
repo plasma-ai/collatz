@@ -515,7 +515,7 @@ def main() -> int:
           f"bank BOUNDED on the witness word, log2 P < 31/ln2 < 45")
 
     d = leg_d()
-    print(f"PASS (D) L379's filed two-sided f-bracket (tier 1) "
+    print(f"PASS (D) L379's filed two-sided f-bracket (tier 0) "
           f"1/(2x'+1) <= u < 1/x' on {d['blocks']} blocks; the reset-toll "
           f"floor term (1/2)2^g/A coincides with the filed lower half on "
           f"{d['coincide_at_g1']} blocks, all g=1")

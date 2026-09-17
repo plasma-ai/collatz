@@ -31,7 +31,7 @@ statement: |
   sign-explicitness burden falls on any future imbalance input
   consumed against (ii).
 status: proved
-tier: 1
+tier: 0
 depends_on: [L3]
 created: 2026-07-23T16:35:00Z
 updated: 2026-09-05T00:54:50Z
@@ -90,28 +90,21 @@ word up to length 8 (quick) or 12 (full) including every word
 doubled (non-minimal traversals with multiplicity), and confirms
 mutated balances fail.
 
-**Standing.** Proved. Holding at tier 1: an independent fresh-context
-refutation review — an exhaustive independent T-cycle search on
-Z \ {0} with min |element| <= 10^6 recovering exactly the four known
-cycles, the identities verified at every phase and multiplicity, and
-the 3n-1 twin cycles transported through the negation bijection —
-failed to refute the claim. The statement reconciles the proof page and
-registry row of its source corpus without discrepancy; the one
-correction recorded there is carried here: the derivation of (i)
-consumes L3's product-identity clause load-bearingly, so L3 is a
-dependency (an independent telescoping derivation, kept in
-[_proof.md](_proof.md), makes the page self-contained but does not
-remove the canonical route's citation). The lemma is deliberately
-sign-free and is verified exactly on the negative cousin cycles
-(through -1, -5, -17); any future imbalance input consumed against
-(ii) must therefore be sign-explicit -- a candidate indifferent to
-the sign of y is dead on sight. No positivity, minimality, density,
-or finite-check upgrade enters anywhere: (i)-(iii) are exact
-identities over all T-cycles on Z \ {0}, hypothetical positive ones
-included. No Lean declaration for this claim exists in this tree. No record of
-that verification (revision, scope, verdict) is retained in this repository; the
-tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+**Standing.** Proved. The statement reconciles the proof page and registry row
+of its source corpus without discrepancy; the one correction recorded there is
+carried here: the derivation of (i) consumes L3's product-identity clause
+load-bearingly, so L3 is a dependency (an independent telescoping derivation,
+kept in [_proof.md](_proof.md), makes the page self-contained but does not
+remove the canonical route's citation). The lemma is deliberately sign-free and
+is verified exactly on the negative cousin cycles (through -1, -5, -17); any
+future imbalance input consumed against (ii) must therefore be sign-explicit --
+a candidate indifferent to the sign of y is dead on sight. No positivity,
+minimality, density, or finite-check upgrade enters anywhere: (i)-(iii) are
+exact identities over all T-cycles on Z \ {0}, hypothetical positive ones
+included. No Lean declaration for this claim exists in this tree.
+Author-recorded (tier 0): no independent verification record (revision, scope,
+verdict) is retained under `evidence/verify/`; the standing rests on the proof
+and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall's cycle side: exact per-prime
@@ -123,9 +116,9 @@ inherits]].
 - [x] Proved: the three clauses are exact identities over all T-cycles
   on Z \ {0}, verified on the negative cousin cycles through -1, -5,
   -17 over complete prime supports.
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review (exhaustive cycle search with min |element| <= 10^6, the
-  3n-1 twin cycles transported) failed to refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [ ]
   [[research/g0_cycles/cycle_valuation_balance_l77/doors/imbalance_input/_index|imbalance_input]]
   (open): the named consumption target of clause (ii) -- a true, sign-explicit

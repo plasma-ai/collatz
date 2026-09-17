@@ -45,7 +45,7 @@ statement: |
   word); g_j is supported on 0 <= e <= j - nu_m(j). [map: shortcut
   cousin family T_{m,b}]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L21]
 created: 2026-07-23T17:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -134,14 +134,21 @@ self-contained (unique factorization, induction on prefixes, one case analysis).
 Machine evidence green in quick and full modes. Coverage honesty: the semantic
 class sweep exhausts levels k <= 18 in full mode (k <= 12 quick); higher levels
 rest on the proved recursion plus the exact agreement of two structurally
-different DPs through k = 40. Holding at tier 1: an independent fresh-context
-refutation review reproduced N3(k) and N5(k) exactly at k = 21..40 with a
-from-scratch DP, cross-checked three independent semantics (threshold DP, raw
-2^k enumeration with the literal bigint predicate, and the claimed M0/M1
-recursion) across six multipliers, scanned the clause (i) jump dichotomy to
-j <= 3000, exercised the all-odd-b class bridge on a grid of five multipliers
-times eight signed b values including negative and shifted representatives, and
-mutation-tested its own checkers -- and found nothing. The
+different DPs through k = 40. Author-recorded at tier 0. An independent
+fresh-context refutation review is described here as having reproduced N3(k)
+and N5(k) exactly at k = 21..40 with a from-scratch DP, cross-checked three
+independent semantics (threshold DP, raw 2^k enumeration with the literal
+bigint predicate, and the claimed M0/M1 recursion) across six multipliers,
+scanned the clause (i) jump dichotomy to j <= 3000, exercised the all-odd-b
+class bridge on a grid of five multipliers times eight signed b values
+including negative and shifted representatives, and mutation-tested its own
+checkers -- and found nothing; no report, grade or verification record of
+that review is retained in this repository, so it warrants no tier, and the
+claim stands as author-recorded until a record is filed under
+`evidence/verify/`. A preserved checker under L497's `evidence/verify/`
+re-derives clauses (i), (ii) and (iv) as inputs to that claim's second-route
+leg; it names L497 as its subject, covers no part of clause (iii), and is
+not a record for this claim. The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/semantic_depth/_index|semantic_depth]]
 door holds the deeper verification designs that remain unexecuted. Aperiodicity
 of the driving word (irrationality of log_m 2) is used nowhere in the claim;
@@ -149,20 +156,17 @@ growth-rate and spectral consequences that need it live behind the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]]
 door and in the claims cited above; the
 matrix-cocycles shelf holds [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as held inputs for that door, not grounding consumed by this proof. No Lean declaration exists
-for this claim in this tree. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is revised.
+for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved on [_proof.md](_proof.md): the driving-word dichotomy,
   the M_0/M_1 recursion, the encoding bridge over Z (all odd b), and
   the exact per-level corollaries.
-- [x] Tier 1: an independent fresh-context review reproduced the
-  counts at k = 21..40 from scratch, cross-checked three independent
-  semantics across six multipliers, scanned the jump dichotomy to
-  j <= 3000, and exercised the bridge on a five-multiplier grid --
-  finding nothing.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Machine evidence green in both modes; coverage honesty stated
   (semantic sweep exhausts k <= 18 full; higher levels rest on the
   proved recursion plus cross-DP agreement through k = 40).
@@ -172,7 +176,7 @@ until a record is filed under `evidence/verify/` or the tier is revised.
   $N_3(k)=\Theta(k^{-3/2}2^{kH(\log_3 2)})$, its phase profile, and
   non-C-finiteness:
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp_survival]].
-  These conclusions carry author standing, not this claim's tier 1.
+  These conclusions carry author standing, as this claim now does.
 - [ ] Any finite-dimensional or periodic approximation method still owes
   its boundary-seed and operator comparison:
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]].

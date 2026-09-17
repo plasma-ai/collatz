@@ -210,10 +210,11 @@ standing z-versus-member regression are re-runnable from
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]]'s
 evidence. Whole-statement fidelity fails on the displayed clause;
 the row's other clauses are not the refutation's subject, and the
-defect does not reach tier-1 L167, which introduces the compound
-family by the parameter congruence `z == -inv(3) mod 2^(t+1)` alone
-and states no density for it. No repaired theorem is filed under
-this immutable id; the successor row is the open statement shell
+defect does not reach L167 (author-recorded, tier 0), which
+introduces the compound family by the parameter congruence
+`z == -inv(3) mod 2^(t+1)` alone and states no density for it. No
+repaired theorem is filed under this immutable id; the successor
+row is the open statement shell
 [[theory/wall/wallb/d4_d5/L572_exclusion_ledger_corrected/_index|L572]],
 and the self-contained
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] proves

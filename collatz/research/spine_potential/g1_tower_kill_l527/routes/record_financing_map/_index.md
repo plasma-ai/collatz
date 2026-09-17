@@ -34,7 +34,7 @@ the held entries hold at their cited rows' tiers, and every unproved entry
 is a gap.
 
 1. **HELD — the kernel two-horn assembly** (
-   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], tier 2; the
+   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], tier 0; the
    row certifies its own statement, no tier transfer): land L527 and L528
    and G0, and every positive C-orbit reaches 1. This entry is carried
    verbatim from L529's cross-horn map; the map below prosecutes the L527
@@ -45,7 +45,7 @@ is a gap.
    open route, equivalence argued in place): H1 is equivalent to the
    clearance Q tending to infinity along pd anchors, a rate demand written
    in THEOREM U's own anchor coordinates
-   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to
+   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0, fenced to
    hop identities — its dagger set and E1 are cycle statements).
 
 3. **HELD at tier 0 (minted as
@@ -79,13 +79,13 @@ is a gap.
 
 4. **HELD — the exact hop telescope** (
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U and LEMMA
-   A-dagger, tier 1): the induced hop's telescope is exact and
+   A-dagger, tier 0): the induced hop's telescope is exact and
    form-invariant under pd grouping; the depth-side quantifier transfers to
    the coset side verbatim (quantifier-free per hop).
 
 5. **HELD, with its consequence a GAP — linear record decay and the forced
    payment.** The record staircase decays linearly
-   ([[theory/g1_tower/L521_lock_pinch_package/_index|L521]], tier 1, the ceiling
+   ([[theory/g1_tower/L521_lock_pinch_package/_index|L521]], tier 0, the ceiling
    `L3 − 1 < 2/3` in window form): the exact-line enemy is dead, and H1
    therefore owes a forced payment per induced hop — the demand law's LOWER
    branch, already in the shape L428's demand-rate ground states. OWNER:
@@ -140,7 +140,7 @@ is a gap.
    (iv) **the free-zone window** — on a fixed orbit the ceiling
    `2^{d_r+O_r} ≤ 3^{O_r}(M+1)`
    ([[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone]];
-   walling brick L308(TL3) + L521's LOCK, both tier 1) empties every
+   walling brick L308(TL3) + L521's LOCK, both tier 0) empties every
    upward-closed depth-demand region with a finite window once the
    odd-step count clears `O(log M)` — an upper-law candidate whose
    demand region has a finite free-zone window is subsumed outright
@@ -148,7 +148,7 @@ is a gap.
    Candidate arithmetic teeth, in order of cheapness: the mod-8 gate
    composition (a finite computation); the freshness rows
    ([[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]],
-   [[theory/g1_tower/L381_u2_collar/_index|L381]], tier 1) read as gate
+   [[theory/g1_tower/L381_u2_collar/_index|L381]], tier 0) read as gate
    constraints along the capped interval; and the coset-minimum currency
    where it is owned
    ([[research/g1_tower/shared_break_ledger_l428/leads/one_purchase_both_horns/_index|one_purchase_both_horns]]

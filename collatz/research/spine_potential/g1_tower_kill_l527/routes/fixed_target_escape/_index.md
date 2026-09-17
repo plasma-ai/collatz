@@ -43,7 +43,7 @@ strictly weaker). Quantifier honesty: the kill itself is per-orbit
 gift is a license to AIM at the uniform form, whose proof would close
 the kill; its failure would not refute the kill, and the converse
 direction is not claimed. Face-free packaging (one line from THEOREM U,
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1):
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0):
 `odd(3^d·m − 1) = x'` — next-depth `> V` iff the odd part lies in the one
 class, uniformly in the gap; on the `g ≡ 1` face the target is the class
 of `−1 = −3^0` in the `{±1}×⟨3⟩` address, and the demand pins

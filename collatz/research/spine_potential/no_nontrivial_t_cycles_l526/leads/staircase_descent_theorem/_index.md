@@ -35,10 +35,10 @@ mathematics in the anatomy contract's form, never asserts it exists.
 
 ## What must exist
 
-Via L2 (tier 2, read live from `collatz/lemmas.md`) the corner closure
+Via L2 (tier 0, read live from `collatz/lemmas.md`) the corner closure
 demand is exactly a char-0 vanishing-sum event: the signed
 2-3-monomial lift S(w) - x·2^A + x·3^K = 0, with the window rows
-(L371 tier 1; the corner caps at their stated tier and hypotheses)
+(L371 tier 0; the corner caps at their stated tier and hypotheses)
 bounding the x-side to O(150) monomials beside the K-term staircase.
 The missing theorem: every vanishing sum of this step-2 staircase
 shape decomposes into (i) applications of the cell relation
@@ -153,5 +153,5 @@ staircase exists because each odd step adds +1); the descent, if it
 lands, is a router — twin fibers transport as correctness controls,
 never as exclusions (the twin's inhabited cells must decompose
 honestly). Names no divisor, consumes no expected count, makes no real
-relaxation (L5/L118/L167 respected, tier 1 read live). Not a carry
+relaxation (L5/L118/L167 respected, tier 0 read live). Not a carry
 form; no cover constructed.

@@ -81,7 +81,7 @@ entry 1.
 
 ## The chain
 
-1. **HELD — L315 (tier 2, `Collatz.L315.claim`) with the open shells
+1. **HELD — L315 (tier 0, `Collatz.L315.claim`) with the open shells
    L526/L527/L528/L529.** The spine frame: the pd machinery (D3 attained, pd
    times recurrent beyond every index) is kernel-proved on L527's statement
    module, the horn partition is `Collatz.L527.h1_iff_not_h2`, and anything
@@ -275,7 +275,7 @@ defect in this map, never in the cited rows.
 The seam link (entry 4) is sign-free assembly. The DIV face is sign-light
 and ghost-answering:
 its mechanism consumes integer block occupancy and residue rigidity — input
-the ghost ray (L34, tier 1) lacks. The +1 enters the path exactly twice: the
+the ghost ray (L34, tier 0) lacks. The +1 enters the path exactly twice: the
 v2(x+1) toll distribution on the SAT branch (the twin runs on the v2(x−1)
 borrow ledger; L146/L147, tier 1, exhibit what consumption means), and the
 +1-carry provenance of b in the −b/D digit ledger on the DEEP branch (L568's

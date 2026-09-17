@@ -35,7 +35,7 @@ Its consumer can check each exclusion and the exact coverage from the
 retained witnesses, without trusting a success summary or repeating
 certificate discovery. These are author checks with no change to the claim's
 verification tier; all three slices lie inside the 2^58 exclusion L369 holds
-at tier 1.
+at tier 0 (author-recorded).
 
 The [contract](contract.md) defines the domains, constants, file formats,
 acceptance property, independent implementation boundaries, and the missing

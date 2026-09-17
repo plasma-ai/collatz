@@ -57,9 +57,9 @@ measured tractability shape:
   recorded for its formal content and is not a remaining obligation of
   the area-3 cycle statement. The collapse
   is the area-1 two-monomial object of
-  [[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 1) times the unit 7:
+  [[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 0) times the unit 7:
   the H/T/W regimes, rotation/wrap closure, and the
-  [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1) tail
+  [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0) tail
   port verbatim with every constant bumped by at most `log3 7 = 1.78`;
   the cover-failing small levels are already scanned (`j = 3..7`
   exhaustive, zero valid hits). No new witness family, no new cover case.
@@ -108,7 +108,7 @@ measured tractability shape:
 Area `n` costs `n` rungs of partial-quotient room (partial quotients
 `a_j > n`, or ladder depth in their place) -- so bounded-area ascent gets
 combinatorially harder along exactly the dimension Theorem M (inside
-[[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 1) already fences. This
+[[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 0) already fences. This
 quantifies WHY bounded-area shells never reach arbitrary words: the
 staircase instrument's room is a CF-local resource, spent linearly in
 area. Any argument that spends staircase rungs against area should carry
@@ -125,7 +125,7 @@ word in the metric area `<= 3` shell of ANY corridor standard necklace --
 convergent or semiconvergent -- above an explicit finite floor, with the
 inhabited exceptions EXACTLY the `|D| = 1` loopholes and the `(7,11)`
 twin. That is an exception-classification form in the style of L371(iii)
-(read live: [[theory/g0_cycles/L371_t_equals_f/_index|L371]], tier 1) instead of
+(read live: [[theory/g0_cycles/L371_t_equals_f/_index|L371]], tier 0) instead of
 a sign hypothesis -- it would convert the shell theorem's sign wall from a
 fence into a classified exception row, the strongest honest form a sign
 statement takes on this ground.

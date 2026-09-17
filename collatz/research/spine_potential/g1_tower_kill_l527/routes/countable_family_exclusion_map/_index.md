@@ -128,7 +128,7 @@ boundary `−1` of the node identity, the positive deposits `3^d − 2^d`,
 and the affine `+1` of `x + 1` in the realizer bound — one integrality
 address, several coordinate charts. Classification links are
 ghost-admitting by design and say so; kill links are ghost-separating
-([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 1 read live). All conclusions
+([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 0 read live). All conclusions
 are divergence-side; twin transport is `ν ↦ −ν`, verbatim.
 
 ## Assessment

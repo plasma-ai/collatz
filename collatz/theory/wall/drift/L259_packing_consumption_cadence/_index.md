@@ -74,7 +74,7 @@ statement: |
   (i) bounds them. Every leg only EXCLUDES readings or reports
   test-not-fired; a not-fired test admits nothing
 status: proved
-tier: 1
+tier: 0
 depends_on: [L63]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -156,53 +156,50 @@ dwell-count ledgers on data, the 6x identity and the path-cap kills
 at their explicit p*, the band exclusion at M* = 2 and every M in
 [2, 60], the two-marks-ahead not-fired sweep with its asymptotic
 margin, the decade comparison including the K* = 2 firing, the
-g-brackets, and the division-of-labor legs. Holding at tier 1: an
-independent fresh-context refutation review re-derived the
-telescoping identity and the 6x floor identity by hand (with the
-observation that c = 4947/1000 is exactly 3 x 1649/1000 — the 6x
-identity is the demand constant's own arithmetic against the upper
-e^{1/2} enclosure, not tuning), audited the enclosure direction at
-every consumption site, re-ran the evidence green in both modes
-with two risk-direction mutations caught, and pressed three attack
-legs without refutation: a blind schedule/ledger re-derivation
-(q_0 = 78007953752 reproduced by independent integer-root
-machinery, the ledger stepwise and telescoped at every prefix of
-four rides including a 2^181-scale anchor); a kill audit
-reproducing every path-cap kill at its exact p* with a
-sub-threshold ladder dying monotonically while the threshold
-2000/1649 itself stays silent to 2 x 10^4 (the floor is pinned,
-not slack), refuting the spacing-threshold paraphrase at every
-decade index; and an original exponent-seam leg — rerunning the
-kill machinery at cap exponent 1 - 1/k moves the floor to exactly
-k x 1000/4947 for k = 4, 5, 8, killing any numerology reading of
-6 = 1/(1 - 5/6), with the dropped-endpoint band form shown to only
-under-fire the exact form and the blind 703 dwell exhibit
-reproduced from independent Syracuse code. Doors judged: none —
-every leg is exclusion-shaped or test-not-fired, and nothing
-reopenable stands behind the page. One consumer note stands:
-near-threshold path-cap kills fire at p* growing like the sixth
-power of the inverse margin (A = 23/20 already needs p* > 10^5) —
-explicit and finite exactly as claimed, but not small; a consumer
-wanting early kills must price its A well below the floor. The
-on-data dwell-count check uses the upper enclosure, weaker than
-the display's exact-e form; the exact form follows from the cap,
-which is checked on data in the stronger lower-enclosure shape. No
-record of that verification (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a
-record is filed under `evidence/verify/` or the tier is revised.
+g-brackets, and the division-of-labor legs. Recorded by its author (tier
+0). This card describes a fresh-context refutation review that
+re-derived the telescoping identity and the 6x floor identity by hand
+(with the observation that c = 4947/1000 is exactly 3 x 1649/1000 — the
+6x identity is the demand constant's own arithmetic against the upper
+e^{1/2} enclosure, not tuning), audited the enclosure direction at every
+consumption site, re-ran the evidence green in both modes with two
+risk-direction mutations caught, and pressed three attack legs without
+refutation: a blind schedule/ledger re-derivation (q_0 = 78007953752
+reproduced by independent integer-root machinery, the ledger stepwise
+and telescoped at every prefix of four rides including a 2^181-scale
+anchor); a kill audit reproducing every path-cap kill at its exact p*
+with a sub-threshold ladder dying monotonically while the threshold
+2000/1649 itself stays silent to 2 x 10^4 (the floor is pinned, not
+slack), refuting the spacing-threshold paraphrase at every decade index;
+and an original exponent-seam leg — rerunning the kill machinery at cap
+exponent 1 - 1/k moves the floor to exactly k x 1000/4947 for k = 4, 5,
+8, killing any numerology reading of 6 = 1/(1 - 5/6), with the
+dropped-endpoint band form shown to only under-fire the exact form and
+the blind 703 dwell exhibit reproduced from independent Syracuse code.
+Doors judged: none — every leg is exclusion-shaped or test-not-fired,
+and nothing reopenable stands behind the page. One consumer note stands:
+near-threshold path-cap kills fire at p* growing like the sixth power of
+the inverse margin (A = 23/20 already needs p* > 10^5) — explicit and
+finite exactly as claimed, but not small; a consumer wanting early kills
+must price its A well below the floor. The on-data dwell-count check
+uses the upper enclosure, weaker than the display's exact-e form; the
+exact form follows from the cap, which is checked on data in the
+stronger lower-enclosure shape. No record of that review (revision,
+scope, verdict, grade) is retained under `evidence/verify/`, so it
+confers no tier.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation review
-  re-derived the telescoping and 6x floor identities by hand, audited
-  the enclosure direction at every consumption site, caught both
-  risk-direction mutations, and pressed three attack legs without
-  refutation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes, exact arithmetic
   in every certificate (full mode adds the 2^181-scale anchor).
 - [x] Consumer note stands: near-threshold path-cap kills fire at p*
   growing like the sixth power of the inverse margin — a consumer
   wanting early kills must price its A well below the floor.
 
-Closed — nothing open; every leg is exclusion-shaped or test-not-fired,
-and nothing reopenable stands behind the page (doors judged: none).
+Nothing mathematical is open; every leg is exclusion-shaped or
+test-not-fired, and nothing reopenable stands behind the page (doors
+judged: none).

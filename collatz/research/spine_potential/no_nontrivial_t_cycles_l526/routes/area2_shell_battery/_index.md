@@ -41,10 +41,10 @@ head-fold with the pair block on the positive-word head. Measured on the
 two-defect non-wrap stratum by exact arithmetic: 3,120 + 185,440 +
 880,464 configurations at `j = 5, 7, 8` respectively, zero survivors.
 The architecture is the area-1 shell proof
-([[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 1) lifted one
+([[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 0) lifted one
 dimension: a 2-D regime cover whose conditions are inequalities in the
 cell's convergent data, large levels closed by
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1), finite
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0), finite
 scans at failure levels.
 
 ## The design fence (runs FIRST)
@@ -63,7 +63,7 @@ position violates the surviving caps is dead at design time.
 The template is the uniformity TEMPLATE, not the closer: the sign wall
 sits at area 4 (wrap-pair collapse changes shape), the stratum is
 confined to the top m-band (Theorem M inside
-[[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 1, confines area `<= 2`
+[[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 0, confines area `<= 2`
 to `m >= L - 2`, while candidate minima sit at `m = 92` -- the recorded
 obstruction to any literal two-defect g3), and the staircase-span law
 measures area in CF-local room. The battery transports; the stratum does

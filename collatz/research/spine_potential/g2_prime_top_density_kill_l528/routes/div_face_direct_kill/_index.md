@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_di
 desc: |
   End-to-end map (open): L528 through the face split at the
   cofinal-tameness clock. Post-FLOOR state: three held links
-  (L315 tier 2; the freeze held at tier 0 with its clearance
+  (L315 tier 0; the freeze held at tier 0 with its clearance
   contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
   L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
   one gap: entry 4, the CARRY face, owned by this front, is the
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** The G2' front's map of record for the top-density kill: an
 ordered chain from the corpus as it stands to L528's fall. Lead language
 throughout -- the map asserts navigation, never standing; the composed
-warrant is the contiguous held prefix only (one link, tier 2), and the map
+warrant is the contiguous held prefix only (one link, tier 0), and the map
 entry itself is tier 0. Sign-site, stated once for every path below: the +1
 enters as the carry -- the centers' side of zero and the funding product's
 side of one (on the twin, P_p < 1 kills the whole CT cell in one line; on +1,
@@ -33,7 +33,7 @@ P_p > 1 is what keeps it alive) -- and any deciding functional must consume
 that datum or it is wall-blind.
 
 1. HELD -- [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], the
-   spine iff (tier 2, whole-statement kernel warrant). The charter conjecture
+   spine iff (tier 0, whole-statement kernel warrant). The charter conjecture
    is equivalent to the conjunction of the three kills; L528 is the
    top-density horn, stated in
    [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s pd vocabulary, and a
@@ -57,7 +57,7 @@ that datum or it is wall-blind.
    with an independent verify cycle in flight on the G1 side; the CT leg
    ((1)-(3)) is self-contained at route level. The composed warrant of this map
    remains its contiguous held prefix at the LOWEST tier on the chain --
-   entry 1 is tier 2, this entry is tier 0. **Post-FLOOR reading.** The split
+   entry 1 and this entry are both tier 0. **Post-FLOOR reading.** The split
    survives as quantifier logic but is now degenerate: L683 + L325(e) put
    every divergent orbit on the NT side, so FaceDIV = empty and
    FaceCARRY = {Div and H2}. The split no longer buys independent
@@ -81,7 +81,8 @@ that datum or it is wall-blind.
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/mantissa_center_dictionary/_index|mantissa
    center dictionary]] lead), so Psi must read the aperiodic supercritical
    bulk -- exactly what
-   [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/L261 (tier 2) and
+   [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0), L261
+   (tier 2) and
    [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1) price;
    finitary candidates are dead in advance (the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/_index|forced_window_reduction]]

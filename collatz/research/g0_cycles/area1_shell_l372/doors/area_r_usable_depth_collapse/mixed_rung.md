@@ -185,7 +185,7 @@ A=p+p'-2,\qquad Q=\log_3q^+,\qquad M=|D|.
 \]
 
 The proof consumes the following named facts from L372 (live ledger:
-proved, tier 1):
+proved, tier 0):
 
 \[
 \rho_jU-\rho_{j-1}D=(-1)^j2^A,                               \tag{W}
@@ -207,7 +207,7 @@ q-q'\ge\frac{16}{5}Q+12.                                    \tag{LC}
 \]
 
 Provenance, for the audit: all four are proof-internal facts of L372's
-tier-1 dossier, not clauses of its statement — (W) is its `_proof.md`
+tier-0 dossier, not clauses of its statement — (W) is its `_proof.md`
 identity (4); (S) is its "Size facts used throughout" block (the lower
 bound at level \(j\), the upper bound at level \(j-1\)); (V) is the
 balanced-path corollary there, for \(v_m\in\{E_m,E_m-1\}\) exactly as

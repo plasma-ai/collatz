@@ -35,7 +35,7 @@ is closed with the TENDING quantifier consumed there.**
 
 Lens: R (certified `dist(D·L3, Z)` floors from the continued fraction of
 `L3 = log2 3`) vs Z_2 (the block depth word); transfer identity the block
-telescope of L579(vi) composed through THEOREM U (L379, tier 1, fenced to
+telescope of L579(vi) composed through THEOREM U (L379, tier 0, fenced to
 the hop identity); sign-site: accumulated carry positivity `ε_C > 0`
 one-sides every per-block display (each block cost `B + W/X ≥ F(D)`,
 `F(D) = ln2·dist(D·L3, Z)`, is a genuine cost, not an absolute value,
@@ -66,7 +66,7 @@ Two lines follow (rearrangement: the k-th smallest of `‖nα‖` over
     Σ_{n≤N} F(D_n) ≥ ln2·N(N−1)/(8·q_{K+1}(L3)) ≥ ln2·N(N−1)/(8·(a_max+2)·X),
 
 `q_K ≤ X < q_{K+1}`, `a_max` the certified partial-quotient ceiling (the
-trichotomy route's certified-CF section; L328's harness, tier 1 behind
+trichotomy route's certified-CF section; L328's harness, tier 0 behind
 the ladder; above the horizon the floor degrades polynomially through
 L328's measure, never vanishing). Certification state: the raw-power
 harness certifies 14 terms (`a_max = 23` through `q = 190537`, so
@@ -75,7 +75,7 @@ the floor `F(D) ≥ ln2/(50·D)` is verified exactly, zero violations, on
 `13 ≤ D ≤ 3000` with the planted-quotient mutation firing (probe
 record). **The deep horizon is closed in substance — the
 certified-interval Lehmer route, executed.** The mechanism is the
-corpus's own, already consumed at tier-1 rows twice (L376's evidence
+corpus's own, already consumed at tier-0 rows twice (L376's evidence
 certifies the CF of L3 through index 530 by dual-bracket agreement on
 `tools.core.exactlog`'s exact enclosure; L372's necklace harness to
 depth 2997); its correctness rests on the cylinder form of a held

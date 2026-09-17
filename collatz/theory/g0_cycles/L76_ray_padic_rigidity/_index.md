@@ -28,7 +28,7 @@ statement: |
   dynamical map enters; consumers reach cycles through the cycle
   equation x_min * D = rho, named per part.]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L73]
 created: 2026-07-23T16:35:30Z
 updated: 2026-09-05T00:54:50Z
@@ -88,17 +88,13 @@ per-level bound, and the exact summed-lift identity including the
 digit-sum term.
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); machine evidence green. Holding at tier 1: an
-independent fresh-context refutation review — factorization-free
-valuation certification over 6016 cells (26 primes to 10007, deep
-sublevels to p^3) with the p = 2 trap excluded structurally — failed
-to refute the claim. The quantitative
-"mass flows to new primes" counting consequences are developed in L79
+[_proof.md](_proof.md); machine evidence green. The quantitative "mass
+flows to new primes" counting consequences are developed in L79
 (per-prime window collinearity) and L80 (ray primitive-part
-effectivity), not here. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+effectivity), not here. Author-recorded (tier 0): no independent
+verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named
+here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall: complete p-adic rigidity along rays
@@ -107,16 +103,17 @@ consumes]].
 
 ## Roadmap
 
-Closed — nothing open; per-prime behavior along rays is completely
+The mathematics is closed; per-prime behavior along rays is completely
 rigid, and the quantitative counting consequences live downstream (L79,
-L80), not here.
+L80), not here. The open item is the independent verification record.
 
 - [x] Proved by the lattice criterion of L73 plus lifting-the-exponent,
   recapped inline; machine evidence green on every prime of seven rays,
   both signs.
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review (factorization-free certification over 6016 cells, the
-  p = 2 trap excluded structurally) failed to refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] The withdrawn summed-lift overclaim is carried in corrected form:
   the per-level bound is the form safe to consume, and the exact summed
   identity is machine-checked.

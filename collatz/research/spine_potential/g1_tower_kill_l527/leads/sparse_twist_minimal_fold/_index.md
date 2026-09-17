@@ -170,7 +170,7 @@ unchanged; the conclusion is divergence-side realizer exclusion, so
 twin transport is lawful -- the sign is spent at realization, not in
 the series algebra; no cycle content anywhere. Ghost: the conclusion
 consumes INTEGER REALIZATION through L601's iff -- the exact input the
-L34 ghost ray lacks (tier 1, read live) -- and the pairing's engine is
+L34 ghost ray lacks (tier 0, read live) -- and the pairing's engine is
 the two-place fundamental inequality on nonzero integers
 (|N|_2 |N|_inf >= 1), a statement with no analog on the ray's
 abstract points.

@@ -35,7 +35,7 @@ floor for large k, *that* dip is itself a new exclusion mechanism.
 
 **Proved state.** At record rungs (the upper-convergent pairs where
 near-misses concentrate) the dip branch is closed by the proved
-tier-1 [[theory/g0_cycles/L86_rung_word_octave_law/_index|L86]], the
+tier-0 [[theory/g0_cycles/L86_rung_word_octave_law/_index|L86]], the
 rung-word octave law: its clauses (ii)-(vi) pin the whole rotation
 orbit of the rung word's rational cycle to the octave
 [x*/(2 ln 2), x*/ln 2] with explicit certified error factors,

@@ -33,7 +33,7 @@ pd/clearance labels): the realizing seeds form EXACTLY one residue class
 mod `2^{A_k+1}` (`A_k = Σ(g_j + d_{j+1})`), nonempty — induction on hops,
 each hop's exact-valuation congruence met by exactly one class of the
 free parameter (classical core: the Terras/Everett parity-vector
-bijection; the backward k-hop form is L379's LEMMA L-dagger, tier 1; the
+bijection; the backward k-hop form is L379's LEMMA L-dagger, tier 0; the
 forward transport would mint as a transport lemma, never new
 mathematics). The 3-adic data is SLAVED: for `j <= d_i`,
 `m_{i+1} ≡ (2^{g_i} − 1)·2^{−(d_{i+1}+g_i)} (mod 3^j)` — a word function.

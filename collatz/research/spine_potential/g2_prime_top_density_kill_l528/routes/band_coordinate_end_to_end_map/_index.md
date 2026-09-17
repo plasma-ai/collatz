@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the band coordinate. Held prefix at
-  tier 1; the anchor-height dictionary partitions residual orbits
+  tier 0; the anchor-height dictionary partitions residual orbits
   into five cells of anchor words. Cell A dies on FLOOR; cell B on
   the entropy pinch (one audit gap), the (1, 139/138) census slice
   closed on B and band-locked D; C sits behind the
@@ -47,7 +47,7 @@ residual there and this map's gap g2 is one instrument menu for it.
 ## The chain
 
 1. **HELD —
-   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2).** The charter
+   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 0).** The charter
    conjecture is equivalent to the conjunction of the three kills; L528 is
    the top-density horn. The link supplies the frame: a proof of everything
    below lands one of the three conjuncts.
@@ -62,17 +62,17 @@ residual there and this map's gap g2 is one instrument menu for it.
    carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
    filing rule on that page — the forced package stays OUT of the residual's
    statement; a link consuming it yields L528 modulo tier-0 composition and
-   says so. The composed warrant of the held prefix ends here at tier 1.
+   says so. The composed warrant of the held prefix ends here at tier 0.
 
 3. **HELD at card-recorded state — the anchor chart and the post-FLOOR
    height dictionary (tier-0 compositions; carriers:
    floor_forced_word_law's forced package and
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]'s
    factorization, resting on L683 tier 2,
-   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L325(c)
+   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 0, L325(c)
    tier 1; the chart itself
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
-   with L10(a')/L115(i) tier 1 and L577 tier 1 cross-front).** On a residual
+   with L10(a')/L115(i) tier 0 and L577 tier 1 cross-front).** On a residual
    orbit: finite even bank `P^ev_∞ < ∞`, convergent ledger
    `Σ_j 2^{−ρ_j} < ∞`, convergent carry mass, and the exact identity
    `x_{r_j} + 1 = (x_{r_0} + 1)·2^{ρ_j}·P^ev_j`. What the link gives: anchor
@@ -92,7 +92,7 @@ residual there and this map's gap g2 is one instrument menu for it.
 
 5. **HELD at card-recorded state — cell A dies, grammar-universal (tier-0
    composition on floor_forced_word_law, resting on L683 tier 2 + L379
-   tier 1 through link 3).** A divergent positive realization forces the
+   tier 0 through link 3).** A divergent positive realization forces the
    ledger series to converge, so every ledger-divergent word is the tail
    word of no divergent positive orbit: FLOOR takes `c ≤ 1`, with NO grammar
    restriction and NO band lock. Scope carried: the sieve is sharp — the
@@ -102,8 +102,8 @@ residual there and this map's gap g2 is one instrument menu for it.
 6. **HELD at card-recorded state — cell B dies: chain (I) of
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
    (tier-0 candidate composition; consumed rows at live tiers:
-   [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) tier 2,
-   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) tier 1;
+   [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) tier 0,
+   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) tier 0;
    plus the tier-0 leads escape_time_complexity_floor and
    floor_forced_word_law), CONDITIONAL on gap g1.** The two jaws: distinct
    states (L29(i)) + the cylinder bijection (L260(T1)) force
@@ -250,8 +250,8 @@ residual there and this map's gap g2 is one instrument menu for it.
    an aperiodic-class widening of the low-complexity exclusion roughly
    tenfold beyond the κ* floor on this grammar, and it consumes
    realization data (the seed series' R-evaluation), exactly what the
-   face demands. Held rows consumed at live tiers: L260(T1) tier 2,
-   L29(i) tier 1; the shared-risk link is the firing-condition card
+   face demands. Held rows consumed at live tiers: L260(T1) tier 0,
+   L29(i) tier 0; the shared-risk link is the firing-condition card
    (tier 0, under audit, not independently walked — the subclass kill
    stands on it and says so). The positive-entropy bulk is untouched by
    construction; the residual refinement below survives unchanged.
@@ -292,7 +292,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    removes band-locked D realizations at `1 < c < 139/138`, any grammar.)
    PARTIAL CLOSE, recorded: the SUB-ENTROPY half of D(b) is unrealizable
    by the fire mechanism alone — polynomial height with complexity below
-   the firing edge collides via L260(T1) (tier 2) + L29(i) (tier 1),
+   the firing edge collides via L260(T1) (tier 0) + L29(i) (tier 0),
    unconditional on gap g1 (the audit gates only the band-cap jaw, which
    this half does not consume) — so D(b)'s residual restates to
    POSITIVE-ENTROPY polynomial-height non-band words.
@@ -441,8 +441,8 @@ residual there and this map's gap g2 is one instrument menu for it.
     and no filed cap or floor reaches it; instruments aimed at
     cell E must say which side of that face they address.
 
-**Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
-tier 2, L683 tier 2, and L325(e) tier 1). Links 3–6 are tier-0
+**Composed warrant.** Held prefix: links 1–2, tier 0 (minimum over L315
+tier 0, L683 tier 2, and L325(e) tier 1). Links 3–6 are tier-0
 compositions at their card-recorded states; link 6 additionally
 conditional on gap g1. The
 ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is
@@ -475,7 +475,7 @@ periodic-word closure inside link 6's neighborhood flips sign exactly (the
 `5 → 7 → 10 → 5` witness realizes the twin rung the plus lane forbids). The
 map breaks on the twin at precisely its sign-consuming links.
 
-**Ghost answer.** The L34 ghost (tier 1) SATISFIES NT
+**Ghost answer.** The L34 ghost (tier 0) SATISFIES NT
 (post_floor_residual's standing fence), so link 2 does not separate it. It
 dies at links 3 and 6: no mantissa stream, so the anchor chart's cylinders,
 the exact dictionary, and the L260(T1) bijection all lack their input.

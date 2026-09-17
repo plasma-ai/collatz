@@ -236,15 +236,18 @@ not extrapolate the finite threshold maximum past horizon 25.
 
 ## Dependency and statement-strength audit
 
-- **[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 2):**
+- **[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 0,
+  author-recorded; its kernel declaration is retained):**
   a cycle traversal satisfies the exact cycle equation; a cycle minimum
   cannot have a preceding strict descent.
 - **[[theory/g0_cycles/L230_w92_closing_price/_index|L230]] /
-  [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]] (tier 1):** carry
+  [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]] (both tier 0,
+  author-recorded):** carry
   \(X^*\) and the certified corner floor \(t_0\) (with the window's odd
   count); this dossier never recomputes \(\lfloor 3^K/\Delta\rfloor\) —
   the evidence verifies the derived integer facts only.
-- **[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 1):**
+- **[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (tier 0,
+  author-recorded):**
   \(T = 3^K/\Delta\), \(F = T(1-(2/3)^K)\), the positive strip width.
 - **[[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588]]
   (open, own-chain candidate):** consumed ONLY in part II, which is

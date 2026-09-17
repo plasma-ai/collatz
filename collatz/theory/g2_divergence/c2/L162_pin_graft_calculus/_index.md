@@ -51,7 +51,7 @@ statement: |
   exponent grade. [map: T_eps shortcut, both signs; witnesses at
   eps = -1]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15, L16, L57, L88, L89]
 created: 2026-07-23T21:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -157,38 +157,39 @@ which is false under multiset counting -- element-disjointness is
 the honest graft hypothesis). Both lessons are kept on this page.
 Machine evidence green end to end.
 
-Holding at tier 1: an
-independent fresh-context refutation review -- the filed statement
-matched to the registry row across all four parts (the forest graft
-with the exact cap-composition law, the grammar stratification with
-the G2 element-disjointness hypothesis, the sub-automatic
-occupancy-1 refutation both signs with the named pairs, and the
-audit-sharpened corollary with the A >= 907 pin, the 894 floor, and
-the honest open band), the tiering caveat and both original-scrutiny
-lessons confirmed carried, Lemmas 1-3, the theorem, and the
-corollary re-derived hostilely (the L89 interface cited-not-rederived
-exactly as declared, standing conditional on L89's tier; no
-circularity through L151, which is consumed as a definition only),
-both evidence modes green with bounded iteration and red-fast
-mutation teeth (the fresh-Perron leg independently certifies a
-vector with K <= 894 from scratch), and five original attacks (the
-exponent decimalization certified by pure integer powers, the
-refutation pairs and triple verified under both the full and
-shortcut maps, a 231-pair spacing-9 abundance sweep showing the
-named pair is no fluke, a 300-instance exact property test of the
-graft algebra, and the cap-composition arithmetic at 907/1814/894)
--- failed to refute the claim. No second-route keeper was flagged:
-the evidence's fresh-Perron leg already provides the independent
-second route this claim needs. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the filed statement matched to the registry row
+across all four parts (the forest graft with the exact cap-composition
+law, the grammar stratification with the G2 element-disjointness
+hypothesis, the sub-automatic occupancy-1 refutation both signs with the
+named pairs, and the audit-sharpened corollary with the A >= 907 pin,
+the 894 floor, and the honest open band), the tiering caveat and both
+original-scrutiny lessons confirmed carried, Lemmas 1-3, the theorem,
+and the corollary re-derived hostilely (the L89 interface
+cited-not-rederived exactly as declared, standing conditional on L89's
+tier; no circularity through L151, which is consumed as a definition
+only), both evidence modes green with bounded iteration and red-fast
+mutation teeth (the fresh-Perron leg independently certifies a vector
+with K <= 894 from scratch), and five original attacks (the exponent
+decimalization certified by pure integer powers, the refutation pairs
+and triple verified under both the full and shortcut maps, a 231-pair
+spacing-9 abundance sweep showing the named pair is no fluke, a
+300-instance exact property test of the graft algebra, and the
+cap-composition arithmetic at 907/1814/894) -- that failed to refute the
+claim. No second-route keeper was flagged: the evidence's fresh-Perron
+leg already provides the independent second route this claim needs. No
+record of that review (revision, scope, verdict, grade) is retained
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
 - [ ]
   [[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|close_the_subfloor_band]]
   -- A in [8, ~894): pin satisfiable in-class, no exponent certificate known.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 
 **Next:**
 1. Certify a sharper Perron vector at dependency grade (the machine

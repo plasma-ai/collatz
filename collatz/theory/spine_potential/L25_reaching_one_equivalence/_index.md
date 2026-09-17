@@ -19,7 +19,7 @@ statement: |
   (odd Z_{>=1}, Syr, 1), then every C-orbit on Z_{>=1} reaches 1.
   [map: C/T/Syr]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L25.claim
 depends_on: [L24]
 created: 2026-07-23T11:43:30Z
@@ -60,22 +60,24 @@ a three-way reach-1 witness with honest horizons.
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); the certificate-transfer corollary composes with
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]], whose schema it
-instantiates at (Z_{>=1}, T, 1) and (odd Z_{>=1}, Syr, 1). The claim holds
-at tier 2: an independent fresh-context refutation review -- re-derivation
-of both inductions, identity fuzzing far beyond the evidence bounds,
-step-count bookkeeping laws, and a high-valuation corner family -- failed to
-refute it, and surfaced only precision repairs absorbed into the proof
-page's case split and remark guard. The declaration named in the `lean:`
-field exists in the Lean corpus (the statement is the conjunction of the
-named parts `equivalenceCT`, `equivalenceTSyr`, `transferT`, `transferSyr`
-in the claim folder's `Statement.lean`, with the two transfer arms stated
-through L24's schema hypothesis at the two named instantiations), passes
-the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
-native_decide), and renders the whole statement faithfully, confirmed by a
-non-author statement audit. No record of that statement audit (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+instantiates at (Z_{>=1}, T, 1) and (odd Z_{>=1}, Syr, 1). The claim is
+author-recorded at tier 0. An independent fresh-context refutation review
+-- re-derivation of both inductions, identity fuzzing far beyond the
+evidence bounds, step-count bookkeeping laws, and a high-valuation corner
+family -- is described here as having failed to refute it and as having
+surfaced only precision repairs, absorbed into the proof page's case split
+and remark guard; no report, grade or verification record of that review
+is retained in this repository, so it warrants no tier. The declaration
+named in the `lean:` field, `Collatz.L25.claim`, exists in the Lean corpus
+(the statement is the conjunction of the named parts `equivalenceCT`,
+`equivalenceTSyr`, `transferT`, `transferSyr` in the claim folder's
+`Statement.lean`, with the two transfer arms stated through L24's schema
+hypothesis at the two named instantiations) and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); it is
+written to render the whole statement, but no independent whole-statement
+fidelity audit of it is retained, so the kernel proof does not raise the
+tier. The claim stands as author-recorded until a review record or a
+fidelity-audit record and grade are filed under `evidence/verify/`.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim in the interface stratum: the map bridges fixing
@@ -84,18 +86,19 @@ certificate takes to the charter statement]].
 
 ## Roadmap
 
-Closed -- nothing open; elementary bridges proved in full, with no doors
-and nothing outstanding on the card.
+Closed on the mathematics -- elementary bridges proved in full, with no
+doors; open only on standing, where no verification record is filed.
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md);
   the certificate-transfer corollary composes with
   [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] at its two
-  named instantiations.
-- [x] Holding at tier 2 -- the kernel declaration `Collatz.L25.claim`
-  passes the axiom audit and renders the whole statement faithfully,
-  confirmed by a non-author statement audit. No record of that statement
-  audit (revision, scope, verdict) is retained in this repository; the
-  tier rests on this card's assertion until a record is filed under
-  `evidence/verify/` or the tier is revised.
+  named instantiations; the kernel declaration `Collatz.L25.claim` passes
+  the axiom audit.
+- [ ] Tier 2: needs a record filed under `evidence/verify/` of an
+  independent whole-statement fidelity audit of `Collatz.L25.claim`
+  against the statement of record -- the subject revision and paths, the
+  reviewer's report with its verdict, a separate grader's grade, and the
+  clean-checkout Lean gate run by a non-author at promotion. Until then
+  the card is author-recorded at tier 0.
 - [x] The review's precision repairs are disclosed and absorbed into
   the proof page's case split and remark guard.

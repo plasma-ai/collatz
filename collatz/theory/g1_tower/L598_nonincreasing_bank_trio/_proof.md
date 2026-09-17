@@ -33,8 +33,8 @@ floor on this claim's card), and `A_n >= g_n + 1`. (3) `k_n < 2^{g_n} =
 `0 < A_n − d_n·L3 = −log2(1 − u) <= 2u/ln 2 < 3·2^{−d_{n+1}}` — the
 linear form is small to a degree governed by the LANDING depth, because
 the frozen bank contributes no height. (4)
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1;
-all integers `p`, all `q >= 1`) at `(p, q) = (A_n, d_n)` gives
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
+author-recorded; all integers `p`, all `q >= 1`) at `(p, q) = (A_n, d_n)` gives
 `1/(360·d_n^{14.3}) < 3·2^{−d_{n+1}}/d_n`, i.e. `2^{d_{n+1}} <
 1080·d_n^{13.3}` — exact tenth-power form `2^{10·d_{n+1}} <
 1080^{10}·d_n^{133}`. (5) With `D0 = 99` the least depth where

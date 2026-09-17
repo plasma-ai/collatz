@@ -50,7 +50,7 @@ missing uniformity from two effective inputs that ARE on the shelf:
    [[research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's chim_wild_prime_cap lead]];
    neither is checked against the print, and no consumer page cites a
    numbered statement of Chim.
-2. **The uniform size floor.** L328 (tier 1, read live) floors
+2. **The uniform size floor.** L328 (tier 0, read live) floors
    log |2^A - 3^K| linearly in A on the near-critical corridor, so
    the total valuation budget sum_p v_p(Delta) * log p grows linearly
    in A.

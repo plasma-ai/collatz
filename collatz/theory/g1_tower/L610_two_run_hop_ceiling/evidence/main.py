@@ -130,7 +130,7 @@ A2_HI = 48 * LN3HI / LN2LO**4
 DELTA_LO = ln_bounds(LN2LO)[0] + Fraction(2, 5)
 DELTA_HI = ln_bounds(LN2HI)[1] + Fraction(2, 5)
 
-# L328: |A - d log2 3| > 1 / (360 d^(133/10))  (tier 1, EIM(14.3, 360, 1))
+# L328: |A - d log2 3| > 1 / (360 d^(133/10))  (tier 0, EIM(14.3, 360, 1))
 L328_KAPPA = 360
 L328_EXP = Fraction(133, 10)
 

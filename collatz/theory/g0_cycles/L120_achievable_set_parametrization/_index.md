@@ -42,7 +42,7 @@ statement: |
   one-interval rotation shifts are the special case. [map: T
   (cycle-equation side)]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T16:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -116,22 +116,15 @@ single-move shift algebra exhaustively from the base word and from
 random words. Runtime is seconds.
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); every part is machine-checked by the
-evidence. Holding at tier 1: an independent fresh-context
-refutation review -- an evaluator and move implementation
-designed from the statement alone, parts (1), (2), (4)
-exhaustively confirmed on seven rungs, and part (3)'s reachability
-re-proved by BFS reaching every C(n-1, k-1) word in both
-directions -- failed to refute the claim. The claim is consumed by the
-deeper ladder and window
-machinery of the area (certified ladder tables, window sweeps, and
-the rung-lattice anatomy around
+[_proof.md](_proof.md); every part is machine-checked by the evidence.
+The claim is consumed by the deeper ladder and window machinery of the
+area (certified ladder tables, window sweeps, and the rung-lattice
+anatomy around
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]'s floor
-arithmetic) as the layer that makes their searches searches over
-real cycles. No record of that verification (revision, scope, verdict)
-is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier
-is revised.
+arithmetic) as the layer that makes their searches searches over real
+cycles. Author-recorded (tier 0): no independent verification record
+(revision, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the ladder-anatomy stratum: the exact parametrization of a
@@ -143,15 +136,18 @@ under every window sweep]].
 - [x] All four parts proved by the self-contained argument in
   [_proof.md](_proof.md); evidence green (exhaustive small-rung and
   seeded deep-rung checks, exact arithmetic).
-- [x] Tier 1: an independent fresh-context refutation review
-  survived (reachability re-proved by BFS in both directions).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x]
   [[research/g0_cycles/achievable_set_parametrization_l120/doors/mitm_many_move_hunt/_index|mitm_many_move_hunt]]
   walled -- certified window optima track the information floor D/3^|T| with no
   onset of concentration across three rungs.
 
-Closed -- nothing open; the parametrization is exact and is consumed
-as-is by the area's ladder and window machinery.
+The mathematics is closed; the parametrization is exact and is consumed
+as-is by the area's ladder and window machinery. The open item is the
+independent verification record.
 
 ## Research
 

@@ -51,7 +51,7 @@ statement: |
   side); the denominator layer is sign-blind — the sign lives in
   rho and the threshold]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -150,9 +150,10 @@ each must be caught). Exact integer arithmetic throughout.
 elementary number theory — no claim of this corpus is load-bearing for it, and
 the descent-certificate definitions enter as an interface only (the validity
 inequality and the parity-prefix word class named in the statement). Machine
-evidence green in quick and full modes. Holding at tier 1: an independent
-fresh-context verification pass, coding from the statement text alone,
-recomputed the admissible set A(M) two ways (cell representatives against a wide
+evidence green in quick and full modes. Author-recorded at tier 0. An
+independent fresh-context verification pass, coding from the statement text
+alone, is described here as having recomputed the admissible set A(M) two ways
+(cell representatives against a wide
 brute enumeration) on 128 moduli including eight beyond the evidence grid's
 M <= 48 — anchors A(8) = {5, 7} and A(3) = {1, 2} confirmed, 91/128 moduli
 exhibiting a proper subset — verified the strong iff reading (injectivity of the
@@ -161,22 +162,26 @@ compatibility forcing, probed purity exactly at the lcm on gcd-adversarial cases
 where the lcm falls strictly below the product of the period factors, realized
 past-floor denominators with strictly growing distinct values, witnessed the
 below-floor met-exactly-once carve-out at M = 8, and extended the parity-word
-ladder to K = 20 where the evidence stops at 12 — no counterexample at any leg.
-An independent adversarial re-verification program — re-implemented denominator
+ladder to K = 20 where the evidence stops at 12 — no counterexample at any
+leg; no report, grade or verification record of that pass is retained in this
+repository, so it warrants no tier, and the claim stands as author-recorded
+until a record is filed under `evidence/verify/`. An adversarial
+re-verification program — re-implemented denominator
 arithmetic, two-directional admissible-set enumeration, below-floor witness
 hunts, lattice and coverage batteries — is recorded at the
 [[research/models_computation/denominator_realization_l108/doors/refute_the_realization/_index|refute_the_realization]]
 door, walled by the finite exactness of every check. No Lean declaration exists
-for this claim in this tree. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's assertion
-until a record is filed under `evidence/verify/` or the tier is revised.
+for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved by standalone elementary number theory
-  ([_proof.md](_proof.md)); holding at tier 1 (independent
-  fresh-context verification pass coding from the statement text
-  alone, no counterexample at any leg).
+  ([_proof.md](_proof.md)).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the verification pass this card describes (coding from the
+  statement text alone, no counterexample at any leg) left none.
 - [x] Evidence green in quick and full modes, including both
   floor-necessity witnesses and three mutation-falsifiability legs.
 - [x] Adversarial re-verification program walled at

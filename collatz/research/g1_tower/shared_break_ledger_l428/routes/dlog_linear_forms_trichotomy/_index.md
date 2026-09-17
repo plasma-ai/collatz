@@ -281,7 +281,7 @@ beyond, fence-free and alive above the `κ = 57` horizon where the
 sqrt-recycling laws die. Carry positivity makes the floor one-sided
 (recycling blocks sit on the positive side; the twin lane on the
 negative) — sign-consuming, not sign-blind. The polynomial leg needs no
-import at all: the corpus's L328 (tier 1) IS Rhin 1987's proposition
+import at all: the corpus's L328 (tier 0) IS Rhin 1987's proposition
 with the sharper packaging.
 
 **The certified-CF floor (posed instrument upgrade; makes the Ellison

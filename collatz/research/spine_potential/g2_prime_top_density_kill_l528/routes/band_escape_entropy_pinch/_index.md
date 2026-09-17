@@ -43,8 +43,8 @@ surviving the same pass; the compositions below carry the repaired
 forms, and the retained verdict stands as recorded (see Present standing
 below). Consumed rows are read at their live tiers and never
 strengthened: [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
-(tier 2), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
-(tier 1), and two tier-0 leads on this shelf —
+(tier 0), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
+(tier 0), and two tier-0 leads on this shelf —
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
 (the mantissa telescope, the growth band, the FLOOR summability
 obstruction, and the greedy band family itself) and
@@ -103,8 +103,8 @@ from this directory.
    — the polynomial height cap. The link supplies the escape-time floor's
    exponent.
 2. HELD — [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
-   (tier 2) + [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
-   (tier 1): the escape-time factor floor, in the constant-free form
+   (tier 0) + [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
+   (tier 0): the escape-time factor floor, in the constant-free form
    carried on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]
    (tier 0). On a divergent positive orbit all states are distinct
@@ -234,7 +234,7 @@ from this directory.
   not divergent. Known plus- and minus-side periodic cores fail chain
   (I) link 2's distinctness hypothesis outright, so nothing here falsely
   excludes them; the [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]
-  (tier 1) ghost does not inherit the cylinder bijection (it has no
+  (tier 0) ghost does not inherit the cylinder bijection (it has no
   mantissa stream — L29(i)-distinctness at 2-adic granularity is exactly
   the input the ghost lacks); and the `+1` enters at the anchor
   completion `x+1 = 2^dm` and the positive carry `+1` in

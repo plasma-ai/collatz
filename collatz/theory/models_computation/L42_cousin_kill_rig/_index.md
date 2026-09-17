@@ -40,7 +40,7 @@ statement: |
   unsoundness gate for certificate classes, not a claim about 3n-1
   orbits. [map: 3n-1 shortcut T' (cousin rig)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L17]
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -144,13 +144,16 @@ period is accepted). Exact string and integer arithmetic throughout.
 **Standing.** Proved (see [_proof.md](_proof.md)); the proof is self-contained
 (segment inventories, composition, and the cycle re-derived in-page; only the
 tag conventions of [[theory/models_computation/L17_tag_system_equivalence/_index|L17]]
-are consumed). Machine evidence green in quick and full modes. An independent
-adversarial re-verification program — re-derive the inventories from the
-statement alone, sweep the bridge identity, D-side convention sanity — is
-recorded at the
+are consumed). Machine evidence green in quick and full modes.
+Author-recorded at tier 0. An adversarial re-verification program — re-derive
+the inventories from the statement alone, sweep the bridge identity, D-side
+convention sanity — is recorded at the
 [[research/models_computation/cousin_kill_rig_l42/doors/refute_the_rig/_index|refute_the_rig]]
-door, walled by the exactness of the inventories. No Lean declaration exists for
-this claim in this tree.
+door, walled by the exactness of the inventories; that door is research prose
+whose legs were folded into this claim's own evidence, it names no
+fresh-context reviewer or grader, and no report, grade or verification record
+is retained under this claim, so it warrants no tier. No Lean declaration
+exists for this claim in this tree.
 
 ## Roadmap
 
@@ -158,13 +161,16 @@ this claim in this tree.
   inventories of D', their composition into an exact simulation of
   T' on E(n), the 20-step immortal encoding cycle at E(5), and the
   sign-gate corollary.
-- [x] Tier 1: the adversarial re-verification program (independent inventories,
+- [x] The adversarial re-verification program (independent inventories,
   both cycles, the bridge-identity sweep to 10^6, D-side convention sanity) run
   to ground and walled at
-  [[research/models_computation/cousin_kill_rig_l42/doors/refute_the_rig/_index|refute_the_rig]].
-  No record of that verification (revision, scope, verdict) is retained in this
-  repository; the tier rests on this card's assertion until a record is filed
-  under `evidence/verify/` or the tier is revised.
+  [[research/models_computation/cousin_kill_rig_l42/doors/refute_the_rig/_index|refute_the_rig]];
+  its legs live in this claim's own evidence, and it is not a verification
+  record.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer.
 - [x] Machine evidence green in quick and full modes with mutation
   probes.
 - [ ] Kill rigs along general (m, b), the L491 conjugation family's tag-side

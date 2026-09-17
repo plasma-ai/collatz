@@ -70,7 +70,7 @@ Band 93 closes with ONE further computation:
 `X*(93) = 25,244,077,873,817,484,119,867` (`~2.5244e22`, `~2^73.7`
 odd-step sweep equivalent, `~2^63-64` census T-steps), with the wedge
 population reproducing the recorded nine-element table of
-[[theory/g0_cycles/L227_w92_cor5_population/_index|L227]] (tier 1) exactly.
+[[theory/g0_cycles/L227_w92_cor5_population/_index|L227]] (tier 0) exactly.
 The exact value is certified by independent clean-room computation
 (`evidence/certified_band93/`): the optimizing window is `m2 = 90` with
 coefficient `364/162`, the band-93 population is 21 cells
@@ -91,7 +91,7 @@ cell, plus the pinning stack's cell-forcing, plus the held Hercher prefix
 ([[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]],
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]/[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]],
 [[theory/g0_cycles/L227_w92_cor5_population/_index|L227]]--[[theory/g0_cycles/L230_w92_closing_price/_index|L230]],
-tier 1, conditional as stated) -- each conditional carried verbatim, none
+tier 0, conditional as stated) -- each conditional carried verbatim, none
 discharged by the computation itself.
 
 ## What would upgrade this

@@ -37,7 +37,7 @@ first-passage frame — the vocabulary
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21]] and
 [[theory/models_computation/L22_sigma_chi_agreement/_index|L22]] carry (the
 least `j >= 1` with `3^{a_j} < 2^j`, `a_j` the number of odd steps
-among the first `j`; both rows tier 1, read live).
+among the first `j`; both rows tier 0, read live).
 
 ## The bridge (owed, reconstruction-owing)
 

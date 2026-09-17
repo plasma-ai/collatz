@@ -36,7 +36,7 @@ statement: |
   (b-blind). [map: certificate words over cousin rigs T_{m, b};
   validity layer m-only]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -131,8 +131,9 @@ integer arithmetic throughout.
 part (i) is a Nerode argument whose growth input is Bernoulli in exact rational
 form, part (ii) is the cycle-reduction theorem, a complete case analysis on a
 minimal violating word with no analytic input. Machine evidence green in quick
-and full modes. Holding at tier 1: an independent fresh-context verification
-pass re-derived the characterization theorem before reading the proof —
+and full modes. Author-recorded at tier 0. An independent fresh-context
+verification pass is described here as having re-derived the characterization
+theorem before reading the proof —
 including the load-bearing tie-impossibility (odd m makes m^a = 2^n impossible,
 so violations are strict and the cycle-removal induction cannot bottom out at
 the empty word) and the q = 1 corner where the cycle clause alone decides —
@@ -142,7 +143,10 @@ accepted-word enumeration on 600 random NFAs at m in {3, 5, 7} with zero
 disagreements and every witness re-verified, machine-certified at least 61
 Nerode classes for language and complement via explicit distinguishing suffixes,
 exercised the structured boundary cases, caught both planted mutations, and
-confirmed depends_on [] against the proof text. The refutation program against
+confirmed depends_on [] against the proof text; no report, grade or
+verification record of that pass is retained in this repository, so it
+warrants no tier, and the claim stands as author-recorded until a record is
+filed under `evidence/verify/`. The refutation program against
 the procedure — dual independent deciders, witness re-verification, exhaustive
 language sweeps behind VALID verdicts, adversarial families at every edge the
 case analysis turns on — is recorded walled at the
@@ -152,20 +156,17 @@ are recorded at the
 [[research/models_computation/certificate_validity_decidable_l91/doors/closure_one_liner/_index|closure_one_liner]]
 and
 [[research/models_computation/certificate_validity_decidable_l91/doors/parikh_semilinear/_index|parikh_semilinear]]
-doors. No Lean declaration exists for this claim in this tree. No record of that
-verification (revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+doors. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved: part (i) non-regularity of the valid words and of their
   complement, part (ii) polynomial-time decision with a re-verified
   violating witness on failure; validity b-blind by construction.
-- [x] Tier 1: an independent review re-derived the characterization
-  before reading the proof, cross-checked a third decider against
-  brute-force enumeration on 600 random NFAs with zero disagreements,
-  and confirmed depends_on [] against the proof text.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes left none.
 - [x] The closure shortcut is impossible by part (i) —
   [[research/models_computation/certificate_validity_decidable_l91/doors/closure_one_liner/_index|closure_one_liner]]
   (walled by theorem); the refutation program against the procedure is walled —
@@ -174,8 +175,9 @@ or the tier is revised.
   [[research/models_computation/certificate_validity_decidable_l91/doors/parikh_semilinear/_index|parikh_semilinear]]
   (dormant).
 
-Closed — nothing open; the walls are theorems and the one dormant route
-is superseded by the claim's own proof.
+Closed on the mathematics — the walls are theorems and the one dormant
+route is superseded by the claim's own proof; open only on standing, where
+no verification record is filed.
 
 ## Research
 

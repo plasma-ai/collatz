@@ -33,7 +33,7 @@ statement: |
   the tail 0^{E-N} (10)^inf places its first one at distance >= 2
   from the cutoff, so every tail contribution to a D3 score inside
   u is 3 - 2k < 0. [map: T, shortcut clock; parity-cylinder
-  coordinates; the bijection step cites L260(T1), tier 2]
+  coordinates; the bijection step cites L260(T1)]
 status: proved
 tier: 2
 lean: Collatz.L582.claim
@@ -89,7 +89,16 @@ recorded probe.
 
 **Dependency roles.**
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260(T1) is cited by the
-bijection step, as the statement's map bracket records]].
+bijection step, as the statement's map bracket records]]. L260 is
+author-recorded (tier 0): its kernel declaration `Collatz.L260.claim` and a
+reproduction leg under its `evidence/verify/` are retained, without a
+fidelity-audit report or a graded review. The map bracket was reworded once
+to drop the stale tier gloss on that citation ("L260(T1), tier 2" became
+"L260(T1)"); the statement's mathematical content is unchanged, the audited
+text is the statement at revision `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`,
+which precedes the rewording, and `Collatz.L582.claim` is untouched. This
+card's own tier rests on its own retained record: the kernel triple and the
+adopted fidelity audit under `evidence/verify/`.
 
 **Tier 2.** All three legs of the tier-2 warrant stand on this tree.
 (i) The named kernel declaration `Collatz.L582.claim` exists and passes

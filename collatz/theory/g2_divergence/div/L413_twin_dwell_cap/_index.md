@@ -171,15 +171,15 @@ cycle exists for j >= 3 is not settled by this claim's own tree
 corollary bounds any inhabitant count by L*(j)). Item (6) is
 answered outside this claim's tree:
 [[theory/g0_cycles/L368_locked_block_exclusion/_index|L368]](vi) proves,
-unconditionally and uniformly in j at its recorded tier 1, that
-the only in-block cycles of the 3n-1 twin are {1} in B_0 and
-{5, 7} in B_2 -- no in-block twin cycle exists for any j >= 3.
-Consumed alongside this claim, that twin rigidity empties (c)'s
-eventually-periodic alternative per run for every j >= 3 (the
-dwell cap holds outright there), collapses (d)'s in-block twin
-cycle sparsity bound L*(j) to zero, and certifies that the j = 2
-exception list every consumer of the L343/L413 pair must name is
-complete.
+unconditionally and uniformly in j at its recorded tier 0
+(author-recorded), that the only in-block cycles of the 3n-1 twin
+are {1} in B_0 and {5, 7} in B_2 -- no in-block twin cycle exists
+for any j >= 3. Consumed alongside this claim, that twin rigidity
+empties (c)'s eventually-periodic alternative per run for every
+j >= 3 (the dwell cap holds outright there), collapses (d)'s
+in-block twin cycle sparsity bound L*(j) to zero, and certifies
+that the j = 2 exception list every consumer of the L343/L413 pair
+must name is complete.
 
 **What this claim does NOT assert.** No twin analog of L330's
 run-mass identity is claimed, so the plus side's reciprocal-floor
@@ -198,9 +198,9 @@ the twin's inhabited cycle branch has occupants beyond {5, 7}.
   [[theory/g0_cycles/L368_locked_block_exclusion/_index|L368]](vi), whose
   twin rigidity inventories the in-block cycles of the 3n-1 twin
   as exactly {1} in B_0 and {5, 7} in B_2, unconditionally and
-  uniformly in j (tier 1 there); this claim's own census stays
-  clean to j = 18, and the sparsity corollary's bound L*(j) is
-  superseded by zero for j >= 3.
+  uniformly in j (tier 0 there, author-recorded); this claim's own
+  census stays clean to j = 18, and the sparsity corollary's bound
+  L*(j) is superseded by zero for j >= 3.
 
 **Next:**
 

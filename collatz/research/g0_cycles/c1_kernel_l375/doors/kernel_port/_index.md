@@ -6,8 +6,9 @@ desc: |
   claim's lean: field, within the standard axiom trio and with zero
   informal imports -- the floor-defined Christoffel words, the
   coprimality law at every rotation, the loophole cells, and the
-  cycle word classification. The corpus audit is green and tier 2
-  stands; this door records the path that was walked.
+  cycle word classification. The corpus audit is green; no independent
+  fidelity audit is retained, so the claim is tier 0. This door records
+  the path that was walked.
 tags: []
 sources: []
 status: dormant
@@ -24,8 +25,8 @@ updated: 2026-09-05T00:54:50Z
 **Status: dormant** -- the port landed: the declaration named by the
 claim's `lean:` field exists under
 lean/Collatz/G0Cycles/L375_C1Kernel/ and passes the corpus audit,
-and the claim stands at tier 2. This door records the path that was
-walked.
+and the claim stands at tier 0, since no independent fidelity audit is
+retained. This door records the path that was walked.
 
 **The approach.** Formalize the claim in the Lean corpus under the
 declaration named by the claim's `lean:` field, kernel-checked within
@@ -57,5 +58,5 @@ The exact-chain relation used here is definitionally self-contained;
 welding it to the corpus's shared map definitions (the `tools`-side
 syracuse conventions and any Lean-side counterparts) is part of the
 port, not of the mathematics. The corpus audit (axiom hygiene, no
-sorry, no native_decide) is the gate; tier 2 is asserted only by the
-audit's exit, never by this page.
+sorry, no native_decide) is the gate; it supplies the kernel half of tier
+2, and neither the audit's exit nor this page asserts a tier.

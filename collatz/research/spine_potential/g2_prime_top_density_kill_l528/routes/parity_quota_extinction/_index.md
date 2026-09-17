@@ -98,7 +98,7 @@ to depth m divides a POSITIVE integer (the sign spend: A₀ > 0 > z\*_π),
 so t ≤ (L/E)(log₂ A₀ + log₂|3^Δ − 2^E|) + O(1) — every supercritical
 periodic EXACT ride caps linearly in the conductor exponent. On the
 twin the same display vanishes exactly at the realized b = 1 ray
-(v₂(0) = ∞): the cap degenerates precisely where L260(T2) (tier 2,
+(v₂(0) = ∞): the cap degenerates precisely where L260(T2) (tier 0,
 `collatz/lemmas.md`) puts the twin's supercritical realizers. Exhibit:
 π = (2,2,2,1), z\* = −7256/139, 139 = 3⁷ − 2¹¹, compliant valuation
 census (`evidence/main.py`). The per-pattern compliance census is the
@@ -237,7 +237,7 @@ Completion pair R × Z₂ with Z₃ at the conductor dock. Sign-site: the
 set of b + 1 (no positive-integer root) and the twin rail the zero set
 of b − 1 (root realized); the spend is machine-witnessed (deleting the
 +1 moves the fixed points across 0). Conclusion type divergence-class:
-the twin lane holds no countermodel; the ghost (L34, tier 1) dies at
+the twin lane holds no countermodel; the ghost (L34, tier 0) dies at
 the integer-seed consumption (no carry recurrence, no c, no phase); the
 almost-all/all gap is earned, if anywhere, at the bulk-extinction
 statement — a finite zero-count per (K, n₀), no measure,

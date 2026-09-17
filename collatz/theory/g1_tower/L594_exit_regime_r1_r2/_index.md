@@ -47,7 +47,7 @@ statement: |
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -99,31 +99,41 @@ Exit density is not claimed and remains the open supply side.
 
 [_proof.md](_proof.md) is short: R-1 is one substitution plus the cofactor
 law's one-line derivation from THEOREM U
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced);
-R-2 is the witness bracket, a non-increasing positive-integer tail, and
-L579(iv). `evidence/main.py` runs the two probes carried from the door —
-`bar_currency_witness.py` (the witness family's exact bracket and pd
-flags, exact-integer certificates printed per row) and
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0,
+author-recorded, fenced); R-2 is the witness bracket, a non-increasing
+positive-integer tail, and L579(iv). `evidence/main.py` runs the two probes
+carried from the door — `bar_currency_witness.py` (the witness family's exact
+bracket and pd flags, exact-integer certificates printed per row) and
 `exit_price_probe.py` at its default census bounds — and requires R-1's
-full-corpus census counts to reproduce exactly (1,888,645 anchor hops,
-zero violations, the exit classification, a firing wrong-divisor
-mutation). The statement's census clause asserts exactly what this run
-regenerates and nothing beyond it.
+full-corpus census counts to reproduce exactly (1,888,645 anchor hops, zero
+violations, the exit classification, a firing wrong-divisor mutation). The
+statement's census clause asserts exactly what this run regenerates and nothing
+beyond it.
 
 ## Current standing
 
-Proved as repaired, tier 1 — asserted on the independent verification
-recorded below, never by the author; the statement above is
-the repaired statement, and the refuted verdict attaches to the
-pre-repair statement only. A second independent cycle (a batch pass
-structurally disjoint from the first) refuted the pre-repair card AS
-PRINTED on two defects, graded in the commissioning chain, not by the
-author: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while the
-pre-repair card labeled the result `proved` — the composition is valid
-but the result is CONDITIONAL until L579(iv) survives an independent
-pass (and L579 is itself refuted-as-stated in the owner's adjudication,
-so the condition is live); (2) the exact wild-subcorpus census is
-not reproducible from the frozen artifact (its generator is absent — an
+Proved as repaired, author-recorded at tier 0. Two whole-claim
+verification reports exist for this claim, both only in git history,
+neither filed under this claim's `evidence/verify/` and neither reading
+the repaired statement above, with no grade of either retained in this
+repository: the first-cycle verifier's tracked `memory/report.md` at
+commit a101d8fd7 (the sections headed L594), verdict refutation-failed on
+the pre-repair statement (a same-chain pass); and the second-cycle
+verifier's tracked `REPORT.md` at commit ace906ea9 (the L594 section),
+verdict refuted-as-stated on the pre-repair card. Both were removed from
+the tree at commit c38df5acb. No record covers the repaired statement, so
+no tier is warranted; the statement above is the repaired statement, and
+the refuted verdict attaches to the pre-repair statement only. The
+statement's gloss "L379, tier 1" records the ledger as it stood when the
+statement was filed; L379 is consumed at the standing on its own card. The
+second cycle (structurally disjoint from the first) refuted the pre-repair
+card AS PRINTED on two defects, graded in the commissioning chain, not by
+the author: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while
+the pre-repair card labeled the result `proved` — the composition is valid
+but the result is CONDITIONAL until L579(iv) survives an independent pass
+(and L579 is itself refuted-as-stated in the owner's adjudication, so the
+condition is live); (2) the exact wild-subcorpus census is not
+reproducible from the frozen artifact (its generator is absent — an
 unauditable whole-statement clause; the count was not numerically
 contradicted). R-1 SURVIVES both cycles outright (the cofactor law
 `s(b·2^{d′+g} − a·3^d) = 2^g − 1`, coprimality at `g = 1` immediate).
@@ -131,16 +141,16 @@ Repair falls to the owner: restate R-2 as an explicit conditional (or
 prove the bounded-tail exclusion in place), and commit the census
 generator with pinned counts or delete the census sentence. The repair
 executes exactly that shape, on the conservative branch of both
-disjunctions: R-2 is restated in the statement as an explicit
-conditional on L579(iv) (read live at its row) and asserts nothing
-outright; the unreproducible wild-subcorpus census sentence is deleted,
-the statement keeping exactly the counts the committed evidence
-regenerates (the full-corpus identity census and the firing mutation
-control), labeled as such. The tier gate recorded with that repair —
-L579's repaired card surviving a verification pass — has since cleared:
-L579 survived the post-repair verification's isolated blind pass
-refutation-failed and holds tier 1 (read live). The paragraph below
-records the FIRST cycle's result, kept for the record.
+disjunctions: R-2 is restated in the statement as an explicit conditional
+on L579(iv) (read live at its row) and asserts nothing outright; the
+unreproducible wild-subcorpus census sentence is deleted, the statement
+keeping exactly the counts the committed evidence regenerates (the
+full-corpus identity census and the firing mutation control), labeled as
+such. The gate recorded with that repair — L579's repaired card surviving
+a verification pass — has since cleared: L579 survived the post-repair
+verification's isolated blind pass refutation-failed and holds tier 1
+(read live); that gate concerns the premise, not this claim's own record.
+The paragraph below records the FIRST cycle's result, kept for the record.
 
 First cycle: authored and verified same-chain (a non-author pass
 within the authoring chain). The pinned statement survived an
@@ -151,24 +161,22 @@ R-1 is proved outright under that pass (the substitution
 immediate); R-2 is a valid composition conditional on L579(iv) — the
 pass's strongest counterattacks (the orbit-dependent choice `M = m_N`;
 the infinitely-often quantifier) failed — and the census totals
-reproduced on a disjoint direct-anchor route. The tier assertion's gate is
-CLEARED on both legs: L577's leg is met (the batch dependency-ordered
-pass adjudicated L577 refutation-failed; the ledger row holds tier 1),
-and L579's leg is met (the repaired card survived the post-repair
-verification's isolated blind pass refutation-failed; the ledger row holds
-tier 1). This row's own independent fresh-context verification survived
-at the pin above (R-1 outright; R-2 as exactly the explicit conditional
-on L579(iv) it states), so the row is asserted tier 1 on that
-record — never by the author. That record is this card's prose alone
-(the pin above, the findings and the verdict in this paragraph); no
-report, independent legs or grader judgment are filed under this claim's
-`evidence/verify/`, so the row's own tier rests on this card's record
-until one is filed or the tier is revised. The two dependency legs read
-L577's and L579's live ledger rows; those claims retain their independent
-verification harnesses under their own `evidence/verify/`. The
-consequence sentence is pinned to its colon clause's narrow reading in
-the statement. Row citations read live tiers: L379 tier 1 (fenced to hop
-identities), L577 and L579 tier 1, L428 open (machinery citation).
+reproduced on a disjoint direct-anchor route. The two premise legs a
+tier assertion would need are met (the batch dependency-ordered pass
+adjudicated L577 refutation-failed, and L579's repaired card survived
+the post-repair verification's isolated blind pass refutation-failed;
+both ledger rows hold tier 1), but that first-cycle pass was
+same-chain, read the pre-repair statement, and left no report, legs or
+grader judgment under this claim's `evidence/verify/`; its findings
+survive only in this card's prose and in the history-only report named
+above. The row therefore stays author-recorded until a fresh-context
+review of the repaired statement is filed and graded under
+`evidence/verify/`. The two dependency legs read L577's and L579's
+live ledger rows; those claims retain their independent verification
+harnesses under their own `evidence/verify/`. The consequence sentence
+is pinned to its colon clause's narrow reading in the statement. Row
+citations read live tiers: L379 author-recorded at tier 0 (fenced to
+hop identities), L577 and L579 tier 1, L428 open (machinery citation).
 
 ## Roadmap
 
@@ -178,13 +186,18 @@ identities), L577 and L579 tier 1, L428 open (machinery citation).
 - [x] Statement repair per the second-cycle verdict (by the owner): R-2
   explicitly conditional on L579(iv); the unreproducible wild-subcorpus
   census sentence deleted, the reproducible counts kept and labeled.
-- [x] Independent fresh-context adversarial verification (run at the pin
-  above; survived — R-1 outright, R-2 conditional on L579(iv); the broad
-  consequence sentence pinned to its colon clause's narrow reading).
-- [x] Tier assertion: both gate legs met (L577 refutation-failed under
-  the batch dependency-ordered pass; L579's repaired card
-  refutation-failed under the post-repair verification's isolated blind
-  pass) — asserted tier 1 on those records.
+- [x] Same-chain adversarial verification of the pre-repair statement (run
+  at the pin above; survived — R-1 outright, R-2 conditional on L579(iv);
+  the broad consequence sentence pinned to its colon clause's narrow
+  reading); its report survives only in git history at commit a101d8fd7,
+  with no grade retained, and is not a record for the repaired statement.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths of the repaired statement, an independent fresh-context
+  reviewer's report with its restatement, attacks and verdict, and a grade by a
+  grader distinct from author and reviewer. The premise legs (L577
+  refutation-failed under the batch dependency-ordered pass; L579's repaired
+  card refutation-failed under the post-repair verification's isolated blind
+  pass) are met; the claim's own record is what is missing.
 
 **Next:**
 

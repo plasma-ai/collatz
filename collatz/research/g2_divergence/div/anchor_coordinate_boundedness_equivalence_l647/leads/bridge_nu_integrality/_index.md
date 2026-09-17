@@ -34,7 +34,7 @@ unconditional A1 discharge (524,286 parity words).
 
 **Status: open.  Tier 0 (author-recorded).**  A designed mint on
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-ladder (row read live at tier 1): the one-page bridge that welds L647's
+ladder (row read live at tier 0): the one-page bridge that welds L647's
 anchor coordinate to the tape-infinitude coordinate of
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0, read live).
 Everything below is candidate structure with exact finite evidence;

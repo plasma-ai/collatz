@@ -163,7 +163,7 @@ satisfies the *local* cofactor divisibility law.
 dichotomy "a successor needs the cofactor lane (injection 3) or S-unit
 finiteness (injection 4)" is **false as stated**: the repetition-length rigidity
 lead on this same ladder supplies a third input that is elementary, effective,
-and already filed as a mechanism at tier 1 (L11(3), L35) — and that input
+and already filed as a mechanism at tier 0 (L11(3), L35) — and that input
 refutes *this page's own grammar* as an infinite object, kills every family
 member with unbounded early squares, and empirically pinches the WHOLE family:
 bounded-repetition-demand members were found only at 1-density ≥ ~1/3, outside

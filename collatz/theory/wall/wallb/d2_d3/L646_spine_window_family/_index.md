@@ -129,14 +129,15 @@ S1-F2. This author-recorded repair does not itself promote the row;
 a fresh whole-row cycle remains owed.
 
 **Wall-custody pricing.**
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] /
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0,
+author-recorded, kernel declaration retained) /
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2): the window
 law removes the archimedean route entirely — in-window-ness is a
 word condition, not a CF-ladder decision; the CF terrain prices what
 remains of L645's Case B (gap-rich words).
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1): not
-consumed — and now load-bearing in absence: the family shows no
-irrationality-measure strengthening could have proved the refuted
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
+author-recorded): not consumed — and now load-bearing in absence: the family
+shows no irrationality-measure strengthening could have proved the refuted
 avoidance statement.
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1):
 sign consumption exhibited by run — the twin spine differs in every

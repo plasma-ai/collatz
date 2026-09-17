@@ -56,7 +56,7 @@ handled fiber-by-fiber (finitely many one-count vectors per cut).
   concatenation identity \(S(UV)=3^{K(V)}S(U)+2^{A(U)}S(V)\). Every
   \(u_i\) is a unit in \(R\).
 - **The closing set** \(Z=\{x\in\prod_iC_i:\Delta\mid L(x)\}\). By the
-  cycle equation (L2, tier 2) and concatenation, \(Z\) is exactly the
+  cycle equation (L2, tier 0) and concatenation, \(Z\) is exactly the
   set of block-carry tuples of fiber words \(w\) with
   \(\Delta\mid S(w)\), base point \(x=S(w)/\Delta\).
 - \(\operatorname{Rem}_L(q)\) — the normal form of \(q\) modulo \(L\)

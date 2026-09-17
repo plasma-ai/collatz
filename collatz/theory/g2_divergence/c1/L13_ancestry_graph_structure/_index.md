@@ -27,7 +27,7 @@ statement: |
   equality; log_2 is the integer floor-log). (d) 3 in Anc(1).
   [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L12]
 created: 2026-07-23T20:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -103,25 +103,29 @@ template the exact-cover program hunts positive-density analogs of]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), consuming
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] for every
-preimage computation. Holding at tier 1: an independent fresh-context
-refutation review -- the statement audited against the row of record
-including the cycles-plus-trees repair carried inline, the proof
-re-derived hostilely (attachment analysis at the cycle, the ray
-residue argument, the exact count identity including the silent
-floor-of-log integer identity the evidence relies on), the evidence
-mutation-tested for teeth, and original attacks pressed independently
-of the filed methods (entry-through-8 exhaustive to 10^6; ray equality
-re-derived by forward orbit scan, a method independent of the backward
-BFS, with branching negative controls confirming the method's
-sensitivity; count boundaries at exact powers; an independent recount
-of the cousin 17-cycle) -- failed to refute the claim. No record of that
-verification (revision, scope, verdict) is retained in this repository; the
-tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+preimage computation. Recorded by its author (tier 0). This card
+describes a fresh-context refutation review -- the statement audited
+against the row of record including the cycles-plus-trees repair carried
+inline, the proof re-derived hostilely (attachment analysis at the
+cycle, the ray residue argument, the exact count identity including the
+silent floor-of-log integer identity the evidence relies on), the
+evidence mutation-tested for teeth, and original attacks pressed
+independently of the filed methods (entry-through-8 exhaustive to 10^6;
+ray equality re-derived by forward orbit scan, a method independent of
+the backward BFS, with branching negative controls confirming the
+method's sensitivity; count boundaries at exact powers; an independent
+recount of the cousin 17-cycle) -- that failed to refute the claim. No
+record of that review (revision, scope, verdict, grade) is retained
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open; the next rungs of the exact-subsystem
+Nothing mathematical is open; the next rungs of the exact-subsystem
 template are already their own claims
 ([[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]] and
-[[theory/g2_divergence/c1/L36_child_count_identity/_index|L36]]).
+[[theory/g2_divergence/c1/L36_child_count_identity/_index|L36]]). Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.

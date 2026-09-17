@@ -35,7 +35,7 @@ adversarial acceptance is open.**
 
 Claim-level filing by design: this is rung material for the
 area-r depth-collapse door's bar on
-[[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 1, read live), whose
+[[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 0, read live), whose
 own ladder is maintained on the door itself; the door-resident sibling covering
 CONNECTED support is
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index|adjacent_cluster_transport]]
@@ -215,12 +215,12 @@ the twin word (1,1,1,2,1,1,4) with rho = 2363 = 17*139 sits at
 (p, q) = (11, 7) — a SEMICONVERGENT (p_3 + p_2), not a convergent —
 with Delta = -139 < 0: the mirror case, a true hit outside scope,
 not falsely excluded. Fences:
-[[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 1) — every
+[[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] (tier 0) — every
 finite exclusion consumes the exact conductor congruence jointly with
 the size window, no pure-Archimedean claim;
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] (tier 1) — the
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] (tier 0) — the
 frames are word-shape-specific, no sign-blind local predicate;
-[[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] (tier 1) —
+[[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] (tier 0) —
 no monotone certificate. L575(iii): not applicable (door-adjacent
 stratum design, not a corner word family). Cell-occupied ground
 honored: this entry touches neither the depth-existence residue nor

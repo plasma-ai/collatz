@@ -41,7 +41,7 @@ statement: |
   per-consumer machine check, never automatic. [map: accelerated C;
   odd-step blocks]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -149,13 +149,9 @@ reading X0* as the exact largest stalling X0 additionally assumes ladder-outcome
 monotonicity in X0, which is unproved. Whether the printed Theorem 21 statement
 is itself true remains open and unpursued; see the
 [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]
-door. Holding at tier 1: an independent fresh-context refutation review --
-independent width recomputation with CF descent, branch instrumentation, the
-BOTH-mode 7-round calibration re-derived from scratch with exact integer match,
-and the m2 = 2 reversal certified by mode-specific term comparison -- failed to
-refute the claim. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion until a
-record is filed under `evidence/verify/` or the tier is revised.
+door. Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests on the
+proof and evidence named here.
 
 **Literature.** [[library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card holds this claim's object text]]: part A is a
@@ -177,8 +173,9 @@ certificate re-rests on]].
   reproduce exactly in both width modes with strictly tighter
   widths; consumer coverage machine-checked per consumer (Theorem
   23, Corollary 24 rows 1-3).
-- [x] Tier 1: an independent fresh-context refutation review
-  survived.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [ ]
   [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]
   (dormant) -- whether the printed Theorem 21 statement is true despite its

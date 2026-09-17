@@ -53,7 +53,7 @@ on the ladder, owned by no door.
 
 1. **The cycle-equation ground (held).** Any nontrivial T-cycle is a
    cell (K, A) hit D | rho(w') with positive staircase rho -- L2
-   (tier 2). Every object below speaks through this stratum.
+   (tier 0). Every object below speaks through this stratum.
 2. **The quotient-class law (exact, elementary).** For a word w' at
    cell (q_j, p_j) and any depth r with gcd(D_r, D_j) = 1: if
    D_j | rho(w'), then the transfer integer
@@ -66,8 +66,8 @@ on the ladder, owned by no door.
    honored, not evaded -- but the deep Archimedean obligation becomes a
    shallow-conductor single-class avoidance problem. Conductor-ladder
    arithmetic rides L618 / L337 (tier 0, read live).
-3. **The sieve (held window, tier 1).** The realized cycle-minimum
-   window is the T = F / Theorem S window (L371/L372, tier 1). Fix a
+3. **The sieve (held window, tier 0).** The realized cycle-minimum
+   window is the T = F / Theorem S window (L371/L372, tier 0). Fix a
    shallow conductor D_r with q_r >~ log_3(q_j q_{j+1}): then |D_r|
    exceeds the window length, so the pin class -rho_r (mod D_r) either
    MISSES the window -- realized-cycle exclusion at that word -- or
@@ -135,7 +135,7 @@ A positive carry rho(w') then forces the actual moving quotient
 rho(w')/D_j NEGATIVE before any residue arithmetic, so membership of
 its pin class in the positive realized window 1 <= x_0 <= q_j q_{j+1}
 is not evidence about plus-side realized cycles — positive cycles
-force 2^n > 3^k (L2, tier 2, read live). The connected-family record
+force 2^n > 3^k (L2, tier 0, read live). The connected-family record
 above therefore stands as a mechanism demonstration (the modular
 arithmetic and the conductor-depth condition behave exactly as
 stated), but its 100% window-miss rate at D_5 carries no plus-side
@@ -184,7 +184,7 @@ evaded.
 
 ## Lens, twin, fences
 
-Lens: joint -- the Archimedean window (tier-1 carriers L371/L372)
+Lens: joint -- the Archimedean window (tier-0 carriers L371/L372)
 consumed together with the pin congruence (finite place). Sign-site:
 rho-term positivity and Delta > 0 selection make the realized window
 two-sided; the +1 enters through the window's carriers. Twin: verified,

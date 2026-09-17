@@ -26,7 +26,7 @@ statement: >
   Collatz-equivalent to the conjecture at c = +1 and realized-false
   at c = -1 (cycle-ring exact Motzkin refutation, 6/6 INFEASIBLE).
 status: proved
-tier: 1
+tier: 0
 depends_on: [L281, L282]
 created: 2026-07-23T20:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -92,18 +92,16 @@ program]].
 
 ## Standing
 
-Proved (tier 1): the full battery is green with every recorded count
-pinned.
-Two fidelity strengthenings over the source record are stated in
+Proved: the full battery is green with every recorded count pinned. Two fidelity
+strengthenings over the source record are stated in
 [[theory/g0_cycles/L283_degree2_signed_block_verdict/_proof|_proof]]: all
-sixteen signed decisions are re-run and independently re-verified
-here (the source committed four trees and recorded the rest as
-executed-artifact facts), and the guard-inertness reading is made
-structural (identical pure-only counts at both signs) rather than a
-vertex diagnostic, which is pivot-path dependent. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+sixteen signed decisions are re-run and independently re-verified here (the
+source committed four trees and recorded the rest as executed-artifact facts),
+and the guard-inertness reading is made structural (identical pure-only counts
+at both signs) rather than a vertex diagnostic, which is pivot-path dependent.
+Author-recorded (tier 0): no independent verification record (revision, scope,
+verdict) is retained under `evidence/verify/`; the standing rests on the proof
+and evidence named here.
 
 ## Roadmap
 

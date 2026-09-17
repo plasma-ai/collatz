@@ -29,7 +29,7 @@ map of record]].**
 ## The mechanism
 
 Setting: consecutive-anchor hops of a positive shortcut-T orbit, THEOREM U
-per hop ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1;
+per hop ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0;
 coordinates per [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
 tier 0 read live). Write `D_N = Σ_{k<N} d_k`,
 `A_N = Σ_{k<N}(d_{k+1} + g_k)`, and the carry sum

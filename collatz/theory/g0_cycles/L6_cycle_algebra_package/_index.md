@@ -36,7 +36,7 @@ statement: |
   K = k, minimum element preserved for positive cycles but NOT
   necessarily for negative ones. [map: shortcut T_d + C bridge]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:15:00Z
 updated: 2026-09-05T00:54:50Z
@@ -104,23 +104,16 @@ floors, certified fast path with exact fallback), and the C↔T bridge on
 all four known cycles including the negative-min trap. Runtime a few
 seconds in quick mode.
 
-**Standing.** Proved by the self-contained arguments in
-[_proof.md](_proof.md), with green machine evidence. Holding at
-tier 1: an independent fresh-context refutation review — a
-fresh-implementation realization sweep exhaustive to word length 13 on
-both signs (32764 orbits), a full integer-cycle census verifying (iv) in
-both directions, the product-identity interlock of (v), equality-boundary
-probes at V = 1, and the bridge and negative-min traps on all censused
-cycles — failed to refute the claim. Parts (v)–(vi) are classical in
-substance (the pinch inequality goes back to the earliest cycle
-literature); the value is the certified, code-backed, formalization-ready
-package, not novelty. The pinch-only frontier question — which columns k
-the dead test can and cannot kill, and how per-rung deadness propagates —
-graduated to its own claim,
+**Standing.** Proved by the self-contained arguments in [_proof.md](_proof.md),
+with green machine evidence. Parts (v)–(vi) are classical in substance (the
+pinch inequality goes back to the earliest cycle literature); the value is the
+certified, code-backed, formalization-ready package, not novelty. The pinch-only
+frontier question — which columns k the dead test can and cannot kill, and how
+per-rung deadness propagates — graduated to its own claim,
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46]], records are rungs.
-No record of that verification (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+Author-recorded (tier 0): no independent verification record (revision, scope,
+verdict) is retained under `evidence/verify/`; the standing rests on the proof
+and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation stratum's package page: the parity-vector
@@ -129,14 +122,16 @@ consume, kept derivation-independent of L1/L2 as a cross-check]].
 
 ## Roadmap
 
-Closed — nothing open; a proved, tier-1 algebra package whose frontier
-question graduated to
-[[theory/g0_cycles/L46_records_are_rungs/_index|L46]].
+The mathematics is closed; a proved, author-recorded algebra package whose
+frontier question graduated to
+[[theory/g0_cycles/L46_records_are_rungs/_index|L46]]. The open item is the
+independent verification record.
 
 - [x] All seven parts proved self-containedly in
   [_proof.md](_proof.md); machine evidence green on every part.
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review failed to refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [x] The part (vii) bridge minimality-transfer step is re-derived from
   scratch, and its historical provenance defect stands disclosed: any
   future formalization owes that step its own scrutiny, not an inherited

@@ -96,7 +96,7 @@ this timing lemma as its (R-b) half]] on the G2' front.
 lead names WHERE defects can sit -- first entrances on the record
 family]]; the sibling
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/sep_intercept_supply/_index|sep_intercept_supply
-lead names the in-tree tier-1 machinery that COUNTS near-solutions,
+lead names the in-tree tier-0 machinery that COUNTS near-solutions,
 L381's SEP/PW-2 ledger]]; this one names the classical instrument
 that TIMES the returns -- three CF-determined return values, uniform
 in position. Cross-linked, not duplicated: three faces of one

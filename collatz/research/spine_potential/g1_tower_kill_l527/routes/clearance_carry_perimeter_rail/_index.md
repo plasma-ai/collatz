@@ -115,7 +115,7 @@ Verified per-hop on 12,871 anchor hops across 9 seeds, exact integer
 arithmetic, mutation controls firing
 ([evidence/util/cc_check.py](evidence/util/cc_check.py),
 [evidence/util/cc_control.py](evidence/util/cc_control.py)); LAW A is
-THEOREM U (tier 1 via L379/L577(D)), the rest are tier-0 candidate
+THEOREM U (tier 0 via L379, L577(D) at tier 1), the rest are tier-0 candidate
 laws beside it:
 
 - **LAW B (forced 3-adic residue).** `2^g·x_{r'} ≡ −1 (mod 3^d)` — the

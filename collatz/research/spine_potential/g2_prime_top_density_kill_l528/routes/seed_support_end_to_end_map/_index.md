@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the 2-adic digit coordinate — the
-  binary support of the fixed seed nu(w). Held prefix at tier 1;
+  binary support of the fixed seed nu(w). Held prefix at tier 0;
   the tape face makes the kill a digit statement, the stratum
   trichotomy prices the archimedean channel out of two strata, and
   the confinement ledger is the instrument shelf on the canonical
@@ -71,7 +71,7 @@ no importable engine below the kill's strength).
 ## The chain
 
 1. **HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], the
-   spine iff (tier 2, whole-statement kernel warrant).** The charter
+   spine iff (tier 0, whole-statement kernel warrant).** The charter
    conjecture is equivalent to the conjunction of the three kills; L528 is
    the top-density horn, stated in
    [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s pd vocabulary, and
@@ -91,8 +91,8 @@ no importable engine below the kill's strength).
    carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
    filing rule — the forced package stays OUT of the statement; links
    consuming it yield L528 modulo tier-0 composition and say so (links 4–6
-   do). **The composed warrant of the held prefix ends here at tier 1**
-   (minimum over L315 t2, L683 t2, L325(e) t1).
+   do). **The composed warrant of the held prefix ends here at tier 0**
+   (minimum over L315 t0, L683 t2, L325(e) t1).
 
 3. **HELD — [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L686]], the
    tape face (tier 0; the equivalence itself is kernel-held,
@@ -113,7 +113,7 @@ no importable engine below the kill's strength).
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
    and [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
    FORCED PACKAGE riding L683 tier 2, L325(c)(e) tier 1,
-   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L577(C)(D)
+   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 0, L577(C)(D)
    tier 1; depth reading definitional,
    [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] RL1 tier 0).** Every
    tape-face counterexample word is a corner block word in the L528 shape at
@@ -157,7 +157,7 @@ no importable engine below the kill's strength).
 
 6. **HELD — the exact ledger on the canonical cell
    ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]],
-   tier 0; [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] tier 2
+   tier 0; [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] tier 0
    consumed inside its THEOREMs G/A/E; L601 definitional only; no L647
    import — THEOREM D discharges A1/B1 directly).** On unit-gap words with
    all `d_j ≥ 2` (unbounded depths included): the deposit ledger is exact —
@@ -174,7 +174,7 @@ no importable engine below the kill's strength).
    making the family L528's cheapest enemy habitat at the word level and the
    identification non-vacuous. THEOREM G prices the named
    quasi-affine/Mahler grammar to exactly the eventually-periodic codes —
-   dead ground via L260 (tier 2) — so the quantifier ranges over APERIODIC
+   dead ground via L260 (tier 0) — so the quantifier ranges over APERIODIC
    codes only. THEOREMs A/E kill the linear-repetition aperiodic classes
    with the exact reach boundary (`ℓ > ρ_j + log₂(n+1) + O(1)`,
    `ρ_j ≥ j·log₂(9/8)` linear), and COROLLARY E.1 gives the effective seed
@@ -339,8 +339,8 @@ no importable engine below the kill's strength).
     repaired core, the stratum re-opens as a fifth gap with the same
     seed-support coordinate available (link 3 is audit-independent).
 
-**Composed warrant.** Held prefix: links 1–2 at tier 1 (minimum over L315
-tier 2, L683 tier 2, L325(e) tier 1). Links 3–6 are tier-0 links (link 3's
+**Composed warrant.** Held prefix: links 1–2 at tier 0 (minimum over L315
+tier 0, L683 tier 2, L325(e) tier 1). Links 3–6 are tier-0 links (link 3's
 equivalence kernel-held; links 4–6 compositions at their card-recorded
 states); link 5's stratum-(iii) clause additionally qualified by g4. The
 ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is the
@@ -376,7 +376,7 @@ one (L647's SCOPE exhibit), so links 4–6 all break on the twin exactly at
 their sign-consuming steps; L683 has no twin counterpart (its card,
 in-statement), so link 2 does not transport.
 
-**Ghost answer (L34, tier 1).** The ledger is seed-anchored — the digits of
+**Ghost answer (L34, tier 0).** The ledger is seed-anchored — the digits of
 one concrete 2-adic object. The ghost has no MASTER cylinder, no integral
 carry, no seed, and no deposit stream: it exits before link 3's coordinates
 exist (it fails the exact odd-step relation at its first transition,

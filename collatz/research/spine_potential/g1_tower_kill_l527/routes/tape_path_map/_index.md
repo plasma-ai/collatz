@@ -36,11 +36,11 @@ the two meet only at the war statement itself.
 ## The chain
 
 1. **HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]],
-   the spine iff (tier 2, read live).** The charter conjecture is
+   the spine iff (tier 0, read live).** The charter conjecture is
    equivalent, in the kernel, to the three kills, and the kernel-held
    partition (`Collatz.L527.h1_iff_not_h2`) makes this front's horn
-   exactly not-H2. The tier-2 row certifies L315's own statement; no
-   tier rides the open shells.
+   exactly not-H2. L315's row (tier 0, kernel proof, no retained audit) covers
+   only its own statement; no tier rides the open shells.
 
 2. **HELD — [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], the
    tape-infinitude form (tier 0, read live; its independent verification
@@ -267,7 +267,7 @@ the two meet only at the war statement itself.
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's
 G1 conjunct.
 The composed warrant of the contiguous held prefix is tier 0 (links
-2–5 are tier-0 rows and leads; link 1 alone is tier 2) — the map
+2–5 are tier-0 rows and leads; link 1 alone carries a kernel proof) — the map
 asserts navigation, never standing.
 
 **First inhabitant asset on the gap list (navigational, tier 0):**

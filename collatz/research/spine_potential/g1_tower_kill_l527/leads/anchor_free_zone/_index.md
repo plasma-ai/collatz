@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone
 desc: |
-  The anchor free zone (tier 0; both inputs tier-1): every anchor of a
+  The anchor free zone (tier 0; both inputs tier-0): every anchor of a
   positive realized orbit obeys 2^{d_r+O_r} <= 3^{O_r}(M+1), so the
   14/41 depth strip, the conductor-floor region, and every
   effective-irrationality face for log2 3 are EMPTY late, each in an
@@ -32,7 +32,7 @@ all-green.
 ***
 
 **Status: open lead, tier 0 (author-recorded). Its two inputs are ledger
-rows read at tier 1 —
+rows read at tier 0 —
 [[theory/g1_tower/L308_tower_ledger/_index|L308]](TL3) integer form (a) and
 [[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s LOCK primitive as cited
 by [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) — and the
@@ -99,7 +99,7 @@ the named firing control `c_window_cap_3000` and must exit nonzero.
 > residual H1 class — the region `P` is inhabited only at anchors with
 > `O_r <= window(P, M)`. Any exclusion whose entire content is "P is
 > impossible late" is therefore **subsumed**: it excludes nothing the two
-> tier-1 rows above had not already excluded, and it needs no exception
+> tier-0 rows above had not already excluded, and it needs no exception
 > clause.
 
 Executed windows (`evidence/output/free_zone_test.json`, exact integers):
@@ -127,7 +127,7 @@ by the exact brackets `2^{15849} < 3^{10000}` and `2^{158497} > 3^{100000}`.
    irrationality measure for `L3` — [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s
    `1/(360·O^{143/10})` in particular — is quantitatively silent at every
    late anchor. **Dead route, walling brick: L308(TL3) + L521's LOCK, both
-   tier 1.** This is not a prose judgment.
+   tier 0.** This is not a prose judgment.
 2. **The 14/41 depth strip is empty late**, with no exception
    clause (strictly stronger than a pairwise "at most one" verdict).
    Census: over seeds 1…6000 every depth-strip late anchor has
@@ -169,7 +169,7 @@ requiring super-linear clearance growth in `O_r` is refuted before it is assesse
    never a floor: H1 asks for `d_r -> infinity`, which the free zone permits
    (it only forbids `d_r` from outrunning `(L3-1)O_r`). Its whole use is as a
    gate on candidate exclusions.
-3. **No new mathematics is claimed.** Both inputs are tier-1 rows; the
+3. **No new mathematics is claimed.** Both inputs are tier-0 rows; the
    composition is three lines. `surplus_demand_law`'s self-audit already
    records the general principle ("the law's demand follows from the LOCK
    alone … adds no purchase on realized divergent orbits"); this lead makes

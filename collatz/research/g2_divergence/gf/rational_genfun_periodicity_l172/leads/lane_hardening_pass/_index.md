@@ -3,7 +3,7 @@ name: research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hard
 desc: |-
   Open lead: four recorded links compose so one absorption pass
   hardens the whole gf lane. The verified Lagarias-1990 reading
-  plus L260's tier-2 anchor reduce the entry claim's only open
+  plus L260's tier-0 anchor reduce the entry claim's only open
   door to its sweep-refresh task; the vdP-Shparlinski/Szego
   reading upgrades the divergence signature to non-holonomic,
   natural-boundary pi_n, Carlson scoping the Rubel gate to D2
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** A composition lead: four connections already on the
-record -- two sibling literature readings, one in-corpus tier-2
+record -- two sibling literature readings, one in-corpus tier-0
 anchor, one div-corridor narrowing filed on the lane's other claim --
 compose so that a single absorption pass hardens the whole
 generating-function lane at once. Literature is tier-0 context
@@ -56,7 +56,7 @@ them states.
    parity word forces an eventual cycle) is anchored independently of
    any literature verdict:
    [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260's schedule
-   rigidity holds it at tier 2 as T1's rigidity consequence, stated
+   rigidity holds it at tier 0 as T1's rigidity consequence, stated
    for positive-integer T-orbits at q = 3 -- the (3, 1, 1)-positive
    instance, not the claim's uniform (a, k, sigma) family]] -- so the
    door's narrowing of the novelty line is citation-safe on that

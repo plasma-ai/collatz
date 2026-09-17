@@ -703,7 +703,7 @@ height-beating auxiliary pair.
   (the varying-pattern floor) for §5's placement only.
 - **Consumed for the placement in §5:** `repetition_length_rigidity`'s
   repetition law and early-square kill lemma (tier 0, candidate), and L260
-  (tier 2) through them.
+  (tier 0) through them.
 - **Definitional only:** L601's `ν, R_t, y_t` vocabulary and (0.1).
 - **External, for word classification only:** overlap-freeness of Thue–Morse
   (Berstel–Séébold, *Discrete Appl. Math.* **46** (1993) 275–281) — used in

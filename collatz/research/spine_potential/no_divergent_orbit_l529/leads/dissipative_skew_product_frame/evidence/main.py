@@ -3,11 +3,12 @@
 
 Read the lead page (`../_index.md`) first.  The C5 identities below, the bridge's
 remaining direction, and the C6(c) twin-blindness conclusion are ALL ALREADY ON
-THE TREE: L31(i)-(ii), L44(v), L63(i),(ii),(v) and L189(2),(2b),(3) at tier 1,
-and the `nonsingular_category_twin_blindness` lead at tier 0.  This script is
-therefore two things at once: a replay of recorded mathematics in the frame's
-coordinates (which is what licenses the redundancy verdict), and evidence for the
-one additive part -- the locally-finite half of the filtered-return dichotomy.
+THE TREE: L31(i)-(ii), L44(v) and L63(i),(ii),(v) at tier 0, L189(2),(2b),(3)
+at tier 1, and the `nonsingular_category_twin_blindness` lead at tier 0.  This
+script is therefore two things at once: a replay of recorded mathematics in the
+frame's coordinates (which is what licenses the redundancy verdict), and
+evidence for the one additive part -- the locally-finite half of the
+filtered-return dichotomy.
 The `l63_transport` and `l189_corridor` legs are certificates that the replay
 really is the recorded rows; they CITE those rows and re-prove nothing.
 
@@ -311,8 +312,8 @@ def l63_transport(starts: list[int], t_steps: int) -> dict[str, Any]:
         "pairs_checked": checked,
         "packing_cap_cuts_checked": capped,
         "correspondence": "m T-steps with r odd  <->  C-cut k = m + r, a = r, e = m",
-        "identity": "n_p = n_0 M_p P_p  (L63(i), tier 1)  ==  n_k = E_k e^{D_k}",
-        "packing_cap": "log P_p <= 1/2 + (1/6) log r  (L63(ii), tier 1)",
+        "identity": "n_p = n_0 M_p P_p  (L63(i), tier 0)  ==  n_k = E_k e^{D_k}",
+        "packing_cap": "log P_p <= 1/2 + (1/6) log r  (L63(ii), tier 0)",
     }
 
 

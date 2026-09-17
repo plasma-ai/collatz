@@ -198,7 +198,7 @@ information absent from the estimate.
 
 The needed input is the effective irrationality measure in
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328, whose all-denominator bound separates the first-failure powers]].
-It states at inherited tier 1 that, for every integer $p$ and $q\ge1$,
+It states (tier 0) that, for every integer $p$ and $q\ge1$,
 
 $$
 \left|\log_2 3-\frac pq\right|>

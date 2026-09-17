@@ -43,7 +43,7 @@ meets K5's value hypothesis is decided ON/OFF fiber EXACTLY:
 
 in exact Fraction arithmetic. If any such pair were OFF fiber, L381
 COROLLARY K5 would declare an existing pair impossible -- so phase 2 is
-also an adversarial consistency test of the tier-1 row L381.
+also an adversarial consistency test of the tier-0 row L381.
 
 Exit 0 iff phase-1 failures are all zero AND phase 2 finds no OFF-fiber
 pair. A positional output path is accepted and defaults to

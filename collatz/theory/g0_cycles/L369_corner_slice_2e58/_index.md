@@ -30,7 +30,7 @@ statement: |
   statement is unconditional at the cell and m-free; the analogous
   exclusion at 2^60 is NOT asserted. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L2]
 created: 2026-07-23T18:05:00Z
 updated: 2026-09-17T08:16:47Z
@@ -123,32 +123,24 @@ sections 3--5 and the shared numerical derivation; they do not replay the
 2^58 kill record, enlarge the exclusion, consume conditional ALPHA
 annotations, or change L369's tier.
 
-**Standing.** Proved at the stated slice. The kill labels
-(DIP vs BUDGET) are certificates, not canonical: a candidate may
-admit both, and which fires first is engine-order dependent — the
-census totals and the empty survivor set are the invariants. The
-2^60 slice has a certified census (47,934,314,122 candidates) but
-its kill run is incomplete. The source reports a contiguous gap of
+**Standing.** Proved at the stated slice. The kill labels (DIP vs BUDGET) are
+certificates, not canonical: a candidate may admit both, and which fires first
+is engine-order dependent — the census totals and the empty survivor set are the
+invariants. The 2^60 slice has a certified census (47,934,314,122 candidates)
+but its kill run is incomplete. The source reports a contiguous gap of
 1,073,741,855 integers, but the retained material supplies neither its exact
 endpoints and inclusion convention nor checked coverage of the purported
 remainder. Nothing is asserted at 2^60 (see the
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|rung_2e60]]
-door). Clearing the cell's entire habitable window would close
-m = 92 under the hypotheses of L230's window reduction; the
+door). Clearing the cell's entire habitable window would close m = 92 under the
+hypotheses of L230's window reduction; the
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window]]
-door records the scale gap.
-Holding at tier 1: an independent fresh-context refutation review --
-every consumed constant rebuilt bit-for-bit by a different algorithm,
-the census recounted exactly at three rungs with independent code, the
-2^50 slice re-killed by an independent exact-Fraction engine with exact
-match, and small-cell ground-truth legs -- failed to refute the claim.
-The tier stands on that live re-certification perimeter; the 2^58 kill
-record itself (1,042,488,102 candidates, zero survivors, max depth 251)
-is a pinned machine record, re-derived in discipline but not
-re-executed, and the page's boundary language keeps 2^60 unpromoted. No
-record of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+door records the scale gap. The 2^58 kill record itself (1,042,488,102
+candidates, zero survivors, max depth 251) is a pinned machine record,
+re-derived in discipline but not re-executed, and the page's boundary language
+keeps 2^60 unpromoted. Author-recorded (tier 0): no independent verification
+record (revision, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front at the corner cell itself: the

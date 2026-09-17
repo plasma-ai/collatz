@@ -44,7 +44,7 @@ statement: |
   the N-part is the genuine shortcut map T(n) = n/2 (n even),
   (3n+1)/2 (n odd); the ghost part is abstract, not arithmetic]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L32
   - L33
@@ -164,49 +164,52 @@ asserted only in the repaired, u-dependent form; the original uniform
 form is refuted (walled door, counterexample preserved). The no-go of
 part (c) is scoped honestly: it kills proofs from Terras/Korec-grade
 statistics, not proofs consuming Tao-grade or backward-tree inputs --
-that boundary lives on the dormant door. The claim holds at tier 1: an
-independent fresh-context refutation review -- the filed statement
-audited clause-for-clause against the row of record (the repair
-declaration confirmed complete; d_0 = 4 an explicitization, not
-drift), every load-bearing constant re-derived by hand ((5/4)^9 and
-(9/8)^17 against e^2, the ghost-count and block-growth budgets, the
-(1, 1, 0) arithmetic to (60, 1, 60)), the depends_on edges (L32, L33)
-checked for circularity, the evidence's negative control confirmed
-firing on the exact 3,689-point count, and four original attacks (an
-independent recount of the counterexample ray by direct iteration; a
-boundary probe at the untested near-degenerate word u = 0^31 1^53,
-ratio ~ 1.00209, which obeyed the repaired u-dependent bound while
-independently confirming non-uniformity on a fresh word; the
-(1, 1, 0) instance pushed to N = 10^8, two decades beyond the
-evidence sweep; a load-bearing-condition probe confirming the
-non-expanding word (1, 0) stays bounded, so 3^a > 2^p is necessary)
--- failed to refute the claim. The review's two precision findings
-are folded in: part (d)'s general non-uniformity argument,
-which the filed proof had compressed to the upper-bound blow-up plus
-one breach, is now carried in full (the Theta_u(log N) lower bound
-via ceiling-drift control, and the explicit per-budget breach via the
-dips of zeros-first words, both machine-checked exactly on the
-counterexample word), and a slack constant in the (1, 1, 0) instance
-is tightened to the derived value (+3 for +4, propagated through the
-evidence). A follow-up mutation pass confirmed the harness's teeth
-(an exact-count mutant fails red) and surfaced one more finding, also
-folded: a construction-corrupting mutant (ceil -> floor in the ray
-step) could hang the count loop rather than fail red, so the
-enumeration loops now fail fast on a non-increasing block start --
-the signature of that corruption class. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+that boundary lives on the dormant door. The claim is recorded by its
+author (tier 0). This card describes a fresh-context refutation review
+-- the filed statement audited clause-for-clause against the row of
+record (the repair declaration confirmed complete; d_0 = 4 an
+explicitization, not drift), every load-bearing constant re-derived by
+hand ((5/4)^9 and (9/8)^17 against e^2, the ghost-count and block-growth
+budgets, the (1, 1, 0) arithmetic to (60, 1, 60)), the depends_on edges
+(L32, L33) checked for circularity, the evidence's negative control
+confirmed firing on the exact 3,689-point count, and four original
+attacks (an independent recount of the counterexample ray by direct
+iteration; a boundary probe at the untested near-degenerate word u =
+0^31 1^53, ratio ~ 1.00209, which obeyed the repaired u-dependent bound
+while independently confirming non-uniformity on a fresh word; the (1,
+1, 0) instance pushed to N = 10^8, two decades beyond the evidence
+sweep; a load-bearing-condition probe confirming the non-expanding word
+(1, 0) stays bounded, so 3^a > 2^p is necessary) -- that failed to
+refute the claim. The review's two precision findings are folded in:
+part (d)'s general non-uniformity argument, which the filed proof had
+compressed to the upper-bound blow-up plus one breach, is now carried in
+full (the Theta_u(log N) lower bound via ceiling-drift control, and the
+explicit per-budget breach via the dips of zeros-first words, both
+machine-checked exactly on the counterexample word), and a slack
+constant in the (1, 1, 0) instance is tightened to the derived value (+3
+for +4, propagated through the evidence). A follow-up mutation pass
+confirmed the harness's teeth (an exact-count mutant fails red) and
+surfaced one more finding, also folded: a construction-corrupting mutant
+(ceil -> floor in the ray step) could hang the count loop rather than
+fail red, so the enumeration loops now fail fast on a non-increasing
+block start -- the signature of that corruption class. No record of that
+review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open on this claim itself: the repaired no-go, its tier-1
-scrutiny, and both run-to-answer doors
+Nothing mathematical is open on this claim itself: the repaired no-go, the
+described scrutiny, and both run-to-answer doors
 ([[research/g2_divergence/b2/ghost_ray_divergence_l34/doors/uniform_robustness/_index|uniform_robustness]]
 walled by exact counterexample;
 [[research/g2_divergence/b2/ghost_ray_divergence_l34/doors/ghost_under_stronger_axioms/_index|ghost_under_stronger_axioms]]
 dormant, resolved off-page in both directions) are folded into the standing
-prose.
+prose. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 
 ## Research
 

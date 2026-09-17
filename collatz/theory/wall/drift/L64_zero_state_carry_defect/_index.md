@@ -52,7 +52,7 @@ statement: |
   where both (1,0) and (1,1) are nonzero-input reachable mod 2^j,
   the refined counts agree
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:35:00Z
 updated: 2026-09-05T00:54:50Z
@@ -144,34 +144,32 @@ count identity, the exact 12-cell table with signs, the difference
 formula at every (l, j) in range, the stratum witnesses with exact
 power readback, fiber saturation, the order table for j = 1..8,
 and (full mode) the j = 7 first-opportunity cell at l = 32 by the
-order argument. Holding at tier 1: an independent fresh-context
-refutation review re-derived clauses (i)-(iii) by hand
-(conjugacy, affine form, zero-state uniqueness, the psi involution,
+order argument. Recorded by its author (tier 0). This card describes a
+fresh-context refutation review that re-derived clauses (i)-(iii) by
+hand (conjugacy, affine form, zero-state uniqueness, the psi involution,
 the indicator formula, and the order argument), re-ran the evidence
 green with both planted mutants caught (a tampered table cell and a
-flipped psi), and pressed four attack legs without refutation: a
-blind per-residue re-enumeration of the whole rig at every l <= 18
-with the anchor and mirror identities intact and three convention
-mutants rejected by the anchor; an original third construction of
-the table by parity-vector inversion and closed-form rho (196680
-agreement checks, affine form, bijection, and fiber collapse exact
-on both rigs); the difference formula verified at every (l, j) with
-l <= 18, j <= 8 -- two columns past the table's j <= 6 -- with the
-sign uniformly +1, an empty hunt for a -1 cell, and the saturation
-and sub-order emptiness laws holding throughout; and the
-first-opportunity probe that settled the j = 8 and j = 9 twins (see
-the j8_twin door). The review confirmed no corpus page consumes
-this claim -- its scope discipline holds. No record of that
-verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+flipped psi), and pressed four attack legs without refutation: a blind
+per-residue re-enumeration of the whole rig at every l <= 18 with the
+anchor and mirror identities intact and three convention mutants
+rejected by the anchor; an original third construction of the table by
+parity-vector inversion and closed-form rho (196680 agreement checks,
+affine form, bijection, and fiber collapse exact on both rigs); the
+difference formula verified at every (l, j) with l <= 18, j <= 8 -- two
+columns past the table's j <= 6 -- with the sign uniformly +1, an empty
+hunt for a -1 cell, and the saturation and sub-order emptiness laws
+holding throughout; and the first-opportunity probe that settled the j =
+8 and j = 9 twins (see the j8_twin door). The review confirmed no corpus
+page consumes this claim -- its scope discipline holds. No record of
+that review (revision, scope, verdict, grade) is retained under
+`evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation review
-  re-derived (i)-(iii) by hand, caught both planted mutants, and
-  pressed four attack legs without refutation (196680 agreement checks
-  on the third construction of the table).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] Machine evidence green in quick and full modes; the difference
   formula holds two columns past the table (j <= 8), sign uniformly
   +1, with an empty hunt for a -1 cell.

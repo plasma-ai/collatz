@@ -40,7 +40,7 @@ Three filed candidates compose against them.
 
 *Candidate 1 -- the inventory (in-corpus).*
 [[theory/g0_cycles/L368_locked_block_exclusion/_index|L368(vi) proves,
-unconditionally and uniformly in j at its recorded tier 1, that the only
+unconditionally and uniformly in j at its recorded tier 0, that the only
 in-block cycles of the 3n-1 twin are {1} in B_0 and {5, 7} in B_2]].
 Consumed alongside this claim, the rigidity empties (c)'s
 eventually-periodic alternative per run for every j >= 3, collapses

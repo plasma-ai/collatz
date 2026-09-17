@@ -35,7 +35,7 @@ statement: |
   separations; the margins are multiplicative factors, not bits.
   [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L227, L119, L183]
 created: 2026-07-23T16:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -111,23 +111,17 @@ endgame this kill step sits in: the population, the width kill, the
 window, and the closing price as one chain]].
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
-machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation review -- the full kill machinery recomputed
-from the statement formulas alone (all eight channel margins, the premise
-1.9515e20 < 2.0340e20, the 5.11x survivor and 4.758x B1-only headrooms),
-premise monotonicity, exact Theorem-21' consumption, and hand-recomputed
-twin widths -- failed to refute the claim. The claim consumes L227 (the
+machine leg is green at both precisions. The claim consumes L227 (the
 population under test),
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119's ladder-stall
-certificate]] for C8 via the population's anchoring, and L183's
-Theorem 21' as the test; C2 and C7 are non-claim corpus pins named in
-the statement. What survives -- the corner cell at 5.11x
-headroom -- is exactly the gap that L230 prices: the floor at which
-the same test would kill candidate 1 is the closing price
-X* = 17233559145553948757361. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+certificate]] for C8 via the population's anchoring, and L183's Theorem
+21' as the test; C2 and C7 are non-claim corpus pins named in the
+statement. What survives -- the corner cell at 5.11x headroom -- is
+exactly the gap that L230 prices: the floor at which the same test would
+kill candidate 1 is the closing price X* = 17233559145553948757361.
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Literature.** The non-claim pins are shelf-grounded:
 [[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card

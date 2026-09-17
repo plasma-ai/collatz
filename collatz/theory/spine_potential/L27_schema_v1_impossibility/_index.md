@@ -24,7 +24,7 @@ statement: |
   per-class window lengths, every bounded-DEPTH gauge, and every
   margin. [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L26]
 created: 2026-07-23T12:35:00Z
 updated: 2026-09-05T00:54:50Z
@@ -85,18 +85,19 @@ certificate search that the all-ones lineage survives at every depth;
 mutation legs prove the harness falsifiable.
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation review -- re-derivation of (D1)-(D3) and the part (ii)
-forcing chain, exhaustive dichotomy checks with exact drop equality, a
-hypothesis-sharpness probe on the m >= 2 requirement, non-integer-alpha
-evasion attempts on part (i), an adaptive evading-certificate search with
-bribed gauges, and an interface leg feeding assembled would-be
-certificates to an independent checker of the schema this claim empties
--- failed to refute the claim. No Lean declaration for this claim exists
-in this tree, and no tier is asserted on kernel grounds. No record of that
-verification (revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+[_proof.md](_proof.md), and author-recorded at tier 0. An independent
+fresh-context refutation review -- re-derivation of (D1)-(D3) and the
+part (ii) forcing chain, exhaustive dichotomy checks with exact drop
+equality, a hypothesis-sharpness probe on the m >= 2 requirement,
+non-integer-alpha evasion attempts on part (i), an adaptive
+evading-certificate search with bribed gauges, and an interface leg
+feeding assembled would-be certificates to an independent checker of the
+schema this claim empties -- is described here as having failed to refute
+the claim; no report, grade or verification record of that review is
+retained in this repository, so it warrants no tier, and the claim stands
+as author-recorded until a record is filed under `evidence/verify/`. No
+Lean declaration for this claim exists in this tree, and no tier is
+asserted on kernel grounds.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's first emptiness
@@ -107,8 +108,11 @@ where the surviving gauge families begin]].
 
 - [x] Both parts proved in [_proof.md](_proof.md) -- pointwise increase
   for every alpha > 0, schema emptiness at alpha = 1 -- by the
-  trailing-ones mechanism (D1)-(D3); holding at tier 1 by an
-  independent fresh-context adversarial review.
+  trailing-ones mechanism (D1)-(D3).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Evidence green: exhaustive (D1)/(D2), symbolic (D3), part (i) at
   five rational alphas, part (ii) by forced negativity and the
   adaptive-refinement certificate search, mutation falsifiability.

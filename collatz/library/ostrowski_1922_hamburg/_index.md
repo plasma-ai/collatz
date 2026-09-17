@@ -4,7 +4,7 @@ title: "Ostrowski (1922): remarks on the theory of Diophantine approximation"
 desc: |
   Ostrowski, Bemerkungen zur Theorie der Diophantischen Approximationen,
   Abh. Math. Sem. Univ. Hamburg 1 (1922) 77-98: the original source of the
-  Ostrowski numeration system L187 (tier 1) consumes -- every non-negative
+  Ostrowski numeration system L187 (tier 0) consumes -- every non-negative
   integer is uniquely sum b_i q_i over the convergent denominators of an
   irrational alpha, with 0 <= b_0 < a_1, 0 <= b_i <= a_{i+1} and
   b_i = a_{i+1} forcing b_{i-1} = 0 -- read here only as Allouche-Shallit's
@@ -94,7 +94,7 @@ Also see Fraenkel [1985, Theorem 3]; Berthé [2001]", and name Dupain
 (1979) and Ramshaw (1981) as applications to the discrepancy of
 (k theta)_{k >= 0}.
 
-[[theory/g0_cycles/L187_rung_sum_completeness/_index|L187]] (tier 1)
+[[theory/g0_cycles/L187_rung_sum_completeness/_index|L187]] (tier 0)
 cites the system as its one classical input, "(Ostrowski 1922;
 Rockett-Szuesz, Continued Fractions; Allouche-Shallit ch. 3, the held
 citation base for exactly these expansion and carry rules)", and its

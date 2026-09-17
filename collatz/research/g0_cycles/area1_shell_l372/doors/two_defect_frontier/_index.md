@@ -51,7 +51,7 @@ log3) — not the audited H2a line (0.069); an audit of the margins
 must check (K1). The magnitude-2 single-defect leg is landed at
 every magnitude as
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-(candidate proof awaiting audit, tier-1 inputs only, cycle-vacuous
+(candidate proof awaiting audit, tier-0 inputs only, cycle-vacuous
 above magnitude 1). The recorded reopen condition — "only if the
 audit of L576's dossier refutes a load-bearing leg" — was MET by the
 old dossier's refutation; the superseded poses reopened where the
@@ -92,7 +92,7 @@ search for it is a finite case tree there; whether that case tree
 closes uniformly is exactly the SZ repair. The single-seam component
 is closed whole at every magnitude by
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
-(candidate proof awaiting audit, tier-1 inputs only), whose census
+(candidate proof awaiting audit, tier-0 inputs only), whose census
 also establishes that every single-seam word above magnitude 1 is
 letter-invalid — the r = 1 ray of the shell is cycle-vacuous above
 the unit case, and the shell's difficulty index is the seam count r

@@ -65,7 +65,7 @@ statement: |
   is cycle-layer and cap-free; the word-census sector annotation
   below 184 rides [H]/L119. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L2, L119, L183, L228, L229, L230]
 created: 2026-07-23T18:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -160,8 +160,8 @@ periodic-word descent sector and the m-graded duty atlas around L370]].
 
 **Standing.** Proved. The general-cell descent/hover dichotomy (Theorem 2G)
 holds at every cell with gcd(K, A) >= 2, with the
-[[theory/g0_cycles/L371_t_equals_f/_index|T = F threshold identity that L371 mints as
-primary]]; its known wording defect (iterated descent lands at the
+[[theory/g0_cycles/L371_t_equals_f/_index|T = F threshold identity that L371
+mints as primary]]; its known wording defect (iterated descent lands at the
 primitive-root cell, not necessarily a coprime cell) is corrected in the
 statement here. The hover branch — everything the dichotomy does not put in
 descent — remains open and quantitatively priced; see the
@@ -170,16 +170,10 @@ door. The 184 boundary cannot be repaired in place; see
 [[research/g0_cycles/duty_atlas_descent_l370/doors/descent_boundary_184/_index|descent_boundary_184]].
 Extending the atlas past m = 112 has named hazards; see
 [[research/g0_cycles/duty_atlas_descent_l370/doors/atlas_beyond_112/_index|atlas_beyond_112]].
-Holding at tier 1: an independent fresh-context refutation review -- a
-designed periodic-word hunt over all u^L with |u| <= 6, letters <= 5, both signs
-(36 realized solutions, every one a shadow closing at base period, zero
-counterexamples to Theorem A), both W92* censuses re-derived exactly, and the
-corner constants reconciled against L369 and L371 to exact agreement -- failed
-to refute the claim. The tier covers the stated theorem with its pinned-record
-qualification in part (4); the atlas census itself remains a recorded machine
-output. No record of that verification (revision, scope, verdict) is retained
-in this repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+The stated theorem carries its pinned-record qualification in part (4); the
+atlas census itself remains a recorded machine output. Author-recorded (tier 0):
+no independent verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
 
 ## Roadmap
 

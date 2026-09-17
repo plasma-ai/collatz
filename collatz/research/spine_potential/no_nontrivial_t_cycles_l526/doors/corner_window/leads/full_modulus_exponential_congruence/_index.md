@@ -98,7 +98,7 @@ sweep), so the identity's machine evidence rests on one instance plus the
 algebraic derivation.
 
 **Standing.** The conclusion is implied by the stronger in-tree
-[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] (\(m\le91\), tier 1)
+[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] (\(m\le91\), tier 0)
 and by the run-length count of
 [[research/g0_cycles/hercher_ladder_stall_l119/leads/unconditional_corner_m_floor/_index|the
 unconditional_corner_m_floor lead]], which kills every \(m\le91\) at the

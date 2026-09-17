@@ -34,7 +34,7 @@ statement: |
   N = O = 10^6: threshold in (46.2259, 46.2261) — kill at
   X_f >= 2^47, against 2^295 under clause (b) alone. [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L328]
 created: 2026-07-23T20:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -117,7 +117,9 @@ throughout; negative controls with teeth.
 
 **Current standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), re-derived for this corpus and machine-checked
-at the bounds the evidence states. Clause (a) is elementary
+at the bounds the evidence states; author-recorded at tier 0, since no
+report, grade or verification record of any independent review of this
+claim is retained in this repository. Clause (a) is elementary
 end-to-end; clause (b) consumes the depth law as recorded on L328,
 and any caveat riding that claim's source measure rides here too. In
 the earlier record the theorem survived repeated independent
@@ -129,7 +131,9 @@ corrections — the two-worst-slots fact, the repaired refutation
 scope, the corrected fence-degradation ladder, and the scaling-free
 coverage refutation — is stated in [coverage.md](coverage.md) as
 standing fact. None of that history is load-bearing here: the
-warrant is the re-derivation and the evidence on this tree.
+warrant is the re-derivation and the evidence on this tree, which is
+author evidence and warrants no tier. Clause (b)'s depth law, L328, is
+likewise author-recorded.
 Statement hygiene inherited from the draft of
 record: the X_f >= N hypothesis of the earlier charter form is
 unnecessary and dropped; E >= 1 is a consequence, not a hypothesis.
@@ -162,12 +166,15 @@ residual collapse and the sqrt-height cost law]].
 
 ## Roadmap
 
-- [x] Proved (tier 1): clause (a) elementary end-to-end below the
-  fence (kappa = 57 integer-optimal; 56 fails at q_13), clause (b)
-  through the L328 depth law; evidence green at the stated bounds. No
-  record of that verification (revision, scope, verdict) is retained
-  in this repository; the tier rests on this card's assertion until a
-  record is filed under `evidence/verify/` or the tier is revised.
+- [x] Proved, author-recorded at tier 0: clause (a) elementary
+  end-to-end below the fence (kappa = 57 integer-optimal; 56 fails at
+  q_13), clause (b) through the L328 depth law; evidence green at the
+  stated bounds.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the earlier passes this card recounts as
+  history left none.
 - [x] Coverage honesty filed: the floor, not the fence, is binding —
   coverage grows as sqrt(2^F); the correction history stands as fact
   on [coverage.md](coverage.md).
@@ -176,6 +183,7 @@ residual collapse and the sqrt-height cost law]].
   [[theory/g1_tower/L377_u1_residual_collapse/_index|L377]]; the u >= 2 face
   and (t1) ride [[theory/g1_tower/L381_u2_collar/_index|L381]].
 
-Closed on this row — nothing open here; any caveat riding L328's
-source measure rides here too, and the successor work lives on
-L377's doors and L381's fiber-threading residual.
+Closed on the mathematics of this row; open only on standing, where
+no verification record is filed. Any caveat riding L328's source
+measure rides here too, and the successor work lives on L377's doors
+and L381's fiber-threading residual.

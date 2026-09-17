@@ -30,7 +30,7 @@ stated here.
 
 Set f(x) = x^A - (x+1)^K and, for a positive word w with odd-step
 positions q_j, F_w(x) = sum_{j=1}^{K} (x+1)^{K-j} x^{q_j}. Then via L2
-(tier 2, read live from `collatz/lemmas.md`) the corner closure demand is
+(tier 0, read live from `collatz/lemmas.md`) the corner closure demand is
 EXACTLY: f(2) | F_w(2) for some admissible w. Implication direction:
 equivalent. Bridge obligation: zero — the identity is the cycle
 equation itself evaluated at x = 2, with 3 = 2 + 1 carrying the +1 as
@@ -57,5 +57,5 @@ data transports the frame to the 3n-1 twin, where the divisibility is
 REALIZED by the inhabited small cycles — any instrument built on this
 frame must fail there for a nameable reason before it is credited. Names no
 divisor of f(2) = 2^A - 3^K = Delta (fixed-conductor respected); no
-expected count; no real relaxation (L5/L118/L167 respected, tier 1
+expected count; no real relaxation (L5/L118/L167 respected, tier 0
 read live).

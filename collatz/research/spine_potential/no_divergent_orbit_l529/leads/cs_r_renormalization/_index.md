@@ -52,7 +52,7 @@ any assessment of it must include the bridges).**
 
 - **B-a (word <-> seed; the realization bridge).** nu(w) is a positive
   integer iff a positive integer realizes w, and then that integer's
-  orbit follows w. Held inputs: L260(T1) (tier 2, read live; per-hop
+  orbit follows w. Held inputs: L260(T1) (tier 0, read live; per-hop
   unique lift) + L601's proposition (tier 0); the composition is the
   cylinder equivalence recorded on
   [[research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]].
@@ -132,7 +132,7 @@ before it is relied on.
 ## Map (the critical-stratum kill)
 
 1. HELD -- L683 + L146(P3) + L147(c) + L260(T1) (tiers read live: 2,
-   1, 1, 2; scopes as the rows state them). The entire held substrate
+   1, 1, 0; scopes as the rows state them). The entire held substrate
    of the two bridges: FLOOR forces the summable deficit on divergent
    orbits; the deposit identity makes theta/S_N exact; the side law
    forces HOME on eventually-periodic words; per-hop unique lift gives
@@ -182,7 +182,7 @@ exact fence separating the sign-symmetric-safe stratum from the
 E-interior where the twin's periodic realizers live; any extension
 beyond o(i) must re-spend the sign. Ghost: CS-R quantifies over words
 and consumes realization through B-a -- seed integrality, the input
-L34 (tier 1, read live) names as what genuine T has and the ray lacks
+L34 (tier 0, read live) names as what genuine T has and the ray lacks
 -- and B-b additionally consumes L683's reciprocals of actual orbit
 integers; the constant-itinerary ghost has no seed series and
 satisfies no clause. Creature/covariance: not a single-conductor

@@ -48,7 +48,7 @@ checked shelf:
 | statement | source | status | effective? | fit |
 | --- | --- | --- | --- | --- |
 | a.e. Levy denominator growth | metric CF theory (repr. Hensley 1998) | proved a.e. | not a membership certificate | none: no theorem puts log_2 3 in the full-measure set |
-| joint-log irrationality measure | Rhin 1987 (carried in-corpus by L328, tier 1, read live) | proved | YES (explicit mu, kappa, q_0) | fence only: caps the NEXT digit from above; no lower bound on growth |
+| joint-log irrationality measure | Rhin 1987 (carried in-corpus by L328, tier 0, read live) | proved | YES (explicit mu, kappa, q_0) | fence only: caps the NEXT digit from above; no lower bound on growth |
 | asymptotic exponent sharpening | Wu 2003 (Math. Comp. 72, p. 911) | proved asymptotically | no printed q_0 located | none for the lower-growth horn |
 | finite certified expansion | Jackson-Matthews 2002 (1000 partial quotients, "likely" output) | finite computation | finite only | finite evidence; no tail quantifier |
 
@@ -73,7 +73,7 @@ effective instrument on the 2-3 corridor — Baker/LMN/Matveev linear
 forms, Pade-approximation lines, Stewart-style digit counts,
 Tijdeman-type gap bounds — bounds |u log 2 + v log 3| from BELOW,
 i.e. caps how CLOSE the next convergent can come (the L328 fence
-direction, tier 1, read live). The HR horn demands the opposite
+direction, tier 0, read live). The HR horn demands the opposite
 inequality direction: a LOWER bound on denominator growth, i.e. a
 guarantee that good approximations keep arriving. No shelf row runs
 in that direction, which is why the table above closes empty.

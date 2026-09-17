@@ -116,9 +116,10 @@ within-component normal form: for a strongly connected component C with
 at least one edge, integers gamma_C >= 1 and L_C and the maximum cycle
 mean lambda_C such that (A_C^{⊗l})_{xy} = lambda_C l + phi^C_{xy}(l mod
 gamma_C) for all l >= L_C, with phi^C_{xy} equal to −∞ exactly on the
-residues with no walk of length l. L41's standing paragraph records that
-its tier-1 verification "audited the Baccelli cyclicity citation against
-its actual irreducibility hypothesis". Comparison with the print:
+residues with no walk of length l. L41's standing paragraph describes a
+review that audited the Baccelli cyclicity citation against its actual
+irreducibility hypothesis; no record of that review is retained, and L41
+is author-recorded (tier 0). Comparison with the print:
 lambda_C is Theorem 3.23; the displayed form says that
 lambda_C^{-1} A_C is cyclic in the sense of Definition 3.111 with
 cyclicity dividing gamma_C, which for an irreducible matrix whose

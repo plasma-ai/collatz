@@ -58,7 +58,7 @@ statement: |
   forcing must consume non-density inputs (integrality, positivity,
   growth) [map: C; shortcut T named in the drop identity]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L30, L31, L44]
 created: 2026-07-23T22:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -147,26 +147,25 @@ prefix-count formula, the integer certificates including the log2(4/3) decimal
 bracket, and the negation-conjugacy transfer. The sharpness rider is
 [[theory/wall/foundations/L44_obstruction_stratification/_index|L44]]'s theorem, not
 this claim's: consumers of the sharpness constant cite L44 directly, while
-clauses (i)-(v) stand on L30 and L31 alone. Holding at tier 1: an independent
-fresh-context refutation review re-derived clauses (i)-(v) against the proof
-(consuming only L30 and L31), re-ran the evidence green with slack-shift and
-certificate-corrupt mutants both caught — the harness pins the exact -2
-calibration, not just its direction — and pressed three attack legs without
-refutation: a drop-budget leg checking the drop identity exhaustively to 2 x
-10^6 with deep descents from 2^tau m - 1 (tau up to 257) and the budget identity
-and inequality at every cut of ~4160 adversarial starters with minimum slack 0
-attained (so the -2 is calibrated and a -1 strengthening is refuted on
-witnesses); a witness-mirror leg certifying cylinder inhabitation to depth 25
-with tight-modulus sibling deviation and the two-sided mirror transfer to 10^5;
-and an original greedy schedule adversary that minimizes the deep share under
-L31's density edge and converges to log2(4/3) on the nose (1/1000 bracket, never
-below), with the edge mutated to 38/100 dropping the achievable share to exactly
-7/19 — the constant tracks the edge with zero conversion slack — and the v = 3
-variant forced strictly above the bound. The layering with L44 is acyclic from
-both ends: this proof consumes L44 nowhere. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+clauses (i)-(v) stand on L30 and L31 alone. Recorded by its author (tier 0).
+This card describes a fresh-context refutation review that re-derived clauses
+(i)-(v) against the proof (consuming only L30 and L31), re-ran the evidence
+green with slack-shift and certificate-corrupt mutants both caught — the harness
+pins the exact -2 calibration, not just its direction — and pressed three attack
+legs without refutation: a drop-budget leg checking the drop identity
+exhaustively to 2 x 10^6 with deep descents from 2^tau m - 1 (tau up to 257) and
+the budget identity and inequality at every cut of ~4160 adversarial starters
+with minimum slack 0 attained (so the -2 is calibrated and a -1 strengthening is
+refuted on witnesses); a witness-mirror leg certifying cylinder inhabitation to
+depth 25 with tight-modulus sibling deviation and the two-sided mirror transfer
+to 10^5; and an original greedy schedule adversary that minimizes the deep share
+under L31's density edge and converges to log2(4/3) on the nose (1/1000 bracket,
+never below), with the edge mutated to 38/100 dropping the achievable share to
+exactly 7/19 — the constant tracks the edge with zero conversion slack — and the
+v = 3 variant forced strictly above the bound. The layering with L44 is acyclic
+from both ends: this proof consumes L44 nowhere. No record of that review
+(revision, scope, verdict, grade) is retained under `evidence/verify/`, so it
+confers no tier.
 
 ## Roadmap
 
@@ -174,17 +173,17 @@ tier is revised.
   calibrated -2 slack, depth-2 forcing at liminf share log2(4/3),
   the inhabited witness (10100)^inf with its positive shadows, and
   sign-blindness.
-- [x] Holding at tier 1 — a fresh-context review re-derived
-  (i)-(v), caught both planted mutants, and pressed three attack
-  legs without refutation, the greedy schedule adversary converging
-  to log2(4/3) on the nose.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.
 - [x] The one door,
   [[research/wall/foundations/depth2_reentry_forcing_l45/doors/depth3_forcing_cost/_index|depth3_forcing_cost]],
   is walled by the claim's own clause (iv), with the reopening condition stated
   there (a successor must consume integrality, positivity, or growth).
 
-Closed — nothing open; the bound is sharp as a density theorem, and
-clause (iv) prices any further narrowing to non-density inputs.
+Nothing mathematical is open; the bound is sharp as a density theorem,
+and clause (iv) prices any further narrowing to non-density inputs.
 
 ## Research
 

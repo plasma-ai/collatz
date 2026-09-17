@@ -422,7 +422,7 @@ nonclosure, the separating information living only at the full modulus.
 theorem below A/6 -- zero exclusion at every feasible depth (the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall
 page]], tier 0). (2) The parity-cylinder leg: joint-local blindness
-([[theory/g0_cycles/L118_joint_local_blindness/_index|L118]], tier 1). (3) The
+([[theory/g0_cycles/L118_joint_local_blindness/_index|L118]], tier 0). (3) The
 2-adic leg on the push-forward ground: the row-depth ledger (the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/g_deviation_jump_filtration/_index|g_deviation_jump_filtration
 lead]], rung 17(f), author-recorded) -- modulo 2^{g_m} the row R_m is

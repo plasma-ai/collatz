@@ -147,7 +147,7 @@ L602's own scope note rules.
 
 *Proof.* (1) A block period `K` has `P = Σ_{s<K}(d_s+1)`, `M = Σ_{s<K}d_s`, and
 `3^{d}>2^{d+1}` for `d ∈ {2,3}` (9>8, 27>16), so `3^M > 2^P`. L260(T1–T2),
-tier 2, then forbids any positive realizer, even eventually.
+tier 0, then forbids any positive realizer, even eventually.
 
 (2) In `d_{Kn+s} = a_s n + b_s`, `g_{Kn+s} = c_s n + e_s`, boundedness of `d`
 forces every `a_s = 0` and `g ≡ 1` forces every `c_s = 0`.
@@ -163,7 +163,7 @@ linear coefficients across residues — including the wrap, by comparing `F_0(n)
 with `F_{K−1}(n−1)`. Hence every `d_{Kn+s}` is constant in `n`. Conversely an
 eventually-periodic code makes each residue stream geometric. ∎
 
-**Dependencies.** [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 2) for (1). L602/L603 **inform the vocabulary
+**Dependencies.** [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0) for (1). L602/L603 **inform the vocabulary
 only**; the instance in (2) and the exponent comparison in (3) are proved
 directly here and consume no theorem of either card.
 
@@ -210,7 +210,7 @@ from `3^5 = 243 < 256 = 2^8`) `E(j_m,r_m) > (9/5)2^m − (3/5)m − 24/5 → ∞
 
 *Proof.* If `ν = n` had finite support then `n ≥ 1` realizes the word. On a zero
 window the orbit agrees with `(110)^∞` for `3r` parity steps, so L260(T3) at
-tier 2 gives the exact defect floor `2^{3r} ≤ x_{N_j}+5`. Bounding
+tier 0 gives the exact defect floor `2^{3r} ≤ x_{N_j}+5`. Bounding
 `z_{N_j} ≤ (3/2)^{D_j}(n+1)` (odd steps multiply by `3/2`; even steps send `z`
 to `(z+1)/2 ≤ z`) and using `(n+1)(3/2)^{D_j} ≥ 2` gives
 `x_{N_j}+5 ≤ 3(n+1)(3/2)^{D_j}`, hence `E(j,r) ≤ log_2(3(n+1))` for every zero
@@ -362,7 +362,7 @@ THEOREMs A/E do not transfer verbatim: they use bounded depths and explicit long
 
 ## 9. Dependencies
 
-- **Consumed:** L260 (tier 2) — eventual periodic rigidity, the supercritical
+- **Consumed:** L260 (tier 0) — eventual periodic rigidity, the supercritical
   sign theorem, and the exact `(110)^∞` defect floor; [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s pd definition, for
   the enemy shape in I.5.
 - **Definitional only:** L601's `ν, C_t, R_t, y_t` vocabulary and (0.1).

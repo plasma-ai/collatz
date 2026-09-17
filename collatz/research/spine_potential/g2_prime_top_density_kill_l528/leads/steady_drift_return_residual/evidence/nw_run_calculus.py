@@ -14,7 +14,7 @@
        d=3: w = -(11z+8), run = floor(v2(11z+8)/4).
 
 (NW-F) No positive integer's z-orbit follows an eventually periodic admissible
-       P5 code.  (Re-derivation inside P5 of what L260 already owns at tier 2 --
+       P5 code.  (Re-derivation inside P5 of what L260 already owns at tier 0 --
        recorded as a soundness check on the calculus, not as a new result.)
 
 (NW-G) RUN-EXIT LAW.  A maximal depth-2 run from z survives (the orbit

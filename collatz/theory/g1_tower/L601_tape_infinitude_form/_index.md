@@ -129,9 +129,9 @@ many nonzero binary digits.
    `D3(x) = 3v_2(x+1)`, and the clearance `Q = D3(x_e)`, are all
    positional. **Therefore H1 is positional.**
 2. **The bank direction.** THEOREM U
-   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1,
-   fenced to the hop identity) rearranges exactly — inline, on this
-   card, from the hop identity alone:
+   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0,
+   author-recorded, fenced to the hop identity) rearranges exactly — inline,
+   on this card, from the hop identity alone:
    `m' 2^{d'+g} = 3^d m + 2^g − 1 ≤ 2^{d'+g} m` is
    `m' ≤ m ⟺ (2^{d'+g} − 3^d)m ≥ 2^g − 1`. So for `m ≥ 2^g − 1` the
    direction is `sign(2^{d'+g} − 3^d)` (if `2^{d'+g} > 3^d` the
@@ -336,9 +336,10 @@ H1 in the iff).
 
 ## Consumed rows
 
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1, fenced —
-the hop identity only) for the bank direction; L527's own `D3`/pd
-definitions ([[theory/spine_potential/L527_g1_tower_kill/_index|L527]]);
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 0,
+author-recorded, fenced — the hop identity only) for the bank direction;
+L527's own `D3`/pd definitions
+([[theory/spine_potential/L527_g1_tower_kill/_index|L527]]);
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor
 setting. The bank-direction criterion is derived inline on this card
 from THEOREM U (the positionality inventory, item 2); L600's LEMMA A,

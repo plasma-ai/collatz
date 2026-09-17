@@ -28,7 +28,7 @@ statement: |
   embedded); the arithmetic wall is localized into (O1).
   [map: Syr -> C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L24, L25, L26, L27, L28, L37]
 created: 2026-07-23T12:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -109,9 +109,9 @@ symbol alphabet and its determinacy); the context claims
 [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]], and
 [[theory/spine_potential/L28_excursion_obstruction_105/_index|L28]] (schema
 v1 and its emptiness theorems) delimit the scope of the
-special-case conjunct. The claim holds at tier 1: an independent
-fresh-context refutation review -- re-derivation of Steps 1-4 and
-all three doors with hand-verified embedding witnesses; a
+special-case conjunct. The claim is author-recorded at tier 0. An
+independent fresh-context refutation review -- re-derivation of
+Steps 1-4 and all three doors with hand-verified embedding witnesses; a
 finite-model axiom search realizing structural kills spread across
 (O1), (O2), and (O3) on bad systems against hundreds of passes on a
 reaching control, including an inclusive-versus-strict threshold
@@ -120,19 +120,19 @@ inclusive reading of record; a self-designed exactly-tight margin
 witness (an obligation holding with equality at its threshold point,
 failing strictly below it, and rejected under a strict-margin
 misreading); an exact descent-ledger replay of the telescope on real
-orbits; and external mutations of the evidence harness, all caught --
-failed to refute the claim. Two review observations are recorded as
-evidence scope, not defects: the filed acceptance witness's chained
+orbits; and external mutations of the evidence harness, all caught -- is
+described here as having failed to refute the claim; no report, grade or
+verification record of that review is retained in this repository, so it
+warrants no tier, and the claim stands as author-recorded until a record
+is filed under `evidence/verify/`. Two review observations are recorded
+as evidence scope, not defects: the filed acceptance witness's chained
 classes are structurally chain-length-1 (an iterate from 3 mod 8
 lands in 1 or 5 mod 8, never back in class), so Step 2's chaining is
 exercised by the review's ledger replays rather than by the filed
 witness; and the filed evidence realizes tightness at thresholds
 while below-threshold obligation failure was realized by the
 review. No Lean declaration for this claim exists in this tree, and
-no tier is asserted on kernel grounds. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+no tier is asserted on kernel grounds.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's load-bearing
@@ -142,8 +142,11 @@ kill of the stratum lands its weight]].
 ## Roadmap
 
 - [x] The reduction proved in [_proof.md](_proof.md): a valid schema-v2
-  certificate forces every positive odd integer to reach 1; holding at
-  tier 1 by an independent fresh-context adversarial review.
+  certificate forces every positive odd integer to reach 1.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] Scope honesty settled: schema v1 is NOT embedded (two exact witnesses on
   the walled
   [[research/spine_potential/schema_v2_reduction_l38/doors/v1_embedding/_index|v1_embedding]]

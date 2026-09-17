@@ -37,7 +37,7 @@ statement: |
   itself. [map: cycle-equation side (map-free); no orbit dynamics
   enter]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L84]
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -137,19 +137,13 @@ the parity dichotomy against direct search on every prime below
 the reference rung-prime pairs of
 [[theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]].
 
-**Standing.** Proved; the proofs are elementary cyclic-group
-arithmetic on top of L84's gap decomposition. The named open
-question downstream is the rung coupling above; the analytic wall is
-the corner-vs-box regime, recorded here and on L84.
-Holding at tier 1: an independent fresh-context refutation review --
-the dichotomy re-derived by hand, generator-independence proved
-separately, direct search over every generator for all p < 2000 with
-odd-M universal avoidance to 4000, the closed-form tiling matched
-against brute force, and the degree-(k-1) erratum verified exactly --
-failed to refute the claim. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or
-the tier is revised.
+**Standing.** Proved; the proofs are elementary cyclic-group arithmetic
+on top of L84's gap decomposition. The named open question downstream is
+the rung coupling above; the analytic wall is the corner-vs-box regime,
+recorded here and on L84. Author-recorded (tier 0): no independent
+verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named
+here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the congruence frame's two-shift
@@ -162,10 +156,10 @@ takes its cleanest shape]].
   decomposition; machine evidence green (the proper-subgroup stratum
   p = 73, the sporadic odd-M witness p = 2,177,087,039, the dichotomy
   against direct search below 1000).
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review (generator-independence proved separately, every generator
-  searched for all p < 2000, odd-M avoidance to 4000) failed to
-  refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] The k = 2 avoider question fully collapsed: one congruence, then
   the (d,T)-parity dichotomy, admission impossible for every d > 2.
 - [ ] The rung-coupled refinement: whether window-rung structure (which

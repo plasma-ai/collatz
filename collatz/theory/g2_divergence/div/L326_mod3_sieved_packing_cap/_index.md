@@ -115,9 +115,9 @@ so the 1687/1000 cap is meaningful only as the separate
 orbit-realizable statement, and without the >= 41 scope the doubling
 price is false. Context rows compared but not consumed: the
 unconditional growth cap ln P_p <= 1/2 + (1/6) ln p on divergent
-orbits ([[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii), tier 1,
-filed in the sharper odd-count form 1/2 + (1/6) ln k_p; compared
-against, not consumed) is what "log rate cut by 1/3" is measured
+orbits ([[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii), tier 0,
+author-recorded, filed in the sharper odd-count form 1/2 + (1/6) ln k_p;
+compared against, not consumed) is what "log rate cut by 1/3" is measured
 against, via
 (18/5) ln P_p: L63(ii) gives banking rate (3/5) ln, this cap gives
 (2/5) ln. The corridor corollary (iii) has the same conclusion shape

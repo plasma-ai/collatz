@@ -69,7 +69,7 @@ IS the orbit datum h_n < 2^{j+1}: the two sides of the intended pinch are one
 integer, and the reduction is circular. The bracket is closed -- the lower
 face h_n >= 1 is exactly
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T3)'s defect floor (the
-event is that tier-2 row's upper face in changed coordinates), the upper face
+event is that tier-0 row's upper face in changed coordinates), the upper face
 is x_n in B_j, definitional -- and the lifted smallness is a theorem about
 ALL orbits ((x_n - x_0)/D_n < 720 x_0 n^{133/10} (2/3)^n unconditionally), so
 no occupancy or multiplicity statement can price it either: within one orbit

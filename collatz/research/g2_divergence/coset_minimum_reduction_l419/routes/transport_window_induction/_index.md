@@ -153,7 +153,7 @@ violations across computed rungs (both signs, T up to 128) and TIGHT:
 at rung (19,12), beta = 12, minus sign, the window minimum
 549 = (7153 - 2^4)/13 attains the floor at s = 1. The floors are kin
 to [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s T3 floor
-(tier 2) read in coset coordinates; they cover the anchored window
+(tier 0) read in coset coordinates; they cover the anchored window
 [0, A], not the period bulk (see
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization/_index|window_zone_localization]]).
 

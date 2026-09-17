@@ -52,9 +52,9 @@ mantissas at the exact witnesses `3 → 1` and `23 → 5`, recorded on
 cofactor lead]]), and the exact price is `gcd(m, m') | 2^g − 1` per hop, with
 [[theory/g1_tower/L381_u2_collar/_index|L381]]'s LEMMA LOCK zero-carry-freedom in its
 regime — and the budget side
-([[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] tier 1, fenced to its
+([[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] tier 0, fenced to its
 stated finite censuses and engineered prefixes and proving no divergence
-statement; [[theory/g1_tower/L521_lock_pinch_package/_index|L521]] tier 1, whose
+statement; [[theory/g1_tower/L521_lock_pinch_package/_index|L521]] tier 0, whose
 divergent clauses are fenced to anchored windows and which explicitly does not
 kill re-anchored DEEP-TOP; the financing caps of
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]], tier read live).

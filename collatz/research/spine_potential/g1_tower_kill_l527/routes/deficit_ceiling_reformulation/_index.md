@@ -197,7 +197,7 @@ here.
 
 The same missing object in residue-richness form: no positive integer
 whose T-orbit satisfies H1 has `#{T^m(n) mod 2^K : m ≥ 0} ≥ 2^{εK}` for
-any `ε > 0` at all large `K` (bridge to TIF\* paid by L260(T1), tier 2,
+any `ε > 0` at all large `K` (bridge to TIF\* paid by L260(T1), tier 0,
 and L601). The exact conditional law on deficit_correlation_closure
 makes richness invisible at every finite level, so the law lives at the
 bitlength-horizon crossing; its weakest useful finite form is the
@@ -228,7 +228,7 @@ counting input.
 ## The aggregate half — Q_AGG (ladder item 4, made exact)
 
 With the atom map `A_N(w) = R_N(w)` (a bijection `{0,1}^N → Z/2^N`;
-Terras/L260(T1), tier 2) read against aligned boxes of length `2^b`:
+Terras/L260(T1), tier 0) read against aligned boxes of length `2^b`:
 
 > **Q_AGG (posed).** There are `δ > 1`, `ε(N) → 0`, `V_0(·)` with,
 > uniformly in `V ≥ V_0(N)`, in `b`, and in the box, for all

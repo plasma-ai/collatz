@@ -85,7 +85,7 @@ the constant is shrunk below `min(alpha, 1 - alpha)`), and conversely
 any effective measure for `alpha` yields one for `lam` with constant
 `C/(2 - alpha)` — same exponent, both directions. The transport is
 classical continued-fraction theory. The corpus holds a measure for
-`lam`: [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1,
+`lam`: [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
 read live), `|log2(3) - p/q| > 1/(360 q^{14.3})` for all `q >= 1` — and
 by the displayed transport it yields an effective measure for `alpha`
 at the same exponent `14.3`. What this page does NOT assert is that

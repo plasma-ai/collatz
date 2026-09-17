@@ -123,7 +123,7 @@ the format, and the coverage each named in a different candidate.
 Hardening rides with it: the same k = 3 certificate upgrades the
 K-L separation consequence of
 [[theory/wall/format/L175_windowed_format_infeasibility/_index|L175, the
-tier-2 wall row whose separation consequence today is arithmetic on
+tier-0 wall row whose separation consequence today is arithmetic on
 a quoted literature constant]] from arithmetic-on-a-quote toward
 certificate-vs-certificate.
 

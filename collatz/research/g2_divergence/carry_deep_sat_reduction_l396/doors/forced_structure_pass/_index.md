@@ -2,7 +2,7 @@
 name: research/g2_divergence/carry_deep_sat_reduction_l396/doors/forced_structure_pass
 desc: |
   Open door, half discharged: (F1) ramp density's bare-divergence
-  form is carried at tier 1 by citation (L45(iii)/(i)), with the
+  form is carried at tier 0 by citation (L45(iii)/(i)), with the
   NT sharpening a displayed three-liner; (F2) the deep-entry
   floor remains the open half. Landing F2 puts a fully
   recorded-tier chain under the SAT half of the four-gap
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 **Status: open — the F1 half is discharged by citation; F2 is the
 remaining gap.**
 
-**The F1 half, carried.** The bare-divergence form is ALREADY a tier-1
-row: [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii)
+**The F1 half, carried.** The bare-divergence form is ALREADY a proved row
+(tier 0): [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii)
 gives liminf O_K^{t>=2}/O_K >= 2 - log2 3 on ANY divergent positive
 orbit — no NT/FLOOR/depth hypothesis — and L45(i)'s drop identity makes
 the t >= 2 steps exactly the v = 1 ascent steps, so this IS F1's

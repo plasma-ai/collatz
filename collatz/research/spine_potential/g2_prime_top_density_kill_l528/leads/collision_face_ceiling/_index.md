@@ -54,7 +54,7 @@ weight, `ρ_t = D_t log₂3 − N_t` the drift;
 `z_0 = n+1` whose block depths are exactly `d`.
 
 Consumed: the parity-word↔residue bijection —
-[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 2 per its
+[[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 0 per its
 `collatz/lemmas.md` row, whose own honesty clause records it as folklore
 (parity-vector) — and the block-ledger Archimedean envelope (Lemma E0 form),
 carried on
@@ -62,7 +62,7 @@ carried on
 at that lead's candidate standing. Proposition C2 additionally consumes
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
 Corollary B2 at that page's recorded tier-0 candidate standing, and
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 1) for
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 0) for
 pairwise distinctness through the orbit inclusion, exactly as B2's own page
 does. Nothing else.
 

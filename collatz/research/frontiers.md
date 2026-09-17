@@ -119,7 +119,7 @@ so it cannot be identified with the boundary-seeded rate $r<2$.
 
 ## The reduction and its kernel interfaces
 
-[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 2:
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 0:
 `CollatzConjectureC` is equivalent to the conjunction of
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] (no nontrivial
 shortcut-map cycles) and
@@ -130,8 +130,9 @@ The latter is assembled from the complementary divergence horns
 kill claims are open and have no tier. Their Lean statement declarations
 provide exact interfaces; they are not proofs of the kills.
 
-The tier-2 structural results provide the following entry points. Their
-declarations are `Collatz.L<n>.claim`; the ledger links each to its card.
+The kernel-declared structural results provide the following entry points.
+Each carries a `Collatz.L<n>.claim` declaration that passes the axiom audit;
+the ledger links each to its card and records its tier.
 
 | Claims | Role |
 | --- | --- |
@@ -148,7 +149,8 @@ declarations are `Collatz.L<n>.claim`; the ledger links each to its card.
 
 ## G0: no nontrivial cycles
 
-L1, L2, and L375 form a tier-2 base. The corner program isolates the `m = 92`
+L1, L2, and L375 form the kernel-proved base, each author-recorded at tier 0
+pending an independent fidelity audit. The corner program isolates the `m = 92`
 frontier and records the limits of a complete census. Its phase-blind, local
 `p`-adic, and normalized-kernel families meet explicit walls. The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative-phase wall]]
@@ -183,7 +185,7 @@ is closed as a family:
 [[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717]] (author-recorded,
 tier 0) excludes every positive integral cycle quotient on one-defect circuit
 words, uniformly in the length and circuit parameters, from L328's width bound
-at tier 1, an exact 2-adic depth, and Hercher's Theorem 23 for at most 91 local
+at tier 0, an exact 2-adic depth, and Hercher's Theorem 23 for at most 91 local
 minima at claims-checked standing. It closes neither L526 nor the corner.
 
 The moving-conductor question is an **avoidance count**, not a multiplicity
@@ -306,7 +308,7 @@ The missing theorem must control the cofinal family, not isolated packets.
 ## G2 prime: no bounded-depth horn
 
 L683 and L582 are tier 2; L647's anchor-coordinate boundedness equivalence
-is tier 1. L581 is tier 0 as a whole, despite its unconditional kernel
+is tier 0. L581 is tier 0 as a whole, despite its unconditional kernel
 fragment L581-PI. The DIV/CARRY reduction claims L565, L566, and L568 are
 tier 0. The chain
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band-deficit partition]],

@@ -58,7 +58,7 @@ statement: |
   exist on both signs and carry no sign contrast.
   [map: C backward chains; 2-3 lattice]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L153.claim
 depends_on: [L152, L133, L25]
 created: 2026-07-23T21:30:00Z
@@ -163,42 +163,46 @@ tail]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), machine-checked on enumerated chains by the
-evidence. The claim holds at tier 2: an independent fresh-context
-refutation review matched the filed statement to the rescoped row
-clause-for-clause with the historical trap (the refuted naive
-"on-lattice iff closed") carried honestly and all three
-counterexample tails pinned; re-derived everything by hand (the
-determined exponents via 2-adic valuation, the telescoping
-cancellation, the dichotomy's forced cases, every integer of every
-explicit relation, the (d) equivalence); confirmed all checks green
-both modes with a 4/4 mutation battery convicting red in under
-0.2 s (including the load-bearing search-step budget); verified the
-tier/lean disclosure below complete with no unearned tier claim; and
-mounted original attacks (a fresh a = 2 tail witness in the
-dichotomy class the pinned tails skip, a 3.5x independent
-enumeration, and a method-independent cycle census at 5x the step
-budget) that failed to refute the claim. The review's harness is
-preserved verbatim as
-[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/_index|verify]]
-evidence. The declaration named in the `lean:` field exists in the
-Lean corpus -- the kernel packaging of clauses (a)-(d): telescoping
-in product and offset-sum form, the lattice dichotomy with its
-fertile and tail cases, the sterile-endpoint termination, and the
-closed-nonroot <-> nontrivial-cycle equivalence, whose cycle
-vocabulary rides
+evidence. The claim is recorded by its author (tier 0). This card
+describes a fresh-context refutation review that matched the filed
+statement to the rescoped row clause-for-clause with the historical trap
+(the refuted naive "on-lattice iff closed") carried honestly and all
+three counterexample tails pinned; re-derived everything by hand (the
+determined exponents via 2-adic valuation, the telescoping cancellation,
+the dichotomy's forced cases, every integer of every explicit relation,
+the (d) equivalence); confirmed all checks green both modes with a 4/4
+mutation battery convicting red in under 0.2 s (including the
+load-bearing search-step budget); verified the tier/lean disclosure
+below complete with no unearned tier claim; and mounted original attacks
+(a fresh a = 2 tail witness in the dichotomy class the pinned tails
+skip, a 3.5x independent enumeration, and a method-independent cycle
+census at 5x the step budget) that failed to refute the claim. The
+review's harness is retained verbatim under
+[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. The
+declaration named in the `lean:` field exists in the Lean corpus -- the
+kernel packaging of clauses (a)-(d): telescoping in product and
+offset-sum form, the lattice dichotomy with its fertile and tail cases,
+the sterile-endpoint termination, and the closed-nonroot <->
+nontrivial-cycle equivalence, whose cycle vocabulary rides
 [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25's
 reaching-one bridges, the dependency the kernel proof closure
-consumes]]; the search box is
-machine evidence, not part of the packaged claim -- passes the axiom
-audit (propext, Classical.choice, Quot.sound; no sorry, no
-native_decide), and renders the whole statement faithfully, confirmed
-by a non-author statement audit. No record of that statement audit
-(revision, scope, verdict) is retained in this repository; the tier
-rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+consumes]]; the search box is machine evidence, not part of the packaged
+claim -- passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); no independent whole-statement fidelity
+audit of that rendering is retained, so the kernel proof does not lift
+the card above author-recorded.
 
 ## Roadmap
 
-Closed -- nothing open; (d)'s existence side is the
+Nothing mathematical is open; (d)'s existence side is the
 nontrivial-3n+1-cycle conjecture itself, deliberately outside this
-page's claim.
+page's claim. Open:
+
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L153.claim`, a
+  retained record under `evidence/verify/` of an independent
+  whole-statement fidelity audit (subject revision, paths, verdict)
+  graded by a separate grader. Tier 1 needs a report of an independent
+  fresh-context refutation review with the same identity and a grade;
+  the retained reviewer harness under `evidence/verify/` is a leg, not a
+  report.

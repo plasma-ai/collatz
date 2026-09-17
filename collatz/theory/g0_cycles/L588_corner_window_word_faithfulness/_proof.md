@@ -16,10 +16,11 @@ updated: 2026-07-29T22:10:33Z
 **Candidate proof awaiting adversarial audit.** The argument is self-contained
 apart from its transparent finite exact-arithmetic leg, `evidence/main.py`. It
 consumes no other claim as a premise and assigns itself no tier. For
-orientation only, the map conventions match L1/L2 (tier 2 live), the expansion
-below is the identity package also recorded by L369, and the corner formula is
-consistent with L371 (both tier 1 live). Every fact used is nevertheless derived
-here; these are contextual reads, so the card correctly declares
+orientation only, the map conventions match L1/L2 (both author-recorded,
+tier 0), the expansion below is the identity package also recorded by L369,
+and the corner formula is consistent with L371 (both author-recorded, tier 0).
+Every fact used is nevertheless derived here; these are contextual reads, so
+the card correctly declares
 `depends_on: []`. No part of L573–L575 is used.
 
 Write
@@ -444,8 +445,8 @@ this gives a rational interval for (12) whose two endpoint floors agree:
 
 The integer in (13) and the resulting odd population
 \((X_\ast-\lfloor T'\rfloor)/2=2999278727230463750030\) are both already on the
-record in L370 (tier 1 live); the derivation here is independent and agrees to
-the last digit, which the evidence asserts as a cross-check.
+record in L370 (tier 0, author-recorded); the derivation here is independent
+and agrees to the last digit, which the evidence asserts as a cross-check.
 
 The same enclosure certifies \(T'>X_w\) and \(T'>1.35\,X_w\). Since the
 integer in (13) is odd, the least odd integer strictly above \(T'\) is

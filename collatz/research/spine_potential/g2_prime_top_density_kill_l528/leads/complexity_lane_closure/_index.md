@@ -28,9 +28,9 @@ anchored-engine brick: **a complexity cap on realized residual words
 below the firing threshold is EQUIVALENT to the stratum kill**
 (vacuous-or-exclusion), through the firing condition filed on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]'s
-demand-law flank. Consumes L260(T1) (proved, tier 2, `collatz/lemmas.md`
+demand-law flank. Consumes L260(T1) (proved, tier 0, `collatz/lemmas.md`
 — length-K parity words biject with residues mod 2^K, plus lane) and
-L29(i) (proved, tier 1 — pairwise-distinct values on the divergent
+L29(i) (proved, tier 0 — pairwise-distinct values on the divergent
 class, carried to the shortcut subsequence).
 
 ## The equivalence, quantified exactly
@@ -99,7 +99,7 @@ the firing condition's positive Mersenne carry (the carried record on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill]],
 whose supplier this brick prices). Twin: the pricing transports only
 where the firing condition does; no twin countermodel is engaged at
-this level. Ghost (L34, tier 1): nothing here is divergence-only —
+this level. Ghost (L34, tier 0): nothing here is divergence-only —
 the equivalence is a statement about word classes and their
 realizability, and the ghost has no realized residual word class to
 offer.

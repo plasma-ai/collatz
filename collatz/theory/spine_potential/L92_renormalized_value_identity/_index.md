@@ -29,7 +29,7 @@ statement: |
   at exactly linear rate; and no cycle stays in any fixed band [map:
   Syr]
 status: proved
-tier: 1
+tier: 0
 lean: Collatz.L92.claim
 depends_on: []
 created: 2026-07-23T12:20:00Z
@@ -99,10 +99,10 @@ for 12 periods, checks the box data, verifies the cycle-drift consequence on ten
 known cycles, and proves the harness mutation-falsifiable.
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation review -- 2,298 exact checks of the identities (i)/(i') at
-every prefix on high-excursion orbits, both cousin maps, and negative
-seeds; 33,011 pinch checks of (ii)/(iii) across the integer bands
+[_proof.md](_proof.md), and author-recorded at tier 0. An independent
+fresh-context refutation review -- 2,298 exact checks of the identities
+(i)/(i') at every prefix on high-excursion orbits, both cousin maps, and
+negative seeds; 33,011 pinch checks of (ii)/(iii) across the integer bands
 W in {1, 2, 3} and the 6^{1/2} band, with a blindness control (a
 deliberately falsified upper constant) tripped at all 28,051
 opportunities; the cycle-drift consequence confirmed on nine cycles
@@ -116,19 +116,19 @@ labels all realized by real orbits (worst minimal witness 27285);
 two independently constructed deep-shadow members (2-adic fixed points at
 about 112 bits of precision) following the 243/256 word for thirteen
 periods with every prefix in-band; and the pure word's band exit pinned at
-exactly step 175 (period 35) by integer cross-multiplication -- failed to
-refute the claim. Three scope facts stand recorded: the statement's
-band parenthetical is scoped exactly (comparisons
-are rational for integer W; the half-integer band is decided exactly on
+exactly step 175 (period 35) by integer cross-multiplication -- is
+described here as having failed to refute the claim; no report, grade or
+verification record of that review is retained in this repository, so it
+warrants no tier, and the claim stands as author-recorded until a record
+is filed under `evidence/verify/`. Three scope facts stand recorded: the
+statement's band parenthetical is scoped exactly (comparisons are
+rational for integer W; the half-integer band is decided exactly on
 squares, as the evidence does for 6^{1/2}); the depth of the filed shadow
 witness is congruence-limited, not band-limited -- the 243/256 word itself
 stays level-1 marginal through period 34 and exits at period 35, so deeper
 shadow members exist at higher 2-adic precision; and prefix-marginality is
 rotation-sensitive -- the descending rotation of the word is the marginal
-one, while a branch-first rotation leaves the band within a few periods. No
-record of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+one, while a branch-first rotation leaves the band within a few periods.
 
 **Kernel surface.** The Lean triple `Collatz.L92.statement` /
 `Collatz.L92.claim` (module
@@ -153,7 +153,9 @@ in any fixed band" quantifies over every period P >= 1 and every
 nonnegative real W. The fidelity file pins e_0 = 0, R_0 = 1, both
 spellings of y_j, the orbit predicate and the band read literally, the
 W = 0 band edges, and the setup objects run concretely on the fixed orbit
-at 1.
+at 1. No independent whole-statement fidelity audit of the kernel proof is
+retained in this repository, so it does not raise the tier; the card is
+author-recorded.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the foundation of its entry-sequence family
@@ -164,10 +166,14 @@ direction the impossibility theorems leave live rests]].
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md);
   the machine legs are green and mutation-falsifiable.
-- [x] Tier 1: an independent fresh-context refutation review (exact
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes (exact
   identity checks, band-pinch sweeps with a tripped blindness control,
-  independent box-graph rebuilds, deep-shadow constructions) failed to
-  refute the claim.
+  independent box-graph rebuilds, deep-shadow constructions) left none.
+  Tier 2 would further need an independent whole-statement fidelity audit
+  of `Collatz.L92.claim` with its own record and grade.
 - [x] The band-boundary refutation route is walled -- the brick is the claim's
   own proof
   ([[research/spine_potential/renormalized_value_identity_l92/doors/refute_by_band_boundary/_index|refute_by_band_boundary]]).

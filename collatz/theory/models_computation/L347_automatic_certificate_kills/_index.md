@@ -63,7 +63,7 @@ statement: |
   margins, non-straddling) travel with the lemma. N = 5 remains open
   (compute-bound). [map: 3n+1 shortcut T]
 status: proved
-tier: 1
+tier: 0
 lean: Collatz.L347.claim
 depends_on: []
 created: 2026-07-23T21:23:11Z
@@ -217,13 +217,15 @@ pumping core alone — walkPeriodicity, blockSplitting, windowTransfer
 (abstract over any obligation family with an m-independent base
 constraint), and set-level thresholdMonotonicity. THEOREM K3, THEOREM
 K4, LEMMA C, and the concrete-family half of THEOREM P are warranted by
-this page's machine evidence and its adversarial verification, not by
-the kernel; the claim therefore stands at tier 1 — the kernel fragment
-is a partial warrant, disclosed here so the ledger's `lean` column is
-never read as whole-statement kernel coverage. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests on
-this card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+this page's machine evidence, not by the kernel; the independent
+adversarial verification this card describes as survived has no
+report, grade or verification record retained in this repository, so
+it warrants no tier. The claim therefore stands author-recorded at
+tier 0 — the kernel fragment `Collatz.L347.claim` exists and passes the
+axiom audit but is a partial warrant, disclosed here so the ledger's
+`lean` column is never read as whole-statement kernel coverage, and no
+independent fidelity audit of it is retained. The claim stands as
+author-recorded until a record is filed under `evidence/verify/`.
 
 ## Roadmap
 
@@ -231,9 +233,12 @@ tier is revised.
   obligations, Theorem P (threshold pumping), Theorem K3 (solver-free,
   4.25M machines), Theorem K4 (window all UNSAT), and Lemma C with its
   divisibility-event bijection.
-- [x] Tier 1: survived independent adversarial verification; machine
-  evidence green in both modes, with the honest re-verification split
-  for K4 stated leg by leg.
+- [x] Machine evidence green in both modes, with the honest
+  re-verification split for K4 stated leg by leg.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the adversarial verification this card describes left none.
 - [x] Partial kernel warrant disclosed: `Collatz.L347.claim` renders
   the abstract pumping core only; K3, K4, Lemma C, and the
   concrete-family half of Theorem P are evidence-warranted.

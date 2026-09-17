@@ -102,7 +102,7 @@ tier: 0
 depends_on:
   - L167
 created: 2026-07-27T14:10:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # theory/wall/wallb/d4_d5/L560_affine_collapse_repair
@@ -115,7 +115,7 @@ induction, the corrected self-contained exclusion sub-ledger
 inside their scope), AP-tail survival and the natural-density-zero
 corollary, twin transport of every price, and the s4/s4b BAR
 verdict at q = 3 off an upper-natural-density-zero exceptional set,
-citing tier-1 L167 for the Farkas closure only.
+citing L167 (author-recorded, tier 0) for the Farkas closure only.
 
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index|evidence/]]: Machine evidence for L560: the affine identity and label transport
 at members ~2^180 for all six (q, c) and odd M in {3, 5, 7, 9, 15},

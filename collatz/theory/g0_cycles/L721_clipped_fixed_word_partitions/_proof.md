@@ -27,7 +27,7 @@ T220 = floor(T' 2^220)
 
 L is the certified lower numerator at scale 2^400. These numerical facts
 and the finite PINCH and word-test soundness consume
-[[theory/g0_cycles/L369_corner_slice_2e58/_proof|L369 sections 3--5 and 7, at its retained tier 1]].
+[[theory/g0_cycles/L369_corner_slice_2e58/_proof|L369 sections 3--5 and 7, at its author-recorded tier 0]].
 Here F is an integer; the rational quantity called F in crossing arguments
 is T' here. No Haar law is used.
 

@@ -56,7 +56,7 @@ statement: |
   (3^d - 2^{d+1}) m >= 1 with equality iff (d, m) = (2, 1).
   [map: T (plus), T_- (twin)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L332, L376, L379]
 created: 2026-07-23T22:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -153,7 +153,8 @@ fence-death compare and its 2^340 sharpness, the PN bracket, the
 prefix 55, the 3-adic sheet exclusion). Exact integer and Fraction
 arithmetic throughout; negative controls with teeth.
 
-**Current standing.** Proved, with one consumed input: the climb
+**Current standing.** Proved, author-recorded at tier 0, with one
+consumed input: the climb
 bound C_s >= 3 d - 4 (the beyond-climb discounted depth at a window
 anchor of depth d >= 2, all points >= 13) is stated exactly in
 _proof.md sec 2 and consumed as the wall band's climb theorem —
@@ -169,7 +170,10 @@ short Dd <= 0 completion (_proof.md sec 6, a repair recorded there)
 closes those cases from the ledger alone. In the earlier record
 this row survived multiple refutation-charged adversarial passes
 (one display erratum found and repaired) and an additional
-independent pass at full re-run depth; the
+independent pass at full re-run depth; no report, grade or
+verification record of any of them is retained in this repository,
+so they warrant no tier and the claim rests on this tree's proofs
+and author evidence; the
 correction items that pass and the census fence-posts imposed — the
 DL+ double qualifier, the honest crossing-derivation count, the E1
 density label, the twin record-of-record ruling — are carried as
@@ -200,13 +204,14 @@ mathematics is the wall's, not this page's.
 
 ## Roadmap
 
-- [x] Proved (tier 1): THEOREM ND with no Dd condition at margin
-  46/15 bits; the one consumed climb input discharged
-  consumed-as-stated by L332; evidence green with negative controls.
-  No record of that verification (revision, scope, verdict) is
-  retained in this repository; the tier rests on this card's assertion
-  until a record is filed under `evidence/verify/` or the tier is
-  revised.
+- [x] Proved, author-recorded at tier 0: THEOREM ND with no Dd
+  condition at margin 46/15 bits; the one consumed climb input
+  discharged consumed-as-stated by L332; evidence green with negative
+  controls.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the earlier passes this card recounts as history left none.
 - [x] Twin all-tight rigidity closed outright: the 5-cycle unique on
   the twin lane, the plus inventory empty, by one integer line.
 - [x] The twin per-pair scope Dd <= 2 is sharp, not an artifact: the

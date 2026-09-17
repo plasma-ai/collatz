@@ -46,7 +46,7 @@ statement: |
   which special class the early states hit. [map: shortcut T_{m,b};
   extension states on residue classes mod 2^l]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L491, L69]
 created: 2026-07-23T18:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -158,10 +158,11 @@ prefix identity in general form, which
 [[theory/models_computation/L491_negation_conjugation_transducer/_index|L491]]'s
 one-step affine identity supplies by induction -- the bridge
 identity is proved inline. L491 also owns the conjugation mechanism
-this page instantiates at the extension-state level. Holding at
-tier 1: an independent fresh-context verification pass, frozen
-before author contact, verified all four laws and both cell tables
-under two constructions -- a per-class exhaustive transport check
+this page instantiates at the extension-state level.
+Author-recorded at tier 0. An independent fresh-context verification
+pass, frozen before author contact, is described here as having
+verified all four laws and both cell tables under two constructions
+-- a per-class exhaustive transport check
 (m in {3, 5, 7, 9, 11} to l = 13, m in {3, 5} at l = 16) and an
 original state-BFS that never touches classes, closing the full set
 identity S^- = phi(S^+ - {(1, 0)}) union {(1, 0)} at every
@@ -170,18 +171,19 @@ at m = 5, and l <= 14 at m in {7, 9} -- reproduced the m = 3
 twelve-cell deviation table exactly from its own build with
 |S+_24| = 3,213,595, confirmed every m = 5 cell clause, verified
 the historically-refuted fixed-class clause standalone (fixed classes exactly
-{0, 2^{l-1}}), and caught planted mutations in both legs. The claim family
-carries a real adversarial history: an earlier statement of clause (II) asserted
-s = 0 as the UNIQUE fixed class of neg_l -- false at every finite level (neg_l
-fixes {0, 2^{l-1}}) -- and was refuted as stated by an independent verification;
-the clause was prose-only (no proof step of (I)-(IV) consumes a fixed-point
-count), and the repaired form stated here survived a subsequent full independent
-attack program; the
+{0, 2^{l-1}}), and caught planted mutations in both legs; no report, grade
+or verification record of that pass is retained in this repository, so it
+warrants no tier, and the claim stands as author-recorded until a record is
+filed under `evidence/verify/`. The claim family carries a real adversarial
+history, likewise recorded only in this card's prose: an earlier statement of
+clause (II) asserted s = 0 as the UNIQUE fixed class of neg_l -- false at every
+finite level (neg_l fixes {0, 2^{l-1}}) -- and was refuted as stated by an
+independent verification; the clause was prose-only (no proof step of (I)-(IV)
+consumes a fixed-point count), and the repaired form stated here is described
+as having survived a subsequent full independent attack program; the
 [[research/models_computation/negation_pairing_law_l70/doors/refute_the_exceptional_clause/_index|refute_the_exceptional_clause]]
 door catalogs that surface. No Lean declaration exists for this claim in this
-tree. No record of that verification (revision, scope, verdict) is retained
-in this repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+tree.
 
 ## Roadmap
 
@@ -189,9 +191,10 @@ filed under `evidence/verify/` or the tier is revised.
   transport via phi off the unique exceptional class, the exact count
   identity, and the one-point boundary deviation law; both cell tables
   pinned.
-- [x] Tier 1: an independent review verified all four laws under two
-  constructions (to l <= 26 at m = 3, and at m in {5, 7, 9}), including
-  the historically-refuted fixed-class clause standalone.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] The exceptional-class refutation history is repaired and its
   attack surface walled --
   [[research/models_computation/negation_pairing_law_l70/doors/refute_the_exceptional_clause/_index|refute_the_exceptional_clause]].

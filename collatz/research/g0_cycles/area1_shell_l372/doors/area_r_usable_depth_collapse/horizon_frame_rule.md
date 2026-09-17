@@ -19,7 +19,7 @@ updated: 2026-07-30T09:16:32Z
 
 **Standing: author-recorded, tier 0, audit open.** Candidate proof awaiting
 adversarial audit. Composes L618(i),(iii) (tier 0 candidate), L372 / Theorem CG
-(tier 1), L375(i) (tier 2), and L337 (tier 0) at their live ledger standing;
+(tier 0), L375(i) (tier 0), and L337 (tier 0) at their live ledger standing;
 promotes no row.
 
 **Vocabulary:** the four-case frame vocabulary (the F_0/F_3/F_2/F_1 cases, the

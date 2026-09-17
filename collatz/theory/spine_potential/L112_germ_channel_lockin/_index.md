@@ -69,7 +69,7 @@ statement: |
   window start x_s in place of n_0 and is FALSE with n_0 [map:
   Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L92, L93]
 created: 2026-07-23T12:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -146,36 +146,37 @@ correction r_i <= H_max; both are relations, not dependencies.
 evidence green in quick and full modes; the lock-in identities, dichotomy,
 boundary witnesses, episode ledger, prefix cap, and the mid-orbit window
 counterexample that pins the prefix-only scope are all checked in exact
-integer arithmetic. Holding at tier 1: an independent fresh-context
-refutation review -- the height spectrum recomputed over all 90 ordered
-pairs of distinct germ points (H_max = 5 attained only between -5 and
--37); 760 engineered exact-depth entries covering every phase of all
-three cycles at depths 1 through 12, each checked for the exact consumed
-ledger consumed = d + (A - B)^+, the exact in-lock residual d - h, and
-overshoot on every exit from -1; the tie dichotomy exercised at 3708
-in-lock points against every germ point of the system with all 4382 ties
-landing at depth >= H + 1 (tie depths engineered up to H + 12) and the
-above-height non-tie in-horizon region confirmed empty; an independently
-written realizer for Lemma V's (V1) brute-checked against direct
-enumeration of all odd residues below 2^13; boundary classes confirmed
-nonempty at every exit configuration with exact d1, consumed, and d2,
-including targets d2 > H_max; the prefix cap replayed on a seed battery
-spanning the long-excursion champions, with the mid-orbit window
-counterexample (the tail window of the orbit of 27 from 3077, where
-2^26 > 4^9 * 27) reproduced; a self-designed dual-ledger episode leg
-running pseudo-random tie-exit decompositions with episode-local versus
-global halving recounts, the charge inequality checked on nested and
-abutting cuts, and every tie residual confirmed <= H_max; and external
-mutations on evidence copies caught alongside the built-in
-falsifiability leg -- failed to refute the claim.
+integer arithmetic. Author-recorded at tier 0. An independent
+fresh-context refutation review -- the height spectrum recomputed over
+all 90 ordered pairs of distinct germ points (H_max = 5 attained only
+between -5 and -37); 760 engineered exact-depth entries covering every
+phase of all three cycles at depths 1 through 12, each checked for the
+exact consumed ledger consumed = d + (A - B)^+, the exact in-lock
+residual d - h, and overshoot on every exit from -1; the tie dichotomy
+exercised at 3708 in-lock points against every germ point of the system
+with all 4382 ties landing at depth >= H + 1 (tie depths engineered up to
+H + 12) and the above-height non-tie in-horizon region confirmed empty;
+an independently written realizer for Lemma V's (V1) brute-checked
+against direct enumeration of all odd residues below 2^13; boundary
+classes confirmed nonempty at every exit configuration with exact d1,
+consumed, and d2, including targets d2 > H_max; the prefix cap replayed
+on a seed battery spanning the long-excursion champions, with the
+mid-orbit window counterexample (the tail window of the orbit of 27 from
+3077, where 2^26 > 4^9 * 27) reproduced; a self-designed dual-ledger
+episode leg running pseudo-random tie-exit decompositions with
+episode-local versus global halving recounts, the charge inequality
+checked on nested and abutting cuts, and every tie residual confirmed
+<= H_max; and external mutations on evidence copies caught alongside the
+built-in falsifiability leg -- is described here as having failed to
+refute the claim; no report, grade or verification record of that review
+is retained in this repository, so it warrants no tier, and the claim
+stands as author-recorded until a record is filed under
+`evidence/verify/`.
 [[theory/spine_potential/L112_germ_channel_lockin/_proof|_proof]] states the
 tie-exit accounting exactly: at tie exits the charge equals the
 consumed halvings (the episode closes in-lock, so consumed = d - r
 there); the theorem's charge bound is unaffected. No
-Lean declaration exists in this tree. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests
-on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+Lean declaration exists in this tree.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's charge ledger: the lock-in
@@ -187,9 +188,12 @@ LP hook]].
 - [x] Proved: lock-in with the exact consumed ledger, the
   height-cap/tie dichotomy, boundary sharpness at every target depth,
   and the episode budget with the prefix-only cap.
-- [x] Tier 1: an independent fresh-context review (760 engineered
-  entries, 3708 in-lock points, an independently written V1 realizer,
-  the mid-orbit counterexample reproduced) failed to refute the claim.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes (760
+  engineered entries, 3708 in-lock points, an independently written V1
+  realizer, the mid-orbit counterexample reproduced) left none.
 - [x] All three doors are walled:
   [[research/spine_potential/germ_channel_lockin_l112/doors/refute_lockin_ultrametrics/_index|refute_lockin_ultrametrics]]
   and
@@ -198,8 +202,9 @@ LP hook]].
   [[research/spine_potential/germ_channel_lockin_l112/doors/window_budget_cap/_index|window_budget_cap]]
   by exact counterexample; the prefix-only scope is fenced in the claim.
 
-Closed -- nothing open; every door is walled and the sound window-start
-form is already carried in the statement.
+Closed on the mathematics -- every door is walled and the sound
+window-start form is already carried in the statement; open only on
+standing, where no verification record is filed.
 
 ## Research
 

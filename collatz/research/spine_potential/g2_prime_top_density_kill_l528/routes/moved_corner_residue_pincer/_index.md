@@ -58,7 +58,7 @@ c_{j+1} = 3^{d_{j+1}} c_j + 2^{N_j} (3^{d_{j+1}} - 2^{d_{j+1}}),
 
 each block depositing a 2-power-clocked S-unit `3^d - 2^d`. If a
 positive integer `n` follows the word for `j` blocks then, exactly
-(Terras vocabulary; L10(a')/L115(i), proved tier 1 read live),
+(Terras vocabulary; L10(a')/L115(i), proved tier 0 read live),
 
 ```
 (MASTER)   2^{N_j} x_{r_j} = 3^{D_j} n + c_j ,
@@ -98,19 +98,20 @@ corner a fortiori (L577(C)/the freeze's transfer).
    tier 2 read live), FLOOR: convergent reciprocal sum over the odd
    points of every divergent positive T-orbit. Buys: the corner's value
    calibration exists at all.
-2. HELD (tier-0 compositions riding tier-1 rows) —
+2. HELD (tier-0 compositions riding proved rows) —
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
    +
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](a),
    riding L379's f-bracket and
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-   (both tier 1 read live) and L577(C)(D) (tier 1 read live): on every divergent
+   (L379 tier 0, L325 tier 1, read live) and L577(C)(D) (tier 1 read live): on
+   every divergent
    orbit the forced package holds — finite bank `P_inf < infinity`, NT,
    convergent ledger — and the exact anchor factorization
    `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to `P_inf`.
    Scope: plus lane only (no twin FLOOR). Buys: the pinch's upper jaw
    and the corner's own hypotheses as free inputs.
-3. HELD — L10(a')/L115(i) (proved, tier 1 read live): (MASTER) and
+3. HELD — L10(a')/L115(i) (proved, tier 0 read live): (MASTER) and
    one-class-per-prefix disjointness. Buys: the identity both faces of
    the instrument reduce from.
 4. AUDITED (tier 0 throughout; candidate proofs awaiting adversarial audit,
@@ -592,10 +593,10 @@ corner a fortiori (L577(C)/the freeze's transfer).
    realizes an NT word with convergent ledger and bank
    `(8/9)^j < 1` (its periodic "seed" is the REALIZED positive
    integer 5, so nothing in Theorem P transports). The L34
-   constant-stride ghost (tier 1 read live) has no MASTER cylinder,
+   constant-stride ghost (tier 0 read live) has no MASTER cylinder,
    hence no 2-adic seed and no `t_j` — it exits before N1. Nothing
-   here touches L260/L261's aperiodic bulk (proved, tier 2 read
-   live); Theorem P is periodic-only by construction, and N5 shows
+   here touches L260/L261's aperiodic bulk (proved; L260 tier 0, L261 tier 2,
+   read live); Theorem P is periodic-only by construction, and N5 shows
    the purely digital route cannot reach that bulk.
 
    Scope correction stands: H2_V bounds only the clearance cone
@@ -607,7 +608,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]](5)
    with the L577 contingency named (tier 1 read live), frame
    [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (proved,
-   tier 2 read live): corner empty + the post-FLOOR DIV side gives
+   tier 0 read live): corner empty + the post-FLOOR DIV side gives
    kill(FaceCARRY) and kill(FaceDIV), hence L528. The composed warrant
    is the contiguous held prefix only; with gaps 4 and 5 open the map
    warrants nothing about L528 — it navigates.
@@ -829,7 +830,7 @@ Mint, hold, and intake decisions on this page's audited material
   and no Padé-transplant material is pursued until the
   re-pose's target metric is stated here.
 
-- **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
+- **Ghost (L34, tier 0 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate
   it).

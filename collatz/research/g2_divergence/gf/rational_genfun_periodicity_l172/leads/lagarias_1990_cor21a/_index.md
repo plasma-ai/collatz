@@ -53,7 +53,7 @@ determination -- fixed-r injectivity of chain -> (r, E, rho) with an
 explicit 2-adic peeling inverse]]; reindexed by the 3-exponent this
 is Lagarias's form with a_{r-1} = 0 pinned, so Cor. 2.1a is published
 prior art, Coppersmith credited, for the rho-peeling core of the
-determination the corpus proves in-corpus at its recorded tier-2
+determination the corpus proves in-corpus at its recorded tier-0
 standing -- an attribution no chain page records.
 [[theory/g0_cycles/L120_achievable_set_parametrization/_index|L120's
 evaluator writes every shape-(n, k) word's rho as

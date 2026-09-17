@@ -41,7 +41,7 @@ Corner cell `K = 205632218873398596256`, `A = 325919355854421968365`,
 `b_r = floor(F(1 + q^r))`, band `r` the interval `(b_{r+1}, b_r]`, and its
 first-order candidates the `x == -1 mod 2^{r+1}` there, as in
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369, which supplies the
-band form, the tie-audited edges and the crossing expansion at tier 1]]. At
+band form, the tie-audited edges and the crossing expansion at tier 0]]. At
 `r = 20` the edges are `b_21 = 11237254149094126013277` and
 `b_20 = 11238380378094678391265`; writing `x = 2^21 v - 1`, the candidates are
 exactly the phases `v` in the integer interval
@@ -285,9 +285,9 @@ follows from this result.
 
 ## Held links, provisional premises, gaps
 
-- **Held (tier 2).** L2's cycle equation, consumed at the last step of the
+- **Held (tier 0).** L2's cycle equation, consumed at the last step of the
   proof.
-- **Held (tier 1).** L369: the first-order class `x == -1 mod 2^{r+1}` of band
+- **Held (tier 0).** L369: the first-order class `x == -1 mod 2^{r+1}` of band
   `r`, the crossing expansion with nonnegative terms, and the tie-audited
   edges `b_20`, `b_21`, whose exactness is the only input to the phase
   interval; only `x <= b_20 <= F(1 + q^{20})` and the two edges enter.

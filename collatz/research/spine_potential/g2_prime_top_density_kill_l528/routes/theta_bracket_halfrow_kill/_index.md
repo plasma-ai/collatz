@@ -31,7 +31,7 @@ X₀ = ⌈(κθq)^{1/(1−θ)}⌉ — elementary and fully effective — and
 **Corollary B** kills the canonical θ-bracket word for EVERY θ < 1/2,
 extending the middle-row kill from θ\* = (√13−3)/2 ≈ 0.3027 through the
 firing condition on [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]] (which
-consumes L260(T1), tier 2, `collatz/lemmas.md`, on the plus lane).
+consumes L260(T1), tier 0, `collatz/lemmas.md`, on the plus lane).
 
 Status honestly carried: Theorem A′ is a candidate proof surviving a
 refutation-first audit after two repairs — (i) the x = n−1 slice
@@ -80,7 +80,7 @@ Against `doors/stabilization_bridge`'s bar the supplier is a WORD-family
 kill, not an enemy-facing instrument: a complexity cap on realized
 residual words below the firing threshold is equivalent to the stratum
 kill itself (vacuous-or-exclusion through the filed firing condition,
-consuming L260(T1) tier 2 with distinctness from L29(i) tier 1), so no
+consuming L260(T1) tier 0 with distinctness from L29(i) tier 0), so no
 complexity upper-bound engine serves out (ii) below the kill's own
 strength — the complexity-coordinate twin of the door's anchored-engine
 brick. Whether the door records this brick is decided on the door page. The supplier's
@@ -143,10 +143,10 @@ JSON under `output/`) and the DELIVERED certified legs:
 
 Completion pair R × Z₂ — the 2-adic seed escape forced by the real
 envelope. Sign-site: the envelope's positive Mersenne carry; firing
-consumes L260(T1) (tier 2) on the plus lane. Twin answered by
+consumes L260(T1) (tier 0) on the plus lane. Twin answered by
 composition: the θ-bracket class is aperiodic while the twin's standing
 countermodels are periodic — the twin-transportability pre-kill does
-not fire. Ghost (L34, tier 1): dies upstream at the exact hop law (no
+not fire. Ghost (L34, tier 0): dies upstream at the exact hop law (no
 cylinder structure, no L260(T1) input). Covariance: the deciding
 inequality is not scale-covariant (the +2 and the integer carry break
 scaling); the carry's orientation flips the seed on the twin.

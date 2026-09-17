@@ -89,7 +89,7 @@ the family quotes the rider or inherits the defect.
 Sign-site: the pullback target −1 and the zeros-deposit stream Zhat both
 vanish at c = 0 (L146 P3 deposit positivity, tier 1 read live); the
 family consumes LOCK divisibilities on actual orbit integers. Ghost:
-cylinder objects do not parse on the ghost (L34, tier 1). Twin: the
+cylinder objects do not parse on the ghost (L34, tier 0). Twin: the
 x+1-side mirror is divergence-only; the b = 1 ray degenerates honestly.
 
 ## What would sharpen it

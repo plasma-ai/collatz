@@ -33,7 +33,7 @@ statement: |
   has a shape-(b) boundary trajectory. Both decisions are
   unconditional. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L138, L139]
 created: 2026-07-23T18:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -97,9 +97,10 @@ evidence (the v_2-step facts and key periodicity live there as
 L140-facing legs).
 
 **Standing.** Proved; the proof is a re-derivation, and no prior
-corpus's verification outcome is carried as evidence. Holding at
-tier 1: an independent fresh-context refutation review re-judged
-the key-period sharpening as written and proved it fresh (hand
+corpus's verification outcome is carried as evidence.
+Author-recorded at tier 0. An independent fresh-context refutation
+review is described here as having re-judged the key-period
+sharpening as written and proved it fresh (hand
 proof plus exhaustive machine check, with collisions verified at
 every proper divisor 2^e for K <= 8 — stronger than the page's
 single witness), hand-pressed the shape-(a) f(0) > f(0) chain from
@@ -110,7 +111,10 @@ mod-2P/mod-P seam, audited all seven evidence legs against the
 statement's own predicates with strictly wider independent
 versions on every axis, and ran an original adversarial (Q, K, M)
 sweep (Q <= 16, K <= 5, M <= 12) finding no fixedness or closure
-break anywhere.
+break anywhere; no report, grade or verification record of that
+review is retained in this repository, so it warrants no tier, and
+the claim stands as author-recorded until a record is filed under
+`evidence/verify/`.
 The dependency set here is {L138, L139}: the statement of record in
 the source registry carried only L139, but the proof uses L138's
 shape localization essentially (both kills route the certificate
@@ -127,18 +131,18 @@ No Lean declaration is
 planned for this claim. The D' mirror is
 vacuous: MS(D') is empty outright by
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]'s
-COROLLARY (D' mirror), so no shape decision arises there. No record of that
-verification (revision, scope, verdict) is retained in this repository; the
-tier rests on this card's assertion until a record is filed under
-`evidence/verify/` or the tier is revised.
+COROLLARY (D' mirror), so no shape decision arises there.
 
 ## Roadmap
 
 - [x] Both seeded shape kills proved unconditionally, theorem-level
-  (no LP run is part of the decision); holding at tier 1
-  (independent fresh-context review: key-period sharpening proved
-  fresh, the f(0) > f(0) chain hand-pressed on a 29-modulus
-  walkthrough, adversarial (Q, K, M) sweep clean).
+  (no LP run is part of the decision).
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the review this card describes (key-period sharpening proved
+  fresh, the f(0) > f(0) chain hand-pressed on a 29-modulus walkthrough,
+  adversarial (Q, K, M) sweep clean) left none.
 - [x] Evidence green in quick and full modes; the dependency
   under-recording (L138 missing from the source registry) tightened
   here.

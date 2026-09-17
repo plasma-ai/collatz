@@ -51,7 +51,7 @@ statement: |
   requires r-uniform signed generators. [map: 2-branch T_c both
   signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -171,19 +171,17 @@ r_cap < t. Exit 0 = all green.
 
 ## Standing
 
-Proved, tier 1: survived the residue-verifier pass charged to
-refute it, its promotion recorded with the verdicts and polish folds
-executed; all four parts re-derived and the evidence green.
-The engine stands alone (depends_on empty; the degree-1 ledger L167
-is context, not a premise). Downstream, the decision layer this
-engine supports is rebuilt as claims of its own: the sixteen-instance
-plain-block verdict is
-[[theory/g0_cycles/L282_degree2_quadratic_alias_verdict/_index|L282]], and
-the signed-block verdict with its gates is
-[[theory/g0_cycles/L283_degree2_signed_block_verdict/_index|L283]]. No
-record of that verification (revision, scope, verdict) is retained in
-this repository; the tier rests on this card's assertion until a
-record is filed under `evidence/verify/` or the tier is revised.
+Proved: all four parts re-derived and the evidence green. The engine
+stands alone (depends_on empty; the degree-1 ledger L167 is context, not
+a premise). Downstream, the decision layer this engine supports is
+rebuilt as claims of its own: the sixteen-instance plain-block verdict
+is
+[[theory/g0_cycles/L282_degree2_quadratic_alias_verdict/_index|L282]],
+and the signed-block verdict with its gates is
+[[theory/g0_cycles/L283_degree2_signed_block_verdict/_index|L283]].
+Author-recorded (tier 0): no independent verification record (revision,
+scope, verdict) is retained under `evidence/verify/`; the standing rests
+on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the Hercher-capstone stratum: the degree-2 window-response

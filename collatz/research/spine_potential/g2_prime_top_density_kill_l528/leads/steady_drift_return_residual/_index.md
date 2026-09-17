@@ -509,7 +509,7 @@ L321's separator demands. A reformulation, not a reduction.
 positive integer follows an eventually periodic admissible code: the periodic
 composite `z ↦ Az + B` has `|A|₂ = 2^{N_P} > 1`, so `|z_{k+mP} − z*|₂ → ∞`
 unless `z_k = z* = B/(1−A) < 0`, impossible for a positive integer. **L260
-(tier 2) already owns this exclusion**; it is recorded here only as evidence
+(tier 0) already owns this exclusion**; it is recorded here only as evidence
 the calculus is sound.
 
 **Evidence.** `nw_run_calculus.py` (stdlib only, exact integers): the unified
@@ -914,7 +914,7 @@ residue and the packet `H_j = τ_j`. On the minus lane the constants and
 fixed points change, so no plus-lane non-stabilization transports. The
 deposit-free ghost has a formal germ but no literal plus deposit packets
 tied to a diagonal positive seed. No periodic argument is used; periodic
-codes remain separately covered by L260 (tier 2).
+codes remain separately covered by L260 (tier 0).
 
 **Honesty fence.** The weld is an exact identification and obstruction
 statement. It proves neither pointwise packet non-stabilization, P5, nor
@@ -1074,7 +1074,7 @@ plus-only — it is a reformulation, so it cannot falsely kill the twin.
 *Ghost:* see (2) — the instrument is empty on the ghost, by construction
 rather than by accident. *Creature:* periodic germs are not used and no
 periodicity is assumed; a periodic `{2,3}` germ would give a periodic
-`Σ^{(j)}` and is already covered by L260 (tier 2). *Steering
+`Σ^{(j)}` and is already covered by L260 (tier 0). *Steering
 counterfamily:* no seed is excluded before its free lifts — the
 condition is satisfied by every realized prefix, verified on seven
 families to `J = 200`. *Honest-prefix universality:* every finite
@@ -1435,7 +1435,7 @@ series itself (`θ` collects the zero-site deposits of the pair-balanced
 ledger); deleting the `+1` gives `ν ≡ −1`, rational, and the instrument has
 nothing to say — the strong ghost test is passed by construction, as for
 Theorem W. *Creature:* QP is aperiodic; periodic codes remain L260's
-(tier 2). *Steering counterfamily:* the instrument is silent on every
+(tier 0). *Steering counterfamily:* the instrument is silent on every
 finite prefix (it speaks only of the infinite germ's seed), and no QP germ
 contains three consecutive depth-2 blocks; rung (ii) is not met.
 *Fences:* no cylinder counting, no class-wide virtual height, no extension

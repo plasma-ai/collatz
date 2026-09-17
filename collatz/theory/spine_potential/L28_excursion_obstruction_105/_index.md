@@ -25,7 +25,7 @@ statement: |
   lands at 101 < 105, so windows straddling the excursion pass and
   the family n^alpha * g(t(n)) is not killed outright. [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L26, L27]
 created: 2026-07-23T13:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -95,8 +95,8 @@ of first-return amortization, with the straddle caveat that keeps
 the potential family alive]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation review -- a direct-iteration sweep of 2 x 10^5 lifts
+[_proof.md](_proof.md), and author-recorded at tier 0. An independent
+fresh-context refutation review -- a direct-iteration sweep of 2 x 10^5 lifts
 confirming the block-4 first return, the (2, 1, 1, 1) valuations, the
 exact affine form, the growth bound, and the (1, 4, 3, 2, 1) t-profile
 with zero deviants; gauge bribes at five rational alphas crossed with
@@ -106,23 +106,27 @@ every one inheriting the window and endpoints (with a blindness control
 confirming the partition machinery can see escapes where they exist);
 per-point straddle variability across 10^4 lifts; and an independently
 rebuilt symbolic census of the t-exactness pinning criterion over all 64
-odd classes mod 128, agreeing with direct iteration everywhere -- failed
-to refute the claim. The census also shows the pinning phenomenon is not
-unique to 105 (26 of the 64 classes pin), consistent with this page
-claiming no uniqueness. The statement's positivity qualifier is
-load-bearing: negative class members violate the growth bound (n = -23
-lands at -55 < -46), as the proof's domain remark records. No Lean
-declaration for this claim exists in this tree, and no tier is asserted
-on kernel grounds. No record of that verification (revision, scope, verdict) is
-retained in this repository; the tier rests on this card's assertion until a
-record is filed under `evidence/verify/` or the tier is revised.
+odd classes mod 128, agreeing with direct iteration everywhere -- is
+described here as having failed to refute the claim; no report, grade or
+verification record of that review is retained in this repository, so it
+warrants no tier, and the claim stands as author-recorded until a record
+is filed under `evidence/verify/`. The census described also shows the
+pinning phenomenon is not unique to 105 (26 of the 64 classes pin),
+consistent with this page claiming no uniqueness. The statement's
+positivity qualifier is load-bearing: negative class members violate the
+growth bound (n = -23 lands at -55 < -46), as the proof's domain remark
+records. No Lean declaration for this claim exists in this tree, and no
+tier is asserted on kernel grounds.
 
 ## Roadmap
 
 - [x] Proved in [_proof.md](_proof.md): on the class 105 mod 128 the
   first-return window strictly increases every potential
-  n^alpha * g(t(n)) -- no threshold, no exceptional lifts; holding at
-  tier 1 by an independent fresh-context adversarial review.
+  n^alpha * g(t(n)) -- no threshold, no exceptional lifts.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] The straddle caveat is carried in-statement: the potential family
   itself survives, since windows straddling the excursion pass for
   every gauge.

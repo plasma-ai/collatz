@@ -77,7 +77,7 @@ antipodal/two-term-reducible words (half-turn symmetry, factor
 
 ## End-to-end map (navigation only; lead language throughout)
 
-1. HELD — L1, L2 (tier 2, read live; scope: positive T-cycles and the
+1. HELD — L1, L2 (tier 0, read live; scope: positive T-cycles and the
    cycle-equation stratum). The closure demand whose two-term-reducible
    strata the symbol law prices.
 2. GAP — the stratum inventory lemma (owner: the L526 program). What must

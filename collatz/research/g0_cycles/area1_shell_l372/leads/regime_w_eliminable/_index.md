@@ -57,7 +57,7 @@ no `|t|` estimate, and no mod-`3^b` reduction anywhere.
 
 ## Why it is worth filing
 
-- It shortens a tier-1 proof and removes its only non-elementary device. L372's
+- It shortens a tier-0 proof and removes its only non-elementary device. L372's
   Regime W is where the recorded constant audit is delicate
   (`2.46 q_{j+1}`, `49.2 q_{j+1}`, `122 q_{j+1}^2 < 3^b`); the replacement needs
   only (S), (V) and `alpha > 3/2`.
@@ -83,7 +83,7 @@ L372's Regime-W window under `Cond+(j)`), walked in place here.
 
 ## What is NOT claimed
 
-Nothing about L372's clause (i) statement changes — it is already tier 1. This is
+Nothing about L372's clause (i) statement changes — it stays at tier 0. This is
 a proof simplification, not a new theorem, and it is not audited. The rotation
 and wrap closure (L372 §4), Theorem U/K/S/CG/M, and the `j in {3,4,6}` finite
 scans are untouched.

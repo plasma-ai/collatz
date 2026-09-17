@@ -34,7 +34,7 @@ twin's exact bounded analog 5(8/9)^j.
 **Status: open.  Tier 0 (author-recorded).**  A letter-scale exact law
 with a designed successor on
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-ladder (row read live at tier 1), in the coordinates of
+ladder (row read live at tier 0), in the coordinates of
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0, read
 live).  Everything below is candidate structure or exact finite
 census; nothing has a non-author audit.
@@ -69,7 +69,7 @@ word leaves the corner class; myopic digit-minimizing on the
 bounded-run family locks into the constant `(2,1)` word, whose seed is
 `-5` exactly — co-finitely all-ones digits, the supercritical periodic
 core of [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s T2
-(tier 2), realized on the 3x-1 lane as 5 -> 7 -> 10.  The plus-lane
+(tier 0), realized on the 3x-1 lane as 5 -> 7 -> 10.  The plus-lane
 enemy must thread between the attractors forever; a beam adversary
 between them bottoms out at ones-density `0.2305` (spread
 0.2305–0.2316), matching the per-block run-exit heuristic (~0.23).

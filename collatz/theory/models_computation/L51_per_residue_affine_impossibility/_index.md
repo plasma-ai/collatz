@@ -43,7 +43,7 @@ statement: |
   trajectory is eventually per-residue affine with rates in
   Q_{>=0}, the shape the claim forbids.
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L17
   - L18
@@ -131,7 +131,7 @@ depends on them.
 
 ## Standing
 
-Proved; holding at tier 1. The proof is self-contained given
+Proved; author-recorded at tier 0. The proof is self-contained given
 [[theory/models_computation/L17_tag_system_equivalence/_index|the L17
 segment inventories -- its only proof-level dependency]];
 [[theory/models_computation/L18_regular_over_approximation/_index|L18
@@ -139,10 +139,11 @@ supplies the canonical states the corollary (K1) cone is keyed
 on]], and
 [[theory/models_computation/L41_trajectory_forcing_kill/_index|L41
 supplies the termination-measure setting and the Lemma N normal
-form that (K2) composes with]]. An
-independent fresh-context verification pass, its exact-rational
-simplex and Farkas machinery frozen before author contact and its
-UNSAT verdicts certified by a standalone checker, decided the
+form that (K2) composes with]]. This card
+describes an independent fresh-context verification pass -- its
+exact-rational simplex and Farkas machinery frozen before author
+contact and its UNSAT verdicts certified by a standalone checker --
+that decided the
 trajectory-level LP UNSAT with verified Farkas duals on 54
 instances -- M in {1, 2, 3, 4, 5, 6, 8, 12, 24} with 5 and 24
 beyond the committed grid, N0 in {1, 33, 65}, both D and the L42
@@ -155,11 +156,11 @@ corrupted dual rejected), re-derived _proof.md's chain family,
 AP-image facts, and flood closure by machine, and adjudicated the
 L51/L41 dependency pair acyclic at lemma granularity on the proof
 texts -- the core theorem consumes only L17 segment facts and
-step-closure; L41's Lemma N is self-contained. No Lean declaration
-is planned on this row. No record of that verification (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or
-the tier is revised.
+step-closure; L41's Lemma N is self-contained. No report, grade or
+verification record of that pass is retained in this repository, so
+it warrants no tier, and the claim stands as author-recorded until a
+record is filed under `evidence/verify/`. No Lean declaration is
+planned on this row.
 
 Scope boundaries, stated exactly. Values in Q_{>=0} is a
 normalization, not a loss, for measures whose values embed in an
@@ -209,10 +210,10 @@ all-degrees lift]].
   eventually per-residue-affine encoding trajectory, for any modulus,
   rates, or constants; corollaries K1 (every finite-modulus affine
   refinement) and K2 (arctic and tropical classes, via L41's Lemma N).
-- [x] Tier 1: an independent review decided 54 trajectory-level and
-  cone instances UNSAT with verified Farkas duals, re-derived the
-  proof's arithmetic by machine, and adjudicated the L51/L41 dependency
-  pair acyclic at lemma granularity.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; the review this card describes left none.
 - [x] The two-prong refutation program ran to completion and failed --
   [[research/models_computation/per_residue_affine_impossibility_l51/doors/refute_the_impossibility/_index|refute_the_impossibility]]
   (walled by the proof).

@@ -12,14 +12,15 @@ updated: 2026-07-30T02:24:28Z
 
 **Standing: candidate proof, author-recorded (tier 0); the independent
 adversarial audit is the Roadmap's open act.** Imports: L372(iii)
-Theorem CG (tier 1) — the uniqueness of the nontrivial cross-level gcd
-through \(j=16\), consumed by clause (iii)'s exact-instance sentence;
-L375(i) (tier 2) — \(\gcd(\rho_j,D_j)=1\). Everything else is proved
+Theorem CG (tier 0, author-recorded) — the uniqueness of the nontrivial
+cross-level gcd through \(j=16\), consumed by clause (iii)'s
+exact-instance sentence; L375(i) (tier 0, author-recorded; its kernel
+declaration is retained) — \(\gcd(\rho_j,D_j)=1\). Everything else is proved
 inside this dossier: the shared \((2,3)\)-deformed continuant recurrence
 (section 1), the adjacent Wronskian (section 1), and the cross-conductor
 divisor law (section 4). L337(N1)/(N2)/(N6) record those results' prior
 corpus occurrences and are cited as lineage only, never as warrant (the
-N2 closed form is also identity (4) inside L372's tier-1 proof dossier,
+N2 closed form is also identity (4) inside L372's proof dossier,
 checked exactly at \(j=2..13\) by its evidence). No novelty is claimed
 for those inputs. Clauses verified by the two preserved independent
 implementations — the author evidence (`evidence/main.py`) and the
@@ -219,9 +220,9 @@ modulo odd \(D_j\), so
 =\gcd(\rho_jD_r,D_j).
 \]
 
-L375(i), tier 2, gives \(\gcd(\rho_j,D_j)=1\) for the standard
-Christoffel necklace and every rotation.  Canceling \(\rho_j\) in the gcd
-gives (7). \(\square\)
+L375(i), author-recorded at tier 0, gives \(\gcd(\rho_j,D_j)=1\) for the
+standard Christoffel necklace and every rotation.  Canceling \(\rho_j\) in
+the gcd gives (7). \(\square\)
 
 Thus a depth-transfer gcd request is not an independent property of the
 S-unit sum.  It is exactly the old cross-level conductor problem.  The
@@ -255,7 +256,7 @@ depths" is false:
 The left equality is an exact finite computation, re-derived by the
 evidence; the divisor law proved above ties it to
 \(d=|p_4q_{11}-p_{11}q_4|\), and L372(iii)
-Theorem CG (tier 1) states this is the unique nontrivial cross-level gcd
-through \(j=16\); the exhaustive pair sweep in the evidence is a control
-against that row, not a finding.  (L337(N6) records the divisor law's
-prior occurrence.)
+Theorem CG (tier 0, author-recorded) states this is the unique nontrivial
+cross-level gcd through \(j=16\); the exhaustive pair sweep in the
+evidence is a control against that row, not a finding.  (L337(N6) records
+the divisor law's prior occurrence.)

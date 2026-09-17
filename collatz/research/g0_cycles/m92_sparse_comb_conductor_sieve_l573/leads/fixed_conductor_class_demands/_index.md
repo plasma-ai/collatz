@@ -134,8 +134,8 @@ for the instrument and a power ceiling for the route — both, exactly.
 ## Dependencies and novelty
 
 Consumes L619's (f, b) recursion and closure identity (proved|0, own
-chain), L371(i) (tier 1) as the identity's carrier, L2 (tier 2),
-L118(A) (tier 1) for the class-cylinder fact, L575 (proved|0) for the
+chain), L371(i) (tier 0) as the identity's carrier, L2 (tier 0),
+L118(A) (tier 0) for the class-cylinder fact, L575 (proved|0) for the
 admissibility caps. Identity (i) is L619's B_A in integer form — the
 closure-free telescope, the x-free/counting reading, and the corner
 instance that makes the counting fail are the contribution. The

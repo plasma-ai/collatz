@@ -41,7 +41,7 @@ If G_d = gcd(N, 2^d - 1, 3^d - 1) = 1 for every 1 <= d <= D, then:
 and every nonzero target has Gamma-orbit longer than D; (ii) for every
 fixed signed free equation over Gamma, the count F(t) is constant on
 Gamma-orbits and |Gamma| divides F(0); (iii) the L2 closure-word fiber
-at 0 (L2 tier 2, the cycle-equation carrier) is rotation-invariant,
+at 0 (L2 tier 0, the cycle-equation carrier) is rotation-invariant,
 and since gcd(K, A) = 1 every weight-K word has full period A, so A
 divides the admissible hit count. The elementary group-action proof is
 recorded in the formulation; the toys corroborate rather than prove.
@@ -70,7 +70,7 @@ route's G_d = 1 through 100000), the quantization buys the exact
 dichotomies F(0) = 0 or F(0) > 100000, and N_adm(0) = 0 or
 N_adm(0) >= A — it does not select zero. The upgrade is a
 phase-specific UPPER bound at 0 that beats the quantum: L371's T = F
-window (tier 1) is the named carrier for such a bound, and L2 carries
+window (tier 0) is the named carrier for such a bound, and L2 carries
 the closure-word fiber. A proved upper bound below |Gamma| (or below A
 on the admissible fiber) at the corner would convert the quantization
 into an exclusion — that composition is the concrete open question.
@@ -84,6 +84,6 @@ twin answer is honestly positive (recorded above) — the sign must enter
 through the separate upper bound, whose named site is L371's window.
 Works at the full modulus N with no divisor named (fixed-conductor
 respected), no expected count (counting-saturation respected), no real
-relaxation or local-profile inference (L5/L118/L167 respected, tier 1).
+relaxation or local-profile inference (L5/L118/L167 respected, tier 0).
 Not a carry form (carry-collapse pre-filter not applicable); creates no
 cover (cover-pricing not engaged).

@@ -88,7 +88,7 @@ bilinear law, whence rho(vu) == 3^{-|v|} 2^{E_v} rho(uv)
 consistent with
 [[theory/g0_cycles/L117_rotation_identity_catalog/_index|L117's (R1),
 whose mod-D form makes the rotation orbit a multiplicative
-<2,3>-orbit mod D (proved, tier 1)]] -- so every rotation of the
+<2,3>-orbit mod D (proved, tier 0)]] -- so every rotation of the
 rung word's numerator lives in the single coset rho<2,3>,
 precisely the joint <2,3>-coset-minimum cap the BOTH PRIMES clause
 names. A windowed coset-minimum floor at a shared rung is

@@ -17,7 +17,7 @@ integers and 3 is odd, so 2^{L(j-1)} | D_1.
 
 Corpus standing (read from the live ledger): the MECHANISM is filed and proved
 -- L11(3) (divergent orbits have aperiodic parity words; an eventually periodic
-word with an expanding block is realized by NO positive orbit; tier 1) and L35
+word with an expanding block is realized by NO positive orbit; tier 0) and L35
 (the 2-adic valuation drop along a repeated affine block, "the template for
 every itinerary-forces-orbit argument").  L11's proof carries the explicit
 iterate bound m = v2(s_0) + 1.  The finite, coordinate-free form above was not

@@ -182,7 +182,7 @@ eventually periodic.  Because zeros delimit the recurring gap-one blocks, the
 depth word would then be eventually periodic, contradicting Step 1.  The
 orbit is therefore pairwise distinct.
 
-L260(T1)'s tier-2 parity-residue bijection gives the firing inequality
+L260(T1)'s tier-0 parity-residue bijection gives the firing inequality
 
 ```
 2^K+2 <= Phi(p_w(K)).

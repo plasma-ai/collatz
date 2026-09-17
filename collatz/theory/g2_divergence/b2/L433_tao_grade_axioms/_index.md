@@ -57,7 +57,7 @@ statement: |
   class-A systems in shortcut normalization per L32; nothing here
   asserts anything about the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L32
 created: 2026-07-23T22:14:27Z
@@ -160,31 +160,36 @@ themselves are definitions (a class is being carved); the proved content
 is the derived structure L1-L5 and the conservativity of the extension.
 The dependency graph records L32 alone: the rigidity-mirror analogy to
 L35 in the design notes above is motivational, and no proof step
-consumes L35 content. The claim holds at tier 1: an independent
-fresh-context refutation review -- the filed statement matched
-clause-for-clause to the declared provenance (Ax4 and Ax5 verbatim, all
-derived lemmas with identical constants, the audit-repaired
-content-range honesty carried, the lemma numbering gap faithful),
-every derivation re-verified hostilely (conservativity exact at m = 0,
-the (C)/(R) induction in both branches, the (S) survivor analysis mod
-3^m, L1c's support argument actually yielding 2/3 with the page's
-honest remark on the quoted 1/3 floor, L2's descent pivot, L3's Abel
-bracket recomputed end-to-end with the N = 1 edge, L5's mod-3 survivor
-argument, and Ax5's non-consumption stated honestly), both evidence
-modes green with all five mutation probes convicting fast, and an
-original attack (exhaustive verification over all 2^14 words of length
-14 across three betas and two theta_0 values with zero exceptions;
-deep-tail stress at k = 250 under extreme one-placements far beyond
-the evidence's random words; a two-route recomputation of F_m^beta
-with beta-scaling; and an L3 sharpness probe with maximal counting
-error landing comfortably inside the claimed bracket) -- failed to
-refute the claim. No record of that verification (revision, scope,
-verdict) is retained in this repository; the tier rests on this card's
-assertion until a record is filed under `evidence/verify/` or the tier is
-revised.
+consumes L35 content. The claim is recorded by its author (tier 0). This
+card describes a fresh-context refutation review -- the filed statement
+matched clause-for-clause to the declared provenance (Ax4 and Ax5
+verbatim, all derived lemmas with identical constants, the
+audit-repaired content-range honesty carried, the lemma numbering gap
+faithful), every derivation re-verified hostilely (conservativity exact
+at m = 0, the (C)/(R) induction in both branches, the (S) survivor
+analysis mod 3^m, L1c's support argument actually yielding 2/3 with the
+page's honest remark on the quoted 1/3 floor, L2's descent pivot, L3's
+Abel bracket recomputed end-to-end with the N = 1 edge, L5's mod-3
+survivor argument, and Ax5's non-consumption stated honestly), both
+evidence modes green with all five mutation probes convicting fast, and
+an original attack (exhaustive verification over all 2^14 words of
+length 14 across three betas and two theta_0 values with zero
+exceptions; deep-tail stress at k = 250 under extreme one-placements far
+beyond the evidence's random words; a two-route recomputation of
+F_m^beta with beta-scaling; and an L3 sharpness probe with maximal
+counting error landing comfortably inside the claimed bracket) -- that
+failed to refute the claim. No record of that review (revision, scope,
+verdict, grade) is retained under `evidence/verify/`, so it confers no
+tier.
 
 ## Roadmap
 
-Closed -- nothing open: the axioms are definitions, the derived
-structure L1-L5 and its tier-1 scrutiny are folded into the standing
-prose, and the downstream Tao-grade cluster claims consume the layer.
+Nothing mathematical is open: the axioms are definitions, the derived
+structure L1-L5 and the described scrutiny are folded into the
+standing prose, and the downstream Tao-grade cluster claims consume
+the layer. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none.

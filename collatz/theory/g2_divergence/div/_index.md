@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-09-17T20:07:56Z
 ---
 
 # theory/g2_divergence/div
@@ -222,8 +222,8 @@ keeps the anchor coordinate Phi_j bounded along a subsequence" --
 Phi_j <= B infinitely often stabilizes the cylinder-minimum
 ladder to one positive realizer, which NT drives divergent;
 conversely B1 pins Phi_j on every realized divergent orbit.
-Coherence-lemma-free; no i.o./all slack. Independently survived;
-tier 1.
+Coherence-lemma-free; no i.o./all slack. Recorded by its author;
+tier 0.
 
 [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651_ks_ledger_power_saving/]]: L651 (KS-ledger power saving): on every divergent positive
 T-orbit the level-resolved run ledger is absolutely bounded --

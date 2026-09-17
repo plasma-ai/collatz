@@ -39,7 +39,7 @@ statement: |
   and charter-map (C) length n + k >= 186,265,759,595.
   [maps: shortcut T; charter C length stated]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L6]
 created: 2026-07-23T16:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -136,30 +136,21 @@ silent_block, outside the evidence run). The
 proof in [_proof.md](_proof.md) is elementary and self-contained given
 the standard continued-fraction facts it names.
 
-**Standing.** Proved; the proof is pinch-only and sharp for what the
-pinch gives: the frontier rung R* itself genuinely survives the dead
-test at both floors (its margin interval sits strictly below its
-threshold), so killing R* requires input beyond the product-form
-pinch -- residue-class machinery of the Hercher kind (L119, the
-Hercher ladder stall, and L183, the Hercher Thm 21' repair, hold that
-frontier). Beyond the pinch's own frontier, the additivity mechanism
-continues exactly onto the silent block (R*, q_23) -- see
-[[theory/g0_cycles/L46_records_are_rungs/silent_block|silent_block]]: only
-R* itself is live there at the 2^71 floor, and a floor raise to
-2^75 - 1 would retire the whole block. The bound is the ladder-exact
-form of the classical Eliahou-style cycle-length bounds,
-independently derived and certificate-backed. The record values and
-the additivity identity are exact; no statement here depends on
-floating-point computation.
-Holding at tier 1: an independent fresh-context refutation review --
-proof line-by-line through Lemmas 1-4 and T5/T6/T7, a fully independent
-record sweep to k = 200,000 reproducing all 37 records, a second 300-bit
-T7 certificate confirming the 43 dead rungs with R* live at both floors,
-and edge-case legs at the seed rung, single-rung levels, and the j = 1
-equality -- failed to refute the claim. No record of that verification
-(revision, scope, verdict) is retained in this repository; the tier rests
-on this card's assertion until a record is filed under `evidence/verify/`
-or the tier is revised.
+**Standing.** Proved; the proof is pinch-only and sharp for what the pinch
+gives: the frontier rung R* itself genuinely survives the dead test at both
+floors (its margin interval sits strictly below its threshold), so killing R*
+requires input beyond the product-form pinch -- residue-class machinery of the
+Hercher kind (L119, the Hercher ladder stall, and L183, the Hercher Thm 21'
+repair, hold that frontier). Beyond the pinch's own frontier, the additivity
+mechanism continues exactly onto the silent block (R*, q_23) -- see
+[[theory/g0_cycles/L46_records_are_rungs/silent_block|silent_block]]: only R*
+itself is live there at the 2^71 floor, and a floor raise to 2^75 - 1 would
+retire the whole block. The bound is the ladder-exact form of the classical
+Eliahou-style cycle-length bounds, independently derived and certificate-backed.
+The record values and the additivity identity are exact; no statement here
+depends on floating-point computation. Author-recorded (tier 0): no independent
+verification record (revision, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Literature.**
 [[library/barina_2020_convergence_verification/historical_verification_scope|The historical extraction records the strict range and descent semantics]]
@@ -181,10 +172,11 @@ the vocabulary the counting stratum runs on]].
 ## Roadmap
 
 - [x] T5 (records are rungs) and T6 (threshold propagation) proved
-  unconditionally by exact block additivity; T7's conditional
-  cycle-length floor certified at both published floors (43 rungs
-  dead, R* genuinely live); tier 1 by an independent fresh-context
-  refutation review.
+  unconditionally by exact block additivity; T7's conditional cycle-length floor
+  certified at both published floors (43 rungs dead, R* genuinely live).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`.
 - [x] The silent block (R*, q_23) settled on
   [[theory/g0_cycles/L46_records_are_rungs/silent_block|silent_block]]:
   additivity continues exactly over R*, only R* is live there at

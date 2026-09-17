@@ -49,7 +49,7 @@ statement: |
   [100663/10^5, 21/20] [map: shortcut-form windowed counting format
   on U27; no integer orbits are read]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L175.claim
 depends_on:
   - L160
@@ -131,27 +131,30 @@ fresh feasibility vector at the companion pin, and certifies every
 displayed digit bound by bigint powers; evidence green in quick and
 default modes. A feasible vector at any q >= 100663/10^5 in either
 gauge would kill the theorem outright; a negative-slack slot for
-beta' or a failing corner row would kill its proof. Holding at
-tier 2: the declaration named in the `lean:` field exists in the
-Lean corpus as the conjunction of four named parts -- the
-infeasibility theorem proper (no nonzero nonnegative u with
-T_q u >= u at any q >= 100663/10^5, in both gauges) together with
-the gamma bracket, the budget bracket, and the K-L separation --
-passes the axiom audit (propext, Classical.choice, Quot.sound; no
-sorry, no native_decide), and renders the whole statement
-faithfully, confirmed by a non-author statement audit. No record of
-that statement audit (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record
-is filed under `evidence/verify/` or the tier is revised.
+beta' or a failing corner row would kill its proof. Recorded by its
+author (tier 0): the declaration named in the `lean:` field exists in
+the Lean corpus as the conjunction of four named parts -- the
+infeasibility theorem proper (no nonzero nonnegative u with T_q u >= u
+at any q >= 100663/10^5, in both gauges) together with the gamma
+bracket, the budget bracket, and the K-L separation -- and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); no independent whole-statement fidelity audit of it is
+retained, so the kernel proof does not lift the card above
+author-recorded. The header of `Fidelity.lean` records one rendering gap
+such an audit would have to rule on: the statement's "no nonzero
+nonnegative u" is rendered as the positive-vector feasibility predicate
+`T3RFeasible`, and the nonnegative gloss has no Lean face.
 
 ## Roadmap
 
-- [x] Proved, tier 2: the declaration `Collatz.L175.claim` exists in
-  the Lean corpus, passes the axiom audit, and renders the whole
-  statement faithfully, confirmed by a non-author statement audit. No
-  record of that statement audit (revision, scope, verdict) is retained
-  in this repository; the tier rests on this card's assertion until a
-  record is filed under `evidence/verify/` or the tier is revised.
+- [x] Proved and kernel-checked: the declaration `Collatz.L175.claim`
+  exists in the Lean corpus and passes the axiom audit.
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L175.claim`, a
+  retained record under `evidence/verify/` of an independent
+  whole-statement fidelity audit (subject revision, paths, verdict)
+  graded by a separate grader, ruling on the `T3RFeasible` rendering of
+  the nonnegative clause; tier 1 needs a report of an independent
+  fresh-context refutation review with the same identity and a grade.
 - [x] Machine evidence green in quick and default modes; q-coverage is
   total (the potential argument covers q >= 21/20, the corner chain
   covers [100663/10^5, 21/20] with exact adjacency).

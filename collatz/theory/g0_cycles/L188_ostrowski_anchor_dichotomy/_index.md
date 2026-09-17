@@ -32,7 +32,7 @@ statement: |
   the odd band {mLo, ..., M1} with exactly additive margin, and
   conversely; the bar is exactly sharp.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T16:21:07Z
 updated: 2026-09-05T00:54:50Z
@@ -134,31 +134,26 @@ domain) returns exactly one hit — R* itself.
 **Standing.** Proved. Scope: above-side margins only; caps within the
 certified ladder only (deeper caps need a deeper certified ladder run --
 see the doors). The claim neither implies nor conflicts with the record
-sequence of delta (a convergent/semiconvergent ladder classification) and
-says nothing about rung words' two-adic structure; those live on other
-claims of the area. The census legs pin the theory at two scales: the
-26-hit rung-15601 window structure (both rays exactly the predicted
+sequence of delta (a convergent/semiconvergent ladder classification)
+and says nothing about rung words' two-adic structure; those live on
+other claims of the area. The census legs pin the theory at two scales:
+the 26-hit rung-15601 window structure (both rays exactly the predicted
 convergent combinations) and the R* singleton, whose margin is not
 merely measured but IS a cap-23 anchor floor — the instantiation that
 puts the silent-regime frontier rung inside this claim's support
 machinery (R* > q_22 places it beyond every cap-22 instance, e.g.
-[[theory/g0_cycles/L187_rung_sum_completeness/_index|L187]]'s (19, 22) band).
-Holding at tier 1: an independent fresh-context refutation review -- a
-parametric brute-force run at caps 5..13 over both parities matching
-every floor and argmin exactly (with the predicted single-case odd-cap
-violations and nothing else), and a self-validated unimodular strip
-pushed beyond the exhaustive caps with the bar exactly sharp -- failed
-to refute the claim. Beyond this area, the evidence's certified
-202-term ladder is a named prospective input:
+[[theory/g0_cycles/L187_rung_sum_completeness/_index|L187]]'s (19, 22)
+band). Beyond this area, the evidence's certified 202-term ladder is a
+named prospective input:
 [[research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window/_index|the
 m = 3 survival floor's dormant frequency-weighting route asks for
 certified rational cell-length bounds via three-distance structure,
-whose cell lengths are integer combinations of this ladder's
-convergent errors after the elementary mirror to the reciprocal
-slope log_3 2]] -- a hook, not a dependency in either direction. No record
-of that verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised.
+whose cell lengths are integer combinations of this ladder's convergent
+errors after the elementary mirror to the reciprocal slope log_3 2]] --
+a hook, not a dependency in either direction. Author-recorded (tier 0):
+no independent verification record (revision, scope, verdict) is
+retained under `evidence/verify/`; the standing rests on the proof and
+evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the Hercher-capstone stratum's scale law: what forcing
@@ -169,8 +164,11 @@ the certified caps]].
 ## Roadmap
 
 - [x] Proved (above-side margins, caps within the certified 202-term
-  ladder); holding at tier 1 by an independent fresh-context
-  refutation review.
+  ladder).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] Evidence green: exhaustive dichotomy/floor/support scans at caps
   9, 10, 12, every floor and witness certified as an integer form
   identity, and two in-vivo census legs (the 26-hit rung-15601 window,

@@ -197,7 +197,7 @@ except where a live tier is cited; consumed at live tiers:
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1),
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own
 chain), [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
-(tier 2). Vocabulary is the
+(tier 0). Vocabulary is the
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence]]
 lead's ("the fence"), with `F_w(K) = H*_w(p_w(K))/2^K`,
 `C_fire = {w : liminf_K F_w(K) = 0}` (where the fence's THEOREM 1
@@ -1737,7 +1737,7 @@ produce a resource contradiction, at any `N`.
   solutions — a lower bound for a chosen `S`, not for every `S`.
 
 **Concrete successor pointer.**
-[[theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]] (tier 1, read
+[[theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]] (tier 0, read
 live) carries the corpus's cyclotomic ray-primitive machinery
 (`Φ*_g ≥ Φ_g(X,Y)/P(g)`, mirror instantiation `X = 3^k̂`, `Y = 2^n̂`) —
 the natural existing per-event new-prime instrument. It does **not**

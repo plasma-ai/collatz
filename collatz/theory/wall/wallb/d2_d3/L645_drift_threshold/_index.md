@@ -277,13 +277,14 @@ matters because this door's arguments are word-side — an argument
 that must continue across an event no longer loses the word. It buys
 nothing else: no clause here closes the margin_events door, L247's
 F-a obligation, or any divergence statement, and no wall separator
-is consumed — sigma is a bit-length datum, so L260/L261 (tier 2) and
-L321 (tier 1) are priced exactly as T1-T6 already price them. The +1
-of 3n+1 is consumed twice over: as the 1 - 2^(-e) term of T1 and as
-the boundary term 2^(a+1)(2^sigma - 1) x of (T0); on the 3n-1 twin
-the carrier identities' constants move (1 - 2^(1-e) becomes its
-negative counterpart), so the pair law is sign-consuming, not
-sign-blind, and the constant-stride ghost has no eta at all.
+is consumed — sigma is a bit-length datum, so L260 (tier 0,
+author-recorded), L261 (tier 2) and L321 (tier 1) are priced exactly
+as T1-T6 already price them. The +1 of 3n+1 is consumed twice over:
+as the 1 - 2^(-e) term of T1 and as the boundary term
+2^(a+1)(2^sigma - 1) x of (T0); on the 3n-1 twin the carrier
+identities' constants move (1 - 2^(1-e) becomes its negative
+counterpart), so the pair law is sign-consuming, not sign-blind, and
+the constant-stride ghost has no eta at all.
 
 **Consequence for the door (the Case A/B split).** By T3, T4 and T5
 any margin event on the eta_j > 0 arm splits into: **Case A —
@@ -304,13 +305,14 @@ eta_j < 0 arm the zeta classification rides the T5 open clause (no
 zeta > 1 consequence is proved there), so the split is stated for
 the positive arm — the arm every downstream consumer uses.
 
-**Wall-custody pricing.** L260 (tier 2, schedule rigidity) and L261
-(tier 2, the certified CF ladder) are the terrain the previous
-route needed and this one does not: T1-T6 consume no
+**Wall-custody pricing.** L260 (tier 0, author-recorded, schedule
+rigidity) and L261 (tier 2, the certified CF ladder) are the terrain
+the previous route needed and this one does not: T1-T6 consume no
 continued-fraction data and no irrationality measure, so
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1) is
-not consumed at all — the substantive content of the Case-A
-reduction. [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]]
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
+author-recorded) is not consumed at all — the substantive content of
+the Case-A reduction.
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]]
 (tier 1) prices the sign consumption: the +1 of 3n+1 enters T1 as
 the +1 in the drift recurrence's numerator; on the 3n-1 twin that
 term becomes -1, moving eta's fixed point from +1 to -1 and

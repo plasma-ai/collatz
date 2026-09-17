@@ -29,7 +29,7 @@ statement: |
   odd elements of a nontrivial cycle transfers verbatim between the
   two conventions. [map: C <-> shortcut T]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L1.claim
 depends_on: []
 created: 2026-07-23T16:35:50Z
@@ -90,19 +90,14 @@ rule is caught. Runtime is under a second (`--quick` and the full sweep
 alike).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
-with green machine evidence. Holding at tier 2: an independent
-fresh-context refutation review — an
-independently rebuilt Phi/Psi pair censused over starts in [-60000, 60000]
-(bijection, odd-set preservation, exact length arithmetic on all eight
-known cycles of both signs), a 5n+1 cousin stress of the map-generic
-mechanism, and the singleton and edge legs — failed to refute the claim;
-and the declaration named in the `lean:` field exists in the Lean corpus,
-passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
-native_decide), and renders the whole statement faithfully, confirmed by a
-non-author statement audit. No record of that statement audit (revision,
-scope, verdict) is retained in this repository; the tier rests on this
-card's assertion until a record is filed under `evidence/verify/` or the
-tier is revised.
+with green machine evidence. The declaration named in the `lean:` field,
+`Collatz.L1.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its
+module's `Fidelity.lean` carries the author's restatement pins. No independent
+whole-statement fidelity audit is retained (no report, grade or decision record
+with subject revision, scope and verdict), and no other independent
+verification record is retained under `evidence/verify/`, so the card is
+author-recorded (tier 0).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation stratum's map-convention anchor: the bridge
@@ -114,12 +109,12 @@ conclusion]].
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md), with
   green machine evidence (the bridge re-run on every cycle found by
   exhaustive sweeps under both maps, plus mutation checks).
-- [x] Tier 2: the kernel declaration `Collatz.L1.claim` passes the axiom
-  audit and renders the whole statement faithfully (non-author statement
-  audit); an independent fresh-context refutation review failed to refute.
-  No record of that statement audit (revision, scope, verdict) is retained
-  in this repository; the tier rests on this card's assertion until a
-  record is filed under `evidence/verify/` or the tier is revised.
+- [ ] Tier 2: the kernel declaration and its axiom audit are in place; what is
+  missing is an independent whole-statement fidelity audit of `Collatz.L1.claim`
+  under the verification contract, with its report (subject revision, paths,
+  verdict), a distinct grader's accepted grade, the non-author clean gate and,
+  where one applies, the promotion decision record retained under
+  `evidence/verify/`.
 - [ ] Kernel-side bridge: a declaration identifying this claim's cycle
   encoding (finite sets) with the periodic-point encoding of
   [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]], so the two kernel

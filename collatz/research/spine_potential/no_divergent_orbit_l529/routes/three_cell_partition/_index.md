@@ -162,7 +162,7 @@ this statement's path entirely.
 drop the `NT` conjunct, and L396's forced-structure legs — (F1) ascent-step
 density `>= 2 - log2 3` cofinally and (F2) the deep-entry floor — are stated
 for a CARRY realization, i.e. under `NT`. The F1 half of that cost turns out
-to be already paid, at tier 1, on the bare divergent set:
+to be already paid, at tier 0, on the bare divergent set:
 [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) gives
 `liminf O^{t>=2}/O >= 2 - log2 3` on ANY divergent positive orbit — no `NT`,
 no FLOOR, no depth hypothesis — and L45(i)'s drop identity makes the `t >= 2`
@@ -198,7 +198,7 @@ debt this reformulation incurs, and closing it would make the partition usable
 by the SAT and DEEP programs directly rather than only downstream of FLOOR.
 The F1 half of the original debt is discharged by citation, not by
 construction: divergence alone supplies the ascent density in liminf form
-(L45(iii) via L45(i), tier 1, cell-independent — the cost section displays the
+(L45(iii) via L45(i), tier 0, cell-independent — the cost section displays the
 disposition, including the three-line `NT` sharpening to the exact eventual
 constant). The corresponding question for F2 is open: determine what the
 deep-entry floor consumes beyond divergence — and whether the depth split's

@@ -37,7 +37,7 @@ statement: |
   and excludes nothing by itself. [map: cycle-equation side
   (map-free); no orbit dynamics enter]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T16:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -97,19 +97,12 @@ both, and the unpinned identity (a) is checked over Z with
 collision-free arbitrary weights, witnessing weight-independence.
 
 **Standing.** Proved; the proof is a short induction usable over any
-commutative ring, and the group-ring transport is formal. The
-identity's value is wholly computational-structural; open questions
-live downstream, in what the residue distributions are used to
-exclude (L84, L85).
-Holding at tier 1: an independent fresh-context refutation review --
-the strengthened induction checked line-by-line including the (0, k)
-base case, the pinned reindex probed symbolically, a formal
-polynomial-ring identity with a fresh variable per slot, and a fourth
-implementation of the matrix product over control primes with binomial
-checksums -- failed to refute the claim. No record of that
-verification (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is
-filed under `evidence/verify/` or the tier is revised.
+commutative ring, and the group-ring transport is formal. The identity's
+value is wholly computational-structural; open questions live
+downstream, in what the residue distributions are used to exclude (L84,
+L85). Author-recorded (tier 0): no independent verification record
+(revision, scope, verdict) is retained under `evidence/verify/`; the
+standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the staircase's unipotent
@@ -118,14 +111,16 @@ excludes nothing itself]].
 
 ## Roadmap
 
-Closed -- nothing open; a proved ring identity whose open questions live
-downstream, in what the residue distributions are used to exclude (L84,
-L85).
+The mathematics is closed; a proved ring identity whose open questions
+live downstream, in what the residue distributions are used to exclude
+(L84, L85). The open item is the independent verification record.
 
 - [x] Proved over any commutative ring; the group-ring transport is
   formal and the O(nkp) census dynamic program is exact.
-- [x] Holding at tier 1: an independent fresh-context refutation
-  review failed to refute.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`.
 - [x] Evidence green: DP versus full enumeration on the 45 rung-prime
   pairs of the reference range, a third implementation on small rungs,
   and the unpinned identity over Z with collision-free weights.

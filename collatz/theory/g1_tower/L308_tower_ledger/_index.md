@@ -60,7 +60,7 @@ statement: |
   ledger legs are this row's own arithmetic. [map: T(x) = (3x+1)/2
   for odd x, x/2 for even]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L305, L521]
 created: 2026-07-23T21:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -145,8 +145,10 @@ the legs verify this row's own arithmetic.
 
 ## Current standing
 
-The ledger stands as filed: all machine legs green on
-re-derivation, frozen counts reproduced exactly. The quantifier
+The ledger stands as filed, author-recorded at tier 0: all machine
+legs green on re-derivation, frozen counts reproduced exactly; no
+independent review of this claim is described or recorded here, and
+author re-derivation warrants no tier. The quantifier
 fence on TL3/TL4 is part of the claim: the B = 41 forms run on
 prefixes whose odd points are all >= 41, and every carrier of an
 infinite envelope tower has such a tail (a bounded orbit is
@@ -192,13 +194,15 @@ and the exact slack — m-residue steering — is named in scope]].
 
 ## Roadmap
 
-- [x] Proved (tier 1): the kill-side ledger stands as filed -- the
-  scoping map, the cone/telescope budget, the release anatomy, and
-  the two-clocks ceilings -- with all machine legs green on
-  re-derivation and frozen counts reproduced exactly. No record of
-  that verification (revision, scope, verdict) is retained in this
-  repository; the tier rests on this card's assertion until a record
-  is filed under `evidence/verify/` or the tier is revised.
+- [x] Proved, author-recorded at tier 0: the kill-side ledger stands as
+  filed -- the scoping map, the cone/telescope budget, the release
+  anatomy, and the two-clocks ceilings -- with all machine legs green
+  on re-derivation and frozen counts reproduced exactly.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with
+  its restatement, attacks and verdict, and a grade by a grader distinct
+  from author and reviewer; no such review of this claim is described or
+  recorded here.
 - [x] Consumed content scoped honestly: the L3 - 1 refinement and
   the moving-window fence price cited from L521, the channel kills
   and cascade prior art under L305's atlas fold; only the

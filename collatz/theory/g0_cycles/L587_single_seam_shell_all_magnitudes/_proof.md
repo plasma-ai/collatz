@@ -11,7 +11,8 @@ updated: 2026-07-29T19:48:53Z
 # Proof: the single-seam shell at every magnitude
 
 **Candidate proof awaiting adversarial audit.** Imported claims are L372 and
-L328, both tier 1 live. No L576 input. This proof assigns itself no tier.
+L328, both author-recorded (tier 0) live. No L576 input. This proof assigns
+itself no tier.
 
 Notation as in `_index.md`: `(p, q) = (p_j, q_j)`, `(p', q') = (p_{j-1},
 q_{j-1})`, `D = 2^p - 3^q`, `D' = 2^{p'} - 3^{q'}`, `M = |D|`,
@@ -20,7 +21,7 @@ q_{j-1})`, `D = 2^p - 3^q`, `D' = 2^{p'} - 3^{q'}`, `M = |D|`,
 
 ## 1. Imports, at their ledger strength
 
-From L372 (tier 1), consumed verbatim and never re-proved:
+From L372 (tier 0, author-recorded), consumed verbatim and never re-proved:
 
 - **(4)** `rho_j D' - rho_{j-1} D = (-1)^j 2^{p + p' - 2}`, hence
   `gcd(D', D) = 1` and `rho_j D' == (-1)^j 2^{p+p'-2} (mod D)`.

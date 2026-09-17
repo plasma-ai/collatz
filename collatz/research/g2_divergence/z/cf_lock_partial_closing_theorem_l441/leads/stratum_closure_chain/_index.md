@@ -70,7 +70,7 @@ m3_full_family door, whose M3-a branch names verbatim the same absolute-F0
 clause]] — at an absolute F0. Three supplies compose.
 [[theory/g1_tower/L381_u2_collar/_index|L381's LEMMA SEP — for irrational alpha,
 every real beta, and every level k, at most one integer O in [0, q_{k+1}) has
-||O alpha - beta|| < theta_k/2 — held at tier 1 on its live page]] caps the
+||O alpha - beta|| < theta_k/2 — at tier 0 on its live page]] caps the
 fine defects at one per CF level uniformly in the intercept. Slater's
 return-time theorem (Noel B. Slater, "Gaps and steps for the sequence
 n theta mod 1", Proc. Cambridge Philos. Soc. 63 (1967) 1115-1123 — tier-0

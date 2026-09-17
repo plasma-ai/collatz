@@ -40,7 +40,7 @@ map of record]] as its arithmetic leg.**
 ## The duality (exact; the mint-seed)
 
 THEOREM U at gap 1 reads `m'·2^{d'+1} = 3^d·m + 1`
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1);
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0);
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e) (tier 1) reads
 `2^e·M_n(k) = 1 + 3^n·t`. These are the SAME integer identity with slots
 renamed, `(e, n, M, t) ↔ (d'+1, d, m', m)`: the current mantissa is a

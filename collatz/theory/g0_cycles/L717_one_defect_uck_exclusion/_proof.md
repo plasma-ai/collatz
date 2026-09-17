@@ -54,7 +54,7 @@ Wronskian divisibility:
 
 The last step consumes
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328's strict
-effective irrationality measure]] at tier 1 to obtain
+effective irrationality measure]] at tier 0 (author-recorded) to obtain
 
     1 < 2^A/Delta < 2^{10} K^{14}.
 
