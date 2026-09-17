@@ -201,6 +201,24 @@ standing prose, dependencies, and route gaps together. Follow [[runtime]] for
 integration and [[operations]] for observed finish. Ending the node does not
 complete an unfinished audit or convert provisional work into a tier.
 
+### Preserve the native warrant
+
+Use the whole-claim report and grading contract in
+[verification](../../wiki/verification.md) without shortening it to a station
+checklist. Claim IDs and source theorem labels remain distinct. A focused
+source-fidelity pass records statement coverage and never discharges the
+separate independent review obligation for a completed full source-proof
+reconstruction.
+
+Native Lean claims use the declarations and manifest in
+[Lean authoring](../../wiki/lean_authoring.md). At tier-2 promotion, the
+non-author clean-checkout gate in [the Lean README](../../lean/README.md) checks
+the adopted committed tree. It complements the independently graded
+whole-statement fidelity report; a successful build supplies neither that report
+nor whole-statement coverage. Retain exact subjects, independent reports,
+inputs, and keeper code under the corpus
+[evidence contract](../../wiki/anatomy.md#evidence).
+
 ### File a warranted fidelity audit
 
 Use this recipe to prepare grading inputs and file a warranted whole-statement

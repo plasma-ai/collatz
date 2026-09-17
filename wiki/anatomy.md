@@ -291,6 +291,11 @@ declaration proving only a fragment is a **partial kernel warrant**: the claim
 keeps its evidence-earned tier and its standing prose explicitly names the
 covered scope. A populated `lean` field is not whole-statement coverage.
 
+A locally rebuilt, kernel-replayed external formal proof whose whole statement a
+graded fresh-context review found faithful counts as documented independent
+acceptance of that external result. It confers no tier on a repository claim
+unless the proof is landed in the accepted Lean closure under the tier law.
+
 Independent review is commissioned only when pivotal mathematical uncertainty
 plainly threatens substantial wasted downstream effort on a credible route to a
 meaningful result. A promising route, candidate gap closure, or reuse makes a
@@ -353,11 +358,14 @@ Each source digest in `collatz/library/` carries a **read status** identifying
 which statements the corpus consumes and at what depth: **unread** means the
 consumed statements have not been checked against the primary text; **claims
 checked** means their hypotheses and statements were read clause by clause;
-**proof verified** means the proofs of the consumed statements were checked,
-with links to those checks. A missing status is an open prior-art debt. A
-consumer of a merely claims-checked result discloses that limitation where it
-uses it. A result page can refine the source digest's coverage; it must not
-imply more coverage of its source than the record establishes.
+**proof partially verified** means the proofs of some of the consumed
+statements, or named parts of them, were checked, with links to those checks and
+a statement of what remains unchecked; **proof verified** means the proofs of
+the consumed statements were checked, with links to those checks. A missing
+status is an open prior-art debt. A consumer of a merely claims-checked result
+discloses that limitation where it uses it. A result page can refine the source
+digest's coverage; it must not imply more coverage of its source than the record
+establishes.
 
 ## Naming
 

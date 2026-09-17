@@ -78,7 +78,9 @@ non-author grader who checks the assignment against the exclusions below, grades
 the report, and makes any tier assertion. Name that grader and the reviewer on
 the claim card. If more than one grader is needed to resolve a conflict,
 preserve their distinct judgments and identify who authorized the resulting
-standing.
+standing. By default a fresh-context session reviews and a separately spawned
+fresh-context session grades, each given only its assignment; both are named on
+the claim card by role and model.
 
 For a review seeking tier 1, the assignment contains:
 
