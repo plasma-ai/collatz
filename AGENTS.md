@@ -24,11 +24,14 @@ import and CLI names and tracked root `uv.lock` are deliberate choices. This
 manually maintained project follows org patterns and selected template blocks;
 it is not cruft-managed. Review matching template changes explicitly.
 
-PDFs are stored in Git LFS. Install Git LFS and run `git lfs install` once
-before cloning, so the clone fetches the PDFs. In a clone whose PDFs are still
-pointer text, run `git lfs install` inside the clone and then `git lfs pull`;
-`git lfs pull` alone leaves the PDFs as pointer text until the clone has the LFS
-filters. Run `collatz install-hooks` last, after any `git lfs install`. Use the
+PDFs are stored in Git LFS. Data assets over 1 MB are stored in Git LFS as well,
+each by an exact path line in `.gitattributes` under "Data assets over 1 MB", so
+small JSON and TSV files stay plain text; a change that lands such a file adds
+its line. Install Git LFS and run `git lfs install` once before cloning, so the
+clone fetches the PDFs. In a clone whose PDFs are still pointer text, run
+`git lfs install` inside the clone and then `git lfs pull`; `git lfs pull` alone
+leaves the PDFs as pointer text until the clone has the LFS filters. Run
+`collatz install-hooks` last, after any `git lfs install`. Use the
 repository-local `.venv/`, not a global editable install. From the repository
 root:
 
