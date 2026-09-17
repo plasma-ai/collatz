@@ -91,8 +91,9 @@ recorded probe.
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260(T1) is cited by the
 bijection step, as the statement's map bracket records]]. L260 is
 author-recorded (tier 0): its kernel declaration `Collatz.L260.claim` and a
-reproduction leg under its `evidence/verify/` are retained, without a
-fidelity-audit report or a graded review. The map bracket was reworded once
+reproduction leg under its `evidence/verify/` are retained, with an
+independent whole-statement fidelity audit on file at subject revision
+bfff36c3 that asserts no tier, and no graded refutation review. The map bracket was reworded once
 to drop the stale tier gloss on that citation ("L260(T1), tier 2" became
 "L260(T1)"); the statement's mathematical content is unchanged, the audited
 text is the statement at revision `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`,
