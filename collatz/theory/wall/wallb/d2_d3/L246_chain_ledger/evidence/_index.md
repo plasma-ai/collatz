@@ -8,7 +8,7 @@ desc: |
   checks, r <= 5, 200-bit forward start); full ~1.1 s (32 checks,
   r <= 16, 20011-bit forward start). Exit 0 = green.
 created: 2026-07-24T02:37:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T06:55:00Z
 ---
 
 # theory/wall/wallb/d2_d3/L246_chain_ledger/evidence
@@ -21,8 +21,9 @@ updated: 2026-09-05T00:54:50Z
 and finite-exhibit horizon control. Deterministic, exact arithmetic, exit 0 = all
 named checks pass. The source report was graded void on a reporting-ceremony
 omission, so this code carries no tier or refutation warrant unless a
-contract-complete pass later adopts it. Distinct wallb_verify2 keeper legs are now
-adopted below; adoption is custody only and asserts neither tier nor refutation.
+contract-complete pass later adopts it. Distinct keeper legs from the second
+verification pass are now adopted below; adoption is custody only and
+asserts neither tier nor refutation.
 
 ***
 

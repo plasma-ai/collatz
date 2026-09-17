@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Runnable check for the staged drafts (CONVERGE 5.6).
+"""Runnable check for the staged drafts.
 
 Self-contained, stdlib only, exact integer arithmetic.  Prints every claim it
 checks and exits nonzero on any failure.  Its core covers: a finite formula

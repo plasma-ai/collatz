@@ -1,4 +1,4 @@
-# verify_l198 attack harness
+# L198 attack harness
 
 Independent attack and verification harness for the whole-row
 verification of L198 at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`

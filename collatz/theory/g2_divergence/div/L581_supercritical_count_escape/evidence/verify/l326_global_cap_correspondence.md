@@ -209,7 +209,7 @@ Clause (iii) is consumed only through the already-landed
 Accordingly this is plain kernel content, not an L326 or L581 claim triple,
 and it warrants no tier assertion.
 
-## Sharp-constant addendum (CONVERGE 70.4 new work, RESOLVE-verified)
+## Sharp-constant addendum (new work, independently verified)
 
 `GlobalCapSharp.lean` proves the same guarded inequality at the strictly
 smaller constant `40/27` (`l581_globalCap_sharp_of_orbit`) and recovers the

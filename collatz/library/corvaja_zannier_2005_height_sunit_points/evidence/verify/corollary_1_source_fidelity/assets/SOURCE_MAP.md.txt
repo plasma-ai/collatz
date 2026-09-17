@@ -41,7 +41,7 @@ The holding policy begins after the exact `***` separator at line 969. No header
 
 ## Deployed operating identities
 
-The ten deployed operating files named by OPERATING_INPUTS.json (node charter, configuration, template record, three step files and four skill files) are relative to this review node directory, not additional corpus subjects. Their inventory is omitted from this map, as is the inventory of the frozen operating pages in the Git input table: they are operating-environment files, not mathematical inputs. The frozen operating pages were README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided root AGENTS.md and lines 970–1013 of collatz/library/_index.md.
+The ten deployed operating files named by OPERATING_INPUTS.json (node charter, configuration, template record, three step files and four skill files) are relative to this review node directory, not additional corpus subjects. The frozen operating pages were README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided root AGENTS.md and lines 970–1013 of collatz/library/_index.md.
 
 ## Own generated rendering identities
 

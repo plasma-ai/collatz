@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 109.2 independent leg — fourth implementation.
+"""Independent leg — fourth implementation.
 
 Shares no code with the attack driver (`evidence_draft/main.py`) or the
 converge audit scripts; everything is rebuilt from the stated arithmetic:

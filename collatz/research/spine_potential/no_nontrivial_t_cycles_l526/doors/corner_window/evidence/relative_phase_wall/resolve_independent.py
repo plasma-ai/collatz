@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 2.15 third independent verification of the relative-phase wall.
+"""Third independent verification of the relative-phase wall.
 
 Independence from both prior engines, by construction:
   * log constants: ln2 = 4 atanh(1/6) + 2 atanh(1/99),

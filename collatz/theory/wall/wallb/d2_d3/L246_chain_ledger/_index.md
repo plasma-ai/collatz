@@ -184,7 +184,8 @@ evidence here emits the budget in the law's orientation.
 
 - [x] Contract-complete verification outcome booked: refuted as stated at
   frozen pin `c4f63274ec2969223b6bda01b5f6321a74d6e370` by the grade of
-  `stress.root.wallb_verify2`.
+  the second independent verification node's report, recorded on
+  [[theory/wall/wallb/d2_d3/L246_chain_ledger/evidence/verify/_index|evidence/verify/]].
 - [x] The exact unproved load-bearing premises and consuming sites are
   recorded above; the bar was not rewritten.
 - [x] No repair is carried under this immutable claim id.  A full replacement

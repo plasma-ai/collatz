@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 154.2 -- independent adversarial verifier.
+"""Independent adversarial verifier.
 
 Everything here is re-derived from the STATED rules -- the filed lead page
 (tail_cap_discrepancy_reduction/_index.md), mcld_program.md, and the

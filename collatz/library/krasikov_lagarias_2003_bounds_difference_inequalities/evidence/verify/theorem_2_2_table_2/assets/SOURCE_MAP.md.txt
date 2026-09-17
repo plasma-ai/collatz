@@ -63,8 +63,7 @@ All deployed operating identities were checked against the separately commission
 The ten deployed files (node charter, configuration, template record, three step
 files and four skill files) are relative to this review node. No agent config or
 credential file was opened. Their bodies remain private operating inputs, outside
-the mathematical input snapshot. The inventories of these operating-environment
-files are omitted from this map; they are not mathematical inputs.
+the mathematical input snapshot.
 
 Additional permitted operating reads: both commissioned manifests in full;
 help for `fractal radio subs`, `fractal node time remaining`,

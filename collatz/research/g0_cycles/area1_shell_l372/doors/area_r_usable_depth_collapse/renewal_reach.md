@@ -17,7 +17,7 @@ updated: 2026-07-30T17:33:52Z
 
 # Theorem R: the low-run renewal reach, and (G) as the intrinsic ceiling
 
-**Standing: author-recorded, tier 0, audit open.** This is CONVERGE 2.9's own
+**Standing: author-recorded, tier 0, audit open.** This is the author's own
 new mathematics and has had **no** adversarial audit. Candidate proof.
 
 ## Statement

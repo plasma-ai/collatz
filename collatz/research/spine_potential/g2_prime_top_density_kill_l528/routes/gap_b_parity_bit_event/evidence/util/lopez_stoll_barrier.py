@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 126.3 own leg: the López--Stoll audit and the archimedean barrier.
+"""Own leg: the López--Stoll audit and the archimedean barrier.
 
 Statement checked here (see the route's (T15) for the prose):
 

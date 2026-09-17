@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 133.1 -- independent verification of the 133.1 ATTACK's claims.
+"""Independent verification of the 133.1 ATTACK's claims.
 
 Written from the DEFINITIONS in tmp/attack/residual_tail_frontier.md, not from
 the attack's engine.  Every routine here is this seat's own implementation.

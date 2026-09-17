@@ -1,4 +1,4 @@
-"""CONVERGE 104.2 -- independent seed-window audit for GAP B's parity identity.
+"""Independent seed-window audit for GAP B's parity identity.
 
 Written from the carrying pages' definitions, NOT from the attack's code:
 

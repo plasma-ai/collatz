@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 1.19 new work: how far above the combinatorial floor does integrality
+"""How far above the combinatorial floor does integrality
 sit at an extremal pinch?
 
 THEOREM.md's (2) gives x_n + 1 > mu^L at the zero preceding an H1-selected

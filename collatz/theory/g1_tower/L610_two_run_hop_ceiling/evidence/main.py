@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Certificates for the DISPLAYED bounded-bank hop ceiling and the kappa=1 floor.
 
-CONVERGE 38.1 new work.  Two statements are certified here, both composed from
+Two statements are certified here, both composed from
 L591(A.4)/(C.2)/(C.3), L328 and L379 -- cited, never re-derived:
 
 A. THE DISPLAYED CEILING.  A closed-form Psi_0(M), written out in the claim

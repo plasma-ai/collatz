@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact finite probe for the full-interface (cyclic + acyclic) pair form.
 
-CONVERGE 5.5 new work.  Every check is an explicit runtime check that raises,
+Every check is an explicit runtime check that raises,
 never a removable ``assert``, so ``python -O`` cannot no-op the leg.  The output
 destination is caller-controlled.
 

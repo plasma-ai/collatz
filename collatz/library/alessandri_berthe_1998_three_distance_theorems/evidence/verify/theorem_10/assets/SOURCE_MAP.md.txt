@@ -25,9 +25,7 @@ memory; they are not persisted. Their labeled slices are listed below.
 The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md,
 campaign/AGENTS.md and campaign/guides/verification.md were read in full as
 frozen operating text with no links followed; the root AGENTS.md was
-harness-supplied and its frozen file bytes verified opaquely. Their inventory
-is omitted from this map: they are operating-environment files, not
-mathematical inputs.
+harness-supplied and its frozen file bytes verified opaquely.
 
 ## Authorized consumer bytes
 
@@ -149,9 +147,8 @@ The ten deployed operating files (node charter, configuration, template record,
 three step files and four skill files) were regular files, were verified against
 the deployed manifest before decoding, and were read in full. The initial
 combined display truncated part of the charter; a subsequent display of lines
-180 through its end supplied the omitted text. Their inventory is omitted from
-this map: they are operating-environment files, not mathematical inputs, and
-their identities are separate from the subject pin.
+180 through its end supplied the omitted text. Their identities are separate
+from the subject pin.
 
 The charter pin and newline-exact commission match the template record; all
 32 config fields match the accepted typed profile, including the explicit

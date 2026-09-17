@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 126.1 own leg: the repetition price on the plus-lane block word.
+"""Own leg: the repetition price on the plus-lane block word.
 
 Statement checked here (see PROMOTE_repetition_price.md for the proof):
 

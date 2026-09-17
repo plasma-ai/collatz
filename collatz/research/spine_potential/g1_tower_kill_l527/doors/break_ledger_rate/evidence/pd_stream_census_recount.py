@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 134.3: settle the two owed door figures on the full pd-time stream.
+"""Settle the two owed door figures on the full pd-time stream.
 
 Draft 05 (tmp/converge/promote/05_door_census_recount.md) repairs the rank-1
 door's census scope but leaves two figures owed:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 167.1 — independent verification of the ATTACK claims, plus the
+"""Independent verification of the ATTACK claims, plus the
 sharpened convergent-state death (CSD).
 
 This is a CONVERGE artifact.  It deliberately does NOT import or reuse any

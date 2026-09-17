@@ -1,4 +1,4 @@
-"""NEW WORK (CONVERGE 2.8): the adjacent-cluster transport lemma.
+"""The adjacent-cluster transport lemma.
 
 Observation the verified mixed rung makes visible: the mixed 2+1 rung's
 decisive step -- adjacent defect terms coalesce into ONE carry monomial before

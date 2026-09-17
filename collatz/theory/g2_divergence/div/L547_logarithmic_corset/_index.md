@@ -145,9 +145,8 @@ derived here from in-tree claims only — no external warrant is spent or
 inherited. L329, L330, L335, and L343 all stand at tier 1, and with its own row
 independently verified this claim stands at tier 1 too.
 
-**Tier 1.**  The commissioning manager (label
-`presail.collatz.filings`) graded the contract-complete report of the
-isolated fresh-context verifier (label `verify_l547`) against the whole
+**Tier 1.**  The commissioning manager graded the contract-complete report of
+the isolated fresh-context verifier (label `verify_l547`) against the whole
 displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
 The verifier was charged to refute convergence for \(c>2/3\), divergence
 of the defining majorant for \(c\le2/3\), the log-weighted floor and enemy

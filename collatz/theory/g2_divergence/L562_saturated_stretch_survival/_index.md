@@ -132,9 +132,9 @@ displayed row survived the independent fresh-context adversarial pass recorded
 below.  The universal argument is elementary and self-contained; the executable
 grids are finite corroboration and have not been substituted for proof.
 
-**Tier 1.**  The commissioning manager (label `presail.collatz.filings`) graded
-the contract-complete report of the isolated fresh-context verifier (label
-`verify_l562`) against the whole five-clause row plus its fences, frozen at pin
+**Tier 1.**  The commissioning manager graded the contract-complete report of
+the isolated fresh-context verifier (label `verify_l562`) against the whole
+five-clause row plus its fences, frozen at pin
 `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  The verifier was charged to
 refute; it read only bytes extracted from that pin by `git archive`, held an
 empty subscription table and an empty inbox throughout, and shared no primitive

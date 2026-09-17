@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """b(U_2) = 270 and the 1620 > 396 decision, from the committed U_2 table.
 
-Tier 0.  Corpus-shaped draft (CONVERGE 34.4): this is the capsule-free
+Tier 0.  Corpus-shaped draft: this is the capsule-free
 replacement for `independent_b_of_u2_check.py`, which parses the thesis text.
 The filing plan commits the serialized table `u2_machine.json` (derived data)
 and never the thesis capsule, so the tracked check must read the table.

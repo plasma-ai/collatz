@@ -1,4 +1,4 @@
-"""CONVERGE 61.3 new work -- the ladder-rigidity theorem for the keyhole reading.
+"""The ladder-rigidity theorem for the keyhole reading.
 
 Claim under test (stated and proved in tmp/converge/promote/.../_index.md):
 

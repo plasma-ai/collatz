@@ -1,4 +1,4 @@
-"""CONVERGE 121.3, new work — the m-CUT LADDER RECURSION.
+"""The m-CUT LADDER RECURSION.
 
 ATTACK's head and tail rows are the two ENDS of a one-parameter family.  For
 each cut index m in {0,...,J} multiply the ladder row by 3^(K + j_m), reduce

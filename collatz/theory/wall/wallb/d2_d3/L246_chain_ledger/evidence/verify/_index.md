@@ -5,8 +5,9 @@ desc: |
   and finite-exhibit horizon control. Deterministic, exact arithmetic, exit 0 = all
   named checks pass. The source report was graded void on a reporting-ceremony
   omission, so this code carries no tier or refutation warrant unless a
-  contract-complete pass later adopts it. Distinct wallb_verify2 keeper legs are now
-  adopted below; adoption is custody only and asserts neither tier nor refutation.
+  contract-complete pass later adopts it. Distinct keeper legs from the second
+  verification pass are now adopted below; adoption is custody only and
+  asserts neither tier nor refutation.
 tags: []
 sources: []
 created: 2026-07-26T08:17:53Z
@@ -23,9 +24,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Provenance and grade fence.** Written from the frozen statement by the Wallb
-Verify steward and copied byte-for-byte into this corpus location by the
-commissioning manager, Stress Root. The steward's report was graded **void**
+**Provenance and grade fence.** Written from the frozen statement by the first
+verification steward and copied byte-for-byte into this corpus location by the
+commissioning manager. The steward's report was graded **void**
 because it omitted the named vehicle/full claim paths and its Independence
 section omitted required merge-base/clean-state facts. This executable is useful
 computational evidence, but its adoption alone must not assert tier 1, a
@@ -36,10 +37,10 @@ The companion `leg_b_rerun.sh` is declined: it only archives and reruns the
 claim's existing author evidence and adds no maintained independent primitive.
 
 
-**wallb_verify2 keeper adoption.**  The commissioning manager
-`stress.root` copied `l246_chain_leg.py` byte-for-byte from the isolated
-`stress.root.wallb_verify2` vehicle (report commit `f7460d0`, frozen
-claim pin `c4f63274ec2969223b6bda01b5f6321a74d6e370`) after grading the report.
+**Second-pass keeper adoption.**  The commissioning manager copied
+`l246_chain_leg.py` byte-for-byte from the isolated second verification
+vehicle (report commit `f7460d0`, frozen claim pin
+`c4f63274ec2969223b6bda01b5f6321a74d6e370`) after grading the report.
 Each adopted executable was run from this in-tree directory.  This adoption
 is a custody/provenance act only: it asserts no tier and no refutation.
 Those verdicts live on the claim card and derive from the whole report,

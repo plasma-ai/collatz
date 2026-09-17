@@ -1,5 +1,5 @@
 ---
-name: theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report
+name: theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report
 desc: |
   Historical lot 5 of the later six-lot verification on L571’s
   grading/adoption record, reproduced verbatim: refuted-as-stated on that
@@ -10,12 +10,13 @@ created: 2026-09-09T06:16:54Z
 updated: 2026-09-09T06:16:54Z
 ---
 
-# theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report
+# theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report
 
 Retained lot 5 of the six-lot frozen-docket verification report. The
 original lot sections are reproduced below verbatim, including the original
 restatements, checklist, weakest steps, strongest attack, dependency check and
-verdict. Their scope remains the historical frozen subject.
+verdict. Their scope remains the historical frozen subject. This page was
+filed as `pool5_report`.
 
 **Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
 blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md`, the tracked
@@ -23,7 +24,7 @@ runtime record of the independent verification node at that commit, removed
 with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
 (2026-09-04). The original contains 1,258 lines and is read from the
 repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
-Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/verify_g2p_pool5_report_048ffdbd.md) is held at the first subject’s
+Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report_048ffdbd.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
 The readable copy names the verifier, the author branch, the earlier
 verification node and the root branch by role where the original named them,

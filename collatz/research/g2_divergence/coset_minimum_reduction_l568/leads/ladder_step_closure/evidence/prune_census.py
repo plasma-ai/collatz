@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""(PRUNE) census — RESOLVE 5.6 finishing computation.
+"""(PRUNE) census — the finishing computation.
 
 The incidence equation (13) of RUNG_TRANSFER.md (the exact re-entry law for
 the beta/phase walk, the DL-POSITION sharpening) reads, at a consecutive rung

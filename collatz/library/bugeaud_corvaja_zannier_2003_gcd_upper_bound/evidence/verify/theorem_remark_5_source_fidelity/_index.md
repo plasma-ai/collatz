@@ -28,9 +28,9 @@ in this source home at that revision, recoverable with
 `git show dc4da98f50618f1db8372ddbd4421f532af498c5:collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md`
 (2,614 bytes). Its full text was permitted for identity and honest
 reading-status qualification; the actual fidelity subject was the named
-statement and attribution inside the status paragraph. The manifest identifies
-that 180-byte statement at offsets 1894–2074. Other catalog hooks and
-reading-history assertions were not certified.
+statement and attribution inside the status paragraph. The source map
+identifies that 180-byte statement at offsets 1894–2074. Other catalog hooks
+and reading-history assertions were not certified.
 
 The only consumer is
 `research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
@@ -111,7 +111,8 @@ source map's input inventory lists the mathematical inputs only; the
 operating-environment files the examiner could read (repository instructions,
 wiki conventions, campaign guides and the deployed node files) are named in
 prose as isolation facts and omitted from the inventory because they are not
-mathematical inputs. The reviewer's deployment identifier was taken out under
+mathematical inputs. Per-file SHA-256 columns and hash sentences and the
+reviewer's deployment identifier were taken out of both documents under
 convention 9; the subject revision, paths, read scopes, findings and PASS
 verdict are unchanged.
 

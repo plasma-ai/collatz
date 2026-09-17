@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.11 new work, part 2: measure the cell occupancy AT THE CORNER CELL.
+"""Measure the cell occupancy AT THE CORNER CELL.
 
 Lemma A collapses the corner residual to 184 integers, so the class can be
 sampled at the corner itself instead of extrapolated from analog cells.  This

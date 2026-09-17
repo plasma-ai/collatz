@@ -201,11 +201,11 @@ letter-valid clause holds there, vacuously.
 ## Standing
 
 Open; candidate proof, author-recorded, no tier. Independent verification
-(pool #2, steward `verify_area2_shell`) returned **refuted-as-stated on
-three statement-surface witnesses** — the `V >= -1` parenthetical (false at
-j = 5, s = 1, delta = -4, where V = -2), the proof's wrap `nu = 0` sentence
-(false for every odd mu, where c = 0 forces nu = -1), and the
-`0.631 mu <= K + 0.631` decimal line (false at (j, mu) = (9, 10000) by
+(pool #2, run by the independent verification node) returned
+**refuted-as-stated on three statement-surface witnesses** — the `V >= -1`
+parenthetical (false at j = 5, s = 1, delta = -4, where V = -2), the proof's
+wrap `nu = 0` sentence (false for every odd mu, where c = 0 forces nu = -1),
+and the `0.631 mu <= K + 0.631` decimal line (false at (j, mu) = (9, 10000) by
 exact integer comparison) — while the exclusion conclusion itself survived
 the verifier's independent counterexample search (466,572 configurations at
 j = 5, 7, 8; exact agreement at the mandatory j = 3, 4, 6 mu = 2 counts;

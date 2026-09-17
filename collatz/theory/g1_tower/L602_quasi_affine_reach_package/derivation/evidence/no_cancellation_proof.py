@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.15: machine check of the two structural steps behind the
+"""Machine check of the two structural steps behind the
 NO-CANCELLATION THEOREM (which upgrades the wide sweep from evidence to proof).
 
   STEP 1.  Every q^Z orbit of the collapse spans at most TWO consecutive
@@ -106,7 +106,7 @@ def main() -> int:
                         bad_span += (not sp); bad_distinct += (not di)
                         vanished += va
     lines = [
-        "CONVERGE 3.15: structural steps of the NO-CANCELLATION THEOREM",
+        "Structural steps of the NO-CANCELLATION THEOREM",
         f"schedules swept: {tested}  (K<={ns.kmax}, slopes 0..{ns.slope},"
         f" intercepts 1..{ns.intercept})",
         f"STEP 1 violations (orbit spanning >2 levels): {bad_span}",

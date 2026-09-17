@@ -1,4 +1,4 @@
-"""RESOLVE 2.14: the conditioning-granularity closure of the S-degree-2
+"""The conditioning-granularity closure of the S-degree-2
 class -- predicate-completeness and residue factorization.
 
 Verifies, exactly and with verdict-flipping controls:

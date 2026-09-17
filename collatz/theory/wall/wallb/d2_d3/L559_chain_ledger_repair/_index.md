@@ -192,18 +192,17 @@ below. The universal algebra rests on `_proof.md`; the finite constructor is
 reproduced in the author evidence, and the adopted verifier legs check the
 same inventory by structurally different routes.
 
-**Tier 1.** The commissioning manager `presail.collatz.wallb` graded the
-contract-complete report of the isolated verify channel
-`presail.collatz.wallb.verify_l558_l559` against the whole displayed statement
-frozen at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`. The verifier was
-charged to refute and returned **refutation-failed**. Its strongest attack
-rebuilt the seven chains as raw data, rechecked every hop with a one-shot
-affine-fold engine, recomputed the validity-point minima without the
-constructor, and separately built non-fixture shallow chains with a
-verifier-owned DFS. It also attacked the endpoint/validity-point quantifier and
-the sign-oriented shallow cancellation. `depends_on` is empty, so clause (e)
-passes. The adopted keeper legs are in `evidence/verify/`; no standing from
-L246, L247, or L301 is inherited.
+**Tier 1.** The commissioning manager graded the contract-complete report of
+the isolated verification vehicle against the whole displayed statement frozen
+at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`. The verifier was charged to
+refute and returned **refutation-failed**. Its strongest attack rebuilt the
+seven chains as raw data, rechecked every hop with a one-shot affine-fold
+engine, recomputed the validity-point minima without the constructor, and
+separately built non-fixture shallow chains with a verifier-owned DFS. It also
+attacked the endpoint/validity-point quantifier and the sign-oriented shallow
+cancellation. `depends_on` is empty, so clause (e) passes. The adopted keeper
+legs are in `evidence/verify/`; no standing from L246, L247, or L301 is
+inherited.
 
 **Scope decisions.** The proposition includes exactly the general telescope,
 the ledger conditional on \(\alpha=0\), shallow cancellation, the conditional

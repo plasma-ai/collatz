@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 1.19 new work: sharpness of the constant mu in THEOREM.md (2).
+"""Sharpness of the constant mu in THEOREM.md (2).
 
 THEOREM.md's inequality (2) reads
 

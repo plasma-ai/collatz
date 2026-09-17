@@ -1,4 +1,4 @@
-"""RESOLVE 2.14: certified corner-cell sign and window certificate,
+"""Certified corner-cell sign and window certificate,
 by exact rational interval arithmetic (no floating point, no Decimal).
 
 At the corner cell

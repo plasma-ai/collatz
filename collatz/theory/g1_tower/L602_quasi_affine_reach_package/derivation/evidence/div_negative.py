@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.15: the negative direction of the DIV* criterion, exactly.
+"""The negative direction of the DIV* criterion, exactly.
 
 L601 gives x_N = P_N (n + S_N) with P_N = 3^{O_N}/2^N and S_N >= 0, so
 DIV*(w) is P_N (1 + S_N) -> infinity.  Write y_N = P_N S_N (the T-orbit of
@@ -71,7 +71,7 @@ def main() -> int:
     ap.add_argument("--blocks", type=int, default=90)
     ns = ap.parse_args()
 
-    lines = ["CONVERGE 3.15: DIV* negative direction (exact rational carry)"]
+    lines = ["DIV* negative direction (exact rational carry)"]
     for name, sched in CASES.items():
         a, b, c, e = sched
         A, C = sum(a), sum(c)

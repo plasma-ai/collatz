@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.11 new work, part 3: the comb family's residual set is an INTERVAL.
+"""The comb family's residual set is an INTERVAL.
 
 By Lemma A, a comb member's residual is
     H_0 = (1/3) * sum_j c_{k_j} prod_{l<j} r_{(k_l,e_l)} + delta,

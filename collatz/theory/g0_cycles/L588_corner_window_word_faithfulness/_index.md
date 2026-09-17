@@ -359,15 +359,16 @@ lemma. It is off by default.
   \((j,c)=(123,195)\): every envelope built from the chain and realizability
   caps alone fails there, so extension past \(122\) needs residue-class
   information.
-- [x] Independent adversarial audit of the dossier (pool #2, steward
-  `verify_area2_shell`): **refuted-as-stated on one statement surface** —
-  the unqualified first-descent sentence, exact witness \(x=1\) (word
-  descent at \(j=1\), no integer-descent index) — with the principal framed
-  theorem and its numerical certificates surviving every other attack. The
-  sentence is repaired in place with the explicit \(x>X_w\) frame the proof
-  derives (the corner window sits entirely above \(X_w\), so every in-tree
-  consumer is unaffected), and the one-way \(x\le X_w\) fact is recorded
-  from clause (i) alone. Keeper harness: `evidence/verify/`.
+- [x] Independent adversarial audit of the dossier (pool #2, run by the
+  independent verification node): **refuted-as-stated on one statement
+  surface** — the unqualified first-descent sentence, exact witness
+  \(x=1\) (word descent at \(j=1\), no integer-descent index) — with the
+  principal framed theorem and its numerical certificates surviving every
+  other attack. The sentence is repaired in place with the explicit
+  \(x>X_w\) frame the proof derives (the corner window sits entirely above
+  \(X_w\), so every in-tree consumer is unaffected), and the one-way
+  \(x\le X_w\) fact is recorded from clause (i) alone. Keeper harness:
+  `evidence/verify/`.
 - [x] Second pooled adversarial cycle run: verdict refuted-as-stated on
   two dossier surfaces — the frozen keeper index counting three flipping
   controls against the runner/README/fresh-execution count of four, and

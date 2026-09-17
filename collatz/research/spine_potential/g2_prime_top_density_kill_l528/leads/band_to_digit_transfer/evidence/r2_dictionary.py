@@ -1,4 +1,4 @@
-"""RESOLVE 4.10 — independent check of C2 (lifted zero-run/coset bridge).
+"""Independent check of C2 (lifted zero-run/coset bridge).
 
 Written from ZERO_RUN_COSET_BRIDGE.md's STATEMENT alone; no attack or
 converge driver code read or reused.

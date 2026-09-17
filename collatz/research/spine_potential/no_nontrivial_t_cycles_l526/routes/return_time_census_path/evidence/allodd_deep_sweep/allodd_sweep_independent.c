@@ -1,4 +1,4 @@
-/* RESOLVE 2.7 independent re-implementation of the deep all-odd sweep
+/* Independent re-implementation of the deep all-odd sweep
  * (open remainder item 2 of tmp/converge/CONVERGENCE.md).
  *
  * Claim being re-verified: every window integer n in [t_0+1, X*] with

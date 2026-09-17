@@ -316,7 +316,8 @@ exclusion-shaped anchor test and the twin-spend obligation do not fire.)
 Unwalled after the above: instruments manipulating **unreduced exponential
 magnitudes \(\ge\Delta\)** — equivalently, whose mod-\(\Delta\) statements
 are not size-forced. Within it, the smallest named object is unchanged
-from CONVERGE 2.13 open item 1: carry forms of \(S\)-degree \(\ge2\).
+from the open item recorded with the carry-collapse engine
+(`evidence/carry_collapse/`): carry forms of \(S\)-degree \(\ge2\).
 Bounded probe (rung: computational evidence + conjecture): on a
 10-map \(q\)-shortcut test bed, 3,641 scale-matched degree-2 differences
 show no super-cancellation (min relative gap \(5.4\times10^{-3}\)); the

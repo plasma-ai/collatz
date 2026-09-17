@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CV3: the branch-violating escape class (CONVERGE 4.10 new work).
+"""CV3: the branch-violating escape class.
 
 CV2's criterion localizes non-realization to ONE hop with modulus <= 8.  That
 turns the diagonal construction into a one-valuation greedy choice:

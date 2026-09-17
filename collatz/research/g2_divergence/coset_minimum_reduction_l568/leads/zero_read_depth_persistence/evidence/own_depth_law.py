@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.1 -- own-code re-derivation of the 137.1 zero-read depth law.
+"""Own-code re-derivation of the 137.1 zero-read depth law.
 
 Independent of the attack drivers: nothing is imported from tmp/attack.  The
 rule re-derived is the one STATED in tmp/attack/ZERO_READ_DEPTH_THEOREM.md

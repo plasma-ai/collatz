@@ -191,9 +191,8 @@ standard for this map outside this corpus; it is re-derived here rather than
 cited, and no priority is claimed for it.
 
 **Independent grading record (report pass; promotion blocked).**  The
-commissioning manager (label `presail.collatz.filings`) graded the
-contract-complete report of the isolated fresh-context verifier (label
-`verify_l546`) against the whole row frozen at pin
+commissioning manager graded the contract-complete report of the isolated
+fresh-context verifier (label `verify_l546`) against the whole row frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier attacked every
 identity and inequality, all \(D\ge2\) conditionals, the no-known-witness
 disclosure, and the finite-census boundary.  Its strongest attack

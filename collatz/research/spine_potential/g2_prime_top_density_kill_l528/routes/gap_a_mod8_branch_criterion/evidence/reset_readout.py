@@ -1,4 +1,4 @@
-"""(E-F2c): what decides r^+ at an event (CONVERGE 125.2 NEW-6).
+"""(E-F2c): what decides r^+ at an event.
 
 `v_2(9^n - 1) = 3 + v_2(n)` gives `ord(9 mod 2^k) = 2^{k-3}` for `k >= 3`.
 Hence `9^h mod 2^{2rho+1}` depends only on `h mod 2^{2rho-2}`, so

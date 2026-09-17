@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 121.2 — the arc-ladder (budgeted jump) normal form of the corner demand.
+"""The arc-ladder (budgeted jump) normal form of the corner demand.
 
 Stands on rungs 1/3/8 and the rung-12 (N6) three-crown census, all verified
 upstream in this chain.  Proves/checks, with discriminating controls:

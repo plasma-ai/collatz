@@ -1,4 +1,4 @@
-"""RESOLVE 38.1 — third-implementation certificates (independent of the
+"""Third-implementation certificates (independent of the
 attack's and CONVERGE's scripts).
 
 Everything is exact: `int` and `fractions.Fraction` only; no float enters any

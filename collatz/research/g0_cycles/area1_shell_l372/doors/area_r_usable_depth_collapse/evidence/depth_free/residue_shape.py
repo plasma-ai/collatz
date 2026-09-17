@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.9 NEW WORK (3): the sharp shape of the DE(b) residue.
+"""The sharp shape of the DE(b) residue.
 
 (G) is consumed in `selector_theorem.md:378-381` only to give log2 q_j > m+1,
 which makes the two (Gaps) strictly positive.  Under a low-digit run the ladder

@@ -176,10 +176,10 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
   repaired whole stands at candidate proof awaiting adversarial
   audit, tier 0.
 - [x] Independent fresh-context adversarial audit of the REPAIRED
-  dossier (pool #2, steward `verify_area2_shell`): **refutation
-  failed** — the repaired dossier survived a four-leg disjoint attack
-  (finite ground truth, W2S surface, margin splice, tail interlocks;
-  each leg with a planted flipping control), with three
+  dossier (pool #2, run by the independent verification node):
+  **refutation failed** — the repaired dossier survived a four-leg
+  disjoint attack (finite ground truth, W2S surface, margin splice, tail
+  interlocks; each leg with a planted flipping control), with three
   non-load-bearing findings disclosed in the graded report. Keeper
   harness and report adopted at `evidence/verify/`. Any tier motion
   remains the gate's, not this page's.

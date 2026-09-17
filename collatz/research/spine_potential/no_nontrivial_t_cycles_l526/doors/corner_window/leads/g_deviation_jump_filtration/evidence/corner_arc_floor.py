@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 121.2 extension: the corner arc-mass floor and the E=4 census.
+"""Extension: the corner arc-mass floor and the E=4 census.
 
 Independent of the attack drivers (no import, no shared helpers).  It
 

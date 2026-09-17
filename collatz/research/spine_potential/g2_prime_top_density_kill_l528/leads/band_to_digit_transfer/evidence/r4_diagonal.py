@@ -1,4 +1,4 @@
-"""RESOLVE 4.10 — independent check of C4 (diagonal cylinder-escape class).
+"""Independent check of C4 (diagonal cylinder-escape class).
 
 Written from DIAGONAL_ESCAPE_CLASS.md's STATEMENT alone; no attack or
 converge driver code read or reused.

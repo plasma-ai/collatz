@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.1 -- the lowest-endpoint no-dip lemma and its exact threshold.
+"""The lowest-endpoint no-dip lemma and its exact threshold.
 
 An earlier form of this probe guessed that the read-freeness of the posed
 family was an artifact of its 2^{A-11} trailing zeros.  The exhaustive scan at

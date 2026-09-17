@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.3 attack leg: price the fence family against the wall rows.
+"""Attack leg: price the fence family against the wall rows.
 
 Three exact checks, all on cited ledger rows (L326 global cap, L261 Theorem Z's
 certified cells, L260(T3)/L261 rung floors) -- no new analytic input:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 133.1 new work -- the Mertens waste of an lcm of r conductors.
+"""The Mertens waste of an lcm of r conductors.
 
 Tests the estimate  log2 lcm(c_1..c_r) ~ r*(log2 cbar - log2 r)  for r >> 1 and
 conductors of size C, i.e. that the per-item lcm yield DEGRADES like log2 r.  The

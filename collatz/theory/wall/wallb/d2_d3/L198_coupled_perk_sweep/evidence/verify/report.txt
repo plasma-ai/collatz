@@ -2,8 +2,8 @@
 
 ## Header block
 
-- **Vehicle:** `verify_l198` — a spawned verify child under the verify
-  charter (`wiki/nodes/verify.md`), commissioned by the author branch's
+- **Vehicle:** the independent verification node — a spawned fresh-context
+  verify child under the verify charter, commissioned by the author branch's
   commissioning manager; run on its own verification branch.
 - **Frozen artifact:** the author branch at freeze, pinned commit
   `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. All artifact reads were

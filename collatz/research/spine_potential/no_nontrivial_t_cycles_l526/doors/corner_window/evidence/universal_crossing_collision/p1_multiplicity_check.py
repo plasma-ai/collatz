@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 133.1 new work -- pricing the completion-side bound (P1).
+"""Pricing the completion-side bound (P1).
 
 MCLD needs an upper bound  #{V : S(V) = t mod L} <= C * binom(a,k)/L.  Theorem A
 gives only non-emptiness.  This measures the constant C directly on toy cells, by

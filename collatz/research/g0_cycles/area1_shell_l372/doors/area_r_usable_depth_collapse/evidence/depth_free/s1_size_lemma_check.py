@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-s1_size_lemma_check.py — RESOLVE 32.1 (probe cell wms_depth_collapse).
+s1_size_lemma_check.py — exact size-lemma package check (depth-collapse cell).
 
 Exact-integer verification of the (S1)/(S2)/Delta size-lemma package
 staged in tmp/resolve/promote/s1_size_lemma_draft.md. All objects are

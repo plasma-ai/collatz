@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 34.3 — screening every five-class shape for the b(P) >= 6 push.
+"""Screening every five-class shape for the b(P) >= 6 push.
 
 A machine with b(P) = 5 has a bisimulation quotient with exactly one state per
 observation: INC 0, INC 1, DECJZ 0, DECJZ 1, HALT.  There are exactly

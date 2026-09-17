@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Evidence for L645's repaired transition law and the EVENT-PAIR LAW (Tier 0).
 
-Staged by CONVERGE 4.16 for the tracked home
+Staged for the tracked home
 `collatz/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_main.py`.
 
 Self-contained (standard library only, no input files); every rule is

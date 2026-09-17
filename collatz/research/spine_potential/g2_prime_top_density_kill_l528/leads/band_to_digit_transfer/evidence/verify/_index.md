@@ -25,7 +25,7 @@ The six-lot report of the independent verification node is retained here
 because its first four subjects are sections A, B, D and E′ of the
 band-to-digit transfer lead.
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|The retained lots 1–4 page preserves their full historical assessment]];
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|lot 5 concerns L571’s grading/adoption record only]];
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|lot 5 concerns L571’s grading/adoption record only]];
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|lot 6 concerns L302’s frozen reconstruction and repointed supply]].
 
 **Preserved original.** The source is commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`
@@ -36,7 +36,7 @@ removed the runtime records from the tree. The original contains 1,258 lines
 and is read from the repository history by its blob id with
 `git cat-file -p 036eef2d02c2d85e74ba765bb658e0808158d589`.
 
-The [readable copy](assets/verify_g2p_pool5_report_048ffdbd.md) carries every
+The [readable copy](assets/original_report_048ffdbd.md) carries every
 lot section, finding and verdict as the verifier wrote them. It differs from
 the original in three mechanical ways. In the shared sections the verify
 vehicle and the author branch under audit (original lines 5–6) are named by
@@ -55,7 +55,8 @@ its `harness/lot1_l571/` tree beside it. In the Independence section (original
 lines 55–65) the three SHA-256 values the verifier recorded for its frozen
 extractions are omitted; the sentences reporting that the extractions matched
 are kept. All substitutions are within the shared subject block, Independence
-and Harness index; no lot section is changed.
+and Harness index; no lot section is changed. The copy was filed as
+`assets/verify_g2p_pool5_report_048ffdbd.md`.
 
 The shared subject block (lines 1–28), Independence (29–79), and Harness
 index (80–136) remain in the full retained report. The lot pages reproduce

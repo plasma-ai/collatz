@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 133.1 new work -- the universal crossing-collision law and friends.
+"""The universal crossing-collision law and friends.
 
 Checks N1-N4 of tmp/converge/NEW_WORK.md.  Exact integer arithmetic, stdlib only.
 Controls at the end: each mutates the actual predicate and must flip a check.

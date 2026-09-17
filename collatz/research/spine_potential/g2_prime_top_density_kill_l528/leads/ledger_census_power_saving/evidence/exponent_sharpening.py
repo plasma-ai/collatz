@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 135.1 addendum: the exact reach of the dossier's own Chernoff constant.
+"""Addendum: the exact reach of the dossier's own Chernoff constant.
 
 The dossier records delta2 = 199/200.  That number is NOT the source's
 Chernoff exponent: it is the corpus's own conversion of the certified

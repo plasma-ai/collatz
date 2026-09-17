@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 126.3 leg: (T15-REACH) -- the archimedean barrier reaches every
+"""(T15-REACH) -- the archimedean barrier reaches every
 supercritical density (see the route's (T15-REACH) for the prose).
 
 Statement checked here.  In u = y - 5 the gap-one low-lift blocks compose to

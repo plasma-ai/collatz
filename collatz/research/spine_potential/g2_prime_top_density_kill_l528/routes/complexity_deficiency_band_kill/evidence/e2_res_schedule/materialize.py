@@ -1,4 +1,4 @@
-"""RESOLVE 4.4 — exact witness that the U' fence is saturable at the word level.
+"""Exact witness that the U' fence is saturable at the word level.
 
 Constructs a sawtooth schedule word (depth-feasible chunked climb to a growing
 peak, all-0 descent to a tame trough, depth-<=2 reset at each trough) and

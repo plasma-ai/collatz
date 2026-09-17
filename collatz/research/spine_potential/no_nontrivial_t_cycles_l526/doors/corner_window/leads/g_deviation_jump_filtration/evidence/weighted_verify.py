@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 121.2 N6 verification: the weighted-mass inequality, tested.
+"""The weighted-mass inequality, tested.
 
 The corner claim rests on  rho(w) >= 3^(K-1) * M_w  with
 M_w = sum_m 2^(d_m) 2^((m-beta)/K).  Here that inequality (and the matching

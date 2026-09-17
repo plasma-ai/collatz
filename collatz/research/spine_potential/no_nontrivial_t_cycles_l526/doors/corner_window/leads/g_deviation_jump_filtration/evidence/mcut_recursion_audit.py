@@ -1,4 +1,4 @@
-"""RESOLVE 121.3 — independent verification of the rung-15 m-cut recursion.
+"""Independent verification of the rung-15 m-cut recursion.
 
 A fresh code path, written from the derivation (not from mcut.py): terms are
 (coef, e2, e3) integer triples; the cut reduction is performed symbolically

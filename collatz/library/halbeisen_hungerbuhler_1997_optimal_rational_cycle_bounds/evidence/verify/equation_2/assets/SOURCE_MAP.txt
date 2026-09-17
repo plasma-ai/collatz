@@ -49,7 +49,7 @@ Every whole-file identity below was checked for pinned revision, Git mode, Git b
 
 ### Operating inputs
 
-The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md (revision `6ccffb3482075ce488dab948864c57a68239832c`, mode `100644`) were read in full as operating guidance; no linked target was followed and no mathematical-subject verdict was inferred from their examples. Root guidance (AGENTS.md) was supplied by the harness and read there; the exact Git file was mechanically extracted and identity-checked, not separately displayed from disk. Of `collatz/library/_index.md` only inclusive lines 973–1016 (2602 bytes) were read, as holding/extraction operating policy: no frontmatter, generated navigation, or bibliography tail was read; the selection uses the commissioned boundary after the line-972 separator, which itself was not separately displayed, and no policy link was followed. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md (revision `6ccffb3482075ce488dab948864c57a68239832c`, mode `100644`) were read in full as operating guidance; no linked target was followed and no mathematical-subject verdict was inferred from their examples. Root guidance (AGENTS.md) was supplied by the harness and read there; the exact Git file was mechanically extracted and identity-checked, not separately displayed from disk. Of `collatz/library/_index.md` only inclusive lines 973–1016 (2602 bytes) were read, as holding/extraction operating policy: no frontmatter, generated navigation, or bibliography tail was read; the selection uses the commissioned boundary after the line-972 separator, which itself was not separately displayed, and no policy link was followed.
 
 ## Reviewer images and assessed primary locations
 
@@ -92,7 +92,7 @@ Context reading did not supply proof-derived warrant. The finite-definition comp
 
 ## Deployed operating inputs and other permitted reads
 
-`OPERATING_INPUTS.json` was read from its commissioned input location. No separate expected checksum for this manifest was prescribed; its enumerated accepted deployment identities were verified before reading. The ten deployed documents it names (node charter, configuration, template record, three step files and four skill files) are relative to this review node directory; all ten were semantically read as operating context. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+`OPERATING_INPUTS.json` was read from its commissioned input location. No separate expected checksum for this manifest was prescribed; its enumerated accepted deployment identities were verified before reading. The ten deployed documents it names (node charter, configuration, template record, three step files and four skill files) are relative to this review node directory; all ten were semantically read as operating context.
 
 The charter pin, template source/pin, config values, and all three step settings were checked. A single truncated charter-tail display was redisplayed and read before native commands. The unlisted deployed files and manifest aggregate count/checksum were not independently inspected or recomputed. `.codex/config.toml`, credentials, and other worktrees were not read.
 

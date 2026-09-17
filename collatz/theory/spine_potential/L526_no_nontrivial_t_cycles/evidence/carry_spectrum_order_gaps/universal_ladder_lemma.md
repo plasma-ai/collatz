@@ -23,8 +23,8 @@ independent fresh-context adversarial audit whole. Not a ledger claim of
 record (no L-id); consumption from outside the authoring subtree follows
 the tier law.
 
-**Pooled verification, verdict of record (merged bytes, `verify_pool10`
-lot 1, the docket's anchor; root countersign C49EF5CD):
+**Pooled verification, verdict of record (merged bytes, pool 10 lot 1, the
+docket's anchor; root countersign C49EF5CD):
 REFUTATION-FAILED — survived whole** (disjoint keeper harness, 105 cells,
 exact corner margins, all eight rungs; consumed premises L2 (tier 2) and
 L369/L370/L371 (tier 1), no load-bearing tier-0 citation; the corner line

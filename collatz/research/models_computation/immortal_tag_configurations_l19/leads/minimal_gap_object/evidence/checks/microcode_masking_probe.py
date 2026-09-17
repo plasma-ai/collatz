@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe for the bounded-microcode masking lemma (CONVERGE 5.12, new work).
+"""Probe for the bounded-microcode masking lemma.
 
 Version 2.  Version 1 of this driver drew arbitrary rational slopes and failed
 at once: those tables are not generalized Collatz functions.  The failure is

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CV3 (failed, recorded) and CV4 (the parity criterion) — CONVERGE 4.10.
+"""CV3 (failed, recorded) and CV4 (the parity criterion).
 
 CV3 as posed FAILS.  The greedy "choose d_{n+1} to violate exactness" word
 degenerates: at every hop the valuation v = v_2(3^{d_n} b_n + 1) is 0, so

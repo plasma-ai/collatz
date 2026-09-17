@@ -1,4 +1,4 @@
-"""CONVERGE 125.2 NEW WORK — exact checks for EVENT-FLOOR-E and (E-F2).
+"""Exact checks for EVENT-FLOOR-E and (E-F2).
 
 Three statements are probed, all in the filed GAP A corner coordinates and all
 against the LITERAL corner map (ADM: `x = 1 (mod 8) -> (3x+1)/4`,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 135.3 new work (2) -- the conserved-offset window condition.
+"""The conserved-offset window condition.
 Exact rational arithmetic (Fraction), stdlib only.  See OFFSET_WINDOW.md."""
 from fractions import Fraction
 import random

@@ -20,7 +20,7 @@ Every row below is at the full frozen commit; all Git modes are `100644`. Full h
 
 ## Operating Git identities
 
-Operating inputs are separate from subject inputs. The seven operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided AGENTS.md and collatz/library/_index.md, of which only source lines 973–1016 were read) matched their frozen Git counterparts before content reads and were read as frozen operating text. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+Operating inputs are separate from subject inputs. The seven operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided AGENTS.md and collatz/library/_index.md, of which only source lines 973–1016 were read) matched their frozen Git counterparts before content reads and were read as frozen operating text.
 
 ## Exact retained excerpt bytes
 
@@ -35,7 +35,7 @@ In `inputs/frozen/`, full inputs retain their repository-relative names. Each ex
 
 ## Deployed operating identities and exposure
 
-These are accepted deployed bytes, separate from the subject Git commit. Every one of the ten deployed operating documents (node charter, configuration, template record, three step files and four skill files) was read in full from a verified copy beneath this examination’s own scratch `deployed/` directory. No other native file is implicitly permitted. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+These are accepted deployed bytes, separate from the subject Git commit. Every one of the ten deployed operating documents (node charter, configuration, template record, three step files and four skill files) was read in full from a verified copy beneath this examination’s own scratch `deployed/` directory. No other native file is implicitly permitted.
 
 The initial combined charter output was briefly truncated in its final section; that final section was separately displayed to complete the read. The native documents contain examples and links that were read only as operating text; none expanded the commissioned authority. The accepted hidden `.codex` settings and credential surfaces were not inspected.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 167.1 — the switch renewal law in closed form, and its census.
+"""The switch renewal law in closed form, and its census.
 
 CSD closes the normalized echo coordinates, so link 6 has to be attacked in the
 valuation chain.  There the sign spend happens ONLY at run switches (within a

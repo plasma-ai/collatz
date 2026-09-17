@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checker for the norm-bound threshold theorem (RESOLVE 2.10 new work).
+"""Checker for the norm-bound threshold theorem.
 
 Certifies, with integers only:
   [T1] sqrt2 + sqrt5 + sqrt10 < 7  (so phi(1+sqrt2) < 4);

@@ -22,7 +22,7 @@ blob `036eef2d02c2d85e74ba765bb658e0808158d589`; the six-lot report of the
 independent verification node. It was tracked at that commit and removed with
 the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04).
 The original contains 1,258 lines. Its
-[readable copy](assets/verify_g2p_pool5_report_048ffdbd.md) is held at the first subject’s
+[readable copy](assets/original_report_048ffdbd.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
 The readable copy names the verifier, the author branch, the earlier
 verification node and the root branch by role where the original named them,

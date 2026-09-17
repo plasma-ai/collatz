@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.17 new work: three laws beyond the attack product.
+"""Three laws beyond the attack product.
 
 N1  the zero-carry closed form of the segment defect
       delta(v) = -K0(v),  K0(v) = sum_{j: v_j=0} 2^j 3^{o(v_{>j})},

@@ -1,4 +1,4 @@
-"""CONVERGE 5.10 -- independent re-derivation of the TAPE bridge claims.
+"""Independent re-derivation of the TAPE bridge claims.
 
 Written from the raw definitions on the live rows (L601's cylinder carry and
 2-adic seed, L600's inverse-cylinder residue, L568's zero-run currency), NOT

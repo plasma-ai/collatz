@@ -1,4 +1,4 @@
-"""CONVERGE 5.10 -- independent re-derivation of the drifted transport package
+"""Independent re-derivation of the drifted transport package
 and the four kills.  Written from DERIVATION.md's displayed definitions and the
 live L337/L568/L600 rows; imports nothing from the attack's drivers.
 

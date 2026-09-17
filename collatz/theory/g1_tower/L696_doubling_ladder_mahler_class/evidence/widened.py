@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact battery for the widened doubled-pair Mahler family (CONVERGE 117.1).
+"""Exact battery for the widened doubled-pair Mahler family.
 
 Stdlib only; arbitrary-precision integers, modular inverses modulo powers of
 two, and exact Fractions.  No floating point in any certificate.  The first

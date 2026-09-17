@@ -1,4 +1,4 @@
-"""RESOLVE 126.1 push probe — the all-odd corner tree from ARBITRARY onsets.
+"""Push probe — the all-odd corner tree from ARBITRARY onsets.
 
 The banked T9 census (and its 126.1 extension) is fixed-origin: the tree is
 rooted at the empty prefix, and its density ceiling / deficit measurements are

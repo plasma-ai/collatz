@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 32.1: bar item 4 reduced to ONE size criterion, and measured.
+"""Bar item 4 reduced to ONE size criterion, and measured.
 
 Lemmas E/R/V (see horizon_rule_prove.py) make the frame rule's proof uniform in
 the level: the only level-specific inputs are the threshold feasibility

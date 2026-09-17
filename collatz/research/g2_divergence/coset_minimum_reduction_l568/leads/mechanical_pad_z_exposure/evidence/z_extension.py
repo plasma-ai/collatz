@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 4.3 — Theorem-Z b0-column extension at rung (1054, 665).
+"""Theorem-Z b0-column extension at rung (1054, 665).
 
 CONVERGENCE.md section 5 names this exact computation: re-run L261's
 Z-cell certificate at rung (1054, 665) with the b0 column extended,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 125.2 — third implementation of the reset-event system.
+"""Third implementation of the reset-event system.
 
 Written from the filed route-page primitives ONLY (corner map from ADM/LET:
 x = 1 (mod 8) -> (3x+1)/4 ; x = 11 (mod 16) -> (9x+5)/8 ; every other odd

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.16 new work: the general period-p bridge, verified at p = 1..6.
+"""The general period-p bridge, verified at p = 1..6.
 
 THEOREM (candidate; derived and machine-verified here).  Let p, C, H >= 1 and
 D_0..D_(p-1) >= 1, G_0..G_(p-1) >= 1 be integers, and let v be the parity word

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.11: independent re-derivation of the 2.11 attack's first lemma.
+"""Independent re-derivation of the 2.11 attack's first lemma.
 
 Written from `first_lemma.md`'s STATEMENTS only -- no code, helper, or table is
 reused from `tmp/attack/`.  Every table is rebuilt from the stated defining rule

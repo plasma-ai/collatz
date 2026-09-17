@@ -626,7 +626,7 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_guides(
         '',
         f'The estate rides {node}.',
     )
-    estate = repo / '.fractal' / 'main.collatz' / 'NODE.md'
+    estate = repo / '.fractal' / 'main' / 'NODE.md'
     estate.parent.mkdir(parents=True)
     estate.write_text(f'seed at {node}\n', encoding='utf-8')
     _init_git(repo)

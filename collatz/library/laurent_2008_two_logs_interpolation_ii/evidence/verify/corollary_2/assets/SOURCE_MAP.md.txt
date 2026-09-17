@@ -32,10 +32,6 @@ Ranges are inclusive original line numbers at the full pin. Aggregate consumer e
 
 L116 ends mid-sentence at original line 43. No continuation was read. No consumer formula, model, comparison, scale, uniformity, beta0, primitive-part claim, crossing, residual window, or application was mathematically evaluated.
 
-## Accepted deployed operating identities
-
-No other deployed config or credential file was read.
-
 ## Primary renders and displayed images
 
 Renderer: Poppler pdftoppm 26.07.0, 160 dpi. Each initial image was displayed in full with original detail, then copied unchanged into this package. The delivered render utility was separately run on the same four pages; its four PNGs matched exactly and were not separately displayed. Thus there were two renderings per permitted page, four full-page displays, and no extra page, crop, OCR, or text extraction.

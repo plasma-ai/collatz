@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 126.2 — independent verification of CONVERGE's (N7) two-completion
+"""Independent verification of the (N7) two-completion
 reformulation, PLUS the eventually-periodic weld to banked ground.
 
 All arithmetic exact (Fraction / int).  No floats.

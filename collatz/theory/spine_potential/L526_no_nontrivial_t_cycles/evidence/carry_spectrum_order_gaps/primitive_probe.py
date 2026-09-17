@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 154.1 -- the missing third control for the 154.1 reopen condition.
+"""The missing third control for the 154.1 reopen condition.
 
 The 154.1 adjudication's reopen condition (adjudication.md sec.5, item 2) asks a
 repaired displacement transfer to survive two planted mutations: the

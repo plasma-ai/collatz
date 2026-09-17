@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.9 NEW WORK (2): the DE(b) depth-existence question, decided
+"""The DE(b) depth-existence question, decided
 exactly on certified continued-fraction digits, plus the generalized C2
 obstruction.
 

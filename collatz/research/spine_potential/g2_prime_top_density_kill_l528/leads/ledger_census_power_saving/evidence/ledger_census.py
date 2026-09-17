@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 135.1 new work: the LEDGER-CENSUS chain, machine-checked.
+"""The LEDGER-CENSUS chain, machine-checked.
 
 The inherited composition routes its height carrier through the anchor
 factorization x_{r_j}+1 = (n+1)2^{rho_j}P_j with a finite even-step bank

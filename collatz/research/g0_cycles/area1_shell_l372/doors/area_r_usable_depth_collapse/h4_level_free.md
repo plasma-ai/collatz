@@ -98,4 +98,4 @@ is true in the low slice — it proves it false there and repairs the consequenc
 
 **Provenance.** ATTACK 2.9; independently re-derived step by step and
 re-checked against `s1_size_lemma.md`'s A_n/B_n and `selector_theorem.md`'s
-A-rule by CONVERGE 2.9. Tier 0.
+A-rule by this seat. Tier 0.

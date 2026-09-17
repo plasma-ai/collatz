@@ -60,9 +60,7 @@ root AGENTS.md (role `operating_policy_only`) were read entirely as operating
 context; links and examples did not expand scope. The root AGENTS.md frozen
 copy was checked mechanically and not separately displayed. Of
 collatz/library/_index.md (role `operating_holding_policy_body_only`) only
-inclusive lines 971–1014 were read, as operating context. The inventory of
-these operating-environment files is omitted from this map; they are not
-mathematical inputs.
+inclusive lines 971–1014 were read, as operating context.
 
 ## Assessed source-page locations
 
@@ -150,7 +148,7 @@ No explicit definition, closure or application premise was inferred from proof/a
 
 ## Operating identities, actual reads, and isolation
 
-Template provenance: `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. All ten deployed files (node charter, configuration, template record, three step files and four skill files) were regular files, identity-checked before native commands and read completely as operating instructions; paths are relative to this review's own node directory. They were checked again at WORK entry, WORK return and COMMIT entry. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+Template provenance: `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. All ten deployed files (node charter, configuration, template record, three step files and four skill files) were regular files, identity-checked before native commands and read completely as operating instructions; paths are relative to this review's own node directory. They were checked again at WORK entry, WORK return and COMMIT entry.
 
 Actual operating reads also include both named identity manifests; the full frozen README, anatomy, neutral verification standard, campaign AGENTS and campaign verification adapter; holding-policy index lines 971–1014 only; harness-provided root AGENTS and current commission. Optional general reading links were not followed. An initial combined operating response was truncated/omitted; missing wiki/verification.md, campaign AGENTS, NODE.md middle, all steps and _template.toml content was recovered by bounded redisplays. No substantive or excluded content was involved.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 133.3: independent exact re-derivation of the toy annealed moment.
+"""Independent exact re-derivation of the toy annealed moment.
 
 Written from the RULE as stated in `moment_and_stratification.md` sections 1
 and 6 and the engine docstring -- not from the engine's code path.  Structural

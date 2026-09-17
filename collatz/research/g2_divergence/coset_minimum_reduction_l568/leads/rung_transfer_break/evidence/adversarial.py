@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 4.5 adversarial battery: attempt to refute the named break as the
+"""Adversarial battery: attempt to refute the named break as the
 BINDING obstruction by exhibiting alternative transfer routes around it, at
 the same pairs. Fresh implementation, stdlib only, exact integers.
 

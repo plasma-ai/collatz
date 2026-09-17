@@ -1,4 +1,4 @@
-"""RESOLVE 4.10 — independent check of C1 (exact digit extraction).
+"""Independent check of C1 (exact digit extraction).
 
 Written from DIGIT_EXTRACTION_LEMMA.md's STATEMENT alone; no attack or
 converge driver code read or reused.  Checks, with exact integers only:

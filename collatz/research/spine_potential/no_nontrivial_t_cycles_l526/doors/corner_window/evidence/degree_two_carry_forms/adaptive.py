@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.14 new work, part 2: word-ADAPTIVE partitions.
+"""Word-ADAPTIVE partitions.
 
 Closes the scope item that both the 2.14 ATTACK's wall and part 1's trichotomy
 left open.  Verifies, exactly and with verdict-flipping controls:
@@ -272,7 +272,7 @@ out = Path(sys.argv[1] if len(sys.argv) > 1 else "adaptive_out")
 out.mkdir(parents=True, exist_ok=True)
 failures = [c["name"] for c in CHECKS if not c["pass"]]
 report = {
-    "engine": "adaptive (CONVERGE 2.14 new work, part 2)",
+    "engine": "adaptive",
     "arithmetic": "exact Python integers",
     "checks": CHECKS,
     "failures": failures,

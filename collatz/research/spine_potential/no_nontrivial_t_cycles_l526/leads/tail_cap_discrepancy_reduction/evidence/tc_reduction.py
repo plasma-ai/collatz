@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 154.1 -- R3: reducing the 154.1 blocker (TC) to a prefix-discrepancy
+"""R3: reducing the 154.1 blocker (TC) to a prefix-discrepancy
 bound.
 
 ATTACK's second blocker is the unproved tail-cap bridge
@@ -42,7 +42,7 @@ word, not a new localization theorem.
 
 Exact rational arithmetic only; standard library only.
 
-RESOLVE 154.1 amendment: `--control band` drops the (BAND) filter from the
+Amendment: `--control band` drops the (BAND) filter from the
 R3.3 sweep.  The criterion's derivation consumes the band, so on out-of-band
 rows it must fire on (TC)-false rows and the run must end
 `CONVERGE_TC_REDUCTION_FAIL` with exit 1.  A control run that exits 0 refutes

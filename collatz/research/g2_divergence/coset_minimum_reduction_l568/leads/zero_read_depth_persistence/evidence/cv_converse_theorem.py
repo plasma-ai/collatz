@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.2 -- NEW WORK: a PROOF of the gap-criterion converse.
+"""A PROOF of the gap-criterion converse.
 
 `zero_read_depth_persistence` clause 2 records the converse of its read-free
 criterion as **computational evidence, explicitly not a theorem**: over six audit

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 167.1 settlement driver — independent implementation throughout.
+"""Settlement driver — independent implementation throughout.
 
 Five sections, all exact integer/Fraction arithmetic, all bounds fixed below:
 

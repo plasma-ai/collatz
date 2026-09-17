@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.3 -- new work: the exact lowest-endpoint read-supply density,
+"""The exact lowest-endpoint read-supply density,
 its uniform cap, and the Borel-Cantelli calibration for R4-U.
 
 Everything here is derived from the class theorem carried by

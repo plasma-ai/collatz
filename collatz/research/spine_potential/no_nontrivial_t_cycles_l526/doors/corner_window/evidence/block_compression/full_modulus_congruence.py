@@ -1,4 +1,4 @@
-"""CONVERGE 2.11 new work, part 4: the corner demand as an m-term exponential
+"""The corner demand as an m-term exponential
 congruence at the FULL modulus Delta -- the object the redirect asks for.
 
 Claim.  With u = 2*3^{-1} mod Delta, the closure demand Delta | S(w) is

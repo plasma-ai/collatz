@@ -252,7 +252,7 @@ def main() -> int:
         "iteration": "4.8",
         "author": "ATTACK 4.8 safe rerun; tier 0 author-recorded",
         "provenance": (
-            "Copied from adopted CONVERGE 4.7 runner; replaced only its "
+            "Copied from the adopted runner; replaced only its "
             "exponential subgroup enumeration with a mod-8 certificate."
         ),
         "arithmetic": "exact Python integers; no float; no third-party package",

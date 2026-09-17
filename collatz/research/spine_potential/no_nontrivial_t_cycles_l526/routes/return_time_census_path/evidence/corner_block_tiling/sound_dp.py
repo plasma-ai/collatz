@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.6: independent shared-prefix DP, written from the affine state
+"""Independent shared-prefix DP, written from the affine state
 rule in corner_budget_lemma.md, to PRICE the cycle-minimum-sound instrument.
 
 The attack's `corner_budget` config costs 284,795 class nodes and is credited

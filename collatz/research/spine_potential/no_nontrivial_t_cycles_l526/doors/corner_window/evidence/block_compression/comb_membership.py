@@ -1,4 +1,4 @@
-"""RESOLVE 2.11: the survivor-class membership check for Lemma D's comb family.
+"""The survivor-class membership check for Lemma D's comb family.
 
 CONVERGE (sec.12) named one audit target for the pricing theorem: "if some
 *held* predicate prunes this family, the bound must be re-checked against the

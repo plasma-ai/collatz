@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 3.15 independent verifier for the q-ladder reach-cell chain.
+"""Independent verifier for the q-ladder reach-cell chain.
 
 Independent implementation written at the RESOLVE seat from the stated
 formulas in tmp/converge/CONVERGENCE.md section 3 (Lemmas A-C, Theorem R,

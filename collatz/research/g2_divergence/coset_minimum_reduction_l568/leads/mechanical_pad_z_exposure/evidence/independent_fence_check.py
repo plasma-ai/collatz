@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.3 independent verification of the SC_HIRC fence artifacts.
+"""Independent verification of the SC_HIRC fence artifacts.
 
 Written from FENCE_THEOREM.md / SLOW_PADDED_MODEL.md prose only (the stated
 construction rules), NOT from the attack drivers.  Corpus definitions of D3 and

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 137.3 third-pass driver 2: lowest-endpoint read supply.
+"""Third-pass driver 2: lowest-endpoint read supply.
 
 Independent implementation of CONVERGE's N2 closed form (two-block collapse)
 and N3 cap, from near_critical_read_supply clause 1's counting formula:

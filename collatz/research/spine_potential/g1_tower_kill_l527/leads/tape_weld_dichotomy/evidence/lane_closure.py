@@ -1,4 +1,4 @@
-"""CONVERGE 5.10, result N4 -- the tape lane's re-encoding program is exhausted.
+"""The tape lane's re-encoding program is exhausted.
 
 The rung numerators X_j are coherent:  X_j === -3^{K_j - K_{j+1}} X_{j+1}
 (mod 2^{A_j}), and that relation is EQUIVALENT to prefix compatibility of the

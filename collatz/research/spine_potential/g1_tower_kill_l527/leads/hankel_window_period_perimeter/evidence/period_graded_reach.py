@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.16 new work: the PERIOD-GRADED reach of the 2-adic Hankel window.
+"""The PERIOD-GRADED reach of the 2-adic Hankel window.
 
 Two deliverables, both exact:
 

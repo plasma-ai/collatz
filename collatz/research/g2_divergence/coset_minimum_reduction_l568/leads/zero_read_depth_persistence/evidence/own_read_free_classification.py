@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.1 -- own new mathematics beside the verified 137.1 attack.
+"""Own new mathematics beside the verified 137.1 attack.
 
 Three results, each exit-bound:
 

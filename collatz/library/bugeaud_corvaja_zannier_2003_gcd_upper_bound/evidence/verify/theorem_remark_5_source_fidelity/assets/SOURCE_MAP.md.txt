@@ -32,7 +32,7 @@ The holding-policy excerpt is only the body after the `***` separator on line 96
 | BCZ PDF | Full file page 1 only, through own full-page rendering and page-restricted raw text. Structural pdfinfo metadata read; pages 2–4 not rendered or semantically read. |
 | Consumer | Exactly inclusive source lines 431–439, bytes [22598,23206), read from the frozen excerpt. Only prefix [22598,23055) assessed; remainder boundary context only. |
 
-The input and operating manifests, the frozen operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md and the harness-provided root AGENTS.md) and only frozen lines 970–1013 of collatz/library/_index.md were read as operating context; two tool-output truncations were recovered by rereading. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+The input and operating manifests, the frozen operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md and the harness-provided root AGENTS.md) and only frozen lines 970–1013 of collatz/library/_index.md were read as operating context; two tool-output truncations were recovered by rereading.
 
 No links were followed. No `wiki/approach_vetting.md`, Lean guide, ledger, other source, primary page outside file page 1, consumer line outside 431–439, prior report, inbox, author material, or private operator note was opened.
 
@@ -40,7 +40,7 @@ No links were followed. No `wiki/approach_vetting.md`, Lean guide, ledger, other
 
 `OPERATING_INPUTS.json`: 2,434 bytes. The commission names this separate accepted deployed manifest; no independent manifest hash was supplied. Each listed regular file matched its accepted identity before its copied bytes were read.
 
-The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to this review node. Every one was read in full from its identity-checked copy. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to this review node. Every one was read in full from its identity-checked copy.
 
 No step supplies an agent/model/effort override; WORK alone supplies a 45-minute timeout. Effective configuration is blind/sealed, local, no-sync, no-detached, zero children/descendants, `backstop:false`, CLI Codex/gpt-6-astra with max effort. Configuration agreement does not independently certify operator pre-start actions or provider internals. The excluded agent config and credential paths were not inspected.
 

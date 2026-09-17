@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.10 NEW WORK (N4): clause CP as a witness-period condition.
+"""Clause CP as a witness-period condition.
 
 The determinant modulus H_d = gcd(2^d - 1, 3^d - 1) decides cross-conductor
 coprimality (identity (9) of the attack's demand-set draft, verified this pass).

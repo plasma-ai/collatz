@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 133.3 new work: what section C's collapse actually consumes.
+"""What section C's collapse actually consumes.
 
 Section C of the MCLD door page states the zero-one collapse as
 

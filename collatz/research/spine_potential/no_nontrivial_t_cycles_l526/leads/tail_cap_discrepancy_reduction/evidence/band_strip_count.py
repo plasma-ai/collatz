@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """N3 -- the band/strip count bound, exact.
 
-CONVERGE 154.2, this seat.  Tier 0, author-recorded.
+This seat's own work.  Tier 0, author-recorded.
 
 THE BLOCK-CARRY IDENTITY.  For a parity word W in cell (K,A) with block
 decomposition (s_nu, d_nu), nu = 1..r, write f_nu, n_nu for the cumulative
@@ -86,8 +86,9 @@ check("lead page states the strip threshold -log2(1250/267)",
       "δ_r > -log₂(1250/267) = -2.2270" in lead)
 check("lead page states the carry band (767/500) 3^K",
       "(767/500) 3^K" in lead or "(767/500)3^K" in lead)
-# PROVENANCE: the identity below is PRIOR ART IN THIS TREE, filed at
-# CONVERGE 133.1.  Only the band consequence drawn from it is new here.
+# PROVENANCE: the identity below is PRIOR ART IN THIS TREE, filed
+# under the moving-cofactor saturation wall.  Only the band consequence drawn
+# from it is new here.
 prior = (repo / "collatz/research/spine_potential/no_nontrivial_t_cycles_l526/doors"
          "/corner_window/evidence/moving_cofactor_saturation_wall"
          "/profile_family.py").read_text()

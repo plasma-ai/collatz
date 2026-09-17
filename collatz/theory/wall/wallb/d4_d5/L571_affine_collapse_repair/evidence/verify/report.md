@@ -29,12 +29,10 @@ tracked runtime record `REPORT.md` of the independent verification node, blob
 records from the tree, and the report never had a home in the corpus proper
 (theory, research, library), which is why it is filed here. The original is
 1291 lines and is read from the repository history with
-`git cat-file -p 3f241806047c4acf76091f2ed453be671f1282ee`. Its exact bytes
-are preserved as the archive
-`evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md.gz` beside the
-readable copy `evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md`,
-which differs from it by the disclosed substitutions its index records; both
-sit under
+`git cat-file -p 3f241806047c4acf76091f2ed453be671f1282ee`; that blob holds
+its exact bytes. The readable copy
+`evidence/verify/assets/original_report_50226448.md` differs from it by the
+disclosed substitutions its index records and sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first lot's claim, whose index records the provenance
 and those substitutions]]. The substitutions touch the header's vehicle and

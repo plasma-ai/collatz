@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 4.3 — the two exact ceiling bisections, persisted as a script.
+"""The two exact ceiling bisections, persisted as a script.
 
 Re-runs (verbatim logic) the two inline bisections whose outputs are
 z_ceiling_exact.log and z_shifted.log:

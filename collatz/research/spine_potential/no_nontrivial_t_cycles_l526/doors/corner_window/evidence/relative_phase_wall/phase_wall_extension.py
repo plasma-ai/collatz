@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.15 new work: four extensions of the verified relative-phase wall.
+"""Four extensions of the verified relative-phase wall.
 
 W1  Partition-free form.  The wall needs no block partition, no kernel lattice,
     no dual: it is a statement about the corner carry set S(A,K) mod Delta.
@@ -485,7 +485,7 @@ def w6(ln2_lo: Fraction, ln2_hi: Fraction, ln_bracket) -> None:
 
 
 def main() -> int:
-    print("=== CONVERGE 2.15 extensions of the relative-phase wall ===")
+    print("=== extensions of the relative-phase wall ===")
 
     # h_upper: my own entropy upper bound for H(K/A), recomputed here so this
     # engine stands alone (pivot 63/100, distinct from the attack's 1261/2000).

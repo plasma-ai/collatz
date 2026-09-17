@@ -72,7 +72,8 @@ The manifest also identifies the frozen supporting consumer indices by path.
 The manifest lists the mathematical inputs only; the operating-instruction
 entries the reviewer read (root guidance, README, corpus anatomy and
 verification rules, and campaign guidance) are named in prose as isolation
-facts and omitted from the manifest because they are not mathematical inputs.
+facts and omitted from the manifest because they are not mathematical inputs
+(the six operating entries in the reviewer's count of twenty).
 For source reconstruction, use the primary PDF at its canonical home; a second
 copy at the manifest's original staging path is unnecessary. Consumer
 comparisons refer to the retained `assets/input/consumers/` snapshots, not

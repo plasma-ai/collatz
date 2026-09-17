@@ -1,4 +1,4 @@
-"""CONVERGE 61.2 -- numeric corroboration for the TAPE FORMS of the three
+"""Numeric corroboration for the TAPE FORMS of the three
 shells (sections 5 and 6 of `Minimal.lean`).
 
 The theorems are kernel-checked; these checks guard the rendered-vs-intended

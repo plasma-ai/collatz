@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 4.5 deepening: FULL-WINDOW membership census. For pairs 5..9 and
+"""Deepening: FULL-WINDOW membership census. For pairs 5..9 and
 both signs, every reduced carry r_t = [unit * 2^t]_{D_p}, t in [0, 200000),
 is looked up in the previous rung's pinned-window value dictionary (both prev
 signs). Reports hits, the set of distinct anchor shifts (tau - t) mod ord

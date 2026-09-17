@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evidence for the CONVERGE 5.1 staged draft (tier 0 throughout).
+"""Evidence for the staged draft (tier 0 throughout).
 
 READ RESULTS_C5_C6.md's header first.  The C5 identities below, the bridge's
 remaining direction, and the C6(c) twin-blindness conclusion are ALL ALREADY ON

@@ -112,9 +112,8 @@ tree.  The proof on this page is freshly derived from L533 and L343, and the
 finite boundary arithmetic is freshly executable.  L533 and L343 both stand at tier 1,
 and so, with its own row independently verified, does this claim.
 
-**Tier 1.**  The commissioning manager (label
-`presail.collatz.filings`) graded the contract-complete report of the
-isolated fresh-context verifier (label `verify_l534`) against the whole
+**Tier 1.**  The commissioning manager graded the contract-complete report of
+the isolated fresh-context verifier (label `verify_l534`) against the whole
 displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
 The verifier was charged to refute the every-fixed-slope quantifier, hover
 closure, contrapositive, closing cap, and count-ceiling insufficiency fence.

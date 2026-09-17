@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 4.8 — independent computational leg for the Q2 share.
+"""Independent computational leg for the Q2 share.
 
 Subject: Q2's single most load-bearing branch adjudication —
 SC_HIRC(V, W+1) -> VACUOUS-ON-DIVERGENT-ORBITS — whose load-bearing

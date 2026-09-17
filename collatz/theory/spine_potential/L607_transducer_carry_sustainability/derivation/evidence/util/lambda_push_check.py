@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 123.5 — the lambda-push thresholds, certified fresh.
+"""The lambda-push thresholds, certified fresh.
 
 Closes the named intake debt (ATTACK and CONVERGE both declared it NOT RUN):
 re-certify, in exact rational arithmetic, the N24 occupancy-bootstrap

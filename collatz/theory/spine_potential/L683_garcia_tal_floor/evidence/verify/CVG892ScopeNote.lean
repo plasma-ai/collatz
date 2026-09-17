@@ -1,5 +1,5 @@
 /-
-The scope note for the L683 GT(6) lift (CONVERGE 89.2 author record).
+The scope note for the L683 GT(6) lift (author record).
 
 It proves the CONDITIONAL triviality of the census targets, which is what
 actually fixes the scope of the unconditional lift:

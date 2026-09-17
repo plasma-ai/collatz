@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Leg B: a single prime-power completion is enterable at orbit grade.
 
-Tier 0.  Corpus-shaped draft (CONVERGE 34.4).  Exact integer arithmetic only,
+Tier 0.  Corpus-shaped draft.  Exact integer arithmetic only,
 no inputs, no floating point: the witness is small enough to carry its own data.
 
 Claim checked.  The generalized Collatz function of branch modulus 3

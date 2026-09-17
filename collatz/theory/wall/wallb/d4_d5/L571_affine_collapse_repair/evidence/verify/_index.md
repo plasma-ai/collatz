@@ -23,10 +23,6 @@ updated: 2026-09-17T05:19:32Z
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: ...
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|pool5_report]]: Historical lot 5 of the later six-lot verification on L571’s
-grading/adoption record, reproduced verbatim: refuted-as-stated on that
-record only, with no finding on L571’s mathematics and no tier move.
-
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/predicate_census.py|predicate_census.py]]: ...
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|report]]: The retained lot-1 record of the pooled fresh-context verification that
@@ -37,6 +33,10 @@ shared-section pointers, historical-path note and the attribution
 exactly as the report records it.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/reverse_word_affine.py|reverse_word_affine.py]]: ...
+
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|second_pool_report]]: Historical lot 5 of the later six-lot verification on L571’s
+grading/adoption record, reproduced verbatim: refuted-as-stated on that
+record only, with no finding on L571’s mathematics and no tier move.
 
 ***
 
@@ -52,8 +52,8 @@ shares the author's complete-period predicate-scan primitive — the
 route relation is stated leg by leg, never as a blanket disjointness
 claim.
 
-**Preserved original report.** `assets/verify_g2p_pool3_REPORT_50226448.md` is
-the whole four-lot report of the independent verification node, recovered from
+**Preserved original report.** `assets/original_report_50226448.md` is the
+whole four-lot report of the independent verification node, recovered from
 commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it was
 the node's tracked runtime record `REPORT.md`, blob
 `3f241806047c4acf76091f2ed453be671f1282ee`. Commit
@@ -75,10 +75,10 @@ branch's name is resolved to the commit the branch stood at when the lots were
 filed, `409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the Independence
 section records as the parent's most recent advance, so that each command
 replays from the repository history and prints the same rows. Substituting the
-names back at the lines listed restores the original byte for byte;
-`assets/verify_g2p_pool3_REPORT_50226448.md.gz` (made with `gzip -n`) holds the
-unmodified original bytes, which are those of the blob. Lot 1 (L571) is
-extracted on
+names back at the lines listed restores the original byte for byte; the
+original bytes are those of blob `3f241806047c4acf76091f2ed453be671f1282ee`.
+The copy was filed as `assets/verify_g2p_pool3_REPORT_50226448.md`. Lot 1
+(L571) is extracted on
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 retained lot-1 report page beside this index]] (one wrapped line rejoined and
 one branch name resolved to its commit, both recorded on that page); the other
@@ -90,7 +90,7 @@ lots are extracted verbatim on their subjects' own verification pages —
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report|lot
 4, the rung_transfer_break lead]].
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|The separately retained lot-5 report of the later six-lot verification assesses the frozen grading/adoption record]].
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|The separately retained lot-5 report of the later six-lot verification assesses the frozen grading/adoption record]].
 Its **refuted-as-stated** verdict is record-only, makes no finding on L571’s
 mathematics and moves no tier. The earlier four-lot report and its keeper legs
 remain distinct. The full six-lot original is read from the repository

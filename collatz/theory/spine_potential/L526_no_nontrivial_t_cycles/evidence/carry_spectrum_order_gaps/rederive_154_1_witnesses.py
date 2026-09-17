@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 154.1 -- third, independent re-derivation of the 154.1 witnesses.
+"""Third, independent re-derivation of the 154.1 witnesses.
 
 Written cold from the STATED RULES (route pages, universal_ladder_lemma.md,
 mcld_program.md), not from the attack's harnesses.  Where the attack enumerates

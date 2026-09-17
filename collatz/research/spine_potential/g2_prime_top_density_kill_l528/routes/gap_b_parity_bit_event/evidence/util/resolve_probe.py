@@ -1,4 +1,4 @@
-"""RESOLVE 126.1 independent probe — fresh code path, stdlib only.
+"""Independent probe — fresh code path, stdlib only.
 
 Nothing is imported from the attack or converge artifacts.  Orbits are walked
 by literal Terras stepping; prefix cylinders are built by 2-adic lifting

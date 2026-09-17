@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.14 new work: the fixed-partition S-degree-2 trichotomy.
+"""The fixed-partition S-degree-2 trichotomy.
 
 Verifies, exactly and with verdict-flipping controls:
 
@@ -426,7 +426,7 @@ out = Path(sys.argv[1] if len(sys.argv) > 1 else "trichotomy_out")
 out.mkdir(parents=True, exist_ok=True)
 failures = [c["name"] for c in CHECKS if not c["pass"]]
 report = {
-    "engine": "trichotomy (CONVERGE 2.14 new work)",
+    "engine": "trichotomy",
     "arithmetic": "exact Python integers; Decimal at 80 digits for the corner "
                   "sign only",
     "checks": CHECKS,

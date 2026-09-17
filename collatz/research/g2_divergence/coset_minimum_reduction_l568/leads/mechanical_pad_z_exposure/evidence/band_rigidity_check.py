@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.3 attack leg: band rigidity at the zero-entropy endpoint.
+"""Attack leg: band rigidity at the zero-entropy endpoint.
 
 ATTRIBUTION FIRST.  The rigidity itself is NOT new: L320(c) (tier 0, wall/strips)
 already records "WIDTH = L3: the boundary stratum is exactly the mechanical

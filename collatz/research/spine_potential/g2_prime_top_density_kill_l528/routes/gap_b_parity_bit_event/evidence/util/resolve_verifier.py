@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 126.2 — third code path on the frozen-seed identity chain.
+"""Third code path on the frozen-seed identity chain.
 
 Independent of BOTH prior paths:
   * attack (frozen_seed_driver.py): builds c_j by L647's deposit recursion.

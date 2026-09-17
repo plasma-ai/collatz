@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.2 -- NEW WORK: the mechanism of the gap-criterion converse.
+"""The mechanism of the gap-criterion converse.
 
 `zero_read_depth_persistence` clause 2 records, as computational evidence with
 an explicitly OPEN converse, that on the family

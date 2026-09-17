@@ -1,5 +1,5 @@
 /-
-CONVERGE 70.4 new work: the L326 GLOBAL CAP at the sharper rational constant
+The L326 GLOBAL CAP at the sharper rational constant
 `40/27`, with the filed `L581GlobalCap` recovered as a corollary.
 
 `40/27 = 1.481481... < (10/9) e^{1/3} = 1.550680... < 1552/1000`, so this is a

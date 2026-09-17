@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.10 NEW WORK: the ladder-free HR reduction, the exact dyadic
+"""The ladder-free HR reduction, the exact dyadic
 threshold for {1,2}-runs, and the two-regime joint ceiling.
 
 2.10 REVIEW correction (adjudicated, witnesses in the RESOLVE record):

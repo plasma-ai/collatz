@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.16 new work: the exact PERIMETER of the Rochev p-adic window.
+"""The exact PERIMETER of the Rochev p-adic window.
 
 The verified claim-1 result uses Rochev 2011 Theorem 1.1 at (m, s1, s2) =
 (2, 1, 1).  The natural push toward the map's entry-5 gap -- a general

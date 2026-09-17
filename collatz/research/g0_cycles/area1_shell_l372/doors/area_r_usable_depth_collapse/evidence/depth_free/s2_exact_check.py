@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact check of Candidate Lemma S2's two edges (RESOLVE 2.9).
+"""Independent exact check of Candidate Lemma S2's two edges.
 
 Claim checked (S2, exact constants, as stated on s1_size_lemma.md and as
 needed by the DE dossier's self-contained (S2) leg): for j >= 2,

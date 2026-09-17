@@ -26,8 +26,8 @@ updated: 2026-08-01T06:00:00Z
 tier is asserted anywhere on this page.
 
 **Independent fresh-context verification of the merged page bytes, verdict of
-record (`verify_pool10`, Lot 2 of its report): REFUTED-AS-STATED at
-Theorem 5(iii) ONLY.** The least depth at which (ii) pins a corner cycle
+record (the pool 10 verification, Lot 2 of its report): REFUTED-AS-STATED
+at Theorem 5(iii) ONLY.** The least depth at which (ii) pins a corner cycle
 minimum is **46, not 47**:
 the canonical form is the endpoint pinning
 `3^46 < t_0 < X* < 2·3^46` (window length

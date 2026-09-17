@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.10 independent verifier for the band-to-digit transfer.
+"""Independent verifier for the band-to-digit transfer.
 
 Written from the dossier STATEMENTS alone (DIGIT_EXTRACTION_LEMMA.md,
 ZERO_RUN_COSET_BRIDGE.md, QUANTITATIVE_CRITERION.md,

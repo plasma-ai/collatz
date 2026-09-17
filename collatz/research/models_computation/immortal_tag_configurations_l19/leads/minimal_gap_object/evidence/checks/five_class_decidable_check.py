@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Halting is decidable for every five-class quotient shape, hence b(P) >= 6.
 
-Tier 0.  Corpus-shaped draft (CONVERGE 34.4).  Exact integer arithmetic, no
+Tier 0.  Corpus-shaped draft.  Exact integer arithmetic, no
 inputs.  This is the machine-checkable part of the case analysis that closes
 the uniformity gap the five-class screen left open: the screen decided runs on
 a finite grid, whereas the case analysis decides every configuration.

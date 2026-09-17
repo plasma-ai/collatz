@@ -102,5 +102,5 @@ the measure tames large partial quotients and supplies no recurring
 continued-fraction growth lower bound.
 
 **Provenance.** The ten-digit witness is ATTACK 2.9's, independently
-re-derived by CONVERGE 2.9 from the corpus hypotheses. The generalization to
-every finite prefix is CONVERGE 2.9's. Tier 0 throughout.
+re-derived by this seat from the corpus hypotheses. The generalization to
+every finite prefix is this seat's own. Tier 0 throughout.

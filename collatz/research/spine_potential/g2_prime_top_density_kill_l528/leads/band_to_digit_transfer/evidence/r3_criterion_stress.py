@@ -1,4 +1,4 @@
-"""RESOLVE 4.10 — C3 quantitative criterion + CV1/CV2/CV4 checks, stressed
+"""C3 quantitative criterion + CV1/CV2/CV4 checks, stressed
 against ADAPTIVELY CHOSEN word sequences (the plan's RESOLVE charge: "stress
 the criterion's uniformity clause against an adaptively chosen word
 sequence — bar condition 4's honesty").

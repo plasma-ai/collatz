@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.2 -- NEW WORK: the top endpoint, and the converse closed.
+"""The top endpoint, and the converse closed.
 
 THEOREM C settled the sub-top half of `zero_read_depth_persistence` clause 2's
 open converse and left the top endpoint (s = A) as the residual.  The same

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 167.1 — the escape ledger behind Theorem CSD's corollary.
+"""The escape ledger behind Theorem CSD's corollary.
 
 CSD (see CONVERGENCE.md §5) closes the normalized echo coordinates: on a
 kick-free tail the state (q,S,m) converges, so every continuous finite-lag

@@ -43,9 +43,7 @@ links did not expand the mathematical read set. Each of the ten deployed
 operating files (node charter, configuration, template record, three steps and
 four skills) was a regular file, checked against OPERATING_INPUTS before
 reading its private verified copy, and read in full. The template identity is
-`campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. The
-inventory of these operating-environment files is omitted from this map; they
-are not mathematical inputs.
+`campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`.
 
 Both commissioned manifests were read in full. Own subscription-table/time/cost output
 and own finish/stop command help were read. No inbox, activity or other-node

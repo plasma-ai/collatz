@@ -108,11 +108,11 @@ metadata editions**: they identify the subject by its revision, its
 repository-relative paths and the snapshots under `assets/artifacts/subject/`,
 carry no runtime-only manifest provenance, and each file's `retention_edition`
 member states that standing. The read record's render commands name the held
-PDF at its repository path, the same primary the reviewer read from a working
-copy that is not kept. Scientific observations, coverage, independence and
-verdicts remain attributed to the original reviewer. No launch commands,
-allocations, inboxes, process logs or private session files are retained or
-required.
+PDF relative to the record's assets directory, the same primary the reviewer
+read from a working copy that is not kept. Scientific observations, coverage,
+independence and verdicts remain attributed to the original reviewer. No launch
+commands, allocations, inboxes, process logs or private session files are
+retained or required.
 
 ## Rechecking the retained subject
 

@@ -1,4 +1,4 @@
-"""CONVERGE 72.4 -- independent verification of the constructed Mersenne k=2
+"""Independent verification of the constructed Mersenne k=2
 witnesses, and the hijack window bound.
 
 The seed brief names constructed k=2 witnesses at V=1 (n = 2^2366 - 1, from

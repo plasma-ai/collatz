@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.16 new work N5: the DIV*-free reframing, and what it widens.
+"""The DIV*-free reframing, and what it widens.
 
 L687 (ledger: proved, tier 0, kernel-backed `Collatz.L601.l527_iff_tifStarMinimal`)
 states L527 is EQUIVALENT to

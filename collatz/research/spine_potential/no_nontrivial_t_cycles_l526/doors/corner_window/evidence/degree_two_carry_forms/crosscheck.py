@@ -1,4 +1,4 @@
-"""RESOLVE 2.14 own-method cross-check of the decisive computations.
+"""Own-method cross-check of the decisive computations.
 
 Method-independent re-verification (different algorithms from both the
 ATTACK engine's coefficient-recovery normal form and CONVERGE's kernel

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 133.1 -- independent re-derivation of the 68-profile witness family.
+"""Independent re-derivation of the 68-profile witness family.
 
 The attack's S4 row is computational evidence produced by its own engine.  This
 file re-derives the same family from the STATED RULE, with formulas I derived

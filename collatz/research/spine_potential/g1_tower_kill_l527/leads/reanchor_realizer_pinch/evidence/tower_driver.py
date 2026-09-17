@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact verifier for the cascade tower w* (RESOLVE 1.19).
+"""Exact verifier for the cascade tower w*.
 
 Builds the tower word from its construction, then verifies every claim FROM
 THE WORD ITSELF (depths, scores, pd classification by suffix maxima), never

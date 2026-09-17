@@ -1,4 +1,4 @@
-"""CONVERGE 72.4 -- is the descent-tail no-hijack device affordable?
+"""Is the descent-tail no-hijack device affordable?
 
 The charge names a scout "fusion finding": a descent tail 0^L with
 5L > 3 X_0 - 7D - 1 makes the no-hijack event a THEOREM of the word, via the

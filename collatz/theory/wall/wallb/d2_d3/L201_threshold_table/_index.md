@@ -230,9 +230,9 @@ boundary — every polynomial-in-log rate dies on the anchor family alone
 while the surviving Theta(1/x) scale forces nothing — so the scissors
 close with no gap and the sliver is walled where it stands]].
 
-**Holding at tier 1:** the commissioning manager
-`stress.root` graded the contract-complete report of the isolated verifier
-`stress.root.wallb_verify2` against the frozen statement at pin `c4f63274ec2969223b6bda01b5f6321a74d6e370`.
+**Holding at tier 1:** the commissioning manager graded the contract-complete
+report of the isolated second verification vehicle against the frozen
+statement at pin `c4f63274ec2969223b6bda01b5f6321a74d6e370`.
 The verifier was charged to refute the row, mapped every statement clause,
 re-ran the frozen author evidence, and preserved structurally disjoint exact
 arithmetic attacks at the mathematical sign-site: the `x+1` anchor read and
@@ -242,16 +242,17 @@ block genericity proviso, stood at tier 1 at verdict filing.  The
 commissioner's verdict is `refutation-failed / contract met`.
 
 **Later-refutation trigger.** If L201 is later refuted, re-audit every other
-pass by `stress.root.wallb_verify2`.  This pooled docket supplied no other
-promoted pass: L301, L246, and L249 were refuted as stated during the same
-grade.
+pass by the same second verification vehicle.  This pooled docket supplied no
+other promoted pass: L301, L246, and L249 were refuted as stated during the
+same grade.
 
 ## Roadmap
 
 - [x] The polynomial-in-log contradiction and the two-sided
   `Theta(1/x)` anchor-face boundary remain the proved content.
-- [x] Independent fresh-context re-grade complete: holding at tier 1 under
-  `stress.root.wallb_verify2`, graded by `stress.root` at the frozen pin.
+- [x] Independent fresh-context re-grade complete: holding at tier 1 by the
+  grade of the second independent verification node's report at the frozen
+  pin.
 - [x] Verifier-owned keeper legs adopted under `evidence/verify/`; adoption
   is custody only, while the tier assertion rests on the graded report.
 - [x] Later-refutation re-audit trigger booked beside the promotion.

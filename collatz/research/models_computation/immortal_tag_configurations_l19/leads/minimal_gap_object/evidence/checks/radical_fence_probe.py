@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe for Theorem T' (CONVERGE 5.12, new work): the radical fence.
+"""Probe for Theorem T': the radical fence.
 
 For a modulus-``m`` GCF (``m`` arbitrary, not necessarily a prime power) every
 branch slope satisfies ``den(a_r) | m``, so any composition of at most ``L``

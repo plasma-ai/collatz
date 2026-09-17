@@ -29,10 +29,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** The Python legs are adopted byte-for-byte from the isolated
-fresh-context verify channel `presail.collatz.wallb.verify_l558_l559`, which
-was commissioned to refute the whole displayed L558 row frozen at pin
-`01b669694c250c06132d1b711d38ec3e5dae0a18` and read committed bytes only. The runner is adapted only to execute
-the adopted legs from this corpus home. Revision
+fresh-context verification vehicle, which was commissioned to refute the whole
+displayed L558 row frozen at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`
+and read committed bytes only. The runner is adapted only to execute the
+adopted legs from this corpus home. Revision
 `01b669694c250c06132d1b711d38ec3e5dae0a18` is not in the repository's history.
 The reviewed pages at it are preserved as plain files under
 `../assets/frozen_subject_01b66969/`: `_index.md.txt`, `_proof.md.txt`,

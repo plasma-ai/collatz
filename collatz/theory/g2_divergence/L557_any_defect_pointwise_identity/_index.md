@@ -176,10 +176,9 @@ high-precision redundant evaluation of the logarithmic constants.  Exit 0
 means every stated finite check passed; it does not prove the quantified
 clauses.
 
-**Tier 1.**  After promoting L548 first, the commissioning manager (label
-`presail.collatz.filings`) graded the contract-complete report of the
-isolated fresh-context verifier (label `verify_l557`) against the whole
-four-clause row frozen at pin
+**Tier 1.**  After promoting L548 first, the commissioning manager graded the
+contract-complete report of the isolated fresh-context verifier (label
+`verify_l557`) against the whole four-clause row frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier was charged to
 refute the exact representative and factored-unit identities, conductor
 fence, uniform run-fraction hypotheses, decimal displays, and every scope

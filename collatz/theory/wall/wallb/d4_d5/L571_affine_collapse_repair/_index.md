@@ -237,7 +237,7 @@ verification, never self-promotion.
 
 This grading record was itself adjudicated **refuted-as-stated** — record
 only, no finding on the mathematics and no tier move — on the report of
-the later pooled verify steward (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|its lot-5 report retained under evidence/verify/]]),
+the later pooled verify steward (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|its lot-5 report retained under evidence/verify/]]),
 for two record defects, both repaired here: the relied-on keeper legs had
 no claim-local home (they are now adopted under `evidence/verify/`, re-run
 green from this tree), and the harness was described as unqualifiedly
@@ -263,7 +263,7 @@ stated leg by leg). The record warrants exactly what it asserts.
       displayed statement, fenced to the witnessed inventory (the tier
       paragraph above).
 - [x] Grading record adjudicated refuted-as-stated — record only, no tier
-      move — by the later pooled verify steward ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|its retained lot-5 report]]); repairs applied: the keeper legs adopted under
+      move — by the later pooled verify steward ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|its retained lot-5 report]]); repairs applied: the keeper legs adopted under
       `evidence/verify/` (all three re-run green from this tree) and the
       census leg named as a shared-primitive reproduction rather than a
       disjoint route.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 72.4 independent verifier.
+"""Independent verifier.
 
 Written from the tracked lead's Setting section
 (collatz/research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate):
@@ -20,7 +20,7 @@ D3_j = max(3 d_j, D3_{j+1} - 2) from the exact terminal D3(1) = 3 (from the
 whose unique solution is D3(1)=3, D3(2)=1).
 
 Also re-checks, on every anchor of every processed orbit, the run-sequence
-calculus (CONVERGE 72.4 D1):
+calculus (D1):
   (R1) Q_i = max(0, N_{i+1} - 2 g_i)   [g_i = r_{i+1} - r_i - Delta_i >= 1]
   (R2) N_i = max(3 Delta_i, Q_i - 2 Delta_i)
   (R3) pd_i <=> Q_i <= 5 Delta_i

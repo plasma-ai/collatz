@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 137.1 battery: zero-read depth law, third implementation.
+"""Battery: zero-read depth law, third implementation.
 
 Independent re-derivation of every advertised number in the staged
 `zero_read_depth_persistence` and `mandatory_visit_supply_obstruction`

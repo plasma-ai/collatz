@@ -169,9 +169,9 @@ carries no warrant beyond their in-tree standing and this claim's
 own source-recorded clauses (v)-(vii).
 
 **Independent grading record (report pass; promotion blocked).**
-The commissioning manager (label `presail.collatz.filings`) graded
-the contract-complete report of the isolated fresh-context verifier
-(label `verify_l341`) against the whole displayed row frozen at pin
+The commissioning manager graded the contract-complete report of
+the isolated fresh-context verifier (label `verify_l341`) against
+the whole displayed row frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The census core came
 through a structurally disjoint recount: a backward 3-adic preimage
 census reproduced the forward census exactly on j in [8, 14] over

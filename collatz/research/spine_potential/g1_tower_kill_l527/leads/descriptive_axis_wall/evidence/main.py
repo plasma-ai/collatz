@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.12 independent checks (this seat's own implementation).
+"""Independent checks (this seat's own implementation).
 
 Nothing here imports or reuses the attack's code.  Four blocks:
 

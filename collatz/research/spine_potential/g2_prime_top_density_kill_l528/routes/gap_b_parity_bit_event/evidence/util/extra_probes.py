@@ -1,4 +1,4 @@
-"""CONVERGE 104.2 -- two probes the inherited attack left undone.
+"""Two probes the inherited attack left undone.
 
 Leg 1  (T3)/(R2)/(C-cage) cross-checked in the seed/endpoint coordinate.  The
        route page derives those clauses by v_2 algebra on the rail recurrence;

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 135.3 independent verifier (Claude Fable 5).
+"""Independent verifier (Claude Fable 5).
 
 Written from theorem STATEMENTS alone:
   - OFFSET_WINDOW.md Lemmas S/T + Theorem W (converge, new work, no prior

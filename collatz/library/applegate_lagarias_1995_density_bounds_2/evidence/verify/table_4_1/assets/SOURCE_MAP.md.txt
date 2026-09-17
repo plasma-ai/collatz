@@ -23,7 +23,7 @@ Every listed full identity was checked at the subject pin. Restricted full files
 
 ## Operating Git identities
 
-The frozen operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided root AGENTS.md and the holding-policy body of collatz/library/_index.md) were checked at the subject pin and read as operating context only. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+The frozen operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided root AGENTS.md and the holding-policy body of collatz/library/_index.md) were checked at the subject pin and read as operating context only.
 
 ## Exact named slices
 
@@ -64,7 +64,7 @@ These are coverage locators within the unchanged manifest-bound inserted-note sl
 
 ## Deployed operating identities
 
-The ten deployed operating files (node charter, configuration, template record, three steps and four skills) are relative to the commissioned node directory. All were regular files whose identities matched the accepted manifest before full display/read. They were read during PREPARE in this same reviewer context and identity-rechecked at WORK and final package review. No excluded agent directory/configuration/credential content was read. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+The ten deployed operating files (node charter, configuration, template record, three steps and four skills) are relative to the commissioned node directory. All were regular files whose identities matched the accepted manifest before full display/read. They were read during PREPARE in this same reviewer context and identity-rechecked at WORK and final package review. No excluded agent directory/configuration/credential content was read.
 
 ## Primary rendering and display
 

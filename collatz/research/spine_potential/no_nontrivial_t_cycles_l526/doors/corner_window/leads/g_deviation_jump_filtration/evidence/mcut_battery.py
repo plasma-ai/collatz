@@ -1,4 +1,4 @@
-"""CONVERGE 121.3 — the analog-cell battery for the m-cut rung.
+"""The analog-cell battery for the m-cut rung.
 
 `mcut.py` tests the family on RANDOM ladders.  Random ladders are not admissible
 words: a real word's excess staircase is nondecreasing with e_0 = 0 and its

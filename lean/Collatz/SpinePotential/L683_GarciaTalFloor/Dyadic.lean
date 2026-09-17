@@ -1,5 +1,5 @@
 /-
-CONVERGE 89.1 forward attack (this seat's own new work, beyond ATTACK's product).
+Forward attack (this seat's own new work, beyond ATTACK's product).
 
 ATTACK proved the weakest of the three seed targets, `GT6Census`.  This module
 proves the STRONGEST one, `GT6Dyadic` -- the explicitly-constanted form with

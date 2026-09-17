@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""r1a_third_check.py -- RESOLVE 3.16 (W3, leg R).
+"""r1a_third_check.py -- work item W3, leg R.
 
 This seat's OWN third implementation of both sides of THEOREM R1(a)
 (frozen ramp lead, display read this session):

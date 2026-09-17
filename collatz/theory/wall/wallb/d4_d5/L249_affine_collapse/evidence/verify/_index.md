@@ -39,7 +39,7 @@ claim's existing author evidence and adds no maintained independent primitive.
 
 **Second-pass keeper adoption.**  The commissioning manager copied
 `l249_affine_leg.py` byte-for-byte from the isolated second verification
-vehicle (report commit `f7460d0`, frozen claim pin
+(its report commit `f7460d0`, frozen claim pin
 `c4f63274ec2969223b6bda01b5f6321a74d6e370`) after grading the report.
 Each adopted executable was run from this in-tree directory.  This adoption is
 a custody/provenance act only: it asserts no tier and no refutation.

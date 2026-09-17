@@ -1,4 +1,4 @@
-"""CONVERGE 125.2 — independent re-derivation of the 125.2 reset-event claims.
+"""Independent re-derivation of the 125.2 reset-event claims.
 
 Written from the FILED route-page rules only (ADM / LET / DROP / C1 / (RUN2) /
 (Y1)-(Y5) / the paired demand), never from the ATTACK driver.  Exact integers

@@ -158,9 +158,9 @@ primitive-root lift and the order-of-a-power formula are proved inline rather
 than cited, so `depends_on` is empty as a fact about the proof and not only as
 a frontmatter convention.
 
-**Tier 1.**  The commissioning manager (label `presail.collatz.filings`) graded
-the contract-complete report of the isolated fresh-context verifier (label
-`verify_l561`) against the whole five-clause row plus its fences, frozen at pin
+**Tier 1.**  The commissioning manager graded the contract-complete report of
+the isolated fresh-context verifier (label `verify_l561`) against the whole
+five-clause row plus its fences, frozen at pin
 `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  The verifier was charged to
 refute; it read only bytes extracted from that pin by `git archive`, held an
 empty subscription table and an empty inbox from first orientation to filing,

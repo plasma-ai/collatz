@@ -1,4 +1,4 @@
-"""CONVERGE 138.3 -- shared-nothing verification battery.
+"""Shared-nothing verification battery.
 
 Written at the CONVERGE seat.  Imports nothing from the attack drivers and
 re-derives every object from its *stated definition*:
@@ -166,7 +166,7 @@ def block_map(depths: list[int]) -> tuple[Fraction, Fraction]:
 
 
 def main(out: Path) -> None:
-    say("CONVERGE 138.3 INDEPENDENT BATTERY PASS")
+    say("INDEPENDENT BATTERY PASS")
     say()
 
     # =========================================================== A. the codes

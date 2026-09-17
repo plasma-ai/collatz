@@ -635,7 +635,7 @@
     {
       "file": "PRIMARY_READ_RECORD.json",
       "pointer": "/primary, /own_primary_artifacts",
-      "operation": "omit byte-count and SHA-256 identity members"
+      "operation": "omit byte-count, SHA-256 identity, git blob id and matches_manifest members"
     },
     {
       "file": "artifacts/PRIMARY_COMMANDS.json",

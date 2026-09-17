@@ -29,9 +29,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** The verifier legs and `common.py` are adopted byte-for-byte
-from the isolated fresh-context verify channel
-`presail.collatz.wallb.verify_l558_l559`, which was commissioned to refute the
-whole displayed L559 row frozen at pin `01b669694c250c06132d1b711d38ec3e5dae0a18` and read committed bytes only.
+from the isolated fresh-context verification vehicle, which was commissioned to
+refute the whole displayed L559 row frozen at pin
+`01b669694c250c06132d1b711d38ec3e5dae0a18` and read committed bytes only.
 The labeled author-route dump has only its input path adapted from the frozen
 artifact tree to this claim's local `../main.py`; the runner is adapted to the
 corpus home and clears generated data before every run. Revision

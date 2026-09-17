@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 154.1 -- two new results beyond the inherited attack.
+"""Two new results beyond the inherited attack.
 
 R1  AFFINE PRIMITIVITY RIGIDITY.  For odd c with gcd(c, Delta) = 1, the
     two-branch map T_c(y) = (3y+c)/2 (y odd), y/2 (y even) has a cycle at cell

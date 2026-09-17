@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_all.sh — every leg of the verify_l198 attack harness; exits 0
+# run_all.sh — every leg of the L198 attack harness; exits 0
 # iff all legs pass. Rerun from a clean clone of this repo:
 #   bash collatz/theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh
 # Requirements: python3 and tar on PATH; pip must resolve the frozen
@@ -11,7 +11,7 @@ set -u
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SNAPSHOT="$HERE/../assets/frozen_author_rerun"
 PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
-WORK="${TMPDIR:-/tmp}/verify_l198_harness.$$"
+WORK="${TMPDIR:-/tmp}/l198_harness.$$"
 mkdir -p "$WORK"
 trap 'rm -rf "$WORK"' EXIT
 

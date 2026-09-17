@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 1.20 — THEOREM R2 driver: the anchor-dominant endpoint family.
+"""THEOREM R2 driver: the anchor-dominant endpoint family.
 
 Exact stdlib integer arithmetic only. Every bound is checked as an integer
 inequality; no floats decide any verdict. All search/iteration bounds are

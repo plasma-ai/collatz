@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.3: exact ceiling for the door's recorded MIN-GAP open question.
+"""Exact ceiling for the door's recorded MIN-GAP open question.
 
 CLAIM (one line, no new analytic input).  For a positive integer T-orbit germ at
 base value x_r, with A(N) = 3^{O(N)}/2^N and P(N) = prod_{j<N, w_j=1}(1+1/(3x_j)):

@@ -1,7 +1,7 @@
 """Certified log2 comparisons by directed-rounding binary exponentiation.
 
-Verifier-owned primitive for the wallb verify harness (vehicle
-stress.root.wallb_verify2). Every bound is exact-integer arithmetic on
+Verifier-owned primitive for the wallb verify harness (second independent
+verification vehicle). Every bound is exact-integer arithmetic on
 (mantissa, exponent) pairs value = mant * 2^exp with directed rounding:
 lower bounds round mantissas down, upper bounds round up, so the final
 comparison against a power of two is a certified strict inequality.

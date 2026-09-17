@@ -1,4 +1,4 @@
-"""RESOLVE 4.10 shared machinery — written from the dossier STATEMENTS alone.
+"""Shared machinery — written from the dossier STATEMENTS alone.
 
 No code here is copied from tmp/attack/ or tmp/converge/ drivers (none of
 their .py files were read before this module and its drivers were written;

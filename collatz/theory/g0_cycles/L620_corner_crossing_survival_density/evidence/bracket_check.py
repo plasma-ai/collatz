@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 133.3: real enumeration behind L620's certified sigma brackets.
+"""Real enumeration behind L620's certified sigma brackets.
 
 Replaces the two tautological rows of the attack's `l620_repair_check.py`
 ("sigma1/sigma2 strict certified bracket": they compared s1 against

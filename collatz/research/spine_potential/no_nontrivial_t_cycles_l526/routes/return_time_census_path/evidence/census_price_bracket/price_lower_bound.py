@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.6: a RIGOROUS LOWER bound on the corner-window census price.
+"""A RIGOROUS LOWER bound on the corner-window census price.
 
 The upper bound (rigorous_price_bound.py) says the census costs at most 2^64.44.
 This driver bounds it from below, so the operator gets a two-sided bracket and

@@ -184,12 +184,11 @@ path-count/spectral certificates; it does not kill width-growing
 exact machines, and it says nothing about residue-vs-arc sharpening
 routes.
 
-**Tier 1.**  The commissioning manager (label
-`presail.collatz.filings`) graded the contract-complete report of the
-isolated fresh-context verifier (label `verify_l343`) against the
-whole displayed row -- the self-contained counting-law re-proof,
-clauses (a)--(d), every constant, fence, consequence sentence, and
-the reproducibility note -- frozen at pin
+**Tier 1.**  The commissioning manager graded the contract-complete
+report of the isolated fresh-context verifier (label `verify_l343`)
+against the whole displayed row -- the self-contained counting-law
+re-proof, clauses (a)--(d), every constant, fence, consequence
+sentence, and the reproducibility note -- frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier's
 strongest attack went at the definition everything composes
 through, reading "before first leaving it" over the full T-orbit

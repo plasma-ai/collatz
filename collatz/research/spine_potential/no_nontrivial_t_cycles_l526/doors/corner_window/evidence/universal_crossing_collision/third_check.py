@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 133.1 third implementation (fresh code, exact integers, stdlib).
+"""Third implementation (fresh code, exact integers, stdlib).
 
 Independently re-derives, from the statements in NEW_WORK.md alone:
   T1  N1 universal crossing-collision law on fresh random trajectories

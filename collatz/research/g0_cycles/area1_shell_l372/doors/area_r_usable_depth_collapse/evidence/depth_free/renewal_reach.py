@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.9 NEW WORK: the low-run renewal reach (Theorem R), and the
+"""The low-run renewal reach (Theorem R), and the
 finite-prefix generalization of the C2 obstruction.
 
 Two new results, both exact-integer:

@@ -1,4 +1,4 @@
-# P01R assessed-source map
+# Assessed-source map for the focused Tao source-statement review
 
 **Scoped decision: PASS — refutation-failed for the commissioned source-fidelity clauses only.** No proof, mathematical-truth, other-result, class-application, standing or tier verdict follows. REPORT.md contains attacks F01–F10 and exact limits.
 

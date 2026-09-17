@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.10 new work: the branch criterion and the interface identity.
+"""The branch criterion and the interface identity.
 
 Two new claims, built on the verified transfer (C1-C3).
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 121.2 N5: what the mass floor 2*Phi prices the corner window at.
+"""What the mass floor 2*Phi prices the corner window at.
 
 Inputs read from the tracked corpus (cited, never re-proved):
   * L619 corner window (t0, X*]  -- the row in collatz/lemmas.md;

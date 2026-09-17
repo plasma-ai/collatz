@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 135.1 independent verifier — fresh code, no reuse of attack or
+"""Independent verifier — fresh code, no reuse of attack or
 converge drivers. Exact integer/Fraction arithmetic throughout; every verdict
 printed. Re-run: venv python resolve_independent.py  (stdlib only).
 """

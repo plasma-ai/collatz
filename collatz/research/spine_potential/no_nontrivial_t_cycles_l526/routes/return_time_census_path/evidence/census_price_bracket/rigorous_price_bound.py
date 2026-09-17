@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.6: an unconditional price bound for the corner-window census.
+"""An unconditional price bound for the corner-window census.
 
 No growth fit.  Two exact ingredients from one (k, f) word DP:
 

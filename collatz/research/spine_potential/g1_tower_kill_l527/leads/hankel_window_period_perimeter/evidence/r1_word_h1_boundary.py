@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""r1_word_h1_boundary.py -- RESOLVE 3.16 (W3).
+"""r1_word_h1_boundary.py -- work item W3.
 
 The H1 boundary of the R1 family, against the KERNEL definitions
 (lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Statement.lean):

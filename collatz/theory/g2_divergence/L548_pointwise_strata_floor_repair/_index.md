@@ -227,9 +227,8 @@ needed by NPT, BTF, K-TAIL, DIV, or F1.  The omission is explicit rather than a 
 loss.  F1 remains restricted to one defect block; the aperiodic diagonal and
 the coset-minimum lower bound remain open.
 
-**Tier 1.**  The commissioning manager (label
-`presail.collatz.filings`) graded the contract-complete report of the
-isolated fresh-context verifier (label `verify_l548`) against the entire
+**Tier 1.**  The commissioning manager graded the contract-complete report of
+the isolated fresh-context verifier (label `verify_l548`) against the entire
 NPT/BTF/K-TAIL/DIV/F1 row frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier was charged to
 refute the signed and any-alphabet quantifiers, exception classification,

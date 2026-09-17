@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 121.2: independent re-derivation of Leg B (DERIVATION section 4).
+"""Independent re-derivation of Leg B (DERIVATION section 4).
 
 Written from the DERIVATION's stated formulas alone; shares no code with the
 attack drivers.  It checks

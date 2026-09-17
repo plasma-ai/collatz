@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 121.2: what corridor ceiling would kill each crown stratum.
+"""What corridor ceiling would kill each crown stratum.
 
 Every crown of mass E has V_min >= (the minimum over single-run crowns of that
 mass), because two or more runs already cost Phi + g(1) = 1.9291, more than any

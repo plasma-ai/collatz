@@ -1,4 +1,4 @@
-"""CONVERGE 72.4 -- the run-sequence calculus, tested against exact orbits.
+"""The run-sequence calculus, tested against exact orbits.
 
 Candidate reformulation.  Let the orbit's maximal odd runs be
 (rho_1, Delta_1), (rho_2, Delta_2), ... in clock order: run i starts at clock

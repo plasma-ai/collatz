@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 2.13 engine: R1 injectivity + coupling faithfulness, R2 smallness
+"""Engine: R1 injectivity + coupling faithfulness, R2 smallness
 dichotomy + certified corner exponent + count margin, R3 degree-2 probe.
 
 Exact arithmetic throughout (int / fractions.Fraction). Stdlib only.
@@ -156,7 +156,7 @@ def main():
     global CONTROL
     random.seed(20260731)
 
-    print("=== RESOLVE 2.13 wall engine ===")
+    print("=== carry-collapse wall engine ===")
     print(f"control mode: {CONTROL or 'none'}")
 
     # ------------------------------------------------------------------
@@ -485,7 +485,7 @@ def main():
     check("H1 scale-matched degree-2 differences show no super-cancellation",
           min_ratio is not None and min_ratio > Fraction(1, 10 ** 6), h1_note)
     print("    NOTE: H1 is computational evidence on a bounded test bed only —")
-    print("    the degree-2 class remains OPEN (CONVERGE 2.13 open item 1);")
+    print("    the degree-2 class remains OPEN (carry-collapse open item 1);")
     print("    this probe adds: window-forced smallness of a scale-matched")
     print("    quadratic demands orbit-point product coincidences, which are")
     print("    themselves orbit data, not Delta arithmetic.  Conjecture rung.")

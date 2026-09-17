@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.15: independent verification + the exact reach cell of the
+"""Independent verification + the exact reach cell of the
 quasi-affine collapsed class.
 
 Two jobs, both from first principles (nothing imported from tmp/attack/):
@@ -370,7 +370,7 @@ def main() -> int:
     ap.add_argument("--blocks", type=int, default=200)
     ns = ap.parse_args()
 
-    out = ["CONVERGE 3.15 reach-cell checker (independent of tmp/attack)"]
+    out = ["Reach-cell checker (independent of the attack code)"]
     lam_lo, lam_hi = lambda_interval()
     out.append(f"log_2(3) in ~({float(lam_lo):.12f},{float(lam_hi):.12f})")
     out.append("")

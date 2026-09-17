@@ -2,7 +2,7 @@
 """
 W_{5/3} kills the (H) cap at every denominator with liminf poly(K) >= 5.
 
-RESOLVE 1.17 evidence driver. Stdlib only. Every verdict-determining
+Evidence driver. Stdlib only. Every verdict-determining
 comparison is an exact integer comparison; floats appear only in
 reading-only display columns and never decide a check.
 

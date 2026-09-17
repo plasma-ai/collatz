@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 125.1 frontier probe — the general-r paired demand.
+"""Frontier probe — the general-r paired demand.
 
 Claims verified exhaustively on corner chains under a limit (exact integers):
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.10 NEW WORK (N6): the demand's scope is exactly the small digits.
+"""The demand's scope is exactly the small digits.
 
 Cond_3 (the selector's (H1) scoping clause) fails at level j iff a_j <= 2.
 

@@ -1,4 +1,4 @@
-CONVERGE 138.3 INDEPENDENT BATTERY PASS
+INDEPENDENT BATTERY PASS
 
 A. seed identities: raw dynamics vs THEOREM I.1 ledger vs closed form
    K=  24: raw-dynamics seed == I.1 ledger == closed form, both codes

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 121.2 extension N4: the crown side of the corner congruence, exactly.
+"""Extension: the crown side of the corner congruence, exactly.
 
 Once the E=4 crown is pinned to beta + j*alpha (rung 11 / N3), every crown site
 is an explicit 2-3 monomial in (Z/Delta)^*, because G^alpha = 3/2 and

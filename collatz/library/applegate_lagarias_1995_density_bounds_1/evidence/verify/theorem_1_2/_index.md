@@ -101,7 +101,10 @@ The source map's input inventory lists the mathematical inputs only; the
 operating-environment files the examiner could read (repository instructions,
 wiki conventions, campaign guides and the deployed node files) are named in
 prose as isolation facts and omitted from the inventory because they are not
-mathematical inputs. The reviewed source pages are preserved under
+mathematical inputs. Per-file SHA-256 columns and hash sentences and the
+reviewer's deployment identifier were taken out of both documents under
+convention 9; the subject revision, paths, read scopes, findings and PASS
+verdict are unchanged. The reviewed source pages are preserved under
 `assets/subject/` as described above.
 
 The examiner's two page images, the identity manifests, the rebuild helper and

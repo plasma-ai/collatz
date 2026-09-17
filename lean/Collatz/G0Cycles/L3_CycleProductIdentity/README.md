@@ -326,11 +326,12 @@ convergent of `Real.logb 2 3`, while its power comparison is `2 < 3`.
 ## Author checks and verification
 
 The [Standing paragraph on L3's page](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/_index.md)
-records an older independent fresh-context whole-claim refutation campaign:
-5n+1 stress with independent rational atanh enclosures and certified convergent
-windows, an independent e² < 8 certification, re-derivation of the unreduced
-direction, the converse guard, and the 3n-1 twin. That historical summary still
-does not identify the exact reviewed inputs or link its primary assessment.
+records an earlier independent fresh-context whole-claim verification that
+failed to refute the claim: 5n+1 stress with independent rational atanh
+enclosures and certified convergent windows, an independent e² < 8
+certification, re-derivation of the unreduced direction, the converse guard,
+and the 3n-1 twin. That summary still does not identify the exact reviewed
+inputs or link its primary assessment.
 
 The separate [current fidelity record](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
 retains the independent examination by the Codex examiner session and the
@@ -347,8 +348,8 @@ and runs the unchanged finite Python keeper and standalone Lean surface and
 keeper. These checks do not substitute for the adopted revision's non-author
 clean-checkout gate. The claim stays at tier 1 until the separate eligible
 promotion decision. The correspondence account above remains author-written;
-the new independent finding does not fill in the older campaign's missing
-primary report.
+the new independent finding does not supply the primary report that the
+earlier verification lacks.
 
 [AuthorChecks.lean](AuthorChecks.lean) contains exact kernel computations on
 the positive cycle, its rotation, the negative cycles through -1, -5, and -17,

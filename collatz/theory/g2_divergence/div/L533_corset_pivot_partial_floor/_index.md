@@ -144,9 +144,8 @@ L325, L329, L330, and L335 stand at tier 1, and so does the directly consumed
 re-proof of the universal law in L343; with the whole row independently
 verified, this claim stands at tier 1.
 
-**Tier 1.**  The commissioning manager (label
-`presail.collatz.filings`) graded the contract-complete report of the
-isolated fresh-context verifier (label `verify_l533`) against the whole
+**Tier 1.**  The commissioning manager graded the contract-complete report of
+the isolated fresh-context verifier (label `verify_l533`) against the whole
 displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
 The verifier was charged to refute clauses (a)--(c), every constant, the hover
 discharge, and every fixed-slope and uniformity fence.  Its strongest attack

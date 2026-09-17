@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 2.11 new work: the m-block compression of the corner residual, the
+"""The m-block compression of the corner residual, the
 certificate-size floor for interval closure, and the integral-fixed-point census
 at analog cells.
 

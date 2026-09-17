@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 135.1 independent checks: WINDOW-FLOOR reach, re-derived.
+"""Independent checks: WINDOW-FLOOR reach, re-derived.
 
 Written cold at the CONVERGE seat. Every check here is an INDEPENDENT
 re-derivation from a stated rule, not a call into an ATTACK artifact:

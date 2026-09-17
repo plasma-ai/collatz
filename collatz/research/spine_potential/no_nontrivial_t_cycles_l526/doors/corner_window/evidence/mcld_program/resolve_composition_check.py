@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 133.3: the honest composition-forcing check for clause 2'.
+"""The honest composition-forcing check for clause 2'.
 
 Certifies, in exact integer arithmetic, the corrected form of the CONVERGE
 SS8 composition argument:

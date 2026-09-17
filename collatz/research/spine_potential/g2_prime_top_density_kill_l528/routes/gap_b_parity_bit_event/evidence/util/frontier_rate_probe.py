@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 126.1 frontier probe: the (1') rate that T9's census measures.
+"""Frontier probe: the (1') rate that T9's census measures.
 
 gap_a's reopening condition (1') asks for a WORD-UNIFORM pointwise lower bound
 on the cylinder minimum of a supercritical corner word.  The route's (T9)

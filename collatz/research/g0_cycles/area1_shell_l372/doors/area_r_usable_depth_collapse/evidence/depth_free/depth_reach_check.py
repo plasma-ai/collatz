@@ -1,4 +1,4 @@
-"""CONVERGE 32.2 new work — the exact depth-admissibility and reach law.
+"""The exact depth-admissibility and reach law.
 
 The dossier's window hypothesis (W) is
 

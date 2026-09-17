@@ -1,6 +1,6 @@
 ---
 name: theory/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/statement_correspondence
-title: L683 statement-correspondence note (RESOLVE 70.6 repaired draft — Tier 0)
+title: L683 statement-correspondence note (repaired draft — Tier 0)
 desc: Author note mapping the L683 row and page to the Lean surface; the subject record cross-checked by the fidelity audit.
 tags: []
 sources: []
@@ -8,7 +8,7 @@ created: 2026-08-05T01:06:43Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# L683 statement-correspondence note (RESOLVE 70.6 repaired draft — Tier 0)
+# L683 statement-correspondence note (repaired draft — Tier 0)
 
 ## Standing and scope
 
@@ -138,7 +138,7 @@ the original canonical bytes from the corrected bytes retained in the corpus:
   and are not in the repository's history. Their doc comments still carry
   the refuted "independent routes" wording. This wording is the defect
   corrected below.
-- **Fixed bytes** (RESOLVE 70.6; doc-comment-only repair of exactly that
+- **Fixed bytes** (doc-comment-only repair of exactly that
   wording, in `Proof.lean` and `Fidelity.lean`): the eight modules as landed at
   commit `0c557eaa` under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`;
   the other six modules byte-identical to canonical. Comment-stripped sources of

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 3.17: the pd decision horizon lemma, exact integer form.
+"""The pd decision horizon lemma, exact integer form.
 
 LEMMA (pd decision horizon).  Let y >= 1 be an integer, y + 1 = 2^L H with
 H odd.  If k >= 1 and 3 v2(T^k(y)+1) - 2k > 3L (a violation of pd-ness at

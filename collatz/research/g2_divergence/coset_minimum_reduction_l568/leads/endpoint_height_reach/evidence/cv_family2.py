@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.2 -- where the gap-criterion converse's reads actually sit.
+"""Where the gap-criterion converse's reads actually sit.
 
 Corrects a wrong proposition of my own first pass: I priced the escape through
 the "strip" form of THEOREM G (valid only when 2^v L > D) and found ZERO hits on
