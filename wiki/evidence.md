@@ -47,8 +47,10 @@ not describe a local repair as an author-issued erratum.
 
 For web sources, record the author or account, URL, date, and available version
 or commit. Trace announcements to the actual argument and record acceptance
-evidence separately. A search result, a status label, or the absence of a later
-paper does not by itself settle a mathematical question.
+evidence separately. An X post is not a citable web source: never link or quote
+one; cite the argument it points to, and name X only as part of the dated search
+scope. A search result, a status label, or the absence of a later paper does not
+by itself settle a mathematical question.
 
 ## Mathematical review
 
