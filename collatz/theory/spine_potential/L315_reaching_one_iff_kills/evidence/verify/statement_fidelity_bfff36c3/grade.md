@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity_bfff36c3/grade
-title: Grade: whole-statement fidelity audit of `Collatz.L315.claim` (claim L315)
-desc: Grade of the L315 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract and independence checks and the grader's own re-mapping and elaboration check; grade PASS, tier 2 asserted for L315 at bfff36c3 on the clean-gate and filing conditions it lists.
+title: "Grade: whole-statement fidelity audit of `Collatz.L315.claim` (claim L315)"
+desc: "Grade of the L315 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract and independence checks and the grader's own re-mapping and elaboration check; grade PASS, tier 2 asserted for L315 at bfff36c3 on the clean-gate and filing conditions it lists."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

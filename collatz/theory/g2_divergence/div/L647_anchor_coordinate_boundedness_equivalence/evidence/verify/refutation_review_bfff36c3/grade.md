@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review_bfff36c3/grade
-title: L647 grade: refutation-charge whole-claim review
-desc: Grade of the L647 refutation-charge review by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence, the grader's own re-derivation and a third-route check of A1; grade PASS, tier 1 asserted for L647 at bfff36c3 while its six premises stand at tier at least 1, with filing conditions.
+title: "L647 grade: refutation-charge whole-claim review"
+desc: "Grade of the L647 refutation-charge review by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence, the grader's own re-derivation and a third-route check of A1; grade PASS, tier 1 asserted for L647 at bfff36c3 while its six premises stand at tier at least 1, with filing conditions."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

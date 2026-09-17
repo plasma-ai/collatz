@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review_bfff36c3/report
 title: L647 refutation-charge whole-claim review
-desc: Refutation-charge whole-claim review of L647 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): A1 proved unconditionally by a negative-seed route, the ladder stabilization, strict Phi monotonicity, both directions, the plus-lane scope, the six premises and the five-leg gate attacked, with two runnable legs and eleven planted controls; verdict refutation-failed.
+desc: "Refutation-charge whole-claim review of L647 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): A1 proved unconditionally by a negative-seed route, the ladder stabilization, strict Phi monotonicity, both directions, the plus-lane scope, the six premises and the five-leg gate attacked, with two runnable legs and eleven planted controls; verdict refutation-failed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity_bfff36c3/grade
-title: Grade: L260 whole-statement fidelity audit
-desc: Grade of the L260 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own re-map and recomputation; grade PASS on the review, tier 2 declined at bfff36c3 and no tier asserted, with the partial-kernel-warrant standing form and two routes to a future tier 2 prescribed.
+title: "Grade: L260 whole-statement fidelity audit"
+desc: "Grade of the L260 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own re-map and recomputation; grade PASS on the review, tier 2 declined at bfff36c3 and no tier asserted, with the partial-kernel-warrant standing form and two routes to a future tier 2 prescribed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

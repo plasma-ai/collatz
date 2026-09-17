@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity_bfff36c3/report
-title: L260 whole-statement fidelity audit: `Collatz.L260.claim` against the card statement
-desc: Whole-statement fidelity audit of `Collatz.L260.claim` against the L260 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1); verdict refuted-as-stated for the fidelity assertion: the 23 rendered conjuncts hold at equal or greater strength with conventions intact, but the per-window corollary, the window exhibit and the three rational-sign sentences are not conjuncts of the named declaration.
+title: "L260 whole-statement fidelity audit: `Collatz.L260.claim` against the card statement"
+desc: "Whole-statement fidelity audit of `Collatz.L260.claim` against the L260 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1); verdict refuted-as-stated for the fidelity assertion: the 23 rendered conjuncts hold at equal or greater strength with conventions intact, but the per-window corollary, the window exhibit and the three rational-sign sentences are not conjuncts of the named declaration."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

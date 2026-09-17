@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/grade
 title: Grade of the L594 whole-claim review
-desc: Grade of the first-cycle L594 review by a separately spawned fresh-context session (Claude Fable 5.1): every contract part present and nothing false found, but the disclosed over-read of excluded card prose leaves one independence fact unmet; grade WITHHELD, no tier asserted, a fresh reviewer required.
+desc: "Grade of the first-cycle L594 review by a separately spawned fresh-context session (Claude Fable 5.1): every contract part present and nothing false found, but the disclosed over-read of excluded card prose leaves one independence fact unmet; grade WITHHELD, no tier asserted, a fresh reviewer required."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

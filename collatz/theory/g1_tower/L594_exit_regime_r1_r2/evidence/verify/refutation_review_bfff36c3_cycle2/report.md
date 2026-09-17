@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle2/report
 title: L594 — second independent cycle, refutation charge
-desc: Second-cycle refutation-charge whole-claim review of L594 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1) on a tightened read set: THEOREM U and R-1 re-derived, R-2's bracket and tail argument, the census recounted along the 3n+1 map, four planted controls; verdict refutation-failed.
+desc: "Second-cycle refutation-charge whole-claim review of L594 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1) on a tightened read set: THEOREM U and R-1 re-derived, R-2's bracket and tail argument, the census recounted along the 3n+1 map, four planted controls; verdict refutation-failed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

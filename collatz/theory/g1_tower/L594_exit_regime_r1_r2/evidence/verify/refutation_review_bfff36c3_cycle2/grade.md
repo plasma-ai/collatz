@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle2/grade
 title: Grade — L594 at bfff36c3, whole-claim refutation-charge review
-desc: Grade of the second-cycle L594 review by a separately spawned fresh-context session (Claude Fable 5.1): contract complete, the isolation rulings, the grader's own re-derivation and reruns; grade PASS, tier 1 asserted for L594 at bfff36c3 (R-1 outright, R-2 as the explicit conditional on L579(iv)) with filing conditions.
+desc: "Grade of the second-cycle L594 review by a separately spawned fresh-context session (Claude Fable 5.1): contract complete, the isolation rulings, the grader's own re-derivation and reruns; grade PASS, tier 1 asserted for L594 at bfff36c3 (R-1 outright, R-2 as the explicit conditional on L579(iv)) with filing conditions."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

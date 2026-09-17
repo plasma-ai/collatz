@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity_bfff36c3/report
-title: L153 whole-statement fidelity audit: `Collatz.L153.claim` against the card statement
-desc: Whole-statement fidelity audit of `Collatz.L153.claim` against the L153 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping both ways, convention and off-by-one attacks, axioms, shared-vocabulary narrowing, two Lean probes and harness mutants; verdict refutation-failed, with three non-conjunct sentences filed as findings.
+title: "L153 whole-statement fidelity audit: `Collatz.L153.claim` against the card statement"
+desc: "Whole-statement fidelity audit of `Collatz.L153.claim` against the L153 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping both ways, convention and off-by-one attacks, axioms, shared-vocabulary narrowing, two Lean probes and harness mutants; verdict refutation-failed, with three non-conjunct sentences filed as findings."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

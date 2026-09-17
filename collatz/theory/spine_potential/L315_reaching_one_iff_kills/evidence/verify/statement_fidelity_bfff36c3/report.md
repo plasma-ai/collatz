@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity_bfff36c3/report
-title: Whole-statement fidelity audit: `Collatz.L315.claim` against claim L315
-desc: Whole-statement fidelity audit of `Collatz.L315.claim` against the L315 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping in both directions, strengthening and weakening attacks, the axiom set and declaration type, shared-definition narrowing; verdict refutation-failed.
+title: "Whole-statement fidelity audit: `Collatz.L315.claim` against claim L315"
+desc: "Whole-statement fidelity audit of `Collatz.L315.claim` against the L315 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping in both directions, strengthening and weakening attacks, the axiom set and declaration type, shared-definition narrowing; verdict refutation-failed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

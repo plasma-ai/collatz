@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity_bfff36c3/grade
-title: Grade: L153 whole-statement fidelity audit (`Collatz.L153.claim`)
-desc: Grade of the L153 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own mathematical check; grade PASS, tier 2 asserted conditional on the non-author clean gate, naming the three statement sentences outside the named declaration and the filing conditions.
+title: "Grade: L153 whole-statement fidelity audit (`Collatz.L153.claim`)"
+desc: "Grade of the L153 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own mathematical check; grade PASS, tier 2 asserted conditional on the non-author clean gate, naming the three statement sentences outside the named declaration and the filing conditions."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z

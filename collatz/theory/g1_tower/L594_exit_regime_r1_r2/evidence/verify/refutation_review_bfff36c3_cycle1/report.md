@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/report
 title: L594 whole-claim review (refutation charge)
-desc: First-cycle refutation-charge whole-claim review of L594 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): fifteen attacks on R-1, R-2 and the census clause, a direct-anchor recount and planted controls; verdict refutation-failed, with a disclosed over-read of the card body beyond the statement.
+desc: "First-cycle refutation-charge whole-claim review of L594 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): fifteen attacks on R-1, R-2 and the census clause, a direct-anchor recount and planted controls; verdict refutation-failed, with a disclosed over-read of the card body beyond the statement."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
