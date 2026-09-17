@@ -115,7 +115,7 @@ sub-problem).** (16.20)'s unrestricted non-stabilization proposition
 — the forecast site on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]],
 y_t ≢ ω_t (mod 2) infinitely often — and the NSP target on
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]],
 #supp₂ ν(W_ε) = ∞, are the same SHAPE of statement in two coordinate
 systems — an UNPROVED candidate correspondence: the class domains and
 the anchoring invariants (Φ_j → ∞ on the NSP lead vs R_{N_j} → ∞ at

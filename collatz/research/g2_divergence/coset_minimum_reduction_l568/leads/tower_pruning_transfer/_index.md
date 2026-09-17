@@ -79,7 +79,7 @@ binary words replaced by exponent residues.
 has its stem -- k == -1 (mod P_n) carries M_n = 4 at every level,
 L561's unique full-period minimizer, staying below every threshold
 forever exactly as L564's clause (3) stems do -- and
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|the
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|the
 full-fiber lead's counting identity makes the survivor count below a
 fixed threshold level-independent (about 2Y/9 exponent residues, each
 value attained once per period)]], so the pruned tree neither empties

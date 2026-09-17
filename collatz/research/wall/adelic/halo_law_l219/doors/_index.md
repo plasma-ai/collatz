@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:25:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
 # research/wall/adelic/halo_law_l219/doors
@@ -27,7 +27,7 @@ opposite cycle truth, so no functional of depth-s halo data
 decides; the decisive depth is exactly the rigidity threshold,
 and reaching it re-poses the original problem.
 
-[[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analogue/_index|o2_wild_prime_analogue/]]: Open door: is there any wild-prime analog of the halo law — a
+[[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog/_index|o2_wild_prime_analog/]]: Open door: is there any wild-prime analog of the halo law — a
 rule computing v_p of the cycle-equation quantities from word
 statistics at a prime p >= 5? No run/block-statistic rule exists:
 killed at p = 5 by an explicit same-cell pair with identical run

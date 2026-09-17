@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/evidence
+name: research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence
 desc: |
   One exact driver plus a separate verifier for the identity chain at
   the four enumerable decided rows: (V_1, V_2) = (52,0), (719,10),
@@ -11,14 +11,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/evidence
+# research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/_index|..]]
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/evidence/main.py|main.py]]: ...
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence/main.py|main.py]]: ...
 
 ***
 
@@ -35,7 +35,7 @@ the 46075 row; it is not in the repository's dependency groups, and
 on the command line. From the repository root:
 
 ```sh
-uv run --no-sync --with numpy python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/evidence/main.py
+uv run --no-sync --with numpy python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence/main.py
 ```
 
 The battery takes a few seconds.

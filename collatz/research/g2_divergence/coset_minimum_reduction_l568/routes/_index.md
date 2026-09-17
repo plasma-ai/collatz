@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-09-07T06:05:31Z
+updated: 2026-09-17T10:05:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes
@@ -57,7 +57,7 @@ per-factor demand floor, and (FA-II) a certified finite-window
 decision for r < R(pi). Calibrated onsets; the sole open arithmetic
 content is the X_d cap. Lead language throughout.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/_index|fibre_lattice_repulsion_svp/]]: Open route (lead): the k=2 digit-fiber upper bound as a repulsion
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/_index|fiber_lattice_repulsion_svp/]]: Open route (lead): the k=2 digit-fiber upper bound as a repulsion
 statement for the u-twisted corner lattice, now probed. The
 naive-box short-vector ABSENCE instantiation is falsified with
 exact certificates on 13/14 decided rows; at the 46075

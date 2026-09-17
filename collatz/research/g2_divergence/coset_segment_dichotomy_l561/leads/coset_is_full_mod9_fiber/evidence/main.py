@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic exact-arithmetic checks for the coset_is_full_mod9_fibre lead.
+"""Deterministic exact-arithmetic checks for the coset_is_full_mod9_fiber lead.
 
 The lead's counting proof carries its universal quantifiers; this program
 checks exact finite shadows on a declared grid, independently of the parent
@@ -273,7 +273,7 @@ def main() -> None:
     elapsed = time.monotonic() - started
     mode = "quick" if args.quick else "full"
     print(
-        f"coset_is_full_mod9_fibre finite checks completed in {elapsed:.3f}s; "
+        f"coset_is_full_mod9_fiber finite checks completed in {elapsed:.3f}s; "
         f"{CHECKS.count} substantive checks; mode={mode}"
     )
     sys.exit(checker.finish())

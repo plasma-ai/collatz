@@ -386,7 +386,7 @@ residual there and this map's gap g2 is one instrument menu for it.
     must avoid (routing through an equal-factor collision). Whether CF
     is terminal for every equal-factor instrument not yet built is the
     open question.  (ii) The NSP instrument family on
-    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
     is placed against the steady lead's wall inventory (verdict
     standing): OUTSIDE walls FOUR/FIVE/SIX — no fixed-modulus 3-adic
     reader, no empty-fiber CRT claim, and it occupies the adaptive

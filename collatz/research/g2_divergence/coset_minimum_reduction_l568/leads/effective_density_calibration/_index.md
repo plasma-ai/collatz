@@ -47,7 +47,7 @@ whose F1 fence records both facts]] -- the rider carried by
 funnel identification]]. Within that fence, the positional
 visitation statement for the 3-power orbit is the named open item
 of
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|L561's
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|L561's
 full-fiber lead, whose executed probe already calibrates window
 length against conductor computationally and names a proved
 two-sided bound for B(n,L) as its upgrade]] -- the upper bound

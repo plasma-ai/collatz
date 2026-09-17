@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence
+name: research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence
 desc: |
   The executed fourteen-row SVP/LLL probe record: FORMULATION.txt
   (pre-registered),
@@ -10,20 +10,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence
+# research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/_index|..]]
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence/FORMULATION.txt|FORMULATION.txt]]: ...
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence/FORMULATION.txt|FORMULATION.txt]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence/reconcile_46075.py|reconcile_46075.py]]: ...
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence/reconcile_46075.py|reconcile_46075.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence/svp_probe.py|svp_probe.py]]: ...
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence/svp_probe.py|svp_probe.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence/verify_certificates.py|verify_certificates.py]]: ...
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence/verify_certificates.py|verify_certificates.py]]: ...
 
 ***
 

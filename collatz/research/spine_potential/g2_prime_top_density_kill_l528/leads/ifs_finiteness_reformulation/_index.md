@@ -187,7 +187,7 @@ finiteness input — not more local joint-cover bookkeeping.
 Distinctness note: this is not an approximant route — the reformulation
 consumes INEFFECTIVE finiteness, so it is disjoint from the lacunary/
 truncation closures recorded on
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 (those close rational-approximation lanes; this frame never builds an
 approximant).
 

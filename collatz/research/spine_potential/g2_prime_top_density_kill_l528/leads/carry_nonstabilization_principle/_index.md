@@ -1,5 +1,5 @@
 ---
-name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle
+name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle
 desc: |
   The pointwise carry non-stabilization principle (NSP), claim-shaped
   on the unit-gap family; a first proved class by a new instrument
@@ -14,14 +14,14 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T02:17:08Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle
+# research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilization principle: the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilization principle: the
 `resolve_battery.py` battery (397,513 exact checks: THEOREM U's seed
 identity, injectivity, U2's peel, W's paperfolding invariants, LEMMA
 M's transport, truncation table, TM square kill); two shared-nothing
@@ -729,7 +729,7 @@ deterministic): **397,513 exit-determining checks**, sections A–H as cited
 throughout; output committed beside it as
 `evidence/resolve_battery_report.txt`. Run from the repository root:
 
-    python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/resolve_battery.py /tmp/carry_nsp_report.txt
+    python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/resolve_battery.py /tmp/carry_nsp_report.txt
 
 The two earlier drivers (`thue_morse_nsp_driver.py`, 64,530 checks;
 `independent_audit.py`, 14,888 checks, shared-nothing) and the convergence

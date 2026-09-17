@@ -105,7 +105,7 @@ the proof below derives every group and representative assertion directly.
 
 **Cousin walk.**  The open direction the fences leave — on a proper segment,
 the order of visitation, never which values occur, as
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|the
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|the
 full-fiber lead records]] — has one proved visitation law in this corpus on
 the same cyclic 3-power tower:
 [[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14's odd-children

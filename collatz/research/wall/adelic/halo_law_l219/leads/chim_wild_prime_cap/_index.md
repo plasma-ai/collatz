@@ -27,8 +27,8 @@ name its object.
 
 **Where it points.** This claim's open wild-prime door wants a
 wild-prime analog of the halo law and holds none of any shape:
-[[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analogue/_index|the
-o2_wild_prime_analogue door records that no run/block-statistic
+[[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog/_index|the
+o2_wild_prime_analog door records that no run/block-statistic
 rule computes v_p of the word sums -- killed at p = 5 by an exact
 same-cell pair, machine-refuted for every wild p <= 59, open
 beyond]]. On the family's exclusion frontier,

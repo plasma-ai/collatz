@@ -1127,7 +1127,7 @@ the steering counterfamily's shape `2^J 3 2^r`, `J ≥ 3`. Nothing here is
 P5 or L528.
 
 **Consumed, load-bearing, at tier-0 candidate standing.** THEOREM U of
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 — for every `ξ ∈ {0,1}^ℕ`, with `μ(ξ)_{2n} = ξ_n`, `μ(ξ)_{2n+1} = 1 − ξ_n`
 and `T_ξ(z) = Σ_n (−1)^{ξ_n} z^n`,
 

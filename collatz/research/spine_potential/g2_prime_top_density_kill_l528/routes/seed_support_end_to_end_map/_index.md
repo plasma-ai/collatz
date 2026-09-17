@@ -8,7 +8,7 @@ desc: |
   the confinement ledger is the instrument shelf on the canonical
   cell. Gaps g1-g4; g1 (pointwise non-stabilization) is the
   posed sub-problem — first proved class and prior-art instance
-  close on carry_nonstabilisation_principle. Tier 0.
+  close on carry_nonstabilization_principle. Tier 0.
 tags: []
 sources: []
 status: open
@@ -194,7 +194,7 @@ no importable engine below the kill's strength).
    non-stabilization principle (owner: the mod2_parity_program door's
    class-level bar, whose staged retune names the seed-support criterion as
    the target; the rung's first filed instrument is
-   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]).
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]).
    THE POSED SUB-PROBLEM OF RECORD.** What must exist: for every aperiodic
    admissible code, the recursively determined parity forecast in
    `y_t ≡ ω_t (mod 2)`, `y_{t+1} = (3^{ω_t}y_t + ω_t)/2`, disagrees with the

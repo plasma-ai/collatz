@@ -131,7 +131,7 @@ family strictly inside L527's open sub-critical region — ground no
 L527-side archimedean instrument can reach by the fence's own proof. The
 uniqueness reading is the join page's own record, cited, not established
 here: the
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 card supplies no L527 instance (its own record), so E-U is currently the only
 L528-side instrument aimed at an L527-shaped family.
 
@@ -199,7 +199,7 @@ inputs, at their exact recorded rungs:
 - **High-tier inputs**: L260 (tier 2; T3's defect floor) and L577 (tier 1;
   the family's pd/H1 reading). Every other object composed is tier 0.
 - The "only L528-side instrument aimed at L527-shaped ground" reading is the
-  join page's own record (carry_nonstabilisation_principle supplies no L527
+  join page's own record (carry_nonstabilization_principle supplies no L527
   instance), cited above, never strengthened here.
 
 ## First act (posed)

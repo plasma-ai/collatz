@@ -44,5 +44,5 @@ parity program's periodic core wants that same Maynard-template
 instrument in the opposite, easier direction (an upper bound on a
 digit-restricted fiber count, not supply), so three obligations
 share one analytic input -- the estimate is carried on
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|L568's
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's
 digit-fiber-count lead]].

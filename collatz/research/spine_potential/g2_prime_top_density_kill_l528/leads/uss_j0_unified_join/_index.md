@@ -141,7 +141,7 @@ cell, L647's corner class, the collar skeleton's ray cells, and the
 sparse-twist family. If E-U survives independent audit, this is a
 digit-currency family annexation inside L527's residual stratum obtained
 by an L528-side instrument — and the
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 card supplies NO L527 instance (its own record), so E-U is currently the
 only L528-side instrument aimed at an L527-shaped family. Honest reach
 boundary: E-U eats H1 words with supercritical SHALLOW-RUN mass; pure rays

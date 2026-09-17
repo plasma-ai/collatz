@@ -75,7 +75,7 @@ windowed coset-minimum asks, not one identified family -- both of
 the same sub-period-segment shape.
 
 **The transports, both directions.** L561's
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|full-fiber
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|full-fiber
 lead proves a full period's value set is conductor-free and
 relocates the open proper-segment question to the order of
 visitation -- purely positional, an equidistribution question

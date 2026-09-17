@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-07T06:05:31Z
+updated: 2026-09-17T10:05:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -65,7 +65,7 @@ witness conductors of the A,K <= 12 grid and at every rung of
 L568's own nine-rung ladder. Filed so the next reader of the
 reopening clause does not rebuild it.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate/]]: Open lead: the periodic core's one remaining opening is a
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate/]]: Open lead: the periodic core's one remaining opening is a
 CONSTANT-FACTOR upper bound on a digit-restricted fiber count,
 |V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Three-door
 convergence: L393's two-band residual and L565's up-window tail
@@ -110,14 +110,14 @@ dyadic-scale visits are MANDATORY for divergent orbits, the read
 set fixed by the rung residue alone; and the read coordinate is
 carried at every endpoint, dlog-free.  Tier-0 author-recorded.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/_index|fibre_itinerary_intersection/]]: Exact identity chain (candidate, tier 0): the digit-restricted
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/_index|fiber_itinerary_intersection/]]: Exact identity chain (candidate, tier 0): the digit-restricted
 fiber count |V_k(q)| equals the count of residues rho in (0,q)
 whose inverse-doubling parity itinerary vanishes at the k*L
 forced positions, and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
 on the M_pi-part.  Verified by four independent implementations;
 j = Delta is generic at the four small rows, so the reduced ask
 is a genericity statement under the folding fence.  Serves
-fibre_lattice_repulsion_svp's zero-anchor successor.
+fiber_lattice_repulsion_svp's zero-anchor successor.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
 2^(k−2); a gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE

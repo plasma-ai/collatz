@@ -436,5 +436,5 @@ mutation controls; output at `evidence/resolve_d_e0_check.out.txt`):
 `RESOLVE D/E0 CHECK PASS`.
 
 This page's independent verification obligations are recorded on
-[carry_nonstabilisation_principle](../carry_nonstabilisation_principle/_index.md)
+[carry_nonstabilization_principle](../carry_nonstabilization_principle/_index.md)
 §11 (second in its dependency order).

@@ -312,7 +312,7 @@ tier 0. The chain
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band-deficit partition]],
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement digit ledger]],
 and
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry nonstabilisation]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry nonstabilization]]
 is author-recorded at tier 0. It exhausts the named Archimedean mechanism on
 its stated families and exposes a pointwise nonstabilization/nonvanishing
 input; it does not prove L528. L651 is a tier-0 KS-ledger power-saving bound

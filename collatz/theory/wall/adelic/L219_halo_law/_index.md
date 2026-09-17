@@ -167,7 +167,7 @@ checked exactly.
   ([[research/wall/adelic/halo_law_l219/doors/halo_depth_exclusion/_index|halo_depth_exclusion]]).
 - [ ] A wild-prime analog of the law — run/block-statistic rules killed at
   p = 5 and machine-refuted for every wild p <= 59, open beyond —
-  [[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analogue/_index|o2_wild_prime_analogue]].
+  [[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog/_index|o2_wild_prime_analog]].
 - [ ] Tier 0 — author-recorded only; independent fresh-context
   adversarial verification is what a tier-1 assertion would need.
 

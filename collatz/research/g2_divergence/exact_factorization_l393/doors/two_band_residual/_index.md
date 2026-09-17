@@ -66,7 +66,7 @@ L393 row is tier 0; only (a)+(b) carry a tier-1 fragment warrant).
   input -- this door,
   [[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail]],
   and
-  [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|L568's
+  [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's
   digit-fiber-count lead]], which carries the estimate.
 - **O2 -- far-chain 2-adic realizability** beyond class counting
   (the fence again: class counts alone are 2-adically stable).

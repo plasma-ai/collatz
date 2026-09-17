@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/evidence
+name: research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence
 desc: |
   One driver plus a separate verifier for the folding fence: the two
   artificial-modulus fold exhibits (V_1 = V_2 = 2047 = 2^Delta - 1 at
@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/evidence
+# research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|..]]
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/evidence/main.py|main.py]]: ...
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence/main.py|main.py]]: ...
 
 ***
 
@@ -36,7 +36,7 @@ both under its own interpreter, so supply it on the command line.
 From the repository root:
 
 ```sh
-uv run --no-sync --with numpy python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/evidence/main.py
+uv run --no-sync --with numpy python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence/main.py
 ```
 
 The battery takes a few seconds.

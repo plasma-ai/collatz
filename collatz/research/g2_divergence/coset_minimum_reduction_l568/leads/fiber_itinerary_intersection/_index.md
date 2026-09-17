@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection
+name: research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection
 desc: |
   Exact identity chain (candidate, tier 0): the digit-restricted
   fiber count |V_k(q)| equals the count of residues rho in (0,q)
@@ -8,19 +8,19 @@ desc: |
   on the M_pi-part.  Verified by four independent implementations;
   j = Delta is generic at the four small rows, so the reduced ask
   is a genericity statement under the folding fence.  Serves
-  fibre_lattice_repulsion_svp's zero-anchor successor.
+  fiber_lattice_repulsion_svp's zero-anchor successor.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection
+# research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/evidence/_index|evidence/]]: One exact driver plus a separate verifier for the identity chain at
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence/_index|evidence/]]: One exact driver plus a separate verifier for the identity chain at
 the four enumerable decided rows: (V_1, V_2) = (52,0), (719,10),
 (327,1), (2301,16) by parity itinerary, halving recurrence, and
 forced-bit membership (plus direct A_2 enumeration at 46075); the
@@ -32,13 +32,13 @@ individually both ways.
 
 **Status: open.  Tier 0 (author-recorded).**  An exact identity chain
 re-expressing the fiber count of
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]]
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate]]
 (that page's object, conventions, and consumers bind here; V-counts
 unfiltered, rotation pinned) in unanchored dynamical coordinates, on
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s ladder.
 Each identity carries an elementary candidate proof of a few lines;
 none has a non-author audit.  The chain serves
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/_index|routes/fibre_lattice_repulsion_svp]]'s
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/_index|routes/fiber_lattice_repulsion_svp]]'s
 zero-anchor successor as design input: the anchored intersection below
 IS the zero-anchor coupling that route's probe record asks for, and
 reconciling it with the route's frequency-side fair-share sum is one
@@ -89,7 +89,7 @@ genesis identities hold row-wise (at 46075: `2^S == 3^Delta == 38922`,
 has a complete-enumeration record across the family: a carry-split
 enumeration at all fourteen decided rows reproduces the exact `V_2`
 vector `0, 10, 1, 16, 0, 15, 0, 204, 808, 45, 345, 3025, 84, 277`
-(aggregate 4830, the figure recorded on digit_fibre_count_estimate),
+(aggregate 4830, the figure recorded on digit_fiber_count_estimate),
 every count below the order budget `ord_q(2^S)`; 100,000/100,000
 random biconditional checks at the ten larger rows; and the period-20
 `r = 1` CRT case complete with 277 solutions, m-dual and CRT
@@ -108,7 +108,7 @@ one, and the reduced ask below is a GENERICITY statement, not a
 special-shift statement.
 
 **The reduced ask.**  Given the identity chain, the folding fence of
-digit_fibre_count_estimate, and the settled `k = 1` half, the `k = 2`
+digit_fiber_count_estimate, and the settled `k = 1` half, the `k = 2`
 constant-factor bound is equivalent to the single-scale decorrelation
 
     |W meet 3^Delta W| <= C * |W|^2 / q
@@ -116,7 +116,7 @@ constant-factor bound is equivalent to the single-scale decorrelation
 (absolute `C`, uniform over `pi`, at the conductor family):
 multiplication by `3^Delta` moves the x2-itinerary cylinder off itself
 at fair density.  The degeneracy `3^Delta == 1` is exactly the folding
-enemy, fenced on digit_fibre_count_estimate; the 3-tail, where
+enemy, fenced on digit_fiber_count_estimate; the 3-tail, where
 present, supplies non-degeneracy wholesale (`ord_{3^r}(2) =
 2*3^{r-1}`).  This is where the 3-power structure of the conductor is
 consumed DIRECTLY -- not as a valuation of `u` (the decided rows have
@@ -140,7 +140,7 @@ operator of the carry ledger.
    0) implies the intersection identity with its CRT r-tail form.
    Same standing: elementary, machine-verified, audit owed.
 3. HELD (measured, scope-fenced) -- the no-folding fence
-   `|F_2 mod ord_q(2)| = 2L` on digit_fibre_count_estimate: measured
+   `|F_2 mod ord_q(2)| = 2L` on digit_fiber_count_estimate: measured
    true at all fourteen decided rows with order certificates, no
    full-fold reduced conductor exists at L <= 8 (exhaustive census),
    and the graded partial-fold hierarchy is measured at two artificial
@@ -154,7 +154,7 @@ operator of the carry ledger.
    single-gap-comb toy theorem at prime q.
 5. HELD (consumers, cited not relied) -- the mint at the fourteen
    decided rows implies the displayed k=2 constant-factor bound of
-   digit_fibre_count_estimate, hence the count-versus-order upper half
+   digit_fiber_count_estimate, hence the count-versus-order upper half
    at the decided hard classes, into the periodic core's obligation
    through periodic_conductor_order_import's disjunction (tier 0) --
    conclusion-only imports, scope as those pages record it: nothing

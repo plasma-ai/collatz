@@ -322,7 +322,7 @@ context, not consumption.
    it poses the Zone-II non-lift selection functional as the open hatch),
    order_coupling_law, deep_stratum_self_lift +
    full_class_inventory_no_go, and the SVP refinement on
-   [[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/_index|fibre_lattice_repulsion_svp]]
+   [[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/_index|fiber_lattice_repulsion_svp]]
    (the absence heuristic falsified 13/14 with exact certificates; the
    surviving obstruction is LOCATION/ANCHORING -- the refine is
    zero-anchor coupling or the frequency-side h <= 2^{2S}/q). The

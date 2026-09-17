@@ -4,7 +4,7 @@ certified height bound.
 
 Proposed evidence home:
 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/
-carry_nonstabilisation_principle/evidence/pade_2adic_bound/main.py
+carry_nonstabilization_principle/evidence/pade_2adic_bound/main.py
 
 Everything is exact integer/Fraction arithmetic; floats appear only in
 printed log2 displays, never in an inequality.

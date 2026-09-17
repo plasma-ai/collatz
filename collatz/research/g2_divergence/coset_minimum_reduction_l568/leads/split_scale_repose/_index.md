@@ -34,7 +34,7 @@ rho 0.949 -- at prefix H = 372,867.
 
 **Status: open.  Tier 0 (author-recorded).**  A re-pose of the `k = 2`
 fair-share obligation of
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]]
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate]]
 (whose object, counting convention, and consumers bind here) into a
 strictly smaller open surface, on
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s ladder.
@@ -128,7 +128,7 @@ enumerable rows; the carry-ablation comparison (delete the carry word
 from the top-factor argument and re-measure -- decides whether the
 carry or the wrap does the spreading); and Lemma D itself, with its
 dlog hypothesis explicit, as the missing estimate for
-`digit_fibre_count_estimate`.
+`digit_fiber_count_estimate`.
 
 **What is not claimed.**  No proof of W, T1, or D (W and T1 are
 mintable-now candidates; D is the open kernel); no `c(s)` bound at any

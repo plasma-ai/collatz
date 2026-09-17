@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads
@@ -28,7 +28,7 @@ power of the order, so the windowed minimum goes small above
 the crossover and L568's missing repulsion localizes to short
 windows on the kernel branch.  Tier-0 context.
 
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|coset_is_full_mod9_fibre/]]: Open lead: L561's mod-9 localization is an equality, not an
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|coset_is_full_mod9_fiber/]]: Open lead: L561's mod-9 localization is an equality, not an
 inclusion -- the coset 2^{-1}<8> is exactly the residues 4 and 5
 modulo 9 below 3^n, by inclusion plus a cardinality count against
 clause (a).  A full period's value set is therefore conductor-free,

@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate
+name: research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate
 desc: |
   Open lead: the periodic core's one remaining opening is a
   CONSTANT-FACTOR upper bound on a digit-restricted fiber count,
@@ -13,14 +13,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:04:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate
+# research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/evidence/_index|evidence/]]: One driver plus a separate verifier for the folding fence: the two
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence/_index|evidence/]]: One driver plus a separate verifier for the folding fence: the two
 artificial-modulus fold exhibits (V_1 = V_2 = 2047 = 2^Delta - 1 at
 q = 2^17 - 1; V_1 = V_2 = 16383 at q = 2^22 - 1 with factor-local
 condition counts 2, 6, 6, 8 at local orders 2, 11, 11, 22), the
@@ -292,7 +292,7 @@ short-vector ABSENCE instantiation is falsified with exact
 certificates, and the surviving obstruction is location/anchoring —
 the executed probe, its certificates, and the location-aware successor
 statement live on
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/_index|routes/fibre_lattice_repulsion_svp]],
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/_index|routes/fiber_lattice_repulsion_svp]],
 which develops this lead's upper-bound approach.
 
 **The folding fence (measured; an ord-gated hypothesis is mandatory

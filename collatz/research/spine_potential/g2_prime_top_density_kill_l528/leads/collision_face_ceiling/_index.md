@@ -326,7 +326,7 @@ power comparisons; no float enters a verdict.
 
 Write `μ(ξ)` for the pair-balancing map `ε_{2n} = ξ_n`, `ε_{2n+1} = 1 − ξ_n`
 (the class
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]'s
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]'s
 THEOREM U governs), and `c := (5log₂3 − 7)/2 > 0` (certificate `3^5 > 2^7`).
 
 > **Proposition PB1.** For every `ξ` and every collision `(s,t,M)` of
@@ -404,7 +404,7 @@ stated range* and is not pair-balanced. `d*` is a **proved** silence witness
 inside the pair-balanced class, i.e. inside the class the front's own carry
 instrument governs. It also makes constructive the a.s. existence statement
 recorded on
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]'s
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]'s
 wall-SEVEN placement.
 
 **Open on this section.** The `5.26` gap between the proved upper bound and
@@ -450,7 +450,7 @@ sequence of occurrences, i.e. that the supremum defining `E` is `∞`. ∎
 
 > **Corollary RC3 (the collapse is strict).** `reach(V) ⊊ reach(CF)`, witnessed
 > by the paperfolding germ `ε_pf = μ(ξ^pf)` of
-> [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+> [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 > THEOREM W.
 
 *Proof.* `E(ε_pf) = +∞`: for every `B = 2^r` one has

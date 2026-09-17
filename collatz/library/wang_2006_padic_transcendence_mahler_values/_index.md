@@ -57,7 +57,7 @@ nonvanishing condition is `B(b^{d^k})·C(b^{d^k}) ≠ 0` for all `k`, weaker
 than the `B·C·D ≠ 0` Bugeaud-Yao assume along the orbit — with the
 coprimality normalization of `A/B` and `C/D` as the one hypothesis to
 carry.
-Author-recorded source use: [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle §7.3 proposes Theorem 1's n_0 = 1 case as a second cover of its transcendence leg]]. This application and its claimed independence remain unverified. The [[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]] concerns the selected source transcription, not an application verdict.
+Author-recorded source use: [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle §7.3 proposes Theorem 1's n_0 = 1 case as a second cover of its transcendence leg]]. This application and its claimed independence remain unverified. The [[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]] concerns the selected source transcription, not an application verdict.
 
 Author-recorded read status: **claims checked**, limited to the setting and
 Theorem 1 as transcribed above, on the strength of the clause-by-clause

@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/evidence
+name: research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/evidence
 desc: |
   Machine evidence for the full-fiber lead: exact set equality
   C_n = S_n on a declared conductor grid, the conductor-free order
@@ -9,14 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/evidence
+# research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/evidence
 
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|..]]
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|..]]
 
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/evidence/main.py|main.py]]: ...
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/evidence/main.py|main.py]]: ...
 
 ***
 

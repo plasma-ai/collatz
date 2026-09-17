@@ -48,7 +48,7 @@ L527, L528, P5, or the Collatz conjecture.
 
 **Naming discipline (binding on every reading of this page).** The names
 "Lemma S", "Lemma T", and "Theorem W" collide corpus-wide:
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 carries its own LEMMA T (tail-affine transport) and THEOREM W (the
 paperfolding witness), and
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
@@ -197,7 +197,7 @@ navigational and real: the survivor's kill-shaped question and the g2p
 door's object (b) are one shared external target, so any effective
 `×(3/2)`-orbit statement imported for either front bears on both at
 once. The distinct L527-side transfer on
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 (its §8: a Mahler-type ledger-collapse target, stated and not claimed) is
 a different object and is not re-claimed here.
 

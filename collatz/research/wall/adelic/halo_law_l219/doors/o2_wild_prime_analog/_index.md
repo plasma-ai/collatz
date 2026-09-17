@@ -1,5 +1,5 @@
 ---
-name: research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analogue
+name: research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog
 desc: |
   Open door: is there any wild-prime analog of the halo law — a
   rule computing v_p of the cycle-equation quantities from word
@@ -12,10 +12,10 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analogue
+# research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analog
 
 [[research/wall/adelic/halo_law_l219/doors/_index|..]]
 

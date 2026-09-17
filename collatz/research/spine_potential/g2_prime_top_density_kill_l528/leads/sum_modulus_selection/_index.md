@@ -49,7 +49,7 @@ out automatic SR2 from coprimality on the original real-place route.
 Neither limitation supplies the missing positive-seed exclusion.
 
 **Dependency disclosure, at the standing actually consumed.** THEOREM U of
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
 (the seed identity `nu = -269/115 - (2/27) T_xi(128/243)`) is consumed
 load-bearing at its tier-0 candidate standing, exactly as sections 7b to 7d
 of the steady-drift lead consume it, together with I.5/(0.1) of

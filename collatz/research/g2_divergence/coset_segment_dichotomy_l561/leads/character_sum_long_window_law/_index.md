@@ -39,7 +39,7 @@ exponents.  The tract's bounds go nontrivial once the window length passes an
 explicit power of the order, and a nontrivial windowed bound forces
 equidistribution of the value multiset \(\{M_n(k):k\in W\}\) across the
 available residues — which
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|the
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|the
 full-fiber lead]] pins as exactly the classes \(4,5\bmod9\) below the
 conductor, before asking for precisely a positional statement for this orbit.
 Equidistribution above the crossover length forces the windowed minimum down

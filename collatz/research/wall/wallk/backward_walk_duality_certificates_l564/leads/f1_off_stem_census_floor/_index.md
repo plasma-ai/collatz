@@ -88,7 +88,7 @@ floor is `(5*10^9+5)/3^17 > 38`; at the lone position whose floor excludes
 only 4 (`k_2 = 9`, floor `(5*10^9+5)/3^19 = 4.30...`), the congruence
 excludes 5. What the floors and that congruence certify is visitation-order
 data in precisely the sense
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|L561's
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|L561's
 full-fiber lead relocates the open proper-segment question to — the order of
 visitation, never which values occur]]: at every conductor with `k_1 >= 27`
 neither 4 nor 5 occurs in the canonical window's first ten positions — floors

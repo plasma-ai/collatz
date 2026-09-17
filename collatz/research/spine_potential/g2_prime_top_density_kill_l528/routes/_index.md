@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T10:05:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -279,7 +279,7 @@ trichotomy prices the archimedean channel out of two strata, and
 the confinement ledger is the instrument shelf on the canonical
 cell. Gaps g1-g4; g1 (pointwise non-stabilization) is the
 posed sub-problem — first proved class and prior-art instance
-close on carry_nonstabilisation_principle. Tier 0.
+close on carry_nonstabilization_principle. Tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization/]]: Open route (lead): the door's two frontier arms unified — the least
 realizer of every stage-N prefix factors exactly as

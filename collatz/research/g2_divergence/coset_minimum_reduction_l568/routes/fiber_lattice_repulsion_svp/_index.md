@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp
+name: research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp
 desc: |
   Open route (lead): the k=2 digit-fiber upper bound as a repulsion
   statement for the u-twisted corner lattice, now probed. The
@@ -14,14 +14,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T16:05:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp
+# research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence/_index|evidence/]]: The executed fourteen-row SVP/LLL probe record: FORMULATION.txt
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence/_index|evidence/]]: The executed fourteen-row SVP/LLL probe record: FORMULATION.txt
 (pre-registered),
 the proved-mode driver (svp_probe.py, fpylll 0.6.4, exits 1 by design
 on falsification — verdict fields are the record), the independent
@@ -32,7 +32,7 @@ reconciliation driver (reconcile_46075.py); outputs under output/.
 
 **Status: open.** Lead language throughout — author-recorded navigation
 serving the upper-bound half of
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]]
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate]]
 (`|V_2(q)| ≤ C·q·2^{−2L}`, absolute C; the lower-bound/supply half is
 out of scope here). Wall pricing unchanged (L260/L261 tier 2, L321
 tier 1 — ledger rows); sign-site: the +1 enters at the fiber carry

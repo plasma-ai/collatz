@@ -202,7 +202,7 @@ that datum or it is wall-blind.
    every pattern and repaired in place, and the surviving successor is
    a disjunction whose genuinely open residual is a constant-factor
    digit-fiber count bound
-   ([[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]],
+   ([[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate]],
    spawn material); the aperiodic bulk
    -- this entry's obligation -- is untouched by it, and the parity
    program's class-level bar rides the

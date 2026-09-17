@@ -149,7 +149,7 @@ reviewer's later full-page context reading.
 ## Corpus relevance
 
 The
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit-fibre-count lead cites Lemma 10.1 for a hypothesis-based exclusion]]
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit-fiber-count lead cites Lemma 10.1 for a hypothesis-based exclusion]]
 at base-power moduli. Its two named conditions, $q_1>1$ and
 $(q_1,10)=1$, occur in the printed statement. This page makes the full
 statement and normalization available for that citation. It does not assess

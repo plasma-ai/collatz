@@ -369,5 +369,5 @@ lie in ledger-divergent A.  It also repairs the band map's universal
 burst-only description of E.
 
 This page's independent verification obligations are recorded on
-[carry_nonstabilisation_principle](../carry_nonstabilisation_principle/_index.md)
+[carry_nonstabilization_principle](../carry_nonstabilization_principle/_index.md)
 §11 (first in its dependency order).

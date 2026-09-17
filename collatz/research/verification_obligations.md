@@ -117,7 +117,7 @@ exactly eventual periodicity at candidate standing.
 
 **Band/carry chain.** Verify `band_deficit_partition`, then
 `confinement_digit_ledger`, then
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]].
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]].
 Check the bridge-free U/2/W legs first, then THEOREM U resummation legality,
 LEMMA M(1) even-period counting, THEOREM W's odd-`K` alternating factor,
 U2(iii) `|u|` growth, and the truncation-height telescope. The closed

@@ -73,8 +73,8 @@ backward-walk duality, with least representatives monotone under left
 extension so threshold pruning is a complete census]], is the certified
 enumeration instrument that generates certified windowed-floor tables mod
 3^n for the full family — extending
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|the
-scan-computed best-window table B(n,L) on L561's coset_is_full_mod9_fibre
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|the
+scan-computed best-window table B(n,L) on L561's coset_is_full_mod9_fiber
 lead, which covers only the 2^{-1}<8> subfamily and is not certified
 enumeration]].
 

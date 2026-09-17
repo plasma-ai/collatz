@@ -136,8 +136,8 @@ names a proof method not checked here; the lead's constant extraction
 lead's link 3 describes the paper's uniform box-dimension-zero statement
 as holding "when the dimensions sum past 1"; the abstract (page 1),
 Theorem 1.6 and Corollary 1.7 (page 3) assume dim_H A_2 + dim_H A_3 < 1.
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/_index|L568's
-fibre_itinerary_intersection lead]] names "direct counting in the Han Yu
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/_index|L568's
+fiber_itinerary_intersection lead]] names "direct counting in the Han Yu
 style" as a donor genre without a statement. No theory page consumes the
 paper. Its shelf neighbors are
 [[library/rudolph_1990_x2_x3_invariant_measures/_index|Rudolph (1990)]]

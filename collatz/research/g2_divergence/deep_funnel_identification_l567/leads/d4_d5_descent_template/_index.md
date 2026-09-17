@@ -51,7 +51,7 @@ area's claims and doors. Three legs:
 
 The one-decision fact already stands on the g2 side, computed rather
 than imported:
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|L561's
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|L561's
 full-mod-9-fiber lead proves the coset 2^{-1}<8> is exactly the
 residues 4 and 5 mod 9]], and
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548's F1

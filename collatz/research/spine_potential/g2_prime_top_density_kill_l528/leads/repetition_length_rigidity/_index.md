@@ -427,7 +427,7 @@ with no floats (`n + 1 ≥ 2^{2L_σ}/(3G_σ(3/2)^{D_b})`): `b = 8 → n+1 ≥ 2^
 dividing line is bounded repetition **demand** (`qL_σ − D_σ·log_2 3 − ρ_j =
 O(1)` over all occurrences), whose ground is certified nonempty — with a
 2-automatic witness — on
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]].
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]].
 
 **Weld (the collision face).** THEOREM V is a subinstrument of the
 equal-factor collision face. Its excess at an occurrence is literally the

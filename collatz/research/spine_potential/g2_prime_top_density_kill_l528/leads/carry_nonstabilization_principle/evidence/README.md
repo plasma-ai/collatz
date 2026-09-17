@@ -1,6 +1,6 @@
 ---
-name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/README
-title: Evidence for carry_nonstabilisation_principle
+name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/README
+title: Evidence for carry_nonstabilization_principle
 desc: |
   Section map for the carry non-stabilization battery —
   resolve_battery.py's sections A-H (word cross-definitions, THEOREM
@@ -12,10 +12,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T03:22:09Z
-updated: 2026-08-01T03:22:09Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# Evidence for carry_nonstabilisation_principle
+# Evidence for carry_nonstabilization_principle
 
 `resolve_battery.py` — stdlib-only exact battery (397,513 exit-determining
 checks; no float in any assertion; horizons fixed and printed):

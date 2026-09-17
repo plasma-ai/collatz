@@ -1,5 +1,5 @@
 ---
-name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence
+name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence
 desc: |
   Machine evidence for the carry non-stabilization principle: the
   `resolve_battery.py` battery (397,513 exact checks: THEOREM U's seed
@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T03:30:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence
+# research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|..]]
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/README|README]]: Section map for the carry non-stabilization battery —
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/README|README]]: Section map for the carry non-stabilization battery —
 resolve_battery.py's sections A-H (word cross-definitions, THEOREM
 U's three-route seed identity, the injectivity valuation, the U2
 peel, THEOREM W invariants, LEMMA M's pullback, the T_pf functional
@@ -27,11 +27,11 @@ equation and truncation table, the TM-square kill) — with the run
 command and the byte-reproducibility provenance record for the
 attack and convergence drivers.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/converge_independent_check.py|converge_independent_check.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/converge_independent_check.py|converge_independent_check.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/independent_audit.py|independent_audit.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/independent_audit.py|independent_audit.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/pade_2adic_bound/_index|pade_2adic_bound/]]: The successor-Pade bar for the 2-adic value T_pf(128/243): main.py
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/pade_2adic_bound/_index|pade_2adic_bound/]]: The successor-Pade bar for the 2-adic value T_pf(128/243): main.py
 checks the affine transfer to the paperfolding generating function,
 proves the corrected 2-adic-only crossing criterion (nonvanishing
 via a v_2(r_R) <= 6 certificate), and measures the [d/d] Pade
@@ -39,11 +39,11 @@ denominators for d = 1..110 — order conditions, 110/110 valuation
 certificates and the best certified height bound. Exact
 integer/Fraction; floats only in printed displays.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/resolve_battery.py|resolve_battery.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/resolve_battery.py|resolve_battery.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/resolve_battery_report.txt|resolve_battery_report.txt]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/resolve_battery_report.txt|resolve_battery_report.txt]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/thue_morse_nsp_driver.py|thue_morse_nsp_driver.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/thue_morse_nsp_driver.py|thue_morse_nsp_driver.py]]: ...
 
 ***
 

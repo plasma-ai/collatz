@@ -1,5 +1,5 @@
 ---
-name: research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre
+name: research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber
 desc: |
   Open lead: L561's mod-9 localization is an equality, not an
   inclusion -- the coset 2^{-1}<8> is exactly the residues 4 and 5
@@ -13,14 +13,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T10:05:17Z
 ---
 
-# research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre
+# research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber
 
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/_index|..]]
 
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/evidence/_index|evidence/]]: Machine evidence for the full-fiber lead: exact set equality
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/evidence/_index|evidence/]]: Machine evidence for the full-fiber lead: exact set equality
 C_n = S_n on a declared conductor grid, the conductor-free order
 statistics at every rank, the counting identity, the pinned
 positions of the value 5, and the exact best-window table B(n,L)
