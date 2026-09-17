@@ -88,8 +88,21 @@ self-promotion.
 Conditional sparsity only: the claim quantifies over divergent positive
 T-orbits and is vacuously true if none exist. It kills no shell by itself.
 The identification of which L393 partition cells it empties is exactly the
-dependency-held sentence above — it waits on L393(a)'s own independent
-verification, which this claim neither supplies nor assumes.
+dependency-held sentence above, which this claim neither supplies nor
+assumes. That dependency's standing: L393(a)+(b) carry a tier-1 fragment
+warrant, the owner's grade on two independent fresh-context cycles cited by
+revision in
+[[theory/g2_divergence/L393_exact_factorization/_index|L393's verification record]];
+the L393 row stays tier 0 because clauses (c)+(d) have no independent
+verification, and no whole-row promotion follows. The parenthetical in the
+statement records the standing as filed; it predates the two cycles cited
+above and is stale at clause level, while its row-level reading (tier 0, no
+whole-row independent verification) still holds. The `statement:` field is
+the audited object of this claim's tier-2 fidelity record and is left as
+filed. The consequence sentence itself remains outside this claim and is no
+claim card's statement: the DIV-face composition it names has no claim card
+of its own and is recorded on the research side
+([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]).
 
 ## Consumers
 

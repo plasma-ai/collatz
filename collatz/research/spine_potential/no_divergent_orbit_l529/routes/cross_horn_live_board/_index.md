@@ -3,11 +3,12 @@ name: research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_bo
 desc: |
   Draft open end-to-end map for L529 through the kernel-held two-horn
   partition.  The G1 branch runs from the pd ledger to the shared
-  break-ledger rate law; the G2' branch runs through the DIV KS-mass
-  composite and the CARRY four-gap/coset-minimum board.  Every live
-  tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
-  narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
-  with the choice of face reading and the lanes' scope debts remaining.
+  break-ledger rate law; the G2' branch runs through the held floor
+  (L683 with L325(e)) on the DIV side and the CARRY
+  template/coset-minimum board.  Every live tier and scope fence is
+  carried; the DIV/CARRY-to-H2 interface is a narrowed gap -- the face
+  freeze stands at tier 0 on L528's ladder, with the choice of face
+  reading and the lanes' scope debts remaining.
 tags: []
 sources: []
 status: open
@@ -128,14 +129,19 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
    [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], and
    [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], the reciprocal-sum
-   and run-mass frame (tier 1, on distinct-values positive \(T\)-orbits; the
-   floor itself and its converse-to-face implication remain open).**  L325
-   gives the exact equivalent currencies for the reciprocal-sum floor, L330
-   converts the relevant currency to run mass, and L343 closes the hover
-   residual by the suffix-composition dwell cap.  Every divergent orbit has
-   distinct values, so their stated orbit scope reaches any H2 witness, but the
-   surviving spray entry-count question remains.  L343 explicitly says
-   kill(DIV) is only sufficient on the face and that DIV is only half of G2'.
+   and run-mass frame (tier 1, on distinct-values positive \(T\)-orbits), with
+   the floor itself held:
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) proves
+   it, and L325(e) (tier 1) carries it one way to the face.**  L325 gives the
+   exact equivalent currencies for the reciprocal-sum floor, L330 converts the
+   relevant currency to run mass, and L343 closes the hover residual by the
+   suffix-composition dwell cap.  Every divergent orbit has distinct values, so
+   their stated orbit scope reaches any H2 witness.  L683 with L325(e) gives
+   that every divergent orbit is never cofinally tame, so the cofinally-tame
+   DIV face is closed; the spray entry-count question survives only in the
+   alternative floor lane (L325's spray door and L565's conditional program,
+   entry 5), not as a face obligation.  L343 explicitly says kill(DIV) is
+   only sufficient on the face and that DIV is only half of G2'.
 
 5. **HELD --
    [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]],
@@ -150,30 +156,47 @@ statement shells; no tier rides any of them.
    \[
      \sum_j (g^*(j)+1)N^{bT}_j2^{-j}<\infty,
    \]
-   after which run mass and the DIV face close on distinct-values orbits.  The
-   convergence arithmetic is conditional on the named caps; the full
+   after which run mass and the floor follow on that orbit -- a conclusion the
+   held floor L683 (entry 4) now supplies, run mass through L330(a), so this
+   link is retained for its own conditional content, not as the face's route.
+   The convergence arithmetic is conditional on the named caps; the full
    composition has never been independently checked, the far-band exact
    certificate stops at \(j=100000\), and the Lemma-ST and window conventions
    have the page's stated scope debts.  The refuted predecessors L416--L419 are
    not used; this link uses only their live successors L565--L568.
 
-6. **GAP -- close all four KS-mass debts and the advertised two-band cash-out
+6. **GAP -- the post-floor DIV residual: PF-H2-minus, equivalently the
+   unsplit \(\{Div\wedge H2\}=\emptyset\) (owner:
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
+   on L528's ladder; the L683-with-L325(e) composition still owes its own
+   claim card).**  L683 (tier 2) with L325(e) (tier 1) gives that every
+   divergent orbit is never cofinally tame, so the cofinally-tame DIV face
+   \(\{Div\wedge CT\wedge H2\}=\emptyset\) is closed and the floor is held.
+   What remains open on this side is PF-H2-minus -- no \(n, V\) with Div,
+   \(H2_V\), NT and reciprocal summability -- which is equivalent to L528
+   itself on tier \(\geq 1\) ground, so closing it closes the horn; the
+   residual page carries what any proof must do, and entries 7--9 prosecute
+   the same remaining configuration on the CARRY face, since the floor puts
+   every divergent orbit on the not-tame side.  The four KS-mass debts
    (owners:
    [[research/g2_divergence/ks_mass_closing_composite_l565/doors/composed_write_up/_index|composed_write_up]],
    [[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail]],
    [[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope]],
-   [[research/g2_divergence/ks_mass_closing_composite_l565/doors/threshold_pinning/_index|threshold_pinning]],
-   and [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
-   two_band_residual]]).**  What must exist is one verified
-   window-to-run-to-mass argument with a proved all-\(j\) up-window tail and a
-   single pinned convention, followed by the exact cash-out required by
-   [[theory/g2_divergence/L393_exact_factorization/_index|L393]] (tier 0).  It would
-   kill the DIV branch and its fake-DIV companion at the scopes actually
-   stated.  The first construction is L565's sharpest increment: extend the
-   exact far-band cap past \(10^5\), or prove the claimed
-   \(2^{0.9502j}\)-type analytic tail with uniform constants, before composing
-   anything.  Instrument fence, from the recorded D4 narrowing: the
-   weighted-capacity instrument space on this gap is charted for
+   and
+   [[research/g2_divergence/ks_mass_closing_composite_l565/doors/threshold_pinning/_index|threshold_pinning]])
+   and the two-band cash-out through
+   [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
+   two_band_residual]] keep whatever independent value they have -- L565 is
+   now a conditional cashing lemma at tier 0, and their sharpest increment
+   remains the all-\(j\) up-window tail (extend the exact far-band cap past
+   \(10^5\), or prove the claimed \(2^{0.9502j}\)-type analytic tail with
+   uniform constants) -- but they are not progress toward this face; the
+   kill(FD) cell rides the same floor through
+   [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a) (row
+   tier 0; clauses (a)+(b) carry a tier-1 fragment warrant on L393's card)
+   and inherits L393(a)'s verification standing.  Instrument fence retained
+   from the KS-mass program, from the recorded D4 narrowing: the
+   weighted-capacity instrument space there is charted for
    regularly-varying gauges only — an explicit summable mod-3-weighted
    witness (twin-blind, exact rational certificate) meets every weight-level
    sub-duplication demand with deficit \(\lambda = 9/5\), so the binding
@@ -181,7 +204,7 @@ statement shells; no tier rides any of them.
    condition on the beyond-\(\Theta\) tube tree's antichains (\(\lambda <
    2^\theta\) binds; at KL grade \(\theta = 0.6637\) that is \(\lambda <
    1.5841\), already excluding the mod-3 class at floor
-   \((3+\sqrt{13})/4\)); the Krasikov–Lagarias certificate route this entry
+   \((3+\sqrt{13})/4\)); the Krasikov–Lagarias certificate route that program
    prices is untouched, and closing the G4 formulation gap means pinning the
    height-to-tube map and root ensemble on
    [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s residue tubes, not
@@ -193,13 +216,14 @@ statement shells; no tier rides any of them.
    \(x = O(N^{1/9})\) at tame times, equivalently L259's dwell-count ledger)
    — the trigger set is empty and the allowance exceeds its own budget on
    the face; check candidate hypotheses against the packing caps before
-   proving anything conditional on them.  Nothing in this gap touches CARRY
-   or proves the G2' interface — though its
+   proving anything conditional on them.  Nothing in the retained KS-mass
+   program touches CARRY or proves the G2' interface — though its
    [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
    leg now also carries the CARRY side's closed injection-2 residue: the
    `kill(FD)` cell is where the even-bank corner lands (see
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]),
-   so closing it retires that corner on both faces at once.
+   so its closure through the floor and L393(a) retires that corner on both
+   faces, at L393(a)'s standing.
 
 7. **HELD --
    [[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]],
@@ -211,15 +235,18 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]],
    [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]],
    and [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], the CARRY
-   target map (minimum tier 0; a target reduction, not a kill).**  At their live
-   author-recorded standing these rows split a hypothetical CARRY witness into
-   bounded-depth SAT and unbounded-depth DEEP, fence the already-tried
-   instrument classes, and name four residuals.  L396's forced-structure legs
-   still carry their own fresh-pass debt, registry id L401's margin remains
-   quarantined, and no source grade transfers into L540--L545.  The exact
-   arithmetic sign visible on this board is the positive crossover deficit
-   \(\log_2 3-3/2>0\), certified by \(9>8\); that arithmetic alone kills no
-   branch.
+   branch template (minimum tier 0; conditional sufficiency, not a kill).**
+   At their live author-recorded standing these rows split a hypothetical
+   CARRY witness into bounded-depth SAT and unbounded-depth DEEP and supply
+   the hypothesis names of L566's template; L566 itself (refuted as stated,
+   re-scoped in place) is a conditional two-branch sufficiency template that
+   closes no instrument class, and its four doors are named obligations
+   inside its hypotheses, not an exhaustive residual.  L396's forced-structure
+   legs still carry their own fresh-pass debt, registry id L401's margin
+   remains quarantined, and no source grade transfers into L540--L545.  The
+   exact arithmetic sign visible on this board is the positive crossover
+   deficit \(\log_2 3-3/2>0\), certified by \(9>8\); that arithmetic alone
+   kills no branch.
 
 8. **GAP -- kill the bounded-depth SAT branch (owners:
    [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/forced_structure_pass/_index|L396's
@@ -318,7 +345,7 @@ has narrowed from the widest logical seam to a reading-choice-plus-residuals
 gap: the face theorem exists at tier 0 under the global freeze, and completed
 DIV and CARRY programs would constitute L528 once that freeze is taken as the
 face definition -- with the caveat that the DIV lane as it stands buys more
-than FaceDIV needs, at FLOOR's price.
+than FaceDIV needs, at FLOOR's price, a price L683 (tier 2) has now paid.
 
 ## Composed warrant and adjacent-seam audit
 
@@ -341,13 +368,13 @@ The route's adjacent held seams were walked rather than inferred:
 - **Entry 4 to entry 5:** L565 explicitly consumes L325's currency frame,
   L330's run-mass cashing, and L343's single-residual reduction on
   distinct-values orbits.  L343's suffix argument is not transplanted across
-  runs.  L565's four source/scope debts remain gaps, so this exact dependency
-  seam does not promote its tier.
-- **Inside entry 7:** L566 explicitly names L396, L402, and L540--L545 as its
-  live inputs and consumes every source-provenance row at tier 0.  Its branch
-  bookkeeping has no independent pass.  The apparent L548-to-L567/L568 seam is
-  *not* counted as held: the power-of-three/S-unit conductor mismatch is entry
-  9.
+  runs.  L565's four source/scope debts remain debts of the retained KS-mass
+  program (entry 6), so this exact dependency seam does not promote its tier.
+- **Inside entry 7:** L566 cites L396, L402, and L540--L545 as read context
+  (defect record and hypothesis naming), not as consumption: none of their
+  results is relied on by its re-scoped statement.  Its branch bookkeeping
+  has no independent pass.  The apparent L548-to-L567/L568 seam is *not*
+  counted as held: the power-of-three/S-unit conductor mismatch is entry 9.
 
 Two tempting seams were therefore rejected.  L379-to-L428 is not held because
 L428 is open and the pd/anchor threading plus rate law is missing.  L548-to-L568
@@ -441,9 +468,10 @@ The tier-1 corset rows
 [[theory/g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]],
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]], and
 [[theory/g2_divergence/div/L547_logarithmic_corset/_index|L547]] sharpen the DIV enemy
-and prove partial/logarithmic floors, but they do not bound entry counts or
-close L565's tail, so they are ammunition for entry 6 rather than an extra
-arrow.  Likewise L548, L557, L561, and L562 are exact sign-bearing ammunition
+and prove partial/logarithmic floors (the full floor is L683's, entry 4), but
+they do not bound entry counts or close L565's tail, so they are ammunition
+for the KS-mass program retained under entry 6 rather than an extra arrow.
+Likewise L548, L557, L561, and L562 are exact sign-bearing ammunition
 for entry 9, not a lower bound.  Keeping these rows visible but outside the
 ordered implication prevents a local theorem from masquerading as a horn
 kill.
@@ -453,8 +481,9 @@ kill.
 No external theorem is imported by this draft.  Before a front claims novelty
 or fixes a final statement, entry 3 is flagged for a primary-source check
 against the classical parity-vector/\(2\)-adic conjugacy and stopping-time
-literature; entry 6 is flagged for a source-level scope check on every
-Lemma-ST/corridor estimate L565 inherited; and entry 9 is flagged for primary
-results on least representatives of multiplicative subgroup cosets and
-effective S-unit equations at varying composite conductors.  These are survey
-obligations for the owning fronts, not support for any link here.
+literature; the KS-mass program retained under entry 6 is flagged for a
+source-level scope check on every Lemma-ST/corridor estimate L565 inherited;
+and entry 9 is flagged for primary results on least representatives of
+multiplicative subgroup cosets and effective S-unit equations at varying
+composite conductors.  These are survey obligations for the owning fronts,
+not support for any link here.

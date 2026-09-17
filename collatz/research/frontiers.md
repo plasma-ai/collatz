@@ -204,16 +204,30 @@ the theta dual expansion has the wrong sign at `t = 2147977`; and L620's
 universal bounded-depth survival clause failed. The theta repair remains
 mathematically required despite the genre's independent dead status.
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620]] records its
-repaired threshold event and certified probability brackets at tier 0; the
-repaired whole statement has not received an independent audit.
+repaired threshold event and certified probability brackets at tier 0. Two
+examiner reports have read the repaired form without an accepted grade: the
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused L620(B) assessment]]
+at revision `ff6c9f2d` is refutation-failed for (B) under the stated L2 and
+L369 assumptions and does not examine (A), (C), (D), the Haar law or the
+consumers; the
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement examination]]
+at revision `345444af` is refutation-failed for (A)–(D), refuted-as-stated
+for the proof page's universal Scope gloss, and unverified for Lemma E's DP
+provenance. A whole-row standing decision still needs their scopes
+reconciled with the card.
 [[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718 counts
 exact depth-two firing in the r = 20 band]] and leaves 84429716461
-candidates outside that event.
+candidates outside that event;
+[[theory/g0_cycles/L720_finite_depth_three_corner_band/_index|L720 counts
+depth-three firing in the same band]], 501465628781 firing and 35562207328
+outside the event.
 [[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719
 proves a threshold from bounded positive starts and crossing position]],
-with a uniform depth-85 corollary. These author-recorded partial results
-preserve the finite/Haar distinction; neither clears the band or the
-remaining corner window.
+with a uniform depth-85 corollary.
+[[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|L723 bounds
+alpha-test survival exponentially]] under L620(C)'s law; the exact exponent
+is open. These author-recorded partial results preserve the finite/Haar
+distinction; none clears the band or the remaining corner window.
 
 ## G1: no tower-horn divergence
 

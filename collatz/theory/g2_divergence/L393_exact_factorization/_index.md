@@ -172,13 +172,21 @@ residue-class family, and the fence itself is what blocks promoting
 them to integers.
 
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
-(tier 1) gives the reciprocal-sum floor on every divergent positive
+(tier 2) gives the reciprocal-sum floor on every divergent positive
 orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1) empties the whole cofinally-tame side. Hence both the narrow
 cell reading of kill(DIV) used in (a) and the whole-side reading
-identified by (b) hold on that tier-1 chain. This contextual
-consequence does not alter L393's own tier-0 warrant.
+identified by (b) hold on that chain of tier-2 and tier-1 rows. L683
+read through the factorization (a) also yields kill(FD): the
+(R_p -> infinity, divergent-sum) cell is empty. That reading rests on
+L683 (tier 2) and clause (a)'s fragment warrant (see the verification
+record); it takes no tier from this row and, like the DIV-face
+composition recorded on the research side
+([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]),
+has no claim card of its own. These contextual consequences do not
+alter L393's own tier-0 warrant; whole-row verification of this
+claim, with its open clauses (c) and (d), remains separate.
 
 **Repair record.** The statement's earlier consequence sentence ("the
 cell's emptiness is what makes the factorization exact") was refuted
@@ -215,11 +223,13 @@ statement drift because the filed row includes clauses (c)+(d)); the
 statement-correspondence record at `evidence/verify/staged_record/`
 awaits its non-author fidelity audit.
 
-**What this claim does NOT assert.** It does not close either kill: both cells
-of the factorization remain open problems. It does not assert the two-band
+**What this claim does NOT assert.** It does not close either kill: the
+factorization names the two cells, and their emptiness comes from the post-L683
+reading above (L683 at tier 2 with L325(e) at tier 1, and with (a)), not from
+this row's own warrant. It does not assert the two-band
 closure (that is [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s
-target), only the reduction TO it. The obstruction inventory for attacking
-kill(FD) lives on the
+target), only the reduction TO it. The obstruction inventory for the two-band
+route to kill(FD) lives on the
 [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
 door.
 
@@ -252,8 +262,8 @@ door.
 **Next:**
 
 1. two_band_residual -- the same bands L565 finances for kill(S);
-   one closure pays both cells of the floor, screened first
-   against the Proposition-U law.
+   one closure would give the floor a second route beside L683
+   (tier 2), screened first against the Proposition-U law.
 2. Adversarial verification of L535 and clause (d)'s composition.
 3. Adversarial verification of (a)-(c) -- the factorization is the
    face's bookkeeping theorem and L565 already composes against

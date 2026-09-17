@@ -45,14 +45,30 @@ decimals, outer `sigma_3` interval, and population/growth laws survive at
 their recorded scopes. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|repaired card]]
 retains the threshold event, certified brackets, and safe width and remains
-proved at tier 0. Its repaired whole statement needs its own independent pass.
+proved at tier 0. Two examiner reports have read the repaired form without
+grading it. The
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused L620(B) assessment]]
+at revision `ff6c9f2d` is refutation-failed for (B) under the stated L2 and
+L369 assumptions and does not examine (A), (C), (D), the Haar law, or the
+consumers. The
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement examination]]
+at revision `345444af` is refutation-failed for (A)–(D), refuted-as-stated
+for the proof page's universal Scope gloss, and unverified for Lemma E's DP
+provenance. Neither carries an accepted grade; the open obligation is a
+whole-row standing decision that reconciles their scopes with the card.
 [[theory/g0_cycles/L718_finite_depth_two_corner_band/_index|L718 supplies
 an exact finite depth-two count at r = 20]], including H_2 and endpoint
-errors, at tier 0. Its residual is nonempty. Broader finite-band exclusions
-still need their own complete cylinder and residual treatment;
+errors, at tier 0, and
+[[theory/g0_cycles/L720_finite_depth_three_corner_band/_index|L720 supplies
+the depth-three count in the same band]]: 501465628781 fire and 35562207328
+lie outside the event. Both residuals are nonempty. Broader finite-band
+exclusions still need their own complete cylinder and residual treatment;
 [[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719's
-bounded-start threshold]] does not supply that coverage. The exponential
-decay rate and repaired whole-statement audit remain open.
+bounded-start threshold]] does not supply that coverage.
+[[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|L723 gives
+a conditional exponential upper bound on alpha-test survival]] under
+L620(C)'s law; the exact exponent, Lemma E's DP provenance, and the
+whole-row standing decision remain open.
 
 **Theta dual expansion.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta page]]

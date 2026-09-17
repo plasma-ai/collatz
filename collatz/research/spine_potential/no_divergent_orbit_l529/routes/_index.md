@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T07:36:54Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes
@@ -29,11 +29,12 @@ mint of the repaired statement; the every-cut form is refuted.
 
 [[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/_index|cross_horn_live_board/]]: Draft open end-to-end map for L529 through the kernel-held two-horn
 partition.  The G1 branch runs from the pd ledger to the shared
-break-ledger rate law; the G2' branch runs through the DIV KS-mass
-composite and the CARRY four-gap/coset-minimum board.  Every live
-tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
-narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
-with the choice of face reading and the lanes' scope debts remaining.
+break-ledger rate law; the G2' branch runs through the held floor
+(L683 with L325(e)) on the DIV side and the CARRY
+template/coset-minimum board.  Every live tier and scope fence is
+carried; the DIV/CARRY-to-H2 interface is a narrowed gap -- the face
+freeze stands at tier 0 on L528's ladder, with the choice of face
+reading and the lanes' scope debts remaining.
 
 [[research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder/_index|entry_ceiling_ladder/]]: Route candidate: kill the sub-linear score band from the bottom up
 by an occupancy-ceiling ladder. Through the occupancy dictionary

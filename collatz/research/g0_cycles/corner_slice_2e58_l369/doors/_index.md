@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:04:40Z
-updated: 2026-09-12T00:50:34Z
+updated: 2026-09-17T07:36:54Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors
@@ -26,8 +26,9 @@ full-window scale remain open.
 The census is certified (47,934,314,122 candidates), but the
 reported gap has no retained exact endpoints or checked remainder
 coverage. Completion needs those records or certificates for the
-portion beyond L369. The retained bounded scanner covers 2^50 and
-2^54 only; the whole-rung census ratio is not a measured runtime.
+portion beyond L369. The retained finite products cover the 2^50,
+2^54 and 2^55 slices, all inside L369's held 2^58 interval; the
+whole-rung census ratio is not a measured runtime.
 
 ***
 

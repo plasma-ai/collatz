@@ -4,9 +4,10 @@ desc: |
   Proofs of L620's four parts -- the telescoping beta identity, the
   closed-form depth-nu certificate, the exact 2-adic phase law, and the
   certified depth-nu Haar firing mass with the band population law and
-  census growth constant -- plus Lemma E, the monotone bucketing that yields
-  rigorous lower bounds on sigma_nu at depths the exact sums do not
-  reach. Candidate proofs awaiting adversarial audit; tier 0.
+  census growth constant -- plus Lemma E, the monotone bucketing whose
+  rounded grid computation lower-bounds sigma_nu; its reported depth 3-20
+  values are author-recorded, with no retained derivation. Candidate
+  proofs awaiting adversarial audit; tier 0.
 tags: []
 sources: []
 created: 2026-07-31T23:24:34Z
@@ -122,9 +123,10 @@ brackets the depth-3 value:
     σ_3 ∈ [0.066220417180682, 0.066220417180685]   (exact tail allowance
     5/2^51 = 2.220446049250313…·10^{-15}, displayed width 3·10^{-15}),
 
-strictly below `σ_2`, and strictly above Lemma E's rigorous depth-3
-lower bound `0.066215276111` (deficit `5.141·10^{-6}`, the DP's grid
-loss, positive as one-sidedness requires).
+strictly below `σ_2`, and strictly above the depth-3 figure
+`0.066215276111` that Lemma E's bucketing reported (deficit
+`5.141·10^{-6}`, positive as the one-sided rounding requires); the exact
+sum corroborates that inequality, not the DP run that produced the figure.
 
 **Band population law.** `N_r = #{x ∈ B_r : x ≡ −1 mod 2^{r+1}} =
 F/(2·3^{r+1}) + O(1)`, because `b_r − b_{r+1} = Fq^r(1−q) + O(1) =
@@ -135,7 +137,7 @@ exact per-4x-rung constant `3^{log_{3/2}4} = 4^{log_{3/2}3} = 42.7847…`
 — the recorded "about 46x per 4x rung" is one ladder step of this
 constant, not the constant.
 
-## Lemma E (monotone bucketing — the rigorous lower bounds)
+## Lemma E (monotone bucketing — the lower-bound scheme)
 
 Let `V(S, M)` be the probability that a phase with remaining budget
 `S = 1 − α_ν` and multiplier `M = 2^{D_ν}q^{E_ν}` survives the next `k`
@@ -150,13 +152,20 @@ inductive hypothesis termwise. ∎
 
 **Corollary (the computable bound).** Representing `S` and `M` on the
 grid `2^{−B}` with the term and `M` rounded UP and `S` rounded DOWN, and
-discarding `h > H`, `g > G` and low-weight states, yields a rigorous
-lower bound on `σ_ν`. Computed values (grid slack — h-tail plus pruned
-mass — `≤ 3.9·10^{-11}`): at `B = 14`, `σ_3 ≥ 0.066215276111` and
+discarding `h > H`, `g > G` and low-weight states, yields a lower bound
+on `σ_ν` whenever the computation is carried out as described. The
+values reported for it (grid slack — h-tail plus pruned mass —
+`≤ 3.9·10^{-11}`): at `B = 14`, `σ_3 ≥ 0.066215276111` and
 `σ_4 ≥ 0.033544503758`; at `B = 10` (state count saturates near 165,000,
 so the DP runs deep), `σ_10 ≥ 0.002481310878` and
-`σ_20 ≥ 0.000090280088`. The bound lands below the exact `σ_1`, `σ_2`,
-`σ_3` at every grid, as it must.
+`σ_20 ≥ 0.000090280088`. These are author-recorded numerical claims: no
+program retained with this claim computes the DP (`sigma3_exact.py` only
+compares the depth-3 figure against its exact bracket), and the
+whole-statement examination retained at `evidence/verify/repaired_statement/`
+left their provenance unverified. The depth-3 inequality is corroborated
+independently by the exact six-fold sum above; the depth 4–20 figures
+have no retained derivation and cannot be rerun. Where they are reported
+they lie below the exact `σ_1`, `σ_2`, `σ_3`, as a lower bound must.
 
 ## Scope
 
@@ -164,7 +173,20 @@ Nothing here asserts the asymptotic decay rate of `σ_ν` (a positive-drift
 walk held below a barrier; the variational reading `ρ = 0.863744`, i.e.
 `0.2113` bits per crossing, is a heuristic large-deviation computation) —
 that rate and the `4.39` bits-per-crossing description cost are
-measurements recorded on the consuming door, not claims of this page. In
-particular `σ_∞ = 0`: bounded-depth crossing families eventually kill
-every phase — the exclusion content of a bounded-depth cut is a density
-statement, never a genre closure.
+measurements recorded on the consuming door, not claims of this page.
+What decay is proved is conditional and one-sided:
+[[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|L723
+bounds alpha-test survival under Lemma C's law]] by
+`σ_ν ≤ min(1, (79/50)(43213/50000)^{ν−1})`, so `σ_ν → 0` and `α_ν`
+eventually exceeds `1` for Haar-almost every phase; the exact exponent is
+open. That is a statement about alpha growth under the Haar law, as
+Theorem D's mass is about certificate firing under the same law; neither
+is about every phase:
+[[theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index|L724
+exhibits a rational 2-adic phase and a positive-Haar threshold
+obstruction]] — the phase `−8531/8019` (at `r = 5`, word
+`1^8 2 (1 1 2)^∞`) has `α_ν < 16/33` for every finite `ν`, and on the
+cylinder `x ≡ −1 mod 2^K` inside the phase class `H_ν` fails at every
+finite crossing, so the thresholded certificate never fires there. The
+exclusion content of a bounded-depth cut is a density statement, never a
+genre closure.

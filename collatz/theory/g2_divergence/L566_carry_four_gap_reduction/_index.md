@@ -69,9 +69,12 @@ named obligations inside the hypotheses, not an exhaustive residual.
 the statement's setting of distinct-values positive T-orbits]].
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L566 as the target map of its CARRY program: kill(CARRY) reduced to
-exactly four named gaps, every other instrument class fenced or
-priced]].
+L566 as the CARRY face's conditional branch template: IF a proved SAT
+package kills every bounded-depth alternative and a proved DEEP
+inventory/weld plus a consumer-strength windowed bound kills every
+unbounded-depth orbit, THEN the face is empty -- sufficiency only, with no
+four-gap exhaustiveness, no closure of other instrument classes, and no
+universal design law]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent

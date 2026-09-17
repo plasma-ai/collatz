@@ -2,8 +2,9 @@
 name: research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads
 desc: |
   Finite certificate approaches to the unclosed 2^60 corner-slice door.
-  The retained symbolic-prefix lead checks two smaller slices, measures
-  witness compression and records what a bounded extension must supply.
+  The retained symbolic-prefix lead checks three smaller slices (h50, h54,
+  h55), measures witness compression and records what a bounded extension
+  must supply.
 tags: []
 sources: []
 created: 2026-09-12T04:28:47Z

@@ -105,9 +105,16 @@ corpus it names]].
   needed for this face, and its mathematics stays recorded on the door.
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/carry_four_gaps/_index|carry_four_gaps]]
-  (rank 1, CARRY face): kill(CARRY) reduced to four named gaps on the
-  depth-split carrier -- three on the bounded branch, the fourth the whole
-  unbounded branch; closing all four empties the CARRY face.
+  (rank 1, CARRY face): L566 (tier 0, refuted as stated and re-scoped in
+  place) is a conditional two-branch sufficiency template split on the
+  carrier depth d_i = v_2(x_i + 1) -- IF a proved SAT package kills the
+  bounded branch and a proved DEEP inventory, the L548-to-L568 weld, and a
+  consumer-strength windowed-minimum inequality kill the unbounded branch,
+  THEN the CARRY face is empty. Its four doors (three on the bounded branch,
+  the fourth the DEEP windowed-minimum obligation) are named obligations
+  inside those hypotheses; closing them instantiates the SAT hypothesis and
+  part of the DEEP hypothesis, and no theorem on record makes them exhaust
+  either branch.
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|coset_minimum_gate]]
   (rank 3, the center gate): a lower bound on windowed coset minima at S-unit
@@ -137,12 +144,18 @@ has independent verification at tier 1.
 
 **Next:**
 
-1. The direct DIV-face kill in its reduced form: prove the H2 cap
-   SC_HIRC(V, W+1) — H2's cofinal depth-≤V pd resets bound the supercritical
-   mass S along the (W+1)-tame times of an escaping germ; clause (ii) is
+1. The live DIV-side obligation is the unsplit {Div∧H2}=∅, equivalently
+   PF-H2-minus (item 2): L683 (tier 2) with L325(e) (tier 1) gives that
+   every divergent orbit is never cofinally tame, so the cofinally-tame DIV
+   face {Div∧CT∧H2}=∅ is closed and the floor is held. The H2 cap
+   SC_HIRC(V, W+1) is therefore no longer an obligation of this face --
+   clause (ii) stays
    [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]]'s
-   theorem, and the fences and record live on the
-   [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|door]]. With the cap, {Div∧CT∧H2}=∅ follows.
+   theorem, and the fences and record stay on the
+   [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|door]]
+   -- and the KS-mass results (L565, a conditional cashing lemma at tier 0)
+   keep whatever independent value they have but are not progress toward
+   this face. The composition itself still owes its claim card (item 2).
 2. State the
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor residual]]
    as a claim card -- L683 and L325(e)
@@ -150,8 +163,11 @@ has independent verification at tier 1.
    equivalent to L528 -- and pose the synchronized-collision
    census against it in the CARRY regime; the kill(FD) cell rides the same
    floor through L393(a) and inherits L393(a)'s verification standing.
-3. Work the CARRY face's four gaps, the three bounded-branch gaps
-   first.
+3. Work the named obligations inside L566's hypotheses -- the three
+   bounded-branch (SAT) doors first, then the DEEP windowed-minimum
+   obligation; closing them supplies the template's SAT hypothesis and part
+   of its DEEP hypothesis, and no theorem on record makes them exhaust
+   either branch.
 4. Any increment on the coset-minimum center gate -- the hardest and
    highest-leverage single step on the front, measured against the
    non-finitary fence on

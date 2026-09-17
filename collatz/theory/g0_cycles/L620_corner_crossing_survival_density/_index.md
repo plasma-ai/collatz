@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-09-12T03:12:03Z
+updated: 2026-09-17T07:36:54Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -79,9 +79,10 @@ updated: 2026-09-12T03:12:03Z
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_proof|_proof]]: Proofs of L620's four parts -- the telescoping beta identity, the
 closed-form depth-nu certificate, the exact 2-adic phase law, and the
 certified depth-nu Haar firing mass with the band population law and
-census growth constant -- plus Lemma E, the monotone bucketing that yields
-rigorous lower bounds on sigma_nu at depths the exact sums do not
-reach. Candidate proofs awaiting adversarial audit; tier 0.
+census growth constant -- plus Lemma E, the monotone bucketing whose
+rounded grid computation lower-bounds sigma_nu; its reported depth 3-20
+values are author-recorded, with no retained derivation. Candidate
+proofs awaiting adversarial audit; tier 0.
 
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/_index|evidence/]]: L620's engines (stdlib, exact integers/Fraction). main.py checks
 part (A) exhaustively, part (B) on real cell instances, the
@@ -104,8 +105,24 @@ remains tier 0.
 **Tier 0, author-recorded — no tier is asserted. The page has had one
 non-author adversarial pass (verify pool 10, lot 4: refuted-as-stated on
 three grounds, surviving fragments by name — see Standing); the
-statement above is the author-executed repair, which has itself had no
-non-author audit.**
+statement above is the author-executed repair, which two later examiner
+reports have read without an accepted grade — see Examiner records.**
+
+**Examiner records.** Two retained reports read the repaired statement;
+neither is a grade, and neither moves the row from tier 0. The
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused
+L620(B) assessment]] at revision `ff6c9f2d` reports refutation-failed for
+(B) under the stated L2 and L369 assumptions; it does not examine (A),
+(C), (D), the Haar law or the consumers, and its editorial note discloses
+a status-only instruction departure that returned an empty table and
+exposed no message content. The
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement
+examination]] at revision `345444af` reports refutation-failed for the
+frontmatter clauses (A)–(D), refuted-as-stated for the proof page's
+universal Scope gloss (a 2-adic phase whose alpha never exceeds `16/33`),
+and unverified for Lemma E's DP provenance. Both are examiner reports
+with mixed scope findings; a whole-row standing decision still needs
+their scopes reconciled with the card.
 
 **Significance.** [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]] clears
 the bottom `2^58` of the corner cell's
@@ -149,8 +166,16 @@ complement and its endpoint correction remain explicit.
 [[theory/g0_cycles/L719_bounded_start_position_threshold/_index|L719
 supplies a bounded-start position criterion for H_nu]], with a uniform
 depth-85 corollary and a separately conditional full-profile-cylinder
-bound. Both results are author-recorded; neither audits L620's repaired
-whole statement or closes the full window.
+bound.
+[[theory/g0_cycles/L720_finite_depth_three_corner_band/_index|L720
+supplies the depth-three count in the same band]]: `501465628781`
+candidates fire and `35562207328` lie outside the event, with zero
+unclassified remainder.
+[[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|L723
+supplies a conditional exponential upper bound on alpha-test survival]]
+under (C)'s law, `sigma_nu <= min(1, (79/50)(43213/50000)^(nu-1))`; the
+exact exponent is still open. All four results are author-recorded; none
+audits L620's repaired whole statement or closes the full window.
 
 **Conventions.** Two floors appear at this cell (the analytic
 `T = 1/(e^Lambda − 1)` and the rational `F = T(1 − (2/3)^K)`); as in L369
@@ -216,22 +241,28 @@ recorded on the door, not claims here. `sigma_3` is asserted as the
 stated one-sided bracket (exact tail allowance `5/2^51`, displayed
 width `3e-15`), computed by the direct six-fold sum and cross-validated
 three ways: against the same engine's same-caps `sigma_2` by-product, against
-strict monotonicity `sigma_3 < sigma_2 < sigma_1`, and against Lemma E's
-rigorous depth-3 DP lower bound `0.066215276111` (exact minus DP
-`= 5.141e-6 > 0`). The `sigma_nu` values for `nu >= 4` are not asserted
-exactly: rigorous lower bounds for `nu = 4..20` exist by Lemma E (the
-monotone fixed-point bucketing; `sigma_4 >= 0.033544504`,
-`sigma_20 >= 9.028e-5`). These support the door's Haar-law comparisons;
+strict monotonicity `sigma_3 < sigma_2 < sigma_1`, and against the depth-3
+figure `0.066215276111` that Lemma E's bucketing reported (exact minus
+figure `= 5.141e-6 > 0`). That comparison corroborates the inequality
+`sigma_3 >= 0.066215276111`; it does not reproduce the DP that produced
+the figure. The `sigma_nu` values for `nu >= 4` are not asserted
+exactly: the Lemma E figures for `nu = 4..20` (`sigma_4 >= 0.033544504`,
+`sigma_20 >= 9.028e-5`) are author-recorded numerical claims whose DP
+derivation is not retained — no program in the evidence computes them,
+and the whole-statement examination left their provenance unverified.
+The door's Haar-law comparisons that cite them inherit that standing;
 finite counts still require cylinder and endpoint accounting. They are
-bounds, not values, and the statement above does not assert them.
+reported bounds, not values, and the statement above does not assert them.
 
 ## Roadmap
 
 - [x] Parts (A)–(D) proved; `sigma_1`, `sigma_2` certified as brackets;
   band population law and census growth exponent exact.
-- [x] Rigorous lower bounds on `sigma_nu` for `nu = 3..20` by the monotone
-  fixed-point bucketing of Lemma E (`sigma_3 >= 0.066215276`,
-  `sigma_4 >= 0.033544504`, `sigma_20 >= 9.028e-5`).
+- [ ] Recover or reproduce Lemma E's monotone fixed-point bucketing and
+  retain it as evidence. Its reported figures (`sigma_3 >= 0.066215276`,
+  `sigma_4 >= 0.033544504`, `sigma_20 >= 9.028e-5`) are author-recorded
+  with no retained derivation; only the depth-3 inequality is corroborated,
+  by the exact six-fold sum.
 - [x] `sigma_3` bracketed one-sidedly with exact tail allowance `5/2^51`
   (displayed width `3e-15`) by the direct six-fold sum
   (`evidence/sigma3_exact.py`), Lemma E's depth-3 bound cross-checked against
@@ -252,23 +283,35 @@ bounds, not values, and the statement above does not assert them.
   that band. L719's bounded-start threshold does not provide the missing
   decomposition or residual exclusion.
 - [ ] `sigma_4` and beyond as certified brackets — the eight-fold sum is
-  ~20G iterations at comparable caps; a remainder, not a debt: Lemma E's
-  DP bound stands as the depth-4 statement.
-- [ ] Prove the exponential decay rate rigorously (the variational bound
-  `rho = 0.863744` is a heuristic large-deviation computation here, matched
-  by Monte Carlo but not proved).
-- [ ] Independent fresh-context adversarial verification of the
-  repaired whole statement; the earlier verdict does not cover it.
+  ~20G iterations at comparable caps; a remainder, not a debt, since no
+  consumer needs the depth-4 constant: the only depth-4 figure is Lemma E's
+  author-recorded DP bound, whose derivation is not retained.
+- [ ] Determine the exact exponential decay rate. L723 proves, under (C)'s
+  law, the conditional upper bound
+  `sigma_nu <= min(1, (79/50)(43213/50000)^(nu-1))`, so exponential decay
+  is no longer open under that law; the exponent still is (the variational
+  reading `rho = 0.863744` is a heuristic large-deviation computation here,
+  matched by Monte Carlo but not proved).
+- [ ] A whole-row standing decision on the repaired statement. The earlier
+  verdict does not cover it; the two later examiner reports (the focused
+  L620(B) assessment at `ff6c9f2d`, the whole-statement examination at
+  `345444af`) return mixed scope findings — refutation-failed for (A)–(D)
+  and for (B) under the stated assumptions, refuted-as-stated for the
+  proof page's universal Scope gloss, unverified for Lemma E's DP
+  provenance — and no accepted grade. Reconciling those scopes with the
+  card is the open step; L620 stays tier 0 until it is taken.
 
 **Next:**
 
-1. A rigorous proof of the exponential decay rate. The three readings
-   currently disagree in value while agreeing in consequence: the
-   variational bound gives `0.2113` bits per crossing (heuristic), Monte
-   Carlo `0.3362` (measured), the bucketed DP `0.4724` (rigorous but
-   depressed by grid loss). All lie far below the `4.39` bits per crossing
+1. The exact exponential decay rate, sharpening L723's conditional upper
+   bound. The three readings currently disagree in value while agreeing
+   in consequence: the variational bound gives `0.2113` bits per crossing
+   (heuristic), Monte Carlo `0.3362` (measured), the bucketed DP `0.4724`
+   (an author-recorded reading whose derivation is not retained). All lie
+   far below the `4.39` bits per crossing
    measured description cost. Proving a decay rate would settle a Haar-law
    question; finite cost and coverage would still require a specified
    construction, uniform bounds, and endpoint control.
-2. `sigma_4` exact by the eight-fold sum, if a consumer ever needs the
-   depth-4 constant at more than Lemma E's precision.
+2. `sigma_4` exact by the eight-fold sum, if a consumer ever needs a
+   depth-4 constant; Lemma E's reported depth-4 figure has no retained
+   derivation.
