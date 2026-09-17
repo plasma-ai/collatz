@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # The Distribution of 3x+1 Trees
 
 [[library/_index|..]]
+
+[[library/applegate_lagarias_1995_tree_distribution/source.pdf|source.pdf]]: ...
 
 [[library/applegate_lagarias_1995_tree_distribution/theorem_6_1|theorem_6_1]]: Positive asymptotic constants for averages of pruned inverse-tree leaf counts.
 
@@ -23,8 +25,9 @@ Experimental Mathematics **4**(3) (1995), 193–209,
 The inspected [journal full text at EMIS](https://emis.de/ft/51981) has 17 pages
 and printed journal pagination. It is distinct from the author's longer
 preprint titled *On the Distribution of 3x+1 Trees*. All page references here
-use the journal edition. No PDF is bundled: no explicit redistribution grant
-has been verified.
+use the journal edition. No explicit redistribution grant has been verified.
+Held as [source.pdf](source.pdf): 316,651 bytes, SHA-256
+`cc3df1accda2bf5aa335f31c08215283f3354b4b490c1bfca19baeb98be02390`.
 
 **Read status: claims checked for Theorem 6.1 and its defining average in
 Section 6, p. 204**, with the inverse-map and pruning definitions in Sections

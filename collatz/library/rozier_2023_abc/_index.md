@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # Rozier (2023/2025): Collatz and abc
 
 [[library/_index|..]]
+
+[[library/rozier_2023_abc/source.pdf|source.pdf]]: ...
 
 ***
 
@@ -25,6 +27,4 @@ For this family, Theorem 2.1 assumes the abc conjecture and states that for ever
 
 The paper is useful when separating arithmetic restrictions on rare finite words from universal assertions about trajectories. Extending the restricted family, removing the abc premise, or establishing the full Lower Bound Hypothesis remains additional mathematics; none follows by renaming the restricted conclusion.
 
-The [exact PDF](https://arxiv.org/pdf/2306.15284v2) uses arXiv's nonexclusive distribution license. No broader redistribution grant was verified, and full text is not bundled.
-
-Inspected edition (not bundled): SHA-256 `2fc40fbb1cc86d092d97fe8087a3564d0897f1f66ca72e6ea1aef6ba135aaca2`, the only identity of the edition read.
+The [exact PDF](https://arxiv.org/pdf/2306.15284v2) uses arXiv's nonexclusive distribution license. No broader redistribution grant was verified. Held as [source.pdf](source.pdf): 637,508 bytes, SHA-256 `2fc40fbb1cc86d092d97fe8087a3564d0897f1f66ca72e6ea1aef6ba135aaca2`.

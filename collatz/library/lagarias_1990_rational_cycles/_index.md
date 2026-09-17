@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # Lagarias (1990): rational cycles
 
 [[library/_index|..]]
+
+[[library/lagarias_1990_rational_cycles/source.pdf|source.pdf]]: ...
 
 [[library/lagarias_1990_rational_cycles/theorem_2_1|theorem_2_1]]: Every binary word gives a unique odd-denominator rational point fixed by the corresponding iterate.
 
@@ -27,6 +29,4 @@ The introduction explains how clearing a cycle's common denominator connects rat
 
 For integer-cycle research, the useful boundary is between constructing a rational periodic point and proving it integral and positive. The first is guaranteed by the parity-word theorem; the latter conditions still require arithmetic restrictions. Rational cycles alone do not refute or settle the positive-integer conjecture.
 
-The exact [primary PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf) remains externally linked. No redistribution grant was verified, so no full text is bundled.
-
-Inspected edition (not bundled): SHA-256 `7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005`, the only identity of the edition read.
+The exact [primary PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf) is the journal scan, 11 PDF pages. No redistribution grant was verified. Held as [source.pdf](source.pdf): 2,559,375 bytes, SHA-256 `7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005`.

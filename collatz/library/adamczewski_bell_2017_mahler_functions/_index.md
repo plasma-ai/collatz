@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # library/adamczewski_bell_2017_mahler_functions
 
 [[library/_index|..]]
+
+[[library/adamczewski_bell_2017_mahler_functions/source.pdf|source.pdf]]: ...
 
 [[library/adamczewski_bell_2017_mahler_functions/theorem_1_3|theorem_1_3]]: Characteristic-zero series that are Mahler in two independent bases are rational.
 
@@ -22,7 +24,9 @@ Annali della Scuola Normale Superiore di Pisa, Classe di Scienze (5) **17**
 The statement source is the [author-hosted published PDF](https://adamczewski.perso.math.cnrs.fr/Cobham.pdf).
 The earlier [arXiv:1303.2019v1](https://arxiv.org/abs/1303.2019v1) has the title
 *A problem around Mahler functions*; its numbering is not the citation pin here.
-No redistribution license was established, so the PDF is linked rather than bundled.
+No redistribution license was established. Held as [source.pdf](source.pdf):
+1,196,448 bytes, SHA-256
+`88085d79ade16fc9ac9de098a2f3101b6d2fc4e21f15d1f25b6b2b4f24b84ff8`.
 
 Read status: **claims checked** for Definition 1.1, the independence convention,
 and Theorem 1.3 (published pp. 1303 and 1306); proofs not verified. The

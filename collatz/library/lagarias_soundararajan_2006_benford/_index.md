@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # Benford's law for the 3x+1 function
 
 [[library/_index|..]]
+
+[[library/lagarias_soundararajan_2006_benford/source.pdf|source.pdf]]: ...
 
 [[library/lagarias_soundararajan_2006_benford/theorem_2_1|theorem_2_1]]: An exceptional-set estimate for first N iterates, for fixed integer base and X at least 2^N.
 
@@ -23,8 +25,9 @@ identity recorded in the [author's bibliography](https://websites.umich.edu/~lag
 The inspected [primary full text](https://arxiv.org/pdf/math/0509175v2) is
 [arXiv:math/0509175v2](https://arxiv.org/abs/math/0509175v2), deposited and
 internally dated August 9, 2006. Page references here use this version.
-No PDF is bundled: no general redistribution grant was verified under the
-legacy arXiv license.
+No general redistribution grant was verified under the legacy arXiv license.
+Held as [source.pdf](source.pdf): 198,492 bytes, SHA-256
+`e8f9669ef2ec220221c780ef9f80babbee387e9f6797ddc14108c0aba5a998e7`.
 
 **Read status: claims checked for Theorem 2.1, preprint p. 5**, the discrepancy
 definition in Section 2, and the shortcut-map convention. The introduction and

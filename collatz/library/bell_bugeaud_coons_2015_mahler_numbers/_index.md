@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # library/bell_bugeaud_coons_2015_mahler_numbers
 
 [[library/_index|..]]
+
+[[library/bell_bugeaud_coons_2015_mahler_numbers/source.pdf|source.pdf]]: ...
 
 ***
 
@@ -20,7 +22,8 @@ Mahler numbers*, Proceedings of the London Mathematical Society (3) **110**
 The statement source inspected is [arXiv:1307.4123v2](https://arxiv.org/abs/1307.4123v2),
 19 March 2015, [PDF](https://arxiv.org/pdf/1307.4123v2), rather than an assumed
 identical pagination of the journal text. No explicit redistribution license
-was established, so this card links the manuscript without bundling it.
+was established. Held as [source.pdf](source.pdf): 534,982 bytes, SHA-256
+`36eae2509aa231a93d90457c13a21ac20f047ba07f641b61b28e8e6cac8f46e5`.
 
 Read status: **claims checked** for the introductory definition of a Mahler
 number and Theorem 1.1 on manuscript pp. 1–2; proofs not verified. In this

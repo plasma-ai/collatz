@@ -26,6 +26,9 @@ is retained unchanged as [source.pdf](source.pdf), under its explicit
 [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/), printed on
 p. 2525. Attribution remains in the PDF and this card. The earlier
 [arXiv:2003.03429v2](https://arxiv.org/abs/2003.03429v2) is a separate version.
+The [EMS publisher file](https://ems.press/content/serial-article-files/32888)
+is the same typeset edition as the held copy (47 pages, the same first page
+and creation date) with different bytes; it is not held a second time.
 
 Read status: **claims checked** for the Mahler definition, logarithmic absolute
 Weil height, Landau convention, and Theorems 1.1–1.2, pp. 2526–2528; proofs not

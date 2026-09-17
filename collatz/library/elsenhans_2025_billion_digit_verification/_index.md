@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # Elsenhans (2025): billion-digit sampled verification
 
 [[library/_index|..]]
+
+[[library/elsenhans_2025_billion_digit_verification/source.pdf|source.pdf]]: ...
 
 ***
 
@@ -25,6 +27,4 @@ The reported experiment includes 400 examples at one billion decimal places and 
 
 The near-linear complexity discussion is conditional on a linear bound for total stopping time in input bit length. The observed stopping-time distribution does not prove that assumption or universal convergence.
 
-The [exact PDF](https://arxiv.org/pdf/2502.16743v1) carries arXiv's nonexclusive distribution license; no broader redistribution grant was verified. Full text is not bundled.
-
-Inspected edition (not bundled): SHA-256 `3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262`, the only identity of the edition read.
+The [exact PDF](https://arxiv.org/pdf/2502.16743v1) carries arXiv's nonexclusive distribution license; no broader redistribution grant was verified. Held as [source.pdf](source.pdf): 106,498 bytes, SHA-256 `3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262`.

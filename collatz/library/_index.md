@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-17T02:24:17Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # library
@@ -357,6 +357,11 @@ Wang's theorem as a special case.
 with foundational reading and growing-parameter transfer questions.
 
 [[library/dubickas_2006_fractional_parts_lacunary/_index|dubickas_2006_fractional_parts_lacunary/]]: Avoidance for lacunary real frequencies with a chosen multiplier and a fixed shift.
+
+[[library/dumas_1993_mahler_recurrences_thesis/_index|dumas_1993_mahler_recurrences_thesis/]]: Dumas (1993): Bordeaux thesis on Mahler recurrences, B-regular series,
+and asymptotics of automatic sequences, held as the author's 2017 third
+edition for the structure theorem (Théorème 31) that Bell–Coons–Rowland
+restate as their Theorem 3. Unread.
 
 [[library/dynamics|dynamics]]: General dynamics inputs beyond the Collatz specifics: iteration theory
 (fractional iterates, iterative roots, embeddings into flows), matrix

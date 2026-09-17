@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T04:55:48Z
 ---
 
 # library/adamczewski_faverjon_2023_nishioka
 
 [[library/_index|..]]
+
+[[library/adamczewski_faverjon_2023_nishioka/preprint_v1.pdf|preprint_v1.pdf]]: ...
 
 [[library/adamczewski_faverjon_2023_nishioka/source.pdf|source.pdf]]: ...
 
@@ -26,8 +28,11 @@ published online 7 September 2023. [DOI](https://doi.org/10.5802/crmath.458).
 The [author-hosted published PDF](https://adamczewski.perso.math.cnrs.fr/Nishioka.pdf)
 is retained unchanged as [source.pdf](source.pdf). Its cover explicitly grants
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); attribution is
-preserved here and in the file. The earlier [arXiv:2210.14528v1](https://arxiv.org/abs/2210.14528v1)
-uses different labels: Theorems 1.1 and 1.2 become published Theorems 1 and 2.
+preserved here and in the file. The earlier [arXiv:2210.14528v1](https://arxiv.org/abs/2210.14528v1),
+26 October 2022, 27 pages, uses different labels: Theorems 1.1 and 1.2 become
+published Theorems 1 and 2. Held as [preprint_v1.pdf](preprint_v1.pdf):
+360,988 bytes, SHA-256
+`614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f`.
 
 Read status: **claims checked** for the system setup, regularity definition,
 and published Theorems 1–2, pp. 1011–1012, also compared with preprint pp. 1–2;
