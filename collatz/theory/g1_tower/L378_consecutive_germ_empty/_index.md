@@ -96,7 +96,7 @@ arithmetic throughout.
 **Current standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), re-derived from first principles for this corpus and
 machine-validated at the bounds `evidence/main.py` states. The statement was
-proved in its source program by five genuinely distinct mechanisms (walk normal
+proved in the earlier record by five genuinely distinct mechanisms (walk normal
 form; word-grammar ledger-size collision; the mod-4 corridor argument carried
 here; ledger pinch; K-indexed case kill with corridor contraction) and survived
 repeated independent refutation-charged verification; those alternates are
@@ -106,7 +106,7 @@ deep starts below 2^34 and all odd mantissas below 2^31 at depth 2; this tree's
 evidence re-runs the exhaust to 2^24 and carries the larger figures as history,
 not warrant. The threshold-w >= 3 consecutive closure is open
 (F_W-FIXED-POINT-FREE), certified empty for m < 2^31 at w in {3, 4} and m < 2^20
-at w = 5 in the source program, re-checked here at the bounds the evidence
+at w = 5 in the earlier record, re-checked here at the bounds the evidence
 states — see
 [[research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure/_index|the open
 door]]. The long-range zero law is walled by the polynomial-quantum ceiling —
@@ -122,7 +122,7 @@ claim on the return side's germ face: the one zero law of the
 collapse — consecutive germ returns empty outright — and the freshness
 leg the depth side's self-tuning stream consumes]].
 
-**Estate note.** The old corpus's registry row L366 (the germ-return
+**Provenance note.** The old corpus's registry row L366 (the germ-return
 drift quantum pair identity) is absorbed by this page's content; the
 old id is retired, not refiled.
 

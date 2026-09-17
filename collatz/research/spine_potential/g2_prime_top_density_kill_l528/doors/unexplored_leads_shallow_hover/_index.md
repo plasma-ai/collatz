@@ -230,7 +230,7 @@ its own claim.
   Fence carried from the assessment: import structure, never export
   into Mahler's Z-number problem.
 - **3-adic word determinism: divergence as forever-anomalous
-  least residues.** Mech: proved wave-phase (recorded-only): for
+  least residues.** Mech: proved earlier (author-recorded): for
   n past the mixing time, the orbit value EQUALS the least
   nonnegative residue of an explicit 3-adic functional of the
   parity word -- the word alone reconstructs exact orbit tails; a
@@ -305,8 +305,8 @@ its own claim.
   three-distance instrument. Wall: exempt as a declared
   non-deciding Archimedean input -- one jaw of a pincer; every
   named consumer couples it to a +1-exact 2-adic jaw. First
-  test: the first three tools were derived in the wave
-  (recorded-only); next is a verifier-ready
+  test: the first three tools were derived earlier
+  (author-recorded); next is a verifier-ready
   write-up.
 - **The refuel skew product: a 2-adic large sieve for moving
   targets.** Mech: fuel >= t iff the odd part agrees with a

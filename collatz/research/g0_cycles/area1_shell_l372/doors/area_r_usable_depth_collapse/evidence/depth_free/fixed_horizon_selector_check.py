@@ -138,7 +138,7 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("fixed_horizon_selector_output.json"),
+        default=Path(__file__).with_name("output") / "fixed_horizon_selector_output.json",
     )
     parser.add_argument(
         "--mutation",

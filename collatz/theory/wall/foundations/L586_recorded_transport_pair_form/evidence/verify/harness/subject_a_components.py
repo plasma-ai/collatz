@@ -181,15 +181,15 @@ def main() -> int:
         collisions, growth = collision_leg(args.collision_max_k)
         run_counts, plus_runs = runs_leg(args.run_max, args.step_cap)
     except CheckFailure as exc:
-        print(f"LOT_A_COMPONENTS_FAIL {exc}")
+        print(f"SUBJECT_A_COMPONENTS_FAIL {exc}")
         return 1
-    print("LOT_A_COLLISION_GROWTH " + repr(growth))
+    print("SUBJECT_A_COLLISION_GROWTH " + repr(growth))
     print(
-        f"LOT_A_RUN_COUNTS minus_atoms={run_counts} "
+        f"SUBJECT_A_RUN_COUNTS minus_atoms={run_counts} "
         f"plus_prefix_runs={plus_runs} plus_prefix_N={args.run_max}"
     )
     print(
-        "LOT_A_COMPONENTS_PASS "
+        "SUBJECT_A_COMPONENTS_PASS "
         f"collisions={collisions} run_max={args.run_max}"
     )
     return 0

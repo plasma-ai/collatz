@@ -2,7 +2,7 @@
 """L110 second route: rational-denominator germ sweep +
 supersession-seam witness.
 
-Independently authored recompute (a verification campaign's own-design
+Independently authored recompute (an independent verification's own-design
 leg, preserved runnable): it shares no code with ../main.py and
 exercises the stratum where that suite's lock checks are definitional.
 ../main.py works at q = 1 germs (the -5 cycle phases are integers),

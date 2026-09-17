@@ -156,8 +156,8 @@ def check_equality(n_values: Sequence[int]) -> str:
     for n in n_values:
         values = period_walk(n)
         CHECKS.require(len(set(values)) == period(n), ("value revisited", n))
-        CHECKS.require(set(values) == fibre(n), ("coset differs from fibre", n))
-        CHECKS.require(len(fibre(n)) == period(n), ("fibre size", n))
+        CHECKS.require(set(values) == fibre(n), ("coset differs from fiber", n))
+        CHECKS.require(len(fibre(n)) == period(n), ("fiber size", n))
     return f"n={n_values[0]}..{n_values[-1]}; C_n == S_n as sets, single visits"
 
 

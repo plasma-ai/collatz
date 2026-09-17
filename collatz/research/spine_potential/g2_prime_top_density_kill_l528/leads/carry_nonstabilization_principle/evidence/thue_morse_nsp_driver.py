@@ -166,7 +166,7 @@ def direct_seed_and_raw(bits: int, complement: bool) -> tuple[int, list[int], li
         carry = (value + carry + bit) // 2
     seed = (-1 - deposit_sum) % modulus
     rebuilt = sum(bit << i for i, bit in enumerate(out_bits))
-    check(seed == rebuilt, "RAW-CARRY", f"normalisation mismatch at K={bits}, complement={complement}")
+    check(seed == rebuilt, "RAW-CARRY", f"normalization mismatch at K={bits}, complement={complement}")
     return seed, out_bits, raw, deposit_positions
 
 

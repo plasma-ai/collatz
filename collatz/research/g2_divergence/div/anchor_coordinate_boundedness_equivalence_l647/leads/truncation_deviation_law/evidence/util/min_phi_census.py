@@ -3,8 +3,8 @@
 
 Default domain: every binary code through j=24 (2^24 leaves; 2^25-2
 nonempty prefixes).  `--max-j N` bounds a shorter run.  Exact stdlib integer
-arithmetic decides all minima and thresholds.  Expected full runtime is under
-five minutes on the campaign host; expected memory is O(max_j^2).
+arithmetic decides all minima and thresholds.  Expected full runtime is about
+five minutes; expected memory is O(max_j^2).
 """
 from __future__ import annotations
 import argparse, json, math, time

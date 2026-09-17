@@ -1,8 +1,8 @@
 ---
 name: research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program
 desc: |
-  Dormant door recording the source program's 3-adic kernel (K) estate at
-  source standing: mirror slack calculus (L339), exact aggregate (L404),
+  Dormant door recording the earlier 3-adic kernel (K) results at their
+  recorded standing: mirror slack calculus (L339), exact aggregate (L404),
   pointwise strata floors (L403, refuted-as-worded), census certificates
   (L405). The calculus and census cores refile as L563/L564; L404 as L545;
   L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, importing no
@@ -24,7 +24,7 @@ updated: 2026-09-17T13:24:44Z
 **Target.** The census stratum's aggregate-vs-pointwise gap: the
 backward-walk minima censuses that this claim's transport theorem
 reads are POINTWISE facts about minimal representatives of 3-adic
-word classes, and the source program built a whole (K) kernel lane
+word classes, and the earlier record built a whole (K) kernel lane
 asking what floors those minima obey at every scale. Two cores now
 have fresh in-tree reconstructions: the mirror calculus at
 [[theory/wall/wallk/L563_mirror_calculus_package/_index|L563]] and the
@@ -36,11 +36,11 @@ L404 and L403 now have the qualified filings
 (tier 0) and narrow
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
 (tier 1), respectively. None of these filings supplies the
-missing pointwise floor; this door keeps the rest of the estate
+missing pointwise floor; this door keeps the rest of that record
 at its honest standing so nobody re-derives it blind or relies
 on it beyond that standing.
 
-**The recorded estate (source-program standing throughout).**
+**The recorded results (at the earlier record's standing throughout).**
 (1) THE MIRROR CALCULUS (source registry id L339, independently
 verified there): for any exponent word w (tau odd steps, budget A)
 the follower class is r_w == 3^{-tau}(2^A - c_w) mod 2^{A+1} with
@@ -122,10 +122,10 @@ extends the exact odd off-stem minima through tau = 53 and records
 that the c_0 = 2 drift restriction changes them exactly at depths
 39 through 43.
 
-**The out-of-area remainder.** The (K) estate is not the whole of the
+**The out-of-area remainder.** The (K) results are not the whole of the
 source registry: twenty-three further rows stand outside this door's
 four cores, none dispositioned above and none carrying an in-tree
-filing. Until a row is triaged it has source-program standing only —
+filing. Until a row is triaged it has the earlier record's standing only —
 nothing in this tree consumes it, and no source id is ever reused as
 an in-tree claim id. That triage is the door's owed remainder, held
 here so the deferral is a recorded decision rather than a silent

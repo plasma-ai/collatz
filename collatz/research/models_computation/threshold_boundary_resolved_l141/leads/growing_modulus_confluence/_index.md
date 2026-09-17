@@ -1,7 +1,7 @@
 ---
 name: research/models_computation/threshold_boundary_resolved_l141/leads/growing_modulus_confluence
 desc: |
-  Open lead: four monovariant-impossibility estates in four
+  Open lead: four monovariant-impossibility families in four
   certificate formalisms terminate at the same growing-modulus
   frontier, and none cross-references the others -- the host's (GM)
   necessity, L167's richer-observables entry fee, L27's
@@ -27,7 +27,7 @@ updated: 2026-09-05T00:54:50Z
 The host claim's necessity statement fences one formalism: any MS
 boundary that exists at all satisfies (GM) -- phi not eventually
 per-residue polynomial for ANY fixed modulus. Three other
-monovariant-impossibility estates, in three unrelated certificate
+monovariant-impossibility families, in three unrelated certificate
 languages, terminate at the same frontier, and none of the four
 cross-references the others. This entry records the confluence and
 what a single theorem at the shared frontier would buy.

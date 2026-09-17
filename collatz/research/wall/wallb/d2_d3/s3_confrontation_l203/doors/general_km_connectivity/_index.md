@@ -30,7 +30,7 @@ residue lies on a cycle and the closure is total for those
 templates. For general (K, m) the same argument wants strong
 connectivity of the realized K-window transition digraph on Z/2^m,
 which is a statement about the 2-adic mixing of T-words; a
-prose-level form of it exists in the fixed-template estate (L167's
+prose-level form of it exists in the fixed-template chapter (L167's
 annex material), and nothing in this claim relies on it.
 
 **The recorded route.** The mixing statement the approach names

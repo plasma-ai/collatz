@@ -47,7 +47,7 @@ ledger is refuted as stated on a single displayed price — the
 compound `K = 1` EVEN3X1 parenthetical, costed at the z-parameter's
 modulus instead of the member set's — while every other clause
 survived attack. This shell holds the corrected row under a live id
-so the estate's frontier has somewhere to route: the minimal_budget
+so the ledger's frontier has somewhere to route: the minimal_budget
 question and the positive-budget frontier continue here, and the
 narrow corrected sub-ledger already stands proved self-contained at
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]].

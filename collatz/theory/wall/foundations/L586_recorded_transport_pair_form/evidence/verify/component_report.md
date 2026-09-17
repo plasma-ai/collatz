@@ -1059,9 +1059,9 @@ The run produced:
 The top-level rerun for both subjects was the verifier's harness driver
 `main.py`, executed in the verifier's own tree under `ulimit -t 600`; the two
 adopted per-subject legs above rerun individually with the pinned arguments. It
-printed `ALL INDEPENDENT LOTS PASSED`. Integer, rational, SMT, and
-high-precision disciplines and every failing input are recorded in the
-verifier's harness `README.md` beside that driver.
+printed its all-subjects pass line. Integer, rational, SMT, and high-precision
+disciplines and every failing input are recorded in the verifier's harness
+`README.md` beside that driver.
 
 ## Subject 2 — verdicts
 

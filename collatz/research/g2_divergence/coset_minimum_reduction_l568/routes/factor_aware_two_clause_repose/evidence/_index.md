@@ -18,8 +18,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose/evidence/calibration.py|calibration.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose/evidence/calibration_out.txt|calibration_out.txt]]: ...
-
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose/evidence/census_orders.py|census_orders.py]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose/evidence/probe_tower.py|probe_tower.py]]: ...
@@ -54,5 +52,7 @@ uv run --no-sync --with sympy python probe_tower.py --m 8 \
   --output output/tower_m8.json
 ```
 
-Each run takes about a second; `calibration.py` prints the recorded
-`calibration_out.txt` verbatim.
+Each run takes about a second; `calibration.py` prints the calibration
+figures the route page quotes, and the transcript it prints is held as
+an exact input of the order-coupling lead at
+`../../leads/order_coupling_law/evidence/assets/calibration_out.txt`.

@@ -38,7 +38,7 @@ def ledger_rows(markdown: str) -> dict[str, tuple[str, int]]:
     return rows
 
 
-def lot1_verdict(report: str) -> str:
+def subject1_verdict(report: str) -> str:
     start = report.index("## Subject 1 — L575")
     stop = report.index("## Subject 2 — L573")
     section = report[start:stop]
@@ -100,7 +100,7 @@ def main() -> int:
     report_path = args.report
     if not report_path.is_absolute():
         report_path = root / report_path
-    verdict = lot1_verdict(report_path.read_text())
+    verdict = subject1_verdict(report_path.read_text())
     external_clear = all(
         rows[row][0] == "proved" and rows[row][1] >= 1 for row in EXTERNAL
     )
@@ -108,7 +108,7 @@ def main() -> int:
     print(f"parent_tip={tip}")
     print(f"ledger_sha256={sha256(ledger_bytes).hexdigest()}")
     print(f"external_rows={{{', '.join(f'{r}:{rows[r]}' for r in EXTERNAL)}}}")
-    print(f"L575={rows['L575']}; batch_lot1_verdict={verdict}")
+    print(f"L575={rows['L575']}; batch_subject1_verdict={verdict}")
     if not external_clear:
         print("ATTACK INCONCLUSIVE: an external dependency is not clear")
         return 1

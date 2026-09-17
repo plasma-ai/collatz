@@ -51,5 +51,4 @@ was edited in place under convention 9: the frozen commit, the read paths,
 the subject scope and every verdict are the filed ones; the reviewer is
 named by role; the rerun recipes for the verifier's unretained working
 directory are replaced by the statement that only subject 2's `audit.py`
-is adopted; and the batch-verification words 'lot' and 'pooled' of the
-original are written 'subject' and 'batch'.
+is adopted.

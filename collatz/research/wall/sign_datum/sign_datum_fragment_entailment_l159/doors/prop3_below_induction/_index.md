@@ -56,7 +56,7 @@ against each family's pinned fragment (the port program's fragment
 table: L157, L158 territory). A recorded discharge now exists as
 the sibling claim
 [[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] (tier 0
-here: carried over from the source program's row of record, which was
+here: carried over from the earlier record's row of record, which was
 independently verified there -- standing this tree records but cannot
 warrant): the model
 construction of this door's sketch, closed at Port_inf strength

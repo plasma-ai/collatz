@@ -372,8 +372,9 @@ Re-run:
 python3 evidence/depth_free/demand_set_check.py /tmp/demand_set_recheck.json
 ```
 
-The checked output is `evidence/depth_free/demand_set_output.json`; the
-independent second implementation is `evidence/depth_free/independent_audit.py`
+The checked output is written by `evidence/depth_free/demand_set_check.py`
+to `evidence/depth_free/output/demand_set_output.json`; the independent
+second implementation is `evidence/depth_free/independent_audit.py`
 (run it with the output json's path and a scratch output path).
 
 ## Sign-site and scope

@@ -39,16 +39,13 @@ python3 \
 Expected final sentinel:
 
 ```text
-LOT_A_COMPONENTS_PASS collisions=242 run_max=100000
+COLLISION_COMPONENTS_PASS collisions=242 run_max=100000
 ```
 
 This is finite corroboration only.  The same-ray run lemma and the
 empty-or-infinite complement dichotomy are proved symbolically on the lead
 page.
 
-File names. `lot_a_components.py` is filed as `collision_components.py`, the
-name of what it checks; path maintenance only, recorded in Git, with no check
-edited. It keeps the verifier's batch label ('Lot A') in its module docstring
-and its PASS sentinel; under the preserved-labels rule of
-`wiki/math_authoring.md`, labels inside frozen legs are kept and noted here
-rather than rewritten.
+File names. `collision_components.py` is the verifier's leg filed under the name
+of what it checks; its docstring and printed sentinels name the subject rather
+than the batch label it was frozen with, and no check was edited.

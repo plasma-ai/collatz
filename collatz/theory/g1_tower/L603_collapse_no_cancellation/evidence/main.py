@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Entry point for the collapse no-cancellation evidence (L603).
 
-Runs no_cancellation_proof.py beside this file — copied runnable from
-the source lead's evidence
-(collatz/theory/g1_tower/L602_quasi_affine_reach_package/derivation/)
-— and fails unless the process exits 0 AND its output file's closing
+Runs no_cancellation_proof.py from its one home, the source lead's
+evidence
+(collatz/theory/g1_tower/L602_quasi_affine_reach_package/derivation/evidence/),
+by relative path, and fails unless the process exits 0 AND its output
+file's closing
 status line is the driver's own all-green line (the driver computes
 that line from its own sweep counters and prints the violation form
 otherwise): the theorem's two structural steps and the
@@ -23,6 +24,12 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+DRIVERS = (
+    HERE.parents[1]
+    / "L602_quasi_affine_reach_package"
+    / "derivation"
+    / "evidence"
+)
 
 LEGS = [
     ("no_cancellation_proof.py",
@@ -36,7 +43,7 @@ def main() -> int:
     out.mkdir(exist_ok=True)
     for script, extra, name, closing in LEGS:
         dest = out / name
-        cmd = [sys.executable, str(HERE / script), *extra,
+        cmd = [sys.executable, str(DRIVERS / script), *extra,
                "--output", str(dest)]
         print(f"== {script} {' '.join(extra)}".rstrip(), flush=True)
         rc = subprocess.run(cmd, stdout=subprocess.DEVNULL).returncode

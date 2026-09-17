@@ -123,7 +123,7 @@ box (consumed only by the uniqueness rider), evidence green in both
 modes, awaiting an independent adversarial pass.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim as an RC-0 dependency estate converted to a claim: the
+claim as an RC-0 dependency bundle converted to a claim: the
 unconditional anti-merge ray kill and the twin-flow defect
 decomposition behind the spine's hover arithmetic]].
 

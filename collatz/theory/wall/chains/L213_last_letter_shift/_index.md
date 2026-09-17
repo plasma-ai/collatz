@@ -135,7 +135,7 @@ own evidence. Direction A needs no enumeration anywhere -- it is Theorem S+. The
 theorems are uncapped; the caps fence only the enumeration.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the last-letter shift as
-the wr2 estate's glue theorem: the rho-preserving correspondence that grades
+the wr2 family's glue theorem: the rho-preserving correspondence that grades
 C2'b into a proved Direction A and an exactly-located open Direction B\]\].
 
 **Standing.** Proved (see [_proof.md](_proof.md)), tier 2: the kernel triple

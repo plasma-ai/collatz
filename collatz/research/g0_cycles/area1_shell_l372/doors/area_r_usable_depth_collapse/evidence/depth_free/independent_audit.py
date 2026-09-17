@@ -137,8 +137,8 @@ def rho(word: list[int]) -> tuple[int, int]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("source", nargs="?", type=Path, default=HERE / "demand_set_output.json")
-    ap.add_argument("output", nargs="?", type=Path, default=HERE / "independent_audit_output.json")
+    ap.add_argument("source", nargs="?", type=Path, default=HERE / "output" / "demand_set_output.json")
+    ap.add_argument("output", nargs="?", type=Path, default=HERE / "output" / "independent_audit_output.json")
     ap.add_argument("--control", choices=("tamper_chosen",))
     args = ap.parse_args()
 
@@ -278,6 +278,7 @@ def main() -> int:
         and orbit == [17, 25, 37, 55, 41, 61, 91],
         "failures": failures,
     }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(out, indent=2, sort_keys=True) + "\n")
     print(json.dumps(out, sort_keys=True))
     return 0 if not failures else 1

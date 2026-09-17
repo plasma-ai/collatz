@@ -36,7 +36,7 @@ DRIVERS = {
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--output-dir", type=Path, default=Path(__file__).with_name("mutation_outputs"))
+    ap.add_argument("--output-dir", type=Path, default=Path(__file__).with_name("output") / "mutation_outputs")
     args = ap.parse_args()
     here = Path(__file__).resolve().parent
     args.output_dir.mkdir(parents=True, exist_ok=True)

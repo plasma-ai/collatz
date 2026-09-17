@@ -24,9 +24,13 @@ import and CLI names and tracked root `uv.lock` are deliberate choices. This
 manually maintained project follows org patterns and selected template blocks;
 it is not cruft-managed. Review matching template changes explicitly.
 
-Install Git LFS before cloning; run `git lfs pull` if PDFs are still pointer
-text. Use the repository-local `.venv/`, not a global editable install. From the
-repository root:
+PDFs are stored in Git LFS. Install Git LFS and run `git lfs install` once
+before cloning, so the clone fetches the PDFs. In a clone whose PDFs are still
+pointer text, run `git lfs install` inside the clone and then `git lfs pull`;
+`git lfs pull` alone leaves the PDFs as pointer text until the clone has the LFS
+filters. Run `collatz install-hooks` last, after any `git lfs install`. Use the
+repository-local `.venv/`, not a global editable install. From the repository
+root:
 
 ```sh
 uv sync --group test --group lint --group type
@@ -39,7 +43,15 @@ uv run --no-sync collatz install-hooks
 
 `collatz install-hooks` writes the pre-push hook: the publication guard (no
 runtime records in a pushed tip) followed by the Git LFS upload of the PDFs
-behind the pushed pointers.
+behind the pushed pointers; the push fails when git-lfs is not installed. The
+installer replaces Git LFS's own pre-push hook, which `git lfs install` and a
+clone made with the LFS filters set both write, because the generated hook
+performs that upload itself; any other pre-push hook is refused. A later
+`git lfs install` inside the clone sets the filters, reports
+`Hook already exists: pre-push` (exit 2), and leaves the hook in place; do not
+take its `git lfs update --force` advice, which would replace the guard with
+LFS's stub (re-run `collatz install-hooks` if that happens).
+`git lfs install --skip-repo` sets the filters without touching hooks.
 
 Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
 `lean/lean-toolchain`:

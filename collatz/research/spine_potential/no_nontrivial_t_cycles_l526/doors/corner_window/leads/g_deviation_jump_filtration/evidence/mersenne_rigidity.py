@@ -405,13 +405,13 @@ for A, K in CELLS:
     per_cell[f"{A},{K}"] = stat
 
 check(words_total == 2_501_389,
-      "all words at the 15 reachable analogue cells are enumerated",
+      "all words at the 15 reachable analog cells are enumerated",
       f"words={words_total}")
 check(hit_cells == [(2, 1), (4, 2)],
       "ground truth retains exactly the two true-cycle cells",
       f"hit_cells={hit_cells}")
 check(ladders_total == 44_368 and nonclosing_ladders == ladders_total,
-      "all filed census-crown analogue ladders are covered, and all are nonclosing",
+      "all filed census-crown analog ladders are covered, and all are nonclosing",
       f"ladders={ladders_total} nonclosing={nonclosing_ladders} closing={closure_ladders}")
 check(cuts_total == 177_450 and equality_total > 0,
       "every adjacent cut is classified and the equality branch is nonvacuous",
@@ -420,7 +420,7 @@ check(transfer_bad == 0 and recurrence_bad == 0 and update_bad == 0,
       "integer transfer, localized recurrence, and odd-part update agree at every cut",
       f"transfer_bad={transfer_bad} recurrence_bad={recurrence_bad} update_bad={update_bad}")
 check(cylinder_bad == 0,
-      "every analogue profile has a nonempty positive integer-recurrence cylinder",
+      "every analog profile has a nonempty positive integer-recurrence cylinder",
       f"profiles={ladders_total} failures={cylinder_bad}")
 check(dead_total == 0 and forced_total + deep_total == equality_total,
       "WALL SENTINEL: actual Mersenne rises are never DEAD, including every nonclosure",

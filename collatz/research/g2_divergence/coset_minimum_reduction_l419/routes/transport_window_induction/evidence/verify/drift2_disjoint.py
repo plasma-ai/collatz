@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Structurally independent exact checks for Lot B / DRIFT2.
+"""Structurally independent exact checks for subject B / DRIFT2.
 
 The author checker evaluates modular inverses in the displayed negative-power
 formula.  This leg instead clears every 2- and 3-power denominator and checks
@@ -234,9 +234,9 @@ def main() -> int:
     )
     print(f"CHECKS=3 FAILURES={len(FAILURES)}")
     if FAILURES:
-        print("LOT_B_FAIL: " + "; ".join(FAILURES))
+        print("DRIFT2_FAIL: " + "; ".join(FAILURES))
         return 1
-    print("LOT_B_DISJOINT_PASS")
+    print("DRIFT2_DISJOINT_PASS")
     return 0
 
 

@@ -212,7 +212,7 @@ def flux_leg() -> int:
     require((idx, ker, coker) == (-1, 0, 1), "u calibration failed")
     # Planted mutation: add the cokernel instead of subtracting it.
     require(ker + coker != idx, "flipped net-flux mutation survived")
-    print("LOT_A_FLUX_INDICES " + repr(indices))
+    print("SUBJECT_A_FLUX_INDICES " + repr(indices))
     return len(families)
 
 
@@ -324,14 +324,14 @@ def main() -> int:
         patterns = periodic_projection_leg(args.period_max)
         crt = shift_and_crt_leg(args.crt_pow2, args.crt_pow3)
     except CheckFailure as exc:
-        print(f"LOT_A_OPERATOR_CAPACITY_FAIL {exc}")
+        print(f"SUBJECT_A_OPERATOR_CAPACITY_FAIL {exc}")
         return 1
     print(
-        f"LOT_A_OPERATOR_COUNTS cut={cut_checks} flux={flux_cases} "
+        f"SUBJECT_A_OPERATOR_COUNTS cut={cut_checks} flux={flux_cases} "
         f"unequal_parameters={unequal} patterns={patterns} crt={crt}"
     )
     print(
-        "LOT_A_OPERATOR_CAPACITY_PASS "
+        "SUBJECT_A_OPERATOR_CAPACITY_PASS "
         f"cut=[{args.cut_left},{args.cut_right}] period={args.period_max}"
     )
     return 0

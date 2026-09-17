@@ -28,6 +28,7 @@ where N_i = D3 at anchor i and Delta_i its depth.
 """
 import argparse
 import json
+import os
 import sys
 from array import array
 
@@ -170,8 +171,10 @@ def report_case(name, n, checks, want_clocks=(), sweep=(), progress_every=0):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cases", required=True, choices=["small", "m7", "v27"])
-    ap.add_argument("--output", default=__file__ + ".json")
+    ap.add_argument("--output", default=os.path.join(
+        os.path.dirname(__file__), "output", "rs_verify_v27.json"))
     args = ap.parse_args()
+    os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
     results, all_ok = [], True
 
     if args.cases == "v27":

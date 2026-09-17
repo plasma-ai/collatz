@@ -79,7 +79,7 @@ def main() -> int:
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
-    print("=== sieve calibration at the corner's reachable analogues ===")
+    print("=== sieve calibration at the corner's reachable analogs ===")
     report = []
     for a, k in cells(args.max_a):
         delta = 2 ** a - 3 ** k

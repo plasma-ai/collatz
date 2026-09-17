@@ -14,17 +14,17 @@ def compact(text: str) -> str:
     return " ".join(text.split())
 
 
-def load(lot: Path, relative: str) -> str:
-    path = lot / relative
+def load(subject: Path, relative: str) -> str:
+    path = subject / relative
     if not path.is_file():
         raise AssertionError(f"missing frozen surface: {relative}")
     return path.read_text()
 
 
-def check_keeper(lot: Path) -> tuple[bool, list[str]]:
-    card = compact(load(lot, "_index.md"))
-    keeper = compact(load(lot, "evidence/verify/_index.md"))
-    script = load(lot, "evidence/verify/uniform_and_surface.py")
+def check_keeper(subject: Path) -> tuple[bool, list[str]]:
+    card = compact(load(subject, "_index.md"))
+    keeper = compact(load(subject, "evidence/verify/_index.md"))
+    script = load(subject, "evidence/verify/uniform_and_surface.py")
     card_current = (
         "the verifier's 922-row exact scan is now corroboration, not the warrant"
         in card
@@ -65,9 +65,9 @@ def loop_inventory(tree: ast.AST) -> tuple[list[int], set[int]]:
     return ranges, level_literals
 
 
-def check_j22(lot: Path) -> tuple[bool, list[str]]:
-    card = compact(load(lot, "_index.md"))
-    source = load(lot, "evidence/cover/main.py")
+def check_j22(subject: Path) -> tuple[bool, list[str]]:
+    card = compact(load(subject, "_index.md"))
+    source = load(subject, "evidence/cover/main.py")
     tree = ast.parse(source)
     claimed = "was verified exactly through `j = 22`" in card
     cf_depths: list[int] = []
@@ -114,8 +114,8 @@ def check_j22(lot: Path) -> tuple[bool, list[str]]:
     return found, details
 
 
-def check_docstring(lot: Path) -> tuple[bool, list[str]]:
-    source = load(lot, "evidence/cover/main.py")
+def check_docstring(subject: Path) -> tuple[bool, list[str]]:
+    source = load(subject, "evidence/cover/main.py")
     tree = ast.parse(source)
     doc = ast.get_docstring(tree, clean=False) or ""
     admits_decimal = (
@@ -130,8 +130,8 @@ def check_docstring(lot: Path) -> tuple[bool, list[str]]:
     ]
 
 
-def check_generator(lot: Path) -> tuple[bool, list[str]]:
-    source = load(lot, "evidence/mag2_census/main.py")
+def check_generator(subject: Path) -> tuple[bool, list[str]]:
+    source = load(subject, "evidence/mag2_census/main.py")
     preserves = (
         'if child.name == "_index.md":' in source
         and "continue" in source
@@ -153,12 +153,12 @@ CHECKS = {
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--lot", required=True, type=Path)
+    parser.add_argument("--subject", required=True, type=Path)
     parser.add_argument("--check", required=True, choices=sorted(CHECKS))
     args = parser.parse_args()
     fn, label = CHECKS[args.check]
     try:
-        ok, details = fn(args.lot.resolve())
+        ok, details = fn(args.subject.resolve())
     except (AssertionError, OSError, SyntaxError) as exc:
         print(f"FAIL {label}: {exc}")
         print("VERDICT=FAIL")

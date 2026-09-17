@@ -99,13 +99,13 @@ composite law exactly, and a corrupted-C falsifiability probe;
 
 **Fidelity and provenance.** This claim carries a minted id: its
 content was historically filed under the bare-slug
-`truncated_explicit_formula` estate (lemma slug zeta1_4, the
+`truncated_explicit_formula` page group (lemma slug zeta1_4, the
 blind-main-term section), which carried no registry row of its own.
 The statement here is display-faithful to that source -- same
 quantifiers, same count 2^(A-j), same y- and d-independence -- and
 the source's provenance parenthetical is carried as the
 External-statement note above. Nothing on this page inherits
-external standing from the old estate; the proof and evidence are
+external standing from the old record; the proof and evidence are
 self-contained.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
@@ -116,7 +116,7 @@ two lemmas the anticollision and explicit-formula siblings consume]].
 argument in [_proof.md](_proof.md); machine-checked exhaustively at
 the stated depths. Holding at tier 1: an independent fresh-context
 refutation review --
-display-fidelity to the source estate checked quantifier for
+display-fidelity to the earlier record checked quantifier for
 quantifier; the proof re-derived in full (the Lemma 0 composite-law
 induction with both branch cases, Lemma I's exact valuation drop,
 Lemma P2' with the rotation conjugation making the fixed point

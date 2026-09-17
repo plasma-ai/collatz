@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Structurally independent exact checks for Lot A / TRANSPORT2.
+"""Structurally independent exact checks for subject A / TRANSPORT2.
 
 This verifier does not import any author module.  Its main census generates
 the <2,3>-multiplier semigroup with a heap/dedup traversal, then visits offsets
@@ -394,9 +394,9 @@ def main() -> int:
 
     print(f"CHECKS=7 FAILURES={len(FAILURES)}")
     if FAILURES:
-        print("LOT_A_FAIL: " + "; ".join(FAILURES))
+        print("TRANSPORT2_FAIL: " + "; ".join(FAILURES))
         return 1
-    print("LOT_A_DISJOINT_PASS")
+    print("TRANSPORT2_DISJOINT_PASS")
     return 0
 
 

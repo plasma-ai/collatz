@@ -50,7 +50,8 @@ because the filed firing condition gives `2^K+2 <= Phi(p_w(K))` for
 EVERY K whenever R_Phi(w) holds, so CAP's single K contradicts firing
 at that same K. One K only — no cofinality, no monotonicity-in-K, no
 infinitely-many-K step anywhere (the "some K" quantifier is load
--bearing and audited clean; `evidence/util/quantifier_audit.md`).
+-bearing and audited clean;
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/complexity_lane_closure/evidence/quantifier_audit|quantifier_audit]]).
 Notation discipline for any restatement: use the direct inequality
 displayed above, or define the discrete generalized inverse
 T_Phi(y) = min{n : Phi(n) >= y} (infinity if the set is empty) —
@@ -81,7 +82,8 @@ record.
 
 The equivalence survived a fresh-context quantifier-level audit of
 both directions against the filed firing condition and the live
-ledger rows (`evidence/util/quantifier_audit.md`, structured verdict
+ledger rows ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/complexity_lane_closure/evidence/quantifier_audit|quantifier_audit]],
+structured verdict
 in `evidence/util/quantifier_audit_verdict.json`: equivalence holds;
 no some-K-to-infinitely-many-K and no some-K-to-all-K quantifier
 change in either direction). Candidate status: author-recorded lead

@@ -28,11 +28,11 @@ CLAIM = Path(
     "math/g2_divergence/div/L582_finite_word_convergent_completion"
 )
 # Provenance: at PIN the subject-5 batch products were tracked in the
-# verifier's runtime tree, not beside the claim.  --root is a git archive of
-# PIN and holds exactly one such tree; main() locates it by the pattern
-# below (the runtime tree's harness directory for L582 at that revision)
-# and reads the batch report, harness README, keeper harness and
-# completion table at their paths inside it.  The keeper harness and
+# verifier's working directory, not beside the claim.  --root is a git
+# archive of PIN and holds exactly one such directory; main() locates it by
+# the pattern below (its repository-relative path at that revision) and
+# reads the batch report, harness README, keeper harness and completion
+# table at their paths inside it.  The keeper harness and
 # completion table also live beside this script as durable copies,
 # compared byte for byte with the pinned files; the harness README beside
 # this script is the in-repo rerun recipe rather than a copy, and the
@@ -259,23 +259,23 @@ def main() -> int:
             print("[FAIL] --repo-root is not a Git worktree")
             return 1
 
-    pool_trees = sorted(root.glob(HARNESS_TREE_PATTERN))
-    if len(pool_trees) != 1:
+    batch_trees = sorted(root.glob(HARNESS_TREE_PATTERN))
+    if len(batch_trees) != 1:
         print(
             "[FAIL] expected exactly one batch verification tree matching "
-            f"{HARNESS_TREE_PATTERN} in --root, found {len(pool_trees)}"
+            f"{HARNESS_TREE_PATTERN} in --root, found {len(batch_trees)}"
         )
         return 1
-    pool = pool_trees[0].relative_to(root)
-    pool_report_path = pool.parents[1] / "REPORT.md"
+    batch = batch_trees[0].relative_to(root)
+    batch_report_path = batch.parents[1] / "REPORT.md"
 
     card_path = CLAIM / "_index.md"
     proof_path = CLAIM / "_proof.md"
     evidence_index_path = CLAIM / "evidence/_index.md"
     author_main_path = CLAIM / "evidence/main.py"
-    pool_readme_path = pool / "README.md"
-    pool_harness_path = pool / "verify_l582.py"
-    table_path = pool / "completion_table.jsonl"
+    batch_readme_path = batch / "README.md"
+    batch_harness_path = batch / "verify_l582.py"
+    table_path = batch / "completion_table.jsonl"
 
     try:
         card = (root / card_path).read_text(encoding="utf-8")
@@ -283,9 +283,9 @@ def main() -> int:
             encoding="utf-8"
         )
         author_main = (root / author_main_path).read_text(encoding="utf-8")
-        pool_report = (root / pool_report_path).read_text(encoding="utf-8")
-        pool_readme = (root / pool_readme_path).read_text(encoding="utf-8")
-        pool_harness = (root / pool_harness_path).read_text(encoding="utf-8")
+        batch_report = (root / batch_report_path).read_text(encoding="utf-8")
+        batch_readme = (root / batch_readme_path).read_text(encoding="utf-8")
+        batch_harness = (root / batch_harness_path).read_text(encoding="utf-8")
     except OSError as exc:
         print(f"[FAIL] required frozen input unreadable: {exc}")
         return 1
@@ -295,9 +295,9 @@ def main() -> int:
         proof_path,
         evidence_index_path,
         author_main_path,
-        pool_report_path,
-        pool_readme_path,
-        pool_harness_path,
+        batch_report_path,
+        batch_readme_path,
+        batch_harness_path,
         table_path,
         Path("wiki/nodes/verify.md"),
         Path("math/wall/wallb/d1/L260_schedule_rigidity/_index.md"),
@@ -319,10 +319,10 @@ def main() -> int:
     )
 
     for name in ("verify_l582.py", "completion_table.jsonl"):
-        if (root / pool / name).read_bytes() != (DURABLE / name).read_bytes():
+        if (root / batch / name).read_bytes() != (DURABLE / name).read_bytes():
             print(
                 f"[FAIL] durable copy {name} differs from "
-                f"{args.commit}:{(pool / name).as_posix()}"
+                f"{args.commit}:{(batch / name).as_posix()}"
             )
             return 1
     print(
@@ -364,15 +364,15 @@ def main() -> int:
         findings.add("unnamed_second_grader")
         print(
             "[FINDING] unnamed_second_grader: the verifier label is named, "
-            "but the card identifies the adopter only as “the commissioning "
-            "node's review seat”"
+            "but the card identifies the adopter only by an unnamed "
+            "commissioning role"
         )
 
     tmp_tokens = sorted(
         set(
             re.findall(
                 r"\.fractal/[A-Za-z0-9_.-]+/tmp/[A-Za-z0-9_./-]+",
-                pool_readme,
+                batch_readme,
             )
         )
     )
@@ -381,7 +381,7 @@ def main() -> int:
         for token in tmp_tokens
         if not git_object_exists(repo_root, args.commit, Path(token))
     ]
-    has_bootstrap = "git archive" in pool_readme and "venv" in pool_readme
+    has_bootstrap = "git archive" in batch_readme and "venv" in batch_readme
     if (
         absent_tmp_tokens
         and not has_bootstrap
@@ -399,7 +399,7 @@ def main() -> int:
         "for k in range(order):",
         "while x > 1:",
     )
-    pooled_markers = (
+    batch_markers = (
         "class BSGS:",
         "def cylinder_table(",
         "def words_reverse(",
@@ -408,7 +408,7 @@ def main() -> int:
     if not all(marker in author_main for marker in author_markers):
         print("[FAIL] author-route markers do not match the record")
         return 1
-    if not all(marker in pool_harness for marker in pooled_markers):
+    if not all(marker in batch_harness for marker in batch_markers):
         print("[FAIL] batch-route markers do not match the record")
         return 1
     print(

@@ -138,7 +138,7 @@ discipline has a tier-1 keeper in the kernel strata lane:
 floors are sign-blind after an absolute-value carry repair and declare
 their coupled read -- the sign enters only through the realized-cycle
 exception inventory, which its bounded census splits by sign]] (that
-filing's estate standing is recorded at the kernel_k_program door; the
+filing's standing is recorded at the kernel_k_program door; the
 edge here asserts the shape, never the standing).
 
 **Conventions.** Charter family M_{q,c} at q = 3: odd step
@@ -208,12 +208,12 @@ in exact integer arithmetic. The grade is the author's (tier 0).
   odd q across the fence, and any consumer are unbuilt:
   [[research/wall/wallk/anchored_census_transport_l273/doors/general_q_transport/_index|general_q_transport]]
   (dormant).
-- [x] The source program's mirror-calculus and census-certificate cores are
+- [x] The earlier record's mirror-calculus and census-certificate cores are
   refiled as fresh in-tree reconstructions
   [[theory/wall/wallk/L563_mirror_calculus_package/_index|L563]] and
   [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]]
   (proved, tier 0, without importing their source grades).
-- [ ] The rest of that estate stands at its source grades, and the
+- [ ] The rest of that record stands at its recorded grades, and the
   aggregate-vs-pointwise gap is the residual -- neither fresh filing supplies
   a pointwise floor:
   [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel_k_program]]

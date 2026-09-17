@@ -154,7 +154,7 @@ def main() -> int:
     if output == repo or repo not in output.parents:
         raise SystemExit("output must be a strict descendant of the worktree")
 
-    # Lot 2: no whole-number pow, shift, float, logarithm, or frozen code.
+    # Subject 2: no whole-number pow, shift, float, logarithm, or frozen code.
     lhs = schoolbook_power(3, 3419)
     rhs = schoolbook_power(2, 5419)
     relation = compare(lhs, rhs)
@@ -209,7 +209,7 @@ def main() -> int:
     if not preload_mutation_rejected or maximum_shift_delta != 2000:
         raise AssertionError("quota mutation/shift teeth did not fire")
 
-    # Lot 3: read statement bytes from the pin and reject direction/scope edits.
+    # Subject 3: read statement bytes from the pin and reject direction/scope edits.
     scope = git_show(repo, "evidence/stage_b/DOOR_BRIDGE_SCOPE.md")
     formulation = git_show(repo, "evidence/stage_b/DOOR_BRIDGE_FORMULATION.md")
     route = git_show(repo, "_index.md")

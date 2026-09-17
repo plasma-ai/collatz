@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The gap.** The source program's saturation chain states two
+**The gap.** The earlier record's saturation chain states two
 gaps with exact quantifiers; G1 (the Cesaro upgrade) has its own
 door, and this door carries the second, G2, together with SEAM --
 the boundary bookkeeping between the chain's two saturation

@@ -23,5 +23,5 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Run `python main.py` from this directory (stdlib only; no imports
-beyond collatz/json). The printed VERDICT states the heuristic standing in
+beyond math/json). The printed VERDICT states the heuristic standing in
 full; nothing here is a proof.

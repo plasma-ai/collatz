@@ -48,7 +48,7 @@ What the obstruction got RIGHT, kept with equal care:
 
 ## 2. THE BREAK LEDGER — the residual of record
 
-One enemy, many names in the source program (break coincidence =
+One enemy, many names in the earlier record (break coincidence =
 twin-valuation budget = deficit funding / crash budget = break
 ledger = crash load). Sharpest joint form:
 
@@ -99,14 +99,14 @@ missing combinatorial trick.
 
 ## 3. The folded predecessor pass record
 
-The predecessor's nine-statement kit was re-passed adversarially by
-the source program, unanimous across >= 10 independent passes: all
-nine statements SOUND, with the headline constants reproduced from
->= 6 disjoint certified bracket routes (the fence constant
-kappa = 57 at all five fences; the all-tight thresholds
-d*(10^12) = 51 and d*(10^100) = 418 criterion-exact; the direct
-fenced-measure check binding at q = 665 with margin 2.387). On this
-tree those constants are re-derived under
+The nine-statement kit of the cascade-death synthesis was re-passed
+adversarially in the earlier record, unanimous across >= 10
+independent passes: all nine statements SOUND, with the headline
+constants reproduced from >= 6 disjoint certified bracket routes
+(the fence constant kappa = 57 at all five fences; the all-tight
+thresholds d*(10^12) = 51 and d*(10^100) = 418 criterion-exact; the
+direct fenced-measure check binding at q = 665 with margin 2.387).
+On this tree those constants are re-derived under
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (the fence machinery
 and kappa optimality) and in this claim's evidence (the 51/418 and
 80/662 criteria).
@@ -145,7 +145,7 @@ and kappa optimality) and in this claim's evidence (the 51/418 and
 - Fence-constant sharpening recorded on L376's page: the binding
   site is q_13 = 190537 (margin 1.0107), kappa = 56 fails there, 57
   exactly optimal.
-- The source program proved a seven-item notation dictionary
+- The earlier record proved a seven-item notation dictionary
   between the cascade-death and germ-quantum terrains with zero
   discrepancies on shared ground. In this corpus both terrains are
   written in the one anchor convention of the claim index, so the
@@ -201,13 +201,13 @@ and kappa optimality) and in this claim's evidence (the 51/418 and
 
 ## 5. Verification history (honest, timeless)
 
-The source program minted this row after a refutation-charged
+The earlier record minted this row after a refutation-charged
 adversarial layer (hand re-derivations of THEOREM U and the dagger
 set, disjoint-implementation machine passes, and an independent
 constants route with no floats), then an additional independent
 pass at full re-derivation depth with fresh implementations on
-disjoint routes, hostile census included. Those passes ran against
-the source estate. The load-bearing
+disjoint routes, hostile census included. Those passes ran in
+the earlier record. The load-bearing
 warrant is the re-derivation in [_proof.md](_proof.md) and the re-run
 evidence — the history above is recorded because the honesty ledger
 requires it, not as standing.

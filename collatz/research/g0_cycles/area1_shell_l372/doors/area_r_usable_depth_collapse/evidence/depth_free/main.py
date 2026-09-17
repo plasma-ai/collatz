@@ -16,7 +16,7 @@
 # passes. Output under output/.
 #
 # The drivers in util/ are the instruments of record for the depth-free
-# frame search (stamps scrubbed to timeless form); this wrapper only invokes them
+# frame search; this wrapper only invokes them
 # and asserts their printed counts.
 import argparse
 import json

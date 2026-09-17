@@ -40,7 +40,7 @@ L45(v) mirror-blindness (density facts are sign-blind — structure,
 never kill) and L45(iv) (depth >= 3 is not density-forced).
 
 **The gap that remains.** (F2), the deep-entry floor, is described in
-the source program as a three-line argument but lacks independent
+the earlier record as a three-line argument but lacks independent
 verification. The four-gap reduction's branch structure therefore rides
 F2 at recorded standing.
 

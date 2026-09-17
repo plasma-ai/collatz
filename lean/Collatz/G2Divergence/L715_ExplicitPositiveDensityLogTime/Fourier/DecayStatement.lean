@@ -49,7 +49,7 @@ def syracPMFPrimitiveDFTBound (n : ℕ) (B : ℝ) : Prop :=
 /--
 Polynomial primitive-frequency decay at a fixed exponent.
 
-This uses natural exponents `A`; it is the formal analogue of a source bound
+This uses natural exponents `A`; it is the formal analog of a source bound
 `≪_A n^{-A}` and avoids committing to a real-power API at the statement layer.
 -/
 def syracPMFPrimitivePolynomialDecayAt (A : ℕ) (C : ℝ) : Prop :=

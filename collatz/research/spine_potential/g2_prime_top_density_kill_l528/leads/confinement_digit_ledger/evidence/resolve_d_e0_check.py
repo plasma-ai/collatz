@@ -157,7 +157,7 @@ def check_word(depths, label, mutate_a1=None):
         zN = xs[Nj[jx]] + 1
         require(
             Fraction(2 ** Nj[jx]) * zN == Fraction(3 ** Dj[jx]) * z0 * P,
-            f"{label}: E0 factorisation at j={jx}",
+            f"{label}: E0 factorization at j={jx}",
         )
     require(recip <= Fraction(4, z0), f"{label}: E0 bank sum <= 4/(n+1)")
     return "OK"
@@ -195,7 +195,7 @@ def main():
     print(f"resolve D/E0 independent check: {len(words)} words "
           f"({sum(len(d) for d, _ in words)} blocks), {CHECKS} checks")
     print("D1 telescope+range, D2 residue floor, D3 A1 rep identity + anchor-"
-          "by-orbit + Phi strict, D4 B1, E0 exact factorisation + bank: all held")
+          "by-orbit + Phi strict, D4 B1, E0 exact factorization + bank: all held")
     print("mutations caught: 2/2 (tightened floor on zero code; shifted carry)")
     print("RESOLVE D/E0 CHECK PASS")
     return 0

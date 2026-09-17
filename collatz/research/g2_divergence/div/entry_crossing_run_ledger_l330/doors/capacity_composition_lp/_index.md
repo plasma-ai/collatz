@@ -33,7 +33,7 @@ over flow variables indexed by levels and channels) bounds a
 divergent orbit's sustained demand below what divergence requires --
 an accounting closure needing no new mechanism.
 
-**The wall (an exact fence from the source program's later
+**The wall (an exact fence from the earlier record's later
 verification work, recorded here as the door's obituary).**
 Independent LP formulations at several granularities agreed
 exactly: the optimal cut value is (J-4)/2 at every level-window J,
@@ -62,7 +62,7 @@ bounded-gap band and the corridor band, and pricing BOTH at
 2^j/j^{2+eps} collapses the LP to convergent -- a ready-made
 closure harness the moment BOTH bands' entry-count caps are proved.
 The quantifier is load-bearing and was verified the hard way in the
-source estate: a cap on either band ALONE leaves the LP value at its
+earlier record: a cap on either band ALONE leaves the LP value at its
 sign-blind unbounded optimum -- demand simply relocates into the
 uncapped band -- so a single-band cap buys nothing through this
 harness.

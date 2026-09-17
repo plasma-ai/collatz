@@ -74,6 +74,7 @@ payload = {
     ),
     "deepest_tight_hops": top,
 }
+args.output.parent.mkdir(parents=True, exist_ok=True)
 args.output.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
 print(f"tight hops = {tight}")
 print(f"PASS exact_identity_all = {payload['exact_identity_all']}")

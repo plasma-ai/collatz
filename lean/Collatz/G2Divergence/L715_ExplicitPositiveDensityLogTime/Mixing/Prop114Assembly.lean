@@ -22,9 +22,13 @@ and selection are recorded beside it. Original notices are preserved.
 /-!
 # Natural-Exponent Proposition 1.14 Assembly
 
-This leaf absorbs the bounded lower scales once, proves the direct implication
-from Proposition 1.17 to the current natural-exponent Proposition 1.14 surface,
-and inhabits the legacy two-premise bridge for compatibility.
+This retained excerpt proves one theorem,
+`syracFineScaleMixingAt_of_large_and_global`: an inverse-power bound on the
+fine-scale oscillation that holds from some lower scale `M0` on extends to
+every positive lower scale, with constant `max C (2 * M0 ^ A)`, by one use of
+the global oscillation bound `syracFineScaleOscillation_le_two`. The upstream
+implication from Proposition 1.17 to Proposition 1.14 and the two-premise
+bridge are not included in this module.
 -/
 
 namespace Collatz.L715

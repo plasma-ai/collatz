@@ -73,7 +73,7 @@ the E-form and the N+2-form of the hyperbola differ by ~2x
 the statement carries the bracket [0.11, 0.22] until the pin is
 ruled. Both gaps and the shape of the proof are doored at
 [doors/c_pin_and_join](../../../research/g1_tower/sqrt_recycling_cost_l426/doors/c_pin_and_join/_index.md) — the row's
-one promotion path. The row carries no evidence estate of its own,
+one promotion path. The row carries no evidence subtree of its own,
 deliberately: every consumed constant is machine-checked on its home
 claim, and the row's own content (the covering split and the AM-GM
 line) is prose-auditable one-line arithmetic; an evidence directory

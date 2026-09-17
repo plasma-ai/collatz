@@ -34,7 +34,7 @@ and [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s
 coset-coherence gap. What is missing is a repulsion mechanism:
 any theorem forcing windowed minima to grow.
 
-**Ways in (the source program's openers, at recorded standing).**
+**Ways in (the earlier record's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}
 through the general +-3^b (D_{k-1})^{-1}<2> transport form -- and
 NOT through the observed 13-recurrence, which is data, not law,

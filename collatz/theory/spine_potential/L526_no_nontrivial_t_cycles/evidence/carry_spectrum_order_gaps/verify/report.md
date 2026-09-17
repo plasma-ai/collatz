@@ -308,7 +308,7 @@ This verdict does not prove displacement avoidance and does not move a tier.
 
 **Consequence routing if the commissioner accepts the pass:** the shape layer
 is decision-empty at the demand and all decision content migrates to the
-DISPLACEMENT layer; the commissioner and R3 crew consume this verdict.
+DISPLACEMENT layer; the commissioning author consumes this verdict.
 
 ## Subject 2 (a) Restatement
 

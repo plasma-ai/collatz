@@ -51,24 +51,24 @@ verification tier. The reduction in **The ceiling** is what the page exists
 for; the toll clauses are recorded because the reduction is a statement *about*
 them.
 
-**Verification and repair record.** Independent fresh-context
-adjudication of the superseded formulation is **refuted-as-stated**. Its local
-tolls, retained clause (f), exact window identity, inclusive-tie reading, H2
-bridge, and initial-segment fence survived. Its claimed cofinal-subsequence
-absorption silently required a consecutive anchor tail, and its bank-slack
-sentence had the wrong implication direction. The present formulation narrows
-the obstruction to that consecutive-tail scope, records the cofinal
-countermodels, repairs the sign sentence and the depth-zero wording, and
-changes none of the surviving formulas — and it survived an independent
-fresh-context refutation cycle (recorded at commit 026d9233): the refutation
-failed, and the cycle's structurally disjoint keeper leg is preserved verbatim
-at `evidence/verify/` — autonomous anchor hops generated backwards from
-`(d', g, m')`, the inclusive max-plus recursion exhausted over bounded integer
-boxes, block-level anchor chains, the H2 suffix equivalence, and the
-prosecution identities by suffix-score dynamic programming, exact integers and
-`Fraction`s with no shortcut-T orbit enumeration. That is an independent
-survival record and strengthens this page's standing; the page remains a lead,
-author-recorded, and asserts no verification tier.
+**Verification and repair record.** Independent fresh-context adjudication of
+the superseded formulation is **refuted-as-stated**. Its local tolls, retained
+clause (f), exact window identity, inclusive-tie reading, H2 bridge, and
+initial-segment fence survived. Its claimed cofinal-subsequence absorption
+silently required a consecutive anchor tail, and its bank-slack sentence had the
+wrong implication direction. The present formulation narrows the obstruction to
+that consecutive-tail scope, records the cofinal countermodels, repairs the sign
+sentence and the depth-zero wording, and changes none of the surviving formulas
+— and it survived an independent fresh-context refutation cycle (recorded at
+commit 026d9233): the refutation failed, and the cycle's structurally disjoint
+keeper leg is preserved at `evidence/verify/`, its printed batch label named for
+the subject — autonomous anchor hops generated backwards from `(d', g, m')`, the
+inclusive max-plus recursion exhausted over bounded integer boxes, block-level
+anchor chains, the H2 suffix equivalence, and the prosecution identities by
+suffix-score dynamic programming, exact integers and `Fraction`s with no
+shortcut-T orbit enumeration. That is an independent survival record and
+strengthens this page's standing; the page remains a lead, author-recorded, and
+asserts no verification tier.
 
 ## The frame
 

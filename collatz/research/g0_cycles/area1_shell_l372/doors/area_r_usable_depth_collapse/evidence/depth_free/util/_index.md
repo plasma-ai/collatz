@@ -5,8 +5,8 @@ desc: |
   depth_free/main.py: combined_frame.py (the exact base table at
   j <= 6, depth x shift search), horizon_scan.py (the structured
   S_1 sweep at j = 8), random_sample_scan.py (the deterministic
-  LCG samples at j = 8 and j = 10..13). Stamps scrubbed to
-  timeless form; run through the wrapper, not directly.
+  LCG samples at j = 8 and j = 10..13). Run through the wrapper,
+  not directly.
 tags: []
 sources: []
 created: 2026-07-30T02:24:28Z

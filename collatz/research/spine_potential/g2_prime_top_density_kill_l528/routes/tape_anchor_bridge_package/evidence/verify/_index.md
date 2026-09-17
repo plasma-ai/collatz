@@ -73,13 +73,14 @@ no tier move. Repair of the card's unqualified nesting sentence and
 unfenced L568 consequences is owed to the card's author; this record does
 not edit the card.
 
-**The keeper leg** is preserved verbatim (`verify_tape_anchor_bridge.py`, notes
+**The keeper leg** is preserved with its printed batch label named for the
+subject (`verify_tape_anchor_bridge.py`, notes
 and failing inputs in `HARNESS_NOTES.md`). Run from the repository root:
 
 ```sh
 python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_tape_anchor_bridge.py
 ```
 
-Exit 0 with the `LOT2_DISJOINT_REPRO PASS` line is the record (about five
-seconds); committed output carries zero evidentiary weight — re-run before
-trusting.
+Exit 0 with the `TAPE_ANCHOR_BRIDGE_DISJOINT_REPRO PASS` line is the record
+(about five seconds); committed output carries zero evidentiary weight — re-run
+before trusting.

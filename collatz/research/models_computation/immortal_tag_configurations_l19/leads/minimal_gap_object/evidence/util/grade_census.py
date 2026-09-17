@@ -210,7 +210,7 @@ def run(out: Path) -> tuple[int, dict]:
     if grand_witnesses:
         print(f"  RESULT: {len(grand_witnesses)} witnesses. The bound m >= 6*b(P) "
               "FAILS at the\n  reachability-restricted grade: a machine "
-              "with more behavioural classes\n  than Q compiles anyway, "
+              "with more behavioral classes\n  than Q compiles anyway, "
               "once correctness is only demanded on the\n  reachable set. "
               "Smallest witness:")
         smallest = min(grand_witnesses, key=lambda w: (w["q"], w["Q"], w["reachable_size"]))

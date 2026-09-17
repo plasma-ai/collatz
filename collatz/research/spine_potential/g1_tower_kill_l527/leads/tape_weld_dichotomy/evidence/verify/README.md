@@ -67,12 +67,6 @@ python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dich
 This records a candidate frozen-pin verdict and makes no tier promotion.
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`lot_a_disjoint.py` as `weld_dichotomy_disjoint.py`, `wave5_lot_b_disjoint.py`
-as `weldmin_frozen_disjoint.py`. This is path maintenance only, recorded in Git;
-no check, datum or verdict was edited.
-
-Preserved labels. `weldmin_frozen_disjoint.py` keeps the verifier's batch label
-('Lot B' for WELDMIN) in its module docstring; under the preserved-labels rule
-of `wiki/math_authoring.md`, labels inside frozen legs are kept and noted here
-rather than rewritten.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

@@ -278,7 +278,7 @@ def check_orbits(seed_max: int) -> dict[str, int]:
                 if MUT == "n2_nested_center":
                     target = 1
                 if lhs != target:
-                    fail("N2/nested-centre-unchanged", f"seed={seed} {a}->{bb}")
+                    fail("N2/nested-center-unchanged", f"seed={seed} {a}->{bb}")
                 # H' = 3^s H
                 H = (vals[a] + 1) >> L
                 Hp = (vals[bb] + 1) >> Lp

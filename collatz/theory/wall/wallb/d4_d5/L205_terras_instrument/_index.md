@@ -152,7 +152,7 @@ odd-letter count alone: H_3(K) = {w : o(w) > o*_3(K)}. Certificates
 are per-class exact records in this row's own format (word, (o, c_w),
 verdict, and the two integer inequality sides at the binding member),
 and the verdicts are decided by this row's own squared-inequality
-test; the canonical certificate checker of the L167 estate is only
+test; the canonical certificate checker of the L167 subtree is only
 ever a cross-check on overlapping orbit windows, never the per-class
 verdict engine. No display decimal participates in any arithmetic; decimals
 appear only in annotations marked "display". The killer families named

@@ -125,14 +125,14 @@ def main() -> int:
         signs = sign_purity_symbolic_and_sweep(args.sign_bound)
         fences = calibration()
     except CheckFailure as exc:
-        print(f"LOT_B_INTEGER_STRUCTURE_FAIL {exc}")
+        print(f"SUBJECT_B_INTEGER_STRUCTURE_FAIL {exc}")
         return 1
     print(
-        f"LOT_B_INTEGER_COUNTS pairs={pairs} deep={deep} "
+        f"SUBJECT_B_INTEGER_COUNTS pairs={pairs} deep={deep} "
         f"sign_points={signs} calibration_cases={fences}"
     )
     print(
-        "LOT_B_INTEGER_STRUCTURE_PASS "
+        "SUBJECT_B_INTEGER_STRUCTURE_PASS "
         f"pair_box=[-{args.pair_bound},{args.pair_bound}] "
         f"valuation_E={args.structured_max_e}"
     )

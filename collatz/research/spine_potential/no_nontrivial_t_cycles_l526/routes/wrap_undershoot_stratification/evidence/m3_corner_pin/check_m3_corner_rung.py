@@ -2,7 +2,7 @@
 """m=3 corner-rung pin: fresh reconstruction checker (scratch, tier-0 lead evidence).
 
 Reconstructs and machine-checks the wrap_undershoot_stratification route's
-m=3 corner elementary kill, whose first-wave probe scratch was replaced and
+m=3 corner elementary kill, whose earlier probe scratch was replaced and
 whose route directory carries no evidence/. Four legs:
 
   A. Certified rational brackets (exact Fractions, atanh series with tail

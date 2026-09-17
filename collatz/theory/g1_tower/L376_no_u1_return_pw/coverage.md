@@ -46,7 +46,7 @@ is — coverage grows only as sqrt(2^F).
 
 **The scaling-free refutation (standing fact).** Since N >= O + 1
 always, a floor of 2^71 reaches at most O <= 5,356,171,437 under
-EVERY step-count convention. The source program's idea-stage claim
+EVERY step-count convention. The earlier record's idea-stage claim
 that "anchor pairs with O <= 10^12 die unconditionally against the
 2^71 floor" was refuted by ~200x, convention-independently: at
 O = 10^12 the needed floor is 2^87..2^88, and the threshold at
@@ -113,4 +113,4 @@ as first drafted — with exceedances (218, 100), (230, 964),
 disjoint routes and moved zero downstream numbers; display riders
 (a threshold printed 42.91 that is 42.90; 86.09 display-rounded; the
 8,061 harvested validation pairs are occurrences, 118-140 distinct
-per fence) travel here so no page of this estate re-inflates them.
+per fence) travel here so no page of this subtree re-inflates them.

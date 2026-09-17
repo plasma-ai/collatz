@@ -42,7 +42,7 @@ python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor
 ! python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/floor2_disjoint.py --mutate-omit-negative-sheet
 ```
 
-Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
+Each positive command must exit zero with its `*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
 
@@ -91,13 +91,6 @@ PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill
 ```
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`lot_c_disjoint.py` as `floor2_disjoint.py`, `wave5_lot_a_disjoint.py` as
-`kappa_frozen_disjoint.py`, `wave7_verify_kappa.py` as `verify_kappa.py`,
-`../wave7_repair_guard.py` as `../repair_guard.py`. This is path maintenance
-only, recorded in Git; no check, datum or verdict was edited.
-
-Preserved labels. `kappa_frozen_disjoint.py` keeps the verifier's batch label
-('Lot A' for KAPPA) in its module docstring; under the preserved-labels rule of
-`wiki/math_authoring.md`, labels inside frozen legs are kept and noted here
-rather than rewritten.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

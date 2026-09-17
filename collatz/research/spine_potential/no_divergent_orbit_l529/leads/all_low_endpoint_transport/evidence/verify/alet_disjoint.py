@@ -214,7 +214,7 @@ def main() -> int:
         anchor_sweep()
     except AssertionError:
         return 1
-    print("LOT_D_DISJOINT_PASS")
+    print("ALET_DISJOINT_PASS")
     return 0
 
 

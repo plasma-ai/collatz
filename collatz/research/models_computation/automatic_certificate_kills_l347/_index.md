@@ -31,7 +31,7 @@ uniform impossibility proof must answer.
 [[research/models_computation/automatic_certificate_kills_l347/leads/_index|leads/]]: Leads of L347: the divisor-lattice transport -- Lemma C's
 divisibility events at zero margins are L6's integrality
 criterion at concatenated parity words, the same object under
-two names, so the g0_cycles divisor estate (L73's rank-2
+two names, so the g0_cycles divisor chapter (L73's rank-2
 lattice, L74's forced prime classes, L79's ray structure)
 transports to the depth-unbounded fooling census as an
 arithmetic skeleton.

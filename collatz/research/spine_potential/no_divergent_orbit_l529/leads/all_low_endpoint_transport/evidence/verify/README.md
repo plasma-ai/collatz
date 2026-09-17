@@ -39,11 +39,11 @@ python3 collatz/research/spine_potential/no_divergent_orbit_l529/leads/all_low_e
 ! python3 collatz/research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/alet_disjoint.py --max-word-length 8 --mutate-drop-letter
 ```
 
-Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
+Each positive command must exit zero with its `*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`lot_d_disjoint.py` as `alet_disjoint.py`. This is path maintenance only,
-recorded in Git; no check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

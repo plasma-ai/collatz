@@ -774,12 +774,12 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("selector_certify_output.json"),
+        default=Path(__file__).with_name("output") / "selector_certify_output.json",
     )
     parser.add_argument(
         "--dossier",
         type=Path,
-        default=Path(__file__).with_name("selector_theorem_dossier.md"),
+        default=Path(__file__).with_name("output") / "selector_theorem_dossier.md",
     )
     args = parser.parse_args()
 

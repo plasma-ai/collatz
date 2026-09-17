@@ -112,7 +112,7 @@ def main():
         val = sum(b << t for t, b in enumerate(bits))
         assert val == brute_force_residue(w), (mask, val)
         n_ok += 1
-    print(f"(2) brute-force cylinder == carry-normalised bits (C.1)-(C.3): 16/16  OK")
+    print(f"(2) brute-force cylinder == carry-normalized bits (C.1)-(C.3): 16/16  OK")
 
     # (3) The all-zero code is the (110)^inf profile: nu must be -5 exactly.
     blocks = family(CODES["zero"], 100)

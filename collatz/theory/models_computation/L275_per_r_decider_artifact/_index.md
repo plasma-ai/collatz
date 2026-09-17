@@ -66,10 +66,10 @@ complete at m <= 7 -- unconditionally in length, per fixed odd-step
 count.
 
 **Statement notes (fidelity).** The source row of record is the
-defw1 artifact row of the source program (its registry id L275,
+defw1 artifact row of the earlier record (its registry id L275,
 alias defw1_2), verified there (its Tier 1) -- standing this tree
 records but cannot warrant. The automata, the fixture tables, and
-the floor certificates live in the source estate and are not
+the floor certificates stay with the earlier record and are not
 ported; clause (4)'s independence caveat is the source's own and
 is preserved verbatim because it bounds what the certificates
 prove. The |Real_r| ranges in clause (5) reflect the source's
@@ -89,7 +89,7 @@ orbits genuinely realize the word, and checks that the surviving
 cycles are exactly the three known c = -1 cycles and the trivial
 c = +1 cycle; exact integers throughout (exit 0 = green; ~10 s
 quick, ~2 min full). The automaton's no-length-cap verdict is
-adopted at source standing; re-proving it here means porting the
+adopted at recorded standing; re-proving it here means porting the
 decider -- the promotion path, not claimed by this filing.
 
 **Standing.** Clause (3) corroborated in-tree on the bounded
@@ -107,8 +107,8 @@ pointer.
 - [x] All clauses adopted from the source row of record, with the
   source's clause-(4) independence caveat preserved verbatim.
 - [ ] Tier 0 only: the automata, fixture tables, and floor
-  certificates live in the source estate and are not ported, so this
-  tree cannot warrant the source's standing.
+  certificates stay with the earlier record and are not ported, so
+  this tree cannot warrant the source's standing.
 - [ ] The no-length-cap verdicts rest on the adopted automata; the
   in-tree census reaches only the bounded slice.
 

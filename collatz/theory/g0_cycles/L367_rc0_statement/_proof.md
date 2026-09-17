@@ -136,7 +136,7 @@ source claim at recorded standing with riders named.
   in-corpus, cell-generic: the floor with its equality case is the
   two-word spectrum of [[theory/g0_cycles/L371_t_equals_f/_index|L371]]
   (ii), refined per block count by L371 (v); on the corner cell
-  this is the F of L371. Disposition of the old estate id L350: the
+  this is the F of L371. Disposition of the old id L350: the
   floor half is subsumed by that register; the residual two-charge
   census identity is not floor content and is minted thin under the
   old id
@@ -321,7 +321,7 @@ page; so do the (U7) residue closed forms
 at recorded grade on its page); and the (U3) floor lemma is
 subsumed cell-generically by
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (ii)/(v) — the old
-estate id L350 splits: its floor half is retired by that
+id L350 splits: its floor half is retired by that
 subsumption, recorded at the (U3) clause, while its two-charge
 census identity is minted thin under the old id
 ([[theory/g0_cycles/L350_two_charge_census/_index|L350]], tier 0,
@@ -332,22 +332,22 @@ order-parity, squarefree, and r >= 3 riders travel); and the
 root-ray theorem of (R1) rides
 [[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351]] (tier 0;
 root-box uniqueness conditional as worded there).
-*Estate-carried:* the census split of
+*Carried at recorded standing:* the census split of
 (C4) (L286) and the silent-regime
 shortlist completeness behind the R* certificate of sec 4 (L126 —
 the R* window census and margin identity themselves are now
 re-priceable on
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]'s
-evidence; what remains estate-carried is completeness over the full
-silent regime below the pipeline bars) name sources not rebuilt in
-this tree.
+evidence; what remains carried at recorded standing is completeness
+over the full silent regime below the pipeline bars) name sources not
+rebuilt in this tree.
 For these clauses "recorded standing" is the standing recorded at
 funding time, and this tree does not carry the pages that priced it:
 a consumer of this tree alone cannot re-price them, and within this
 tree they stand at author-recorded grade. The fund-once guarantee for
-the estate-carried clauses is the citation and rider text itself, not
-an in-tree warrant; recovering their pricing basis means rebuilding
-the named sources.
+the clauses carried at recorded standing is the citation and rider
+text itself, not an in-tree warrant; recovering their pricing basis
+means rebuilding the named sources.
 
 ## 3. Theorem X: the Christoffel end is dead
 
@@ -437,10 +437,11 @@ continued-fraction ladder of theta (denominators
 q_19 = 397573379, q_20 = 6189245291, q_21 = 6586818670,
 q_22 = 65470613321, q_23 = 137528045312 = R* + q_22; partial
 quotient a_22 = 9). It is the sole certified-live silent-regime
-odd count at floor 2^71 (the L126 estate, consumed at recorded
+odd count at floor 2^71 (the L126 record, consumed at recorded
 standing: the shortlist below the pipeline bar is complete and R*
 is its unique live row; the completeness clause is what remains
-estate-carried). The R* arithmetic itself is re-priceable in-tree:
+carried at recorded standing). The R* arithmetic itself is
+re-priceable in-tree:
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]'s
 evidence certifies n_min(R*) = 114,208,327,604 with
 delta(R*) = beta_22 + beta_23 — exactly the cap-23 anchor floor
@@ -492,12 +493,12 @@ census/window rows constrain the same (rho, Delta) object — the
 two one-sentence forms of sec 2 are that composition.
 
 **(G3) The closed-relation form.** In the vocabulary of the L153
-estate (the offset-sum telescope on backward chains): a residual
+claim (the offset-sum telescope on backward chains): a residual
 cycle is a closed backward chain — the offset sum telescopes onto
 the 2-3 lattice exactly because the endpoint is fertile and closed
 — and RC-0 is the full recorded constraint set on which closed
 relations remain possible: (U1)-(U8) arithmetic, (C1)-(C6) shell,
-(R1)-(R3) root states. Convention bridge, binding: the L153 estate
+(R1)-(R3) root states. Convention bridge, binding: the L153 claim
 lives on the accelerated odd map while RC-0 lives on T; the
 parity-word/halving-word bijection of sec 0 is the bridge object,
 and the identification is of face — no kernel identity is
@@ -512,7 +513,7 @@ asserted.
    ([[theory/g0_cycles/L371_t_equals_f/_index|L371]]), the shell theorem
    ([[theory/g0_cycles/L372_area1_shell/_index|L372]]), and the locked-block
    exclusion ([[theory/g0_cycles/L368_locked_block_exclusion/_index|L368]]) are
-   adjacent estates; RC-0 consumes only the clauses named above at
+   adjacent claims; RC-0 consumes only the clauses named above at
    their recorded standing.
 3. **Inherited stacks stay loud.** Every (C3) figure inherits the
    corner-window pins and the Theorem-21' chain; the census rider

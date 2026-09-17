@@ -136,7 +136,7 @@ single-residual reduction is
 cashing is
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a)'s. The
 composite has never been written as ONE verified argument -- its financing legs
-are registry rows of the source program (id L341 filed as
+are registry rows of the earlier record (id L341 filed as
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]; ids L382, L383,
 L390, L358 -- plain text, recorded standing, not refiled in this corpus), so in
 this tree the claim's warrant lives OUTSIDE the tree: until those rows land here
@@ -147,7 +147,7 @@ it exactly (threshold comparison, both charge routes' summability, the analytic
 tail's geometric domination) with the caps taken as named hypotheses. The four
 honest gaps are this claim's doors:
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/composed_write_up/_index|composed_write_up]]
-(G1 -- also the same orbit-run-decomposition object the source program's kernel
+(G1 -- also the same orbit-run-decomposition object the earlier record's kernel
 spine needs),
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/up_window_tail/_index|up_window_tail]]
 (G2 -- the sharpest single purchase left on the face),
@@ -192,7 +192,7 @@ without re-verification.
 2. composed_write_up (G1) -- write the window-to-run-to-mass
    bookkeeping as ONE verified argument, refiling the financing
    rows it consumes; it is also the orbit-run-decomposition object
-   the source program's kernel spine needs.
+   the earlier record's kernel spine needs.
 3. lemma_st_scope (G3) -- confirm ST's beyond-Theta scope at
    write-up, or route around it via the ST-free charge on the
    j^4-shaped caps.

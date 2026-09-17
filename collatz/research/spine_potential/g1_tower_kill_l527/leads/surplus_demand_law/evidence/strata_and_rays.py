@@ -79,7 +79,7 @@ def section_E(max_level: int = 22) -> None:
     # PER-LEVEL minimum already grows like (3/2)^l / O(l^2)
     grow = all(mins[lvls[i]] < mins[lvls[i + 1]] for i in range(len(lvls) - 1))
     check("STRATA-2 per-level MINIMUM height quotient is strictly increasing in the level", grow)
-    # docket-#9 label repair: a finite prefix certifies growth over the tested
+    # a finite prefix certifies growth over the tested
     # range only; sup = infinity is the page's ANALYTIC claim, never this check's
     check("STRATA-2 height quotient running max grows >= 2^10 over the tested prefix (finite observation)",
           max(quots) == quots[-1] or lg(max(quots)) > lg(quots[len(quots) // 4]) + 10,

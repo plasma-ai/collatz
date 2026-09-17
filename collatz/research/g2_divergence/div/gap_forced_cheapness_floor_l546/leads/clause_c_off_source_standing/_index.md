@@ -3,7 +3,8 @@ name: research/g2_divergence/div/gap_forced_cheapness_floor_l546/leads/clause_c_
 desc: |
   Open lead: clause (c) reaches its two conclusions through L341(iv)
   and L341(vi), and L341(vi) is one of L341's analytic clauses,
-  recorded at source standing rather than re-derived in-tree.  So no
+  recorded at the earlier record's standing rather than re-derived in-tree.
+  So no
   promotion of L341's row puts in-tree warrant under that sentence,
   and this row's tier ceiling is structural.
   What must exist: either an in-tree derivation of the entrance-scale
@@ -30,7 +31,7 @@ whose limiting gap slope is 1/1.50658".  Both sentences assert
 conclusions of another row inside this row's statement span.  L341's
 own statement partitions its clauses: (i)-(iv) are the census core,
 proved in-tree, while (v)-(viii) -- Corollary T3a among them -- are
-"ANALYTIC CLAUSES (recorded at source standing, not re-derived
+"ANALYTIC CLAUSES (recorded at the earlier record's standing, not re-derived
 in-tree)".  Whatever tier L341's row later earns, an in-tree pass
 cannot warrant a clause its own statement declines to re-derive; the
 entrance-scale sentence therefore keeps this row off tier 1 by

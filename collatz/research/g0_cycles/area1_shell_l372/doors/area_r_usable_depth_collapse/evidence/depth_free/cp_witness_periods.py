@@ -165,7 +165,9 @@ if CONTROL == "fake_period":
         bad("planted control fake_period: asserting 5 is a witness period "
             "(no prime l has lcm(ord_l 2, ord_l 3) = 5, so H_5 = 1)")
 
-Path(sys.argv[1] if len(sys.argv) > 1 else "cp_witness_output.json").write_text(
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("output") / "cp_witness_output.json"
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(
     json.dumps({"checks": OUT, "failures": FAIL, "control": CONTROL},
                indent=2, sort_keys=True, default=str) + "\n")
 print(f"[N4] {'PASS' if not FAIL else 'FAIL'} ({len(FAIL)} failures)")

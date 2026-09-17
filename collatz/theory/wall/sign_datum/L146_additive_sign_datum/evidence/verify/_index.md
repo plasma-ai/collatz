@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` is a verification campaign's adopted attack legs, preserved
+`main.py` is an independent verification's adopted attack legs, preserved
 runnable under the anatomy's second-route provision. It exercises the
 filed P2 quantification at its full scope — both root parities and
 sigma_j >= 0, where `../main.py` enumerates odd roots with

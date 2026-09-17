@@ -234,7 +234,7 @@ def part5() -> None:
         if good:
             found = q
             break
-    check("THEOREM 1 existence: odd q < 2^H realising (1^3 0)^3 post-tape",
+    check("THEOREM 1 existence: odd q < 2^H realizing (1^3 0)^3 post-tape",
           found is not None, f"q={found}")
     if found is None:
         return

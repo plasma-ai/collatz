@@ -2,7 +2,7 @@
 """Disjoint exact audit of DICHOTOMY's module convention.
 
 The author computes exact shortest vectors by Lagrange--Gauss reduction; the
-preserved wave-5 verifier uses a Minkowski-bounded residue-box scan.  This leg
+preserved earlier verifier uses a Minkowski-bounded residue-box scan.  This leg
 does no shortest-vector search.  It uses only localization-unit arithmetic and
 the explicit orbit vector, which is sufficient both to reproduce Theorems A/C
 and to expose the route page's Z[1/6]-versus-Z[1/2] mismatch.

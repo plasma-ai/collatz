@@ -4,12 +4,13 @@
 Default is the full finite check (13 natural welds, four deep welds through
 2^1024, 256 A1 identities, 512 functional-equation coefficients).  Expected
 runtime under five seconds.  The external transcendence theorem is documented,
-not re-proved, by assets/AUDIT.md.  Exit 0 iff every executable check passes.
+not re-proved, by AUDIT.md beside this driver.  Exit 0 iff every executable
+check passes.
 """
 from pathlib import Path
 import subprocess,sys
 E=Path(__file__).resolve().parent; A=E/'assets'; O=E/'output'; O.mkdir(exist_ok=True)
-audit=(A/'AUDIT.md').read_text()
+audit=(E/'AUDIT.md').read_text()
 markers=[
  'Bugeaud--Yao', '(p,w,r,s)=(2,7,1,243)',
  'max(128,243)=243<2^14', 'Candidate proof at Tier-0 lead standing',

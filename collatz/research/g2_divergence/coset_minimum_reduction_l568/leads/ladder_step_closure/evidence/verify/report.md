@@ -316,7 +316,7 @@ It checks the exact inventory of the tree extracted from 481aa091, and that
 the page and driver equal their bytes at that commit, before reporting the
 missing carrier. A repaired artifact containing the preamble makes it fail. The
 evidence-coverage mutation is separately reproducible with
-`lot_a_coverage_mutation` at `--ghost-steps 2000 --census-n 1000000`, as
+`barrier_coverage_mutation.py` at `--ghost-steps 2000 --census-n 1000000`, as
 documented in the adopted `README.md` beside these legs; it is an adversarial mutation audit,
 not the disjoint mathematical leg.
 

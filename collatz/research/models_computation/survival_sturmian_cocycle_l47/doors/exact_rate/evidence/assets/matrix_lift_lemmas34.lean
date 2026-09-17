@@ -85,7 +85,7 @@ theorem compatible_iff_adjacent (s t : E → V) (es : List E) :
     Compatible s t (e :: f :: es) ↔ t e = s f ∧ Compatible s t (f :: es) :=
   List.isChain_cons_cons
 
-/-- Each edge carries its labelled matrix in (target, source). -/
+/-- Each edge carries its labeled matrix in (target, source). -/
 def edgeMatrix [DecidableEq V] (s t : E → V) (label : E → S)
     (A : S → Matrix (Fin d) (Fin d) ℂ) (e : E) :=
   block (t e) (s e) (A (label e))

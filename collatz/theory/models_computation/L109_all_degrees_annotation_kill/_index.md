@@ -159,14 +159,14 @@ by its own bit-lifting construction (exhaustive j <= 10 on three rigs) and then
 killed every shape (M, d) across seven rigs, M in {1, 2, 3, 4, 6, 12} and d in
 {0, 1, 2, 3, 5} — d = 5 exceeding the evidence grid's maximum and rigs (7, +-1),
 (9, +-1) probing the statement's verbatim any-odd-m clause — with its own
-certificate family, independent of the committed Fredholm estate: a
+certificate family, independent of the committed Fredholm evidence: a
 constant-signature two-ones column on which both s_p and the definition-direct
 threshold N_p show nonvanishing (d+1)-st finite differences, 210/210 shapes
 killed for both quantities. The difference functional is itself an exact
 Fredholm dual (the signed binomials annihilate every monomial of x-degree <= d
 and pay nonzero against the s-column, verified on all three statement rigs), so
 the leg doubles as an independent re-verification of the committed certificate
-estate, which also reran green. A two-sided positive control confirmed the
+family, which also reran green. A two-sided positive control confirmed the
 statement's scope clause: fixed-q cell-respecting columns are exactly affine in
 val on all four gap-parity strata (slopes 1/3 and 5/3, exact rationals) while a
 stratum-crossing column is provably not affine — so the kill is not vacuously

@@ -23,8 +23,8 @@
     {
       "json_pointer": "/issuer",
       "operation": "replace",
-      "retained_value_description": "The issuer's model, session and seat name without the routing identifier; the revision-citation edition below replaces this value by a role description, so the filing-edition text is not re-quoted here.",
-      "reason": "Remove the routing identifier; issuer model/session and seat name retained in the filing edition."
+      "retained_value_description": "The issuer's model and its original identifiers without the routing identifier; the revision-citation edition below replaces this value by a role description, so the filing-edition text is not re-quoted here.",
+      "reason": "Remove the routing identifier; the issuer's model and original identifiers were retained in the filing edition."
     },
     {
       "json_pointer": "/requested_by",
@@ -52,7 +52,7 @@
   ],
   "added_integrator_metadata": "/_portable_filing",
   "revision_citation_edition": {
-    "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest, and they describe seats by role. The decision's revisions, tier facts, verdicts, coverage, eligibility, limits and independence facts are unchanged.",
+    "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest, and they describe the parties by role. The decision's revisions, tier facts, verdicts, coverage, eligibility, limits and independence facts are unchanged.",
     "applies_after": "decision_transformations",
     "transformations": [
       {
@@ -64,8 +64,8 @@
       {
         "json_pointer": "/issuer",
         "operation": "replace",
-        "retained_value_description": "A role description of the decider that still used the word session; the later transformations below replace it, so the text is not re-quoted here.",
-        "reason": "Reduce the seat narrative to a role description; the issuer's model and distinctness from author, examiner, grader and integrator are kept."
+        "retained_value_description": "A first role description of the decider, still carrying an identifier word; the later transformations below replace it, so the text is not re-quoted here.",
+        "reason": "Describe the decider by role; the issuer's model and distinctness from author, examiner, grader and integrator are kept."
       },
       {
         "json_pointer": "/tier_law_applied/source",
@@ -137,14 +137,14 @@
       {
         "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/runner_role",
         "operation": "replace",
-        "retained_value": "A validator declaring no L3 proof or Lean-source authorship (prior role: preparation and operator-source review), per its own gate report and the integrator's intake record of 2026-09-14. Fable did not run the gate; Fable verified the receipt, result, manifest and intake records and the audit and stamp lines in the retained stdout log.",
-        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+        "retained_value_description": "The validator's role description, naming the decider by an alias; the later transformation below restates it, so the text is not re-quoted here.",
+        "reason": "Describe the validator by role; no revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/description",
         "operation": "replace",
-        "retained_value_description": "A description of the examiner that still used the word session; the later transformation below replaces it, so the text is not re-quoted here.",
-        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+        "retained_value_description": "A description of the examiner that still carried an identifier word; the later transformation below replaces it, so the text is not re-quoted here.",
+        "reason": "Describe the examiner by role; no revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/report_json_exact_graded",
@@ -224,7 +224,7 @@
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
         "operation": "add",
-        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, and later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "retained_value_description": "The grader edition note at that edition; the later transformations below replace it, so the text is not re-quoted here.",
         "reason": "Keep the edition note accurate after the role-citation edits to GRADING.md, which its RETENTION.json lists."
       },
       {
@@ -274,7 +274,7 @@
       {
         "json_pointer": "/grader_filing_conditions_status/1/evidence",
         "operation": "replace",
-        "retained_value": "BINDINGS.json binds the three defining files (L2 Statement.lean, L3 Definitions.lean, L3 Statement.lean) to revision a92459ad by whole-file comparison; Fable verified these files, Proof.lean, lean-toolchain and lake-manifest.json are byte-identical at a92459ad, fcd0043c and dcf6bc8f, and that the manifest L3 row (statement digests, axioms, empty kernel depends) is identical at a92459ad and dcf6bc8f. The retained evidence entrypoint, executed by Fable at dcf6bc8f, bound the eleven declaration bodies and defining files and reran the unchanged keepers (see fable_execution_of_retained_evidence).",
+        "retained_value_description": "The condition-2 evidence sentence stating the binding by revision and naming the decider by an alias; the later transformation below restates it, so the text is not re-quoted here.",
         "reason": "State the binding by revision; file digests removed."
       },
       {
@@ -304,14 +304,14 @@
       {
         "json_pointer": "/independence_and_role_disclosure/fable_was",
         "operation": "replace",
-        "retained_value": "lifecycle operator of the examiner and grader sessions and of the clean-gate intake; operator custody only, no mathematical content supplied to either session before its verdict.",
-        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+        "retained_value_description": "The operator role description at that edition, still carrying identifier words; the later transformations below replace it, so the text is not re-quoted here.",
+        "reason": "Describe the operator role by role; no revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/independence_and_role_disclosure/root",
         "operation": "replace",
         "retained_value": "root, the integrator, is the author, supplied no tier assertion, and files this decision mechanically.",
-        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+        "reason": "Describe the party by role; no revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/validity_predicate/holds_while/1",
@@ -340,114 +340,110 @@
       {
         "json_pointer": "/_portable_filing",
         "operation": "replace",
-        "retained_value": {
-          "transformation_record": "PROJECTION.json",
-          "edition": "Portable projection of the issued non-author decision; no scientific, tier, condition, validity, role-disclosure or disclosed-limit section is rewritten by the filing edition. The revision-citation edition recorded in PROJECTION.json removed digest identities and reduced seat narratives to roles.",
-          "historical_tense": "Current-tier and outstanding-filing descriptions in the original decision describe its issuance. This corpus filing implements the authorized decision and citations."
-        },
+        "retained_value_description": "The filing metadata object of the revision-citation edition (transformation record name, edition sentence and historical-tense note); the later transformation below restates its edition sentence, so it is not re-quoted here.",
         "reason": "Filing metadata without the issued file's name and digest; the record is identified by its path and PROJECTION.json."
       },
       {
         "json_pointer": "/independence_and_role_disclosure/fable_was",
         "operation": "rename",
         "new_member": "issuer_role",
-        "reason": "Name the member by the issuer's role rather than by seat; the value is unchanged."
+        "reason": "Name the member by the issuer's role; the value is unchanged."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/name",
         "operation": "replace",
-        "retained_value": "the independent Codex examiner session",
-        "reason": "Name the examiner by role rather than by session name (convention 9); no revision, tier or independence fact changed."
+        "retained_value_description": "The examiner named by role, still carrying an identifier word; the later transformation below replaces it, so the text is not re-quoted here.",
+        "reason": "Name the examiner by role (convention 9); no revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/name",
         "operation": "replace",
-        "retained_value": "the distinct grader session (Claude Fable 5.1, fresh blind sealed)",
-        "reason": "Name the grader by role and model rather than by session name (convention 9); no revision, tier or independence fact changed."
+        "retained_value_description": "The grader named by role and model, still carrying an identifier word; the later transformation below replaces it, so the text is not re-quoted here.",
+        "reason": "Name the grader by role and model (convention 9); no revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/grader_filing_conditions_status/2/evidence",
         "operation": "replace",
-        "retained_value": "The reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session, are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f.",
-        "reason": "Name the reviewer and grader by role and model rather than by session name (convention 9); the condition, its status and the filing revision are unchanged."
+        "retained_value_description": "The condition-3 evidence sentence naming the reviewer by role and the grader by role and model, still carrying an identifier word; the later transformation below replaces it, so the text is not re-quoted here.",
+        "reason": "Name the reviewer and grader by role and model (convention 9); the condition, its status and the filing revision are unchanged."
       },
       {
         "json_pointer": "/root_filing/required_citations/2",
         "operation": "replace",
-        "retained_value": "the reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session (already named on the claim page)",
-        "reason": "Name the reviewer and grader by role and model rather than by session name (convention 9); the citation requirement is unchanged."
+        "retained_value_description": "The third required citation naming the reviewer by role and the grader by role and model, still carrying an identifier word; the later transformation below replaces it, so the text is not re-quoted here.",
+        "reason": "Name the reviewer and grader by role and model (convention 9); the citation requirement is unchanged."
       },
       {
         "json_pointer": "/issuer",
         "operation": "replace",
-        "retained_value": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; lifecycle operator of the examiner, grader and clean-gate work",
-        "reason": "Name the decider by role and model alone; the earlier role description still called it a session (convention 9). The alias Fable, its model and its distinctness from author, examiner, grader and integrator are kept."
+        "retained_value_description": "The decider named by role and model with an alias, as a lifecycle operator; the later transformations below replace it, so the text is not re-quoted here.",
+        "reason": "Name the decider by role and model (convention 9); its model and its distinctness from author, examiner, grader and integrator are kept."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/name",
         "operation": "replace",
         "retained_value": "the independent Codex examiner",
-        "reason": "Name the examiner by role alone; the earlier value still called it a session (convention 9). No revision, tier or independence fact changed."
+        "reason": "Name the examiner by role alone (convention 9). No revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/description",
         "operation": "replace",
         "retained_value": "independent Codex examiner, fresh-context, blind and sealed, commissioned separately from the author that registered L3 and from that author's collaborators",
-        "reason": "Describe the examiner and the registration author by role and independence facts without the word session (convention 9). No revision, tier or independence fact changed."
+        "reason": "Describe the examiner and the registration author by role and independence facts (convention 9). No revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/name",
         "operation": "replace",
         "retained_value": "the distinct grader (Claude Fable 5.1, fresh-context, blind and sealed)",
-        "reason": "Name the grader by role, model and independence facts alone; the earlier value still called it a session (convention 9). No revision, tier or independence fact changed."
+        "reason": "Name the grader by role, model and independence facts alone (convention 9). No revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
         "operation": "replace",
-        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, and later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "retained_value_description": "The grader edition note at that edition; the later transformations below replace it, so the text is not re-quoted here.",
         "reason": "Keep the edition note accurate after the role-citation edits to GRADING.md, which its RETENTION.json lists."
       },
       {
         "json_pointer": "/grader_filing_conditions_status/2/evidence",
         "operation": "replace",
         "retained_value": "The reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f.",
-        "reason": "Name the grader by role and model without the word session (convention 9); the condition, its status and the filing revision are unchanged."
+        "reason": "Name the grader by role and model (convention 9); the condition, its status and the filing revision are unchanged."
       },
       {
         "json_pointer": "/independence_and_role_disclosure/issuer_role",
         "operation": "replace",
         "retained_value": "lifecycle operator of the examiner and grader work and of the clean-gate intake; operator custody only, no mathematical content supplied to the examiner or the grader before its verdict.",
-        "reason": "Describe the operator role by the roles it operated rather than by sessions (convention 9); the custody and no-content facts are unchanged."
+        "reason": "Describe the operator role by the roles it operated (convention 9); the custody and no-content facts are unchanged."
       },
       {
         "json_pointer": "/independence_and_role_disclosure/model_family_overlap",
         "operation": "replace",
         "retained_value": "The decider and the grader both run Claude Fable 5.1; they were distinct, and the grader ran fresh-context, blind and sealed. Disclosed so root and readers can weigh it.",
-        "reason": "State the model-family overlap by role without seat, node or session names (convention 9); the overlap, distinctness and isolation facts are unchanged."
+        "reason": "State the model-family overlap by role (convention 9); the overlap, distinctness and isolation facts are unchanged."
       },
       {
         "json_pointer": "/root_filing/required_citations/2",
         "operation": "replace",
         "retained_value": "the reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1), already named on the claim page",
-        "reason": "Name the grader by role and model without the word session (convention 9); the citation requirement is unchanged."
+        "reason": "Name the grader by role and model (convention 9); the citation requirement is unchanged."
       },
       {
         "json_pointer": "/root_filing/not_by_fable",
         "operation": "replace",
         "retained_value": "No canonical commit, push or edit by the decider.",
-        "reason": "Describe the decider by role rather than by seat (convention 9); the fact is unchanged."
+        "reason": "Describe the decider by role (convention 9); the fact is unchanged."
       },
       {
         "json_pointer": "/disclosed_limits_preserved/0",
         "operation": "replace",
         "retained_value": "Independence is graded as disclosed: the examiner commission, the history of the examiner's separation from the author and primary isolation records were not supplied to the grader; mechanical isolation facts support but do not by themselves prove what the examiner read.",
-        "reason": "Describe the unsupplied examiner records by the examiner's separation from the author without the word session (convention 9); the preserved limit is unchanged in substance. The grader's limits array under prong_2_whole_statement_fidelity_audit reproduces the limits of the exact GRADING.json and is left as the grader wrote it."
+        "reason": "Describe the unsupplied examiner records by the examiner's separation from the author (convention 9); the preserved limit is unchanged in substance. The grader's limits array under prong_2_whole_statement_fidelity_audit reproduced the limits of the exact GRADING.json at this edition; a later transformation below restates its first entry."
       }
 ,
       {
         "json_pointer": "/issuer",
         "operation": "replace",
-        "retained_value": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; it operated the examiner, grader and clean-gate work in custody only",
+        "retained_value_description": "The decider named by role and model with an alias, its operating role in contract terms; the later transformation below drops the alias, so the text is not re-quoted here.",
         "reason": "Describe the decider's operating role in contract terms rather than as a lifecycle operator (convention 9); its model and distinctness facts are unchanged."
       },
       {
@@ -460,7 +456,7 @@
         "json_pointer": "/independence_and_role_disclosure/fable_is_not/3",
         "operation": "replace",
         "retained_value": "the integrator",
-        "reason": "Name the party by its contract role; root is a harness station name (convention 9)."
+        "reason": "Name the party by its contract role; root was not a contract role name (convention 9)."
       },
       {
         "json_pointer": "/independence_and_role_disclosure/model_family_overlap",
@@ -479,7 +475,7 @@
         "operation": "rename",
         "new_member": "integrator",
         "retained_value": "the integrator is the author, supplied no tier assertion, and files this decision mechanically.",
-        "reason": "Name the member and the party by the contract role rather than by the harness station name root (convention 9); the facts are unchanged."
+        "reason": "Name the member and the party by the contract role rather than by the name root (convention 9); the facts are unchanged."
       },
       {
         "json_pointer": "/decision/summary",
@@ -502,8 +498,54 @@
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
         "operation": "replace",
-        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "retained_value_description": "The grader edition note after the plain-terms edits; the later transformation below restates it, so the text is not re-quoted here.",
         "reason": "Keep the edition note accurate after the plain-terms edits to GRADING.md, which its RETENTION.json lists."
+      },
+      {
+        "json_pointer": "/issuer",
+        "operation": "replace",
+        "retained_value": "Non-author promotion decider: Claude Fable 5.1, distinct from the author, examiner, grader and integrator; it operated the examiner, grader and clean-gate work in custody only",
+        "reason": "Name the decider by role and model only (convention 9); its model, operating role and distinctness facts are unchanged."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/runner_role",
+        "operation": "replace",
+        "retained_value": "A validator declaring no L3 proof or Lean-source authorship (prior role: preparation and operator-source review), per its own gate report and the integrator's intake record of 2026-09-14. The decider did not run the gate; it verified the receipt, result, manifest and intake records and the audit and stamp lines in the retained stdout log.",
+        "reason": "Name the decider by role in the validator description (convention 9); the validator's standing and the verified records are unchanged."
+      },
+      {
+        "json_pointer": "/grader_filing_conditions_status/1/evidence",
+        "operation": "replace",
+        "retained_value": "BINDINGS.json binds the three defining files (L2 Statement.lean, L3 Definitions.lean, L3 Statement.lean) to revision a92459ad by whole-file comparison; the decider verified these files, Proof.lean, lean-toolchain and lake-manifest.json are byte-identical at a92459ad, fcd0043c and dcf6bc8f, and that the manifest L3 row (statement digests, axioms, empty kernel depends) is identical at a92459ad and dcf6bc8f. The retained evidence entrypoint, executed by the decider at dcf6bc8f, bound the eleven declaration bodies and defining files and reran the unchanged keepers (see fable_execution_of_retained_evidence).",
+        "reason": "Name the decider by role in the condition-2 evidence (convention 9); the binding, the revisions and the condition's status are unchanged."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/limits/0",
+        "operation": "replace",
+        "retained_value": "examiner commission, the history of the examiner's separation from the author and primary isolation records not supplied; independence graded as disclosed",
+        "reason": "Describe the unsupplied examiner records by the examiner's separation from the author (convention 9); the limit is unchanged in substance, and the grader's exact wording remains in the preserved GRADING.json."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
+        "operation": "replace",
+        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author by role in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "reason": "Describe the limit-sentence edits by role (convention 9); the edition note's substance is unchanged."
+      },
+      {
+        "json_pointer": "/disclosed_limits_preserved/2",
+        "operation": "replace",
+        "retained_value": "The older historical adversarial-review summary supporting the tier-1 standing still lacks its primary report and exact reviewed inputs; this fidelity finding and this decision do not supply it and are separate from that limitation.",
+        "reason": "Name the older record by its kind, an adversarial review (convention 9); the preserved limit is unchanged in substance."
+      },
+      {
+        "json_pointer": "/_portable_filing",
+        "operation": "replace",
+        "retained_value": {
+          "transformation_record": "PROJECTION.json",
+          "edition": "Portable projection of the issued non-author decision; no scientific, tier, condition, validity, role-disclosure or disclosed-limit section is rewritten by the filing edition. The revision-citation edition recorded in PROJECTION.json removed digest identities and described the parties by role.",
+          "historical_tense": "Current-tier and outstanding-filing descriptions in the original decision describe its issuance. This corpus filing implements the authorized decision and citations."
+        },
+        "reason": "Describe the edition by role (convention 9); the record is identified by its path and PROJECTION.json."
       }
     ]
   },

@@ -1,7 +1,7 @@
 ---
 name: theory/wall/sign_datum/L147_sign_consumption_witnesses/evidence/verify
 desc: |
-  Independent second verification route for L147: the campaign's
+  Independent second verification route for L147: the verifier's
   rotation sweep (cycle inventories rebuilt from orbit scans, the
   side law with rho > 0 and E >= r certified at every rotation of
   every found cycle), the by-tops window sweep past the main
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` preserves the verification campaign's surviving attack
+`main.py` preserves the independent verification's surviving attack
 legs runnable, adopted under the anatomy's second-route provision:
 the rotation sweep re-derives the cycle side law from orbit scans
 rather than this page's pinned displays, the by-tops sweep pushes

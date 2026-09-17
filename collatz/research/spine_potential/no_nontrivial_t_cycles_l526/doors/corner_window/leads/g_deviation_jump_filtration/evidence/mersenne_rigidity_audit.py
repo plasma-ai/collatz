@@ -849,7 +849,7 @@ def section_6(outdir: Path) -> None:
     if offenders:
         print(f"offenders: {offenders}")
     check(integral_on_nonclosure == 0 and nonintegral_on_closure == 0,
-          "rung 15(a)'s iff survives its strongest available analogue test",
+          "rung 15(a)'s iff survives its strongest available analog test",
           f"rows={cuts} ladders={ladders} nonclosing={nonclosing}")
     SUMMARY["iff_stress"] = {
         "ladders": ladders, "nonclosing": nonclosing, "rows": cuts,

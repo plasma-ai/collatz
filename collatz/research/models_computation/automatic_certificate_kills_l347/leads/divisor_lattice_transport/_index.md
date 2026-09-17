@@ -4,7 +4,7 @@ desc: |-
   Open lead: same object under two names -- Lemma C's divisibility
   events q | RHS, q = |2^K - 3^A|, at zero margins are exactly L6's
   integrality criterion at concatenated parity words, so the
-  g0_cycles divisor estate -- L73's rank-2 lattice, L74's forced
+  g0_cycles divisor chapter -- L73's rank-2 lattice, L74's forced
   prime classes, L79's conditional window-ray structure --
   transports to the depth-unbounded fooling census: an arithmetic
   skeleton for the register-avoidance and modulo-base doors, and
@@ -44,7 +44,7 @@ x_0(ww', d) turned integer, and the exact return identity
 T^K(Y) = Y that Lemma C delivers is the cycle. L347's own page reads
 the identification in the mirror: for the 3n-1 analog the margin
 equation has zero-margin solutions at every scale -- the lifted
-cycles. The g0_cycles divisor estate -- everything the band proves
+cycles. The g0_cycles divisor chapter -- everything the band proves
 about primes of D = 2^n - 3^k -- therefore transports verbatim to
 L347's depth-unbounded enemy census: which q admit events, at which
 scale pairs, on what geometry.

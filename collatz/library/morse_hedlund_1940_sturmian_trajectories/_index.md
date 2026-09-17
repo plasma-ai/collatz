@@ -264,9 +264,11 @@ and
 [[theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
 absorb their intercept quantifier through the same window, written
 n + h_{m+1} + h_m − 1 "(Morse-Hedlund recurrence function)"; L583's
-verification report and the L571 pool-3 report asset name "the
-complete classical Morse–Hedlund recurrence theorem" as the alternative
-reading of that step. Research:
+verification report and the original report preserved under
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's verification home]]
+(`assets/original_report_50226448.md`) name "the complete classical
+Morse–Hedlund recurrence theorem" as the alternative reading of that
+step. Research:
 [[research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]
 lists "Morse–Hedlund recurrence" among its spacing instruments by name
 only. The research pages that credit Morse–Hedlund with p(n) ≥ n + 1

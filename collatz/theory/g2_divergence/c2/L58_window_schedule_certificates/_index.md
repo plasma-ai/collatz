@@ -286,7 +286,7 @@ best ratio exactly 1) -- failed to refute the claim. The review's one
 prominent finding (the k = 5..9 table rows had no in-tree verification path --
 the old witness certificates were not carried over, so the headline 6887/10000
 rested on out-of-tree warrant) is folded in [evidence/](evidence/) as it stands:
-the full witness estate is filed under `assets/` and re-verified from scratch by
+the full witness set is filed under `assets/` and re-verified from scratch by
 leg 9. The review's harness is preserved verbatim as
 [[theory/g2_divergence/c2/L58_window_schedule_certificates/evidence/verify/_index|verify]]
 evidence (with a documented committer quick gate).

@@ -71,7 +71,7 @@ C1: 2^64 < 3^41 < 2^65. C5: 14^24 < 8 * 13^24. C6:
 24 log2(16/15) < 7/3). C7 (LEMMA ND-B's majorant, strong form):
 P_up^72 < 2^35, with sharpness P_up^72 > 2^34, for the exact
 rational P_up defined in sec 4. All are single bigint comparisons,
-re-checked in `evidence/main.py`. The source program first froze
+re-checked in `evidence/main.py`. The earlier record first froze
 C7 as "P_up^72 < 2^105", which certifies only 35 bits per leg where
 the assembly consumes 35/3; the repaired strong form is what the
 proof requires, and the repair predates the source mint — recorded

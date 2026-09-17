@@ -58,8 +58,6 @@ PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g2_prime_top_
 ```
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`wave5_lot_d_disjoint.py` as `dichotomy_frozen_disjoint.py`,
-`wave7_verify_dichotomy.py` as `verify_dichotomy.py`, `../wave7_repair_guard.py`
-as `../repair_guard.py`. This is path maintenance only, recorded in Git; no
-check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

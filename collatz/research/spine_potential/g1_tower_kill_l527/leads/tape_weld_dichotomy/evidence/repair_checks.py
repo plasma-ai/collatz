@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exit-determining checks for the weld-wave repairs.
+"""Exit-determining checks for the weld repairs.
 
 This leg checks the fixed prefix-determined lift rule omitted by the old
 universal dichotomy, the exact finite-prefix transformation algebra used in
@@ -151,7 +151,7 @@ def main() -> int:
     omitted_rule_checks()
     finite_prefix_algebra_checks()
     oscillating_parity_control()
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "repair_output"
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "output" / "repair_output"
     out.mkdir(parents=True, exist_ok=True)
     result = {
         "checks": CHECKS,

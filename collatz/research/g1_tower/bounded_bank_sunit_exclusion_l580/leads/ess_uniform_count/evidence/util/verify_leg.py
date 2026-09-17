@@ -387,7 +387,7 @@ def run(max_seed: int, max_w: int, step_cap: int) -> dict[str, object]:
         "mutation": {
             "reversed_bridge_sign_rejected": sign_mutation_rejected,
         },
-        "sentinel": "LOT_B_ESS_STRUCTURE_PASS",
+        "sentinel": "ESS_STRUCTURE_PASS",
     }
 
 

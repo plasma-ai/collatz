@@ -13,7 +13,7 @@ updated: 2026-09-11T06:29:32Z
 
 ***
 
-**Recorded verdict of the independent fresh-context reviewer (Codex,
+**Recorded verdict of the independent fresh-context reviewer (model
 gpt-6-astra): PASS within the selected source-statement/convention
 commission.** The [original report](assets/REPORT.md.txt) records comparisons
 F1–F14 and a failed attempt to refute the selected fidelity claim. The

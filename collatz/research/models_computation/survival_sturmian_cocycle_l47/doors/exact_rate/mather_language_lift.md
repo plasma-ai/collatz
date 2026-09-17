@@ -176,7 +176,8 @@ vectors supported in block \(u\). Hence for a compatible edge sequence
 \(\|B_{e^{(n)}}\cdots B_{e^{(1)}}\|=\|A_{\lambda(e^{(1)})\cdots\lambda(e^{(n)})}\|\),
 and the norm is \(0\) for an incompatible one.
 
-An [exploratory Lean construction](evidence/assets/matrix_lift_lemmas34_correspondence.md)
+An exploratory Lean construction, recorded at
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/evidence/matrix_lift_lemmas34_correspondence|matrix_lift_lemmas34_correspondence]],
 formalizes the block-product and Euclidean norm identities of Lemmas 3–4,
 including the actual finite-prefix domains and the empty, singleton,
 incompatible and vanishing-product cases. The

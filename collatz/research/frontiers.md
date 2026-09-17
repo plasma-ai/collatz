@@ -465,7 +465,7 @@ and
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset-minimum descent sufficiency]],
 with the `anchor_horn_split` and `delta_partition_truth_cell` companions.
 Their certificate chains and orbit-free scope need independent verification.
-The source program draws on [[library/korec_znam_1987_note_3x1/_index|Korec–Znám]], [[library/monks_2006_ap_sufficiency/_index|Monks' sufficient
+The earlier record draws on [[library/korec_znam_1987_note_3x1/_index|Korec–Znám]], [[library/monks_2006_ap_sufficiency/_index|Monks' sufficient
 sets]], [[library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm–Sontacchi]], [[library/berg_meinardus_1994_functional_equations/_index|Berg–Meinardus]],
 Simons–de Weger, and the corpus's own
 fragments. Conditional implications can be kernel targets while `K` stays

@@ -26,9 +26,9 @@ The publication edits are limited to:
 
 - Adding wiki metadata, this note, portable asset links, and explicit historical labels on
   check descriptions and rerun instructions.
-- Replacing runtime seat and role identifiers with the reviewer's model, effort, and examination
-  role; reducing the node configuration and preparation step to relevant independence facts;
-  removing the subscription command and timestamp while retaining the reported isolation facts.
+- Describing the reviewer by model and examination role, and reducing its operating
+  configuration to the relevant independence facts; removing the subscription command and
+  timestamp while retaining the reported isolation facts.
 - Reducing extraction and environment-check commands to their reported identity results; removing
   the process-table item from the excluded-reading list and the redundant workspace-alias list.
   The subject-drift and boundary-event assertions remain, qualified by the graded assessment.
@@ -45,10 +45,14 @@ The publication edits are limited to:
   `source/excerpt-index.json` were edited to remove digest members, and the reproduction helpers
   `independent/source-manifest.json`, `independent/README.md` and `independent/reproduce.py` were
   edited to drop their per-file digests and the digest check that read them; every other
-  preserved asset, including every `.lean` source under `independent/`, is byte-identical to the
-  filed file, and the mathematical fields of the four edited subject files (byte ranges,
-  statement digests, identity fields) are unchanged. `native/manifest-L715.json` is the L715 row
-  of `lean/Manifest.json` as `lake exe audit --emit` wrote it at the native source revision
+  preserved asset is byte-identical to the filed file, except that the nine governing-policy
+  pages, byte-identical to the committed files at the native source revision, are cited by
+  revision and path in `subject.json` instead of being kept as copies, and two comment spellings
+  in `independent/Fidelity.lean` and `independent/FidelitySpec.lean` are written in American
+  English under convention 9 with no declaration changed; the mathematical fields of the four
+  edited subject files (byte ranges, statement digests, identity fields) are unchanged.
+  `native/manifest-L715.json` is the L715 row of `lean/Manifest.json` as `lake exe audit --emit`
+  wrote it at the native source revision
   `f5da34aad648e87bf63875d61a35beeaa56bf428`; its `statement.sha256` and
   `statement.sha256Unfolded` fingerprints are that tool's own output for the audited statement
   and are kept as part of the reviewed subject.
@@ -74,8 +78,10 @@ are interpreted through the publication notes and do not promise absent files in
   source tree `6ecaf96bddf8da2efa1067fbdeaaf3a63e29087b` (identities confirmed by the reviewer).
   The review revision is not in this repository's history; the native source revision is. The
   exact reviewed pages are preserved as plain files under `../assets/fidelity_v2/`, listed by
-  asset path and original path in the [subject inventory](../assets/fidelity_v2/subject.json),
-  with the four digest-member edits disclosed in the publication notes above.
+  asset path and original path in the [subject inventory](../assets/fidelity_v2/subject.json);
+  the governing-policy pages it lists are the committed files at the native source revision,
+  cited by revision and path. The four digest-member edits are disclosed in the publication
+  notes above.
   The reviewer reported extracting 32 explicit paths from that revision; every one of the 31
   allowed inventory entries was byte-identical to the frozen asset. The excluded `record/`
   entry was absent from the reviewer's extraction, and the supplied mathematical inputs were
@@ -103,21 +109,20 @@ are interpreted through the publication notes and do not promise absent files in
 
 ## Independence
 
-- **Reviewer.** The independent L715 fidelity reviewer used `claude-fable-5-1`, effort `xhigh`,
-  in a fresh isolated context. The reviewer reported no prior role in L715 authorship, adaptation,
+- **Reviewer.** The independent L715 fidelity reviewer used `claude-fable-5-1` in a fresh
+  isolated context. The reviewer reported no prior role in L715 authorship, adaptation,
   planning, or review collaboration; prior work was limited to preparing this examination. The
   review was blind and isolated from synchronization and other agents.
 - **Communication and reading isolation.** The reviewer reported an initially empty subscription
   list and no inbound message, ruling, or steering. No web access, other worktree, sibling verdict,
   author plan, or author narrative was read.
-- **Allowed material actually read.** Governing policy snapshots: `policy/README.md.txt`,
-  `policy/campaign/AGENTS.md.txt`, `policy/wiki/verification.md.txt` (full),
-  `policy/wiki/anatomy.md.txt` (full), `policy/campaign/guides/verification.md.txt` (full),
-  `policy/lean/README.md.txt` (full), `policy/wiki/lean_authoring.md.txt` section "Statement fidelity
-  and data discipline" only (plus its heading list), `policy/wiki/approach_vetting.md.txt` heading list
-  and the sections "Countermodels for statistical and storage arguments" and "Record the useful
-  mathematics faithfully". Root `AGENTS.md` was auto-loaded by the harness; its bytes at the pin are
-  identical to `policy/AGENTS.md.txt`. Mathematical inputs: every file listed under
+- **Allowed material actually read.** Governing policy pages at revision `f5da34aa`:
+  `README.md`, `campaign/AGENTS.md`, `wiki/verification.md` (full), `wiki/anatomy.md` (full),
+  `campaign/guides/verification.md` (full), `lean/README.md` (full), `wiki/lean_authoring.md`
+  section "Statement fidelity and data discipline" only (plus its heading list),
+  `wiki/approach_vetting.md` heading list and the sections "Countermodels for statistical and
+  storage arguments" and "Record the useful mathematics faithfully". Root `AGENTS.md` at the same
+  revision was loaded as operating instructions. Mathematical inputs: every file listed under
   "Exact bytes examined". Mathlib definitional sources read textually, all inside the commission's
   item-6 list: `Data/Nat/Count.lean` (`Nat.count`, `count_eq_card_filter_range`, `count_mono_left`),
   `Logic/Function/Iterate.lean` (`Nat.iterate`), `Data/Nat/Log.lean` (`Nat.clog`),
@@ -567,8 +572,10 @@ report. See the [graded assessment](fidelity_v2_graded.md).
 
 ## The three submitted Lean sources
 
-The originally submitted source files are retained byte for byte under
+The originally submitted source files are retained under
 [the independent-source assets](../assets/fidelity_v2/independent/README.md) as
-`independent/Fidelity.lean`, `independent/FidelityBridge.lean` and `independent/FidelitySpec.lean`.
+`independent/Fidelity.lean`, `independent/FidelityBridge.lean` and `independent/FidelitySpec.lean`;
+two comment spellings in the first and third are written in American English under convention 9,
+and no declaration is changed.
 The original report's raw-log, input-administration, and absent mutation-harness hash rows are
 omitted; they are not prerequisites for the retained reproduction procedure.

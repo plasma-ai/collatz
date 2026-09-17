@@ -120,7 +120,7 @@ throughout; negative controls with teeth.
 at the bounds the evidence states. Clause (a) is elementary
 end-to-end; clause (b) consumes the depth law as recorded on L328,
 and any caveat riding that claim's source measure rides here too. In
-its source program the theorem survived repeated independent
+the earlier record the theorem survived repeated independent
 refutation-charged verification, with every load-bearing number
 reproduced exactly and q_217 reproduced across independent
 implementations, and carried four machine-backed correction items
@@ -160,7 +160,7 @@ claim as the gate leg of the return-side collapse: the fenced PW
 price every u = 1 mantissa return pays, joined downstream by the
 residual collapse and the sqrt-height cost law]].
 
-**Estate note.** The old corpus's registry row L364 (theorem
+**Provenance note.** The old corpus's registry row L364 (theorem
 no-u1-return-pw, the fenced-Roth splice form) is absorbed by this
 page's content; the old id is retired, not refiled.
 

@@ -90,8 +90,8 @@ message received, nothing opened — without the original's messaging
 command names, counts and step names, and its isolation facts 1 and 2 and
 the template note (original lines 56–60, 66–67 and 104–107) are written
 without step names or vehicle-local wording. The original's batch
-vocabulary is written in the corpus's terms — a lot is a subject, in
-the section headings and the running text. Every subject section, the
+vocabulary is written in the corpus's terms (subject) in the section
+headings and the running text. Every subject section, the
 Harness index with its rerun commands and printed results, and the
 subject revision, paths, scope, dates and verdict are otherwise the
 report as written. Subject 1 (L571) is extracted on

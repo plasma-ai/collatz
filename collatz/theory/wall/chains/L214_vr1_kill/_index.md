@@ -167,7 +167,7 @@ recorded as a door
 dormant).
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the VR1 kill as
-the wr2 estate's 2-adic grading brick: residue-reading floors
+the wr2 family's 2-adic grading brick: residue-reading floors
 reduced to anchors, a relabeling, and one real blocked corner]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its

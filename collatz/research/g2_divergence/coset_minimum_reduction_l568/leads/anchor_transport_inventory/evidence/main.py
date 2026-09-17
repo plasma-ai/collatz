@@ -44,7 +44,7 @@ budget = subprocess.run(
 ).stdout
 print(budget, end="")
 assert "budget B=0: reaches 176 of 1705 offsets" in budget, budget
-assert "Zone I (cyclic rho-neighbourhood) = 957; forward-only collar = 549" in budget
+assert "Zone I (cyclic rho-neighborhood) = 957; forward-only collar = 549" in budget
 assert "minimal |lambda| = 4761013214133169 (53 bits)" in budget
 assert "DONE budget_reach" in budget
 

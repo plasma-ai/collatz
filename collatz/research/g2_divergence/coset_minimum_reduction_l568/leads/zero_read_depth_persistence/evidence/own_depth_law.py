@@ -310,7 +310,7 @@ def main() -> int:
         prod = 1
         for pa, o, _, _ in s.pp:
             prod *= pa
-        v.check(f"factorisation of D{rung} multiplies back and factors are prime powers",
+        v.check(f"factorization of D{rung} multiplies back and factors are prime powers",
                 prod == D, [pa for pa, _, _, _ in s.pp])
         sheets[rung] = s
 

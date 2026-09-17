@@ -15,7 +15,7 @@ from deposit_ledger_probe import MUTATIONS
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--output-dir", type=Path,
-                    default=Path(__file__).with_name("mutation_outputs"))
+                    default=Path(__file__).with_name("output") / "mutation_outputs")
     args = ap.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     driver = Path(__file__).with_name("deposit_ledger_probe.py")

@@ -34,8 +34,8 @@ claim.
 
 - **The negative-orbit chart atlas: valuation-transport calculus
   with exact shadowing prices.** Mech: the chart y = x+1
-  linearizes the odd branch at -1; supported by wave-phase proved
-  and machine-checked planks (recorded-only): prefix-integrality
+  linearizes the odd branch at -1; supported by earlier proved
+  and machine-checked planks (author-recorded): prefix-integrality
   soundness, the coast/refuel law, cylinder-equals-chart-center
   (all supercritical centers negative at c = +1), episode
   exactness, a uniform price law exact at every integer chart,

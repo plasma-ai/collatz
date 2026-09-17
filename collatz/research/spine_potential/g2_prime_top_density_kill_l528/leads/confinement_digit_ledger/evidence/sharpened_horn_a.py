@@ -107,7 +107,7 @@ def main():
         worst = max(worst, bank)
         maxbank = max(maxbank, len(rows))
         tested += 1
-    print(f"(E1) exact factorisation 3^D(n+1)P = 2^N z verified on {tested} real "
+    print(f"(E1) exact factorization 3^D(n+1)P = 2^N z verified on {tested} real "
           f"orbits (up to {maxbank} confined blocks)")
     print(f"(E2) bank sum_i 1/z_p(i) <= 4/(n+1) held everywhere; max seen "
           f"{float(worst):.6f} (bound 2, so P_inf <= e^2 = 7.389)")

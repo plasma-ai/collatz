@@ -1,22 +1,22 @@
-# Six-lot frozen-docket verification report
+# Six-subject frozen-batch verification report
 
 **Outcome: Disproved.**
 
 - **Verify vehicle:** the independent fresh-context verifier
 - **Author branch under audit:** the author branch, frozen at the pinned commit
 - **Pinned commit:** `8ee55f1541b24c237907c71b685b8a01ad9d845a`
-- **Filing state:** all six lots filed.
-- **Frozen lead page read for lots 1–4:**
+- **Filing state:** all six subjects filed.
+- **Frozen lead page read for subjects 1–4:**
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index.md`
-- **Frozen code/specification tree read for lots 1–4:**
+- **Frozen code/specification tree read for subjects 1–4:**
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/`
-- **Frozen L571 record pages/code read for lot 5:**
-  `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` at the docket pin,
+- **Frozen L571 record pages/code read for subject 5:**
+  `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` at the pinned commit,
   the same tree at judged row pin
   `bfee10d38d829b5326df0e757213070aea9bde8d`, and
-  the earlier pooled verification's report plus its `harness/lot1_l571/` tree
+  the earlier batch verification's report plus its `harness/lot1_l571/` tree
   at its committed record `50226448`.
-- **Frozen L302 pages/code read for lot 6:**
+- **Frozen L302 pages/code read for subject 6:**
   `math/wall/wallb/d4_d5/L302_tao_mechanism/_index.md`, `_proof.md`,
   `evidence/main.py`, `evidence/output/nu2_census.md`, and the repoint-only
   context
@@ -41,7 +41,7 @@
   merge of the root branch.  No other verifier-branch commit entered the
   merge-base.  The pin, subscription, and inbox checks below remained green,
   so the standing pre-adjudication rule permits proceeding through this
-  movement.  The rechecks for lots 3–4 and for lots 5–6 printed the same
+  movement.  The rechecks for subjects 3–4 and for subjects 5–6 printed the same
   re-based hash and no merge commit, with no further movement.
 - **Pin resolution:** `git cat-file -e
   8ee55f1541b24c237907c71b685b8a01ad9d845a^{commit}` printed `OK`; the second
@@ -52,7 +52,7 @@
   `git show 8ee55f1541b24c237907c71b685b8a01ad9d845a:<lead-page>` independently
   hashed to the same SHA-256.
   The second filing repeated the two-hash comparison with the same result.  No
-  target working tree was read.  Lot 5 and Lot 6 were independently
+  target working tree was read.  Subject 5 and Subject 6 were independently
   re-extracted by bounded `git archive` commands.
 - **Subscriptions:** two automatically configured parent subscriptions were
   removed before any feed read.  The subscription table was empty at every
@@ -120,7 +120,7 @@ and `fractions.Fraction`, with no floats and no third-party package.
 every verifier leg.  Author-evidence reruns and their bounded commands are
 listed in the corresponding strongest-attack sections below.
 
-## Lot 1 (bdt§A) — restatement
+## Subject 1 (bdt§A) — restatement
 
 The map convention is the positive \(3x+1\) shortcut map read at odd anchors
 \(x=2^dm-1\); after \(d\) shortcut-odd steps and \(g\) halvings its exact hop
@@ -147,7 +147,7 @@ bit is represented by
 bit \(H_N\).  The assertion is for general positive \(d,g\); gap one is only a
 specialization.  It does not identify the real and 2-adic limits.
 
-## Lot 1 (bdt§A) — checklist
+## Subject 1 (bdt§A) — checklist
 
 **Canonical modes**
 
@@ -201,7 +201,7 @@ specialization.  It does not identify the real and 2-adic limits.
   author and verifier checks.  The unused floating calculation is the sole
   clause-irrelevant operation found.
 
-## Lot 1 (bdt§A) — weakest steps
+## Subject 1 (bdt§A) — weakest steps
 
 1. **Telescope.**  From
    \(C_{N+1}=3^{d_N}C_N+2^{H_N}(2^{g_N}-1)\) and
@@ -235,7 +235,7 @@ specialization.  It does not identify the real and 2-adic limits.
    \(2^{H_N}3^{-D_N}\equiv2^{H_N}\pmod{2^{H_N+1}}\).  This yields exactly both
    stated congruences and shows that the cutoff cannot be extended by one bit.
 
-## Lot 1 (bdt§A) — strongest attack
+## Subject 1 (bdt§A) — strongest attack
 
 The attack targeted the only plausible shared bug: a forward-recurrence
 off-by-one that all author implementations could inherit.  The author route
@@ -272,16 +272,16 @@ internal tails, all mutations present, and its pass sentinel.  Thus setup order
 explains that trap.  The algebraic attack, boundary attack, and disjoint
 recomputation found no counterexample.
 
-## Lot 1 (bdt§A) — dependency check
+## Subject 1 (bdt§A) — dependency check
 
 The proof consumes no claim row.  It uses only the recurrences and positivity
 declared in the lead's Conventions.  The cross-links to the corner grammar and
 anchor form identify context but supply no inference in the telescope or
 valuation proof.  Thus no tier-0 or stale premise is load-bearing, and there is
 no batch-internal edge.  The live ledger movement involving L583/L584 is
-irrelevant to this lot.
+irrelevant to this subject.
 
-## Lot 1 (bdt§A) — verdict
+## Subject 1 (bdt§A) — verdict
 
 **refutation-failed.**
 
@@ -290,7 +290,7 @@ attacks.  The evidence page's all-exact description should be repaired because
 of one unused floating calculation, but that ancillary defect does not support
 or invalidate the exact proof.
 
-## Lot 2 (bdt§B) — restatement
+## Subject 2 (bdt§B) — restatement
 
 The map convention is the same positive \(3x+1\) anchor form; its carry gives
 the \(+C\) long-division state, while the \(-C\) state reads the \(3x-1\) twin
@@ -312,7 +312,7 @@ that the state must use \(+C\), that reducing a high integer lift can change a
 digit, and, for corner carries, that the unit condition is exactly
 \(g_{N-1}\) odd.
 
-## Lot 2 (bdt§B) — checklist
+## Subject 2 (bdt§B) — checklist
 
 **Canonical modes**
 
@@ -346,9 +346,10 @@ digit, and, for corner carries, that the unit condition is exactly
 4. **Sequence inventory bounds: not applicable to the finite-state lemma.**
    Corner specialization is explicitly restricted by the unit condition.
 5. **Reproducibility notes: passes after setup, with the same ancillary
-   all-exact prose defect as lot 1.**  `main.py`, `independent_verify.py`, and
-   `r2_dictionary.py` printed the advertised counts and pass sentinels.  The
-   author domains use \(C>0\), so they do not test the written negative boundary.
+   all-exact prose defect as subject 1.**  `main.py`, `independent_verify.py`,
+   and `r2_dictionary.py` printed the advertised counts and pass sentinels.
+   The author domains use \(C>0\), so they do not test the written negative
+   boundary.
 6. **Verdict spelling: satisfied in the verdict section.**
 7. **Certified-bracket loud failure: not applicable.**
 8. **Decoration leg: the primary script labels one tautological lift expression
@@ -363,7 +364,7 @@ digit, and, for corner carries, that the unit condition is exactly
   firing legs, but no author leg tests the unstated-sign boundary on which the
   displayed canonical-strip consequence fails.
 
-## Lot 2 (bdt§B) — weakest steps
+## Subject 2 (bdt§B) — weakest steps
 
 1. **Lifted digit invariant.**  If
    \(E_i=\sum_{j<i}\epsilon_j2^j\), induction on the exact recurrence gives
@@ -401,7 +402,7 @@ digit, and, for corner carries, that the unit condition is exactly
    so \(3\nmid C_N\) exactly when \(g_{N-1}\) is odd.  These intended-domain
    conclusions are correct.
 
-## Lot 2 (bdt§B) — strongest attack
+## Subject 2 (bdt§B) — strongest attack
 
 The literal generic statement admits the exact counterexample
 
@@ -445,7 +446,7 @@ equivalences, and 3,450,816 bidirectional run windows, with the sign/lift
 mutations firing.  They establish that the intended positive-\(C\) repair is
 sound; because all enumerate \(C>0\), they cannot answer the counterexample.
 
-## Lot 2 (bdt§B) — dependency check
+## Subject 2 (bdt§B) — dependency check
 
 The live ledger carries L568 as `status: proved`, tier 0, with no stale marker.
 Primary classification: section (B) proves the digit invariant and zero-run
@@ -460,7 +461,7 @@ load-bearing, no batch-internal citation occurs, and L583/L584 are irrelevant.
 The signed counterexample is independent of L568 and therefore survives either
 dependency classification.
 
-## Lot 2 (bdt§B) — verdict
+## Subject 2 (bdt§B) — verdict
 
 **refuted-as-stated.**
 
@@ -469,7 +470,7 @@ zero-run, and odd-\(g\) fences, survived.  The generic section nevertheless
 states weaker hypotheses, and its own parenthetical \(s_i<P\) admits the
 counterexample above.
 
-## Lot 3 (bdt§D) — restatement
+## Subject 3 (bdt§D) — restatement
 
 The map convention is again the positive \(3x+1\) shortcut map in anchor
 coordinates.  On the gap-one depth-\(\{1,2\}\), NT-and-H2 hypothesis class,
@@ -517,7 +518,7 @@ engine of this strength is an equivalent reformulation of the kill, not a
 strictly weaker imported arithmetic lemma.  Its L582 sentence about the
 unanchored full coset is an ancillary comparison, not part of this equivalence.
 
-## Lot 3 (bdt§D) — checklist
+## Subject 3 (bdt§D) — checklist
 
 **Canonical modes**
 
@@ -586,7 +587,7 @@ unanchored full coset is an ancillary comparison, not part of this equivalence.
   nonminimality-fenced surface.  The verifier's exact ambiguity witness makes
   that coverage failure concrete.
 
-## Lot 3 (bdt§D) — weakest steps
+## Subject 3 (bdt§D) — weakest steps
 
 1. **What the correct exponent is.**  Define
 
@@ -635,7 +636,7 @@ unanchored full coset is an ancillary comparison, not part of this equivalence.
    non-realization is equivalent to \(\bar r_N\to\infty\).  This part of the
    proposed theorem is sound and does not repair the undefined \(F_N\).
 
-## Lot 3 (bdt§D) — strongest attack
+## Subject 3 (bdt§D) — strongest attack
 
 The first hop of the frozen page's live \(P/Q\) macro words already refutes the
 written interface.  Take \(d_0=1,g_0=1,d_1=2\).  Then
@@ -703,7 +704,7 @@ respectively, but source inspection shows that they all choose the minimal
 exponent absent from the page.  Agreement therefore validates the repair, not
 the frozen statement.
 
-## Lot 3 (bdt§D) — dependency check
+## Subject 3 (bdt§D) — dependency check
 
 The displayed interface and the residue/realization equivalence are
 self-contained consequences of the section's recurrences, bounded-\(S\)
@@ -716,11 +717,11 @@ no consumed claim row and passes.
 The ancillary unanchored-coset sentence cites L582(ii).  The live parent ledger
 at filing carries L582 as proved, tier 1, with no stale mark, so even treating
 that comparison as consumed would pass (e).  No result from section (E), no
-post-pin demand-law flank, and no batch-internal lot is used.  The
+post-pin demand-law flank, and no batch-internal subject is used.  The
 \(L_N\)-ambiguity is independent of every citation and survives any alternative
 dependency classification.
 
-## Lot 3 (bdt§D) — verdict
+## Subject 3 (bdt§D) — verdict
 
 **refuted-as-stated.**
 
@@ -729,7 +730,7 @@ frozen section never defines or quantifies that best exponent.  Its own written
 anchored lower bound admits exact choices for which the asserted one-bit
 identity and reverse implication fail.
 
-## Lot 4 (bdt§E′) — restatement
+## Subject 4 (bdt§E′) — restatement
 
 On the same positive anchor map, now restricted to the gap-one corner so the
 last gap is odd, define the conductor-canonical endpoint
@@ -754,7 +755,7 @@ as sufficient only, reports finite even densities and adaptive finite stress,
 and gives the constant depth-two negative-seed control
 \(b_N=3^{D_N}-1\).
 
-## Lot 4 (bdt§E′) — checklist
+## Subject 4 (bdt§E′) — checklist
 
 **Canonical modes**
 
@@ -820,7 +821,7 @@ and gives the constant depth-two negative-seed control
   controls and two-sided verifier mutations.  No evidence leg is treated as a
   proof of the infinite quantifier.
 
-## Lot 4 (bdt§E′) — weakest steps
+## Subject 4 (bdt§E′) — weakest steps
 
 1. **Onset equality.**  For a positive realization, the exact lift gives
 
@@ -851,7 +852,7 @@ and gives the constant depth-two negative-seed control
    This is impossible along infinitely many such indices.  Hence no positive
    realizer exists.
 
-## Lot 4 (bdt§E′) — strongest attack
+## Subject 4 (bdt§E′) — strongest attack
 
 The attack targeted the parity sign, the onset index, and the exact power of
 two in the certificate.  The smallest strengthened-bound witness is
@@ -912,17 +913,17 @@ enumerated every periodic gap-one depth word of period at most 12 and tested
 after index 200.  This is finite negative evidence only and is not used to
 upgrade the one-way theorem.
 
-## Lot 4 (bdt§E′) — dependency check
+## Subject 4 (bdt§E′) — dependency check
 
 The proof consumes only the recurrences and definitions in Conventions, the
 least-residue definition of \(b_N\), and the hypothesis that the positive carry
 series is bounded on the stated class.  Section (E)'s mod-\(\le8\) branch
 criterion is not used.  The links to L596 and L557 occur in section (E), outside
-this lot; L568 merely supplies corpus vocabulary elsewhere on the page.  Thus
-there is no consumed claim row, no batch-internal dependency, and (e) passes.
-The parent-ledger changes involving L583/L584 do not touch this proof.
+this subject; L568 merely supplies corpus vocabulary elsewhere on the page.
+Thus there is no consumed claim row, no batch-internal dependency, and (e)
+passes.  The parent-ledger changes involving L583/L584 do not touch this proof.
 
-## Lot 4 (bdt§E′) — verdict
+## Subject 4 (bdt§E′) — verdict
 
 **refutation-failed.**
 
@@ -932,12 +933,12 @@ attacks.  The phrase “not necessary” should be rewritten as “not claimed
 necessary” unless an infinite counterexample to the converse is supplied; that
 scope-language issue does not weaken the commissioned one-way result.
 
-## Lot 5 (L571-record) — restatement
+## Subject 5 (L571-record) — restatement
 
-This lot adjudicates the **adoption record**, not L571's mathematics.  The
+This subject adjudicates the **adoption record**, not L571's mathematics.  The
 record says that the whole L571 statement frozen at
-`bfee10d38d829b5326df0e757213070aea9bde8d` survived the earlier pooled
-verification's first, dependency-ordered lot.  It attributes a full
+`bfee10d38d829b5326df0e757213070aea9bde8d` survived the earlier batch
+verification's first, dependency-ordered subject.  It attributes a full
 refutation-failed result to a three-leg harness: complete-period valuation
 census including the exact \(13/512\) anchor, word-first reverse construction
 with affine/label tests, and formal-polynomial Farkas cancellation with
@@ -946,18 +947,18 @@ disjoint, that the commissioning reviewer graded it, and that the warrant is
 limited to the statement's witnessed inventory without enlarging any reader,
 multiplier, density, or finite-window fence.
 
-The adopted card at the docket pin promotes the row prose/roadmap to tier 1,
+The adopted card at the pinned commit promotes the row prose/roadmap to tier 1,
 leaves the mathematical statement unchanged, and points to that report at
 commit `50226448`.  Under the verifier charter, that adoption also owes a
 durable keeper leg in the claim's `evidence/verify/` home and an accurate
 description of which reproduction routes are structurally disjoint.
 
-## Lot 5 (L571-record) — checklist
+## Subject 5 (L571-record) — checklist
 
 | Audit mode | Verdict |
 |---|---|
 | “Almost all” upgraded to “all” | Not triggered by the adoption prose.  Its scope sentence preserves the pinned inventory and every explicit fence. |
-| Induction presupposes termination | Not applicable to the grading record.  The pool report's induction is finite-depth only, but its mathematics is not this lot's subject. |
+| Induction presupposes termination | Not applicable to the grading record.  The batch report's induction is finite-depth only, but its mathematics is not this subject's concern. |
 | Probabilistic/averaging heuristic as proof | Not triggered.  The record reports exact integer/Fraction legs and a proof audit, not probabilistic evidence. |
 | Circular use of a Collatz-equivalent statement | Not triggered.  The record cites L167's finite certificate obstruction, not Collatz or an equivalent convergence assertion. |
 | Exceptional sets dropped | Not triggered in the record.  The fence retains the upper-natural-density-zero exceptional set and witnessed inventory. |
@@ -983,7 +984,7 @@ Adjacent disciplines:
   independent-evidence carrier is not present where the verifier charter
   requires it.
 
-## Lot 5 (L571-record) — weakest steps
+## Subject 5 (L571-record) — weakest steps
 
 **1. Statement fidelity and fence carriage.**  Extracting the frontmatter
 `statement: |` block from the judged and adopted cards gives byte-identical
@@ -992,7 +993,7 @@ prose, and roadmap state.  The adopted paragraph repeats the pool verdict's
 witnessed-inventory limitation and explicitly refuses to enlarge reader,
 multiplier, density, or finite-window scope.  This part survives.
 
-**2. Contract completeness of the underlying report.**  Its Lot 1 has all
+**2. Contract completeness of the underlying report.**  Its Subject 1 has all
 six required headings, all sixteen checklist modes, a vehicle/freeze header,
 four isolation results, empty subscriptions and UUID log, three weakest-step
 derivations, an exhibited attack, the live L167 dependency check, a full
@@ -1013,7 +1014,7 @@ and formal-Farkas legs remain genuinely disjoint, so this finding does not
 re-adjudicate the mathematics; it refutes the record's unqualified
 three-leg-disjoint description.
 
-## Lot 5 (L571-record) — strongest attack
+## Subject 5 (L571-record) — strongest attack
 
 The strongest attack asked whether the adoption's evidence and disjointness
 claims are true of the committed tree, rather than merely described in prose.
@@ -1053,7 +1054,7 @@ reconstructs the five residue classes algebraically at modulus 512
 mutations, and prints both record defects.  Thus reproducibility and statement
 fidelity survive, but the adoption record as a whole does not.
 
-## Lot 5 (L571-record) — dependency check
+## Subject 5 (L571-record) — dependency check
 
 At verdict filing, the sanctioned live ledger at parent commit
 `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` reports:
@@ -1070,7 +1071,7 @@ L560 occur only as refuted predecessor/comparison rows and supply nothing to
 this adoption.  Dependency check (e) therefore passes.  The fatal findings are
 record/adoption defects, not a hidden tier-0 mathematical premise.
 
-## Lot 5 (L571-record) — verdict
+## Subject 5 (L571-record) — verdict
 
 **refuted-as-stated.**
 
@@ -1079,7 +1080,7 @@ finding on L571's mathematics and moves no tier.  The commissioner decides the
 row's standing after repairing or adjudicating the missing keeper adoption and
 the overstated Leg-1 disjointness.
 
-## Lot 6 (L302) — restatement
+## Subject 6 (L302) — restatement
 
 Under Syracuse aggregation
 \[
@@ -1104,7 +1105,7 @@ finite-depth affine-collapse supply from the refuted predecessors onto L571(i),
 whose fence allows explicit finite windows but no infinite-horizon density
 claim.  The source fence forbids attributing this audit to the external paper.
 
-## Lot 6 (L302) — checklist
+## Subject 6 (L302) — checklist
 
 | Audit mode | Verdict |
 |---|---|
@@ -1134,7 +1135,7 @@ Adjacent disciplines:
   partial-sum formula.  Falsifying M4's sign-blindness or changing the actual
   drift equality leaves all five green.
 
-## Lot 6 (L302) — weakest steps
+## Subject 6 (L302) — weakest steps
 
 **1. M2's exact census.**  For fixed \(i\ge1\),
 \[
@@ -1168,7 +1169,7 @@ disclaims infinite-horizon density.  M4 supplies no quantified interface
 theorem closing that gap.  The proof therefore classifies a syntactic list of
 inputs rather than proving the required entailment.
 
-## Lot 6 (L302) — strongest attack
+## Subject 6 (L302) — strongest attack
 
 The strongest attack constructed an exact model of M4's declared interface
 that preserves every named marginal but distinguishes the signs.  Take two
@@ -1203,7 +1204,7 @@ The independent preserved harness
 The exact fragments survive, but the M3 equality, M4 entailment, and claimed
 whole-row self-containedness do not.
 
-## Lot 6 (L302) — dependency check
+## Subject 6 (L302) — dependency check
 
 At verdict filing, the live ledger reports:
 
@@ -1234,7 +1235,7 @@ L302's own stale tier-0 row is the subject, not a premise; its standing is
 exactly why this whole-row pass was commissioned.  L167 is upstream of the
 already-tier-1 L571 record and itself remains proved tier 1.
 
-## Lot 6 (L302) — verdict
+## Subject 6 (L302) — verdict
 
 **refuted-as-stated.**
 

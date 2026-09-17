@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence
@@ -28,7 +28,7 @@ lattice DP), the verifier's own Hopcroft minimal-DFA sizes, the
 layer-2 threshold sweep, the sign-comparison legs whose witnesses
 the repaired statement pins, and mutation probes. The wrapper
 re-runs all four legs and diffs each JSON output against the
-pinned campaign record exactly. Exit 0 = green.
+pinned verification record exactly. Exit 0 = green.
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T01:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence
@@ -20,6 +20,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/_index|..]]
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence/main.py|main.py]]: ...
+
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence/rung_local_epsilon_PROOF_AUDIT|rung_local_epsilon_PROOF_AUDIT]]: Tier-0 lead record auditing the E-5 rung-local epsilon: the four-line
+threshold derivation for arbitrary odd D, D_prev >= 3 and the two
+numerical thresholds the route names, against the pinned six-row table.
 
 ***
 
@@ -55,7 +59,8 @@ decides any verdict; machine tables land under `output/`.
   Stern-Brocot mediants from 1/1 < log2(3) < 2/1 sharing no code with
   the sweep, matches all 42 coordinates, and re-checks every eligible
   pair and the exact minimum against the sweep's table.
-- `assets/rung_local_epsilon_PROOF_AUDIT.md` -- the four-line
+- [[research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence/rung_local_epsilon_PROOF_AUDIT|rung_local_epsilon_PROOF_AUDIT]]
+  -- the four-line
   threshold derivation for arbitrary odd D, D_prev >= 3, the pinned
   six-row table, the factorwise constant comparison on the finite
   record, and the quantifier audit separating the algebraic clearance
@@ -75,7 +80,8 @@ decides any verdict; machine tables land under `output/`.
   `quotient_engine.py`) computes the anchored-coset coverage profile
   and exact symmetric Cayley diameters 4, 5, 3 at (46,29), (65,41),
   (84,53) with the dlog-mutation and (19,12) controls;
-  `attribution_probe.py` (+ the byte-copied `membership_engine.py`)
+  `attribution_probe.py` (+ `membership_engine.py`, a loader for the
+  extreme_deep_finite_alphabet route's `util/deep_census.py`)
   attributes every recorded Zone-II bad head to a forward-anchor-empty
   coset and the three deep census roots to anchored cosets by
   exhaustive anchor-triple enumeration (its closing cross-check imports

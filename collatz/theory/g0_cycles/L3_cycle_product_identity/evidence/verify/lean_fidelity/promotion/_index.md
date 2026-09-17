@@ -27,7 +27,7 @@ gated commit, trees, toolchain and package revisions.
 
 ***
 
-Fable's [non-author decision](DECISION.json) warrants tier 2 for
+The non-author decider's [decision](DECISION.json) warrants tier 2 for
 `Collatz.L3.claim : Collatz.L3.statement` at commit
 `dcf6bc8f01071fde76845f9088e3c036245c3a62`, tree
 `626c2f03e251a1e01eb23d6e57b884d2eb178800`, with Lean subtree
@@ -59,9 +59,9 @@ predicate on the filing revision. Every revision, tier fact, verdict,
 coverage, eligibility, limit and independence fact is unchanged. No original
 location or command is reconstructed or executed by this filing.
 
-Fable discloses its operating role (custody only), distinct from author,
-examiner, grader and integrator, and the model-family overlap with the
-separate blind grader.
+The decider discloses its operating role (custody only), distinct from
+author, examiner, grader and integrator, and the model-family overlap with
+the separate blind grader.
 Independence remains accepted as disclosed. The interpretation of
 positive clauses, repeated visits and negative nontransfer, the grader's
 limits, and the missing older historical primary report remain unchanged in

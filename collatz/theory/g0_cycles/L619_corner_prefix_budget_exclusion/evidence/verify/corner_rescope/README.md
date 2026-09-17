@@ -18,7 +18,7 @@ Run the complete battery from the repository root:
 env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/run_all.py \
   --repo-root . \
-  --out-dir tmp/lot5/harness
+  --out-dir tmp/corner_rescope/l619/harness
 ```
 
 `run_all.py` runs every real leg and then its planted control.  A real leg must

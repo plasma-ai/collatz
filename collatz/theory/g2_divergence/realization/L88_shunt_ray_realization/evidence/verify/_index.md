@@ -29,13 +29,13 @@ and delivered as a self-contained script. One committer repair,
 declared: the secured copy's leg [C] enumerated only the base forced
 collisions as predicted sub-3 gaps; the filed version predicts their
 x1 and x2 dyadic multiples (the gap scales with the multiple, so
-exactly those stay below 3), matching the campaign verdict's own
+exactly those stay below 3), matching the verification report's own
 recorded figures (25 pairs at eps = +1, 26 at eps = -1). Re-run
 green after the repair; everything else is verbatim.
 
-**What it closes.** The campaign found the primary evidence's census
-integrity has full teeth only in full mode (a halved census passes
-every quick-mode check); this route is an independent census
+**What it closes.** The independent verification found the primary
+evidence's census integrity has full teeth only in full mode (a halved
+census passes every quick-mode check); this route is an independent census
 generator to 2^45 that reproduces the 399/418 pins and closes the
 gap as a second route. The class-0 gap-structure leg proves the
 sub-3 census gaps are exactly the dyadic family of forced

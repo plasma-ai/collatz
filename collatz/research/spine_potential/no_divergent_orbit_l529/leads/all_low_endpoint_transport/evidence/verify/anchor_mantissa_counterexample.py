@@ -99,7 +99,7 @@ def main() -> int:
         f"m0={exact_m0} seed={exact_seed} orbit={exact_orbit} m1={exact_m1}",
     )
     print(
-        "LOT_A_REFUTATION_CERTIFICATE_PASS "
+        "ALET_REFUTATION_CERTIFICATE_PASS "
         "d=(1,2) g=(1) N=1 canonical_seed=9 aa=2 actual_depth=3 "
         "exact_anchor_seed=25 exact_mantissa=5"
     )

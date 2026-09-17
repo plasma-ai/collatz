@@ -130,6 +130,6 @@ place of the uniform 57), dropping the windowed benchmark kill from
 2^47 to 2^44 (a 2.40-bit drop, coverage extended 1.6-6.0x) and
 sitting within ~1 bit of the true best-approximation floor — the
 fenced-measure lane is closed to constant-form improvement. These
-ride here as named statements verified in the source program at
-harness-re-run plus hand-proof depth; their full per-line promotion
+ride here as named statements verified in the earlier record at
+machine-re-run plus hand-proof depth; their full per-line promotion
 is open work, and nothing else on this page consumes them.

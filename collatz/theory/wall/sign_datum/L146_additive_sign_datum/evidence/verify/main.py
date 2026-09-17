@@ -2,7 +2,7 @@
 """L146 second route: full-scope P2 box + matched-pair rho +
 three-channel c-recovery.
 
-Independently authored recompute (a verification campaign's adopted
+Independently authored recompute (an independent verification's adopted
 legs, preserved runnable): it shares no code with ../main.py and
 exercises the strata that suite does not generate. ../main.py's
 backward-chain enumerator roots its chains at odd v_0 with

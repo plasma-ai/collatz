@@ -105,7 +105,7 @@ words (~3 per million). Deep-scan columns (words of 10^4 to
 measure the depth-length frontier: absolute degeneracy readings are
 meter-valid only for N >> M_j^2, M_j = ord(2 mod p^j) =
 (p-1) p^{j-1}. All of this is recorded measurement with
-exact-rational certificates in the source evidence estate; none of
+exact-rational certificates in the earlier record's evidence; none of
 it is claim content.
 
 **Statement notes (fidelity).** The statement is the source page's
@@ -115,7 +115,7 @@ window as "the last letters up to a_k" are wrong -- the letter a_k
 itself does not enter R_{k,j} (it is determined by q n_k + d a
 posteriori, not consumed by the identity); the window is
 a_{k-j+1}, ..., a_{k-1} exactly. [_proof.md](_proof.md) additionally
-records a one-line corollary the source estate states with proof
+records a one-line corollary the earlier record states with proof
 sketch: for k >= 1 the record avoids the atom d mod p^2 (records
 from index 1 on live on p - 1 of the p accessible depth-2 atoms) --
 consumers of record laws at k >= 1 must read supports on the

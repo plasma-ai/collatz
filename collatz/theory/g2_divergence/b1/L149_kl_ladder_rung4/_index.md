@@ -224,17 +224,17 @@ forcing the full index-2 subgroup, the G4 min-over-lifts semantics
 with all three mod-81 lifts checked fertile, the H4 base-and-seam
 induction, the truncation-direction pair re-decided, the step A-F
 exponent arithmetic by hand including the (3/64)^(41/64) seed
-identity, and L52's Lemma F read in full at source and confirmed
-shift-uniform and depth-agnostic -- so the s > 21 activation gap the
-deep_shift_control door describes is discharged exactly as the door
-states); the dependency graph confirmed acyclic with L148
-comparison-only; both evidence modes green with four mutation probes
-convicting red and fast (a 1-ulp c_4 bump breaks the Step F arm);
-and an original independent recomputation -- every pinned constant
-parsed from the proof text, all 54 term tables re-derived from
-scratch, all margins recomputed exactly, and sup-weight frontier
-certification -- failed to refute the claim. The review's two
-precision findings are closed at source: the pinned-weight
+identity, and L52's Lemma F read in full on its home page and
+confirmed shift-uniform and depth-agnostic -- so the s > 21
+activation gap the deep_shift_control door describes is discharged
+exactly as the door states); the dependency graph confirmed acyclic
+with L148 comparison-only; both evidence modes green with four
+mutation probes convicting red and fast (a 1-ulp c_4 bump breaks the
+Step F arm); and an original independent recomputation -- every
+pinned constant parsed from the proof text, all 54 term tables
+re-derived from scratch, all margins recomputed exactly, and
+sup-weight frontier certification -- failed to refute the claim. The
+review's two precision findings are closed: the pinned-weight
 tightness remark in [_proof.md](_proof.md) now attributes its check to
 the review's harness, which verifies the pinned weights directly
 and certifies both frontier failures genuine at certified

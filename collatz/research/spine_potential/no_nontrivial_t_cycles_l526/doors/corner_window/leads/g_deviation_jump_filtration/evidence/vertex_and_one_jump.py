@@ -137,7 +137,7 @@ def vertex_identity(a: int, k: int) -> dict[str, bool]:
 print("\n=== vertex reductions ===")
 v_cells = [(8, 5), (13, 8), (18, 11), (21, 13), (23, 14)]
 v_ident = {f"{a},{k}": vertex_identity(a, k) for a, k in v_cells}
-check("all three vertex reductions agree at five positive-Delta analogue cells",
+check("all three vertex reductions agree at five positive-Delta analog cells",
       all(all(row.values()) for row in v_ident.values()), v_ident)
 check("corner vertex reduced values lie in the inherited (0,Delta) gap",
       ALPHA >= 2 and K > 77,
@@ -373,7 +373,7 @@ def reachable_cells(max_a: int = 24) -> list[tuple[int, int]]:
     return out
 
 
-print("\n=== exhaustive 15-cell analogue battery ===")
+print("\n=== exhaustive 15-cell analog battery ===")
 analogue_rows: list[dict[str, object]] = []
 all_identity_records: list[dict[str, object]] = []
 hit_cells: list[list[int]] = []
@@ -411,11 +411,11 @@ for a, k in reachable_cells(24):
         "residues": residues, "records": records,
     }
     analogue_rows.append(row)
-    print(f"[ANALOGUE] ({a},{k}) D={modulus} words={total_words} "
+    print(f"[ANALOG] ({a},{k}) D={modulus} words={total_words} "
           f"hits={total_hits} applicable={structural} "
           f"onejump={dict(candidate_counts)} row_hits={dict(candidate_hits)}")
 
-check("analogue battery is exactly 15 cells and whole-demand ground truth "
+check("analog battery is exactly 15 cells and whole-demand ground truth "
       "discriminates 13 empty cells from (2,1),(4,2)",
       len(analogue_rows) == 15 and hit_cells == [[2, 1], [4, 2]],
       f"hit_cells={hit_cells}")
@@ -424,7 +424,7 @@ check("true-cycle cells survive by explicit abstention (beta=0 degenerates crown
           for row in analogue_rows if row["cell"] in ([2, 1], [4, 2])),
       [(row["cell"], row["total_hits"], row["structural"])
        for row in analogue_rows if row["cell"] in ([2, 1], [4, 2])])
-check("every structurally applicable one-jump row at the 13 empty analogues is nonzero",
+check("every structurally applicable one-jump row at the 13 empty analogs is nonzero",
       len(all_identity_records) > 0
       and all(not rec["rho_zero"] and rec["formula"] != 0
               for rec in all_identity_records),
@@ -434,7 +434,7 @@ identity_bad = {
     for key in ("direct_formula_ok", "raw_formula_ok", "head_identity_ok",
                 "tail_identity_ok", "zero_equiv", "beta_raw_rho_ok")
 }
-check("direct normal form and head/tail identities agree on every analogue row",
+check("direct normal form and head/tail identities agree on every analog row",
       len({tuple(rec["cell"]) for rec in all_identity_records}) >= 3
       and all(rec["direct_formula_ok"] and rec["raw_formula_ok"]
               and rec["head_identity_ok"] and rec["tail_identity_ok"]
@@ -443,7 +443,7 @@ check("direct normal form and head/tail identities agree on every analogue row",
       f"rows={len(all_identity_records)} cells="
       f"{sorted({tuple(rec['cell']) for rec in all_identity_records})}; "
       f"bad={identity_bad}")
-check("the fourth-crown coefficient row (39,16,3) is exercised on analogue words",
+check("the fourth-crown coefficient row (39,16,3) is exercised on analog words",
       sum(rec["name"] == "fourth" for rec in all_identity_records) > 0,
       f"fourth rows={sum(rec['name']=='fourth' for rec in all_identity_records)}")
 

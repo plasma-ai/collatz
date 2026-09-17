@@ -144,14 +144,15 @@ middle-range measurements; `--quick` ~0.5 s, full ~12 s (documented
 in the script).
 
 **Fidelity and provenance.** This claim carries a minted id and
-keeps the estate's name: it is the main theorem of the bare-slug
-`truncated_explicit_formula` estate (lemma slug zeta1_6, the Z1-EF
-section), which carried no registry row of its own. The source's
-F-1 audit repair (the hypothesis 2^L >= 136 AND A <= L, replacing a
-refuted 91-only display) is carried in the filed statement and
-declared in the hypothesis-honesty prose with its (11, 7)
-refutation witness. Nothing on this page inherits external standing
-from the old estate; the proof and evidence are self-contained.
+keeps the page group's name: it is the main theorem of the
+bare-slug `truncated_explicit_formula` page group (lemma slug
+zeta1_6, the Z1-EF section), which carried no registry row of its
+own. The source's F-1 audit repair (the hypothesis 2^L >= 136 AND
+A <= L, replacing a refuted 91-only display) is carried in the
+filed statement and declared in the hypothesis-honesty prose with
+its (11, 7) refutation witness. Nothing on this page inherits
+external standing from the old record; the proof and evidence are
+self-contained.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L440 as the truncated explicit formula of its zeta lane: the window
@@ -169,8 +170,8 @@ localization, the +1-mirror equivalence, the schedule caveat, the measured-only
 middle-range fence, and the middle-range data points reproduced exactly; the
 proof re-derived (the first-difference partition with its bucket count, the
 residue-class count with disjointness from j >= A, the size chain consuming
-A <= L, and the census-depth covering argument), with deps verified at source
-(L438 engine; L268 census pins); both evidence modes green with the
+A <= L, and the census-depth covering argument), with deps verified on their
+home pages (L438 engine; L268 census pins); both evidence modes green with the
 census-constant mutant convicting red and fast; the one open door matched to the
 old priced gap; and an original four-leg attack -- per-y identity closed over
 ALL residues at three cap choices including the boundary, blind-range counts at

@@ -594,7 +594,7 @@ def main() -> int:
     ap.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("block_census_results.json"),
+        default=Path(__file__).with_name("output") / "block_census_results.json",
     )
     args = ap.parse_args()
     result, ord_memory, v3_table, exit_tree = census(args.seed_max, args.step_cap)

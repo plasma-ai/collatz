@@ -5,8 +5,8 @@ Exact integer arithmetic, standard library only.  Runs the four decisive
 legs from util/ into a temporary directory (no outputs are committed):
 
 1. the law-compliance check on every local-prime row exposed by the
-   committed factor-aware calibration transcript (read in place from the
-   sibling route's evidence -- never regenerated);
+   factor-aware calibration transcript held under assets/ (the sibling
+   route's calibration.py reproduces it; never regenerated here);
 2. the relation-lattice composition check on the four committed off-line
    relation witnesses;
 3. the out-of-sample p=37 block at (1054,665);
@@ -27,10 +27,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 UTIL = HERE / "util"
-CALIBRATION = (
-    HERE / ".." / ".." / ".." / "routes" / "factor_aware_two_clause_repose"
-    / "evidence" / "calibration_out.txt"
-).resolve()
+CALIBRATION = HERE / "assets" / "calibration_out.txt"
 
 
 def run(cmd: list[str], *, stdout_path: Path) -> None:

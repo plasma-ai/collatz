@@ -24,14 +24,15 @@ updated: 2026-09-17T00:52:45Z
 
 ***
 
-The helper `util/verify_leg.py` adopts the fresh-context verifier's
-disjoint implementation unchanged (it generates real parity-run chains,
-checks L580(b)'s endpoint-only bridge identity, nondegeneracy and
-recovery, and compiles the exponent lattice independently of the lead's
-own construction), retained as committed at `util/verify_leg.py`. The
-wrapper supplies the corpus evidence contract on top: deterministic
-fixed bounds, a default output directory beside the driver, read-back
-checks, and nonzero exit on any failed asserted content.
+The helper `util/verify_leg.py` adopts the fresh-context verifier's disjoint
+implementation, its pass sentinel named for the subject rather than the batch
+label it was frozen with and otherwise unchanged (it generates real parity-run
+chains, checks L580(b)'s endpoint-only bridge identity, nondegeneracy and
+recovery, and compiles the exponent lattice independently of the lead's own
+construction), retained as committed at `util/verify_leg.py`. The wrapper
+supplies the corpus evidence contract on top: deterministic fixed bounds, a
+default output directory beside the driver, read-back checks, and nonzero exit
+on any failed asserted content.
 
 ```sh
 python3 main.py            # about a minute; exit 0 = green

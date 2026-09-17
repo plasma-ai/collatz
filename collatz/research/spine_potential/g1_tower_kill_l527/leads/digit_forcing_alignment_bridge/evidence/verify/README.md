@@ -80,14 +80,8 @@ outputs exactly — `TOTAL_BAD=0` with the recorded failing inputs
 `--overstrengthen` / `--erase-carry-gap` firing.)
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`lot1_reproduce.py` as `theorem_a_reproduce.py`, `lot2_reproduce.py` as
-`corollary_b_reproduce.py`, `lot3_reproduce.py` as `theorem_n1_reproduce.py`,
-`lot4_reproduce.py` as `theorem_n2_reproduce.py`, `lot5_reproduce.py` as
-`theorem_r2_reproduce.py`, `lot6_reproduce.py` as `package_head_reproduce.py`.
-This is path maintenance only, recorded in Git; no check, datum or verdict was
-edited.
+checks they had when frozen and are filed under names that say what they check;
+no check, datum or verdict was edited.
 
-Vocabulary. The batch-verification words of the original ('lot', 'pooled') are
-written 'subject' and 'batch' in the retained text, under convention 9; subject
-revision, paths, scope, dates, findings and verdicts are unchanged.
+The current text is the reviewed text, edited in place under convention 9;
+subject revision, paths and verdict are unchanged.

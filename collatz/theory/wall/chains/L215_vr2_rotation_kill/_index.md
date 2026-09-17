@@ -142,7 +142,7 @@ canonical sign-flipping shift and Theorem S+ used in the VR3
 reduction]].
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the VR2 rotation
-kill as the wr2 estate's total 3-adic brick: no residue-mod-3^j
+kill as the wr2 family's total 3-adic brick: no residue-mod-3^j
 floor carries sign content above the bar at either sign]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its

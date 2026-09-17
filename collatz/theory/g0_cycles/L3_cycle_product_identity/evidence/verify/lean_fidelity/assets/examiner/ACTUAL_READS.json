@@ -8,7 +8,7 @@
   },
   {
     "path": "AGENTS.md",
-    "purpose": "Operating instructions loaded by user harness; worktree bytes verified against commissioned pin and canonical provenance",
+    "purpose": "Operating instructions loaded by the examiner's environment; worktree bytes verified against commissioned pin and canonical provenance",
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
@@ -64,43 +64,43 @@
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
-    "path": "skills/fractal/SKILL.md",
-    "purpose": "Installed native Fractal operating skill; explicitly permitted environment input",
+    "path": "the examiner's installed operating skill",
+    "purpose": "Installed operating skill; explicitly permitted environment input",
     "namespace": "examiner_environment_record",
     "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
-    "path": "NODE.md",
-    "purpose": "Rendered charter or effective node configuration; permitted environment input",
+    "path": "the examiner's charter",
+    "purpose": "Rendered charter; permitted environment input",
     "namespace": "examiner_environment_record",
     "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
-    "path": "config.json",
-    "purpose": "Rendered charter or effective node configuration; permitted environment input",
+    "path": "the examiner's configuration",
+    "purpose": "Effective configuration; permitted environment input",
     "namespace": "examiner_environment_record",
     "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
-    "path": "steps/00-PREPARE.md",
-    "purpose": "Installed step authority compared with rendered current PREPARE and commission",
+    "path": "the examiner's first step page",
+    "purpose": "Installed step page compared with its rendered current form and the commission",
     "namespace": "examiner_environment_record",
     "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
-    "path": "steps/01-WORK.md",
-    "purpose": "Installed step authority compared with rendered current PREPARE and commission",
+    "path": "the examiner's second step page",
+    "purpose": "Installed step page compared with its rendered current form and the commission",
     "namespace": "examiner_environment_record",
     "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
-    "path": "steps/02-COMMIT.md",
-    "purpose": "Installed step authority compared with rendered current PREPARE and commission",
+    "path": "the examiner's third step page",
+    "purpose": "Installed step page compared with its rendered current form and the commission",
     "namespace": "examiner_environment_record",
     "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
-    "path": "tmp/L3F_inputs/SUBJECT_PROVENANCE.json",
+    "path": "the commission-permitted copy of SUBJECT_PROVENANCE.json",
     "purpose": "Commission-permitted provenance copy; check operating and scientific identity sources",
     "namespace": "examiner_environment_record",
     "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."

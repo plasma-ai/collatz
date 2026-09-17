@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band
 desc: |
-  Dormant door recording the source program's EXECUTED pass at
+  Dormant door recording the earlier record's EXECUTED pass at
   the contraction question and the corridor entrance band (its rows
   L357/L358, recorded standing): the chain-pin weld lemmas D1-D5,
   the tilt-survival theorem closing the entrance band uniformly in
@@ -24,9 +24,9 @@ updated: 2026-09-17T13:24:44Z
 **Target.** The same residual as the sibling door
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]:
 the block-run entry-count cap, through the corridor channel. This door records
-that the source program already RAN one full pass at the sibling's contraction
+that the earlier record already RAN one full pass at the sibling's contraction
 question and at the corridor entrance band, so that nobody re-derives it blind
-or relies on it beyond its standing. Everything below is the source program's
+or relies on it beyond its standing. Everything below is the earlier record's
 rows of record (its registry ids L357 and L358), author-recorded (its Tier 0):
 recorded here, warranted nowhere in this tree.
 

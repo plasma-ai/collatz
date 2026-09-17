@@ -1,6 +1,6 @@
 # Rudolph focused source-fidelity map
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 Subject commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`; tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`.
 This map compares attribution and literal wording, not mathematical truth.

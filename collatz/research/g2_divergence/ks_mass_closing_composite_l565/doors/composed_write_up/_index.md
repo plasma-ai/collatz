@@ -7,7 +7,7 @@ desc: |
   verified as such. L536--L539 now stand separately at tier 0,
   but their re-earned-tier consumption and the whole-composition
   adversarial pass remain open. Closing it needs the same orbit-run-decomposition
-  object the source program's kernel spine identified.
+  object the earlier record's kernel spine identified.
 tags: []
 sources: []
 status: open

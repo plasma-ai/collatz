@@ -267,7 +267,7 @@ def main() -> None:
     freq = frequency_probe()
     seed, seeded_checks = seeded_gap_probe()
     print(
-        "PASS lot2_disjoint "
+        "PASS wfs_package_disjoint "
         f"seed={seed} word_length={word_len} blocks={block_count} "
         f"quadratic_pd_positions={pd_count} pd_horizon={pd_stop} "
         f"min_gap_margin={margin} gap_positions={gap_count} "

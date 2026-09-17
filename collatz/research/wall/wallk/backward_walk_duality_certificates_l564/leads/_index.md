@@ -53,7 +53,7 @@ survives tau steps — because clause (1)'s walk reads each word's
 letters in reverse. Consequences: the two stems of clause (3) are
 exactly the basin of the walk's unique fixed point (proved), the
 census table re-derives by an unrelated method (tau <= 32), and
-the estate's residual pointwise gap becomes one sentence about a
+the chapter's residual pointwise gap becomes one sentence about a
 single deterministic orbit structure.
 
 ***

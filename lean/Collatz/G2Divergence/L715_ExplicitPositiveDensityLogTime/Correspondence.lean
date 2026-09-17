@@ -17,8 +17,10 @@ import Mathlib.Tactic.NormNum
 Author-side interface lemmas for L715: bounded reachability versus the least
 hitting witness, strict interval counting, clock monotonicity, and small endpoint
 cases. These clarify the authored statement; they are not the independent
-whole-statement fidelity audit. Any later such audit would retain its separate
-pins in `Fidelity.lean`; no fidelity file is supplied here.
+whole-statement fidelity audit. The reviewer-authored kernel keepers of the
+fidelity_v2 examination are the separate `Fidelity.lean` and `FidelitySpec.lean`
+beside this file; the claim page records their standing, and this module
+supplies none of them.
 -/
 
 namespace Collatz.L715

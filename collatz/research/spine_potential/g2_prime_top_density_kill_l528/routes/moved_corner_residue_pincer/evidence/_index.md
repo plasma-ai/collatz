@@ -68,7 +68,7 @@ mutation was run on a scratch copy and its nonzero exit read from the printed
 - C6 CLOSURE: drop the seed's `+1` (`(n + 1) * Q` → `n * Q`) →
   `FAIL C6-closure`; dropping the `+1` inside the bank factor
   (`(x + 2)/(x + 1)` → `(x + 1)/(x + 1)`) kills the factorization upstream
-  (`FAIL C2-factorisation`), so the bank's `+1` is load-bearing twice.
+  (`FAIL C2-factorization`), so the bank's `+1` is load-bearing twice.
 - C7 wrap margin: perturb the pinned proximity numerator by one →
   `FAIL C7-ratio`.
 - C8 cylinder bridge: delete the parity requirement (odd-guard `!= 1` →

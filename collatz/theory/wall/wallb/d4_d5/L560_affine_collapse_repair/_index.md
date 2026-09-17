@@ -181,6 +181,8 @@ fresh-context whole-row verification at pin `1daf126307b33f8a11b2d1582d6b5690043
 (charged to refute; report and keeper harness adopted at
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/_index|evidence/verify/]]);
 clauses (i), (ii), (iii), (v) and the remainder of (iv) survived that attack.
+That pin is not in this repository's history; the pages it froze are
+preserved as plain files under `evidence/assets/frozen_subject/`.
 Family-uniformity of the price sheet is rescuable from per-`(q, c)` bijectivity
 alone, and the one-clause narrowing is refiled as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]. This row's

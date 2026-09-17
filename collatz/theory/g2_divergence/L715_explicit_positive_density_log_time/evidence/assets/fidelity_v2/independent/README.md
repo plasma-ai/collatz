@@ -1,6 +1,6 @@
 # Exact keeper sources and reproduction
 
-The graded record is [fidelity_v2_graded.md](../../../verify/fidelity_v2_graded.md). This directory preserves the delivered source bytes; introductory comments in the historical sources are not updated certificates.
+The graded record is [fidelity_v2_graded.md](../../../verify/fidelity_v2_graded.md). This directory preserves the delivered sources; two comment spellings in `Fidelity.lean` and `FidelitySpec.lean` are written in American English under convention 9 (a disclosed edition with no declaration changed), and introductory comments in the historical sources are not updated certificates.
 
 The successful set is `FidelitySpec.lean` (definitions) and `Fidelity.lean` (statement checks), listed in [source-manifest.json](source-manifest.json). The theorem `statement_iff_spec` assumes `densityConstant = Spec.c` and `cutoff = Spec.X0`; neither equality has a successful delivered kernel proof. `FidelityBridge.lean` is a failed experiment and is excluded from the successful build target.
 

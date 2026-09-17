@@ -131,7 +131,7 @@ the spine-growth pages re-derive the same increment shape as spine
 arithmetic.
 
 **Conventions.** Chain, word, letter, E, rho, and mu conventions are
-fixed in the statement and agree with the chain estate of
+fixed in the statement and agree with the chain family of
 [[theory/wall/chains/L212_chain_structure_theorem/_index|L212]]. The margin
 s of a realized INTO-1 chain is the coefficient in rho = s 2^E -
 c q^r v_0 normalized by the anchored identity; on INTO-1 chains
@@ -167,7 +167,7 @@ are exercised by the machine evidence.
 **How to verify.** Run `evidence/main.py` (quick < 5 s; full mode
 documented on the evidence page). The proof is self-contained
 one-line algebra for (i) and exact walked arithmetic plus the two
-cited estates' own theorems for (ii)-(iii); see
+cited claims' own theorems for (ii)-(iii); see
 [_proof.md](_proof.md).
 
 **Area frame.** [[theory/wall/_index|The wall chapter's twin-reading hinge: the

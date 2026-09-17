@@ -32,5 +32,6 @@ must flip), and corner_rescope_report records the batch verdict —
 refutation-failed, the first verification cycle survived. The report
 is the verifier's document, edited in place under convention 9,
 keeping its subject revision, paths, scope, dates and verdict, naming
-the verifier by role and writing the batch vocabulary in the corpus's
-terms (subject, batch).
+the verifier by role, writing the batch vocabulary in the corpus's
+terms (subject, batch) and writing the scratch directories in the rerun
+commands as neutral ignored `tmp/` paths.

@@ -134,7 +134,7 @@ packing consumption, not through the demand curve's shape. A
 sign-blind candidate can therefore satisfy the bar without being a
 3n+1 object: the bar is a NECESSARY pre-gate only. It can only kill,
 never admit; the all-ones anchor bar remains the admission test (the
-anchor bar's home in the source program's five-door layout has no
+anchor bar's home in the earlier record's five-door layout has no
 rebuilt page; the pin stands plain-text at recorded standing). As a
 declared elaboration beyond the rider of record: any admission test
 must consume sign-specific structure the bar does not see.
@@ -166,7 +166,7 @@ original attack recomputing ALL 27 table cells by a different
 method, including the 18 D-demand display cells the primary evidence
 does not certify, plus the cadence and log_6 display constants and
 the on-page slack claim (decided true at 1.691e-4) -- zero
-discrepancies. One rider-fidelity finding is folded at source: the
+discrepancies. One rider-fidelity finding is folded in: the
 verbatim-mandated honesty rider's closing clause (the all-ones
 anchor bar as the admission test) is restored above, with the
 filing author's abstraction kept as a declared elaboration. The

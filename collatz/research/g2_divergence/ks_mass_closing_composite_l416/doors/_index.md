@@ -19,7 +19,7 @@ the window-to-run-to-mass bookkeeping (visit cap + dwell charge +
 the L330/L343 ledger) has never been written as ONE argument or
 verified as such, and its financing rows are not yet refiled in
 this corpus. Closing it needs the same orbit-run-decomposition
-object the source program's kernel spine identified.
+object the earlier record's kernel spine identified.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3): Lemma ST's per-window dwell charge is stated
 for CROSSING windows, but the composite's primary route charges

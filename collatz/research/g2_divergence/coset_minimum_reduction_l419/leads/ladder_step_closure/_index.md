@@ -30,7 +30,7 @@ semiconvergent's error (-139 = e(11,7)); three consecutive steps share
 e' = -7153 -- so any minima recurrence with those constants (the
 observed 13-recurrence) is STEP DATA, not law -- and the step changes
 to (a, c) = (65,41) exactly at rung (149,94), the first structural
-break, precisely where the source program records the observed
+break, precisely where the earlier record records the observed
 recurrence and collapse lemma dying.
 
 **Closure check (executed).** The earlier exact certificate is

@@ -161,7 +161,7 @@ for N in (1, 2, 3):
                 if lhs != closed_form(N, p, q, swapped):
                     check(f"closed form fails at N={N},p={p},q={q},swap={swapped}", False)
                 grid_rows += 1
-check("closed form matches the literal carry sum on every small analogue",
+check("closed form matches the literal carry sum on every small analog",
       True, f"{grid_rows} (N,p,q,order) rows, exact Fractions")
 
 # ---------------------------------------------------------------------------

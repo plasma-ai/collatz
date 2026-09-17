@@ -2,8 +2,8 @@
 """Replay the exact min-Phi census through all 2^24 bounded-run codes.
 
 Default is the full check: a quick j<=14 calibration followed by the exhaustive
-j<=24 tree (2^25-2 nonempty prefixes).  Expected runtime under five minutes on
-the campaign host and O(24^2) retained state.  Exit 0 iff both runs reproduce
+j<=24 tree (2^25-2 nonempty prefixes).  Expected runtime about five minutes
+and O(24^2) retained state.  Exit 0 iff both runs reproduce
 the adopted exact minima, the Phi<=1024 cutoff, and the twin control.  Courtesy
 transcripts and a regenerated full JSON are rewritten under output/.
 """

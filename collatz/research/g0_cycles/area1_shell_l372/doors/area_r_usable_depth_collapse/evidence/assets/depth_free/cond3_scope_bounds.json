@@ -28,7 +28,7 @@
   ],
   "first_denominator_index_with_bit_length_at_least_18": 13,
   "first_integer_L_with_exponential_dominance": 17,
-  "scope": "Supplemental finite fixtures for cond3_scope.py; the complete failing-level set is in ../../depth_free/cond3_scope_output.json.",
+  "scope": "Supplemental finite fixtures for cond3_scope.py; the complete failing-level set is written by cond3_scope.py under its output/ directory (cond3_scope_output.json) on each run.",
   "three_fold_chain": {
     "constant": "172071/100",
     "log_coefficient": "2352637/1000",

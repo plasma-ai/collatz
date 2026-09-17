@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mutation audit for Lot A's exact-five Type-C evidence coverage."""
+"""Mutation audit for BARRIER's exact-five Type-C evidence coverage."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 
 
-LOT_REL = Path(
+SUBJECT_REL = Path(
     "math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification"
 )
 OLD = "Exactly **five**\ntable entries have unavailable or false method shapes"
@@ -31,20 +31,20 @@ def main() -> int:
         raise SystemExit("--census-n must lie in [1, 2000000]")
     args.scratch_dir.mkdir(parents=True, exist_ok=True)
 
-    source_lot = args.artifact_root / LOT_REL
+    source_subject = args.artifact_root / SUBJECT_REL
     source_ledger = args.artifact_root / "math/lemmas.md"
-    if not source_lot.is_dir() or not source_ledger.is_file():
-        raise SystemExit("artifact root lacks the frozen lot or pinned ledger")
+    if not source_subject.is_dir() or not source_ledger.is_file():
+        raise SystemExit("artifact root lacks the frozen subject tree or pinned ledger")
 
-    with tempfile.TemporaryDirectory(prefix="lot_a_mutant_", dir=args.scratch_dir) as raw:
+    with tempfile.TemporaryDirectory(prefix="barrier_mutant_", dir=args.scratch_dir) as raw:
         root = Path(raw)
-        target_lot = root / LOT_REL
-        target_lot.parent.mkdir(parents=True)
-        shutil.copytree(source_lot, target_lot)
+        target_subject = root / SUBJECT_REL
+        target_subject.parent.mkdir(parents=True)
+        shutil.copytree(source_subject, target_subject)
         (root / "math").mkdir(exist_ok=True)
         shutil.copy2(source_ledger, root / "math/lemmas.md")
 
-        page = target_lot / "_index.md"
+        page = target_subject / "_index.md"
         text = page.read_text(encoding="utf-8")
         if text.count(OLD) != 1:
             raise SystemExit(f"expected one exact-five carrier, found {text.count(OLD)}")
@@ -52,7 +52,7 @@ def main() -> int:
 
         command = [
             sys.executable,
-            str(target_lot / "evidence/main.py"),
+            str(target_subject / "evidence/main.py"),
             "--root",
             str(root),
             "--ghost-steps",

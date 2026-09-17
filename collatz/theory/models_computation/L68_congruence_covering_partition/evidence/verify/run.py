@@ -2,7 +2,7 @@
 """Entry point for the second-route check: re-runs the frozen L68
 verification pipeline (l68.py main/layer2/mutation and l68d.py) in
 a scratch cwd and diffs each leg's JSON output against the pinned
-campaign record (expected_*.json). Exact equality is the gate —
+verification record (expected_*.json). Exact equality is the gate —
 the pinned records embody the repaired statement's content,
 including the intentionally-FALSE set-system identity flags
 (G_partition_map_equal, X_map_equal_k16) whose witnesses the

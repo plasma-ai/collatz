@@ -8,7 +8,7 @@ and explicit application limits found no concrete mismatch. Here
 **refutation-failed** concerns only that fidelity assertion. It is not a truth,
 proof, historical-verification, application, claim-standing, or tier verdict.
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 Frozen subject: `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
 
 The full source-page subjects are:

@@ -110,7 +110,8 @@ chain by exact rational comparison at all 121,784 nonzero shifts, every
 one of which lies ON the H2_2 skeleton (per-ensemble intersection
 fractions all `1.000000000`); the three mutation teeth (drop the
 `+2^{−ρ_j}` term, flip the deposit sign, halve the `2^{d_{j+1}}` scale)
-are rejected at every inhabited prefix (`evidence/psi2_verdict.json`).
+are rejected at every inhabited prefix (`psi2_probe.py`'s verdict, which
+`evidence/main.py` regenerates).
 (ii) *Adversarial search: a named finite enemy profile, correctly
 scoped.* A pre-registered beam adversary over a 30-block alphabet at
 `d ≤ 16` exhibits a finite exact witness with 27 H2 indices, ZERO
@@ -127,7 +128,8 @@ and priced above, not claimed, and is now the WHOLE open leg. Its
 finite-witness calibration: at the beam witness's three non-H2 shift
 sites the inequality `g_j ≥ (3/2)·log2 Φ_j − C·V` needs least uniform
 integer constant `C = 92` at `V = 2`, certified by exact rational
-comparisons (`evidence/dodge_verdict.json`) — finite-horizon only, and
+comparisons (`dodge_budget.py`'s verdict, which `evidence/main.py`
+regenerates) — finite-horizon only, and
 those sites are outside the H2/t = 0 hypothesis where the gap bill
 applies, so the calibration neither verifies nor refutes the uniform
 infinite budget.

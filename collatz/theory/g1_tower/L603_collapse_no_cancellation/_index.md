@@ -100,14 +100,14 @@ status: proved
 tier: 0
 depends_on: [L601]
 created: 2026-07-31T15:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/g1_tower/L603_collapse_no_cancellation
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L603_collapse_no_cancellation/evidence/_index|evidence/]]: The no-cancellation structural sweep copied runnable from the
+[[theory/g1_tower/L603_collapse_no_cancellation/evidence/_index|evidence/]]: The no-cancellation structural sweep, run from its home in the
 source lead's evidence: the theorem's two structural steps and the
 aggregated-orbit nonvanishing swept exhaustively over K <= 3,
 slopes 0..3, intercepts 1..3 — 2,958,876 schedules, 0 orbit-span
@@ -146,9 +146,9 @@ The proof rides the statement — the three steps above, in full; the
 same argument with its surrounding candidate proofs is on the source
 lead's
 [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/derivation|derivation]]
-page. `evidence/main.py` runs `no_cancellation_proof.py`, copied
-runnable from the lead's evidence, and asserts its all-green closing
-line (exit 0 = green; a few minutes): the two structural steps and the
+page. `evidence/main.py` runs `no_cancellation_proof.py` from its one
+home in the lead's evidence and asserts its all-green closing line
+(exit 0 = green; a few minutes): the two structural steps and the
 aggregated-orbit nonvanishing swept exhaustively over `K ≤ 3`, slopes
 `0..3`, intercepts `1..3` — 2,958,876 schedules, 0 orbit-span
 violations, 0 repeated 3-adic valuations inside a level, 0 vanishing

@@ -163,7 +163,7 @@ and reproduced the 400k-subset wall at exactly the stated levels under an
 independent implementation — the wall clause's only machine corroboration, since
 this page records it as prose. Its two precision notes (the m = 5 growth-ratio
 wording, now carried as the exact climb; the wall clause's prose-only status)
-are folded at source. The wall is honest: k <= 6/6/5 is where the certified
+are folded in. The wall is honest: k <= 6/6/5 is where the certified
 algebra-free anchor stops, and the gap to the algebra route's k <= 18 horizon is
 real -- closing it needs either a bounded intermediate representation for the
 composition ladder or a smarter composition strategy, and per-class affine
@@ -183,7 +183,7 @@ the tier rests on this card's assertion until a record is filed under
 - [x] Tier 1: an independent review built the one-step transducers by
   a different derivation, closed a three-route isomorphism triangle at
   all 17 (rig, k) pairs, and reproduced the wall at exactly the stated
-  levels; precision notes folded at source.
+  levels; precision notes folded in.
 - [x] The refutation surface (encoding bridge, shared error, data rows, oracle
   coverage) ran and failed --
   [[research/models_computation/transducer_dk_rederivation_l67/doors/refute_route_a/_index|refute_route_a]]

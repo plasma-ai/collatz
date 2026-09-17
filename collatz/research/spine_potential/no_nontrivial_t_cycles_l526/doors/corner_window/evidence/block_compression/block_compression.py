@@ -234,7 +234,7 @@ def census(k_total: int, a_total: int, m_values: tuple[int, ...]) -> dict:
 
 
 print()
-print("integral-affine-fixed-point census at analogue cells (Delta > 0):")
+print("integral-affine-fixed-point census at analog cells (Delta > 0):")
 cell_58 = census(5, 8, (1, 2, 3))
 cell_4165 = census(41, 65, (1, 2, 3))
 cell_306 = census(306, 485, (1, 2))

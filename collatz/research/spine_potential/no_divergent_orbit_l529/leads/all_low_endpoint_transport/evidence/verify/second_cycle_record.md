@@ -86,11 +86,11 @@ python3 collatz/research/spine_potential/no_divergent_orbit_l529/leads/all_low_e
 ```
 
 `anchor_mantissa_counterexample.py` is the refutation certificate
-(expected terminal line `LOT_A_REFUTATION_CERTIFICATE_PASS …`): it fails
+(expected terminal line `ALET_REFUTATION_CERTIFICATE_PASS …`): it fails
 nonzero if any coordinate or orbit equality is lost, if the canonical
 terminal value becomes odd, if seed 9 really has depth 2, or if seed 25
 ceases to realize the exact word. `repro_disjoint.py` is the structurally
-disjoint reproduction (expected terminal line `LOT_A_SECOND_REPRO_PASS`):
+disjoint reproduction (expected terminal line `ALET_SECOND_REPRO_PASS`):
 it enumerates seed residues and observes their words directly (no lift
 selection) and composes generic exact 2×2 affine matrices, solving their
 congruences (no bespoke anchor-state recurrence) — a seed-first/matrix

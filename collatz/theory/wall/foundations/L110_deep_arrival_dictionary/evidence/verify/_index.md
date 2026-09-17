@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` is the verification campaign's own-design leg, adopted
+`main.py` is the independent verification's own-design leg, adopted
 runnable under the anatomy's second-route provision. It exercises
 the statement's full rational-germ generality — the stratum where
 `../main.py` is definitional — and independently re-derives the

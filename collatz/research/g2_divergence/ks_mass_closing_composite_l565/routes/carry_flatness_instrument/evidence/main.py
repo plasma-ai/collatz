@@ -93,7 +93,7 @@ def main():
                   str(tmp / "q1_verdict.json")])
         v = verdict(tmp, "weight_factorization_verdict.json")
         if v.get("factorisation_ok") is not True:
-            fails.append("factorisation:ok")
+            fails.append("factorization:ok")
 
     if fails:
         print("FAIL:", fails)

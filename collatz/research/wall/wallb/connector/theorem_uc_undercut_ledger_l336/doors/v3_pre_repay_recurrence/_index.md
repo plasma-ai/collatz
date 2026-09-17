@@ -63,8 +63,8 @@ paragraph claims no reduction to or from any transcendence
 statement; it records why the residual resists the calculus that
 produced it.
 
-**Recorded frontier (source-program standing; consult before fresh
-work here).** The source program's work across the faces of this
+**Recorded frontier (the earlier record's standing; consult before fresh
+work here).** The earlier record's work across the faces of this
 residual moved it substantially; its typing theorem is now filed as the
 sibling claim
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] (AM-3:
@@ -94,8 +94,8 @@ four-decimal floor of 1/(L3 - 1) -- 1.7095 < 1/(L3 - 1) < 1.7096
 -- the same supercritical-supply constant as L402's
 canonicalization threshold; used here inside a lower bound, where
 the floor is the safe rounding). (3) The NR+/NR- closure attempt
-(registry id L401) is REFUTED AS WORDED in the source program's
-own record and is not refiled here; its surviving observation -- the
+(registry id L401) is REFUTED AS WORDED in the earlier record
+itself and is not refiled here; its surviving observation -- the
 deciding constant is the tax gap 123 = 3 x 41, the +1's arrival
 premium -- is carried by the funding law's constants above.
 

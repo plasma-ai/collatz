@@ -265,7 +265,7 @@ def main() -> int:
                             }
                         )
     check(
-        "bounded analogue search finds no general-schema counterexample",
+        "bounded analog search finds no general-schema counterexample",
         not schema_counterexamples,
         {
             "cells": schema_cells,

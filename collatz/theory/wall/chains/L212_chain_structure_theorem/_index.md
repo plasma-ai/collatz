@@ -134,7 +134,7 @@ r = 4 uniformity strip to E \<= 24; the PROOFS carry the load at all parameters,
 and no enumeration claim extends past its stated cap.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the chain-structure
-theorem as the wr2 estate's base brick: the margin collapse every value-reading
+theorem as the wr2 family's base brick: the margin collapse every value-reading
 kill in the family factors through\]\].
 
 **Standing.** Proved (see [_proof.md](_proof.md)), tier 2: the kernel triple

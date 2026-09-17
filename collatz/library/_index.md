@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # library
@@ -886,6 +886,12 @@ variables mod 3^n.
 [[library/tijdeman_wang_1988_sums_products_prime_powers/_index|tijdeman_wang_1988_sums_products_prime_powers/]]: Tijdeman–Wang: bounded representations by prime-power products.
 
 [[library/touchette_2009_large_deviation_statistical_mechanics/_index|touchette_2009_large_deviation_statistical_mechanics/]]: Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
+
+[[library/vaananen_2009_arithmetic_properties_qseries/_index|vaananen_2009_arithmetic_properties_qseries/]]: Väänänen (2009): a thirteen-page survey of irrationality, linear
+independence and transcendence results for values of q-series
+(Tschakaloff function, Siegel-method and Bézivin-method results, other
+functions), held as the RIMS Kôkyûroku copy; consumed only as the
+bibliographic locator of the p-adic Tschakaloff literature, unread.
 
 [[library/vaananen_wallisser_1989_tschakaloff_independence/_index|vaananen_wallisser_1989_tschakaloff_independence/]]: Väänänen–Wallisser (1989): linear independence measures, Archimedean
 and p-adic, for values and derivatives of the Tschakaloff-type series

@@ -181,7 +181,7 @@ modes exit 0 -- failed to refute the claim. No record of that verification
 this card's assertion until a record is filed under `evidence/verify/` or
 the tier is revised.
 
-**Estate note.** The old corpus's registry row L360 (the N5 modexp
+**Provenance note.** The old corpus's registry row L360 (the N5 modexp
 bridge at block granularity) is absorbed by this page's content, as is
 the old corpus's thread_am_sub_remint roadmap item; the old ids are
 retired, not refiled.

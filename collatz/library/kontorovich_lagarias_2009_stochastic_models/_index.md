@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-13T19:28:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # library/kontorovich_lagarias_2009_stochastic_models
@@ -16,8 +16,10 @@ updated: 2026-09-13T19:28:50Z
 
 [[library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]]: ...
 
-[[library/kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|rrw_statement_locators]]: Literal Section 4 RRW statements in the held Kontorovich–Lagarias survey,
-selected definitions, and a separate two-segment prediction with open
+[[library/kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|rrw_statement_locators]]: Page locators for the Section 4 RRW statements in the held
+Kontorovich–Lagarias survey (Definitions 2.4–2.5, the RRW model,
+Theorems 4.1–4.4 and the two-segment prediction), each restated in the
+corpus's words with only its defining formula quoted, and the open
 construction and application dependencies.
 
 ***
@@ -51,17 +53,18 @@ following selected locations:
 | 26 | Theorems 4.3 and 4.4, displays (4.9)–(4.11), and the attribution between them; separately, the descriptive two-segment paragraph after (4.12) and before Section 4.4. |
 
 The [[library/kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|RRW
-statement account preserves literal Theorems 4.1–4.4, their selected definitions
-and attributions, and a separate descriptive two-segment prediction]]. Read
-status for that account: **claims checked, author comparison only**, for the
-quoted clauses of Theorems 4.1–4.4 and selected definition/model/statistic text
-at the locations above. The separately labeled two-segment passage was compared
+statement account locates Theorems 4.1–4.4, their selected definitions and
+attributions, and a separate descriptive two-segment prediction, and restates
+each in the corpus's words with its defining formula]]. Read status for that
+account: **claims checked, author comparison only**, for the clauses of
+Theorems 4.1–4.4 and the selected definition/model/statistic text at the
+locations above. The separately labeled two-segment passage was compared
 as source prediction/discussion; its Figure 4.4 reference, numerical values,
 and empirical comparison were not validated. The account records the unresolved
 underlying walk, stopping-time and $\sigma_\infty$ definitions and the absence
 of a deterministic-transfer or consumer-application check. No source proof or
 original cited work was checked. This bounded author account adds exact
-locations and quotations without extending the earlier record below to
+locations and restatements without extending the earlier record below to
 whole-source, independent-fidelity, proof, or application coverage.
 
 ## Digest and reading status

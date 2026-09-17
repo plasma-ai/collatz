@@ -657,7 +657,7 @@ by AST from the rigidity evidence, never retyped.
 
 1. Independent fresh-context verification of the unaudited residue: the
    repaired Theorem-6 boundary sentence (which has not itself survived
-   an independent pass — the recorded reason the L693–L695 mint was
+   an independent pass — the recorded reason the L693–L694 mint was
    carried) and the L693/L694 card-to-statement pairings per those
    rows' own roadmaps. Theorems 1–6 and the composition are adjudicated
    in the verification report of record (`evidence/verify/report.md` and

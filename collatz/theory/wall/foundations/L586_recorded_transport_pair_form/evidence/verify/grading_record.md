@@ -26,7 +26,7 @@ Source report, adopted beside this record:
 **Pass, all ten claims.**  For each of 1a--1f and 2a--2d, the report contains:
 
 1. a substantive restatement;
-2. checklist verdicts item by item, including the campaign additions;
+2. checklist verdicts item by item, including the commissioned additions;
 3. an independent weakest-step derivation;
 4. a strongest refutation attempt;
 5. a live dependency/tier check; and

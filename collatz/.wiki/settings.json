@@ -1,7 +1,10 @@
 {
  "naming": {
-  "validate": [],
-  "allow": "",
+  "validate": [
+   "ascii",
+   "identifier"
+  ],
+  "allow": ".",
   "deny": "",
   "pattern": null,
   "min_length": null,
@@ -16,9 +19,6 @@
    "**/evidence/assets",
    "**/__pycache__",
    "**/evidence/aggregate_output",
-   "**/mixed_rung_output",
-   "**/independent_output",
-   "**/kill_test_output",
    "**/evidence/**/output",
    "**/evidence/**/assets",
    "**/evidence/**/util"

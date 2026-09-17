@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open.** Recorded by its author; tier 0. A completed theorem-level
-reading, recorded so novelty claims on this estate are checked against the
+reading, recorded so novelty claims in this chapter are checked against the
 published record rather than recollection.
 
 **Verdicts, clause by clause.** Across Applegate–Lagarias I and II (Math.
@@ -97,7 +97,7 @@ the Applegate–Lagarias trees paper §6 (the published ANNEALED form of
 the walk's class transfer — a structural cite; a quenched-vs-annealed
 counting bridge is the named upgrade that would make it an instrument).
 Beside these: Lagarias's Mahler Z-number gloss on Banerji supplies the
-published name for the one-prescribed-orbit wall this estate keeps
+published name for the one-prescribed-orbit wall this chapter keeps
 meeting (Mahler 1968, held on the corpus's diophantine shelf), and the
 Bernstein–Lagarias sentence that their results "are not related to the
 3x+1 Conjecture in any immediate way" is a quotable fence for

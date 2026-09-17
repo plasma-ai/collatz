@@ -42,7 +42,7 @@ a, k = 27, 17                      # same regime as the corner: 2a>K, 2b>a, 3b>2
 al, be = a - k, 2 * k - a
 D = 2 ** a - 3 ** k
 u, v = 8, 5                        # k*u - a*v = 136 - 135 = 1
-check("analogue cell is positive-Delta and in the corner rotation regime",
+check("analog cell is positive-Delta and in the corner rotation regime",
       D > 0 and 2 * al > k and 2 * be > al and 3 * be > 2 * al and k * u - a * v == 1,
       f"(A,K)=({a},{k}) alpha={al} beta={be} Delta={D}")
 

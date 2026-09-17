@@ -154,7 +154,7 @@ samples five x-values, ray-boundary probes x = 2^k m -+ 1 for all odd
 closure exhaustive to 10^6, and the (b) criterion re-derived by
 forward inversion with odd-preimage uniqueness) -- failed to refute
 the claim with zero discrepancies. The review's robustness note is
-folded at source: the evidence's two remaining unbounded walk loops
+folded in: the evidence's two remaining unbounded walk loops
 now carry the same raise-on-exhaustion step bound as the membership
 table.
 
@@ -162,4 +162,4 @@ table.
 
 Closed -- nothing open; a zero-loss reduction frame of identities and
 equivalences, proved at tier 1 with the review's one robustness note
-folded at source.
+folded in.

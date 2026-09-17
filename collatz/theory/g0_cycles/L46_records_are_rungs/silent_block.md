@@ -112,8 +112,8 @@ merely R* plus an arbitrary offset with small delta(b)). By
 additivity plus T5 applied below R* this holds for records of the
 block margin; the completeness of the rung-sum enumeration as a
 low-margin TARGET LIST below explicit bars was machine-checked in
-the estate this page absorbs (planted and negative-control window
-scans, exact set equality) but is not re-proved here -- the
+the earlier record this page absorbs (planted and negative-control
+window scans, exact set equality) but is not re-proved here -- the
 completeness question in its general form is L187, the rung-sum
 completeness claim (S7). Any consumer needing list-completeness
 below a stated bar must cite that claim, not this page.

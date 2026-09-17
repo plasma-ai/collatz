@@ -39,4 +39,5 @@ choose constructions the audited pages do not use — algebraic
 collision witnesses, an asymmetric cut sweep, integer-side checks
 with no 2-adic conjugacy — so shared bug classes are excluded. The four
 legs are named by batch subject, and the batch vocabulary of their
-docstrings was edited under convention 9; their checks are unchanged.
+docstrings and of the labels they print (which run_all.py matches) was
+edited under convention 9; their checks are unchanged.

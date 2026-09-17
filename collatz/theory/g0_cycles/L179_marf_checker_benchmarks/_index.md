@@ -164,7 +164,7 @@ record is filed under `evidence/verify/` or the tier is revised.
 the source proof page agree on the five benchmark verdicts and the
 PASS-path addendum; the rewrite makes three scoping decisions
 explicit. (1) The claim is the proposition about certified results;
-run logs, audit trails, and rerun matrices of the source estate are
+run logs, audit trails, and rerun matrices of the earlier record are
 process history and carry no weight here -- the evidence re-derives
 the verdicts instead of replaying artifacts, so the source's
 byte-stability accounting (corrected there to certificate scope) has

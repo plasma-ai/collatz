@@ -324,7 +324,7 @@ def main() -> int:
     semantics = semantics_leg()
     twin_orbit = twin_cycle_leg()
 
-    print("LOT2_DISJOINT_REPRO PASS")
+    print("TAPE_ANCHOR_BRIDGE_DISJOINT_REPRO PASS")
     print(
         f"periodic_bridge_cases={periodic_cases}; "
         f"constant_word_m={constant_m}; constant_word_nu={constant_x}"

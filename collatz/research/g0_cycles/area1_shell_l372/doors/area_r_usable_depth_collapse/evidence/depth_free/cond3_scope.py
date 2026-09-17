@@ -140,7 +140,9 @@ if CONTROL == "assume_all_levels":
         bad("planted control assume_all_levels: asserting Cond_3 fails at all 110 "
             f"levels, but it fails at only {len(failing)}")
 
-Path(sys.argv[1] if len(sys.argv) > 1 else "cond3_scope_output.json").write_text(
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("output") / "cond3_scope_output.json"
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(
     json.dumps({"cond3_failing": failing, "small_digit_levels": small,
                 "mismatches": mismatch, "second_disjunct_levels": second,
                 "failures": FAIL, "control": CONTROL},

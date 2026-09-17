@@ -124,56 +124,56 @@
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/AGENTS.md.txt",
       "original_path": "AGENTS.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:AGENTS.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/README.md.txt",
       "original_path": "README.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:README.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/campaign/AGENTS.md.txt",
       "original_path": "campaign/AGENTS.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:campaign/AGENTS.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/campaign/guides/verification.md.txt",
       "original_path": "campaign/guides/verification.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:campaign/guides/verification.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/lean/README.md.txt",
       "original_path": "lean/README.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:lean/README.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/wiki/anatomy.md.txt",
       "original_path": "wiki/anatomy.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/anatomy.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/wiki/approach_vetting.md.txt",
       "original_path": "wiki/approach_vetting.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/approach_vetting.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/wiki/lean_authoring.md.txt",
       "original_path": "wiki/lean_authoring.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/lean_authoring.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
-      "asset_path": "policy/wiki/verification.md.txt",
       "original_path": "wiki/verification.md",
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/verification.md",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
@@ -242,8 +242,9 @@
     {
       "original_path": "CLAUDE.md",
       "target_path": "AGENTS.md",
-      "retained_asset": "policy/AGENTS.md.txt"
+      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:AGENTS.md"
     }
   ],
+  "governing_policy_note": "The nine governing-policy pages the reviewer read are byte-identical to the committed files at source_commit, which is in this repository's history, so they are cited by revision and path (cited_at) and no snapshot is kept; snapshots are reserved for reviewed bytes that were never committed.",
   "source_tree": "6ecaf96bddf8da2efa1067fbdeaaf3a63e29087b"
 }

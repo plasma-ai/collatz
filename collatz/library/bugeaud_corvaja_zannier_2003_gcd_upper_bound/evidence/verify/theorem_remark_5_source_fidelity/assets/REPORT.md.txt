@@ -11,7 +11,7 @@ application, or tier verdict.
 
 ## Subject and independence
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This is a
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This is a
 focused examination charged to refute source fidelity, neither report grading
 nor a whole-statement audit.
 

@@ -59,7 +59,8 @@ J' ≥ j  ⟺  3^{d_ρ}·m_ρ ≡ 1 − 2^g            (mod 2^{g+h'+j})
 i.e. the pre-anchor bank agrees with the rational 2-adic integer
 `ξ(d_ρ, g) = 3^{−d_ρ}(1 − 2^g)` through `g + h' + j` digits — on the
 `g ≡ 1` face exactly the minus-side event of
-[[theory/g1_tower/L596_coset_minimum_duality_lemma/_index|L596]] (tier 1); the
+[[theory/g1_tower/L596_coset_minimum_duality_lemma/_index|L596]] (tier 0, its
+tier-1 mark withdrawn); the
 digit pattern is L610's bit identity and L568's zero-run shape
 transported to the hop.
 

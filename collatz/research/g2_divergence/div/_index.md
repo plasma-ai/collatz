@@ -84,7 +84,7 @@ caps are proved.
 
 [[research/g2_divergence/div/gap_forced_cheapness_floor_l546/_index|gap_forced_cheapness_floor_l546/]]: What keeps L546 at tier 0 after its whole-row verification passed:
 clause (c) reaches its conclusions through L341(iv) and L341(vi),
-and L341(vi) is an analytic clause recorded at source standing,
+and L341(vi) is an analytic clause recorded at the earlier record's standing,
 never re-derived in-tree. The one lead names the two constructions
 that would lift the ceiling -- an in-tree derivation of the
 Theta_epsilon(j)-scale entrance, or a clause (c) restated on this

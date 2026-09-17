@@ -9,7 +9,7 @@ The substantive examination is complete.
 
 ## Subject, question, and reviewer
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). The
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). The
 reviewer did not author or collaborate on the subject and entered without
 author/collaborator context. No grader is commissioned here.
 This is a focused source-fidelity examination, not a whole-statement tier

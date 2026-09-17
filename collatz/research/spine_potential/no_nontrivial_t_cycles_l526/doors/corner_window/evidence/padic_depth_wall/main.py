@@ -392,7 +392,7 @@ def main() -> int:
     bogus_third = all(n < 2 * (xi * (c + tstar) % n)
                       and 4 * (xi * (c + tstar) % n) < 3 * n
                       for xi in range(1, band + 1, 2) for c in bogus)
-    check("V7 Theorem B's finite analogue holds AND is structure-blind",
+    check("V7 Theorem B's finite analog holds AND is structure-blind",
           first and third and bogus_first and bogus_third,
           {"cell": [aa, kk], "N": n, "band": band, "carries": len(vals),
            "carry_set_passes": first and third,

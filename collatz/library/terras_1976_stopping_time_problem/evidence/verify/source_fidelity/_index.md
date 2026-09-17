@@ -39,7 +39,7 @@ separately from those subject bytes.
 ### Subject and verdict
 
 **Reviewer:** a separately commissioned, isolated fresh-context reviewer
-(Codex, gpt-6-astra).
+(model gpt-6-astra).
 This is a focused source-statement fidelity review, not a proof audit, a claim
 tier review, or a grading decision.
 

@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 Status: **open**.
 
-The source estate recorded, alongside this claim, a cut-point
+The earlier record recorded, alongside this claim, a cut-point
 congruence coupling pinned dwell candidates to their own arc
 endpoints: for a dwell chain with partial letter sums S_nu and
 points x_nu, the 2-adic weld v_2(y 3^nu - n) was claimed EXACTLY

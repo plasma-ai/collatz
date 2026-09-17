@@ -9,7 +9,7 @@ A1: mass audit of the Theorem 2 counter-model core on [1, N]:
     complement of the witness tree).  Also records empirical growth
     ratios count/x^(1093/2500) for the certified trees.
 A2: dilation-rigidity ingredients (Lemma 8) on FRESH bases never in
-    the filed evidence or the old campaign: for b == -1 mod 3^k, unit,
+    the filed evidence or the earlier verification: for b == -1 mod 3^k, unit,
     compute the true minimal class-1 element m_1 of tree_{+1}(b) by
     honest membership sweep, then check floor, availability residue,
     odd companion in-tree strictly below.

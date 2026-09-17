@@ -113,7 +113,7 @@ any search drops into (b) unchanged and yields a sharper model.
 historically filed under the bare slug `level4_steered_witness`
 (lemma ids c2k4_2 and the rigidity lemma once named by the
 [[theory/g2_divergence/c2/L164_level4_barrier_bracket/_index|L164]]
-stem). The rebuild reorganizes that estate along its load-bearing
+stem). The rebuild reorganizes that material along its load-bearing
 seam: the construction, rigidity, and modelhood live here; the
 bracket endpoints and the barrier consequence live in
 [[theory/g2_divergence/c2/L164_level4_barrier_bracket/_index|L164]] (whose
@@ -152,9 +152,9 @@ Perron value with the winner stable under all single- and pair-coordinate moves
 proof. The route to a BETTER witness is the bracket's ceiling door
 ([[research/g2_divergence/c2/level4_barrier_bracket_l164/doors/tighten_the_ceiling/_index|tighten_the_ceiling]]
 on L164 -- filed there because the bracket endpoint is what moves); this claim's
-own door records the one construction route deliberately not taken, [native +1
-modelhood](doors/plus_native_modelhood/_index.md), and why the size laws
-obstruct it.
+own door records the one construction route deliberately not taken,
+[[research/g2_divergence/c2/level4_steered_witness_l432/doors/plus_native_modelhood/_index|native +1 modelhood]],
+and why the size laws obstruct it.
 
 **Dependency roles.**
 [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15 supplies
@@ -182,7 +182,7 @@ are re-verified end to end by `evidence/main.py`.
 Holding at tier 1: an
 independent fresh-context refutation review -- the minted-id leg
 checked first (the on-page minting declaration names the bare-slug
-estate honestly, both declared presentational repairs verified
+record honestly, both declared presentational repairs verified
 genuine, the old barrier clause verifiably absent and routed to
 L164 with no double-count), every load-bearing number matched to
 the statement of record with the two pinned witness JSONs
@@ -201,7 +201,7 @@ one-bit-weaker version fails; 0 of 54 admissible single-coordinate
 schedule swaps still certify lam with the pinned v, excluding any
 vacuous-check scenario; depth-14 unfolding beyond the evidence's
 12) -- failed to refute the claim. The review's one
-label-precision finding is applied at source (the prefix check's label
+label-precision finding is applied (the prefix check's label
 now states its non-tautological content), and its from-scratch
 verifier is preserved verbatim as
 [[theory/g2_divergence/c2/L432_level4_steered_witness/evidence/verify/_index|verify]]

@@ -82,7 +82,6 @@ harnesses or recover author scratch outputs. Retention makes no new
 mathematical finding and changes no tier or warrant. In particular, subject 5
 moves no L571 tier, and subject 6 does not lift L302’s stale marker.
 
-Vocabulary. The batch-verification words of the original ('lot', 'pooled') are
-written 'subject' and 'batch' in the retained pages outside `assets/`, under
-convention 9; the readable copy under `assets/` keeps the verifier's words.
-Subject revision, paths, scope, dates, findings and verdicts are unchanged.
+The current text, including the readable copy under `assets/`, is the reviewed
+text edited in place under convention 9; subject revision, paths and verdicts
+are unchanged.

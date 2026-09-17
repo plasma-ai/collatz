@@ -1202,14 +1202,14 @@
     ]
   },
   "retained_source_comment_edits": {
-    "file_count": 41,
-    "edit_count": 65,
+    "file_count": 43,
+    "edit_count": 67,
     "categories": {
-      "module_overviews_rewritten": 9,
+      "module_overviews_rewritten": 10,
       "declaration_docstrings_rewritten": 3,
       "section_headings_rewritten": 1,
       "orphan_comments_or_headings_removed": 4,
-      "spelling_normalized": 48
+      "spelling_normalized": 49
     },
     "text_convention": "Exact retained source comment blocks replaced or removed; an empty after value means removal. Added common adaptation headers are separate metadata, not upstream comments.",
     "edits": [
@@ -1350,6 +1350,14 @@
         "reason": "Fix the missing space in the public mathematical overview."
       },
       {
+        "source_module": "Erdos1135.Tao.Section6.Prop114Assembly",
+        "source_path": "Erdos1135/Tao/Section6/Prop114Assembly.lean",
+        "native_path": "Mixing/Prop114Assembly.lean",
+        "before": "/-!\n# Natural-Exponent Proposition 1.14 Assembly\n\nThis leaf absorbs the bounded lower scales once, proves the direct implication\nfrom Proposition 1.17 to the current natural-exponent Proposition 1.14 surface,\nand inhabits the legacy two-premise bridge for compatibility.\n-/",
+        "after": "/-!\n# Natural-Exponent Proposition 1.14 Assembly\n\nThis retained excerpt proves one theorem,\n`syracFineScaleMixingAt_of_large_and_global`: an inverse-power bound on the\nfine-scale oscillation that holds from some lower scale `M0` on extends to\nevery positive lower scale, with constant `max C (2 * M0 ^ A)`, by one use of\nthe global oscillation bound `syracFineScaleOscillation_le_two`. The upstream\nimplication from Proposition 1.17 to Proposition 1.14 and the two-premise\nbridge are not included in this module.\n-/",
+        "reason": "The selected module retains one scale-extension theorem, not the advertised Proposition 1.17 implication or the two-premise bridge."
+      },
+      {
         "source_module": "Erdos1135.ND.PositiveDensity.A5HistoricalAdjacentCylinderQOneRootDyadicPhysicalCensus",
         "source_path": "Erdos1135/ND/PositiveDensity/A5HistoricalAdjacentCylinderQOneRootDyadicPhysicalCensus.lean",
         "native_path": "Counting/RootDyadicCensus.lean",
@@ -1388,6 +1396,14 @@
         "before": "/-- **LITERAL LABELLED FINITE FAN BOUND.** Every original cap-K incidence\nis charged once to its original-parent cap-one incidence and reconstruction\nindex, with the exact `4^-j` weight. It is safe for even K because only an\ninjection into the finite fan is used. No unit restriction is imposed on the\ncap-one representatives. -/",
         "after": "/-- **LITERAL LABELED FINITE FAN BOUND.** Every original cap-K incidence\nis charged once to its original-parent cap-one incidence and reconstruction\nindex, with the exact `4^-j` weight. It is safe for even K because only an\ninjection into the finite fan is used. No unit restriction is imposed on the\ncap-one representatives. -/",
         "reason": "Normalize `LABELLED` to the American spelling `LABELED`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.DecayStatement",
+        "source_path": "Erdos1135/Tao/Fourier/DecayStatement.lean",
+        "native_path": "Fourier/DecayStatement.lean",
+        "before": "/--\nPolynomial primitive-frequency decay at a fixed exponent.\n\nThis uses natural exponents `A`; it is the formal analogue of a source bound\n`≪_A n^{-A}` and avoids committing to a real-power API at the statement layer.\n-/",
+        "after": "/--\nPolynomial primitive-frequency decay at a fixed exponent.\n\nThis uses natural exponents `A`; it is the formal analog of a source bound\n`≪_A n^{-A}` and avoids committing to a real-power API at the statement layer.\n-/",
+        "reason": "Normalize `analogue` to the American spelling `analog`; no other change."
       },
       {
         "source_module": "Erdos1135.Tao.Section6.Cor63HeadPrefix",

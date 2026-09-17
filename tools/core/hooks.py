@@ -11,7 +11,8 @@ outside its commit pipeline's record allowlist (``fractal/core/commit.py``),
 so a tracked node seed may be published while runtime state may not.
 Clean contribution branches and main may be pushed, even when earlier
 commits contain runtime records. The installer recognizes its own
-marker and never clobbers a pre-push hook it did not write.
+marker, replaces Git LFS's own pre-push stub (whose upload the hook
+performs itself), and never clobbers any other pre-push hook.
 """
 
 from __future__ import annotations
@@ -28,6 +29,10 @@ __all__ = [
 
 #: marker comment the installer recognizes its own hook by
 _MARKER = '# collatz publication guard: pushed tips contain no runtime records'
+
+#: the command Git LFS's own pre-push hook runs; the generated hook runs it
+#: after the guard, so that stub is replaced rather than refused
+_LFS_PRE_PUSH = 'git lfs pre-push "$@"'
 
 #: inspect pushed trees, not the checkout or the history being transferred;
 #: the ref list on stdin feeds the guard first and Git LFS second
@@ -134,12 +139,15 @@ def install_pre_push(root: PathLike) -> tuple[pathlib.Path, bool]:
     worktree ``.git`` is a file pointing at it, and hooks run from the
     shared directory), writes the hook executable, and returns the
     hook's resolved path with whether anything changed (``False`` when
-    the installed hook is already current). A pre-push hook without the
-    installer's marker comment is never overwritten.
+    the installed hook is already current). Git LFS's own pre-push stub
+    is replaced, since the generated hook runs ``git lfs pre-push``
+    itself; any other pre-push hook without the installer's marker
+    comment is never overwritten.
 
     Raises:
         NotADirectoryError: If ``root`` is not a git repository root.
-        ValueError: If a foreign pre-push hook is installed.
+        ValueError: If a pre-push hook that is neither the installer's
+            nor Git LFS's stub is installed.
 
     """
     # locate the common git directory (shared by every linked worktree)
@@ -157,11 +165,12 @@ def install_pre_push(root: PathLike) -> tuple[pathlib.Path, bool]:
         raise NotADirectoryError(f'No git directory at: {git_dir}')
     # the common dir prints relative to the cwd for the primary layout
     git_dir = (root / result.stdout.strip()).resolve()
-    # refuse to clobber a hook this installer did not write
+    # refuse to clobber a hook this installer did not write, except Git
+    # LFS's own stub, whose upload the generated hook performs itself
     hook = git_dir / 'hooks' / 'pre-push'
     if hook.is_file():
         content = hook.read_text(encoding='utf-8')
-        if _MARKER not in content:
+        if _MARKER not in content and not _is_lfs_stub(content):
             raise ValueError(
                 f'Unrecognized pre-push hook at: {hook} (refusing to overwrite)'
             )
@@ -173,3 +182,31 @@ def install_pre_push(root: PathLike) -> tuple[pathlib.Path, bool]:
     hook.write_text(_PRE_PUSH_HOOK, encoding='utf-8')
     hook.chmod(hook.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
     return hook, True
+
+
+# ------ helper functions
+
+
+def _is_lfs_stub(content: str) -> bool:
+    """Return whether ``content`` is Git LFS's own pre-push hook.
+
+    ``git lfs install``, and a clone made with the LFS filters set,
+    write a stub that guards for the ``git-lfs`` binary and runs
+    ``git lfs pre-push "$@"``; older releases wrote it without the
+    guard. Every non-blank line must be the shebang, a comment, that
+    guard, or that command, and the command must be present, so a hook
+    doing anything else is never mistaken for the stub.
+    """
+    # classify every non-blank line; an unrecognized one is not the stub
+    seen = False
+    for line in content.splitlines():
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        if line == _LFS_PRE_PUSH:
+            seen = True
+        elif not (
+            line.startswith('command -v git-lfs ') and line.endswith('exit 2; }')
+        ):
+            return False
+    return seen

@@ -67,8 +67,8 @@ prose gives as the identity of a repository file is omitted, keeping the
 sentence it supported (a byte match, or a read by commit and path);
 digests inside a program's own printed output are kept as that program's
 record of what it ran with. In both copies the original's batch
-vocabulary is written in the corpus's terms — a lot is a subject, a
-pooled report a batch report, a docket an assignment — and the path of
+vocabulary is written in the corpus's terms (subject, batch report,
+assignment), and the path of
 the review contract the verifiers read, `wiki/nodes/verify.md`, carries
 a one-line gloss naming its surviving law, `wiki/verification.md`.
 

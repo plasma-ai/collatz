@@ -97,8 +97,8 @@ zero survivors) and the spine-4 EMPTY certificate, censuses spine-3
 (3,928,423) with a spread kill sample (`--full` kills all, ~80 s),
 re-derives the FIFO denominators and conservation identity exactly,
 and runs positive/mutation controls. Then read `_proof.md` alongside
-its sections. The engine estates behind the measured legs (pod-engine
-class runs, the FIFO tree builds, the K8/K9/K10/NS drains) are
+its sections. The engine computations behind the measured legs (the
+engine class runs, the FIFO tree builds, the K8/K9/K10/NS drains) are
 finite integer workloads whose load-bearing boundary integers the
 evidence re-certifies; re-running them wholesale is an hours-scale
 compiled workload, documented rather than repeated.

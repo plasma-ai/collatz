@@ -210,6 +210,7 @@ def main() -> None:
         if pooled["pos_j_hops"] else None)
     pooled["longest_stream"] = longest_stream
 
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(pooled, indent=2, sort_keys=True) + "\n")
     print(f"orbits={pooled['orbits']} hops={pooled['hops']} "
           f"fresh={pooled['fresh']} recharge={pooled['recharge']} "

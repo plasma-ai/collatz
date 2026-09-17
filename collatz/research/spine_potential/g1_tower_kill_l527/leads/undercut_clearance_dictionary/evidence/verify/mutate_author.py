@@ -57,7 +57,8 @@ def run_mutation(
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("evidence", type=Path)
-    parser.add_argument("--output-dir", type=Path, default=Path("mutation_output"))
+    parser.add_argument("--output-dir", type=Path,
+                        default=Path(__file__).with_name("output") / "mutation_output")
     args = parser.parse_args()
     evidence = args.evidence.resolve()
     required = {

@@ -152,7 +152,7 @@ in [_proof.md](_proof.md) modulo the cited L375 inputs, evidence green
 in both modes, awaiting an independent adversarial pass.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim as an RC-0 dependency estate converted to a claim: the
+claim as an RC-0 dependency bundle converted to a claim: the
 structure theory of the pair (rho, D) along the ladder that the
 conductor-sieve consumers read]].
 

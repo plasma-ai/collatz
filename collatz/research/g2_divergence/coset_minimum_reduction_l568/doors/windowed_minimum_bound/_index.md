@@ -236,7 +236,7 @@ MIN-GAP's growth at W-tame times by O(x_r p^{1/9}): the ratio can
 diverge, but no faster than the value itself, so any MIN-GAP mechanism
 asserting faster growth is dead on arrival.
 
-**Ways in (the source program's openers, at recorded standing).**
+**Ways in (the earlier record's openers, at recorded standing).**
 The transport-recursion induction (bound m_k against m_{k-1}
 through the general +-3^b (D_{k-1})^{-1}<2> transport form -- and
 NOT through the observed 13-recurrence, which is data, not law,

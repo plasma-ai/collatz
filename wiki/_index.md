@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-09-17T10:09:03Z
+updated: 2026-09-17T16:43:54Z
 ---
 
 # collatz
@@ -34,7 +34,7 @@ defect.
 
 [[lean_authoring|lean_authoring]]: Mechanics of authoring Lean under lean/ on
 the pinned toolchain: build loop, exploratory sources and accepted claim
-surfaces, mathlib name drift, tactic patterns for kernel masonry, kernel-scale
+surfaces, mathlib name drift, tactic patterns for kernel proofs, kernel-scale
 decide, and statement fidelity and data discipline. Complements anatomy.md
 (tiers/audit law); this page is the tooling how-to, with the Collatz-specific
 module names, in-tree shapes, and bare-namespace refactor rule in their own

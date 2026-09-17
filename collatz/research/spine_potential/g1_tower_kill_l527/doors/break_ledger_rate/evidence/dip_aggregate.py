@@ -1,5 +1,5 @@
 import csv, collections, os
-rows = list(csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'block_census_results_exit_tree.tsv')), delimiter='\t'))
+rows = list(csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output', 'block_census_results_exit_tree.tsv')), delimiter='\t'))
 raw = [r for r in rows if r['scope']=='raw']
 # per length: per (parity, m8) cell -> [A, B]
 tab = collections.defaultdict(lambda: collections.defaultdict(lambda: [0,0]))

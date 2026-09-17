@@ -16,9 +16,9 @@ The 383 mapped support modules retain a selected subset of 3,165 authored
 upstream declarations, including 227 private declarations. Their statement
 text is preserved under the documented namespace relocation. Proof scripts
 were adjusted in 66 source files for the pinned toolchain, followed by five
-small proof-expression replacements in four of those files. Seventeen retained
+small proof-expression replacements in four of those files. Eighteen retained
 source comments or docstrings were rewritten or removed to describe the
-excerpt accurately, and 48 more were changed only to American spelling. The
+excerpt accurately, and 49 more were changed only to American spelling. The
 [change record](CHANGES.md) lists the affected files;
 [adaptations.json](adaptations.json) gives the exact before/after text, and
 [retained-declarations.json](retained-declarations.json) lists the selected
@@ -44,6 +44,12 @@ correspondence within the adaptation, not independent verification against the
 external paper. The claim page records the separate standing of whole-statement
 fidelity. The adaptation claims no new positive-density theorem or stronger
 constants.
+
+Two further native files, `Fidelity.lean` and `FidelitySpec.lean`, are the
+reviewer-authored kernel keepers of the fidelity_v2 examination. They are
+neither retained source nor author-side interface: this record's declaration
+inventory excludes them along with the five files above, and the claim page
+records the standing of that examination under its `evidence/verify/`.
 
 ## Original rights and credit
 

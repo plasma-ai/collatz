@@ -38,7 +38,7 @@ authoring subtree until the named gates land.
 
 Value side:
 [[theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]
-(transducer occupancy calculus, G1 estate) holds,
+(transducer occupancy calculus, G1 chapter) holds,
 divergence-conditioned and with H1 consumed nowhere: whenever
 `T + 1 > n_4078`, the running maximum of a divergent positive
 shortcut orbit obeys

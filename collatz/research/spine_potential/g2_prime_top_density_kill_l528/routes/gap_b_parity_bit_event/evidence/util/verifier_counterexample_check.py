@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact verification of pool8's successor-capital counterexample pair."""
+"""Exact verification of the subject-(f) verifier's successor-capital counterexample pair."""
 
 from __future__ import annotations
 

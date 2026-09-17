@@ -284,7 +284,7 @@ antecedent of clause (a).
 The proof never counts windows and uses no orbit-wide distinctness assumption.
 Its only L341 imports are the two disclosed in section 5: clause (iv)'s
 \(E\)-confinement, consumed after cheapness has been proved, and clause (vi)'s
-quoted entrance slope — an analytic clause, recorded at source standing — in
+quoted entrance slope — an analytic clause, carried at recorded standing — in
 the corridor comparison.  It applies separately to every returned odd-point
 Syracuse window.  It also does not reverse (8): a gap above the floor need not
 be expensive.

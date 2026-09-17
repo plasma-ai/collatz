@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: walled** (prose judgment resting on two kill theorems
-proved in the source program and cited here as plain text; the
+proved in the earlier record and cited here as plain text; the
 walling bricks are not filed in this corpus).
 
 **The idea.** The spray residual — dwell-1 runs the run-count law
@@ -64,7 +64,7 @@ anything residue-shaped is already priced into the baseline.
 (2) A pinning exponent genuinely growing with j (the kill measures
 the constant; any instrument that makes the charge grow reopens
 the sum). (3) Retargeting the change-of-measure machinery at the
-far band, where the source program's residual map names surviving
+far band, where the earlier record's residual map names surviving
 demand — the wedge kill is corridor-middle-band-specific.
 Constants-only value (certified contraction on the short-gap band)
 survives the kills and is consumable as calibration.

@@ -352,7 +352,7 @@ def main() -> None:
         "harmonic_bound": {
             "block_start_k": 69,
             "sign_scope": "one and the same bound for the b = +1 root set S_V and "
-                          "the b = -1 never-dip analogue: the survivor counts are "
+                          "the b = -1 never-dip analog: the survivor counts are "
                           "b-blind, and the minus embedding into coefficient "
                           "survival is strict at every level",
             "exact_class_bound": rational(b_exact),

@@ -57,5 +57,7 @@ recorded grounds (prose judgment, not a walling theorem):
    anchoring door]]) can kill.
 
 What survives is the cap itself as a piece of certified arithmetic
-(re-checked in `../../evidence/main.py`) available to any successor
-pricing run-length representations.
+(re-checked in
+[[theory/g2_divergence/div/L271_taut_crash_absorption/_index|L271]]'s
+`evidence/main.py`) available to any successor pricing run-length
+representations.

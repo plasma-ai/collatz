@@ -2,7 +2,7 @@
 """Exact disjoint refutation/reproduction leg for KAPPA's target sign.
 
 The frozen author battery works with Bernstein-series sums, closed forms, and
-periodization; the preserved wave-5 verifier uses direct exponent enumeration
+periodization; the preserved earlier verifier uses direct exponent enumeration
 with a common denominator.  This driver instead enumerates input residues and
 propagates the affine cylinder numerator
 

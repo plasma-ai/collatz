@@ -135,7 +135,7 @@ confirms the struck recipe is not a placement of the fence.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L150 as the ladder-endgame pricing theorem: the faces-only pessimal
-exponent bracket behind the L161/L173 fence estate]].
+exponent bracket behind the L161/L173 fence claims]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
@@ -172,7 +172,7 @@ Closed -- nothing open: the inventory-pricing theorem, the walling of its one
 approach door
 ([[research/g2_divergence/b1/faces_only_pessimal_exponent_l150/doors/placement_relabel/_index|placement_relabel]],
 three independent refutation bricks), and the tier-1 scrutiny are folded into
-the standing prose; the successor estate carries the claim ids
+the standing prose; the successor claims are
 [[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]] and
 [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]].
 

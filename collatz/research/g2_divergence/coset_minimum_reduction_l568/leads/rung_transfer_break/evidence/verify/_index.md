@@ -34,6 +34,5 @@ record moves no tier; the lead stays author-recorded. The verifier's two
 independent legs and its baseline are named in the report's harness index
 but were not adopted into this tree.
 
-Vocabulary. The batch-verification words of the original ('lot', 'pooled') are
-written 'subject' and 'batch' in the retained text, under convention 9; subject
-revision, paths, scope, dates, findings and verdicts are unchanged.
+The current text is the reviewed text, edited in place under convention 9;
+subject revision, paths and verdict are unchanged.

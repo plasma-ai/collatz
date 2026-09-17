@@ -184,10 +184,10 @@ num = 3^d b + 1 — is the SAME coordinate the
 lead carries as an exact law (its A = 3^{d_N} b_N + 1 hop datum and the
 b_N-even-i.o. target), and the same coordinate the (U′) pose reads
 (filed at
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/_index|parity_quota_extinction/evidence/]],
-util/FORMULATION.md). Any future touch of the digit coordinate on this
-page composes across those pages — one coordinate, three readers —
-never duplicates a derivation.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/FORMULATION|parity_quota_extinction/evidence/FORMULATION]]).
+Any future touch of the digit coordinate on this page composes across
+those pages — one coordinate, three readers — never duplicates a
+derivation.
 
 ## What would upgrade this route
 

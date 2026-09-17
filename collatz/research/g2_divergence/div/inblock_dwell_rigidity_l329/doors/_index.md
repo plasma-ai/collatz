@@ -49,7 +49,7 @@ arbitrarily long forced words have nonempty real-interval realizer
 sets (greedy corridor coding of rotation by log2(3)-1), so no
 absolute dwell cap exists at word level. The live edge is exactly
 OUTSIDE the wall: integer realizability of the word classes, which
-L329(c) prices -- the route the source program's later dwell-cap
+L329(c) prices -- the route the earlier record's later dwell-cap
 theorem in fact took.
 
 ***

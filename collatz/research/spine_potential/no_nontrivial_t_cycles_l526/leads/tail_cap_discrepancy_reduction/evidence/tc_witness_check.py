@@ -47,7 +47,7 @@ print("    x = 347 lies on no cycle, so there is no full carry S(w) = x*Delta")
 print("    and the BAND hypothesis is not merely violated -- it is undefined.")
 print("    The witness therefore refutes only an UNCONDITIONAL collapse->prefix")
 print("    seam, exactly as adjudication.md sec.2 records"
-      " ('outside the analogue of the filed corner window').")
+      " ('outside the analog of the filed corner window').")
 print()
 print("=" * 78)
 print("READING: both of ATTACK's (TC) countermodels are band-inadmissible, and")

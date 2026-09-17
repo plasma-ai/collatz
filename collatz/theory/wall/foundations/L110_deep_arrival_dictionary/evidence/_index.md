@@ -53,8 +53,8 @@ v_2(n + 5) = 1 at n = 2^50 + 1. Full mode adds the richer-inventory
 cousin sweep (all expanding 5x+1 cycle phases of period <= 6,
 including -1/3): exactly 6 depth records to 16.
 
-Two honest limits of this dataset, found by the verification
-campaign and stated so no reader over-consumes the green run. The
+Two honest limits of this dataset, found by the independent
+verification and stated so no reader over-consumes the green run. The
 ceiling checks are SLACK-INSENSITIVE on the committed orbits:
 mutants of (iii)(b) with 3^{a(t)} in place of 3^{a(t) + 1}, and of
 the increment form without its factor 2, also pass every committed
@@ -66,7 +66,7 @@ non-definitional exercise of the lock and ceiling at q > 1 germs is
 the second route below.
 
 `verify/main.py` is an independently authored recompute from
-the verification campaign (adopted per the anatomy's second-route
+the independent verification (adopted per the anatomy's second-route
 provision; same law: deterministic, exact arithmetic, exit 0 =
 green, `--quick` supported): a rational-germ sweep of 21020
 arrivals at denominators q > 1 checking the lock (i), floor (i)(b),

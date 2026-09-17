@@ -81,7 +81,7 @@ strength. The elementary coset dictionary -- zero-run law, z_max formula, run
 census, twin negation with the sign-split criterion, and the sieve lemma --
 holds unconditionally for every odd conductor and unit, with proof on this
 page. The exact-and-bidirectional reduction this id once asserted -- every
-residual geometry the source program names, an offset-windowed
+residual geometry the earlier record names, an offset-windowed
 small-representative event for ONE recursive coset family -- is refuted as
 stated: no such inventory theorem exists in this corpus, and the defect record
 below carries the exact findings. What remains of the reduction is the honest
@@ -235,7 +235,7 @@ lower-bounded. No inventory theorem exists: the reduction clause is
 conditional on one, and the defect record prices exactly what it must carry
 (bidirectionality, the integer lift, the window anchor, the 2/3-prime
 identification, domain overlap). The exhaustiveness and shape-uniqueness
-judgments of the source program are not asserted at any strength. Nothing here
+judgments of the earlier record are not asserted at any strength. Nothing here
 asserts the windowed table's constants beyond finite data at recorded
 standing. L545 is cited in the defect record as a bare id only -- read
 context, not consumption.

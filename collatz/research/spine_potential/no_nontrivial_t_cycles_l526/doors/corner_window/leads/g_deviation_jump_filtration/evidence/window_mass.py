@@ -394,7 +394,7 @@ for (a, k, b) in RIGS:
                 break
     rig_report.append({"cell": [a, k], "base": b, "N": n,
                        "low_level_closure": best})
-check("R6 currency: a rig cell realises a <=2-level closure (exclusion does NOT transport)",
+check("R6 currency: a rig cell realizes a <=2-level closure (exclusion does NOT transport)",
       any(r_["low_level_closure"] is not None for r_ in rig_report),
       str(rig_report))
 report["r6_rigs"] = rig_report

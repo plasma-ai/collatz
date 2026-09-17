@@ -270,7 +270,7 @@ def main() -> None:
     exclusions = exclusion_rows()
     seed, interface_checks = randomized_interface_probe()
     print(
-        "PASS lot1_disjoint "
+        "PASS wfe_package_disjoint "
         f"seed={seed} word_length={word_len} blocks={block_count} "
         f"quadratic_pd_positions={pd_count} pd_horizon={pd_stop} "
         f"gap_positions={gap_checks} interface_checks={interface_checks}"

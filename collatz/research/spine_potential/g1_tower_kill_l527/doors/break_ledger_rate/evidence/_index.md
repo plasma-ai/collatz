@@ -23,14 +23,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/block_census.py|block_census.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/block_census_results.json|block_census_results.json]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/block_census_results_exit_tree.tsv|block_census_results_exit_tree.tsv]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/block_census_results_ord_memory.tsv|block_census_results_ord_memory.tsv]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/block_census_results_v3_dictionary.tsv|block_census_results_v3_dictionary.tsv]]: ...
-
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/dip_aggregate.py|dip_aggregate.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/dip_dedupe.py|dip_dedupe.py]]: ...
@@ -63,8 +55,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/newprime_rate_probe.py|newprime_rate_probe.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/newprime_rate_results.json|newprime_rate_results.json]]: ...
-
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/pd_stream_census_recount.py|pd_stream_census_recount.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/polynomial_classification_check.py|polynomial_classification_check.py]]: ...
@@ -93,15 +83,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/tight_face_pinch.py|tight_face_pinch.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/tight_face_pinch_results.json|tight_face_pinch_results.json]]: ...
-
 ***
 
 Every driver here runs in exact integer or rational arithmetic and
 carries mutation controls; each prints its own run line and a green
 verdict. Census figures the door quotes are paired with shared-nothing
-independent re-implementations, and the committed logs, JSON, and TSV
-artifacts beside the scripts carry zero evidentiary weight — re-run to
+independent re-implementations, and the JSON and TSV artifacts a run
+writes under `output/` carry zero evidentiary weight — re-run to
 verify.
 
 `block_census.py` and `indep_controls.py` import `sympy` (`factorint`
@@ -115,7 +103,9 @@ uv run --no-sync --with sympy python indep_controls.py
 ```
 
 The census writes its JSON and the three TSV tables beside the named
-output; both runs take seconds.
+output; both runs take seconds. `dip_aggregate.py` reads
+`output/block_census_results_exit_tree.tsv`, so run `block_census.py`
+with that output path first.
 
 `staircase_counterexamples.json` records each strict step's positive
 difference 3^{qd} − 2^{q(k+1)−p} as a certificate of the computed

@@ -93,7 +93,7 @@ rigidity setting, consumed as definitions. The census core (i)-(iv) is what the
 live door
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 consumes as its return-gap pin and per-word rigidity, and Corollary T3a is the
-mid-band closure that the source program's later verification estate (its
+mid-band closure that the earlier record's later verification work (its
 L382/L383/L390 rows, recorded in that door's frontier paragraph) built on. The
 claim is filed so those consumers cite a claim of this corpus rather than an
 unfiled registry id.
@@ -129,7 +129,7 @@ re-checks all four clauses exhaustively at small j; the analytic
 clauses (v)-(viii) are adopted at their source standing (below).
 
 **Statement notes (fidelity).** The source row of record is the
-window-census row of the source program's spray pod (its registry
+window-census row of the earlier record's spray family (its registry
 id L341, alias night2_P06_window_census). Its census definitions
 are reproduced here exactly as its own exhaustive census program
 computed them (down-exit from B_j, first return, orbit-free cap
@@ -143,7 +143,7 @@ this corpus at tier 1; its finite-hover-mass antecedent is unconditionally
 satisfied on distinct-values orbits by
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b). What the
 tree cannot warrant has narrowed to this claim's own analytic clauses
-(v)-(vii), which remain at source-recorded standing.
+(v)-(vii), which remain at their recorded standing.
 
 **How to verify.** `evidence/main.py` runs the exhaustive
 orbit-free census at j = 10 and 12 (`--full` adds j = 14): for
@@ -189,7 +189,7 @@ true and strictly slack (same-word exits are congruent mod 2^{E+1}).
 Both displayed derivations are repaired on this page rather than
 carried, each repair being exactly the verifier-certified argument;
 the page as repaired has not itself been through a fresh whole-row
-pass.  Second, clauses (v)--(viii) are recorded at source
+pass.  Second, clauses (v)--(viii) carry the earlier record's
 standing and are not re-derived in-tree, so no in-tree pass can
 warrant them; the verifier audited them at that standing and flagged
 that clause (v)'s first-term coefficient 0.07839 exceeds the

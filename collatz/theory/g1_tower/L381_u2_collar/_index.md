@@ -182,7 +182,7 @@ explicitly separate: the collar prices pairs given their
 (u, O, E, floor); (t1) would supply the hypothesis that priced pairs
 occur. They compose; neither subsumes the other.
 
-Verification history, recorded honestly: the source program ran
+Verification history, recorded honestly: the earlier record ran
 refutation-charged passes over the collar assembly, the
 dual-completion pinch (one scope caveat on a single hand-off
 sentence, recorded on

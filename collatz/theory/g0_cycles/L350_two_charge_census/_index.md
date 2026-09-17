@@ -82,7 +82,7 @@ The d' = 149 entry of the (1,1) census — one cyclic orbit counted at
 its 8 balanced cuts — is the census reading of an honest 3x+149
 cycle living inside the corner cell's doubled determinant.
 
-**What the id carries — and what it does not.** The old estate row
+**What the id carries — and what it does not.** The old row
 under this id packaged the census identity with the m = 92 word-sum
 floor. The floor half is not restated here: with its equality case
 it is the two-word spectrum of
@@ -112,7 +112,7 @@ in [_proof.md](_proof.md), evidence green in both modes, awaiting an
 independent adversarial pass.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim as the census half of a split RC-0 estate: spectral pair
+claim as the census half of a split RC-0 row: spectral pair
 statistics at the corner cell's prime determinant counted exactly by
 closed two-charge chains at the doubled cell]].
 
@@ -123,7 +123,7 @@ closed two-charge chains at the doubled cell]].
 - [x] Evidence green in both modes: all seven T values of record,
   the bijection at three charges, exhaustive scan-vs-image equality
   at the toy cells, the load-bearing balanced cut.
-- [x] The old estate row's word-sum floor is subsumed by L371
+- [x] The old row's word-sum floor is subsumed by L371
   (ii)/(v) and recorded at RC-0's (U3) clause — not carried here.
 - [ ] Independent fresh-context adversarial verification (tier
   0 -> 1).

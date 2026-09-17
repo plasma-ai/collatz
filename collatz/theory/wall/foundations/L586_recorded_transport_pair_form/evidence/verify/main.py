@@ -42,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     completed = subprocess.run(command, capture_output=True, text=True)
     log = args.output_dir / "integer_orbits_independent.log"
     log.write_text(completed.stdout + completed.stderr)
-    sentinel = "LOT 1 INDEPENDENT INTEGER-SIDE ASSERTIONS PASSED"
+    sentinel = "SUBJECT 1 INDEPENDENT INTEGER-SIDE ASSERTIONS PASSED"
     passed = completed.returncode == 0 and sentinel in completed.stdout
     result = args.output_dir / "results.json"
     result.write_text(

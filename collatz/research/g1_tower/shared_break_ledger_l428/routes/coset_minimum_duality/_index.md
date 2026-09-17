@@ -3,7 +3,7 @@ name: research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality
 desc: |
   One object for both horns: THEOREM U's g ≡ 1 face is L561(e) with
   orbit slots (two-sign form), so the G1 demand stream and the
-  coset-minimum estate sample ONE object rep_M(u·s^{−j}) with shared
+  coset-minimum chapter sample ONE object rep_M(u·s^{−j}) with shared
   extremal realizers; one mint — bad-set law, proper-segment floor,
   cross-block rigidity — is the single remaining new-mathematics
   slot for both. Serves g1. Posed: the duality lemma, the import

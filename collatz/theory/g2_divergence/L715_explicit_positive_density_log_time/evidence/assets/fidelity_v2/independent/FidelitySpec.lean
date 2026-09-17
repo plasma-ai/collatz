@@ -15,7 +15,7 @@ M_bound, m, J, t, E, B, c, X0`), cross-checked against the licensed source
 expression excerpts. Two presentational choices are recorded here:
 * the transcript's `8^32768` is written `base ^ Kcut` with `base = 8`,
   `Kcut = 32768` (survival step) and `8 ^ (4 * Aw)` with `Aw = 8192` (scale
-  threshold), i.e. the source's own parameterisation; `4 * 8192 = 32768` is
+  threshold), i.e. the source's own parameterization; `4 * 8192 = 32768` is
   checked separately in `Fidelity.lean`;
 * the transcript's `(32 A_star D_star)^A_star` is written with the literal
   exponent `6409 = A_star`.

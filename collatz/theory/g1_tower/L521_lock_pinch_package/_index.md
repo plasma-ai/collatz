@@ -193,7 +193,7 @@ the repaired, verified statement, and the witness x_s = 2^20 - 1 is
 committed in the evidence so the repair stays load-bearing.
 
 The frozen record also cross-checked floor/ceiling verdicts against
-a separately-custodied window checker; that estate is not part of
+a separately-custodied window checker; that checker is not part of
 this corpus, so the leg is not carried -- the displays are instead
 re-verified directly by exact integer comparison on every battery
 window here.

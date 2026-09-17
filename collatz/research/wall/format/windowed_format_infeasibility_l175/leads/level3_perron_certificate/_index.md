@@ -65,7 +65,7 @@ native. The k = 2 system is printed in full in the source's
 appendix, from which the general construction is mechanical (so the
 L83 door records); the source is I. Krasikov and J. C. Lagarias,
 "Bounds for the 3x+1 problem using difference inequalities", Acta
-Arith. 109 (2003) 237-258 (arXiv collatz/0205002) -- tier-0 context,
+Arith. 109 (2003) 237-258 (arXiv math/0205002) -- tier-0 context,
 held on the analytic shelf
 ([[library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
 held source whose Table 2 carries the gamma_k ladder and whose
@@ -95,7 +95,7 @@ kl_certificate_nexus lead, which names the in-tree LP machinery
 the wall's format-gap theorem, a tier-2 row -- as a datum
 G2'-killer pricing can consume without the quoted-constant caveat;
 and it moves the record 0.84-shape floor of L83(c) toward the
-certified grade the b1 B-floor estate trades in --
+certified grade the b1 B-floor chapter trades in --
 [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191's closed roadmap
 pre-authorizes lifting the B-floor by the same Step 4' for any
 certified rung above 41/64]], and

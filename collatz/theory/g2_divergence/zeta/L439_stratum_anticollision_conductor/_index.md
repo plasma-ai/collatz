@@ -109,13 +109,13 @@ corrupted-C falsifiability probe; `--quick` ~0.1 s, full ~0.4 s
 
 **Fidelity and provenance.** This claim carries a minted id: its
 content was historically filed under the bare-slug
-`truncated_explicit_formula` estate (lemma slug zeta1_5, the
+`truncated_explicit_formula` page group (lemma slug zeta1_5, the
 anti-collision/conductor section), which carried no registry row of
 its own. The filed statement adds the explicit "fails mod 2^(A-2)"
 direction (equivalent to the source's attainment claim, no drift),
 and the source's F-4 cross-stratum scope repair is declared in the
 page's own prose. Nothing on this page inherits external standing
-from the old estate; the proof and evidence are self-contained.
+from the old record; the proof and evidence are self-contained.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L439 as the anticollision bookkeeping of its zeta lane: exact 2-adic

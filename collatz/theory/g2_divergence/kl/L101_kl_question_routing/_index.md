@@ -179,7 +179,7 @@ original attacks (the fixed-member lift-extension probe that grounded
 the statement's scope sentence, Ray-Pattern on S_W both tracks,
 planted-cycle necessity, K = 7, 8 enumeration) that failed to refute
 the claim.
-The review's three precision findings are folded at source (the
+The review's three precision findings are folded in (the
 Lemma-F scope sentence in the statement and _proof.md, the stale L99 part
 numbering here and in L99's significance prose, and an F/G track swap in
 one _proof.md sentence); its harness is preserved verbatim as

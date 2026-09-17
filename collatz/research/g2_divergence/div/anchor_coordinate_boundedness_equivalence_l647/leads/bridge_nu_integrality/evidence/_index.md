@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/evidence
@@ -20,6 +20,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/_index|..]]
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/evidence/main.py|main.py]]: ...
+
+[[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/evidence/rung_shadow_PROOF_AUDIT|rung_shadow_PROOF_AUDIT]]: Tier-0 lead record distinguishing the rung-shadow probe's falsified
+literal ceiling deadline from the repairable strict stratum lemma, with
+the exact falsifier of the formulation actually probed.
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/evidence/verify/_index|verify/]]: Standalone exhaustive check of the unconditional A1 discharge (the
 negative-lane lemma): all 524,286 nonempty parity words to length

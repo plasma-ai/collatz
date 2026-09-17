@@ -1,7 +1,7 @@
 ---
 name: theory/wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/verify
 desc: |
-  Independent second verification route for L159: the campaign's
+  Independent second verification route for L159: the verifier's
   shortcut-free LTE recompute (full-bigint valuations, no pow-mod
   on the verdict path, product-split identity, growth along
   N = 2^k), the Lemma 4 fence sweep on both strata and both signs
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` preserves the verification campaign's surviving attack
+`main.py` preserves the independent verification's surviving attack
 leg runnable, adopted under the anatomy's second-route provision:
 the LTE legs are recomputed shortcut-free (3^N as a full bigint,
 no modular shortcut anywhere on the verdict path) with the mod-8

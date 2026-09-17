@@ -37,5 +37,6 @@ harness, with corner_rescope_report carrying its verdict —
 refuted-as-stated on the provenance sentence alone.
 Both reports are their verifiers' documents, edited in place under
 convention 9, keeping their subject revisions, paths, scope, dates and
-verdicts, naming each verifier by role and writing the batch vocabulary
-in the corpus's terms (subject, batch).
+verdicts, naming each verifier by role, writing the batch vocabulary
+in the corpus's terms (subject, batch) and writing the scratch
+directories in the rerun commands as neutral ignored `tmp/` paths.

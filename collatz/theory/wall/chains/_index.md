@@ -1,7 +1,7 @@
 ---
 name: theory/wall/chains
 desc: |
-  The chain-structure family (the wr2 estate): the format theorems
+  The chain-structure family (wr2): the format theorems
   for INTO-1 odd chains — the chain-structure theorem factoring every
   value-reading floor through margin data, the last-letter shift and
   its sign involution, the VR1 and VR2 floor kills, Direction-B

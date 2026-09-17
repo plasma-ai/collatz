@@ -144,7 +144,7 @@ def thick_phase_mutation(source: str) -> dict[str, object]:
     new = "pred=-10**100"
     assert source.count(old) == 1
     mutant = source.replace(old, new)
-    with tempfile.TemporaryDirectory(prefix="lot_d_thick_mutation_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="dichotomy_thick_mutation_") as tmp:
         path = Path(tmp) / "mutant.py"
         path.write_text(mutant)
         run = subprocess.run(
@@ -375,7 +375,7 @@ def main() -> int:
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
-    print("LOT_D_REFUTATION_FOUND")
+    print("DICHOTOMY_REFUTATION_FOUND")
     print(
         "same S3 coset at seed 3, k=0/1, despite odd counts 0/1: "
         "the page's unrestricted iff is false"

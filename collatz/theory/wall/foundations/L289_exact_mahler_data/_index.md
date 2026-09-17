@@ -156,7 +156,7 @@ deliberately not a door -- nothing anywhere needs it.
 - [x] Machine evidence green in quick and full modes; slope attainment
   machine-attested for m <= 4 and load-bearing nowhere -- consumers
   use only the valuation lower bound.
-- [ ] Independent adversarial verification of the estate (this page together
+- [ ] Independent adversarial verification of the pair (this page together
   with its consumer L290) -- the standing demand recorded on L290's
   [[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification]]
   door.
@@ -167,7 +167,7 @@ deliberately not a door -- nothing anywhere needs it.
 
 **Next:**
 
-1. Discharge the estate-verification demand: a fresh-context refutation
+1. Discharge the verification demand: a fresh-context refutation
    pass over this page and L290 together warrants tier 1 for the pair.
 2. Open the transfer-operator variant only if a tail-functional
    consumer appears that genuinely needs backward (spectral) data.

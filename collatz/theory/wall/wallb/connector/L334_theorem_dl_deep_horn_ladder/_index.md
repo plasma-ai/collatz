@@ -269,7 +269,7 @@ the undercut-ledger row
 counts hop-kinds, and the two counts
 are reconciled there.
 
-**Estate note.** The old corpus's registry row L345 (the deep-horn
+**Provenance note.** The old corpus's registry row L345 (the deep-horn
 demand ledger) is absorbed across this page and
 [[theory/g1_tower/L380_theorem_nd/_index|L380]]; the old id is retired, not
 refiled.

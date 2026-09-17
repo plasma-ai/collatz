@@ -187,7 +187,7 @@ only-loop-into-1 sweep), the unique tight witnesses on the 19-letter stem, the
 toll re-entry pricing, the hard/soft deaths at the named states, the
 prefix-family carrier counts, the minus row with its first break at l = 26, and
 planted-violator controls at l = 25 AND l = 27 (the 26..28-range control cell
-that the frozen estate had left owed) plus a bound re-cut. Two authoring house
+that the frozen record had left owed) plus a bound re-cut. Two authoring house
 rules carried from this row's verification history: transcribe machine numerics
 VERBATIM into prose (every display slip in this row's history came from
 paraphrase-time embellishment, none from the recorded facts), and attest

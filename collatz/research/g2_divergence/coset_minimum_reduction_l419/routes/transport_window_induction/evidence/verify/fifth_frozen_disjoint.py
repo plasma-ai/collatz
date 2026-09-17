@@ -270,7 +270,7 @@ def main() -> int:
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
-    print("LOT_C_DISJOINT_PASS")
+    print("FIFTH_FROZEN_DISJOINT_PASS")
     print(f"candidate_total={result['candidate_total']}")
     print("first_plus_argmin=[1], first_minus_argmin=[3]")
     print("three_twist_named_checks=5")

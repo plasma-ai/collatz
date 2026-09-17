@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for Lot 4 (DIV* density law, dimension ceiling,
+"""Independent exact verifier for subject 4 (DIV* density law, dimension ceiling,
 THEOREM D formulas).
 
 This file imports none of the author's evidence code.  R1's sharpness on w_FE
@@ -250,7 +250,7 @@ def main() -> None:
     constants = constants_check()
     pairs, rows = theorem_d_sweep(args.criterion_shift)
     print(
-        "PASS lot4_disjoint "
+        "PASS density_law_disjoint "
         f"seed={SEED} wFE_length={word_len} band_contacts={contacts} "
         f"height_identity_trials={trials} covering_cells={covering} "
         f"constants={constants} sweep_pairs={pairs}"

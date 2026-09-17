@@ -123,9 +123,10 @@ repository build or the claim axiom audit; the original fixture entrypoint
 above remains separate.
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md)
-(Legendre's criterion cited classically). Tier 2 is warranted by
-[Fable's eligible non-author promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
-for `Collatz.L3.claim : Collatz.L3.statement` at revision
+(Legendre's criterion cited classically). Tier 2 is warranted by the
+[eligible promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
+of the non-author decider (Claude Fable 5.1) for
+`Collatz.L3.claim : Collatz.L3.statement` at revision
 `dcf6bc8f01071fde76845f9088e3c036245c3a62`, with the retained
 whole-statement fidelity examination and distinct accepted grade, and the
 [completed non-author clean gate](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY.md).
@@ -162,7 +163,7 @@ The traversal, count and minimum definition bodies are preserved in an L3-local
 [Definitions.lean](../../../../lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean)
 leaf. The
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|retained whole-statement fidelity examination and accepted distinct grade]]
-record the independent Codex examiner and the distinct Claude Fable 5.1
+record the independent examiner and the distinct Claude Fable 5.1
 grader, both fresh-context and sealed. The accepted finding covers the
 shared scope, all five clauses and their conjunction: (iii)-(iv) inherit the
 positive-cycle and k >= 1 hypotheses, repeated visits retain multiplicity,
@@ -174,15 +175,15 @@ primary historical report and exact reviewed inputs. This new fidelity finding
 is separate from that historical limitation.
 The [non-author clean gate record](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_RECORD.json)
 records the successful build and axiom audit at `dcf6bc8f`, with Lean subtree
-`bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. Fable's
+`bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. The non-author decider's
 [separate promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
 finds the grader's filing conditions met and warrants tier 2 while that Lean
 subtree, the statement and Lean field, and the retained evidence as filed at
 that revision remain unchanged. The exact decision preserves the disclosed
-independence, role and interpretation limits. Fable was the lifecycle
-operator, distinct from the examiner, grader and author; the decision
-discloses the shared model family with the grader. The gate checked
-refusal-stamp freshness and did not rerun the full refusal suite.
+independence, role and interpretation limits. The decider was also the
+lifecycle operator, distinct from the examiner, grader and author; the
+decision discloses the shared model family with the grader. The gate
+checked refusal-stamp freshness and did not rerun the full refusal suite.
 
 **Literature.** Consistency-only:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds

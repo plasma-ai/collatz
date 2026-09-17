@@ -27,7 +27,7 @@ row L398, now filed as
 outright by (B+1)-bonacci thinning with exact finite run mass,
 and extends to window-shallow orbits -- but it names its own
 unreached stratum: DRS, the deep-run spray, the one unconditional
-CARRY-side rate input the source program identified as exactly
+CARRY-side rate input the earlier record identified as exactly
 the missing rate shape of the DIV face's counting law. Nothing
 prices DRS; price(DRS) is the reduction's third named gap.
 
@@ -38,5 +38,5 @@ structure (quoted in
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]])
 constrains how often deep runs can recur at scale, which is
 exactly the supply DRS spends. If the pincer lands, the
-reduction is three-gap. Cheap and unowned in the source program;
+reduction is three-gap. Cheap and unowned in the earlier record;
 still unowned here.

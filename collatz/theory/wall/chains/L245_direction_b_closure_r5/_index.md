@@ -173,7 +173,7 @@ fact]], [[theory/wall/wallk/L186_realized_class_congruence/_index|L186's level-0
 congruence]]) are cited in prose there.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the r \<= 5 closure as
-the wr2 estate's class-minimum kill delivered on its range: the value-reading
+the wr2 family's class-minimum kill delivered on its range: the value-reading
 design space's sign content there is exactly the proved mu-shift identity]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier

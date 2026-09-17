@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for Lot 3 (LEMMA A / THEOREM B / COROLLARY C).
+"""Independent exact verifier for subject 3 (LEMMA A / THEOREM B / COROLLARY C).
 
 This file imports none of the author's evidence code.  The block geometry is
 rebuilt from the pinned prose (d_q = 6q + 24, greedy maximal m by monotone
@@ -283,7 +283,7 @@ def main() -> None:
     trials = corollary_c_check(40, 96)
     geometry = reference[0]
     print(
-        "PASS lot3_disjoint "
+        "PASS dimension_floor_disjoint "
         f"seed={SEED} members={member_count} blocks_lemmaA={len(geometry)} "
         f"pd_positions={pd_count} slot_flips={flips} isometry_trials={trials}"
     )

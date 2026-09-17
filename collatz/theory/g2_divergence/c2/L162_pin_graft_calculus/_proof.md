@@ -285,9 +285,8 @@ it down to the exact floor A = 3^2 - 1 = 8 -- but those witnesses
 carry NO exponent certificate (true backward trees have unknown
 counting exponent), so certified-exponent coverage stops at the cap
 constant. Closing the band -- a certified-exponent model with a
-class-1 element of size in [8, ~894) -- is the named open item
-behind [the close-the-subfloor-band
-door](doors/close_the_subfloor_band/_index.md); a proof that it
+class-1 element of size in [8, ~894) -- is the named open item behind
+[[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|the close-the-subfloor-band door]]; a proof that it
 CANNOT close would be a genuine mixed-axiom obstruction (the pin
 would cost exponent below the cap constant), which is
 missing-ingredient territory. Either outcome sharpens the

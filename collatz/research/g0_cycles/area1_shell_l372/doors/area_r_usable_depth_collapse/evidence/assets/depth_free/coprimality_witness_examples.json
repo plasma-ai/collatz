@@ -105,7 +105,7 @@
   ],
   "levels_requiring_modular_residue_step": 10,
   "prime_search_strict_upper_bound": 20000,
-  "scope": "Supplemental finite examples for cp_witness_periods.py; complete period and coverage summaries are in ../../depth_free/cp_witness_output.json.",
+  "scope": "Supplemental finite examples for cp_witness_periods.py; complete period and coverage summaries are written by cp_witness_periods.py under its output/ directory (cp_witness_output.json) on each run.",
   "smallest_prime_by_period_displayed_prefix": [
     [
       4,

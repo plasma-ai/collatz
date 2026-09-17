@@ -572,16 +572,16 @@ independent re-implementations `evidence/indep_census.py` (structural
 counts, the face table over all exits),
 `evidence/indep_census_blockexits.py` (the face table restricted to
 block exits — reproduces 150,713 / 13,488 / 95,554 / 41,671 / 9,475 /
-4,013 exactly), `evidence/indep_pilot_and_pd.py` (the strict pilot
-table to six decimals), `evidence/indep_controls.py` (the ord-lattice
-lemma, the twin-lane sign mutation, the informativeness probe); the
-generator of record `evidence/block_census.py` with its data artifacts
-(`block_census_results.json`, the three TSV tables — byte-identical
-across three runs on record); and the dip analysis
-`evidence/dip_aggregate.py`, `evidence/dip_mechanism.py` (the three
-coset lemmas + escalator law, enumeration-verified),
-`evidence/dip_realized.py`, `evidence/dip_dedupe.py` (the dedup
-collapse; logs beside each).
+4,013 exactly), `evidence/indep_pilot_and_pd.py` (the strict pilot table
+to six decimals), `evidence/indep_controls.py` (the ord-lattice lemma,
+the twin-lane sign mutation, the informativeness probe); the generator
+of record `evidence/block_census.py`, whose data artifacts
+(`block_census_results.json` and three TSV tables, written under
+`output/`) were byte-identical across three runs on record; and the dip
+analysis `evidence/dip_aggregate.py` (reads the census's exit-tree TSV
+from `output/`), `evidence/dip_mechanism.py` (the three coset lemmas +
+escalator law, enumeration-verified), `evidence/dip_realized.py`,
+`evidence/dip_dedupe.py` (the dedup collapse; logs beside each).
 
 **Obstruction record (dead candidate, do not retry).** The LOCK-ratchet
 linear law `E + (Δlog₂m)_+ ≥ ((5 − 3·L3)/5)·Q` is refuted on the flat
@@ -1647,7 +1647,7 @@ witnesses (`maxJ = 24` at `d_0 = 200`, `maxJ = 77` at `d_0 = 1000`) two
 orders beyond the door's earlier `maxJ ≤ 4` executions.
 
 **Evidence.**
-`../../../../g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/evidence/main.py`
+`../../../../g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/evidence/main.py`
 (the smooth-support lead's battery; its `util/staircase_completion.py`
 leg runs the actual completions `d_0 = 20, 40, 5`, cylinder lifts
 `10^{12}` and `10^{30}`, and one executed even-tail completion at
@@ -1791,13 +1791,13 @@ demonstration; five checks). Run: `python3 radical_rate_slack.py`;
 expect `RESULT GREEN` (log of record beside it).
 `evidence/tight_face_pinch.py` (the tight-face identity and bracket on
 4,313 real tight hops, exact `Fraction` certificates). Run:
-`python3 tight_face_pinch.py --output tight_face_pinch_results.json`;
-expect `RESULT GREEN` (JSON and log beside it).
+`python3 tight_face_pinch.py --output output/tight_face_pinch_results.json`;
+expect `RESULT GREEN`.
 `evidence/newprime_rate_probe.py` (the calibration probe: fresh/recharge
 rates, recharge runs, smooth-chain maxima; stdlib, deterministic,
 bounded). Run:
-`python3 newprime_rate_probe.py --output newprime_rate_results.json`;
-expect `RESULT GREEN` (JSON and log beside it). L580(a)/L611 standings
+`python3 newprime_rate_probe.py --output output/newprime_rate_results.json`;
+expect `RESULT GREEN`. L580(a)/L611 standings
 are read live from the ledger, as stated above.
 
 ## The CG threshold collapse — the grammar carries zero demand beyond its threshold (tier 0, author-recorded)

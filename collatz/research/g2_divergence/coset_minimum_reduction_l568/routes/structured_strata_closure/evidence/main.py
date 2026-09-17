@@ -64,7 +64,7 @@ from its recorded verdict:
                                   status: PASS.
 
 The four-line threshold derivation and its quantifier audit live at
-assets/rung_local_epsilon_PROOF_AUDIT.md; the derivation is algebraic
+rung_local_epsilon_PROOF_AUDIT.md beside this driver; the derivation is algebraic
 for arbitrary odd D, D_prev >= 3, while the epsilon floor and constant
 comparison are finite-record facts pinned by the sweep.
 

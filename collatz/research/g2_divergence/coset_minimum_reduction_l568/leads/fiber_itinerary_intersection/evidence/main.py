@@ -26,7 +26,7 @@ def run(cmd: list[str]) -> None:
 
 
 def main() -> int:
-    with tempfile.TemporaryDirectory(prefix="fibre-itinerary-evidence-") as raw:
+    with tempfile.TemporaryDirectory(prefix="fiber-itinerary-evidence-") as raw:
         cert = Path(raw) / "certificate.json"
         run([sys.executable, str(UTIL / "driver.py"), "--certificate", str(cert)])
         run([sys.executable, str(UTIL / "verify.py"), str(cert)])

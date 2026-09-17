@@ -28,7 +28,8 @@ convict each mutation.
 ***
 
 The keeper harness of the independent verification cycle this lead
-survived, preserved verbatim (`verify_inventory_fence.py`, notes in
+survived, preserved with its printed batch label named for the subject
+(`verify_inventory_fence.py`, notes in
 `HARNESS_NOTES.md`). Run from the repository root:
 
 ```sh

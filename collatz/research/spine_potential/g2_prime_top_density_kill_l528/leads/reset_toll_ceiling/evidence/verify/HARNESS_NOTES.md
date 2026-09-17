@@ -56,6 +56,6 @@ dynamic programming.
   time \(0\) is a depth-zero pd time before the first anchor.
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`verify_lot1.py` as `verify_reset_toll.py`. This is path maintenance only,
-recorded in Git; no check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

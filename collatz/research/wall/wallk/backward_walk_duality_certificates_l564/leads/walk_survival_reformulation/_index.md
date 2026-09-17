@@ -7,7 +7,7 @@ desc: |
   letters in reverse. Consequences: the two stems of clause (3) are
   exactly the basin of the walk's unique fixed point (proved), the
   census table re-derives by an unrelated method (tau <= 32), and
-  the estate's residual pointwise gap becomes one sentence about a
+  the chapter's residual pointwise gap becomes one sentence about a
   single deterministic orbit structure.
 tags: []
 sources: []
@@ -145,7 +145,7 @@ least-representative census, or clause (2)'s monotone-pruning completeness;
 and the derived record sequence 4, 10, 91,
 103, 155, 175, 263, 334, 6922, 15148, 16606, 24394, ... is absent from the
 OEIS (probed with and without multiplicities; the empty result validated by
-a control probe). The equivalence packaging carries the estate's novelty
+a control probe). The equivalence packaging carries the chapter's novelty
 weight; the walk map and its death question do not. The neighboring
 both-parity scan already named on this claim's roadmap may overlap it.
 
@@ -154,5 +154,5 @@ identity for all `tau` directly from clause (1), which turns the equivalence fro
 conditional into a theorem. (ii) Prior-art largely settled at theorem level
 (the prior-art lead beside this one; residue: the Banerji primary and the three
 named completeness-neighbor checks recorded there). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
-no non-dying divergent orbit — which is where the estate's pointwise gap now
+no non-dying divergent orbit — which is where the chapter's pointwise gap now
 lives.

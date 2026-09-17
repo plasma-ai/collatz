@@ -265,7 +265,7 @@ a separately named non-ledger payoff.
   [[research/g2_divergence/ks_mass_closing_composite_l565/doors/composed_write_up/_index|composed_write_up]]
   (G1 -- discharges hypothesis (1)) -- retained for its named non-ledger
   consumer: the exhaustive window-to-run allocation is also the
-  orbit-run-decomposition object the source program's kernel spine needs.
+  orbit-run-decomposition object the earlier record's kernel spine needs.
   The remaining doors --
   [[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail]]
   (G2 -- discharges hypothesis (3)),
@@ -307,7 +307,7 @@ share is the minimal import filling that gap.
 1. composed_write_up (G1) -- the one clause with a named non-ledger
    consumer: write the window-to-run-to-mass bookkeeping as ONE verified
    argument delivering hypothesis (1)'s exhaustive disjoint allocation;
-   it is the orbit-run-decomposition object the source program's kernel
+   it is the orbit-run-decomposition object the earlier record's kernel
    spine needs. No other door is owed for the KS ledger itself --
    [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] supplies
    that conclusion without any of hypotheses (1)--(5).

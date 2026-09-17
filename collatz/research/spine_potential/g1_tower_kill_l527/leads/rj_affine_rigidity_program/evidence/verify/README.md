@@ -39,6 +39,5 @@ PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill
 ```
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`wave7_verify_wstar.py` as `verify_wstar.py`. This is path maintenance only,
-recorded in Git; no check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+no check, datum or verdict was edited.

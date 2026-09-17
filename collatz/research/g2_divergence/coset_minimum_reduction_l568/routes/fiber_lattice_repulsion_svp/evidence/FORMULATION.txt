@@ -3,7 +3,7 @@
 ## Lead as surveyed
 
 `[01] orbit_prefix_fair_share`, specifically its third proposed probe, which
-converges with the previously named `fibre_lattice_repulsion_svp` lead: build
+converges with the previously named `fiber_lattice_repulsion_svp` lead: build
 the `(2L+1)`-dimensional `u`-twisted corner lattice at the fourteen decided
 rows, weight it by `(2^{d_i};q)`, and test for the bounded near-periods that
 the survey called the enemy inventory.

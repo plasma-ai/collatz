@@ -31,11 +31,3 @@ util/ holds the primary probes and verify/ the shared-nothing
 rebuilds; main.py gates the subject. Point every driver at a scratch
 output destination and require exit 0 — committed outputs carry zero
 evidentiary weight.
-
-File names. The route's own counterexample driver
-`util/pool8_counterexample_check.py` is filed as
-`util/verifier_counterexample_check.py`, named for the batch verification it
-re-implements; its `--run-stamp` option and the `run_stamp` field of its JSON
-record are dropped. The `util/t16_run_mutations.py` and
-`util/deposit_ledger_probe.py` drivers and the `verify/t16_salvage/` legs drop
-the same option and field.

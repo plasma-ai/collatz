@@ -217,9 +217,9 @@ door carries the timing residual with its engineered intercept battery; together
 they are the exact price of closing the face in full.
 
 The claim holds at tier 1: an independent fresh-context refutation review --
-the minting declaration verified honest against the old lock estate (inline
+the minting declaration verified honest against the old lock record (inline
 content with no registry row of its own, load-bearing for the splice program's
-M1 leg, justifying the mint over a fold), the statement matched to the estate
+M1 leg, justifying the mint over a fold), the statement matched to the old
 row in every clause, and all three declared repairs scrutinized hardest and
 found genuine (the c_mid -> c_max kill criterion confirmed conservative against
 the pinned supplier's any-phase form, with all rows and the sweep surviving
@@ -233,7 +233,7 @@ Theorem L's composition), with the Diophantine spine self-derived from
 determinant and straddle and the dependency direction confirmed acyclic (nothing
 consumed from L313/ L362/L363; wall-side pins only); both evidence modes green
 with three mutation probes convicting red and fast; the doors matched to the
-estate's dated correction blocks exactly; and original attacks the filed
+record's dated correction blocks exactly; and original attacks the filed
 evidence never runs -- both zero windows re-verified by an independent word
 engine to the full (1054,665) window, c_max recomputed by affine composition
 over all rotations at both kill rungs, the anti-aligned control realizing 357

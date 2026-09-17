@@ -161,7 +161,7 @@ holding at all depths to 64 in both gauges with worst margin 1.2513;
 and an end-to-end genuine-T integration of the real backward tree of
 u0 = 8 to depth 40, where transport, enablement, live-set predictions
 and s~ windows all match actual arithmetic) -- failed to refute the
-claim. One cosmetic finding was folded at source: the evidence's
+claim. One cosmetic finding was folded in: the evidence's
 transfer-check labels now print the rate constants from the variables
 the comparison actually uses. The review's harness is preserved as
 the second-route check under

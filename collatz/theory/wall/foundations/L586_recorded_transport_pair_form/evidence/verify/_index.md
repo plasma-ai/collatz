@@ -40,8 +40,9 @@ constructions they audit.
 
 `integer_orbits_independent.py` is the frozen verifier-authored leg — its
 checks preserved, not this claim's authorship; the batch vocabulary of its
-docstring was edited under convention 9.  `main.py` provides claim-local
-execution plumbing and does not modify its checks.
+docstring and of its printed pass line was edited under convention 9.
+`main.py` provides claim-local execution plumbing, matches the edited pass
+line, and does not modify its checks.
 `grading_record.md` is the commissioning manager's report-contract grade of
 the source verification report (a grade of report shape, not a tier move),
 with its mechanical checker adopted beside it as
@@ -49,8 +50,8 @@ with its mechanical checker adopted beside it as
 `component_report.md`; an explicit `--report` selects another report. The
 checker's expected section headings and leg file names follow the retained
 report's batch vocabulary and leg names, edited in step with the report
-under convention 9; in the report as the verifier filed it, the headings
-read `Lot N` and the two legs carry their pre-rename file names.
+under convention 9; the current text is the reviewed text, and the subject
+revision, paths and verdicts are unchanged.
 
 The frozen Subject 1 artifact named by
 [component_report.md](component_report.md) is retained verbatim as
@@ -69,6 +70,7 @@ tier-1 countersign.
 the verifiers' documents, edited in place under convention 9: they name the
 author branch and the verifiers by role, name the Subject 1 artifact by its
 retained copy beside them, write the caller-chosen output directory as
-`<scratch>`, and write the two adopted legs' paths and rerun commands at
-the legs' present paths; their subject revisions, paths, read scopes,
-dates, findings and verdicts are unchanged.
+`<scratch>`, write the two adopted legs' paths and rerun commands at
+the legs' present paths, and describe rather than quote the pass line of
+the verifier's own harness driver, which is not retained; their subject
+revisions, paths, read scopes, dates, findings and verdicts are unchanged.

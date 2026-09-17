@@ -89,7 +89,7 @@ def main() -> int:
                  if min(min((t - o) % period, (o - t) % period) for o in lattice) <= rho)
     forward = sum(1 for t in range(period)
                   if min((t - o) % period for o in lattice) <= rho)
-    print(f"Zone I (cyclic rho-neighbourhood) = {zone_i}; forward-only collar = "
+    print(f"Zone I (cyclic rho-neighborhood) = {zone_i}; forward-only collar = "
           f"{forward}; budget-0 reach = {sum(1 for v in best if v == 0)}")
     if (zone_i, forward) != (EXPECTED_ZONE_I, EXPECTED_FORWARD):
         failures.append("zone_fences")

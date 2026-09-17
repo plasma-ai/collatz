@@ -57,7 +57,7 @@ def main() -> int:
         proc = subprocess.run(cmd, cwd=HERE, stdout=subprocess.PIPE, text=True)
         (out / log_name).write_text(proc.stdout)
         print(proc.stdout, end="")
-        # the gate (docket-#9 repair): exit 0, no FAIL line anywhere, and the
+        # the gate: exit 0, no FAIL line anywhere, and the
         # LAST failures marker all-green — a stale early "FAILURES=0" emitted
         # before a later report section must not pass a failing leg
         lines = proc.stdout.splitlines()

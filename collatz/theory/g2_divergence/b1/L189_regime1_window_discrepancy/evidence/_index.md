@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:53:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/g2_divergence/b1/L189_regime1_window_discrepancy/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g2_divergence/b1/L189_regime1_window_discrepancy/evidence/verify/_index|verify/]]: Second-route check for L189 from the fresh-context adversarial
 round: a fresh-region corridor sweep (an integer certificate at
 every prefix of every odd x0 in (99999, 200000) plus all odd
-x0 <= 60000 -- 3,225,557 certificates, a region no prior campaign
+x0 <= 60000 -- 3,225,557 certificates, a region no prior verification
 touched), a band-persistence attack over 30k seeds (worst
 run/p* = 0.0385), eight record climbers corridor-clean, and the
 p* thresholds re-derived by pure bisection. Exit 0 = all attacks

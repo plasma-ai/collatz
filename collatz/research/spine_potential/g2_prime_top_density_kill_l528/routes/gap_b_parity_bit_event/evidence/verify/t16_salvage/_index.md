@@ -58,13 +58,13 @@ python "$route/evidence/util/deposit_ledger_probe.py" \
 python "$route/evidence/util/t16_run_mutations.py" \
   --output-dir "$out/mutations"
 python "$route/evidence/util/verifier_counterexample_check.py" \
-  --output "$out/pool8.json"
+  --output "$out/counterexample.json"
 python "$route/evidence/verify/t16_salvage/independent_check.py" \
   --output "$out/independent.json"
 python "$route/evidence/verify/t16_salvage/v_ledger_check.py" \
   --output "$out/v_ledger.json"
 python "$route/evidence/verify/t16_salvage/validate_artifacts.py" \
-  --deposit "$out/deposit.json" --pool8 "$out/pool8.json" \
+  --deposit "$out/deposit.json" --counterexample "$out/counterexample.json" \
   --mutations "$out/mutations/summary.json" \
   --independent "$out/independent.json" \
   --v-ledger "$out/v_ledger.json" --output "$out/validation.json"

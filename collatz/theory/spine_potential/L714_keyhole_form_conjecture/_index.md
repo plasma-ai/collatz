@@ -113,7 +113,7 @@ The three fronts' working coordinates meet in the one bit; this row is
 where that meeting is a proposition with an id.
 
 The keyhole vocabulary (rung, conductor, admissibility, `Q`, the reading
-`r_{A,K}`) is the rigidity estate's,
+`r_{A,K}`) is the rigidity claim's,
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]], consumed
 here as definitions; the condition names (T) and (S) and the integrality
 rendering `NatKR`, whose word-level reading `EZ_Lambda` is, are the
@@ -182,7 +182,7 @@ reformulation's own card.
 
 **The pose's argument for the bridge, tier 0.** Summarized from the
 route; no step exceeds the standing the route records. Over the
-kernel-held estate the entire iff reduces to two new lemmas, ladder
+kernel-held results the entire iff reduces to two new lemmas, ladder
 existence, and propositional rewriting:
 
 - Held: the shell assembly and the tape/seed bridges above (the route's
@@ -200,8 +200,8 @@ existence, and propositional rewriting:
   `nu == n (mod 2^{A_j})` with `A_j -> infinity` along the cofinal `S`
   forces `nu = n` (recorded candidate proof with an exhaustive `2^{19}`
   converse certificate; thin `Z_2` wrapper and adversarial audit owed;
-  the two halves jointly are the reserved L695 rendering). Then the
-  propositional glue, the equivalence
+  the two halves jointly are the `NatKR` rendering, which has no
+  claim row yet). Then the propositional glue, the equivalence
   `EZ_Lambda <=> HasFiniteBinarySupport(nu(w))` via
   `finiteBinarySupport_iff_exists_nat`, after which each conjunct is
   its kernel form verbatim -- (G0-K) from `L526SeedForm`,
@@ -261,7 +261,7 @@ keyhole `=>` Collatz priced in advance to spend no 2-adic consolidation.
 Three arguments from the page price that move:
 
 1. **The smallest new-mathematics footprint.** Over the kernel-held
-   estate the whole bridge is two new lemmas (the `NatKR` pair), ladder
+   results the whole bridge is two new lemmas (the `NatKR` pair), ladder
    existence, and propositional glue -- the smallest footprint of any
    Collatz-keyhole equivalence shape in the corpus, and the reason the
    statement is posed before any lane arms.
@@ -354,8 +354,8 @@ not posed.
    convention.
 3. **The warrant gap.** Tier 2 for the bridge is unreachable until acts
    run: the L601 non-author re-audit gates the bridge class's tier motion
-   and the reserved L695 `NatKR` mint; `l526_iff_l526SeedForm` is
-   kernel-held but uncarded, its fidelity riding that re-audit entirely;
+   and the minting of the `NatKR` pair as a claim; `l526_iff_l526SeedForm`
+   is kernel-held but uncarded, its fidelity riding that re-audit entirely;
    the L693/L694 pairings
    ([[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]],
    [[theory/spine_potential/L694_bare_spine_composition/_index|L694]]) are gated
@@ -416,7 +416,7 @@ are the post-pose fight, outside the bridge.
   cards L684-L689 proved at tier 0).
 - [ ] The `NatKR` kernel pair (the per-rung lock and the
   (S)-consolidation converse) in the held `res`/`xhat` vocabulary, with
-  its thin `Z_2` wrapper -- the reserved L695 rendering, its mint gated as
+  its thin `Z_2` wrapper -- the `NatKR` rendering, its mint gated as
   [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|the route]]
   records.
 - [ ] The glue: `EZ_Lambda <=> HasFiniteBinarySupport(nu(w))` and the
@@ -441,8 +441,8 @@ are the post-pose fight, outside the bridge.
    before any kernel send.
 2. Shape and prove the `NatKR` kernel pair and the glue target against
    this row, the spread ladder a hypothesis-carrying parameter, never
-   internally quantified; mint L695 only when its gate clears; then run
-   the warrant acts that let the bridge's tier move.
+   internally quantified; mint the `NatKR` pair as a claim only when its
+   gate clears; then run the warrant acts that let the bridge's tier move.
 3. Kill a conjunct in keyhole coordinates -- the post-pose fight -- with
    the sign spent at a named carrier; this equivalence itself licenses no
    Collatz conclusion.

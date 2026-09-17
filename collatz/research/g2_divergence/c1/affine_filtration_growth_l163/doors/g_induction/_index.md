@@ -37,7 +37,7 @@ instance of the needed step.
 **What is missing.** For general g the pivot must be a genuinely
 generation-(g+1) cut (not expressible over Phi_g), and the margin
 analysis must control the full generation-g bit family, whose size
-grows with g. Two candidate routes recorded on the source program:
+grows with g. Two candidate routes recorded in the earlier record:
 generalize the adjacent-x construction (find per-g exact-equality
 anatomies like the K-even family), or run the separation machinery
 of [[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]]

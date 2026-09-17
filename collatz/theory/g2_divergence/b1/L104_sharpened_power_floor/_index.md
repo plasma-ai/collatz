@@ -158,7 +158,7 @@ with a strict flip at t* - 1); found both evidence modes green with
 four mutation probes, three convicting red and fast; and mounted
 original attacks (deep-bite box-closure counts at the sparse bridge
 root m' = 2986 to t = 2^22 -- the first non-vacuous exercise of this
-floor's growth anywhere in the estate -- plus sterile-ray violations
+floor's growth anywhere in the corpus -- plus sterile-ray violations
 at t = 2^40 and 2^80 and a 201-root battery echo) that failed to
 refute the claim. Two review findings are closed by the review's
 harness, preserved verbatim as

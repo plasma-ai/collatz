@@ -40,7 +40,7 @@ along some box sequence) would kill the strongest reading of the
 measured constancy and re-scope the growth conjecture's
 quantitative side.
 
-**Attack recipes.** Two are recorded on the source program
+**Attack recipes.** Two are recorded in the earlier record
 (unexecuted there): (i) Census second implementation: an independent
 re-implementation of the census over independently chosen boxes --
 constancy of the five states across genuinely new ranges is the
@@ -49,7 +49,7 @@ whether the five colliding states survive under the coarser
 projections of D2 (drop the grandchild window data, then the drops)
 -- if collisions die under projection, the census is a
 grading artifact; if they survive, the states are honest. A third is
-corpus synthesis, not source-program record: (iii) the
+corpus synthesis, not the earlier record's: (iii) the
 realization machinery of
 [[theory/g2_divergence/c1/L152_straggler_nonemptiness/_index|L152]] applied
 per censused state: each collision event sits at an off-lattice

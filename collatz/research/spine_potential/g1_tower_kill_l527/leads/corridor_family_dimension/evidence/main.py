@@ -270,7 +270,7 @@ def main():
           f"per_plateau={per_plateau}")
     check("(8,3) certificate: max gap run <= ell-1 = 7 (no anchor merge)",
           maxrun_gap <= ell - 1, str(maxrun_gap))
-    check("(8,3) certificate: all 35 head cells realised (injection base)",
+    check("(8,3) certificate: all 35 head cells realized (injection base)",
           inj == 35, str(inj))
     rep["ell8c3_certificate"] = {"word_length": len(w8), "blocks": len(b8),
                                  "d0": d0, "m": b8[0]["m"],

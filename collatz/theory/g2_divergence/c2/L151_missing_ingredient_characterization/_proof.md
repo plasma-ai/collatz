@@ -183,8 +183,7 @@ the cycles-half equivalence. This is a feature, recorded as the
 leg's terminal form: the falsifier leg names exactly which
 resolution-grade input any completed MI theorem must consume, and
 it cannot be closed below that grade. The walled route is recorded
-behind [the outright-closure
-door](doors/close_the_falsifier_outright/_index.md).
+behind [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_falsifier_outright/_index|the outright-closure door]].
 
 ## 6. The flank map
 
@@ -213,8 +212,8 @@ hypothesis.
   fails one-generation determination. This is the proved core of
   MI-b's "beyond any fixed lattice resolution". The
   affine-refinement case (finitely many affine cuts added) is open
-  both sides, behind [the affine-refinement
-  door](doors/decide_the_affine_refinement_case/_index.md).
+  both sides, behind
+  [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/decide_the_affine_refinement_case/_index|the affine-refinement door]].
 - **Sufficiency, bookkeeping half.**
   [[theory/g2_divergence/c1/L133_boundary_consumption_transitions/_index|L133]]:
   at horizon h = 1, pin + unbounded-depth cuts + congruence base
@@ -223,8 +222,8 @@ hypothesis.
   cover half (residual emptiness) is not decided by any h = 1
   statement -- it is the depth-uniformity gap
   ([[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]]'s
-  residual obstruction), behind [the cover-half
-  door](doors/close_the_cover_half/_index.md).
+  residual obstruction), behind
+  [[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_cover_half/_index|the cover-half door]].
 - **Falsifier.** Secs 3-5 above, consuming
   [[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]] in its
   corrected form with independent instantiation of every cited

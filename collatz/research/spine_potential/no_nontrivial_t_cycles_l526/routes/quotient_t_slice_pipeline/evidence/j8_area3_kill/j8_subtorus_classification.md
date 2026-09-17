@@ -121,11 +121,10 @@ From the route directory:
 
 ```sh
 python3 evidence/j8_area3_kill/j8_direct_rho_scan.py \
-  --output evidence/j8_area3_kill/j8_direct_rho_output.json
+  --output evidence/j8_area3_kill/output/j8_direct_rho_output.json
 ```
 
-The primary recorded output is `j8_direct_rho_output.json`, with transcript
-`j8_direct_rho_output.json`.
+The primary output is `output/j8_direct_rho_output.json`.
 
 All three controls must exit nonzero:
 

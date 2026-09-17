@@ -167,7 +167,7 @@ digit-exact, the full crossover-honesty ladder carried exactly, the
 exponent-grade-vs-pointwise budget phrasing untraded, the L102
 Corollary-2 wall rider verified verbatim); hostile-read both
 interfaces (L149's filed statement covering exactly what Step 4'
-consumes, its upper-face-only discipline verified at source);
+consumes, its upper-face-only discipline verified on its home page);
 confirmed both evidence modes green with the provenance identity
 re-derived and mutation probes convicting boundary-exact in the
 sharp direction; and mounted original attacks (an independent c_4

@@ -29,7 +29,7 @@ the anchor stream must meet m_k = 3^{-d_k}(1 - 2^{v_k}) mod
 2^{d_{k+1}+v_k} at coset depths d_{k+1} tending to infinity — and carries,
 as prose only, the promise that the same coset-coherence object is priced
 from the 3-adic completion elsewhere in the corpus, the two-completion pin
-to be recorded where those estates land. Those estates are landed rows —
+to be recorded where those results land. Those results are landed rows —
 L561, L557, and L548 stand at tier 1 on their own pages — and the pin
 exists unnamed.
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's clause (e)

@@ -50,7 +50,7 @@ box-scoped maxima, not global champions -- the evidence leg also certifies
 a 142-step STRIP(3) ride from x_0 = 4143031 -- and the leg exhausts the
 stated boxes and checks the ledger and cone at every witness prefix.
 
-**The implication.** Via the source program's dyadic-block occupancy clause
+**The implication.** Via the earlier record's dyadic-block occupancy clause
 (registry row L325(c), quoted at its recorded standing -- re-cite the live
 ledger row before consuming), an in-strip-forever plus ride is forced into
 positive-fraction occupancy of dyadic blocks. The forcing is a windowed

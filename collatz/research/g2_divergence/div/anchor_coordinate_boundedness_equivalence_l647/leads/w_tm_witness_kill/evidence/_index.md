@@ -11,12 +11,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/evidence
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|..]]
+
+[[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/evidence/AUDIT|AUDIT]]: Adversarial audit of the W_TM composition (tier-0 candidate): the
+precise candidate statement, the scope of the imported transcendence
+theorem, and what the executable checks in main.py cover.
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/evidence/main.py|main.py]]: ...
 

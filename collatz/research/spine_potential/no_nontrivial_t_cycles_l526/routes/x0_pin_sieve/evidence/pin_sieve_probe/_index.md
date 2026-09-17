@@ -17,8 +17,6 @@ updated: 2026-09-17T00:52:45Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/pin_sieve_probe/probe.py|probe.py]]: ...
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/pin_sieve_probe/result.json|result.json]]: ...
-
 ***
 
 `probe.py` (stdlib Python, exact integer arithmetic throughout)
@@ -30,5 +28,6 @@ with the realized x_0 = 17, which inhabits its window. Also carries
 the bounded executable witnesses (periods 1..64) accompanying the
 route entry's all-period proof that finite range does not imply
 eventual periodicity — the nonautonomy obstruction to any finite-orbit
-uniformity shortcut. Receipts: `result.json`. Deterministic; floats
+uniformity shortcut. Receipts: `result.json` under the `--out`
+directory. Deterministic; floats
 never decide a verdict.

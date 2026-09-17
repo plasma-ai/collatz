@@ -54,7 +54,7 @@ That is the first nontrivial in-tree pointwise floor on the `f = 1` end-class
 object over the whole `{1,2}` stratum — the object L548's own fence says F1
 "supplies no lower bound" for, and the pointwise floor
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|the
-kernel-K door records as missing from every filing in the estate]]. That door
+kernel-K door records as missing from every filing in the chapter]]. That door
 already stages exactly this push — from L548, against this claim's certificate
 terrain — at program level; the observation here is that its first concrete
 yield is a one-line corollary. The read is coupled by construction, keeping the
@@ -119,7 +119,7 @@ L548's own fence: for `k_1 >= 1` the conductor `3^{2k_1}` is never of the form
 coset family exists in this corpus. The transfer supplies floors on the ladder
 side of that seam, never across it. Beside it,
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|the
-sibling lead restates the estate's residual pointwise gap as one deterministic
+sibling lead restates the chapter's residual pointwise gap as one deterministic
 orbit question]]; this lead is the quantitative in-tree slice of the same
 residual, on the one stratum where the end-class object has a name in another
 area.

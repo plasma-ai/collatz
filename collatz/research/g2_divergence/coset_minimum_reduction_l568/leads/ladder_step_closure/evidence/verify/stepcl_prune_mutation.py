@@ -30,7 +30,7 @@ def main() -> int:
     args = parser.parse_args()
 
     source = args.artifact_root / REL / "prune_census.py"
-    work = args.scratch_dir / "lot_b_prune_mutant"
+    work = args.scratch_dir / "stepcl_prune_mutant"
     if work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True)

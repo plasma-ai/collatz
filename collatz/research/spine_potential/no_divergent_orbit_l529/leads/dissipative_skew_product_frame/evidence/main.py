@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Evidence for the staged draft (tier 0 throughout).
 
-READ RESULTS_C5_C6.md's header first.  The C5 identities below, the bridge's
+Read the lead page (`../_index.md`) first.  The C5 identities below, the bridge's
 remaining direction, and the C6(c) twin-blindness conclusion are ALL ALREADY ON
 THE TREE: L31(i)-(ii), L44(v), L63(i),(ii),(v) and L189(2),(2b),(3) at tier 1,
 and the `nonsingular_category_twin_blindness` lead at tier 0.  This script is
@@ -506,8 +506,9 @@ def main() -> int:
         "scope": (
             "Finite exact replay of the identities and of the interval "
             "construction. The all-k identities, the divergence dichotomy, and "
-            "the dichotomy theorem itself are proved textually in "
-            "RESULTS_C5_C6.md; no pointwise Collatz conclusion is drawn."
+            "the dichotomy theorem itself are proved textually on the cited "
+            "claim cards and the lead page; no pointwise Collatz conclusion is "
+            "drawn."
         ),
         "third_party_dependencies": [],
     }

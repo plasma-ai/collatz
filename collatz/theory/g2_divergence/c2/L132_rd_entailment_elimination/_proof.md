@@ -158,9 +158,8 @@ log2(3)/2, roughly 0.79). Three consequences:
 - **The remaining O(d) delta is a candidate for the same
   treatment:** is the per-O size-factor slack (worst case 1/3
   against the true tree's effective 2/3-ish) an enrichment axis, or
-  also entailed or absorbable? OPEN; recorded behind [the
-  entail-the-slot-budget-delta
-  door](doors/entail_the_slot_budget_delta/_index.md). R1's size law
+  also entailed or absorbable? OPEN; recorded behind
+  [[research/g2_divergence/c2/rd_entailment_elimination_l132/doors/entail_the_slot_budget_delta/_index|the entail-the-slot-budget-delta door]]. R1's size law
   size(O n) = (2 size(n) - eps)/3 is already the true tree's exact
   relation, so any residual looseness lives in the accounting, not
   the class -- the prior expectation is a second self-improvement,

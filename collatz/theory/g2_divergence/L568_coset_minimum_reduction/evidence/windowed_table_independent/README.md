@@ -42,7 +42,7 @@ Both temporary directories are created below the scratch tree.
 
 ```sh
 H=collatz/theory/g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent
-OUT="$(mktemp -d "$SCRATCH/lot5_rerun.XXXXXX")"
+OUT="$(mktemp -d "$SCRATCH/subject5_rerun.XXXXXX")"
 nice -n 5 "$PY" "$H/main.py" \
   --artifact "$ART" \
   --window-offset 0 --window-length 200000 \
@@ -55,10 +55,13 @@ nice -n 5 "$PY" "$H/main.py" \
   --output-dir "$OUT"
 ```
 
-The aggregate prints `LOT5_AGGREGATE PASS` only after both generated CSV files
-are byte-identical to each other and to `windowed_table.csv`, the frozen
-convention pins pass, the halving-oriented and `b=1` dual readings reproduce
-their committed artifacts, and all three mutation controls fire.
+The aggregate prints `SUBJECT5_AGGREGATE PASS` only after both generated CSV
+files are byte-identical to each other and to `windowed_table.csv`, the
+frozen convention pins pass, the halving-oriented and `b=1` dual readings
+reproduce their committed artifacts, and all three mutation controls fire.
+The aggregate's printed pass label and the scratch-directory names in this
+recipe are written in the corpus's terms under convention 9; no check
+changed.
 
 The bounded, non-gating consistency rider is:
 

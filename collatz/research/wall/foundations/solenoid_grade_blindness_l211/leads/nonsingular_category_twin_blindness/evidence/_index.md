@@ -21,5 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-main.py is self-contained (no util/ tree); every comparison is exact
-rational or integer arithmetic, no floating-point decisions.
+main.py runs the shared program filed once, as the
+[[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/evidence/_index|dissipative
+skew-product frame lead]]'s `evidence/main.py`, with the same arguments
+(no util/ tree); every comparison there is exact rational or integer
+arithmetic, no floating-point decisions.

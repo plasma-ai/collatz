@@ -236,9 +236,9 @@ def main() -> int:
             ok_exits=(0, 1),
         )
         for check, ok in [
-            ("q3 fibre outcome falsified", q3f["outcome"]
+            ("q3 fiber outcome falsified", q3f["outcome"]
              == "falsified-as-probed"),
-            ("q3 no bulk fibre reaches the 169-class target",
+            ("q3 no bulk fiber reaches the 169-class target",
              q3f["bulk_fibre_count"] == 6
              and q3f["bulk_fibres_passing"] == 0),
         ]:

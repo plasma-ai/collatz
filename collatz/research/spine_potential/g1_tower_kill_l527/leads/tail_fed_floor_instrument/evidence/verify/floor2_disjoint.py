@@ -162,7 +162,7 @@ def main() -> int:
         natural_partial_sum_checks()
     except AssertionError:
         return 1
-    print("LOT_C_DISJOINT_PASS")
+    print("FLOOR2_DISJOINT_PASS")
     return 0
 
 

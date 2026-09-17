@@ -342,7 +342,7 @@ def main() -> int:
     family_words, rational_steps, completions = prosecution_record_checks()
     mutation_checks()
 
-    print("LOT 1 INDEPENDENT ANCHOR/MAX-PLUS AUDIT -- exact int/Fraction")
+    print("RESET TOLL INDEPENDENT ANCHOR/MAX-PLUS AUDIT -- exact int/Fraction")
     print(f"PASS backward-hop route: hops={hops}, identity-branch={identity}")
     print(f"PASS tie-INCLUSIVE recursion: boxes={boxes}, reset=carry ties={ties}, "
           f"zero/reset/carry triple ties={triple}")
@@ -359,7 +359,7 @@ def main() -> int:
           f"power-of-two honest completions={completions}")
     print("PASS mutations fired on named inputs: exclusive cases "
           "(1,1,5); bank deletion (1,0,4/3); initial-segment extension seed=4")
-    print("OVERALL PASS -- no Lot 1 statement refuted")
+    print("OVERALL PASS -- no reset-toll statement refuted")
     return 0
 
 

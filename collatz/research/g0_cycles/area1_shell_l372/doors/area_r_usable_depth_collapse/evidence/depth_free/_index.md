@@ -23,10 +23,6 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/cond3_scope.py|cond3_scope.py]]: ...
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/cond3_scope_output.json|cond3_scope_output.json]]: ...
-
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/cp_witness_output.json|cp_witness_output.json]]: ...
-
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/cp_witness_periods.py|cp_witness_periods.py]]: ...
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/de_b_certificate.py|de_b_certificate.py]]: ...
@@ -34,8 +30,6 @@ updated: 2026-09-17T09:33:17Z
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/delta_bound_check.py|delta_bound_check.py]]: ...
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/demand_set_check.py|demand_set_check.py]]: ...
-
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/demand_set_output.json|demand_set_output.json]]: ...
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/depth_reach_check.py|depth_reach_check.py]]: ...
 
@@ -97,6 +91,8 @@ exception-as-uniform, and admitting the letter-invalid low-tie rows
 (`h4_level_free_check.py`); j0_minus_one and wrong_gcd_digit
 (`adjacent_selector_check.py`); j0_minus_one and bad_tail
 (`two_step_selector_check.py`); wrong_series and undercut_k
-(`fixed_horizon_selector_check.py`). Recorded outputs and transcripts
-live under `output/`; committed outputs carry zero evidentiary
-weight — re-run to regenerate.
+(`fixed_horizon_selector_check.py`). Every driver writes its JSON under
+`output/` by default, and `independent_audit.py` reads the
+`output/demand_set_output.json` that `demand_set_check.py` has just
+written; recorded outputs and transcripts live under `output/`, and no
+output is committed — re-run to regenerate.

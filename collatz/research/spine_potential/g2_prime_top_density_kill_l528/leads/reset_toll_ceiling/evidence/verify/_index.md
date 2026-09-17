@@ -29,7 +29,8 @@ seed-4 tiling boundary.
 ***
 
 The keeper harness of the independent verification cycle this lead
-survived, preserved verbatim (`verify_reset_toll.py`, notes in
+survived, preserved with its printed batch label named for the subject
+(`verify_reset_toll.py`, notes in
 `HARNESS_NOTES.md`). Run from the repository root:
 
 ```sh

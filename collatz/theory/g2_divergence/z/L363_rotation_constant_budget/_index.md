@@ -218,7 +218,7 @@ computed b0 = 1000 ceiling") is arithmetic without composition.
 The claim holds at tier 1: an independent fresh-context refutation
 review -- the statement matched to the registry row with both
 declared repairs scrutinized hardest and found genuine (the
-canonical-core scoping restores the source estate's own Part-III
+canonical-core scoping restores the earlier record's own Part-III
 fencing; the equidistribution correction verified by hand and
 machine via the (7,2) counterexample, where (h-1)/q = 3 > 2); the
 full proof re-derived by hand (Lemma A telescoping, Lemma B's
@@ -226,7 +226,7 @@ never-integer trap and residue bijection, the exponent split against
 0 < L3 - h/q < 1/(qq'), Prop P's 2^{1/q}-scaling against the
 2^{-1/q'} drift with the (1,1) edge, P1's convexity step, Prop L's
 limits); both evidence modes green with three mutation probes
-convicting red and fast; the doors matched to the estate record in
+convicting red and fast; the doors matched to the earlier record in
 every particular; and original attacks the filed evidence never runs
 -- the CF ladder certified from scratch on the power oracle, disjoint
 Lemma A/B and margin implementations exhaustive through (84,53) and

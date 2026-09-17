@@ -56,7 +56,7 @@ four-part, each part exact:
    conductor, per-prime order health is essentially perfect (2 a
    primitive root at two of three primes) yet the subgroup index is
    `95040 = 432 (forced) × 220 (lcm collapse)` (calibration:
-   `evidence/calibration.py`, output `evidence/calibration_out.txt`).
+   `evidence/calibration.py`, which prints these figures).
 
 **The re-pose.** For every primitive supercritical `π` with reduced
 conductor `M_π`:

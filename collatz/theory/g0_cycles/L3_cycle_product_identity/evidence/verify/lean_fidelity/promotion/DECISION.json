@@ -1,6 +1,6 @@
 {
   "kind": "L3_non_author_promotion_disposition",
-  "issuer": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; it operated the examiner, grader and clean-gate work in custody only",
+  "issuer": "Non-author promotion decider: Claude Fable 5.1, distinct from the author, examiner, grader and integrator; it operated the examiner, grader and clean-gate work in custody only",
   "at": "2026-09-14T10:13:44.151985+00:00",
   "decision": {
     "claim_id": "L3",
@@ -111,7 +111,7 @@
           "cache_tool_bootstrap_compiled": true
         }
       },
-      "runner_role": "A validator declaring no L3 proof or Lean-source authorship (prior role: preparation and operator-source review), per its own gate report and the integrator's intake record of 2026-09-14. Fable did not run the gate; Fable verified the receipt, result, manifest and intake records and the audit and stamp lines in the retained stdout log.",
+      "runner_role": "A validator declaring no L3 proof or Lean-source authorship (prior role: preparation and operator-source review), per its own gate report and the integrator's intake record of 2026-09-14. The decider did not run the gate; it verified the receipt, result, manifest and intake records and the audit and stamp lines in the retained stdout log.",
       "gate_scope_limit": "Build, audit (axiom hygiene, claim surface, manifest freshness) and stamp freshness only; the full refusal self-test suite was not rerun; 105 build linter warnings retained; the gate grants no promotion authority by itself."
     }
   },
@@ -182,12 +182,12 @@
         "lean_negative_odd_remainder_to_minus_one"
       ],
       "limits": [
-        "examiner commission, session history and primary isolation records not supplied; independence graded as disclosed",
+        "examiner commission, the history of the examiner's separation from the author and primary isolation records not supplied; independence graded as disclosed",
         "canonical checkout excluded; surface-to-canonical link rests on root-supplied SUBJECT_ORIGIN.json and manifest row, cross-checked internally",
         "no Lean check executed on the canonical tree",
         "grading only; no second examination, no proof verification, no tier assertion, no metadata edits"
       ],
-      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original."
+      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author by role in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original."
     },
     "target": "Collatz.L3.claim : Collatz.L3.statement",
     "examined_subject": {
@@ -218,7 +218,7 @@
     {
       "condition": "bind the five bare-namespace shared definitions to the adopted revision (manifest sha256Unfolded does not track them); SUBJECT_ORIGIN.json hashes confirmed at a92459ad",
       "status": "MET",
-      "evidence": "BINDINGS.json binds the three defining files (L2 Statement.lean, L3 Definitions.lean, L3 Statement.lean) to revision a92459ad by whole-file comparison; Fable verified these files, Proof.lean, lean-toolchain and lake-manifest.json are byte-identical at a92459ad, fcd0043c and dcf6bc8f, and that the manifest L3 row (statement digests, axioms, empty kernel depends) is identical at a92459ad and dcf6bc8f. The retained evidence entrypoint, executed by Fable at dcf6bc8f, bound the eleven declaration bodies and defining files and reran the unchanged keepers (see fable_execution_of_retained_evidence)."
+      "evidence": "BINDINGS.json binds the three defining files (L2 Statement.lean, L3 Definitions.lean, L3 Statement.lean) to revision a92459ad by whole-file comparison; the decider verified these files, Proof.lean, lean-toolchain and lake-manifest.json are byte-identical at a92459ad, fcd0043c and dcf6bc8f, and that the manifest L3 row (statement digests, axioms, empty kernel depends) is identical at a92459ad and dcf6bc8f. The retained evidence entrypoint, executed by the decider at dcf6bc8f, bound the eleven declaration bodies and defining files and reran the unchanged keepers (see fable_execution_of_retained_evidence)."
     },
     {
       "condition": "name reviewer and grader on the claim card; file report, keeper and grading under evidence/verify/",
@@ -272,7 +272,7 @@
   "disclosed_limits_preserved": [
     "Independence is graded as disclosed: the examiner commission, the history of the examiner's separation from the author and primary isolation records were not supplied to the grader; mechanical isolation facts support but do not by themselves prove what the examiner read.",
     "Negative-reading interpretation: clause (v) is read as the loss of the positive deductions (ii)-(iv) on negative cycles, not as an assertion that negative-cycle ratios are never convergents; (iii)-(iv) inherit the positive-cycle and k >= 1 hypotheses; repeated visits retain multiplicity.",
-    "The older historical refutation-campaign summary supporting the tier-1 standing still lacks its primary report and exact reviewed inputs; this fidelity finding and this decision do not supply it and are separate from that limitation.",
+    "The older historical adversarial-review summary supporting the tier-1 standing still lacks its primary report and exact reviewed inputs; this fidelity finding and this decision do not supply it and are separate from that limitation.",
     "The canonical checkout was excluded from the examination and the grading; the surface-to-canonical link rests on SUBJECT_ORIGIN.json, the manifest row, whole-file defining identities and the executed keeper binding, not on a second examination.",
     "Neither examiner nor grader ran a Lean check on the canonical tree; the build and axiom audit at dcf6bc8f come from the non-author clean gate.",
     "The retained REPORT.md is a disclosed portable edition of the graded sealed original; REPORT.json and the ten keeper files are exact.",
@@ -321,7 +321,7 @@
   ],
   "_portable_filing": {
     "transformation_record": "PROJECTION.json",
-    "edition": "Portable projection of the issued non-author decision; no scientific, tier, condition, validity, role-disclosure or disclosed-limit section is rewritten by the filing edition. The revision-citation edition recorded in PROJECTION.json removed digest identities and reduced seat narratives to roles.",
+    "edition": "Portable projection of the issued non-author decision; no scientific, tier, condition, validity, role-disclosure or disclosed-limit section is rewritten by the filing edition. The revision-citation edition recorded in PROJECTION.json removed digest identities and described the parties by role.",
     "historical_tense": "Current-tier and outstanding-filing descriptions in the original decision describe its issuance. This corpus filing implements the authorized decision and citations."
   }
 }

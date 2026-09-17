@@ -189,7 +189,7 @@ own intervals with a swap-guard control, and ran two original
 extensions (interpolating rungs E = 11..15 on both flagships and a
 53/84 spot ladder) on which every statement clause also holds. Its
 two precision notes (bracket data carried on the statement surface;
-the quick-mode smoke rung) are folded at source. No Lean
+the quick-mode smoke rung) are folded in. No Lean
 declaration exists for this claim in this tree.
 
 ## Roadmap
@@ -201,7 +201,7 @@ declaration exists for this claim in this tree.
 - [x] Tier 1: an independent review re-derived all 44 rungs on its own
   frozen engine and ran two original extensions (rungs E = 11..15, a
   53/84 spot ladder) on which every clause also holds; precision notes
-  folded at source.
+  folded in.
 - [x] Evidence green in quick and full modes; second route preserved
   runnable under evidence/verify.
 - [ ] Identify sup_E r_E --

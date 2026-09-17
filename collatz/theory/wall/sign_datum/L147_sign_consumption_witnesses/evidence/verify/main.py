@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent second verification route for L147 (adopted campaign legs).
+"""Independent second verification route for L147 (adopted verification legs).
 
 Three legs, exact integer arithmetic only, sharing no code with
 ../main.py:

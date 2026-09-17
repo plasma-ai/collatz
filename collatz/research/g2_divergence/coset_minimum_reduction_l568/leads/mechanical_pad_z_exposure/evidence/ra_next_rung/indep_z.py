@@ -176,7 +176,7 @@ def main() -> int:
     ap.add_argument("--stage", default="all",
                     choices=["all", "gate", "old", "new"])
     ap.add_argument("--out", type=Path,
-                    default=Path(__file__).with_name("indep_z.json"))
+                    default=Path(__file__).with_name("output") / "indep_z.json")
     args = ap.parse_args()
     out: dict[str, object] = {}
 
@@ -287,12 +287,13 @@ def main() -> int:
         d_big = 3 ** q - (1 << p)
         l_star = 176250
         max_length = 2 * l_star + 2
-        cache = Path(__file__).with_name("mech_352502.hex")
+        cache = Path(__file__).with_name("output") / "mech_352502.hex"
         if cache.exists():
             mech = int(cache.read_text().strip(), 16)
             log(f"mechanical word to {max_length} read from own checkpoint")
         else:
             mech, e_n, amb = mechanical_bits_beatty(max_length)
+            cache.parent.mkdir(parents=True, exist_ok=True)
             cache.write_text(hex(mech) + "\n")
             log(f"mechanical word to {max_length} built: e={e_n}, "
                 f"ones={mech.bit_count()}, ambiguous resolved: {amb}")
@@ -411,6 +412,7 @@ def main() -> int:
         out["frontier_new"] = f_new
         out["frontier_new_prefix"] = f_pref
 
+    args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
     log(f"wrote {args.out}")
     print("INDEPENDENT LEGS COMPLETE")

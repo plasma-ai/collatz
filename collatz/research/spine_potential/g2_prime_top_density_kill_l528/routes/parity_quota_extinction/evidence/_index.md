@@ -11,12 +11,20 @@ desc: >
 tags: []
 sources: []
 created: 2026-07-31T00:44:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/FORMULATION|FORMULATION]]: The (U') falsification census as fixed before execution: the original
+lead statement, the census domain and the pass/fail criteria that
+util/probe.py applies.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/abstraction_rail_obstruction|abstraction_rail_obstruction]]: Tier-0 probe of the spectral formulation of (U'): the bare mod-2^K
+transfer operator's plus-lane JSR >= 1 refutation lives entirely in the
+saturated class, and the posed fuel-stratified repair is stated.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/cylinder_obstruction|cylinder_obstruction]]: The cylinder lemma: every negative strict-EXACT rail edge has a
 positive exact lift realizing the same finite cylinder, so no
@@ -26,6 +34,10 @@ with the exhaustive 608-pair, 4,240-edge verification record.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/main.py|main.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/probe_cylinder_obstruction.py|probe_cylinder_obstruction.py]]: ...
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/v1_saturation_semantic_correction|v1_saturation_semantic_correction]]: Why the first side-leg run's 122 apparent failures of the saturation
+bound counted hops past the phi >= K exit and do not falsify the
+registered bound; the corrected code separates the two formulas.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/weight_candidate.json|weight_candidate.json]]: ...
 

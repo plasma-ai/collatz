@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scaled exact U' falsification census fixed in FORMULATION.md."""
+"""Scaled exact U' falsification census fixed in ../FORMULATION.md."""
 import json,random
 from pathlib import Path
 HERE=Path(__file__).resolve().parent

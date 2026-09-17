@@ -35,17 +35,10 @@ named by role, the message-delivery line is removed from its verdict section,
 and the adopted legs' paths are maintained to the present tree.
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`cycle2_lot_a_coverage_mutation.py` as `barrier_coverage_mutation.py`,
-`cycle2_lot_a_docket_presence.py` as `barrier_component_presence.py`,
-`cycle2_lot_a_scaling.py` as `barrier_scaling.py`. This is path maintenance
-only, recorded in Git; no check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels, docstrings, identifiers and scratch prefix name the
+subject rather than the batch label they were frozen with, and no check, datum
+or verdict was edited.
 
-Preserved labels. The three legs keep the verifier's batch label ('Lot A' for
-BARRIER) in their module docstrings and printed messages; under the
-preserved-labels rule of `wiki/math_authoring.md`, labels inside frozen legs are
-kept and noted here rather than rewritten.
-
-Vocabulary. The batch-verification words of the original ('lot', 'pooled') are
-written 'subject' and 'batch' in the retained text, under convention 9; subject
-revision, paths, scope, dates, findings and verdicts are unchanged.
+The current text is the reviewed text, edited in place under convention 9;
+subject revision, paths and verdict are unchanged.

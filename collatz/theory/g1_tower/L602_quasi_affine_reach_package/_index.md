@@ -122,7 +122,7 @@ status: proved
 tier: 0
 depends_on: [L601, L577]
 created: 2026-07-31T15:10:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package
@@ -138,7 +138,7 @@ sharp DIV* floor. Two new seed-irrational families inhabit the cell,
 conditional on Vaananen-Wallisser 1989. Records chain link 4's exact
 currency.
 
-[[theory/g1_tower/L602_quasi_affine_reach_package/evidence/_index|evidence/]]: Four drivers copied runnable from the derivation package's evidence:
+[[theory/g1_tower/L602_quasi_affine_reach_package/evidence/_index|evidence/]]: Four of the derivation package's drivers, run from their one home:
 Lemmas A-C and Theorem R checked exactly at every anchor of 407
 schedules with R.2 against the raw H1 definition; the exact VW
 threshold chart with integer certificates; the independent census
@@ -179,9 +179,10 @@ the collapse, the positivity repair of the
 common-quadratic-coefficient step, the monomial-decomposition scope
 note, the unsplit (Bang) track, the three non-collapse witnesses,
 Lemmas A–C with proofs, both R.1 directions, the R.2 proof, and the
-exact ρ-window table. `evidence/main.py` runs the four drivers copied
-runnable from the derivation package's evidence and asserts each one's all-green
-closing line (exit 0 = green; a few minutes total): `reach_cell.py`
+exact ρ-window table. `evidence/main.py` runs four of the derivation
+package's drivers from their one home (`derivation/evidence/`) and
+asserts each one's all-green closing line (exit 0 = green; a few
+minutes total): `reach_cell.py`
 (Lemmas A–C and Theorem R at every anchor of 407 schedules, 400 blocks
 each; R.2 against the raw H1 definition; L577(A) re-verified against
 all-times records; the exact ρ-window enclosures; six mutation

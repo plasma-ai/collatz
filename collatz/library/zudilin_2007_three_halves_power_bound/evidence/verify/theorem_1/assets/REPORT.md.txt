@@ -12,7 +12,7 @@ remains unverified metadata, as distinguished below.
 
 ## Subject, reviewer, and authority
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 This is a focused source-statement fidelity review. It is not a whole-claim
 tier audit, kernel audit, or grading of a report.
 

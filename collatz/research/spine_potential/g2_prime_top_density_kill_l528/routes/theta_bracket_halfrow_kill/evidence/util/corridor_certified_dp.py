@@ -408,8 +408,10 @@ def main() -> None:
         "elapsed_seconds": time.monotonic() - start,
     }
     payload = json.dumps(result, indent=2, sort_keys=True) + "\n"
-    (HERE / "verdict.json").write_text(payload)
-    (HERE / "verdict.sha256").write_text(
+    OUT = HERE / "output"
+    OUT.mkdir(exist_ok=True)
+    (OUT / "verdict.json").write_text(payload)
+    (OUT / "verdict.sha256").write_text(
         hashlib.sha256(payload.encode()).hexdigest() + "  verdict.json\n"
     )
     print(

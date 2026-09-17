@@ -56,7 +56,7 @@ def K0(g,h):
 
 # --- the window, exactly, over admissible rates (gamma <= lambda=log2(3/2), h <= 1)
 print("\n  firing window over admissible rates; h_1 = H*_w(2) taken = 1 (the")
-print("  most permissive normalisation -- larger h_1 only shrinks the window):")
+print("  most permissive normalization -- larger h_1 only shrinks the window):")
 h1 = F(1)
 rows=[]
 for g in [F(1,2),F(1,4),F(1,16)]:

@@ -30,6 +30,7 @@ __all__ = [
     'test_install_hooks_plants_the_pre_push_backstop',
     'test_install_hooks_publishes_fractal_setup_and_rejects_its_runtime',
     'test_install_hooks_checks_every_ref_and_skips_deletions',
+    'test_install_hooks_replaces_git_lfs_own_hook',
     'test_install_hooks_never_clobbers_a_foreign_hook',
 ]
 
@@ -551,19 +552,70 @@ def test_install_hooks_checks_every_ref_and_skips_deletions(
     assert deleted.returncode != 0
 
 
+@pytest.mark.parametrize('stub', ['installed', 'bare'])
+def test_install_hooks_replaces_git_lfs_own_hook(
+    tmp_path: pathlib.Path,
+    stub: str,
+) -> None:
+    """Replace Git LFS's pre-push stub, whose upload the hook performs itself."""
+    # stand up a scratch clone with one commit and a local bare remote
+    remote = tmp_path / 'remote.git'
+    remote.mkdir()
+    run_git(remote, 'init', '--bare')
+    clone = tmp_path / 'clone'
+    clone.mkdir()
+    run_git(clone, 'init', '-b', 'main')
+    run_git(clone, 'remote', 'add', 'origin', f'{remote}')
+    run_git(clone, 'config', 'user.name', 'tools')
+    run_git(clone, 'config', 'user.email', 'tools@collatz.test')
+    (clone / 'readme.md').write_text('# scratch\n', encoding='utf-8')
+    run_git(clone, 'add', 'readme.md')
+    run_git(clone, 'commit', '-m', 'scratch')
+    # Git LFS's own hook: the stub `git lfs install` writes today, guarding
+    # for the binary, or the bare command older releases wrote
+    hook = clone / '.git' / 'hooks' / 'pre-push'
+    if stub == 'installed':
+        run_git(clone, 'lfs', 'install', '--local')
+        assert 'git lfs pre-push "$@"' in hook.read_text(encoding='utf-8')
+    else:
+        hook.parent.mkdir(exist_ok=True)
+        hook.write_text('#!/bin/sh\ngit lfs pre-push "$@"\n', encoding='utf-8')
+    # the installer replaces the stub and names the hook it wrote
+    result = run_collatz(clone, 'install-hooks')
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == f'Wrote {hook.resolve()}.\n'
+    content = hook.read_text(encoding='utf-8')
+    assert 'collatz publication guard' in content
+    assert 'git lfs pre-push "$@"' in content
+    assert os.access(hook, os.X_OK)
+    # the replaced hook still publishes a clean tip, LFS leg included
+    result = run_git(clone, 'push', 'origin', 'main')
+    assert result.returncode == 0, result.stderr
+    # re-running converges: the hook is already current
+    result = run_collatz(clone, 'install-hooks')
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == f'{hook.resolve()} is up to date.\n'
+
+
 @pytest.mark.parametrize('layout', ['clone', 'worktree'])
+@pytest.mark.parametrize(
+    'foreign',
+    ['#!/bin/sh\nexit 0\n', '#!/bin/sh\ngit lfs pre-push "$@"\n./check.sh\n'],
+)
 def test_install_hooks_never_clobbers_a_foreign_hook(
     tmp_path: pathlib.Path,
     layout: str,
+    foreign: str,
 ) -> None:
     """Test that a pre-push hook the installer did not write is refused."""
-    # a scratch repository carrying somebody else's pre-push hook
+    # a scratch repository carrying somebody else's pre-push hook, including
+    # one that runs the LFS upload among other commands
     clone = tmp_path / 'clone'
     clone.mkdir()
     run_git(clone, 'init')
     hook = clone / '.git' / 'hooks' / 'pre-push'
     hook.parent.mkdir(exist_ok=True)
-    hook.write_text('#!/bin/sh\nexit 0\n', encoding='utf-8')
+    hook.write_text(foreign, encoding='utf-8')
     # the worktree layout installs from a linked worktree checkout
     root = clone
     if layout == 'worktree':
@@ -578,7 +630,7 @@ def test_install_hooks_never_clobbers_a_foreign_hook(
     result = run_collatz(root, 'install-hooks')
     assert result.returncode == 2, result.stdout
     assert result.stderr.startswith('Error: Unrecognized pre-push hook at:')
-    assert hook.read_text(encoding='utf-8') == '#!/bin/sh\nexit 0\n'
+    assert hook.read_text(encoding='utf-8') == foreign
     # off a git repository, the failure is clean too
     plain = clone / 'plain'
     plain.mkdir()

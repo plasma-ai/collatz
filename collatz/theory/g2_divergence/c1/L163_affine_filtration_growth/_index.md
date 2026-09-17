@@ -180,9 +180,9 @@ attacks (clean-room re-verification of both witness pairs with K(v)
 computed by direct maximum, an even-K family scan K = 4..64 showing
 every even K is a full witness with zero sigma_1 flips, and an
 independent census of the x = 100003 box) that failed to refute the
-claim. One provenance finding is folded at source (the
+claim. One provenance finding is folded in (the
 census-constancy door now attributes its third attack recipe as
-corpus synthesis, not source-program record). No second-route
+corpus synthesis, not inherited record). No second-route
 harness is filed: the review's legs are census and enumeration
 echoes of the filed evidence. No record of that verification (revision, scope,
 verdict) is retained in this repository; the tier rests on this card's assertion

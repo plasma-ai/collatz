@@ -41,4 +41,6 @@ refuted-as-stated, the exact-tail theorem surviving.
 report and corner_rescope_report are the verifier's documents, edited in
 place under convention 9: the verifier and the author branch are named by
 role, the batch vocabulary is written in the corpus's terms (subject,
-batch), and each subject revision, path, date and verdict is unchanged.
+batch), the scratch directories in the rerun commands are written as
+neutral ignored `tmp/` paths, and each subject revision, path, date and
+verdict is unchanged.

@@ -42,7 +42,7 @@ namespace Collatz.L715.Fidelity
 `cutoff = Spec.X0`. In this examination the elaborator closed those goals by pure syntactic
 rewriting (the transcription and the native recipe unfold to literally the same terms), but the
 kernel's re-check of the resulting proof terms fails with "deep recursion detected" on this
-toolchain (it attempts to normalise the astronomical powers). The two equalities are therefore
+toolchain (it attempts to normalize the astronomical powers). The two equalities are therefore
 carried below as explicit hypotheses `hc`, `hX`, so that everything in this module is
 kernel-checked and the dependence on the constant correspondence is visible. -/
 

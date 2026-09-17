@@ -38,7 +38,7 @@ accidental-smooth-remainder question of
 every pinned counterexample (the unwindowed FALSE witness, the
 principal hover coset) lives here.
 
-**Falsifiable prediction.** Every witness the source program pinned
+**Falsifiable prediction.** Every witness the earlier record pinned
 sits at offset far exceeding log2(D * D_prev) from every 3-adic
 anchor. **Upgrade:** compute the anchor lattice and witness-to-anchor
 distances at the first rungs; a witness NEAR an anchor breaks the zone

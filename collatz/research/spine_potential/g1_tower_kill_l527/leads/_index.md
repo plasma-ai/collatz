@@ -22,7 +22,7 @@ image of lam = log2(3) under the integer Moebius map [[2,-3],[1,-1]]
 (det +1), so (Serret) their CF tails splice —
 alpha[3+k] = lam[5+k], certified for 100 terms. One
 Diophantine object serves three fronts: arm 1's alpha ladder, the
-cycles front's log2(3) continuant estate with its covering fence
+cycles front's log2(3) continuant chapter with its covering fence
 (transported verbatim), and the keyhole's dormant (S) site;
 p* + alpha = 1 prices a fourth constant. No measure is asserted.
 

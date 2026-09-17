@@ -4,7 +4,7 @@ Decision: **PASS**, within the commissioned source-statement scope. The attempte
 
 ## Subject, reviewer, and exact scope
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
 
 Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
 Frozen tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.

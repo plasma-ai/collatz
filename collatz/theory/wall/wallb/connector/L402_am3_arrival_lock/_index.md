@@ -71,16 +71,16 @@ class, so the question is not about exotic mantissas (there are none in the
 tail) but about the equidistribution of the canonical <2>x<3> coset walk -- and
 clause (iv) records the two instrument classes this correctly retires
 (irrationality-measure bounds; sign-blind word statistics), agreeing with the
-ceiling knowledge recorded on that door from the source program's other rows.
+ceiling knowledge recorded on that door from the earlier record's other rows.
 
 **Statement notes (fidelity).** The source row of record is the
-arrival-mantissa-lock row of the source program's cross-face
+arrival-mantissa-lock row of the earlier record's cross-face
 armada (its registry id L402, alias night3_am3_arrival_lock),
 which carries an independent fresh-context adversarial
 verification THERE (its Tier 1) -- standing this tree records but
 cannot warrant. Clause (iii)'s 518,451-window verification is a
-source-estate computation, recorded as provenance and not re-run
-here. The exact threshold coefficient is 1/(L3 - 1), with
+computation of the earlier record, recorded as provenance and not
+re-run here. The exact threshold coefficient is 1/(L3 - 1), with
 L3 = log2 3.
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546(a)]]
 certifies the strict bracket 1.7095 < 1/(L3 - 1) < 1.7096, and
@@ -96,7 +96,7 @@ region. Whether clause (ii) holds at the exact coefficient, or at any
 particular rounding, depends on the source-side derivation outside
 this tree. This filing corrects the label's arithmetic; it does not
 re-derive the threshold. The coefficient is the same one named for
-the source program's AM-9 complexity-floor slope; the coincidence is
+the earlier record's AM-9 complexity-floor slope; the coincidence is
 structural (both are the supercritical word-supply rate) and is
 recorded on the v3 door's frontier paragraph. The same rate is met on
 the cycle-kill fronts:
@@ -115,8 +115,8 @@ stretches by parity word, and checks that 2^{s+v_s} m_s mod
 3^{o(s)} is a single constant per word class (2048 realized
 classes at the quick setting; exact integers; exit 0 = green;
 seconds quick, under a minute full). Clauses (ii)-(iv) are adopted
-at source standing; re-proving (ii) here means re-deriving the
-canonicalization threshold against the committed window estate --
+at recorded standing; re-proving (ii) here means re-deriving the
+canonicalization threshold against the earlier record's window data --
 the promotion path, deliberately not claimed by this filing.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's typing theorem for
@@ -149,9 +149,9 @@ door cites this claim as the typing of its residual.
   door cites this claim as the typing of its residual.
 - [ ] The promotion path, deliberately not claimed by this filing:
   re-derive the canonicalization threshold (ii) against the
-  committed window estate.
+  earlier record's window data.
 
 **Next:**
-1. Re-derive clause (ii) in-tree against the committed window
-   estate, moving the canonicalization and typing clauses onto this
+1. Re-derive clause (ii) in-tree against the earlier record's window
+   data, moving the canonicalization and typing clauses onto this
    tree's own warrant.

@@ -71,20 +71,20 @@ exponent induction. Clause (i) supplies the construction -- at Port_inf
 strength, stronger than the door's "no finite d" conjecture -- and clause (ii)
 turns "visibly does not smuggle" into syntactic criteria a reader can check
 against the committed family data. The door's A0-row upgrade is the claim
-owner's call, not this filing's: this page records the source program's closure
+owner's call, not this filing's: this page records the earlier record's closure
 at its honest grade.
 
 **Statement notes (fidelity).** The source row of record is the
-Blind_F ownership row of the source program's cross-face armada
+Blind_F ownership row of the earlier record's cross-face armada
 (its registry id L415, alias night3_blind_f_owner), which carries
 an independent fresh-context adversarial verification THERE
 (its Tier 1) -- standing this tree records but cannot warrant. The
 source's consumer-audit clause (no page of its wiki or lean tree
-leaned on the unproved claim; quadruple-replicated) is an estate
-fact about the SOURCE tree, recorded here as provenance, not
+leaned on the unproved claim; quadruple-replicated) is a fact
+about the earlier record, recorded here as provenance, not
 restated as a clause about this tree. The discharge table itself
-lives in the source estate (its lane workflow); this filing
-carries its verdict and its criteria, not a re-execution.
+stays with the earlier record; this filing carries its verdict
+and its criteria, not a re-execution.
 
 **How to verify.** Clause (iii) is elementary: 3^2 = 9 == 1
 (mod 8), so 3^N == 3 (mod 8) for N odd (giving 3^N + 1 == 4
@@ -93,8 +93,8 @@ carries its verdict and its criteria, not a re-execution.
 law by direct exact-integer valuation over N = 1..4000 (`--full`:
 N = 1..40000) and checks the two mod-8 congruences symbolically
 over the same range; exit 0 = green, runtime seconds. Clauses (i)
-and (ii) are adopted at source standing; verifying them here means
-re-running the source lane's constructions and table against the
+and (ii) are adopted at recorded standing; verifying them here means
+re-running the earlier record's constructions and table against the
 committed family data -- the promotion path, deliberately not
 claimed by this filing.
 

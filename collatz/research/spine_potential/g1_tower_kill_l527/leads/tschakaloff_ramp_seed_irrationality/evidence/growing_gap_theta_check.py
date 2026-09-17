@@ -5,7 +5,7 @@ Word family  v(d0,g0,c,h) = 1^{d0} 0^{g0} 1^{d0+c} 0^{g0+h} 1^{d0+2c} ...
 (runs d_j = d0 + c*j, gaps g_j = g0 + h*j, all parameters positive integers).
 
 Checks, deciding in exact integer/rational arithmetic (stdlib only;
-floating point appears in report detail strings only — docket-#9 repair):
+floating point appears in report detail strings only):
 
   A. IDENTITY  nu(v) = -1 - rho*[ f_q(rho) - 2^{-g0} f_q(rho/2^h) ]  in Z_2,
      with q = 3^c / 2^{c+h}, rho = 2^{d0+g0} / 3^{d0},
@@ -242,7 +242,7 @@ def check_certificates():
 
     # ten (c,h) pairs: seven corridor points (3^c > 2^{c+h}) plus three
     # beyond-corridor points (2,2),(1,1),(3,2) exercising the gamma = 0
-    # branch (docket-#9 label repair: these three are NOT corridor samples)
+    # branch (these three are NOT corridor samples)
     sample = [(2, 1), (3, 1), (4, 1), (7, 2), (5, 2), (7, 3), (9, 4), (2, 2), (1, 1), (3, 2)]
     ok_all = True
     details = {}
@@ -369,8 +369,8 @@ def check_boundary():
     report("D1 escape strip witness (c,h)=(5,1): VW l=2 threshold certified to FAIL",
            fail_ok, f"gammaLow={lo} (5-4*gammaLow)^2={float(lhs*lhs):.4f} < 17")
     # theta* and the corridor top, decided by EXACT rational brackets
-    # (docket-#9 repair: the earlier leg decided with math.sqrt/math.log2
-    # floats against hardcoded decimals); floats appear in the detail only.
+    # (the earlier leg decided with math.sqrt/math.log2 floats against
+    # hardcoded decimals); floats appear in the detail only.
     # sqrt17 bracket: 4123^2 < 17*10^6 < 4124^2; log2(3) bracket: 19/12 lower
     # (2^19 < 3^12), 65/41 upper (2^65 > 3^41) -- B0's integer facts.
     sqrt17_ok = 4123 ** 2 < 17 * 10 ** 6 < 4124 ** 2
@@ -413,8 +413,8 @@ def check_silence():
         ok_all = ok_all and dec
     report("E1 C7-height quotient upper bound 2^e/3^A -> 0 on the corridor (silence of the LOCK family)",
            ok_all, json.dumps(det))
-    # docket-#9 repair: the earlier leg was report(..., True) with no failing
-    # input; each structural fact now decides on the tested instances
+    # the earlier leg was report(..., True) with no failing input; each
+    # structural fact now decides on the tested instances
     e2_ok = True
     for (d0, g0, c, h) in inst:
         J = 400

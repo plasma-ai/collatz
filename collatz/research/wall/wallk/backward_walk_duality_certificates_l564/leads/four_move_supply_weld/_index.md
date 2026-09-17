@@ -50,7 +50,7 @@ II on the shelf]], with Lagarias's annotated bibliographies
 [[library/lagarias_2006_annotated_bibliography_2/lagarias_2006_annotated_bibliography_2.pdf|arXiv:math/0608208]])
 beside them. A subsumption citation or a documented novelty verdict rides
 any promotion of this claim or of
-[[theory/wall/wallk/L563_mirror_calculus_package/_index|L563, the estate's
+[[theory/wall/wallk/L563_mirror_calculus_package/_index|L563, the chapter's
 orbit-order mirror-calculus companion, on the same fold and follower-class
 machinery]] — the sibling lead records the reading as owed first — and every
 move below consumes only this claim's clauses, which stand either way the

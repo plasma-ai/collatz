@@ -146,7 +146,7 @@ orbit-simulation oracle: 567, 109, and 102 states), ran C12 exhaustively to 2^16
 plus 80-bit randoms, matched every pinned N3/N5 table entry by its own direct
 count with the C13 identity at every level, verified witness scoping (equal bit
 lengths, sigma-re-simulation), audited both dependency directions with zero
-spectral references estate-wide, and caught all three planted mutations. Its
+spectral references corpus-wide, and caught all three planted mutations. Its
 second route is preserved under
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|evidence/verify]].
 The horizons (18/18/12) are the statement boundary -- no uniform-in-j claim is

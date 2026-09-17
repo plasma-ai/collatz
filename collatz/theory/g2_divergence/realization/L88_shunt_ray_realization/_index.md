@@ -193,7 +193,7 @@ and mounted original attacks (a fully independent census to 2^45 with the
 closed-form n(x) cross-checked at every event, count-bound stress, and an
 exhaustive class-0 gap sweep characterizing every sub-3 gap as a dyadic multiple
 of a forced collision) that failed to refute the claim. Two evidence findings
-are folded at source: the tautological D_(i,2)-identity check is replaced by a
+are folded in: the tautological D_(i,2)-identity check is replaced by a
 two-E-step construction checked against the census, and the census event count
 is now pinned per mode (the review showed a halved census passed every
 quick-mode check; the quick pin at 2^24 closes it, with the independent census

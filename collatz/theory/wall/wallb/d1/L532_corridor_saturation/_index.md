@@ -152,7 +152,7 @@ corollary is certificate-level cell arithmetic on the constraint
 set plus the saturation lemmas; no orbit is exhibited anywhere.
 Eventual clauses on divergent tails inherit FR2's exception
 horizon exactly as on L300. The general-M sharp ramp form for all
-N (the source program's second, max-plus route to these caps) is
+N (the earlier record's second, max-plus route to these caps) is
 not filed in this corpus: this row's caps are exact finite DP
 within stated ranges plus the constructive lower-bound family, and
 nothing here consumes the unfiled closed form.

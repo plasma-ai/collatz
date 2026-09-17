@@ -147,7 +147,7 @@ def main() -> int:
                 terminal_z, product = run_with_product(seed_x + 1, word)
                 rhs = Fraction((seed_x + 1) * pow(3, dsum), 1 << nclock) * product
                 if rhs.denominator != 1 or rhs.numerator != terminal_z:
-                    raise AssertionError("Lemma E0 factorisation mismatch")
+                    raise AssertionError("Lemma E0 factorization mismatch")
                 factor_checks += 1
 
                 # Mutation: omit the final even-step deposit factor.
@@ -213,7 +213,7 @@ def main() -> int:
         },
         "sha256_of_checked_rows": digest.hexdigest(),
         "claim_not_checked": (
-            "Finite packet checks do not prove pointwise non-stabilisation, "
+            "Finite packet checks do not prove pointwise non-stabilization, "
             "the infinite equivalence, P5, or L528."
         ),
     }

@@ -197,7 +197,7 @@ left standing but priced, manufacture past every cap at deferral rate
 headline rational, witness, and chain step in the statement is
 exercised by this claim folder's evidence in exact integer
 arithmetic. The frozen statement's machine leg is restated here by
-content and re-homed into this folder — the original estate
+content and re-homed into this folder — the original record
 additionally cross-checked its window primitives against an external
 canonical checker verdict-for-verdict (88/88); the rebuilt leg is
 self-contained and re-establishes the same window verdicts from its

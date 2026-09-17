@@ -61,15 +61,6 @@ python3 ../run_fresh_stage_a.py
 ```
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`verify_lots/` as `verify/`, `independent_lot1.py` as
-`independent_encoding_lemma.py`, `independent_lots23.py` as
-`independent_quota_bridge.py`, `lot1_independent.json` as
-`encoding_lemma_independent.json`, `lots23_independent.json` as
-`quota_bridge_independent.json`. This is path maintenance only, recorded in Git;
-no check, datum or verdict was edited.
-
-Preserved labels. `independent_quota_bridge.py` keeps the verifier's batch
-labels ('Lot 2', 'Lot 3') in its section comments; under the preserved-labels
-rule of `wiki/math_authoring.md`, labels inside frozen legs are kept and noted
-here rather than rewritten.
+checks they had when frozen and are filed under names that say what they check;
+their section comments name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

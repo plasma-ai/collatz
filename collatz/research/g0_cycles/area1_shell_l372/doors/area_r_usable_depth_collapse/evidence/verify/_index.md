@@ -21,13 +21,6 @@ Non-author verification record for the M21-X mixed-rung dossier.
 corner_rescope/ preserves the independent six-leg harness (exact
 integer arithmetic, planted controls that must flip), and
 corner_rescope_report records the batch verdict — refuted-as-stated
-on the exit contract. The report is the verifier's document, edited in
-place under convention 9 (node and branch names taken out; the verifier's
-scratch directory and its virtual environment written by role; the earlier
-batch verification written by role; the preserved legs' homes, rerun paths
-and output directories maintained to the present tree); its subject
-revision, paths, scope, dates and verdicts are unchanged.
-
-Vocabulary. The batch-verification words of the original ('lot', 'pooled') are
-written 'subject' and 'batch' in the retained text, under convention 9; subject
-revision, paths, scope, dates, findings and verdicts are unchanged.
+on the exit contract. The report is the verifier's document; the current
+text is the reviewed text, edited in place under convention 9, and its
+subject revision, paths and verdict are unchanged.

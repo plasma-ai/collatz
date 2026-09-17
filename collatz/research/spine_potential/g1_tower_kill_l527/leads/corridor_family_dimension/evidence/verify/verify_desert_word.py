@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for Lot 5 (THEOREM E and the desert word w_D).
+"""Independent exact verifier for subject 5 (THEOREM E and the desert word w_D).
 
 This file imports none of the author's evidence code.  The desert word is
 rebuilt from the pinned prose rule alone (d_1 = 3, d_{i+1} = d_i^2, deserts
@@ -186,7 +186,7 @@ def main() -> None:
     last_gap = Fraction(3, 2) - last_ratio
     gap_digits = len(str(last_gap.denominator)) - len(str(last_gap.numerator))
     print(
-        "PASS lot5_disjoint "
+        "PASS desert_word_disjoint "
         f"blocks={BLOCKS} runs_length_digits={len(str(length))} literal_horizon={n5} "
         f"pd_positions={pd_count} desert_zeros_witnessed={zeros}"
     )

@@ -81,14 +81,14 @@ word-combinatorially FAR from the balanced/Christoffel family,
 not a perturbation of it.
 
 **Statement notes (fidelity).** The source row of record is the
-unified-killer row of the source program's cross-face armada (its
+unified-killer row of the earlier record's cross-face armada (its
 registry id L411, alias night3_theorem_tp), which carries an
 independent fresh-context adversarial verification THERE (its
 Tier 1; the split-rigidity engine was rediscovered four times) --
 standing this tree records but cannot warrant. The
 complementary-coverage clause (UK-1/UK-2, support law, 54 classes, Pillai
-certificates) is recorded as the source estate's coverage
-inventory; its certificates live in the source estate and are not
+certificates) is recorded as the earlier record's coverage
+inventory; its certificates stay with the earlier record and are not
 re-run here. Two caveats declared by the source row travel with
 the adoption and bind consumption: (a) a literature pass is owed
 before mint-grade consumption -- the Halbeisen-Hungerbuhler 1997

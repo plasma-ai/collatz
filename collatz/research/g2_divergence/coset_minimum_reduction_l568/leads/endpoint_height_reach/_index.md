@@ -224,7 +224,7 @@ threshold `D/2^v`: at `(19,12)` (`111`) the hover base gives
 `(6403, 6403)` at `l = 1000`.  So at `(27,17)` the rung-scale window does not
 dip below the threshold at all, while at `(19,12)` it does exactly at the
 forced closer.  The counts agree with the equidistribution benchmark
-`l |catalogue| / P` within a factor of two wherever the count is at least 4
+`l |catalog| / P` within a factor of two wherever the count is at least 4
 (13 against 11.9 and 14 against 13.3 at `(19,12)`; 6 against 7.8 and 782
 against 781.7 at `(27,17)`), a consistency check on the census and not a
 claim about any rung beyond the two enumerated.

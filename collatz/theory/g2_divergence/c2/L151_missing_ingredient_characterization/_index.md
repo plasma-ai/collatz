@@ -165,8 +165,8 @@ resolution; the affine offsets as carrier are a proposal. The
 sufficiency leg claims the h = 1 bookkeeping half only -- the cover
 half is the depth-uniformity gap
 ([[theory/g2_divergence/c1/L56_anchored_ray_family/_index|L56]]'s residual
-obstruction) and stays open behind [the cover-half
-door](doors/close_the_cover_half/_index.md). The -1 census is
+obstruction) and stays open behind
+[[research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/close_the_cover_half/_index|the cover-half door]]. The -1 census is
 box-relative (supports with min element <= 10^5 and period <= 10^4);
 exhaustiveness beyond the box is not claimed. MI-1 is a named open
 target with its quantifier pinned to the grammar G_k -- the pinning

@@ -142,8 +142,8 @@ information deepens the barrier]].
 **Standing.** Proved at the stated search-best scope by the argument
 in [_proof.md](_proof.md) over the named dependencies, with all four
 certificates machine-re-verified end to end. The two doors record the
-live successor moves: [tightening the
-ceiling](doors/tighten_the_ceiling/_index.md) (the steering search is
+live successor moves:
+[[research/g2_divergence/c2/level4_barrier_bracket_l164/doors/tighten_the_ceiling/_index|tightening the ceiling]] (the steering search is
 locally exhausted at singles and pairs; richer move classes are
 untried) and [extending the floor](../../../../research/g2_divergence/c2/level4_barrier_bracket_l164/doors/extend_the_floor/_index.md)
 (the window search's own growth data and an unexplored certificate

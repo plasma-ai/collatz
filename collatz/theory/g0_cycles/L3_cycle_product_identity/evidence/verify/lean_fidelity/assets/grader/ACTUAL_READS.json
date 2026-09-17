@@ -51,7 +51,7 @@
     },
     {
       "path": "campaign/guides/verification.md",
-      "purpose": "commissioned operating page (Fractal audit adapter; grader packet and filing recipe)",
+      "purpose": "commissioned operating page (audit adapter; grader packet and filing recipe)",
       "namespace": "examined_repository",
       "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
@@ -115,19 +115,19 @@
       "availability": "Pinned public dependency; package revisions are retained in ../environment/lake-manifest.json."
     },
     {
-      "path": "NODE.md",
+      "path": "the grader's charter",
       "purpose": "rendered charter (operating input; pin line checked against HEAD)",
       "namespace": "grader_environment_record",
       "availability": "Observed path and purpose only; private operational body is not retained or needed to rerun the scientific checks."
     },
     {
-      "path": "steps/00-PREPARE.md",
-      "purpose": "rendered PREPARE step (operating input)",
+      "path": "the grader's first step page",
+      "purpose": "rendered first step page (operating input)",
       "namespace": "grader_environment_record",
       "availability": "Observed path and purpose only; private operational body is not retained or needed to rerun the scientific checks."
     },
     {
-      "path": "tmp/OPERATING_INPUTS_L3G.json",
+      "path": "the operating-inputs manifest",
       "purpose": "operating-file identity manifest; all eleven admitted operating-file hashes and all 22 input hashes verified",
       "namespace": "grader_environment_record",
       "availability": "Observed path and purpose only; private operational body is not retained or needed to rerun the scientific checks."

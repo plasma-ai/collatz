@@ -39,9 +39,8 @@ The preserved exact legs are `stepcl_cyclic_q.py`,
 `stepcl_component_presence.py`, and
 `stepcl_prune_mutation.py`. The latter two target a `git archive` of the
 frozen pin; the carrier census also compares the lead page and its
-`evidence/main.py` byte-for-byte with `git show 481aa091:<path>`. They adopt
-the verifier's harness originals `lot_b_cyclic_q`,
-`lot_b_docket_presence`, and `lot_b_prune_mutation`.
+`evidence/main.py` byte-for-byte with `git show 481aa091:<path>`. They are the
+verifier's legs, filed under names that say what they check.
 Representative reruns from the repository root:
 
 ```sh

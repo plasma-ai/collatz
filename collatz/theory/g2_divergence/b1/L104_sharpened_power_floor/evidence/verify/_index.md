@@ -31,7 +31,7 @@ proof-page filename updated to the corpus's `_proof.md` name, the
 only edits). It reads the filed statement/_proof.md pages of L104 and L52 for
 the provenance pin and re-implements everything else from scratch.
 
-**What it closes.** Two campaign findings: the primary evidence's
+**What it closes.** Two verification findings: the primary evidence's
 c_* transcription had no exact-provenance pin against the statement
 and L52's constant (a 1-ulp corruption stayed green — its constant
 checks are interval-grade), and its end-to-end floor leg sits below

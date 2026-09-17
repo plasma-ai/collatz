@@ -296,7 +296,7 @@ def squarefree(poly):
     return len(b) <= 1                       # gcd constant -> squarefree
 
 
-# --- campaign ----------------------------------------------------------------
+# --- verification run --------------------------------------------------------
 
 def main():
     out = {}

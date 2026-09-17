@@ -13,7 +13,7 @@ card's assembly layer:
   back through the down-shift; blocked members are cleared by the
   sharp floor, the window lattice (Lemma Q), and the non-word kills
   (Tables leaf). These are the card's (X6) window closures at r = 6
-  (plus their r = 4, 5 analogues) in kernel form. Card disclosure:
+  (plus their r = 4, 5 analogs) in kernel form. Card disclosure:
   at (6, 8) the card notes the lattice meets the window NOWHERE; the
   kernel form uniformly clears every lattice point in range by a
   kill certificate, subsuming that emptiness observation.
@@ -28,9 +28,11 @@ card's assembly layer:
   proof here is r-uniform over r <= 6 and does not consume an
   external r <= 5 result.
 
-The card's `lean:` pin names `Collatz.veryHigh_bound` (Frames leaf),
-the general-r census face; this leaf holds the executed headline the
-card's kernel-scope split lists first.
+The card's standing prose names `Collatz.veryHigh_bound` (Frames
+leaf), the general-r census face, as its kernel-bearing declaration;
+the card's `lean:` cell stays empty (vocabulary landing, no claim
+surface). This leaf holds the executed headline the card's
+kernel-scope split lists first.
 -/
 import Collatz.Wall.L224_C2bTheoremR6.Tables
 

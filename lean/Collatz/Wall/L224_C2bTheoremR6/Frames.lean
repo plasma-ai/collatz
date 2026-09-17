@@ -29,10 +29,12 @@ the card's executed r = 6 objects live in the sibling leaves:
   realized words with canonical last letter at residue m; every class
   member dominates its residue's `Vt` (V1), and above threshold
   (`2^E > Vt`) the class is realized with `mu = Vt` exactly (V2);
-* `veryHigh_bound` -- the card's pinned decl: a very-high realized
-  class (`mu > 2^(E+1)`) forces `2^E <= Vt` at its residue. The
-  card's (B6) census face at r = 6 follows by instantiating this
-  bound against the witness tables (sibling Tables leaf).
+* `veryHigh_bound` -- the declaration the card's standing prose
+  names (the card's `lean:` cell stays empty): a very-high
+  realized class (`mu > 2^(E+1)`) forces `2^E <= Vt` at its
+  residue. The card's (B6) census face at r = 6 follows by
+  instantiating this bound against the witness tables (sibling
+  Tables leaf).
 
 NOT rendered here (card disclosure, the (V6) exactness half): the
 prose card computes the EXACT V-table by a capped prefix enumeration

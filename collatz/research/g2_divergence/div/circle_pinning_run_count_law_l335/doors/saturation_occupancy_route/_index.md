@@ -36,7 +36,7 @@ the toll term.
 
 **What stands (source-registry rows, plain text — not filed in
 this corpus).** A four-layer chain was proved and cross-model
-verified in the source program (rows L397 and L398 there):
+verified in the earlier record (rows L397 and L398 there):
 (i) the ledger identity, exhaustively machine-verified, with the
 exact discounted conservation law
 s_2(x_0) = sum_i 2^{-(i+1)}(t_i + c_i - 1); (ii) a two-gauge

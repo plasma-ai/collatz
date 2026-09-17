@@ -714,7 +714,7 @@ at [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]] and
 rebuilt kernel path is the kernel-port door of
 [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348]], which names
 the workspace stack L392 that never landed.  L408, L409, L410, and L414
-belong to their composite or estate; L406 is a source judgment rather than
+belong to their composite or family; L406 is a source judgment rather than
 theorem-warrant.  The twin control instrument is NOT among them: it is
 filed at full strength as
 [[theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413]], the chain-avoidance
@@ -722,7 +722,7 @@ restoration of the dwell cap on the 3n-1 side.  L384, L388, and L389 are
 conclusion-only records from which no exact proposition can be extracted
 without invention.  L386, L387, L391, L392, and L394 are pricing,
 execution, or workspace records rather than claims.  L339 and L405 belong
-to the wall-k estate, and L345 was explicitly retired into L380.  These
+to the wall-k family, and L345 was explicitly retired into L380.  These
 decisions preserve their routing information without minting duplicate,
 underdetermined, or non-propositional rows.
 

@@ -201,7 +201,7 @@ own keys and scales that reproduces the entire ladder independently -- 1,167,024
 nodes, 36/36, the exact ten straggler groups, T6 pinned at 257/288, zero sigma_1
 collisions, plus a per-node kappa-identity check -- and the old-convention
 recount that settles the T6 provenance recorded in Honesty above) -- failed to
-refute the claim. Two findings were folded at source: the (a3) display in
+refute the claim. Two findings were folded in: the (a3) display in
 _proof.md now shows the correct halved shape-form (the affine claim was never at
 risk; the evidence checks the 6N form, which is a correct equivalence), and the
 census harness's straggler-group constant was renamed to say what it is. The

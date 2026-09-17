@@ -112,7 +112,7 @@ logarithmic to natural density (re-derived in full). The witness
 family's construction and its machine checks are L49's: this claim
 deliberately consumes the family as a cited dependency (retype
 discipline -- one canonical construction, one page owning its
-verification), so it rises exactly with L49 and its evidence estate.
+verification), so it rises exactly with L49 and its evidence subtree.
 This page carries no primary evidence of its own: every
 machine-checkable computation in the statement is the family's, and
 duplicating those checks here would fork their canonical home.
@@ -150,7 +150,7 @@ constants discipline in (iii)), the two-line uniformity
 contradiction and the Abel-summation reduction (lower log density
 from lower natural density) re-derived exactly, the
 no-evidence-by-design structure checked against the corpus law with
-the cited L49 estate green as it stands, and an original attack
+the cited L49 subtree green as it stands, and an original attack
 (an end-to-end RE-IMPLEMENTATION of S_W(m) from this page's filed
 construction prose alone, not L49's code, at m = 3, 4 on [1, 40000]:
 exact track partition and phi inverses, literal Ax-P, planted cycle

@@ -228,7 +228,7 @@ def main():
         hits, mw, surv = decide(S6, m6, q)
         assert surv == 0
         q_checked += 1
-    # L=11 low-r rows on one rotation (full sweep is the campaign record's)
+    # L=11 low-r rows on one rotation (the full sweep is not retained)
     pat = (1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2)
     m11 = window_mask(pat)
     l11_counts = {}

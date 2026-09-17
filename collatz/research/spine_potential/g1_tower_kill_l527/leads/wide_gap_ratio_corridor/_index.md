@@ -124,8 +124,8 @@ height; virtual LOCK; surplus) are NOT blind — the gap-1 conflation in the
 staircase spec suggested blindness that is not real. The spec correction on
 the consuming route
 ([[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map]]'s
-calibration inventory and the exit-law kill battery) is the owner's owed
-action, recorded here so the enemy family is never re-derived from the
+calibration inventory and the exit-law kill battery) is still to be made,
+and is recorded here so the enemy family is never re-derived from the
 conflated cone.
 
 ## Boundary

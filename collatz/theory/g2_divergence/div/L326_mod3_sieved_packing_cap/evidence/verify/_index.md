@@ -31,7 +31,7 @@ parsed -- `--quick` is accepted and ignored).
 **What it adds.** leg B is the sharper-than-primary form: certified lower
 brackets (5389/5000 <= e^{3/40} by one 40th-power integer comparison against
 the factorial-sum lower e-bracket), the form the primary evidence
-adopted at the campaign fold; leg C exercises the cap in vivo on
+adopted after the independent verification; leg C exercises the cap in vivo on
 real maximal windows (longest 121), where the primary tests only
 the extremal packing and one climb prefix.
 

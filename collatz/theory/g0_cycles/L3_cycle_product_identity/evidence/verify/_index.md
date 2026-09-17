@@ -26,6 +26,6 @@ retains the independent examination, accepted distinct grade, exact subject
 and rerunnable keepers. L3 remains at tier 1 pending the separate destination
 gate and eligible promotion decision.
 
-The older refutation-campaign summary on L3's claim page still does not link
+The older adversarial-review summary on L3's claim page still does not link
 its primary historical report or exact reviewed inputs. The new fidelity
 record documents its own subject and does not supply those missing records.

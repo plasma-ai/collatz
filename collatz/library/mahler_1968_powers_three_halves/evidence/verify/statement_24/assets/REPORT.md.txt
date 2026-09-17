@@ -15,7 +15,7 @@ from this reviewer's observations.
 
 ## Subject and independent reviewer
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 The frozen subject is commit `80fc06bcd6c9e6693e3fdd5b008591bf5f8a539f`, tree
 `3d633a9132796aae172487c05aa93c4e6c389c7f`.
 

@@ -1,14 +1,5 @@
 """Constants for ``tools``."""
 
-#: claim areas of the math corpus
-AREAS = (
-    'g0_cycles',
-    'g1_tower',
-    'g2_divergence',
-    'wall',
-    'models_computation',
-    'spine_potential',
-)
 #: claim lifecycle statuses
 STATUSES = ('open', 'proved', 'refuted')
 #: exceptional claim standings (the key is absent for normal standing)

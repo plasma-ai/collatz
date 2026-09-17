@@ -247,7 +247,7 @@ print("R3.4  WHAT REMAINS, AND WHERE IT LANDS")
 print("=" * 78)
 lam_bound = (Fraction(1250, 267))
 print(f"""
-  (TC) is therefore NOT a missing localisation theorem.  Given the band it is
+  (TC) is therefore NOT a missing localization theorem.  Given the band it is
   exactly the one-sided prefix-discrepancy bound
 
         delta_r = n_r - f_r*log2(3)  >  -{-d_lo:.4f}          (for f_r >= 2, k_r >= 3)

@@ -21,7 +21,7 @@ def main() -> None:
     parser.add_argument(
         "--result",
         type=Path,
-        default=Path(__file__).with_name("validation_output") / "result.json",
+        default=Path(__file__).with_name("output") / "validation" / "result.json",
     )
     parser.add_argument(
         "--out",
@@ -157,6 +157,7 @@ def main() -> None:
             "passes": True,
         },
     }
+    args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))

@@ -26,7 +26,7 @@ survived scrutiny independent of their author).
 
 **The demand.** This claim and
 [[theory/wall/foundations/L289_exact_mahler_data/_index|L289]] form one
-estate: L290's clauses (1)-(3) consume L289's exact data, and the
+unit: L290's clauses (1)-(3) consume L289's exact data, and the
 downstream kills (the no-linearization terrain of L66 cites the
 finite-level blindness here) lean on both. Both are recorded at
 tier 0. What would discharge this door: an independent,
@@ -42,4 +42,4 @@ finding a defect either repairs at source or refutes.
 **Why it sits on this page.** L290 is the consumer and the kill --
 the page whose truth downstream arguments cite -- so verifying it
 forces an audit of L289's data with it; a verification of L289
-alone would leave the estate's load-bearing clause untouched.
+alone would leave the pair's load-bearing clause untouched.

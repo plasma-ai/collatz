@@ -305,9 +305,9 @@ for sig, pattern, labels, bi in (
                              "ceiling": float(HI - E), "realised": fits}
     print(f"   row {sig}: E={E} crown_ok={ok} "
           f"Vmin={float(lo):.6f} < {float(HI-E):.3f} -> {fits}")
-check("all six signature rows are realised at the ACTUAL corner",
+check("all six signature rows are realized at the ACTUAL corner",
       all(v["realised"] for v in row_witness.values()),
-      f"realised={sum(v['realised'] for v in row_witness.values())}/6")
+      f"realized={sum(v['realised'] for v in row_witness.values())}/6")
 
 # ---------------------------------------------------------------------------
 # 4.  Discriminating controls.

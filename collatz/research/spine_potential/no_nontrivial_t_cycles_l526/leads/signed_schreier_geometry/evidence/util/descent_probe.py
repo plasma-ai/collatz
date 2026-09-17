@@ -82,7 +82,7 @@ for n in range(1, 50_001):
         sign_ok = False
 verdict("I1 the undirected T-graph never joins a positive to a nonpositive "
         "(checked |n| <= 50000): components split by sign", sign_ok)
-verdict("I2 {0} is a whole T-component (its only T-neighbour is itself; "
+verdict("I2 {0} is a whole T-component (its only T-neighbor is itself; "
         "(2*0-1)/3 is not an integer)", T(0) == 0 and (2 * 0 - 1) % 3 != 0)
 # the five cycles giving five distinct components
 CYCLES = [(1, 2), (0,), (-1,), (-5, -7, -10),

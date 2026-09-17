@@ -291,7 +291,7 @@ def main() -> int:
         f"{args.path_length} satisfy t_end o mu o t_start^-1; "
         "endpoint+1 mutation rejected"
     )
-    print("LOT 1 INDEPENDENT INTEGER-SIDE ASSERTIONS PASSED")
+    print("SUBJECT 1 INDEPENDENT INTEGER-SIDE ASSERTIONS PASSED")
     return 0
 
 

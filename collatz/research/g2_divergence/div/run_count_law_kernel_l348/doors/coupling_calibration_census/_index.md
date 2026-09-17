@@ -6,7 +6,7 @@ desc: |
   family is statistically exhausted at ~2 sigma (position channel
   uniform at KS 0.083, existence +1.5 sigma, deep tail ~1.6-1.7
   sigma; densifying to j = 4096 added zero events), and the hover
-  channel it calibrated was closed in the source program. Dormant
+  channel it calibrated was closed in the earlier record. Dormant
   until someone needs the coupling channel measured past 2 sigma.
 tags: []
 sources: []
@@ -23,12 +23,12 @@ updated: 2026-09-05T00:54:50Z
 
 Status: **dormant**.
 
-The source estate measured the coupling deficit of the pinning
+The earlier record measured the coupling deficit of the pinning
 census (how far the observed dwell-candidate statistics sit from
 the Poisson model the heuristics assume). Verdict of the recorded
 measurement: position channel dead-on uniform (KS 0.083), existence
 channel +1.5 sigma, deep-tail deficit ~1.6-1.7 sigma (an earlier
-in-estate "~1.9 sigma" overstated its own significance); a
+"~1.9 sigma" there overstated its own significance); a
 "densify to j = 4096" charge was completed and added ZERO events,
 because the mass beyond j ~ 200 is below 0.005 events -- the
 observable family is statistically exhausted at roughly two sigma.

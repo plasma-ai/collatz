@@ -4,7 +4,7 @@
 
 ## Subject and decision question
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 
 Frozen subject commit: `32f81992f067a88df97639cb5ac5908582b82986`.
 

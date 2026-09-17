@@ -96,10 +96,10 @@ supply-weld lead records the identical letter-for-letter identification with
 the any-defect transported floor]], and
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/f1_off_stem_census_floor/_index|its
 f1 sibling records the f = 1 slice]]; this entry is its recording on the
-defect-family side. The kernel-K estate door at
+defect-family side. The kernel-K door at
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|L273
-points the estate's remaining push at the pointwise gap "against L564's
-certificate terrain" at estate level]], but names neither this claim, nor the
+points the chapter's remaining push at the pointwise gap "against L564's
+certificate terrain" at chapter level]], but names neither this claim, nor the
 off-stem mechanism, nor any transported floor. This lead is that weld, an
 observation rather than a claim: it turns the wallk staging (L564, with L563
 behind it) into a direct supply line for the AND composition through L548 and

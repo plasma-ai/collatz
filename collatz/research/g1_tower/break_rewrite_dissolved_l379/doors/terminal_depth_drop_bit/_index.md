@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: walled.** This cannot work, and here is why.
 
-**The claimed object.** A residual claim from the predecessor cascade
-work: that mantissa returns with a terminal depth drop
+**The claimed object.** A residual claim from the earlier cascade
+record: that mantissa returns with a terminal depth drop
 (d_W < d_0) carry one further forced bit beyond the K-dagger
 ledger, read in x-currency (anchor values rather than mantissas).
 
@@ -35,10 +35,9 @@ half-mantissa cut that the hop-boundary convention forbids —
 exactly the bookkeeping error family THEOREM U exists to kill. The
 m-currency form of the cap (K-dagger with its exact index identity)
 already closes the fenced side boundary-free on the d_W < d_0
-stratum; re-checked exactly on all first returns under 2^18 in the
-predecessor work, and this claim's evidence re-verifies the
-K-dagger ledger on every first return it censuses.
+stratum, and this claim's evidence re-verifies the K-dagger ledger on
+every first return it censuses.
 
-**Verdict.** Retracted by its original authors; do not mint, do not
-re-derive. The real surviving residual is
+**Verdict.** Retracted; do not mint, do not re-derive. The real surviving
+residual is
 [[research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|break_ledger]].

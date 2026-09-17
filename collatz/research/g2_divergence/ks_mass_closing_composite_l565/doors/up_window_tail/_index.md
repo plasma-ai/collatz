@@ -27,7 +27,7 @@ j in [994, 100000]; the wedge kill covers down-windows at all
 large j on exact-integer closure. What remains is the
 beyond-threshold UP-exit windows past j = 100000, financed only by
 the analytic per-level law ~2^{0.9502 j} (independently derived
-four ways in the source program, but never an exact certificate).
+four ways in the earlier record, but never an exact certificate).
 The composite's mass sum needs any exponent strictly below 1 there,
 with polynomial headroom to spare -- the demand is far weaker than
 what the analytic law asserts, which is exactly why closing this

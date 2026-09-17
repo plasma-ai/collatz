@@ -6,7 +6,7 @@ The source-location map is partial. The global convention for N, exact journal-p
 
 ## Subject and exact inputs
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
 
 Frozen subject: `6ccffb3482075ce488dab948864c57a68239832c`.
 Tree: `804471e71c43b4ee7b2ea06044af8f90eaf63520`.

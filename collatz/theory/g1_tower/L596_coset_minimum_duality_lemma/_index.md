@@ -3,7 +3,7 @@ name: theory/g1_tower/L596_coset_minimum_duality_lemma
 desc: |
   L596 (the duality lemma): THEOREM U at gap 1 and L561(e) are the
   same integer identity under the slot renaming (e, n, M, t) ↔
-  (d'+1, d, m', m) — the coset-minimum estate and the G1 demand
+  (d'+1, d, m', m) — the coset-minimum results and the G1 demand
   stream sample one object, with shared extremal realizers and
   two-sign completeness on the real stream; the family crossing is
   walled (L557(c)) and nothing transports across conductor faces.
@@ -77,7 +77,7 @@ program whose arithmetic leg this claim's duality carries]].
 One purchase, both horns: THEOREM U's `g ≡ 1` face
 ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]) is
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e) with orbit
-slots, so the G1 demand stream and the coset-minimum estate sample ONE
+slots, so the G1 demand stream and the coset-minimum results sample ONE
 object with shared extremal realizers — deep demands and deep gaps are the
 two signs of one address family, fusing the two cells of
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]]'s surviving face.

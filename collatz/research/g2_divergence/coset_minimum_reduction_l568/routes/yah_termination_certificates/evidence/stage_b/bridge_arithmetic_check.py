@@ -18,7 +18,9 @@ out = {
     "quota_identity": "581*k2-1419*(n-k2)=2000*k2-1419*n",
     "verdict": "STRICT-QUOTA-GAP-CERTIFIED",
 }
-Path(__file__).with_name("bridge_arithmetic_verdict.json").write_text(
+target = Path(__file__).with_name("output") / "bridge_arithmetic_verdict.json"
+target.parent.mkdir(parents=True, exist_ok=True)
+target.write_text(
     json.dumps(out, indent=2, sort_keys=True) + "\n"
 )
 print(json.dumps(out, sort_keys=True))

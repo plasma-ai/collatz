@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 scope is stated below.**
 
 **The gap, and what closed it.** The reduction's full-period minima (nine
-rungs) were verified within the source program, but the windowed table —
+rungs) were verified within the earlier record, but the windowed table —
 18 rung/sign points of offset-windowed minima, the form the missing bound
 actually quantifies over — was originally verified only by the computation
 that produced it. An independent adversarial recomputation has since

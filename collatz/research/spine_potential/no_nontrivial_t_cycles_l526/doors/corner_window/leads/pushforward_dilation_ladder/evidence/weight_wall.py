@@ -135,7 +135,7 @@ check("CONTROL mutations FIRE: swapping D3->D2 in (R3), the phase index in (R2),
       mut1 and mut2 and mut3, f"{mut1},{mut2},{mut3}")
 
 # ----------------------------- 2. character specialization is the carry set --
-print("\n=== 2. character specialisation reproduces the literal carry sums ===")
+print("\n=== 2. character specialization reproduces the literal carry sums ===")
 
 
 def carry(q: tuple[int, ...], base: int = 3) -> int:
@@ -176,7 +176,7 @@ for a, k, N in ((7, 3, 101), (9, 4, 431), (11, 4, 1967), (5, 2, 7)):
         got = Fchar(a, k, eta, N)
         want = Counter((eta * c) % N for c in carry_set(a, k))
         spec_ok &= got == want
-check("w_eta specialisation of F_{a,k} is exactly the carry character sum, "
+check("w_eta specialization of F_{a,k} is exactly the carry character sum, "
       "at every frequency of four moduli", spec_ok)
 
 # (S) at the character specialization, exactly in Z[Z/N] (verifies the corpus

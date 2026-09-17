@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 **The gap.** The reduction's full-period minima (nine rungs) were
-verified within the source program, but the windowed table -- 18
+verified within the earlier record, but the windowed table -- 18
 rung/sign points of offset-windowed minima, the form the missing
 bound actually quantifies over -- was verified only by the computation
 that produced it. No independent pass ever ran. Until one does,

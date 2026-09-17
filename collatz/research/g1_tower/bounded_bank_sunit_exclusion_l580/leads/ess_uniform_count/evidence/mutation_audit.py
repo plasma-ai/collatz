@@ -30,7 +30,7 @@ def stage_mutant(root: Path, name: str, old: str, new: str) -> Path:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "output_dir", nargs="?", type=Path, default=HERE / "mutation_output"
+        "output_dir", nargs="?", type=Path, default=HERE / "output" / "mutation_output"
     )
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)

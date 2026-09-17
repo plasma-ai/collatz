@@ -12,8 +12,9 @@ Legs:
   (3) the sharpened k-look-ahead criterion T3 and its finite reduction T4,
       run as a census over primitive supercritical patterns.
   (4) the exact decision T5 on the residual pairs inside the gate's word fuse,
-      asserting no surviving orbit.  Pairs beyond the fuse are covered by the
-      wider vectorized run recorded in the campaign scratch, not here.
+      asserting no surviving orbit.  Pairs beyond the fuse were covered by a
+      wider vectorized run that is not retained; this driver covers the fuse
+      alone.
   (5) teeth: freeing two separator bits must BREAK the criterion at the first
       pattern (freeing one must not); the traveling identity must fail at the
       wrong exponent pair; and honest shift-coordinate forward iteration must

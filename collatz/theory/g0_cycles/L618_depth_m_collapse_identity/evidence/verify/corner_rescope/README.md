@@ -37,13 +37,13 @@ env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/math_real
+  tmp/corner_rescope/l618/math_real
 
 env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/math_controls \
+  tmp/corner_rescope/l618/math_controls \
   --controls
 ```
 
@@ -67,13 +67,13 @@ env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/surface_real
+  tmp/corner_rescope/l618/surface_real
 
 env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/surface_controls \
+  tmp/corner_rescope/l618/surface_controls \
   --controls
 ```
 
@@ -93,13 +93,13 @@ env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/author_real
+  tmp/corner_rescope/l618/author_real
 
 env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/author_controls \
+  tmp/corner_rescope/l618/author_controls \
   --controls
 ```
 
@@ -119,13 +119,13 @@ env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/dependency_real
+  tmp/corner_rescope/l618/dependency_real
 
 env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . \
   --out-dir \
-  tmp/execute/lot4/dependency_controls \
+  tmp/corner_rescope/l618/dependency_controls \
   --controls
 ```
 

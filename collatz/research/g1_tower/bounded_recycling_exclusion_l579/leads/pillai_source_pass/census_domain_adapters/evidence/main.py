@@ -349,11 +349,11 @@ def self_test():
                 n *= p
         direct = admit(dict(kind="pair_values", x=n, y=1))
         coordinate = admit(dict(kind="pair_exponents", a=a, b=ZERO))
-        compare(direct, coordinate, "catalogue " + str(a))
-        require(direct["data"]["a"] == list(a), "catalogue reconstruction")
+        compare(direct, coordinate, "catalog " + str(a))
+        require(direct["data"]["a"] == list(a), "catalog reconstruction")
         require(direct["status"] == "rejected", "no integer gap satisfies y=1")
         if n <= 40:
-            require(n not in catalogue, "duplicate coordinate catalogue value")
+            require(n not in catalogue, "duplicate coordinate catalog value")
             catalogue[n] = a
 
     for x, y in product(range(1, 41), repeat=2):
@@ -371,7 +371,7 @@ def self_test():
                 compare(direct, signed, "value-grid signed pair")
                 require((signed["data"]["x"], signed["data"]["y"]) == (x, y), "nonbinary signed round trip")
                 require(signed["data"]["signed_exponents"] == e, "nonbinary coordinate round trip")
-        require((direct["status"] == "admitted") == expected, "catalogue/value admission mismatch")
+        require((direct["status"] == "admitted") == expected, "catalog/value admission mismatch")
         admitted["pair_value_grid"] += expected
 
     binary_vectors = list(product((0, 1), repeat=6))

@@ -205,7 +205,7 @@ closure at j = 7/8" carried no runnable derivation and is repaired
 as unsupported on the door (the reconstructions give 94.5/96.7
 whole-cyclic, rising not falling).
 A companion antipode-law generalization (every conductor
-m | 2^p - 3^q) exists in the source estate as its Theorem W; it is
+m | 2^p - 3^q) exists in the earlier record as its Theorem W; it is
 not credited by this claim and is recorded here only as lineage. No
 record of that verification (revision, scope, verdict) is retained in
 this repository; the tier rests on this card's assertion until a record

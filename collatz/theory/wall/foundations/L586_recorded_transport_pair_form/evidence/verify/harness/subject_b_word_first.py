@@ -153,11 +153,11 @@ def enumerate_words(max_e: int) -> tuple[dict[int, set[tuple[int, ...]]], int, i
     # These are the exact classes the independent period-complete census found,
     # not a hard-coded acceptance condition.
     print(
-        "LOT_B_WORD_INVENTORY "
+        "SUBJECT_B_WORD_INVENTORY "
         + ",".join("".join(map(str, w)) for w in sorted(inventories[1]))
     )
     print(
-        "LOT_B_NUMERICAL_CYCLES "
+        "SUBJECT_B_NUMERICAL_CYCLES "
         + repr(sorted(sorted(cyc) for cyc in numerical[1]))
     )
     return inventories, tested, realized_phases
@@ -176,7 +176,7 @@ def peeling_round_trip(max_e: int) -> int:
             count += 1
     require(mutation_witness is not None, "wrong peeling order had no witness")
     print(
-        "LOT_B_PEEL_MUTATION_REJECTED witness="
+        "SUBJECT_B_PEEL_MUTATION_REJECTED witness="
         + "".join(map(str, mutation_witness))
     )
     return count
@@ -259,14 +259,14 @@ def main() -> int:
         peeled = peeling_round_trip(args.peel_max_e)
         vertices = backward_tree_check(inventories, args.back_depth)
     except CheckFailure as exc:
-        print(f"LOT_B_WORD_FIRST_FAIL {exc}")
+        print(f"SUBJECT_B_WORD_FIRST_FAIL {exc}")
         return 1
     print(
-        f"LOT_B_WORD_FIRST_COUNTS words={words} realized_phases={phases} "
+        f"SUBJECT_B_WORD_FIRST_COUNTS words={words} realized_phases={phases} "
         f"peeled={peeled} backward_vertices={vertices}"
     )
     print(
-        "LOT_B_WORD_FIRST_PASS "
+        "SUBJECT_B_WORD_FIRST_PASS "
         f"period_complete_through={args.word_max_e} back_depth={args.back_depth}"
     )
     return 0

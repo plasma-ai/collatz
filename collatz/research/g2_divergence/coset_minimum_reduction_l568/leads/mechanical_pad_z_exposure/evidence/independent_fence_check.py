@@ -348,8 +348,8 @@ def main():
                 bad = (L, v, "did not reach 1"); break
             conv += 1
         if bad: break
-    rec("V8 Lemma 2 materialised (all nonzero words)", bad is None and conv == total,
-        f"{total} words of length 1..{a.small_len}: every one realised by an "
+    rec("V8 Lemma 2 materialized (all nonzero words)", bad is None and conv == total,
+        f"{total} words of length 1..{a.small_len}: every one realized by an "
         f"explicit positive integer whose orbit lands on 2^(E-N) and reaches 1"
         + (f"; FIRST FAILURE {bad}" if bad else ""))
 
@@ -382,7 +382,7 @@ def main():
                 tested += 1
     rec("V9 dictionary + D3 identity on true convergent orbits",
         not failed and tested > 0,
-        f"{tested} materialised completions: v2(x_j+1) == ell(j) at every "
+        f"{tested} materialized completions: v2(x_j+1) == ell(j) at every "
         f"position and corpus D3 == max_k(3 ell(j+k) - 2k)"
         + (f"; FAILURES {failed[:3]}" if failed else ""))
 
@@ -437,7 +437,7 @@ def main():
         Sreal.append(sv)
     okS = all(sv > F(m, 3) for sv, m in zip(Sreal, range(1, M + 1)))
     rec("V11 honest integer orbit carries the fence transcript", okw and okp and okS,
-        f"x_0 is a {x0.bit_length()}-bit positive integer realising the "
+        f"x_0 is a {x0.bit_length()}-bit positive integer realizing the "
         f"{M}-stage construction + {Z} zeros; corpus D3 gives pd depth 0 and "
         f"post-anchor seed 0 at all {M} anchors "
         f"(D3 terminal horizon {hz}); S(N_m)={[float(s) for s in Sreal]} > m/3")
@@ -451,8 +451,8 @@ def main():
         if 3 * v2(xs[sp] + 1) != ds[s + 1] + 2 * (L - 1):
             lawfail += 1
         gaps += 1
-    rec("V12 pd reset law on the realised orbit", lawfail == 0 and gaps > 20,
-        f"{gaps} consecutive-pd gaps on the realised orbit satisfy "
+    rec("V12 pd reset law on the realized orbit", lawfail == 0 and gaps > 20,
+        f"{gaps} consecutive-pd gaps on the realized orbit satisfy "
         f"3 v2(x_s'+1) = D3(x_(s+1)) + 2(L-1) exactly; {lawfail} failures")
 
     # ---- V13 mutation controls (the fence must be falsifiable) ------------

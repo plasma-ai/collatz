@@ -35,11 +35,11 @@ appended below, rewrapped only where a substitution lengthened a line, with
 these substitutions: the earlier four-claim verification's run name is
 written `four-claim` at its ten occurrences (preceded by "The" at the three
 where the name opened a sentence); its commissioning grader is written
-`reviewer` where the original named a review seat; the original's batch
-vocabulary is written in the corpus's terms — a lot is a subject, in the
-section headings and the running text, and a pooled report a batch report;
-and the path of the review contract the verifier read, `wiki/nodes/verify.md`,
-carries a one-line gloss naming its surviving law, `wiki/verification.md`.
+`reviewer`; the original's batch vocabulary is written in the corpus's
+terms (subject, batch report) in the section headings and the running
+text; and the path of the review contract the verifier read,
+`wiki/nodes/verify.md`, carries a one-line gloss naming its surviving law,
+`wiki/verification.md`.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these

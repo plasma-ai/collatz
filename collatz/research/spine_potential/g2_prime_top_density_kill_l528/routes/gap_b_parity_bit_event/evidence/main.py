@@ -408,7 +408,7 @@ def main() -> int:
         caps.update(row["twin_capital"])
     print(f"(T4) zero-gain family through n=128: R=K=L=0, X=n, W=3n, twin "
           f"capital in {sorted(caps)} -- inside the undecided cell and its "
-          f"capital-3 neighbour")
+          f"capital-3 neighbor")
 
     twin = check_twin_ledger()
     print("(T5) twin-rail mirror ledger (2R- = psi_0 - psi_n + K- - L-):")

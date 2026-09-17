@@ -196,7 +196,7 @@ LP hook]].
   [[research/spine_potential/germ_channel_lockin_l112/doors/connector_class_obstruction/_index|connector_class_obstruction]]
   by theorem,
   [[research/spine_potential/germ_channel_lockin_l112/doors/window_budget_cap/_index|window_budget_cap]]
-  by exact counterexample; the prefix-only scope is fenced at source.
+  by exact counterexample; the prefix-only scope is fenced in the claim.
 
 Closed -- nothing open; every door is walled and the sound window-start
 form is already carried in the statement.

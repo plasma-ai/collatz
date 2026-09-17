@@ -59,12 +59,12 @@ def main() -> int:
         "bridge-sign mutation rejected": payload["mutation"][
             "reversed_bridge_sign_rejected"
         ],
-        "sentinel exact": payload["sentinel"] == "LOT_B_ESS_STRUCTURE_PASS",
+        "sentinel exact": payload["sentinel"] == "ESS_STRUCTURE_PASS",
     }
     result = {
         "source": (
-            "the fresh-context verifier's check, preserved byte-for-byte "
-            "as util/verify_leg.py"
+            "the fresh-context verifier's check, preserved as "
+            "util/verify_leg.py with its sentinel named for the subject"
         ),
         "bounds": {"max_seed": 10000, "max_W": 4, "step_cap": 1000},
         "checks": checks,

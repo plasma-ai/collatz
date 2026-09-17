@@ -180,9 +180,9 @@ def claimed_census(control: bool) -> tuple[bool, list[str]]:
     return ok, lines
 
 
-def page_fidelity(lot: Path) -> tuple[bool, list[str]]:
-    card = lot.joinpath("_index.md").read_text()
-    proof = lot.joinpath("_proof.md").read_text()
+def page_fidelity(subject: Path) -> tuple[bool, list[str]]:
+    card = subject.joinpath("_index.md").read_text()
+    proof = subject.joinpath("_proof.md").read_text()
     checks = {
         "CARD_466572": "466,572 configurations" in card,
         "CARD_922": "all 922 wrap rows" in card,
@@ -196,10 +196,10 @@ def page_fidelity(lot: Path) -> tuple[bool, list[str]]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--lot", required=True, type=Path)
+    parser.add_argument("--subject", required=True, type=Path)
     parser.add_argument("--control", action="store_true")
     args = parser.parse_args()
-    page_ok, page_lines = page_fidelity(args.lot.resolve())
+    page_ok, page_lines = page_fidelity(args.subject.resolve())
     small_ok, small_lines = small_census(args.control)
     claim_ok, claim_lines = claimed_census(args.control)
     for line in page_lines + small_lines + claim_lines:

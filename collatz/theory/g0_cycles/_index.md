@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/g0_cycles
@@ -63,8 +63,8 @@ rung's achievable rho-set is fully parametrized. Proved; map: T
 [[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125_delta_lattice_hunt/]]: L125 (the many-move delta-lattice hunt, honest negative): at the
 three named rungs of the 2^n - 3^k lattice (k = 971, 15601,
 190537) the window optima track the information floor D/3^|T| and
-the campaign found no box-shaped rows and no feasible nodes
-(calibrated negative; 37/37 window-exact reruns at source). The
+the hunt found no box-shaped rows and no feasible nodes (calibrated
+negative; 37/37 window-exact reruns in the earlier record). The
 rung-lattice floor D(k) is this row's object, read sign-blind by
 the wall's batteries. Adopted row of record; rung arithmetic
 re-verified in-tree. Map: cycle-equation side.
@@ -822,7 +822,7 @@ survivor trichotomy's everything-survives branch is realized — and
 its cost bound bounded from the wrong side); the surviving
 arithmetic, with the census law stated in the form the mathematics
 supports, is L531.
-The RC-0 dependency estates are likewise converted to claims: the
+The RC-0 dependency bundles are likewise converted to claims: the
 (2,3)-continuant necklace-gcd package
 ([[theory/g0_cycles/L337_necklace_gcd_package/_index|L337]]), the CCET
 order-leverage theorems — antipode law, twist-prime XOR
@@ -832,7 +832,7 @@ spine hover-root arithmetic — the unconditional anti-merge ray
 kill and the twin-flow defect decomposition
 ([[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351]]) — are
 minted at tier 0 under their old ids. The old floor-plus-census
-estate L350 splits: its floor half is retired by subsumption into
+row L350 splits: its floor half is retired by subsumption into
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (ii)/(v), recorded at
 RC-0's register, while its two-charge census identity — spectral
 pair statistics at the corner cell's prime determinant counted
@@ -918,10 +918,10 @@ survivor-pair record (L285), whose W92* terrain is carried by
 records of the old ladder program, unconsumed here and
 re-runnable from the rebuilt tools when needed:* the rotation-layer
 record log (L72), the reflection identity (L121), the silent-regime
-additive decomposition (L124; the silent-regime shortlist
-completeness itself is estate-carried on L367's register under
-L126, not under this id), and the archive obstruction trio
-(L287). *Instruments of the killed symbolic-m induction mountain:*
+additive decomposition (L124; the silent-regime shortlist completeness
+itself is carried at recorded standing on L367's register under L126,
+not under this id), and the archive obstruction trio (L287).
+*Instruments of the killed symbolic-m induction mountain:*
 the FT-0 price staircase (L279, bookkeeping over proved rows by its
 own description) and the FT-1 transport staircase (L280) — L280 was
 adjudicated in the boundary-row sweep and is rejected as

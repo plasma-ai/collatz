@@ -242,9 +242,11 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
    note on stderr. A declared sealed snapshot, a byte-exact original whose
    digest a filed grade names, is exempt and noted; its record page states the
-   exemption and the reason. Private runtime data must not appear in the
-   publication tree. Outside a Git checkout the machine-local sweep is skipped
-   with a note.
+   exemption and the reason, and the declaration is the module-level tuple
+   `_SEALED_SNAPSHOT_EXEMPT` in `tools/core/reflint.py`, so declaring one is a
+   tools change covered by the tools test suite. Private runtime data must not
+   appear in the publication tree. Outside a Git checkout the machine-local
+   sweep is skipped with a note.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose
@@ -260,9 +262,12 @@ silently skips it.
 under `collatz/` and reports recognized rational equality displays with their
 source lines and exact directions. The rational checks use a restricted integer
 arithmetic grammar; registered repaired and irrational sites have separate
-checks. Exit 0 means those checks pass and the required sites remain present.
-Exponent expressions and unregistered irrational displays are outside that
-coverage and need separate justification.
+checks. The registers are the module-level tables `REPAIRED_SITES` and
+`REGISTERED_IRRATIONAL` in `tools/core/display_extinction.py`, so registering a
+site is a tools change covered by the tools test suite. Exit 0 means those
+checks pass and the required sites remain present. Exponent expressions and
+unregistered irrational displays are outside that coverage and need separate
+justification.
 
 ### Gate battery command
 
@@ -279,6 +284,12 @@ shellcheck). Mutating hook coverage uses Git's file list and fails on Git
 errors, excluding symlinks and paths below symlinked directories. It does not
 use the explicit non-Git fallback available to read-only reference/display
 inspection.
+
+The three wiki roots validate page names by the same rules, `ascii` and
+`identifier` in each root's `.wiki/settings.json` naming block. The mathematics
+root alone allows `.` in a name, because the wiki tool validates a non-Markdown
+page (a held PDF, an evidence program) by its full file name, extension
+included.
 
 ### Merge screen contract
 
@@ -325,9 +336,15 @@ obligation is not discharged by a PASS verdict.
 
 ### Hooks contract
 
-`collatz install-hooks [--path <repo root>]` installs the repository's optional
-pre-push safeguard. A linked worktree shares the clone's common Git hooks, so
-installation affects every checkout in that clone. The installer refuses to
-overwrite a hook it does not own. Consult `tools/README.md` for the supported
-publication policy and invocation; a local hook complements review and does not
-make ordinary documentation timeless by itself.
+`collatz install-hooks [--path <repo root>]` installs the repository's pre-push
+hook, part of the standard setup in `AGENTS.md`: the publication guard (no
+runtime records in a pushed tip) followed by `git lfs pre-push`, which uploads
+the objects behind the PDF pointers being pushed and fails the push with exit 2
+when git-lfs is not installed. It is the upload path for the PDFs: the installer
+replaces Git LFS's own pre-push hook (the `git lfs pre-push "$@"` stub that
+`git lfs install` and a clone made with the LFS filters set both write), so run
+it after `git lfs install`; any other hook it does not own is refused, never
+overwritten. A linked worktree shares the clone's common Git hooks, so
+installation affects every checkout in that clone. Consult `tools/README.md` for
+the supported publication policy and invocation; a local hook complements review
+and does not make ordinary documentation timeless by itself.

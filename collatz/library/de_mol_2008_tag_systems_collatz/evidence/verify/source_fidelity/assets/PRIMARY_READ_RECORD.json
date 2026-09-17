@@ -1,7 +1,7 @@
 {
   "kind": "PRIMARY_READ_RECORD",
   "delivery_status": "COMPLETE_WITH_FINDINGS",
-  "reviewer": "an isolated fresh-context reviewer (Codex, gpt-6-astra)",
+  "reviewer": "an isolated fresh-context reviewer (model gpt-6-astra)",
   "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
   "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
   "primary": {

@@ -69,7 +69,8 @@ functional equation through coefficient 511.  The composed battery runs
 from the evidence folder and exits 0; it verifies the import's
 numerical hypotheses and the preserved audit's scope line, and consumes
 the published theorem through the preserved primary-source audit
-(`evidence/assets/AUDIT.md`) — the theorem is imported, never
+([[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/evidence/AUDIT|AUDIT]])
+— the theorem is imported, never
 machine-reproved.
 
 **Scope honesty, part of this entry.**  ONE countable word.  No family

@@ -25,7 +25,9 @@ series*, arXiv:math/0506086:
 
 - landing page: `https://arxiv.org/abs/math/0506086`;
 - fetched TeX source: `evidence/assets/literature/zudilin_math0506086.tex`;
-- source archive as received: `evidence/assets/literature/zudilin_math0506086_source`.
+- source archive: `https://arxiv.org/e-print/math/0506086` (its only member is
+  the TeX source above); the paper's library card is
+  [[library/zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]].
 
 Equations (3)--(10) give the polynomial expansion and denominator clearing
 transposed in `derivation.md`.  The paper's theorem is Archimedean: for
@@ -45,8 +47,8 @@ the place-specific estimates.
 Keijo Väänänen's survey on arithmetic properties of q-series was fetched
 from the Research Institute for Mathematical Sciences:
 
-- `evidence/assets/literature/vaananen_2009_survey.pdf`;
-- local text extraction: `evidence/assets/literature/vaananen_2009_survey.txt`;
+- held on its library card,
+  [[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]];
 - source URL:
   `https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1665-08.pdf`.
 

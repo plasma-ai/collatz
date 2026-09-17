@@ -193,7 +193,7 @@ Every load-bearing numeral in the statement is recomputed, never
 pinned. The proof is on [_proof.md](_proof.md).
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the
-congruence-skeleton corner as the wr2 estate's sharpest
+congruence-skeleton corner as the wr2 family's sharpest
 sign-asymmetric object priced: the blocked corner is
 cascade-forced localization data, not a new sign channel]].
 

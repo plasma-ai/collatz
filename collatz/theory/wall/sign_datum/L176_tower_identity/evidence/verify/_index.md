@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` preserves the verification campaign's surviving attack
+`main.py` preserves the independent verification's surviving attack
 leg runnable, adopted under the anatomy's second-route provision: a
 blind reimplementation of the whole rig from the statement alone --
 the backward tree (children of odd v are the odd positive

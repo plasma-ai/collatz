@@ -172,7 +172,7 @@ alone.
 Of this folder's seventeen leads, four aim at the named missing object —
 the two-completion pin, the re-anchoring nexus, the cross-break rate
 mint, and one-purchase-both-horns — and the paragraphs below map that
-object's roads. The two-completion pin records the 3-adic road: the estates are
+object's roads. The two-completion pin records the 3-adic road: the results are
 landed rows, L561's clause (e) is the exact dictionary between their
 power-of-three-conductor coset minima and the 2-power-modulus
 representatives this claim's self-tuning demand names, and one

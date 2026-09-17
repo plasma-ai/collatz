@@ -64,17 +64,17 @@ twelve named transient cells -- the kind of exact sign-blindness
 record the wall program prices instrument classes against.
 
 **Statement notes (fidelity).** The source row of record is the
-d2_F1 datum row of the source program (its registry id L50),
+d2_F1 datum row of the earlier record (its registry id L50),
 dual-verified there by two independent fresh-context reports (its
 Tier 1) -- standing this tree records but cannot warrant. The
 unreduced-count and refinement-cell clauses (1)-(2) are exact
 outputs of the source harness's committed sampling code, adopted
 as machine data of record with the harness named as their
 definition source; they are not re-run here (the harness is not
-ported). The source estate further records (its d2_6 pairing law,
+ported). The earlier record further notes (its d2_6 pairing law,
 folded there with the negation-pairing row) that clause (1)
 upgrades to a THEOREM explaining all twelve cells; that upgrade is
-that estate's, not this filing's. In this tree the pairing law
+that record's, not this filing's. In this tree the pairing law
 lives as
 [[theory/models_computation/L70_negation_pairing_law/_index|L70, which
 proves the same-shaped law for the T-form extension-state machine —

@@ -256,7 +256,9 @@ shape toward exceptional-set structure rather than budget arithmetic.
   fresh-context verifier's report (locus = the compound EVEN3X1
   parenthetical; every other displayed clause survived attack; the
   adopted keeper legs and graded report live under
-  `evidence/verify/`).
+  `evidence/verify/`). That pin is not in this repository's history;
+  the pages it froze are preserved as plain files under
+  `evidence/assets/frozen_subject/`.
 - [x] Proved (the refuted display sits in this clause's compound
   parenthetical; see the refutation box above): the exact 36-row
   exclusion ledger (disjoint unions,

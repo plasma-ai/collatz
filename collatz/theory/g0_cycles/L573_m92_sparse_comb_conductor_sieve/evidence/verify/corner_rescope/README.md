@@ -19,7 +19,7 @@ author working-tree byte is read.
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/independent
+  --out-dir tmp/corner_rescope/l573/independent
 ```
 
 The bounded inventories are 40,670 quotient-log entries and exactly 337,650
@@ -47,7 +47,7 @@ Demonstrate a verdict-flipping input for every real leg:
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/controls \
+  --out-dir tmp/corner_rescope/l573/controls \
   --controls
 ```
 
@@ -75,10 +75,10 @@ restores the stale exhaustive-log wording and must reject it.
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/author_reproduction.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/author
+  --out-dir tmp/corner_rescope/l573/author
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/author_reproduction.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/author_controls \
+  --out-dir tmp/corner_rescope/l573/author_controls \
   --controls
 ```
 
@@ -106,4 +106,5 @@ substitutes a tier-1, `refutation-failed` L575; that input must clear the
 same predicate and print `CONTROL FLIPPED`. The checker's expected report
 headings follow the retained report's batch vocabulary (`## Subject 1 —
 L575`, `## Subject 2 — L573`), edited in step with the report under
-convention 9; in the report as the verifier filed it they read `Lot N`.
+convention 9; the current text is the reviewed text, and the subject
+revision, paths and verdicts are unchanged.

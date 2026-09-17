@@ -30,7 +30,7 @@ family: min rep_D(2^e) > (5e9+5)/(4*3^{2k_2+1}) at D = 2^A - 1
 with 2*3^{2k_1-1} | A. Tier-0 lead material.
 
 [[research/g2_divergence/deep_funnel_identification_l567/leads/d4_d5_descent_template/_index|d4_d5_descent_template/]]: Open lead: the identity_weld door's index-3 descent from <8> to
-<2> has its worked template in the wall's d4_d5 estate,
+<2> has its worked template in the wall's d4_d5 chapter,
 unreferenced from g2's claims -- L207(i)'s unique-index-subgroup +
 Hensel attainment mechanism, L251's Theorem S one-decision
 membership up the p-power ladder, L207(iv) pinning 2 as a
@@ -54,7 +54,7 @@ observation that the identity_weld door's index-3 half is exactly an
 offset-windowed <2>-coset event at stride 3, absorbable into L568's
 pinned window grammar, leaving conductor transport as the weld's
 single open residual; the d4_d5 descent template observation
-that the wall's d4_d5 estate holds the proved legs -- unique-index
+that the wall's d4_d5 chapter holds the proved legs -- unique-index
 subgroup, one-decision membership, ladder stabilization -- for
 filing that descent as its own claim of record; and the composed
 S-unit floor observation that four recorded links -- census

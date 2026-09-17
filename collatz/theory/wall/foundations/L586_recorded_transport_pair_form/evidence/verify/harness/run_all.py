@@ -80,7 +80,7 @@ def main() -> int:
                 "--back-depth",
                 str(args.back_depth),
             ],
-            "LOT_B_WORD_FIRST_PASS",
+            "SUBJECT_B_WORD_FIRST_PASS",
         ),
         (
             "subject_b_integer_structure.py",
@@ -92,7 +92,7 @@ def main() -> int:
                 "--sign-bound",
                 str(args.sign_bound),
             ],
-            "LOT_B_INTEGER_STRUCTURE_PASS",
+            "SUBJECT_B_INTEGER_STRUCTURE_PASS",
         ),
         (
             "subject_a_operator_capacity.py",
@@ -110,7 +110,7 @@ def main() -> int:
                 "--crt-pow3",
                 str(args.crt_pow3),
             ],
-            "LOT_A_OPERATOR_CAPACITY_PASS",
+            "SUBJECT_A_OPERATOR_CAPACITY_PASS",
         ),
         (
             "subject_a_components.py",
@@ -122,7 +122,7 @@ def main() -> int:
                 "--step-cap",
                 str(args.step_cap),
             ],
-            "LOT_A_COMPONENTS_PASS",
+            "SUBJECT_A_COMPONENTS_PASS",
         ),
     ]
     for script, script_args, sentinel in legs:

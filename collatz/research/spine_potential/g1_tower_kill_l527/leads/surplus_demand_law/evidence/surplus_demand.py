@@ -120,7 +120,7 @@ def section_real() -> None:
             H += Fraction(2 ** rows[J]["r"], 3 ** rows[J]["A"])
             Delta = rows[J]["A"] * L23 - rows[J]["r"]
             c = log2(3 * (M + 1) * float(H))
-            # exact integer decision (docket-#9 repair; floats above are
+            # exact integer decision (floats above are
             # report-only): Delta >= d - c  <=>  3^(A+1)(M+1)H >= 2^(r+d)
             ok = (3 ** (rows[J]["A"] + 1) * (M + 1) * H.numerator
                   >= (1 << (rows[J]["r"] + rows[J]["d"])) * H.denominator)

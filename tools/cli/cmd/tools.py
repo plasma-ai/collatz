@@ -424,12 +424,18 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
         pipeline's record allowlist, so tracked node seeds publish
         while runtime state cannot. Clean contribution branches may
         be pushed. The guard checks each tip's tree, not its history.
+        The hook then hands the pushed refs to `git lfs pre-push`,
+        which uploads the objects behind the PDF pointers, and fails
+        the push with exit 2 when git-lfs is not installed.
         In a linked worktree the hook lands in the
         clone's shared common git directory, guarding every checkout;
         the path printed is the hook's resolved location.
         Re-running is idempotent: the installer overwrites only its
-        own hook and refuses to clobber a pre-push hook it did not
-        write.
+        own hook, replaces Git LFS's own pre-push hook (written by
+        `git lfs install` and by a clone made with the LFS filters
+        set) because this hook performs that upload itself, and
+        refuses to clobber any other pre-push hook. Run it after
+        `git lfs install`.
         """
         # resolve the repository root
         if path:

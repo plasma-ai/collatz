@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Aggregating entry point for the quasi-affine reach package (L602).
 
-Runs the four drivers beside this file — copied runnable from the
-derivation package's evidence
-(collatz/theory/g1_tower/L602_quasi_affine_reach_package/derivation/)
-— and fails unless every process exits 0 AND its output file's closing
+Runs four of the derivation package's drivers, by relative path from
+their one home
+(collatz/theory/g1_tower/L602_quasi_affine_reach_package/derivation/evidence/),
+and fails unless every process exits 0 AND its output file's closing
 status line is the driver's own all-green line (each driver computes
 that line from its own checks and prints the failure form otherwise):
 
@@ -38,6 +38,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+DRIVERS = HERE.parent / "derivation" / "evidence"
 
 PASS = "CHECKS=all stated checks passed"
 LEGS = [
@@ -56,7 +57,7 @@ def main() -> int:
     out.mkdir(exist_ok=True)
     for script, extra, name, closing in LEGS:
         dest = out / name
-        cmd = [sys.executable, str(HERE / script), *extra,
+        cmd = [sys.executable, str(DRIVERS / script), *extra,
                "--output", str(dest)]
         print(f"== {script} {' '.join(extra)}".rstrip(), flush=True)
         rc = subprocess.run(cmd, stdout=subprocess.DEVNULL).returncode

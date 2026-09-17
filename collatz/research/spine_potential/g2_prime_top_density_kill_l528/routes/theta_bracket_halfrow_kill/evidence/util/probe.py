@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact theta-word and far-event audit fixed in FORMULATION.md."""
+"""Exact theta-word and far-event audit fixed in ../FORMULATION.md."""
 from fractions import Fraction
 from pathlib import Path
 import json,math,time
@@ -144,6 +144,6 @@ def main():
          'all_smoke_bounds_pass':all(x['smoke_pass'] for a in allrows for x in a['rows']),
          'all_pair_crossing_caps_pass':all(x['events']['max_per_pair']<=1 for a in allrows for x in a['rows']),
          'root_cache_entries':len(ROOTCACHE)}
- (HERE/'results.json').write_text(json.dumps(result,indent=2)+'\n')
+ (HERE/'output').mkdir(exist_ok=True); (HERE/'output'/'results.json').write_text(json.dumps(result,indent=2)+'\n')
  print('RESULT',json.dumps({k:result[k] for k in ('all_display_bounds_pass','all_smoke_bounds_pass','all_pair_crossing_caps_pass','root_cache_entries')}))
 if __name__=='__main__':main()

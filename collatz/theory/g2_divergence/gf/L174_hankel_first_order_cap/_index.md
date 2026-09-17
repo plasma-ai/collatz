@@ -134,7 +134,7 @@ reduction by direct computation of the column operation's entries
 and determinant factor, the corollary by the order gap, the climb
 identity by the exact return-map recurrence. Filed at tier 0 from
 the generating-function program's frozen
-post-mortem; the old estate's author-side hygiene check is not an
+post-mortem; the old record's author-side hygiene check is not an
 independent verification in this tree's sense, so no higher tier is
 asserted. Machine evidence green (~1 s, exact integers in every
 verdict path): the probe battery re-verifies the rank collapse on

@@ -107,10 +107,12 @@ uv run --no-sync collatz display-gate --path .
 The gate scans corpus `.md` and `.py` files under `collatz/` and reports
 recognized rational equality displays with their original source lines and exact
 directions. The rational checks use a restricted integer arithmetic grammar;
-registered repaired and irrational sites have separate checks. Exit 0 means
-those checks pass and the required sites remain present. Exponent expressions
-and unregistered irrational displays are outside that coverage and need separate
-justification.
+registered repaired and irrational sites have separate checks. The registers are
+the module-level tables `REPAIRED_SITES` and `REGISTERED_IRRATIONAL` in
+`tools/core/display_extinction.py`, so registering a site is a tools change
+covered by the tools test suite. Exit 0 means those checks pass and the required
+sites remain present. Exponent expressions and unregistered irrational displays
+are outside that coverage and need separate justification.
 
 Install the repo-local git hooks (the pre-push backstop):
 
@@ -119,13 +121,15 @@ uv run --no-sync collatz install-hooks
 ```
 
 The installer writes `.git/hooks/pre-push` to reject pushed tips containing
-runtime records, then hands the pushed refs to Git LFS. It permits clean main
-and contribution branches. `.worktrees/`, `tmp/`, and `collatz/tmp/` are
-rejected whole; `.worktrees/` is the directory where the Fractal harness keeps
-the per-node Git worktrees it checks out, hidden from the index by the
-harness-managed `info/exclude` rather than by `.gitignore`. Under `.fractal/`
-the guard mirrors Fractal's own publication law, read from the Fractal package
-at `d121b37`, so a tracked node seed publishes while runtime state cannot:
+runtime records, then hands the pushed refs to `git lfs pre-push`, which uploads
+the objects behind the PDF pointers and fails the push with exit 2 when git-lfs
+is not installed. It permits clean main and contribution branches.
+`.worktrees/`, `tmp/`, and `collatz/tmp/` are rejected whole; `.worktrees/` is
+the directory where the Fractal harness keeps the per-node Git worktrees it
+checks out, hidden from the index by the harness-managed `info/exclude` rather
+than by `.gitignore`. Under `.fractal/` the guard mirrors Fractal's own
+publication law, read from the Fractal package at `d121b37`, so a tracked node
+seed publishes while runtime state cannot:
 
 - **Rejected anywhere under `.fractal/`**: every name Fractal's exclude template
   hides (`fractal/_assets/git/exclude`, kept in lockstep with the loop marker
@@ -151,7 +155,15 @@ at `d121b37`, so a tracked node seed publishes while runtime state cannot:
 estates ride their own branches, and the squash toward the base never adds them.
 In a linked worktree the hook lands in the clone's shared common Git directory;
 the command prints the resolved path it wrote. Re-running is idempotent; the
-installer rewrites only its own hook and refuses to overwrite an unrelated hook.
+installer rewrites only its own hook, replaces Git LFS's own pre-push hook
+(written by `git lfs install` and by a clone made with the LFS filters set)
+because the collatz hook performs that upload itself, and refuses to overwrite
+any other hook. Run it after `git lfs install`; a later `git lfs install` inside
+the clone sets the filters, reports `Hook already exists: pre-push` (exit 2),
+and leaves the hook in place. Do not take its `git lfs update --force` advice,
+which would replace the guard with LFS's stub (re-run `collatz install-hooks` if
+that happens); `git lfs install --skip-repo` sets the filters without touching
+hooks.
 
 This is a **tip-tree check**, not a history or prose audit. It does not
 recognize run records copied into ordinary documentation, and cannot establish
@@ -235,3 +247,8 @@ uv run --no-sync ruff check tools tests
 uv run --no-sync ruff format --check tools tests
 uv run --no-sync pyright
 ```
+
+The `docs` (Sphinx) and `security` (`safety`) dependency groups are template
+blocks carried from the org package template. The repository has no Sphinx
+configuration and runs no `safety` audit, so no install step names them;
+`uv sync` installs no group unless asked.

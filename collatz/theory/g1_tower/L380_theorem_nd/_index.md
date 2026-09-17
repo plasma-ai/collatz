@@ -92,7 +92,7 @@ atlas spot certificates.
 
 **Significance.** This claim prices the deep-top face of the plus
 lane — the regime where anchors carry depth v >= 2 — and closes the
-naked-demand-rate gap that the source program's verifier had left
+naked-demand-rate gap that the earlier record's verifier had left
 open at anchor-pair depth drops Dd >= 4. The mechanism is a
 completion pair: LEMMA ND-A (repay crossing) shows a depth-dropping
 anchor pair cannot avoid crossing its repay point, planting one deep
@@ -166,7 +166,7 @@ form is C_p >= 3d - 4) — and
 machine-checked here at every harvested Dd >= 1 anchor pair. The
 demand-form input the source chain also consumed is eliminated: a
 short Dd <= 0 completion (_proof.md sec 6, a repair recorded there)
-closes those cases from the ledger alone. In its source program
+closes those cases from the ledger alone. In the earlier record
 this row survived multiple refutation-charged adversarial passes
 (one display erratum found and repaired) and an additional
 independent pass at full re-run depth; the
@@ -189,7 +189,7 @@ claim as the deep-top line: the pricing band that closes the ND front,
 carries the (v, m) price atlas's dead sectors, and pins twin all-tight
 rigidity]].
 
-**Estate note.** Two old-corpus registry rows are named here. The
+**Provenance note.** Two old-corpus registry rows are named here. The
 deep-top pricing share of L345 (the deep-horn demand ledger, whose
 ladder share lands with
 [[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334]])

@@ -160,7 +160,7 @@ touches, including a fresh multiplicity-2 shape; and a FOURTH determinant route,
 algebraically independent of all three filed ones -- exact-fraction Gaussian
 elimination at a rational grid exceeding the degree bounds, a polynomial
 identity by interpolation) -- failed to refute the claim. The review's two low
-findings are folded at source on the operator_fredholm_promotion door (the
+findings are folded into the operator_fredholm_promotion door (the
 Berg-Meinardus closure line; the dormant-not-walled justification aligned with
 the corpus law), and its harness is preserved verbatim as
 [[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/verify/_index|verify]]

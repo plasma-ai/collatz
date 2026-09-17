@@ -115,7 +115,7 @@ stays open as a recurrence demand, with
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] the first
 unconditional fragment. The same coset-coherence object is priced
 from the 3-adic completion elsewhere in the corpus; where those
-estates land, the two-completion pin is recorded there — this row
+results land, the two-completion pin is recorded there — this row
 carries the tower-face (2-adic) form.
 
 ## How to verify

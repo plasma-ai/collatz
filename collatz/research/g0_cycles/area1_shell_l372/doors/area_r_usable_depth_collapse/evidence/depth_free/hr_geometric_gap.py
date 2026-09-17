@@ -400,7 +400,7 @@ for n2 in range(1, T):
         if lo_k is None or k < lo_k:
             lo_k, wlo = k, w[:]
     zig_is_max.append((n2, "".join(map(str, whi))))
-print(f"[N2c] the maximising arrangement per #2s (recorded, not assumed): "
+print(f"[N2c] the maximizing arrangement per #2s (recorded, not assumed): "
       f"{zig_is_max[:6]} ...")
 OUT["N2c_maximisers"] = zig_is_max
 
@@ -574,7 +574,9 @@ if CONTROL == "n3_linear_reach":
         bad("planted control n3_linear_reach: asserting the two ceilings are "
             "comparable")
 
-Path(sys.argv[1] if len(sys.argv) > 1 else "new_work_output.json").write_text(
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("output") / "new_work_output.json"
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(
     json.dumps({"checks": OUT, "failures": FAIL, "control": CONTROL},
                indent=2, sort_keys=True, default=str) + "\n"
 )

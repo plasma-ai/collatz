@@ -21,12 +21,12 @@ preserved harness free of generated caches.
 env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot3/independent
+  --out-dir tmp/corner_rescope/l574/independent
 
 env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot3/controls \
+  --out-dir tmp/corner_rescope/l574/controls \
   --controls
 ```
 
@@ -115,5 +115,5 @@ and subject 1 did not pass this batch. The control substitutes an unstaled
 tier-1, `refutation-failed` L575; it must clear the same predicates and print
 `CONTROL FLIPPED`. The checker's expected report headings follow the retained
 report's batch vocabulary (`## Subject 1 — L575`, `## Subject 2 — L573`),
-edited in step with the report under convention 9; in the report as the
-verifier filed it they read `Lot N`.
+edited in step with the report under convention 9; the current text is the
+reviewed text, and the subject revision, paths and verdicts are unchanged.

@@ -165,7 +165,7 @@ both the maximal-charge and tie-truncated bookings on 102,428 spans
 battery in which each (iv) hypothesis dropped singly breaks exactly
 as claimed; and three external evidence mutations caught -- failed to
 refute the claim. The review's one evidence-precision finding is
-folded at source: the composition rig now evaluates the tie condition
+folded in: the composition rig now evaluates the tie condition
 at the exit block itself (the documented episode convention) rather
 than accumulating it over the ride -- a change with no effect on any
 booking in the corpus, since by the lock-in dichotomy of
@@ -202,7 +202,7 @@ into the LP hook]].
   filed under `evidence/verify/` or the tier is revised.
 - [x] Machine evidence green in quick and full modes; the review's
   one evidence-precision finding (tie evaluation at the exit block)
-  folded at source with no booking changed.
+  folded in with no booking changed.
 - [x] Walled:
   [[research/spine_potential/syracuse_wedge_price_l142/doors/refute_boundary_hugging/_index|refute_boundary_hugging]],
   [[research/spine_potential/syracuse_wedge_price_l142/doors/cousin_transport/_index|cousin_transport]].

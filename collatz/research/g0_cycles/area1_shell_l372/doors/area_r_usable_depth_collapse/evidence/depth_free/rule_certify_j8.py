@@ -795,12 +795,12 @@ def main() -> int:
     ap.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("rule_certify_j8_output.json"),
+        default=Path(__file__).with_name("output") / "rule_certify_j8_output.json",
     )
     ap.add_argument(
         "--dossier",
         type=Path,
-        default=Path(__file__).with_name("rule_dossier.md"),
+        default=Path(__file__).with_name("output") / "rule_dossier.md",
     )
     args = ap.parse_args()
     ctx = Context()

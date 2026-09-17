@@ -14,7 +14,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|pool8/]]: The GAP-B route's two subjects of the sealed six-claim batch at pin
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/six_claim_batch/_index|six_claim_batch/]]: The GAP-B route's two subjects of the sealed six-claim batch at pin
 a2bc488a, adopted: subject (e)'s structurally disjoint reverse/high-bit
 transfer attack — the 1,016-word, 6,152-row reverse enumeration
 behind the route's survival statement, with the position-22-versus-21

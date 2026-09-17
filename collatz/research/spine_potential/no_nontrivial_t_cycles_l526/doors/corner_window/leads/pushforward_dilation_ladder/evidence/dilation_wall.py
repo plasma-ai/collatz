@@ -475,7 +475,7 @@ def main() -> int:
               bool(ok), f"cell=({a},{k}) blocks={row['blocks']} tuples={row['tuple_count']}")
     REPORT["toys"] = toys
 
-    print("\n--- 15 reachable analogue cells, A <= 24 ---")
+    print("\n--- 15 reachable analog cells, A <= 24 ---")
     analogue_rows = []
     hit_cells = []
     for a, k in reachable_cells(24):
@@ -494,11 +494,11 @@ def main() -> int:
                "zero_count": zero_count, "cycle_minima": cycles,
                "profile_ok": bool(profile_ok), "profile": profile}
         analogue_rows.append(row)
-        check(f"analogue ({a},{k}): oriented demand + F1/F2",
+        check(f"analog ({a},{k}): oriented demand + F1/F2",
               bool(profile_ok and ((zero_count > 0) == bool(cycles))),
               f"N(0)={zero_count} cycles={cycles} profile_tuples={profile['tuple_count']}")
     REPORT["analogues"] = analogue_rows
-    check("analogue battery has exactly 15 cells and discriminates 13 empty from "
+    check("analog battery has exactly 15 cells and discriminates 13 empty from "
           "the true-cycle cells (2,1),(4,2)",
           len(analogue_rows) == 15 and hit_cells == [[2, 1], [4, 2]],
           f"cells={len(analogue_rows)} hit_cells={hit_cells}")

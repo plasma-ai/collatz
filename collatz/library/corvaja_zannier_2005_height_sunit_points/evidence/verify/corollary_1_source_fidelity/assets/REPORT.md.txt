@@ -16,7 +16,7 @@ independent tier, consumer application, or whole-route acceptance is claimed.
 
 ## Subject, reviewer, and exact scope
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This
 context did not author, collaborate on, or previously build on the subject.
 
 Frozen commit: `dc4da98f50618f1db8372ddbd4421f532af498c5`.

@@ -6,8 +6,8 @@ desc: |
   smokes, the 223-rule compact typed system with the binary quota
   tape, the static controller audit, the encoding-lemma /
   bridge-scope / malformed-factoring notes, the integer-exact
-  quota-gap certificate, and the fresh stage-(a) rerun wrapper.
-  Verdict JSONs beside each leg.
+  quota-gap certificate, and the fresh stage-(a) rerun wrapper; each
+  leg writes its verdict JSON to the output path it is given.
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
@@ -61,53 +61,38 @@ criteria.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/binary_counter_smoke.py|binary_counter_smoke.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/binary_counter_verdict.json|binary_counter_verdict.json]]: ...
-
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/bridge_arithmetic_check.py|bridge_arithmetic_check.py]]: ...
-
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/bridge_arithmetic_verdict.json|bridge_arithmetic_verdict.json]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/compact_typed_rules.json|compact_typed_rules.json]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/compact_typed_srs_smoke.py|compact_typed_srs_smoke.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/compact_typed_verdict.json|compact_typed_verdict.json]]: ...
-
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/fresh_stage_a_audit.json|fresh_stage_a_audit.json]]: ...
-
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/fresh_stage_a_result.json|fresh_stage_a_result.json]]: ...
-
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/full_typed_srs_smoke.py|full_typed_srs_smoke.py]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/literal_srs_smoke.py|literal_srs_smoke.py]]: ...
-
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/literal_verdict.json|literal_verdict.json]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/run_fresh_stage_a.py|run_fresh_stage_a.py]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/schema_smoke.py|schema_smoke.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/static_rule_audit.json|static_rule_audit.json]]: ...
-
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/static_rule_audit.py|static_rule_audit.py]]: ...
-
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/typed_verdict.json|typed_verdict.json]]: ...
-
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verdict.json|verdict.json]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verify/_index|verify/]]: The independent keeper harnesses retained from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_encoding_lemma.py for the encoding-lemma leg, independent_quota_bridge.py for the quota-gap certificate and door-bridge legs); no float enters a verdict.
 
 ***
 
-Every leg pairs a pre-registered FORMULATION with a verdict JSON;
-the two large generated rule families regenerate from the smoke
-scripts, and the compact 223-rule family is the committed artifact.
-Each committed rule JSON carries `count` and `sha256` for its own
-`rules` array in canonical form -- the digest of the computed rule
-set, which `verify/independent_encoding_lemma.py` recomputes -- and
-`fresh_stage_a_result.json` carries `transition_jsonl_sha256`, the
+Every leg pairs a pre-registered FORMULATION with the verdict JSON its
+smoke script writes to the `--output` path given on the command line
+(use a path under `output/`; `bridge_arithmetic_check.py` writes
+`output/bridge_arithmetic_verdict.json` by default); the two large
+generated rule families regenerate from the smoke scripts, and the
+compact 223-rule family is the committed artifact. Each committed rule
+JSON carries `count` and `sha256` for its own `rules` array in
+canonical form -- the digest of the computed rule set, which
+`verify/independent_encoding_lemma.py` recomputes -- and the result JSON
+`run_fresh_stage_a.py` writes carries `transition_jsonl_sha256`, the
 digest of the transition rows that run regenerates.
 `run_fresh_stage_a.py` writes its rows, result, audit and log under
-the parent `evidence/output/`; the tracked `fresh_stage_a_result.json`
-and `fresh_stage_a_audit.json` are the recorded reference, and a rerun
-reproduces every member of both but `elapsed_seconds`.
+the parent `evidence/output/`; no verdict, result or audit JSON is
+committed, and a rerun reproduces every member of the result and audit
+records but `elapsed_seconds`.

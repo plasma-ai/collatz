@@ -91,6 +91,15 @@ which the statement-fidelity audit reads; the audit's own product is
 the record under the card's `evidence/verify/`, and the file's
 presence warrants neither an audit nor a tier (statement-only shells
 and fragment landings may never carry one) — extra leaves free).
+Two disclosed exceptions to that layout: `Wall/L261_CfLadderFloors/`
+is the one claim folder whose name is not the CamelCase of its card
+slug (`theory/wall/wallb/d1/L261_cf_ladder`); the card's standing
+prose and `wiki/lean_wall_layout.md` name the folder.
+`SpinePotential/L527_G1TowerKill/Proof.lean` holds auxiliary
+kernel-proved content for the open claim L527 — no `claim`, as its
+header says — and is imported by L315's `Proof.lean` and L601's
+`Minimal.lean`; as everywhere, the presence of `claim`, not a file
+name, warrants `proved`.
 Shared vocabulary lives in plain `namespace Collatz` with mathlib
 naming conventions: `Collatz/Core/` corpus-wide (frozen; extending it
 is a corpus-level decision), area `Common.lean` when a third claim in

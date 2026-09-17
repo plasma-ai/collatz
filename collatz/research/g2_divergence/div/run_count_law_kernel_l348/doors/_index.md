@@ -24,7 +24,7 @@ coupling-deficit calibration. The pinning-census observable
 family is statistically exhausted at ~2 sigma (position channel
 uniform at KS 0.083, existence +1.5 sigma, deep tail ~1.6-1.7
 sigma; densifying to j = 4096 added zero events), and the hover
-channel it calibrated was closed in the source program. Dormant
+channel it calibrated was closed in the earlier record. Dormant
 until someone needs the coupling channel measured past 2 sigma.
 
 [[research/g2_divergence/div/run_count_law_kernel_l348/doors/cross_block_complexity/_index|cross_block_complexity/]]: Open door: extend the discrete Sturmian argument CROSS-BLOCK --

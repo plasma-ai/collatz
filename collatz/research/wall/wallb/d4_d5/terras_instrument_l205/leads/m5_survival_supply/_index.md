@@ -31,10 +31,10 @@ lower density, and names as its natural candidate the exact DP's
 class refinement, whose per-level structure is fully explicit]]. The
 exact DP is the host's own value-level descent DP -- the D_k table of
 the K1 leg. Its word-level counterpart already stands in
-models_computation, and the two estates compute complementary counts
+models_computation, and the two chapters compute complementary counts
 of the same object: the host's pinned D_12 = 193/256 and
 D_24 = 6601963/8388608 at q = 5 are exactly 1 - N_5(k)/2^k for the
-never-dip counts N_5(k) of the survival estate (checked by rebuilding
+never-dip counts N_5(k) of the survival chapter (checked by rebuilding
 both DPs from their statements; exact match at both pinned values).
 Neither side cites the other.
 
@@ -57,7 +57,7 @@ log_3 2 > 1/2 -- is literally the host's "one port"
 sign(L_q - 2) = sign(q - 4): the same multiplier port under two
 names]].
 
-**The two gaps.** The survival-estate classes are word-level --
+**The two gaps.** The survival chapter's classes are word-level --
 coefficient dip, m^{a_i} versus 2^i -- while the door's set is
 value-level. The host's own statement records the favorable
 direction at (5, +1): descent of n within j steps requires

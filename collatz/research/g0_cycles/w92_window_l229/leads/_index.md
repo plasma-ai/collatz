@@ -91,7 +91,7 @@ gate are instances of one windowed small-representative object class,
 so one repulsion mechanism advances both. The assembly
 observation composes the first three with an amplifier and a
 soundness gate: the residue and word-class components jointly supply
-what the door's regularity hinge needs, the filed estate makes
+what the door's regularity hinge needs, the filed record makes
 per-prime emptiness a decided finite check, L369's census factored
 through L531's survivor law scales it past the enumeration gap, and
 the Belaga-Mignotte 3x+d embedding gate falsifies any residue

@@ -45,12 +45,12 @@ own language.
 
 ## Subject 4 — the `DIV*` density law, dimension ceiling, THEOREM D
 
-Verdict, verbatim: "The density law's proof, its now-exact sharpness on
+Verdict, as filed: "The density law's proof, its now-exact sharpness on
 `w_FE`, the self-contained ceiling half, the faithfully-fenced
 Besicovitch–Eggleston conditional, and every THEOREM D formula and
 table row survived. The pinned subject nevertheless falls because its
 primary driver's docstring claims proofs in a nonexistent
-`RESOLUTION.md` and a session 'staged draft', and documents a
+`RESOLUTION.md` and an uncommitted 'staged draft', and documents a
 nonexistent usage executable — false reproducibility/proof-location
 surfaces, the Subject-1 genre. The desc's 'exactly when' is reported as a
 wording gap beside the body's 'provided'."
@@ -107,17 +107,9 @@ No tier is asserted: the lead remains tier 0, author-recorded, and the
 surviving fragments are not promoted by this record.
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`verify_lot3.py` as `verify_dimension_floor.py`, `verify_lot4.py` as
-`verify_density_law.py`, `verify_lot5.py` as `verify_desert_word.py`; the usage
-lines in their module docstrings name the new files. This is path maintenance
-only, recorded in Git; no check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.
 
-Preserved labels. The three legs keep the verifier's batch labels ('Lot 3',
-'Lot 4', 'Lot 5') in their module docstrings; under the preserved-labels rule
-of `wiki/math_authoring.md`, labels inside frozen legs are kept and noted here
-rather than rewritten.
-
-Vocabulary. The batch-verification words of the original ('lot', 'pooled') are
-written 'subject' and 'batch' in the retained text, under convention 9; subject
-revision, paths, scope, dates, findings and verdicts are unchanged.
+The current text is the reviewed text, edited in place under convention 9;
+subject revision, paths and verdict are unchanged.

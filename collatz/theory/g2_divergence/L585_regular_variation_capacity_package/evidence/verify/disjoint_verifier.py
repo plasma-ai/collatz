@@ -400,7 +400,7 @@ def main() -> int:
         "geometric sums; indicator first fails at j=11; generic content SMT "
         "is sat at three lambda values, while 316/243 family is unsat"
     )
-    print("LOT 2 STRUCTURALLY DISJOINT ASSERTIONS PASSED")
+    print("SUBJECT 2 STRUCTURALLY DISJOINT ASSERTIONS PASSED")
     return 0
 
 

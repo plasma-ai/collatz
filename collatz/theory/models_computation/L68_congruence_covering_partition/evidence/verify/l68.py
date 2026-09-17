@@ -244,7 +244,7 @@ def check_piece_semantics(m, b, entries, per_level_samples=3):
     return bad
 
 
-# --- campaign ----------------------------------------------------------------
+# --- verification run --------------------------------------------------------
 
 def main():
     out = {}

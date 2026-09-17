@@ -94,7 +94,7 @@ presentation of one of four named configurations closes the face
 at Dirichlet cost — carries a recorded scope caveat from its own
 verification pass (a wording overstatement, no theorem or gated
 check touched); the caveat travels with any consumption of that
-sentence, and nothing in this estate consumes it.
+sentence, and nothing in this subtree consumes it.
 
 ## 4. The transcendence-free boundary, mapped
 
@@ -150,7 +150,7 @@ priced a u != 1 pair.
   the stated battery (convergent-orbit prefixes and engineered
   members — no divergent orbit exists to sample), never a
   non-existence claim.
-- Verification history of the source program: refutation-charged
+- Verification history of the earlier record: refutation-charged
   fresh-context passes, all CONFIRMED (one
   scope caveat, sec 3 above), followed by an additional independent
   fresh-context pass at full re-run depth, also CONFIRMED — with
@@ -167,7 +167,7 @@ priced a u != 1 pair.
   family behind the height-direction wall) is carried only through
   the independently corroborated form (THEOREM B, proved in full
   on [[theory/g1_tower/L381_u2_collar/_proof|_proof]]).
-- Engineering debts recorded by the source program and inherited
+- Engineering debts recorded by the earlier record and inherited
   as open engineering (not as gaps in any proof here): fiber
   enumeration beyond CF level 12 (levels 1..12 are exhausted by
   the evidence scan; beyond, LEMMA SEP rests on its proof plus

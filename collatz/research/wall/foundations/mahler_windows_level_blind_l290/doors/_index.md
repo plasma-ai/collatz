@@ -4,7 +4,7 @@ desc: |
   Doors of L290: the open tail-functional survivors door (decay
   slopes, full languages, V(s) -- the only direction the
   Mahler/Fourier lane can still face) and the open
-  estate-verification door (the standing demand for an independent
+  pair-verification door (the standing demand for an independent
   adversarial verification of L290 together with its data supplier
   L289, warranting tier 1 for the pair).
 tags: []
@@ -36,5 +36,5 @@ quantities; finite windows are dead by this claim.
 Two open doors, no walled ones -- the walls here ARE the claim.
 The survivors door records what the kill deliberately leaves alive
 (the tail functionals any future Mahler/Fourier attempt must live
-in); the estate-verification door records the standing warrant demand
+in); the pair-verification door records the standing warrant demand
 for the L289/L290 pair.

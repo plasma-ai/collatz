@@ -17,7 +17,7 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/_index|..]]
 
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|chain_pin_entrance_band/]]: Dormant door recording the source program's EXECUTED pass at
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|chain_pin_entrance_band/]]: Dormant door recording the earlier record's EXECUTED pass at
 the contraction question and the corridor entrance band (its rows
 L357/L358, recorded standing): the chain-pin weld lemmas D1-D5,
 the tilt-survival theorem closing the entrance band uniformly in

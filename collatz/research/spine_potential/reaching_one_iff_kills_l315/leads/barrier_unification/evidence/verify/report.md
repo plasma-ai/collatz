@@ -320,7 +320,7 @@ python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barri
 It authenticates the exact inventory and the two load-bearing files against
 the frozen commit before reporting the missing carrier. A repaired artifact
 containing the preamble makes it fail. The evidence-coverage mutation is
-separately reproducible with `lot_a_coverage_mutation` at
+separately reproducible with `barrier_coverage_mutation.py` at
 `--ghost-steps 2000 --census-n 1000000`, as documented in the adopted
 `README.md` beside these legs; it is an adversarial mutation audit, not the
 disjoint mathematical leg.

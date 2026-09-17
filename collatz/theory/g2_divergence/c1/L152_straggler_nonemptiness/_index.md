@@ -154,7 +154,7 @@ original attacks (the no-dedup threshold multiplicity census, deep-b
 reconstruction at b = 100/200 in the opposite realization
 convention, and the exhaustive same-stratum completeness probe over
 5,972 nodes) that failed to refute the claim. Two review findings
-are folded at source: the Selector paragraph's exclusion display in
+are folded in: the Selector paragraph's exclusion display in
 [_proof.md](_proof.md) is repaired (its inflated chain read 10u < 8u;
 the un-inflated route closes), and the tautological-after-dedup
 distinctness checks are closed by the review's census, preserved

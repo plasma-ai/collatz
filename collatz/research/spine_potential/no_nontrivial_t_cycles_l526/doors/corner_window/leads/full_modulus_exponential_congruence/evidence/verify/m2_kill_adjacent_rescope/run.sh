@@ -10,7 +10,7 @@ WORKTREE="$(git -C "$HERE" rev-parse --show-toplevel)"
 PYTHON="${PYTHON:-python3}"
 test -x "$(command -v "$PYTHON")"
 
-SCRATCH="$(mktemp -d "${TMPDIR:-/tmp}/lot4_harness.XXXXXX")"
+SCRATCH="$(mktemp -d "${TMPDIR:-/tmp}/m2_kill_harness.XXXXXX")"
 trap 'rm -rf "$SCRATCH"' EXIT
 mkdir -p "$SCRATCH/frozen" "$SCRATCH/m2_output"
 git -C "$WORKTREE" archive "$PIN" "$FM_REL" "$M2_REL" "$ADJ_REL" |
@@ -128,4 +128,4 @@ expect_flip scope_surface_repair "$PYTHON" "$HERE/adjacent_audit.py" \
   --page "$MUT/scope_repaired.md" --source "$ADJ/evidence/new_adjacent_cluster.py"
 
 echo "VERDICT_SURFACE refuted-as-stated"
-echo "LOT4_RESULT PASS (core calculations survived; exact page witnesses reproduced)"
+echo "M2_KILL_RESULT PASS (core calculations survived; exact page witnesses reproduced)"

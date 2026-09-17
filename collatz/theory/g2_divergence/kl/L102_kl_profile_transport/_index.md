@@ -177,7 +177,7 @@ and fast; and mounted original attacks (end-to-end transported floors on
 both tracks at m in {3, 5, 8} in exact 64th-power arithmetic, the
 c <= 1 necessity demo, independent Corollary-3 brackets, and Part 1
 verified inside the witness C-presentation by BFS) that failed to refute
-the claim. The review's two findings are closed at source: the
+the claim. The review's two findings are closed: the
 near-tautological transport instance check is superseded by the
 end-to-end sweeps of the review harness, preserved verbatim as
 [[theory/g2_divergence/kl/L102_kl_profile_transport/evidence/verify/_index|verify]]

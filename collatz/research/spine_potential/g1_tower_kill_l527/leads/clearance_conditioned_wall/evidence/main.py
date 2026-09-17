@@ -422,7 +422,7 @@ def completion(word: tuple[int, ...]) -> dict[str, Any]:
             replay_ok = False
             break
         x = T(x)
-    check("completion.replay", replay_ok, "word not realised")
+    check("completion.replay", replay_ok, "word not realized")
     check("completion.endpoint", x == (1 << h), f"endpoint {x.bit_length()} bits")
     return {"N": N, "O": O, "order": order, "h": h, "z_bits": z.bit_length(),
             "endpoint_is_power_of_two": x == (1 << h)}
@@ -450,7 +450,7 @@ def wall_instance(d0: int, levels: int, V: int, W: int, label: str) -> dict[str,
     seed = minimal_lift(word)
     xs = orbit(seed)
     rows = anchors_pd_Q(xs)
-    check(f"{label}.schedule_realised",
+    check(f"{label}.schedule_realized",
           [r0["d"] for r0 in rows[: len(depths)]] == depths,
           f"{[r0['d'] for r0 in rows[: len(depths)]]} vs {depths}")
     check(f"{label}.schedule_all_pd",

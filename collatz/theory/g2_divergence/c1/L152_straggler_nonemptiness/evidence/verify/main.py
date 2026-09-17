@@ -11,7 +11,7 @@ the claim's evidence). Four legs:
     deduplication -- this closes that hole. Expect: exactly one
     instance each (sel m=3, sel m=1). A second instance would let the
     construction window straddle a foreign cut.
-[2] Deep-b reconstruction at b = 100 and b = 200 (old campaign pushed
+[2] Deep-b reconstruction at b = 100 and b = 200 (the earlier verification pushed
     b = 100/500): my own AVOID/window/realization (choosing the
     LARGEST admissible N below the pivot and the SMALLEST above --
     the opposite convention from the filed evidence), then full

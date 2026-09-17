@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:31:45Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # research/wall/wallk
@@ -31,8 +31,8 @@ The general-q program would prove the q-analog transport for every
 odd q with -1 in <2> mod q^r (true at q = 5, 11, 13, false at
 q = 7, 15, where the wall thins), with Hasse's density 17/24 of
 primes with ord_p(2) even as the density half of that
-classification. The kernel (K) door records the source program's
-3-adic kernel results at source standing, the aggregate-vs-pointwise
+classification. The kernel (K) door records the earlier 3-adic
+kernel results at their recorded standing, the aggregate-vs-pointwise
 gap being the residual L563 and L564 leave open.
 
 [[research/wall/wallk/backward_walk_duality_certificates_l564/_index|backward_walk_duality_certificates_l564/]]: Work on L564's backward-walk census: re-reading the off-stem minimum

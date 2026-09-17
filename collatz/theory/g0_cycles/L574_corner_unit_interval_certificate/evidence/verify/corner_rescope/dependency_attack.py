@@ -50,7 +50,7 @@ def tier_and_stale(row: str) -> tuple[int, bool]:
     return int(tier_text), "stale" in row.lower()
 
 
-def lot_one_verdict(report: str) -> str:
+def subject_one_verdict(report: str) -> str:
     require("## Subject 1 — L575" in report, "subject-1 report section missing")
     start = report.index("## Subject 1 — L575")
     end = report.index("## Subject 2 — L573", start)
@@ -107,7 +107,7 @@ def main() -> int:
     )
 
     l575_tier, l575_stale = states["L575"]
-    batch_verdict = lot_one_verdict(report)
+    batch_verdict = subject_one_verdict(report)
     if args.controls:
         l575_tier, l575_stale = 1, False
         batch_verdict = "refutation-failed"

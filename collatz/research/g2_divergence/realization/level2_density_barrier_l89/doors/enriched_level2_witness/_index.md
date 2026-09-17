@@ -43,7 +43,9 @@ level 2 -- which would be a result-grade missing-ingredient candidate.
 **Concrete first move.** Enumerate M* to a size horizon, bucket elements
 by class mod 9, and scan every length-9 window per class for occupancy
 >= 2 -- a finite, exact computation on the existing evidence
-infrastructure (the fragment enumerator in `../../evidence/main.py`). Any
+infrastructure (the fragment enumerator in
+[[theory/g2_divergence/realization/L89_level2_density_barrier/_index|L89]]'s
+`evidence/main.py`). Any
 collision found settles the question negatively at once (refutation-probative in
 the cheap direction); a clean scan to a deep horizon motivates attempting the
 general proof over the recursive structure of the unfolding. The general

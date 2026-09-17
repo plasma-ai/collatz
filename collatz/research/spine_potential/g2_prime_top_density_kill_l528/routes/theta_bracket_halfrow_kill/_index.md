@@ -43,7 +43,8 @@ certificates in `evidence/util/exceptional_theta.py`), repaired by
 ε ∈ [0,1) and the endpoint strip [c⁻, c⁺). The effective finite-depth
 floor formula is NOT audited. The saturation claim at θ = 1/2 is
 CONJECTURE only — never a fence. Audit record:
-`evidence/util/audit.md`, `evidence/util/corollary_chain_audit.md`
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/evidence/audit|audit]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/evidence/corollary_chain_audit|corollary_chain_audit]]
 (120,000 exact Stern–Brocot-certified letters at θ ∈ {1/4, 2/5}; bound
 holds 16/16 rows; 1,400,120 far-tail pairs each crossing ≤ 1 integer).
 
@@ -102,10 +103,10 @@ auditor's PDF check of the two quoted theorem shapes is owed.
 
 ## Evidence
 
-`evidence/util/` carries the audit artifacts (audit.md,
-corollary_chain_audit.md, exceptional_theta.py/json,
-arc_transition.py/json, probe.py, results.json — exact,
-CLI-re-runnable) and the DELIVERED certified legs:
+`evidence/` carries the audit notes (audit.md, corollary_chain_audit.md,
+FORMULATION.md) and `evidence/util/` the artifacts (exceptional_theta.py/json,
+arc_transition.py/json, probe.py — exact, CLI-re-runnable, writing their
+JSON under `output/`) and the DELIVERED certified legs:
 
 - **The certified μ-oracle swap + θ = 2/5 collision-certificate
   table** (`theta25_collision_probe.py`, verdict/table/log JSONs) —

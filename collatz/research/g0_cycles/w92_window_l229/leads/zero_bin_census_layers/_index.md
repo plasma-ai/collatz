@@ -40,7 +40,7 @@ unwired. Since the
 [[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction map records
 the wild primes p >= 5 as the one channel with no known handle --
 every classical analytic channel proved spent at the corner]], wiring
-the built census/automaton estate to the one reformulation never
+the built census/automaton record to the one reformulation never
 pursued is the residual move the map leaves open. The sibling leads
 divide the same ground: the
 [[research/g0_cycles/w92_window_l229/leads/block_residue_automaton/_index|block_residue_automaton
@@ -49,7 +49,7 @@ the door's product automaton, with L531's Lemma T its two-block
 shadow]], and the
 [[research/g0_cycles/w92_window_l229/leads/corner_rotation_calculus/_index|corner_rotation_calculus
 lead holds the word-side instrument for the door's regularity
-question]]; this lead files the rest of the estate -- the constraint
+question]]; this lead files the rest of the record -- the constraint
 factor, the decider discipline, the quantified nonregularity
 benchmark on the hinge -- and the concrete form of the door's own
 first test.
@@ -127,7 +127,7 @@ refuted by it -- which is exactly why the door's question is still a
 question. Third, L91 transports as method, not statement: its theorem
 is about certificate validity (m-only), and what the door inherits is
 the decision discipline. Navigation only: this lead asserts that the
-built estate composes with the door, never standing -- each
+built record composes with the door, never standing -- each
 endpoint's grade lives on its own page.
 
 **What would upgrade it.** Run the door's own first test with the

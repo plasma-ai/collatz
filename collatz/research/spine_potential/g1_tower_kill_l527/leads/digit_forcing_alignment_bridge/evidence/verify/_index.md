@@ -50,7 +50,7 @@ Two records live here. The completed cycle's record — verdicts, the
 dependency audit, rerun commands, and the grader's re-run record —
 is
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|README]],
-beside the six adopted `lotN_reproduce.py` keeper legs it documents.
+beside the six adopted `*_reproduce.py` keeper legs it documents.
 The verifier-filed UNGRADED record below is a separate record at its
 own standing, not part of that cycle's grade.
 

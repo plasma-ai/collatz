@@ -214,7 +214,7 @@ check("closed form for the stratum size: |J=0| + |J=1| = A exactly",
       all(r[3] + r[4] == r[0] for r in rows),
       "; ".join(f"({r[0]},{r[1]}):{r[3]}+{r[4]}={r[3] + r[4]}" for r in rows[:8])
       + f" ...  corner |J<=1| = A = 325919355854421968365")
-check("admissibility forces e in {-1,+1} on every realised J=1 word",
+check("admissibility forces e in {-1,+1} on every realized J=1 word",
       all(set(r[7]) <= {-1, 1} for r in rows),
       f"observed e-sets={[r[7] for r in rows]}")
 
@@ -292,7 +292,7 @@ check("every real closure at every tested cell has J >= 2",
 # reduction, checked here only where the pattern actually is (1,1).
 check("REFUTED CONJECTURE recorded: J=2 admits level patterns beyond (1,1)",
       j2_patterns != {(1, 1)},
-      f"realised (d0-d1, d1-d2) patterns = {sorted(j2_patterns)}")
+      f"realized (d0-d1, d1-d2) patterns = {sorted(j2_patterns)}")
 bad = tested = 0
 for a, k in CELLS:
     C = Cell(a, k)
@@ -484,11 +484,11 @@ for a, k in CELLS:
     if any(aa > 0 and b == k for aa, b in realised):
         bad_case += 1
 check("N6e single-run closure criterion G^a - G^b = 1 (mod N), and the "
-      "U=[a,K) family is realised by no admissible word",
+      "U=[a,K) family is realized by no admissible word",
       bad_case == 0, f"violations={bad_case}")
-check("N6f every realised interior interval [a,b), 0<a<b<K, has b <= alpha",
+check("N6f every realized interior interval [a,b), 0<a<b<K, has b <= alpha",
       bad_interior == 0,
-      f"interior intervals realised={len(interior_examples)} violations={bad_interior}"
+      f"interior intervals realized={len(interior_examples)} violations={bad_interior}"
       f" e.g. {interior_examples[:5]}")
 
 print("\n--- frontier: the interior-interval congruence G^a = 1 + G^b ---")
@@ -502,7 +502,7 @@ for a, k in CELLS:
                 hits.append((a, k, aa, b, n))
 check("frontier stratum is nonempty and EMPTY OF CLOSURES at every tested "
       "cell: no (a,b) with 1<=a<b<=alpha solves G^a = 1 + G^b (mod N)",
-      not hits, f"interior-interval words realised={len(interior_examples)}; "
+      not hits, f"interior-interval words realized={len(interior_examples)}; "
       f"solutions found={len(hits)}")
 
 # the detector is not blind: plant a modulus/generator where the congruence

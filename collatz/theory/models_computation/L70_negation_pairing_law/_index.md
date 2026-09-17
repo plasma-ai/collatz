@@ -192,7 +192,7 @@ filed under `evidence/verify/` or the tier is revised.
 - [x] Tier 1: an independent review verified all four laws under two
   constructions (to l <= 26 at m = 3, and at m in {5, 7, 9}), including
   the historically-refuted fixed-class clause standalone.
-- [x] The exceptional-class refutation history is repaired at source and its
+- [x] The exceptional-class refutation history is repaired and its
   attack surface walled --
   [[research/models_computation/negation_pairing_law_l70/doors/refute_the_exceptional_clause/_index|refute_the_exceptional_clause]].
 - [ ] A joint theorem-grade negation statement across the four recorded

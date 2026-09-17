@@ -8,7 +8,7 @@
     "artifact": "https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html",
     "distribution": "https://www.proofatlas.ai/sources/positive-density-log-time-collatz/"
   },
-  "scope": "Retained editor-recorded authored declarations in the 383 mapped support modules; excludes the five newly authored native interface and correspondence files, generated declarations, and anonymous examples.",
+  "scope": "Retained editor-recorded authored declarations in the 383 mapped support modules; excludes the five newly authored native interface and correspondence files, the two reviewer-authored fidelity files, generated declarations, and anonymous examples.",
   "name_convention": "Names are the exact upstream elaborated names. Entries beginning _private. identify private source declarations; the compiler regenerates their private native names. Other native names follow the namespace map in source-map.json.",
   "module_count": 383,
   "authored_declaration_count": 3165,

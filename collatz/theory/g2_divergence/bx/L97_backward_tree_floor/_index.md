@@ -158,7 +158,7 @@ tests four -- with the floor checked at every integer x in [s~, 6000]
 by exact integers on independently computed ancestor sets, zero
 kills; and the derived tree rebuilt to depth 14, beyond the
 evidence's 12, both signs) -- failed to refute the claim. The
-review's one robustness finding is folded at source: the evidence's
+review's one robustness finding is folded in: the evidence's
 two steered-walk loops now carry a doubling cap, converting the
 hang-class corruptions the review found (a sign-flipped odd child;
 a 3-divisible root label) into fast red failures.

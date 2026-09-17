@@ -152,7 +152,7 @@ for A_, K_ in CELLS:
         hit_cells.append((A_, K_))
 
 check(words_total == 2501389,
-      "the battery enumerated every word at all 15 reachable analogue cells",
+      "the battery enumerated every word at all 15 reachable analog cells",
       f"words={words_total}")
 check(hit_cells == [(2, 1), (4, 2)],
       "whole-demand ground truth still discriminates exactly the two true-cycle cells",

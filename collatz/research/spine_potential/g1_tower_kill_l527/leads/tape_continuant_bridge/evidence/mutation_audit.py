@@ -43,7 +43,7 @@ COUNT_RE = re.compile(r"^CHECKS=(\d+) FAILURES=(\d+)$", re.M)
 
 
 def main() -> int:
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "mutation_output"
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "output" / "mutation_output"
     out.mkdir(parents=True, exist_ok=True)
 
     records = {}

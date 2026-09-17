@@ -43,11 +43,6 @@ target sequence `+1,-2,+3,-4,...` convicts one-sided slope monotonicity.
 
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`verify_lot3.py` as `verify_inventory_fence.py`. This is path maintenance only,
-recorded in Git; no check, datum or verdict was edited.
-
-Preserved labels. `verify_inventory_fence.py` keeps the verifier's batch label
-('Lot 3') in its module docstring and its final PASS line; under the
-preserved-labels rule of `wiki/math_authoring.md`, labels inside frozen legs are
-kept and noted here rather than rewritten.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

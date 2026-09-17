@@ -28,7 +28,7 @@ points, DC1 layer), and the walled presentation-escape door
 function, not its bank decomposition).
 
 [[research/models_computation/threshold_boundary_resolved_l141/leads/_index|leads/]]: Leads of L141: the growing-modulus confluence -- four
-monovariant-impossibility estates (MS boundaries, MARF potentials,
+monovariant-impossibility families (MS boundaries, MARF potentials,
 schema v1, schema v2) terminating at the same growing-modulus
 frontier, one mechanism under the kills, one discharge interface
 (L24), and the crosswalk that would make kills transport -- and

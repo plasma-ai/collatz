@@ -147,7 +147,9 @@ enters (CV1-clean).
    event presented from an anchor has height 2^i >= 2^{rho_k+1} >=
    2*D_k*D_{k-1}, clearing the large-height threshold at the rung
    itself.  The four-line derivation and its quantifier audit are
-   committed at evidence/assets/rung_local_epsilon_PROOF_AUDIT.md; the
+   committed at
+   [[research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence/rung_local_epsilon_PROOF_AUDIT|evidence/rung_local_epsilon_PROOF_AUDIT]];
+   the
    sweep and a mechanism-independent Stern-Brocot reconstruction
    re-run from evidence/main.py, both pinning every figure above.
    Quantifier honesty: the threshold clearance is algebraic for

@@ -87,8 +87,8 @@ reported as bounded-search results, never as proofs that no paper exists.
 
 - T. N. Shorey, *On the greatest prime factor of
   \(ax^m+by^n\)*, Acta Arith. 36 (1980), 21–25,
-  DOI 10.4064/AA-36-1-21-25.  A scan of the primary is preserved as
-  `sources/shorey1980.pdf` with OCR in `sources/shorey1980_ocr.txt`.
+  DOI 10.4064/AA-36-1-21-25.  The primary is cited by DOI; no scan is
+  held.
   Its effective corollary fixes \(n\); the constants depend on \(a,b,n\).
 - Y. Bugeaud, *Sur le plus grand facteur premier de
   \(ax^m+by^n\)*, C. R. Acad. Sci. Paris 326 (1998), 661–665,

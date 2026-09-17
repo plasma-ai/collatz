@@ -68,7 +68,7 @@ defects — checked empirically on the all-ones profile, where the
 floor holds verbatim with bare positions present.
 
 [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/_index|verify/]]
-carries the verification campaign's blind statement-only
+carries the independent verification's blind statement-only
 reproduction leg, adopted runnable under the anatomy's second-route
 provision — a frozen verification record, re-run at the ceremonies
 that touch this claim (the per-commit battery runs the primary

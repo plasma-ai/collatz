@@ -68,9 +68,9 @@ before exploring an idea. Shared provisional work and editable arguments follow
   regeneration.** `collatz/lemmas.md` and `collatz/standing.md` are rebuilt from
   claim frontmatter by `collatz ledger`; hand edits are overwritten. When
   parallel branches both add claims, a merge may conflict in either file --
-  never hand-merge the rows: take either side
-  (`git checkout --ours collatz/lemmas.md collatz/standing.md`), run
-  `collatz ledger` over the merged filesystem, and commit the regenerated file.
+  never hand-merge the rows: resolve the conflict by editing the generated file
+  down to either side, then run `collatz ledger` over the merged filesystem and
+  commit the regenerated file.
 - **Committed conflict markers block `wiki update` -- for everyone.** A merge
   can land literal conflict markers inside a page body (prose markers read as
   authored page text), and once committed they make `wiki update` refuse the
@@ -151,16 +151,14 @@ before exploring an idea. Shared provisional work and editable arguments follow
   environment has been tested. A staged harness that resolves `--python` as a
   cwd-relative Path passes only for absolute venv paths and silently fails bare
   invocation -- resolve interpreter arguments with a `shutil.which` resolver.
-- **Frozen checkers keep the names they had when frozen.** A verifier checker
+- **Frozen checkers are maintained, never re-derived.** A verifier checker
   preserved verbatim under `evidence/verify/` follows the anatomy's verify-leg
   law: maintained, never re-derived — mechanical maintenance (paths, filenames,
   imports) is legal; the checks themselves are never edited. Preserve the exact
   audited subject and the maintenance history under [[verification]]. Keep that
   diff history trivial to audit: when one frozen module imports a sibling by
   filename (`from l434 import ...`), renaming the sibling forces a matching edit
-  inside the frozen file. Keep frozen files under the names they had when frozen
-  — even when the claim folder moves — and put a preserved-labels note on the
-  verification page instead of rewriting labels.
+  inside the frozen file.
 - **Stray `__pycache__`.** Running evidence leaves `evidence/__pycache__/`
   behind; the math wiki's `.wiki/settings.json` exclude patterns cover
   `**/__pycache__` alongside `util/`, `output/`, and `assets/`, so `wiki update`

@@ -102,7 +102,7 @@ Gaps (1) and (2) are one door —
 which states exactly what a hostile pass must check; the fence
 stack and what survives above it are the other door,
 [doors/above_fence_boundary](../../../research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary/_index.md).
-The row carries no evidence estate of its own: each leg's machine
+The row carries no evidence subtree of its own: each leg's machine
 warrant lives on its home claim, and the assembly's small
 arithmetic is stated for prose audit on the doors.
 

@@ -41,7 +41,7 @@ that file at the reviewed revision is byte-identical to its copy at main
 revision `d0da78f6b72e`, so `git show d0da78f6b72e:<path>` recovers it.
 Whole-file identity processing does not enlarge those consumer ranges.
 
-The reviewer is an isolated fresh-context reviewer (Codex, gpt-6-astra). It
+The reviewer is an isolated fresh-context reviewer (model gpt-6-astra). It
 reports no subject authorship, collaboration or prior use, no supplied private
 author explanation or earlier review, and no ungranted semantic exposure. It
 independently rendered, displayed and read PDF pages 1–3. These are attributed

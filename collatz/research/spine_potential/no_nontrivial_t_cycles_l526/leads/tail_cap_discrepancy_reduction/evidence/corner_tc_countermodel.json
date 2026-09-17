@@ -81,7 +81,7 @@
     },
     {
       "detail": "96 (N,p,q,order) rows, exact Fractions",
-      "name": "closed form matches the literal carry sum on every small analogue",
+      "name": "closed form matches the literal carry sum on every small analog",
       "pass": true
     },
     {

@@ -36,7 +36,7 @@ def main() -> int:
     parser.add_argument(
         "--output-dir",
         type=pathlib.Path,
-        default=here / "mutation_output",
+        default=here / "output" / "mutation_output",
     )
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)

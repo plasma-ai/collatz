@@ -29,13 +29,9 @@ The audit's subject matter, not its verdict: these are the author-side
 staging records the fidelity reviewer was commissioned to audit rather
 than trust, adopted here so the audited bytes stay reachable from the
 claim. Record bodies are unchanged apart from the one path-law repair
-the report discloses and, under convention 9, role wording in place of
-station step and seat names in `LANDING.md` and in the header comment
-of `ReviewProbe706.lean`, every role on the author's side: the byte set
-was fixed at the author's own adjudication step, the three blind
-transcriptions are the kernel author's, the attack-inherited probes and
-the author's review-step probe, and the negative controls ran across
-four contexts; also "message" for the delivery channel and the two
-authoring steps named by role in the walk-coverage sentence in
-`statement_correspondence.md`. No audited statement, correspondence
-claim or Lean term is changed.
+the report discloses and role wording under convention 9 in
+`LANDING.md`, in the header comment of `ReviewProbe706.lean` and in the
+walk-coverage sentence of `statement_correspondence.md` (every role
+named there is on the author's side); the current text is the reviewed
+text, and no audited statement, correspondence claim or Lean term is
+changed.

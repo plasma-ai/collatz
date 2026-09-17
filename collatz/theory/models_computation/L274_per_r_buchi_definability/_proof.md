@@ -234,7 +234,7 @@ the tail letter 1 at c = -1 sends (X, rho) to exactly
 (2X, 3 rho + X) — maps every fixture mu-witness (43 classes,
 r <= 3) to a realized partner-class pair, and preserves class
 minima on exactly the 14 of 41 in-cap partners whose minimum is
-inherited (the fixture figures are data recorded from estates
+inherited (the fixture figures are data recorded from claims
 owned elsewhere, not machine-carried by this claim's evidence;
 the inclusion is).
 

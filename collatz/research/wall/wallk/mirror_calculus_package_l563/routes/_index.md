@@ -21,7 +21,7 @@ published homes — L563(a) is the mod 2^(A+1) truncation of
 Bernstein's non-iterative 2-adic expansion, L563(c)'s congruence
 is Daudin–Pierre's window congruence, L564(1)'s local rule and
 count are Krasikov/Wirsching displays — concentrating the
-estate's novelty weight on L564(2)'s pruning-completeness
+chapter's novelty weight on L564(2)'s pruning-completeness
 certificate, the one clause found unpublished. Three
 completeness-neighbor checks remain before novelty hardens.
 
@@ -31,6 +31,6 @@ One route stands on this claim, open: the published re-base of the
 package's classical clauses — the follower-class closed form and the
 end-class congruence re-based on their published theorem-level homes
 (Bernstein's non-iterative 2-adic expansion; the Daudin–Pierre window
-coordinates), concentrating the estate's novelty weight on the one
+coordinates), concentrating the chapter's novelty weight on the one
 clause the prior-art reading found unpublished. The route stands as a
 researched candidate, author-recorded (tier 0).

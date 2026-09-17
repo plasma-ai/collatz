@@ -209,7 +209,7 @@ report = {
     "cells": CELLS,
 }
 
-print("=== Leg A: exhaustive analogue crown battery ===")
+print("=== Leg A: exhaustive analog crown battery ===")
 check("requested cell list has exactly 62 cells", len(CELLS) == 62,
       f"cells={len(CELLS)}")
 
@@ -283,7 +283,7 @@ observed = set(sig_counts)
 check("62-cell crown-signature list is exhaustive and exactly attained",
       observed == BATTERY_SIGNATURES,
       f"observed={sorted(observed)} expected={sorted(BATTERY_SIGNATURES)}")
-check("every one of the six corner signatures is attained in the analogue battery",
+check("every one of the six corner signatures is attained in the analog battery",
       CORNER_SIGNATURES <= observed,
       f"corner_rows_seen={len(CORNER_SIGNATURES & observed)}")
 
@@ -510,7 +510,7 @@ for n in (1, 2, 5, 13):
     }
     synthetic_rows.append(row)
 
-check("finite family analogues are admissible corridor profiles with fixed crown {beta}",
+check("finite family analogs are admissible corridor profiles with fixed crown {beta}",
       all(r["admissible"] and r["corridor"] and r["crown"] == [42]
           for r in synthetic_rows), str(synthetic_rows))
 check("exact endpoint telescope holds and has n+2 distinct formal monomials",

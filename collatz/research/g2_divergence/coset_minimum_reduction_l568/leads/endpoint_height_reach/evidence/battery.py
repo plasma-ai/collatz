@@ -209,7 +209,7 @@ def base_rung(v=6):
     record("closers reachable at height l", reach)
     check("at the rung's own dyadic scale only one closer is reachable",
           reach[A], 1)
-    check("the full catalogue needs height 1616", reach[1616], 14)
+    check("the full catalog needs height 1616", reach[1616], 14)
 
     # 4. incomparability with the lift budget
     Q, lam, labels = anchor_lattice(D, K, cos, k)
@@ -270,7 +270,7 @@ def base_rung(v=6):
     for target in ([], [261], [261, 779, 973], [89], free):
         N = realise(target)
         got = sorted(t for (y, t) in cat if read_score(N, tau, t, v, P)[0] == 0)
-        check(f"realised read set for {target}",
+        check(f"realized read set for {target}",
               got, sorted(set(target) | {shallow[0]}))
         check(f"base preserved for {target}", base_of_seed(N, A, D)[0], b)
     check("free closers", len(free), 13)
@@ -347,7 +347,7 @@ def deep_rung(v=6):
              for ell in (A, 2 * A, 1000, 10 ** 5, P - 1)}
     record("closers reachable at height l", reach)
     check("at the rung's own dyadic scale nothing is reachable", reach[A], 0)
-    check("the whole catalogue is reached only at height P-1",
+    check("the whole catalog is reached only at height P-1",
           reach[P - 1], len(cat))
     for ell in (A, 2 * A, 1000):
         S = {t for t in range(P) if endpoint(tau, t, P) <= ell}
@@ -411,7 +411,7 @@ def window_identity(v=6):
                       f"minimum is necessary", min(S[:ell + 1]) < thr, True)
             if len(side1) >= 4:
                 check(f"({A},{K}) base {base} l={ell}: count within a "
-                      f"factor 2 of l*|catalogue|/P",
+                      f"factor 2 of l*|catalog|/P",
                       (2 * ell * len(cat) >= len(side1) * P
                        and 2 * len(side1) * P >= ell * len(cat)), True)
         record(f"({A},{K}) base {base} window minima (unrestricted, "

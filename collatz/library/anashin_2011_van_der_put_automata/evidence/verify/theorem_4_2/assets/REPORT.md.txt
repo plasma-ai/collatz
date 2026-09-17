@@ -4,7 +4,7 @@
 
 ## Exact subject and reviewer
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 
 Frozen subject revision: `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`.
 

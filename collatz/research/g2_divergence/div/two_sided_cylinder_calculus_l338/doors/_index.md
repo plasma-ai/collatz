@@ -26,7 +26,7 @@ corridor-word counts and any certified occupancy exponent below
 1 drops the corridor channel from the spray residual list.
 Census legs found zero same-word long-gap pairs at every tested
 scale, both signs; measured width-ladder exponents ~0.876.
-Checked sound twice in the source program, never proved out.
+Checked sound twice in the earlier record, never proved out.
 
 [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/exceedance_tail_census/_index|exceedance_tail_census/]]: Open door: extend the exact per-block max-dwell census beyond
 j = 4096 (observed cost scaling ~ j^2.7) to test the exceedance

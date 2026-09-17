@@ -41,11 +41,11 @@ Exit images are confined by the same integer bracketing that builds
 the zones, so a finite exit alphabet with separated image zones is
 a concrete first check (machine-checkable per window pair).
 
-Why it is not done: no seam analysis exists in the source estate --
+Why it is not done: no seam analysis exists in the earlier record --
 the door was recorded there as the named next step ("the shallow
 horn's currency") with no attempt logged. Open, unattempted,
 genuinely live: this is the one door on this claim whose payoff
-grows rather than shrinks after the source program's hover-channel
+grows rather than shrinks after the earlier record's hover-channel
 closure, since corridor complexity feeds the spray residual carried
 by the program doors on
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]

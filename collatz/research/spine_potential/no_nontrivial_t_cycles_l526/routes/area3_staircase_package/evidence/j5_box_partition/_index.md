@@ -22,8 +22,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area3_staircase_package/evidence/j5_box_partition/residual_rows.tsv|residual_rows.tsv]]: ...
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area3_staircase_package/evidence/j5_box_partition/result.json|result.json]]: ...
-
 ***
 
 Exhaustive exact enumeration of both multi-seam area-3 partitions at

@@ -543,7 +543,7 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("h4_level_free_output.json"),
+        default=Path(__file__).with_name("output") / "h4_level_free_output.json",
     )
     parser.add_argument(
         "--mutation",

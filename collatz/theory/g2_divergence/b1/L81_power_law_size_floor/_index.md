@@ -141,7 +141,7 @@ to the row); re-derived all four proof steps hostilely (the oddness
 forcing, the congruence-plus-membership bridge via L9(a)/(d), the
 exhaustive two-case Pred-closure split against the trivial cycle, and
 the L40 interface with no quantifier weakening, its Cert-1/Cert-2
-reduction verified at source); confirmed both evidence modes green
+reduction verified on its home page); confirmed both evidence modes green
 with three mutation probes convicting red and fast; and mounted
 original attacks — a sterile-root negative control (Pred(y) is
 exactly the bare ray for 3 | y, and the floor shape genuinely fails

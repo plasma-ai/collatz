@@ -6,7 +6,7 @@ desc: |
   Bernstein's non-iterative 2-adic expansion, L563(c)'s congruence
   is Daudin–Pierre's window congruence, L564(1)'s local rule and
   count are Krasikov/Wirsching displays — concentrating the
-  estate's novelty weight on L564(2)'s pruning-completeness
+  chapter's novelty weight on L564(2)'s pruning-completeness
   certificate, the one clause found unpublished. Three
   completeness-neighbor checks remain before novelty hardens.
 tags: []
@@ -67,7 +67,7 @@ by its published home:
   primary texts read. Its content is one short induction from published
   tower structure (and should be described as shallow); its use —
   turning finite enumeration into a census theorem unconditional in tau
-  — is the estate's novelty locus.
+  — is the chapter's novelty locus.
 
 **The posed sub-problem.** (i) Execute the two citation imports as short
 on-ladder lemmas: the Bernstein clock dictionary (d_i = A_i; odd endpoint
@@ -88,7 +88,7 @@ package's critical path; tower-limit arguments over nested words gain the
 completed 2-adic object (the follower classes cohere into the published
 isometry, and Bernstein's application (iii) supplies the cycle-doubling
 tower); the wider-alphabet roadmap item on the duality claim reduces to
-notation cost; and the estate's novelty claim stands on one clause,
+notation cost; and the chapter's novelty claim stands on one clause,
 checked, instead of four, unchecked.
 
 **Sign-site, tagged plainly.** SIGN-BLIND by construction: the

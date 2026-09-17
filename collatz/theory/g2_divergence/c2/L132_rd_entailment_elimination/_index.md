@@ -115,10 +115,9 @@ ceiling improvement). Machine checks corroborate a theorem; none
 substitutes for a proof step. The improved ceiling is an upper bound
 only: nothing here addresses R1-internal tightness or lower bounds.
 The residual O(d) base delta between the improved class ceiling and
-the true tree's bound is open, recorded behind [the
-entail-the-slot-budget-delta
-door](doors/entail_the_slot_budget_delta/_index.md) with the prior
-expectation (accounting, not enrichment) stated.
+the true tree's bound is open, recorded behind
+[[research/g2_divergence/c2/rd_entailment_elimination_l132/doors/entail_the_slot_budget_delta/_index|the entail-the-slot-budget-delta door]]
+with the prior expectation (accounting, not enrichment) stated.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L132 as the barrier program's parity-channel kill: the front-runner
@@ -152,7 +151,7 @@ teeth, and five original attacks (the availability law verified
 from scratch on odd m <= 2001 both signs, parity forcing and dead
 cone exhaustively per class, an independent free-word violation
 device, the ceiling exercised on the real tree by backward
-enumeration from roots both signs -- a leg the filed estate runs
+enumeration from roots both signs -- a leg the filed evidence runs
 only on abstract fragments -- and the ~2^d improvement confirmed
 strictly real) -- failed to refute the claim. No second-route
 keeper was flagged: the claim is elementary and the evidence

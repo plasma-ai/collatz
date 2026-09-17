@@ -39,7 +39,7 @@ carried, unchanged, on the claim page named below.
 Subject (a)'s legs are at
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/README|L583's verification home]];
 subjects (e) and (f)'s are at
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|gap_b's]].
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/six_claim_batch/_index|gap_b's]].
 Each group's `README` page carries its subject's verdict detail and rerun
 recipe.
 

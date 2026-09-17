@@ -392,7 +392,7 @@ def section_mutation() -> None:
 
 
 def section_sign_site() -> None:
-    print("5. Sign site: the +1 intercept is a labelling artifact, not structural")
+    print("5. Sign site: the +1 intercept is a labeling artifact, not structural")
     for name, prog in (("doubling", DOUBLING), ("zero_test", ZERO_TEST)):
         plus_one, nonzero = intercepts(offset_table(prog, len(prog)))
         check(

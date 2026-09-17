@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/foundations/mahler_windows_level_blind_l290/doors/_index|doors/]]: Doors of L290: the open tail-functional survivors door (decay
 slopes, full languages, V(s) -- the only direction the
 Mahler/Fourier lane can still face) and the open
-estate-verification door (the standing demand for an independent
+pair-verification door (the standing demand for an independent
 adversarial verification of L290 together with its data supplier
 L289, warranting tier 1 for the pair).
 

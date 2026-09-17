@@ -30,8 +30,8 @@ and the infinite-horizon density transfer.
 
 One lead stands on this claim: the m5 survival supply -- the
 word-level counterpart of the infinite_never_descend door's exact-DP
-candidate, located in the models_computation survival estate with its
+candidate, located in the models_computation survival chapter with its
 tier-1 all-k floor, the complementary-count identity against the
 host's D_k table, and the two named gaps (the carry boundary
 correction and the infinite-horizon density transfer) that separate
-the estate's supply from the door's statement.
+the chapter's supply from the door's statement.

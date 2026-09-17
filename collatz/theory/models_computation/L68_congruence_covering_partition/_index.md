@@ -193,8 +193,8 @@ clause matches its witnesses (the 1 mod 4 separator; ND_2 {'11'} vs {'10'};
 set-system differences 2/4/2048 at k = 2/3/12), the refinement counterexample
 (class 80 mod 128, member 208 on the 5x+1 cycle with 3*208 = rho_7 = 624) is
 recorded verbatim on _proof.md, and no unqualified identity clause remains on
-any surface. The ledger for this claim reads: refuted at first landing, repaired
-at source, repair not refuted. The proof of the partition identity itself is
+any surface. The ledger for this claim reads: refuted at first landing,
+repaired, repair not refuted. The proof of the partition identity itself is
 elementary given the affine step identity (see [_proof.md](_proof.md)); the
 per-k automaton and threshold content is finite machine data, not a theorem
 quantified over k. No closed form is known for the
@@ -209,7 +209,7 @@ this page. No Lean declaration exists for this claim in this tree.
   DP to k = 40): the exact partition P1-P4, the layer-2 ray/piece
   dichotomy, and the numeric-vs-set-system sign split.
 - [x] Tier 1 with a real adversarial ledger: refuted at first landing on
-  two statement wordings, repaired at source, repair re-verdicted NOT
+  two statement wordings, repaired, repair re-verdicted NOT
   REFUTED; the two refuting legs are permanent evidence legs and the
   second route is preserved runnable.
 - [x] The recorded attack surface is cataloged and walled --

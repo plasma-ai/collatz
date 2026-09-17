@@ -35,9 +35,9 @@ conjunction. The [examiner report](assets/examiner/REPORT.md), its
 scope and qualifications.
 
 **L3 is filed at tier 2** under
-[Fable's eligible non-author decision](promotion/DECISION.json), which applies
-the retained whole-statement fidelity finding and accepted distinct grade
-after confirming the grader's filing conditions at
+[the non-author decider's eligible decision](promotion/DECISION.json),
+which applies the retained whole-statement fidelity finding and accepted
+distinct grade after confirming the grader's filing conditions at
 `dcf6bc8f01071fde76845f9088e3c036245c3a62`. Root files that decision
 mechanically; this filing adds no examination or verification run.
 
@@ -53,11 +53,11 @@ no promotion authority.
 
 The
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index|promotion filing]]
-retains Fable's decision and
+retains the decider's decision and
 its [explicit portable projection](promotion/PROJECTION.json). Its scientific,
 tier, filing-condition, role-disclosure and disclosed-limit sections are
 unchanged; the projection lists every edition change, including the
-revision-citation edition described below. Fable's operator role, its
+revision-citation edition described below. The decider's operator role, its
 distinctness from the grader and their shared model family remain disclosed.
 The statement and Lean field, the pinned Lean subtree, and the retained
 evidence as filed at that revision must remain unchanged under the decision's
@@ -108,7 +108,7 @@ the canonical checkout was excluded. Independence was accepted as disclosed,
 with the primary historical isolation records not supplied to the grader.
 These limits remain in the exact report and grade.
 
-The older refutation-campaign summary on
+The older adversarial-review summary on
 [[theory/g0_cycles/L3_cycle_product_identity/_index|L3's claim card]]
 still lacks its primary report and exact historical subject. The current
 whole-statement fidelity record has its own exact subject and does not repair
@@ -166,16 +166,17 @@ the subsequent acceptance.
 
 The examiner REPORT.md reviewer line, both RETENTION.json files, the grader
 GRADING.md and ACTUAL_READS.json, BINDINGS.json and the promotion
-DECISION.json name the examiner and grader by role and model, edited in place
-under convention 9; the two RETENTION.json files and PROJECTION.json disclose
-the changes to the records they cover, and the verdicts, subject revisions,
-paths and dates are unchanged. The preserved snapshots, including REPORT.json
-and GRADING.json, keep the identifiers the examiner and grader wrote.
+DECISION.json name the examiner, grader and decider by role and model,
+edited in place under convention 9; the two RETENTION.json files and
+PROJECTION.json disclose the changes to the records they cover, and the
+verdicts, subject revisions, paths and dates are unchanged. The preserved
+snapshots, including REPORT.json and GRADING.json, keep the identifiers the
+examiner and grader wrote.
 
 The [examiner inventory](assets/examiner/ACTUAL_READS.json) and
 [grader inventory](assets/grader/ACTUAL_READS.json) distinguish repository,
 pinned Mathlib and private environment reads. Operating records are
-identified by path and purpose; their private bodies are not corpus inputs.
+identified by role and purpose; their private bodies are not corpus inputs.
 The historical ASSIGNMENT_DRAFT.md is an exact frozen input, not an active
 instruction.
 

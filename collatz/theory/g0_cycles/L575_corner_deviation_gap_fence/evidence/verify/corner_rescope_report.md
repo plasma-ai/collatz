@@ -736,10 +736,10 @@ The runnable commands were:
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/independent
+  --out-dir tmp/corner_rescope/l573/independent
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/controls \
+  --out-dir tmp/corner_rescope/l573/controls \
   --controls
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/proof_surface_attack.py \
   --repo-root . --controls
@@ -1417,41 +1417,41 @@ L618_PY="$PWD/tmp/venv/bin/python3"
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/math_real_05
+  tmp/corner_rescope/l618/math_real_05
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/math_controls \
+  tmp/corner_rescope/l618/math_controls \
   --controls
 
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/surface_real_04
+  tmp/corner_rescope/l618/surface_real_04
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/surface_controls_04 \
+  tmp/corner_rescope/l618/surface_controls_04 \
   --controls
 
 timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/author_real_01
+  tmp/corner_rescope/l618/author_real_01
 timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/author_controls_01 \
+  tmp/corner_rescope/l618/author_controls_01 \
   --controls
 
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/dependency_real_01
+  tmp/corner_rescope/l618/dependency_real_01
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/dependency_controls_01 \
+  tmp/corner_rescope/l618/dependency_controls_01 \
   --controls
 ```
 
@@ -1789,7 +1789,7 @@ timeout 300s env PYTHONDONTWRITEBYTECODE=1 \
   collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/run_all.py \
   --repo-root . \
   --out-dir \
-  tmp/lot5/harness_run_01
+  tmp/corner_rescope/l619/harness_run_01
 ```
 
 It printed:

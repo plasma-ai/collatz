@@ -171,7 +171,7 @@ control. Exact integer and Fraction arithmetic throughout.
 **Current standing.** Proved: every displayed inequality and
 identity above is re-derived in _proof.md and machine-checked by
 `evidence/main.py` (exit 0). Verification
-history, recorded honestly: in its source program the row survived
+history, recorded honestly: in the earlier record the row survived
 multiple refutation-charged adversarial passes, then an additional
 independent pass at full re-derivation depth with fresh
 implementations on disjoint routes; the load-bearing warrant is the
@@ -187,7 +187,7 @@ claim as the depth side's identity theorem: what depth production is
 cycles face rides, and the first cycles-side consumption of the
 depth law]].
 
-**Estate note.** The old corpus's registry row L365 (fenced
+**Provenance note.** The old corpus's registry row L365 (fenced
 cascade-death with the corrected fence constant) is absorbed by this
 page's content; the old id is retired, not refiled.
 

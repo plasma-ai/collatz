@@ -112,7 +112,8 @@ minima fluctuate in `0.61`–`0.81` across depths — no "exponent tends to
 **The strict-deadline cargo (repaired form, preserved here).**  The
 rung-shadow jump-pricing idea survives only in repaired form: the
 literal ceiling deadline is falsified (the exact falsifier is recorded
-in `evidence/assets/rung_shadow_PROOF_AUDIT.md`; the deadline-edge
+in [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/evidence/rung_shadow_PROOF_AUDIT|the
+rung-shadow audit]]; the deadline-edge
 witness list is the `assets/` JSON), and what stands is the qualitative
 unbounded-score stratum lemma with the STRICT deadline
 `2^{pR} > D_0 x + c_0` and the corrected carry bound

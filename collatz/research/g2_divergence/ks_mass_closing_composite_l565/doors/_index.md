@@ -21,7 +21,7 @@ the L330/L343 ledger) has never been written as ONE argument or
 verified as such. L536--L539 now stand separately at tier 0,
 but their re-earned-tier consumption and the whole-composition
 adversarial pass remain open. Closing it needs the same orbit-run-decomposition
-object the source program's kernel spine identified.
+object the earlier record's kernel spine identified.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, re-scoped): Lemma ST -- the per-window dwell
 charge on every beyond-threshold non-dipping window -- has no

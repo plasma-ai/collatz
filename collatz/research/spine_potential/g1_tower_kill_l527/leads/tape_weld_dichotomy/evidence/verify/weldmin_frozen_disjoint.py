@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Structurally disjoint exact reproduction for Lot B/WELDMIN.
+"""Structurally disjoint exact reproduction for subject B/WELDMIN.
 
 WELD is checked by one modular exponentiation and a forward digit-state
 recurrence, rather than the author's coset-orbit enumeration.  MINGAP's

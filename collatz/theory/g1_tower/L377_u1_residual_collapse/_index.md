@@ -138,10 +138,10 @@ machine-checked at the bounds the evidence states. The 271-row and
 107-row censuses and the 2^88 zero census are re-derived on this
 tree (the zero census upgraded from a sweep result to a certified
 inequality); the 485-row census at 2^71 was triple-implemented and
-cross-matched row-for-row in the source program from independent
+cross-matched row-for-row in the earlier record from independent
 lattice bases and is carried here with exact spot verification of
 its extremal rows — history plus spot warrant, not a fresh
-exhaustive re-derivation. In its source program the claim survived
+exhaustive re-derivation. In the earlier record the claim survived
 repeated independent refutation-charged verification — the decisive
 censuses reproduced by multiple further independent implementations,
 a pre-registered hostile pass on SQ (44/44), and a full re-derivation

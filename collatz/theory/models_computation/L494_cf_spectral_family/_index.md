@@ -155,7 +155,7 @@ next convergents 53/84 and 28/65, and certified chi squarefree at every cell,
 new data for the
 [[research/models_computation/cf_spectral_family_l494/doors/factor_the_perron_polynomials/_index|factor_the_perron_polynomials]]
 door. Its one precision note (the L48 b-blindness citation missing from
-depends_on) is folded at source. No Lean declaration exists for this claim in
+depends_on) is folded in. No Lean declaration exists for this claim in
 this tree.
 
 ## Roadmap
@@ -166,7 +166,7 @@ this tree.
 - [x] Tier 1: an independent review recomputed every characteristic
   polynomial by a third route, extended all clauses to the next
   convergents 53/84 and 28/65, and certified chi squarefree at every
-  statement cell; its precision note is folded at source.
+  statement cell; its precision note is folded in.
 - [x] Evidence green in quick and full modes; second route preserved
   runnable under evidence/verify.
 - [ ] Supply the missing periodic-vs-aperiodic comparison mechanism --

@@ -120,7 +120,7 @@ def rho_of(num: int, den: int) -> float:
     return float("inf") if s == 0 else v2(s)
 
 
-print("       prescribed centres and their resolutions:")
+print("       prescribed centers and their resolutions:")
 for num, den in ROOTS:
     print(f"         xi = {num}/{den}  rho = {rho_of(num, den)}")
 

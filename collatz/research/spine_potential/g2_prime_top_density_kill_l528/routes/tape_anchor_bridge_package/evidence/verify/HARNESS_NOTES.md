@@ -23,9 +23,9 @@ arithmetic; about five seconds):
 python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_tape_anchor_bridge.py
 ```
 
-Exit 0 with the printed `LOT2_DISJOINT_REPRO PASS` line is the record; a
-failing leg prints its exact refuting input. The script never imports the
-route's author code.
+Exit 0 with the printed `TAPE_ANCHOR_BRIDGE_DISJOINT_REPRO PASS` line is the
+record; a failing leg prints its exact refuting input. The script never imports
+the route's author code.
 
 ## Structural disjointness
 
@@ -79,6 +79,6 @@ python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/t
 ```
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`verify_lot2.py` as `verify_tape_anchor_bridge.py`. This is path maintenance
-only, recorded in Git; no check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

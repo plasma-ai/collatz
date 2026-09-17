@@ -152,7 +152,7 @@ def main() -> int:
                 f"expected={digest(expected)}"
             )
     print(
-        "LOT5_AGGREGATE PASS "
+        "SUBJECT5_AGGREGATE PASS "
         f"table_sha256={digest(leg_a)} "
         f"b1_sha256={digest(indexed_b1)} "
         f"convention_sha256={digest(convention)} "

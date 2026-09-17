@@ -198,8 +198,8 @@ are recorded-only measurement data.
   (H)-devalued. Mech: counting integer realizers is
   box-intersect-class counting; Poisson splits it into a Haar
   main term plus dual sums at unbounded level; any uniform bound
-  gives the coupling lemma as a counting theorem. Wave-phase
-  data (recorded-only): exhaustive sums decay strictly better
+  gives the coupling lemma as a counting theorem. Earlier
+  data (author-recorded): exhaustive sums decay strictly better
   than sqrt-cancellation, unexplained; the two signs' sums are
   exactly equal in modulus (machine-visible sign-symmetry).
   Wall: it accepts the standard Fourier wall as stated; fails on

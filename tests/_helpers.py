@@ -7,7 +7,6 @@ import pathlib
 import subprocess
 from typing import Optional
 
-from tools.constants import AREAS
 from tools.core.display_extinction import REGISTERED_IRRATIONAL, REPAIRED_SITES
 
 __all__ = [
@@ -16,6 +15,17 @@ __all__ = [
     'write_registered_displays',
     'run_git',
 ]
+
+#: the theory areas of the mathematics corpus: a claim in one nests under
+#: theory/, any other area is written beside it to build misplaced homes
+_THEORY_AREAS = (
+    'g0_cycles',
+    'g1_tower',
+    'g2_divergence',
+    'wall',
+    'models_computation',
+    'spine_potential',
+)
 
 
 def write_claim(
@@ -41,7 +51,7 @@ def write_claim(
     name = f'L{folder_id if folder_id is not None else claim_id}_{slug}'
     home = (
         math_root / 'theory'
-        if math_root.name == 'collatz' and area in AREAS
+        if math_root.name == 'collatz' and area in _THEORY_AREAS
         else math_root
     )
     folder = home / area / name

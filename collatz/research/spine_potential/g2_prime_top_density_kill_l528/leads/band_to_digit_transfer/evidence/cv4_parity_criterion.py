@@ -124,7 +124,7 @@ def cv3_failure(hops: int = 400) -> dict:
     print("CV3 FAILED (recorded): both greedy rules give v = 0 at all "
           f"{hops} hops and b_N even at all {hops} hops — the branch choice "
           "never binds and the word drifts to the constant depth-two "
-          "neighbourhood already closed by the periodic dichotomy")
+          "neighborhood already closed by the periodic dichotomy")
     return out
 
 

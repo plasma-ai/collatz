@@ -55,9 +55,9 @@ python main.py
 
 The three legs share no generator or cylinder code path. Every number the
 lead states is printed or written to `output/` by these drivers; nothing is
-carried from a committed output. (Legs 1–2 are filed byte-identical to the
-audited originals up to a scrubbed docstring line; leg 3's only content
-change is taking its cross-read report path as an argument.)
+carried from a committed output. (Legs 1–2 differ from the audited originals
+in one docstring line only; leg 3's only content change is taking its
+cross-read report path as an argument.)
 
 Beside the three legs, `c4_cutoff.py` is a standalone stdlib certificate
 for the sharpened complexity-x-height cutoff (run: `python c4_cutoff.py`;

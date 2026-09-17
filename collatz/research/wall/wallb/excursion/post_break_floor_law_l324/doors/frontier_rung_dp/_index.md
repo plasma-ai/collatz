@@ -26,7 +26,7 @@ at each of the eleven frontier rungs, both signs, to r <= 26, and read the
 resulting B_u/dB_u increment tables through this stratum's lens (floors, splits,
 ray segments, deaths). Gate 0, before relying on any new cell: reproduce the
 committed r <= 7 rung tables exactly -- the pinned regression values live with
-the spine-growth estate. The value-law reading of those tables (the D_r
+the spine-growth chapter. The value-law reading of those tables (the D_r
 regularity program around L264/L272) belongs to the value-law stratum; this door
 records only the DP feasibility leg. The companion mechanism-template leg lives
 on

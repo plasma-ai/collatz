@@ -17,7 +17,7 @@ updated: 2026-09-11T07:02:21Z
 
 **PASS for the original source-statement fidelity subject.** The
 [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
-identify the independent fresh-context examination (Codex, gpt-6-astra) at
+identify the independent fresh-context examination (model gpt-6-astra) at
 `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
 The subject comprises the complete original digest and Theorem 4 page. That
 revision is not in the repository's history, so both pages are preserved as

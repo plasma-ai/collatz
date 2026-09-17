@@ -418,12 +418,12 @@ def main() -> int:
         anchor = matrix_anchor_census(args.mutate_anchor_carry_sign)
         large = large_order_boundaries(args.mutate_anchor_carry_sign)
     except Counterexample as error:
-        print(f"LOT_A_SECOND_REPRO_FAIL {error}")
+        print(f"ALET_SECOND_REPRO_FAIL {error}")
         return 1
     print(f"PASS seed_first_tape {tape}")
     print(f"PASS matrix_anchor {anchor}")
     print(f"PASS large_order_boundaries {large}")
-    print("LOT_A_SECOND_REPRO_PASS")
+    print("ALET_SECOND_REPRO_PASS")
     return 0
 
 

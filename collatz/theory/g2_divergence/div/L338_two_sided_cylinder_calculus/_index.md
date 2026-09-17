@@ -154,17 +154,17 @@ repaired explicitly, none affecting substance:
 3. The strictness set of the E_dyn improvement is stated with its
    exceptions ("unchanged at L = 9, 11") made explicit; the
    source's own verification recorded that "from L = 8 on"
-   overstates. Also confirmed at source: the return-gap pin's
-   correct ratio direction is x_first/x_last > 1/2 (the source
-   lane's one-line window-form proof printed the reciprocal; its
+   overstates. Also confirmed there: the return-gap pin's correct
+   ratio direction is x_first/x_last > 1/2 (the source lane's
+   one-line window-form proof printed the reciprocal; its
    statement was unaffected and the in-run derivation here uses
    the correct direction throughout).
 
-**Recorded census data (source estate, corrected numbers of
+**Recorded census data (earlier record, corrected numbers of
 record; no row -- quotable constants only).** An exact per-block
 max-dwell census over j = 2..1024 and j in {1536, 2048, 3072,
-4096} was recorded and independently re-verified in the source
-estate, with its margin distribution corrected on re-verification
+4096} was recorded and independently re-verified in the earlier
+record, with its margin distribution corrected on re-verification
 (a smoke-test file had been double-counted): 1027 blocks in the
 census universe; margin M_j - L**(j) always in [-5, +3];
 distribution {+3: 2, +2: 6, +1: 30, 0: 60, -1: 164, -2: 350,
@@ -232,7 +232,7 @@ evidence.
   lean tree; until it lands, kernel standing is provenance prose only.
 - [ ]
   [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/corridor_injectivity_plank/_index|corridor_injectivity_plank]]
-  (open): Lemma U, checked sound twice in the source program, never proved out.
+  (open): Lemma U, checked sound twice in the earlier record, never proved out.
 - [ ]
   [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/exceedance_tail_census/_index|exceedance_tail_census]]
   (open): extend the max-dwell census past j = 4096 and state the block-form

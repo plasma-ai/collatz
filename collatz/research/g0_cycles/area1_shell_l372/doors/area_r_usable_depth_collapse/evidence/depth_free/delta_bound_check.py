@@ -142,7 +142,7 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("delta_bound_output.json"),
+        default=Path(__file__).with_name("output") / "delta_bound_output.json",
     )
     parser.add_argument(
         "--mutation",

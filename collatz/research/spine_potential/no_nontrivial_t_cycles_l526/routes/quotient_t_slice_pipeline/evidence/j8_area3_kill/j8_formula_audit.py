@@ -142,7 +142,7 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("j8_formula_audit_output.json"),
+        default=Path(__file__).with_name("output") / "j8_formula_audit_output.json",
     )
     parser.add_argument(
         "--mutation",
@@ -151,6 +151,7 @@ def main() -> int:
     )
     args = parser.parse_args()
     result = compute(args.mutation, args.samples)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     print(json.dumps(result, indent=2, sort_keys=True))

@@ -38,9 +38,8 @@ MS-boundary band from the statement text alone and written
 before any author surface was opened; both are committed here
 verbatim. `D_jm16.json`
 and `Dp_jm16.json`
-are that campaign's grid-run records for the two j%16 cells:
-212-row / 144-variable systems, UNSAT with self-verified Farkas
-duals (5.3 s and 2.5 s solve time on the campaign hardware).
+are the verifier's Farkas duals for the two j%16 cells:
+212-row / 144-variable systems, UNSAT with self-verified duals.
 
 **What it re-establishes.** The two grid cells the committed pipeline decides by
 theorem (L139 Corollary S through L138's localization; see the statement and the

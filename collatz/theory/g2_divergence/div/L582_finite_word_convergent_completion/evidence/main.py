@@ -78,7 +78,7 @@ def main():
             count += 1
     assert count == 502, f"expected 502 nonzero words, saw {count}"
     print(f"[PASS] {count}/502 nonzero words of length 1..8: convergent "
-          "positive-integer completion materialised, parity word and "
+          "positive-integer completion materialized, parity word and "
           "power-of-two endpoint verified, orbit reaches 1")
     O = 3039
     order_certificate(O)

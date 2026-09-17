@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact-integer audit of the Lot 3 max-plus families."""
+"""Independent exact-integer audit of the inventory-fence max-plus families."""
 
 from __future__ import annotations
 
@@ -335,7 +335,7 @@ def main() -> int:
     require(len(masks) == 1 << cylinder_length,
             "finite-parity-cylinder-bijection")
 
-    print("LOT 3 INDEPENDENT GLOBAL-SCORE AUDIT -- exact integers")
+    print("INVENTORY FENCE INDEPENDENT GLOBAL-SCORE AUDIT -- exact integers")
     print(
         "PASS exhaustive two-macro boxes: "
         f"schedules={schedules}, P formula checks={p_checks}, "
@@ -373,7 +373,7 @@ def main() -> int:
         "P(1,2) gives q=5 and Z(1,2) gives q=1; "
         "density floor uses 20-block prefix; monotonicity uses +/- targets"
     )
-    print("OVERALL PASS -- no Lot 3 ledger-level statement refuted")
+    print("OVERALL PASS -- no inventory-fence ledger-level statement refuted")
     return 0
 
 

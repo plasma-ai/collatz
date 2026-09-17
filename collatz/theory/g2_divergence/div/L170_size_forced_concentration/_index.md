@@ -116,7 +116,7 @@ wedge cells retain the seed-size offset log_p(q n_0 + d), which
 washes out as k grows; the asymptotic line is theta*.
 
 **Recorded bench constant (with its consumption riders).** The
-source estate certifies the "near-climb band" edge for confinement
+earlier record certifies the "near-climb band" edge for confinement
 depth vs letter entropy: with h_max(s) = s log2 s -
 (s-1) log2(s-1) (the maximal letter entropy of a mean-s law on
 {1, 2, ...}) and needed(s) = log2 3 - s (the equidistribution

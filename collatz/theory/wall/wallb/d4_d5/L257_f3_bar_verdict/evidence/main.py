@@ -661,7 +661,7 @@ def main():
                   f'import from the L167 evidence home) on '
                   f'{cross_n} windows == 144 — the INTO-1 class '
                   f'arithmetic itself is new surface with no '
-                  f'canonical analogue, stated loud',
+                  f'canonical analog, stated loud',
                   ok and cross_n == 144)
 
     return checker.finish()

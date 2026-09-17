@@ -144,7 +144,7 @@ theorem names run_count / run_count_card / run_count_linear /
 run_count_dyadic_linear, word_convex / step_zone / special_unique /
 complexity, pinning / chain_pow3_lt / class_cover / word_cover,
 with the dwell predicate bridged in-file to the honest T-orbit
-odd-successor dwell), verified in the source estate by independent
+odd-successor dwell), verified in the earlier record by independent
 source-only rebuilds on two toolchains with independent axiom
 audits. That artifact lives in a workspace never ported into this
 repository's lean/ tree or its audit gate; no lean field is filed
@@ -170,7 +170,7 @@ the prefactor L and the block forms are smaller. Three forms of one
 law now stand -- L335(c), L338(b), and this cap -- and consumers
 cite the pointwise minimum.
 
-**Recorded computation records (source estate; page-only, no rows;
+**Recorded computation records (earlier record; page-only, no rows;
 quoted with provenance).** Three records accompany the source
 filing. (1) Deepest kernel-certified block dwell: x =
 24407703478087961260991988420616973068155 (~2.44e40) has 51
@@ -182,7 +182,7 @@ and zero new in-arc events (the known j = 56 near-hover
 reproduced); unconditional by brute force for j <= 25, conditional
 on L335(b) for enumeration completeness beyond. (3) A cut-point
 congruence claimed exact at every truncation was REFUTED at its
-seam in the source estate; the corrected law of record and its
+seam in the earlier record; the corrected law of record and its
 formalization target are the cutpoint_congruence_weld door. These
 are finite records, never caps.
 

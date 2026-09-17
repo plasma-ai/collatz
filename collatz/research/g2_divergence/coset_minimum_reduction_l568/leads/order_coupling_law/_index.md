@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T13:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/order_coupling_law
@@ -21,8 +21,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/_index|..]]
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/order_coupling_law/evidence/_index|evidence/]]: One orchestrating driver over util/ legs: the law-compliance
-check on every local-prime row exposed by the committed factor-aware
-calibration transcript (read in place), the four relation witnesses,
+check on every local-prime row exposed by the factor-aware
+calibration transcript held under assets/, the four relation witnesses,
 the p=37 out-of-sample block, the exact 22-block/8-conductor spine
 battery carrying the support-table corrections, and the independent
 100-block product certificate for ord_D(2) > 10^7 at (1054,665).
@@ -73,8 +73,8 @@ on all eight whole conductors; two support-table corrections are
 carried by the evidence (at (8,5) mod 13: ord_13(3) = 3, not 12; 22
 blocks, not 20 — neither affects the law: 12/gcd(12,3) = 4 | 8 and
 3/gcd(12,3) = 1 | 5).  All 20 local-prime rows exposed by the
-committed factor-aware calibration transcript pass with independently
-certified orders.  Out of sample at (1054,665): the factor 37 has
+factor-aware calibration transcript held under `evidence/assets/` pass
+with independently certified orders.  Out of sample at (1054,665): the factor 37 has
 orders (36, 18) and reduced pair (2, 1), dividing (1054, 665).
 
 **The one-cell order certificate.**  At (1054,665),

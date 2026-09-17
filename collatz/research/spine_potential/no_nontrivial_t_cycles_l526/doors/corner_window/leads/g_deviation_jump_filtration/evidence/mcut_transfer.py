@@ -415,7 +415,7 @@ def transfer_tuple(a: int, b: int, ell: int, A_: int, K_: int,
     return left, right
 
 
-print("\n=== analogue-cell battery ===")
+print("\n=== analog-cell battery ===")
 
 
 def minimal_A(k: int) -> int:
@@ -532,19 +532,19 @@ for a_cell, k_cell in CELLS:
                                       "adjacent_pairs": cell_adjacent}
 
 check(words_total == 2_501_389,
-      "analogue battery enumerates all words at the 15 reachable cells",
+      "analog battery enumerates all words at the 15 reachable cells",
       f"words={words_total}")
 check(hit_cells == [(2, 1), (4, 2)],
-      "analogue ground truth discriminates exactly the two true-cycle cells from 13 empty cells",
+      "analog ground truth discriminates exactly the two true-cycle cells from 13 empty cells",
       f"hit_cells={hit_cells}")
 check(ladders_total == 44_368 and adjacent_total > 100_000,
-      "analogue transfer test is nonvacuous on real admissible crown ladders",
+      "analog transfer test is nonvacuous on real admissible crown ladders",
       f"ladders={ladders_total} adjacent_pairs={adjacent_total}")
 check(exact_transfer == adjacent_total,
-      "adjacent-cut identity holds at every real analogue-ladder pair",
+      "adjacent-cut identity holds at every real analog-ladder pair",
       f"matches={exact_transfer}/{adjacent_total}")
 check(row_mismatches == 0 and nonpositive == 0,
-      "all analogue m-cut rows retain exact zero-target fidelity and positivity",
+      "all analog m-cut rows retain exact zero-target fidelity and positivity",
       f"row_mismatches={row_mismatches} nonpositive={nonpositive}")
 check(odd_internal_quotients == 0,
       "every actual zero-target internal quotient seen by the battery is even",

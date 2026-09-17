@@ -89,8 +89,8 @@ exceptional family post hoc.
 
 The definition task is discharged by an exact pair
 (`evidence/definition.md`, checked mechanically by
-`evidence/checker.py` against the filed census; aggregates in
-`evidence/checker_results.json`, summary `evidence/checker_report.md`):
+`evidence/checker.py` against the filed census; aggregates written to
+`checker_output/results.json`, summary `evidence/checker_report.md`):
 
 - **D1 (allowed cell-relation application).** A ledger state is a
   pair (M, d) — a finite signed multiset M of monomials 2^a·3^b and
@@ -130,8 +130,8 @@ original containment question member by member.
 
 The no-shrink obstruction is structural
 (`evidence/orbit_obstruction.md`, its finite check
-`evidence/orbit_audit.py` verified on all 18 closures,
-`evidence/orbit_results.json`): a D1 move keeps every monomial
+`evidence/orbit_audit.py` verified on all 18 closures, its JSON written
+under `evidence/output/`): a D1 move keeps every monomial
 coordinate inside its coset (a, b) + Z·(A, −K) and preserves the
 signed mass of every coset. The K carry coordinates (q_i, K−i) lie in
 the fundamental rectangle [0, A) x [0, K), occupy K DISTINCT cosets

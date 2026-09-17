@@ -2,7 +2,7 @@
 """Integer certificates for the exceptional-theta seam in Corollary B.
 
 This does not numerically decide any equality.  It checks the four integer
-power inequalities used in corollary_chain_audit.md.  There, with
+power inequalities used in ../corollary_chain_audit.md.  There, with
 
     mu = log_2(3), R = 19*mu - 29, theta = log_10(R),
 

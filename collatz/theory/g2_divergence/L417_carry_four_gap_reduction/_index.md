@@ -165,7 +165,7 @@ none of those rows are refiled in this corpus, so the claim's
 warrant lives OUTSIDE the tree, and the composition
 itself (the branch bookkeeping) has had no independent adversarial
 pass. Two of the composed rows were refuted as worded in the
-source program. Registry id L401 remains BLOCKED there, so its
+earlier record. Registry id L401 remains BLOCKED there, so its
 certified margin remains quarantined and the DEEP residual stays
 v3 plus repair-named bookkeeping. Registry id L403's repaired
 wording stands as

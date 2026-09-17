@@ -168,7 +168,7 @@ reading consumes exactly the printed clauses (i)-(iii) of L142. The
 frozen statement's machine leg is restated here by content — the
 ledger identity and every certificate above are re-established by this
 claim folder's own evidence — with the anchor re-homed from its
-original evidence estate, content unchanged.
+original evidence home, content unchanged.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's demand that a surviving
 candidate name what it still owes, discharged as ledger arithmetic: the

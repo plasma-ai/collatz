@@ -61,7 +61,7 @@ material. Its rigidity is kernel-pinned for H1 in hypothesis position
 stands in conclusion position ((G2P-K) below).
 `Per(w) :<=> exists p >= 1 forall k: w(k+p) = w(k)`.
 
-**Keyhole** (the rigidity estate's vocabulary;
+**Keyhole** (the rigidity chapter's vocabulary;
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]]): a rung
 `(A, K)`, `K >= 1`, has `Delta = 2^A - 3^K` and conductor `D = |Delta|`
 (odd); admissible iff `1 < D < 2^A`; `Q = floor(2^A / D)`; tight iff
@@ -211,7 +211,7 @@ post-pose fight.
 | P10 | Warrant ledger (acts, not theorems): the L601 non-author re-audit gating the bridge class's tier motion and the L695 mint; the L684–L689 fidelity countersign class; the independent pairing audits for L693/L694; the terminal declaration's own non-author whole-statement fidelity | both (warrant) | open |
 
 Stage 1 — the deliverable — is P0+P1 (held) plus P2, P3, P4, P5: over the
-kernel-held estate the entire iff reduces to two new lemmas (P3+P4, the
+kernel-held chapter the entire iff reduces to two new lemmas (P3+P4, the
 `NatKR` rendering) and ladder existence, plus propositional rewriting. That
 is the smallest new-mathematics footprint of any Collatz-keyhole
 equivalence shape in the corpus, and it is why the statement is posed
@@ -237,7 +237,7 @@ one natural number. Its proof consolidates the per-rung lift indices
 `i_j` — each confined to its own cylinder, `r_j = 0` yielding only
 `nu == i_j (mod 2^{A_j})` with unknown `i_j <= Q_j`, a divided budget —
 through the nested even-modulus tower into a single integer; the license is
-(S), and (S) alone at stage 1 ((LC) binds only in the stage-2/L694 estate).
+(S), and (S) alone at stage 1 ((LC) binds only in the stage-2/L694 chapter).
 The reverse direction, keyhole => Collatz — the direction a future
 keyhole-side theorem must cross to pay the conjecture — spends no
 consolidation: its only coordinate step is P3's per-rung lock

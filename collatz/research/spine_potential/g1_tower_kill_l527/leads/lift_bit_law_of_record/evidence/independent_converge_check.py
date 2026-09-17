@@ -500,12 +500,13 @@ def section_G() -> None:
 
 
 if __name__ == "__main__":
-    # Sections E/F/G are superseded by checks/strata_and_rays.py: the rays need
+    # Sections E/F/G are superseded by the surplus_demand_law lead's
+    # evidence/strata_and_rays.py: the rays need
     # A_j ~ 10^12, where the exact Fraction form of 2^{r_j}/3^{A_j} is not
     # computable, so those inequalities are done there in logs instead.
     section_A()
     section_B()
     section_C()
     section_D()
-    print("\n(sections E/F/G: see checks/strata_and_rays.py)")
+    print("\n(sections E/F/G: see ../../surplus_demand_law/evidence/strata_and_rays.py)")
     print(f"\nFAILURES={len(FAILS)}" + (f" -- {FAILS}" if FAILS else ""))

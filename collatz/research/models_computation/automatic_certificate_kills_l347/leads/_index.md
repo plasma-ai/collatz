@@ -4,7 +4,7 @@ desc: |
   Leads of L347: the divisor-lattice transport -- Lemma C's
   divisibility events at zero margins are L6's integrality
   criterion at concatenated parity words, the same object under
-  two names, so the g0_cycles divisor estate (L73's rank-2
+  two names, so the g0_cycles divisor chapter (L73's rank-2
   lattice, L74's forced prime classes, L79's ray structure)
   transports to the depth-unbounded fooling census as an
   arithmetic skeleton.
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/automatic_certificate_kills_l347/leads/divisor_lattice_transport/_index|divisor_lattice_transport/]]: Open lead: same object under two names -- Lemma C's divisibility
 events q | RHS, q = |2^K - 3^A|, at zero margins are exactly L6's
 integrality criterion at concatenated parity words, so the
-g0_cycles divisor estate -- L73's rank-2 lattice, L74's forced
+g0_cycles divisor chapter -- L73's rank-2 lattice, L74's forced
 prime classes, L79's conditional window-ray structure --
 transports to the depth-unbounded fooling census: an arithmetic
 skeleton for the register-avoidance and modulo-base doors, and

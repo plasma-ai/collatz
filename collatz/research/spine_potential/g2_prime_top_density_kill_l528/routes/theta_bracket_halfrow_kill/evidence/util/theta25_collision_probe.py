@@ -14,6 +14,7 @@ import time
 
 
 HERE = Path(__file__).resolve().parent
+OUT = HERE / "output"
 # The recorded sha256 values are digests of computed objects, not of any
 # repository file.
 WORD_DIGEST_NOTE = (
@@ -425,7 +426,8 @@ def main() -> None:
         "registered_pass": registered_pass,
         "elapsed_seconds": time.monotonic() - started,
     }
-    (HERE / "collision_table.json").write_text(
+    OUT.mkdir(exist_ok=True)
+    (OUT / "collision_table.json").write_text(
         json.dumps(
             {"digest_note": PAIR_DIGEST_NOTE, "rows": rows},
             indent=2,
@@ -433,7 +435,7 @@ def main() -> None:
         )
         + "\n"
     )
-    (HERE / "certification_log.json").write_text(
+    (OUT / "certification_log.json").write_text(
         json.dumps(
             {
                 "mu_certificate": result["mu_certificate"],
@@ -451,7 +453,7 @@ def main() -> None:
         )
         + "\n"
     )
-    (HERE / "verdict.json").write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
+    (OUT / "verdict.json").write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     print(
         "RESULT "
         + json.dumps(

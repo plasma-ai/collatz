@@ -27,8 +27,6 @@ binary witnesses k <= 20 excluded by the graded-staircase
 predicate; no consumer shrinkage obtained. Regenerated into
 checker_output/ by checker.py on each run.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/evidence/checker_results.json|checker_results.json]]: ...
-
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/evidence/definition|definition]]: The definition pair: D1 defect-ledger cell rewrite (exact invariant
 ev(M) + d*Delta = 0) and D2 cell-normal bounded family F_(K,A) with
 the explicit formula bound B(K,A). States the binary-witness price
@@ -48,8 +46,6 @@ unit-mass cosets, terminal states are D1-irreducible with l1 norm
 at least K, and only the zero-mass high-pair cosets cancel. A
 second coset-crossing relation is required for any shrinkage.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/evidence/orbit_results.json|orbit_results.json]]: ...
-
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/evidence/probe.py|probe.py]]: ...
 
 ***
@@ -61,7 +57,7 @@ python3 probe.py --max-A 21 --binary-witness-max-k 20 --bounded-length 6
 python3 checker.py --max-A 21 --binary-witness-max-k 20 --bounded-length 6 \
   --max-words-per-cell 300000 --filed-census assets/census.json --output-dir checker_output
 python3 orbit_audit.py --checker-results checker_output/results.json \
-  --output orbit_results.json
+  --output output/orbit_results.json
 ```
 
 Exact integer arithmetic throughout; subset-sum searches run only on
@@ -70,7 +66,5 @@ the finitely many closing lifts. Retained finite census data is in
 `assets/orbit_census.json`. `checker.py` imports the filed
 `probe.py` in place as its base harness, reproduces its census against
 `assets/census.json`, and regenerates `checker_output/` on each run — the
-directory is not committed; the durable copies are
-`checker_results.json` and `checker_report.md` (pass `orbit_audit.py`
-either the regenerated `checker_output/results.json` or the durable
-`checker_results.json`).
+directory is not committed, and `orbit_audit.py` reads its
+`checker_output/results.json`; `checker_report.md` summarizes the run.

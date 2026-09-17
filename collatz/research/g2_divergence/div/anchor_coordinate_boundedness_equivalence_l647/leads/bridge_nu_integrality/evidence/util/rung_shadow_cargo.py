@@ -45,7 +45,7 @@ for p in range(1,13):
             bit=(mask>>i)&1
             c=3**bit*c+bit*(1<<i)
         assert c<=bound
-note=(A/'rung_shadow_PROOF_AUDIT.md').read_text()
+note=(A.parent/'rung_shadow_PROOF_AUDIT.md').read_text()
 for marker in ('literal deadline false','strict inequality','3^p-2^p','Global use: still missing'):
     assert marker in note
 print('PASS 376/376 adopted equality-edge anchors and appended ladders recomputed')

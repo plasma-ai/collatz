@@ -209,7 +209,7 @@ that the tower ledger and forge consume]].
 **Next:**
 
 1. Execute the door's legs in order: re-derive the u = 1 reduction
-   chain in-corpus (from L328's estate where possible), then compose
+   chain in-corpus (from L328's subtree where possible), then compose
    the certified 2^295 kill line with the chain-ledger exchange rate,
    the joint budget line, and the mantissa-headroom ledger against
    the re-anchored funded tower.

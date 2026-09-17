@@ -52,7 +52,7 @@ python3 collatz/research/g2_divergence/coset_minimum_reduction_l419/routes/trans
 ! python3 collatz/research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/evidence/verify/drift2_disjoint.py --mutate-turn-power
 ```
 
-Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
+Each positive command must exit zero with its `*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
 
@@ -80,13 +80,6 @@ python3 collatz/research/g2_divergence/coset_minimum_reduction_l419/routes/trans
 This records a candidate frozen-pin verdict and makes no tier promotion.
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`lot_a_disjoint.py` as `transport2_disjoint.py`, `lot_b_disjoint.py` as
-`drift2_disjoint.py`, `wave5_lot_c_disjoint.py` as `fifth_frozen_disjoint.py`.
-This is path maintenance only, recorded in Git; no check, datum or verdict was
-edited.
-
-Preserved labels. `transport2_disjoint.py` and `drift2_disjoint.py` keep the
-verifier's batch labels ('Lot A' for TRANSPORT2, 'Lot B' for DRIFT2) in their
-module docstrings; under the preserved-labels rule of `wiki/math_authoring.md`,
-labels inside frozen legs are kept and noted here rather than rewritten.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels and docstrings name the subject rather than the batch
+label they were frozen with, and no check, datum or verdict was edited.

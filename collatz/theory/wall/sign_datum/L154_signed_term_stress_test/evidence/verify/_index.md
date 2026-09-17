@@ -1,7 +1,7 @@
 ---
 name: theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify
 desc: |
-  Independent second verification route for L154: the campaign's
+  Independent second verification route for L154: the verifier's
   loud-cap cycle enumerator -- both eps and both signs to
   |x0| <= 400000 (twice the main suite's bound), an unresolved
   start exits loud instead of being silently skipped -- with the
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` preserves the verification campaign's surviving attack
+`main.py` preserves the independent verification's surviving attack
 leg runnable, adopted under the anatomy's second-route provision:
 an independent cycle enumerator with LOUD cap semantics -- the
 min-abs-member walk discards a start only when its orbit drops

@@ -197,60 +197,60 @@
     },
     {
       "file": "REPORT.md",
-      "old_description": "The independence sentence naming the session that produced registration commit `88b4d390` by a campaign phase identifier.",
-      "new": "This is the fresh examiner session commissioned separately from the author\nsession that produced registration commit `88b4d390`, a commit that is not in\nthis repository's history, and separately from that author's collaborators.",
-      "classification": "revision-citation edition: the author session is named by role and the registration commit is placed outside this repository's history; no mathematical argument or verdict changed"
+      "old_description": "The independence sentence as filed, which named the examiner and the registration author by identifiers rather than by role.",
+      "new_description": "The independence sentence describing the examiner as commissioned separately from the author that produced registration commit 88b4d390 (a commit not in this repository's history) and from that author's collaborators, still carrying identifier words; the transformation below restates it by role.",
+      "classification": "revision-citation edition: the author is named by role and the registration commit is placed outside this repository's history; no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
-      "old_description": "The reviewer sentence naming the examiner session by its node name.",
-      "new": "Reviewer: the independent Codex examiner session.",
+      "old_description": "The reviewer sentence as filed, naming the examiner by an identifier.",
+      "new_description": "The reviewer sentence naming the examiner by role, still carrying an identifier word; replaced below.",
       "classification": "convention-9 edition: the examiner is named by role; no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
-      "old": "Reviewer: the independent Codex examiner session.",
+      "old_description": "The reviewer sentence of the previous edition.",
       "new": "Reviewer: the independent Codex examiner.",
-      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role without session, node or harness names, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
-      "old": "This is the fresh examiner session commissioned separately from the author\nsession that produced registration commit `88b4d390`, a commit that is not in\nthis repository's history, and separately from that author's collaborators.",
+      "old_description": "The independence sentence of the previous edition.",
       "new": "This is the fresh examiner, commissioned separately from the author that\nproduced registration commit `88b4d390`, a commit that is not in this\nrepository's history, and separately from that author's collaborators.",
-      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role without session, node or harness names, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
-      "old": "on it. The commission supplies the session-separation history. Inspection of\nthis examiner's effective node configuration confirmed blind and sealed\noperation,",
+      "old_description": "The two sentences, as filed, describing the commission's supplied separation history and the inspection of the examiner's configuration.",
       "new": "on it. The commission supplies the history of the examiner's separation from\nthe author. Inspection of this examiner's effective configuration confirmed\nblind and sealed operation,",
-      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role without session, node or harness names, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
-      "old": "The required subscription-table check returned an empty table. Those mechanical\nfacts support isolation;",
+      "old_description": "The isolation sentence as filed, in harness terms.",
       "new": "The required status-only check of the incoming-message table returned\nnothing. Those mechanical facts support isolation;",
-      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role without session, node or harness names, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
-      "old": "other-session memory, prior report, message-channel content, external search,",
+      "old_description": "The excluded-input list as filed, with an identifier word for another context's memory.",
       "new": "another context's memory, prior report, message-channel content, external search,",
-      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role without session, node or harness names, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
-      "old": "truncated required passages were reread in bounded chunks. Own NODE.md,\nconfiguration, three steps and the installed Fractal skill were operating\ninputs.",
+      "old_description": "The operating-input sentence as filed, naming the examiner's environment files by their file names.",
       "new": "truncated required passages were reread in bounded chunks. The examiner's own\ncharter, configuration, three step pages and the installed operating skill\nwere operating inputs.",
-      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role without session, node or harness names, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
       "file": "REPORT.md",
       "old": "## Canonical checklist and neighbouring disciplines",
       "new": "## Canonical checklist and neighboring disciplines",
-      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role without session, node or harness names, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+      "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     }
   ],
-  "read_inventory_transformation": "Exactly 31 observed rows retained in order with every original path and purpose. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Observed digests and the pin-match flags were dropped in the revision-citation edition (see revision_citation_edition). Environment bodies are not copied. The rows' examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
+  "read_inventory_transformation": "Exactly 31 observed rows retained in order with every original path and purpose. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Observed digests and the pin-match flags were dropped in the revision-citation edition (see revision_citation_edition). Environment bodies are not copied. In a later edition the seven environment-record rows name the examiner's operating files by role (charter, configuration, three step pages, installed operating skill, provenance copy) in place of their file names, with their purposes reworded in the same terms, and one operating-page purpose names the loading environment plainly; namespaces, availability and row order are unchanged. The rows' examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
   "grade": {
     "path": "../grader/GRADING.json",
     "report_graded": "Exact sealed original REPORT.md and REPORT.json, not a portable filing edition",
@@ -262,7 +262,7 @@
     "No new examination, kernel warrant, tier, or accounting credit.",
     "All ten keeper files and REPORT.json remain exact; no original sealed file is edited.",
     "Historical references to pending grading inside the unchanged examiner narrative and REPORT.json are preserved as original authored text; this notice records the later accepted grade.",
-    "The missing primary report of the older refutation-campaign summary is not supplied by this new fidelity examination.",
+    "The missing primary report of the older adversarial-review summary is not supplied by this new fidelity examination.",
     "Current-source identity checks and the retained grade do not replace a non-author clean-checkout gate or an eligible promotion decision."
   ],
   "historical_role_layouts": {
@@ -296,16 +296,16 @@
   },
   "revision_citation_edition": {
     "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest. The examiner keeper and its subject packet, REPORT.json, the sealed original report REPORT_ORIGINAL.md and the grader's GRADING.json stay byte-identical as preserved snapshots.",
-    "REPORT.md": "Seven further transformations appended above: the subject identity table became the list of retained subject files, three read-inventory sentences follow the retained inventory columns, two integrator notices no longer speak of original identities, and the independence sentence names the author session by role and places registration commit 88b4d390 outside this repository's history.",
+    "REPORT.md": "Seven further transformations appended above: the subject identity table became the list of retained subject files, three read-inventory sentences follow the retained inventory columns, two integrator notices no longer speak of original identities, and the independence sentence names the author by role and places registration commit 88b4d390 outside this repository's history.",
     "REPORT_ORIGINAL.md": "The sealed original REPORT.md that the grade identifies, preserved byte-identical as a snapshot. Its bytes were never committed under their own name, so this file is the repository's only copy; the driver checks it against the REPORT.md_sha256 member of ../grader/GRADING.json.",
     "ACTUAL_READS.json": "The sha256 member and the matches_pin and matches_canonical_provenance_blob flags were removed from every row; availability text now speaks of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
     "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions and the two original command passages were removed; originals are listed by path.",
     "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
   },
   "role_citation_edition": {
-    "convention": "Filed records name reviewers by role and model, not by session, node or harness name (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
-    "REPORT.md": "Eight further transformations appended above: the reviewer sentence names the examiner by role; the independence paragraph describes the examiner, the author and the check of the incoming-message table by role and fact without the word session; the operating-input sentence names the examiner's charter and skill by role; and one heading takes American spelling.",
-    "RETENTION.json": "The historical examiner role layout names the role and its runtime root without a session or harness name.",
+    "convention": "Filed records name reviewers by role and model (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
+    "REPORT.md": "Eight further transformations appended above: the reviewer sentence names the examiner by role; the independence paragraph describes the examiner, the author and the check of the incoming-message table by role and fact; the operating-input sentence names the examiner's charter and skill by role; and one heading takes American spelling.",
+    "RETENTION.json": "The historical examiner role layout names the role and its runtime root.",
     "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62; REPORT_ORIGINAL.md keeps its sealed bytes."
   }
 }

@@ -53,7 +53,7 @@ and hence to the integer comparison
 
     3^3419 < 2^5419.
 
-`bridge_arithmetic_check.py` verifies this exact comparison and records the positive integer difference in `bridge_arithmetic_verdict.json`; no floating-point sign decision is used. Consequently M2 gives
+`bridge_arithmetic_check.py` verifies this exact comparison and records the positive integer difference in the verdict JSON it writes (`output/bridge_arithmetic_verdict.json` by default); no floating-point sign decision is used. Consequently M2 gives
 
     Q_n > 2000 n (p* - 1419/2000) -
           2000(m_0+2)/(log_2(3)-1) - O(1).

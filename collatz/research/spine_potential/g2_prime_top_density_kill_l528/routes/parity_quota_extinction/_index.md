@@ -116,7 +116,8 @@ periodic pattern says nothing about the aperiodic bulk (L260/L261).
 ## The spectral pose (gap c): dead as posed, by exhibit
 
 The bare mod-2^K transfer operator's plus-lane JSR ≥ 1 refutation
-(`evidence/util/abstraction_rail_obstruction.md`) lives entirely in the
+([[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/abstraction_rail_obstruction|abstraction_rail_obstruction]])
+lives entirely in the
 saturated class φ ≥ K (b ≡ −1 mod 2^K). The posed repair — the
 fuel-stratified, quota-tilted bulk operator L_K^bulk on states with
 τ = min(φ, K) < K, saturation surrendered as absorbing-alive — is
@@ -145,7 +146,8 @@ exit law (10,000 exact canonical samples all inside the
 (1.585·D − K)/3 + 4 bound, worst row at 93.75% of allowance;
 `evidence/util/saturation_ledger.json`, with a v1 counting-semantics
 correction retained at
-`evidence/util/v1_saturation_semantic_correction.md`). The honest
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/v1_saturation_semantic_correction|v1_saturation_semantic_correction]]).
+The honest
 reformulation gap: a finite operator faithful to positive canonical
 integers must encode the cone/conductor exclusion of ALL negative
 periodic rails — no finite replacement state space or normalized

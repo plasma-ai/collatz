@@ -1,7 +1,10 @@
 /-
 Collatz/SpinePotential/L527_G1TowerKill/Proof.lean -- auxiliary
 kernel-proved content for the OPEN claim L527. There is NO `claim`
-here: the G1 kill is open, and nothing in this file asserts it.
+here: the G1 kill is open, and nothing in this file asserts it. The
+file name is a disclosed exception to the `Proof.lean`-when-proved
+layout rule in `lean/README.md`; the manifest records L527 with the
+`statement` role only.
 
 Two things live here:
 

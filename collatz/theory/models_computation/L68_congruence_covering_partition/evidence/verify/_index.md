@@ -8,7 +8,7 @@ desc: |
   layer-2 threshold sweep, the sign-comparison legs whose witnesses
   the repaired statement pins, and mutation probes. The wrapper
   re-runs all four legs and diffs each JSON output against the
-  pinned campaign record exactly. Exit 0 = green.
+  pinned verification record exactly. Exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
@@ -42,13 +42,13 @@ tree expansion carrying exact (a, rho, T^j(rep)); a definitional
 first-dip oracle by direct orbit simulation; a pure
 (level, odd-count) lattice DP), `l68d.py` (full-level DP-vs-tree
 diff and the k = 16 sign-extension attack), and `aut.py` (the
-campaign's exact automata toolkit: Hopcroft, Moore,
+verifier's exact automata toolkit: Hopcroft, Moore,
 canonicalization) were written by the fresh-context verifier of
 the spectral band from the L68 statement and _proof.md prose alone —
 no author evidence code read before freezing. They are committed
 here verbatim: `aut.py`
 and `l68d.py`
-match the campaign's freeze record; `l68.py`
+match the verification's freeze record; `l68.py`
 as recorded at harvest handoff. These are the
 two legs that produced the refutation witnesses behind this
 claim's repair — preserved as permanent machinery, alongside the
@@ -68,7 +68,7 @@ exactly as the repaired statement records (the set-system
 difference: 1 mod 4, ND_2 {'11'} vs {'10'}, diffs 2/4/2048 at
 k = 2/3/12, first-diff table at k = 16); and both mutation probes
 (corrupted drift, corrupted rho sign). The pinned records
-(`expected_*.json`) are the campaign's own result files; the
+(`expected_*.json`) are the verifier's own result files; the
 wrapper demands exact equality, so every witness value is part of
 the gate.
 

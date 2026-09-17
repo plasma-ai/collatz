@@ -49,12 +49,9 @@ pages; header "ACTA ARITHMETICA LXX.2 (1995)" and journal pagination
 30 November 2006, not a page scan). Held as
 [flatto_lagarias_pollington_1995_fractional_parts.pdf](flatto_lagarias_pollington_1995_fractional_parts.pdf):
 271,356 bytes, SHA-256
-`f6f16cc1ac35c139a6dc68d4da5a8bf58469924b3d5ec44a029eb7d459ac8aeb`. The
-same bytes are also held as the mahler_sparse_decoupling lead's evidence
-asset
-`collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/evidence/assets/literature/flatto_lagarias_pollington_1995_acta70.pdf`.
-The copy carries
-no printed usage notice, and no redistribution license has been verified.
+`f6f16cc1ac35c139a6dc68d4da5a8bf58469924b3d5ec44a029eb7d459ac8aeb`; this
+is the corpus's only copy. The copy carries no printed usage notice, and
+no redistribution license has been verified.
 
 ## Digest and reading status
 

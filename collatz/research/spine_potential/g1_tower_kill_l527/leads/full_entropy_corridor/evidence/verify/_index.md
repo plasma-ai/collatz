@@ -56,8 +56,6 @@ each directly; exit 0 = green.
   counterexample; the probe exits 1).
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`verify_lot1.py` as `verify_wfe_package.py`, `verify_lot2.py` as
-`verify_wfs_package.py`; the usage lines in their module docstrings name the new
-files. This is path maintenance only, recorded in Git; no check, datum or
-verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+their printed sentinels name the subject rather than the batch label they were
+frozen with, and no check, datum or verdict was edited.

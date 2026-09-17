@@ -3,7 +3,7 @@ name: lean_authoring
 desc: |
   Mechanics of authoring Lean under lean/ on the pinned toolchain: build
   loop, exploratory sources and accepted claim surfaces, mathlib name
-  drift, tactic patterns for kernel masonry, kernel-scale decide, and
+  drift, tactic patterns for kernel proofs, kernel-scale decide, and
   statement fidelity and data discipline. Complements anatomy.md
   (tiers/audit law); this page is the tooling how-to, with the
   Collatz-specific module names, in-tree shapes, and bare-namespace
@@ -15,7 +15,7 @@ updated: 2026-09-05T00:00:00Z
 # lean_authoring
 
 The audit law (rigid triple, axiom hygiene, manifest) lives in
-[[anatomy|anatomy]]; this page is the practical layer a mason needs on the
+[[anatomy|anatomy]]; this page is the practical layer a Lean author needs on the
 pinned toolchain (lean4 v4.32.0-rc1, mathlib per `lean/lake-manifest.json`).
 
 Lean is available during discovery when it helps expose an interface error,
@@ -133,7 +133,7 @@ mathematical inputs needed to reproduce its useful content.
   sticks on a metavariable (and `sup'` avoids the `DecidableEq` that
   `Finset.image` + `max'` demands).
 
-## Tactic patterns that recur in kernel masonry
+## Tactic patterns that recur in kernel proofs
 
 - **omega closes the arithmetic core** of orbit/carry lemmas: it handles `/ k`,
   `% k`, and `k ∣ _` for literal `k` natively (the literal-divisibility bridge

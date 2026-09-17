@@ -231,7 +231,7 @@ k = ceil(log2 N) = 20 at N = 10^6 where the filed evidence caps at
 k = 9; the beta-2 kill for the nontrivial word (1,1,0) with the
 proof's explicit constants; and the convention bridge exhaustive to
 n <= 20000, ten times the evidence's horizon) -- failed to refute the
-claim. One finding was folded at source: `depends_on` now records
+claim. One finding was folded in: `depends_on` now records
 consumption, not motivation -- L32 added (the statement's setting; the
 sibling pages all list it), L33 and L436 removed (respectively never
 consumed, and consumed only as the design-note analogy the prose above

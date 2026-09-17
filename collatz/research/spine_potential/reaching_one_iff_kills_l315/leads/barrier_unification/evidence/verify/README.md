@@ -39,9 +39,8 @@ The preserved exact legs are `barrier_scaling.py`,
 `barrier_component_presence.py`, and
 `barrier_coverage_mutation.py`. The latter two target a `git archive` of
 the frozen pin; their artifact-root and scratch-root arguments preserve that
-boundary. They are byte-identical adoptions of the verifier's
-harness originals `lot_a_scaling`, `lot_a_docket_presence`, and
-`lot_a_coverage_mutation`.
+boundary. They are the verifier's legs, their docstrings and printed messages
+naming the subject rather than the batch label they were frozen with.
 Representative reruns from the repository root:
 
 ```sh

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact audit for Lot A/KAPPA.
+"""Independent exact audit for subject A/KAPPA.
 
 The mathematical reproduction uses direct exponent enumeration and a single
 common-denominator accumulator.  It does not import or execute the author's
@@ -179,7 +179,7 @@ def main() -> int:
     old = "N5b both known Liouville witnesses on the page sit at Delta in {1, 2}"
     new = "N5b both known Liouville witnesses on the page sit at Delta in {7, 8}"
     assert text.count(old) == 1
-    with tempfile.TemporaryDirectory(prefix="lot_a_mutation_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="kappa_mutation_") as tmp:
         mutant = Path(tmp) / source.name
         mutant.write_text(text.replace(old, new), encoding="utf-8")
         proc = subprocess.run(

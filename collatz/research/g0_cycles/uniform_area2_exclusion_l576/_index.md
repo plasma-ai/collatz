@@ -19,13 +19,12 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/uniform_area2_exclusion_l576/leads/_index|leads/]]: Leads of L576, the uniform area-2 exclusion: observations and
-generalization candidates riding the claim's staircase machinery,
-each with its own runnable evidence.
-
 ***
 
 These approaches concern [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]].
 The claim card owns its precise statement, proof or refutation, evidence, and
 verification standing. This collection retains useful observations, candidate
 constructions, and obstructions; each entry states its own support and limits.
+No leads are filed: the area_r staircase-cover lead was promoted into L372's
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse
+door]], which keeps its research record whole.

@@ -125,9 +125,9 @@ grade supports.
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/_index|L57]]'s
 union-of-true-trees witnesses, which carry no exponent
 certificate) and the cap constant ~894, no certified-exponent pinned
-model is known. [The close-the-subfloor-band
-door](doors/close_the_subfloor_band/_index.md) records the two
-outcomes and why either sharpens the missing-ingredient
+model is known.
+[[research/g2_divergence/c2/pin_graft_calculus_l162/doors/close_the_subfloor_band/_index|The close-the-subfloor-band door]]
+records the two outcomes and why either sharpens the missing-ingredient
 characterization.
 
 **Dependency roles.**

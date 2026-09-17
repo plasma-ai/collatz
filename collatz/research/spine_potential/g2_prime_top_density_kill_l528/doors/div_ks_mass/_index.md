@@ -54,7 +54,7 @@ qualify the ledger conclusion supplied by L651 at tier 0: financing
 retirement is not of record pending fresh adversarial audit. Avoiding
 re-financing the ledger is only tier-0 working advice. Under that reading,
 L565's roadmap retains composed_write_up for its named non-ledger
-window-to-run allocation consumer in the source program's kernel spine;
+window-to-run allocation consumer in the earlier record's kernel spine;
 up_window_tail, lemma_st_scope, and threshold_pinning are reserved for a
 separately named non-ledger payoff. Those obligations survive this door's
 supersession for the DIV face.

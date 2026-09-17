@@ -35,9 +35,10 @@ Source cards distinguish inspected statements from proposed applications.
 
 Some central results and targets:
 
-- **The reduction.** L315 states the equivalence between the charter conjecture
-  and the conjunction of the no-nontrivial-cycles target L526, the tower target
-  L527, and the top-density target L528. See
+- **The reduction.** L315 states the equivalence between the conjecture for the
+  original map C(x) = x/2 (x even), 3x + 1 (x odd), which L1 calls the charter
+  map, and the conjunction of the no-nontrivial-cycles target L526, the tower
+  target L527, and the top-density target L528. See
   [L315](collatz/theory/spine_potential/L315_reaching_one_iff_kills/_index.md).
 - **The wall.** Separator results describe the information a decisive method
   must consume, including sign data at unbounded germ scales and the aperiodic
@@ -67,9 +68,12 @@ links to its target claims. Operational logs, assignments, and live budgets
 belong in ignored local storage. A fresh clone contains the knowledge needed to
 continue the research without cleaning up a previous run.
 
-PDF attachments use Git LFS. Install Git LFS before cloning; run `git lfs pull`
-in an existing clone if its PDF files contain LFS pointer text instead of PDF
-bytes.
+PDF attachments use Git LFS. Install Git LFS and run `git lfs install` before
+cloning; in an existing clone whose PDF files contain LFS pointer text instead
+of PDF bytes, run `git lfs install` inside the clone, then `git lfs pull`. Run
+`collatz install-hooks` afterwards: it replaces Git LFS's own pre-push hook with
+the repository's, which performs the LFS upload itself (see
+[AGENTS.md](AGENTS.md)).
 
 ## Verification
 

@@ -29,7 +29,8 @@ committed report, and the verdict inventory.
 ***
 
 `disjoint_verifier.py` is the frozen verifier-authored leg (its checks
-unchanged; the batch vocabulary of its docstring edited under convention 9).
+unchanged; the batch vocabulary of its docstring and of its printed pass
+line edited under convention 9, and `main.py` matches the edited line).
 Run the
 mechanically specialized shared driver `main.py`.  Third-party pins are in
 `assets/requirements.txt`.
@@ -39,9 +40,8 @@ record for the pass that covered clauses 2a--2d.
 `grading_contract_check.py` is its mechanical checker; its rerun command is
 inside the record. The checker's expected section headings and leg file
 names follow the retained report's batch vocabulary and leg names, edited
-in step with the report under convention 9; in the report as the verifier
-filed it, the headings read `Lot N` and the two legs carry their pre-rename
-file names.
+in step with the report under convention 9; the current text is the
+reviewed text, and the subject revision, paths and verdicts are unchanged.
 
 The shared [report.md](report.md)'s Subject 1 artifact is preserved verbatim in
 [L586's frozen obstruction_draft.md](../../../../wall/foundations/L586_recorded_transport_pair_form/evidence/verify/assets/frozen_subject/obstruction_draft.md);
@@ -53,6 +53,7 @@ rests on Subject 2 clauses 2a–2d, as recorded in
 The report is the verifier's document, edited in place under
 convention 9: its header block names the verifier and the author branch
 by role, names the subject-1 artifact by its retained copy under L586's
-verification home, and its adopted-leg paths and rerun commands are
-written at the legs' present paths; the pinned commit, read sets,
-findings and verdicts are unchanged.
+verification home, its adopted-leg paths and rerun commands are
+written at the legs' present paths, and the pass line of the verifier's
+own harness driver, which is not retained, is described rather than
+quoted; the pinned commit, read sets, findings and verdicts are unchanged.

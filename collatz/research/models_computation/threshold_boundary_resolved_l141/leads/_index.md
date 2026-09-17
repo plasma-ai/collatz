@@ -2,7 +2,7 @@
 name: research/models_computation/threshold_boundary_resolved_l141/leads
 desc: |
   Leads of L141: the growing-modulus confluence -- four
-  monovariant-impossibility estates (MS boundaries, MARF potentials,
+  monovariant-impossibility families (MS boundaries, MARF potentials,
   schema v1, schema v2) terminating at the same growing-modulus
   frontier, one mechanism under the kills, one discharge interface
   (L24), and the crosswalk that would make kills transport -- and
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/models_computation/threshold_boundary_resolved_l141/_index|..]]
 
-[[research/models_computation/threshold_boundary_resolved_l141/leads/growing_modulus_confluence/_index|growing_modulus_confluence/]]: Open lead: four monovariant-impossibility estates in four
+[[research/models_computation/threshold_boundary_resolved_l141/leads/growing_modulus_confluence/_index|growing_modulus_confluence/]]: Open lead: four monovariant-impossibility families in four
 certificate formalisms terminate at the same growing-modulus
 frontier, and none cross-references the others -- the host's (GM)
 necessity, L167's richer-observables entry fee, L27's

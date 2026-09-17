@@ -8,7 +8,7 @@ desc: |
   1 drops the corridor channel from the spray residual list.
   Census legs found zero same-word long-gap pairs at every tested
   scale, both signs; measured width-ladder exponents ~0.876.
-  Checked sound twice in the source program, never proved out.
+  Checked sound twice in the earlier record, never proved out.
 tags: []
 sources: []
 status: open
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open** (twice independently vetted as sound in the
-source program's adversarial checking layer; never executed to a
-proof; no theorem estate exists anywhere for it).
+earlier record's adversarial checking layer; never executed to a
+proof; no theorem record exists anywhere for it).
 
 **The idea (Lemma U).** For odd points of B_j carrying the same
 internal word with letter sum E >= j, the residue pinning of this
@@ -49,7 +49,7 @@ sub-capacity bound on realized corridor words.
 
 **What stands (recorded census data, exact scanned ranges,
 never coverage beyond them).** Exhaustive per-block first-return
-censuses in the source program found ZERO same-word long-gap
+censuses in the earlier record found ZERO same-word long-gap
 window pairs at every tested scale — the plus map through
 j = 26 (over 1.6 million long-gap windows at the deep end) and
 the twin control through j = 20 — with the pin arithmetic

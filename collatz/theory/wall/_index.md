@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/wall
@@ -24,7 +24,7 @@ place 2, and the deep-agreement forcing theorems with the corner
 certification, pricing the wedge's immunity to
 irrationality-measure improvements place by place.
 
-[[theory/wall/chains/_index|chains/]]: The chain-structure family (the wr2 estate): the format theorems
+[[theory/wall/chains/_index|chains/]]: The chain-structure family (wr2): the format theorems
 for INTO-1 odd chains — the chain-structure theorem factoring every
 value-reading floor through margin data, the last-letter shift and
 its sign involution, the VR1 and VR2 floor kills, Direction-B
@@ -396,7 +396,7 @@ port. The area's claims make both halves exact, class by class.
 old relay pod targeted this area and are not refiled, by explicit
 decision: the hop-quantum identity with its 2/5 cadence floor (row
 L318) and the CP1 exit-face collapse (L319). Both are
-author-recorded relay calibrations whose pod estate was not carried
+author-recorded relay calibrations whose evidence was not carried
 into this tree; the rebuilt corridor and drift corpus derives its
 own coast and cadence accounting
 ([[theory/wall/drift/L259_packing_consumption_cadence/_index|L259]],
@@ -404,7 +404,7 @@ own coast and cadence accounting
 has a consumer here. Any revived coast-pricing route re-derives the
 identities against the rebuilt conventions with its own warrant.
 A third row, the old board's two-legged doctrine row over the
-Blind_F ownership and unified-killer estates (row L422), is likewise
+Blind_F ownership and unified-killer results (row L422), is likewise
 not refiled: both of its legs now have their own dispositions here
 -- the ownership row is filed as
 [[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] and the

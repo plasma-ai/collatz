@@ -9,7 +9,7 @@ verdict nor verification of a source or consumer proof, and it awards no tier.
 
 ## Subject, primary input, and assumptions
 
-Reviewer: an isolated fresh-context reviewer (Codex, `gpt-6-astra`, effort
+Reviewer: an isolated fresh-context reviewer (model `gpt-6-astra`, effort
 `max`).
 
 The exact subject is commit `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree

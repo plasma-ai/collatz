@@ -48,7 +48,7 @@ DP against a proved theorem. Two facts of record from the DP,
 consumed below: O_max^4(11) = O_max^5(11) = 7, and the columns
 M = 4 and M = 5 first differ at N = 17 (m = 16) -- depth-5 runs
 change nothing below m = 16. The general-M SHARP closed form for
-all N (the source program's max-plus ramp study) is NOT filed in
+all N (the earlier record's max-plus ramp study) is NOT filed in
 this corpus; nothing below consumes it. Within the DP range the
 caps display the deficit pattern (M+1) O <= M(N-1) - c(M) with
 c(4) = 5 and c(5) = 8, tight at the floor: 5*7 = 35 = 4*11 - 9 and

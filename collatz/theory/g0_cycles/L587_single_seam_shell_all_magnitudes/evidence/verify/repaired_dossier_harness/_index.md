@@ -50,7 +50,8 @@ engine) and the disjoint reproduction, and requires all six planted
 controls to print
 `CONTROL_FLIP ... observed`; expected terminal line
 `RESULT PASS (verdict witnesses reproduced: refuted-as-stated)`, exit 0
-(the verifier's script printed `LOT2_RESULT PASS …` there; the prefix was
-renamed with the harness under convention 9 and no check changed). The
+(the printed result prefix, the scratch-directory name and the harness's
+subject flag are written in the corpus's terms under convention 9; no check
+changed). The
 verdict this leg warrants is recorded at
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|the claim's verification record]].

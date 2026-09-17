@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/g1_tower
@@ -227,7 +227,7 @@ increments. Map: T.
 
 [[theory/g1_tower/L596_coset_minimum_duality_lemma/_index|L596_coset_minimum_duality_lemma/]]: L596 (the duality lemma): THEOREM U at gap 1 and L561(e) are the
 same integer identity under the slot renaming (e, n, M, t) ↔
-(d'+1, d, m', m) — the coset-minimum estate and the G1 demand
+(d'+1, d, m', m) — the coset-minimum results and the G1 demand
 stream sample one object, with shared extremal realizers and
 two-sign completeness on the real stream; the family crossing is
 walled (L557(c)) and nothing transports across conductor faces.
@@ -541,7 +541,7 @@ registry's final synthesis band targeted this area and are not
 refiled, each by explicit decision: the fenced u = 1 mantissa-return
 collapse (row L364), the cascade-death and duty-separatrix package
 (L365), and the germ-return drift quantum (L366). All three are
-author-recorded records of a program whose verification estates were
+author-recorded records of a program whose verification evidence was
 not carried into this tree; nothing in the rebuilt tower corpus
 consumes them, and each is re-openable from its stated identities.
 The rejection is of the rows as filings, not of their mathematics:

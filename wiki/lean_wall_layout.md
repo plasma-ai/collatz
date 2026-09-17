@@ -55,8 +55,7 @@ exists, then promotes to `Wall/Common.lean`:
 - L224 computable reflection layer (`walkV`/`comps`/`chkWit`/ `killB`): in
   `L224_C2bTheoremR6/Reflection.lean`, two consumers (L224, and the L213 census
   leaf `L213_LastLetterShift/Census.lean` through `walkV`/`comps`/`rhoL` with
-  the class-membership bridges) — promotes at the next consumer (a future L245
-  landing is the expected third).
+  the class-membership bridges) — promotes at the next consumer.
 - Windowed-format vocabulary: see lean_wall_windows.
 - WallDatum content: consumed by nothing landed; not carried.
 

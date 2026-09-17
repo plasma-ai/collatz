@@ -140,18 +140,19 @@ before each computation (the FORMULATION files beside each leg).
   with exactly one accepting initial carry per row, equal to
   stage (a)'s `j`, every output value and parity matching; deleting
   the appended `+1` changes all 2,360 outputs
-  (`RULE_SCHEMA.md`, `schema_smoke.py`, `verdict.json`).
+  (`RULE_SCHEMA.md`, `schema_smoke.py`; the verdict JSON it writes
+  to `--output`).
 - *Literal locality.* A literal token-rewrite engine (every left side
   at most two tokens; 2,113 generated rules) executes 1,952,488 local
   rewrites across all rows and all candidate carries: exactly one
   branch completes per row, all 11,752 wrong-carry branches stop,
-  longest branch 296 rewrites (`literal_srs_smoke.py`,
-  `literal_verdict.json`; the full generated family regenerates from
-  the script — the compact family is the committed artifact).
+  longest branch 296 rewrites (`literal_srs_smoke.py`; its `--output`
+  verdict; the full generated family regenerates from the script — the
+  compact family is the committed artifact).
 - *Typed whole-system handoffs.* All 1,187 odd rows recreate the
   exact next typed boundary and capital, all 1,173 even rows stop at
   parity fire, all 608 depth-1 rows one token below required capital
-  block (`full_typed_srs_smoke.py`, `typed_verdict.json`).
+  block (`full_typed_srs_smoke.py`; its `--output` verdict).
 - *Compact system.* A semantics-preserving unbounded BINARY capital
   tape (91 carry/borrow rules implementing `+581` and conditional
   `-1419`, accepting subtraction iff capital ≥ 1419; exhaustive on
@@ -176,7 +177,7 @@ before each computation (the FORMULATION files beside each leg).
   density interface as filed (tier 0 at its row) the deficit is
   bounded below because `p* > 1419/2000` — certified integer-exactly
   via the equivalent `3^3419 < 2^5419`
-  (`bridge_arithmetic_check.py`, `bridge_arithmetic_verdict.json`) —
+  (`bridge_arithmetic_check.py`; its `--output` verdict) —
   so a finite capital preload legalizes every prefix. Conditional on
   the schema's candidate macro-step lemma and the filed tier-0 M2/E′
   interfaces, all-string termination of the 223-rule system would

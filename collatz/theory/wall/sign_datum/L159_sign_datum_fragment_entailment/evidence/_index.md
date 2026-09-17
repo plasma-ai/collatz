@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:37:47Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/wall/sign_datum/L159_sign_datum_fragment_entailment/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/main.py|main.py]]: ...
 
-[[theory/wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/verify/_index|verify/]]: Independent second verification route for L159: the campaign's
+[[theory/wall/sign_datum/L159_sign_datum_fragment_entailment/evidence/verify/_index|verify/]]: Independent second verification route for L159: the verifier's
 shortcut-free LTE recompute (full-bigint valuations, no pow-mod
 on the verdict path, product-split identity, growth along
 N = 2^k), the Lemma 4 fence sweep on both strata and both signs
@@ -52,6 +52,6 @@ The least-instance check verifies the filed triple IS an off-fence
 instance (cuts hold, child even), not that it is least; the
 minimality scans -- below (7, 0, +1) at c = +1 and below the
 global minimum (5, 0, -1) at c = -1 -- live in
-[verify/main.py](verify/main.py), the verification
-campaign's adopted independent route (shortcut-free LTE, the
+[verify/main.py](verify/main.py), the independent
+verification's adopted route (shortcut-free LTE, the
 full fence sweep with cut mutants, and the sign-swap twin).

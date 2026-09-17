@@ -19,7 +19,7 @@ updated: 2026-09-14T06:29:28Z
 ## Subject and standing
 
 The [report](assets/REPORT.md.txt) and [clause map](assets/SOURCE_MAP.md.txt)
-record the fresh-context examination by an isolated reviewer (Codex,
+record the fresh-context examination by an isolated reviewer (model
 gpt-6-astra). They are the reviewer's documents, findings theirs; both were
 reduced under convention 9 to their subject, independence facts and findings,
 with the reviewer named by role and model, and the subject revision, paths,

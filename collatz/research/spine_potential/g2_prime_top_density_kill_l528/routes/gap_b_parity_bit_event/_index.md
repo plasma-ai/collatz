@@ -406,7 +406,7 @@ the clock weld, and the parity criterion survived a structurally disjoint
 6,152-row reverse enumeration, including the discriminating attack on the
 bit at `L_N+d_N` versus either adjacent bit and both sign mutations.  That
 enumeration is retained and runnable at
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|evidence/verify/pool8/]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/six_claim_batch/_index|evidence/verify/six_claim_batch/]],
 beside the symbolic ledger leg that produced the successor-capital
 counterexample below.  The original
 rung was nevertheless refuted on proof custody: DICT/N1, endpoint transport,

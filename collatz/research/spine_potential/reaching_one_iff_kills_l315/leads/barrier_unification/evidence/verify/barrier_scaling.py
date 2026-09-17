@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact-arithmetic reproduction of Lot A's finite-modulus ray.
+"""Independent exact-arithmetic reproduction of BARRIER's finite-modulus ray.
 
 This does not use the author's k-step forward probe.  It first constructs one
 universal normalized sequence b_i, then obtains every modulus-k ray by the

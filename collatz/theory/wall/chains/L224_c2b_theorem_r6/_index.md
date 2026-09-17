@@ -175,7 +175,7 @@ never pinned. The proof is on [_proof.md](_proof.md); the upstream inputs
 congruence]]) are cited in prose there.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the r \<= 6 closure as
-the wr2 estate's executed frontier: C2'b a theorem through r = 6, with the
+the wr2 family's executed frontier: C2'b a theorem through r = 6, with the
 missing uniform-in-r mechanism named on the open r7 door]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier

@@ -155,7 +155,7 @@ for m in range(1, 40_001, 2):
 check("eq (21) d=1 branch: read = 3 + v2(Bm + Q/8) on 20000 mantissas", d1_bad == 0)
 
 # ===========================================================================
-print("\n== A1(iii): CP2 analogue, eq (16)-(19) ==")
+print("\n== A1(iii): CP2 analog, eq (16)-(19) ==")
 # the exact witnesses, recomputed by hand-arithmetic
 w1 = (8, 3, 1)
 g1v = G(w1[2], a=w1[0], b=w1[1])

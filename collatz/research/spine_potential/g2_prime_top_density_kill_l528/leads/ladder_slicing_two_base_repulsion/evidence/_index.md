@@ -21,8 +21,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/evidence/probe.py|probe.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/evidence/result.json|result.json]]: ...
-
 ***
 
 The link-4 opening instantiation, refuted as a three-rung pump with a
@@ -33,7 +31,8 @@ multiples among powers of 3, of the b = 0 anchor), their exact
 cardinalities at conductor resolution, dyadic and triadic 12-level
 covering profiles, the Yu-band test (n₂n₃)² < D ≤ (n₂n₃)^27, the
 aligned-intersection nondegeneracy test I^27 ≥ D, and the
-affine-exponent scramble control. `result.json` retains the per-row data.
+affine-exponent scramble control; the per-row data goes to the `--output`
+path.
 Re-run the program to check its conclusions. The refuted
 statement and the surviving residue are stated on the parent entry's
 link 4.

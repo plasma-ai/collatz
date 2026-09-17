@@ -80,7 +80,7 @@ entry adds their composition, never a duplicate of any one of them.
 - **Link 3 -- assembly discipline: per-prime emptiness is a finite
   decided check.** The
   [[research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers/_index|zero_bin_census_layers
-  lead files the estate]]:
+  lead files the record]]:
   [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85's coset itinerary,
   a deterministic position-indexed coset constraint the product
   intersection acquires at zero cost]],

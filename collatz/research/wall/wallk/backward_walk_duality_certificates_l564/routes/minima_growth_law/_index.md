@@ -106,7 +106,7 @@ its simplest stratum's difficulty at the other prime.
 3. Fit the Berg–Krüppel asymptotics (J. Anal. Appl. 17 (1998), the
    explicit t -> 0 law for Wirsching's W_3 invariant density, whose
    state variable is the normalized excess — the binary/low-excess
-   corner is exactly this estate's stratum) against the 52-row minima
+   corner is exactly this chapter's stratum) against the 52-row minima
    table: a falsifiable predicted curve even unbridged; the uniformity
    leg files heuristic-until-bridged, exactly as Wirsching files his
    conjectures.

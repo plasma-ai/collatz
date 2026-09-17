@@ -204,7 +204,7 @@ classification datum under its convergent-data fence. The open face is
 the door: bounded-storage coasting, the (III) residual that CP4 leaves
 standing and the chain's later rounds narrow.
 
-**Estate note.** The old corpus's registry row L319 (the coast
+**Provenance note.** The old corpus's registry row L319 (the coast
 exit-face collapse at the first pd time) is absorbed by this page's
 content; by recorded decision the old id was not refiled as a row of
 its own.

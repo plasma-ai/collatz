@@ -30,7 +30,7 @@ from typing import Iterable
 
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_OUTPUT = HERE / "demand_set_output.json"
+DEFAULT_OUTPUT = HERE / "output" / "demand_set_output.json"
 
 
 def atanh_log_bounds(x_num: int, x_den: int, terms: int) -> tuple[Fraction, Fraction]:

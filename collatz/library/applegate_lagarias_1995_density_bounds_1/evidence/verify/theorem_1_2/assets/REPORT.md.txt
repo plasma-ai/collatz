@@ -15,7 +15,7 @@ of contextual material are outside the decision.
 
 ## Subject, reviewer and exact inputs
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 The reviewer neither authored nor collaborated on the subject, had not built on
 it before this examination, and received no private author/collaborator context,
 suggested verdict or earlier report.

@@ -67,9 +67,9 @@ generated all handoffs from one round boundary to the next.  Its 2,133-rule
 unary version recreated the exact next well-formed boundary on all 1,187 odd
 registered rows, stopped at the parity-fire state on all 1,173 even rows, and
 blocked all 608 registered insufficient-capital depth-1 branches.  The
-verdict is `typed_verdict.json`; the complete 2,133-rule family regenerates
-from `full_typed_srs_smoke.py` at run time (regenerable, never committed —
-the committed compact family is `compact_typed_rules.json`).
+verdict is the JSON `full_typed_srs_smoke.py` writes to its `--output` path;
+the complete 2,133-rule family regenerates from the same run (regenerable,
+never committed — the committed compact family is `compact_typed_rules.json`).
 
 **The SAT-hostile unary interface is not intrinsic.**  A little-endian binary
 capital tape with at least eleven digits implements `+581` and conditional
@@ -82,8 +82,8 @@ subtraction underflows.  `binary_counter_smoke.py` checked every capital in
 `[0,20000]` plus 200 deterministic 256-bit controls.  Integrated with the
 typed arithmetic system, it reduces 2,133 rules to **223**, while reproducing
 all 2,360 value/parity/capital handoffs and all insufficient-capital teeth
-(`compact_typed_srs_smoke.py`, `compact_typed_rules.json`,
-`compact_typed_verdict.json`).  The tape remains unbounded; this is a semantic
+(`compact_typed_srs_smoke.py`, `compact_typed_rules.json`; the verdict JSON
+written to `--output`).  The tape remains unbounded; this is a semantic
 compression, not a quota truncation.
 
 ## Semantic bridge deepening
@@ -98,7 +98,7 @@ depth 2, the counter change is
 The filed M2 bound places a supercritical tail at
 `p_n > p* - O(1/n)`.  Exact integer comparison
 `3^3419 < 2^5419` proves `p*>1419/2000`
-(`bridge_arithmetic_check.py`, `bridge_arithmetic_verdict.json`).  Hence
+(`bridge_arithmetic_check.py`; its `--output` verdict).  Hence
 `Q_n` is bounded below, so a finite capital preload makes every prefix quota
 legal.  An eventually-all-odd supercritical corner tail would then expand,
 round by round, to an infinite rewrite.  Therefore all-string termination

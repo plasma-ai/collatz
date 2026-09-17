@@ -90,6 +90,5 @@ python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/b
 ```
 
 File names. The verifier's legs retained under `evidence/verify/` keep the
-checks they had when frozen and are filed under names that say what they check:
-`verify_lot1.py` as `verify_band_escape.py`. This is path maintenance only,
-recorded in Git; no check, datum or verdict was edited.
+checks they had when frozen and are filed under names that say what they check;
+no check, datum or verdict was edited.

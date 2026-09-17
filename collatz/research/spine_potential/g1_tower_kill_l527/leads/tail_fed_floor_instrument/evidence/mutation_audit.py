@@ -42,7 +42,7 @@ def main() -> None:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path(__file__).resolve().parent / "mutation_output",
+        default=Path(__file__).resolve().parent / "output" / "mutation_output",
     )
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)

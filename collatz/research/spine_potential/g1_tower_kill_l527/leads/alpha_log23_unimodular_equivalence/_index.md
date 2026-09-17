@@ -6,7 +6,7 @@ desc: |
   (det +1), so (Serret) their CF tails splice —
   alpha[3+k] = lam[5+k], certified for 100 terms. One
   Diophantine object serves three fronts: arm 1's alpha ladder, the
-  cycles front's log2(3) continuant estate with its covering fence
+  cycles front's log2(3) continuant chapter with its covering fence
   (transported verbatim), and the keyhole's dormant (S) site;
   p* + alpha = 1 prices a fourth constant. No measure is asserted.
 tags: []
@@ -116,9 +116,9 @@ identity above, that entire demand family is a `log2(3)` demand: the
 rate input arm 1 is missing is inter-derivable, with explicit
 constants, with an effective irrationality measure for `log2(3)`.
 
-## Front 2 (live payer): the cycles front's estate and fence transport
+## Front 2 (live payer): the cycles front's chapter and fence transport
 
-The cycles front already owns the `log2(3)` continued-fraction estate.
+The cycles front already owns the `log2(3)` continued-fraction chapter.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_full_modulus/_index|unexplored_leads_full_modulus]]
 poses the certified digit factory (an unprobed infrastructure row):
 extend the certified CF digit stream of `log2(3)` with exact
@@ -184,7 +184,7 @@ is irrational exactly because `log2(3)` is. What no corpus page states
 is the content filed here: the exact unimodular identity with
 determinant `+1`, the Serret tail splice with certified splice indices
 `(3, 5)`, the resulting identity of `alpha`'s ladder continuants with
-the cycles front's `log2(3)` tail-continuant estate, the
+the cycles front's `log2(3)` tail-continuant chapter, the
 constant-explicit two-way measure transport, the verbatim fence
 transport, and `p* + alpha = 1`. Serret's theorem and unimodular
 measure transport are classical; no novelty is claimed for them — the

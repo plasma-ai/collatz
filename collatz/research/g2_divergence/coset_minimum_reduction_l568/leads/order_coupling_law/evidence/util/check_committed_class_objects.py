@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Law-check the individual local-prime objects exposed in committed output.
 
-This parses, but does not regenerate, the factor-aware route's committed
-calibration transcript.  Its `p=p^e` rows display orders modulo p (not p^e);
+This parses, but does not regenerate, the factor-aware route's calibration
+transcript held under ../assets/.  Its `p=p^e` rows display orders modulo p (not p^e);
 this driver independently certifies exactly those displayed orders and
 the two coupling divisibilities.  The transcript exposes 20 local blocks; it
 does not expose the requested 115-class census rows.

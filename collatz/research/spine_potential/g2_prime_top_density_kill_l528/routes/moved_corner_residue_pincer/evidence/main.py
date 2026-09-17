@@ -305,7 +305,7 @@ def run_orbit_checks():
                 fail("C1-master", f"seed {n} D={D}")
             # C2: anchor factorization via the even-step bank product.
             if (x + 1) * (1 << N) * Q.denominator != (n + 1) * threeD * Q.numerator:
-                fail("C2-factorisation", f"seed {n} D={D}")
+                fail("C2-factorization", f"seed {n} D={D}")
             # C3: pinch past the effective threshold.
             if (n + 1) * Q < (1 << N):
                 r = rep3(c, N, threeD)

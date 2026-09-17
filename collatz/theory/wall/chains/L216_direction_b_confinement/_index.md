@@ -129,7 +129,7 @@ a resolution of C2'b: the conjecture stays open as posed, with
 neither answer presumed.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames Direction-B
-confinement as the wr2 estate's narrowing brick: C2'b's possible
+confinement as the wr2 family's narrowing brick: C2'b's possible
 failure locus confined to very-high non-bar classes at r >= 3]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its

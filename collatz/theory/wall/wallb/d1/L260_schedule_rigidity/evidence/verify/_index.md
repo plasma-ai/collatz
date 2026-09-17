@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` is the verification campaign's blind reproduction leg,
+`main.py` is the independent verification's blind reproduction leg,
 adopted runnable under the anatomy's second-route provision. It was
 reimplemented from the filed statement alone — not from
 `../main.py` — with its own composite evaluators (letter recursion,

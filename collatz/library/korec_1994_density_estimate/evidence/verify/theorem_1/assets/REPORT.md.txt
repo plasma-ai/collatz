@@ -6,7 +6,7 @@ The commissioned examination is complete.
 
 ## Subject, reviewer and assumptions
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). No delegation occurred.
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). No delegation occurred.
 
 Frozen revision: `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`. The question is whether the two Korec source pages and the selected Korec source-facing consumer clauses distinguish literal primary statements, explicitly labeled elementary convention translations, and unread or unverified coverage.
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:30:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/wall/sign_datum/L147_sign_consumption_witnesses/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/sign_datum/L147_sign_consumption_witnesses/evidence/main.py|main.py]]: ...
 
-[[theory/wall/sign_datum/L147_sign_consumption_witnesses/evidence/verify/_index|verify/]]: Independent second verification route for L147: the campaign's
+[[theory/wall/sign_datum/L147_sign_consumption_witnesses/evidence/verify/_index|verify/]]: Independent second verification route for L147: the verifier's
 rotation sweep (cycle inventories rebuilt from orbit scans, the
 side law with rho > 0 and E >= r certified at every rotation of
 every found cycle), the by-tops window sweep past the main

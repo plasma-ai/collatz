@@ -66,6 +66,7 @@ def main() -> None:
         "all_D1_l1_lower_bounds_attained": True,
         "rows": rows,
     }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(output, indent=2) + "\n")
     print(json.dumps({key: value for key, value in output.items() if key != "rows"}, indent=2))
     print("ORBIT_AUDIT_OK")

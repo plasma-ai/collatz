@@ -2,7 +2,7 @@
 name: research/g2_divergence/deep_funnel_identification_l567/leads/d4_d5_descent_template
 desc: |-
   Open lead: the identity_weld door's index-3 descent from <8> to
-  <2> has its worked template in the wall's d4_d5 estate,
+  <2> has its worked template in the wall's d4_d5 chapter,
   unreferenced from g2's claims -- L207(i)'s unique-index-subgroup +
   Hensel attainment mechanism, L251's Theorem S one-decision
   membership up the p-power ladder, L207(iv) pinning 2 as a
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld/_index|identity_weld
 door demands a conductor-transport step from 3^{2k_1} or an index-3
 descent from <8> to <2>, landed as its own claim -- neither exists in
-this corpus]]. The wall's d4_d5 estate holds the worked template for
+this corpus]]. The wall's d4_d5 chapter holds the worked template for
 exactly that descent, and the descent legs are unreferenced from this
 area's claims and doors. Three legs:
 
@@ -56,7 +56,7 @@ full-mod-9-fiber lead proves the coset 2^{-1}<8> is exactly the
 residues 4 and 5 mod 9]], and
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548's F1
 points M = rep_{3^{2k_1}}(2^{-1}8^{-k_2}) lie in the coset 4<8>]] --
-the same coset, {4, 5} mod 9. What the estate adds is the template
+the same coset, {4, 5} mod 9. What the chapter adds is the template
 for filing the descent as a claim of record: the subgroup
 identification, the membership decision, and the ladder
 stabilization are proved wall rows, not observations.
@@ -72,13 +72,13 @@ coset-minimum family -- the single missing bound]], the object
 coset-minimum center gate ranks as a way in to the G2' top-density
 horn]].
 
-**Relation to the sibling and the estate's other g2 hooks.**
+**Relation to the sibling and the chapter's other g2 hooks.**
 [[research/g2_divergence/deep_funnel_identification_l567/leads/stride_window_descent/_index|The
 sibling stride_window_descent lead reduces the same index-3 half to
 statement grammar -- stride-3 exponent windows absorbed into L568's
 window form]]; this lead names where the proof legs live for the
 door's instruction that any bridge land as its own claim.
-Complementary, neither consumes the other. Among the estate's g2
+Complementary, neither consumes the other. Among the chapter's g2
 hooks,
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/stabilization_index_import/_index|L568's
 stabilization-index import aims this same machinery at the composite

@@ -42,7 +42,7 @@ def shuffled_carry(word: list[int], seed: int, n: int, x_n: int) -> int:
 def tv(left: Counter[int], right: Counter[int]) -> Fraction:
     n = sum(left.values())
     if n != sum(right.values()) or n == 0:
-        raise AssertionError("unequal or empty fibre")
+        raise AssertionError("unequal or empty fiber")
     return Fraction(
         sum(abs(left[k] - right[k]) for k in set(left) | set(right)),
         2 * n,
@@ -65,7 +65,7 @@ def main() -> int:
         args.path_cap,
         args.event_cap,
     ) != (1 << 18, 10_000, 2_000_000):
-        ap.error("registered fibre domain mismatch")
+        ap.error("registered fiber domain mismatch")
 
     seen_by_n = {n: set() for n in range(64, 129)}
     genuine: dict[int, Counter[int]] = defaultdict(Counter)
@@ -163,7 +163,7 @@ def main() -> int:
     ]
     survived = any(row["polylog_169_and_TV_pass"] for row in fibre_rows)
     result = {
-        "probe": "Q3 S1 per-seam fibre audit",
+        "probe": "Q3 S1 per-seam fiber audit",
         "domain": {
             "odd_seed_upper_exclusive": args.seed_limit,
             "N": [64, 128],
@@ -186,7 +186,7 @@ def main() -> int:
             "survived-probe" if survived else "falsified-as-probed"
         ),
         "limitation": (
-            "A rare seam fibre may have <=169 addresses; without a theorem "
+            "A rare seam fiber may have <=169 addresses; without a theorem "
             "forcing cofinal returns into it, this census neither uses nor "
             "rules out that loophole."
         ),

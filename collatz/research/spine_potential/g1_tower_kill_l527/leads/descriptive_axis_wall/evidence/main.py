@@ -104,7 +104,7 @@ for m in (1, 7, 27, 55, 175, 27 * 2 ** 10 + 1):
     r = closed_residue(parity_word(m, n))
     fail_rows.append({"M": m, "N": n, "R_N": r, "demand_2^(N/100)": 1 << (n // 100),
                       "demand_met": r >= 1 << (n // 100)})
-check("B: SD_c fails at c=1/100 for every integer-realised word tested",
+check("B: SD_c fails at c=1/100 for every integer-realized word tested",
       all(not row["demand_met"] for row in fail_rows), fail_rows)
 
 

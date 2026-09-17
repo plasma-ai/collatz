@@ -510,7 +510,7 @@ author surface was read, statement-fidelity boundary re-derivation,
 independent constructions diffed against the committed objects, and
 adversarial legs that in several reviews pushed past the committed
 horizons (deeper windows, wider rigs, composite multipliers). One
-refutation was found by such a review and repaired at source; the
+refutation was found by such a review and repaired; the
 repaired claim's Standing carries that full ledger
 ([[theory/models_computation/L68_congruence_covering_partition/_index|L68]]).
 Eleven claims additionally preserve their verifier's independent
@@ -587,8 +587,8 @@ riders carried: the omega-regular-basins variant is dead with a
 standing auto-reject (the primitive-root order fact behind that
 kill is script-verified); the literature claim placing the
 universality construction inside the candidate class was later
-verified at source; and the program's sign story passes only by
-construction — an eventual proof must produce a mechanism.
+verified in the earlier record; and the program's sign story passes
+only by construction — an eventual proof must produce a mechanism.
 Recorded at author grade; registry stub, never gate-checked.
 
 **Unexplored approaches and related constructions.** Two approaches adjacent to

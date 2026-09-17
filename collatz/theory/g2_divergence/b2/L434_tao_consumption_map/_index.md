@@ -198,7 +198,7 @@ TV(F_2^1, U) = 29/63 by an independent period-6 residue-class route,
 confirming the truncated table and certifying the 1/3 floor with
 zero truncation error; exact Bin/Geom duality to k <= 20; and
 rotation invariance across beta) -- failed to refute the claim. The
-review's two precision findings are folded at source: the exact
+review's two precision findings are folded in: the exact
 29/63 value is now pinned in the evidence beside the truncated
 table, and the review's Step-1 identity harness is preserved as
 second-route evidence.

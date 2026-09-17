@@ -11,7 +11,7 @@ remain unchanged.
 
 ## Subject, reviewer, and exact inputs
 
-Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This
+Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This
 reviewer is neither the subject’s author nor a collaborator, has not
 constructed or built on the subject in prior context, and has received no
 author advocacy or prior review.

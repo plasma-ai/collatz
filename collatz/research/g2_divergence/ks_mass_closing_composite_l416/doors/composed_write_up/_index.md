@@ -6,7 +6,7 @@ desc: |
   the L330/L343 ledger) has never been written as ONE argument or
   verified as such, and its financing rows are not yet refiled in
   this corpus. Closing it needs the same orbit-run-decomposition
-  object the source program's kernel spine identified.
+  object the earlier record's kernel spine identified.
 tags: []
 sources: []
 status: open

@@ -115,16 +115,16 @@ expressions are recorded in `native_proof_expression_adjustments`.
 
 ## Retained source comments
 
-Seventeen source comment blocks in ten files were rewritten or removed to
-describe what the selected excerpt actually retains: nine module overviews,
+Eighteen source comment blocks in eleven files were rewritten or removed to
+describe what the selected excerpt actually retains: ten module overviews,
 three declaration docstrings and one section heading were rewritten; four
-orphan comment blocks or headings were removed. A further 48 comment blocks
-in 32 files were changed only to replace the British spellings `labelled`,
-`colour`, `cancelling`, `cancelled`, `fibre` and `favourable` with their
-American spellings; their text is otherwise unchanged. Other comments in the
-selected source excerpt remain unchanged. Original copyright and license
-notices remain verbatim. The file-specific adaptation headers are newly
-authored metadata, separate from these source edits.
+orphan comment blocks or headings were removed. A further 49 comment blocks
+in 33 files were changed only to replace the British spellings `labelled`,
+`colour`, `cancelling`, `cancelled`, `fibre`, `favourable` and `analogue`
+with their American spellings; their text is otherwise unchanged. Other
+comments in the selected source excerpt remain unchanged. Original copyright
+and license notices remain verbatim. The file-specific adaptation headers are
+newly authored metadata, separate from these source edits.
 
 | Native support file | Source-comment adjustment |
 | --- | --- |
@@ -145,11 +145,13 @@ authored metadata, separate from these source edits.
 | [Mixing/Corollary63.lean](../Mixing/Corollary63.lean) | The module already contains many conditional smallness estimates; replace the historical global remain-open statement with its retained scope. |
 | [Mixing/Corollary63.lean](../Mixing/Corollary63.lean) | Describe the theorem inputs without presenting them as uncompleted project work. |
 | [Section8/PublicSourceInterface.lean](../Section8/PublicSourceInterface.lean) | Fix the missing space in the public mathematical overview. |
+| [Mixing/Prop114Assembly.lean](../Mixing/Prop114Assembly.lean) | The selected module retains one scale-extension theorem, not the advertised Proposition 1.17 implication or the two-premise bridge. |
 | [Counting/RootDyadicCensus.lean](../Counting/RootDyadicCensus.lean) | Normalize `two-colour` to the American spelling `two-color`; no other change. |
 | [Counting/RootUniformCoreCapacity.lean](../Counting/RootUniformCoreCapacity.lean) | Normalize `fibres` to the American spelling `fibers`; no other change. |
 | [Counting/RootUniformGroupedCapacity.lean](../Counting/RootUniformGroupedCapacity.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
 | [Counting/Terminal/CapOneCompression.lean](../Counting/Terminal/CapOneCompression.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
 | [Counting/Terminal/CapOneCompression.lean](../Counting/Terminal/CapOneCompression.lean) | Normalize `LABELLED` to the American spelling `LABELED`; no other change. |
+| [Fourier/DecayStatement.lean](../Fourier/DecayStatement.lean) | Normalize `analogue` to the American spelling `analog`; no other change. |
 | [Mixing/Cor63HeadPrefix.lean](../Mixing/Cor63HeadPrefix.lean) | Normalize `cancelled` to the American spelling `canceled`; no other change. |
 | [Renewal/FreshEndpoint/Closeout.lean](../Renewal/FreshEndpoint/Closeout.lean) | Normalize `cancelling` to the American spelling `canceling`; no other change. |
 | [Renewal/PMFExpectationThreeRegion.lean](../Renewal/PMFExpectationThreeRegion.lean) | Normalize `cancelled` to the American spelling `canceled`; no other change. |

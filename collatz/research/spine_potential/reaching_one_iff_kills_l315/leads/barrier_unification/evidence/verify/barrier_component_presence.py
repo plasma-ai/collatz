@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproduce the missing-Pi-0-2 finding on the exact frozen Lot A tree.
+"""Reproduce the missing-Pi-0-2 finding on the exact frozen BARRIER tree.
 
 The artifact root is a ``git archive`` extraction of the reviewed commit REV.
 Run from the repository root: the page and driver are compared byte-for-byte
@@ -17,7 +17,7 @@ from pathlib import Path
 REV = "481aa091a36a0ab7c77f9bca3de595b024b3ff88"
 
 
-LOT_REL = Path(
+SUBJECT_REL = Path(
     "math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification"
 )
 EXPECTED_FILES = {
@@ -36,7 +36,7 @@ PI02 = re.compile(
 
 def frozen_bytes(relative: str) -> bytes:
     return subprocess.run(
-        ["git", "show", f"{REV}:{LOT_REL.as_posix()}/{relative}"],
+        ["git", "show", f"{REV}:{SUBJECT_REL.as_posix()}/{relative}"],
         check=True,
         capture_output=True,
     ).stdout
@@ -46,19 +46,19 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--artifact-root", type=Path, required=True)
     args = parser.parse_args()
-    lot = args.artifact_root / LOT_REL
-    files = {str(path.relative_to(lot)) for path in lot.rglob("*") if path.is_file()}
+    subject = args.artifact_root / SUBJECT_REL
+    files = {str(path.relative_to(subject)) for path in subject.rglob("*") if path.is_file()}
     if files != EXPECTED_FILES:
         raise SystemExit(
-            f"frozen Lot A file inventory mismatch: got {sorted(files)!r}"
+            f"frozen BARRIER file inventory mismatch: got {sorted(files)!r}"
         )
     for relative in AUTHENTICATED_FILES:
-        if (lot / relative).read_bytes() != frozen_bytes(relative):
-            raise SystemExit(f"Lot A {relative} does not match its bytes at commit {REV}")
+        if (subject / relative).read_bytes() != frozen_bytes(relative):
+            raise SystemExit(f"BARRIER {relative} does not match its bytes at commit {REV}")
 
     hits: list[tuple[str, int, str]] = []
     for relative in sorted(EXPECTED_FILES):
-        path = lot / relative
+        path = subject / relative
         for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             if PI02.search(line):
                 hits.append((relative, number, line.strip()))
@@ -68,7 +68,7 @@ def main() -> int:
         raise SystemExit("Pi-0-2 preamble is present; missing-carrier finding not reproduced")
 
     print(
-        "PASS missing-carrier reproduction: exact frozen Lot A inventory matched "
+        "PASS missing-carrier reproduction: exact frozen BARRIER inventory matched "
         f"and the page and driver equal their bytes at commit {REV}; "
         "no Pi-0-2 or arithmetical-hierarchy preamble occurs"
     )

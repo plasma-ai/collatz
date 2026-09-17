@@ -181,7 +181,7 @@ independently confirming non-uniformity on a fresh word; the
 evidence sweep; a load-bearing-condition probe confirming the
 non-expanding word (1, 0) stays bounded, so 3^a > 2^p is necessary)
 -- failed to refute the claim. The review's two precision findings
-are folded at source: part (d)'s general non-uniformity argument,
+are folded in: part (d)'s general non-uniformity argument,
 which the filed proof had compressed to the upper-bound blow-up plus
 one breach, is now carried in full (the Theta_u(log N) lower bound
 via ceiling-drift control, and the explicit per-budget breach via the

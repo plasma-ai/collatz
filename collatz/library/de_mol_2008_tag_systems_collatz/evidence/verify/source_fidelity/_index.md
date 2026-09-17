@@ -20,7 +20,7 @@ updated: 2026-09-14T06:29:28Z
 
 The [report](assets/REPORT.md.txt) and [clause map](assets/SOURCE_MAP.md.txt)
 record a source-attribution examination by an isolated fresh-context reviewer
-(Codex, gpt-6-astra). The result is an accepted focused comparison of literal
+(model gpt-6-astra). The result is an accepted focused comparison of literal
 source clauses, with findings and no verification tier. Neither the source proof
 nor L17's argument was examined. The report and clause map are the reviewer's
 documents, findings theirs; both were reduced under convention 9 to their

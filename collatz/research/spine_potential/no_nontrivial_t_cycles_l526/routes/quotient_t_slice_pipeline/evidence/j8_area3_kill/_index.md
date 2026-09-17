@@ -19,8 +19,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/j8_direct_rho_output.json|j8_direct_rho_output.json]]: ...
-
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/j8_direct_rho_scan.py|j8_direct_rho_scan.py]]: ...
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill/j8_formula_audit.py|j8_formula_audit.py]]: ...
@@ -50,8 +48,8 @@ via an exact 2+1 lookup in 877,812 queries (legitimate because all
 directly -- with ZERO divisibility survivors, coverage counters summing
 to the full census, and 2,003 word-rebuild comparisons mismatch-free.
 The scan includes letter-invalid configurations, so it is strictly
-stronger than the letter-valid branch the route needs. Read from
-`j8_direct_rho_output.json`: `survivor_count 0`,
+stronger than the letter-valid branch the route needs. Read from the
+regenerated `output/j8_direct_rho_output.json`: `survivor_count 0`,
 `represented_configurations 390339040` equal to
 `expected_all_cyclic_configurations`,
 `distinct_nonwrap_increment_residues 1328` with

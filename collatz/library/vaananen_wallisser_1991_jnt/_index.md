@@ -91,7 +91,8 @@ below Γ(1) by 3^89 < 2^144 and 199² < 5·89², θ ≈ 48.93, a quantitative
 second print for its single-value exclusion; its
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature audit]]
 records the earlier state in which the paper was located through
-Väänänen's 2009 survey but not fetched.
+[[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen's 2009 survey]]
+but not fetched.
 [[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 names it as the D-point p-adic measure under Γ(D, 0) via Stihl's Padé
 approximants and poses its surcharge question with the paper treated as

@@ -33,7 +33,7 @@ drops the runtime-root prefix from the six harness commands, and omits the
 three SHA-256 values recorded in the Independence section; that verification
 home lists each difference from the original blob. Original lines 1096–1258
 are appended below without reflow and with one substitution: the six section
-headings name the subject as `Subject 6` where the original wrote `Lot 6`.
+headings name the subject as `Subject 6`, in the corpus's terms.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these

@@ -50,7 +50,7 @@ quotient-blind.
 one known wall fact (the defect floor of L260 T3) as a walk statement
 with no loss; (b) exhibit one walk functional that is NOT a function of
 the parity word alone (else the frame adds vocabulary, not strength).
-A dormant door of the source program's solenoid row is the natural
+A dormant door of the earlier record's solenoid row is the natural
 door-candidacy site -- door decisions belong to the owning program,
 never this ladder.
 

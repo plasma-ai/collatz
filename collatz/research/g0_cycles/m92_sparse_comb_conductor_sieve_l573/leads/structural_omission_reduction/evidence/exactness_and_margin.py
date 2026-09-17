@@ -134,7 +134,7 @@ def main() -> int:
     limit = args.sieve_limit
     check("sieve control: p is a divisor found by the modexp test",
           pow(2, A, P) == pow(3, K, P), f"p = {P} < recorded limit")
-    check("sieve control: the planted neighbour p+2 is rejected",
+    check("sieve control: the planted neighbor p+2 is rejected",
           pow(2, A, P + 2) != pow(3, K, P + 2), "control flips")
     check("any further prime divisor exceeds the N2 deficit threshold",
           limit > deficit_threshold,

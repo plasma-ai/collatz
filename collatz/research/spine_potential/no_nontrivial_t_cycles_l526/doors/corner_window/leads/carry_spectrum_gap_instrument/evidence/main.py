@@ -405,7 +405,7 @@ def main() -> int:
           mutation_fires == len(toy_cells))
 
     analogues = reachable_analogues()
-    check("analogue battery has exactly 15 cells", len(analogues) == 15,
+    check("analog battery has exactly 15 cells", len(analogues) == 15,
           str(analogues))
     f1_analogue_words = 0
     f1_scoped_cells = 0
@@ -417,9 +417,9 @@ def main() -> int:
         for qs in itertools.combinations(range(a), k):
             check_name = normal_form(qs, a, n) == carry(qs) % n
             if not check_name:
-                raise AssertionError(f"F1 failed at analogue {(a,k,qs)}")
+                raise AssertionError(f"F1 failed at analog {(a,k,qs)}")
             f1_analogue_words += 1
-    check("F1 normal form across every in-scope analogue word", True,
+    check("F1 normal form across every in-scope analog word", True,
           f"cells={f1_scoped_cells} words={f1_analogue_words}; gcd>1/N=1 cells scoped out")
 
     a0 = CORNER_A // 92
@@ -531,7 +531,7 @@ def main() -> int:
     report["toys"] = toy_report
 
     # ------------------------------------------------------- 15-cell calibration
-    print("\n--- analogue-cell battery (enumeration is validation only) ---")
+    print("\n--- analog-cell battery (enumeration is validation only) ---")
     analogue_rows: list[dict] = []
     inhabited: list[tuple[int, int]] = []
     empty: list[tuple[int, int]] = []
@@ -546,11 +546,11 @@ def main() -> int:
                               "zero_ranks": zero_ranks, "rows": rows,
                               "half_states": states, "pair_queries": queries,
                               "full_candidates_validation_only": math.comb(a, k)})
-        print(f"[ANALOGUE] ({a},{k}) Delta={d} T_floor={t_floor} "
+        print(f"[ANALOG] ({a},{k}) Delta={d} T_floor={t_floor} "
               f"zero_ranks={zero_ranks} MITM_queries={queries} full={math.comb(a,k)}")
-    check("analogue true-cycle cells detected exactly",
+    check("analog true-cycle cells detected exactly",
           inhabited == [(2, 1), (4, 2)], str(inhabited))
-    check("analogue 13 empty cells discriminated", len(empty) == 13, str(empty))
+    check("analog 13 empty cells discriminated", len(empty) == 13, str(empty))
     report["analogues"] = analogue_rows
 
     # ------------------------------------------------------- twins and 5-rig

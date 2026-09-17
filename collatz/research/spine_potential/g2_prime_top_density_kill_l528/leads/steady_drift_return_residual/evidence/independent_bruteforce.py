@@ -114,9 +114,9 @@ def main() -> int:
             if len(fibres) != expected_image:
                 raise AssertionError("brute terminal image has wrong size")
             if {len(v) for v in fibres.values()} != {expected_fibre}:
-                raise AssertionError("brute terminal fibres have wrong size")
+                raise AssertionError("brute terminal fibers have wrong size")
             if expected_image * expected_fibre != q:
-                raise AssertionError("image/fibre product mismatch")
+                raise AssertionError("image/fiber product mismatch")
             image_size_tests += 1
 
     report = {

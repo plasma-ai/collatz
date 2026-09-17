@@ -128,7 +128,7 @@ def part_k() -> None:
                 for R in range(1, 1 << A)
                 if base_of((1 << A) + R, A, D)
                 != (pow(2, A, D) * ((D * R) // (1 << A))) % D)
-    check("K3 the normalised base is b = [2^A * floor(DR/2^A)]_D", bad_b == 0,
+    check("K3 the normalized base is b = [2^A * floor(DR/2^A)]_D", bad_b == 0,
           f"{bad_b} mismatches")
 
 

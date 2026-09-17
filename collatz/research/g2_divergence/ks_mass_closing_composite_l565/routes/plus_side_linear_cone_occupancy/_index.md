@@ -45,7 +45,7 @@ cone holds exactly on the recorded 52-step in-strip exhibit and on a
 106-step champion (author-recorded computation; the first probe below
 re-verifies both by exact integer arithmetic).
 
-**The implication.** Via the source program's dyadic-block occupancy clause
+**The implication.** Via the earlier record's dyadic-block occupancy clause
 (registry row L325(c), quoted at its recorded standing -- re-cite the live
 ledger row before consuming), linear value growth confined to a strip
 window forces density-one occupancy of dyadic blocks at infinitely many

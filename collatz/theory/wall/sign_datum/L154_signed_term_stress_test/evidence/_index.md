@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:07:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T16:43:23Z
 ---
 
 # theory/wall/sign_datum/L154_signed_term_stress_test/evidence
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/main.py|main.py]]: ...
 
-[[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|verify/]]: Independent second verification route for L154: the campaign's
+[[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|verify/]]: Independent second verification route for L154: the verifier's
 loud-cap cycle enumerator -- both eps and both signs to
 |x0| <= 400000 (twice the main suite's bound), an unresolved
 start exits loud instead of being silently skipped -- with the

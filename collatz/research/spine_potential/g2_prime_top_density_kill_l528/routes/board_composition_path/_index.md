@@ -128,7 +128,8 @@ entry 1.
 5. **HELD — L343 (tier 1) + L330 (tier 1) + L341 (tier 0), the DIV
    artillery.** Dwell caps on distinct-values orbits, the run-mass identity,
    the single-residual reduction (FLOOR from Σ_j j·R_j·2^{-j} < ∞); L341's
-   census core proved, analytic clauses at source standing — scope carried.
+   census core proved, analytic clauses at the earlier record's standing —
+   scope carried.
    L683 SUPERSESSION (entries 4–6, reconciled): FLOOR itself is minted and
    kernel-certified ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]],
    tier 2, `Collatz.L683.claim`) — the financing chain's payoff becomes

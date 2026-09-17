@@ -149,7 +149,7 @@ def leg_ab(mutate_factorisation: bool = False,
             # (A) exact: (x_{r'}+1) * 2^(D+E) == (x0+1) * 3^D * P
             rhs = F(x0 + 1) * 3**D * (F(1) if mutate_factorisation else P)
             require(F(b["xrp"] + 1) * 2 ** (D + E) == rhs,
-                    "factorisation", f"seed={seed} r={b['r']}")
+                    "factorization", f"seed={seed} r={b['r']}")
             nfac += 1
             # (B) the cap, in exact rationals: 2^{-R} == 2^(D+E)/3^D
             su += u
@@ -495,7 +495,7 @@ def main() -> int:
     print(f"certified log_2 3 in [{lo}, {hi}] via 3^12>2^19 and 3^17<2^27")
 
     ab = leg_ab()
-    print(f"PASS (A) anchor factorisation (x_r'+1)2^(D+E) = (x_r0+1)3^D P "
+    print(f"PASS (A) anchor factorization (x_r'+1)2^(D+E) = (x_r0+1)3^D P "
           f"exact on {ab['anchors']} anchors")
     print(f"PASS (B) cap sum u_j < (1/(x_r0+1)) sum 2^(-R_j) on "
           f"{ab['prefixes']} prefixes; tightest ratio "
