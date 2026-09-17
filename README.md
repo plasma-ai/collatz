@@ -66,6 +66,10 @@ links to its target claims. Operational logs, assignments, and live budgets
 belong in ignored local storage. A fresh clone contains the knowledge needed to
 continue the research without cleaning up a previous run.
 
+PDF attachments use Git LFS. Install Git LFS before cloning; run `git lfs pull`
+in an existing clone if its PDF files contain LFS pointer text instead of PDF
+bytes.
+
 ## Verification
 
 The root `pyproject.toml` owns the `collatz-tools` distribution (import `tools`,

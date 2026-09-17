@@ -1,10 +1,11 @@
 """Implements the repo-local git hook installer.
 
 One hook is managed: a ``pre-push`` guard that rejects runtime records
-in the tree of each pushed tip. Clean contribution branches and main
-may be pushed, even when earlier commits contain runtime records. The
-installer recognizes its current and former markers and never clobbers
-a pre-push hook it did not write.
+in the tree of each pushed tip and then hands the same ref list to Git
+LFS, which uploads the objects behind the PDF pointers being pushed.
+Clean contribution branches and main may be pushed, even when earlier
+commits contain runtime records. The installer recognizes its current
+and former markers and never clobbers a pre-push hook it did not write.
 """
 
 from __future__ import annotations
@@ -25,11 +26,14 @@ _LEGACY_MARKER = (
     '# standing order 1 backstop: no node or operator ever pushes this repo'
 )
 
-#: inspect pushed trees, not the checkout or the history being transferred
+#: inspect pushed trees, not the checkout or the history being transferred;
+#: the ref list on stdin feeds the guard first and Git LFS second
 _PRE_PUSH_HOOK = f"""#!/bin/sh
 {_MARKER}
-while read -r local_ref local_oid remote_ref remote_oid
+refs=$(cat)
+printf '%s\\n' "$refs" | while read -r local_ref local_oid remote_ref remote_oid
 do
+    [ -n "$local_ref" ] || continue
     # A deletion has an all-zero local object id (SHA-1 or SHA-256).
     case "$local_oid" in
         *[!0]*) ;;
@@ -47,8 +51,13 @@ do
         echo "Keep run records local; publish a clean contribution tree." >&2
         exit 1
     fi
-done
-exit 0
+done || exit 1
+# PDFs are stored in Git LFS; upload the objects behind the pushed pointers.
+command -v git-lfs >/dev/null 2>&1 || {{
+    echo "pre-push hook: git-lfs is not installed; PDFs are stored in Git LFS" >&2
+    exit 2
+}}
+printf '%s\\n' "$refs" | exec git lfs pre-push "$@"
 """
 
 

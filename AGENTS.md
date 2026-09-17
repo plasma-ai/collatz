@@ -24,7 +24,8 @@ import and CLI names and tracked root `uv.lock` are deliberate choices. This
 manually maintained project follows org patterns and selected template blocks;
 it is not cruft-managed. Review matching template changes explicitly.
 
-Use the repository-local `.venv/`, not a global editable install. From the
+Install Git LFS before cloning; run `git lfs pull` if PDFs are still pointer
+text. Use the repository-local `.venv/`, not a global editable install. From the
 repository root:
 
 ```sh
@@ -33,7 +34,12 @@ uv run --no-sync pre-commit install
 uv run --no-sync wiki config --path collatz
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path campaign/guides
+uv run --no-sync collatz install-hooks
 ```
+
+`collatz install-hooks` writes the pre-push hook: the publication guard (no
+runtime records in a pushed tip) followed by the Git LFS upload of the PDFs
+behind the pushed pointers.
 
 Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
 `lean/lean-toolchain`:
